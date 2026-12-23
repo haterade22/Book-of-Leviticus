@@ -1,0 +1,16 @@
+# classlead show 441  (2026-12-17T05:39:16Z)
+Report #441
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Vodun          Ability     : Fashion
+-------------------------------------------------------------------------------
+Problem:
+One of the clunkier things about vodun dolls is having to pull out the materials, and fashion the doll. With so many precedents already in place, we should be able to utilize items from the rift as-is and potentially streamline the process.
+-------------------------------------------------------------------------------
+Solution #1:
+Allow materials for fashioning to be used directly from the rift
+Solution #2:
+Allow soulrend to be used on a target to create a doll as well if you don't have one at present
+Solution #3:
+A combination of 1 + 2
+-------------------------------------------------------------------------------

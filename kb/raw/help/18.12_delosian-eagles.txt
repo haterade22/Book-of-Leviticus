@@ -1,0 +1,59 @@
+18.12 Delosian Eagles
+
+       PREV |                                                   | NEXT
+      18.11 | Ferries                             AUCTION HOUSE | 18.13
+
+Delosian Eagles are earned through victory in ranked combat spars (see HELP ARENA and HELP COMBAT for an overview). Amassing enough of these through successive victories will allow you to purchase special wares from the Eagle's Perch!
+
+This shop is located off the arena spectator stands in Delos, and offers seven unique wares for sale:
+
+a token of Phileo - 3 Eagles
+- RUB this token to consume it, and your next arena match will cost no gold.
+
+an oaken vial - 10 Eagles
+- This vial contains a unique brand of warpaint which, when applied, adds a unique message to your description when others LOOK at you. This message differs based on your current combat ranking!
+
+a miniature stone statue - 40 Eagles
+- DROP this statue in a location and for the next hour, it will report to you the name of any person entering or exiting. The statue is destroyed after this hour elapses, cannot be repositioned once dropped, and does not pierce phasing.
+
+a brawny, sharp-tusked mastodon - 60 Eagles
+- This legendary quality mount will serve you loyally until it dies and can be used to TRAMPLE your foes provided you have the ability. This mount can be collared!
+
+a starmetal helm - 99 Eagles
+- Wear this helm, and whenever you kill another player, the deathsight will be customised based on your combat ranking.
+
+a thirsty faced urn - 99 Eagles
+- DROP this urn in a room that's magically flooded to drain the water. After fifteen seconds, the urn will then spit the water back out, flooding the location again. The user can SEAL URN to trigger this early and retrieve the urn. 3 minute cooldown.
+
+the blade of the Slayer - 150 Eagles
+- For the true masters of combat, with this blade in your inventory, your killing blows have a chance to bypass the STARBURST defence. Only one of these blades can exist in the realm at once, and when another purchases one, any others are destroyed!
+
+a reliquary of battle-scarred shouts - 200 Eagles
+- All the world may know of your prowess as your voice echoes over the land with this personalisation option! (See HELP PERSONALISATION)
+   
+   PREVIEW:
+   The clipped, no-nonsense voice of (name) booms with all the authority of a battle commander as (he/she/fae) intones, "Blah, blah, blah."
+
+a reliquary of battle-scarred tells - 200 Eagles
+- All the world may know of your prowess as your voice fills their minds with this personalisation option! (See HELP PERSONALISATION)
+
+   PREVIEW:
+   With the irascible timbre of a grizzled veteran, (name) tells you, "Blah, blah, blah."
+
+a reliquary of battle-scarred dragons  - 300 Eagles
+- All the world may know of your prowess as you roam the lands with this mighty dragon personalisation option! (See HELP PERSONALISATION)
+
+   PREVIEW:
+   , $=(his$) body transformed to a tapestry of scars by lifelong slaughter. Scales adorn $=(him$) in a patchwork $=(altscales$) arrangement, torn free and absent replacement from the tip of $=(his$) long, narrow snout across $=(his$) four mighty limbs and on down $=(his$) thick, powerful tail. Even to $=(his$) wings the battle-marks reach, transforming the vast wingspan into a ragged web of blemishes and defects. Upon $=(his$) frame it is the new that vies with the old, the faded scores of $=(his$) Krenindalan hide all but concealed beneath the evergrowth of scar tissue recording newer, harsher wounds, yet for all their number they remain mere scratches to the sheer immensity of this behemoth from a shattered world.
+
+   EXAMPLE:
+   He is a Red Dragon, his body transformed to a tapestry of scars by lifelong slaughter. Scales adorn him in a patchwork crimson arrangement, torn free and absent replacement from the tip of his long, narrow snout across his four mighty limbs and on down His thick, powerful tail. Even to His wings the battle-marks reach, transforming the vast wingspan into a ragged web of blemishes and defects. Upon his frame it is the new that vies with the old, the faded scores of his Krenindalan hide all but concealed beneath the evergrowth of scar tissue recording newer, harsher wounds, yet for all their number they remain mere scratches to the sheer immensity of this behemoth from a shattered world.
+
+
+==========
+NOTE: None of these items can be made non decaying or resetting with the exception of the mastodon mount.
+
+NOTE: None of these items can be resold in shops.
+
+       PREV |                                                   | NEXT
+      18.11 | Ferries                             AUCTION HOUSE | 18.13

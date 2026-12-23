@@ -1,0 +1,14 @@
+# classlead show 420  (2026-12-17T05:39:02Z)
+Report #420
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Pranks         Ability     : Timers
+-------------------------------------------------------------------------------
+Problem:
+to keep track of timers with bombs is a coding nightmare. it's completely doable and there are some who have mastered it, but should a feature be -that- hard to access for baseline players? timers of bombs are already randomised and still hard to use even when managed well
+-------------------------------------------------------------------------------
+Solution #1:
+there really only is one good solution IMO, let "You set the bomb's timer to X seconds." reflect which bomb with the number of the bomb in some way so it can be referenced. Yes I can build a table to track bombs with their timers in a very complicated way... or I could just see "You set bomb1234's timer to X seconds." If this is a gameplay or roleplay issue then perhaps a different way to reference them in your inventory would be cool.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------

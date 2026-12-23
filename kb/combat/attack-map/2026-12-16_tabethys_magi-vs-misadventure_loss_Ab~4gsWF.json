@@ -1,0 +1,293 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 25
+   },
+   "inferred": {
+    "class": "Shaman",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Magi",
+      "grade": "STATED",
+      "row": 151
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Magi",
+      "grade": "STATED",
+      "row": 699
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 772
+     }
+    ],
+    "votes": {
+     "Bard": 1.5,
+     "Depthswalker": 0.25,
+     "Magi": 0.67,
+     "Monk": 0.25,
+     "Priest": 0.27,
+     "Sylvan": 0.17
+    },
+    "why": "STATED: the game's citizens table, row 915; his class CHANGES in this log: Magi@151, Magi@699, Apostate@772, Shaman@915"
+   },
+   "lines": 32,
+   "name": "Aegoth",
+   "on_us": 19
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Apostate",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 152
+     }
+    ],
+    "votes": {
+     "Apostate": 0.25,
+     "Druid": 0.25,
+     "Priest": 0.25,
+     "Sylvan": 0.25
+    },
+    "why": "STATED: the game's citizens table, row 152"
+   },
+   "lines": 4,
+   "name": "Sprucebruce",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Lafrin",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Ysindrolir",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 9,
+  "MEDIUM": 0,
+  "UNKNOWN": 31,
+  "chat": 4,
+  "generic": 41
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-16_tabethys_magi-vs-misadventure_loss_Ab~4gsWF.txt",
+ "logger": "Tabethys",
+ "logger_check": {
+  "file_class": "Magi",
+  "name": "Tabethys",
+  "table": [
+   {
+    "class": "Magi",
+    "row": 156
+   }
+  ],
+  "verdict": "AGREE"
+ },
+ "main_attacker": "Aegoth",
+ "sha1": "b725681e0088508de2142305e6b0087ac4dfbed2",
+ "stated": {
+  "Aegoth": [
+   {
+    "class": "Magi",
+    "row": 151
+   },
+   {
+    "class": "Magi",
+    "row": 699
+   },
+   {
+    "class": "Apostate",
+    "row": 772
+   },
+   {
+    "class": "Shaman",
+    "row": 915
+   }
+  ],
+  "Pharaus": [
+   {
+    "class": "Magi",
+    "row": 153
+   }
+  ],
+  "Ronoa": [
+   {
+    "class": "Infernal",
+    "row": 155
+   }
+  ],
+  "Solenne": [
+   {
+    "class": "Apostate",
+    "row": 154
+   }
+  ],
+  "Sprucebruce": [
+   {
+    "class": "Apostate",
+    "row": 152
+   }
+  ],
+  "Tabethys": [
+   {
+    "class": "Magi",
+    "row": 156
+   }
+  ]
+ },
+ "top_unknown": [
+  {
+   "count": 18,
+   "rows": [
+    1766,
+    1782,
+    1791,
+    1794,
+    1796,
+    1798
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    706,
+    713,
+    747
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    205,
+    1776
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    750,
+    2080
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    2
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    382
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    390
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    780
+   ]
+  }
+ ],
+ "lines": [
+  [2, "Sprucebruce", "UNKNOWN", []],
+  [205, "Lafrin", "UNKNOWN", []],
+  [382, "Aegoth", "UNKNOWN", []],
+  [390, "Aegoth", "UNKNOWN", []],
+  [677, "Aegoth", "LOW", ["NAME Depthswalker/Divine", "NAME Monk/Divine"]],
+  [706, "Aegoth", "UNKNOWN", []],
+  [713, "Ysindrolir", "UNKNOWN", []],
+  [718, "Sprucebruce", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [721, "Aegoth", "LOW", ["NAME Priest/Care", "NAME Infernal+Paladin+Runewarden+Unnamable/Overwhelm"]],
+  [747, "Ysindrolir", "UNKNOWN", []],
+  [750, "Aegoth", "UNKNOWN", []],
+  [780, "Sprucebruce", "UNKNOWN", []],
+  [1527, "Aegoth", "LOW", ["NAME Bard/Tempo"]],
+  [1678, "Sprucebruce", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [1700, "Aegoth", "LOW", ["NAME Bard/Tempo"]],
+  [1726, "Aegoth", "LOW", ["NAME Bard/Tempo"]],
+  [1731, "Aegoth", "LOW", ["NAME Magi/Breath"]],
+  [1745, "Aegoth", "UNKNOWN", []],
+  [1766, "Aegoth", "UNKNOWN", []],
+  [1776, "Lafrin", "UNKNOWN", []],
+  [1782, "Aegoth", "UNKNOWN", []],
+  [1791, "Aegoth", "UNKNOWN", []],
+  [1794, "Aegoth", "UNKNOWN", []],
+  [1796, "Aegoth", "UNKNOWN", []],
+  [1798, "Aegoth", "UNKNOWN", []],
+  [1800, "Aegoth", "UNKNOWN", []],
+  [1836, "Aegoth", "UNKNOWN", []],
+  [1838, "Aegoth", "UNKNOWN", []],
+  [1841, "Aegoth", "UNKNOWN", []],
+  [1880, "Aegoth", "UNKNOWN", []],
+  [1917, "Aegoth", "UNKNOWN", []],
+  [1954, "Aegoth", "UNKNOWN", []],
+  [1992, "Aegoth", "UNKNOWN", []],
+  [2029, "Aegoth", "UNKNOWN", []],
+  [2032, "Aegoth", "UNKNOWN", []],
+  [2035, "Aegoth", "UNKNOWN", []],
+  [2038, "Aegoth", "UNKNOWN", []],
+  [2041, "Aegoth", "UNKNOWN", []],
+  [2075, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [2080, "Aegoth", "UNKNOWN", []]
+ ]
+}

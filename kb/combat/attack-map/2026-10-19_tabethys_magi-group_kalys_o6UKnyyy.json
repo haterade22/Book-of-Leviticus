@@ -1,0 +1,303 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 9,
+    "MEDIUM": 1,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/014_Runewarden_Class_Grab.lua:41",
+      "row": 278
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 281
+     },
+     {
+      "ability": "Clumsy",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/curses_clumsy_1343.txt:1",
+      "row": 554
+     }
+    ],
+    "votes": {
+     "Druid": 0.62,
+     "Infernal": 0.28,
+     "Monk": 0.62,
+     "Paladin": 0.91,
+     "Runewarden": 2.28,
+     "Sentinel": 0.62
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 16,
+   "name": "Ryzant",
+   "on_us": 4
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 9,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Willow",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_willow_2491.txt:1",
+      "row": 266
+     },
+     {
+      "ability": "Blur",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/aeonics_blur_2407.txt:1",
+      "row": 269
+     },
+     {
+      "ability": "Neck",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_neck_266.txt:1",
+      "row": 711
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.08,
+     "Blademaster": 0.25,
+     "Depthswalker": 0.33,
+     "Druid": 1.5,
+     "Magi": 0.33,
+     "Monk": 1.67
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 11,
+   "name": "Agathon",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": "Apostate",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Decay",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/necromancy_decay_117.txt:1",
+      "row": 183
+     }
+    ],
+    "votes": {
+     "Apostate": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 10,
+   "name": "Valkael",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Depthswalker|Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 376
+     }
+    ],
+    "votes": {
+     "Depthswalker": 0.5,
+     "Druid": 0.5,
+     "Unnamable": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Naxx",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Druid|Pariah",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Scourge",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/pestilence_scourge_2894.txt:1",
+      "row": 197
+     }
+    ],
+    "votes": {
+     "Druid": 0.17,
+     "Pariah": 0.17,
+     "Sentinel": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Kalys",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 23,
+  "MEDIUM": 1,
+  "UNKNOWN": 21,
+  "chat": 0,
+  "generic": 75
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Ryzant",
+ "sha1": "87b75eb85f29b03e2147034ea30418801c916169",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    166,
+    170,
+    213
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    286,
+    570,
+    571
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    288,
+    385,
+    386
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    223,
+    353
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    451,
+    590
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    518,
+    701
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    39
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    191
+   ]
+  }
+ ],
+ "lines": [
+  [39, "Ryzant", "UNKNOWN", []],
+  [166, "Valkael", "UNKNOWN", []],
+  [170, "Agathon", "UNKNOWN", []],
+  [183, "Valkael", "LOW", ["NAME Apostate/Decay"]],
+  [191, "Naxx", "UNKNOWN", []],
+  [197, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [213, "Naxx", "UNKNOWN", []],
+  [223, "Valkael", "UNKNOWN", []],
+  [233, "Kalys", "UNKNOWN", []],
+  [263, "Agathon", "LOW", ["NAME Druid/Lash"]],
+  [266, "Agathon", "LOW", ["NAME Monk/Willow"]],
+  [269, "Agathon", "LOW", ["NAME Depthswalker/Blur", "NAME Magi/Spin", "NAME Monk/Willow"]],
+  [276, "Ryzant", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [277, "Ryzant", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [278, "Ryzant", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [281, "Ryzant", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [286, "Valkael", "UNKNOWN", []],
+  [288, "Valkael", "UNKNOWN", []],
+  [353, "Valkael", "UNKNOWN", []],
+  [362, "Agathon", "LOW", ["NAME Druid/Lash"]],
+  [365, "Agathon", "LOW", ["NAME Depthswalker/Blur", "NAME Magi/Spin", "NAME Monk/Willow"]],
+  [368, "Agathon", "LOW", ["NAME Monk/Willow"]],
+  [375, "Naxx", "LOW", ["NAME Unnamable/Hunger"]],
+  [376, "Naxx", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [385, "Valkael", "UNKNOWN", []],
+  [386, "Valkael", "UNKNOWN", []],
+  [396, "Ryzant", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [398, "Ryzant", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [451, "Ryzant", "UNKNOWN", []],
+  [453, "Agathon", "UNKNOWN", []],
+  [518, "Ryzant", "UNKNOWN", []],
+  [553, "Ryzant", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [554, "Ryzant", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [555, "Ryzant", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [558, "Ryzant", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [570, "Valkael", "UNKNOWN", []],
+  [571, "Valkael", "UNKNOWN", []],
+  [577, "Naxx", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [590, "Ryzant", "UNKNOWN", []],
+  [613, "Naxx", "UNKNOWN", []],
+  [651, "Ryzant", "UNKNOWN", []],
+  [701, "Ryzant", "UNKNOWN", []],
+  [711, "Agathon", "LOW", ["NAME Blademaster/Neck", "NAME Monk/Willow"]],
+  [712, "Agathon", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Momentum", "NAME Alchemist/Solar", "NAME Monk/Willow"]],
+  [715, "Agathon", "LOW", ["NAME Druid/Lash"]]
+ ]
+}

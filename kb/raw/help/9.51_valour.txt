@@ -1,0 +1,62 @@
+9.51 Valour
+
+       PREV |                                                   | NEXT
+       9.50 | Two Arts                                    Venom | 9.52
+
+Valour is a skill that may be thought of as having three distinct parts.
+ 
+The first part involves the bond shared with a golden eagle, a lifelong
+companion that shall aid you in all manner of endeavours.
+
+To bond your eagle, go to the island of Anost within Targossas and
+EAGLE REQUEST.
+ 
+The second part of Valour is archery. By gaining the abilities to assess wind
+direction and speed and use different kinds of bows (longbows, crossbows,
+darkbows) you may attack from afar, or shoot at a cowardly opponent who has
+fled from you.
+ 
+The third and final part of Valour involves an assortment of aggressive
+abilities ranging from howling a Battlecry, to Engaging your unlucky
+opponent, to boosting your prowess with Fury.
+ 
+In addition you may use EAGLE SANCTUARY <eagle#> to send the eagle of
+another Paladin to safety.
+   - The eagle's bonded must not be logged in.
+   - You must be of the same house or city as the eagle's bonded.
+   - You must be of a higher rank than the bonder in said organisation.
+   - You must have uninterrupted concentration for a short period.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Eagle               Your loyal companion.
+Weathering          Increase your ability to weather damage.
+Seek                Order your eagle to seek out an adventurer.
+Glance              See as your companion sees.
+Block               Obstructing departure with your body.
+Follow              Ever watchful.
+Gripping            Grip your wielded items in a deathlock.
+Barge               Barging your opponents.
+Battlecry           Stun a target with the power of your voice.
+Bowmanship          Use of the valued projectile weapon.
+Quivers             Take full advantage of your quiver.
+Wind                Further increase your accuracy through wind compensation.
+Aiming              Increase your accuracy in shooting.
+Sturdiness          Standing firm against attempts to move you.
+Deliver             Small things can be salvation.
+Resistance          Reduce the damage taken from magical attacks.
+Crossbows           A powerful projectile weapon.
+Clotting            Reduce the level of your bleeding.
+Fitness             Controlling your breathing.
+Rage                Throw off pacifying afflictions.
+Retrieve            Secure it in the talons.
+Startle             The steed is often an easier target.
+Rake                Command your eagle to fall upon a foe.
+Track               There is no hiding from the light.
+Defend              Attempt to protect someone else with swordwork.
+Observe             A bird's-eye view.
+Darkbows            Using the infamous darkbows of Hashan.
+Nightrender         To tear the Dark asunder.
+Engage              Damage a cowardly opponent.
+Swiftmount          Mount or vault your steeds at increased speed.
+Fury                Temporarily raise your strength.

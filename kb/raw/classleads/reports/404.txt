@@ -1,0 +1,18 @@
+# classlead show 404  (2026-12-17T05:38:51Z)
+Report #404
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Domination     Ability     : Arctar
+-------------------------------------------------------------------------------
+Problem:
+The problem is as stated in lead 334, but alternative solutions were requested.
+-------------------------------------------------------------------------------
+Solution #1:
+Distinguish between pve and pvp Arctar effects. PVE orb defence will apply when your own chaos orb is summoned and in your entourage. PVP will apply as now, with the COMMAND ORB detonation. The detonation duration remains the same, as this is strictly a PVE convenience lead.
+Solution #2:
+As 1, but require an Arctar primebond. This is largely for flavour and to offer the possibility of a full pve covenant.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Some variation on the solutions (not sure if we'll require primebond). The orb will just help in pve when in the entourage
+-------------------------------------------------------------------------------

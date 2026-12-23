@@ -1,0 +1,1286 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Sentinel",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 152,
+    "MEDIUM": 71,
+    "UNKNOWN": 24
+   },
+   "inferred": {
+    "class": "Sentinel",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:41",
+      "row": 4551
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:47",
+      "row": 6666
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:49",
+      "row": 6669
+     }
+    ],
+    "votes": {
+     "Druid": 8.46,
+     "Infernal": 11.24,
+     "Paladin": 11.24,
+     "Runewarden": 11.24,
+     "Sentinel": 148.73,
+     "Unnamable": 12.74
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 247,
+   "name": "Haeron",
+   "on_us": 213
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 19,
+    "MEDIUM": 0,
+    "UNKNOWN": 32
+   },
+   "inferred": {
+    "class": "Jester",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Runewarden",
+      "grade": "STATED",
+      "row": 1696
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Jester",
+      "grade": "STATED",
+      "row": 2777
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Jester",
+      "grade": "STATED",
+      "row": 3222
+     }
+    ],
+    "votes": {
+     "Apostate": 0.5,
+     "Druid": 0.38,
+     "Magi": 7.0,
+     "Monk": 0.12,
+     "Priest": 1.0,
+     "Sylvan": 0.25
+    },
+    "why": "STATED: the game's citizens table, row 2777; his class CHANGES in this log: Runewarden@1696, Jester@2777, Jester@3222"
+   },
+   "lines": 51,
+   "name": "Antoninus",
+   "on_us": 2
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 12,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Hook",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/tekura_hook_844.txt:1",
+      "row": 9447
+     },
+     {
+      "ability": "Launch",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaving_launch_2369.txt:1",
+      "row": 9536
+     },
+     {
+      "ability": "Roundhouse",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/tekura_roundhouse_852.txt:1",
+      "row": 9835
+     }
+    ],
+    "votes": {
+     "Druid": 0.5,
+     "Magi": 0.5,
+     "Monk": 3.0,
+     "Psion": 1.5,
+     "Sylvan": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 23,
+   "name": "Mizik",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 15,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Burn",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/puppetry_burn_639.txt:1",
+      "row": 7937
+     },
+     {
+      "ability": "Mace",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/spirituality_mace_1006.txt:1",
+      "row": 7938
+     },
+     {
+      "ability": "Guilt",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/zeal_guilt_2776.txt:1",
+      "row": 7981
+     }
+    ],
+    "votes": {
+     "Bard": 0.67,
+     "Druid": 0.1,
+     "Jester": 0.1,
+     "Paladin": 0.17,
+     "Priest": 6.27,
+     "Sentinel": 0.1
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 16,
+   "name": "Atalkez",
+   "on_us": 6
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 7
+   },
+   "inferred": {
+    "class": "Infernal",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Infernal",
+      "grade": "STATED",
+      "row": 2780
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Infernal",
+      "grade": "STATED",
+      "row": 3225
+     }
+    ],
+    "votes": {
+     "Apostate": 0.08,
+     "Dragon": 0.08,
+     "Druid": 0.12,
+     "Monk": 0.21,
+     "Pariah": 0.12,
+     "Sentinel": 0.12
+    },
+    "why": "STATED: the game's citizens table, row 3225"
+   },
+   "lines": 9,
+   "name": "Titonus",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 7
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 7,
+   "name": "Eat",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Apostate",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Bard",
+      "grade": "STATED",
+      "row": 1694
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 2776
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 3221
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.25,
+     "Druid": 0.75,
+     "Jester": 0.25,
+     "Sentinel": 0.75
+    },
+    "why": "STATED: the game's citizens table, row 2776; his class CHANGES in this log: Bard@1694, Apostate@2776, Apostate@3221"
+   },
+   "lines": 7,
+   "name": "Leviticus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Alchemist",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Flood",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_flood_726.txt:1",
+      "row": 198
+     },
+     {
+      "ability": "Lifevision",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/necromancy_lifevision_127.txt:1",
+      "row": 4521
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.58,
+     "Apostate": 0.42,
+     "Bard": 0.29,
+     "Magi": 0.29,
+     "Occultist": 0.17,
+     "Pariah": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Nature",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Infernal",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Infernal",
+      "grade": "STATED",
+      "row": 2778
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Infernal",
+      "grade": "STATED",
+      "row": 3223
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.33,
+     "Apostate": 0.12,
+     "Dragon": 0.33,
+     "Druid": 0.12,
+     "Priest": 0.12,
+     "Serpent": 0.33
+    },
+    "why": "STATED: the game's citizens table, row 2778"
+   },
+   "lines": 4,
+   "name": "Ronoa",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Ulvin",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Relentless",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_relentless_2830.txt:1",
+      "row": 3252
+     }
+    ],
+    "votes": {
+     "Infernal": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Arcturus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Tharonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Jester|Occultist",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Tower",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/tarot_tower_613.txt:1",
+      "row": 4175
+     }
+    ],
+    "votes": {
+     "Jester": 0.5,
+     "Occultist": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Atop",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "High",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 2314
+     }
+    ],
+    "votes": {
+     "Magi": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Kestrella",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Apostate|Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Asthma",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/curses_asthma_1354.txt:1",
+      "row": 4150
+     },
+     {
+      "ability": "Addiction",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/curses_addiction_1363.txt:1",
+      "row": 4158
+     }
+    ],
+    "votes": {
+     "Apostate": 0.29,
+     "Magi": 0.29,
+     "Serpent": 0.12,
+     "Shaman": 0.29
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Magi",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Tune",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_tune_3234.txt:1",
+      "row": 2416
+     }
+    ],
+    "votes": {
+     "Bard": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Phileo",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Forest",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_forest_772.txt:1",
+      "row": 4498
+     }
+    ],
+    "votes": {
+     "Magi": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Riverside",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Touch",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Tsia",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Relentless",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_relentless_2830.txt:1",
+      "row": 4020
+     }
+    ],
+    "votes": {
+     "Infernal": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Salisa",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 222,
+  "MEDIUM": 71,
+  "UNKNOWN": 102,
+  "chat": 24,
+  "generic": 319
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-16_tabethys_infernal-vs-sentinel_loss_0qM6svmi.txt",
+ "logger": "Tabethys",
+ "logger_check": {
+  "file_class": "Infernal",
+  "name": "Tabethys",
+  "table": [
+   {
+    "class": "Magi",
+    "row": 1693
+   },
+   {
+    "class": "Magi",
+    "row": 2775
+   },
+   {
+    "class": "Infernal",
+    "row": 3220
+   }
+  ],
+  "verdict": "AGREE"
+ },
+ "main_attacker": "Haeron",
+ "sha1": "62e77c627a78fa1879f4f10f004d28e792f92080",
+ "stated": {
+  "Antoninus": [
+   {
+    "class": "Runewarden",
+    "row": 1696
+   },
+   {
+    "class": "Jester",
+    "row": 2777
+   },
+   {
+    "class": "Jester",
+    "row": 3222
+   }
+  ],
+  "Gavai": [
+   {
+    "class": "Alchemist",
+    "row": 2781
+   },
+   {
+    "class": "Alchemist",
+    "row": 3226
+   }
+  ],
+  "Jems": [
+   {
+    "class": "Dragon",
+    "row": 1692
+   }
+  ],
+  "Leviticus": [
+   {
+    "class": "Bard",
+    "row": 1694
+   },
+   {
+    "class": "Apostate",
+    "row": 2776
+   },
+   {
+    "class": "Apostate",
+    "row": 3221
+   }
+  ],
+  "Makaeyla": [
+   {
+    "class": "Blademaster",
+    "row": 1695
+   }
+  ],
+  "Maldrantus": [
+   {
+    "class": "Depthswalker",
+    "row": 1697
+   },
+   {
+    "class": "Depthswalker",
+    "row": 2779
+   },
+   {
+    "class": "Depthswalker",
+    "row": 3224
+   }
+  ],
+  "Ronoa": [
+   {
+    "class": "Infernal",
+    "row": 2778
+   },
+   {
+    "class": "Infernal",
+    "row": 3223
+   }
+  ],
+  "Tabethys": [
+   {
+    "class": "Magi",
+    "row": 1693
+   },
+   {
+    "class": "Magi",
+    "row": 2775
+   },
+   {
+    "class": "Infernal",
+    "row": 3220
+   }
+  ],
+  "Titonus": [
+   {
+    "class": "Infernal",
+    "row": 2780
+   },
+   {
+    "class": "Infernal",
+    "row": 3225
+   }
+  ]
+ },
+ "top_unknown": [
+  {
+   "count": 10,
+   "rows": [
+    2877,
+    2883,
+    2893,
+    2900,
+    2910,
+    2929
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    1118,
+    1135,
+    1148,
+    1161,
+    1174,
+    1187
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    2866,
+    2889,
+    2920,
+    2939,
+    2965,
+    3338
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    3588,
+    3590,
+    3592,
+    3600,
+    3606,
+    3613
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    4038,
+    4046,
+    4048,
+    4050,
+    4052,
+    4054
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    4728,
+    4806,
+    5167,
+    5310,
+    5379,
+    5420
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    7962,
+    7965,
+    8014,
+    8016,
+    9648,
+    9651
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    3598,
+    3604,
+    3608,
+    3617
+   ]
+  }
+ ],
+ "lines": [
+  [166, "High", "UNKNOWN", []],
+  [198, "Nature", "LOW", ["NAME Magi/Flood", "NAME Bard/Refrain", "NAME Alchemist/Silver"]],
+  [444, "Touch", "UNKNOWN", []],
+  [479, "Eat", "UNKNOWN", []],
+  [528, "Ronoa", "LOW", ["NAME Serpent/Await", "NAME Dragon/Decapitate", "NAME Alchemist/Gold"]],
+  [879, "High", "UNKNOWN", []],
+  [909, "Nature", "LOW", ["NAME Serpent/Await", "NAME Magi/Flood", "NAME Bard/Refrain"]],
+  [1118, "Eat", "UNKNOWN", []],
+  [1135, "Eat", "UNKNOWN", []],
+  [1148, "Eat", "UNKNOWN", []],
+  [1161, "Eat", "UNKNOWN", []],
+  [1174, "Eat", "UNKNOWN", []],
+  [1187, "Eat", "UNKNOWN", []],
+  [1208, "Touch", "UNKNOWN", []],
+  [1303, "Ronoa", "LOW", ["NAME Serpent/Await", "NAME Dragon/Decapitate", "NAME Alchemist/Gold"]],
+  [1670, "Antoninus", "UNKNOWN", []],
+  [1683, "Antoninus", "LOW", ["NAME Druid+Sylvan/Shake"]],
+  [2212, "Ronoa", "UNKNOWN", []],
+  [2249, "Ronoa", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [2314, "Kestrella", "LOW", ["NAME Magi/Breath"]],
+  [2319, "Kestrella", "LOW", ["NAME Magi/Breath"]],
+  [2416, "Phileo", "LOW", ["NAME Bard/Tune"]],
+  [2425, "Phileo", "UNKNOWN", []],
+  [2657, "Titonus", "UNKNOWN", []],
+  [2694, "Titonus", "UNKNOWN", []],
+  [2739, "Titonus", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [2757, "Antoninus", "UNKNOWN", []],
+  [2759, "Antoninus", "UNKNOWN", []],
+  [2762, "Antoninus", "UNKNOWN", []],
+  [2767, "Antoninus", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [2866, "Antoninus", "UNKNOWN", []],
+  [2871, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2877, "Antoninus", "UNKNOWN", []],
+  [2878, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2883, "Antoninus", "UNKNOWN", []],
+  [2884, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2889, "Antoninus", "UNKNOWN", []],
+  [2893, "Antoninus", "UNKNOWN", []],
+  [2894, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2898, "Leviticus", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [2900, "Antoninus", "UNKNOWN", []],
+  [2902, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2910, "Antoninus", "UNKNOWN", []],
+  [2911, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2917, "Antoninus", "UNKNOWN", []],
+  [2920, "Antoninus", "UNKNOWN", []],
+  [2923, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2929, "Antoninus", "UNKNOWN", []],
+  [2930, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2935, "Antoninus", "UNKNOWN", []],
+  [2936, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2939, "Antoninus", "UNKNOWN", []],
+  [2945, "Antoninus", "UNKNOWN", []],
+  [2946, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2948, "Leviticus", "LOW", ["NAME Jester/Mickey", "NAME Alchemist/Mouth"]],
+  [2951, "Antoninus", "UNKNOWN", []],
+  [2953, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2957, "Leviticus", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [2960, "Antoninus", "UNKNOWN", []],
+  [2961, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2965, "Antoninus", "UNKNOWN", []],
+  [3003, "Leviticus", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [3098, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [3249, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [3252, "Arcturus", "LOW", ["NAME Infernal/Relentless"]],
+  [3324, "Antoninus", "LOW", ["NAME Magi/Icewall"]],
+  [3332, "Antoninus", "UNKNOWN", []],
+  [3338, "Antoninus", "UNKNOWN", []],
+  [3348, "Tharonus", "UNKNOWN", []],
+  [3351, "Tharonus", "UNKNOWN", []],
+  [3358, "Tharonus", "UNKNOWN", []],
+  [3435, "Antoninus", "UNKNOWN", []],
+  [3491, "Titonus", "UNKNOWN", []],
+  [3559, "Antoninus", "UNKNOWN", []],
+  [3561, "Titonus", "UNKNOWN", []],
+  [3564, "Antoninus", "LOW", ["NAME Magi/Icewall"]],
+  [3574, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [3588, "Antoninus", "UNKNOWN", []],
+  [3590, "Titonus", "UNKNOWN", []],
+  [3592, "Leviticus", "UNKNOWN", []],
+  [3598, "Antoninus", "UNKNOWN", []],
+  [3600, "Antoninus", "UNKNOWN", []],
+  [3604, "Titonus", "UNKNOWN", []],
+  [3606, "Titonus", "UNKNOWN", []],
+  [3608, "Leviticus", "UNKNOWN", []],
+  [3613, "Leviticus", "UNKNOWN", []],
+  [3617, "Antoninus", "UNKNOWN", []],
+  [3622, "Titonus", "LOW", ["NAME Apostate/Strip", "NAME Dragon/Strip", "NAME Jester/Strip"]],
+  [3624, "Antoninus", "UNKNOWN", []],
+  [3630, "Antoninus", "UNKNOWN", []],
+  [3636, "Antoninus", "UNKNOWN", []],
+  [3641, "Antoninus", "UNKNOWN", []],
+  [3997, "Arcturus", "UNKNOWN", []],
+  [4020, "Salisa", "LOW", ["NAME Infernal/Relentless"]],
+  [4038, "Ulvin", "UNKNOWN", []],
+  [4046, "Ulvin", "UNKNOWN", []],
+  [4048, "Tsia", "UNKNOWN", []],
+  [4050, "Ulvin", "UNKNOWN", []],
+  [4052, "Ulvin", "UNKNOWN", []],
+  [4054, "Tsia", "UNKNOWN", []],
+  [4071, "Arcturus", "UNKNOWN", []],
+  [4150, "Magi", "LOW", ["NAME Shaman/Asthma", "NAME Apostate/Asthma", "NAME Shaman/Clumsy"]],
+  [4158, "Magi", "LOW", ["NAME Shaman/Addiction", "NAME Apostate/Addiction", "NAME Serpent/Addiction"]],
+  [4175, "Atop", "LOW", ["NAME Jester+Occultist/Tower"]],
+  [4201, "Atop", "LOW", ["NAME Jester+Occultist/Tower"]],
+  [4498, "Riverside", "LOW", ["NAME Magi/Forest"]],
+  [4521, "Nature", "LOW", ["NAME Apostate/Lifevision", "NAME Apostate/Night", "NAME Occultist/Night"]],
+  [4551, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [4552, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4572, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [4573, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4609, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [4610, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4651, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [4652, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4680, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [4728, "Haeron", "UNKNOWN", []],
+  [4771, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [4772, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4806, "Haeron", "UNKNOWN", []],
+  [4810, "Haeron", "UNKNOWN", []],
+  [4824, "Haeron", "UNKNOWN", []],
+  [4833, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [4834, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4860, "Haeron", "UNKNOWN", []],
+  [4880, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [4881, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4916, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4920, "Haeron", "UNKNOWN", []],
+  [4997, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4999, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5035, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5037, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5082, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5113, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5127, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5135, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5137, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5167, "Haeron", "UNKNOWN", []],
+  [5210, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [5265, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [5272, "Haeron", "UNKNOWN", []],
+  [5310, "Haeron", "UNKNOWN", []],
+  [5345, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5379, "Haeron", "UNKNOWN", []],
+  [5398, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5420, "Haeron", "UNKNOWN", []],
+  [5442, "Haeron", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [5466, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5467, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5488, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5490, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5506, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5507, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5539, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5541, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5571, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [5626, "Haeron", "UNKNOWN", []],
+  [5660, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [5665, "Haeron", "UNKNOWN", []],
+  [5683, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5684, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5713, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5714, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5756, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5798, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5799, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5831, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5832, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5861, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5901, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5902, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5937, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5939, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5964, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [5965, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6008, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [6009, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6042, "Haeron", "UNKNOWN", []],
+  [6086, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [6088, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [6103, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [6104, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6108, "Haeron", "LOW", ["NAME Unnamable/Scream"]],
+  [6265, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [6274, "Haeron", "LOW", ["NAME Unnamable/Scream"]],
+  [6333, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [6362, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [6426, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [6433, "Haeron", "UNKNOWN", []],
+  [6468, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [6469, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6531, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [6532, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6555, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [6557, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [6611, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [6612, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6666, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [6669, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [6680, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [6682, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [6732, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [6734, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [6744, "Haeron", "UNKNOWN", []],
+  [6774, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [6780, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [6781, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6815, "Haeron", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Monk/Hook", "NAME Druid+Sentinel/Jaguar"]],
+  [6817, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6851, "Haeron", "LOW", ["NAME Unnamable/Scream"]],
+  [6900, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [6901, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6938, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [6939, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6978, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [6979, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7001, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7002, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7016, "Riverside", "LOW", ["NAME Magi/Forest"]],
+  [7037, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [7047, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7048, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7093, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7094, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7098, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7166, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7167, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7170, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7224, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7225, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7276, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7277, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7313, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7314, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7333, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7334, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7349, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [7350, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7936, "Atalkez", "UNKNOWN", []],
+  [7937, "Atalkez", "LOW", ["NAME Jester/Burn", "NAME Shaman/Burn", "NAME Priest/Burn"]],
+  [7938, "Atalkez", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [7959, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [7962, "Mizik", "UNKNOWN", []],
+  [7965, "Mizik", "UNKNOWN", []],
+  [7981, "Atalkez", "LOW", ["NAME Priest/Guilt", "NAME Priest/Will"]],
+  [7982, "Atalkez", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [8012, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [8014, "Mizik", "UNKNOWN", []],
+  [8016, "Mizik", "UNKNOWN", []],
+  [8027, "Atalkez", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [8158, "Nature", "LOW", ["NAME Apostate/Lifevision", "NAME Alchemist/Silver"]],
+  [8167, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [8177, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [8178, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8215, "Haeron", "UNKNOWN", []],
+  [8223, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [8224, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8270, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [8271, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8275, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [8333, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [8334, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8385, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [8386, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8391, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [8458, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [8459, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8504, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [8505, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8597, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [8605, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [8606, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8610, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [8671, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [8675, "Haeron", "LOW", ["NAME Sentinel/Gouge"]],
+  [8709, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [8710, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8715, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [8759, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [8781, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [8783, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [8847, "Haeron", "LOW", ["NAME Druid/Lash"]],
+  [8859, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [8889, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [8890, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8940, "Haeron", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [9002, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [9005, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [9026, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9028, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9056, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [9057, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [9097, "Haeron", "LOW", ["NAME Blademaster/Nose"]],
+  [9098, "Haeron", "UNKNOWN", []],
+  [9103, "Haeron", "UNKNOWN", []],
+  [9135, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9137, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9142, "Haeron", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [9187, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9220, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9222, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9256, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9286, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9321, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9323, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9348, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9350, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9373, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [9394, "Mizik", "UNKNOWN", []],
+  [9408, "Haeron", "UNKNOWN", []],
+  [9435, "Haeron", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [9445, "Mizik", "UNKNOWN", []],
+  [9447, "Mizik", "LOW", ["NAME Monk/Hook"]],
+  [9449, "Mizik", "LOW", ["NAME Monk/Hook"]],
+  [9457, "Atalkez", "LOW", ["NAME Priest/Condemnation", "NAME Bard/Recite"]],
+  [9458, "Atalkez", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [9471, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [9472, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [9501, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9519, "Atalkez", "LOW", ["NAME Paladin/Condemn", "NAME Priest/Condemnation", "NAME Bard/Recite"]],
+  [9520, "Atalkez", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [9533, "Mizik", "UNKNOWN", []],
+  [9536, "Mizik", "LOW", ["NAME Psion/Launch", "NAME Monk/Uppercut"]],
+  [9539, "Mizik", "LOW", ["NAME Psion/Launch", "NAME Monk/Uppercut"]],
+  [9557, "Haeron", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [9572, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9598, "Atalkez", "LOW", ["NAME Priest/Condemnation", "NAME Bard/Recite"]],
+  [9599, "Atalkez", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [9645, "Mizik", "UNKNOWN", []],
+  [9648, "Mizik", "UNKNOWN", []],
+  [9651, "Mizik", "UNKNOWN", []],
+  [9672, "Atalkez", "LOW", ["NAME Priest/Guilt", "NAME Priest/Will"]],
+  [9673, "Atalkez", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [9695, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [9698, "Mizik", "LOW", ["NAME Psion/Launch", "NAME Monk/Uppercut"]],
+  [9701, "Mizik", "LOW", ["NAME Psion/Launch", "NAME Monk/Uppercut"]],
+  [9706, "Atalkez", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [9736, "Atalkez", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [9744, "Mizik", "UNKNOWN", []],
+  [9747, "Mizik", "LOW", ["NAME Psion/Launch", "NAME Monk/Uppercut"]],
+  [9750, "Mizik", "LOW", ["NAME Psion/Launch", "NAME Monk/Uppercut"]],
+  [9784, "Haeron", "UNKNOWN", []],
+  [9826, "Haeron", "UNKNOWN", []],
+  [9835, "Mizik", "LOW", ["NAME Monk/Roundhouse"]],
+  [9853, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9865, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [9866, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [9905, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9907, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [9944, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [9945, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10051, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10052, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10083, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [10116, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10117, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10147, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10148, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10194, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10196, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10222, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [10275, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10276, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10300, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [10312, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10313, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10343, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10344, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10377, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10378, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10408, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10409, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10454, "Haeron", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [10464, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10465, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10501, "Haeron", "UNKNOWN", []],
+  [10503, "Haeron", "UNKNOWN", []],
+  [10506, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10507, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10526, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10527, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10567, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10568, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10572, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10599, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10600, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10615, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10616, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10639, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10640, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10656, "Haeron", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [10658, "Haeron", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [10675, "Haeron", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [10686, "Haeron", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]]
+ ]
+}

@@ -1,0 +1,19 @@
+# classlead show 400  (2026-12-17T05:38:49Z)
+Report #400
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved in Principle
+Skill       : Artefacts      Ability     : Firetank
+-------------------------------------------------------------------------------
+Problem:
+The monolith and mushroom sigil balance means that classes which have a monolith-blocked escape are required to spend a decent balance cost and take damage to destroy a monolith in order to escape from the current room via their magical escape. The balance cost of mushroom means that attackers are often able to replace a monolith before the escapee can get back on balance to use their ability, denying their escape through well balanced counterplay. Fire tank improves on mushroom sigils in two ways, by having a faster balance, and no damage. Because of this, it effectively removes the counterplay that is inherent in the monolith/mushroom interaction, and makes escaping via teleportation trivial so long as you have this tank.
+-------------------------------------------------------------------------------
+Solution #1:
+Increase fire tank balance to be closer or equal to mushroom sigil balance. Increase the number of charges to offset this. The tank is still a refreshable sigil that doesn't do damage, so still a significant upgrade but puts it more on scale with something like incandescent sigil.
+Solution #2:
+Cause fire tank to do significantly more damage than a mushroom sigil, meaning there is some cost to using it.
+Solution #3:
+Decrease the number of fire tank charges to 1, so that it is still strictly better than mushroom in every way but expendable.
+-------------------------------------------------------------------------------
+Decision:
+While I am confident that Tarakin's alchemist classleads (name and shame) are going to make me rage, this one I think definitely needs a change. Open to any of the solutions here, discuss in the comments. My preference would be either one or three currently
+-------------------------------------------------------------------------------

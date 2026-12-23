@@ -1,0 +1,520 @@
+# Source: the game's news board changes, public API https://api.achaea.com/news/changes/<id>.json (fetched 2026-12-15), the posts of 2022 that came before the first judged post (id below 441).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST changes 107 1643101200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 25th of January, and the following changes have been implemented:
+
+ - Renegades Talisman set added to HELP system
+
+ - The Blackwave talisman set has been added to the help system.
+
+ - Hydra bite now delivers venoms correctly.
+
+ - A note about accessibility in help files has been added to HELP ORGHELP.
+
+Published by my decree on the 6th of Miraman, in the year 879 AF.
+
+=====POST changes 108 1644310800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 8th of February, and the following changes have been implemented:
+
+ - HELP ROLEPLAY has been updated.
+
+ - Indifference has been added to HELP AFFLICTIONS.
+
+Published by my decree on the 16th of Scarlatan, in the year 880 AF.
+
+=====POST changes 109 1644862620 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 14th of February, and the following changes have been implemented:
+
+ - A bug allowing you to deploy the same squad multiple times with a command permutation has been fixed.
+
+ - Some oddities with stackable affliction priorities have been fixed. You might need to set these again as a result.
+
+Published by my decree on the 20th of Glacian, in the year 880 AF.
+
+=====POST changes 110 1644915600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 15th of February, and the following changes have been implemented:
+
+ - HELP PRONUNCIATION has been corrected, at long last.
+
+Published by my decree on the 9th of Mayan, in the year 880 AF.
+
+=====POST changes 111 1645520400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 22nd of February, and the following changes have been implemented:
+
+ - Increased how many stone lodes will be generated per day.
+
+ - Fixed the issue where artefact upgrade for stat powers would occasionally refuse to work as advertised.
+
+ - Fixed a very rare bug with dwb where a limb would randomly decide to break early.
+
+ - Talisman piece droprates have been tweaked for the Underworld. Number of pieces dropped is unchanged, but pieces will be of somewhat higher value on average.
+
+Published by my decree on the 2nd of Valnuary, in the year 881 AF.
+
+=====POST changes 112 1645648440 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 23rd of February, and the following changes have been implemented:
+
+ - Mining lode generation has seen more changes to randomisation and how they are staggered (not all lodes of a given type spawn at once now, most notably).
+
+Published by my decree on the 12th of Lupar, in the year 881 AF.
+
+=====POST changes 113 1646730000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 8th of March, and the following changes have been implemented:
+
+ - Braziers from Lothos may no longer be dropped in non house areas (like stockrooms).
+
+ - The CLAN HOUSES command has been added to HELP CLAN LEADER COMMANDS.
+
+ - Several inaccessible or otherwise extraneous locations have been removed from explorer rankings.
+
+ - The garden team has had an indepth talk about spider biology and adjusted some things accordingly.
+
+ - LHG - Most of the LHG mini bosses have developed strategies to better chase their prey.
+
+ - LHG - Wild-eyed primates have been buffed in damage. Their gold and experience has increased to compensate.
+
+ - LHG - Agitated jaguars now inflict approximately 50% more bleeding.
+
+ - LHG - The crimson-hued scorpion will now apply his venom more often.
+
+ - LHG - The attack speed of the predatory alligator has been increased slightly, also increased the frequency of gator clamping onto his target, and the damage of his deathroll.
+
+ - LHG - Shadowy basilisk damage has been increased slightly and they now afflict a random mental alongside impatience.
+
+ - LHG - The centaur chieftain has learned how to throw bolas at flying targets.
+
+ - LHG - Buffed ochre-necked oryx damage and attackspeed slightly.
+
+ - LHG - Diamond-back rattlesnakes now deal some damage when they trip a target.
+
+ - LHG - Black-tongued lizards heal less often and for a smaller amount and have had their damage increased and deal an additional dose of loki on their bite.
+
+ - LHG - Ravening bainligors now must strike the killing blow in order to feast on blood. No more sharing amongst predators.
+
+ - LHG - The hulking cave bear has gotten much better at chasing its prey through the caves.
+
+Published by my decree on the 13th of Lupar, in the year 882 AF.
+
+=====POST changes 114 1647334800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 15th of March, and the following changes have been implemented:
+
+ - Even salamanders deserve friends, and may now be placed inside the House of Wonders terrarium alongside their various creepy crawly brethren.
+
+Published by my decree on the 6th of Aeguary, in the year 883 AF.
+
+=====POST changes 115 1647682260 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 19th of March, and the following changes have been implemented:
+
+ - Contracts will no longer show up on the board or be accept-able for targets who are inactive.
+
+ - When eating herbs/minerals in the arena while afflicted with addiction, they'll now be placed in the eater's rift if there is room to try to simulate real world conditions. You can still beat this by taking in more than your rift capacity for a given herb/mineral, but this should at least make it reallistic to have practice fights involving these strategies if people operate in good faith.
+
+Published by my decree on the 2nd of Valnuary, in the year 883 AF.
+
+=====POST changes 116 1647939600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 22nd of March, and the following changes have been implemented:
+
+ - A longstanding issue with whisperstones has been resolved. The cooldown has been extended from four minutes to an hour, as intended, and the whisperstones will no longer last up to 13 hours, instead expiring after the intended hour long period.
+
+Published by my decree on the 24th of Phaestian, in the year 883 AF.
+
+=====POST changes 117 1648544400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 29th of March, and the following changes have been implemented:
+
+ - The suicide command has been changed to delete.
+
+Published by my decree on the 16th of Miraman, in the year 884 AF.
+
+=====POST changes 118 1649149200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 5th of April, and the following changes have been implemented:
+
+ - Reclamation Omniscience will no longer function after class switching.
+
+Published by my decree on the 9th of Glacian, in the year 884 AF.
+
+=====POST changes 119 1649188740 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 5th of April, and the following changes have been implemented:
+
+ - (Hopefully) temporarily reverted to 1 decimal place for limb damage. We do now know what's causing the elusive problem with the 2 decimal places and will be working on a solution for it, but in the meantime have decided that its probably less frustrating to not be running into it. Thanks to everyone who helped track the issue down!
+
+Published by my decree on the 20th of Glacian, in the year 884 AF.
+
+=====POST changes 120 1649455320 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 8th of April, and the following changes have been implemented:
+
+ - Anathema extinction now correctly requires horror be present and doesn't assume 1 stack when its not.
+
+ - HELP HONOUR has been updated. Please note that alt speculation, regarding players and gods, is now prohibited in Achaea.
+
+Published by my decree on the 19th of Daedalan, in the year 885 AF.
+
+=====POST changes 121 1650358800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 19th of April, and the following changes have been implemented:
+
+ - Prasset Isle is now considered an outer island, as it should be.
+
+ - Squint cooldown will now respect shimmering tetracontakaidigonal prisms.
+
+ - ECHO is no longer blocked by stun.
+
+ - The banking artefact will no longer unintentionally exempt users from bank fees.
+
+ - Huskmaker will no longer miss a majority of attacks when used as a spear.
+
+Published by my decree on the 20th of Mayan, in the year 885 AF.
+
+=====POST changes 122 1650410820 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 19th of April, and the following changes have been implemented:
+
+ - The issue that occasionally occurs preventing you from being able to gain a class in an empty slot for no apparent reason will no longer happen.
+
+ - The acrobatics defence is now cleared correctly on the relevant ritual of subversion ending.
+
+ - Knight report no longer shows the health of dead people (spoiler: its 0).
+
+ - Guided strike can now be activated while graced.
+
+ - Accursed arise now correctly only conveys the crypt bonus if the crypt belongs to the owner.
+
+ - The human command no longer gives a misleading output when in dust form.
+
+ - Armytell now correctly compares speaker's phased status to that of people hearing them speak.
+
+ - Empty writhe now correctly clears predicted writhe afflictions.
+
+ - The ECHO command now works while stunned.
+
+ - More rogue Chivalry references in various messages have been destroyed.
+
+ - DESIGN UNCLAIMED has been added to the design syntax! When at the appropriate union location, this command will show any of your designs that have been approved and are waiting to be claimed!
+
+ - DESIGN <sketch> FLUID <type> has been added to the DESIGN syntax!
+
+ - You can no longer spam eagle warhawk to have your eagles description get appended to itself infinitely and be like 3 pages long Atalkez.
+
+ - Various rubble creation skills and similar no longer pointlessly double up rubble on a direction. Notably, dalamyrr claws talisman.
+
+ - Azdun choke creepers no longer have the miraculous ability to touch shield tattoos with their distinct lack of hands.
+
+ - Drawing the Polyhymnia card is now an aggressive action.
+
+ - The indifference affliction now has a default priority, so serverside curing won't ignore it if you don't set one yourself
+
+ - Tekura WRENCH now unmasks the requirement affliction to serverside curing if successful. This is most relevant for WRENCH TORSO.
+
+Published by my decree on the 10th of Sarapin, in the year 886 AF.
+
+=====POST changes 123 1650963600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 26th of April, and the following changes have been implemented:
+
+ - The Mines of Iskadar have been added to the quest system.
+
+Published by my decree on the 13th of Valnuary, in the year 886 AF.
+
+=====POST changes 124 1651568400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 3rd of May, and the following changes have been implemented:
+
+ - The Mines of Iskadar have been added to the quest system.
+
+ - The Ruins of El'Jazira have been added to the quest system.
+
+ - The Den of the Quisalis has been added to the quest system.
+
+Published by my decree on the 6th of Daedalan, in the year 887 AF.
+
+=====POST changes 125 1652173200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 10th of May, and the following changes have been implemented:
+
+ - Falcons should once again accept their warhawk talons.
+
+ - Perfumes will more consistently give scent messages shortly after being applied.
+
+Published by my decree on the 24th of Lupar, in the year 887 AF.
+
+=====POST changes 126 1652712420 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 16th of May, and the following changes have been implemented:
+
+ - The two year timer on automatic drydocking (in manmade harbours) or accelerated decay of ships (in natural harbours) will no longer reset upon leaving and re-entering a harbour. Resetting this timer will require either docking at a different harbour, or spending twenty minutes at sea before re-docking at the same harbour. HELP SINKING has been updated accordingly.
+
+ - Ship weaponry attacks will now generate infamy.
+
+Published by my decree on the 24th of Daedalan, in the year 888 AF.
+
+=====POST changes 127 1653987600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 31st of May, and the following changes have been implemented:
+
+ - The heading: "I'm An Established Player And I HATE <newbie's> Name!" has been added to HELP NAMES.
+
+ - HELP ALLIES has been updated to feature specific information about city allies.
+
+ - The arena koth channel is now AT rather than KT.
+
+Published by my decree on the 3rd of Scarlatan, in the year 889 AF.
+
+=====POST changes 128 1656406800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 28th of June, and the following changes have been implemented:
+
+ - The Ivory Tower has enjoyed a little buff and polish!
+
+Published by my decree on the 24th of Valnuary, in the year 891 AF.
+
+=====POST changes 129 1657011600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 5th of July, and the following changes have been implemented:
+
+ - PROMO REDEEM commands for the shattered token and supreme scrapper tokens have been added to the game and HELP PROMO ITEMS.
+
+Published by my decree on the 17th of Daedalan, in the year 892 AF.
+
+=====POST changes 130 1657552440 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 11th of July, and the following changes have been implemented:
+
+ - Acts of self-defence will no longer worsen grudges held by a certain creature. Unprompted attacks by those who have wronged it already will condemn themselves to further torment, as previous.
+
+Published by my decree on the 17th of Lupar, in the year 892 AF.
+
+=====POST changes 131 1658221200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 19th of July, and the following changes have been implemented:
+
+ - Inconsistencies with the 80-99 health formula have been fixed for players with higher constitution modifiers.
+
+Published by my decree on the 3rd of Miraman, in the year 893 AF.
+
+=====POST changes 132 1658969040 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 28th of July, and the following changes have been implemented:
+
+ - Newbie death protection no longer applies in cities where the newbie is enemied.
+
+Published by my decree on the 11th of Mayan, in the year 893 AF.
+
+=====POST changes 133 1660035600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 9th of August, and the following changes have been implemented:
+
+ - The housing upgrade Furniture Stasis now protects all types of created artistry works, instead of only murals
+
+Published by my decree on the 6th of Mayan, in the year 894 AF.
+
+=====POST changes 134 1660640400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 16th of August, and the following changes have been implemented:
+
+ - Pet and housing servant reactions will no longer trigger on a dead denizen.
+
+ - HELP REACTIONS has been updated with an explanatory section on proper formatting of emotes.
+
+Published by my decree on the 24th of Ero, in the year 895 AF.
+
+=====POST changes 135 1661245200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 23rd of August, and the following changes have been implemented:
+
+ - Worldburn now drops consecration protection from recently consecrated shrines along with the consecration itself (so the consecration will no longer automatically reassert itself then have protection from an earlier manual consecration).
+
+Published by my decree on the 17th of Sarapin, in the year 896 AF.
+
+=====POST changes 136 1661990580 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 1st of September, and the following changes have been implemented:
+
+ - The one off bows from the mark event now shoot meteors 15% faster than normal.
+
+ - Tiwaz will now attune correctly under conditions you'd expect it to.
+
+ - Contracts for people on your own regis will no longer show up for you.
+
+Published by my decree on the 24th of Phaestian, in the year 896 AF.
+
+=====POST changes 137 1663059600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 13th of September, and the following changes have been implemented:
+
+ - You can now WAREHOUSE RETRIEVE <warehouse> SHUTDOWN to retrieve your commodities and instantly shut down the warehouse.
+
+ - You may now WAREHOUSE CLOSE <warehouse> from any warehousing location to shutdown a warehouse. This does not retrieve the commodities.
+
+Published by my decree on the 21st of Phaestian, in the year 897 AF.
+
+=====POST changes 138 1663074900 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 13th of September, and the following changes have been implemented:
+
+ - Inspiration has been removed from canopic jars, you'll need to store this again as priest if you want it back (it was still being available for paladins).
+
+ - Blade mastery can no longer be stored in canopic jars. It has been removed from existing ones.
+
+Published by my decree on the 25th of Phaestian, in the year 897 AF.
+
+=====POST changes 139 1663664400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 20th of September, and the following changes have been implemented:
+
+ - A note about trophies has been added to HELP BEARDBALL.
+
+Published by my decree on the 14th of Miraman, in the year 898 AF.
+
+=====POST changes 140 1663968660 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 23rd of September, and the following changes have been implemented:
+
+ - Targossian prayer mats will no longer restore full willpower and endurance. Cooldown has been changed to 3 hours, and will restore 10% of each.
+
+Published by my decree on the 23rd of Valnuary, in the year 898 AF.
+
+=====POST changes 141 1664874000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 4th of October, and the following changes have been implemented:
+
+ - Housing servants will no longer open doors to rooms they cannot enter.
+
+ - CURING PRIORITY RESET will now work properly for players using curingsets.
+
+ - CURING PRIORITY LIST will now properly show stackable afflictions, such as unweavings.
+
+ - CURING PRIORITY DEFENCE LIST will no longer list multiple priorities across curingsets in some edge cases.
+
+ - CURING PRIORITY LIST should now properly list when you have multiple stack-constrained affliction priorities.
+
+Published by my decree on the 23rd of Scarlatan, in the year 899 AF.
+
+=====POST changes 142 1665478800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 11th of October, and the following changes have been implemented:
+
+ - CURING PRIORITY LIST will no longer act strangely with stackable afflictions.
+
+ - Barbarous chitin helms will no longer mistakenly offer the benefits of the ornate winged helm.
+
+ - Pronouns changes can no longer be forced.
+
+ - A few oddities with the Delos auction house have been sorted.
+
+ - Small amounts of renown cap will no longer carry over to the next day.
+
+ - WHATCURES and similar commands will now properly show SIP HEALTH and STAND cures.
+
+Published by my decree on the 16th of Mayan, in the year 899 AF.
+
+=====POST changes 143 1666083600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 18th of October, and the following changes have been implemented:
+
+ - Auralbless now has separate messages when used on yourself.
+
+ - City guides will no longer gain renown while phased, blackwinded, or in certain inaccessible locations.
+
+ - Reactions that cause a mob to attack a target can now only be added to housing servants.
+
+Published by my decree on the 8th of Valnuary, in the year 900 AF.
+
+=====POST changes 144 1666688460 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 25th of October, and the following changes have been implemented:
+
+ - Dormant grove owners will no longer gain sunlight, allowing their groves to decay naturally.
+
+ - Sunlight loss for groves during nightfall is now functional again. GROVE SEAL accordingly.
+
+ - The enamel shard lockets will now restore 10% of your maximum willpower or endurance, upped to 15% at level 19.
+
+Published by my decree on the 25th of Sarapin, in the year 901 AF.
+
+=====POST changes 145 1667828160 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 7th of November, and the following changes have been implemented:
+
+ - Transmutation has been added as an alias for level two gems of transmutation (gems of rapid transmutation).
+
+ - Serverside curing of thirdeye and deathsight will now both respect player skill knowledge.
+
+ - You may no longer enter The Underworld via the root or Annwyn via circles while graced.
+
+Published by my decree on the 17th of Daedalan, in the year 902 AF.
+
+=====POST changes 146 1667943180 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 8th of November, and the following changes have been implemented:
+
+ - Experience deficits for PKers should now scale properly into the later levels.
+
+ - Mining spawns can no longer be predicted ahead of schedule.
+
+ - Seafaring talisman rewards increased for four voyages, adjusted for one, decreased for none.
+
+ - Experience rewards increased for five voyages, adjusted for none, decreased for one.
+
+ - Gold rewards increased for six voyages, adjusted for two, decreased for two.
+
+ - Backend changes made to some large systems. Players should be unaffected, but if you run into any strangeness with names or pronouns, please file a bug as usual.
+
+Published by my decree on the 23rd of Aeguary, in the year 902 AF.
+
+=====POST changes 147 1668502800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 15th of November, and the following changes have been implemented:
+
+ - TMS vote reminders have been disabled.
+
+Published by my decree on the 4th of Chronos, in the year 902 AF.
+
+=====POST changes 148 1669712400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 29th of November, and the following changes have been implemented:
+
+ - Amber ampoules and smoked glass flasks now have additional options for changing the appearance of the blackwave goblin talisman.
+
+Published by my decree on the 15th of Glacian, in the year 903 AF.
+
+=====POST changes 149 1670317200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 6th of December, and the following changes have been implemented:
+
+ - Pets will no longer report while dead.
+
+Published by my decree on the 8th of Ero, in the year 904 AF.
+
+=====POST changes 150 1671526800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 20th of December, and the following changes have been implemented:
+
+ - The LEADERS channel now defaults to enabled, instead of being opt-in for leaders.
+
+Published by my decree on the 18th of Valnuary, in the year 905 AF.
+
+=====POST changes 151 1672418700 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 30th of December, and the following changes have been implemented:
+
+ - Reclamation networks now treat journaling and similar as logging out. This means doing these things now starts the network decay timer: unjournaling or otherwise returning to Achaea proper clears the timer as you would expect.
+
+ - Changing out of druid now starts the reclamation decay timer. Returning to druid clears the timer as you would expect.
+
+Published by my decree on the 16th of Scarlatan, in the year 906 AF.
+

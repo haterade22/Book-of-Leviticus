@@ -1,0 +1,78 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Depthswalker",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 8,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Depthswalker",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/009_Depthswalker_Class_Grab.lua:35",
+      "row": 4
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/009_Depthswalker_Class_Grab.lua:37",
+      "row": 6
+     }
+    ],
+    "votes": {
+     "Depthswalker": 16.0
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 9,
+   "name": "Saibel",
+   "on_us": 8
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 8,
+  "UNKNOWN": 1,
+  "chat": 0,
+  "generic": 4
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-08_152701_Saibel.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Saibel",
+ "sha1": "e941c74443a6228ee982c00a16cea3ba0cf23cdc",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    308
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Saibel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [6, "Saibel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [72, "Saibel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [106, "Saibel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [132, "Saibel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [172, "Saibel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [214, "Saibel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [248, "Saibel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [308, "Saibel", "UNKNOWN", []]
+ ]
+}

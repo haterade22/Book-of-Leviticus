@@ -1,0 +1,15 @@
+# classlead show 490  (2026-12-17T05:39:48Z)
+Report #490
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Weaving        Ability     : Prepare
+-------------------------------------------------------------------------------
+Problem:
+Incisive and insubstantial are both kind of weak preparations. Giving up your aff to bypass clumsy is not that much better than a clumsy miss, and giving up your aff to slow prep through reflections (now that rebound was reverted) is not good. Additionally, psion is punished by clumsiness to a larger extent than most classes because it relies on sticking affs for a duration and it has relatively slow momentum.
+-------------------------------------------------------------------------------
+Solution #1:
+Insubstantial now bypasses clumsy and reflections at the cost of giving up the prepare aff. This is for slow prep and surgical pocket legs. Incisive now bypasses clumsy and additionally delivers sensitivity at the cost of not building transcend or doing limb damage. Sensitivity is a kelp that helps psion push herb momentum and health momentum but it doesn't give them too much value by adding to the unweave body and mind cure pools
+Solution #2:
+Like solution 1 but the names are switched because it fits better that way
+Solution #3:
+-------------------------------------------------------------------------------

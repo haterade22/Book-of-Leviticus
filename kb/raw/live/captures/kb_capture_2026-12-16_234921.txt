@@ -1,0 +1,77 @@
+##### KBCAPTURE 2026-12-17T05:48:34Z | epitaph
+The Serpent flows into The Nest, The Scales, and The Skein.
+The Bear flows into The Jackal and The Scarab.
+The Sun flows into The Serpent.
+The Nest flows into The Bear and The Skein.
+The Scales flows into The Bear.
+The Skein flows into The Scarab and The Sun.
+The Scarab flows into The Jackal.
+The Jackal flows into The Serpent.
+The Fissure does not flow into any other logographs.
+The Scorpion flows into The Serpent.
+##### END
+##### KBCAPTURE 2026-12-17T05:48:35Z | ab memorium epitaph
+Epitaph (Memorium)  ABADMIN ID: 2874          Known: Yes
+-------------------------------------------------------------------------------
+Syntax:            EPITAPH
+                   EPITAPH FOCUS <logograph1> <logograph2> [logograph...n]
+                   EPITAPH ADVANCE <target>
+Details:
+The truly gifted wielder of Memorium does not deal in the singular
+logographs that compose the basic workings. As the wielder learns the
+script, they realise over time that the logographs flow together; one
+logograph can flow into one or more other logographs, speeding up the
+process of tracing. When tracing an epitaph in this way, it is said that
+the knife of a master can become little more than a blur.
+
+In addition, you may fix a set of logographs in your mind, your hand so
+practiced at tracing that you may advance to the earliest in your
+epitaph that will maintain an unbroken chain(**).
+
+* Use the EPITAPH command to see what logographs flow into which. The
+balance bonus is cumulative so long as you continue to chain logographs,
+but it does have a limit.
+** EPITAPH FOCUS and EPITAPH ADVANCE are purely for convenience; you may
+trace epitaphs individually if you prefer.
+-------------------------------------------------------------------------------
+
+
+##### END
+##### KBCAPTURE 2026-12-17T05:48:35Z | ab memorium
+Abilities in Memorium:
+-------------------------------------------------------------------------------
+Crux                 From which your will shall spring.
+Let                  A crude but necessary step.
+Wrack                A basic application of the craft.
+Expose               Strike when they are vulnerable.
+Sanguinehand         The arcane guides your hand.
+Transpose            Blood calls to blood.
+Jars                 A little goes a long way.
+Blasphemy            With blade and will.
+Heartbeat            Their pulse shall sound their end.
+Ensorcell            Bound in blood and fate besides.
+Quarrel              Blood settles all disputes.
+
+Higher Sorcery
+Accelerate           Ever closer to the end.
+Subversion           Until the well runs dry.
+
+Logographs
+Trace                Blood as ink and air as canvas.
+Serpent              Of deadly fangs and poison.
+Shield               To ward against the wicked.
+Fissure              That which sunders.
+Nest                 Of rot and decay.
+Scales               Balance in all things.
+Epitaph              To go beyond the singular.
+Skein                The unravelling thread of life.
+Leech                To draw out the poison.
+Scarab               Insatiable. Without mercy.
+Sun                  Protector. Destroyer.
+Bear                 The claws that rend and tear.
+Jackal               The jaws which snuff the vital.
+Scorpion             The striking predator of the sands.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END

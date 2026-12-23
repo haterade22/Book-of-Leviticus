@@ -1,0 +1,53 @@
+19.25.20 Golden Giftbags
+
+       PREV |                                Discontinued Promo | NEXT
+   19.25.19 | Promo Consumables                           Items | 19.25.21
+
+This file is about the promotional item Golden Giftbags. See HELP 19 for other promotional items and for more information about artefacts in general.
+
+Golden Giftbags
+    - These special giftbags are different to the standard kind in that
+      they can be upgraded!
+    - Each bag starts at tier 0 (see below for the full prize lists).
+    - GIFTBAG UPGRADE <bag> will attempt to upgrade your giftbag's contents
+      to the next level of prizes. Be warned, however, that there is only a
+      -chance- that your attempt will succeed. Higher level giftbags have a
+      progressively lower chance of success.
+    - If you are unsuccessful in upgrading your giftbag, its contents will be
+      replaced with ONE item (or group of items) from the default tier. So if
+      your bag is already at the default tier and you are unsuccessful in
+      upgrading, rather than a group of 20 sileris, 10 key sigils, a group of
+      25 red inks, and 1000 gold... you might get a group of 20 bloodroot. So
+      there is a risk of not getting much... but you will always get
+      something!
+   -  Each bag can be upgraded multiple times, though remember, the chance of
+      success goes down the higher a bag gets! If an upgrade is successful,
+      congratulations! Your giftbag's contents will be replaced with an item
+      from the next higher tier. Once removed from the giftbag, artefacts
+      that can normally be traded in may be traded in.
+   - The tiers:
+
+      0 - Default level at which all giftbags start: you'll get some herbs,
+      sigils, inks, and gold.
+
+      1 - Runic vials containing stat, experience, and critical hit boosting
+      elixirs, or clay chips (worth 20cr to trade-in).
+
+      2 - Artefact pipe, Artefact vial, or ivory dice.
+
+      3 - Dragonskin quiver, drinking horn, Dagger of Reincarnation, or
+      Serpentine Keyring.
+
+      4 - One of the level 1 artefact weapons.
+
+      5 - Wand of Reflections, Eagle's wings, Buckawn Amulet, or Wand of
+      Portals.
+
+      6 - Veil of the Sphinx, Gem of Rapid Transmutation, Grimoire of Hasty
+      Adaptation, or Girdle of Aegis.
+
+   - GIFTBAG CHECK <bag>   - Check whether or not a giftbag can be upgraded,
+     and what the next tier prizes are.
+
+       PREV |                                Discontinued Promo | NEXT
+   19.25.19 | Promo Consumables                           Items | 19.25.21

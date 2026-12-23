@@ -1,0 +1,20 @@
+7.10 THROWING
+
+       PREV |                                                   | NEXT
+        7.9 | Quest Items                           POCKETBELTS | 7.11
+
+There are a number of ways to throw items in Achaea.
+
+THROW <item> <direction>
+  - Throws an item in a particular direction.
+
+THROW <item> <direction> TO <adventurer>
+  - Throws an item to an adventurer in an adjacent room.
+
+THROW <weapon> <direction> AT <adventurer>
+  - Throws a weapon at an adventurer in another room.
+
+THROW <item> AT <adventurer>
+  - Throw an item at an adventurer in your room.
+
+A venom can be added to most of these commands to envenom the weapon.

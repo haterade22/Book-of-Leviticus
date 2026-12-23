@@ -1,0 +1,4 @@
+# OURS, a raw wade record, 2026-12-23 (2026-12-23_094326_Runewarden), a boon screen of an Ascension wade. Verbatim.
+09:48:22.137 | Inhibitor:                    Your attacks have a 5% chance to inhibit a denizen's healing. This may only occur every 5 seconds.
+# The saved BOON CONTEMPLATE record of the maintainer's client: rarity uncommon, category Utility, maximum echoes 5; the quote:
+You drop the oaken vile, you vile fiend!

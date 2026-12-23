@@ -1,0 +1,14 @@
+# Source: the game's news board changes, post 458, public API https://api.achaea.com/news/changes/458.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-03 22:55 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Thursday, the 3rd of December, and the following changes have been implemented:
+
+ - CARAVAN PUSH can now be stopped by BLOCKing in a direction.
+
+ - CARAVAN PUSH is now stopped by things that would typically prevent movement outright (paralysis, prone, off balance, etc.).
+
+ - CARAVAN CRASH has been added, which allows a caravan to be pushed into a wall or blocker and bust through them, breaking the wall in the process. This comes at 1.5x the balance cost and channel duration of CARAVAN PUSH.
+
+Published by my decree on the 20th of Mayan, in the year 1020 AF.

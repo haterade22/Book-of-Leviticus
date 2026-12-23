@@ -1,0 +1,17 @@
+# classlead show 491  (2026-12-17T05:39:49Z)
+Report #491
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Tarot          Ability     : Aeon
+-------------------------------------------------------------------------------
+Problem:
+Aeon in teams is almost unbeatable.
+-------------------------------------------------------------------------------
+Solution #1:
+Attacks from other adventurers now remove any pending speed strip. Use existing Epitomise flags to check.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+You can be entirely immune to team-based aeon with some drawbacks
+-------------------------------------------------------------------------------

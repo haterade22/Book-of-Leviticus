@@ -1,0 +1,22 @@
+5.18 MOTTO
+
+       PREV |                                                   | NEXT
+       5.17 | BLOODLINES                           COMMON SENSE | 5.19
+
+
+Your motto is pretty much anything you want to keep as your own personal
+saying. When you type MOTTO, you will recite it proudly.
+
+   SET MOTTO <yournewmotto> - to set your new motto.
+   SET MOTTO CLEAR          - to get rid of your motto altogether.
+
+If Aeyr types:
+   SET MOTTO Magic is fun! BE THE MAGIC!
+
+Then when Aeyr types: MOTTO, people will see:
+Aeyr is filled with proud joy as he declaims, "Magic is fun! BE THE MAGIC!"
+
+Use common sense for your motto. It doesn't have to be as serious as a warcry
+(see HELP WARCRY). You may only have a motto OR a warcry - not both.
+
+Never use anything OOC (out of character) in a motto.

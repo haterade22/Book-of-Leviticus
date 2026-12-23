@@ -1,0 +1,19 @@
+# classlead show 498  (2026-12-17T05:39:54Z)
+Report #498
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 3
+Skill       : Skirmishing    Ability     : Ensnare
+-------------------------------------------------------------------------------
+Problem:
+Sentinel has the ability to enrage butterfly at the same time as ensnare, allowing them to instantly transfix any prone opponent. The issues with this ability mainly lie in group combat, where they can keep a target locked down, as they are back on balance with plenty of time to transfix the target again, not mentioning the other options they have for locking down and damaging a prone target. This classlead is targeting enrage butterfly/ensnare - this combo takes 1.8s balance, one balance to transfix a target requiring only prone which is abundant in group combat, and if it fails, it takes reduced balance cost at only 1.4s balance. Compare this to magi transfix which takes around 2.7s and requires two casts to transfix (though admittedly not requiring prone). This ability brings insane value for very little effort.
+-------------------------------------------------------------------------------
+Solution #1:
+Require that prone be delivered by the sentinel for ensnare to work, as it requires that the target's attention be on the sentinel to see their spear/trident.
+Solution #2:
+add a cooldown to ensnare.
+Solution #3:
+Potentially in addition to the above, greatly increase the lower balance cost on a failure, reducing its ability to be spammed.
+-------------------------------------------------------------------------------
+Decision:
+Per target cooldown on ensnare, should solve it being chainable in groups and leave the one v one unchanged
+-------------------------------------------------------------------------------

@@ -1,0 +1,9 @@
+# artefact power show rapid_resonation  (2026-11-24T23:22:58Z)
+The rapid_resonation artefact power:
+--------------------------------------------------------------------------------
+Levels:                  None
+Owner only:              No
+Must be worn:            No
+Owned:                   a gem of haematite with elemental facets (442098)
+Price:                   400
+--------------------------------------------------------------------------------

@@ -1,0 +1,9 @@
+# artefact power show celerity  (2026-11-24T23:22:30Z)
+The celerity artefact power:
+--------------------------------------------------------------------------------
+Levels:                  None
+Owner only:              No
+Must be worn:            Yes
+Owned:                   an Armband of Celerity (582367)
+Price:                   500
+--------------------------------------------------------------------------------

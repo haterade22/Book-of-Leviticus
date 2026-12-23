@@ -1,0 +1,217 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Serpent",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 13,
+    "MEDIUM": 53,
+    "UNKNOWN": 34
+   },
+   "inferred": {
+    "class": "Serpent",
+    "client_call": [
+     {
+      "class": "Serpent",
+      "row": 61
+     }
+    ],
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:35",
+      "row": 60
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:37",
+      "row": 63
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:45",
+      "row": 555
+     }
+    ],
+    "votes": {
+     "Bard": 0.5,
+     "Druid": 1.42,
+     "Pariah": 1.17,
+     "Sentinel": 1.42,
+     "Serpent": 108.0
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 100,
+   "name": "Kalys",
+   "on_us": 45
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 13,
+  "MEDIUM": 53,
+  "UNKNOWN": 34,
+  "chat": 8,
+  "generic": 71
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_elmer_shikudo-vs-serpent_noresult_g-lD00-h.txt",
+ "logger": "Elmer",
+ "logger_check": null,
+ "main_attacker": "Kalys",
+ "sha1": "f89312c33e0d33ec7284e36842671a6cf592a4c4",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 21,
+   "rows": [
+    97,
+    182,
+    280,
+    524,
+    622,
+    738
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    794,
+    1282,
+    1303,
+    1363,
+    1385,
+    2139
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    24,
+    487,
+    1268,
+    1748,
+    2301
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    9
+   ]
+  }
+ ],
+ "lines": [
+  [9, "Kalys", "UNKNOWN", []],
+  [15, "Kalys", "LOW", ["NAME Bard/Thoth"]],
+  [24, "Kalys", "UNKNOWN", []],
+  [37, "Kalys", "LOW", ["NAME Serpent/Flay"]],
+  [60, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [63, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [97, "Kalys", "UNKNOWN", []],
+  [126, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [129, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [182, "Kalys", "UNKNOWN", []],
+  [207, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [210, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [246, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [249, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [280, "Kalys", "UNKNOWN", []],
+  [319, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [321, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [487, "Kalys", "UNKNOWN", []],
+  [524, "Kalys", "UNKNOWN", []],
+  [549, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [552, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [555, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [579, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [583, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [622, "Kalys", "UNKNOWN", []],
+  [673, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [676, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [738, "Kalys", "UNKNOWN", []],
+  [761, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [763, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [794, "Kalys", "UNKNOWN", []],
+  [822, "Kalys", "UNKNOWN", []],
+  [844, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [847, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [911, "Kalys", "UNKNOWN", []],
+  [946, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1018, "Kalys", "UNKNOWN", []],
+  [1051, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1053, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1088, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1091, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1120, "Kalys", "LOW", ["NAME Serpent/Flay"]],
+  [1121, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1143, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1146, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1244, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1268, "Kalys", "UNKNOWN", []],
+  [1282, "Kalys", "UNKNOWN", []],
+  [1303, "Kalys", "UNKNOWN", []],
+  [1323, "Kalys", "UNKNOWN", []],
+  [1345, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1363, "Kalys", "UNKNOWN", []],
+  [1385, "Kalys", "UNKNOWN", []],
+  [1405, "Kalys", "UNKNOWN", []],
+  [1422, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1425, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1467, "Kalys", "UNKNOWN", []],
+  [1478, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1480, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1527, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1529, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1531, "Kalys", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [1574, "Kalys", "UNKNOWN", []],
+  [1594, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1598, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1601, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1647, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1651, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1748, "Kalys", "UNKNOWN", []],
+  [1771, "Kalys", "LOW", ["NAME Serpent/Flay"]],
+  [1772, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1793, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1794, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1814, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1818, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1849, "Kalys", "UNKNOWN", []],
+  [1898, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1901, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1960, "Kalys", "UNKNOWN", []],
+  [1978, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1981, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2015, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2018, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2059, "Kalys", "UNKNOWN", []],
+  [2100, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2102, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [2139, "Kalys", "UNKNOWN", []],
+  [2156, "Kalys", "UNKNOWN", []],
+  [2175, "Kalys", "UNKNOWN", []],
+  [2182, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2185, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2301, "Kalys", "UNKNOWN", []],
+  [2331, "Kalys", "LOW", ["NAME Serpent/Flay"]],
+  [2332, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [2356, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2358, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2396, "Kalys", "UNKNOWN", []],
+  [2501, "Kalys", "UNKNOWN", []],
+  [2677, "Kalys", "UNKNOWN", []],
+  [2809, "Kalys", "UNKNOWN", []]
+ ]
+}

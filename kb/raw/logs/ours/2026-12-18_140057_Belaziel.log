@@ -1,0 +1,535 @@
+# LEVI fight log | version 4.7.753 | started 2026-12-18 14:00:57 | opponent Belaziel | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, !tar a block took back a landing, L/S our client's lag and stall, C <channel> (the next row is a message), R a round not sent, # note
+# chat rows removed: 48
+14:00:57.940 > queue addclear freestand dispel Belaziel
+14:00:57.940 > purge
+14:00:57.940 > order adder kill Belaziel
+14:00:57.940 > g body
+14:00:57.940 > dstab Belaziel vardrax euphorbia
+14:00:57.961 | [System]: All queued commands cleared.
+14:00:57.961 L any 21 n 5
+14:00:57.961 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.055 | Belaziel is not currently an ally.
+14:00:58.055 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.055 | Belaziel is already an enemy.
+14:00:58.056 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.056 | Your target is now: Belaziel (an adventurer)
+14:00:58.057 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.057 | Your target is now: Belaziel (an adventurer)
+14:00:58.057 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.059 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.059 | [System]: Queued freestand commands cleared.
+14:00:58.059 | [System]: Added DISPEL BELAZIEL to your freestand queue.
+14:00:58.059 L own 119 busy 17 burst 0 mud 77 | queue addclear freestand dispel Belaziel
+14:00:58.059 | [System]: Running queued freestand command: DISPEL BELAZIEL
+14:00:58.060 | Ahh, I am truly sorry, but I do not see anyone by that name here.
+14:00:58.060 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.060 | You purge every drop of venom from your bloodstream.
+14:00:58.061 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.061 | A malison death adder will not follow your orders.
+14:00:58.061 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.061 | You cannot pick up an impaled corpse.
+14:00:58.062 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.062 | You cannot see that being here.
+14:00:58.063 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.063 | Proficy's aura of weapons rebounding disappears.
+14:00:58.063 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.172 | Proficy takes a long drag off his pipe.
+14:00:58.173 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.292 | You suddenly perceive the vague outline of an aura of rebounding around Ysindrolir.
+14:00:58.293 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.381 | A look of extreme focus crosses the face of Titonus.
+14:00:58.381 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.472 | You may eat another plant or mineral.
+14:00:58.473 P H: Healthy, M: High, E: High, W: High cexkb-
+14:00:58.625 | A chorus of vibrating tones can be heard.
+14:00:58.625 P H: Healthy, M: High, E: Full, W: High cexkb-
+14:00:59.137 | Titonus eats a ferrum flake.
+14:00:59.137 P H: Healthy, M: High, E: Full, W: High cexkb-
+14:00:59.139 P H: Healthy, M: High, E: Full, W: High cexkb-
+14:00:59.371 +aff deafness
+14:00:59.371 +def deafness
+14:00:59.372 | The aural world fades to silence.
+14:00:59.372 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:00:59.580 | Titonus eats a potash crystal.
+14:00:59.580 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:00:59.588 > queue addclear free s
+14:00:59.638 | [System]: Queued free commands cleared.
+14:00:59.638 L any 50 n 1
+14:00:59.638 | [System]: Added S to your free queue.
+14:00:59.638 L own 50 busy 4 burst 0 mud 46 | queue addclear free s
+14:00:59.638 | [System]: Running queued free command: S
+14:00:59.638 | Grimy wasteland. (road)
+14:00:59.638 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A beautiful green Logosmas tree is here.
+14:00:59.638 | You see exits leading north, east, and south.
+14:00:59.639 P H: Healthy, M: High, E: High, W: High cexkdb-
+14:01:00.990 > queue addclear free s
+14:01:01.040 | [System]: Queued free commands cleared.
+14:01:01.040 L any 50 n 1
+14:01:01.040 | [System]: Added S to your free queue.
+14:01:01.040 L own 50 busy 4 burst 0 mud 48 | queue addclear free s
+14:01:01.040 | [System]: Running queued free command: S
+14:01:01.040 | Noxious tar pit.
+14:01:01.040 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. The tormented form of a hideous abomination writhes here.
+14:01:01.041 | You see a single exit leading north.
+14:01:01.041 P H: Healthy, M: High, E: High, W: High cexkdb-
+14:01:02.100 > queue addclear free n
+14:01:02.151 | [System]: Queued free commands cleared.
+14:01:02.151 L any 51 n 1
+14:01:02.151 | [System]: Added N to your free queue.
+14:01:02.151 L own 51 busy 4 burst 0 mud 48 | queue addclear free n
+14:01:02.152 | [System]: Running queued free command: N
+14:01:02.152 | Grimy wasteland. (road)
+14:01:02.152 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A beautiful green Logosmas tree is here.
+14:01:02.152 | You see exits leading north, east, and south.
+14:01:02.153 P H: Healthy, M: High, E: High, W: High cexkdb-
+14:01:02.268 P H: Healthy, M: High, E: High, W: High cexkdb-
+14:01:02.325 > queue addclear free e
+14:01:02.513 | [System]: Queued free commands cleared.
+14:01:02.513 L any 188 n 1
+14:01:02.513 | [System]: Added E to your free queue.
+14:01:02.513 L own 188 busy 3 burst 0 mud 185 | queue addclear free e
+14:01:02.513 | [System]: Running queued free command: E
+14:01:02.513 | Rock-strewn wasteland. (road)
+14:01:02.514 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A wooden cross stands nearby, its posts caked in dried blood. A sigil in the shape of a small, rectangular monolith is on the ground. A beautiful green Logosmas tree is here.
+14:01:02.514 | You see exits leading north, southeast, south, and west.
+14:01:02.514 | You are breathing lightly.
+14:01:02.514 P H: Healthy, M: High, E: High, W: High cexkdb-
+14:01:02.601 | You have recovered your wind and are breathing normally once again.
+14:01:02.602 P H: Healthy, M: High, E: High, W: High cexkdb-
+14:01:04.019 > fullsense
+14:01:04.095 | You seek out all mental presences within your reach:
+14:01:04.095 L any 76 n 1
+14:01:04.099 | You sense Proficy at Rocky fields.
+14:01:04.099 | You sense Titonus at Rocky fields.
+14:01:04.100 | You sense Antoninus at Before two towering mountains.
+14:01:04.102 | You sense Pharaus at An impact crater surrounded by meteor fragments.
+14:01:04.102 | You sense Minkai at An impact crater surrounded by meteor fragments.
+14:01:04.102 | You sense Tsurrok at Rocky fields.
+14:01:04.102 | You sense Ysindrolir at Rocky fields.
+14:01:04.102 | Equilibrium used: 3.40s.
+14:01:04.103 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:01:04.603 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:01:05.443 | Antoninus arrives from the north.
+14:01:05.443 | A blood steed flaps in from the north with a snort.
+14:01:05.444 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:01:05.690 | Carried atop a towering wave of water, Minkai surges in from the north.
+14:01:05.690 | As Minkai over extends her blisters rip open, blood and pus dripping from the open wounds.
+14:01:05.690 | Carried atop the wave, Minkai vanishes to the south.
+14:01:05.691 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:01:06.665 | Pharaus arrives from the north.
+14:01:06.666 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:01:06.986 > unally Minkai
+14:01:06.986 > enemy Minkai
+14:01:06.986 > st Minkai
+14:01:06.986 > settarget Minkai
+14:01:06.986 > pt target: Minkai
+14:01:07.064 | Minkai is not currently an ally.
+14:01:07.064 L any 78 n 5
+14:01:07.064 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:01:07.149 | Minkai is already an enemy.
+14:01:07.151 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:01:07.152 | Your target is now: Minkai (an adventurer)
+14:01:07.152 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:01:07.152 | Your target is now: Minkai (an adventurer)
+14:01:07.153 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:01:07.154 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:01:07.346 | You have recovered equilibrium.
+14:01:07.346 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:01:07.430 > n
+14:01:07.550 | An impact crater surrounded by meteor fragments. (road)
+14:01:07.550 L any 120 n 1
+14:01:07.551 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. Lifeless, sulfurous waters emit foetid odours from a large impact crater. A sigil in the shape of a small, rectangular monolith is on the ground. A beautiful green Logosmas tree is here. Bundled together with leather, various lengths of lumber lie on the ground. Ethereal mist traces a pale echo of days past and times forgotten. Tempestweaver Ysindrolir, Eradicator of Weakness is here, shrouded. His face is partially concealed beneath the raised hood of a royal purple wanderer's cloak. He wields a deep sea fishing pole in both hands.
+14:01:07.551 | You see exits leading south, west, and northwest.
+14:01:07.551 P H: Healthy, M: Full, E: High, W: High cexkdb-
+14:01:07.634 P H: Healthy, M: Full, E: High, W: High cexkdb-
+14:01:07.793 P H: Healthy, M: Full, E: High, W: High cexkdb-
+14:01:08.209 | Ysindrolir leaves to the south.
+14:01:08.209 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:01:09.184 > queue addclear free s
+14:01:09.234 | [System]: Queued free commands cleared.
+14:01:09.234 L any 50 n 1
+14:01:09.234 | [System]: Added S to your free queue.
+14:01:09.234 L own 50 busy 3 burst 0 mud 47 | queue addclear free s
+14:01:09.234 | [System]: Running queued free command: S
+14:01:09.234 | Rock-strewn wasteland. (road)
+14:01:09.234 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A wooden cross stands nearby, its posts caked in dried blood. A sigil in the shape of a small, rectangular monolith is on the ground. A beautiful green Logosmas tree is here. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. Sir Antoninus Nithilar is here.
+14:01:09.235 | You see exits leading north, southeast, south, and west.
+14:01:09.235 P H: Full, M: Full, E: High, W: High cexkdb-
+14:01:09.558 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:10.088 > queue addclear free s
+14:01:10.151 | [System]: Queued free commands cleared.
+14:01:10.151 L any 63 n 1
+14:01:10.152 | [System]: Added S to your free queue.
+14:01:10.152 L own 64 busy 3 burst 0 mud 61 | queue addclear free s
+14:01:10.152 | [System]: Running queued free command: S
+14:01:10.152 | Rock-strewn wasteland.
+14:01:10.152 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A beautiful green Logosmas tree is here. Distradhith Pharaus Lichlord is here, shrouded. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields Akanthos, an obsidian staff bound in willow in his left hand and a chained buckler of volcanic glass bearing the arms of Sartan in his right. Tempestweaver Ysindrolir, Eradicator of Weakness is here, shrouded. His face is partially concealed beneath the raised hood of a royal purple wanderer's cloak. He wields a deep sea fishing pole in both hands.
+14:01:10.152 | You see exits leading north, northeast, and southeast.
+14:01:10.152 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:10.241 | Ysindrolir's aura of weapons rebounding disappears.
+14:01:10.242 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:10.242 | Pharaus's aura of weapons rebounding disappears.
+14:01:10.242 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:10.243 | Pharaus takes a long drag off his pipe.
+14:01:10.243 | Ysindrolir takes a long drag off his pipe.
+14:01:10.243 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:10.549 | Pharaus leaves to the northeast.
+14:01:10.550 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:10.689 | Antoninus arrives from the northeast.
+14:01:10.689 | A blood steed flaps in from the northeast with a snort.
+14:01:10.690 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:11.030 | Antoninus leaves to the southeast.
+14:01:11.030 | With a snort, a blood steed flaps out to the southeast.
+14:01:11.031 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:11.691 > queue addclear free ne
+14:01:11.754 | [System]: Queued free commands cleared.
+14:01:11.754 L any 63 n 1
+14:01:11.754 | [System]: Added NE to your free queue.
+14:01:11.754 L own 63 busy 4 burst 0 mud 59 | queue addclear free ne
+14:01:11.754 | [System]: Running queued free command: NE
+14:01:11.754 | Wasteland. (road)
+14:01:11.754 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A decaying corpse has been impaled here upon a fifteen foot stake. The broken fragments of a basalt altar litter the ground around the massive form of a bloodsteel stalagmite. A beautiful green Logosmas tree is here. Distradhith Pharaus Lichlord is here, shrouded. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields Akanthos, an obsidian staff bound in willow in his left hand and a chained buckler of volcanic glass bearing the arms of Sartan in his right.
+14:01:11.754 | You see exits leading east, south, southwest, and northwest.
+14:01:11.755 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:12.155 > queue addclear free s
+14:01:12.209 | [System]: Queued free commands cleared.
+14:01:12.209 L any 54 n 1
+14:01:12.210 | [System]: Added S to your free queue.
+14:01:12.210 L own 55 busy 6 burst 0 mud 50 | queue addclear free s
+14:01:12.210 | [System]: Running queued free command: S
+14:01:12.210 | Wasteland.
+14:01:12.210 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A beautiful green Logosmas tree is here. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. Sir Antoninus Nithilar is here.
+14:01:12.210 | You see exits leading north and northwest.
+14:01:12.211 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:12.485 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:12.855 > queue addclear free n
+14:01:12.912 | [System]: Queued free commands cleared.
+14:01:12.912 L any 57 n 1
+14:01:12.912 | [System]: Added N to your free queue.
+14:01:12.912 L own 57 busy 4 burst 0 mud 53 | queue addclear free n
+14:01:12.912 | [System]: Running queued free command: N
+14:01:12.912 | Wasteland. (road)
+14:01:12.912 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A decaying corpse has been impaled here upon a fifteen foot stake. The broken fragments of a basalt altar litter the ground around the massive form of a bloodsteel stalagmite. A beautiful green Logosmas tree is here. Distradhith Pharaus Lichlord is here, shrouded. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields Akanthos, an obsidian staff bound in willow in his left hand and a chained buckler of volcanic glass bearing the arms of Sartan in his right.
+14:01:12.913 | You see exits leading east, south, southwest, and northwest.
+14:01:12.913 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:13.244 > queue addclear free e
+14:01:13.290 L any 46 n 1
+14:01:13.291 | Pharaus is swiftly carried into the skies and out of sight by a pair of atavian wings.
+14:01:13.291 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:13.377 | [System]: Queued free commands cleared.
+14:01:13.377 | [System]: Added E to your free queue.
+14:01:13.377 L own 133 busy 5 burst 0 mud 46 | queue addclear free e
+14:01:13.378 | [System]: Running queued free command: E
+14:01:13.378 | Wasteland. (road)
+14:01:13.378 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A beautiful green Logosmas tree is here. An enormous block of black marble lies here, half-buried in the ground.
+14:01:13.378 | You see exits leading southeast and west.
+14:01:13.379 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:13.469 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:13.702 > queue addclear free se
+14:01:13.753 | [System]: Queued free commands cleared.
+14:01:13.753 L any 51 n 1
+14:01:13.754 | [System]: Added SE to your free queue.
+14:01:13.754 L own 52 busy 5 burst 0 mud 48 | queue addclear free se
+14:01:13.754 | [System]: Running queued free command: SE
+14:01:13.754 | Wasteland. (road)
+14:01:13.754 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A decaying corpse has been impaled here upon a fifteen foot stake. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A beautiful green Logosmas tree is here.
+14:01:13.754 | You see exits leading east and northwest.
+14:01:13.755 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:14.679 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:15.021 > fullsense
+14:01:15.071 | You seek out all mental presences within your reach:
+14:01:15.071 L any 50 n 1
+14:01:15.071 | You sense Saibel at Before two towering mountains.
+14:01:15.071 | You sense Titonus at Before two towering mountains.
+14:01:15.076 | You sense Antoninus at Wasteland.
+14:01:15.077 | You sense Pharaus at Steep mountainside.
+14:01:15.078 | You sense Tsurrok at Rocky fields.
+14:01:15.079 | You sense Ysindrolir at Rock-strewn wasteland.
+14:01:15.079 | Equilibrium used: 3.40s.
+14:01:15.080 P H: Full, M: High, E: High, W: High cxkdb-
+14:01:17.138 P H: Full, M: High, E: Full, W: High cxkdb-
+14:01:17.478 > scry for mizik
+14:01:17.520 | You must regain equilibrium first.
+14:01:17.520 L any 42 n 1
+14:01:17.520 | scry for mizik was added to your equilibrium queue.
+14:01:17.521 P H: Full, M: High, E: Full, W: High cxkdb-
+14:01:18.389 | You have recovered equilibrium.
+14:01:18.390 | [System]: Running queued equilibrium command: SCRY FOR MIZIK
+14:01:18.390 | Ahh, I am truly sorry, but I do not see anyone by that name here.
+14:01:18.391 P H: Full, M: High, E: Full, W: High cexkdb-
+14:01:20.005 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:01:20.676 | A hideous abomination wails in torment as it limps in from the east.
+14:01:20.676 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:01:21.305 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:01:22.284 > shake flask
+14:01:22.328 | You already walk under the grace of the stars.
+14:01:22.328 L any 44 n 1
+14:01:22.328 P H: Full, M: High, E: Full, W: High cexkdb-
+14:01:22.905 > l
+14:01:22.963 | Wasteland. (road)
+14:01:22.963 L any 58 n 1
+14:01:22.963 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. The throbbing beat of the distant ocean engulfs the wasteland, its hypnotic continuity matching the bleak desolation of the surrounding landscape. Craters litter the blasted earth, generating a strong burning odour that overpowers all other scents carried within the thick atmosphere. The ravaged husks of plants crumble easily underfoot, collapsing into mounds of loosely packed sand. A decaying corpse has been impaled here upon a fifteen foot stake. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A beautiful green Logosmas tree is here. The tormented form of a hideous abomination writhes here.
+14:01:22.963 | You see exits leading east and northwest.
+14:01:22.964 P H: Full, M: High, E: Full, W: High cexkdb-
+14:01:23.746 > queue addclear free nw
+14:01:23.805 | [System]: Queued free commands cleared.
+14:01:23.805 L any 59 n 1
+14:01:23.805 | [System]: Added NW to your free queue.
+14:01:23.805 L own 59 busy 4 burst 0 mud 55 | queue addclear free nw
+14:01:23.805 | [System]: Running queued free command: NW
+14:01:23.805 | Wasteland. (road)
+14:01:23.806 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A beautiful green Logosmas tree is here. An enormous block of black marble lies here, half-buried in the ground.
+14:01:23.806 | You see exits leading southeast and west.
+14:01:23.806 P H: Full, M: High, E: High, W: Full cexkdb-
+14:01:24.112 > queue addclear free w
+14:01:24.173 | [System]: Queued free commands cleared.
+14:01:24.173 L any 61 n 1
+14:01:24.173 | [System]: Added W to your free queue.
+14:01:24.173 L own 61 busy 3 burst 0 mud 58 | queue addclear free w
+14:01:24.173 | [System]: Running queued free command: W
+14:01:24.173 | Wasteland. (road)
+14:01:24.173 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A decaying corpse has been impaled here upon a fifteen foot stake. The broken fragments of a basalt altar litter the ground around the massive form of a bloodsteel stalagmite. A beautiful green Logosmas tree is here.
+14:01:24.174 | You see exits leading east, south, southwest, and northwest.
+14:01:24.174 | You are breathing lightly.
+14:01:24.174 P H: Full, M: High, E: High, W: Full cexkdb-
+14:01:24.347 > queue addclear free w
+14:01:24.399 | [System]: Queued free commands cleared.
+14:01:24.399 L any 52 n 1
+14:01:24.399 | [System]: Added W to your free queue.
+14:01:24.399 L own 52 busy 2 burst 0 mud 51 | queue addclear free w
+14:01:24.399 | [System]: Running queued free command: W
+14:01:24.399 | There is no exit in that direction.
+14:01:24.400 P H: Full, M: High, E: High, W: Full cexkdb-
+14:01:24.668 | You have recovered your wind and are breathing normally once again.
+14:01:24.669 P H: Full, M: High, E: High, W: Full cexkdb-
+14:01:24.734 > queue addclear free nw
+14:01:24.793 | [System]: Queued free commands cleared.
+14:01:24.793 L any 59 n 1
+14:01:24.793 | [System]: Added NW to your free queue.
+14:01:24.793 L own 59 busy 5 burst 0 mud 54 | queue addclear free nw
+14:01:24.793 | [System]: Running queued free command: NW
+14:01:24.793 | Rock-strewn wasteland. (road)
+14:01:24.793 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A wooden cross stands nearby, its posts caked in dried blood. A sigil in the shape of a small, rectangular monolith is on the ground. A beautiful green Logosmas tree is here. The tormented form of a hideous abomination writhes here.
+14:01:24.793 | You see exits leading north, southeast, south, and west.
+14:01:24.794 P H: Full, M: High, E: High, W: Full cexkdb-
+14:01:25.046 > queue addclear free w
+14:01:25.097 | [System]: Queued free commands cleared.
+14:01:25.097 L any 51 n 1
+14:01:25.097 | [System]: Added W to your free queue.
+14:01:25.097 L own 51 busy 4 burst 0 mud 47 | queue addclear free w
+14:01:25.097 | [System]: Running queued free command: W
+14:01:25.097 | Grimy wasteland. (road)
+14:01:25.097 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A beautiful green Logosmas tree is here.
+14:01:25.097 | You see exits leading north, east, and south.
+14:01:25.097 | You are breathing lightly.
+14:01:25.099 P H: Full, M: High, E: High, W: Full cexkdb-
+14:01:25.465 > queue addclear free n
+14:01:25.515 | [System]: Queued free commands cleared.
+14:01:25.515 L any 50 n 1
+14:01:25.515 | [System]: Added N to your free queue.
+14:01:25.515 L own 50 busy 4 burst 0 mud 47 | queue addclear free n
+14:01:25.516 | [System]: Running queued free command: N
+14:01:25.516 | Rocky fields. (road)
+14:01:25.516 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This area is unnaturally flooded with water. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A decaying corpse has been impaled here upon a fifteen foot stake. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A wooden cross stands nearby, its posts caked in dried blood. A beautiful green Logosmas tree is here. A malison death adder rests here, watching with unsettling intelligence. A sigil in the shape of a small, rectangular monolith is on the ground. Hands of rotting flesh and white bone push up from the ground.
+14:01:25.516 | You see exits leading northeast, east, and south.
+14:01:25.516 | You are breathing lightly.
+14:01:25.516 P H: Full, M: High, E: High, W: Full cexkdb-
+14:01:26.019 > queue addclear free ne
+14:01:26.070 | [System]: Queued free commands cleared.
+14:01:26.070 L any 51 n 1
+14:01:26.070 | [System]: Added NE to your free queue.
+14:01:26.070 L own 51 busy 3 burst 0 mud 49 | queue addclear free ne
+14:01:26.070 | [System]: Running queued free command: NE
+14:01:26.071 | Rocky fields. (road)
+14:01:26.071 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This area is unnaturally flooded with water. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A wooden cross stands nearby, its posts caked in dried blood. A beautiful green Logosmas tree is here. A one-handed waster lies upon the ground. Lying hacked apart, the remains of a small, lycopod sapling lie here. Hands of rotting flesh and white bone push up from the ground. Ethereal mist traces a pale echo of days past and times forgotten.
+14:01:26.071 | You see exits leading northeast, southeast, and southwest.
+14:01:26.071 | You are breathing lightly.
+14:01:26.071 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:26.152 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:26.334 > queue addclear free n
+14:01:26.383 | [System]: Queued free commands cleared.
+14:01:26.383 L any 49 n 1
+14:01:26.383 | [System]: Added N to your free queue.
+14:01:26.383 L own 49 busy 1 burst 0 mud 48 | queue addclear free n
+14:01:26.383 | [System]: Running queued free command: N
+14:01:26.383 | There is no exit in that direction.
+14:01:26.384 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:26.703 | You have recovered your wind and are breathing normally once again.
+14:01:26.704 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:27.080 > queue addclear free ne
+14:01:27.135 | [System]: Queued free commands cleared.
+14:01:27.135 L any 55 n 1
+14:01:27.135 | [System]: Added NE to your free queue.
+14:01:27.135 L own 55 busy 4 burst 0 mud 52 | queue addclear free ne
+14:01:27.135 | [System]: Running queued free command: NE
+14:01:27.135 | Before two towering mountains. (road)
+14:01:27.135 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This area is unnaturally flooded with water. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A runic totem is planted solidly in the ground. A decaying corpse has been impaled here upon a fifteen foot stake. A beautiful green Logosmas tree is here. Shimmering bright, a diminutive angel bauble wards away the dark. Stretching its wings in an impressive display is an ebony pegasus, its dark coat absorbing the surrounding light. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. Hands of rotting flesh and white bone push up from the ground. Khaqith Titonus Lichlord, Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right.
+14:01:27.135 | You see exits leading north, southwest, and up.
+14:01:27.136 P H: Full, M: Full, E: High, W: High cexkdb-
+14:01:27.464 > queue addclear free u
+14:01:27.526 | [System]: Queued free commands cleared.
+14:01:27.526 L any 62 n 1
+14:01:27.526 | [System]: Added U to your free queue.
+14:01:27.526 L own 62 busy 4 burst 0 mud 59 | queue addclear free u
+14:01:27.526 | [System]: Running queued free command: U
+14:01:27.527 | Treacherous mountain path. (road)
+14:01:27.527 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A beautiful green Logosmas tree is here. An unnatural darkness cloaks the location.
+14:01:27.527 | You see exits leading up and down.
+14:01:27.528 P H: Full, M: Full, E: High, W: Full cexkdb-
+14:01:28.133 > queue addclear free n
+14:01:28.179 | [System]: Queued free commands cleared.
+14:01:28.179 L any 46 n 1
+14:01:28.179 | [System]: Added N to your free queue.
+14:01:28.179 L own 46 busy 1 burst 0 mud 45 | queue addclear free n
+14:01:28.180 | [System]: Running queued free command: N
+14:01:28.180 | There is no exit in that direction.
+14:01:28.181 P H: Full, M: Full, E: Full, W: Full cexkdb-
+14:01:28.983 > queue addclear free u
+14:01:29.043 | [System]: Queued free commands cleared.
+14:01:29.043 L any 60 n 1
+14:01:29.043 | [System]: Added U to your free queue.
+14:01:29.043 L own 60 busy 4 burst 0 mud 57 | queue addclear free u
+14:01:29.043 | [System]: Running queued free command: U
+14:01:29.043 | Treacherous mountain path. (road)
+14:01:29.043 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A beautiful green Logosmas tree is here. A group of pieces of fish lies here in a pile. A fairly large group of chunks of animal fat lies discarded here.
+14:01:29.044 | You see exits leading up and down.
+14:01:29.044 P H: Full, M: Full, E: High, W: Full cexkdb-
+14:01:29.709 > l
+14:01:29.756 | Treacherous mountain path. (road)
+14:01:29.756 L any 47 n 1
+14:01:29.756 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. Cleft in twain, the craggy remains of an immense boulder flank the pathway amidst an outgrowth of twisted branches. Thick with ternate leaflets, each severely serrated, gnarled vine of blackened and cracked bark creeps among the exposed rockfaces. Suspended along their noxious stems, waxy bobs of grey berry-like drupes sway in baleful clusters. A beautiful green Logosmas tree is here. A group of pieces of fish lies here in a pile. A fairly large group of chunks of animal fat lies discarded here.
+14:01:29.756 | You see exits leading up and down.
+14:01:29.757 P H: Full, M: Full, E: High, W: Full cexkdb-
+14:01:30.145 > queue addclear free d
+14:01:30.209 L any 64 n 1
+14:01:30.210 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:30.212 | [System]: Queued free commands cleared.
+14:01:30.213 | [System]: Added D to your free queue.
+14:01:30.213 L own 68 busy 5 burst 0 mud 63 | queue addclear free d
+14:01:30.213 | [System]: Running queued free command: D
+14:01:30.213 | Treacherous mountain path. (road)
+14:01:30.213 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A beautiful green Logosmas tree is here. An unnatural darkness cloaks the location.
+14:01:30.213 | You see exits leading up and down.
+14:01:30.214 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:30.320 > queue addclear free d
+14:01:30.375 | [System]: Queued free commands cleared.
+14:01:30.375 L any 55 n 1
+14:01:30.376 | [System]: Added D to your free queue.
+14:01:30.376 L own 56 busy 6 burst 0 mud 50 | queue addclear free d
+14:01:30.376 | [System]: Running queued free command: D
+14:01:30.376 | Before two towering mountains. (road)
+14:01:30.376 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This area is unnaturally flooded with water. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A runic totem is planted solidly in the ground. A decaying corpse has been impaled here upon a fifteen foot stake. A beautiful green Logosmas tree is here. Shimmering bright, a diminutive angel bauble wards away the dark. Stretching its wings in an impressive display is an ebony pegasus, its dark coat absorbing the surrounding light. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. Hands of rotting flesh and white bone push up from the ground. Khaqith Titonus Lichlord, Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right. Distradhith Pharaus Lichlord is here, shrouded. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields Akanthos, an obsidian staff bound in willow in his left hand and a chained buckler of volcanic glass bearing the arms of Sartan in his right.
+14:01:30.377 | You see exits leading north, southwest, and up.
+14:01:30.378 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:30.748 > queue addclear free n
+14:01:30.816 | [System]: Queued free commands cleared.
+14:01:30.816 L any 68 n 1
+14:01:30.816 | [System]: Added N to your free queue.
+14:01:30.816 L own 68 busy 12 burst 0 mud 58 | queue addclear free n
+14:01:30.816 | [System]: Running queued free command: N
+14:01:30.817 | The gates of Mhaldor.
+14:01:30.818 | You see exits leading east, south, west, and up.
+14:01:30.818 | You are breathing lightly.
+14:01:30.818 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:31.146 > queue addclear free u
+14:01:31.247 | [System]: Queued free commands cleared.
+14:01:31.247 L any 100 n 1
+14:01:31.248 | [System]: Added U to your free queue.
+14:01:31.248 L own 101 busy 8 burst 0 mud 94 | queue addclear free u
+14:01:31.249 | [System]: Running queued free command: U
+14:01:31.249 | Mhaldor Road.
+14:01:31.250 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A runic totem is planted solidly in the ground. There are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. There are 3 flail-wielding knights here. A wooden vat rests on a five-legged platform in the centre of the floor. An obsidian eye sigil is here. A fancy stocking has been hung here, awaiting gifts. A sigil in the shape of a small, rectangular monolith is on the ground. There are 2 logosmas stockings here. A beautiful green Logosmas tree is here. A well-crafted quiver has been left on the floor here. A phantom ankheg fades in and out of sight. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. A bustling marketplace fills the area, its merchants haggling with villagers over goods bound for the city. Sir Antoninus Nithilar is here. Tsurrok, Adherent of the Truths is here, shrouded.
+14:01:31.251 | You see exits leading up and down.
+14:01:31.251 | You are breathing lightly.
+14:01:31.251 P H: Full, M: High, E: High, W: Full cexkdb-
+14:01:31.320 > queue addclear free u
+14:01:31.377 | [System]: Queued free commands cleared.
+14:01:31.377 L any 57 n 1
+14:01:31.377 | [System]: Added U to your free queue.
+14:01:31.377 L own 57 busy 4 burst 0 mud 53 | queue addclear free u
+14:01:31.377 | [System]: Running queued free command: U
+14:01:31.377 | Stygian Crossroads.
+14:01:31.378 | You see exits leading northeast, east (closed door), west (closed door), northwest, up, and down.
+14:01:31.378 | You are breathing lightly.
+14:01:31.379 P H: Full, M: High, E: High, W: Full cexkdb-
+14:01:32.129 > def
+14:01:32.180 | You have the following defences:
+14:01:32.180 L any 51 n 1
+14:01:32.180 | You are extremely heavy and difficult to move.
+14:01:32.180 | The endurance of the great ox flows through you.
+14:01:32.180 | Mentally bolstered by the power of the megalith.
+14:01:32.180 | Illuminated by the light of the moon.
+14:01:32.180 | Your wounds are being staunched by the moss tattoo.
+14:01:32.180 | The vitality of the boar is energising you.
+14:01:32.180 | Your sense of time is heightened, and your reactions are speeded.
+14:01:32.181 | You are coated in an insulating unguent.
+14:01:32.181 | You are surrounded by a cloak of protection.
+14:01:32.181 | You are enchanted against cold damage.
+14:01:32.181 | You are enchanted against electric damage.
+14:01:32.181 | You are enchanted against fire damage.
+14:01:32.181 | You are tempered against fire damage.
+14:01:32.181 | You are aware of movement on the ground.
+14:01:32.181 | You have insomnia, and cannot easily go to sleep.
+14:01:32.181 | You are feeling extremely energetic.
+14:01:32.181 | You are walking on a small cushion of air.
+14:01:32.181 | You are enchanted against magic damage.
+14:01:32.182 | Your vision is heightened to see in the dark.
+14:01:32.182 | You possess the sight of the third eye.
+14:01:32.182 | Your resistance to damage by poison has been increased.
+14:01:32.182 | Your mind has been attuned to the realm of Death.
+14:01:32.182 | You have enhanced your vision to be able to see traces of lifeforce.
+14:01:32.182 | You are blind.
+14:01:32.182 | You are walking with the grace of the stars.
+14:01:32.182 | Your senses are magically heightened.
+14:01:32.183 | You are lipreading to overcome deafness.
+14:01:32.183 | You are protected from the fangs of serpents.
+14:01:32.183 | Serpentine scales protect your body.
+14:01:32.183 | Cobra-like, you are weaving back and forth to dodge blows.
+14:01:32.183 | You are deaf.
+14:01:32.183 | You will attempt to parry attacks to your right arm.
+14:01:32.183 | You are benefitting from a 15% bonus to experience gain.
+14:01:32.183 | You are benefitting from a 13% bonus to critical hits.
+14:01:32.183 | You have a critical hit bonus lasting 22 hours and 20 minutes.
+14:01:32.183 | You have a critical hit penalty lasting 2 hours and 31 minutes.
+14:01:32.183 > show str
+14:01:32.183 > show dex
+14:01:32.183 > show int
+14:01:32.183 > show con
+14:01:32.183 | You are protected by 34 defences.
+14:01:32.184 | Currently, we have invested our glorious wealth to obtain the following boons:
+14:01:32.184 | Draconic fury
+14:01:32.184 | Equilibrium used: 0.42s.
+14:01:32.184 P H: Full, M: High, E: Full, W: High cxkdb-
+14:01:32.186 >  
+14:01:32.231 | Your strength is 15.
+14:01:32.231 L any 48 n 5
+14:01:32.231 P H: Full, M: High, E: Full, W: High cxkdb-
+14:01:32.333 | Your dexterity is 16.
+14:01:32.335 P H: Full, M: High, E: Full, W: High cxkdb-
+14:01:32.335 | Your intelligence is 15.
+14:01:32.336 P H: Full, M: High, E: Full, W: High cxkdb-
+14:01:32.337 | Your constitution is 15.
+14:01:32.338 P H: Full, M: High, E: Full, W: High cxkdb-
+14:01:32.339 P H: Full, M: High, E: Full, W: High cxkdb-
+14:01:32.419 | You have recovered equilibrium.
+14:01:32.419 P H: Full, M: High, E: Full, W: High cexkdb-
+14:01:32.741 | You have recovered your wind and are breathing normally once again.
+14:01:32.742 P H: Full, M: High, E: Full, W: High cexkdb-
+14:01:32.778 > queue addclear free e
+14:01:32.865 | [System]: Queued free commands cleared.
+14:01:32.865 L any 87 n 1
+14:01:32.866 | [System]: Added E to your free queue.
+14:01:32.866 L own 88 busy 7 burst 0 mud 82 | queue addclear free e
+14:01:32.866 | [System]: Running queued free command: E
+14:01:32.866 | You open the door to the east.
+14:01:32.867 | Arms of the Maldaathi. (indoors)
+14:01:32.867 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. A sprig of mistletoe has been hung here. A runic totem is planted solidly in the ground. Plodding about with a lumbering stride, a heavy workhorse meanders here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. There are 5 Blackrock clerics here. Lying flat on the ground is a key-shaped sigil. There are 4 logosmas platinum stockings here. There are 2 logosmas golden stockings here. A sigil in the shape of a small, rectangular monolith is on the ground.  You see a sign indicating there are WARES for sale here.
+14:01:32.867 | You see exits leading west (open door) and down (closed door).
+14:01:32.867 | The door to the west slams shut.
+14:01:32.868 P H: Full, M: High, E: High, W: High cexkdb-
+14:01:54.351 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:01:54.678 P H: Full, M: High, E: Full, W: High cexkdb-
+14:01:55.604 P H: Full, M: High, E: Full, W: Full cexkdb-
+# result ? | name Leviticus | oppclass Depthswalker
+# stopped: nothing naming Belaziel for 60 s | 578 rows | 62.0 s

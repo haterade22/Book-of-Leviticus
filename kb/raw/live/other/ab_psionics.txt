@@ -1,0 +1,29 @@
+# ab psionics  (2026-12-17T12:51:45Z)
+Abilities in Psionics:
+-------------------------------------------------------------------------------
+Expunge              Your mind must never be corrupted.
+Splinter             A spike of psychic force.
+Comprehend           A simple application of your intellect.
+Expand               The mind shall not be constrained.
+Imprint              Communication is key.
+Insertion            A subtle touch of misdirection.
+Ironwill             Your mind against theirs.
+Radiate              Your will is implacable.
+Muddle               A gentle touch to confound and mislead.
+Shatter              The psyche is such a delicate construct.
+Sensitivity          The faintest changes are yours to know.
+Manipulate           Controlling the self is of paramount concern.
+Breakthrough         Pain is a warning.
+Link                 Your mind is far superior.
+Blast                Sometimes a hammer can replace the scalpel.
+Perception           The insidious becomes apparent.
+Contemplation        Perceive the state of another's mental strength.
+Projection           Your will made manifest.
+Vanish               Perception is everything.
+Transcend            Perfect unity of the mind and body.
+Combustion           Just like heating water.
+Pulse                Feel the pulse of your target
+Excise               A single cut at the fundamental level.
+Foresight            The pinnacle of mental might.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

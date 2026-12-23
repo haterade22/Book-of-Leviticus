@@ -1,0 +1,31 @@
+7.8 BUCKETS
+
+       PREV |                                                   | NEXT
+        7.7 | KEYS                                  Quest Items | 7.9
+
+The reason such a seemingly trivial item gets its own help file is that
+buckets have an important historical place in Achaea. In times past, the
+Church erected Shrines about the land, and there was much war because of it,
+with each side using endless buckets of blood to sanctify or defile shrines,
+as they chose.
+
+Now, buckets are used for mundane purposes - helping to bring water to raging
+fires to douse them, for example.
+
+To fill a bucket, you must be standing IN water (river, lake, etc) or on the deck of a ship with a rope commodity in hand, then:
+
+FILL BUCKET WITH WATER
+
+The syntax for dousing (with a full bucket of water in hand) is as follows:
+
+DOUSE ROOM|GROUND - to put out the fire in a room
+DOUSE SAIL[S]     - to put out the fire on your sails
+DOUSE <person>    - to put out the fire on <person>
+
+Alternatively, buckets of water can be used to clean graffiti:
+
+SCRUB WALLS - get rid of that pesky graffiti
+
+You can also force a bath on a person and remove that god-awful stink with a full bucket of water:
+
+POUR <bucket> ON <person>

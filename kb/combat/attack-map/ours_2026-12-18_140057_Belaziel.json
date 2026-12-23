@@ -1,0 +1,124 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Psion",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Vanish",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/psionics_vanish_2722.txt:1",
+      "row": 118
+     }
+    ],
+    "votes": {
+     "Jester": 0.17,
+     "Monk": 0.17,
+     "Occultist": 0.17,
+     "Psion": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Minkai",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Alchemist",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Field",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/formulation_field_2803.txt:1",
+      "row": 333
+     }
+    ],
+    "votes": {
+     "Alchemist": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Rocky",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Apostate|Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Sight",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/evileye_sight_101.txt:1",
+      "row": 218
+     }
+    ],
+    "votes": {
+     "Apostate": 0.17,
+     "Blademaster": 0.17,
+     "Monk": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Pharaus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 5,
+  "MEDIUM": 0,
+  "UNKNOWN": 1,
+  "chat": 0,
+  "generic": 15
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-18_140057_Belaziel.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "99192f729a76a89fa50a57b849f5e49be2791ec0",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    130
+   ]
+  }
+ ],
+ "lines": [
+  [116, "Minkai", "LOW", ["NAME Monk/Surge", "NAME Jester+Occultist/Tower"]],
+  [118, "Minkai", "LOW", ["NAME Psion/Vanish"]],
+  [130, "Minkai", "UNKNOWN", []],
+  [218, "Pharaus", "LOW", ["NAME Apostate/Sight", "NAME Monk/Sight", "NAME Blademaster/Sight"]],
+  [333, "Rocky", "LOW", ["NAME Alchemist/Field"]],
+  [344, "Rocky", "LOW", ["NAME Alchemist/Field"]]
+ ]
+}

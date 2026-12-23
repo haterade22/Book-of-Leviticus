@@ -1,0 +1,21 @@
+6.8.6 Trade
+
+       PREV |                                                   | NEXT
+      6.8.5 | Refill Tuns                   Pouring and Filling | 6.8.7
+
+The TRADE command is an efficient way of directly selling goods to another
+person for credits or gold.
+
+To propose a trade, use the syntax:
+
+   TRADE <thing> WITH <player> FOR <x> <gold|credits>
+
+The other person then has 30 seconds to AGREE to or DENY your offer. If no
+command is entered after 30 seconds, the trade will automatically be denied.
+
+
+Some guidelines for use:
+   - You must both be in the same location.
+   - You must both be able to interact normally (i.e. one person cannot
+     be phased or similar, you cannot be ignoring one another, etc.).
+   - You must have equilibrium and balance to trade.

@@ -1,0 +1,620 @@
+# Source: the game's news board changes, public API https://api.achaea.com/news/changes/<id>.json (fetched 2026-12-15), the posts of 2020 that came before the first judged post (id below 441).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST changes 1 1597222800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 12th of August, and the following changes have been implemented:
+
+ - CURING PRIORITY now accepts multiple afflictions and priorities, to allow for mass editing of priorities with one command.
+
+ - CURING PRIORITY DEFENCE now accepts multiple defences and priorities, to allow for mass editing of priorities with one command.
+
+ - Brewing containers can now be emptied if their contents have been over-aged.
+
+ - Forager levels are now capped at 20.
+
+ - Foragers no longer gain experience outside of areas and seasons that produce commodities. They will still gain experience in these areas during these times if they do not gather any commodities.
+
+ - Shipchit talismans may now be used by shipfitters, so long as the shipchit belongs to the ship's captain.
+
+ - Attempting to fire an arrow after using the PINSHOT ability will no longer cause a fake arrow to be fired at the target, consuming no balance and dealing no damage.
+
+ - It is no longer possible to manually consecrate a shrine during a worldburn.
+
+ - FREEZE GROUND will now unphase serpents upon use.
+
+ - Rank-locked OHELP scrolls will no longer be hidden from the index for players of sufficient rank to read them.
+
+ - You can now UNWIELD ALL to unwield both left and right hand weapons.
+
+ - You can now WIPE WIELDED to wipe venoms from any wielded weapons.
+
+ - It is no longer possible to EMBRACE FLAME at the World Tree while off balance or equilibrium.
+
+ - Revelation's Guise miasma effect will now respect elevation.
+
+ - Flying mobs will no longer fly into indoors rooms.
+
+ - Mobs in trees will no longer wander into the space above rooms without trees.
+
+ - It is no longer possible to purchase multiple starburst tattoos from Vinci.
+
+ - Refunded gold bids from auctions now respect CONFIG CREDITPROCEEDS.
+
+ - INTREPIDTELL will no longer break prismatic barrier.
+
+ - It is now possible to file issues and bugs while astralformed or blackwinded.
+
+ - DURESS TAILWIND will no longer function for players who are dead or who have forsaken their elemental form.
+
+ - Diving bells (which are resetting by default) will no longer prevent a ship from being dismantled.
+
+ - Gilded pet cages will no longer change reset rooms when dropped by someone other than their owner. Affected cages have been returned to their owners' inventories.
+
+ - The PENITENCE affliction will now last 30 minutes, rather than forever.
+
+ - Digsite collapses are lethal once more.
+
+ - The scouting pigeon will no longer report the locations of all players in the wilderness and on ships when used on a player in those areas. Instead, it will only report players in the same room as your target.
+
+ - Hypnosis attempts by phased serpents are no longer visible to unphased players.
+
+ - Lightwalls may no longer be conjured in the sky.
+
+ - Relics will now reset inside of mines and strongholds.
+
+ - Fairy wings can no longer be preserved indefinitely using stasis boxes, stockrooms, and other similar effects.
+
+Published by my decree on the 4th of Glacian, in the year 836 AF.
+
+=====POST changes 2 1597395600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 14th of August, and the following changes have been implemented:
+
+ - SHIP TRADE DEAL SHOW will now show which player accepted the trade deal for personal trades.
+
+ - In most instances, stencils may now be manipulated with their specific type (e.g. HAMMERSTENCIL or SHIELDSTENCIL), rather than having to use their specific IDs.
+
+ - As with other similar commands, GET <item> FROM <container> and PUT <item> IN <container> now accept an optional HERE argument, to specify an item in your room, rather than your inventory.
+
+ - LOOK STARS will no longer have ASCII art for VI players.
+
+ - ARTEFACT VALUE will no longer display values for talismans that are ineligible for tradein.
+
+ - AIM will now include a failure message if the player is out of their selected colour of arrow.
+
+ - CITY GUARD LIST now takes an optional argument for guard type, and will only list guards of the type specified.
+
+Published by my decree on the 2nd of Sarapin, in the year 837 AF.
+
+=====POST changes 3 1597568400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 16th of August, and the following changes have been implemented:
+
+ - Probing furniture items in shops will now show the in-room description.
+
+ - Editing a project now requires very close to full health, rather than full health.
+
+ - WHISTLE MOUNT will now accept a mount's name instead of its ID.
+
+ - DOLLLIST and PUPPETLIST will no longer display the full doll name, to prevent cutting off the names of your victims.
+
+ - BUY <item> FROM CART will now work as an alternative to CART PURCHASE, for shop carts.
+
+ - Item shortnames have been added for easier item handling. See HELP SHORTNAMES for details!
+
+ - Casov will now return non-trophy items that are given to him.
+
+ - It is now possible to CITY BOUNTY CLAIM by name, as well as by bounty ID.
+
+ - Shipfitters with access to the FLAIR skill can now use the MATERIALS command.
+
+ - It is now possible to use two forwardslashes to escape multiline commands in aliases.
+
+Published by my decree on the 25th of Daedalan, in the year 837 AF.
+
+=====POST changes 4 1597741200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 18th of August, and the following changes have been implemented:
+
+ - A small subset of battle figurines will no longer reset from inside a miniature display arena.
+
+Published by my decree on the 23rd of Miraman, in the year 837 AF.
+
+=====POST changes 5 1598346000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 25th of August, and the following changes have been implemented:
+
+ - Ideas are no longer hidden from players once they reach ten supporting votes. Instead, ideas will now remain on the list and open for voting to get a better sense of actual support, and to prevent a constant stream of duplicate ideas.
+
+ - Ship logs for added/removed permissions will describe the actual permission being removed.
+
+ - Souls can no longer bypass housing security upgrades.
+
+ - Infernals regain essence once more, though at a reduced rate compared to Apostates (50%).
+
+ - Wiping a hellforged weapon will now also cleanse it of investments, if relevant.
+
+ - Serverside curing will now recognize damaged torso when received from Oppression Ravage.
+
+ - Sublimation Nocturne will no longer kill the same target multiple times if they are no longer in their starting room. This primarily impacts people leaving arenas, as well as arena games where players are immediately resurrected elsewhere in the arena.
+
+ - Sublimation and Oppression abilities now have associated deathsights.
+
+ - Shortnames for snake/ and falcon/ have been added.
+
+Published by my decree on the 15th of Glacian, in the year 837 AF.
+
+=====POST changes 6 1598864400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 31st of August, and the following changes have been implemented:
+
+ - The "You have been slain by" message will no longer fail to appear on death.
+
+ - Previously if Apotheosis was a tie no winner would be assigned. This can still occur, but now the game will attempt resolution: so if two people tie and one has beaten the other as a part of said tie, that person will still be considered the overall champion.
+
+ - A number of tomes that have disappeared from various bookshelves and other places (including several karmic items) have returned to their proper places.
+
+ - Ruinate Tyranny will no longer break the same limb four times in a row.
+
+ - Chance to hit orb improvement when attempting to FLY has been reduced, to be in line with other room hinders.
+
+ - Hellforged weapons now have a line on probe indicating said status.
+
+ - It is no longer possible to be trapped in a foray after it ends, or if you disconnect during a foray.
+
+ - Expressiveness and spoken language are now displayed properly while in dragonform.
+
+ - The CHANGE PARTNER syntax for earrings works once more.
+
+ - Oppression Rampage will now respect no-prism upgrades for house estates and player houses. This only applies to the channeled version of the ability, and not the instant version.
+
+Published by my decree on the 9th of Scarlatan, in the year 838 AF.
+
+=====POST changes 7 1599555600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 8th of September, and the following changes have been implemented:
+
+ - Additional health from sketching a Jera rune will no longer be delayed.
+
+ - The ATTAINMENT skill will no longer be inaccessible to dragons who have no class in lesserform.
+
+ - Decay messages will no longer be sent for items still in their native containers, such as horns of plenty, cookie jars, and flower pots.
+
+ - The WANDERER customisation for housing servants will now work for servants that are not resetting.
+
+ - A number of aggressive abilities will now properly trigger the multiclass aggression timer.
+
+ - The additional lessons learned each session from higher multiclass slots now applies to Tekura.
+
+Published by my decree on the 1st of Sarapin, in the year 839 AF.
+
+=====POST changes 8 1600160400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 15th of September, and the following changes have been implemented:
+
+ - Several issues with the Paradox foray have been resolved.
+
+ - Participation in worldgames will now reward renown to anyone who earns 100 points or more. This reward is doubled for the top ten scoring participants.
+
+ - Globes will no longer award trait resets to players with upgraded grimoires.
+
+Published by my decree on the 19th of Valnuary, in the year 839 AF.
+
+=====POST changes 9 1600765200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 22nd of September, and the following changes have been implemented:
+
+ - Fireworks will no longer display ASCII art for players using the screenreader config, bringing them in line with smileys.
+
+ - Players may now WALK TO shops by their name, to allow easier navigation for DIRECTORY users.
+
+ - Players may now ADVENTURE LIST COMPLETED to see the adventures they've finished that day.
+
+ - All soldiers of a city will now be notified when a sanctioned raid begins, rather than just players in the area.
+
+ - Books that belong to a library will now have a mark when PROBEd, and will list the number of days left until the book is returned.
+
+ - Players who level out of a greathunt tier after the hunt has ended will no longer be removed from GREATHUNT TIERS.
+
+ - Patrick will no longer be immune to battlerage afflictions for groups of a certain strength or higher.
+
+ - GMCP for the word balance recovery line will now properly reflect a player's regained balance.
+
+ - Writing in a journal or the like will no longer prevent players from dying when on a sinking ship.
+
+ - Contract targets will now be notified when a contract against them is cancelled.
+
+ - It is no longer possible for security aides of one city to disarm tanks in another city.
+
+Published by my decree on the 11th of Daedalan, in the year 840 AF.
+
+=====POST changes 10 1601370000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 29th of September, and the following changes have been implemented:
+
+ - Denizens will no longer wander into the entrance room of the Underworld.
+
+Published by my decree on the 4th of Phaestian, in the year 840 AF.
+
+=====POST changes 11 1601974800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 6th of October, and the following changes have been implemented:
+
+ - When using a gem of reincarnation, REINCARNATE and RACE UNSPECIALISE will no longer have separate cooldowns.
+
+ - Approximately 124 miscellaneous bugs and typos have been fixed.
+
+ - Battlefury Distract is now an aggressive action.
+
+ - Battlefury Distract will now also interrupt Funeral Mass, Etherchannel, Daegger Eliminate, Execution, Deathstrike, war tank capture and disarm, Dirge, and Reave.
+
+ - Containers inside shop carts, including animal crates, will now show their contents properly when CART PROBEd.
+
+ - Ranked spars in the arena will no longer intermittently change between standard spars and duels to the death.
+
+Published by my decree on the 22nd of Aeguary, in the year 841 AF.
+
+=====POST changes 12 1602579600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 13th of October, and the following changes have been implemented:
+
+ - You can now CURING TREE SCENARIO AFFLICTIONS <scenario> NONE to remove any defined afflictions from a scenario.
+
+Published by my decree on the 15th of Chronos, in the year 841 AF.
+
+=====POST changes 13 1603011600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 18th of October, and the following changes have been implemented:
+
+ - Falcons will no longer pursue players who are burrowed.
+
+ - Bloodied chops near Mhaldor will now act like standard chops.
+
+ - Serverside curing and GMCP afflictions will now recognize the weakness affliction from a failed Terran Eruption.
+
+ - Duress Updraft will no longer leave players following one another at different elevations.
+
+ - Players removed from forays after completion will no longer be abrupt or silent.
+
+ - DESIGN MATCH commands now have a balance cost, and require balance to use.
+
+ - QUEST LOG HERE will now work to list quests tied to your current area.
+
+ - The ATTRACTOR command can now be used to enable/disable the effects of the gold_attractor artefact power.
+
+ - Removing a shadowcloak or similar artefact will remove the associated defence, if you are otherwise unable to shroud yourself.
+
+ - The Mudlet clan is now slot-free.
+
+ - The Mudlet clan can now be directly JOINed by anyone, much like the Nexus and VIP clans.
+
+ - FORGING LIST can now be filtered with FORGING LIST MATCHING <name>.
+
+Published by my decree on the 10th of Aeguary, in the year 842 AF.
+
+=====POST changes 14 1603184400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 20th of October, and the following changes have been implemented:
+
+ - Chests from the Voyage of Sight will now reward gold properly.
+
+ - QUEST LOG COMPLETED HERE now works to list completed quests in the current area.
+
+ - A Priestess' Voyage will no longer reset upon burying the skull in the wrong place.
+
+Published by my decree on the 8th of Scarlatan, in the year 842 AF.
+
+=====POST changes 15 1603789200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 27th of October, and the following changes have been implemented:
+
+ - House newcomer aides and players able to induct will no longer be hidden by being on different continents/planes, so long as the two players can still communicate.
+
+ - Players knocked to the ground by WEAVING LAUNCH will now trigger runes.
+
+ - The PLASTER housing upgrade will no longer place a physical item in the room, and is now a permanent upgrade, rather than single-use.
+
+Published by my decree on the 25th of Glacian, in the year 842 AF.
+
+=====POST changes 16 1604394000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 3rd of November, and the following changes have been implemented:
+
+ - It is no longer possible to summon into or out of the Grim Fayre maze, along with most other forms of magical transport.
+
+ - Serverside curing will no longer attempt to mount while webbed.
+
+ - All bosses from the Reckoning forays, along with their minions, have had their health reduced.
+
+Published by my decree on the 18th of Ero, in the year 843 AF.
+
+=====POST changes 17 1604998800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 10th of November, and the following changes have been implemented:
+
+ - The Yggdrasian Shard will now work on corpses in the user's inventory as well as those on the ground.
+
+ - Grove bees will no longer persist through class changes.
+
+ - Grove golems can no longer be ordered while in a class without the Groves skill.
+
+ - Talisman piggy banks will no longer remain on players' artefact lists after they are broken.
+
+ - Completing certain talismans will no longer repeat the same message twice.
+
+Published by my decree on the 10th of Sarapin, in the year 844 AF.
+
+=====POST changes 18 1605603600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 17th of November, and the following changes have been implemented:
+
+ - The third person messages for PSI IRONWILL are no longer visible in the mind locker's room.
+
+ - Rotting remains talismans will no longer be stuck if placed in a container.
+
+ - HOUSE RESTRICTIONS will no longer list icon benefits.
+
+ - Elemental lord type will now be properly capitalised in GMCP.
+
+ - TERRAN CRUNCH will now properly build shaping on org-loyal denizens.
+
+ - Shrine desecration will no longer persist after death.
+
+ - ARTEFACT RECALL is no longer usable with broken arms.
+
+Published by my decree on the 3rd of Lupar, in the year 844 AF.
+
+=====POST changes 19 1605949200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 21st of November, and the following changes have been implemented:
+
+ - Throwing caltrops is now an aggressive action.
+
+ - Runelore runes will now be wiped when a runewarden changes class or assumes elemental lord form. This does not apply to player runes or raido runes.
+
+ - Terminus Laiad no longer has a personal cooldown.
+
+ - Sunken ships will no longer be awarded a trophy from the Kraken. Instead, ships sunk during this conflict will not need to pay salvage fees for their next harbour salvage.
+
+Published by my decree on the 24th of Glacian, in the year 844 AF.
+
+=====POST changes 20 1606752720 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 30th of November, and the following changes have been implemented:
+
+ - Puppetry Tonguetie will no longer give the target a message when used from outside their room.
+
+ - Renown gain modifiers will no longer be negative on DEFENCES.
+
+ - WEAR ARTEFACTS will no longer wear multiple conflicting artefacts.
+
+ - SHADOW MANIFEST will now force unwield when a hand is specified, instead of failing.
+
+ - When reincarnating using a gem, the shortest cooldown gem will be prioritised.
+
+ - Erecting shrines in affiliated villages will now require willpower to raise.
+
+ - It is no longer possible to channel multiple shadowstrikes at once.
+
+ - The renown reward for slaying Maim has been increased somewhat.
+
+ - Shikudo combinations will no longer complete if the target dies, the attacker dies, or the attacker and the target are in different locations.
+
+ - Cataclysm-affected abilities now work in line-of-sight, in addition to their previous five room radius.
+
+ - Cataclysm-affected freeze no longer has a fifty room radius.
+
+ - Weaving's int scaling now functions against denizens as well as players.
+
+ - When using DSL, order of inline venoms and hellforge effects are now interchangeable, regardless of which hand holds your hellforged blade.
+
+ - Burrowing in a house will no longer prevent use of the talon tattoo.
+
+ - Burrowing will no longer interrupt or prevent Telepathy Radiance.
+
+ - Burrowing will no longer interrupt or prevent Telepathy locks.
+
+ - Burrowing will no longer prevent players from appearing on Angel Presences.
+
+ - Burrowing will no longer prevent players from appearing on Demon Presences.
+
+ - Burrowing will no longer prevent players from appearing on fullsense.
+
+ - Burrowing will no longer prevent the same-area functionality of the Wavel legenddeck card.
+
+ - Burrowing will no longer prevent the same-area functionality of non-veil farsee.
+
+ - Burrowing will no longer prevent Alchemy Displacement.
+
+Published by my decree on the 22nd of Lupar, in the year 845 AF.
+
+=====POST changes 21 1606813200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 1st of December, and the following changes have been implemented:
+
+ - Various fixes made to voyages including those of Sight, Fog, Priestess, and the Kraken!
+
+Published by my decree on the 14th of Phaestian, in the year 845 AF.
+
+=====POST changes 22 1607215920 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 6th of December, and the following changes have been implemented:
+
+ - Several adventures that require you to slay players in a certain way are now functioning properly.
+
+ - Yells and shouts will now increment liberate/tonguetie counts once, instead of once for every listener.
+
+ - The crier's bell will no longer wipe starburst tattoos, but will leave them deactivated until touched.
+
+ - Swapping artefact powers on two items will no longer prevent them from being directly traded in.
+
+ - Humours given under blackout will now be unmasked from serverside curing when partially cured by ginger eats.
+
+ - Lucrescent nuts will no longer affect Attainment.
+
+ - It is no longer possible to SHADOW another player while flying.
+
+ - ORDERing urn mounts to GO HOME will now take you to the ground, regardless of your elevation.
+
+ - Canopic jars will handle elemental lord and dragonform defences far better than in the past. Alongside this change, all stored defences in existing jars have been wiped.
+
+ - Weaving attacks will no longer fail to clumsiness against a prone target.
+
+Published by my decree on the 1st of Daedalan, in the year 846 AF.
+
+=====POST changes 23 1607418000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 8th of December, and the following changes have been implemented:
+
+ - Despoiling talisman gravestones will now unphase serpents.
+
+Published by my decree on the 7th of Miraman, in the year 846 AF.
+
+=====POST changes 24 1607677200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 11th of December, and the following changes have been implemented:
+
+ - Reclamation Wrath is no longer forceable.
+
+ - Weaving Sever will no longer remove multiple reflections, or remove one reflection and still land a blow.
+
+ - Shadow Attune will now be cleared on leaving the arena.
+
+ - Serverside curing will now recognize clumsiness when failing to curse a target.
+
+ - Letters returned to sender will no longer be unreadable and invisible to the holder.
+
+ - You will no longer continue to speak languages you don't know upon gaining/losing elemental lord.
+
+ - Newbies inducted into city clans automatically will now be noted in the relevant clan's logs.
+
+ - SHIP CARGOBOX commands will no longer provide a full syntax list for ship commands.
+
+ - Failing to use the market channel while in arena will no longer take your gold.
+
+ - Death to nausea will no longer cause an empty deathsight message.
+
+ - It is no longer possible to block other players while graced.
+
+ - If a Psionics Manipulated weaving attack pushes you to full transcendence, that manipulate will no longer proc Transcend.
+
+ - Substantiate Identity can no longer be targetted against newbies.
+
+ - Substantiate Identity will now shift properly when overdrawn.
+
+ - Writhe will no longer persist across multiple impales in a short window.
+
+Published by my decree on the 4th of Valnuary, in the year 846 AF.
+
+=====POST changes 25 1607763600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 12th of December, and the following changes have been implemented:
+
+ - Lacharhad will no longer fixate on adventurers from the previous foray and fail to execute all her mechanics.
+
+ - Writhe will no longer clear on loss of all impales. This now only applies to disemboweled players.
+
+ - Highclan leaders can now access leader helpfiles and channels.
+
+ - Serverside curing will no longer spam ox/megalith tattoos, should yours fade.
+
+ - Weaving Launch will no longer consume balance on adjacent but non-flying players.
+
+ - Elemental lords can no longer lasso mounts.
+
+ - Artificing's Destabilise Dissonance will no longer only break shields on players under the effects of a star sigil.
+
+ - There are several new Runelore-themed emotes available for your enjoyment!
+
+ - HELP TOME OF MUSES has been updated with the proper syntax for recall.
+
+ - Artefact recall all will no longer recall incandescent sigils.
+
+ - Org-loyal display cases will no longer change the reset locations of items.
+
+ - The Haidion legenddeck card will now give messages to both the user and the target when it fades.
+
+ - Weaving damage will now use the same scaling for intelligence and strength.
+
+ - Bards will no longer require Weaponry skill to reach their maximum damage potential.
+
+ - SHOW LESSONS IN <skill> will now show the proper number of lessons if you are transcendent in a higher class slot.
+
+ - Hydra Bind will now display on COOLDOWNS.
+
+ - Certain skill messages will no longer replace their targets with herbs and gold and various and sundry.
+
+ - Seamonster trophies will now decay in stockrooms.
+
+ - Trapping in the arena will no longer require assembled traps in the player's inventory.
+
+ - Aeonics Paradox will now work with ash, instead of failing with a blank line.
+
+ - Patrick de Vermiis will no longer retain all summoned ghosts between foray encounters.
+
+Published by my decree on the 3rd of Lupar, in the year 846 AF.
+
+=====POST changes 26 1608022800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 15th of December, and the following changes have been implemented:
+
+ - You can now OPEN <item> INV to specify the first container in your inventory, rather than in your room.
+
+ - Borgron is no longer able to be picked up while still alive!
+
+ - Nausea and stampede deathsights will now work properly.
+
+ - Prospective Earth Lords who misplaced their quest bones can request more from Nacleur provided they are on the quest.
+
+Published by my decree on the 24th of Chronos, in the year 846 AF.
+
+=====POST changes 27 1608497220 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 20th of December, and the following changes have been implemented:
+
+ - A certain scorpion tail will now function properly.
+
+ - The megalodon of the Fog-wreathed Voyage will now be more mega.
+
+ - The MOUNT command will now prioritise mounts in room.
+
+ - A few collections caches that were mistakenly described as talisman caches have been fixed.
+
+ - The shipmates on the Voyage of Sight should now spawn more reliably.
+
+ - Maya's Sundered Pearl will be less prone to sinking mere moments after completion of her relevant voyage.
+
+ - Killing Tizane while Zigana is still alive will now award the appropriate honours.
+
+ - Certain attacks by Zigana that did not deal damage will now do so.
+
+ - Gunyar of the Ogre Fortress foray will no longer silently fear and paralyse everyone in the room.
+
+ - Swapping Iron Elite bonuses now has a one hour cooldown.
+
+ - Drawing the Ashaxei legend card will no longer be affected by celerity.
+
+ - You can now recall incandescent sigils attached to items to your inventory.
+
+ - Serverside curing will no longer attempt to mount while blackwinded or phased.
+
+ - Glance ground will no longer strip the evasion defence.
+
+ - After centuries of stalled negotiations, the doves responsible for package returns are no longer on strike.
+
+Published by my decree on the 6th of Miraman, in the year 847 AF.
+
+=====POST changes 28 1608627600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 22nd of December, and the following changes have been implemented:
+
+ - Beriach will no longer prematurely reset
+
+ - Geh'shya has returned to the grand gates, having finished her stay in the larder.
+
+ - Foray bosses will no longer be takeable under certain circumstances.
+
+Published by my decree on the 17th of Scarlatan, in the year 847 AF.
+

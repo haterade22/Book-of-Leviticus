@@ -1,0 +1,118 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Pariah",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 21,
+    "MEDIUM": 10,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Pariah",
+    "client_call": [
+     {
+      "class": "Pariah",
+      "row": 4
+     }
+    ],
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:41",
+      "row": 1
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:43",
+      "row": 41
+     },
+     {
+      "ability": "(demoted: class only)",
+      "grade": "LOW",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:45",
+      "row": 69
+     }
+    ],
+    "votes": {
+     "Apostate": 1.54,
+     "Druid": 1.5,
+     "Pariah": 24.29,
+     "Priest": 1.29,
+     "Sentinel": 1.5,
+     "Shaman": 0.25
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 32,
+   "name": "Talo",
+   "on_us": 18
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 21,
+  "MEDIUM": 10,
+  "UNKNOWN": 1,
+  "chat": 1,
+  "generic": 64
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_claes_runewarden-vs-pariah_loss_Vr.NkCGD.txt",
+ "logger": "Claes",
+ "logger_check": null,
+ "main_attacker": "Talo",
+ "sha1": "6c8bb23f9515d0bf03f9b426c1bf3508c7acb202",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    286
+   ]
+  }
+ ],
+ "lines": [
+  [1, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [41, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [69, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [73, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [103, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [195, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [203, "Talo", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [286, "Talo", "UNKNOWN", []],
+  [302, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [346, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [350, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [406, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [452, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [456, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [494, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [500, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [535, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [541, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [565, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [571, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [627, "Talo", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [630, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [676, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [686, "Talo", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [739, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [747, "Talo", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [796, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [804, "Talo", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [869, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [877, "Talo", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [910, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [918, "Talo", "LOW", ["NAME Druid+Sentinel/Gaze"]]
+ ]
+}

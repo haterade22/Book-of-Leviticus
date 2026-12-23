@@ -1,0 +1,403 @@
+6280h, 8562m -   
+keneanung: WARNING: No exit to flee found, reusing up.
+Steep mountainside.
+-- v10583 ---
+             
+             
+             
+ [_]-[+]
+             
+             
+             
+--- 1:0:3 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a 
+cloudless sky, the dim, reddish rays of the sun shining down upon the land. The broken fragments of 
+a basalt altar litter the ground around the massive form of a bloodsteel stalagmite. An enormous 
+block of black marble lies here, half-buried in the ground. A sigil in the shape of a small, 
+rectangular monolith is on the ground. Watcher Ante Silvertongue Obuun is here. His features are 
+obscured by Revelation's Guise. He wields a deep red boomerang in his left hand and a Scimitar of 
+Eagles in his right.
+You see exits leading west, up, and in.
+6280h, 8562m -   
+You summon spirits of fire to burn off that which afflicts you.
+6280h, 8512m e-  (3.12) 
+[Curing]: RIFTEAT ARSENIC
+You eat an arsenic pellet.
+Your eyes dim as you lose your sight.
+[Curing]: ACTIVATE MAGIC RESISTANCE
+A swirling stream of heliotrope light emanates from a prismatic ring, surrounding you with a 
+shimmering aura.
+[Curing]: TELESENSE ON
+You attune your mind to local telepathic interference.
+[Curing]: INSOMNIA
+You clench your fists, grit your teeth, and banish all possibility of sleep.
+[Curing]: OUTR QUICKSILVER
+You remove 1 quicksilver, bringing the total in the rift to 24.
+[Curing]: APPLY QUICKSILVER
+You apply a quicksilver droplet to yourself.
+[Curing]: APPLY CALORIC
+You take out some salve and quickly rub it on your skin.
+A feeling of comfortable warmth spreads over you.
+[Curing]: RIFTEAT QUARTZ
+You eat a quartz grain.
+An instant feeling of excitement and edginess overcomes you.
+[Curing]: NIGHTSIGHT
+Your vision sharpens with light as you gain night sight.
+[Curing]: THIRDEYE
+You now possess the gift of the third eye.
+[Curing]: SIP VENOM
+You take a drink from a stygian vial.
+You feel a momentary dizziness as your resistance to damage by poison increases.
+[Curing]: ACTIVATE COLD RESISTANCE
+A frigid stream of cerulean light emanates from a prismatic ring, surrounding you with a frosty 
+aura.
+[Curing]: TREEWATCH ON
+You begin to keep a watchful eye on the treeline.
+[Curing]: ACTIVATE FIRE RESISTANCE
+A coruscating stream of sanguine light emanates from a prismatic ring, surrounding you with a 
+scintillating aura.
+[Curing]: GROUNDWATCH ON
+You begin to keep a watchful eye on the ground below.
+[Curing]: SIP LEVITATION
+You take a drink from a stygian vial.
+Your body begins to feel lighter and you feel that you are floating slightly.
+[Curing]: ACTIVATE ELECTRIC RESISTANCE
+A crackling stream of argentine light emanates from a prismatic ring, surrounding you with a 
+flickering aura.
+[Curing]: SKYWATCH ON
+You are now watching the skies.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+[Curing]: SIP FROST
+You take a drink from an elegant diamond vial.
+A chill runs over your icy skin.
+[Curing]: Scenario serpent ended.
+6280h, 8426m ekb-   
+As Dunn draws Menacing Rapture from its scabbard, he drives the pommel into y-751 (physical blunt) 
+our chin.
+Ducking behind you, Dunn strikes at your hamstring with a rigid grip.
+The crippling blow renders your leg insensate.
+5529h, 8426m ekb- [ham]  
+An ominous feeling descends upon you as Tharonus turns his gaze upon you.
+5529h, 8426m ekb- [ham]  
+Tharonus: Rend -> You                                                      -540 (physical cutting) 
+You feel a tightening sensation grow in your lungs.
+4989h, 8426m ekb- [😤 ham]  
+[hae 1.00 par 1.00 sli 0.50 par 1.00 ast 1.00 sha 1.00 ful 1.00]
+Drawing an enormous breath, Tharonus exhales, expelling a gale of wind with such force that you are 
+knocked over.
+4989h, 8426m ekb- [😤 ham pro]  
+A sudden sense of panic overtakes you as the draconic curse manifests, afflicting you with 
+paralysis.
+4989h, 8426m ekb- [😤 ham ♿ pro]  
+[Curing]: Scenario serpent triggered.
+4989h, 8426m ekb- [😤 ham ♿ pro]  
+You may apply another salve to yourself.
+4989h, 8426m ekb- [😤 ham ♿ pro]  
+Post successful! Link: https://ada-young.com/pastebin/rw0JMpaB
+[hae 1.00 par 1.00 sli 0.50 par 1.00 ast 1.00 sha 1.00 ful 1.00]
+As Dunn draws Menacing Rapture from its scabbard, he drives the pommel into y-751 (physical blunt) 
+our chin.
+With fluid motions of his iron fingers, Dunn strikes precisely at your neck.
+Your muscles lock up as the swift blows meet pressure points.
+4238h, 8426m ekb- [😤 ham ♿ pro]  
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+4740h, 8562m ekb- [😤 ham ♿ pro]  
+Your lungs have recovered enough to smoke another mineral or plant.
+4740h, 8562m ekb- [😤 ham ♿ pro]  
+You may eat another plant or mineral.
+4740h, 8562m ekb- [😤 ham ♿ pro]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: Scenario serpent ended.
+4740h, 8542m ekb- [😤 ham pro]  
+You have recovered balance on all limbs.
+4740h, 8542m ekb- [😤 ham pro]                                                           -30 (raw) 
+You bleed 30 health.
+4710h, 8542m ekb- [😤 ham pro]  
+You may drink another health or mana elixir.
+4710h, 8542m ekb- [😤 ham pro]  
+An ominous feeling descends upon you as Tharonus turns his gaze upon you.
+4710h, 8542m ekb- [😤 ham pro]  
+Your system is able to absorb antidotes once again.
+4710h, 8542m ekb- [😤 ham pro]  
+Tharonus: Rend -> You                                                      -540 (physical cutting) 
+Your limbs grow heavy and you groan feebly.
+4170h, 8542m ekb- [😤 ham pro 😩]  
+[hae 1.00 par 1.00 sli 0.50 par 1.00 ast 1.00 sha 1.00 ful 1.00]
+Drawing an enormous breath, Tharonus exhales, expelling a gale of wind with such force that you are 
+knocked over.
+4170h, 8542m ekb- [😤 ham pro 😩]  
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Your bronchial tubes open up and your asthma is cured.
+Tharonus takes a drink from an elegant diamond vial.
+5432h, 8542m ekb- [ham pro 😩]  
+[hae 1.00 par 1.00 sli 0.50 par 1.00 ast 1.00 sha 1.00 ful 1.00]
+As Dunn draws Menacing Rapture from its scabbard, he drives the pommel into y-751 (physical blunt) 
+our chin.
+With fluid motions of his iron fingers, Dunn strikes precisely at your neck.
+Your muscles lock up as the swift blows meet pressure points.
+4681h, 8542m ekb- [ham ♿ pro 😩]  
+[System]: All queued commands cleared.+fs DUA
+4681h, 8542m ekb- [ham ♿ pro 😩]  
+Ante takes storm-grey wings cloaked in lightning from a wyrmskin pack.
+Seething arcs of electricity swirl about the form of Ante as he dons a pair of storm-grey wings 
+cloaked in lightning, their coruscating nimbus momentarily limning him with awakened intent.
+4681h, 8542m ekb- [ham ♿ pro 😩]  
+You have recovered equilibrium.
+4681h, 8542m kb- [ham ♿ pro 😩]  
+You may eat another plant or mineral.
+4681h, 8542m kb- [ham ♿ pro 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: STAND
+You stand up.
+[Curing]: ENDURE
+You begin focusing on driving off attempts to paralyse you.
+[Curing]: TOUCH CLOAK
+You caress the tattoo and immediately you feel a cloak of protection surround you.
+[Curing]: Scenario serpent ended.
+4681h, 8542m cekb- [ham 😩] (0.78) 
+A sudden sense of panic overtakes you as the draconic curse manifests, afflicting you with 
+paralysis.
+4681h, 8542m cekb- [ham ♿ 😩]  
+[Curing]: Scenario serpent triggered.
+4681h, 8542m cekb- [ham ♿ 😩]  
+As Dunn draws Menacing Rapture from its scabbard, he drives the pommel into y-751 (physical blunt) 
+our chin.
+With fluid motions of his iron fingers, Dunn strikes precisely at your neck.
+Your muscles lock up as the swift blows meet pressure points.
+3930h, 8542m cekb- [ham ♿ 😩]  
+You have recovered equilibrium.
+3930h, 8542m ckb- [ham ♿ 😩]  
+Mizik points a finger at you and you feel anti-magic sweep over you.
+Mizik: Doublestab -> You
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+You feel a tightening sensation grow in your lungs.
+3930h, 8542m ckb- [😤 ham ♿ 🧼 😩]  
+[hae 1.00 par 1.00 sli 0.50 par 1.00 ast 1.00 sha 1.00 ful 1.00]
+[Curing]: DEATHSIGHT
+You shut your eyes and concentrate on the Soulrealms. A moment later, you feel inextricably linked 
+with the realm of Death.
+[Curing]: TOUCH MINDSEYE
+Frustratingly, your body won't respond to your call to action.
+3930h, 8509m ckb- [😤 ham ♿ 🧼 😩]  
+[Curing]: TOUCH MINDSEYE
+Frustratingly, your body won't respond to your call to action.
+3930h, 8509m ckb- [😤 ham ♿ 🧼 😩]  
+An ominous feeling descends upon you as Tharonus turns his gaze upon you.
+3930h, 8509m ckb- [😤 ham ♿ 🧼 😩]  
+Tharonus: Rend -> You
+Your shield completely absorbs the damage.
+Your limbs grow heavy and you groan feebly.
+3930h, 8509m ckb- [😤 ham ♿ 🧼 😩]  
+[hae 1.00 par 1.00 sli 0.50 par 1.00 ast 1.00 sha 1.00 ful 1.00]
+Drawing an enormous breath, Tharonus exhales, expelling a gale of wind with such force that you are 
+knocked over.
+3930h, 8509m ckb- [😤 ham ♿ pro 🧼 😩]  
+You may eat another plant or mineral.
+As Dunn draws Menacing Rapture from its scabbard, he drives the pommel into y-751 (physical blunt) 
+our chin.
+With rapid precision, Dunn aims first a punch then a spearhand blow at two points on your chest.
+A terrible sense of unease comes over you.
+3179h, 8509m ckb- [😤 ham 🩺 ♿ pro 🧼 😩]  
+[System]: All queued commands cleared.+fs DUA
+3179h, 8509m ckb- [😤 ham 🩺 ♿ pro 🧼 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: STAND
+You stand up.
+[Curing]: TOUCH MINDSEYE
+Touching the mindseye tattoo, your senses are suddenly heightened.
+3179h, 8509m cekb- [😤 ham 🩺 🧼 😩] (2.34) 
+You remove 3 magnesium, bringing the total in the rift to 1850.
+You remove 5 ferrum, bringing the total in the rift to 1259.
+You remove 5 aurum, bringing the total in the rift to 4129.
+You remove 3 plumbum, bringing the total in the rift to 1822.
+3179h, 8509m cekb- [😤 ham 🩺 🧼 😩]  
+A sudden sense of panic overtakes you as the draconic curse manifests, afflicting you with 
+impatience.
+3179h, 8509m cekb- [😤 ham 🩺 ⏰ 🧼 😩]  
+Antoninus gathers his legs under him and backflips out to the west.
+3179h, 8507m cekb- [😤 ham 🩺 ⏰ 🧼 😩]  
+[hae 1.00 par 1.00 sli 0.50 par 1.00 ast 1.00 sha 1.00 ful 1.00]
+[hae 1.00 par 1.00 sli 0.50 par 1.00 ast 1.00 sha 1.00 ful 1.00]
+Mizik: Doublestab -> You
+The idea of eating or drinking is repulsive to you.
+A prickly stinging overcomes your body, fading away into numbness.
+A menacing boomslang snake slithers into the room and curls affectionately around Mizik's leg.
+3179h, 8487m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+[hae 1.00 par 1.00 sli 0.50 par 1.00 ast 1.00 sha 1.00 ful 1.00]
+As Dunn draws Menacing Rapture from its scabbard, he drives the pommel into your chin.
+Your shield completely absorbs the damage.
+With a swift, snaking strike, Dunn thrusts upwards at your armpit.
+Profuse sweat slicks your skin in response to the underarm strike.
+3179h, 8487m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+Crixos arrives from the up.
+3179h, 8487m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+3179h, 8487m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+Your target is now: Crixos (an adventurer)
+3179h, 8487m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+Crixos is already an enemy.
+3179h, 8487m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+You suddenly perceive the vague outline of an aura of rebounding around Dunn.
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+You suddenly perceive the vague outline of an aura of rebounding around Tharonus.
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+3179h, 8487m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+You may eat another plant or mineral.
+3179h, 8487m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+Tharonus's aura of weapons rebounding disappears.
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+Tharonus snaps his massive jaws close around you, jerking you back and forth with agonising 
+strength.                                                                  -970 (physical cutting) 
+2209h, 8487m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+[Curing]: CLOT 104
+You clot your wounds 6 times.
+Tharonus takes a long drag off his pipe.
+2209h, 8247m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+You may drink another health or mana elixir.
+2209h, 8247m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+Crixos screams something unintelligible.
+Crixos is swiftly carried into the skies and out of sight by a scintillating pair of cascading 
+wings.
+2209h, 8247m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+Gavai eats an aurum flake.
+2209h, 8247m cekb- [🍽 😤 ham 🩺 ⏰ ♿ 🧼 😩]  
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+You have recovered equilibrium.
+You may eat another bit of irid moss or potash.
+Dunn's aura of weapons rebounding disappears.
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+As Dunn draws Menacing Rapture from its scabbard, he drives the pommel into your chin.
+Your shield completely absorbs the damage.
+Sweeping out with a blade hand, Dunn strikes at the back of your knee.
+You tumble to the ground as your leg abruptly gives out.
+2209h, 8247m ckb- [🍽 😤 ham 🩺 ⏰ ♿ pro 🧼 😩]  
+(1 - <script>)
+Dunn takes a long drag off his pipe.
+You are now wearing storm-grey wings cloaked in lightning.
+A phantom wind whips past, the air resonating with primordial, untrammelled power as a faint nimbus 
+of dissipating coruscation forms about you and a word echoes in your mind: Duanatharan.
+2209h, 8247m ckb- [🍽 😤 ham 🩺 ⏰ ♿ pro 🧼 😩]  
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+You must be standing first.
+2209h, 8247m ckb- [🍽 😤 ham 🩺 ⏰ ♿ pro 🧼 😩]  
+You remove storm-grey wings cloaked in lightning.
+The air about you stills, wind and tempest retreating as one beyond your perception into the eternal
+skies above and leaving behind only the faint scent of ozone and rain-touched petrichor.
+2209h, 8247m ckb- [🍽 😤 ham 🩺 ⏰ ♿ pro 🧼 😩]  
+A menacing boomslang snake begins to follow you.
+Mizik fixes his gaze to yours and hisses a sharp command.
+You are gripped with fear - you cannot leave the ground.
+Mizik sinks his fangs into your body and you wince in pain.
+Your head spins as your mind is drowned in chaos and confusion.
+2209h, 8247m cekb- [🍽 😤 🤔 dis ham 🩺 ⏰ ♿ pro 🧼 🌪 😩]  
+A sense of extreme nausea washes over you.
+2209h, 8247m cekb- [🍽 😤 🤔 dis ham 🩺 ⏰ 🤢 ♿ pro 🧼 🌪 😩]  
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+As Dunn draws Menacing Rapture from its scabbard, he drives the pommel into y-751 (physical blunt) 
+our chin.
+Targeting a vulnerable point, Dunn lashes out at your groin with a calculated strike.
+Blocking out the agonising pain, you feel curiously detached from your body.
+6280h, 8562m cekb- [🍽 😤 🤔 dis ham 🩺 ⏰ 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+You feel an aura of rebounding surround you.
+6280h, 8562m cekb- [🍽 😤 🤔 dis ham 🩺 ⏰ 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+A supple metallic shell of quicksilver has formed around Mizik.
+[hae 1.00 shi 1.00 ful 1.00 ano 1.00 stu 1.00 sli 1.00 hea 1.00 stu 1.00 par 1.00 ast 1.00 nau 1.00 
+fro 1.00]❄ 
+6280h, 8562m cekb- [🍽 😤 🤔 dis ham 🩺 ⏰ 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+You may boil your blood once again.
+You feel the tightness in your hamstring subside, allowing free movement once again.
+Mizik fixes his gaze to yours and hisses a sharp command.
+You are gripped with fear - you cannot leave the ground.
+Mizik sinks his fangs into your body and you wince in pain.
+You sense a subtle change deep within.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🩸 🩺 ⏰ 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+keneanung: WARNING: No exit to flee found, reusing up.
+of to continue
+You mindlessly obey the summoning of Antoninus.
+Before two towering mountains. (road)
+-- v10577 ---
+             
+             
+      |
+     [+]
+    /
+ [ ]
+/   \
+-- 0:-6:0 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a 
+cloudless sky, the dim, reddish rays of the sun shining down upon the land. An occupied iron gibbet,
+suspended from a wooden gallows, creaks ominously in the breeze. A runic totem is planted solidly in
+the ground. A decaying corpse has been impaled here upon a fifteen foot stake. A gilded pike with 
+the decapitated heads of Antoninus, Tabethys, Mizik, and Dunn has been erected here. A long wooden 
+arrow lies here. The opaque form of a phantom harp seal drifts here. Bundled together with leather, 
+various lengths of lumber lie on the ground. Sir Antoninus Nithilar is here. He wields a living 
+puppet of Tabethys in his left hand.
+You see exits leading north, southwest, and up.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🩸 🩺 ⏰ 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🩸 🩺 ⏰ 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+A razor-beaked falcon wings into the room with an angry cry.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🩸 🩺 ⏰ 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+A razor-beaked falcon flaps its powerful wings and departs.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🩸 🩺 ⏰ 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🩸 🩺 ⏰ 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+You feel your energy robbed from you as lethargy overtakes you.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+A razor-beaked falcon wings into the room with an angry cry.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+A menacing boomslang snake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🤷 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+A razor-beaked falcon flaps its powerful wings and departs.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🤷 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 😩]  
+You begin feeling slightly flushed.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🤷 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 ☠ 😩]  
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🤷 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 ☠ 😩]  
+An arrow flies towards you, shot by Dunn.
+It strikes you, gouging a deep and bloody wound.
+You feel a tightening sensation grow in your lungs.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🤷 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 ☠ 😩]  
+A razor-beaked falcon wings into the room with an angry cry.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🤷 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 ☠ 😩]  
+Antoninus raises his hands dramatically and summons an icewall to the up.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🤷 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 ☠ 😩]  
+[System]: All queued commands cleared.+eb STAND|EPITOMISE|TUMBLE N
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🤷 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 ☠ 😩]  
+A razor-beaked falcon flaps its powerful wings and departs.
+6280h, 8562m cekb- [🍽 😤 🤔 dis 🤷 🩸 🩺 ⏰ 🛌 🤢 ♿ pro 🤸 🧼 🌪 ☠ 😩]  
+An arrow flies in towards you.
+It strikes you, gouging a deep and bloody wound.
+Unable to withstand the arrow piercing your chest, you stumble to the ground as darkness overtakes 
+you.
+You have been slain by Mizik.
+You have lost 13125 experience.
+You store 3 magnesium, bringing the total in the rift to 1853.
+You store 5 ferrum, bringing the total in the rift to 1264.
+You store 5 aurum, bringing the total in the rift to 4134.
+You store 3 plumbum, bringing the total in the rift to 1825.

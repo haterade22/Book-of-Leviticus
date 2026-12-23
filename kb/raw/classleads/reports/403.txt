@@ -1,0 +1,19 @@
+# classlead show 403  (2026-12-17T05:38:51Z)
+Report #403
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved in Principle
+Skill       : Curses         Ability     : Swiftcurse
+-------------------------------------------------------------------------------
+Problem:
+Curses absoloutely crumple in the face of clumsiness leaving a really dry gameplay loop to build fashions that can be unfun for both parties until you get to a higher fashion threshold where VODUN INTUITION actually starts helping but by then you dont really need the help to bypass clumsy, you mostly needed it earlier in the fight to get to the point where you can get manaleech for soulrending.
+-------------------------------------------------------------------------------
+Solution #1:
+expand the soulrend affliction pool in a way that helps naturally build fashions while maintaining a regular output of more commonly used curses not, everything gives abysmal except manaleech which gives a high numbers of fashions but is stacked behind asthma meaning that its completely broken by the classes lack of hinder and the availibility of walk east until asthma cures or the potent prio ast curseward, kinda curve out a few more soulrend afflictions this could be achieved by capping out maximum fashions you can gain from a soulrend, and giving things other than manaleech actual fashion values. (this may still crumple to clumsiness)
+Solution #2:
+Have haemophilia or a number of bleed (probably like 80), or some variation of the two give you clumsy bypass. (this also may crumple to just early clumsiness, but it fits thematically "Your curses find whatever opening via the bleeding wounds of your opponent")
+Solution #3:
+Have some form of clumsiness protection, similar to that of Depthswalker where you cannot miss two curses in a row, or for x seconds after a curse missed. (Less thematic but likely does fix the issue the best.)
+-------------------------------------------------------------------------------
+Decision:
+We will discuss an aff that makes curses not miss due to clumsiness once stuck, it has been fairly left behind by other similar classes so something like this is likely warrented
+-------------------------------------------------------------------------------

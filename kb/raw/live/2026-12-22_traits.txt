@@ -1,0 +1,426 @@
+TRAIT LIST, TRAIT LIST KNOWN, CLASS LIST, PROBE 220921, TRAIT INFO of 40 traits, ARTSEARCH. OURS, live, 2026-12-22 21:08 to 21:13, Runewarden, Mhaldor Road, sent through Mudlet (they only ask). The prompt rows are taken out. No answer for nine traits that the wiki lists as Dragon traits, we were not in Dragon form (Enduring Fury, Bombarder, Mighty Lungs, Relentless Hunter, Majesterial Voice, Steely Coils, Rampager, Silent Predator, Unwavering Stare).
+
+##TRAIT LIST
+You may learn the following traits:
+----------------------------------------------------------------------
+Master angler        - Sounds fishy to me.
+Master enchanter     - You know all the steps.
+Master gatherer      - Always the freshest ingredients.
+Master harvester     - Herbologist extraordinaire.
+Master extractor     - Extraction specialist.
+Life of the party    - You lush.
+Seasoned drinker     - Liver, what liver?
+Soothsayer           - End of the world, and all that.
+Devout               - You're an orphan's best friend.
+Truth seeker         - Not just one, SEVEN.
+Green tender         - Sap flows through your veins.
+Eclectic             - Quality is of the utmost importance.
+Easy rider           - The wind is always at your back.
+Blissful ignorance   - Huh? What did you want?
+Wild walker          - Watch your ste...
+Improved metabolism  - You going to eat that?
+Master crafter       - Mass-production is the future.
+Unsocial             - A filthy habit.
+Humble               - It was nothing, really.
+Spice merchant       - Faster in, faster out.
+Barter               - Yeah, we go waaay back.
+Pack rat             - Encumbered? What does that mean?
+Silver tongued       - Did you do something with your hair?
+Marketeer            - Let me show you what I've got.
+Beloved              - Be right there!
+Super diver          - Are those gills?
+Airborne             - Riding the currents like a bird.
+Harpooner            - Thar she blows!
+Admiral              - Aye aye, Sir.
+Salty                - You old sea-dog, you!
+Death's boon         - Cling to life with an iron grip.
+Glass shatterer      - My bleeding ears!
+Knife thrower        - You'll put someone's eye out.
+Meticulous Care      - Make it last forever.
+Island Trader        - Any port in a storm.
+Traveller            - Be there in a jiffy!
+Braggart             - You're so full of...
+Bottom of the Barrel - I'm not as think as you drunk I am.
+----------------------------------------------------------------------
+See TRAIT INFO <TRAIT> for more information.
+
+
+##TRAIT LIST KNOWN
+----------------------------------------------------------------------
+Racial:   Child of Ceylon
+Level 20: Nimble                   
+Level 30: Fully fit                
+Level 40: Marksman                 
+Level 50: Lucky                    
+Level 60: Master contemplator      
+Level 70: Decorated                
+Level 80: Robust                   
+Level 90: In service               
+Level 100: Clean freak              
+----------------------------------------------------------------------
+Key: Major Trait  Minor Trait
+
+##CLASS LIST
+Available class slots:
+--------------------------------------------------------------------------------
+Primary:                 Blademaster
+Slot 2:                  Monk
+Slot 3:                  Runewarden        (** Current **)
+Slot 4:                  Psion
+Slot 5:                  Serpent
+Slot 6:                  Infernal
+Slot 7:                  Depthswalker
+Slot 8:                  Pariah
+Slot 9:                  Magi
+Slot 10:                 Apostate
+Slot 11:                 Shaman
+Slot 12:                 Bard
+Slot 13:                 Alchemist
+Slot 14:                 Jester
+Slot 15:                 (Empty)
+Slot 16:                 (Empty)
+--------------------------------------------------------------------------------
+You have used a total of 14 of your available 16 slots.
+You are ready to switch class.
+
+
+##PROBE 220921
+Thick leather binds the contents of this grimoire, the cover decorated with stylised diamonds of sapphire, ruby, topaz, 
+and emerald. The tome is filled with pages edged in shimmering silver, and a thick lock of dark iron holds the artefact 
+closed.
+It weighs about 4 pounds and 0 ounce(s).
+It bears the distinctive mark of Leviticus.
+The grimoire is unlocked and ready for reading.
+It will reset to you.
+It is a talisman. See TALISMAN INFO BLACKGRIMOIRE for more information.
+It is an artefact. See ARTSEARCH A GRIMOIRE OF HASTY ADAPTATION for more information.
+
+##TRAIT INFO NIMBLE
+Nimble
+----------------------------------------------------------------------
+About:
+Moving with ease, being nimble increases the rate at which you regain balance. As a side-effect of this trait, you have 
+less resistance to incoming damage.
+
+Major Trait: Yes
+Conflicting Traits: Quick-witted
+----------------------------------------------------------------------
+
+##TRAIT INFO QUICK-WITTED
+Quick-witted
+----------------------------------------------------------------------
+About:
+Being mentally alert and sharp, quick-witted increases the rate at which you regain equilibrium. As a side-effect of 
+this trait, you have less resistance to incoming damage.
+
+Major Trait: Yes
+Conflicting Traits: Nimble
+----------------------------------------------------------------------
+
+##TRAIT INFO LUCKY
+Lucky
+----------------------------------------------------------------------
+About:
+A touch of luck increases your chance to score a critical hit.
+
+Major Trait: Yes
+Conflicting Traits: Aim to kill
+----------------------------------------------------------------------
+
+##TRAIT INFO AIM TO KILL
+Aim to kill
+----------------------------------------------------------------------
+About:
+Putting your knowledge of weak points to good use, aim to kill increases damage from all critical hits.
+
+Major Trait: Yes
+Conflicting Traits: Lucky
+----------------------------------------------------------------------
+
+##TRAIT INFO ROBUST
+Robust
+----------------------------------------------------------------------
+About:
+Solid as a rock, and as tough as one too. Extra constitution is the reward.
+
+Major Trait: Yes
+Conflicting Traits: Improved physique, Brilliance, Agile, Receptive body, and Receptive mind
+----------------------------------------------------------------------
+
+##TRAIT INFO IMPROVED PHYSIQUE
+Improved physique
+----------------------------------------------------------------------
+About:
+An improved physique adds an additional point of strength.
+
+Major Trait: Yes
+Conflicting Traits: Brilliance, Agile, Robust, Receptive body, and Receptive mind
+----------------------------------------------------------------------
+
+##TRAIT INFO BRILLIANCE
+Brilliance
+----------------------------------------------------------------------
+About:
+A gifted mind, increasing your overall intelligence.
+
+Major Trait: Yes
+Conflicting Traits: Improved physique, Agile, Robust, Receptive body, and Receptive mind
+----------------------------------------------------------------------
+
+##TRAIT INFO AGILE
+Agile
+----------------------------------------------------------------------
+About:
+A lithe and nimble body for extra dexterity.
+
+Major Trait: Yes
+Conflicting Traits: Improved physique, Brilliance, Robust, Receptive body, and Receptive mind
+----------------------------------------------------------------------
+
+##TRAIT INFO RECEPTIVE BODY
+Receptive body
+----------------------------------------------------------------------
+About:
+Receptive body gifts you an increased benefit from healing elixirs.
+
+Major Trait: Yes
+Conflicting Traits: Improved physique, Brilliance, Agile, Robust, and Receptive mind
+----------------------------------------------------------------------
+
+##TRAIT INFO LIGHT STEPPER
+Light stepper
+----------------------------------------------------------------------
+About:
+You've trained to be particularly light on your feet, enabling you to use the epitomise ability more often and for 
+longer durations.
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO HEALTH INSPECTOR
+Health Inspector
+----------------------------------------------------------------------
+About:
+Removes the equilibrium cost on assess.
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO MIND WARDEN
+Mind Warden
+----------------------------------------------------------------------
+About:
+Your CONTEMPLATION ability no longer has an equilibrium cost, but at the cost of higher mana usage.
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO DEATH'S BOON
+Death's boon
+----------------------------------------------------------------------
+About:
+You're so attached to your life that you lose less experience when dying to denizens.
+
+Major Trait: No
+----------------------------------------------------------------------
+
+##TRAIT INFO IMPROVED METABOLISM
+Improved metabolism
+----------------------------------------------------------------------
+About:
+You've learned to savour every mouthful, gaining additional satiation from food.
+
+Major Trait: No
+----------------------------------------------------------------------
+
+##TRAIT INFO FULLY FIT
+Fully fit
+----------------------------------------------------------------------
+About:
+Always on the ball, being fully fit increases endurance regeneration while sleeping.
+
+Major Trait: No
+----------------------------------------------------------------------
+
+##TRAIT INFO MARKSMAN
+Marksman
+----------------------------------------------------------------------
+About:
+You're a natural hunter, conveying an accuracy bonus to attacks with your bow.
+
+Major Trait: No
+----------------------------------------------------------------------
+
+##TRAIT INFO MASTER CONTEMPLATOR
+Master contemplator
+----------------------------------------------------------------------
+About:
+Pondering the wonders of the universe enables you to have increased willpower regeneration while meditating.
+
+Major Trait: No
+----------------------------------------------------------------------
+
+##TRAIT INFO IN SERVICE
+In service
+----------------------------------------------------------------------
+About:
+Your willingness to serve your House goes so far above and beyond, you may WALK TO any of your housemates.
+
+Major Trait: No
+----------------------------------------------------------------------
+
+##TRAIT INFO DECORATED
+Decorated
+----------------------------------------------------------------------
+About:
+You're a fan of all that glitters and shines, so you can wear double the normal amount of jewellery in each non-piercing
+location.
+
+Major Trait: No
+----------------------------------------------------------------------
+
+##ARTSEARCH A GRIMOIRE OF HASTY ADAPTATION
+All matching artefacts:
+
+A Grimoire of Adaptation:                                     1000 Credits
+ - This grimoire will allow you to reset your traits up to once per RL day.
+ - READ GRIMOIRE
+
+A Grimoire of Hasty Adaptation:                               2000 Credits
+ - This grimoire will allow you to reset your traits up to once every two RL hours.
+ - READ GRIMOIRE
+
+
+##TRAIT INFO RECEPTIVE MIND
+Receptive mind
+----------------------------------------------------------------------
+About:
+Opening up your mind to the improbable, receptive mind gives you an increased benefit from mana elixirs.
+
+Major Trait: Yes
+Conflicting Traits: Improved physique, Brilliance, Agile, Robust, and Receptive body
+----------------------------------------------------------------------
+
+##TRAIT INFO HATED
+Hated
+----------------------------------------------------------------------
+About:
+Being generally hated, you've got a lot of enemies. This trait allows an additional five enemy slots.
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO IN CROWD
+In crowd
+----------------------------------------------------------------------
+About:
+You're one of the "in" crowd, allowing an additional five ally slots.
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO EXPERT DIAGNOSER
+Expert Diagnoser
+----------------------------------------------------------------------
+About:
+Grants the ability to check another adventurer for a single affliction. The downside of this is that the recovery from 
+your tree tattoo is slower.
+
+Syntax: CHECK <adventurer> FOR <affliction>. This requires and consumes balance.
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO LETHAL INK
+Lethal Ink
+----------------------------------------------------------------------
+About:
+Faster balance on touching HAMMER, WEB, TENTACLE, and BRAZIER tattoos, at the cost of slower balance on SHIELD, CLOAK, 
+and TREE.
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO SAWBONES
+Sawbones
+----------------------------------------------------------------------
+About:
+Allows you to examine the health of an adventurer's limbs, at the cost of slower balance recovery on RESTORE.
+Syntax: Limbprobe <adventurer>
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO LIMBCRUSHER
+Limbcrusher
+----------------------------------------------------------------------
+About:
+You're guaranteed to always break four limbs while TRAMPLING, but at the cost of reduced avoidance from being mounted.
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO CHEAP SHOT
+Cheap shot
+----------------------------------------------------------------------
+About:
+Being the sneaky bugger you are, you inflict a small bleeding wound upon a successful parry.
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO STICKY STIRRUPS
+Sticky Stirrups
+----------------------------------------------------------------------
+About:
+Years of training in the saddle allow you to remain in the saddle through most forms of forced movement.
+
+Major Trait: Yes
+----------------------------------------------------------------------
+
+##TRAIT INFO ENDURING FURY
+
+##TRAIT INFO BOMBARDER
+
+##TRAIT INFO MIGHTY LUNGS
+
+##TRAIT INFO RELENTLESS HUNTER
+
+##TRAIT INFO MAJESTERIAL VOICE
+
+##TRAIT INFO STEELY COILS
+
+##TRAIT INFO RAMPAGER
+
+##TRAIT INFO SILENT PREDATOR
+
+##TRAIT INFO UNWAVERING STARE
+
+##TRAIT INFO METICULOUS CARE
+Meticulous Care
+----------------------------------------------------------------------
+About:
+Treat your "always on" tattoos with the utmost care, reducing the chance they'll fade.
+
+Major Trait: No
+----------------------------------------------------------------------
+
+##TRAIT INFO UNSOCIAL
+Unsocial
+----------------------------------------------------------------------
+About:
+While others may shun you, you prefer the smooth taste and aromas of a fine cigar over pesky people. Due to your 
+affinity, you will never get asthma from smoking cigars.
+
+Major Trait: No
+----------------------------------------------------------------------
+
+##TRAIT INFO ECLECTIC
+Eclectic
+----------------------------------------------------------------------
+About:
+Some would call it obsessive, but your attention to detail grants a longer lifespan to your crafted clothing and 
+jewellery.
+
+Major Trait: No
+----------------------------------------------------------------------

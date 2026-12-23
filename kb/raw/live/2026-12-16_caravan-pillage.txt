@@ -1,0 +1,15 @@
+# The maintainer's own client, 2026-12-16. Game lines only: the CARAVAN syntax block and one pillage run.
+# Other players' names are given as <Name> (as relayed to us); no party or channel talk is kept here.
+# Times in brackets are the client's time stamps (10:58 local), not part of the game text.
+Syntax:
+   CARAVAN PUSH <direction>  - escort a caravan toward your city or a stronghold.
+   CARAVAN CRASH <direction> - push more slowly, smashing through ice and stone walls and past blockers.
+   CARAVAN PILLAGE           - steal from a caravan.
+Balance used: 4.6s.
+You begin rifling through the caravan's cargo.   [10:58:21.120]
+<Name> begins rifling through the caravan's cargo.
+<Name> makes off with a portion of the caravan's cargo, scattering and ruining much of the rest.
+You make off with 24 coal and 4 iron from the caravan's cargo, scattering and ruining much of the rest.   [10:58:41.176]
+Balance used: 4.6s.
+You begin rifling through the caravan's cargo.   [10:58:42.854]
+<Name> strips the caravan of the last of its cargo, leaving it an empty husk.   [10:58:54.232]

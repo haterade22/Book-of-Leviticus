@@ -1,0 +1,17 @@
+8.4.1 House Rank
+
+       PREV | The Achaean House                                 | NEXT
+        8.4 | System                              House Leaders | 8.5
+
+
+(See also HELP HOUSE SYSTEM, HELP HOUSES)
+
+All members of houses have a House rank on a scale from 1 to 15.
+New members begin at HR (house rank) 1 and may rise (or fall) over time.
+
+House rank may only rise or fall based on the acts of others in the House. If
+you want to get ahead in a house, somebody has to do something - house favour,
+house promote, or house sponsor.
+
+
+(See also HELP HOUSE SYSTEM, HELP HOUSES)

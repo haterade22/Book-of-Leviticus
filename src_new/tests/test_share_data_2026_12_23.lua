@@ -1,0 +1,105 @@
+-- `levi share` (misc_scripts/061): one cleaned file of the wade records. What may go is a list; everything else stays.
+local before = {}
+for k, v in pairs(_G) do before[k] = v end
+
+local shown, links, files, wrote, listing = {}, {}, {}, {}, {}
+getMudletHomeDir = function() return "P" end
+leviEcho = function(_, t) shown[#shown + 1] = t end
+cecho = function() end
+cechoLink = function(t, code) links[#links + 1] = { t = t, code = code } end
+ataxiaVersion = "4.7.833"
+gmcp = { Char = { Status = { name = "Leviticus (male human)" } } }
+yajl = nil
+registerAnonymousEventHandler = function() return 1 end
+killAnonymousEventHandler = function() end
+tempTimer = function() return 1 end
+ataxia = { settings = {}, mnemosyne = { knownBoon = function(n) return n == "Toxicologist" end } }
+ataxiaMobs = { expect = function(n) return (n == "wisp" or n:find("^~")) and {} or nil end }
+ataxiaTemp = {}
+lfs = { attributes = function() return true end, mkdir = function() end,
+        dir = function() local i = 0; return function() i = i + 1; return listing[i] end end }
+local realIo = io
+io = setmetatable({ open = function(p, m)
+  if m == "rb" and files[p] then
+    local rest = files[p]
+    return { lines = function() return rest:gmatch("[^\n]+") end, close = function() end }
+  elseif m == "wb" then return { write = function(_, s) wrote[#wrote + 1] = { p = p, s = s }; return true end, close = function() end } end
+end }, { __index = realIo })
+ataxiaFightShare, ataxiaShare = nil, nil
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/053_Fight_Share.lua")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/061_Share_Data.lua")
+local D, enc = ataxiaShare, ataxiaFightShare.enc
+
+local WHO = { class = "Serpent", race = "Human", lvl = 134.2, mhp = 11305, gold = 4735534 }
+local DEATH = { e = "death", t = 100, n = 19, who = WHO, killer = "a fungal toad", room = "West Sabine Boulevard", log = "deaths/x.txt", lives = 3,
+  den = { ["massive swamp python"] = 2, agathon = 1, ["agathon's falcon"] = 1, wisp = 3 }, -- the recorder's shape (020 denAff)
+  hits = { { -2, 2268, "unblockable", "fungal toad", "Agathon says, \"hello\"" }, { -1, 500, "physical cutting", "agathon", "x" } },
+  tac = { { -25, "hit and run|", "HIT AND RUN -- Agathon is here", -25 } } }
+
+local function make(rows, name)
+  wrote, shown, links = {}, {}, {}
+  listing = { ".", "..", "deaths", "report.html", name or "2026-12-23_094326.jsonl" }
+  local out = {}
+  for i, r in ipairs(rows) do out[i] = type(r) == "string" and r or enc(r) end
+  files["P/wades/" .. (name or "2026-12-23_094326.jsonl")] = table.concat(out, "\n")
+  D.command()
+  return wrote[1] and wrote[1].s
+end
+
+describe("levi share: what is in the file", function()
+  it("no name, gold, room, line text, reason, log file or other player", function()
+    local s = make({ { e = "open", t = 1, ver = "x", name = "Leviticus", who = WHO }, { e = "start", t = 2, who = WHO }, DEATH,
+      { e = "claim", t = 3, n = 5, b = "Leviticus wins" }, { e = "claim", t = 4, n = 6, b = "(ECHO) Toxicologist" },
+      { e = "rip", t = 5, n = 6, sec = 9, kills = { agathon = 1, ["lava wyrm"] = 4 } }, { e = "status", t = 6, n = 7, affixes = { "Leviticus rules" } } })
+    for _, no in ipairs({ "Leviticus", "leviticus", "4735534", "Sabine", "deaths/", "Agathon", "agathon", "wins", "hello", "HIT AND RUN" }) do
+      expect(s:find(no, 1, true)).toBeNil()
+    end
+    for _, yes in ipairs({ "Serpent", "11305", "a fungal toad", '"massive swamp python":2', '"wisp":3', '"lava wyrm":4', "2268", "hit and run|", "(ECHO) Toxicologist", "me rules" }) do
+      expect(s).toContain(yes)
+    end
+  end)
+  it("a kind or a field that is not on the list stays out", function()
+    local s = make({ { e = "start", t = 2, who = WHO }, { e = "status", t = 3, n = 4, lives = 3, secret = "x1" }, { e = "chat", t = 4, text = "x2" } })
+    expect(s).toContain("\"lives\":3"); expect(s:find("x1", 1, true)).toBeNil(); expect(s:find("x2", 1, true)).toBeNil()
+  end)
+  it("a boss of one word stays, another single name does not", function()
+    expect(D.source("Ramean", "Ramean")).toBe("Ramean"); expect(D.source("agathon", "Ramean")).toBe("?")
+    expect(D.source("Terias, the Observer", "Terias, the Observer")).toBe("Terias, the Observer")
+    expect(D.source("a fire wyrm")).toBe("a fire wyrm"); expect(D.source("Agathon Smith")).toBe("?")
+    expect(D.source("darius' falcon")).toBe("?"); expect(D.source("will-o'-the-wisp of fire")).toBe("will-o'-the-wisp of fire")
+  end)
+  it("a row without a known source holds the start of the game's line: it does not go out", function()
+    local s = make({ { e = "rip", t = 5, n = 6, hit = { { "~Agathon slashes into you with a fine", "physical cutting", 3, 900, 400 }, { "lava wyrm", "asphyxiation", 1, 50, 50 } },
+        kills = { ["~The wind of West Sabine"] = 1 } },
+      { e = "death", t = 6, n = 6, killer = "~agathon looks at you", hits = { { -1, 5, "cold", "~agathon looks at you", "x" } } } })
+    for _, no in ipairs({ "~", "gathon", "Sabine" }) do expect(s:find(no, 1, true)).toBeNil() end
+    for _, yes in ipairs({ '"physical cutting"', '"asphyxiation"', '"lava wyrm"' }) do expect(s).toContain(yes) end
+  end)
+  it("a character's name that is also a field's name changes values only", function()
+    local v = D.hideNames({ fire = 3, b = "Fire burns" }, { "fire" })
+    expect(v.fire).toBe(3); expect(v.b).toBe("me burns")
+    expect(D.hideNames({ kills = { ["effigy of leviticus"] = 2 } }, { "leviticus" }).kills["effigy of me"]).toBe(2)
+  end)
+  it("a broken row costs that row only", function()
+    local s = make({ "{\"e\":\"start", { e = "status", t = 3, n = 7, lives = 2 } })
+    expect(s).toContain("\"n\":7")
+  end)
+end)
+
+describe("levi share: nothing is sent", function()
+  it("it writes one file in its own folder, says so, and offers three links", function()
+    make({ { e = "start", t = 2, who = WHO }, DEATH })
+    expect(#wrote).toBe(1); expect(wrote[1].p).toContain("P/levi-share/levi-wades_Serpent_")
+    expect(table.concat(shown, " ")).toContain("Nothing was sent.")
+    expect(#links).toBe(3)
+    local src = realIo.open("src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/061_Share_Data.lua"):read("*a")
+    for _, no in ipairs({ "postHTTP", "putHTTP", "getHTTP", "downloadFile", "webhook" }) do expect(src:find(no, 1, true)).toBeNil() end
+  end)
+  it("no record yet: it says so and writes nothing", function()
+    make({}, "notes.txt")
+    expect(#wrote).toBe(0); expect(shown[1]).toContain("no wade is recorded yet")
+  end)
+end)
+
+for k in pairs(_G) do if before[k] == nil then _G[k] = nil end end
+for k, v in pairs(before) do _G[k] = v end

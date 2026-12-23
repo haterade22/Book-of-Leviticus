@@ -1,0 +1,482 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Paladin",
+     "source": "file name (the opponent's class)",
+     "verdict": "CONFLICT"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 104,
+    "MEDIUM": 66,
+    "UNKNOWN": 56
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:35",
+      "row": 1401
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:39",
+      "row": 1504
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:37",
+      "row": 2279
+     }
+    ],
+    "votes": {
+     "Druid": 5.24,
+     "Infernal": 5.22,
+     "Magi": 14.5,
+     "Paladin": 11.22,
+     "Runewarden": 131.22,
+     "Unnamable": 5.22
+    },
+    "why": "4 distinct CAPTURED patterns, 95% of MEDIUM weight"
+   },
+   "lines": 226,
+   "name": "Itkovian",
+   "on_us": 164
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 11,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Bard|Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Flood",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_flood_726.txt:1",
+      "row": 1262
+     },
+     {
+      "ability": "Eagle",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_eagle_387.txt:1",
+      "row": 2369
+     }
+    ],
+    "votes": {
+     "Alchemist": 1.03,
+     "Bard": 1.21,
+     "Druid": 0.32,
+     "Magi": 1.21,
+     "Monk": 0.82,
+     "Sentinel": 0.32
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 11,
+   "name": "Nature",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Alchemist|Apostate",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Cascade",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/physiology_cascade_3276.txt:1",
+      "row": 1662
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.12,
+     "Apostate": 0.12,
+     "Blademaster": 0.12,
+     "Monk": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Komos",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Hallis",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 116,
+  "MEDIUM": 66,
+  "UNKNOWN": 60,
+  "chat": 0,
+  "generic": 167
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-29_tabethys_magi-vs-paladin_loss_5Ur-R6it.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Itkovian",
+ "sha1": "b93a47d5a2596f412dd2d5f156e41f093e253522",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 16,
+   "rows": [
+    2338,
+    3092,
+    3093,
+    3219,
+    3220,
+    3289
+   ]
+  },
+  {
+   "count": 9,
+   "rows": [
+    1394,
+    1557,
+    1727,
+    2043,
+    2194,
+    2296
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    1499,
+    1675,
+    1795,
+    2154,
+    2227,
+    2337
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    1469,
+    1767,
+    2646,
+    2951,
+    3208,
+    4724
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    4083,
+    4147,
+    4231,
+    5090,
+    5124
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1313,
+    1314,
+    1435
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    2688,
+    2768,
+    2825
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1819,
+    4824
+   ]
+  }
+ ],
+ "lines": [
+  [693, "Nature", "LOW", ["NAME Monk/Batter"]],
+  [1262, "Nature", "LOW", ["NAME Magi/Flood", "NAME Bard/Refrain", "NAME Alchemist/Silver"]],
+  [1313, "Hallis", "UNKNOWN", []],
+  [1314, "Komos", "UNKNOWN", []],
+  [1318, "Komos", "UNKNOWN", []],
+  [1324, "Itkovian", "UNKNOWN", []],
+  [1394, "Itkovian", "UNKNOWN", []],
+  [1396, "Itkovian", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [1401, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1403, "Itkovian", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1435, "Hallis", "UNKNOWN", []],
+  [1450, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1469, "Itkovian", "UNKNOWN", []],
+  [1499, "Itkovian", "UNKNOWN", []],
+  [1501, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1504, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1513, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1557, "Itkovian", "UNKNOWN", []],
+  [1559, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [1560, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1613, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1618, "Itkovian", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [1662, "Komos", "LOW", ["NAME Alchemist/Cascade", "NAME Apostate/Sight", "NAME Monk/Sight"]],
+  [1675, "Itkovian", "UNKNOWN", []],
+  [1677, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1680, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1727, "Itkovian", "UNKNOWN", []],
+  [1730, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1764, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1767, "Itkovian", "UNKNOWN", []],
+  [1789, "Itkovian", "UNKNOWN", []],
+  [1795, "Itkovian", "UNKNOWN", []],
+  [1815, "Itkovian", "UNKNOWN", []],
+  [1819, "Itkovian", "UNKNOWN", []],
+  [1873, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1923, "Itkovian", "UNKNOWN", []],
+  [1985, "Nature", "LOW", ["NAME Magi/Flood", "NAME Bard/Refrain", "NAME Alchemist/Silver"]],
+  [2007, "Nature", "LOW", ["NAME Magi/Flood", "NAME Bard/Refrain", "NAME Alchemist/Silver"]],
+  [2027, "Nature", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [2043, "Itkovian", "UNKNOWN", []],
+  [2047, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2055, "Itkovian", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2068, "Itkovian", "LOW", ["NAME Druid/Lash"]],
+  [2079, "Nature", "LOW", ["NAME Magi/Flood", "NAME Bard/Refrain", "NAME Alchemist/Silver"]],
+  [2102, "Nature", "LOW", ["NAME Magi/Flood", "NAME Bard/Refrain", "NAME Alchemist/Silver"]],
+  [2115, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2117, "Itkovian", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2154, "Itkovian", "UNKNOWN", []],
+  [2156, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2159, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2194, "Itkovian", "UNKNOWN", []],
+  [2198, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2227, "Itkovian", "UNKNOWN", []],
+  [2229, "Itkovian", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2230, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2233, "Itkovian", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [2272, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2276, "Itkovian", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sentinel/Shatter", "NAME Psion/Shatter"]],
+  [2278, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [2279, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2296, "Itkovian", "UNKNOWN", []],
+  [2300, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2337, "Itkovian", "UNKNOWN", []],
+  [2338, "Itkovian", "UNKNOWN", []],
+  [2342, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2358, "Itkovian", "LOW", ["NAME Druid/Lash"]],
+  [2369, "Nature", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [2416, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [2417, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2419, "Itkovian", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2424, "Itkovian", "UNKNOWN", []],
+  [2471, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2474, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2495, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2548, "Itkovian", "UNKNOWN", []],
+  [2551, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2590, "Itkovian", "UNKNOWN", []],
+  [2592, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2595, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2597, "Itkovian", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [2617, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2636, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [2637, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2646, "Itkovian", "UNKNOWN", []],
+  [2686, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2688, "Itkovian", "UNKNOWN", []],
+  [2691, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2766, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2768, "Itkovian", "UNKNOWN", []],
+  [2772, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2776, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2823, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2825, "Itkovian", "UNKNOWN", []],
+  [2828, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2831, "Itkovian", "MEDIUM", ["CAPTURED Paladin/(class signature)"]],
+  [2891, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2894, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2898, "Itkovian", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [2929, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2940, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [2941, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2951, "Itkovian", "UNKNOWN", []],
+  [2980, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2983, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2987, "Itkovian", "MEDIUM", ["CAPTURED Paladin/(class signature)"]],
+  [3022, "Itkovian", "UNKNOWN", []],
+  [3024, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3026, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3034, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3092, "Itkovian", "UNKNOWN", []],
+  [3093, "Itkovian", "UNKNOWN", []],
+  [3123, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3124, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3169, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3173, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3176, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3208, "Itkovian", "UNKNOWN", []],
+  [3219, "Itkovian", "UNKNOWN", []],
+  [3220, "Itkovian", "UNKNOWN", []],
+  [3235, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3236, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3282, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3289, "Itkovian", "UNKNOWN", []],
+  [3290, "Itkovian", "UNKNOWN", []],
+  [3291, "Itkovian", "UNKNOWN", []],
+  [3332, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3333, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3351, "Itkovian", "LOW", ["NAME Magi/Dissipate"]],
+  [3358, "Itkovian", "UNKNOWN", []],
+  [3359, "Itkovian", "UNKNOWN", []],
+  [3360, "Itkovian", "UNKNOWN", []],
+  [3373, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3380, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3381, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3392, "Itkovian", "LOW", ["NAME Druid/Lash"]],
+  [3403, "Nature", "LOW", ["NAME Magi/Flood", "NAME Bard/Refrain", "NAME Alchemist/Silver"]],
+  [3426, "Itkovian", "UNKNOWN", []],
+  [3427, "Itkovian", "UNKNOWN", []],
+  [3428, "Itkovian", "UNKNOWN", []],
+  [3435, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3436, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3439, "Itkovian", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [3450, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3466, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3469, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3472, "Itkovian", "MEDIUM", ["CAPTURED Paladin/(class signature)"]],
+  [3474, "Itkovian", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [3524, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3525, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3548, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3571, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3582, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3583, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3621, "Itkovian", "UNKNOWN", []],
+  [3623, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3626, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3708, "Itkovian", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sentinel/Shatter", "NAME Psion/Shatter"]],
+  [3711, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3714, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3718, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3755, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3756, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3778, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3781, "Itkovian", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [3800, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3813, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3814, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3854, "Itkovian", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sentinel/Shatter", "NAME Psion/Shatter"]],
+  [3857, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3860, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3882, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3885, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3889, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3922, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3923, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3953, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3954, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3979, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4002, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4005, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4048, "Itkovian", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sentinel/Shatter", "NAME Psion/Shatter"]],
+  [4051, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4054, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4078, "Itkovian", "UNKNOWN", []],
+  [4081, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4083, "Itkovian", "UNKNOWN", []],
+  [4086, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4093, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4122, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [4123, "Itkovian", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [4145, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4147, "Itkovian", "UNKNOWN", []],
+  [4150, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4180, "Itkovian", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sentinel/Shatter", "NAME Psion/Shatter"]],
+  [4182, "Itkovian", "UNKNOWN", []],
+  [4183, "Itkovian", "UNKNOWN", []],
+  [4185, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4203, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [4204, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4229, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4231, "Itkovian", "UNKNOWN", []],
+  [4234, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4272, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4287, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4315, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [4316, "Itkovian", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [4336, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [4337, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4352, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4362, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4389, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [4408, "Itkovian", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [4409, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4416, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4428, "Itkovian", "LOW", ["NAME Druid/Lash"]],
+  [4440, "Nature", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [4568, "Nature", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [4607, "Itkovian", "UNKNOWN", []],
+  [4623, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4625, "Itkovian", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [4652, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4659, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4707, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4724, "Itkovian", "UNKNOWN", []],
+  [4759, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4811, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4816, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4824, "Itkovian", "UNKNOWN", []],
+  [4869, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4934, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4964, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4987, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5009, "Itkovian", "UNKNOWN", []],
+  [5033, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5085, "Itkovian", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5086, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5090, "Itkovian", "UNKNOWN", []],
+  [5093, "Itkovian", "LOW", ["NAME Blademaster/Knees"]],
+  [5100, "Itkovian", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5122, "Itkovian", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5124, "Itkovian", "UNKNOWN", []],
+  [5127, "Itkovian", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]]
+ ]
+}

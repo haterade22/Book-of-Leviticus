@@ -1,0 +1,16 @@
+# classlead show 473  (2026-12-17T05:39:37Z)
+Report #473
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Subterfuge     Ability     : Flay
+-------------------------------------------------------------------------------
+Problem:
+Subterfuge flay presently is a very value skill. It strips a barrier (rebound or shield), delivers a venom if only one was present, and also removes sileris. A recent change sought to add up front defense to bites by making sileris a delayed strip via the serpent pet. This is almost entirely negated by flay stripping sileris in addition to barriers and venoms.
+-------------------------------------------------------------------------------
+Solution #1:
+Force sileris to be used as an argument to flay similar to shield or rebounding. Only one barrier drops of those three alongside the venom.
+Solution #2:
+Slow down flay or reduce the degree to which dexterity scales down its balance. It is entirely possible to seal a partial set of lock affs on someone shielding and keeping rebounding up via spam flay at this current state
+Solution #3:
+Both 1 and 2
+-------------------------------------------------------------------------------

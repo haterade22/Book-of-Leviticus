@@ -1,0 +1,550 @@
+# Source: the game's news board changes, public API https://api.achaea.com/news/changes/<id>.json (fetched 2026-12-15), the posts of 2024 that came before the first judged post (id below 441).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST changes 187 1704790800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 9th of January, and the following changes have been implemented:
+
+ - Some timeloop expiration oddities resolved.
+
+ - Underrealm time no longer ticks up or counts when in the knocker artefact rooms.
+
+Published by my decree on the 22nd of Miraman, in the year 936 AF.
+
+=====POST changes 188 1707210000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 6th of February, and the following changes have been implemented:
+
+ - Serverside should be much more sensible in how it makes decisions under stupidity now.
+
+Published by my decree on the 19th of Valnuary, in the year 938 AF.
+
+=====POST changes 189 1707814800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 13th of February, and the following changes have been implemented:
+
+ - Being in a foray now counts as exempting you from being pulled by the combat rankings queue.
+
+Published by my decree on the 12th of Daedalan, in the year 939 AF.
+
+=====POST changes 190 1708457220 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 20th of February, and the following changes have been implemented:
+
+ - Guard denizens on the Elemental Planes now have substantially more health but are now resistant to critical hits instead of immune - functionally this means they can be critically hit but hits will be reduced by one level of crit, with lowest level crits becoming standard hits.
+
+ - Golems in Ghezavat have undergone similar changes as the above.
+
+Published by my decree on the 15th of Phaestian, in the year 939 AF.
+
+=====POST changes 191 1709390160 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 2nd of March, and the following changes have been implemented:
+
+ - You may now relocate your lupine plinths using ARTEFACT <plinth id> RELOCATE when standing next to it, if the plinth is currently not in a grove owned by you. This will move the plinth to your current grove, or to your inventory if you do not have one. Relocation will cost 10 bound credits.
+
+ - You may now relocate resetting figureheads using SHIP REQUISITION RELOCATION FIGUREHEAD <target ship shortname or id> while standing next to the mounted figurehead on the origin ship. This requires the destination ship to be in the same harbour, not drydocked, and not currently be in possession of a mounted figurehead, alongside requiring you to possess permissions to requisition on both origin and destination ship. Relocation of a figurehead will cost 50 bound credits, and will preserve any charges in the figurehead.
+
+Published by my decree on the 24th of Valnuary, in the year 940 AF.
+
+=====POST changes 192 1710234000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 12th of March, and the following changes have been implemented:
+
+ - COGNITION EXPRESSIVE <target> <ON|OFF> has been added to HELP COGNITION, This will set whether the creature will be more or less expressive when emoting.
+
+Published by my decree on the 8th of Scarlatan, in the year 941 AF.
+
+=====POST changes 193 1710514980 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 15th of March, and the following changes have been implemented:
+
+ - You can now trade in elemental staves which contain omnicores. Be aware this consumes the staff.
+
+Published by my decree on the 11th of Lupar, in the year 941 AF.
+
+=====POST changes 194 1711980240 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 1st of April, and the following changes have been implemented:
+
+ - The IDEA LIST is now sorted in a more sensible manner.
+
+Published by my decree on the 18th of Mayan, in the year 942 AF.
+
+=====POST changes 195 1712375460 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 6th of April, and the following changes have been implemented:
+
+ - Reputation gain has been increased on contract completions across the board.
+
+ - Bounties now require a minimum amount of activity if you wish to claim them.
+
+ - Contracts previously required someone to be logged in during the last few days to count towards your contract cap. This is still the case, but people who are maintaining a low average weekly time also will not count towards your contract cap.
+
+Published by my decree on the 3rd of Scarlatan, in the year 943 AF.
+
+=====POST changes 196 1712589360 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 8th of April, and the following changes have been implemented:
+
+ - The highly suspect scorpion interaction where it was now getting expose after the sand classlead has been fixed. This no longer works for scorpion. Curse you, Amranu.
+
+Published by my decree on the 12th of Valnuary, in the year 943 AF.
+
+=====POST changes 197 1713258000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 16th of April, and the following changes have been implemented:
+
+ - Tuar's harbour capacity has been expanded from 10 ships to 20.
+
+Published by my decree on the 23rd of Daedalan, in the year 944 AF.
+
+=====POST changes 198 1713455820 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 18th of April, and the following changes have been implemented:
+
+ - The secret part of Moghedu that requires a special key to access is no longer useable to liberate or raise beacons.
+
+Published by my decree on the 2nd of Scarlatan, in the year 944 AF.
+
+=====POST changes 199 1713584880 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 20th of April, and the following changes have been implemented:
+
+ - The locked room in Enverren can no longer be beaconed/liberated.
+
+ - As a note, I consider this pretty terrible gamesmanship. I'll be reverting any future instances where this happens and you won't be refunded your tank or beacon. Fair warning.
+
+Published by my decree on the 13th of Ero, in the year 944 AF.
+
+=====POST changes 200 1713862800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 23rd of April, and the following changes have been implemented:
+
+ - Fixed a bug with the safety window on an area being captured blocking liberate for 20 hours not always being applied correctly.
+
+Published by my decree on the 15th of Phaestian, in the year 944 AF.
+
+=====POST changes 201 1715420400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 11th of May, and the following changes have been implemented:
+
+ - Going forward, the default sorting of the IDEA LIST will be by date of creation. Note: This cannot be retroactively applied to ideas that existed before this change, as such, sorting for those was preserved.
+
+Published by my decree on the 23rd of Daedalan, in the year 946 AF.
+
+=====POST changes 202 1715976480 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 17th of May, and the following changes have been implemented:
+
+ - Beseech is no longer forceable.
+
+Published by my decree on the 2nd of Phaestian, in the year 946 AF.
+
+=====POST changes 203 1716838860 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 27th of May, and the following changes have been implemented:
+
+ - Heartstop channel timer is now doubled if an aggressive action has recently been performed.
+
+Published by my decree on the 17th of Ero, in the year 947 AF.
+
+=====POST changes 204 1718506500 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 16th of June, and the following changes have been implemented:
+
+ - Unblockable damage now bypasses tune like it should in a sane world.
+
+ - Generosity has been reworked to actually be worth using now. While afflicted with generosity, any passive curing that would heal an aff from you will instead heal a random affliction from someone else in your room.
+
+Published by my decree on the 5th of Sarapin, in the year 949 AF.
+
+=====POST changes 205 1718522040 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 16th of June, and the following changes have been implemented:
+
+ - The moon-and-star insignia now allows you to add an additional movement to your performances.
+
+Published by my decree on the 9th of Sarapin, in the year 949 AF.
+
+=====POST changes 206 1719417900 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 26th of June, and the following changes have been implemented:
+
+ - The pure song artefact power has been reworked. It now enhances most passive affects of the songs in various ways for composition (whether increasing durations of afflictions given, damage, or bleeding by small amounts). It does not enhance elegy or bhajan.
+
+ - Note: the above will not be retroactive, you'll need to start a new composition after the time of this posting to get the new bonuses.
+
+Published by my decree on the 8th of Glacian, in the year 949 AF.
+
+=====POST changes 207 1720781520 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 12th of July, and the following changes have been implemented:
+
+ - Fixed an issue with the Heartwood estate contributing to guard total calculations. Note that this may result in total # of guards hireable going down slightly.
+
+Published by my decree on the 11th of Daedalan, in the year 951 AF.
+
+=====POST changes 208 1720908180 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 13th of July, and the following changes have been implemented:
+
+ - Blackrock ants will now spawn somewhat less zealously.
+
+ - Excavation in Blackrock will now cost a lower amount of endurance and resolve attempts a little faster.
+
+ - Various typos fixed in quest entries across several areas.
+
+ - Barak will no longer offer quests for Delmarin / Gringor that cannot be completed.
+
+ - Properly reallocated missing quests for the Ghezavat Commune so they should no longer show up in journals and the like.
+
+Published by my decree on the 21st of Aeguary, in the year 951 AF.
+
+=====POST changes 209 1721486640 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 20th of July, and the following changes have been implemented:
+
+ - An out of subs house wrongly assigned to the eastern shore instead of the eastern wilderness has been fixed. This is only really relevant for conquest purposes.
+
+Published by my decree on the 6th of Chronos, in the year 951 AF.
+
+=====POST changes 210 1721846820 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 24th of July, and the following changes have been implemented:
+
+ - Tasur'ke's harbour capacity has been increased prior to the Race Around the World.
+
+Published by my decree on the 6th of Daedalan, in the year 952 AF.
+
+=====POST changes 211 1722271980 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 29th of July, and the following changes have been implemented:
+
+ - Fierce black panthers are no longer sentient
+
+ - The scarred bull elephant is no longer sentient.
+
+ - Task 267 is no longer required for new Mhaldorians to join a house.
+
+ - Task 267 is now in its own category.
+
+ - Lesser elementals (but not greaters) are now non-sentient.
+
+ - Eleusis now has a workshop.
+
+ - Issues with various novicehood tasks resolved.
+
+ - Cleaned up several references to Fontis.
+
+ - Ebon-hued prowlers are no longer sentient.
+
+ - Cleaned up other various sentient animals that are no longer so.
+
+Published by my decree on the 23rd of Ero, in the year 952 AF.
+
+=====POST changes 212 1722296040 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 29th of July, and the following changes have been implemented:
+
+ - Woe-Khalas now benefits the caster as well.
+
+ - Woe-Sh'fah now benefits the caster as well.
+
+ - Woe-siege now correctly removes rebounding on the first tick as well as the second.
+
+ - Fixed some messages oddities with Woe-Nishnatoba.
+
+ - Added a message to tell the caster what room Woe-Siege hit.
+
+ - Woe-Savant now benefits the caster as well as other Cyrenians.
+
+ - Woe-Chaoslords now has a line to the defender when it absorbs the damage.
+
+ - Sagas-Divinechild now has a message to the defender and to the room when it absorbs the damage.
+
+ - Woe-Mortals now respects ally status as described in the abfile.
+
+ - A message to the target in question has been added to Woe-Mortals when they are moved.
+
+Published by my decree on the 5th of Valnuary, in the year 952 AF.
+
+=====POST changes 213 1722646080 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 3rd of August, and the following changes have been implemented:
+
+ - Woe-Siege can no longer hit cross continent (what could have been).
+
+ - Resolved several dedication oddities, if anything else looks strange let me know.
+
+ - Anyone stuck in elemental lord should no longer be stuck in elemental lord.
+
+Published by my decree on the 2nd of Glacian, in the year 952 AF.
+
+=====POST changes 214 1722718080 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 3rd of August, and the following changes have been implemented:
+
+ - You are no longer able to bypass furniture placing restrictions by wielding and throwing couches.
+
+Published by my decree on the 22nd of Glacian, in the year 952 AF.
+
+=====POST changes 215 1723162080 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 9th of August, and the following changes have been implemented:
+
+ - The mirror tower talisman mirror is now blocked for use against anyone participating in a world game.
+
+ - EVENTSTATUS now requires and incurs a balance for those in the arena.
+
+Published by my decree on the 21st of Miraman, in the year 953 AF.
+
+=====POST changes 216 1723394760 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 11th of August, and the following changes have been implemented:
+
+ - Because to my eternal shame I forgot to announce it, harmonics_call is now talk_fast. This artefact power conveys around a sixteen percent speedup to your recitals, though endbringer and slith are both excluded.
+
+ - transoceanic orbs no longer work in worldgames.
+
+ - Due to the temporary nature of subdivision rooms, an abode's emblem has been updated to require a house to be built on the plot before allowing attunement.
+
+Published by my decree on the 10th of Valnuary, in the year 953 AF.
+
+=====POST changes 217 1723631640 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 14th of August, and the following changes have been implemented:
+
+ - You can now heartstop while in astralform/blackwind/etc.
+
+ - Assess and contemplate now show the percentage as well as the raw amount in the message.
+
+ - There is now a message to the room when gravehands withdraw beneath the earth.
+
+ - You can no longer activate tanks from a destroyed tank room. You can still tend and similar, so a single destroy doesn't shut you down for a disproportionate amount of time.
+
+Published by my decree on the 1st of Chronos, in the year 953 AF.
+
+=====POST changes 218 1723642020 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 14th of August, and the following changes have been implemented:
+
+ - A diamond horseshoe and An elaborate gargoyle knocker will now function in clan housing for the owner of the clan.
+
+ - Various GROVE UNIFY problems have been resolved.
+
+ - Grace is no longer given when resurrected in areas with an active conquest battle taking place.
+
+ - Grace is no longer given when resurrected on a plane where you can be attacked at any time for any reason.
+
+ - The Accentato affliction is no longer cureable by tree and similar.
+
+ - The ethian talisman will no longer reveal everyone on any ship when used on a ship, only people on the same ship as you.
+
+ - A new conquest battle condition has been added. Good luck!
+
+Published by my decree on the 4th of Chronos, in the year 953 AF.
+
+=====POST changes 219 1724144400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 20th of August, and the following changes have been implemented:
+
+ - You can no longer end up travelling into the combat rankings arena through unfortunate eventualities conspiring.
+
+Published by my decree on the 18th of Aeguary, in the year 954 AF.
+
+=====POST changes 220 1724241060 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 21st of August, and the following changes have been implemented:
+
+ - Fulmination messages will now respect the elevation of the fulmination charge, rather than only showing the messages to those on the ground.
+
+ - KILL for newbie psions will no longer attempt to WEAVE CHARGE.
+
+ - You are no longer able to GIVE your sword to your target while impaling them. It is also no longer possible to unwield or drop your blade during this.
+
+Published by my decree on the 20th of Miraman, in the year 954 AF.
+
+=====POST changes 221 1724256300 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 21st of August, and the following changes have been implemented:
+
+ - The bridge power is now more exhaustive when attempting to determine if an area is an acceptable bridge candidate. In practice this means that areas that were not previously bridgeable for certain organisations will now be.
+
+Published by my decree on the 24th of Miraman, in the year 954 AF.
+
+=====POST changes 222 1724594580 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 25th of August, and the following changes have been implemented:
+
+ - Mind locks will now properly break if you attempt to use it while the target is in an editor.
+
+ - Order membership can no longer be used as a housing, ship, shop or library permission unless the person setting the permission is part of said Order.
+
+ - The above will also be in effect for mob reactions on customisations going forward.
+
+Published by my decree on the 18th of Lupar, in the year 954 AF.
+
+=====POST changes 223 1724853540 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 28th of August, and the following changes have been implemented:
+
+ - Fixed some issues introduced with new bards concerning the subversion ritual in Memorium.
+
+ - LIBRARY BROWSE and LIBRARY STATUS have been optimised.
+
+ - LIBRARY BROWSE will now state the ID of the bookshelf or bookcase being checked.
+
+Published by my decree on the 15th of Glacian, in the year 954 AF.
+
+=====POST changes 224 1726078680 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 11th of September, and the following changes have been implemented:
+
+ - Resonance decay has been increased slightly (by around .5 seconds to be more specific)
+
+ - Some errors with mycalium's enemy aspect have been corrected.
+
+Published by my decree on the 5th of Sarapin, in the year 956 AF.
+
+=====POST changes 225 1726502760 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 16th of September, and the following changes have been implemented:
+
+ - Players returning from a long dormancy (90 days or more) will now be listed as returners in the city's AMBLOG.
+
+ - ALLIES and ENEMIES have been added as valid filters for QW and QWC.
+
+ - CREDIT REPORT will now also include both the renown gathered that day, and the total banked renown.
+
+ - RENOWN will now also list the current adventure theme and how long it will be available - provided there is one.
+
+ - CONFIG ROOMDEATHSIGHTS has been added - this will make it so you can see deathsights when people die in your room, alongside the normal messages.
+
+Published by my decree on the 23rd of Scarlatan, in the year 956 AF.
+
+=====POST changes 226 1726571520 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 17th of September, and the following changes have been implemented:
+
+ - Players under the effect of a chameleon tattoo or similar will no longer appear on TRADEWHO.
+
+Published by my decree on the 17th of Ero, in the year 956 AF.
+
+=====POST changes 227 1728471120 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 9th of October, and the following changes have been implemented:
+
+ - Bladedance and the new Elementalism skills can no longer be performed with both arms broken. At least one must be free.
+
+Published by my decree on the 19th of Aeguary, in the year 958 AF.
+
+=====POST changes 228 1728589260 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 10th of October, and the following changes have been implemented:
+
+ - A bronze token of Charybdis will now be visible on COOLDOWNS when appropriate.
+
+ - Your current count of cognition chars will now be visible on CREDIT REPORT, provided you have any.
+
+ - Probing an item will now include the WEAPONPROBE output provided the item being probed is enchanted or envenomed, and provided you have access to the WEAPONPROBE skill.
+
+Published by my decree on the 2nd of Scarlatan, in the year 958 AF.
+
+=====POST changes 229 1728648360 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 11th of October, and the following changes have been implemented:
+
+ - Customisations for flowers in flowerpots will now only require a minimum of 4 characters for the alias, down from 5.
+
+ - Referendum results will henceforth be posted to the news of the org.
+
+ - RANKINGS QUESTS will no longer count newbie area quest completions.
+
+ - SHIP LIST and related commands will now also list the ship type.
+
+ - When you receive a letter or parcel, you will also receive a message about this. These messages will also be culled when you MESSAGE DELETE DECAYS.
+
+ - You will now automatically leave the combat queue when logging out or disconnecting.
+
+Published by my decree on the 18th of Scarlatan, in the year 958 AF.
+
+=====POST changes 230 1728995820 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 15th of October, and the following changes have been implemented:
+
+ - WALK TO will now abort the pathfinding should the next room take you into a city you are enemied to, or its defendable. Note: this will not take into account the enemy status of people following you.
+
+ - UPCOMING INFO [event] will now also list the local time, provided you have a configured timezone.
+
+ - The minister will now be listed in the header of the AIDES [ministry] command, provided the position is filled.
+
+ - CONFIG COLOUR YELLS has been added. Note: by default this will be the same as CONFIG COLOUR SHOUTS.
+
+Published by my decree on the 14th of Phaestian, in the year 958 AF.
+
+=====POST changes 231 1730031000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 27th of October, and the following changes have been implemented:
+
+ - CITY ENEMIES has been reworked, now the command by itself does the same as CITY ENEMIES ACTIVE to only show the non-dormant enemies, and CITY ENEMIES ALL will cover the previously existing functionality.
+
+ - City guides will now be able to title city novices.
+
+ - The order power Shrinesight will now also list what area the shrine is located in.
+
+ - ARTSEARCH ABOVE <value> and ARTSEARCH BELOW <value> (and their equivalent HELP ARTEFACTS SEARCH BELOW/ABOVE <value>) will now return artefacts of that price, or above/below as specified.
+
+Published by my decree on the 2nd of Phaestian, in the year 959 AF.
+
+=====POST changes 232 1730637780 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 3rd of November, and the following changes have been implemented:
+
+ - You can now SEARCHNEWS without interrupting channelled actions such as implanting a totem.
+
+ - The LIBRARY CHECKOUT command has been added to the list of library syntaxes.
+
+ - The output of FORECAST will now be prepended to the output of the WEATHER command if it is sent without further arguments.
+
+ - CITYWHO has been added as an alias to CW and CWHO.
+
+ - You are no longer able to set a condition on a REACTION with a random event, and conditions are cleared when the event to react to is changed to be random.
+
+Published by my decree on the 20th of Aeguary, in the year 960 AF.
+
+=====POST changes 233 1733216400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 3rd of December, and the following changes have been implemented:
+
+ - Featureless mannequins from the Shop of Wonders should now properly reset to the room they're placed in, and to the owner when retrieved.
+
+Published by my decree on the 11th of Lupar, in the year 962 AF.
+
+=====POST changes 234 1733579100 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 7th of December, and the following changes have been implemented:
+
+ - HOUSE FAVOURCREDITS is now defined in the output of HOUSE AUTHORITY.
+
+ - Ayardium will now show on COOLDOWNS.
+
+ - Dragonhoard boons will now show on DEF, provided any are active.
+
+ - Aggression has been removed from the translucent filter talisman.
+
+Published by my decree on the 12th of Mayan, in the year 962 AF.
+
+=====POST changes 235 1735646640 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 31st of December, and the following changes have been implemented:
+
+ - Probing tailored items will now detail if the arms, legs or midriff are uncovered, in addition to detailing if the garment has a hood.
+
+ - An organisation's military log will now receive an entry if their beacon fails to conquer a territory.
+
+ - FLEETSENSE now accepts an optional case insensitive filter, i.e. FLEETSENSE [partial name]. This will only return ships if the filter can be found in the ship name or the ship alias.
+
+Published by my decree on the 11th of Glacian, in the year 964 AF.
+

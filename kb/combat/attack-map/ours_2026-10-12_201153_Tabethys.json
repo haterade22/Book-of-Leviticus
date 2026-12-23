@@ -1,0 +1,151 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 7,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 4
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:41",
+      "row": 29
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:43",
+      "row": 183
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.53,
+     "Apostate": 0.38,
+     "Dragon": 0.23,
+     "Magi": 14.2,
+     "Priest": 0.68,
+     "Unnamable": 0.3
+    },
+    "why": "3 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 14,
+   "name": "Tabethys",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Ripples",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/spirituality_ripples_1025.txt:1",
+      "row": 6
+     },
+     {
+      "ability": "Sear",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/apostasy_sear_200.txt:1",
+      "row": 256
+     }
+    ],
+    "votes": {
+     "Apostate": 0.25,
+     "Blademaster": 1.0,
+     "Druid": 0.5,
+     "Priest": 1.25,
+     "Sentinel": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 11,
+   "name": "Aegoth",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 14,
+  "MEDIUM": 7,
+  "UNKNOWN": 4,
+  "chat": 0,
+  "generic": 61
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-10-12_201153_Tabethys.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Tabethys",
+ "sha1": "0a8d52756259f178eb740492bd675dc301328a76",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 2,
+   "rows": [
+    13,
+    140
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    62,
+    188
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [6, "Aegoth", "LOW", ["NAME Priest/Ripples"]],
+  [13, "Aegoth", "UNKNOWN", []],
+  [23, "Tabethys", "LOW", ["NAME Jester/Burn", "NAME Shaman/Burn", "NAME Priest/Burn"]],
+  [29, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [33, "Aegoth", "LOW", ["NAME Blademaster/Chest"]],
+  [40, "Aegoth", "LOW", ["NAME Druid+Sentinel/Jackdaw"]],
+  [58, "Tabethys", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Devastate", "NAME Alchemist/Silver"]],
+  [62, "Aegoth", "UNKNOWN", []],
+  [124, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [126, "Aegoth", "LOW", ["NAME Priest/Ripples"]],
+  [140, "Aegoth", "UNKNOWN", []],
+  [152, "Tabethys", "LOW", ["NAME Jester/Burn", "NAME Shaman/Burn", "NAME Priest/Burn"]],
+  [158, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [162, "Aegoth", "LOW", ["NAME Blademaster/Chest"]],
+  [169, "Aegoth", "LOW", ["NAME Druid+Sentinel/Jackdaw"]],
+  [183, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [184, "Tabethys", "LOW", ["NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [188, "Aegoth", "UNKNOWN", []],
+  [198, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [208, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [218, "Tabethys", "LOW", ["NAME Unnamable/Devour", "NAME Dragon/Devour", "NAME Pariah/Devour"]],
+  [250, "Tabethys", "LOW", ["NAME Priest/Lift", "NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [256, "Aegoth", "LOW", ["NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [270, "Tabethys", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Devastate", "NAME Alchemist/Silver"]]
+ ]
+}

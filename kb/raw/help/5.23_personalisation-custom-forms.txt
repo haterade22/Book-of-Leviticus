@@ -1,0 +1,52 @@
+5.23 Personalisation (Custom Forms)
+
+       PREV |                                                   | NEXT
+       5.22 | Poses                                     GOLDCAP | 5.24
+
+Personalisation
+---------------
+As you travel Sapience, Meropis, and beyond, you may earn personalised
+(or custom) descriptions that modify how your dragon and elemental forms
+look, or how your shouts and tells sound to others. These can come from
+special shops, from events, or as rewards from the Gods.
+
+The PERSONALISE command lets you see which options you have and pick
+the one you want to use.
+
+You may only have one option active for each type at a time. If you have
+none active, you simply use the default version.
+
+Types
+-----
+DRAGON     : How you look when in dragon form.
+VIRIDIAN   : How you look as a Viridian.
+ELEMENTAL  : How you look as an Elemental Lord. You can only activate
+             a description if it matches your own element.
+SHOUT      : How your shouts sound to the rest of the realm.
+TELL       : How your tells sound to those you communicate with.
+
+Using Personalisation
+---------------------
+To see what you have:        PERSONALISE LIST DRAGON
+To take a look at one:       PERSONALISE SHOW DRAGON memory
+To start using it:           PERSONALISE SET DRAGON memory
+To go back to the default:   PERSONALISE CLEAR DRAGON
+
+You can use either the name or the ID number shown in PERSONALISE LIST.
+SHOW will give you a preview of how the option will look to others before
+you choose it. If you use SHOW without a name, it shows the option you
+have active now.
+
+Commands
+--------
+PERSONALISE                              : Shows the syntax for this
+                                           command.
+PERSONALISE SUMMARY                      : Shows what you have chosen for
+                                           every type.
+PERSONALISE LIST <type>                  : Lists your options of a type.
+PERSONALISE SHOW <type> [name/ID]        : Previews an option.
+PERSONALISE SET <type> <name/ID>         : Starts using an option.
+PERSONALISE CLEAR <type>                 : Goes back to the default.
+
+       PREV |                                                   | NEXT
+       5.22 | Poses                                     GOLDCAP | 5.24

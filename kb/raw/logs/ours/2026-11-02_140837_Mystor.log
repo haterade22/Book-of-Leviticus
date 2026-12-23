@@ -1,0 +1,134 @@
+# LEVI fight log | version 4.7.470 | started 2026-11-02 14:08:37 | opponent Mystor | our class Monk | attacked by Shaman | rounds alias
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 4
+# alias lvfree holds: stand/g body/g gold/wield staff489282/combo Titonus nervestrike livestrike risingkick head
+14:08:37.490 | You take out some salve and quickly rub it on your head.
+14:08:37.491 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:37.819 | You may eat another plant or mineral.
+14:08:37.820 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:38.001 -aff impatience
+14:08:38.002 | [Curing]: RIFTEAT PLUMBUM
+14:08:38.002 | You eat a plumbum flake.
+14:08:38.002 | You are patient once again.
+14:08:38.004 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:38.707 > endure
+14:08:38.707 +aff paralysis
+14:08:38.707 | Horror overcomes you as you realise that the curse of paralysis has manifested upon you once again.
+14:08:38.707 | A prickly stinging overcomes your body, fading away into numbness.
+14:08:38.709 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:38.749 > curing priority defence endure reset
+14:08:38.749 +def endure
+14:08:38.749 | You begin focusing on driving off attempts to paralyse you.
+14:08:38.751 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:38.798 | You have set the 'endure' defence to the 0 priority.
+14:08:38.799 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:38.890 | You suddenly perceive the vague outline of an aura of rebounding around Mystor.
+14:08:38.891 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:39.205 +aff impatience
+14:08:39.205 +aff anorexia
+14:08:39.206 | Mystor's aura of weapons rebounding disappears.
+14:08:39.206 | Mystor gestures imperiously at you.
+14:08:39.206 | You shuffle your feet noisily, suddenly bored.
+14:08:39.206 | The idea of eating or drinking is repulsive to you.
+14:08:39.206 | The insidious power saps at your physical and mental reserves.
+14:08:39.206 | Health lost: 300 (raw).
+14:08:39.206 | A dull ache builds behind your eyes.
+14:08:39.206 > curing prioaff asthma
+14:08:39.207 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:39.250 | Now prioritising the asthma affliction.
+14:08:39.251 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:39.340 | Mystor takes a long drag off faes pipe.
+14:08:39.341 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:39.556 | You may eat another plant or mineral.
+14:08:39.557 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:08:41.242 > curing priority paralysis 1
+14:08:41.242 +aff slickness
+14:08:41.243 -def fangbarrier
+14:08:41.244 | You feel a sharp pain in your torso, followed by a warm sensation in your veins.
+14:08:41.244 | The protective covering coating your skin sloughs off.
+14:08:41.244 | You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+14:08:41.245 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:41.298 | You have set the 'paralysis' affliction to the 1 priority.
+14:08:41.300 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:41.460 | You may drink another health or mana elixir.
+14:08:41.461 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:41.551 | The topical remedy dissolves into your skin with no effect.
+14:08:41.552 | You may apply another salve to yourself.
+14:08:41.552 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:41.701 > fitness
+14:08:41.701 | You may purge your lungs once again.
+14:08:41.702 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:41.749 > curing priority paralysis 3
+14:08:41.749 -aff asthma
+14:08:41.749 | You inhale deeply, purging yourself of your asthmatic condition.
+14:08:41.749 | [Curing]: No longer prioritising the asthma affliction.
+14:08:41.749 | Balance used: 2.8s.
+14:08:41.750 > curing prioaff anorexia
+14:08:41.750 P H: Full, M: High, E: Full, W: High cekdb-
+14:08:41.797 | You have set the 'paralysis' affliction to the 3 priority.
+14:08:41.798 P H: Full, M: High, E: Full, W: High cekdb-
+14:08:41.892 | Now prioritising the anorexia affliction.
+14:08:41.894 P H: Full, M: High, E: Full, W: High cekdb-
+14:08:41.980 -aff slickness
+14:08:41.980 -aff anorexia
+14:08:41.980 > endure stop
+14:08:41.980 -aff paralysis
+14:08:41.981 | [Curing]: SMOKE REALGAR
+14:08:41.981 | You take a long drag of realgar off your pipe.
+14:08:41.982 | Your glands cease their oily secretion.
+14:08:41.982 | [Curing]: APPLY EPIDERMAL TO BODY
+14:08:41.982 | You take out some salve and quickly rub it on your body.
+14:08:41.982 | Food is no longer repulsive to you.
+14:08:41.982 | [Curing]: No longer prioritising the anorexia affliction.
+14:08:41.982 | [Curing]: RIFTEAT MAGNESIUM
+14:08:41.982 | You eat a magnesium chip.
+14:08:41.982 | Your muscles unlock; you are no longer paralysed.
+14:08:41.982 | [Curing]: OUTR QUICKSILVER
+14:08:41.982 | You remove 1 quicksilver, bringing the total in the rift to 6242.
+14:08:41.982 | [Curing]: APPLY QUICKSILVER
+14:08:41.983 | You apply a quicksilver droplet to yourself.
+14:08:41.984 P H: Full, M: High, E: Full, W: High cekdb-
+14:08:42.031 | You must regain balance first.
+14:08:42.031 | endure stop was added to your balance queue.
+14:08:42.032 P H: Full, M: High, E: Full, W: High cekdb-
+14:08:42.129 | Health lost: 30 (raw).
+14:08:42.130 | You bleed 30 health.
+14:08:42.130 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:08:42.945 | You may apply another salve to yourself.
+14:08:42.946 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:08:43.445 | Your lungs have recovered enough to smoke another mineral or plant.
+14:08:43.446 P H: Full, M: High, E: Full, W: High cekdb-
+14:08:43.532 | You may eat another plant or mineral.
+14:08:43.534 P H: Full, M: High, E: Full, W: High cekdb-
+14:08:43.704 -aff impatience
+14:08:43.705 | [Curing]: RIFTEAT PLUMBUM
+14:08:43.705 | You eat a plumbum flake.
+14:08:43.705 | You are patient once again.
+14:08:43.706 P H: Full, M: High, E: Full, W: High cekdb-
+14:08:44.546 -def endure
+14:08:44.548 | You have recovered balance on all limbs.
+14:08:44.549 | [System]: Running queued balance command: ENDURE STOP
+14:08:44.549 | You cease focusing on driving off attempts to paralyse you.
+14:08:44.549 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:45.281 | You may eat another plant or mineral.
+14:08:45.281 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:45.419 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:45.531 -aff clumsiness
+14:08:45.532 | [Curing]: RIFTEAT AURUM
+14:08:45.532 | You eat an aurum flake.
+14:08:45.533 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+14:08:45.533 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:47.029 | You may eat another plant or mineral.
+14:08:47.030 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:47.835 | You suddenly perceive the vague outline of an aura of rebounding around Mystor.
+14:08:47.836 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:51.005 | You may utilise the tree tattoo again.
+14:08:51.006 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:51.788 | You may purge your lungs once again.
+14:08:51.789 P H: Full, M: High, E: Full, W: High cexkdb-
+14:08:51.955 +def fangbarrier
+14:08:51.955 | The quicksilver hardens into a supple metallic shell.
+14:08:51.956 P H: Full, M: High, E: Full, W: High cexkdb-
+14:09:01.570 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:09:23.976 P H: Full, M: Full, E: Full, W: Full cexkdb-
+# stopped: nothing naming Mystor for 60 s | 133 rows | 72.0 s

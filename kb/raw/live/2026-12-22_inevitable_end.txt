@@ -1,0 +1,13 @@
+# OURS, a raw wade record, 2026-12-22 (2026-12-22_165823_Runewarden), the boon screen after ripple 10. Verbatim.
+17:34:45.714 | Inevitable End:               The Lord of Oblivion extends to you the ability to critically strike against otherwise immune denizens, but only at the lowest level.
+17:35:21.725 > boon claim Inevitable end
+# The saved BOON CONTEMPLATE record of the maintainer's client: rarity rare, category Offence, no echo; the quote:
+Oblivion is the inevitable destiny of all Creation, preordained the moment that the without touched the within.
+# CONSIDER of a boss, each time that our records hold one: "It cannot be dealt a critical strike."
+2026-12-21 10:00:09  Ramean, the Arcadian gatekeeper
+2026-12-21 11:07:55  Dr. Kortoxian
+2026-12-22 09:31:45  Ramean, the Arcadian gatekeeper
+2026-12-22 10:03:14  Seasone the Industrious
+2026-12-22 15:50:56  Terias, the Observer
+2026-12-22 16:13:45  The Imp Lord
+2026-12-22 17:33:48  The Wyrm Lord

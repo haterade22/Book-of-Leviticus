@@ -1,0 +1,203 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 20
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Nose",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_nose_263.txt:1",
+      "row": 2644
+     }
+    ],
+    "votes": {
+     "Apostate": 0.25,
+     "Blademaster": 0.5,
+     "Dragon": 0.17,
+     "Druid": 0.17,
+     "Shaman": 0.25,
+     "Sylvan": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 23,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 18
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Knees",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_knees_264.txt:1",
+      "row": 1044
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.17,
+     "Apostate": 0.5,
+     "Bard": 0.25,
+     "Blademaster": 1.0,
+     "Druid": 0.17,
+     "Jester": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 23,
+   "name": "Sprucebruce",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 8,
+  "MEDIUM": 0,
+  "UNKNOWN": 38,
+  "chat": 3,
+  "generic": 620
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-16_tabethys_magi-vs-magi_win_Xd6XzKWI.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "606b1930ef6b6e26212c16b9f8cacbdd18d6cf3d",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 9,
+   "rows": [
+    2295,
+    2893,
+    3211,
+    3801,
+    4403,
+    4639
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    2677,
+    2914,
+    3486,
+    3652,
+    3778,
+    5941
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    604,
+    1051,
+    1545,
+    1978,
+    2350
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    1852,
+    1928,
+    5124,
+    5134,
+    5201
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    690,
+    1139,
+    5235
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    461
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1039
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1826
+   ]
+  }
+ ],
+ "lines": [
+  [457, "Sprucebruce", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [461, "Sprucebruce", "UNKNOWN", []],
+  [604, "Sprucebruce", "UNKNOWN", []],
+  [690, "Sprucebruce", "UNKNOWN", []],
+  [1039, "Sprucebruce", "UNKNOWN", []],
+  [1044, "Sprucebruce", "LOW", ["NAME Blademaster/Knees"]],
+  [1051, "Sprucebruce", "UNKNOWN", []],
+  [1139, "Sprucebruce", "UNKNOWN", []],
+  [1493, "Sprucebruce", "LOW", ["NAME Blademaster/Knees"]],
+  [1545, "Sprucebruce", "UNKNOWN", []],
+  [1555, "Sprucebruce", "LOW", ["NAME Alchemist/Mouth", "NAME Druid+Sylvan/Shake"]],
+  [1826, "Sprucebruce", "UNKNOWN", []],
+  [1846, "Sprucebruce", "UNKNOWN", []],
+  [1850, "Sprucebruce", "UNKNOWN", []],
+  [1852, "Sprucebruce", "UNKNOWN", []],
+  [1928, "Sprucebruce", "UNKNOWN", []],
+  [1967, "Sprucebruce", "UNKNOWN", []],
+  [1978, "Sprucebruce", "UNKNOWN", []],
+  [1990, "Sprucebruce", "UNKNOWN", []],
+  [1996, "Sprucebruce", "UNKNOWN", []],
+  [2145, "Sprucebruce", "LOW", ["NAME Apostate/Baalzadeen"]],
+  [2295, "Sprucebruce", "UNKNOWN", []],
+  [2350, "Sprucebruce", "UNKNOWN", []],
+  [2533, "Aegoth", "UNKNOWN", []],
+  [2644, "Aegoth", "LOW", ["NAME Blademaster/Nose"]],
+  [2677, "Aegoth", "UNKNOWN", []],
+  [2893, "Aegoth", "UNKNOWN", []],
+  [2914, "Aegoth", "UNKNOWN", []],
+  [3211, "Aegoth", "UNKNOWN", []],
+  [3486, "Aegoth", "UNKNOWN", []],
+  [3570, "Aegoth", "UNKNOWN", []],
+  [3652, "Aegoth", "UNKNOWN", []],
+  [3778, "Aegoth", "UNKNOWN", []],
+  [3801, "Aegoth", "UNKNOWN", []],
+  [4403, "Aegoth", "UNKNOWN", []],
+  [4639, "Aegoth", "UNKNOWN", []],
+  [4677, "Aegoth", "LOW", ["NAME Druid+Sylvan/Shake", "NAME Dragon/Stream"]],
+  [5124, "Aegoth", "UNKNOWN", []],
+  [5134, "Aegoth", "UNKNOWN", []],
+  [5136, "Aegoth", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [5201, "Aegoth", "UNKNOWN", []],
+  [5235, "Aegoth", "UNKNOWN", []],
+  [5533, "Aegoth", "UNKNOWN", []],
+  [5727, "Aegoth", "UNKNOWN", []],
+  [5924, "Aegoth", "UNKNOWN", []],
+  [5941, "Aegoth", "UNKNOWN", []]
+ ]
+}

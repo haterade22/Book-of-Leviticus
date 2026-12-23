@@ -1,0 +1,18 @@
+# classlead show 450  (2026-12-17T05:39:22Z)
+Report #450
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Curses         Ability     : Blight
+-------------------------------------------------------------------------------
+Problem:
+Blight is mostly hard countered by predict manaleech focus.
+-------------------------------------------------------------------------------
+Solution #1:
+remove the loki line from blight (this would probably just result in any curse that doesnt give an affliction is assumed blight, but breach and strip could be better hidden ways to fake out the reaction)
+Solution #2:
+have blighted haemophilia also hide bleed, and the message returned when you attempt to clot while having hidden haemophilia set to match the message as if you dont have any bleed.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+The problem statement isn't strictly wrong here, but in the battle of trying to make a masked thing less detectable to players... we will always lose. Any change we make in this regard will be patched by players within 24 hours and it functionally won't change anything in regards to this ability. We may look at blight in the future though for a general repurpose
+-------------------------------------------------------------------------------

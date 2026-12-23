@@ -1,0 +1,16 @@
+# classlead show 434  (2026-12-17T05:39:11Z)
+Report #434
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Miscellaneous  Ability     : Mining
+-------------------------------------------------------------------------------
+Problem:
+Mining in general is very non-interactive. Mining assault exists to provide interaction, but mining assault is very heavily weighted to the defender. Given that commodity prices are at an all-time low, mining assault is almost never worth it. The only time it might be worth it is if someone catches a new miner with mostly miners in their mine. Giving a boost to mining assault would provide more interaction among adventurers and factions. The following 3 suggested solutions are just a few of many ideas, but the root of the problem with mining assault is the immense cost to train legions and the immense loss in legions when assaulting a mine.
+-------------------------------------------------------------------------------
+Solution #1:
+Make legions easier to train, and cause fewer legions to be lost during mining assault. As has always been since the dawn of time, most people are hesitant to get involved in mining assault because they are afraid to risk their precious legions that they spent 300 Achaean years to train. It's understandable. Make legions train at 5x-10x the current rate. Return 3/4 of the legions lost by the attacker back to their legion, and 3/4 of the legions lost by the defender back to their legion.
+Solution #2:
+If the attacker successfully takes the mine, they do not suffer any causalities (on that specific wave of attack). So if they attacked with one group and failed, that group would be lost. If they attacked with a second group and succeeded, that second group would not suffer any casualties. Additionally, remove the +1 modifier to the defenders legions. Additionally, since most mines will take multiple waves of attacks, the first wave of attack (if it fails) would weaken the defender's legions. "Weaken" means that the level of the defender's legions would be cut in half for 10 minutes.
+Solution #3:
+Allow for factional attacking. A citizen can sanction an attack against a mine, and multiple citizens can add their legions to the attack. Doing this would allow the attackers to bypass the 24 squad limit (perhaps allow 30 squads?). The defender would receive the message, "Your mine is being attacked by the legions of (city name)!"
+-------------------------------------------------------------------------------

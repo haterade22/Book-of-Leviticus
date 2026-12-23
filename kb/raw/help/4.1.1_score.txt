@@ -1,0 +1,91 @@
+4.1.1 SCORE
+
+       PREV | SHOW - to see just         Information about your | NEXT
+        4.1 | about anything about yo             own penalties | 4.2
+
+The first way to get information about your character is to type SCORE or SC.
+This will give you a number of lines of information about the status of your
+character. Below is an example of the result of this command when performed by
+an adventurer named Nechar. (There is also a variant called QSC or
+QUICKSCORE which will display only current health information.)
+
+
+What SCORE Shows
+----------------
++-Nechar----------------------------------------------------------------------+
+| Level  : 62 (23%)    "Canonised"                                            |
+| Age    : 427         Birthdate: 13th Lupar, 204AF       Class: Paladin      |
+| Gender : Male        Race     : Tsol'aa                        Journeyman   |
+|                                                                             |
+| XP Rank: 0           Explorer Rank: 2772    Combat Rank: 0                  |
++-Vitals----------------------------------------------------------------------+
+| Health  : 2594/2594   Willpower: 13730/13730 Strength : 12 Intelligence: 13 |
+| Mana    : 3671/2966   Endurance: 11600/11870 Dexterity: 12 Constitution: 11 |
+|                                                                             |
+| Rest    : feeling fairly tired               Bleeding : 0                   |
+| Hunger  : reasonably full                    Sobriety : completely sober    |
+| New Msgs: 0                                  Timeout  : 0 minutes           |
+|                                                                             |
+| Your mentor is WarMaster.                                                   |
++-Resources-------------------------------------------------------------------+
+| Gold                   Credits           House Credits  Mayan Crowns        |
+|   Holding: 0             Unbound: 0       Room: 0.0      Unbound: 0         |
+|   Packs  : 0             Bound  : 211     Door: 0.0      Bound  : 0         |
+|   Banks  : 0             Lessons: 172                                       |
++-Organisations---------------------------------------------------------------+
+| Clans                                                                       |
+|   The Sequoias                                                              |
++-About You-------------------------------------------------------------------+
+| Mentor        : WarMaster                 Can Mentor: Yes                   |
+| Relationship  : None                      Divorced  : Never                 |
+|                                                                             |
+| Shouting Voice: A brave, clear male voice resounds, "Blah blah blah."       |
+| Warcry        : ......                                                      |
+|                                                                             |
+| Total Time Played: 19 days, 15 hours and 51 minutes                         |
+| Time This Week   : 4 minutes                                                |
++-Licences and Permits--------------------------------------------------------+
+| Clan Slots    : 1/10   Can Reincarnate : Yes Trait Reset : Yes              |
+| Friend Circles: 0      House Relocation: No                                 |
+|                                                                             |
+| Seafaring Promotion Points: 0 available (0 of 0 used)                       |
+| Leadership Points         : 0                                               |
+|                                                                             |
+| You have not yet selected a racial specialisation. See HELP SPECIALISATION. |
+| You can recompose your background if you wish.                              |
++-Languages-------------------------------------------------------------------+
+| Languages Spoken: Achaean and Tsol'aa                                       |
+| Language Lessons: 1239                                                      |
++-Statistics------------------------------------------------------------------+
+| Adventurer Kills        Denizen Kills           Your Deaths                 |
+|   Slain    : 0            Slain    : 0            To Adventurers : 0        |
+|   Levels   : 0            Levels   : 0            To Denizens    : 0        |
+|   Avg Level: 0            Avg Level: 0            To Misadventure: 0        |
+|                                                                             |
+| Infamy     : not known for acts of infamy                                   |
+| Credibility: is an extremely credible character                             |
++-----------------------------------------------------------------------------+
+
+The SCORE command breaks into several different sections. Each of these can be
+pulled up individually or SCORE FULL will pull all at once.
+
+COMMAND OPTIONS
+---------------
+SCORE FULL - Brings a list of all sections.
+SCORE CHARACTER - Specific detail about your character (Name, level, race,
+class)
+SCORE VITALS - Details about your current health and stats.
+SCORE RESOURCES - Details about gold and credits.
+SCORE ORG[anisations] - Information about organisations you belong to.
+SCORE ABOUT - Info such as mentor status and amount of time played.
+SCORE LICENCES/PERMITS - Info about all the permits such as marketeer.
+SCORE LANGUAGES - This sections details all the languages you are able to
+speak.
+SCORE STAT[istics] - Details about kills and deaths.
+
+SCORE E - Shows clans that have you enemied.
+
+CONFIG SCORESHOW - Allows you to modify your default output with SCORE command.
+
+       PREV | SHOW - to see just         Information about your | NEXT
+        4.1 | about anything about yo             own penalties | 4.2

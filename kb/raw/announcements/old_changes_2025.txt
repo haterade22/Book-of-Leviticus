@@ -1,0 +1,1533 @@
+# Source: the game's news board changes, public API https://api.achaea.com/news/changes/<id>.json (fetched 2026-12-15), the posts of 2025 that came before the first judged post (id below 441).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST changes 236 1735731960 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 1st of January, and the following changes have been implemented:
+
+ - Collars of Ceylon artefact entry has been updated to include a (vast) number of damage effects previously missing from the documentation.
+
+ - Thraasi harbour capacity increased by about 25%.
+
+ - Mysia harbour capacity also increased.
+
+ - Increased renown for winning PvP arena events such as freeforalls, rampages, and such
+
+ - Significantly increased renown for participating in a successful tank detonation in an enemy city
+
+ - Increased the renown for winning a duel to the death
+
+ - Winning a duel in the Oniar Estate is now an adventure and will award 400 renown
+
+ - The moppet talisman will now update its appearance to reflect the foray boss it is attuned to (e.g a staring moppet resembling Phinnis, the riddle master) for ease of telling between them.
+
+ - Adjusted questing renown upwards slightly to provide a more reasonable time:reward output.
+
+ - There are now resolutions for genociding the following: Vertani, Tsol'dasi, Tsol'teth, tash'la, elementals, Sidhe, shades, and ogres.
+
+ - Tuar harbour capacity increased slightly.
+
+Published by my decree on the 10th of Mayan, in the year 964 AF.
+
+=====POST changes 237 1735920900 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 3rd of January, and the following changes have been implemented:
+
+ - There are now resolutions for genociding Gnolls and Buckawns.
+
+ - There is now a shout informing people when and who a match starts in the Oniar estate.
+
+ - Greater elementals on the World Tree no longer give scalded, but tenderskin instead.
+
+ - The potion of revitalisation required for Aran'riod questing now has a consistent lifespan of 4 hours to avoid cases where it could instantly reset on acquisition and make the quest impossible.
+
+ - The Shop of Wonders terrariums can now house tarantulas.
+
+ - Rats on the World Tree now give an additional bonus amount of experience when slain.
+
+ - Fixed various typos in quest entries.
+
+ - Re-enabled a number of denizens who were non-responsive.
+
+ - Angel Genocide has also been added to the list of new resolutions.
+
+ - Guided strike is now storable in canopic jars.
+
+ - Internal bleeding now has a better stock priority in serverside.
+
+Published by my decree on the 12th of Daedalan, in the year 965 AF.
+
+=====POST changes 238 1736079540 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 5th of January, and the following changes have been implemented:
+
+ - Endure is no longer forceable.
+
+ - Targossas' pash defendable is now correctly flagged as a defendable for the purposes of conquest checks (so you can't put beacons there anymore).
+
+ - The special locked rooms in the Newthera inn are now flagged to be unuseable for beaconing or liberating.
+
+Published by my decree on the 6th of Miraman, in the year 965 AF.
+
+=====POST changes 239 1736341080 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 8th of January, and the following changes have been implemented:
+
+ - Nausea given by pranks mickies now correctly ascribes kill credit (and as a result no longer lets you keep the puppet if you kill them with it).
+
+ - Added a minimum threshold of kills required (currently 100) to show up on rankings kdr, just so the list is a tad more reflective of reality.
+
+ - CUSTOMISATION PROOF <customisation> has been added, alongside expanding CUSTOMISATION SHOW <customisation> to colour warnings and errors.
+
+ - DUELON/SPARON will now notify others that you have joined the list looking for spars or duels, provided they expressed the same preference for either a duel or a spar. (NOTE: using SPARWHO will not trigger this message)
+
+ - QUEST LOG COMPLETED now has an optional argument TODAY to see which quests you have completed today. (provided they grant renown)
+
+Published by my decree on the 4th of Valnuary, in the year 965 AF.
+
+=====POST changes 240 1736845200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 14th of January, and the following changes have been implemented:
+
+ - Renown for disarming a tank has been increased.
+
+Published by my decree on the 19th of Mayan, in the year 965 AF.
+
+=====POST changes 241 1737128940 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 17th of January, and the following changes have been implemented:
+
+ - Talisman info now shows the piece partial names as well as the full ones.
+
+ - A seafaring bribe being in progress against you makes you unable to enter phase while remaining on that ship until the bribe succeeds or fails.
+
+ - Slightly increased how good woe funeral's xp payout can be.
+
+Published by my decree on the 22nd of Aeguary, in the year 966 AF.
+
+=====POST changes 242 1737388140 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 20th of January, and the following changes have been implemented:
+
+ - IMPORTANT: Obtaining a beacon from your city denizen will now require you to say the phrase "requesting a beacon" instead of just "beacon". This applies even to those cities who had 'requesting beacon' before, for consistency.
+
+Published by my decree on the 19th of Ero, in the year 966 AF.
+
+=====POST changes 243 1738364280 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 31st of January, and the following changes have been implemented:
+
+ - It is no longer possible to be drawn into the arena by the combat queue while performing an enchantment ritual.
+
+ - Ledolian surcoats can only be consolidated if decaying going forward. Existing surcoats remain unchanged, and this change is to facilitate us being able to give out decaying surcoats in the future without them being moved onto nondecaying ones.
+
+Published by my decree on the 15th of Scarlatan, in the year 967 AF.
+
+=====POST changes 244 1738433040 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 1st of February, and the following changes have been implemented:
+
+ - Loyalty now properly changes when using the TRADE command to transfer concoctorial strands and phials of shimmering ink.
+
+Published by my decree on the 9th of Ero, in the year 967 AF.
+
+=====POST changes 245 1739264400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 11th of February, and the following changes have been implemented:
+
+ - HELP ORG REQUESTS (in leaders) has been updated to permit requests and queries about org RP.
+
+ - ORGREQ <#> PRIORITY has been added to the system.
+
+Published by my decree on the 15th of Aeguary, in the year 968 AF.
+
+=====POST changes 246 1739275080 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 11th of February, and the following changes have been implemented:
+
+ - Petmasked pets will no longer show up on gmcp to people who are not the owner, as this was making the upgrade pretty pointless.
+
+ - Serverside curing no longer tries to put up tune if you aren't wielding a song blessed rapier.
+
+ - Bladedance balancing now correctly determines that you have enough lessons invested to use it. Previously it was checking if you knew acrobatics, not balancing.
+
+ - Crushed throat now correctly extends smoking balance all of the time.
+
+ - Skirmishing trip limb damage has changed, as this one was overlooked during the limb damage cutover.
+
+Published by my decree on the 18th of Aeguary, in the year 968 AF.
+
+=====POST changes 247 1739380200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 12th of February, and the following changes have been implemented:
+
+ - GROVES REMEDY is no longer classed as an aggressive action.
+
+ - CUSTOMISATION commands will now work on mounted figureheads, provided you are in the room with the figurehead and are the owner of the ship.
+
+ - CUSTOMISATION will no longer jumpscare with warnings and errors about blank fields.
+
+Published by my decree on the 22nd of Miraman, in the year 968 AF.
+
+=====POST changes 248 1739639220 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 15th of February, and the following changes have been implemented:
+
+ - You can now use LETTERKIT or STATIONERYKIT to refer directly to artefact stationery kits.
+
+ - Forays will now respawn approximately twice as fast as they did before. This includes the downtime from failing one as well as completing one (with a failed foray coming back up, again, about twice as fast as a completed one).
+
+Published by my decree on the 19th of Valnuary, in the year 968 AF.
+
+=====POST changes 249 1739788440 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 17th of February, and the following changes have been implemented:
+
+ - HONORS <player> now has a line separating their name from the rest of the information. Additionally, the name is now also coloured to make it easier to read.
+
+ - The above applies to HONORS DEEDS and HONORS COMBAT as well.
+
+ - You can now once again emote at Outside the Cave - however, snaps will not trigger hypnosis effects there.
+
+ - GOLDCAP has been added as a command to see how close you are to reaching the day's cap.
+
+ - CREDIT REPORT will now include a line about how many credits you can put up for sale free of charge.
+
+ - NLIST <section> has been added, showing you the 20 most recent posts in the specified section.
+
+ - The Oniar arena announcements will now cycle through a selection of shouts and notifications, some rarer than others!
+
+Published by my decree on the 10th of Phaestian, in the year 968 AF.
+
+=====POST changes 250 1739796000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 17th of February, and the following changes have been implemented:
+
+ - There's now a global notification when a public UPCOMING event is published.
+
+Published by my decree on the 12th of Phaestian, in the year 968 AF.
+
+=====POST changes 251 1739869200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 18th of February, and the following changes have been implemented:
+
+ - Task 266 should now auto complete properly.
+
+Published by my decree on the 7th of Chronos, in the year 968 AF.
+
+=====POST changes 252 1739875440 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 18th of February, and the following changes have been implemented:
+
+ - Sycaerunax now teaches the Dragon language.
+
+Published by my decree on the 9th of Chronos, in the year 968 AF.
+
+=====POST changes 253 1739879220 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 18th of February, and the following changes have been implemented:
+
+ - Maya's Sundered Pearl can now be salvaged by anyone, resolving numerous bugs with permissions.
+
+ - PATH can no longer be forced.
+
+Published by my decree on the 10th of Chronos, in the year 968 AF.
+
+=====POST changes 254 1739962320 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 19th of February, and the following changes have been implemented:
+
+ - All the talisman help files should now accept HELP TALISMAN/S <SET> in addition to HELP <SET> TALISMAN/S.
+
+ - HELP 19 should be unified in how talisman help files are presented now.
+
+ - HELP ELEMENTAL TALISMANS now exists.
+
+ - HELP XP now has a note on XP deficits.
+
+ - Diamond chalices will no longer inexplicably cough and sputter.
+
+ - UPCOMING for cities now works for all council members, rather than just the leader.
+
+ - When a news article is posted, you will now be prompted with the command to read it - this command can be clicked with MXP enabled.
+
+ - REVLOG will now work from any location, provided you have the permissions to read the log.
+
+ - Auctions posted in the Delosian Auction house will now last 300 days, up from 50.
+
+ - CONFIG AUCTIONHOUSEALERTS has been added to notify you of new listings to the auction house in Delos - this is off by default.
+
+ - City officials will now log to the city when a new year has begun for easier recordkeeping. City leaders can request this message to be personalised to their city through ORGREQs.
+
+Published by my decree on the 8th of Glacian, in the year 968 AF.
+
+=====POST changes 255 1739972160 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 19th of February, and the following changes have been implemented:
+
+ - You can now use the various AUCTIONHOUSE commands from anywhere to interact with regular auctions.
+
+ - Live auctions remain the purview of the in-person auction house.
+
+Published by my decree on the 11th of Glacian, in the year 968 AF.
+
+=====POST changes 256 1739977440 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 19th of February, and the following changes have been implemented:
+
+ - The long-defunct mahogany hand vices have been refunded across the board and 3 crowns returned to everyone who owned one.
+
+ - Customisation credits are now available in the renown shop at a rate of 50 renown each.
+
+ - Housing credits are now available in the renown shop at a rate of 100 renown each.
+
+ - HELP UPCOMING has been updated to be more helpful about the IC/OOC divide.
+
+Published by my decree on the 12th of Glacian, in the year 968 AF.
+
+=====POST changes 257 1740132600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 21st of February, and the following changes have been implemented:
+
+ - Artefact pets can now be created without the need for a proper name. HELP PETS has been updated to reflect this - please note that you will still need to match the name (even if generic to the creature) to what appears on INFO HERE.
+
+ - HELP PK now states that if you own a generic artefact pet without a name, you cannot claim PK reasoning for anyone unknowingly slaying it since you are opting into the obscurity.
+
+Published by my decree on the 5th of Sarapin, in the year 969 AF.
+
+=====POST changes 258 1740145020 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 21st of February, and the following changes have been implemented:
+
+ - Tekura attacks no longer convey the minor stun on a break when breaking the torso.
+
+ - Fayad now have three racial-exclusive emotes: FAELAUGH, FAECURSE, and FAEWISH!
+
+Published by my decree on the 9th of Sarapin, in the year 969 AF.
+
+=====POST changes 259 1740214500 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 22nd of February, and the following changes have been implemented:
+
+ - Probing a rare mineral will now tell you if the Tel'shaen card was used on it before.
+
+ - You can no longer group Tel'shaened rare minerals with unaltered rare minerals.
+
+ - Splitting a group of Tel'shaened minerals will now retain the mark of Tel'shaen on the newly split minerals.
+
+Published by my decree on the 3rd of Daedalan, in the year 969 AF.
+
+=====POST changes 260 1740314280 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 23rd of February, and the following changes have been implemented:
+
+ - There is now a gmcp channel, "emotes", which will pick up all forms of admin or event-related emotes that are often missed in spam during events.
+
+ - "Deathspoofs", or event-deathsights, will now go to the deathsight gmcp channel.
+
+Published by my decree on the 6th of Aeguary, in the year 969 AF.
+
+=====POST changes 261 1740385260 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 24th of February, and the following changes have been implemented:
+
+ - Following Changes#259 - the mark of Tel'shaen has been removed from all rare minerals.
+
+Published by my decree on the 25th of Aeguary, in the year 969 AF.
+
+=====POST changes 262 1740398040 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 24th of February, and the following changes have been implemented:
+
+ - Artistry mediums are now both groupable and riftable.
+
+ - Artistry mediums can now be consumed from the rift for PRIME purposes.
+
+ - To outrift Artistry mediums (except charcoal) you will need to specify their colour: OUTR OILPAINT RED
+
+ - To filter the rift on Artistry mediums: IR ARTISTRY
+
+ - To minimise confusion with these new changes, artistry medium ink will display in the rift as "inkpot" and will need to be referenced with this term for OUTRIFT purposes.
+
+Published by my decree on the 4th of Miraman, in the year 969 AF.
+
+=====POST changes 263 1740569880 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 26th of February, and the following changes have been implemented:
+
+ - Gems of cloaking and silver whistles can now be worn.
+
+ - Gargantuan, gore-spattered zombie health reduced by approximately 50%.
+
+ - The snake pit in the Vulkuz Barrow will no longer inexplicably make you fall through a solid floor long before the trap actually activates.
+
+ - There are now proper notifications in the Vulkuz Barrow foray when adjacent rooms are about to have the snake pit open.
+
+ - The cooldown on disarming Vulkuz Barrow traps has been narrowed from a range of 1-100 seconds to 1-50 seconds.
+
+ - Greater Earth Elementals no longer deal unblockable type damage.
+
+ - As of the time of this posting: you won't be able to CONFIG ALLOWTELLS, set your ALLOWTELLS list, or TELLSOFF within 5 minutes of sending a tell.
+
+ - Alongside the above, TELLSON and TELLSOFF will also share an internal cooldown of 5 minutes.
+
+Published by my decree on the 1st of Ero, in the year 969 AF.
+
+=====POST changes 264 1740585660 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 26th of February, and the following changes have been implemented:
+
+ - The entrance to Ashtan has been adjusted to be NORTHWEST from the defendable instead of NORTH, in accordance with breaking up long chains of LoS that other cities have had adjusted in the past (Hashan, Targossas).
+
+Published by my decree on the 6th of Ero, in the year 969 AF.
+
+=====POST changes 265 1741078800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 4th of March, and the following changes have been implemented:
+
+ - HELP LOCKET now exists to describe the bloodstained shards of enamel and its related artefact.
+
+ - The members of the Conclave (Yudhishthira, Hycanthus, Haag, O'ising, Pryla'ari, and Maklak (former), now have HONOURS!
+
+Published by my decree on the 18th of Glacian, in the year 969 AF.
+
+=====POST changes 266 1741091940 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 4th of March, and the following changes have been implemented:
+
+ - To mark Shrove Tuesday, AKA Pancake Day, there is now a 'pancake' recipe in the Delosian crafting shop.
+
+ - Yes, pancakes are now free of the tyranny binding them to platters, plates, and other worldly containers.
+
+Published by my decree on the 21st of Glacian, in the year 969 AF.
+
+=====POST changes 267 1741105680 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 4th of March, and the following changes have been implemented:
+
+ - The Ur'Vampires Asztrik, Prioska, Tizane, Zigana, Gerzson, Kemnast, along with King Slith, now all have HONOURS!
+
+Published by my decree on the 25th of Glacian, in the year 969 AF.
+
+=====POST changes 268 1741748100 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 12th of March, and the following changes have been implemented:
+
+ - The Red Star has returned to her Underrealm lair for the bravest of souls to try their might against her.
+
+ - Additionally, the Red Star has both her own HONOURS, and offers one to her slayer!
+
+- There is also a 1000 renown hunting adventure for defeating Tlaia-liekha.
+
+Published by my decree on the 3rd of Valnuary, in the year 970 AF.
+
+=====POST changes 269 1741993800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 14th of March, and the following changes have been implemented:
+
+ - Tlaia-liekha will no longer attempt to room-hinder those who are dead, or otherwise incorporeal or invisible to her.
+
+ - Tlaia-liekha's shadowcloak will no longer loop twice in succession after wipes.
+
+ - There is now a maximum number of additional summons that Tlaia-liekha will summon in the event she is able to do so before the first batch is handled.
+
+ - Fixed various typos with the Tlaia-liekha encounter.
+
+ - Resolved an issue where some of Tlaia-liekha's attacks did zero damage unintentionally.
+
+ - Tlaia-liekha will now conduct a full reset after a period of time passes since her last kill.
+
+ - Miscellaneous Forsaken should no longer wander into Tlaia-liekha's room.
+
+ - Bards can once more throw off of voice balance.
+
+Published by my decree on the 22nd of Phaestian, in the year 970 AF.
+
+=====POST changes 270 1742223420 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 17th of March, and the following changes have been implemented:
+
+ - Eleusis now shows up as 'the Village of Eleusis' rather than 'the City of Eleusis' on various outputs (such as conquest)
+
+ - Added the ability to CONFIG COLOUR LIMBDAMAGE.
+
+ - Limb damage now shows up when mobs deal it to you as well as players.
+
+ - Note: the above resulted in fixing some issues with mob limb damage, which has resulted in a pretty universal buff for mob limb damage across the board. We'll watch this.
+
+Published by my decree on the 10th of Mayan, in the year 970 AF.
+
+=====POST changes 271 1742566620 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 21st of March, and the following changes have been implemented:
+
+ - By popular demand, wigs are now able to be crafted by tailors.
+
+ - A bug related to plundering vessels improperly taking swashbucklers into account has been corrected.
+
+ - The goose demanded a gong be installed within the Oniar Estate.
+
+Published by my decree on the 5th of Miraman, in the year 971 AF.
+
+=====POST changes 272 1742669760 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 22nd of March, and the following changes have been implemented:
+
+ - COMBAT QUEUE LEAVE now incurs a small cooldown before you may rejoin the combat queue.
+
+ - You may now use COMBAT QUEUE WHO to get a count of how many people are in the queue.
+
+ - The goose hath honked and the Oniar Estate delivers! Eadam, the caretaker, will now ensure the arena is cleaned faster - ensuring the queue time will be shorter provided there is a viable match pending.
+
+Published by my decree on the 9th of Scarlatan, in the year 971 AF.
+
+=====POST changes 273 1742737980 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 23rd of March, and the following changes have been implemented:
+
+ - City elections will now only require one contestant to begin.
+
+ - In addition to the above and to prevent abuse: once an election ends, the victor is immune to the creation of new elections against them for a period of seven real-life days.
+
+Published by my decree on the 3rd of Ero, in the year 971 AF.
+
+=====POST changes 274 1742751600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 23rd of March, and the following changes have been implemented:
+
+ - Ratatosk will no longer loot the corpses of players he kills.
+
+ - Ratatosk's attack speed and damage have been slightly reduced.
+
+ - Several of the messages related to Ratatosk's mechanics have been made clearer.
+
+ - The majority of denizens that deliver an HONOURS LINE now have a deathsight crediting their killer. Notably, this does not include foray bosses.
+
+Published by my decree on the 7th of Ero, in the year 971 AF.
+
+=====POST changes 275 1742854080 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 24th of March, and the following changes have been implemented:
+
+ - Shield no longer works with quarrel. That ones on me...
+
+ - The door in Oniar's Estate has been obliterated.
+
+Published by my decree on the 10th of Valnuary, in the year 971 AF.
+
+=====POST changes 276 1743164880 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 28th of March, and the following changes have been implemented:
+
+ - The Combat Queue cooldown associated with entering a match has been lowered from 15 minutes to a randomised cooldown between 5 and 10 minutes.
+
+ - CONFIG WAITFORENTOURAGE has been added - this will cancel your movement if any entourage member is currently unable to follow, provided they are not shadowing you. We promise bees cannot force this setting upon you.
+
+ - Rejoice, CONFIG SHOWXPDROPS will now permit you to see exactly how much experience a white feathered goose gains upon slaying you! (Or how much experience you gain or lose from anything that grants or takes experience, but that's a minor detail.)
+
+ - Note for CONFIG SHOWXPDROPS : this requires the vision ability INNERSIGHT, and will also show an extra decimal on SCORE/SHOW EXPERIENCE/...
+
+Published by my decree on the 21st of Chronos, in the year 971 AF.
+
+=====POST changes 277 1743272460 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 29th of March, and the following changes have been implemented:
+
+ - Combat status entries are now tagged with the class of the relevant party. This isn't retroactive, but will apply to all entries going forward.
+
+Published by my decree on the 1st of Mayan, in the year 971 AF.
+
+=====POST changes 278 1743303840 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 30th of March, and the following changes have been implemented:
+
+ - Note there is a new saga in sagas.
+
+Published by my decree on the 10th of Mayan, in the year 971 AF.
+
+=====POST changes 279 1743633480 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 2nd of April, and the following changes have been implemented:
+
+ - Human Yudhishthira's summon can no longer be bypassed with evade.
+
+ - Human Yudhishthira now prepares limbs with actual limb damage that can be parried.
+
+ - One of the human Yudhishthira's finishing moves now has additional flare befitting the First of the Conclave.
+
+ - The dragon Yudhishthira's attack speed has been slowed down.
+
+ - The dragon Yudhishthira will no longer stun with his attacks.
+
+ - Wyverns summoned by the dragon Yudhishthira are now finite and will attack slower.
+
+ - The shadow dragon's enmesh ability now has a cooldown.
+
+ - The shadow dragon now attacks much slower while protected by his draconic armour.
+
+ - The spawn locations of the shadow dragon's summons are now spread out over more rooms. Effectively, this means they should not stack up as much.
+
+ - The shadow dragon no longer disrupts with his breath attack.
+
+ - The shadow dragon's devour no longer kills through starburst.
+
+ - Zigana's healing has been reworked and reduced. She has new messages clarifying the changes and the proper battlerage affliction is still effective.
+
+ - In addition, all the above denizens have had their logic modernized. Please file a BUG if you notice any odd behaviours.
+
+Published by my decree on the 1st of Miraman, in the year 972 AF.
+
+=====POST changes 280 1744102800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 8th of April, and the following changes have been implemented:
+
+ - Having Shikudo transcended but not having Tekura transcended is now sufficient for the conditional check on multiclass to determine whether you qualify to pick up a new class.
+
+Published by my decree on the 7th of Phaestian, in the year 972 AF.
+
+=====POST changes 281 1744169220 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 9th of April, and the following changes have been implemented:
+
+ - The Oppression Apotheosis champion title has been updated on HELP MHALDOR in light of the order champion additions formalising that title for another purpose.
+
+ - The bonus experience for being on Yggdrasil now applies in the city of Nur.
+
+ - The rusalka now rewards additional experience when slain.
+
+ - Denizens in the Fissure of Echoes that were crit immune are now crit resistant instead.
+
+ - Denizens in Raia'dalam that were crit immune are now crit resistant instead.
+
+ - Tsol'teth berserkers will now deal limb damage instead of breaking limbs outright.
+
+ - Hybrid Tsol warriors will no longer transfix or afflict with hamstring.
+
+ - The experience values of most denizens in Raia'dalam has been increased and these denizens will wander less often.
+
+ - The Telar card no longer affects the mobs summoned at the altars in the Lupine Hunting Ground.
+
+ - The bosses in the Lupine Hunting Grounds now reward additional experience and increased chance of dragon talismans when slain.
+
+ - Several denizens in the Lupine Hunting Grounds, the Fissure of Echoes, Raia'dalam, Boldarihm, and Ghezavat now have a chance to drop dragon talismans.
+
+Published by my decree on the 25th of Phaestian, in the year 972 AF.
+
+=====POST changes 282 1744215000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 9th of April, and the following changes have been implemented:
+
+ - There are now around fifteen new adventures in the exploration theme.
+
+ - The new artefacts from announce 5664 are now in ARTSEARCH (e.g ARTSEARCH GLAAKI).
+
+ - Annwyn now enjoys a similar experience bonus to the Underworld.
+
+ - No longer shall harbours be plagued by something as trivial as "Capacity". (i.e Harbours can how have unlimited docked ships.)
+
+ - The artistry_sessions artefact power will now also up your cap of sessions: Base will remain at 7, level 1 will bump it to 10, level 2 to 12, and level 3 to 15 - alongside its already existing effect of increasing your daily gain.
+
+Published by my decree on the 13th of Chronos, in the year 972 AF.
+
+=====POST changes 283 1744374780 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 11th of April, and the following changes have been implemented:
+
+ - There is no longer a contract filed for changing Elemental Faction.
+
+ - It is now possible to follow and be followed while using the pebble to go back and forth between Meropis.
+
+ - Several of the items and objects (and one denizen) in Morindar that relate to its quest have been updated to be more obvious on how to progress.
+
+ - Oberion, Lord of the Hunt is no longer invincible.
+
+ - The Reinhold card now only pulls from your own designs, public designs, or org-owned designs you have access to.
+
+ - You may now NDS UNPRESERVE <design#> [CONFIRM], for designs you really no longer wish to be preserved.
+
+Published by my decree on the 7th of Mayan, in the year 972 AF.
+
+=====POST changes 284 1744577340 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 13th of April, and the following changes have been implemented:
+
+ - The Ur'Vampire Zigana has developed a concoction of disorienting gas.
+
+ - Several denizens in the Underworld have had their experience values increased. Please note, these values may take some time to propagate through the Underworld as the denizens die and respawn.
+
+ - The rajamala slavers on Yggdrasil that were crit immune are now crit resistant.
+
+ - Pending limb damage is now reset upon entering Oniar's arena.
+
+ - Timed defences now reset back to their starting values when entering oniar.
+
+Published by my decree on the 13th of Daedalan, in the year 973 AF.
+
+=====POST changes 285 1745103660 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 19th of April, and the following changes have been implemented:
+
+ - CONSIDER will now reveal whether a denizen is sentient or not.
+
+ - There are now custom honours for Gaderian, Morimbuul, Zafikel, Balam Agab, and the members of the Magisterion (Pryla'ket, Dominar, and Jor'keth)
+
+ - The timer for the Underrealm shadow mechanic now also resets after being slain by said shadows.
+
+Published by my decree on the 9th of Lupar, in the year 973 AF.
+
+=====POST changes 286 1745297460 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 22nd of April, and the following changes have been implemented:
+
+ - The number of items you can list concurrently for sale at the auctionhouse has been capped at 50.
+
+Published by my decree on the 13th of Chronos, in the year 973 AF.
+
+=====POST changes 287 1745574540 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 25th of April, and the following changes have been implemented:
+
+ - The miniature battle demon should now prove to be a slightly more effective scrapper.
+
+ - Hocuspocus and the lightspire will now support XTERM256 - with the exception of colours 15 and 244-255.
+
+ - ARMYTELL now works across planes.
+
+ - SHIP RESCUE ME will now be shown on COOLDOWNS - note this will not show an exact time.
+
+ - The language learning cooldown will now also be on COOLDOWN, with the same note as above.
+
+ - RENOWN will now list how many times you have capped renown this month, provided you have done so at least once.
+
+ - FLEETSENSE will now show which figurehead powers are active (if any are).
+
+ - You will now see exactly how much gold you have dropped on death, and see exactly how much gold someone who dies in your presence drops (provided they are a player).
+
+Published by my decree on the 15th of Sarapin, in the year 974 AF.
+
+=====POST changes 288 1745917200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 29th of April, and the following changes have been implemented:
+
+ - The Aran'kesh, Barrow, Margam, and Fortress foray areas are now mapped in game.
+
+ - HELP NERAEOS has been updated.
+
+Published by my decree on the 10th of Scarlatan, in the year 974 AF.
+
+=====POST changes 289 1746063900 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 1st of May, and the following changes have been implemented:
+
+ - One of the exits in the Stratosphere that lead to the now destroyed Garden of the Gods has been changed to lead to the Pillars of Heaven instead.
+
+ - HELP PROTEUS has been added.
+
+Published by my decree on the 1st of Valnuary, in the year 974 AF.
+
+=====POST changes 290 1746102660 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 1st of May, and the following changes have been implemented:
+
+ - You will now automatically leave your Intrepid if you were already in one when you sign up with another group.
+
+ - There are now conditions to gain rewards for completing a foray. Do not make us expand this.
+
+Published by my decree on the 12th of Valnuary, in the year 974 AF.
+
+=====POST changes 291 1746363600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 4th of May, and the following changes have been implemented:
+
+ - The GROPE emote has been removed.
+
+ - There is now a line on survey if an area is currently protected by a beacon fortify.
+
+ - There is new functionality added to the CITY SPIRIT command: the ability to CITY SPIRIT RENEW <investment>. This will cause the investment to automatically renew itself when it fades. This currently can be used with the EMPOWER, SLAUGHTER, and MAINTAIN investments. In the case of MAINTAIN, the power is reactivated when the repair happens (if the power is off cooldown), or when the cooldown ends if a maintain is not pending.
+
+Published by my decree on the 9th of Chronos, in the year 974 AF.
+
+=====POST changes 292 1746476700 {"from": "Makarios, the Meticulous", "subject": "Post serpent release changes.", "to": "Everyone"}
+I have been watching serpent post release of the new paradigm and while I think its too early yet to say conclusively if anything is overperforming for the most part, there are two post release changes:
+
+Hypnosis
+--------
+* IMPATIENCE has been removed. I was hesitant to do this during testing as it wasn't clear whether the new mechanics could stand on their own in the absence of this, but I think its become clear (rather rapidly so) that this concern was unfounded and the new impatience access is very potent.
+
+Subterfuge
+----------
+* PINSHOT now strips the HIDING defence. This is somewhat of a sideways nerf to evade - if you want your room hinder you have to opt into slower evade times.
+
+Keep the feedback coming!
+
+Penned by My hand on the 15th of Glacian, in the year 974 AF.
+
+=====POST changes 293 1747063260 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 12th of May, and the following changes have been implemented:
+
+ - You may now PROSPECT DISCARD prospecting reports.
+
+ - Prospect reports now show room vnums alongside the roomname (its first, to avoid it being cut off on very long room names).
+
+ - The ability to see how many comms remain in a lode have been changed. If no mine is present, you see accurately as previously. If you own the mine, you see accurately as previously. If there is a mine and you don't own it, you get a very rough approximation (on a scale of plentiful, underway, nearly extracted).
+
+ - Qwindorium may now only raise squads of soldiers up to level ten.
+
+ - LEGION COMBINE <squad1> <squad2> [squad...n] has been added. Note that there are some major caveats here: you may only combine legions of the same original type (Manaran miners with Manaran miners for instance),  they must all be of the same level, they may not be deployed, and squad specifics such as specialisations on the merged squads will be lost. The first squad in the list (squad1 in the above command) is the squad which retains specialisation information and similar. You can append FORCE to this command to make excess miners be retired (say you have three groups of seven and would rather have one of twenty and lose the extra one), but USE WITH CAUTION! This is not reversible.
+
+ - More to come soon!
+
+Published by my decree on the 3rd of Ero, in the year 975 AF.
+
+=====POST changes 294 1747083480 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 12th of May, and the following changes have been implemented:
+
+ - The Seven Truths have been updated to remove the word "effeminate" in order to remove this problematic reference.
+
+ - This is an OOC-motivated change to bring the Truths into line with more acceptable modern standards of language and IS NOT SOMETHING THAT SHOULD BE DISCUSSED OR REFERENCED IC.
+
+ - We recognise that this is a little awkward but believe the benefit outweighs any minor inconveniences. Please BUG any official sources that still use the old language and we'll update them.
+
+ - Player written works that reference the Truths will need to be update by the relevant players.
+
+ - There is now a GLOBALS command to review the last 60 global emotes, denizen shouts, and God shouts. Oniar shouts are not included.
+
+Published by my decree on the 9th of Ero, in the year 975 AF.
+
+=====POST changes 295 1747238700 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 14th of May, and the following changes have been implemented:
+
+ - They call it ART HISTORY, but it's less about paint and more about pain - review your battles!
+
+ - And yes, ARMYTELL HISTORY and ARTELL HISTORY also works.
+
+Published by my decree on the 2nd of Lupar, in the year 975 AF.
+
+=====POST changes 296 1747449420 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 17th of May, and the following changes have been implemented:
+
+ - Honours are now live for the Elemental Titans (Rovalamm, Aigra, and Dolodach, alongside Vathirr, Parililos, Chamiloia, and Thalastos), and also for Zsarachnor, and Belladona.
+
+Published by my decree on the 10th of Chronos, in the year 975 AF.
+
+=====POST changes 297 1747731600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 20th of May, and the following changes have been implemented:
+
+ - Improvements have been made to how commodity lodes are distributed. You should see more variety now and less mass dumping of one commodity, I'll keep an eye on how this goes and tweak if needed.
+
+Published by my decree on the 13th of Sarapin, in the year 976 AF.
+
+=====POST changes 298 1748336400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 27th of May, and the following changes have been implemented:
+
+ - There have been more adjustments to lode generation/spread based on the results of the last adjustments.
+
+Published by my decree on the 6th of Lupar, in the year 976 AF.
+
+=====POST changes 299 1748355360 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 27th of May, and the following changes have been implemented:
+
+ - Khulhedra has been slightly improved to be worthy of Lafrin and Ophal's time. Bashers beware.
+
+ - Khulhedra also now drops dragon talisman pieces.
+
+ - Several hunting-themed adventures have been increased in renown.
+
+Published by my decree on the 11th of Lupar, in the year 976 AF.
+
+=====POST changes 300 1748793480 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 1st of June, and the following changes have been implemented:
+
+ - The Shadow Dragon of Mainad har'bain now drops dragon talisman pieces, instead of its claw.
+
+ - The Shadow Dragon of Mainad har'bain now has a honours line.
+
+Published by my decree on the 7th of Sarapin, in the year 977 AF.
+
+=====POST changes 301 1748972400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 3rd of June, and the following changes have been implemented:
+
+ - We have increased the cap on beverage design generics from 25 characters to 40.
+
+Published by my decree on the 7th of Aeguary, in the year 977 AF.
+
+=====POST changes 302 1749157320 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 5th of June, and the following changes have been implemented:
+
+ - The talisman "a feather of Aran'Kesh, the Fleshrender" no longer works from treacherous planes.
+
+ - In a similar vein, Grove Return has received a restriction - it cannot be used from treacherous planes unless you are on the same plane as your grove.
+
+Published by my decree on the 8th of Scarlatan, in the year 977 AF.
+
+=====POST changes 303 1749223740 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 6th of June, and the following changes have been implemented:
+
+ - Cyrene's other entrance is now correctly outdoors again (and thus susceptible to flying). This was a mistake on my (Ictinus's) part that has now been reverted (and orgreq gold, etc, refunded). Sorry about that!
+
+Published by my decree on the 2nd of Ero, in the year 977 AF.
+
+=====POST changes 304 1749305640 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 7th of June, and the following changes have been implemented:
+
+ - A small cooldown has been added to Ra'mah, the Corrupted's pounce attack.
+
+ - Some denizens in the Sevet foray have had their damage lowered.
+
+ - Ra'mah, the Corrupted now has slightly less health.
+
+Published by my decree on the 25th of Ero, in the year 977 AF.
+
+=====POST changes 305 1749328920 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 7th of June, and the following changes have been implemented:
+
+ - PORTABILITY can no longer be used to mark rooms that cannot be imprinted as your temporary grove.
+
+Published by my decree on the 6th of Valnuary, in the year 977 AF.
+
+=====POST changes 306 1749657960 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 11th of June, and the following changes have been implemented:
+
+ - Balam Agab now rewards an honours line with his defeat.
+
+ - With his rise in strength and notoriety, the adventure for slaying Balam Agab now rewards more renown.
+
+ - Balam Agab no longer has need to hire the Quisalis mark when slain.
+
+Published by my decree on the 22nd of Chronos, in the year 977 AF.
+
+=====POST changes 307 1749804300 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 13th of June, and the following changes have been implemented:
+
+ - Spectacles, monocles and glasses created through the jewellery tradeskill now properly show up on JEWELLERYLIST and can be repaired.
+
+ - "MEMENTO TRANSFER <x> TO <person> FOR <x> GOLD" is now an available command. Should 'x' be a number greater than 0, the other side has to AGREE to the transaction - in line with similar commands.
+
+ - You can now REPAIR artistry products for gold, provided you are of at least Mythical rank in the tradeskill.
+
+Published by my decree on the 13th of Mayan, in the year 977 AF.
+
+=====POST changes 308 1750106760 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 16th of June, and the following changes have been implemented:
+
+ - The ravenous nature of the crimson orb in Tenwat has been curbed, ensuring it no longer consumes endlessly. In addition, Warden Saunders has become more attentive and now properly enables quest progression.
+
+ - A ship can no longer cast off while someone on board is being bribed off.
+
+ - Serverside curing now sips to cure latch.
+
+Published by my decree on the 22nd of Aeguary, in the year 978 AF.
+
+=====POST changes 309 1750150800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 17th of June, and the following changes have been implemented:
+
+ - LIVEAUCTION FORCEBEGIN has been added to let you skip the prebidding countdown if desired.
+
+ - LIVEAUCTION PRESENT now also shows the description of the item to would-be bidders, as well as any engravings or similar.
+
+Published by my decree on the 9th of Miraman, in the year 978 AF.
+
+=====POST changes 310 1751111460 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 28th of June, and the following changes have been implemented:
+
+ - High Clans are once again able to use the ORGREQ system.
+
+Published by my decree on the 1st of Aeguary, in the year 979 AF.
+
+=====POST changes 311 1751566920 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 3rd of July, and the following changes have been implemented:
+
+ - Curatives will no longer decay inside pipes.
+
+ - Reputation gains within the Elemental Planes have been increased by a sizeable amount.
+
+ - Resolved a bug where Mysian Rot symptoms would interfere with combat.
+
+ - You can no longer interact with orange trees while phased.
+
+Published by my decree on the 2nd of Lupar, in the year 979 AF.
+
+=====POST changes 312 1751965200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 8th of July, and the following changes have been implemented:
+
+ - It is now possible to free Triton prisoners from the Arcadian war camp.
+
+Published by my decree on the 13th of Mayan, in the year 979 AF.
+
+=====POST changes 313 1752341100 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 12th of July, and the following changes have been implemented:
+
+ - EXPRESS ESTEEM FOR now has a maximum character count of 500, up from 255.
+
+Published by my decree on the 17th of Miraman, in the year 980 AF.
+
+=====POST changes 314 1752454440 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 14th of July, and the following changes have been implemented:
+
+ - After time spent finding lairs for themselves, Ethian dragons wll now periodically appear in various areas across Sapience and Meropis.
+
+ - Ethian dragons have been given a very high chance to drop a variety of dragon talisman pieces for those brave enough to hunt them.
+
+Published by my decree on the 23rd of Scarlatan, in the year 980 AF.
+
+=====POST changes 315 1753138200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 21st of July, and the following changes have been implemented:
+
+ - Experience gained from questing in areas designated between levels 20 and 90 has been dramatically increased at all thresholds, in many cases doubled.
+
+Published by my decree on the 13th of Sarapin, in the year 981 AF.
+
+=====POST changes 316 1753174800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 22nd of July, and the following changes have been implemented:
+
+ - The Courier in the Dragon quest will now make it more obvious how to get him to talk.
+
+ - The Courier in the Dragon quest will now be somewhat less obnoxious about how often he moves away.
+
+ - Fixed a bug with kvkir acquisition not being possible in some months.
+
+ - The holes in the wall in the Caverns of Kkractle can now be interacted with using 'bore', 'cavity' and 'hole', not just 'hole'.
+
+ - The Caverns of Kkractle now have an additional hint or two about how to proceed.
+
+Published by my decree on the 23rd of Sarapin, in the year 981 AF.
+
+=====POST changes 317 1753223100 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 22nd of July, and the following changes have been implemented:
+
+ - The forge in Boldarihm is now operational and can be used for crafting with the unique descriptor rewards from there.
+
+ - Chak will no longer accidentally go by "Drak" in the quest journal.
+
+ - Asmerl of the Coterie now offers more useful advice on how to complete quest 675.
+
+ - Quest 744 no longer erroneously rewards 0 renown and 0 experience.
+
+ - Quest 743 no longer erroneously awards 0 experience.
+
+ - Resolved an issue with Ulvna commencing the Orshuu's Heir's quest line.
+
+ - Resolved an issue with Zuldra's anniversary quest.
+
+ - It is no longer possible to abandon Yili's quests in order to force unintended progression as though you had completed them.
+
+ - Forsaken in Raia'dalam can now be interacted with as 'tsol'teth', not 'tsol'eth'.
+
+ - Quest 618 now offers a suitable hint while traversing the Ausafoss on how to obtain its water.
+
+ - The blossom in quest 939 can now be placed inside its intended destination, not only dropped there.
+
+ - Hersidore in the Alcazar will now direct people to the library in order to learn about table etiquette prior to your test from the Butler.
+
+ - When defeating the mother scorpent, there is now a prompt for how to get out of her nest.
+
+ - Quest 174 can now be obtained either from Silpat or Mederne, which should make additional quests more easily obtainable.
+
+Published by my decree on the 12th of Daedalan, in the year 981 AF.
+
+=====POST changes 318 1753384860 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 24th of July, and the following changes have been implemented:
+
+ - There is now a suitable hint about what might be preventing the quicksand from dragging you into the scorpent nest.
+
+ - The Istar sand trap now has a hint for those who might be avoiding it somehow.
+
+ - Quest 640's description has been updated, and the method by which it is concluded now has a more obvious hint in the relevant location.
+
+ - Pariah battlerage skills have had their level requirements reduced to bring them inline with other classes.
+
+Published by my decree on the 7th of Miraman, in the year 981 AF.
+
+=====POST changes 319 1753520400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 26th of July, and the following changes have been implemented:
+
+ - Garash's Grief now has the actual shortname of 'garashgrief' for quest log purposes.
+
+ - Heliastes now makes it more clear that the related quest needs to be completed in good time. This amount of time has also now been increased.
+
+ - Lolath will now sometimes give the Angler Wrangler quest when greeted instead of just mentioning it.
+
+ - Yvaria now gives better clues to where her lost pendant might be found.
+
+ - Aneesh will now be more responsive to typical quest requests.
+
+ - The famous fruit bats of New Hope now actually inhabit the orchard instead of some other unrelated location, making quest 359 far less obtuse.
+
+ - HELP WORLD TREE now has explicit info on EMBRACEing!
+
+ - Zsarachnor is now worth 750 renown, like Belladona.
+
+ - It is now possible to obtain the intestines of angler fish in Nuskuwe.
+
+ - Krogg (RIP) now has an HONOURS.
+
+Published by my decree on the 19th of Scarlatan, in the year 981 AF.
+
+=====POST changes 320 1753779600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 29th of July, and the following changes have been implemented:
+
+ - HELP MOON now correctly points at HELP OURANIA.
+
+ - Quest 961 can now be completed in all versions.
+
+ - Quest 961 now allows a bit more flexibility for which methods can trigger one of the options.
+
+ - The abadon legenddeck card has been renamed to Abbadon.
+
+Published by my decree on the 16th of Lupar, in the year 981 AF.
+
+=====POST changes 321 1753838880 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 30th of July, and the following changes have been implemented:
+
+ - QSC will now respect fae pronouns to match HONOURS
+
+ - The DRAMATICSIGH emote has been added.
+
+ - There is now an adventure for stabilising an unstable planar tear with an elemental core.
+
+Published by my decree on the 8th of Phaestian, in the year 981 AF.
+
+=====POST changes 322 1753981740 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 31st of July, and the following changes have been implemented:
+
+ - Lichen-mottled gravestones can no longer be planted within the Thousandth Door.
+
+ - There are two new adventures related to infusing the pillars in the Elemental Fringes.
+
+ - Errant and unbound elementals now have a chance to drop an elemental core.
+
+ - HELP FRINGES has been updated.
+
+Published by my decree on the 22nd of Chronos, in the year 981 AF.
+
+=====POST changes 323 1754067180 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 1st of August, and the following changes have been implemented:
+
+ - Fixed a bug with the FRINGE command that prevented non-Elemental Lords from viewing or using certain commands.
+
+Published by my decree on the 21st of Glacian, in the year 981 AF.
+
+=====POST changes 324 1754301600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 4th of August, and the following changes have been implemented:
+
+ - Lesser terraflame elementals in the Caverns of Brurra are no longer loyal to the fire plane, so prospective firelords can actually kill them without hampering their own progress.
+
+ - The timer for killing terraflames in the Brurra caverns has been made more consistent and reasonable.
+
+ - Adventurer's and explorer's trinkets now give a percent damage bonus rather than flat.
+
+ - GEAR AUDIT [HERE] [AGAINST <target>] has been added. The HERE argument will let you see your bonuses in a given area, and the AGAINST <target> will let you see against a given target. You can use both of these together or either in isolation, and if neither are specified your total bonuses in all conceiveable cases shall be displayed. Audit totals up everything that can be totaled, so if you have two general percentile damage modifiers that are poison based those will be added together. Distinct bonuses (such as a percentile modifier on poison damage and a percentile modifier on fire damage) will be output separately.
+
+Published by my decree on the 11th of Daedalan, in the year 982 AF.
+
+=====POST changes 325 1754343300 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 4th of August, and the following changes have been implemented:
+
+ - Rarity is now included in the drop message for gear items.
+
+ - Thorns damage is now percentile in cases where it should be, rather than being flat regardless of effect type.
+
+ - Damage procs from gear now have a generic line to alert the user that they have activated. This accompanies any other themed lines or relevant flavour.
+
+ - Multistrike effects no longer forcibly convert the origin damage type to the same type as the proc.
+
+ - The Dragon Quest now properly awards a gear piece instead of causing inexplicably stupid errors.
+
+Published by my decree on the 22nd of Daedalan, in the year 982 AF.
+
+=====POST changes 326 1754346600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 4th of August, and the following changes have been implemented:
+
+ - Quick correction to the prior changelog: the Dragonquest will only award first time completions with gear, not repeats.
+
+ - Multistrike effects should now be functioning again.
+
+Published by my decree on the 23rd of Daedalan, in the year 982 AF.
+
+=====POST changes 327 1754417760 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 5th of August, and the following changes have been implemented:
+
+ - Enchanted boots of evasion now have the correct effect applied
+
+ - Multistrike (chain lightning) effects now have an internal cooldown of 1 second
+
+ - The "critical dot" effect now has an internal cooldown of 1 second.
+
+ - HELP FRINGES has been updated.
+
+ - The PLANARFLUX command has been added. Details on this can be found in HELP FRINGES. (Please note: hybrid-elemental bosses for the Fringes have not spawned in any areas that were at high flux before this post)
+
+Published by my decree on the 18th of Aeguary, in the year 982 AF.
+
+=====POST changes 328 1754446320 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 6th of August, and the following changes have been implemented:
+
+ - Various fixes made to gear items missing their relevant constraints or environment limitations, etc.
+
+ - Heal-on-critical gear effects will now have a 1 second internal cooldown upon procs as intended.
+
+ - Four new adventures have been added for slaying paramount elementals. These are replacing the previous adventures related to stabilising the Elemental Fringes.
+
+ - Some ambience and denizen shouts will no longer be logged to GLOBALS but will continue to pass through all relevant GMCP channels. This is to differentiate types of content and to ensure that GLOBALS is more focused on major events and such.
+
+Published by my decree on the 1st of Miraman, in the year 982 AF.
+
+=====POST changes 329 1754661480 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 8th of August, and the following changes have been implemented:
+
+ - NDS LISTMINE will now also show how many designs you have preserved and how many total designs you can preserve, assuming you have an artefact to preserve designs.
+
+ - AMBLOG, REVLOG, and MILLOG will now default to your current city if you use the command on its own.
+
+ - SHIP HEALTH will now show whether or not your riggings are entangled.
+
+ - Elementals on Mannamot will now drop their respective elemental gear.
+
+ - The Yggdrasil branches now have gear drops as intended.
+
+ - The "resist penetration" gear effect should now be working properly.
+
+ - Juggernaut (the Earth Plane set bonus, and [redacted] trinket effect) will now be more liberal in the denizens it triggers on. Note that the effect is described as "hostile" denizens.
+
+ - Retuned some drop rates so that higher end areas are much less likely to yield explorer items vs their adventurer counterpart.
+
+ - Paramount Elementals will now award two gear pieces: one to the killer, another to a random person in the room who is on their threat table. These will always be "rare" quality at minimum.
+
+ - Various other area designations / mob types / niche cases of drop rates being low or absent entirely fixed.
+
+ - The revival (faster respawn) gear effect and suppression (slower respawn) gear effect are no longer inverted.
+
+ - GOSSIP SPREAD for Bards now has a 15 minute cooldown, down from 24 hours.
+
+ - The UI line for the "soa" gear effect now reads correctly.
+
+ - Tlaia-liekha will now award two gear pieces: one to the killer, another to someone else in the room who is on her threat table.
+
+ - Certain honours denizens now have a lower chance to yield their rare trinkets if they are slain repeatedly by the same person.
+
+Published by my decree on the 11th of Ero, in the year 982 AF.
+
+=====POST changes 330 1754668980 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 8th of August, and the following changes have been implemented:
+
+ - The Grandmaster of the Quisalis now also drops two items (one for the killer, one for someone in the room on her threat table).
+
+ - Lafrin and Ophal now drop a unique piece of gear if both are defeated in place of their old, rather useless, cape.
+
+ - Yudhishthira's Dragon form now also drops two pieces of gear (same rules as others: one for killer, one for threat table).
+
+ - GEAR SCRAP now always requires a confirm.
+
+ - GEAR EQUIP now automatically unequips whatever is in the target slot if that would block you from equipping the item, so you do not need to do this manually any longer.
+
+ - GEAR EQUIP <tag> will now automatically equip all items of that tag rather than just the first one found.
+
+ - GEAR LIST now takes both set and rarity filter arguments. Currently rarity arguments is rarity or higher (so if you list for rare, you will see rare or remnant). We can look at adding an individual filter if there is demand, but I think this is most likely the typical behaviour that will be desired. We'll be looking at adding filter by tag or substring, but this is a little tricky as tag and substring could conflict with one another, so requires a little more thought.
+
+ - GEAR [UN]PRESERVE has been added, to make it so you can flag a gear as not to be scrapped.
+
+ - Oddities with some battle rage based effects have been resolved.
+
+Published by my decree on the 13th of Ero, in the year 982 AF.
+
+=====POST changes 331 1754724900 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 9th of August, and the following changes have been implemented:
+
+ - Gossip now lasts for fourteen days, up from seven, and will only start to decay its text when six days remain. All existing gossip their timers have been reset to this new maximum.
+
+Published by my decree on the 3rd of Valnuary, in the year 982 AF.
+
+=====POST changes 332 1754922660 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 11th of August, and the following changes have been implemented:
+
+ - GOSSIP LISTEN now prioritises gossip you have not yet heard.
+
+ - Adventurers who have pledged themselves to the Arcadian Resistance Camp can now receive a quest from Prince Dardaenus to complete a mission from the board.
+
+ - The order of operation on gear damage's extra hit has been swapped to after the attack. This should solve a lot of the oddities people have been seeing with it.
+
+ - Gear crit DoT's no longer consume maya figurine charges (they're excluded from it entirely).
+
+ - Gear crit DoT no longer triggers off of the gear damage extra hits, making the terrifying self perpetuating 'I win' no longer work that way...
+
+Published by my decree on the 8th of Phaestian, in the year 982 AF.
+
+=====POST changes 333 1754926680 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 11th of August, and the following changes have been implemented:
+
+ - GEAR LIST now filters exhaustively by default (i.e. if you do GEAR LIST HANDS EQUIPPED, it checks for all equipped hands gear not all equipped items and all hand items). This feels like the more useful general case.
+
+ - If you want the old functionality, you can GEAR LIST ANYOF <filters> instead.
+
+ - The hybrid-elemental bosses in the Fringes now drop unique gear trinkets when defeated.
+
+ - GEAR LIST now shows what filters are being applied in the header of the table.
+
+ - There are new adventures for slaying the Ur'Vampires (and Kemnast) in the Underworld.
+
+ - You can now SHOWOFF <filters> in the trading window to show parts or all of your gear listing to someone else. This is echoed back to you as well so you know what is being shown, and you may only do this in the negotiation phase (as afterwards it is redundant).
+
+Published by my decree on the 9th of Phaestian, in the year 982 AF.
+
+=====POST changes 334 1754927820 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 11th of August, and the following changes have been implemented:
+
+ - A new CONFIG is now available - CONFIG RIFTSHOWZEROS <ON|OFF>. When toggled on, this config will cause your rift to show a quantity of zero anytime the last of an item is removed from your rift instead of deleting the item completely from your RIFT output. However, if you then use CONFIG RIFTSHOWZEROS OFF it will delete all entries from your rift that have a quantity of zero. NOTE: This also applies to Tarot DECKLIST for Jesters and Occultists.
+
+ - Damage extra hits on gear that would otherwise round down to 0 now round down to 1, so some amount of damage is still dealt.
+
+Published by my decree on the 10th of Phaestian, in the year 982 AF.
+
+=====POST changes 335 1754989200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 12th of August, and the following changes have been implemented:
+
+ - The tick rate for the fire DoT effect on gear items has been increased. The number of ticks remains unchanged.
+
+ - The trinket dropped by the red dragon Yudhishthira has been buffed.
+
+Published by my decree on the 2nd of Chronos, in the year 982 AF.
+
+=====POST changes 336 1755594000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 19th of August, and the following changes have been implemented:
+
+ - Some adjustments have been made to mining commodity spawn frequency.
+
+ - Greater elementals now have an increased chance to drop gear.
+
+ - Kallen can now actually purchase fish!
+
+ - The "Win a duel in the Oniar estate" adventure now completes before the "Win an arena spar" adventure, allowing the combat theme bonus to go towards the combat rankings duel.
+
+ - Room IDs are now listed in both MINES LIST and PROSPECT REPORTS
+
+ - You can now use expressions (ex. - *gloomily) with THINKS, though emoticons will not, similar to shouts.
+
+ - SCREAMing will now bypass wind drowning out speech, allowing you to scream over the wind to those in the same room.
+
+ - The INSIGHT LASTCOMMAND feature has been added. This will, in most but not all cases, show you the command that triggered the current colour weirdness. See INSIGHT for more details.
+
+Published by my decree on the 19th of Miraman, in the year 983 AF.
+
+=====POST changes 337 1755721620 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 20th of August, and the following changes have been implemented:
+
+ - The Troubador skill in Sagas has been renamed to the more commonly used spelling, Troubadour.
+
+ - Unbound dust elementals now require further stacks of pressure to afflict with fractures.
+
+ - A new offensive gear effect has been added to the majority of existing sets. This effect deals bonus damage of a much higher percentage, but brings with it a cooldown between procs.
+
+Published by my decree on the 5th of Ero, in the year 983 AF.
+
+=====POST changes 338 1756198800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 26th of August, and the following changes have been implemented:
+
+ - The difficulty for Imperial dredging tasks that can result in death has been slightly lowered.
+
+ - Gear target validation across the board has been improved. You'll see less (hopefully no!) cases of hitting things you obviously don't want to hit with AoE procs/thorns/etc now.
+
+ - Oniar duels will now award progress for the appropriate resolutions.
+
+Published by my decree on the 12th of Glacian, in the year 983 AF.
+
+=====POST changes 339 1756486860 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 29th of August, and the following changes have been implemented:
+
+ - Earning the honours line for slaying all the Ur'Vampires (and Kemnast) or all the Cetan no longer removes their individual honours lines.
+
+ - A problematic bug with the Dragon Quest finale has been fixed. If you recently completed this, but did not receive the honours line and cannot access your lair, please file an ISSUE ME.
+
+Published by my decree on the 17th of Daedalan, in the year 984 AF.
+
+=====POST changes 340 1756855500 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 2nd of September, and the following changes have been implemented:
+
+ - A new set of gear has been added! This set is themed around the Lupine Hunting Grounds.
+
+ - The mini bosses in the Lupine Hunting Grounds now have a much higher chance of dropping loot.
+
+ - The boss of the Lupine Hunting Grounds can now be challenged even if you have previously obtained the honours line. This still requires that you triumph over all the Altar trials in order to do so.
+
+ - You can now TOUCH the statue of the White Wolf at the entrance of the Lupine Hunting Grounds to view which Altars you have triumphed over.
+
+ - The boss of the Lupine Hunting Grounds now drops a rare trinket.
+
+ - The various denizens summoned by the altars in the Lupine Hunting Grounds have had their experience values adjusted upwards.
+
+ - Several loot tables have had their odds adjusted and normalized. In practice, this should mean there is a more even chance to get gear from every slot in a specific set.
+
+Published by my decree on the 19th of Ero, in the year 984 AF.
+
+=====POST changes 341 1756973760 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 4th of September, and the following changes have been implemented:
+
+ - People can't be pulled into Oniar while incorporeal anymore. Should resolve the spiritwalk bugs where you could be pulled into Oniar then someone could kill your corpse outside and make you lose, as mildly entertaining as that is...
+
+Published by my decree on the 2nd of Lupar, in the year 984 AF.
+
+=====POST changes 342 1757089920 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 5th of September, and the following changes have been implemented:
+
+ - The 'Limb Damage' colour config no longer changes whenever you send a tell. We've reset this to its default, and you will need to reconfigure it if you prefer a different colour.
+
+Published by my decree on the 9th of Phaestian, in the year 984 AF.
+
+=====POST changes 343 1757408400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 9th of September, and the following changes have been implemented:
+
+ - Horald will no longer trigger effects based on attacking him if the attacker is not present in the room. This will affect the throwing mechanic and other effects most likely.
+
+Published by my decree on the 23rd of Mayan, in the year 984 AF.
+
+=====POST changes 344 1758013200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 16th of September, and the following changes have been implemented:
+
+ - The BRUSH emote has been reworked when targetted to no longer be so... forward.
+
+Published by my decree on the 16th of Valnuary, in the year 985 AF.
+
+=====POST changes 345 1759827600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 7th of October, and the following changes have been implemented:
+
+ - Housing servants can no longer attack or damage players. These were never intended to have any combat effects, and while their individual damage was minor, it could scale to impactful levels with enough servants.
+
+Published by my decree on the 18th of Aeguary, in the year 987 AF.
+
+=====POST changes 346 1760432400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 14th of October, and the following changes have been implemented:
+
+ - Cities are no longer able to transfer credits to retired players.
+
+Published by my decree on the 11th of Chronos, in the year 987 AF.
+
+=====POST changes 347 1760452260 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 14th of October, and the following changes have been implemented:
+
+ - The Oniar Arena is now mapped.
+
+ - When a mob drops gear the gear ID is now shown in the message.
+
+ - GEAR LIST now has a column for the months left on the piece of gear.
+
+ - There is now a message sent to the wearer when an equipped piece of gear decays (both if offline or online).
+
+ - GEAR LIST now accepts the DECAY <time> filter. I.e. GEAR LIST HEAD DECAY 8 would show all head gear you possess with eight months or less remaining before it decays.
+
+Published by my decree on the 17th of Chronos, in the year 987 AF.
+
+=====POST changes 348 1761037200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 21st of October, and the following changes have been implemented:
+
+ - City Guides are no longer credited minutes towards renown while on ships, writing in a book, or while on the following planes: Chaos, Inferno, Nirvana, or Shadow.
+
+ - City Guides can now use CITY GUIDE STATUS to see how many minutes they are currently credited towards renown and whether they are currently accumulating minutes towards renown.
+
+ - All citizens can now view CITY FONT STATUS for their respective city.
+
+ - Several celerity bonuses have been added to AUDIT.
+
+Published by my decree on the 2nd of Scarlatan, in the year 988 AF.
+
+=====POST changes 349 1762851600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 11th of November, and the following changes have been implemented:
+
+ - Using NSEARCH (or SEARCHNEWS) with mxp configured on will now show clickable links to any articles found.
+
+Published by my decree on the 5th of Sarapin, in the year 990 AF.
+
+=====POST changes 350 1763163780 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 14th of November, and the following changes have been implemented:
+
+ - There is now an archived status for classleads - these are reports that have been approved/rejected in the past.
+
+ - Future reports that are archived will include the submission status at the time of finalisation.
+
+Published by my decree on the 17th of Miraman, in the year 990 AF.
+
+=====POST changes 351 1765750500 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 14th of December, and the following changes have been implemented:
+
+ - Upon completion of a city bounty, the victim will now also be told the reason for the bounty.
+
+ - AB GROVES FORMICARY has been updated to provide more details about formicary empowerment.
+
+ - You can no longer phase in the arena.
+
+Published by my decree on the 10th of Phaestian, in the year 992 AF.
+
+=====POST changes 352 1765875600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 16th of December, and the following changes have been implemented:
+
+ - Formicaries that are raised in temporary groves established through portability will now decay according to the area and environment they are raised in, while formicaries established in groves will continue to be non-decay.
+
+Published by my decree on the 19th of Chronos, in the year 992 AF.
+
+=====POST changes 353 1766516460 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 23rd of December, and the following changes have been implemented:
+
+ - Formicaries will now only have an upkeep cost if they are empowered.
+
+Published by my decree on the 22nd of Scarlatan, in the year 993 AF.
+

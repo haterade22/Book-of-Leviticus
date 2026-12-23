@@ -1,0 +1,38 @@
+9.5 Artificing
+
+       PREV |                                                   | NEXT
+        9.4 | APOSTASY                               Bladedance | 9.6
+
+Though a Magi may be best known as a paragon of sorcery, calling down lightning to smite their foes and altering the battlefield with but a motion of the hand, few give consideration to the endless hours of toil which underpin such prowess. Perhaps more than any other skill, Artificing embodies this fact.
+
+Within the Workshops of Artifice do the Magi strive, creating great foci through which to channel their arcane might. The Artificer shall labour long over their Elemental Staff, and it shall be both basis and pinnacle of their achievement.
+
+Yet for all this, perhaps the most dangerous magic the Magi practice lies within the heart of the Artificer's art, for it is neither staff nor crystal which they turn their hand to crafting in the solitude of higher study, but a thing far less tangible: the treaties with the Elemental Planes themselves. These ritual compacts will permit the summoning of forces beyond the lesser elementals
+of Magi's past, and herald in a new age of arcane exploration.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Workshop            Where it all begins.
+Unweave             A way to unweave Talisman Pieces and gain gold.
+
+Foci Creation
+Staff               The greatest of Elemental foci.
+Scintilla           A crystal to channel fire.
+Horripilation       A crystal to channel frost.
+Lightning           A crystal to focus electricity.
+Glacial             There is cold, then there is Cold.
+Shock               Your foci will be positively electrifying.
+Immolation          They will char under your power.
+Rapidity            From force to finesse.
+
+Elemental Treaties
+Treaties            Thus is agreement made.
+Elementals          From word to will.
+Waterweird          A minor servant of Sllshya.
+Djinn               A subordinate agent of Whiirh.
+Sandling            A diminutive denizen of Garash.
+Efreeti             A lesser flame of Kkractle.
+Stoneback           A hulking guardian of Earth.
+Breath              A subtle superior of air.
+Mistfiend           A dread minion of Sllshya.
+Ashbeast            A harbinger of Fire.

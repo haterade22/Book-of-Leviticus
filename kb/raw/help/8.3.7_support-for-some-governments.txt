@@ -1,0 +1,23 @@
+8.3.7 Support (for some governments)
+
+       PREV | House Challenges - How                            | NEXT
+      8.3.6 | Successors Move Up                     Successors | 8.3.8
+
+
+Support may be shown by one leader for another by using the SUPPORT command.
+
+
+For Cities
+----------
+SUPPORT <whoever>
+
+This indicates support from a member of the city ruling council for one council
+member as the city leader.
+
+
+For Houses
+----------
+SUPPORT <whoever> FOR ASCENDANT
+
+This indicates support from a House Leader to a House Leader to be named
+Ascendant (in the government forms Triumvirate and Oligarchy).

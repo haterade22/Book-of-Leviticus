@@ -1,0 +1,132 @@
+# Captured live 2026-12-15 06:02 (local time): GEAR PROBE 5511, 11866, 9916, 126, 5057, 2776. Prompt rows are left out; nothing else is changed.
+
+A fallen adventurer's keepsake:
+--------------------------------------------------------------------------------
+A rough-carved token of ash wood, no larger than a thumb, forms the core of this abandoned keepsake, wear and 
+decrepitude evincing abandonment and neglect. One side bears the faded impression of an ancient sigil, its groove worn 
+shallow beneath layers of grime and criss-crossing scratches, while the reverse is scorched and burned black. Frayed 
+tassels of ochre thread trail from a pair of brass rings affixed to the top, the strands stiff with dust yet still 
+allowing the piece to be worn about the neck. Cracked glass inhabits the front face, the faded canvas of a frozen image 
+now consigned to forgotten obscurity leaving neither hint nor memory of the adventurer who once carried it.
+
+Status:                  equipped
+Slot:                    trinket
+Rarity:                  common
+Decay time:              4/35 months
+Restorations made:       0/3
+Transformations made:    0/1
+Effects:
+--------------------------------------------------------------------------------
+Your attacks will deal an additional 4% damage as poison.
+--------------------------------------------------------------------------------
+
+[Mark as junk]
+A fallen adventurer's keepsake:
+--------------------------------------------------------------------------------
+A rough-carved token of ash wood, no larger than a thumb, forms the core of this abandoned keepsake, wear and 
+decrepitude evincing abandonment and neglect. One side bears the faded impression of an ancient sigil, its groove worn 
+shallow beneath layers of grime and criss-crossing scratches, while the reverse is scorched and burned black. Frayed 
+tassels of ochre thread trail from a pair of brass rings affixed to the top, the strands stiff with dust yet still 
+allowing the piece to be worn about the neck. Cracked glass inhabits the front face, the faded canvas of a frozen image 
+now consigned to forgotten obscurity leaving neither hint nor memory of the adventurer who once carried it.
+
+Status:                  unequipped
+Slot:                    trinket
+Rarity:                  common
+Decay time:              36/41 months
+Restorations made:       0/3
+Transformations made:    0/1
+Effects:
+--------------------------------------------------------------------------------
+Your attacks will deal an additional 3% damage as physical cutting.
+--------------------------------------------------------------------------------
+
+[Equip] [Mark as junk]
+Moghedan boots of the subterranean traveller:
+--------------------------------------------------------------------------------
+Heavy iron riveted to studded leather forms these boots, their promise a tread heavy and implacable upon the march of 
+war. Silver caps wink atop the rounded toes of the footwear in a daub of argent against otherwise worn metal, mirrored 
+in their chased splendour by the broad buckles which secure the armour in place at the knee. A fine patina of stone dust
+clings tenaciously about the brutal curve of the sole, the open hand sigil of Moghedu nearly obscured by the detritus of
+those very same tunnels.
+
+Set:                     Keeper's Elite Arms (moghedu)
+Status:                  unequipped
+Slot:                    feet
+Rarity:                  common
+Decay time:              2/66 months
+Restorations made:       0/3
+Transformations made:    0/1
+Effects:
+--------------------------------------------------------------------------------
+While you have any amount of stored battlerage, increases your celerity by 2.
+This effect requires you to be within an underground environment.
+--------------------------------------------------------------------------------
+
+[Equip] [Mark as junk]
+Fallen adventurer's boots of the blighted traveller:
+--------------------------------------------------------------------------------
+Crafted from heavy leather and reinforced with steel toecaps, these boots evince the weight of countless leagues and 
+adventures innumerable. Once firm and proud in their make, they now sag with wear and decrepitude, loose stitching and 
+frayed seams hanging like withered vines. Grim cakes the heel and toe, clinging stubbornly to the pitted metal in 
+haphazard patches. Old buckles rattle in rusted sockets along the ankles, some functional, others entirely broken and 
+bent. Though somehow still serviceable, much of the soles are worn near through, ravaged by the vagaries of time, 
+travel, and terrain.
+
+Set:                     Fallen Adventurer's Gear (adventurer)
+Status:                  unequipped
+Slot:                    feet
+Rarity:                  common
+Decay time:              15/38 months
+Restorations made:       0/3
+Transformations made:    0/1
+Effects:
+--------------------------------------------------------------------------------
+While you have any amount of stored battlerage, increases your celerity by 1.
+This effect requires you to be in the blighted environment.
+--------------------------------------------------------------------------------
+
+[Equip] [Mark as junk]
+Fallen adventurer's gauntlets of the Gardens:
+--------------------------------------------------------------------------------
+Battered steel and worn leather form the basis of these battle-worn gloves, any pride in their forging or craftsmanship 
+long since consigned to memory in favour of neglect, abandonment, and ruin. Dents and scratches cover each finger plate,
+the scars of old skirmishes engraved in flaked metal and fractured seams. What may once have been a fine layer of polish
+now lies concealed beneath a film of grime and corrosion, dulled to a matt sheen by years of disuse and time's 
+relentless march. Frayed bindings sag around the wrists, while along the knuckles, remnants of blue paint cling in 
+blotch-like specks which peel away like brittle scabs, revealing rusted metal beneath.
+
+Set:                     Fallen Adventurer's Gear (adventurer)
+Status:                  unequipped
+Slot:                    hands
+Rarity:                  common
+Decay time:              44/47 months
+Restorations made:       0/3
+Transformations made:    0/1
+Effects:
+--------------------------------------------------------------------------------
+Your attacks will deal an additional 7% damage as damage based on the triggering attack against those of the buckawn 
+race.
+--------------------------------------------------------------------------------
+
+[Equip] [Mark as junk]
+Tree-blessed gloves of revival:
+--------------------------------------------------------------------------------
+Strips of indigo suede layer atop each other, forming lightweight gloves through clever stitching and a few puffy, well-
+placed seams. The cuffs twinkle slightly from the gold and silver threads embroidering two overlapping trees all along 
+the softest edges of the wrist openings. The faintest scent of orange-blossom water lingers on the supple material, 
+wafting pleasantly from the gloves without ever losing its subtle fragrance.
+
+Set:                     vestments of the Life Cabal (istarion)
+Status:                  unequipped
+Slot:                    hands
+Rarity:                  common
+Decay time:              39/56 months
+Restorations made:       0/3
+Transformations made:    0/1
+Effects:
+--------------------------------------------------------------------------------
+Denizens you slay will respawn 8% faster.
+--------------------------------------------------------------------------------
+
+[Equip] [Mark as junk]

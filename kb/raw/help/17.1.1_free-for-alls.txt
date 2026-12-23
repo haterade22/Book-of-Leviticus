@@ -1,0 +1,13 @@
+17.1.1 FREE FOR ALLS
+
+       PREV | ARENAS - THROUGHOUT THE                           | NEXT
+       17.1 | LANDS                                  FREEZE TAG | 17.1.2
+
+Free for alls are a combat-oriented event that takes place in the Arena. The
+rules are simple: Once the event begins, use any means necessary to destroy
+everyone else in the Arena. The last adventurer alive, wins.
+
+Like all Arena events, ES, or EVENTSTATUS will show you the status of the
+event.
+
+Read HELP ARENA for more information on the Arena and related commands.

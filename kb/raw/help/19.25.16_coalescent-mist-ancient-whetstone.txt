@@ -1,0 +1,21 @@
+19.25.16 Coalescent mist & Ancient Whetstone
+
+       PREV |                                                   | NEXT
+   19.25.15 | Sparkling Snow                    Portrait Locket | 19.25.17
+
+(See also: HELP MNEMOSYNE, HELP MEMSHOP)
+
+A coalescent mist is a consumable item that can be applied to many resetting items to give them a special, Mneomsyne-themed description!
+ 
+The item must be resetting to you, loyal to you, and in your inventory.
+ 
+Currently viable items are: pendants, earrings, rings, bracelets, boots, cloaks, robes, armour (not morphing), wings, shields, belts, talismans, amulets, goggles, gauntlets, staves, diadems, and capes. If you have a resetting item that can be interacted with by any of these terms, then the mist will alter its description!
+ 
+PROBE <mistID> <PENDANT/EARRING/RING/BRACELETS/BOOTS/CLOAK/ROBES/ARMOUR/WINGS/SHIELD/BELT/TALISMAN/AMULET/GOGGLES/GAUNTLET/STAFF/DIADEM/CAPE> to see what they will turn into!
+PUSH <mistID> <itemID> to change the description (this will consume the mist)
+
+Additionally, an ancient whetstone is available as a reward in the MEMSHOP (HELP MEMSHOP). This item operates like the mist, but for weapons! Please DO NOT use this on morphing weapons!
+
+Currently viable items are: blackjacks, splinters, scythes, phylacteries, rapiers, daggers, knuckles, maces, mirrors, tridents, spears, handaxes, knives, dirks, lashes, fangs, battleaxes, scimitars, morningstars, flails, swords, warhammers, and longswords. If you have a resetting item that can be interacted with by any of these terms, then the whetstone will alter its description!
+
+PROBE <whetstoneID> <BLACKJACK/SPLINTER/SCYTHE/PHYLACTERY/RAPIER/DAGGER/KNUCKLES/MACE/MIRROR/TRIDENT/SPEAR/HANDAXE/KNIFE/DIRK/LASH/FANGS/BATTLEAXE/SCIMITAR/MORNINGSTAR/FLAIL/SWORD/WARHAMMER/LONGSWORD> to see what they will turn into!

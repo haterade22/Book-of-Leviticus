@@ -1,0 +1,8 @@
+8.16 HOUSE PROBATION
+
+       PREV | HOUSEFAVOUR and                                   | NEXT
+       8.15 | HOUSEDISFAVOUR                         HOUSE LOGS | 8.17
+
+House probation is a tool used by the leadership of a House to punish members
+without having to eject them from the House. If a House member is on House
+probation, he will not have access to housetells or the House newsboard.

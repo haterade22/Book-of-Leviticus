@@ -1,0 +1,127 @@
+DPSTEST, read in the live game on 2026-12-23 13:59 (Central) by our client. Two answers, verbatim; both stop at the game's own page break (58% and 91% shown).
+
+> dpstest list
+Name                 Commands                                               
+-------------------------------------------------------------------------------
+AlchIron             educe iron #
+ApoDecay             decay #
+ApoDeadeyes          deadeyes # bleed bleed
+BardJab              blade jab # torso
+BMSword              drawslash # sternum
+BMBurst              burst #
+DWReap               shadow reap #
+DWCull               shadow cull #
+DruidMaul            maul #
+DWBFlail             doublewhirl #
+DWBStar              doublewhirl #
+DWCScim              dsl #
+DWCAxe               dsl #
+2HHammerSpeed        battlefury focus speed/slaughter #
+2HBastardSpeed       battlefury focus speed/slaughter #
+SNBLong              combination # slice smash
+SNBBroad             combination # slice smash
+JesterBop            bop #
+MagiStaff            staffcast dissolution at #
+MagiFire             cast firelash at #
+MagiFist             punch #
+MagiStorm            cast stormhammer at #
+MonkTekura           tcombo # sdk ucp ucp
+MonkCrush            mind crush #
+MonkShikudo          shikudokill #
+OccieWarp            warp #
+PariahWrack          blood wrack #
+PariahTrace          trace skein #/trace sun #/trace serpent #
+PriestSmite          smite #
+PsionWeaveT          weave overhand #/weave overhand #/weave overhand #/weav
+PsionShatter         psi shatter #
+SentThrust           thrust #
+SentMaul             maul #
+SerpentLash          garrote #
+SerpentWhip          garrote #
+SerpentCamus         secrete camus/venombite #
+ShamanJinx           curse # bleed/jinx bleed bleed #
+ShamanSwift          smartbleed #/smartbleed #/smartbleed #/smartbleed #/sma
+ShamanArius          invoke roar #
+SylvanSynch          synchronise windwhip static #
+SylvanThorn          thornrend #
+SylvanStorm          cast stormhammer at #
+FireFlamewhip        ignite flamewhip #
+WaterBladeDrench     flux # blade drench
+AirBuffet            manifest buffet #
+EarthPulverise       terran pulverise #
+DragonGut            gut #
+DragonIncant         incantation #
+DragonDirk           jab #
+PsionWeave           weave overhand #
+SNBTower             combination # slice smash
+SNBBTower            combination # slice smash
+SentinelAxe          throw axe at #
+AlchWrack            wrack # sanguine
+ApoTaint             taint #
+ApoSear              demon sear #
+UnnamScream          unnamable scream #
+DevoPurity           perform purity #
+[Type MORE if you wish to continue reading. (58% shown)]
+
+> dpstest results primary
+Test            12B   16B   19B  
+-------------------------------------------------------------------------------
+2HBastardSpeed  273   343   384
+   (art)        360   422   455
+AirBuffet             284   325
+   (art)              390   427
+AlchWrack       235   291   323
+   (art)        334   388   412
+ApoDeadeyes     240   297   330
+   (art)        341   396   420
+BMSword         217   272   305
+   (art)        336   395   425
+BardJab         248   312   349
+   (art)        341   401   432
+DWBStar         226   284   318
+   (art)        315   370   398
+DWCScim         226   283   318
+   (art)        304   357   385
+DWReap          218   273   306
+   (art)        313   367   395
+DragonIncant          261   303
+   (art)              412   457
+DruidBiteSnap   261   328   367
+   (art)        313   367   395
+EarthAvalanche        286   327
+   (art)              392   429
+FireFlamewhip         270   300
+   (art)              389   413
+InfernalQuash   213   264   293
+   (art)        340   395   419
+JesterBop       243   305   341
+   (art)        331   388   418
+MagiStaff       224   278   309
+   (art)        359   416   442
+MonkCrush       236   292   324
+   (art)        369   428   454
+OccieHound      254   319   357
+   (art)        337   395   426
+PaladinConfront 213   264   293
+   (art)        336   390   413
+PariahWrack     242   299   332
+   (art)        343   398   423
+PriestSmite     243   305   341
+   (art)        329   386   416
+PsionWeaveT     247   305   339
+   (art)        346   403   433
+RunieBisect     268   334   373
+   (art)        351   410   437
+SNBLong         233   292   328
+   (art)        293   344   371
+SentStrike      244   306   342
+   (art)        328   386   416
+SerpentLash     223   301   385
+   (art)        319   410   460
+ShamanSwift     218   270   300
+   (art)        361   419   445
+SylvanSynch     208   257   286
+   (art)        340   393   418
+UnnamScream     224   278   308
+   (art)        353   410   436
+[Type MORE if you wish to continue reading. (91% shown)]

@@ -1,0 +1,16 @@
+# classlead show 471  (2026-12-17T05:39:36Z)
+Report #471
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Hypnosis       Ability     : Hypochondria
+-------------------------------------------------------------------------------
+Problem:
+Hypochondria is an immensely powerful affliction in the serpent kit. It is also entirely unnecessary. As it stands, hypochondria passively pushes multiple offensive forks: the ginsengs build a smart affing stack into scytherus ekanelia and the impatience allows for a rapid lock seal. Darkshade benefits greatly from being buried by the passive ginsengs as well. The aff itself necessitates a high priority, but even with that there is a 50/50 chance you miss the cure due to fratricide padding it. If ekanelias have already started hitting you're also likely even deeper on the lobelia stack. It's wildly overperforming for a single affliction in this kit.
+-------------------------------------------------------------------------------
+Solution #1:
+Remove hypochondria entirely from hypnosis.
+Solution #2:
+Increase the time between affliction ticks by a large amount of time
+Solution #3:
+Move hypchondria to a much less burdened cure like ash along with solution 2
+-------------------------------------------------------------------------------

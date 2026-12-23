@@ -1,0 +1,9 @@
+# artefact power show primordial_fury  (2026-11-24T23:22:56Z)
+The primordial_fury artefact power:
+--------------------------------------------------------------------------------
+Levels:                  None
+Owner only:              No
+Must be worn:            No
+Owned:                   a gaze of the Cacharann (637029)
+Price:                   400
+--------------------------------------------------------------------------------

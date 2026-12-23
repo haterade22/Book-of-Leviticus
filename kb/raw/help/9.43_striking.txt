@@ -1,0 +1,41 @@
+9.43 Striking
+
+       PREV |                                                   | NEXT
+       9.42 | Spirituality                          Sublimation | 9.44
+
+With trained knowledge of the anatomies of many of the sentient races that walk
+Sapience comes the ability to exploit their physical vulnerabilities. Precise,
+unarmed strikes to pressure points and sensitive locations allow a master of
+Striking to leave a foe collapsed upon the ground, unable to breathe, or rigid
+with paralysis. Wielding the closed fist, spear hand, and open palm, a
+Blademaster may strike in tandem with many sword attacks(*).
+
+* All strikes that the Blademaster wishes to perform balance free must be inputted INLINE with the sword attack. Note that this means that you can include most Striking abilities in-line with TwoArts attacks.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Constitution        Maintaining your intestinal equilibrium.
+Sternum             A painful blow to the breastbone.
+Shoulder            Induce a state of weariness in your target.
+Hands               Send a numbing pain into your foe's hands.
+Fitness             Control your breathing.
+Ears                Turn your opponent into a clumsy fool.
+Nose                A disfiguring strike to turn even the most loyal.
+Knees               Send your target sprawling to the ground.
+Alleviate           Cure yourself of pesky afflictions.
+Neck                Cause your opponent's limbs to lock up.
+Kidney              Impede your foe's ability to process elixirs.
+Eyes                Force your enemy to witness madness.
+Airfist             Channel Shindo into a blustering gale.
+Hamstring           Cripple your target's movement.
+Temple              Send your foe into a stupor.
+Chin                Envelop your opponent in a restful sleep.
+Icefist             Channel Shindo into an icy strike.
+Flamefist           Channel Shindo into a fiery strike.
+Voidfist            Channel Shindo into a powerful vortex.
+Groin               Instill a sense of heroism into your target.
+Chest               Afflict your enemy with constant affliction.
+Throat              Remove your foe's ability to breathe.
+Stomach             Imbue a loss of desire to eat.
+Underarm            Force them to secrete a slick sweat.
+Deathstrike         Unleash the fury of your martial prowess.

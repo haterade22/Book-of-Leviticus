@@ -1,0 +1,16 @@
+# classlead show 413  (2026-12-17T05:38:57Z)
+Report #413
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : InkMilling     Ability     : Milling
+-------------------------------------------------------------------------------
+Problem:
+in recent times the skills that use riftable components have been altered to draw those components directly from the rift. Milling in Inkmilling sits in an awkward place with one foot in the old and new. You are able to mill artist pigments without removing the components from your rift, but milling inks still requires the removing of components and making sure you place the exact needed amount into the mill or your attempts will be for naught! Not only is it cumbersome, but with the potential to lose ink/components if your fatfinger the many syntaxes/or are a crappy coder.
+-------------------------------------------------------------------------------
+Solution #1:
+Bring milling inks in line with milling pigments as they are within same ability. Remove the penalty of potentially losing inks in the milling process.
+Solution #2:
+Bring milling inks in line with milling pigments as they are within same ability. Make it a channeled action that requires concentration, if concentration is broken you 'miscount' the components and lose the ink to keep the potential for failure in line with current potential for failure.
+Solution #3:
+Bring milling inks in line with milling pigments as they are within same ability. Have an infintesimially small chance for milling to fail to keep the potential for failure in line with current potential for failure.
+-------------------------------------------------------------------------------

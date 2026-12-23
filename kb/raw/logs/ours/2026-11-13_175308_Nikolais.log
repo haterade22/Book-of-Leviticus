@@ -1,0 +1,47 @@
+# LEVI fight log | version 4.7.496 | started 2026-11-13 17:53:08 | opponent Nikolais | our class Serpent | attacked by Psion | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+17:53:08.195 | Golden chains of light coalesce in the hands of Nikolais, and he casts them out to bind you to him.
+17:53:08.196 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:53:08.254 -aff paralysis
+17:53:08.254 > endure stop
+17:53:08.257 > curing prioaff asthma
+17:53:08.257 | [Curing]: RIFTEAT MAGNESIUM
+17:53:08.258 | You eat a magnesium chip.
+17:53:08.258 | Your muscles unlock; you are no longer paralysed.
+17:53:08.258 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:53:08.305 | Now prioritising the asthma affliction.
+17:53:08.306 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:53:08.306 +def endure
+17:53:08.306 > curing priority defence endure reset
+17:53:08.306 | You begin focusing on driving off attempts to paralyse you.
+17:53:08.309 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:53:08.309 | Now prioritising the damagedhead affliction.
+17:53:08.311 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:53:08.361 -def endure
+17:53:08.362 | You cease focusing on driving off attempts to paralyse you.
+17:53:08.363 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:53:08.363 | Now prioritising the asthma affliction.
+17:53:08.364 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:53:08.442 | You have set the 'endure' defence to the 0 priority.
+17:53:08.443 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:53:08.537 -aff asthma
+17:53:08.543 | [Curing]: TOUCH TREE
+17:53:08.543 | You touch the tree of life tattoo.
+17:53:08.543 | Your bronchial tubes open up and your asthma is cured.
+17:53:08.543 | [Curing]: No longer prioritising the asthma affliction.
+17:53:08.544 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:53:09.882 | You may eat another plant or mineral.
+17:53:09.884 P H: Full, M: Full, E: Full, W: High cexkdb-
+17:53:13.452 | Health lost: 35 (raw).
+17:53:13.453 | You bleed 35 health.
+17:53:13.453 P H: Full, M: High, E: Full, W: High cexkdb-
+17:53:16.583 | You hear the slamming of doors and clicking of locks as the Delos Bank begins refilling their vaults.
+17:53:16.585 P H: Full, M: Full, E: Full, W: Full cexkdb-
+17:53:22.105 | A small gremlin clutching a letter skids to a halt, peers about and with a discordant screech of exasperation hastily scampers away.
+17:53:22.107 P H: Full, M: High, E: Full, W: High cexkdb-
+17:53:22.388 | You may utilise the tree tattoo again.
+17:53:22.390 P H: Full, M: High, E: Full, W: High cexkdb-
+17:53:29.392 -aff lightbind
+17:53:29.396 | The golden chains of light that bind you dissipate.
+17:53:29.398 P H: Full, M: High, E: Full, W: High cexkdb-
+# stopped: nothing naming Nikolais for 60 s | 44 rows | 60.0 s

@@ -1,0 +1,868 @@
+Source: the maintainer's own client (Leviticus, Runewarden, v4.7.691), 2026-12-15, Mnemosyne tower, ripple 52 (affixes Tenderised Flesh, Torrential, Famine; robed dwarves), three deaths at 11:56:25, 11:58:59 and 12:09:43. The game lines of the raw wade record 2026-12-15_105006_Runewarden (mnemosyne/020), each with its clock time. Verbatim, cut to the named times. The record lacks one line at the first death; the death file 2026-12-15_115859 (it holds the ripple from GO to the second death) has it: "11:56:25.826 You have slain yourself."
+
+== The affix (11:56:02.144) ==
+11:56:02.144 Tenderised Flesh:        You suffer permanent tenderskin and permanent sensitivity.
+
+== The fight, 11:56:09.1 to 11:56:26.8 ==
+11:56:09.143 [System]: Queued free commands cleared.
+11:56:09.143 [System]: Added LVMOVE to your free queue.
+11:56:09.143 [System]: Running queued free command: LVMOVE
+11:56:09.143 You are not fallen or kneeling.
+11:56:09.143 Before a stone keep. (indoors)
+11:56:09.143 Swathed in flowing robes, a stout dwarf stands nearby.
+11:56:09.144 You see a single exit leading south.
+11:56:09.144 Newfound life and vitality overwhelms your senses.
+11:56:09.196 Your target is now: 569796 (a denizen)
+11:56:09.283 [System]: All queued commands cleared.
+11:56:09.283 [System]: Added STAND to your freestand queue.
+11:56:09.284 [System]: Running queued freestand command: STAND
+11:56:09.284 You are not fallen or kneeling.
+11:56:09.290 You whistle to your falcon, commanding it to assail a robed dwarf.
+11:56:09.291 A razor-beaked falcon dives at a robed dwarf, raking his face with its talons.
+11:56:09.296 Damage dealt: 4578 (physical cutting).
+11:56:09.296 Your vicious attack cleaves to a nearby enemy.
+11:56:09.297 Your gear enhances your strike with additional poison damage.
+11:56:09.301 Damage dealt: 80 (poison).
+11:56:09.313 You slice into a robed dwarf with Valafar, a crimson-tinged hellforged longsword.
+11:56:09.318 Damage dealt: 1432 (physical cutting).
+11:56:09.318 Your vicious attack cleaves to a nearby enemy.
+11:56:09.318 Your gear enhances your strike with additional poison damage.
+11:56:09.323 Damage dealt: 35 (poison).
+11:56:09.323 You brutally smash your shield into a robed dwarf.
+11:56:09.328 Damage dealt: 1055 (physical blunt).
+11:56:09.328 Your vicious attack cleaves to a nearby enemy.
+11:56:09.328 Your gear enhances your strike with additional poison damage.
+11:56:09.333 Damage dealt: 23 (poison).
+11:56:09.333 Balance used: 1.5s.
+11:56:09.333 [Rage]: +3.6. Total: 3.6
+11:56:10.035 Clapping her hands together, a robed dwarf sends a swirling tempest of flame to engulf you.
+11:56:10.036 Health lost: 849 (fire).
+11:56:10.036 Your ability to breathe the water dissipates.
+11:56:10.036 Hunger gnaws at your gut.
+11:56:10.040 [Curing]: APPLY MENDING TO BODY
+11:56:10.040 You take out some salve and quickly rub it on your body.
+11:56:10.040 The raging fire about your skin goes out.
+11:56:10.041 The pain of your burned skin meeting salve makes your head spin.
+11:56:10.041 Health lost: 920 (unblockable).
+11:56:10.087 [System]: All queued commands cleared.
+11:56:10.087 [System]: Added STAND to your freestand queue.
+11:56:10.174 You must regain balance first.
+11:56:10.174 combination 569796 slice smash was added to your balance queue.
+11:56:10.691 You have recovered balance on all limbs.
+11:56:10.691 [System]: Running queued balance command: STAND
+11:56:10.691 You are not fallen or kneeling.
+11:56:10.691 [System]: Running queued balance command: COMBINATION 569796 SLICE SMASH
+11:56:10.691 You slice into a robed dwarf with Valafar, a crimson-tinged hellforged longsword.
+11:56:10.697 Damage dealt: 1503 (physical cutting).
+11:56:10.697 Your vicious attack cleaves to a nearby enemy.
+11:56:10.697 Your gear enhances your strike with additional poison damage.
+11:56:10.697 You have scored a WORLD-SHATTERING CRITICAL hit!!!
+11:56:10.697 Damage dealt: 1152 (poison).
+11:56:10.698 You brutally smash your shield into a robed dwarf.
+11:56:10.703 Damage dealt: 1055 (physical blunt).
+11:56:10.703 Your vicious attack cleaves to a nearby enemy.
+11:56:10.703 Your gear enhances your strike with additional poison damage.
+11:56:10.703 You have scored an OBLITERATING CRITICAL hit!
+11:56:10.703 Damage dealt: 184 (poison).
+11:56:10.703 Balance used: 1.5s.
+11:56:10.703 [Rage]: +3.3. Total: 6.9
+11:56:10.751 [System]: All queued commands cleared.
+11:56:10.751 [System]: Added STAND to your freestand queue.
+11:56:10.834 You must regain balance first.
+11:56:10.834 combination 569796 slice smash was added to your balance queue.
+11:56:10.988 You may apply another salve to yourself.
+11:56:11.083 [System]: All queued commands cleared.
+11:56:11.083 [System]: Added STAND to your freestand queue.
+11:56:11.177 You must regain balance first.
+11:56:11.177 combination 569796 slice smash was added to your balance queue.
+11:56:11.670 Clapping her hands together, a robed dwarf sends a swirling tempest of flame to engulf you.
+11:56:11.670 Health lost: 946 (fire).
+11:56:11.670 Your ability to breathe the water dissipates.
+11:56:11.717 [System]: All queued commands cleared.
+11:56:11.717 [System]: Added STAND to your freestand queue.
+11:56:11.799 You must regain balance first.
+11:56:11.799 combination 569796 slice smash was added to your balance queue.
+11:56:11.890 [Curing]: APPLY MENDING TO BODY
+11:56:11.890 You take out some salve and quickly rub it on your body.
+11:56:11.891 The raging fire about your skin goes out.
+11:56:11.891 The pain of your burned skin meeting salve makes your head spin.
+11:56:11.892 Health lost: 920 (unblockable).
+11:56:12.120 You have recovered balance on all limbs.
+11:56:12.120 [System]: Running queued balance command: STAND
+11:56:12.121 You are not fallen or kneeling.
+11:56:12.121 [System]: Running queued balance command: COMBINATION 569796 SLICE SMASH
+11:56:12.121 You slice into a robed dwarf with Valafar, a crimson-tinged hellforged longsword.
+11:56:12.128 Damage dealt: 1432 (physical cutting).
+11:56:12.128 Your vicious attack cleaves to a nearby enemy.
+11:56:12.128 Your gear enhances your strike with additional poison damage.
+11:56:12.134 Damage dealt: 36 (poison).
+11:56:12.134 You brutally smash your shield into a robed dwarf.
+11:56:12.135 You have scored an OBLITERATING CRITICAL hit!
+11:56:12.135 A robed dwarf's form begins to atrophy as your attack kindles ethereal mist to consign her to only memory.
+11:56:12.135 Damage dealt: 8446 (physical blunt).
+11:56:12.135 Your vicious attack cleaves to a nearby enemy.
+11:56:12.135 Your gear enhances your strike with additional poison damage.
+11:56:12.135 You have scored an OBLITERATING CRITICAL hit!
+11:56:12.135 Damage dealt: 184 (poison).
+11:56:12.136 Balance used: 1.5s.
+11:56:12.136 [Rage]: +3.3. Total: 10.2
+11:56:12.191 [System]: All queued commands cleared.
+11:56:12.192 [System]: Added STAND to your freestand queue.
+11:56:12.283 You must regain balance first.
+11:56:12.283 combination 569796 slice smash was added to your balance queue.
+11:56:12.365 Time wreaks ruin upon a robed dwarf, deteriorating before your eyes.
+11:56:12.370 Damage dealt: 1156 (psychic).
+11:56:12.370 Your gear enhances your strike with additional poison damage.
+11:56:12.370 You have scored a CRUSHING CRITICAL hit!
+11:56:12.371 Damage dealt: 196 (poison).
+11:56:12.732 You may apply another salve to yourself.
+11:56:12.777 [System]: All queued commands cleared.
+11:56:12.777 [System]: Added STAND to your freestand queue.
+11:56:12.860 You must regain balance first.
+11:56:12.860 combination 569796 slice smash was added to your balance queue.
+11:56:13.170 Clapping her hands together, a robed dwarf sends a swirling tempest of flame to engulf you.
+11:56:13.170 Health lost: 743 (fire).
+11:56:13.280 [Curing]: APPLY MENDING TO BODY
+11:56:13.280 You take out some salve and quickly rub it on your body.
+11:56:13.281 The raging fire about your skin goes out.
+11:56:13.281 The pain of your burned skin meeting salve makes your head spin.
+11:56:13.281 Health lost: 920 (unblockable).
+11:56:13.281 [Curing]: SIP HEALTH
+11:56:13.281 You take a drink from a stone vial.
+11:56:13.281 The elixir heals and soothes you.
+11:56:13.285 [System]: All queued commands cleared.
+11:56:13.285 [System]: Added STAND to your freestand queue.
+11:56:13.378 Time wreaks ruin upon a robed dwarf, deteriorating before your eyes.
+11:56:13.383 Damage dealt: 1213 (psychic).
+11:56:13.383 Your gear enhances your strike with additional poison damage.
+11:56:13.387 Damage dealt: 47 (poison).
+11:56:13.387 You must regain balance first.
+11:56:13.388 combination 569796 slice smash was added to your balance queue.
+11:56:13.681 You have recovered balance on all limbs.
+11:56:13.681 [System]: Running queued balance command: STAND
+11:56:13.681 You are not fallen or kneeling.
+11:56:13.681 [System]: Running queued balance command: COMBINATION 569796 SLICE SMASH
+11:56:13.681 You slice into a robed dwarf with Valafar, a crimson-tinged hellforged longsword.
+11:56:13.681 You have scored a CRUSHING CRITICAL hit!
+11:56:13.683 Damage dealt: 6014 (physical cutting).
+11:56:13.683 Your vicious attack cleaves to a nearby enemy.
+11:56:13.683 Your gear enhances your strike with additional poison damage.
+11:56:13.683 You have scored an OBLITERATING CRITICAL hit!
+11:56:13.683 Damage dealt: 288 (poison).
+11:56:13.683 You brutally smash your shield into a robed dwarf.
+11:56:13.688 Damage dealt: 1006 (physical blunt).
+11:56:13.688 Your vicious attack cleaves to a nearby enemy.
+11:56:13.688 Your gear enhances your strike with additional poison damage.
+11:56:13.688 You have scored a CRUSHING CRITICAL hit!
+11:56:13.688 Damage dealt: 92 (poison).
+11:56:13.688 Balance used: 1.5s.
+11:56:13.689 [Rage]: +3.2. Total: 13.4
+11:56:13.737 [System]: All queued commands cleared.
+11:56:13.737 [System]: Added STAND to your freestand queue.
+11:56:13.826 You must regain balance first.
+11:56:13.826 combination 569796 slice smash was added to your balance queue.
+11:56:14.134 You may apply another salve to yourself.
+11:56:14.194 [System]: All queued commands cleared.
+11:56:14.194 [System]: Added STAND to your freestand queue.
+11:56:14.277 You must regain balance first.
+11:56:14.277 combination 569796 slice smash was added to your balance queue.
+11:56:14.410 Time wreaks ruin upon a robed dwarf, deteriorating before your eyes.
+11:56:14.415 Damage dealt: 1156 (psychic).
+11:56:14.415 Your gear enhances your strike with additional poison damage.
+11:56:14.416 You have scored an OBLITERATING CRITICAL hit!
+11:56:14.416 Damage dealt: 392 (poison).
+11:56:14.672 A robed dwarf gives a piercing whistle and the wind roars in response, buffeting you mercilessly.
+11:56:14.672 Health lost: 4508 (unblockable).
+11:56:14.672 You lose purchase on a phantom ankheg.
+11:56:14.720 You take a long drag of malachite off your pipe.
+11:56:14.720 You have smoked the last traces of malachite in a long, elegant ebony pipe.
+11:56:14.809 [System]: All queued commands cleared.
+11:56:14.811 Alias "lvmove" will now execute: "stand/tumble s"
+11:56:14.814 [System]: Queued free commands cleared.
+11:56:14.814 [System]: Added LVMOVE to your free queue.
+11:56:14.900 [Curing]: RIFTEAT POTASH
+11:56:14.902 You eat a potash crystal.
+11:56:14.902 You feel your health and mana replenished.
+11:56:15.166 You have recovered balance on all limbs.
+11:56:15.167 [Curing]: OUTRIFT MALACHITE
+11:56:15.167 You remove 1 malachite, bringing the total in the rift to 9400.
+11:56:15.170 [Curing]: PUT MALACHITE IN 201492
+11:56:15.170 You fill your pipe with a pinch of ground malachite.
+11:56:15.172 [Curing]: STAND
+11:56:15.172 You stand up.
+11:56:15.175 [Curing]: VAULT 504271
+11:56:15.175 You easily vault onto the back of a phantom ankheg.
+11:56:15.175 The monstrous phantom arthropod clacks its mandibles and scuttles awkwardly to one side.
+11:56:15.178 [System]: Running queued free command: LVMOVE
+11:56:15.178 You are not fallen or kneeling.
+11:56:15.178 You roll from the back of a phantom ankheg, landing in a practiced crouch.
+11:56:15.178 You lose purchase on a phantom ankheg.
+11:56:15.178 You begin to tumble agilely to the south.
+11:56:15.178 Balance used: 6.2s.
+11:56:15.246 You tumble out of the room.
+11:56:15.247 Muddied path. (indoors)
+11:56:15.247 Swathed in flowing robes, a stout dwarf stands nearby.
+11:56:15.247 You see exits leading north and southwest.
+11:56:15.247 Your inelegant departure sends your pursuers reeling in confusion.
+11:56:15.251 Clapping her hands together, a robed dwarf sends a swirling tempest of flame to engulf you.
+11:56:15.251 Health lost: 772 (fire).
+11:56:15.251 Your ability to breathe the water dissipates.
+11:56:15.251 Hunger gnaws at your gut.
+11:56:15.255 [Curing]: APPLY MENDING TO BODY
+11:56:15.255 You take out some salve and quickly rub it on your body.
+11:56:15.255 The raging fire about your skin goes out.
+11:56:15.255 The pain of your burned skin meeting salve makes your head spin.
+11:56:15.255 Health lost: 920 (unblockable).
+11:56:15.308 Damage dealt: 1156 (psychic).
+11:56:15.309 Your gear enhances your strike with additional poison damage.
+11:56:15.313 Damage dealt: 47 (poison).
+11:56:15.387 Your target is now: 570069 (a denizen)
+11:56:16.135 You may apply another salve to yourself.
+11:56:16.238 Your lungs have recovered enough to smoke another mineral or plant.
+11:56:16.733 Clapping her hands together, a robed dwarf sends a swirling tempest of flame to engulf you.
+11:56:16.733 Health lost: 917 (fire).
+11:56:16.733 Your ability to breathe the water dissipates.
+11:56:16.844 [Curing]: APPLY MENDING TO BODY
+11:56:16.844 You take out some salve and quickly rub it on your body.
+11:56:16.844 The raging fire about your skin goes out.
+11:56:16.844 The pain of your burned skin meeting salve makes your head spin.
+11:56:16.845 Health lost: 920 (unblockable).
+11:56:17.640 You may drink another health or mana elixir.
+11:56:17.727 [Curing]: SIP HEALTH
+11:56:17.728 You take a drink from a stone vial.
+11:56:17.728 The elixir heals and soothes you.
+11:56:17.825 You may apply another salve to yourself.
+11:56:17.879 [System]: All queued commands cleared.
+11:56:17.879 [System]: Added STAND to your freestand queue.
+11:56:17.963 You must regain balance first.
+11:56:17.964 combination 570069 slice smash was added to your balance queue.
+11:56:18.230 A robed dwarf gives a piercing whistle and the wind roars in response, buffeting you mercilessly.
+11:56:18.231 Health lost: 3944 (unblockable).
+11:56:18.231 Your ability to breathe the water dissipates.
+11:56:18.283 You take a long drag of malachite off your pipe.
+11:56:18.367 [System]: All queued commands cleared.
+11:56:18.367 [System]: Added STAND to your freestand queue.
+11:56:18.370 You must regain balance first.
+11:56:18.370 combination 570069 slice smash was added to your balance queue.
+11:56:19.287 You may command your falcon to rake your foes once more.
+11:56:19.331 [System]: All queued commands cleared.
+11:56:19.331 [System]: Added STAND to your freestand queue.
+11:56:19.425 You must regain balance first.
+11:56:19.426 combination 570069 slice smash was added to your balance queue.
+11:56:19.768 Jagged stones erupt from the earth, filling the air with deadly shrapnel.
+11:56:19.768 Health lost: 738 (physical cutting).
+11:56:19.769 Your ability to breathe the water dissipates.
+11:56:19.769 Hunger gnaws at your gut.
+11:56:19.769 Health lost: 872 (physical blunt).
+11:56:19.769 Your left leg breaks with a loud crack.
+11:56:19.814 Your lungs have recovered enough to smoke another mineral or plant.
+11:56:19.897 [System]: All queued commands cleared.
+11:56:19.898 [System]: Added STAND to your freestand queue.
+11:56:19.901 You must regain balance first.
+11:56:19.901 falcon rake 570069 was added to your balance queue.
+11:56:19.904 You must regain balance first.
+11:56:19.904 combination 570069 slice smash was added to your balance queue.
+11:56:19.907 [Curing]: APPLY MENDING TO LEGS
+11:56:19.908 You take out some salve and quickly rub it on your legs.
+11:56:19.908 The bones in your left leg mend.
+11:56:19.908 The pain of your burned skin meeting salve makes your head spin.
+11:56:19.908 Health lost: 920 (unblockable).
+11:56:19.909 [Curing]: CLOT 127
+11:56:19.909 You clot your wounds 7 times.
+11:56:20.747 You may apply another salve to yourself.
+11:56:20.748 You may eat another bit of irid moss or potash.
+11:56:20.857 [Curing]: RIFTEAT POTASH
+11:56:20.857 You eat a potash crystal.
+11:56:20.857 You feel your health and mana replenished.
+11:56:20.939 [System]: All queued commands cleared.
+11:56:20.942 [System]: Queued freestand commands cleared.
+11:56:20.942 [System]: Added TOUCH SHIELD to your freestand queue.
+11:56:20.945 [System]: Prepended STAND to your eb queue.
+11:56:21.395 A robed dwarf gives a piercing whistle and the wind roars in response, buffeting you mercilessly.
+11:56:21.396 Health lost: 4759 (unblockable).
+11:56:21.404 You have recovered balance on all limbs.
+11:56:21.404 [Curing]: STAND
+11:56:21.404 You stand up.
+11:56:21.407 [Curing]: VAULT 504271
+11:56:21.408 You easily vault onto the back of a phantom ankheg.
+11:56:21.408 The monstrous phantom arthropod clacks its mandibles and scuttles awkwardly to one side.
+11:56:21.411 [System]: Running queued freestand command: STAND
+11:56:21.411 You are not fallen or kneeling.
+11:56:21.411 [System]: Running queued freestand command: TOUCH SHIELD
+11:56:21.411 You touch the tattoo and a nearly invisible magical shield forms around you.
+11:56:21.412 Equilibrium used: 3.21s.
+11:56:22.144 You may drink another health or mana elixir.
+11:56:22.194 [System]: All queued commands cleared.
+11:56:22.283 Alias "lvmove" will now execute: "stand/mountjump sw"
+11:56:22.287 [System]: Queued free commands cleared.
+11:56:22.287 [System]: Added LVMOVE to your free queue.
+11:56:22.290 [Curing]: SIP HEALTH
+11:56:22.291 You take a drink from a stone vial.
+11:56:22.291 The elixir heals and soothes you.
+11:56:22.862 A massive, translucent hammer rises out of a robed dwarf's tattoo and smashes your magical shield.
+11:56:24.366 A robed dwarf clenches her fist before you, wracking your flesh with frost.
+11:56:24.366 Health lost: 4054 (cold).
+11:56:24.366 Your ability to breathe the water dissipates.
+11:56:24.366 Hunger gnaws at your gut.
+11:56:24.454 [Curing]: APPLY CALORIC
+11:56:24.454 You take out some salve and quickly rub it on your skin.
+11:56:24.455 A feeling of comfortable warmth spreads over you.
+11:56:24.455 The pain of your burned skin meeting salve makes your head spin.
+11:56:24.455 Health lost: 920 (unblockable).
+11:56:24.660 You have recovered equilibrium.
+11:56:24.660 [System]: Running queued free command: LVMOVE
+11:56:24.661 You are not fallen or kneeling.
+11:56:24.661 You pull back the reins on your mount and jump off to the southwest.
+11:56:24.661 Before the Great Warrior. (indoors)
+11:56:24.661 Swathed in flowing robes, a stout dwarf stands nearby.
+11:56:24.661 You see exits leading northeast, southeast, and southwest.
+11:56:24.661 Balance used: 1.0s.
+11:56:24.716 Your target is now: 570044 (a denizen)
+11:56:24.797 Clapping her hands together, a robed dwarf sends a swirling tempest of flame to engulf you.
+11:56:24.798 Health lost: 912 (fire).
+11:56:24.798 Your ability to breathe the water dissipates.
+11:56:24.798 Hunger gnaws at your gut.
+11:56:24.875 [Curing]: TOUCH TREE
+11:56:24.876 You touch the tree of life tattoo.
+11:56:24.876 The raging fire about your skin goes out.
+11:56:25.212 [System]: All queued commands cleared.
+11:56:25.296 [System]: All queued commands cleared.
+11:56:25.299 Alias "lvmove" will now execute: "stand/tumble se"
+11:56:25.303 [System]: Queued free commands cleared.
+11:56:25.303 [System]: Added LVMOVE to your free queue.
+11:56:25.387 You may apply another salve to yourself.
+11:56:25.546 You have recovered balance on all limbs.
+11:56:25.546 [System]: Running queued free command: LVMOVE
+11:56:25.546 You are not fallen or kneeling.
+11:56:25.546 You roll from the back of a phantom ankheg, landing in a practiced crouch.
+11:56:25.547 You lose purchase on a phantom ankheg.
+11:56:25.547 You begin to tumble agilely to the southeast.
+11:56:25.547 Balance used: 6.3s.
+11:56:25.715 You tumble out of the room.
+11:56:25.715 Before a stone keep. (indoors)
+11:56:25.716 Swathed in flowing robes, a stout dwarf stands nearby.
+11:56:25.716 You see a single exit leading northwest.
+11:56:25.716 Your inelegant departure sends your pursuers reeling in confusion.
+11:56:25.720 Clapping her hands together, a robed dwarf sends a swirling tempest of flame to engulf you.
+11:56:25.720 Health lost: 802 (fire).
+11:56:25.720 Hunger gnaws at your gut.
+11:56:25.825 [Curing]: APPLY MENDING TO BODY
+11:56:25.825 You take out some salve and quickly rub it on your body.
+11:56:25.825 The raging fire about your skin goes out.
+11:56:25.825 The pain of your burned skin meeting salve makes your head spin.
+11:56:25.826 Health lost: 692 (unblockable).
+11:56:25.826 You were afflicted with blindness, deafness, sensitivity, and tenderskin when you died.
+11:56:25.826 You have lost 1750 experience.
+11:56:25.826 You store 1 ferrum, bringing the total in the rift to 5852.
+11:56:25.826 A phantom grizzly bear falls out of your inventory.
+11:56:25.826 The corpse of a conniving imp guard falls out of your inventory.
+11:56:25.826 The corpse of a wizened imp mage falls out of your inventory.
+11:56:25.826 The corpse of a wizened imp mage falls out of your inventory.
+11:56:25.826 The corpse of a wizened imp mage falls out of your inventory.
+11:56:25.826 The corpse of a savage hellcat falls out of your inventory.
+11:56:25.826 The corpse of a conniving imp guard falls out of your inventory.
+11:56:25.826 The corpse of a conniving imp guard falls out of your inventory.
+11:56:25.826 The corpse of a conniving imp guard falls out of your inventory.
+11:56:25.827 The corpse of a savage hellcat falls out of your inventory.
+11:56:25.827 The corpse of a conniving imp guard falls out of your inventory.
+11:56:25.827 The corpse of a savage hellcat falls out of your inventory.
+11:56:25.827 The corpse of a wizened imp mage falls out of your inventory.
+11:56:25.827 The corpse of the Imp Lord falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 The corpse of a dwarf initiate falls out of your inventory.
+11:56:25.827 The corpse of a dwarf initiate falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 The corpse of a dwarf initiate falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 The corpse of a dwarf initiate falls out of your inventory.
+11:56:25.827 The corpse of a dwarf initiate falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 The corpse of a dwarf initiate falls out of your inventory.
+11:56:25.827 The corpse of a dwarf initiate falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 The corpse of a dwarf initiate falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 The corpse of a trained dwarven sentry falls out of your inventory.
+11:56:25.827 Wading the Mnemosyne.
+11:56:25.827 You see a single exit leading down.
+11:56:25.827 You have 2 lives remaining.
+11:56:25.832 [Curing]: ACTIVATE COLD RESISTANCE
+11:56:25.832 A frigid stream of cerulean light emanates from a prismatic ring, surrounding you with a frosty aura.
+11:56:25.832 [Curing]: RIFTEAT CALAMINE
+11:56:25.832 You eat a calamine crystal.
+11:56:25.832 [Curing]: ACTIVATE ELECTRIC RESISTANCE
+11:56:25.832 A crackling stream of argentine light emanates from a prismatic ring, surrounding you with a flickering aura.
+11:56:25.832 [Curing]: OUTR QUICKSILVER
+11:56:25.832 You remove 1 quicksilver, bringing the total in the rift to 9136.
+11:56:25.832 [Curing]: APPLY QUICKSILVER
+11:56:25.834 You apply a quicksilver droplet to yourself.
+11:56:25.834 [Curing]: ACTIVATE FIRE RESISTANCE
+11:56:25.834 A coruscating stream of sanguine light emanates from a prismatic ring, surrounding you with a scintillating aura.
+11:56:25.834 [Curing]: SIP FROST
+11:56:25.834 You take a drink from a stygian vial.
+11:56:25.834 A chill runs over your icy skin.
+11:56:25.834 [Curing]: INSOMNIA
+11:56:25.834 You clench your fists, grit your teeth, and banish all possibility of sleep.
+11:56:25.834 [Curing]: RIFTEAT QUARTZ
+11:56:25.834 You eat a quartz grain.
+11:56:25.835 An instant feeling of excitement and edginess overcomes you.
+11:56:25.835 [Curing]: SIP LEVITATION
+11:56:25.835 You take a drink from an obfuscated crystal vial.
+11:56:25.835 Your body begins to feel lighter and you feel that you are floating slightly.
+11:56:25.835 [Curing]: ACTIVATE MAGIC RESISTANCE
+11:56:25.835 A swirling stream of heliotrope light emanates from a prismatic ring, surrounding you with a shimmering aura.
+11:56:25.835 [Curing]: NIGHTSIGHT
+11:56:25.835 Your vision sharpens with light as you gain night sight.
+11:56:25.835 [Curing]: RESISTANCE
+11:56:25.835 You call aloud and feel an aura of resistance shroud itself silently about you.
+11:56:25.835 [Curing]: THIRDEYE
+11:56:25.835 You now possess the gift of the third eye.
+11:56:25.835 [Curing]: SIP VENOM
+11:56:25.836 You take a drink from an elegant diamond vial.
+11:56:25.836 You feel a momentary dizziness as your resistance to damage by poison increases.
+11:56:25.836 [Curing]: WEATHERING
+11:56:25.836 A brief shiver runs through your body.
+11:56:25.859 Your target is now: 569780 (a denizen)
+11:56:26.595 You may drink another health or mana elixir.
+11:56:26.706 You may apply another salve to yourself.
+11:56:26.706 You may eat another bit of irid moss or potash.
+11:56:26.792 [Curing]: APPLY CALORIC
+11:56:26.793 You take out some salve and quickly rub it on your skin.
+11:56:26.793 A feeling of comfortable warmth spreads over you.
+11:56:26.793 The pain of your burned skin meeting salve makes your head spin.
+11:56:26.793 Health lost: 914 (unblockable).
+
+== Burning ticks on us in the two raw wade records of 2026-12-15 (each "Flames lick" line and the row after it) ==
+09:52:18.975 Flames lick around you - you are on fire!
+09:52:18.976 Health lost: 33 (fire).
+09:59:49.168 Flames lick around you - you are on fire!
+09:59:49.168 Health lost: 28 (fire).
+09:59:59.197 Flames lick around you - you are on fire!
+09:59:59.198 Health lost: 43 (fire).
+11:23:55.431 Flames lick around you - you are on fire!
+11:23:55.431 Health lost: 44 (fire).
+11:24:55.615 Flames lick around you - you are on fire!
+11:24:55.616 Health lost: 39 (fire).
+11:25:05.592 Flames lick around you - you are on fire!
+11:25:05.592 Health lost: 37 (fire).
+11:26:25.652 Flames lick around you - you are on fire!
+11:26:25.653 Health lost: 46 (fire).
+11:27:15.705 Flames lick around you - you are on fire!
+11:27:15.705 Health lost: 44 (fire).
+11:39:46.121 Flames lick around you - you are on fire!
+11:39:56.141 Flames lick around you - you are on fire!
+11:39:56.142 Health lost: 80 (fire).
+11:40:16.258 Flames lick around you - you are on fire!
+11:41:56.570 Flames lick around you - you are on fire!
+11:41:56.570 Health lost: 75 (fire).
+11:42:16.602 Flames lick around you - you are on fire!
+11:42:16.602 Health lost: 58 (fire).
+11:45:06.618 Flames lick around you - you are on fire!
+
+== Death 2: 11:58:43 to 11:58:59.6 (game lines; our own SCORE box and gold lines left out) ==
+11:58:43.285 You are already wearing this item.
+11:58:43.828 [System]: Queued free commands cleared.
+11:58:43.828 [System]: Added D to your free queue.
+11:58:43.829 [System]: Running queued free command: D
+11:58:43.829 Before a stone keep. (indoors)
+11:58:43.829 Swathed in flowing robes, a stout dwarf stands nearby.
+11:58:43.829 You see a single exit leading south.
+11:58:43.883 Your target is now: 569796 (a denizen)
+11:58:43.976 [System]: All queued commands cleared.
+11:58:43.976 [System]: Added CONSIDER 569796 to your freestand queue.
+11:58:43.976 [System]: Running queued freestand command: CONSIDER 569796
+11:58:43.976 A robed dwarf almost glows with nearly god-like power.
+11:58:43.976 Sentience governs this creature's actions.
+11:58:43.976 She has 100% health remaining.
+11:58:43.976 A robed dwarf freezes for a moment before dying. Instantly.
+11:58:43.976 You have scored an OBLITERATING CRITICAL hit!
+11:58:43.977 A robed dwarf's form begins to atrophy as your attack kindles ethereal mist to consign her to only memory.
+11:58:43.977 Damage dealt: 98100 (unblockable).
+11:58:43.977 Your vicious attack cleaves to a nearby enemy.
+11:58:43.977 A figurine of the suffering Maya grows warm to the touch.
+11:58:43.977 You have slain a robed dwarf, retrieving the corpse.
+11:58:43.977 You have gained 876 experience.
+11:58:43.977 A large pile of sovereigns spills from the corpse, flying into your hands before they can reach the ground.
+11:58:43.978 Your triumph instills you with greater reserves of health.
+11:58:43.978 Slaughter drives impurity from your body.
+11:58:43.978 Your kill infuses your bones with vigour and vitality, your mind and body refreshed for the next hunt.
+11:58:43.978 Equilibrium used: 2.40s.
+11:58:43.978 [Rage]: +5.3. Total: 5.3
+11:58:44.132 --------------------------------------------------------------------------------
+11:58:44.132 You are holding:
+11:58:44.132 Corpses:
+11:58:44.132    mage569796          the corpse of a robed dwarf
+11:58:44.133 
+11:58:44.133 You are wearing:
+11:58:44.133 --------------------------------------------------------------------------------
+11:58:44.133 1 items were shown.
+11:58:44.133 
+11:58:44.179 You must regain equilibrium first.
+11:58:44.182 You must regain equilibrium first.
+11:58:44.271 With primal ferocity, you dig into the corpse of a robed dwarf, sating your appetite with the creature's flesh.
+11:58:44.271 Your fatigue fades away as the meat slides down your gullet.
+11:58:45.889 Before a stone keep. (indoors)
+11:58:45.890 Smooth granite walls rise as a clan hall to the southeast, a timeless bulwark of redoubtable stone. The road forks around the great keep as a river around an island, rushing in tributaries deeper into the city. Immense doors of polished steel stand guard at the centre of the fortress wall, their carved faces open to the people of the caverns. Embossed upon the doors is an intricate relief depicting twelve separate crests in a ring surrounding a central anvil, an homage to the clan's racial heritage.
+11:58:45.890 You see a single exit leading south.
+11:58:46.255 You have recovered equilibrium.
+11:58:47.291 [System]: Queued free commands cleared.
+11:58:47.291 [System]: Added S to your free queue.
+11:58:47.291 [System]: Running queued free command: S
+11:58:47.291 Muddied path. (indoors)
+11:58:47.292 You see exits leading north and southwest.
+11:58:48.568 [System]: Queued free commands cleared.
+11:58:48.568 [System]: Added SW to your free queue.
+11:58:48.569 [System]: Running queued free command: SW
+11:58:48.569 Before the Great Warrior. (indoors)
+11:58:48.569 There are 4 robed dwarves here.
+11:58:48.569 You see exits leading northeast, southeast, and southwest.
+11:58:48.626 A robed dwarf clenches her fist before you, wracking your flesh with frost.
+11:58:48.627 Health lost: 3822 (cold).
+11:58:48.627 Jagged stones erupt from the earth, filling the air with deadly shrapnel.
+11:58:48.628 Your shield completely absorbs the damage.
+11:58:48.629 Your shield completely absorbs the damage.
+11:58:48.629 Your left leg breaks with a loud crack.
+11:58:48.629 Jagged stones erupt from the earth, filling the air with deadly shrapnel.
+11:58:48.630 Health lost: 643 (physical cutting).
+11:58:48.630 Your ability to breathe the water dissipates.
+11:58:48.630 Hunger gnaws at your gut.
+11:58:48.630 Health lost: 802 (physical blunt).
+11:58:48.630 Your ability to breathe the water dissipates.
+11:58:48.631 Your right arm breaks with a loud crack.
+11:58:48.631 Clapping her hands together, a robed dwarf sends a swirling tempest of flame to engulf you.
+11:58:48.631 Health lost: 891 (fire).
+11:58:48.631 Your ability to breathe the water dissipates.
+11:58:48.684 [Curing]: APPLY MENDING TO LEGS
+11:58:48.685 You take out some salve and quickly rub it on your legs.
+11:58:48.685 The bones in your left leg mend.
+11:58:48.685 The pain of your burned skin meeting salve makes your head spin.
+11:58:48.685 Health lost: 914 (unblockable).
+11:58:48.685 [Curing]: TOUCH TREE
+11:58:48.685 You touch the tree of life tattoo.
+11:58:48.685 The bones in your right arm mend.
+11:58:48.685 [Curing]: CLOT 174
+11:58:48.685 You clot your wounds 9 times.
+11:58:48.686 [Curing]: SIP HEALTH
+11:58:48.686 You take a drink from a stone vial.
+11:58:48.686 The elixir heals and soothes you.
+11:58:48.686 [Curing]: RIFTEAT POTASH
+11:58:48.686 You eat a potash crystal.
+11:58:48.686 You feel your health and mana replenished.
+11:58:48.686 Your target is now: 569868 (a denizen)
+11:58:48.691 [System]: All queued commands cleared.
+11:58:48.692 [System]: Added ACTIVATE BLOODSHIELD to your freestand queue.
+11:58:48.692 [System]: Running queued freestand command: ACTIVATE BLOODSHIELD
+11:58:48.692 You have not shed enough blood to activate your cloak's power.
+11:58:49.555 You may apply another salve to yourself.
+11:58:49.616 [System]: All queued commands cleared.
+11:58:49.683 Alias "lvmove" will now execute: "stand/tumble se"
+11:58:49.686 [System]: Queued free commands cleared.
+11:58:49.687 [System]: Added LVMOVE to your free queue.
+11:58:49.687 [System]: Running queued free command: LVMOVE
+11:58:49.687 You are not fallen or kneeling.
+11:58:49.687 You begin to tumble agilely to the southeast.
+11:58:49.687 Balance used: 7.8s.
+11:58:49.690 
+11:58:49.690 You tumble out of the room.
+11:58:49.691 Before a stone keep. (indoors)
+11:58:49.691 A phantom ankheg fades in and out of sight. A razor-beaked falcon looms overhead, seeking prey. The nebulous form of a phantom grizzly bear lumbers here. There are 4 corpses of a conniving imp guard here. There are 2 corpses of a savage hellcat here. An imp mage lies here dead, his velvet robes a tattered mess and his trusty book laying just out of reach of his outstretched hand. The Lord of the Imps lies here, fallen in battle. There are 11 corpses of a trained dwarven sentry here. There are 8 corpses of a dwarf initiate here.
+11:58:49.691 You see a single exit leading northwest.
+11:58:49.691 The raging fire about your skin goes out.
+11:58:49.691 Your inelegant departure sends your pursuers reeling in confusion.
+11:58:49.711 [Curing]: APPLY CALORIC
+11:58:49.711 You take out some salve and quickly rub it on your skin.
+11:58:49.712 A feeling of comfortable warmth spreads over you.
+11:58:49.712 The pain of your burned skin meeting salve makes your head spin.
+11:58:49.712 Health lost: 914 (unblockable).
+11:58:50.529 You may apply another salve to yourself.
+11:58:52.973 You may drink another health or mana elixir.
+11:58:53.065 [Curing]: SIP HEALTH
+11:58:53.065 You take a drink from a stone vial.
+11:58:53.065 The elixir heals and soothes you.
+11:58:53.151 Before a stone keep. (indoors)
+11:58:53.151 Smooth granite walls rise as a clan hall to the southeast, a timeless bulwark of redoubtable stone. The road forks around the great keep as a river around an island, rushing in tributaries deeper into the city. Immense doors of polished steel stand guard at the centre of the fortress wall, their carved faces open to the people of the caverns. Embossed upon the doors is an intricate relief depicting twelve separate crests in a ring surrounding a central anvil, an homage to the clan's racial heritage. A phantom ankheg fades in and out of sight. A razor-beaked falcon looms overhead, seeking prey. The nebulous form of a phantom grizzly bear lumbers here. There are 4 corpses of a conniving imp guard here. There are 2 corpses of a savage hellcat here. An imp mage lies here dead, his velvet robes a tattered mess and his trusty book laying just out of reach of his outstretched hand. The Lord of the Imps lies here, fallen in battle. There are 11 corpses of a trained dwarven sentry here. There are 8 corpses of a dwarf initiate here.
+11:58:53.151 You see a single exit leading northwest.
+11:58:54.366 [System]: Queued free commands cleared.
+11:58:54.367 [System]: Added NW to your free queue.
+11:58:54.558 You may eat another bit of irid moss or potash.
+11:58:55.675 [System]: Queued free commands cleared.
+11:58:55.676 [System]: Added NW to your free queue.
+11:58:56.311 The coalescence of power suffusing you flickers and dies.
+11:58:56.558 Before a stone keep. (indoors)
+11:58:56.558 Smooth granite walls rise as a clan hall to the southeast, a timeless bulwark of redoubtable stone. The road forks around the great keep as a river around an island, rushing in tributaries deeper into the city. Immense doors of polished steel stand guard at the centre of the fortress wall, their carved faces open to the people of the caverns. Embossed upon the doors is an intricate relief depicting twelve separate crests in a ring surrounding a central anvil, an homage to the clan's racial heritage. A phantom ankheg fades in and out of sight. A razor-beaked falcon looms overhead, seeking prey. The nebulous form of a phantom grizzly bear lumbers here. There are 3 corpses of a conniving imp guard here. There are 2 corpses of a savage hellcat here. An imp mage lies here dead, his velvet robes a tattered mess and his trusty book laying just out of reach of his outstretched hand. The Lord of the Imps lies here, fallen in battle. There are 11 corpses of a trained dwarven sentry here. There are 8 corpses of a dwarf initiate here.
+11:58:56.558 You see a single exit leading northwest.
+11:58:57.262 [System]: Queued free commands cleared.
+11:58:57.262 [System]: Added NW to your free queue.
+11:58:57.365 You have recovered balance on all limbs.
+11:58:57.365 [Curing]: VAULT 504271
+11:58:57.366 You easily vault onto the back of a phantom ankheg.
+11:58:57.366 The monstrous phantom arthropod clacks its mandibles and scuttles awkwardly to one side.
+11:58:57.372 [System]: Running queued free command: NW
+11:58:57.372 Before the Great Warrior. (indoors)
+11:58:57.372 There are 4 robed dwarves here.
+11:58:57.374 You see exits leading northeast, southeast, and southwest.
+11:58:57.424 A robed dwarf clenches her fist before you, wracking your flesh with frost.
+11:58:57.424 Health lost: 3324 (cold).
+11:58:57.425 Your ability to breathe the water dissipates.
+11:58:57.425 Clapping her hands together, a robed dwarf sends a swirling tempest of flame to engulf you.
+11:58:57.425 Health lost: 955 (fire).
+11:58:57.425 Your ability to breathe the water dissipates.
+11:58:57.425 Hunger gnaws at your gut.
+11:58:57.426 A robed dwarf clenches her fist before you, wracking your flesh with frost.
+11:58:57.426 Health lost: 3146 (cold).
+11:58:57.426 Hunger gnaws at your gut.
+11:58:57.426 Clapping her hands together, a robed dwarf sends a swirling tempest of flame to engulf you.
+11:58:57.426 Health lost: 967 (fire).
+11:58:57.427 Your ability to breathe the water dissipates.
+11:58:57.535 Flames lick around you - you are on fire!
+11:58:57.535 Health lost: 49 (fire).
+11:58:57.535 Hunger gnaws at your gut.
+11:58:57.620 [Curing]: APPLY MENDING TO BODY
+11:58:57.620 You take out some salve and quickly rub it on your body.
+11:58:57.620 The raging fire about your skin goes out.
+11:58:57.620 The pain of your burned skin meeting salve makes your head spin.
+11:58:57.620 Health lost: 914 (unblockable).
+11:58:57.620 [Curing]: TOUCH CLOAK
+11:58:57.620 You caress the tattoo and immediately you feel a cloak of protection surround you.
+11:58:57.620 Equilibrium used: 0.80s.
+11:58:57.621 [Curing]: RIFTEAT POTASH
+11:58:57.621 You eat a potash crystal.
+11:58:57.621 You feel your health and mana replenished.
+11:58:57.624 [System]: All queued commands cleared.
+11:58:57.624 [System]: Added ACTIVATE BLOODSHIELD to your freestand queue.
+11:58:57.626 You may drink another health or mana elixir.
+11:58:57.734 [Curing]: SIP HEALTH
+11:58:57.734 You take a drink from a stone vial.
+11:58:57.734 The elixir heals and soothes you.
+11:58:57.782 [System]: All queued commands cleared.
+11:58:57.782 [System]: Added ACTIVATE BLOODSHIELD to your freestand queue.
+11:58:58.216 You have recovered equilibrium.
+11:58:58.216 [System]: Running queued freestand command: ACTIVATE BLOODSHIELD
+11:58:58.216 You have not shed enough blood to activate your cloak's power.
+11:58:58.268 [System]: All queued commands cleared.
+11:58:58.268 [System]: Added ACTIVATE BLOODSHIELD to your freestand queue.
+11:58:58.268 [System]: Running queued freestand command: ACTIVATE BLOODSHIELD
+11:58:58.268 You have not shed enough blood to activate your cloak's power.
+11:58:58.391 You may apply another salve to yourself.
+11:58:58.532 [Curing]: APPLY CALORIC
+11:58:58.532 You take out some salve and quickly rub it on your skin.
+11:58:58.533 Your body warms up and you stop shivering.
+11:58:58.533 The pain of your burned skin meeting salve makes your head spin.
+11:58:58.533 Health lost: 914 (unblockable).
+11:58:58.580 [System]: All queued commands cleared.
+11:58:58.580 [System]: Added ACTIVATE BLOODSHIELD to your freestand queue.
+11:58:58.580 [System]: Running queued freestand command: ACTIVATE BLOODSHIELD
+11:58:58.581 You have not shed enough blood to activate your cloak's power.
+11:58:58.887 Jagged stones erupt from the earth, filling the air with deadly shrapnel.
+11:58:58.888 Health lost: 789 (physical cutting).
+11:58:58.888 Your ability to breathe the water dissipates.
+11:58:58.888 Health lost: 846 (physical blunt).
+11:58:58.888 Hunger gnaws at your gut.
+11:58:58.889 Your right leg breaks with a loud crack.
+11:58:58.889 A robed dwarf gives a piercing whistle and the wind roars in response, buffeting you mercilessly.
+11:58:58.889 Health lost: 3923 (unblockable).
+11:58:58.889 Hunger gnaws at your gut.
+11:58:58.889 You lose purchase on a phantom ankheg.
+11:58:58.890 Jagged stones erupt from the earth, filling the air with deadly shrapnel.
+11:58:58.891 Health lost: 723 (physical cutting).
+11:58:58.891 Your ability to breathe the water dissipates.
+11:58:58.891 Your shield completely absorbs the damage.
+11:58:58.891 Your left arm breaks with a loud crack.
+11:58:58.891 Jagged stones erupt from the earth, filling the air with deadly shrapnel.
+11:58:58.892 Health lost: 690 (physical cutting).
+11:58:58.892 Your ability to breathe the water dissipates.
+11:58:58.892 Health lost: 851 (physical blunt).
+11:58:58.892 Your left leg breaks with a loud crack.
+11:58:58.940 You take a long drag of malachite off your pipe.
+11:58:59.024 [System]: All queued commands cleared.
+11:58:59.025 [System]: Added STAND to your freestand queue.
+11:58:59.028 You must be standing first.
+11:58:59.030 Your falcon is too far away for you to command like that.
+11:58:59.032 You must be standing first.
+11:58:59.075 [Curing]: CLOT 237
+11:58:59.075 You clot your wounds 12 times.
+11:58:59.166 You put your fingers to your lips and utter a shrill whistle.
+11:58:59.166 Equilibrium used: 2.79s.
+11:58:59.274 You must regain equilibrium first.
+11:58:59.274 drop falcon was added to your equilibrium queue.
+11:58:59.318 You must regain equilibrium first.
+11:58:59.318 order falcon follow me was added to your equilibrium queue.
+11:58:59.349 
+11:58:59.349 A robed dwarf gives a piercing whistle and the wind roars in response, buffeting you mercilessly.
+11:58:59.349 Health lost: 2339 (unblockable).
+11:58:59.349 You were afflicted with blindness, brokenleftarm, brokenleftleg, brokenrightleg, deafness, sensitivity, and tenderskin when you died.
+11:58:59.532 You have been slain by a robed dwarf.
+11:58:59.533 You have lost 1750 experience.
+11:58:59.533 Wading the Mnemosyne.
+11:58:59.533 You see a single exit leading down.
+11:58:59.533 You have 1 life remaining.
+11:58:59.535 Hunger gnaws at your gut.
+11:58:59.536 [System]: All queued commands cleared.
+11:58:59.536 [System]: Added STAND to your freestand queue.
+11:58:59.537 Your falcon is too far away for you to command like that.
+11:58:59.537 Nothing can be seen here by that name.
+11:58:59.539 [Curing]: ACTIVATE COLD RESISTANCE
+11:58:59.540 A frigid stream of cerulean light emanates from a prismatic ring, surrounding you with a frosty aura.
+11:58:59.540 [Curing]: RIFTEAT CALAMINE
+11:58:59.540 You eat a calamine crystal.
+11:58:59.540 [Curing]: ACTIVATE ELECTRIC RESISTANCE
+11:58:59.540 A crackling stream of argentine light emanates from a prismatic ring, surrounding you with a flickering aura.
+11:58:59.540 [Curing]: OUTR QUICKSILVER
+11:58:59.540 You remove 1 quicksilver, bringing the total in the rift to 9135.
+11:58:59.540 [Curing]: APPLY QUICKSILVER
+11:58:59.540 You apply a quicksilver droplet to yourself.
+11:58:59.540 [Curing]: ACTIVATE FIRE RESISTANCE
+11:58:59.540 A coruscating stream of sanguine light emanates from a prismatic ring, surrounding you with a scintillating aura.
+11:58:59.540 [Curing]: SIP FROST
+11:58:59.541 You take a drink from a stygian vial.
+11:58:59.541 A chill runs over your icy skin.
+11:58:59.541 [Curing]: INSOMNIA
+11:58:59.541 You clench your fists, grit your teeth, and banish all possibility of sleep.
+11:58:59.541 [Curing]: RIFTEAT QUARTZ
+11:58:59.541 You eat a quartz grain.
+11:58:59.541 An instant feeling of excitement and edginess overcomes you.
+11:58:59.541 [Curing]: SIP LEVITATION
+11:58:59.541 You take a drink from an obfuscated crystal vial.
+11:58:59.541 Your body begins to feel lighter and you feel that you are floating slightly.
+11:58:59.541 [Curing]: ACTIVATE MAGIC RESISTANCE
+11:58:59.541 A swirling stream of heliotrope light emanates from a prismatic ring, surrounding you with a shimmering aura.
+11:58:59.542 [Curing]: NIGHTSIGHT
+11:58:59.542 Your vision sharpens with light as you gain night sight.
+11:58:59.542 [Curing]: RESISTANCE
+11:58:59.542 You call aloud and feel an aura of resistance shroud itself silently about you.
+11:58:59.542 [Curing]: THIRDEYE
+11:58:59.542 You now possess the gift of the third eye.
+11:58:59.542 [Curing]: SIP VENOM
+11:58:59.542 You take a drink from an elegant diamond vial.
+11:58:59.542 You feel a momentary dizziness as your resistance to damage by poison increases.
+11:58:59.542 [Curing]: WEATHERING
+11:58:59.542 A brief shiver runs through your body.
+11:58:59.543 You may apply another salve to yourself.
+11:58:59.595 [System]: All queued commands cleared.
+
+== Death 3: 12:09:37 to 12:09:43.7 ==
+12:09:38.083 A robed dwarf saunters in from the south.
+12:09:38.136 Your target is now: 569800 (a denizen)
+12:09:38.227 [System]: All queued commands cleared.
+12:09:38.227 [System]: Added STAND to your freestand queue.
+12:09:38.228 [System]: Running queued freestand command: STAND
+12:09:38.228 You are not fallen or kneeling.
+12:09:38.236 You whistle to your falcon, commanding it to assail a robed dwarf.
+12:09:38.236 A razor-beaked falcon rips out a chunk of a robed dwarf's flesh with its beak.
+12:09:38.241 Damage dealt: 4184 (physical cutting).
+12:09:38.241 Your vicious attack cleaves to a nearby enemy.
+12:09:38.241 Your gear enhances your strike with additional poison damage.
+12:09:38.241 You have scored a CRITICAL hit!
+12:09:38.241 Damage dealt: 142 (poison).
+12:09:38.254 You slice into a robed dwarf with Valafar, a crimson-tinged hellforged longsword.
+12:09:38.259 Damage dealt: 1140 (physical cutting).
+12:09:38.259 Your vicious attack cleaves to a nearby enemy.
+12:09:38.260 Your gear enhances your strike with additional poison damage.
+12:09:38.266 Damage dealt: 30 (poison).
+12:09:38.266 You brutally smash your shield into a robed dwarf.
+12:09:38.267 You have scored an OBLITERATING CRITICAL hit!
+12:09:38.267 A robed dwarf's form begins to atrophy as your attack kindles ethereal mist to consign her to only memory.
+12:09:38.267 Damage dealt: 6718 (physical blunt).
+12:09:38.267 Your vicious attack cleaves to a nearby enemy.
+12:09:38.267 Your gear enhances your strike with additional poison damage.
+12:09:38.273 Damage dealt: 23 (poison).
+12:09:38.273 Balance used: 1.8s.
+12:09:38.273 [Rage]: +3.7. Total: 3.7
+12:09:38.468 Time wreaks ruin upon a robed dwarf, deteriorating before your eyes.
+12:09:38.473 Damage dealt: 835 (psychic).
+12:09:38.473 Your gear enhances your strike with additional poison damage.
+12:09:38.479 Damage dealt: 33 (poison).
+12:09:38.528 [System]: All queued commands cleared.
+12:09:38.528 [System]: Added STAND to your freestand queue.
+12:09:38.615 You must regain balance first.
+12:09:38.615 combination 569800 slice smash was added to your balance queue.
+12:09:39.006 A robed dwarf clenches her fist before you, wracking your flesh with frost.
+12:09:39.006 Health lost: 3235 (cold).
+12:09:39.006 Your ability to breathe the water dissipates.
+12:09:39.052 [Curing]: APPLY CALORIC
+12:09:39.052 You take out some salve and quickly rub it on your skin.
+12:09:39.052 A feeling of comfortable warmth spreads over you.
+12:09:39.052 The pain of your burned skin meeting salve makes your head spin.
+12:09:39.052 Health lost: 914 (unblockable).
+12:09:39.052 [Curing]: SIP HEALTH
+12:09:39.054 You take a drink from a stone vial.
+12:09:39.054 The elixir heals and soothes you.
+12:09:39.072 [System]: All queued commands cleared.
+12:09:39.072 [System]: Added STAND to your freestand queue.
+12:09:39.076 You must regain balance first.
+12:09:39.076 combination 569800 slice smash was added to your balance queue.
+12:09:39.493 Time wreaks ruin upon a robed dwarf, deteriorating before your eyes.
+12:09:39.499 Damage dealt: 835 (psychic).
+12:09:39.499 Your gear enhances your strike with additional poison damage.
+12:09:39.499 You have scored an ANNIHILATINGLY POWERFUL CRITICAL hit!
+12:09:39.499 Damage dealt: 544 (poison).
+12:09:39.547 [System]: All queued commands cleared.
+12:09:39.547 [System]: Added ACTIVATE BLOODSHIELD to your freestand queue.
+12:09:39.817 You have recovered balance on all limbs.
+12:09:39.818 [System]: Running queued freestand command: ACTIVATE BLOODSHIELD
+12:09:39.818 You have not shed enough blood to activate your cloak's power.
+12:09:39.867 [System]: All queued commands cleared.
+12:09:39.867 [System]: Added ACTIVATE BLOODSHIELD to your freestand queue.
+12:09:39.867 [System]: Running queued freestand command: ACTIVATE BLOODSHIELD
+12:09:39.868 You have not shed enough blood to activate your cloak's power.
+12:09:39.957 You may apply another salve to yourself.
+12:09:40.501 Time wreaks ruin upon a robed dwarf, deteriorating before your eyes.
+12:09:40.506 Damage dealt: 835 (psychic).
+12:09:40.506 Your gear enhances your strike with additional poison damage.
+12:09:40.512 Damage dealt: 33 (poison).
+12:09:40.516 A robed dwarf gives a piercing whistle and the wind roars in response, buffeting you mercilessly.
+12:09:40.516 Health lost: 3840 (unblockable).
+12:09:40.516 Hunger gnaws at your gut.
+12:09:40.563 [System]: All queued commands cleared.
+12:09:40.563 [System]: Added ACTIVATE BLOODSHIELD to your freestand queue.
+12:09:40.563 [Curing]: STAND
+12:09:40.565 You stand up.
+12:09:40.655 [System]: Running queued freestand command: ACTIVATE BLOODSHIELD
+12:09:40.655 You have not shed enough blood to activate your cloak's power.
+12:09:40.655 You take a long drag of malachite off your pipe.
+12:09:41.492 Time wreaks ruin upon a robed dwarf, deteriorating before your eyes.
+12:09:41.497 Damage dealt: 876 (psychic).
+12:09:41.497 Your gear enhances your strike with additional poison damage.
+12:09:41.497 You have scored a CRUSHING CRITICAL hit!
+12:09:41.497 Damage dealt: 136 (poison).
+12:09:41.546 [System]: All queued commands cleared.
+12:09:41.638 Alias "lvmove" will now execute: "stand/tumble s"
+12:09:41.641 [System]: Queued free commands cleared.
+12:09:41.641 [System]: Added LVMOVE to your free queue.
+12:09:41.641 [System]: Running queued free command: LVMOVE
+12:09:41.641 You are not fallen or kneeling.
+12:09:41.641 You begin to tumble agilely to the south.
+12:09:41.641 Balance used: 7.8s.
+12:09:41.646 You tumble out of the room.
+12:09:41.646 Muddied path. (indoors)
+12:09:41.646 There are 2 robed dwarves here.
+12:09:41.647 You see exits leading north and southwest.
+12:09:41.647 Your inelegant departure sends your pursuers reeling in confusion.
+12:09:41.690 A robed dwarf clenches her fist before you, wracking your flesh with frost.
+12:09:41.691 Health lost: 3822 (cold).
+12:09:41.691 A robed dwarf gives a piercing whistle and the wind roars in response, buffeting you mercilessly.
+12:09:41.691 Health lost: 4215 (unblockable).
+12:09:41.691 Your ability to breathe the water dissipates.
+12:09:41.736 Your target is now: 570060 (a denizen)
+12:09:41.824 Your lungs have not yet recovered enough to allow you to smoke.
+12:09:41.827 [Curing]: APPLY CALORIC
+12:09:41.827 You take out some salve and quickly rub it on your skin.
+12:09:41.827 A feeling of comfortable warmth spreads over you.
+12:09:41.828 The pain of your burned skin meeting salve makes your head spin.
+12:09:41.828 Health lost: 914 (unblockable).
+12:09:41.828 [Curing]: RIFTEAT POTASH
+12:09:41.828 You eat a potash crystal.
+12:09:41.828 You feel your health and mana replenished.
+12:09:42.074 Your lungs have recovered enough to smoke another mineral or plant.
+12:09:42.767 You may apply another salve to yourself.
+12:09:43.465 A robed dwarf gives a piercing whistle and the wind roars in response, buffeting you mercilessly.
+12:09:43.465 Health lost: 3674 (unblockable).
+12:09:43.466 You were afflicted with blindness, deafness, sensitivity, and tenderskin when you died.
+12:09:43.656 You have been slain by a robed dwarf.
+12:09:43.657 You have lost 1750 experience.
+12:09:43.659 The Mnemosyne releases its hold, weaving 296 shimmering threads into your possession.
+12:09:43.659 You just received message #52 from Achaea.

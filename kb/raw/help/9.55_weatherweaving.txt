@@ -1,0 +1,45 @@
+9.55 Weatherweaving
+
+       PREV |                                                   | NEXT
+       9.54 | Weaponmastery                             Weaving | 9.56
+
+The weather is beyond the grasp of any mortal mage, but the practitioners of weatherweaving have learned to direct where control is impossible.
+
+Focusing upon the elemental channels of earth, water and air, practitioners of weatherweaving are perhaps less versatile in the ways that they may bend their arcane might. However, where they sacrifice such versatility, they gain in precision and power, and are rumoured to be able to unleash truly terrifying demonstrations of nature's destructive capabilities. There are whispers of those who could call lightning to strike down their foes from a cloudless sky, or summon winds able to strip the skin from bone in mere moments.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Channel             Open conduits to the Elemental Realms.
+Windwhip            Lash them with a whip of air.
+Gust                Blow someone in a direction with a gust of wind.
+Reflection          Create a distracting illusion of yourself.
+Fortification       Protect your open channels from attack.
+Scry                Locate another adventurer.
+Geyser              Knock someone out of the trees or the sky.
+Circulate           Circulate electricity throughout your body.
+Shear               Slice away shields with a blade of wind.
+Binding             The magic of channel binding.
+Disturb             Disturb the natural weather patterns.
+Static              Conjure forth a burst of static.
+Thunderclap         A burst of sound to rupture the ears.
+Feedback            Bleed off your residual power.
+Gale                Hurl the unsecured to the corners of the globe.
+Flash               A brilliant flash of light.
+Synchronisity       Control the flows of two spells at once.
+Bolt                A searing bolt of lightning.
+Electrify           Sometimes, lightning does strike twice.
+Overcharge          To the point of instability, and no further.
+Razorwind           A wind to lacerate the skin.
+Fog                 Conjure up obscuring fog.
+Cyclone             The greatest of the wind spells.
+Aerial              Summon an air elemental to carry you to the skies.
+Hailstone           Simple is best.
+Illusion            Cast an illusion of your choosing.
+Deluge              A great flood of water.
+Hailstorm           Call down a hailstorm to pummel everyone else in the room.
+Waterspout          Bend water to your will.
+Simultaneity        Parallel channelling.
+Shockwave           Your power shall not be denied.
+Rainstorm           Open the skies and deluge the earth.
+Stormhammer         Call down the wrath of the storm upon multiple enemies.
+Fulmination         Your fury is terrible indeed.

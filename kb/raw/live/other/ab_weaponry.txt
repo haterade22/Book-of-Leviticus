@@ -1,0 +1,15 @@
+# ab weaponry  (2026-12-17T05:58:13Z)
+Abilities in Weaponry:
+-------------------------------------------------------------------------------
+Proficiencies        Gaining proficiencies in individual weapons.
+Weaponprobe          Learning of venoms or magical effects on weapons.
+Targeting            Aiming your blows at specific body parts.
+Parrying             The ability to parry attacks.
+Decapitate           Hack the head from an adventurer's corpse.
+Envenom              Coat a weapon in venoms.
+Throw                Greatly improve your chances of hitting when throwing.
+Targetthrow          The ability to throw at specific body parts.
+Shatter              Deliver a limb-crushing blow.
+Behead               He was an ugly bugger anyway.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

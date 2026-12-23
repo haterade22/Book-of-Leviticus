@@ -1,0 +1,19 @@
+# classlead show 500  (2026-12-17T05:39:55Z)
+Report #500
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 1
+Skill       : Anathema       Ability     : Horror
+-------------------------------------------------------------------------------
+Problem:
+Wake up babe new horror nerf classlead just dropped. See classlead #51 for problem
+-------------------------------------------------------------------------------
+Solution #1:
+Horror doesn't passively increment under scrambledbrains, can still willbreak. Flavour text: Your mind is too addled to recognise the horror you should feel.
+Solution #2:
+Same as solution 1 but additionally only when prone or something so it's only during the execution? I don't know if this is necessary but I'm putting it as an option
+Solution #3:
+Same as solution 1 but add exceptions for shyness/claustro/agora/etc that take some effort to use instead of just set and forget like fear and presence
+-------------------------------------------------------------------------------
+Decision:
+Presence not to passively tick up when prone with scrambledbrains, exception for special fear affs like the phobias
+-------------------------------------------------------------------------------

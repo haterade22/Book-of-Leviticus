@@ -1,0 +1,9 @@
+7.4 LOYALTY
+
+       PREV |                                                   | NEXT
+        7.3 | SIGILS                         Naming Your Loyals | 7.4.1
+
+Mobiles in Achaea may be loyal to players, other mobiles, or organisations
+like Houses and cities. You may find out who a mobile is loyal to by probing
+it. There are various abilities that will gain you loyalty of a mobile, but
+not all classes have access to these abilities.

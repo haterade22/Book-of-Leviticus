@@ -1,0 +1,2101 @@
+# LEVI fight log | version 4.7.487 | started 2026-11-11 14:44:15 | opponent Lauryyn | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 162
+14:44:15.904 > queue addclear freestand dispel Lauryyn
+14:44:15.904 > purge
+14:44:15.904 > remove bow
+14:44:15.904 > wield bow
+14:44:15.904 > pinshot Lauryyn foot
+14:44:15.904 > wield shield dirk
+14:44:15.904 > dstab Lauryyn curare kalmia
+14:44:15.964 | Lauryyn is not currently an ally.
+14:44:15.965 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:15.965 | Lauryyn is now one of your enemies.
+14:44:15.965 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:15.965 | Your target is now: Lauryyn (an adventurer)
+14:44:15.966 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:15.966 | Your target is now: Lauryyn (an adventurer)
+14:44:15.966 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:15.967 | You will now cure using the druid set.
+14:44:15.967 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:15.967 | Your affliction curing priorities for the priority set druid:
+14:44:15.967 | 1:  aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, prone, disrupted, latched, icebound
+14:44:15.967 | 2:  entangled, hellsight, asthma, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, tenderskin, guilt, crushedthroat, calcifiedskull, calcifiedtorso
+14:44:15.967 | 3:  paralysis, brokenrightleg, brokenleftleg, damagedleftleg, lovers, confusion, pacified, slickness, clumsiness, healthleech, stupidity, manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+14:44:15.967 | 4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+14:44:15.967 | 5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, haemophilia, masochism, vertigo, hypersomnia, shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+14:44:15.967 | 6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+14:44:15.967 | 7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+14:44:15.967 | 8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+14:44:15.967 | 9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+14:44:15.967 | 10: selarnia, fratricide
+14:44:15.967 | 11: stuttering
+14:44:15.967 | 12: diminished
+14:44:15.967 | 13:
+14:44:15.967 | 14:
+14:44:15.967 | 15:
+14:44:15.967 | 16:
+14:44:15.967 | 17:
+14:44:15.967 | 18:
+14:44:15.967 | 19:
+14:44:15.969 | 20: indifference
+14:44:15.969 | 21:
+14:44:15.969 | 22:
+14:44:15.969 | 23:
+14:44:15.969 | 24: stridulating
+14:44:15.969 | 25:
+14:44:15.969 | 26:
+14:44:15.969 | Affs with priority 26 are ignored.
+14:44:15.969 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:15.970 | All your defence priorities have been reset to defaults.
+14:44:15.970 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:15.970 | You have set the 'nightsight' defence to the 25 priority.
+14:44:15.970 | You have set the 'ghost' defence to the 25 priority.
+14:44:15.970 | You have set the 'groundwatch' defence to the 25 priority.
+14:44:15.970 | You have set the 'lipreading' defence to the 25 priority.
+14:44:15.970 | You have set the 'venom' defence to the 25 priority.
+14:44:15.970 | You have set the 'levitation' defence to the 25 priority.
+14:44:15.970 | You have set the 'coldresist' defence to the 25 priority.
+14:44:15.970 | You have set the 'mass' defence to the 25 priority.
+14:44:15.970 | You have set the 'blindness' defence to the 25 priority.
+14:44:15.970 | You have set the 'frost' defence to the 25 priority.
+14:44:15.970 | You have set the 'moontattoo' defence to the 25 priority.
+14:44:15.970 | You have set the 'boartattoo' defence to the 25 priority.
+14:44:15.970 | You have set the 'cloak' defence to the 25 priority.
+14:44:15.970 | You have set the 'lifevision' defence to the 25 priority.
+14:44:15.970 | You have set the 'selfishness' defence to the 25 priority.
+14:44:15.970 | You have set the 'mindseye' defence to the 25 priority.
+14:44:15.970 | You have set the 'speed' defence to the 25 priority.
+14:44:15.972 | You have set the 'mosstattoo' defence to the 25 priority.
+14:44:15.972 | You have set the 'electricresist' defence to the 25 priority.
+14:44:15.972 | You have set the 'caloric' defence to the 25 priority.
+14:44:15.972 | You have set the 'weaving' defence to the 25 priority.
+14:44:15.972 | You have set the 'kola' defence to the 25 priority.
+14:44:15.972 | You have set the 'thirdeye' defence to the 25 priority.
+14:44:15.972 | You have set the 'fireresist' defence to the 25 priority.
+14:44:15.972 | You have set the 'deathsight' defence to the 25 priority.
+14:44:15.972 | You have set the 'deafness' defence to the 25 priority.
+14:44:15.972 | You have set the 'fangbarrier' defence to the 25 priority.
+14:44:15.972 | You have set the 'scales' defence to the 25 priority.
+14:44:15.972 | You have set the 'magicresist' defence to the 25 priority.
+14:44:16.005 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:16.005 | You are not the member of any party.
+14:44:16.006 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:16.006 | [System]: Queued freestand commands cleared.
+14:44:16.006 | [System]: Added DISPEL LAURYYN to your freestand queue.
+14:44:16.006 | [System]: Running queued freestand command: DISPEL LAURYYN
+14:44:16.006 | You point a finger at Lauryyn to dispel all her illusions.
+14:44:16.007 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:16.007 | You purge every drop of venom from your bloodstream.
+14:44:16.007 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:16.007 | You aren't wearing a Lupine bow.
+14:44:16.007 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:16.007 | You cease wielding Elentari's Scourge in your left hand.
+14:44:16.007 | You cease wielding a Shield of Absorption in your right hand.
+14:44:16.008 | You start to wield a Lupine bow in your hands.
+14:44:16.008 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:16.008 | Drawing back on your bowstring, you take careful aim at Lauryyn and let fly an arrow.
+14:44:16.008 | Your arrow slams into the foot of Lauryyn.
+14:44:16.008 | Balance used: 2.8s.
+14:44:16.008 P H: Full, M: High, E: High, W: High cekdb-
+14:44:16.008 | You must regain balance first.
+14:44:16.008 | wield shield dirk was added to your balance queue.
+14:44:16.009 P H: Full, M: High, E: High, W: High cekdb-
+14:44:16.009 | You must regain balance first.
+14:44:16.009 | dstab Lauryyn curare kalmia was added to your balance queue.
+14:44:16.009 P H: Full, M: High, E: High, W: High cekdb-
+14:44:17.464 > l
+14:44:17.520 | A lonely path. (road)
+14:44:17.520 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. This narrow path twists across the northern dells and desolate plains, through bushes and high grasses that threaten to overtake it at any moment. Tufts of fur and droppings indicate the usage of the path by various small animals, and no sign of civilization is evident. The rustle of the brush next to the path and the howl of the wind are the only audible sounds, emphasizing the desolation of the area. Although the path winds its way around the higher rises in the area, it remains uneven and dips sharply at regular intervals. A sigil in the shape of a small, rectangular monolith is on the ground. Discernant Lauryyn Disaster, Serial Sinker is here. Her face is partially concealed beneath the raised hood of an ornate gold-embellished stola. She wields a wyvern-etched druidic quarterstaff in both hands.
+14:44:17.520 | You see exits leading north and southwest.
+14:44:17.522 P H: Full, M: High, E: High, W: High cekdb-
+14:44:18.122 | Valkyn exhales loudly.
+14:44:18.122 P H: Full, M: Full, E: High, W: High cekdb-
+14:44:18.467 | The glassy obsidian of Achaea's innermost ring gleams with a dark lustre in the swiftly advancing daylight.
+14:44:18.468 P H: Full, M: Full, E: High, W: High cekdb-
+14:44:18.679 | Trendric leaps in from the north.
+14:44:18.679 P H: Full, M: Full, E: High, W: High cekdb-
+14:44:18.762 | Trendric eats some irid moss.
+14:44:18.762 | You have recovered balance on all limbs.
+14:44:18.762 | [System]: Running queued balance command: WIELD SHIELD DIRK
+14:44:18.762 | You cease to wield a Lupine bow.
+14:44:18.763 | You start to wield a Shield of Absorption in your left hand.
+14:44:18.763 | You start to wield Thoth's fang in your right hand.
+14:44:18.763 | [System]: Running queued balance command: DSTAB LAURYYN CURARE KALMIA
+14:44:18.763 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+14:44:18.763 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+14:44:18.763 | You quickly prick Lauryyn with your dirk.
+14:44:18.763 +tar paralysis
+14:44:18.763 +tar asthma
+14:44:18.763 > pt Lauryyn: paralysis asthma
+14:44:18.763 | Striking like a snake, you prick Lauryyn a second time with your dirk.
+14:44:18.763 +tar paralysis
+14:44:18.763 | Horror overcomes Lauryyn's face as her body stiffens into paralysis.
+14:44:18.764 | Balance used: 1.8s.
+14:44:18.764 P H: Full, M: Full, E: High, W: High cekdb-
+14:44:18.801 | You are not the member of any party.
+14:44:18.803 P H: Full, M: Full, E: High, W: High cekdb-
+14:44:18.888 | Ildiko descends from above.
+14:44:18.888 P H: Full, M: Full, E: High, W: High cekdb-
+14:44:18.972 -tar anorexia
+14:44:18.972 -tar paralysis
+14:44:18.972 | Lauryyn eats a bloodroot leaf.
+14:44:18.972 P H: Full, M: Full, E: High, W: High cekdb-
+14:44:19.090 > queue addclear free n
+14:44:19.179 -tar asthma
+14:44:19.179 | Lauryyn touches a tree of life tattoo.
+14:44:19.180 P H: Full, M: Full, E: Full, W: High cekdb-
+14:44:19.274 | [System]: Queued free commands cleared.
+14:44:19.274 | [System]: Added N to your free queue.
+14:44:19.276 P H: Full, M: Full, E: Full, W: High cekdb-
+14:44:19.706 > curingset switch normal
+14:44:19.707 > curing priority list
+14:44:19.707 -tar paralysis
+14:44:19.707 > cq all
+14:44:19.707 | Lauryyn departs to the southwest, leaving a fearsome roar in her wake.
+14:44:19.707 P H: Full, M: Full, E: Full, W: High cekdb-
+14:44:19.772 | A column of silver light blazes somewhere within the Northern Wilderness.
+14:44:19.772 | 
+14:44:19.772 P H: Full, M: Full, E: Full, W: High cekdb-
+14:44:19.871 | You will now cure using the normal set.
+14:44:19.871 P H: Full, M: Full, E: Full, W: High cekdb-
+14:44:19.872 | Your affliction curing priorities for the priority set normal:
+14:44:19.872 | 1:
+14:44:19.872 | 2:  aeon, entangled, peace, bound, daeggerimpale, impaled, sleeping, transfixation, voyria, webbed, heartseed, prone, disrupted, hypothermia, calcifiedskull, calcifiedtorso, latched, unweavingbody(5), unweavingbody(4), unweavingbody(3), unweavingmind(3), unweavingmind(5), unweavingmind(4), unweavingspirit(3), unweavingspirit(4), unweavingspirit(5), icebound
+14:44:19.872 | 3:  paralysis, pacified, slickness, scytherus, grievouswounds
+14:44:19.872 | 4:  anorexia, impatience, burning(5), timeloop, mindravaged, sandfever
+14:44:19.872 | 5:  itching, fear, dazed, hypochondria, crushedthroat, kkractlebrand, flushings, mycalium, pyre(3), frostbite
+14:44:19.872 | 6:  weariness, burning(4), retribution, shadowmadness, depression, pyramides
+14:44:19.872 | 7:  brokenrightleg, brokenleftleg, dazzled, asthma, clumsiness, sensitivity, parasite, rebbies
+14:44:19.872 | 8:  damagedhead, damagedrightleg, damagedleftleg, mangledhead, mangledrightleg, mangledleftleg, confusion, epilepsy, nausea, healthleech, recklessness, masochism, stupidity, internalbleeding, guilt, skullfractures, fulminated, earworm
+14:44:19.873 | 9:  dizziness, hallucinations, addiction, vertigo, hypersomnia, burning(3), burning(2), burning, darkshade, crackedribs, horror(3), horror(5), horror(4), horror(2), horror, pyre(2), pyre, crescendo
+14:44:19.873 | 10: brokenrightarm, brokenleftarm, dementia, paranoia, torntendons
+14:44:19.873 | 11: damagedleftarm, haemophilia, lethargy, whisperingmadness, spiritburn, tenderskin, wristfractures
+14:44:19.873 | 12: concussion, hellsight, shyness, diminished
+14:44:19.873 | 13: damagedrightarm, manaleech
+14:44:19.873 | 14: mangledrightarm, mangledleftarm, lovers, deadening, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, temperedphlegmatic
+14:44:19.873 | 15: shivering, frozen, disloyalty
+14:44:19.873 | 16: justice, generosity, agoraphobia, loneliness, claustrophobia, scalded, tension
+14:44:19.873 | 17: mildtrauma, serioustrauma
+14:44:19.873 | 18: tonguetied
+14:44:19.873 | 19: slashedthroat, laceratedthroat, stuttering
+14:44:19.873 | 20: selarnia
+14:44:19.873 | 21:
+14:44:19.873 | 22:
+14:44:19.873 | 23:
+14:44:19.873 | 24: stridulating
+14:44:19.873 | 25: indifference, pressure, unweavingbody(2), unweavingbody, unweavingmind(2), unweavingmind, unweavingspirit, fratricide
+14:44:19.873 | 26: blindness, deafness, insomnia
+14:44:19.874 | Affs with priority 26 are ignored.
+14:44:19.874 P H: Full, M: Full, E: Full, W: High cekdb-
+14:44:19.874 | [System]: All queued commands cleared.
+14:44:19.875 P H: Full, M: Full, E: Full, W: High cekdb-
+14:44:20.626 | You have recovered balance on all limbs.
+14:44:20.626 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:20.768 | Trendric no longer moves with such sublime alacrity.
+14:44:20.769 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:20.896 | Ildiko leaves to the north.
+14:44:20.896 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:21.069 > evade n
+14:44:21.153 | You slip away to the north and successfully evade your pursuers.
+14:44:21.155 | Before a small temple. (road)
+14:44:21.155 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. A scorching wall of fire stands here, blocking passage to the east. A sigil in the shape of a small, rectangular monolith is on the ground. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of bones lies here, hopelessly shattered and entangled with ragged black cloth. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. The soul of Xylarys roams the land, bodiless. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Tempered Fendo Isariel, Hand of Phaestus is here. She wields a Scimitar of Eagles in each hand. Ildiko Isariel, Ixteolotl Teotl is here. She wields a twisted oaken staff in both hands. The Golden Dragon Antoninus' imposing form looms.
+14:44:21.156 | You see exits leading east and south.
+14:44:21.156 | Balance used: 2.8s.
+14:44:21.156 P H: Full, M: Full, E: High, W: High cekdb-
+14:44:22.412 | You suddenly perceive the vague outline of an aura of rebounding around Fendo.
+14:44:22.413 P H: Full, M: High, E: High, W: High cekdb-
+14:44:22.884 | Minkai leaves to the south.
+14:44:22.885 P H: Full, M: High, E: High, W: High cekdb-
+14:44:23.546 | Minkai arrives from the south.
+14:44:23.546 P H: Full, M: High, E: Full, W: High cekdb-
+14:44:23.828 | You have recovered balance on all limbs.
+14:44:23.828 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:24.653 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:25.212 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:44:25.212 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:25.310 | Minkai leaves to the south.
+14:44:25.310 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:25.310 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:44:25.311 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:25.311 | Antoninus takes a drink from a quartz crystal vial.
+14:44:25.311 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:25.409 | An arrow shot by Desitru flies towards Fendo.
+14:44:25.409 | The arrow strikes Fendo, gouging a deep and bloody wound.
+14:44:25.411 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:25.507 | Fendo eats a calamine crystal.
+14:44:25.508 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:26.262 | A nearly invisible magical shield forms around Fendo.
+14:44:26.262 | Fendo exhales loudly.
+14:44:26.262 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:27.426 | A bolt of searing flame streaks in from the east and strikes Fendo.
+14:44:27.426 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:27.771 | Tabethys, riding a mute mammoth apparition, appears, a look of love in her eyes.
+14:44:27.772 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:28.219 | Ildiko leaves to the south.
+14:44:28.221 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:28.522 > say to Antoninus party invite
+14:44:28.580 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:28.677 | Tabethys's aura of weapons rebounding disappears.
+14:44:28.677 | Tabethys draws back her bow and lets fly an arrow.
+14:44:28.678 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:28.678 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+14:44:28.679 | Tabethys takes a long drag off her pipe.
+14:44:28.679 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:28.841 | You are dismayed as the corpse of a shade of nature turns to dust in your hands.
+14:44:28.841 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:28.918 | Fendo takes a drink from an oaken vial.
+14:44:28.919 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:29.206 | Antoninus's aura of weapons rebounding disappears.
+14:44:29.206 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:44:29.207 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:29.302 | Antoninus takes a long drag off his pipe.
+14:44:29.302 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:44:29.302 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:29.721 | Fendo inhales and begins holding her breath.
+14:44:29.721 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:29.951 | Fendo exhales loudly.
+14:44:29.951 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:30.019 > touch shield
+14:44:30.079 | Valkyn eats an aurum flake.
+14:44:30.080 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:30.171 +def shield
+14:44:30.171 > curing priority defence shield reset
+14:44:30.171 > curing priority slickness 25
+14:44:30.171 > curing priority paralysis 25
+14:44:30.173 | You touch the tattoo and a nearly invisible magical shield forms around you.
+14:44:30.173 | Equilibrium used: 3.40s.
+14:44:30.174 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:30.219 | Minkai arrives from the south.
+14:44:30.219 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:30.312 | You have set the 'shield' defence to the 0 priority.
+14:44:30.312 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:30.312 | You have set the 'slickness' affliction to the 25 priority.
+14:44:30.312 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:30.312 | You have set the 'paralysis' affliction to the 25 priority.
+14:44:30.312 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:30.789 | Minkai is yanked violently off her feet and flies off to the south.
+14:44:30.789 | You must regain equilibrium first.
+14:44:30.789 | You resist the attempt to drag you from your feet.
+14:44:30.790 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:30.790 | A snaking stream of psi forks into the room, blasting into Antoninus mercilessly.
+14:44:30.790 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:31.343 | Tabethys draws back her bow and lets fly an arrow.
+14:44:31.344 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:31.572 > curing priority paralysis 3
+14:44:31.572 > curing priority slickness 3
+14:44:31.615 | You have set the 'paralysis' affliction to the 3 priority.
+14:44:31.615 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:31.712 | You have set the 'slickness' affliction to the 3 priority.
+14:44:31.712 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:32.350 | An arrow shot by Desitru flies towards Antoninus.
+14:44:32.351 | The arrow strikes Antoninus, gouging a deep and bloody wound.
+14:44:32.352 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:32.525 | Antoninus eats a calamine crystal.
+14:44:32.525 | Antoninus takes a drink from a quartz crystal vial.
+14:44:32.525 | Antoninus eats a potash crystal.
+14:44:32.526 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:33.122 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:33.284 | Ildiko arrives, following Minkai from the south.
+14:44:33.284 | A nearly invisible magical shield forms around Fendo.
+14:44:33.285 P H: Full, M: High, E: Full, W: High cxkdb-
+14:44:33.468 | You have recovered equilibrium.
+14:44:33.468 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:33.677 | A snaking stream of psi forks into the room, blasting into Antoninus mercilessly.
+14:44:33.678 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:33.773 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:44:33.774 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:33.868 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:44:33.868 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:34.045 | Amorphous body wildly churning, Minkai raises a hand and points imperiously off towards the east.
+14:44:34.046 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:34.128 | Tabethys draws back her bow and lets fly an arrow.
+14:44:34.129 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:34.210 | Minkai takes a drink from a snow blossom vial.
+14:44:34.210 | Minkai eats some irid moss.
+14:44:34.210 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:34.508 > say party to the invite
+14:44:34.562 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:34.709 | A bolt of searing flame streaks in from the east and strikes Fendo.
+14:44:34.710 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:36.249 | An arrow shot by Desitru flies towards Antoninus.
+14:44:36.249 | The arrow strikes Antoninus, gouging a deep and bloody wound.
+14:44:36.250 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:36.358 | Antoninus eats a calamine crystal.
+14:44:36.359 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:36.687 | A nearly invisible magical shield forms around Fendo.
+14:44:36.688 | Antoninus has invited you to join a party. PARTY ACCEPT to accept the invitation.
+14:44:36.688 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:36.788 | The amorphous form of Minkai trembles for a moment, then water bursts up from the ground, rapidly flooding the location.
+14:44:36.788 | Tabethys draws back her bow and lets fly an arrow.
+14:44:36.788 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:37.089 | Antoninus takes a drink from a quartz crystal vial.
+14:44:37.090 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:37.184 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+14:44:37.184 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:37.752 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+14:44:37.752 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:38.349 | Valkyn arrives from the south.
+14:44:38.350 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:38.540 | Antoninus eats a potash crystal.
+14:44:38.540 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:38.629 | Antoninus has invited you to join a party. PARTY ACCEPT to accept the invitation.
+14:44:38.630 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:39.363 | Ildiko leaves, following Minkai to the south.
+14:44:39.364 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:39.489 | Tabethys's aura of weapons rebounding disappears.
+14:44:39.489 | Tabethys draws back her bow and lets fly an arrow.
+14:44:39.490 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:39.632 | Tabethys takes a long drag off her pipe.
+14:44:39.632 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:40.206 | Fendo inhales and begins holding her breath.
+14:44:40.206 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:40.213 > party accept
+14:44:40.283 | You have joined Antoninus's party.
+14:44:40.283 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:40.669 | Antoninus's aura of weapons rebounding disappears.
+14:44:40.669 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:44:40.669 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:40.752 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:44:40.752 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:40.752 | Valkyn exhales loudly.
+14:44:40.753 | Valkyn ceases to wield a gnarled ebony darkbow strewn with silver dust.
+14:44:40.753 | Valkyn starts to wield Elentari's Scourge in her left hand.
+14:44:40.753 | Valkyn starts to wield an ephemeral shield of caliginous metal in her right hand.
+14:44:40.753 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:40.871 | Valkyn inhales and begins holding her breath.
+14:44:40.871 | Antoninus takes a long drag off his pipe.
+14:44:40.871 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:41.206 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:41.636 | A nearly invisible magical shield forms around Fendo.
+14:44:41.636 | Fendo exhales loudly.
+14:44:41.636 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:41.720 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:42.026 | A bolt of searing flame streaks in from the east and strikes Fendo.
+14:44:42.027 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:42.251 | Tabethys draws back her bow and lets fly an arrow.
+14:44:42.252 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:42.337 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:43.178 > unally Sohl
+14:44:43.178 > enemy Sohl
+14:44:43.178 > st Sohl
+14:44:43.178 > settarget Sohl
+14:44:43.178 > pt target: Sohl
+14:44:43.225 | Sohl is not currently an ally.
+14:44:43.225 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:43.312 | Sohl is now one of your enemies.
+14:44:43.313 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:43.313 | Your target is now: Sohl (an adventurer)
+14:44:43.313 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:43.313 | Your target is now: Sohl (an adventurer)
+14:44:43.313 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:43.315 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:43.690 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:44:43.691 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:43.776 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:44:43.776 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:43.856 | Antoninus takes a drink from a quartz crystal vial.
+14:44:43.856 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:43.985 > shoo
+14:44:44.024 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:45.101 | Tabethys draws back her bow and lets fly an arrow.
+14:44:45.102 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:45.183 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:45.184 | Fendo inhales and begins holding her breath.
+14:44:45.184 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:45.734 > sho
+14:44:45.779 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:46.829 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:47.000 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:47.125 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:44:47.126 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:47.219 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:44:47.220 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:47.220 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:47.419 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:47.506 | Pharaus, riding a phantom donkey, arrives from the south.
+14:44:47.506 | A razor-beaked falcon wings into the room with an angry cry.
+14:44:47.506 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:47.507 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:48.179 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+14:44:48.180 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:48.298 | Tabethys's aura of weapons rebounding disappears.
+14:44:48.298 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:48.380 | Tabethys takes a long drag off her pipe.
+14:44:48.380 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:48.988 | You are dismayed as the corpse of a shade of nature turns to dust in your hands.
+14:44:48.988 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:49.236 | A bolt of searing flame streaks in from the east and strikes Fendo.
+14:44:49.236 | Fendo exhales loudly.
+14:44:49.237 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:49.331 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+14:44:49.331 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:50.074 | Antoninus's aura of weapons rebounding disappears.
+14:44:50.074 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:44:50.075 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:50.161 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:44:50.162 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:50.254 | Antoninus takes a long drag off his pipe.
+14:44:50.254 | Antoninus takes a drink from a quartz crystal vial.
+14:44:50.255 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:50.676 | Tabethys draws back her bow and lets fly an arrow.
+14:44:50.676 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:50.767 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:50.847 | Fendo inhales and begins holding her breath.
+14:44:50.847 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:50.933 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:52.007 | Fendo leaps majestically to the south.
+14:44:52.007 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:52.867 | Minkai Shin calls upon the fury of Sllshya, consigning Morduck to a watery demise.
+14:44:52.867 | Kill breakdown for Morduck (4): Ildiko, Surin, Minkai, and Armali.
+14:44:52.869 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:53.391 | Valkyn leaves to the south.
+14:44:53.391 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:53.484 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:44:53.485 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:53.570 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:44:53.570 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:54.005 | Tabethys draws back her bow and lets fly an arrow.
+14:44:54.006 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:54.094 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:55.363 -def shield
+14:44:55.364 | 
+14:44:55.364 | You are yanked off your feet and dragged off to the south.
+14:44:55.364 | A lonely path. (road)
+14:44:55.364 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. This area is unnaturally flooded with water. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A sigil in the shape of a small, rectangular monolith is on the ground. Vassal of Hashan, Surin, Sovereign Warden is here. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Tempered Fendo Isariel, Hand of Phaestus is here. She wields a Scimitar of Eagles in each hand. Ildiko Isariel, Ixteolotl Teotl is here. She wields a twisted oaken staff in both hands. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields Elentari's Scourge in her left hand and an ephemeral shield of caliginous metal in her right. Lady Armali Al'Jafri is here. The soul of Morduck roams the land, bodiless.
+14:44:55.365 | You see exits leading north and southwest.
+14:44:55.365 | Your movement causes your magical shield to dissipate.
+14:44:55.365 | Pharaus, riding a phantom donkey, is yanked violently through the air, landing nearby.
+14:44:55.365 | A razor-beaked falcon wings into the room with an angry cry.
+14:44:55.373 P H: Full, M: High, E: High, W: High cexkdb-
+14:44:56.359 | Valkyn leaves to the north.
+14:44:56.359 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:56.450 | Seeing his situation to be hopeless, Morduck embraces the cold clutches of death.
+14:44:56.450 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:56.543 | Fendo inhales and begins holding her breath.
+14:44:56.543 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:56.544 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:56.835 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:57.676 | You suddenly perceive the vague outline of an aura of rebounding around Armali.
+14:44:57.677 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:58.079 | A razor-beaked falcon rips out a chunk of Armali's flesh with its beak.
+14:44:58.079 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:44:58.221 | Ildiko and Surin leave, following Minkai to the north.
+14:44:58.222 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:58.811 | Armali leaves to the north.
+14:44:58.811 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:59.162 | Ildiko and Surin arrive, following Minkai from the north.
+14:44:59.163 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:59.527 P H: Full, M: High, E: Full, W: High cexkdb-
+14:44:59.609 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:01.949 | Ildiko and Surin leave, following Minkai to the north.
+14:45:01.950 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:02.767 | Fendo exhales loudly.
+14:45:02.767 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:04.683 | Tabethys, riding a mute mammoth apparition, arrives from the north.
+14:45:04.684 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:04.833 | Tabethys eats a calamine crystal.
+14:45:04.833 | Tabethys takes a drink from an oaken vial.
+14:45:04.833 | Tabethys eats a potash crystal.
+14:45:04.833 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:05.888 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:06.205 | You are yanked off your feet and dragged off to the north.
+14:45:06.205 | Before a small temple. (road)
+14:45:06.206 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. A sigil in the shape of a small, rectangular monolith is on the ground. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. Vassal of Hashan, Surin, Sovereign Warden is here. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields a gnarled ebony darkbow strewn with silver dust in both hands. Lady Armali Al'Jafri is here. The Golden Dragon Antoninus' imposing form looms.
+14:45:06.206 | You see exits leading east and south.
+14:45:06.206 | Pharaus, riding a phantom donkey, is yanked violently through the air, landing nearby.
+14:45:06.206 | A razor-beaked falcon wings into the room with an angry cry.
+14:45:06.206 | Tabethys, riding a mute mammoth apparition, is yanked violently through the air, landing nearby.
+14:45:06.206 P H: Full, M: High, E: High, W: High cexkdb-
+14:45:06.245 | Armali takes a long drag off her pipe.
+14:45:06.245 P H: Full, M: Full, E: High, W: High cexkdb-
+14:45:06.445 | A snaking stream of psi from Mizik's maw forks into the room, blasting into you mercilessly.
+14:45:06.445 | Health lost: 1164 (psychic).
+14:45:06.445 P H: Full, M: High, E: High, W: High cexkdb-
+14:45:07.052 | Tabethys, riding a mute mammoth apparition, leaves to the south.
+14:45:07.052 P H: Full, M: High, E: High, W: High cexkdb-
+14:45:07.224 | A razor-beaked falcon dives at Armali, raking her face with its talons.
+14:45:07.225 P H: Full, M: High, E: High, W: High cexkdb-
+14:45:08.175 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+14:45:08.176 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.263 >  enact destruction Sohl north
+14:45:08.263 >  enact destruction Sohl northeast
+14:45:08.263 >  enact destruction Sohl northwest
+14:45:08.263 >  enact destruction Sohl south
+14:45:08.263 >  enact destruction Sohl southeast
+14:45:08.263 >  enact destruction Sohl southwest
+14:45:08.263 >  enact destruction Sohl west
+14:45:08.263 >  enact destruction Sohl east
+14:45:08.264 >  enact destruction Sohl up
+14:45:08.264 >  enact destruction Sohl down
+14:45:08.264 >  enact destruction Sohl out
+14:45:08.264 >  enact destruction Sohl in
+14:45:08.276 | Amorphous body wildly churning, Minkai raises a hand and points imperiously off towards the east.
+14:45:08.277 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.377 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.379 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.379 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.380 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.380 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.381 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.381 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.381 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.382 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.382 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.383 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.383 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.468 | Minkai takes a drink from a snow blossom vial.
+14:45:08.468 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.861 | Antoninus's aura of weapons rebounding disappears.
+14:45:08.861 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:45:08.862 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:08.946 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:45:08.947 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:09.037 | Antoninus takes a long drag off his pipe.
+14:45:09.038 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:09.415 | A snaking stream of psi from Mizik's maw forks into the room, blasting into you mercilessly.
+14:45:09.415 | Health lost: 1164 (psychic).
+14:45:09.416 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:09.473 > l
+14:45:09.604 | Before a small temple. (road)
+14:45:09.605 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. To the south lies an animal path that winds its way through the northern dells and desolate plains, while directly to the east a small valley emerges. Opening up in a sharp V-shape, steep cliffs border the valley, rising high on all sides. Safe from the winds between the towering precipices, a grass-covered valley lined with trees is visible a short distance away. In the middle of a clearing, surrounded by majestic oaks, stands a beautiful temple, encircled by pillars that spark and flash as energy moves between them. A small stream meanders through the landscape, next to a path that leads from the entrance of the dell towards the building. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. A sigil in the shape of a small, rectangular monolith is on the ground. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. A razor-beaked falcon looms overhead, seeking prey. With her back leg locked in the resting position, Bramble, a phantom donkey dozes here. Vassal of Hashan, Surin, Sovereign Warden is here. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields a gnarled ebony darkbow strewn with silver dust in both hands. Lady Armali Al'Jafri is here. The Golden Dragon Antoninus' imposing form looms. Na'vroth Pharaus Lichlord is riding on a phantom donkey. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a chain-wreathed scimitar with a daemonic guard in his left hand and a daemon-forged scimitar bound in dark chains in his right.
+14:45:09.606 | You see exits leading east and south.
+14:45:09.606 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:09.643 | The air before Armali wavers and twists, a keening sound on the edge of perception growing louder by the moment.
+14:45:09.643 | Ficus, riding Garga, a giant mosquito, is yanked violently through the air, landing nearby.
+14:45:09.643 | A swarm of bees flies in from the south.
+14:45:09.643 | Lauryyn is yanked violently through the air, landing nearby.
+14:45:09.644 | Tabethys, riding a mute mammoth apparition, is yanked violently through the air, landing nearby.
+14:45:09.644 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:09.687 | Lauryyn is surrounded by a shining corona of blinding light and the shimmering image of the Hydra momentarily overlaps her.
+14:45:09.688 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:10.211 | A razor-beaked falcon rips out a chunk of Armali's flesh with its beak.
+14:45:10.212 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:10.622 | Tabethys's aura of weapons rebounding disappears.
+14:45:10.622 | Tabethys draws back her bow and lets fly an arrow.
+14:45:10.622 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:10.707 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:10.802 | Tabethys takes a long drag off her pipe.
+14:45:10.802 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:10.887 | Tabethys ceases to favour her right leg.
+14:45:10.889 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:10.999 | An arrow shot by Desitru flies towards Tabethys.
+14:45:11.000 | The arrow strikes Tabethys, gouging a deep and bloody wound.
+14:45:11.000 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:11.094 | Minkai takes a concussion bomb from a box of stasis.
+14:45:11.094 | Minkai starts to wield a concussion bomb in her left hand.
+14:45:11.095 | Minkai lobs a concussion bomb east where you see it suddenly explode.
+14:45:11.095 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:11.186 | Tabethys eats a calamine crystal.
+14:45:11.187 | Tabethys takes a drink from an oaken vial.
+14:45:11.187 | Tabethys eats a potash crystal.
+14:45:11.187 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:11.364 | With a pointed stick, Pharaus begins sketching a rune on the ground.
+14:45:11.365 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:11.880 | Antoninus moves over to block the east exit.
+14:45:11.880 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:45:11.881 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:11.966 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:11.966 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:45:11.967 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:11.967 | Antoninus takes a drink from a quartz crystal vial.
+14:45:11.967 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:12.286 | Armali glowers at Lauryyn with a look of repressed disgust before making a slight gesture toward her.
+14:45:12.286 | Armali glowers at Lauryyn with a look of repressed disgust before making a slight gesture toward her.
+14:45:12.286 | Lauryyn shuffles her feet in boredom.
+14:45:12.287 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:12.368 | Lauryyn eats a goldenseal root.
+14:45:12.368 | Lauryyn touches a tree of life tattoo.
+14:45:12.369 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:12.510 | Smoke ceases rising from the cracks in the ground and the air cools slightly.
+14:45:12.510 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:12.805 > touch shield
+14:45:12.854 +def shield
+14:45:12.854 > curing priority defence shield reset
+14:45:12.854 > curing priority slickness 25
+14:45:12.854 > curing priority paralysis 25
+14:45:12.856 | You touch the tattoo and a nearly invisible magical shield forms around you.
+14:45:12.856 | Equilibrium used: 3.40s.
+14:45:12.857 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:12.908 | You have set the 'shield' defence to the 0 priority.
+14:45:12.908 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:12.999 | You have set the 'slickness' affliction to the 25 priority.
+14:45:13.000 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:13.000 | You have set the 'paralysis' affliction to the 25 priority.
+14:45:13.001 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:13.209 | Tabethys draws back her bow and lets fly an arrow.
+14:45:13.209 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:13.287 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:13.368 | A razor-beaked falcon rips out a chunk of Armali's flesh with its beak.
+14:45:13.368 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:13.606 > l
+14:45:13.653 | Before a small temple. (road)
+14:45:13.654 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. To the south lies an animal path that winds its way through the northern dells and desolate plains, while directly to the east a small valley emerges. Opening up in a sharp V-shape, steep cliffs border the valley, rising high on all sides. Safe from the winds between the towering precipices, a grass-covered valley lined with trees is visible a short distance away. In the middle of a clearing, surrounded by majestic oaks, stands a beautiful temple, encircled by pillars that spark and flash as energy moves between them. A small stream meanders through the landscape, next to a path that leads from the entrance of the dell towards the building. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. A sigil in the shape of a small, rectangular monolith is on the ground. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. A razor-beaked falcon looms overhead, seeking prey. With her back leg locked in the resting position, Bramble, a phantom donkey dozes here. A swarm of bees hovers menacingly nearby. The transparent form of a tundra mammoth towers above you, its spectral self strangely silent. Vassal of Hashan, Surin, Sovereign Warden is here. Archfrog Ficus, Oracle of Goldentide is here, shrouded. His features are obscured by a hinged hardwood face mask beneath the raised hood of a hermit's bird-dung robe. He wields a screaming face splinter in both hands. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Discernant Lauryyn Disaster, Serial Sinker is here. Her face is partially concealed beneath the raised hood of an ornate gold-embellished stola. She wields a wyvern-etched druidic quarterstaff in both hands. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields a gnarled ebony darkbow strewn with silver dust in both hands. Lady Armali Al'Jafri is here. The Golden Dragon Antoninus' imposing form looms. Na'vroth Pharaus Lichlord is riding on a phantom donkey. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a chain-wreathed scimitar with a daemonic guard in his left hand and a daemon-forged scimitar bound in dark chains in his right. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a mute mammoth apparition. She wields a Lupine bow in both hands.
+14:45:13.655 | You see exits leading east and south.
+14:45:13.655 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:13.977 -def shield
+14:45:13.978 | A snaking stream of psi from Mizik's maw forks into the room, blasting into you mercilessly.
+14:45:13.978 | The stream hits your magical shield, shattering it.
+14:45:13.979 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.072 | Lauryyn eats a ginger root.
+14:45:14.072 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.173 | Lauryyn looks suddenly nauseous as Minkai waves a hand in her direction.
+14:45:14.173 | A sudden deluge of water soaks Lauryyn, the slightest ripple disturbing the amorphous tranquility of Minkai.
+14:45:14.173 | Pharaus finishes sketching a thurisaz rune with a flourish.
+14:45:14.174 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.174 | With a pointed stick, Pharaus begins sketching a rune on the ground.
+14:45:14.174 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.254 > curing priority paralysis 3
+14:45:14.254 > curing priority slickness 3
+14:45:14.296 | You have set the 'paralysis' affliction to the 3 priority.
+14:45:14.296 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.384 | You have set the 'slickness' affliction to the 3 priority.
+14:45:14.385 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.480 | An arrow shot by Desitru flies towards Tabethys.
+14:45:14.481 | The arrow strikes Tabethys, gouging a deep and bloody wound.
+14:45:14.481 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.481 | Tabethys eats a calamine crystal.
+14:45:14.481 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.481 | Ficus's aura of weapons rebounding disappears.
+14:45:14.481 | A swarm of bees begins to follow Armali.
+14:45:14.481 | Ficus leaps forwards onto Armali and mauls her viciously.
+14:45:14.482 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.607 | A bolt of searing flame streaks in from the east and strikes Tabethys.
+14:45:14.608 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.698 | Armali takes a drink from a moonstone vial.
+14:45:14.698 | Armali eats a potash crystal.
+14:45:14.698 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.792 | You suddenly perceive the vague outline of an aura of rebounding around Armali.
+14:45:14.793 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:14.793 | A bomb, thrown by Archaeon, comes lobbing in from the east and explodes.
+14:45:14.793 | The explosion's concussion wave slams into you, stunning you momentarily.
+14:45:14.793 | Valkyn exhales loudly.
+14:45:14.793 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:15.624 | A great weight seems to have been lifted from Surin.
+14:45:15.625 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:16.159 | Tabethys takes a drink from an oaken vial.
+14:45:16.160 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:16.287 | You have recovered equilibrium.
+14:45:16.288 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:16.381 | A razor-beaked falcon dives at Armali, raking her face with its talons.
+14:45:16.382 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:16.383 | Valkyn inhales and begins holding her breath.
+14:45:16.383 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:16.536 | Armali's aura of weapons rebounding disappears.
+14:45:16.536 | Armali glowers at Lauryyn with a look of repressed disgust before making a slight gesture toward her.
+14:45:16.536 | Armali falters as she is tripped by a lashing vine.
+14:45:16.537 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:16.627 | Surin takes some salve from a vial and rubs it on his skin.
+14:45:16.627 | Armali takes a long drag off her pipe.
+14:45:16.627 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:16.827 | Pharaus finishes sketching a thurisaz rune with a flourish.
+14:45:16.827 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:16.962 | You are no longer stunned.
+14:45:16.962 | A snaking stream of psi from Mizik's maw forks into the room, blasting into you mercilessly.
+14:45:16.962 | Equilibrium used: 1.70s.
+14:45:16.962 | Health lost: 1164 (psychic).
+14:45:16.964 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:45:17.306 | With a pointed stick, Pharaus begins sketching a rune on the ground.
+14:45:17.306 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:45:17.384 | Surin's aura of weapons rebounding disappears.
+14:45:17.385 | Planting his foot between Lauryyn's, Surin draws Cold Waves and unleashes a forceful slash that drives her back.
+14:45:17.385 | Lashing out with a clenched fist, Surin aims a precise strike at Lauryyn's sternum.
+14:45:17.386 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:45:17.468 +aff blackout
+14:45:17.469 | Ficus leaps forwards onto Armali and mauls her viciously.
+14:45:17.469 | Armali falters as she is tripped by a lashing vine.
+14:45:17.469 | A bomb, thrown by Archaeon, comes lobbing in from the east and explodes.
+14:45:17.469 | It scatters a fine sparkling dust into the air and your eyes.
+14:45:17.470 P -
+14:45:17.555 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+14:45:17.555 | Surin takes a long drag off his pipe.
+14:45:17.555 P -
+14:45:17.556 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:45:17.556 P -
+14:45:17.666 | Ficus touches a tree of life tattoo.
+14:45:17.666 P -
+14:45:17.981 | Lauryyn looks suddenly nauseous as Minkai waves a hand in her direction.
+14:45:17.981 | A layer of sweat abruptly breaks out upon the skin of Lauryyn.
+14:45:17.981 | Lauryyn slips on a thin layer of fluid, her feet flying out from under her.
+14:45:17.981 P -
+14:45:18.128 | The ground beneath begins to rumble softly.
+14:45:18.129 | Lauryyn eats a ferrum flake.
+14:45:18.129 | Lauryyn takes a drink from an elegant diamond vial.
+14:45:18.129 | Lauryyn eats some irid moss.
+14:45:18.129 P -
+14:45:18.221 P -
+14:45:18.395 | Armali glowers at Lauryyn with a look of repressed disgust before making a slight gesture toward her.
+14:45:18.396 P -
+14:45:18.474 | Antoninus touches a tree of life tattoo.
+14:45:18.474 P -
+14:45:18.553 | Antoninus takes a drink from a quartz crystal vial.
+14:45:18.553 P -
+14:45:18.553 | Valkyn gives Lauryyn the once over.
+14:45:18.553 P -
+14:45:18.628 | A nearly invisible magical shield forms around Tabethys.
+14:45:18.629 P -
+14:45:18.714 | You have recovered equilibrium.
+14:45:18.714 P -
+14:45:18.876 | Ildiko descends from above.
+14:45:18.876 P -
+14:45:19.200 | Lauryyn stands up.
+14:45:19.201 P -
+14:45:19.201 | Planting his foot between Lauryyn's, Surin draws Cold Waves and unleashes a forceful slash that drives her back.
+14:45:19.201 | Lashing out with a clenched fist, Surin aims a precise strike at Lauryyn's sternum.
+14:45:19.201 P -
+14:45:19.284 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+14:45:19.284 P -
+14:45:19.371 | A razor-beaked falcon rips out a chunk of Ficus's flesh with its beak.
+14:45:19.371 | The angry swarm of bees descends upon Surin and stings him in multiple places.
+14:45:19.371 | The bees sting Surin into paralysis.
+14:45:19.371 P -
+14:45:19.455 | Surin takes a drink from an oaken vial.
+14:45:19.455 P -
+14:45:19.600 | Lauryyn clutches her sides and howls in pain.
+14:45:19.601 P -
+14:45:19.792 | Lauryyn looks suddenly nauseous as Minkai waves a hand in her direction.
+14:45:19.792 | Lauryyn sways unsteadily as ripples race across the amorphous surface of Minkai.
+14:45:19.794 P -
+14:45:19.884 | Lauryyn eats an aurum flake.
+14:45:19.885 P -
+14:45:20.095 | Pharaus finishes sketching a thurisaz rune with a flourish.
+14:45:20.095 | Pharaus begins to tumble towards the south.
+14:45:20.095 > pt Pharaus used EPITOMISE - switch targets for 6 seconds!
+14:45:20.095 | Pharaus moves with the grace of the wind, his stance the epitome of perfection beneath the flurry of blows.
+14:45:20.095 P -
+14:45:20.354 P -
+14:45:20.355 P -
+14:45:20.355 | A bomb, thrown by Archaeon, comes lobbing in from the east and explodes.
+14:45:20.355 P -
+14:45:20.355 | A vacant look crosses Surin's face.
+14:45:20.355 P -
+14:45:20.908 | The ground beneath begins to rumble softly.
+14:45:20.909 P -
+14:45:21.122 | The low rumbling of the earth continues unabated, the ground beneath you vibrating softly.
+14:45:21.122 | Surin eats a bloodroot leaf.
+14:45:21.123 P -
+14:45:22.762 > l
+14:45:22.820 | Before a small temple. (road)
+14:45:22.821 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud. To the south lies an animal path that winds its way through the northern dells and desolate plains, while directly to the east a small valley emerges. Opening up in a sharp V-shape, steep cliffs border the valley, rising high on all sides. Safe from the winds between the towering precipices, a grass-covered valley lined with trees is visible a short distance away. In the middle of a clearing, surrounded by majestic oaks, stands a beautiful temple, encircled by pillars that spark and flash as energy moves between them. A small stream meanders through the landscape, next to a path that leads from the entrance of the dell towards the building. A rune resembling a volcano has been sketched into the ground here. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. A sigil in the shape of a small, rectangular monolith is on the ground. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. A razor-beaked falcon looms overhead, seeking prey. With her back leg locked in the resting position, Bramble, a phantom donkey dozes here. A swarm of bees hovers menacingly nearby. Vassal of Hashan, Surin, Sovereign Warden is here. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Ildiko Isariel, Ixteolotl Teotl is here. She wields a twisted oaken staff in both hands. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields a gnarled ebony darkbow strewn with silver dust in both hands. The Golden Dragon Antoninus' imposing form looms. Na'vroth Pharaus Lichlord is here. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a chain-wreathed scimitar with a daemonic guard in his left hand and a daemon-forged scimitar bound in dark chains in his right.
+14:45:22.821 | You see exits leading east and south.
+14:45:22.821 P -
+14:45:23.851 | The low rumbling of the earth continues unabated, the ground beneath you vibrating softly.
+14:45:23.851 P -
+14:45:24.104 | The ground beneath begins to rumble softly.
+14:45:24.104 | A razor-beaked falcon flaps its powerful wings and departs.
+14:45:24.104 | With a soft clopping a phantasmal donkey leaves to the south.
+14:45:24.104 P -
+14:45:24.429 | The angry swarm of bees descends upon Surin and stings him in multiple places.
+14:45:24.430 P -
+14:45:24.513 | Surin takes a drink from an oaken vial.
+14:45:24.513 P -
+14:45:24.602 P -
+14:45:24.768 | Armali eats an aurum flake.
+14:45:24.768 P -
+14:45:24.858 | Antoninus takes a drink from a quartz crystal vial.
+14:45:24.860 P -
+14:45:25.024 | You suddenly perceive the vague outline of an aura of rebounding around Armali.
+14:45:25.024 P -
+14:45:25.143 | You hear a mighty roar from the depths of the earth itself rising to meet its unfortunate victim somewhere nearby.
+14:45:25.143 | A rune resembling a volcano upon the ground flares crimson before fading in a burst of steam.
+14:45:25.143 P -
+14:45:25.226 | Amorphous body wildly churning, Minkai raises a hand and points imperiously off towards the east.
+14:45:25.226 P -
+14:45:25.332 | Minkai takes a drink from a snow blossom vial.
+14:45:25.332 P -
+14:45:25.466 | Armali's aura of weapons rebounding disappears.
+14:45:25.467 P -
+14:45:25.554 | Armali takes a long drag off her pipe.
+14:45:25.554 P -
+14:45:25.644 | The air before Armali wavers and twists, a keening sound on the edge of perception growing louder by the moment.
+14:45:25.644 P -
+14:45:25.749 -aff blackout
+14:45:25.749 > curing predict disrupted
+14:45:25.751 > allies
+14:45:25.752 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:25.797 | You have added the DISRUPTED affliction to your predicted afflictions list.
+14:45:25.797 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:25.882 | You have the following allies:
+14:45:25.882 | Agathon is an ally (M).
+14:45:25.882 | Arador is an ally (M).
+14:45:25.882 | Draknathor is an ally.
+14:45:25.883 | Eiselle is an ally.
+14:45:25.883 | Harkon is an ally (M).
+14:45:25.883 | Havyn is an ally.
+14:45:25.883 | Iktha is an ally (M).
+14:45:25.883 | Jems is an ally (M).
+14:45:25.883 | Maldrantus is an ally (M).
+14:45:25.883 | Ryzant is an ally (M).
+14:45:25.883 | Sinit is an ally.
+14:45:25.883 | Sprucebruce is an ally.
+14:45:25.883 | Ysindrolir is an ally.
+14:45:25.883 | You have currently used 13 ally slots of your 25 maximum.
+14:45:25.884 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:25.977 | [Curing]: CONCENTRATE
+14:45:25.977 | You already possess equilibrium.
+14:45:25.978 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:25.978 | Kushy exhales loudly.
+14:45:25.978 | Leaping towards Armali, Kushy sinks his vicious fangs deep into her body, ravaging her flesh.
+14:45:25.978 | Armali moves with preternatural grace, confounding Kushy with her perfect footwork.
+14:45:25.978 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:25.978 | A snaking stream of psi from Mizik's maw forks into the room, blasting into you mercilessly.
+14:45:25.978 | Health lost: 1164 (psychic).
+14:45:25.979 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:26.070 | You suddenly perceive the vague outline of an aura of rebounding around Surin.
+14:45:26.071 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:26.274 | Armali eats a calamine crystal.
+14:45:26.275 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:26.754 | Ildiko no longer moves with such sublime alacrity.
+14:45:26.755 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:26.757 > follow Antoninus
+14:45:26.823 | You begin to follow Antoninus.
+14:45:26.823 | Balance used: 0.5s.
+14:45:26.824 P H: Full, M: Full, E: Full, W: High cekdb-
+14:45:26.910 | Armali eats a potash crystal.
+14:45:26.910 | Tabethys, riding a mute mammoth apparition, arrives from the south.
+14:45:26.910 | The ground quakes underfoot as a hulking stoneback stomps in from the south.
+14:45:26.911 P H: Full, M: Full, E: Full, W: High cekdb-
+14:45:27.005 | Surin's aura of weapons rebounding disappears.
+14:45:27.006 P H: Full, M: Full, E: Full, W: High cekdb-
+14:45:27.097 | Surin takes a long drag off his pipe.
+14:45:27.099 P H: Full, M: Full, E: Full, W: High cekdb-
+14:45:27.187 | The low rumbling of the earth continues unabated, the ground beneath you vibrating softly.
+14:45:27.188 P H: Full, M: Full, E: Full, W: High cekdb-
+14:45:27.307 | You have recovered balance on all limbs.
+14:45:27.308 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:27.396 | Tabethys draws back her bow and lets fly an arrow.
+14:45:27.397 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:27.397 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:27.528 | A bomb, thrown by Archaeon, comes lobbing in from the east and explodes.
+14:45:27.528 | The explosion's concussion wave slams into you, stunning you momentarily.
+14:45:27.530 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:27.696 > follow Antoninus
+14:45:27.793 | You are too stunned to be able to do anything.
+14:45:27.794 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:27.877 | You hear a mighty roar from the depths of the earth itself rising to meet its unfortunate victim somewhere nearby.
+14:45:27.877 | A rune resembling a volcano upon the ground flares crimson before fading in a burst of steam.
+14:45:27.877 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:28.972 | A snaking stream of psi from Mizik's maw forks into the room, blasting into you mercilessly.
+14:45:28.972 | Health lost: 1164 (psychic).
+14:45:28.973 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:29.436 | The angry swarm of bees descends upon Armali and stings her in multiple places.
+14:45:29.437 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:29.526 > queue addclear free reject Sohl
+14:45:29.526 > enemy Sohl
+14:45:29.526 | Sohl quickly flings a tarot card at you, and you feel unreasonable lust for him.
+14:45:29.526 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:29.568 | [System]: Queued free commands cleared.
+14:45:29.569 | [System]: Added REJECT SOHL to your free queue.
+14:45:29.569 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:29.652 | You are too stunned to be able to do anything.
+14:45:29.652 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:30.015 | Kushy inhales and begins holding his breath.
+14:45:30.015 | Armali eats a ferrum flake.
+14:45:30.015 | Armali takes a drink from a moonstone vial.
+14:45:30.016 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:30.016 | Armali is quickly carried up into the skies.
+14:45:30.016 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:30.101 | Tabethys draws back her bow and lets fly an arrow.
+14:45:30.101 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:30.102 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:30.174 > touch shield
+14:45:30.211 | You are too stunned to be able to do anything.
+14:45:30.212 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:30.292 | A bomb, thrown by Archaeon, comes lobbing in from the east and explodes.
+14:45:30.293 | The explosion's concussion wave slams into you, stunning you momentarily.
+14:45:30.293 | Kushy exhales loudly.
+14:45:30.293 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:30.456 | Kushy looks suddenly nauseous as Minkai waves a hand in his direction.
+14:45:30.456 | A sudden deluge of water soaks Kushy, the slightest ripple disturbing the amorphous tranquility of Minkai.
+14:45:30.457 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:30.837 | You are no longer stunned.
+14:45:30.838 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:30.928 | [System]: Running queued free command: REJECT SOHL
+14:45:30.930 | You reject the friendship of Sohl.
+14:45:30.930 | Equilibrium used: 1.70s.
+14:45:30.930 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:31.164 | You hear a mighty roar from the depths of the earth itself rising to meet its unfortunate victim somewhere nearby.
+14:45:31.164 | A rune resembling a volcano upon the ground flares crimson before fading in a burst of steam.
+14:45:31.166 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:31.896 | A bolt of searing flame streaks in from the east and slams into you.
+14:45:31.896 | Health lost: 1003 (fire).
+14:45:31.896 P H: Wounded, M: High, E: Full, W: High cxkdb-
+14:45:31.990 | A snaking stream of psi from Mizik's maw forks into the room, blasting into you mercilessly.
+14:45:31.990 | Health lost: 1164 (psychic).
+14:45:31.990 P H: Wounded, M: High, E: Full, W: High cxkdb-
+14:45:32.168 > touch shield
+14:45:32.183 | A chaos hound roams in from the ether, acidic slime leaking from its gullet in anticipation.
+14:45:32.184 P H: Wounded, M: High, E: Full, W: High cxkdb-
+14:45:32.288 | You are too stunned to be able to do anything.
+14:45:32.288 P H: Wounded, M: High, E: Full, W: High cxkdb-
+14:45:32.375 | Planting his foot between Kushy's, Surin draws Cold Waves and unleashes a forceful slash that drives him back.
+14:45:32.375 | Ducking behind him, Surin strikes at Kushy's hamstring with a rigid, practised grip.
+14:45:32.376 P H: Wounded, M: High, E: Full, W: High cxkdb-
+14:45:32.376 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+14:45:32.376 P H: Wounded, M: High, E: Full, W: High cxkdb-
+14:45:32.469 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:45:32.469 P H: Wounded, M: High, E: Full, W: High cxkdb-
+14:45:32.570 | Kushy looks suddenly nauseous as Minkai waves a hand in his direction.
+14:45:32.570 | A sudden deluge of water soaks Kushy, the slightest ripple disturbing the amorphous tranquility of Minkai.
+14:45:32.570 P H: Wounded, M: High, E: Full, W: High cxkdb-
+14:45:32.571 > queue addclear free reject Sohl
+14:45:32.571 > enemy Sohl
+14:45:32.571 | Sohl quickly flings a tarot card at you, and you feel unreasonable lust for him.
+14:45:32.571 P H: Wounded, M: High, E: Full, W: High cxkdb-
+14:45:32.615 | You have recovered equilibrium.
+14:45:32.615 P H: Wounded, M: High, E: Full, W: High cexkdb-
+14:45:32.701 | [System]: Queued free commands cleared.
+14:45:32.701 | [System]: Added REJECT SOHL to your free queue.
+14:45:32.701 P H: Wounded, M: High, E: Full, W: High cexkdb-
+14:45:32.703 | You are too stunned to be able to do anything.
+14:45:32.703 P H: Wounded, M: High, E: Full, W: High cexkdb-
+14:45:32.958 | Valkyn exhales loudly.
+14:45:32.959 P H: Wounded, M: High, E: Full, W: High cexkdb-
+14:45:33.131 | A bomb, thrown by Archaeon, comes lobbing in from the east and explodes.
+14:45:33.132 | A foul, choking gas spews forth from it.
+14:45:33.132 P H: Wounded, M: High, E: Full, W: High cexkdb-
+14:45:33.132 | Tabethys's aura of weapons rebounding disappears.
+14:45:33.132 | Tabethys draws back her bow and lets fly an arrow.
+14:45:33.133 P H: Wounded, M: High, E: Full, W: High cexkdb-
+14:45:33.212 P H: Wounded, M: High, E: Full, W: High cexkdb-
+14:45:33.254 > touch shield
+14:45:33.306 | You are too stunned to be able to do anything.
+14:45:33.306 P H: Wounded, M: High, E: Full, W: High cexkdb-
+14:45:33.403 | Tabethys takes a long drag off her pipe.
+14:45:33.403 P H: Wounded, M: High, E: Full, W: High cexkdb-
+14:45:33.404 | You are no longer stunned.
+14:45:33.404 P H: Wounded, M: High, E: Full, W: High cexkdb-
+14:45:33.404 | [System]: Running queued free command: REJECT SOHL
+14:45:33.404 | You reject the friendship of Sohl.
+14:45:33.404 | Equilibrium used: 1.70s.
+14:45:33.405 P H: Wounded, M: High, E: Full, W: High cxkdb-
+14:45:33.517 | [Curing]: SIP HEALTH
+14:45:33.518 | You take a drink from a stone vial.
+14:45:33.518 | The elixir heals and soothes you.
+14:45:33.518 | [Curing]: RIFTEAT POTASH
+14:45:33.518 | You eat a potash crystal.
+14:45:33.518 | You feel your health and mana replenished.
+14:45:33.518 | Kushy eats some prickly ash bark.
+14:45:33.518 | Kushy touches a tree of life tattoo.
+14:45:33.518 | Kushy takes a drink from a cherrywood vial.
+14:45:33.518 | Valkyn eats an aurum flake.
+14:45:33.519 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:33.668 | Kushy clutches his sides and howls in pain.
+14:45:33.668 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:33.764 | Kushy inhales and begins holding his breath.
+14:45:33.765 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:33.937 | Kushy doubles over, vomiting violently.
+14:45:33.937 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:34.062 | Planting his foot between Kushy's, Surin draws Cold Waves and unleashes a forceful slash that drives him back.
+14:45:34.062 | Kushy exhales loudly.
+14:45:34.063 | Lashing out with a clenched fist, Surin aims a precise strike at Kushy's sternum.
+14:45:34.063 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:34.158 | Valkyn takes a drink from a quartz vial.
+14:45:34.158 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:34.376 | Fendo appears, a look of love in her eyes.
+14:45:34.377 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:34.480 | The angry swarm of bees descends upon Surin and stings him in multiple places.
+14:45:34.480 | The bees sting Surin into paralysis.
+14:45:34.481 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:34.481 | Kushy doubles over and hacks up water as Minkai impassively observes.
+14:45:34.481 | A layer of sweat abruptly breaks out upon the skin of Kushy.
+14:45:34.481 | The protective coating covering the skin of Kushy sloughs off.
+14:45:34.481 | Kushy slips on a thin layer of fluid, his feet flying out from under him.
+14:45:34.481 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:34.645 | Surin eats a bloodroot leaf.
+14:45:34.645 | Surin takes a drink from an oaken vial.
+14:45:34.646 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:34.922 | A snaking stream of psi from Mizik's maw forks into the room, blasting into you mercilessly.
+14:45:34.922 | Equilibrium used: 1.70s.
+14:45:34.922 | Health lost: 1164 (psychic).
+14:45:34.923 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:35.038 | Kushy eats a piece of kelp.
+14:45:35.038 | Valkyn eats an aurum flake.
+14:45:35.040 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.264 | Kushy stands up.
+14:45:35.265 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.265 | Kushy takes a long drag off his pipe.
+14:45:35.265 | Kushy applies a sileris berry to himself.
+14:45:35.265 | Kushy inhales and begins holding his breath.
+14:45:35.266 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.503 > queue addclear free reject Sohl
+14:45:35.503 > enemy Sohl
+14:45:35.503 | Sohl quickly flings a tarot card at you, and you feel unreasonable lust for him.
+14:45:35.505 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.549 | You suddenly perceive the vague outline of an aura of rebounding around Surin.
+14:45:35.549 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.643 | [System]: Queued free commands cleared.
+14:45:35.644 | [System]: Added REJECT SOHL to your free queue.
+14:45:35.644 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.644 | You find him far too irresistible to declare an enemy.
+14:45:35.644 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.734 | Valkyn eats a potash crystal.
+14:45:35.734 | Valkyn gives Kushy the once over.
+14:45:35.735 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.820 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:45:35.820 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.907 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:45:35.908 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.998 | Surin's aura of weapons rebounding disappears.
+14:45:35.998 | Planting his foot between Kushy's, Surin draws Cold Waves and unleashes a forceful slash that drives him back.
+14:45:35.998 | Kushy exhales loudly.
+14:45:35.998 | As a great arc of crimson lifeblood leaves his body, you hear a terrible rattle escape Kushy's throat as he dies.
+14:45:35.998 | Kushy has been slain by Surin.
+14:45:35.998 | A starburst tattoo flares and bathes Kushy in red light.
+14:45:35.999 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.999 | Ducking behind him, Surin strikes at Kushy's hamstring with a rigid, practised grip.
+14:45:35.999 | Tabethys draws back her bow and lets fly an arrow.
+14:45:35.999 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:35.999 | Kushy clutches his sides and howls in pain.
+14:45:35.999 | A bomb, thrown by Archaeon, comes lobbing in from the east and explodes.
+14:45:36.000 | It throws up strands of sticky webbing that narrowly miss you.
+14:45:36.000 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:36.001 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:36.088 | Surin takes a long drag off his pipe.
+14:45:36.088 | Kushy takes a drink from a purple heartwood vial.
+14:45:36.088 | Kushy takes some salve from a vial and rubs it on his skin.
+14:45:36.088 | Kushy takes a drink from a purple heartwood vial.
+14:45:36.088 | Kushy takes a drink from a purple heartwood vial.
+14:45:36.088 | Antoninus takes a drink from a quartz crystal vial.
+14:45:36.089 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:36.572 | Fendo slashes into Kushy with a Scimitar of Eagles.
+14:45:36.572 | Fendo swings a Scimitar of Eagles at Kushy with all her might.
+14:45:36.572 | Horror overcomes Kushy's face as his body stiffens into paralysis.
+14:45:36.572 | Fendo moves in to engage Kushy.
+14:45:36.573 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:36.666 | An arrow shot by Trendric flies towards Valkyn.
+14:45:36.666 | The arrow sails harmlessly past Valkyn.
+14:45:36.667 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:36.668 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:36.764 | You have recovered equilibrium.
+14:45:36.764 | [System]: Running queued free command: REJECT SOHL
+14:45:36.764 | You reject the friendship of Sohl.
+14:45:36.764 | Equilibrium used: 1.70s.
+14:45:36.766 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:36.811 > l
+14:45:36.861 | Before a small temple. (road)
+14:45:36.861 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud. To the south lies an animal path that winds its way through the northern dells and desolate plains, while directly to the east a small valley emerges. Opening up in a sharp V-shape, steep cliffs border the valley, rising high on all sides. Safe from the winds between the towering precipices, a grass-covered valley lined with trees is visible a short distance away. In the middle of a clearing, surrounded by majestic oaks, stands a beautiful temple, encircled by pillars that spark and flash as energy moves between them. A small stream meanders through the landscape, next to a path that leads from the entrance of the dell towards the building. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. A sigil in the shape of a small, rectangular monolith is on the ground. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. A swarm of bees hovers menacingly nearby. The transparent form of a tundra mammoth towers above you, its spectral self strangely silent. A massive creature of rock and earth sits immobile as a stone. The burning frame of a chaos hound gleams with viridian light. A stinking noxious cloud floats here. Vassal of Hashan, Surin, Sovereign Warden is here. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Tempered Fendo Isariel, Hand of Phaestus is here. She wields a Scimitar of Eagles in each hand. Bloodbound Kushy Ebonheart, Half-Headed Hydra is here. His face is partially concealed beneath the raised hood of a hooded cave bear cloak. He wields a wyvern-etched druidic quarterstaff in both hands. Ildiko Isariel, Ixteolotl Teotl is here. She wields a twisted oaken staff in both hands. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields a gnarled ebony darkbow strewn with silver dust in both hands. The Golden Dragon Antoninus' imposing form looms. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a mute mammoth apparition. She wields a Lupine bow in both hands.
+14:45:36.863 | You see exits leading east and south.
+14:45:36.863 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:37.200 | Kushy rubs his hands together greedily.
+14:45:37.200 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:37.693 > fly
+14:45:37.741 | Pharaus, riding a phantom donkey, arrives from the south.
+14:45:37.741 | A razor-beaked falcon wings into the room with an angry cry.
+14:45:37.741 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:37.822 | You must regain equilibrium first.
+14:45:37.822 | fly was added to your equilibrium queue.
+14:45:37.823 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:37.823 | Kushy inhales and begins holding his breath.
+14:45:37.823 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:37.922 | Surin has writhed free of his entanglement by webs.
+14:45:37.922 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:37.922 | You may drink another health or mana elixir.
+14:45:37.923 | Kushy has writhed free of his entanglement by webs.
+14:45:37.923 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:37.923 | A snaking stream of psi from Mizik's maw forks into the room, blasting into you mercilessly.
+14:45:37.923 | Equilibrium used: 1.70s.
+14:45:37.923 | Health lost: 1164 (psychic).
+14:45:37.923 P H: Wounded, M: Full, E: Full, W: High cxkdb-
+14:45:38.013 | [Curing]: SIP HEALTH
+14:45:38.013 | You take a drink from a stone vial.
+14:45:38.013 | The elixir heals and soothes you.
+14:45:38.013 | Kushy eats a bloodroot leaf.
+14:45:38.014 | Kushy touches a mindseye tattoo.
+14:45:38.014 | Kushy exhales loudly.
+14:45:38.014 | Kushy eats a kola nut.
+14:45:38.014 | Kushy applies a sileris berry to himself.
+14:45:38.014 | Kushy takes a drink from a cherrywood vial.
+14:45:38.014 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.180 | A nearly invisible magical shield forms around Valkyn.
+14:45:38.181 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.270 | Kushy clutches his sides and howls in pain.
+14:45:38.270 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.429 | Planting his foot between Kushy's, Surin draws Cold Waves and unleashes a forceful slash that drives him back.
+14:45:38.429 | Ducking behind him, Surin strikes at Kushy's hamstring with a rigid, practised grip.
+14:45:38.430 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.518 | Fendo ceases to wield a Scimitar of Eagles in her left hand.
+14:45:38.518 | Fendo ceases to wield a Scimitar of Eagles in her right hand.
+14:45:38.518 | Fendo starts to wield a fuliginous bastard sword in her hands.
+14:45:38.518 | Lightning follows the path of a fuliginous bastard sword as Fendo sweeps her weapon at Kushy, a clap of thunder heralding the bite of the blade.
+14:45:38.518 | The fulminous assault has left Kushy a smoking corpse.
+14:45:38.518 | Kushy has been slain by Fendo.
+14:45:38.519 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.608 | Valkyn takes a drink from a quartz vial.
+14:45:38.608 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.722 | With a strange, ululating howl, a chaos hound bounds away to the east.
+14:45:38.722 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.804 | Armali descends from above.
+14:45:38.805 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.890 | A bomb, thrown by Archaeon, comes lobbing in from the east and explodes.
+14:45:38.890 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.994 | Armali's aura of weapons rebounding disappears.
+14:45:38.994 | The air before Armali wavers and twists, a keening sound on the edge of perception growing louder by the moment.
+14:45:38.994 | Ficus, riding Garga, a giant mosquito, is yanked violently through the air, landing nearby.
+14:45:38.996 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.996 | Armali takes a long drag off her pipe.
+14:45:38.996 | Minkai has writhed free of her entanglement by webs.
+14:45:38.996 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:38.996 | A bolt of searing flame streaks in from the east and slams into you.
+14:45:38.996 | Health lost: 1003 (fire).
+14:45:38.996 | Antoninus has writhed free of his entanglement by webs.
+14:45:38.997 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:39.070 > fly
+14:45:39.088 | Minkai picks up the corpse of Kushy.
+14:45:39.088 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:39.172 | Talo arrives from the south.
+14:45:39.173 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.174 | You are too stunned to be able to do anything.
+14:45:39.174 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.252 | Armali takes a drink from a moonstone vial.
+14:45:39.253 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.349 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.444 | You may eat another bit of irid moss or potash.
+14:45:39.444 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.534 | The angry swarm of bees descends upon Armali and stings her in multiple places.
+14:45:39.535 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.577 > fly
+14:45:39.641 | You are too stunned to be able to do anything.
+14:45:39.641 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.642 | Pharaus, riding a phantom donkey, leaves to the south.
+14:45:39.642 | A razor-beaked falcon flaps its powerful wings and departs.
+14:45:39.642 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.737 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:45:39.738 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.789 > fly
+14:45:39.831 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:45:39.832 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.832 | Ficus raises a platinum whistle to his lips and blows a stream of air through the narrow end. Three resonant notes linger briefly on the air before dispersing in all directions.
+14:45:39.832 | A swarm of bees looks up curiously.
+14:45:39.832 | Ficus purses his lips and blows lightly upon an acorn cap whistle.
+14:45:39.833 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:39.928 | You are too stunned to be able to do anything.
+14:45:39.929 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:40.052 | A mottled desert falcon glides in.
+14:45:40.053 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:40.140 | Talo ceases to wield a Scimitar of Eagles in his left hand.
+14:45:40.140 | Talo ceases to wield a Scimitar of Eagles in his right hand.
+14:45:40.140 | Talo starts to wield a ranger's bow in his hands.
+14:45:40.141 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:40.216 > fly
+14:45:40.231 | You have recovered equilibrium.
+14:45:40.231 | [System]: Running queued equilibrium command: FLY
+14:45:40.232 | You are too stunned to be able to do anything.
+14:45:40.232 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:40.326 | You are too stunned to be able to do anything.
+14:45:40.327 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:40.327 | Pharaus, riding a phantom donkey, charges in, sword flashing at the ready.
+14:45:40.327 | A razor-beaked falcon wings into the room with an angry cry.
+14:45:40.327 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:40.327 | Pharaus moves in to engage Armali.
+14:45:40.329 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:40.429 | The strange haze in the air disperses.
+14:45:40.429 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:40.440 > fly
+14:45:40.487 | You are no longer stunned.
+14:45:40.487 | Ildiko blinks slowly, and begins to tremble.
+14:45:40.489 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:40.569 | The ring of shining metal carries you up into the skies.
+14:45:40.569 | Flying above Before a small temple. (road)
+14:45:40.569 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud.
+14:45:40.569 | You see exits leading east and south.
+14:45:40.569 | Balance used: 2.0s.
+14:45:40.570 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:45:40.757 > fly
+14:45:40.859 | You must regain balance first.
+14:45:40.860 | fly was added to your balance queue.
+14:45:40.860 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:45:41.148 | An explosion of colour rises from the ground, filling the room as a storm of butterflies erupts from below and knocks you to the ground.
+14:45:41.148 | You gently float to the ground, protected from a nasty fall by your levitation.
+14:45:41.149 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:45:41.337 | With a fearsome roar, Lauryyn enters from the south.
+14:45:41.337 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:45:41.420 | Armali eats a potash crystal.
+14:45:41.422 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:45:41.510 | You suddenly perceive the vague outline of an aura of rebounding around Fendo.
+14:45:41.511 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:45:41.511 | A snaking stream of psi from Mizik's maw forks into the room, blasting into you mercilessly.
+14:45:41.511 | Equilibrium used: 1.70s.
+14:45:41.511 | Health lost: 1164 (psychic).
+14:45:41.511 P H: Wounded, M: High, E: Full, W: High ckdb-
+14:45:41.607 | [Curing]: RIFTEAT POTASH
+14:45:41.607 | You eat a potash crystal.
+14:45:41.607 | You feel your health and mana replenished.
+14:45:41.607 P H: Healthy, M: Full, E: Full, W: High ckdb-
+14:45:41.608 | Talo moves over to block the east exit.
+14:45:41.608 P H: Healthy, M: Full, E: Full, W: High ckdb-
+14:45:41.608 | A bomb, thrown by Archaeon, comes lobbing in from the east and explodes.
+14:45:41.608 | The explosion's concussion wave slams into you, stunning you momentarily.
+14:45:41.608 P H: Healthy, M: Full, E: Full, W: High ckdb-
+14:45:41.609 | A Mhojave falcon rips out a chunk of Fendo's flesh with its beak.
+14:45:41.609 P H: Healthy, M: Full, E: Full, W: High ckdb-
+14:45:41.717 | Valkyn eats a potash crystal.
+14:45:41.717 P H: Healthy, M: Full, E: Full, W: High ckdb-
+14:45:41.803 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+14:45:41.803 P H: Healthy, M: Full, E: Full, W: High ckdb-
+14:45:42.140 | A nearly invisible magical shield forms around Valkyn.
+14:45:42.140 P H: Healthy, M: Full, E: Full, W: High ckdb-
+14:45:42.432 | You have recovered balance on all limbs.
+14:45:42.433 | [System]: Running queued balance command: FLY
+14:45:42.433 | You are too stunned to be able to do anything.
+14:45:42.433 | You may drink another health or mana elixir.
+14:45:42.434 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:43.075 | You are no longer stunned.
+14:45:43.076 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:43.162 | [Curing]: SIP HEALTH
+14:45:43.163 | You take a drink from a stone vial.
+14:45:43.163 | The elixir heals and soothes you.
+14:45:43.163 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:43.252 | You have recovered equilibrium.
+14:45:43.252 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:43.347 | Planting his foot between Ficus's, Surin draws Cold Waves and unleashes a forceful slash that drives him back.
+14:45:43.347 | Ficus moves with the blow, suffering less from the lethal stroke.
+14:45:43.347 | Ducking behind him, Surin strikes at Ficus's hamstring with a rigid, practised grip.
+14:45:43.348 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:43.590 | Fendo ceases to wield a fuliginous bastard sword.
+14:45:43.590 | Fendo starts to wield a Scimitar of Eagles in her left hand.
+14:45:43.591 | Fendo starts to wield a Scimitar of Eagles in her right hand.
+14:45:43.591 | Fendo's aura of weapons rebounding disappears.
+14:45:43.591 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:43.687 | Fendo takes a long drag off her pipe.
+14:45:43.687 | Fendo inhales and begins holding her breath.
+14:45:43.688 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:43.688 | Armali stands up.
+14:45:43.688 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:43.770 | The air before Armali wavers and twists, a keening sound on the edge of perception growing louder by the moment.
+14:45:43.771 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:43.876 | Fendo exhales loudly.
+14:45:43.876 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:43.970 | Fendo inhales and begins holding her breath.
+14:45:43.970 | Armali takes a drink from a moonstone vial.
+14:45:43.971 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.047 | Tabethys's aura of weapons rebounding disappears.
+14:45:44.047 | Tabethys raises her hands dramatically, and conjures a firewall to the east.
+14:45:44.048 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.132 | Tabethys takes a long drag off her pipe.
+14:45:44.133 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.307 | Pharaus swings a chain-wreathed scimitar with a daemonic guard at Armali with all his might.
+14:45:44.307 | Horror overcomes Armali's face as her body stiffens into paralysis.
+14:45:44.307 | Lightning-quick, Pharaus jabs Armali with a daemon-forged scimitar bound in dark chains.
+14:45:44.307 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.458 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.549 | Armali eats a magnesium chip.
+14:45:44.550 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.550 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:45:44.550 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.551 | You suddenly perceive the vague outline of an aura of rebounding around Surin.
+14:45:44.551 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.633 | A vacant look crosses Armali's face.
+14:45:44.633 | The angry swarm of bees descends upon Armali and stings her in multiple places.
+14:45:44.633 | The bees sting Armali into paralysis.
+14:45:44.633 | A Mhojave falcon dives at Fendo, raking her face with its talons.
+14:45:44.633 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.634 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:45:44.634 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.680 > l
+14:45:44.726 | Antoninus takes a drink from a quartz crystal vial.
+14:45:44.727 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:44.761 | Before a small temple. (road)
+14:45:44.802 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud. To the south lies an animal path that winds its way through the northern dells and desolate plains, while directly to the east a small valley emerges. Opening up in a sharp V-shape, steep cliffs border the valley, rising high on all sides. Safe from the winds between the towering precipices, a grass-covered valley lined with trees is visible a short distance away. In the middle of a clearing, surrounded by majestic oaks, stands a beautiful temple, encircled by pillars that spark and flash as energy moves between them. A small stream meanders through the landscape, next to a path that leads from the entrance of the dell towards the building. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. A sigil in the shape of a small, rectangular monolith is on the ground. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. A swarm of bees hovers menacingly nearby. The transparent form of a tundra mammoth towers above you, its spectral self strangely silent. A massive creature of rock and earth sits immobile as a stone. A stinking noxious cloud floats here. A mottled Mhojave Desert falcon glides effortlessly to and fro. A razor-beaked falcon looms overhead, seeking prey. With her back leg locked in the resting position, Bramble, a phantom donkey dozes here. A scorching wall of fire stands here, blocking passage to the east. Vassal of Hashan, Surin, Sovereign Warden is here. Archfrog Ficus, Oracle of Goldentide is riding on Garga, a giant mosquito. His features are obscured by a hinged hardwood face mask beneath the raised hood of a hermit's bird-dung robe. He wields a screaming face splinter in both hands. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Tempered Fendo Isariel, Hand of Phaestus is here. She wields a Scimitar of Eagles in each hand. Discernant Lauryyn Disaster, Serial Sinker is here. Her face is partially concealed beneath the raised hood of an ornate gold-embellished stola. She wields a wyvern-etched druidic quarterstaff in both hands. Ildiko Isariel, Ixteolotl Teotl is here. She wields a twisted oaken staff in both hands. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields a gnarled ebony darkbow strewn with silver dust in both hands. Truthseeker Talo, Recruit of Evil is here. His features are obscured by a mask of lifevision. He wields a ranger's bow in both hands. Lady Armali Al'Jafri is here. The Golden Dragon Antoninus' imposing form looms. Na'vroth Pharaus Lichlord is riding on a phantom donkey. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a chain-wreathed scimitar with a daemonic guard in his left hand and a daemon-forged scimitar bound in dark chains in his right. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a mute mammoth apparition. She wields a Lupine bow in both hands.
+14:45:44.802 | You see exits leading east and south.
+14:45:44.803 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:45.031 | Ficus takes a drink from a vial of spine and vine.
+14:45:45.031 | Vertebrae clink as Ficus sips from a vial of spine and vine.
+14:45:45.031 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:45.112 | Surin's aura of weapons rebounding disappears.
+14:45:45.113 | Planting his foot between Ficus's, Surin draws Cold Waves and unleashes a forceful slash that drives him back.
+14:45:45.113 | Lashing out with a clenched fist, Surin aims a precise strike at Ficus's sternum.
+14:45:45.113 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:45.214 > queue addclear free reject Sohl
+14:45:45.214 > enemy Sohl
+14:45:45.214 | Sohl quickly flings a tarot card at you, and you feel unreasonable lust for him.
+14:45:45.214 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:45.257 | Surin takes a long drag off his pipe.
+14:45:45.258 | [Curing]: REJECT SOHL
+14:45:45.258 | You reject the friendship of Sohl.
+14:45:45.258 | Equilibrium used: 1.70s.
+14:45:45.258 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:45.348 | [System]: Queued free commands cleared.
+14:45:45.348 | [System]: Added REJECT SOHL to your free queue.
+14:45:45.349 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:45.349 | Sohl is now one of your enemies.
+14:45:45.349 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:45.349 | Fendo exhales loudly.
+14:45:45.349 | Lightning-quick, Fendo jabs Ficus with a Scimitar of Eagles.
+14:45:45.349 | Fendo slashes into Ficus with a Scimitar of Eagles.
+14:45:45.349 | Horror overcomes Ficus's face as his body stiffens into paralysis.
+14:45:45.349 | Fendo moves in to engage Ficus.
+14:45:45.350 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:45.440 | Ficus eats a bloodroot leaf.
+14:45:45.441 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:45.536 | Ficus looks suddenly nauseous as Minkai waves a hand in his direction.
+14:45:45.536 | A sudden deluge of water soaks Ficus, the slightest ripple disturbing the amorphous tranquility of Minkai.
+14:45:45.537 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:45.629 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:45.629 | Ficus touches a tree of life tattoo.
+14:45:45.630 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:45.981 | Armali eats a magnesium chip.
+14:45:45.982 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:46.132 | Valkyn ceases to wield a gnarled ebony darkbow strewn with silver dust.
+14:45:46.132 | Valkyn starts to wield Elentari's Scourge in her left hand.
+14:45:46.132 | Valkyn starts to wield an ephemeral shield of caliginous metal in her right hand.
+14:45:46.132 | The protective coating covering the skin of Ficus is ripped away along with his protections.
+14:45:46.132 | Valkyn snaps her wrist in a practiced motion, bringing Elentari's Scourge back around to strike at Ficus a second time.
+14:45:46.132 | Gritting his teeth, Ficus drives off the attempt to afflict him with paralysis.
+14:45:46.133 | Pharaus swings a chain-wreathed scimitar with a daemonic guard at Armali with all his might.
+14:45:46.133 | Horror overcomes Armali's face as her body stiffens into paralysis.
+14:45:46.133 | Pharaus swings a daemon-forged scimitar bound in dark chains at Armali with all his might.
+14:45:46.133 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:46.233 | Ficus applies a sileris berry to himself.
+14:45:46.234 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:46.234 | A swarm of bees begins to follow Valkyn.
+14:45:46.234 | Ficus leaps forwards onto Valkyn and mauls her viciously.
+14:45:46.234 | Tabethys draws back her bow and lets fly an arrow.
+14:45:46.235 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:46.319 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:46.320 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:46.440 | Lauryyn departs to the south, leaving a fearsome roar in her wake.
+14:45:46.440 P H: Full, M: High, E: Full, W: High cxkdb-
+14:45:46.827 | Planting his foot between Ficus's, Surin draws Cold Waves and unleashes a forceful slash that drives him back.
+14:45:46.827 | Ficus moves with the blow, suffering less from the lethal stroke.
+14:45:46.827 | Ducking behind him, Surin strikes at Ficus's hamstring with a rigid, practised grip.
+14:45:46.827 | You have recovered equilibrium.
+14:45:46.828 | [System]: Running queued free command: REJECT SOHL
+14:45:46.828 | Why would you reject Sohl?
+14:45:46.829 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:46.987 | Ficus eats a piece of kelp.
+14:45:46.987 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:47.092 | Lightning-quick, Fendo jabs Ficus with a Scimitar of Eagles.
+14:45:47.092 | Fendo slashes into Ficus with a Scimitar of Eagles.
+14:45:47.092 | Horror overcomes Ficus's face as his body stiffens into paralysis.
+14:45:47.093 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:47.272 | Ficus clutches his sides and howls in pain.
+14:45:47.273 | Ficus swoons for a moment then rises again, flushed but strong.
+14:45:47.273 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:47.381 | Armali eats a potash crystal.
+14:45:47.381 P H: Full, M: High, E: Full, W: High cexkdb-
+14:45:47.517 | You suddenly perceive the vague outline of an aura of rebounding around Armali.
+14:45:47.517 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.518 | Ficus doubles over and hacks up water as Minkai impassively observes.
+14:45:47.518 | A sudden deluge of water soaks Ficus, the slightest ripple disturbing the amorphous tranquility of Minkai.
+14:45:47.518 | You may drink another health or mana elixir.
+14:45:47.518 | You may eat another bit of irid moss or potash.
+14:45:47.518 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.609 | Armali eats a magnesium chip.
+14:45:47.609 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.693 | Layta arrives from the south.
+14:45:47.694 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.785 | A snaking stream of psi forks into the room, blasting into Talo mercilessly.
+14:45:47.787 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.787 | Armali is quickly carried up into the skies.
+14:45:47.787 | Pharaus lashes out at Armali as she turns to flee.
+14:45:47.788 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.794 > unally Armali
+14:45:47.794 > enemy Armali
+14:45:47.794 > st Armali
+14:45:47.794 > settarget Armali
+14:45:47.794 > pt target: Armali
+14:45:47.795 > queue addclear freestand dispel Armali
+14:45:47.795 > purge
+14:45:47.795 > remove bow
+14:45:47.795 > wield bow
+14:45:47.795 > pinshot Armali foot
+14:45:47.795 > wield shield dirk
+14:45:47.795 > dstab Armali curare kalmia
+14:45:47.841 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:45:47.842 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.917 | With a fearsome roar, Lauryyn enters from the south.
+14:45:47.917 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.917 | Armali is not currently an ally.
+14:45:47.918 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.918 | Armali is already an enemy.
+14:45:47.918 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.918 | Your target is now: Armali (an adventurer)
+14:45:47.919 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.919 | Your target is now: Armali (an adventurer)
+14:45:47.919 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.919 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.920 | [System]: Queued freestand commands cleared.
+14:45:47.920 | [System]: Added DISPEL ARMALI to your freestand queue.
+14:45:47.920 | [System]: Running queued freestand command: DISPEL ARMALI
+14:45:47.920 | Ahh, I am truly sorry, but I do not see anyone by that name here.
+14:45:47.921 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.921 | You purge every drop of venom from your bloodstream.
+14:45:47.921 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.921 | You aren't wearing a Lupine bow.
+14:45:47.921 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.922 | You cease wielding a Shield of Absorption in your left hand.
+14:45:47.922 | You cease wielding Thoth's fang in your right hand.
+14:45:47.922 | You start to wield a Lupine bow in your hands.
+14:45:47.923 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.923 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:45:47.923 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.923 | I do not recognise anything called that here.
+14:45:47.924 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.924 | You cease to wield a Lupine bow.
+14:45:47.924 | You start to wield a Shield of Absorption in your left hand.
+14:45:47.924 | You start to wield Thoth's fang in your right hand.
+14:45:47.924 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:47.924 | You cannot see that being here.
+14:45:47.924 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:48.437 | The runic configuration upon a Scimitar of Eagles in the grasp of Fendo flashes bright!
+14:45:48.437 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:48.695 | Lauryyn exhales loudly.
+14:45:48.696 | In a furor of gnashing teeth and toxic bile, Lauryyn tears at the left leg of Valkyn with two of her serpentine heads.
+14:45:48.696 | Lauryyn's many serpentine heads lunge towards Valkyn's left leg.
+14:45:48.696 | They seize her left leg with a bonecrunching grip!
+14:45:48.697 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:48.794 | Planting his foot between Ficus's, Surin draws Cold Waves and unleashes a forceful slash that drives him back.
+14:45:48.794 | Lashing out with a clenched fist, Surin aims a precise strike at Ficus's sternum.
+14:45:48.795 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:48.795 | Ficus eats a piece of kelp.
+14:45:48.795 | Valkyn eats a calamine crystal.
+14:45:48.795 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:48.880 | A bolt of searing flame streaks in from the east and slams into you.
+14:45:48.880 | Health lost: 1003 (fire).
+14:45:48.881 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:48.990 | Tabethys draws back her bow and lets fly an arrow.
+14:45:48.991 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.081 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.081 | Fendo ceases to wield a Scimitar of Eagles in her left hand.
+14:45:49.082 | Fendo ceases to wield a Scimitar of Eagles in her right hand.
+14:45:49.082 | Fendo starts to wield a fuliginous bastard sword in her hands.
+14:45:49.082 | Lightning follows the path of a fuliginous bastard sword as Fendo sweeps her weapon at Ficus, a clap of thunder heralding the bite of the blade.
+14:45:49.082 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.172 | A look of extreme focus crosses the face of Ficus.
+14:45:49.173 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.289 | A chaos hound roams in from the east, acidic slime leaking from its gullet in anticipation.
+14:45:49.289 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.416 | Ildiko lashes out with a straight kick at Ficus.
+14:45:49.416 | The foot of Ildiko smashes into the vulnerable cluster of nerves beneath the arm of Ficus, sending him tumbling from the back of his steed.
+14:45:49.416 | Dropping back into a low crouch, Ildiko whips a twisted oaken staff in a swift strike at the left thigh of Ficus.
+14:45:49.417 | The staff cracks across the left thigh of Ficus.
+14:45:49.417 | Ficus has been slain by Ildiko.
+14:45:49.417 | A starburst tattoo flares and bathes Ficus in red light.
+14:45:49.418 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.418 | Dropping back into a low crouch, Ildiko whips a twisted oaken staff in a swift strike at the left thigh of Ficus.
+14:45:49.418 | The staff cracks across the left thigh of Ficus.
+14:45:49.418 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.419 | The golden katydid wings of Ficus fan outward in a sudden flick as leaflike forewings part to reveal the hindwings beneath.
+14:45:49.419 | Archfrog Ficus, Oracle of Goldentide chants something unintelligible.
+14:45:49.419 | Ficus is swiftly carried into the skies and out of sight by golden katydid wings.
+14:45:49.419 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.531 > queue addclear free reject Sohl
+14:45:49.532 > enemy Sohl
+14:45:49.532 | Sohl quickly flings a tarot card at you, and you feel unreasonable lust for him.
+14:45:49.533 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.580 | [System]: Queued free commands cleared.
+14:45:49.581 | [System]: Added REJECT SOHL to your free queue.
+14:45:49.581 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.670 | You are too stunned to be able to do anything.
+14:45:49.671 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.761 | A razor-beaked falcon dives at Lauryyn, raking her face with its talons.
+14:45:49.761 | The angry swarm of bees descends upon Valkyn and stings her in multiple places.
+14:45:49.762 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.762 | Valkyn takes a drink from a quartz vial.
+14:45:49.763 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:49.979 | Pharaus is quickly carried up into the skies.
+14:45:49.979 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:50.292 | You are no longer stunned.
+14:45:50.292 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:50.373 | [System]: Running queued free command: REJECT SOHL
+14:45:50.373 | You reject the friendship of Sohl.
+14:45:50.373 | Equilibrium used: 1.70s.
+14:45:50.374 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:50.477 | Lauryyn inhales and begins holding her breath.
+14:45:50.477 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:50.597 > l
+14:45:50.740 | Before a small temple. (road)
+14:45:50.741 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud. To the south lies an animal path that winds its way through the northern dells and desolate plains, while directly to the east a small valley emerges. Opening up in a sharp V-shape, steep cliffs border the valley, rising high on all sides. Safe from the winds between the towering precipices, a grass-covered valley lined with trees is visible a short distance away. In the middle of a clearing, surrounded by majestic oaks, stands a beautiful temple, encircled by pillars that spark and flash as energy moves between them. A small stream meanders through the landscape, next to a path that leads from the entrance of the dell towards the building. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. A sigil in the shape of a small, rectangular monolith is on the ground. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. A swarm of bees hovers menacingly nearby. The transparent form of a tundra mammoth towers above you, its spectral self strangely silent. A massive creature of rock and earth sits immobile as a stone. A stinking noxious cloud floats here. A mottled Mhojave Desert falcon glides effortlessly to and fro. A scorching wall of fire stands here, blocking passage to the east. The burning frame of a chaos hound gleams with viridian light. Vassal of Hashan, Surin, Sovereign Warden is here. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Tempered Fendo Isariel, Hand of Phaestus is here. She wields a fuliginous bastard sword in both hands. Discernant Lauryyn Disaster, Serial Sinker is here. Her face is partially concealed beneath the raised hood of an ornate gold-embellished stola. She wields a wyvern-etched druidic quarterstaff in both hands. Ildiko Isariel, Ixteolotl Teotl is here. She wields a twisted oaken staff in both hands. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields Elentari's Scourge in her left hand and an ephemeral shield of caliginous metal in her right. Steward Layta Lichlord, Red Reaper is here. Her features are obscured by an unsettling porcelain doll-face mask. She wields Agith'maal's ire in her left hand and a bone shield reinforced with blackened steel in her right. Truthseeker Talo, Recruit of Evil is here. His features are obscured by a mask of lifevision. He wields a ranger's bow in both hands. The Golden Dragon Antoninus' imposing form looms. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a mute mammoth apparition. She wields a Lupine bow in both hands.
+14:45:50.741 | You see exits leading east and south.
+14:45:50.743 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:50.743 | A vacant look crosses Valkyn's face.
+14:45:50.743 | A Mhojave falcon rips out a chunk of Fendo's flesh with its beak.
+14:45:50.743 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:50.743 | A snaking stream of psi forks into the room, blasting into Talo mercilessly.
+14:45:50.743 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:50.822 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:45:50.824 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:50.916 | Talo takes a drink from an elegant diamond vial.
+14:45:50.916 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:45:50.917 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:50.993 | Lauryyn exhales loudly.
+14:45:50.993 | In a furor of gnashing teeth and toxic bile, Lauryyn tears at the left leg of Valkyn with two of her serpentine heads.
+14:45:50.993 | Valkyn moves with the blow, suffering less from the lethal stroke.
+14:45:50.993 | Lauryyn's many serpentine heads lunge towards Valkyn's left leg.
+14:45:50.993 | They seize her left leg with a bonecrunching grip!
+14:45:50.994 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:51.074 | Valkyn eats an aurum flake.
+14:45:51.075 | Valkyn takes some salve from a vial and rubs it on her legs.
+14:45:51.075 | Antoninus takes a drink from a quartz crystal vial.
+14:45:51.075 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:51.174 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:51.308 | Amorphous body wildly churning, Minkai raises a hand and points imperiously off towards the east.
+14:45:51.308 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+14:45:51.468 | Minkai takes a drink from a snow blossom vial.
+14:45:51.468 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:51.561 | Tabethys draws back her bow and lets fly an arrow.
+14:45:51.561 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:51.562 P H: Healthy, M: High, E: Full, W: High cxkdb-
+14:45:51.898 | You have recovered equilibrium.
+14:45:51.898 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:52.192 | You suddenly perceive the vague outline of an aura of rebounding around Fendo.
+14:45:52.193 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:52.587 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+14:45:52.588 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:52.679 | Layta's aura of weapons rebounding disappears.
+14:45:52.681 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:52.681 | Fendo's aura of weapons rebounding disappears.
+14:45:52.681 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:52.681 | Fendo takes a long drag off her pipe.
+14:45:52.682 | Fendo inhales and begins holding her breath.
+14:45:52.682 | Lauryyn inhales and begins holding her breath.
+14:45:52.682 | Layta takes a long drag off her pipe.
+14:45:52.682 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:52.966 | A chaos hound leaps upon a monolith sigil, snatching it up in its jaws.
+14:45:52.967 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.053 | Talo draws back his bow and lets fly an arrow.
+14:45:53.054 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.139 | Lauryyn exhales loudly.
+14:45:53.139 | In a furor of gnashing teeth and toxic bile, Lauryyn tears at the right leg of Valkyn with two of her serpentine heads.
+14:45:53.139 | Lauryyn's many serpentine heads lunge towards Valkyn's right leg.
+14:45:53.139 | They seize her right leg with a bonecrunching grip!
+14:45:53.140 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.230 | Lauryyn is surrounded in a cool, refreshing mist.
+14:45:53.231 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.325 | Valkyn eats a calamine crystal.
+14:45:53.325 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.423 | With a strange, ululating howl, a chaos hound bounds away to the east.
+14:45:53.424 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.505 | Archaosa descends from above.
+14:45:53.507 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.748 | You suddenly perceive the vague outline of an aura of rebounding around Surin.
+14:45:53.749 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.834 | A snaking stream of psi forks into the room, blasting into Talo mercilessly.
+14:45:53.834 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.835 | Fendo ceases to wield a fuliginous bastard sword.
+14:45:53.835 | Fendo starts to wield a Scimitar of Eagles in her left hand.
+14:45:53.835 | Fendo starts to wield a Scimitar of Eagles in her right hand.
+14:45:53.835 | Fendo exhales loudly.
+14:45:53.835 | Fendo whips a Scimitar of Eagles through the air in front of Lauryyn, to no effect.
+14:45:53.835 | Fendo moves in to engage Lauryyn.
+14:45:53.836 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.836 | A Mhojave falcon rips out a chunk of Fendo's flesh with its beak.
+14:45:53.836 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:53.916 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:45:53.916 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:54.011 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:45:54.011 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:54.105 | Lauryyn looks suddenly nauseous as Minkai waves a hand in her direction.
+14:45:54.105 | A sudden deluge of water soaks Lauryyn, the slightest ripple disturbing the amorphous tranquility of Minkai.
+14:45:54.107 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:54.191 | Lauryyn eats a ferrum flake.
+14:45:54.192 | Lauryyn touches a tree of life tattoo.
+14:45:54.192 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:54.295 | Tabethys's aura of weapons rebounding disappears.
+14:45:54.295 | Tabethys draws back her bow and lets fly an arrow.
+14:45:54.296 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:54.455 | Tabethys takes a long drag off her pipe.
+14:45:54.455 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:54.531 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:54.531 | Surin's aura of weapons rebounding disappears.
+14:45:54.532 | Planting his foot between Lauryyn's, Surin draws Cold Waves and unleashes a forceful slash that drives her back.
+14:45:54.532 | Ducking behind her, Surin strikes at Lauryyn's hamstring with a rigid, practised grip.
+14:45:54.532 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:54.615 | Surin takes a long drag off his pipe.
+14:45:54.617 | Lauryyn takes a drink from an elegant diamond vial.
+14:45:54.617 | Lauryyn eats some irid moss.
+14:45:54.617 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:54.846 | The angry swarm of bees descends upon Valkyn and stings her in multiple places.
+14:45:54.847 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:55.189 | Lauryyn inhales and begins holding her breath.
+14:45:55.190 | Valkyn takes some salve from a vial and rubs it on her legs.
+14:45:55.190 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:55.314 | Lauryyn exhales loudly.
+14:45:55.315 | In a furor of gnashing teeth and toxic bile, Lauryyn tears at the right leg of Valkyn with two of her serpentine heads.
+14:45:55.315 | Lauryyn's many serpentine heads lunge towards Valkyn's right leg.
+14:45:55.315 | They seize her right leg with a bonecrunching grip!
+14:45:55.315 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:55.401 | Valkyn eats an aurum flake.
+14:45:55.401 | Valkyn takes a drink from a quartz vial.
+14:45:55.401 | Talo takes a drink from an elegant diamond vial.
+14:45:55.401 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:55.523 | Lightning-quick, Fendo jabs Lauryyn with a Scimitar of Eagles.
+14:45:55.523 | Lightning-quick, Fendo jabs Lauryyn with a Scimitar of Eagles.
+14:45:55.523 | Horror overcomes Lauryyn's face as her body stiffens into paralysis.
+14:45:55.524 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:55.762 | Lauryyn eats a bloodroot leaf.
+14:45:55.762 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:55.961 | Talo draws back his bow and lets fly an arrow.
+14:45:55.962 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:56.075 | Lauryyn looks suddenly nauseous as Minkai waves a hand in her direction.
+14:45:56.075 | A sudden deluge of water soaks Lauryyn, the slightest ripple disturbing the amorphous tranquility of Minkai.
+14:45:56.075 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:56.169 | A look of extreme focus crosses the face of Lauryyn.
+14:45:56.169 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:56.170 | Valkyn snaps her wrist in a practiced motion, bringing Elentari's Scourge back around to strike at Lauryyn a second time.
+14:45:56.170 | Horror overcomes Lauryyn's face as her body stiffens into paralysis.
+14:45:56.170 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:56.377 | Planting his foot between Lauryyn's, Surin draws Cold Waves and unleashes a forceful slash that drives her back.
+14:45:56.378 | Lashing out with a clenched fist, Surin aims a precise strike at Lauryyn's sternum.
+14:45:56.378 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:56.794 | A snaking stream of psi forks into the room, blasting into Talo mercilessly.
+14:45:56.795 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:56.878 | A vacant look crosses Valkyn's face.
+14:45:56.878 | A Mhojave falcon rips out a chunk of Fendo's flesh with its beak.
+14:45:56.878 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:57.106 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:45:57.106 | Broken before a billowing plume of Gold, Sohl has been subsumed by Sir Antoninus Nithilar's draconic breath.
+14:45:57.106 | Kill breakdown for Sohl (3): Talo, Antoninus, and Tabethys.
+14:45:57.106 | Sohl has been slain by Antoninus.
+14:45:57.107 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:57.198 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:45:57.199 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:57.199 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:57.293 | Lauryyn inhales and begins holding her breath.
+14:45:57.293 | Antoninus takes a drink from a quartz crystal vial.
+14:45:57.294 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:57.427 | Lauryyn eats a bloodroot leaf.
+14:45:57.427 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:57.524 | Fendo ceases to wield a Scimitar of Eagles in her left hand.
+14:45:57.524 | Fendo ceases to wield a Scimitar of Eagles in her right hand.
+14:45:57.524 | Fendo starts to wield a fuliginous bastard sword in her hands.
+14:45:57.524 | Lightning follows the path of a fuliginous bastard sword as Fendo sweeps her weapon at Lauryyn, a clap of thunder heralding the bite of the blade.
+14:45:57.525 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:57.674 | A swarm of bees flies off to the ether.
+14:45:57.675 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:58.080 | Lauryyn doubles over and hacks up water as Minkai impassively observes.
+14:45:58.081 | Lauryyn exhales loudly.
+14:45:58.081 | A serpentine head erupts from the amorphous chest of Minkai, gleaming fangs sinking into the throat of Lauryyn before the head snaps back within the churning depths from which it sprung.
+14:45:58.081 | Horror overcomes Lauryyn's face as her body stiffens into paralysis.
+14:45:58.081 | A layer of sweat abruptly breaks out upon the skin of Lauryyn.
+14:45:58.082 | Lauryyn slips on a thin layer of fluid, her feet flying out from under her.
+14:45:58.082 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:58.177 | Planting his foot between Lauryyn's, Surin draws Cold Waves and unleashes a forceful slash that drives her back.
+14:45:58.177 | Ducking behind her, Surin strikes at Lauryyn's hamstring with a rigid, practised grip.
+14:45:58.178 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:58.269 | Lauryyn waggles her eyebrows comically.
+14:45:58.270 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:58.912 | Archaosa cries aloud her renunciation of Divine Grace.
+14:45:58.912 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:59.186 | Lauryyn fondles herself absently.
+14:45:59.187 | Lauryyn eats a bloodroot leaf.
+14:45:59.187 | Lauryyn takes a drink from an elegant diamond vial.
+14:45:59.187 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:45:59.277 | A bolt of searing flame streaks in from the east and slams into you.
+14:45:59.277 | Health lost: 1003 (fire).
+14:45:59.277 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:59.373 | Ildiko lashes out with a straight kick at Lauryyn.
+14:45:59.373 | The foot of Ildiko smashes into the vulnerable cluster of nerves beneath the arm of Lauryyn, sending her spinning to the ground.
+14:45:59.374 | Dropping back into a low crouch, Ildiko whips a twisted oaken staff in a swift strike at the left thigh of Lauryyn.
+14:45:59.374 | The staff cracks across the left thigh of Lauryyn.
+14:45:59.374 | Dropping back into a low crouch, Ildiko whips a twisted oaken staff in a swift strike at the left thigh of Lauryyn.
+14:45:59.374 | The staff cracks across the left thigh of Lauryyn.
+14:45:59.374 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:59.374 | Lauryyn is surrounded by a shining corona of blinding light and the shimmering image of the Eagle momentarily overlaps her.
+14:45:59.375 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+14:45:59.816 | Lauryyn looks suddenly nauseous as Minkai waves a hand in her direction.
+14:45:59.816 | The skin of Lauryyn takes on a green tinge.
+14:45:59.816 | Lauryyn doubles over and hacks up water as Minkai impassively observes.
+14:45:59.816 | Lauryyn has been slain by Minkai.
+14:45:59.817 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:59.817 | A snaking stream of psi forks into the room, blasting into Talo mercilessly.
+14:45:59.818 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:45:59.898 | Antoninus picks up the corpse of Lauryyn.
+14:45:59.898 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:00.012 | Talo takes a drink from an elegant diamond vial.
+14:46:00.013 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:00.603 | Pharaus, riding a phantom donkey, arrives from the south.
+14:46:00.603 | A razor-beaked falcon wings into the room with an angry cry.
+14:46:00.604 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:00.749 | You are no longer stunned.
+14:46:00.749 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:00.924 > l
+14:46:01.007 | Before a small temple. (road)
+14:46:01.009 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud. To the south lies an animal path that winds its way through the northern dells and desolate plains, while directly to the east a small valley emerges. Opening up in a sharp V-shape, steep cliffs border the valley, rising high on all sides. Safe from the winds between the towering precipices, a grass-covered valley lined with trees is visible a short distance away. In the middle of a clearing, surrounded by majestic oaks, stands a beautiful temple, encircled by pillars that spark and flash as energy moves between them. A small stream meanders through the landscape, next to a path that leads from the entrance of the dell towards the building. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. The transparent form of a tundra mammoth towers above you, its spectral self strangely silent. A massive creature of rock and earth sits immobile as a stone. A stinking noxious cloud floats here. A mottled Mhojave Desert falcon glides effortlessly to and fro. A scorching wall of fire stands here, blocking passage to the east. A razor-beaked falcon looms overhead, seeking prey. With her back leg locked in the resting position, Bramble, a phantom donkey dozes here. Vassal of Hashan, Surin, Sovereign Warden is here. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Tempered Fendo Isariel, Hand of Phaestus is here. She wields a fuliginous bastard sword in both hands. The soul of Lauryyn roams the land, bodiless. Ildiko Isariel, Ixteolotl Teotl is here. She wields a twisted oaken staff in both hands. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields Elentari's Scourge in her left hand and an ephemeral shield of caliginous metal in her right. Steward Layta Lichlord, Red Reaper is here. Her features are obscured by an unsettling porcelain doll-face mask. She wields Agith'maal's ire in her left hand and a bone shield reinforced with blackened steel in her right. Truthseeker Talo, Recruit of Evil is here. His features are obscured by a mask of lifevision. He wields a ranger's bow in both hands. The Golden Dragon Antoninus' imposing form looms. Na'vroth Pharaus Lichlord is riding on a phantom donkey. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a chain-wreathed scimitar with a daemonic guard in his left hand and a daemon-forged scimitar bound in dark chains in his right. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a mute mammoth apparition. She wields a Lupine bow in both hands. Czarina Archaosa, The Scaled Siren is here. Her features are obscured by an iridescent nautilus mask. She wields a small blackjack in her left hand and a Shield of Absorption in her right.
+14:46:01.009 | You see exits leading east and south.
+14:46:01.009 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:01.157 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:01.233 | You suddenly perceive the vague outline of an aura of rebounding around Fendo.
+14:46:01.234 | You suddenly perceive the vague outline of an aura of rebounding around Layta.
+14:46:01.234 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:01.234 | Fendo's aura of weapons rebounding disappears.
+14:46:01.235 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:01.235 | Fendo takes a long drag off her pipe.
+14:46:01.235 | Fendo inhales and begins holding her breath.
+14:46:01.235 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:01.319 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:01.427 | You are dismayed as the corpse of a giant crow turns to dust in your hands.
+14:46:01.428 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:01.505 | Fendo exhales loudly.
+14:46:01.506 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:01.596 | Fendo inhales and begins holding her breath.
+14:46:01.596 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:01.946 | Antoninus takes a drink from a quartz crystal vial.
+14:46:01.947 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:02.485 | The runic configuration upon a fuliginous bastard sword in the grasp of Fendo flashes bright!
+14:46:02.485 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:02.659 > fly
+14:46:02.755 | The ring of shining metal carries you up into the skies.
+14:46:02.756 | Flying above Before a small temple. (road)
+14:46:02.756 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud.
+14:46:02.756 | You see exits leading east and south.
+14:46:02.756 | Balance used: 2.0s.
+14:46:02.757 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:46:04.399 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:46:04.584 P H: Healthy, M: High, E: Full, W: High cekdb-
+14:46:04.686 | You have recovered balance on all limbs.
+14:46:04.686 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:04.687 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:04.776 | Nagis wanders into view directly below.
+14:46:04.777 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:05.210 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:07.153 P H: Healthy, M: High, E: Full, W: High cexkdb-
+14:46:08.097 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:09.895 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:09.972 | Armali flies in from the south.
+14:46:09.973 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:10.424 | You see Armali wheel and dive earthwards, alighting easily on the ground far below.
+14:46:10.424 | Armali wanders into view directly below.
+14:46:10.425 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:11.145 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:11.798 | Makaeyla wanders into view directly below.
+14:46:11.798 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:12.046 | Armali wanders out of sight from below you.
+14:46:12.046 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:12.588 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:14.223 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:15.344 | Desitru falls to the arrows of Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim.
+14:46:15.344 | Kill breakdown for Desitru (4): Talo, Kalys, Antoninus, and Tabethys.
+14:46:15.344 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:15.482 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:17.308 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:18.257 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:19.859 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:20.336 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:20.929 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:21.206 | Surin wanders out of sight from below you.
+14:46:21.206 | Minkai wanders out of sight from below you.
+14:46:21.207 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:22.814 | Valkyn wanders out of sight from below you.
+14:46:22.814 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:23.453 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:23.748 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:26.263 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:26.673 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:28.685 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:28.836 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:28.989 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:29.185 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:29.835 | Broken upon the earth before Minkai Shin's waters, Trendric has been utterly wrecked.
+14:46:29.835 | Kill breakdown for Trendric (4): Ildiko, Surin, Armali, and Minkai.
+14:46:29.836 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:29.928 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:30.052 > l
+14:46:30.104 | Flying above Before a small temple. (road)
+14:46:30.105 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud. To the south lies an animal path that winds its way through the northern dells and desolate plains, while directly to the east a small valley emerges. Opening up in a sharp V-shape, steep cliffs border the valley, rising high on all sides. Safe from the winds between the towering precipices, a grass-covered valley lined with trees is visible a short distance away. In the middle of a clearing, surrounded by majestic oaks, stands a beautiful temple, encircled by pillars that spark and flash as energy moves between them. A small stream meanders through the landscape, next to a path that leads from the entrance of the dell towards the building.
+14:46:30.105 | You see exits leading east and south.
+14:46:30.105 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:30.210 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:30.623 | You are dismayed as the corpse of a grim, ebony vulture turns to dust in your hands.
+14:46:30.623 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:32.546 | Tharonus falls to the arrows of Na'vroth Pharaus Lichlord.
+14:46:32.546 | Kill breakdown for Tharonus (4): Talo, Antoninus, Tabethys, and Pharaus.
+14:46:32.547 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:33.325 | Surin wanders into view directly below.
+14:46:33.325 | Minkai wanders into view directly below.
+14:46:33.326 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:34.770 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:35.896 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:35.913 > land
+14:46:35.976 | You begin to descend, the wind whistling past you as the earth draws ever closer. You land easily, back on the ground again.
+14:46:35.976 | Before a small temple. (road)
+14:46:35.977 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. The transparent form of a tundra mammoth towers above you, its spectral self strangely silent. A massive creature of rock and earth sits immobile as a stone. A stinking noxious cloud floats here. A mottled Mhojave Desert falcon glides effortlessly to and fro. A scorching wall of fire stands here, blocking passage to the east. A razor-beaked falcon looms overhead, seeking prey. With her back leg locked in the resting position, Bramble, a phantom donkey dozes here. Vassal of Hashan, Surin, Sovereign Warden is here. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Tempered Fendo Isariel, Hand of Phaestus is here. She wields a Scimitar of Eagles in each hand. Ildiko Isariel, Ixteolotl Teotl is here. She wields a twisted oaken staff in both hands. Steward Layta Lichlord, Red Reaper is here. Her features are obscured by an unsettling porcelain doll-face mask. She wields Agith'maal's ire in her left hand and a bone shield reinforced with blackened steel in her right. Truthseeker Talo, Recruit of Evil is here. His features are obscured by a mask of lifevision. He wields a ranger's bow in both hands. The Golden Dragon Antoninus' imposing form looms. Na'vroth Pharaus Lichlord is riding on a phantom donkey. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a Lupine bow in both hands. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a mute mammoth apparition. She wields a Lupine bow in both hands. Director Nagis Lichlord, Squire of Mhaldor is here. His features are obscured by a charred and torn leather-muzzled mask. He wields a ranger's bow in both hands. Czarina Archaosa, The Scaled Siren is here. Her features are obscured by an iridescent nautilus mask. She wields a small blackjack in her left hand and a Shield of Absorption in her right. Proselyte Makaeyla is here. Her features are obscured by a nightmarish black mask with bloody slashes.
+14:46:35.978 | You see exits leading east and south.
+14:46:35.978 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:36.315 | Ildiko begins to flap her wings powerfully, and rises quickly up into the firmament.
+14:46:36.316 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:36.398 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:46:36.399 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:36.399 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:46:36.400 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:36.651 | Pharaus draws back his bow and lets fly an arrow.
+14:46:36.651 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:37.395 | Surin's aura of weapons rebounding disappears.
+14:46:37.396 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:37.491 | Surin takes a long drag off his pipe.
+14:46:37.493 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:37.688 | Talo suddenly seems less dexterous, his reactions becoming noticeably slower.
+14:46:37.688 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:37.688 | Talo takes a drink from an elegant diamond vial.
+14:46:37.689 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:37.787 | Talo eats a bloodroot leaf.
+14:46:37.788 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:38.114 > follow Antoninus
+14:46:38.206 | You begin to follow Antoninus.
+14:46:38.207 | Balance used: 0.5s.
+14:46:38.208 P H: Full, M: High, E: Full, W: High cekdb-
+14:46:38.595 | You have recovered balance on all limbs.
+14:46:38.595 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:38.748 | You are dismayed as the corpse of a grim, ebony vulture turns to dust in your hands.
+14:46:38.749 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:38.840 | Tabethys draws back her bow and lets fly an arrow.
+14:46:38.841 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:38.842 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:39.162 | Talo draws back his bow and lets fly an arrow.
+14:46:39.163 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:39.246 | Pharaus draws back his bow and lets fly an arrow.
+14:46:39.246 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:39.379 > unally Archaeon
+14:46:39.379 > enemy Archaeon
+14:46:39.379 > st Archaeon
+14:46:39.379 > settarget Archaeon
+14:46:39.379 > pt target: Archaeon
+14:46:39.424 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:46:39.425 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:39.508 | Archaeon is not currently an ally.
+14:46:39.509 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:39.509 | Archaeon is now one of your enemies.
+14:46:39.509 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:39.510 | Your target is now: Archaeon (an adventurer)
+14:46:39.510 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:39.511 | Your target is now: Archaeon (an adventurer)
+14:46:39.511 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:39.513 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:39.513 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:46:39.514 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:39.514 | Antoninus takes a drink from a quartz crystal vial.
+14:46:39.514 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:39.833 | A vacant look crosses Fendo's face.
+14:46:39.833 | A Mhojave falcon dives at Fendo, raking her face with its talons.
+14:46:39.833 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:40.283 > remove bow
+14:46:40.283 > wield bow
+14:46:40.283 > snipe Archaeon east
+14:46:40.365 | You aren't wearing a Lupine bow.
+14:46:40.365 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:40.456 | You cease wielding a Shield of Absorption in your left hand.
+14:46:40.456 | You cease wielding Thoth's fang in your right hand.
+14:46:40.456 | You start to wield a Lupine bow in your hands.
+14:46:40.456 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:46:40.458 | You train your expert eye on Archaeon and let fly an arrow with breathtaking precision.
+14:46:40.458 > pt Archaeon is ARROWCATCHING!!!
+14:46:40.458 | Archaeon reaches out and nimbly plucks the arrow from the air.
+14:46:40.458 | Balance used: 2.5s.
+14:46:40.458 P H: Full, M: Full, E: High, W: High cekdb-
+14:46:40.511 P H: Full, M: High, E: High, W: High cekdb-
+14:46:41.040 | Fendo exhales loudly.
+14:46:41.041 P H: Full, M: High, E: High, W: High cekdb-
+14:46:42.135 | Talo draws back his bow and lets fly an arrow.
+14:46:42.135 P H: Full, M: High, E: High, W: High cekdb-
+14:46:42.585 | Armali arrives from the south.
+14:46:42.585 P H: Full, M: High, E: High, W: High cekdb-
+14:46:42.789 | A Mhojave falcon dives at Fendo, raking her face with its talons.
+14:46:42.789 P H: Full, M: High, E: High, W: High cekdb-
+14:46:42.871 | You have recovered balance on all limbs.
+14:46:42.871 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:42.975 | Valkyn arrives from the south.
+14:46:42.976 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:42.976 | Antoninus forms a focused stream of psi, aiming the concentrated blast with expert precision.
+14:46:42.976 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:42.976 | The saucer-sized eyes of Antoninus close briefly in ominous concentration.
+14:46:42.977 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:43.057 | Armali's aura of weapons rebounding disappears.
+14:46:43.057 | The air before Armali wavers and twists, a keening sound on the edge of perception growing louder by the moment.
+14:46:43.057 | Archaeon is yanked violently through the air, landing nearby.
+14:46:43.057 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:43.161 | Armali takes a long drag off her pipe.
+14:46:43.161 -tar slickness
+14:46:43.161 -tar bloodfire
+14:46:43.161 -tar slickness
+14:46:43.161 -tar bloodfire
+14:46:43.161 -tar slickness
+14:46:43.161 | Archaeon takes some salve from a vial and rubs it on his body.
+14:46:43.161 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:43.295 | Tabethys forms a lash of fire, and sends it to scorch the flesh of Archaeon.
+14:46:43.296 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:43.759 -tar anorexia
+14:46:43.759 | Archaeon takes a drink from an elegant diamond vial.
+14:46:43.759 | You suddenly perceive the vague outline of an aura of rebounding around Fendo.
+14:46:43.759 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+14:46:43.760 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:44.150 | You suddenly perceive the vague outline of an aura of rebounding around Nagis.
+14:46:44.150 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:44.241 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:44.331 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:44.414 -tar paralysis
+14:46:44.414 > cq all
+14:46:44.414 | Archaeon leaps majestically to the east.
+14:46:44.415 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:44.458 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:44.552 | [System]: All queued commands cleared.
+14:46:44.554 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:44.554 | Fendo inhales and begins holding her breath.
+14:46:44.554 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:45.159 | Talo draws back his bow and lets fly an arrow.
+14:46:45.160 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:45.818 | A vacant look crosses Armali's face.
+14:46:45.818 | A Mhojave falcon rips out a chunk of Fendo's flesh with its beak.
+14:46:45.818 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:45.961 | You suddenly perceive the vague outline of an aura of rebounding around Surin.
+14:46:45.963 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:46.210 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:46.214 > l
+14:46:46.271 | Before a small temple. (road)
+14:46:46.271 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud. To the south lies an animal path that winds its way through the northern dells and desolate plains, while directly to the east a small valley emerges. Opening up in a sharp V-shape, steep cliffs border the valley, rising high on all sides. Safe from the winds between the towering precipices, a grass-covered valley lined with trees is visible a short distance away. In the middle of a clearing, surrounded by majestic oaks, stands a beautiful temple, encircled by pillars that spark and flash as energy moves between them. A small stream meanders through the landscape, next to a path that leads from the entrance of the dell towards the building. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. The transparent form of a tundra mammoth towers above you, its spectral self strangely silent. A massive creature of rock and earth sits immobile as a stone. A stinking noxious cloud floats here. A mottled Mhojave Desert falcon glides effortlessly to and fro. A scorching wall of fire stands here, blocking passage to the east. A razor-beaked falcon looms overhead, seeking prey. With her back leg locked in the resting position, Bramble, a phantom donkey dozes here. Vassal of Hashan, Surin, Sovereign Warden is here. The shapeless whorl of the Elemental Lady Minkai flows ever onwards. Tempered Fendo Isariel, Hand of Phaestus is here. She wields a Scimitar of Eagles in each hand. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields Elentari's Scourge in her left hand and an ephemeral shield of caliginous metal in her right. Steward Layta Lichlord, Red Reaper is here. Her features are obscured by an unsettling porcelain doll-face mask. She wields Agith'maal's ire in her left hand and a bone shield reinforced with blackened steel in her right. Truthseeker Talo, Recruit of Evil is here. His features are obscured by a mask of lifevision. He wields a ranger's bow in both hands. Lady Armali Al'Jafri is here. The Golden Dragon Antoninus' imposing form looms. Na'vroth Pharaus Lichlord is riding on a phantom donkey. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a Lupine bow in both hands. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a mute mammoth apparition. She wields a Lupine bow in both hands. Director Nagis Lichlord, Squire of Mhaldor is here. His features are obscured by a charred and torn leather-muzzled mask. He wields a ranger's bow in both hands. Czarina Archaosa, The Scaled Siren is here. Her features are obscured by an iridescent nautilus mask. She wields a small blackjack in her left hand and a Shield of Absorption in her right. Proselyte Makaeyla is here. Her features are obscured by a nightmarish black mask with bloody slashes.
+14:46:46.271 | You see exits leading east and south.
+14:46:46.273 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:46.321 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:46.567 | Tabethys ceases to wield a Lupine bow.
+14:46:46.568 | Tabethys starts to wield an exquisite Mhaldorian staff of sterling silver in her left hand.
+14:46:46.568 | Tabethys starts to wield a Shield of Absorption in her right hand.
+14:46:46.568 | Tabethys's aura of weapons rebounding disappears.
+14:46:46.568 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:46.787 | Tabethys takes a long drag off her pipe.
+14:46:46.788 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:46.892 | The air before Armali wavers and twists, a keening sound on the edge of perception growing louder by the moment.
+14:46:46.892 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:47.037 | You follow Antoninus south to A lonely path.
+14:46:47.038 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:47.280 | Mhuswys arrives from the southwest.
+14:46:47.281 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:47.362 | Mhuswys leaves to the north.
+14:46:47.362 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:48.336 | You follow Antoninus north to Before a small temple.
+14:46:48.337 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:48.446 > pt Minkai used EPITOMISE - switch targets for 6 seconds!
+14:46:48.446 | Minkai moves with the grace of the wind, her stance the epitome of perfection beneath the flurry of blows.
+14:46:48.446 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:48.495 | Minkai leaps majestically to the east.
+14:46:48.495 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:48.591 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:48.592 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:48.858 | A Mhojave falcon dives at Fendo, raking her face with its talons.
+14:46:48.859 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:49.001 | A coruscating stream of sanguine light emanates from a prismatic ring, surrounding Fendo with a scintillating aura.
+14:46:49.002 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:49.153 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:49.411 P H: Full, M: Full, E: High, W: High cexkdb-
+14:46:49.494 P H: Full, M: Full, E: High, W: High cexkdb-
+14:46:49.585 | On the edge of hearing, a strange sound begins to emanate from Mhuswys.
+14:46:49.585 P H: Full, M: Full, E: High, W: High cexkdb-
+14:46:49.669 | The air before Armali wavers and twists, a keening sound on the edge of perception growing louder by the moment.
+14:46:49.669 | Minkai is yanked violently through the air, landing nearby.
+14:46:49.670 P H: Full, M: Full, E: High, W: High cexkdb-
+14:46:49.670 P H: Full, M: Full, E: High, W: High cexkdb-
+14:46:49.785 | Minkai takes some salve from a vial and rubs it on her body.
+14:46:49.785 P H: Full, M: Full, E: High, W: High cexkdb-
+14:46:50.725 | You follow Antoninus south to A lonely path.
+14:46:50.725 P H: Full, M: Full, E: High, W: High cexkdb-
+14:46:52.205 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:52.501 | You are yanked off your feet and dragged off to the north.
+14:46:52.501 | Before a small temple. (road)
+14:46:52.503 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. The transparent form of a tundra mammoth towers above you, its spectral self strangely silent. A massive creature of rock and earth sits immobile as a stone. A stinking noxious cloud floats here. A mottled Mhojave Desert falcon glides effortlessly to and fro. A scorching wall of fire stands here, blocking passage to the east. A razor-beaked falcon looms overhead, seeking prey. With her back leg locked in the resting position, Bramble, a phantom donkey dozes here. Vassal of Hashan, Surin, Sovereign Warden is here. Tempered Fendo Isariel, Hand of Phaestus is here. She wields a Scimitar of Eagles in each hand. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields Elentari's Scourge in her left hand and an ephemeral shield of caliginous metal in her right. Steward Layta Lichlord, Red Reaper is here. Her features are obscured by an unsettling porcelain doll-face mask. She wields Agith'maal's ire in her left hand and a bone shield reinforced with blackened steel in her right. Truthseeker Talo, Recruit of Evil is here. His features are obscured by a mask of lifevision. He wields a ranger's bow in both hands. Lady Armali Al'Jafri is here. Na'vroth Pharaus Lichlord is riding on a phantom donkey. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a Lupine bow in both hands. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a mute mammoth apparition. She wields an exquisite Mhaldorian staff of sterling silver in her left hand and a Shield of Absorption in her right. Mhuswys Danial is here. She wields a primordial staff in her left hand. Director Nagis Lichlord, Squire of Mhaldor is here. His features are obscured by a charred and torn leather-muzzled mask. He wields a ranger's bow in both hands. Czarina Archaosa, The Scaled Siren is here. Her features are obscured by an iridescent nautilus mask. She wields a small blackjack in her left hand and a Shield of Absorption in her right. Proselyte Makaeyla is here. Her features are obscured by a nightmarish black mask with bloody slashes.
+14:46:52.503 | You see exits leading east and south.
+14:46:52.504 | Antoninus is yanked violently through the air, landing nearby.
+14:46:52.504 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:52.547 | Armali takes a long drag off her pipe.
+14:46:52.548 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:53.912 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:54.014 | A razor-beaked falcon rips out a chunk of Armali's flesh with its beak.
+14:46:54.015 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:54.346 | Antoninus puts on cascading wings of silver.
+14:46:54.346 | Antoninus is swiftly carried into the skies and out of sight by cascading wings of silver.
+14:46:54.347 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:54.750 | Talo clenches his fists and grits his teeth.
+14:46:54.750 | Pharaus clenches his fists and grits his teeth.
+14:46:54.750 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:54.831 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:54.999 | A Mhojave falcon dives at Fendo, raking her face with its talons.
+14:46:55.001 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:55.021 > l
+14:46:55.072 | Before a small temple. (road)
+14:46:55.074 | The clash and clamour of battle rings out from all about you! Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The sun shines down, its rays broken only by the occasional wisp of cloud. To the south lies an animal path that winds its way through the northern dells and desolate plains, while directly to the east a small valley emerges. Opening up in a sharp V-shape, steep cliffs border the valley, rising high on all sides. Safe from the winds between the towering precipices, a grass-covered valley lined with trees is visible a short distance away. In the middle of a clearing, surrounded by majestic oaks, stands a beautiful temple, encircled by pillars that spark and flash as energy moves between them. A small stream meanders through the landscape, next to a path that leads from the entrance of the dell towards the building. Tail swaying idly, a black ox awaits his master's command. A tall stone beacon stands here. A grey mouse with a little beret scampers about. Inverted wings pointed skyward, Lethe, a great white bat considers her dominion. A group of quicksilver droplets lies here in a pile. A group of stannum flakes lies here in a pile. A group of chunks of animal fat lies here in a pile. There are 2 corpses of a House Feranki mage here. There are 2 corpses of a giant crow here. A heap of greasy feathers surrounds the body of an ebony vulture. Its life extinguished, a mature mountain wildcat lies dead here. There are 3 corpses of an accursed skeleton here. There are 2 corpses of a flesh-eating slug here. There are 3 corpses of a shambling zombie here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. Thick and opaque, the frontal bone of a humanoid skull sits here. Turgid and blistered, a severed leg lies motionless here. There are 7 corpses of a blackfin shark here. The corpse of a giant jellyfish is here, looking not unlike a deflated balloon. There are 6 corpses of a giant sandworm here. There are 5 corpses of a scraggly dingo here. There are 9 corpses of a ravenous vulture here. The smelly large carcass of a red kangaroo is here. A statue of sparkling gold stands here, exhibiting Xylarys's final moments. The transparent form of a tundra mammoth towers above you, its spectral self strangely silent. A massive creature of rock and earth sits immobile as a stone. A stinking noxious cloud floats here. A mottled Mhojave Desert falcon glides effortlessly to and fro. A scorching wall of fire stands here, blocking passage to the east. A razor-beaked falcon looms overhead, seeking prey. With her back leg locked in the resting position, Bramble, a phantom donkey dozes here. Vassal of Hashan, Surin, Sovereign Warden is here. Tempered Fendo Isariel, Hand of Phaestus is here. She wields a Scimitar of Eagles in each hand. Captain Valkyn Greywind, Page of Hashan is here. Her features are obscured by a grey winged mask with obsidian accents. She wields Elentari's Scourge in her left hand and an ephemeral shield of caliginous metal in her right. Steward Layta Lichlord, Red Reaper is here. Her features are obscured by an unsettling porcelain doll-face mask. She wields Agith'maal's ire in her left hand and a bone shield reinforced with blackened steel in her right. Truthseeker Talo, Recruit of Evil is here. His features are obscured by a mask of lifevision. He wields a ranger's bow in both hands. Lady Armali Al'Jafri is here. Na'vroth Pharaus Lichlord is riding on a phantom donkey. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a Lupine bow in both hands. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a mute mammoth apparition. She wields an exquisite Mhaldorian staff of sterling silver in her left hand and a Shield of Absorption in her right. Mhuswys Danial is here. She wields a primordial staff in her left hand. Director Nagis Lichlord, Squire of Mhaldor is here. His features are obscured by a charred and torn leather-muzzled mask. He wields a ranger's bow in both hands. Czarina Archaosa, The Scaled Siren is here. Her features are obscured by an iridescent nautilus mask. She wields a small blackjack in her left hand and a Shield of Absorption in her right. Proselyte Makaeyla is here. Her features are obscured by a nightmarish black mask with bloody slashes.
+14:46:55.074 | You see exits leading east and south.
+14:46:55.075 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:55.188 | Talo leaves to the east.
+14:46:55.189 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:55.283 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+14:46:55.283 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:55.511 | A desert falcon spreads its wings and flies away.
+14:46:55.512 P H: Full, M: High, E: High, W: High cexkdb-
+14:46:56.154 | Armali touches a mindseye tattoo.
+14:46:56.154 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:56.368 | Talo leaps in from the east.
+14:46:56.368 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:56.449 | Talo takes some salve from a vial and rubs it on his body.
+14:46:56.450 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:56.868 | You are dismayed as the corpse of a giant crow turns to dust in your hands.
+14:46:56.868 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:56.977 | A mottled desert falcon glides in.
+14:46:56.978 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:57.073 | Talo takes a drink from an elegant diamond vial.
+14:46:57.073 | Pharaus takes a drink from an elegant diamond vial.
+14:46:57.074 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:57.998 | A vacant look crosses Armali's face.
+14:46:57.998 | A Mhojave falcon dives at Fendo, raking her face with its talons.
+14:46:57.998 P H: Full, M: High, E: Full, W: High cexkdb-
+14:46:58.107 > fullsense
+14:46:58.158 | You seek out all mental presences within your reach:
+14:46:58.160 | You sense Surin at Before a small temple.
+14:46:58.163 | You sense Minkai at Inside the Temple of Life.
+14:46:58.163 | You sense Fendo at Before a small temple.
+14:46:58.163 | You sense Ildiko at Inside the Temple of Life.
+14:46:58.163 | You sense Valkyn at Before a small temple.
+14:46:58.164 | You sense Layta at Before a small temple.
+14:46:58.164 | You sense Talo at Before a small temple.
+14:46:58.164 | You sense Armali at Before a small temple.
+14:46:58.164 | You sense Pharaus at Before a small temple.
+14:46:58.164 | You sense Tabethys at Before a small temple.
+14:46:58.164 | You sense Mhuswys at Before a small temple.
+14:46:58.168 | You sense Mizik at Nearing Northern Ithmia.
+14:46:58.168 | You sense Nagis at Before a small temple.
+14:46:58.168 | You sense Archaosa at Before a small temple.
+14:46:58.168 | You sense Makaeyla at Before a small temple.
+14:46:58.168 | Equilibrium used: 3.40s.
+14:46:58.170 P H: Full, M: High, E: Full, W: High cxkdb-
+14:46:58.342 P H: Full, M: High, E: Full, W: High cxkdb-
+14:46:58.811 | Fendo exhales loudly.
+14:46:58.812 P H: Full, M: High, E: Full, W: High cxkdb-
+14:46:59.076 | Makaeyla sucks thoughtfully on her teeth.
+14:46:59.076 P H: Full, M: High, E: Full, W: High cxkdb-
+14:46:59.240 | Talo eats a goldenseal root.
+14:46:59.240 | Pharaus eats a plumbum flake.
+14:46:59.241 P H: Full, M: High, E: Full, W: High cxkdb-
+14:46:59.972 | The runic configuration upon a Scimitar of Eagles in the grasp of Talo flashes bright!
+14:46:59.973 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:47:00.082 | A razor-beaked falcon rips out a chunk of Armali's flesh with its beak.
+14:47:00.082 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:47:00.277 > unally Mizik
+14:47:00.277 > enemy Mizik
+14:47:00.277 > st Mizik
+14:47:00.277 > settarget Mizik
+14:47:00.277 > pt target: Mizik
+14:47:00.383 | Fendo ceases to favour her left arm.
+14:47:00.384 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:47:00.470 | Mizik is not currently an ally.
+14:47:00.471 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:47:00.471 | Mizik is already an enemy.
+14:47:00.471 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:47:00.472 | Your target is now: Mizik (an adventurer)
+14:47:00.472 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:47:00.473 | Your target is now: Mizik (an adventurer)
+14:47:00.473 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:47:00.474 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:47:00.847 | Talo eats a goldenseal root.
+14:47:00.847 | Pharaus eats a plumbum flake.
+14:47:00.848 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:47:00.848 | Armali leaves to the east.
+14:47:00.849 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:47:01.058 | The falcon dives at Fendo, ripping apart her aura of rebounding with its talons.
+14:47:01.060 P H: Full, M: High, E: Full, W: High cxkdb-
+14:47:01.228 | Fendo takes a long drag off her pipe.
+14:47:01.228 P H: Full, M: High, E: Full, W: High cxkdb-
+14:47:01.355 | The shimmer of divine protection fades from around Fendo.
+14:47:01.355 P H: Full, M: High, E: Full, W: High cxkdb-
+14:47:01.449 P H: Full, M: High, E: Full, W: High cxkdb-
+14:47:01.450 | You have recovered equilibrium.
+14:47:01.450 P H: Full, M: High, E: Full, W: High cexkdb-
+14:47:01.707 | Talo leaves to the south.
+14:47:01.708 P H: Full, M: High, E: Full, W: High cexkdb-
+# stopped: nothing naming Lauryyn for 60 s | 2259 rows | 166.0 s

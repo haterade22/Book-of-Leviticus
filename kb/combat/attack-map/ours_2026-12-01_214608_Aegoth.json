@@ -1,0 +1,264 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 15
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 15,
+   "name": "Pharaus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Sketch",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/runelore_sketch_1133.txt:1",
+      "row": 158
+     }
+    ],
+    "votes": {
+     "Runewarden": 2.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 10,
+   "name": "Ryzant",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Druid|Sylvan",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Barrier",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/groves_barrier_456.txt:1",
+      "row": 40
+     },
+     {
+      "ability": "Drive",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_drive_2083.txt:1",
+      "row": 42
+     }
+    ],
+    "votes": {
+     "Druid": 0.33,
+     "Infernal": 0.27,
+     "Paladin": 0.27,
+     "Runewarden": 0.27,
+     "Sylvan": 0.33,
+     "Unnamable": 0.27
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Agathon",
+   "on_us": 0
+  },
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 3,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 4
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 12
+     }
+    ],
+    "votes": {
+     "Magi": 6.0
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 3,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Ripples",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/spirituality_ripples_1025.txt:1",
+      "row": 6
+     }
+    ],
+    "votes": {
+     "Priest": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Tharonus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 10,
+  "MEDIUM": 3,
+  "UNKNOWN": 24,
+  "chat": 0,
+  "generic": 32
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-01_214608_Aegoth.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "617232a7b33374693c583fd227ba4a62cd09cc48",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 15,
+   "rows": [
+    123,
+    135,
+    146,
+    155,
+    163,
+    166
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    21,
+    31,
+    89
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    23,
+    66
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    10
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    85
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    87
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    173
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [6, "Tharonus", "LOW", ["NAME Priest/Ripples"]],
+  [10, "Tharonus", "UNKNOWN", []],
+  [12, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [21, "Ryzant", "UNKNOWN", []],
+  [23, "Ryzant", "UNKNOWN", []],
+  [31, "Ryzant", "UNKNOWN", []],
+  [40, "Agathon", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [41, "Agathon", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [42, "Agathon", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sylvan/Energy", "NAME Infernal/Hellforge"]],
+  [47, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [66, "Ryzant", "UNKNOWN", []],
+  [85, "Tharonus", "UNKNOWN", []],
+  [87, "Agathon", "UNKNOWN", []],
+  [89, "Ryzant", "UNKNOWN", []],
+  [123, "Pharaus", "UNKNOWN", []],
+  [135, "Pharaus", "UNKNOWN", []],
+  [146, "Pharaus", "UNKNOWN", []],
+  [155, "Pharaus", "UNKNOWN", []],
+  [158, "Ryzant", "LOW", ["NAME Runewarden/Sketch"]],
+  [163, "Pharaus", "UNKNOWN", []],
+  [166, "Pharaus", "UNKNOWN", []],
+  [173, "Pharaus", "UNKNOWN", []],
+  [175, "Pharaus", "UNKNOWN", []],
+  [186, "Pharaus", "UNKNOWN", []],
+  [189, "Agathon", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sylvan/Energy", "NAME Infernal/Hellforge"]],
+  [192, "Ryzant", "LOW", ["NAME Runewarden/Sketch"]],
+  [202, "Pharaus", "UNKNOWN", []],
+  [216, "Pharaus", "UNKNOWN", []],
+  [219, "Ryzant", "LOW", ["NAME Runewarden/Sketch"]],
+  [227, "Pharaus", "UNKNOWN", []],
+  [234, "Pharaus", "UNKNOWN", []],
+  [237, "Ryzant", "LOW", ["NAME Runewarden/Sketch"]],
+  [245, "Pharaus", "UNKNOWN", []],
+  [254, "Pharaus", "UNKNOWN", []],
+  [262, "Ryzant", "LOW", ["NAME Runewarden/Sketch"]],
+  [264, "Agathon", "UNKNOWN", []]
+ ]
+}

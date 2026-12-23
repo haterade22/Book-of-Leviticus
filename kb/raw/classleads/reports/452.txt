@@ -1,0 +1,18 @@
+# classlead show 452  (2026-12-17T05:39:23Z)
+Report #452
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Occultism      Ability     : Enlighten
+-------------------------------------------------------------------------------
+Problem:
+The Occultism ability Enlighten sets unrecoverable conditions by creating a permanent affliction state that cannot be cured through any standard or traditional curative or disengagement mechanic. This contradicts the expected risk-reward loop where escaping a kill window rewards the defender with a reset or chance for redemption. Additionally, it scales disproportionately in group combat by counting mental afflictions applied by third-party allies toward the required conditions. Because ENLIGHTEN checks only for the presence of the prerequisite mental afflictions rather than who inflicted them, allies in group combat, can passively fulfill the Occultist's setup requirements at zero action cost to the Occultist.
+-------------------------------------------------------------------------------
+Solution #1:
+Add a decay timer or Cure Path. Give the Enlightened state a fixed duration (15 or 20 seconds) after which it expires naturally if the Occultist fails to land UNRAVEL, or allow it to be cleared with a slow recovery mechanic (an extended FOCUS sleeping to full endurance,meditating to full WP) so escaping a kill window and properly reset the fight.
+Solution #2:
+Require Occultist-Sourced Afflictions. Restrict ENLIGHTEN so it only counts mental afflictions inflicted directly by the Occultist, preventing incidental group afflictions from bypassing the Occultist's setup requirements.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+The enlighten state is essentially a themed 'you're dead', its not intended to be lived through. Its an affliction in the sense that it shows up on diag but for all practical purposes we consider this as a fatality
+-------------------------------------------------------------------------------

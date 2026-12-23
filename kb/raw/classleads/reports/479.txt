@@ -1,0 +1,19 @@
+# classlead show 479  (2026-12-17T05:39:41Z)
+Report #479
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Spiritlore     Ability     : Aelkesh
+-------------------------------------------------------------------------------
+Problem:
+Right now, when a shaman uses Aelkesh, it has several downsides. It telegraphs the direction you're going, has a 2.5s balance cost, and a 15 second ICD. As handy as Aelkesh is for getting around hinders, that's a lot of downsides when you're fighting anyone who's aware or has built-in chasing.
+-------------------------------------------------------------------------------
+Solution #1:
+Remove the balance cost on projection to enable better survivability.
+Solution #2:
+Remove or reduce the ICD on Aelkesh.
+Solution #3:
+Remove the the 'X glances to the Y and vanishes.' line.
+-------------------------------------------------------------------------------
+Decision:
+Solution 3, line change
+-------------------------------------------------------------------------------

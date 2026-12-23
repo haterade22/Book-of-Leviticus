@@ -1,0 +1,3187 @@
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 8419m cxkdb-
+[  LUA  ] - object: <Heartbeat> function:<Trigger5>
+            <[string "Script: tag object"]:27: attempt to index field 'Room' (a nil value)>
+[  LUA  ] - object: <AC Heartbeat> function:<Trigger621>
+            <[string "Trigger: AC Heartbeat"]:1: attempt to index global 'ac' (a nil value)>
+6280h, 8419m cxkdb-
+[  LUA  ] - object: <Heartbeat> function:<Trigger5>
+            <[string "Script: tag object"]:27: attempt to index field 'Room' (a nil value)>
+[  LUA  ] - object: <AC Heartbeat> function:<Trigger621>
+            <[string "Trigger: AC Heartbeat"]:1: attempt to index global 'ac' (a nil value)>
+----[ Insidium House announcement ]----
+The HT Channel is free for use for anyone who has access to it, even if they are yet still slaves.
+If you are still a slave, it is your priority to fix that immediately.
+Yearly creditsales are in effect for full Insidi.
+---------------------------------------
+Arms of the Maldaathi. (indoors)
+-- v12453 ---
+        /
+ [=]  /
+\   /
+-[@]-[+]
+             
+ [=]
+             
+-- 1:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This illustrious shop 
+boasts walls of robust granite that stand as a testament to Strength and the Truths. Beneath, a 
+darkwood floor is adorned with a meticulously crafted rug depicting intricate battle scenes, a 
+masterpiece woven with threads that seem to tell tales of valour and conquest. Artfully placed 
+around the shop, mannequins donned in gleaming armour catch the ambient light, creating a 
+captivating display of martial prowess. Each piece, meticulously crafted, reflects the expert 
+artisanship that defines the Maldaathi knights. Iron sconces, housing torches that flicker with an 
+unwavering flame, cast a warm and inviting glow upon the space. One wall, adorned with a discreet 
+inscription in Qith from the Apocrypha, whispers one of the Truths in subtle silver letters. 
+Preserving the rich history of the Maldaathi knights, the proud guild flag hangs regally, a symbol 
+of their importance within the city of Mhaldor and a constant reminder of the honour and steadfast 
+courage that echoes through the ages. A runic totem is planted solidly in the ground. Plodding about
+with a lumbering stride, a heavy workhorse meanders here. A ladder of long, soft leaves comprises a 
+wispy Weaver's Fern along the ground. Lying flat on the ground is a key-shaped sigil. A sigil in the
+shape of a small, rectangular monolith is on the ground. There are 5 Blackrock clerics here. A 
+chisel rests on the ground. A suit of Mhaldorian leather armour has been abandoned here. A logosmas 
+stocking has been hung here, awaiting gifts. A daemonic hyena awaits in savage readiness, golden 
+eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from 
+slavering jaws.  You see a sign indicating there are WARES for sale here.
+You see exits leading west (closed door) and down (closed door).
+[  LUA  ] - object: <event handler function> function:<AC_Room>
+            <[string "Script: AC_Room"]:3: attempt to index global 'ac' (a nil value)>
+6280h, 8419m cekdb-   
+You remove 3 magnesium, bringing the total in the rift to 1302.
+You remove 5 ferrum, bringing the total in the rift to 1148.
+You remove 5 aurum, bringing the total in the rift to 3840.
+You remove 3 plumbum, bringing the total in the rift to 1669.
+6280h, 8419m cekdb-   
+There is currently a City credit sale in progress, but you have already purchased your limit.
+----[ Mhaldor City announcement ]----
+HIS Dominion is not granted, it is taken. Makta Vroth. Dha Khovarast-ith! Glory to the LORD, HE who 
+is Dominion.
+  The Elder Dragon project is open once more for those who wish to contribute or be added to the 
+list. See PROJECT 537 for more information.
+  Tulak, the Oppressor of Gar'nok has opened commissions to help rebuild Gar'nok. You may forward 
+letters with ideas for parts of the village to be rebuilt in the image of Evil, but more importantly
+you will deliver commodities to the Black Gates of Gar'nok. Through Hardship is HIS will endured, 
+and in it, Gar'nok finds Perfection.
+-------------------------------------
+6280h, 8419m cekdb-   
+Tiny tremours spread through your body as the world seems to slow down.
+6280h, 8419m cekdb-   
+You have recovered equilibrium.
+6280h, 8419m ckdb-   
+Arms of the Maldaathi. (indoors)
+-- v12453 ---
+        /
+ [=]  /
+\   /
+-[@]-[+]
+             
+ [=]
+             
+-- 1:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This illustrious shop 
+boasts walls of robust granite that stand as a testament to Strength and the Truths. Beneath, a 
+darkwood floor is adorned with a meticulously crafted rug depicting intricate battle scenes, a 
+masterpiece woven with threads that seem to tell tales of valour and conquest. Artfully placed 
+around the shop, mannequins donned in gleaming armour catch the ambient light, creating a 
+captivating display of martial prowess. Each piece, meticulously crafted, reflects the expert 
+artisanship that defines the Maldaathi knights. Iron sconces, housing torches that flicker with an 
+unwavering flame, cast a warm and inviting glow upon the space. One wall, adorned with a discreet 
+inscription in Qith from the Apocrypha, whispers one of the Truths in subtle silver letters. 
+Preserving the rich history of the Maldaathi knights, the proud guild flag hangs regally, a symbol 
+of their importance within the city of Mhaldor and a constant reminder of the honour and steadfast 
+courage that echoes through the ages. A runic totem is planted solidly in the ground. Plodding about
+with a lumbering stride, a heavy workhorse meanders here. A ladder of long, soft leaves comprises a 
+wispy Weaver's Fern along the ground. Lying flat on the ground is a key-shaped sigil. A sigil in the
+shape of a small, rectangular monolith is on the ground. There are 5 Blackrock clerics here. A 
+chisel rests on the ground. A suit of Mhaldorian leather armour has been abandoned here. A logosmas 
+stocking has been hung here, awaiting gifts. A daemonic hyena awaits in savage readiness, golden 
+eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from 
+slavering jaws.  You see a sign indicating there are WARES for sale here.
+You see exits leading west (closed door) and down (closed door).
+6280h, 8390m ckdb-   
+Message #6281       Sent by Sorylani
+2026/11/28/2:43 Dear Scary Mhaldorian Leader. You just about scared the sap out of me with that. 
+Next time, I'll fight you!
+6280h, 8390m ckdb-   
+You feel an aura of rebounding surround you.
+6280h, 8390m ckdb-   
+There is no next message to read.
+6280h, 8390m ckdb-   
+ANNOUNCE NEWS #5856                                      (11/28/2026 at 14:37)  
+From   : Ictinus, the Architect
+To     : Everyone
+Subject: Heraldry Charges
+--------------------------------------------------------------------------------
+Hi folks!
+As some of you know, Heraldry is a legacy system that inspires terror in basically all of our coders
+whenever they are asked to look at it. For some years we've not been accepting new charge requests 
+due to how convoluted and painful the system is to work in.
+No more!
+Thanks to the valiant efforts of Rhivona, I'm pleased to announce that we have fully refactored how 
+charge generation works into an automated system. The end-point for this will be, much like 
+customisations and similar, an admin queue that master heralds can submit requests to and have them 
+approved, automatically implemented, relevant parts reserved, and price paid without all the 
+previous headaches.
+These will cost gold and be priced as follows:
+- Registering a new charge: 1 million gold
+- Reserving the charge for an individual: 500,000 gold
+- Reserving the charge for an organisation: 1 million gold
+However, before we officially open the submission queue, we want to do some test charges to 
+hopefully identify any errors or bugs in the generation.
+To that end: I am asking that master heralds submit one new charge to me via letter ASAP. These will
+be handled at no cost as a one-off. Please only submit personal charges, not organisational ones.
+If you are not a master herald but strongly believe you should be one: talk to Kresslack!
+Penned by My hand on the 17th of Valnuary, in the year 1020 AF.
+6280h, 8561m ckdb-   
+The sileris berry juice hardens into a supple purple shell.
+6280h, 8540m ckdb-   
+You have no further news to read.
+6280h, 8540m ckdb-   
+6280h, 8506m ckdb-   
+Arms of the Maldaathi. (indoors)
+-- v12453 ---
+        /
+ [=]  /
+\   /
+-[@]-[+]
+             
+ [=]
+             
+-- 1:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This illustrious shop 
+boasts walls of robust granite that stand as a testament to Strength and the Truths. Beneath, a 
+darkwood floor is adorned with a meticulously crafted rug depicting intricate battle scenes, a 
+masterpiece woven with threads that seem to tell tales of valour and conquest. Artfully placed 
+around the shop, mannequins donned in gleaming armour catch the ambient light, creating a 
+captivating display of martial prowess. Each piece, meticulously crafted, reflects the expert 
+artisanship that defines the Maldaathi knights. Iron sconces, housing torches that flicker with an 
+unwavering flame, cast a warm and inviting glow upon the space. One wall, adorned with a discreet 
+inscription in Qith from the Apocrypha, whispers one of the Truths in subtle silver letters. 
+Preserving the rich history of the Maldaathi knights, the proud guild flag hangs regally, a symbol 
+of their importance within the city of Mhaldor and a constant reminder of the honour and steadfast 
+courage that echoes through the ages. A runic totem is planted solidly in the ground. Plodding about
+with a lumbering stride, a heavy workhorse meanders here. A ladder of long, soft leaves comprises a 
+wispy Weaver's Fern along the ground. Lying flat on the ground is a key-shaped sigil. A sigil in the
+shape of a small, rectangular monolith is on the ground. There are 5 Blackrock clerics here. A 
+chisel rests on the ground. A suit of Mhaldorian leather armour has been abandoned here. A logosmas 
+stocking has been hung here, awaiting gifts. A daemonic hyena awaits in savage readiness, golden 
+eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from 
+slavering jaws.  You see a sign indicating there are WARES for sale here.
+You see exits leading west (closed door) and down (closed door).
+6280h, 8481m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE
+[  LUA  ] - object: <Queue run> function:<Trigger115>
+            <[string "Script: Bashing Script"]:261: attempt to index field 'Target' (a nil value)>
+=f STAND|STAND|W|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+You open the door to the west.
+Stygian Crossroads.
+-- v11090 ---
+\           /
+  \  [=]  /
+    \   /
+ [S]-[+]-[S]
+             
+     [=]
+             
+-- 0:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. Some graffiti has been scrawled here.
+It reads, "Through Brutality are the feeble destroyed." A runic totem is planted solidly in the 
+ground. A small mhun miner has been nailed upon a ridged, blood stained cross and left to perish. 
+The cadaverous figure here atop the Idol of Corruption seethes with hatred. A large school of 
+piranha swims here inside a deep, murky pool. A sewer grate looms darkly beneath your feet. There 
+are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along 
+the ground. There are 2 flail-wielding knights here. A look of disgust plastered across his face, 
+Mhaldorus intently surveys his surroundings. A great snowdrift blankets the area in a mantle of 
+wintry white. Lying flat on the ground is a key-shaped sigil. A flesh-wrought amalgamation prowls 
+restlessly, its mismatched limbs moving with eerie precision. Tasting the air with its long tongue, 
+a plated fernbeast claws at the ground in agitation. There are 2 phantom harp seals here. A logosmas
+stocking has been hung here, awaiting gifts. An elegant bloodstone bench is here. Augur Evisi, the 
+Veiled is here. She wields an abyssal, fissured longsword in her left hand and a jagged shield of 
+black stone and golden crystal in her right. You may ENTER SUBDIVISION from here.
+You see exits leading northeast, east (open door), west (closed door), northwest, up, and down.
+The door to the east slams shut.
+What do you wish to examine?
+6280h, 8562m ckdb-   
+You need to be riding a proper mount to gallop.
+6280h, 8562m ckdb-   
+You are not fallen or kneeling.
+As you rub one hand over a petite ceramic urn, the air in front of you warps and changes as a 
+phantom jaguar coalesces.
+You are not currently riding anything.
+You must regain balance first.
+You set your mount for serverside curing to be a phantom jaguar.
+You must regain balance first.
+6280h, 8562m cxkdb-   (2.2)
+You must regain balance first.
+6280h, 8536m cxkdb-   
+-+fs WEAR CLOTHARMOUR|WEAR CUIRASS|WEAR HELM
+6280h, 8536m cxkdb-   
+You have recovered balance on all limbs.
+[Curing]: VAULT 676991
+You easily vault onto the back of a phantom jaguar.
+With a growl only you can hear, a phantom jaguar shifts to adjust to your position.
+6280h, 8536m ckdb-   
+[  LUA  ] - object: <Queue run> function:<Trigger115>
+            <[string "Script: Bashing Script"]:261: attempt to index field 'Target' (a nil value)>
+=fs WEAR CLOTHARMOUR|WEAR CUIRASS|WEAR HELM
+You are already wearing this item.
+You are already wearing this item.
+You are already wearing this item.
+6280h, 8536m ckdb-   
+-+fs AVOID PHYSICAL
+[  LUA  ] - object: <Queue run> function:<Trigger115>
+            <[string "Script: Bashing Script"]:261: attempt to index field 'Target' (a nil value)>
+=fs AVOID PHYSICAL
+You prepare yourself to avoid the brunt of physical attacks.
+6280h, 8536m ckdb-   
+-+fs METABOLISE PARALYSIS
+[  LUA  ] - object: <Queue run> function:<Trigger115>
+            <[string "Script: Bashing Script"]:261: attempt to index field 'Target' (a nil value)>
+=fs METABOLISE PARALYSIS
+You begin to focus upon advanced metabolisation of the paralysis affliction.
+6280h, 8536m cekdb-  (2.34) 
+-+fs SIMULTANEITY
+6280h, 8536m cekdb-   
+You have recovered equilibrium.
+[  LUA  ] - object: <Queue run> function:<Trigger115>
+            <[string "Script: Bashing Script"]:261: attempt to index field 'Target' (a nil value)>
+=fs SIMULTANEITY
+You forge a channel through to the elemental skein of the universe.
+The strength of earth is at your command.
+The power of air is harnessed to your will.
+Elemental fire burns at your behest.
+Purest water soothes you into calm.
+6280h, 7870m cekdb-  (3.12) 
+-+fs CAST DIAMONDSKIN
+6280h, 7846m cekdb-   
+Your target is now: Archaeon (an adventurer)
+6280h, 7846m cekdb-   
+6280h, 7846m cekdb-   
+Archaeon is now one of your enemies.
+6280h, 7846m cekdb-   
+Citizen                                                   Rank CT  Class
+-------                                                   ---- --  -----
+Proficy Ikari, Collector of Tithes                          6  On  Infernal
+Augur Evisi, the Veiled                                     2  On  Runewarden
+Eradicator Ysindrolir                                       2  On  Magi
+Sir Antoninus Nithilar                                      6  On  Jester
+Tyndran Tabethys Aristata, Tyrannical Butcher of Ba...      6  On  Magi
+6280h, 7846m cekdb-   
+Aina, Akri, Antoninus, Anzerloi, Arcturus, Arivar, Artanis, Aselin, Baaker, Belaziel, Calvor, 
+Clementine, Crixos, Dierdre, Dol, Dralla, Driden, Evisi, Harran, Houx, Ilsefi, Ilsevar, Jakiro, 
+Jover, Kaden, Khuxis, Kimora, Komos, Lachlan, Laorir, Liesl, Maldrava, Nahaj, Neijel, Pastrnak, 
+Proficy, Sadey, Serrire, Sturim, Style, Tabethys, Tazra, Telox, Thelek, Thundarsa, Tianondria, 
+Ticca, Torvald, Trisada, Truax, Tsia, Tukio, Ulvin, Unity, Vothaec, Willowbelle, Yen, Ysindrolir, 
+Zalydd, and Zargoth.
+Plus another 6 whose presence you cannot fully sense (60 total).
+6280h, 7846m cekdb-   
+Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim (female Siren Sorceress)
+You are level 109 (3rd Stratum of Puissance) and 25.99% of the way to the next level.
+Health:       6280 / 6280     Mana:         7846 / 8562
+Endurance:   27075 /27105     Willpower:   33645 /33645
+Strength: 11  Dexterity: 12  Constitution: 15  Intelligence: 19
+You are a full member in the Magi class.
+6280h, 7846m cekdb-   
+There is no next message to read.
+6280h, 7846m cekdb-   
+You have no further news to read.
+6280h, 7846m cekdb-   
+You have recovered equilibrium.=fs CAST DIAMONDSKIN
+Calling upon crystalline powers, you wrap your skin in a flexible, diamond-hard coating.
+6280h, 7730m cekdb-  (1.56) 
+-+fs CAST STONESKIN
+6280h, 7730m cekdb-   
+Alias "pve" will now execute: "touch nose/stand/assist/wield staff shield/staff cast horripilation 
+at &tar"
+6280h, 7730m cekdb-   
+6280h, 7944m cekdb-   
+You have recovered equilibrium.=fs CAST STONESKIN
+Calling the powers of the elemental earth to you, you coat yourself in magically-supple granite.
+6280h, 7894m cekdb-  (1.56) 
+-+fs CAST CHARGESHIELD
+6280h, 7894m cekdb-   
+Archaeon is currently the Avenging Arrow Champion.
+Mizik is currently the Silent Executioner.
+Proficy [Q], Belaziel [Q], Arcturus [I], Tabethys [Q].
+6280h, 7892m cekdb-   
+You have recovered equilibrium.=fs CAST CHARGESHIELD
+You call upon the powers of air and earth to weave a non-conducting energy shield around you.
+6280h, 7759m cekdb-  (3.12) 
+-+fs LIFEVISION
+6280h, 7759m cekdb-   
+You must regain equilibrium first.
+6280h, 7759m cekdb-   
+You are already concentrating on regaining equilibrium.
+6280h, 7759m cekdb-   
+[System]: All queued commands cleared.+fs FARSEE ARCTURUS
+6280h, 7736m cekdb-   
+You have recovered equilibrium.=fs FARSEE ARCTURUS
+You close your eyes momentarily and extend the range of your vision, seeking out the presence of 
+Arcturus.
+You see that Arcturus is located at The Crossroads in Hashan.  (4472)
+From your knowledge, that room is in Hashan.
+6280h, 7736m cekdb-  (0.78) 
+-+fs LIFEVISION
+6280h, 7736m cekdb-   
+You have recovered equilibrium.=fs LIFEVISION
+You narrow your eyes and blink rapidly, enhancing your vision to seek out sources of lifeforce in 
+others.
+6280h, 7336m cekdb-  (2.73) 
+-+fs CAST STONEFIST
+6280h, 7336m cekdb-   
+You have recovered equilibrium.=fs CAST STONEFIST---
+You call upon the powers of the earth to coat your fists in dense granite.
+6280h, 7268m cekdb-  (3.12) 
+[System]: All queued commands cleared.+fs GAL U
+6280h, 7268m cekdb-   
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+6280h, 8562m cekdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 8562m cekdb-   
+keneanung: WARNING: No exit to flee found, reusing east.
+You have recovered equilibrium.=fs GAL U
+You kick your mount in the haunches.
+Mhaldor Road.
+Mhaldor Road.
+Mhaldor Road.
+Mhaldor Road.
+Mhaldor Road.
+Mhaldor Road.
+-- v11102 ---
+      |
+     [ ]
+      |
+     [+]
+             
+             
+             
+-- 0:-1:4 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A runic totem is planted solidly in 
+the ground. A sigil in the shape of a small, rectangular monolith is on the ground.
+You see exits leading north and down.
+6280h, 8562m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|N|P MIRROR HERE=f STAND|STAND|N|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Before the gates of the Baelgrim Fortress.
+-- v10652 ---
+    / | \
+ [^] [ ] [^]
+      |
+     [+]
+      |
+     [_]
+             
+--- 0:0:4 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. Some graffiti has been scrawled here.
+It reads, "The Fifth Truth: The body may be made stronger through combat." A runic totem is planted 
+solidly in the ground. A sigil in the shape of a small, rectangular monolith is on the ground. There
+are 4 flail-wielding knights here. A large wooden board displays the various bounties the city has 
+placed. A crimson orb circling its brow, a Khaal Theurgist floats here surveying the surroundings.
+You see exits leading north (closed door) and south.
+What do you wish to examine?
+6280h, 8534m ckdb-   
+You may drink another health or mana elixir.
+6280h, 8534m ckdb-   
+6280h, 8534m ckdb-   
+Bounty#    Target          Reason                             Claimed   Reward
+--------------------------------------------------------------------------------
+11         Dunn            Trespassing/Assault 1Sara ...           N    50000gp
+12         Aranos          Trespassing Scarlatan1020               N    50000gp
+14         Naxx            Oathbreaker                             N    50000gp
+19         Mizik           Raiding Scarlatan 13                    N    10000gp
+22         Dalran          Trespassing Valnuary 1007               N    50000gp
+30         Mercer          Trespassing Sarapin 1013                N    50000gp
+32         Sohl            Raiding Scarlatan 13                    N    10000gp
+43         Vothaec         Blackrock liberation 984  ...           N    25000gp
+45         Malice          Oathbreaking Gla 993                    N    25000gp
+89         Ada             Vivify His Isle                         Y    25000gp
+98         Kashryn         Vivifying Chronos 1006                  N    25000gp
+109        Kalys           Trespassing/Assault Lupar ...           Y    50000gp
+116        Embrelle        Vivifying Aeg21016                      N    50000gp
+119        Kyrion          Vivifying Aeg21016                      N    50000gp
+159        Imyrr           Raiding Chronos 1006                    N    25000gp
+--------------------------------------------------------------------------------
+6280h, 8534m ckdb-   
+-+fs FARSEE DUNN=fs FARSEE DUNN
+You detect nothing here by that name.
+6280h, 8530m ckdb-   
+-+fs FARSEE DALRAN=fs FARSEE DALRAN
+You detect nothing here by that name.
+6280h, 8530m ckdb-   
+-+fs FARSEE IMYRR=fs FARSEE IMYRR
+Ahh, I am truly sorry, but I do not see anyone by that name here.
+6280h, 8530m ckdb-   
+-+fs FARSEE KYRION=fs FARSEE KYRION
+I do not recognise anything called that here.
+6280h, 8530m ckdb-   
+-+fs FARSEE NAXX=fs FARSEE NAXX
+You cannot see that being here.
+6280h, 8530m ckdb-   
+-+fs FARSEE MIZIK=fs FARSEE MIZIK
+Ahh, I am truly sorry, but I do not see anyone by that name here.
+6280h, 8530m ckdb-   
+-+fs FARSEE EMBRELLE=fs FARSEE EMBRELLE
+You cannot see that being here.
+6280h, 8530m ckdb-   
+-+fs FARSEE MALICE=fs FARSEE MALICE
+I do not recognise anything called that here.
+6280h, 8530m ckdb-   
+-+fs FARSEE KASHRYN=fs FARSEE KASHRYN
+I do not recognise anything called that here.
+6280h, 8530m ckdb-   
+-+fs FARSEE VOTHAEC=fs FARSEE VOTHAEC
+You close your eyes momentarily and extend the range of your vision, seeking out the presence of 
+Vothaec.
+You see that Vothaec is located at Treetop watch post in Eleusis.  (6741)
+From your knowledge, that room is in Eleusis.
+6280h, 8528m cekdb-  (0.78) 
+-+fs FARSEE SOHL
+6280h, 8528m cekdb-   
+You have recovered equilibrium.=fs FARSEE SOHL
+You cannot see that being here.
+6280h, 8506m ckdb-   
+-+fs FARSEE MERCER=fs FARSEE MERCER
+You cannot see that being here.
+6280h, 8506m ckdb-   
+-+fs FARSEE ARANOS=fs FARSEE ARANOS
+I do not recognise anything called that here.
+6280h, 8506m ckdb-   
+You feel an aura of rebounding surround you.
+6280h, 8506m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|S|P MIRROR HERE=f STAND|STAND|S|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Mhaldor Road.
+-- v11102 ---
+      |
+     [ ]
+      |
+     [+]
+             
+             
+             
+-- 0:-1:4 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A runic totem is planted solidly in 
+the ground. A sigil in the shape of a small, rectangular monolith is on the ground.
+You see exits leading north and down.
+What do you wish to examine?
+6280h, 8506m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|S|P MIRROR HERE=f STAND|STAND|S|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+There is no exit in that direction.
+What do you wish to examine?
+6280h, 8506m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|S|P MIRROR HERE=f STAND|STAND|S|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+There is no exit in that direction.
+What do you wish to examine?
+6280h, 8506m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Mhaldor Road.
+-- v11101 ---
+             
+             
+             
+     [+]
+             
+     [=]
+             
+--- 0:0:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A sigil in the shape of a small, 
+rectangular monolith is on the ground. A runic totem is planted solidly in the ground. A broken 
+piece of a wickedly sharp, blackened blade has been discarded here.
+You see exits leading up and down.
+What do you wish to examine?
+6280h, 8506m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Mhaldor Road.
+-- v11097 ---
+             
+     [=]
+             
+     [+]
+             
+     [=]
+             
+-- 0:-1:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A runic totem is planted solidly in 
+the ground. A sigil in the shape of a small, rectangular monolith is on the ground. A large barracks
+is here providing the city's forces with rest and refuge.
+You see exits leading up and down.
+What do you wish to examine?
+6280h, 8506m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Mhaldor Road.
+-- v11096 ---
+             
+     [=]
+             
+     [+]
+             
+     [=]
+             
+-- 0:-2:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A runic totem is planted solidly in 
+the ground. A sigil in the shape of a small, rectangular monolith is on the ground.
+You see exits leading up and down.
+What do you wish to examine?
+6280h, 8506m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Mhaldor Road.
+-- v11095 ---
+             
+     [=]
+\           /
+  \  [+]  /
+    \   /
+ [S]-[@]-[S]
+             
+-- 0:-3:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. Some graffiti has been scrawled here.
+It reads, "No Non-Mhaldorians beyond this point." A rune resembling a horse has been sketched into 
+the ground here. A runic totem is planted solidly in the ground. Placed in preparatory memoriam, 
+implacable chiselwork marks this gravestone "PLOUTOS". A shimmering orb lies here, illuminating the 
+surrounding area with a slight glow. A large barracks is here providing the city's forces with rest 
+and refuge.
+You see exits leading up and down.
+What do you wish to examine?
+6280h, 8506m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Now now, don't be so hasty!
+What do you wish to examine?
+6280h, 8562m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Stygian Crossroads.
+-- v11090 ---
+\           /
+  \  [=]  /
+    \   /
+ [S]-[+]-[S]
+             
+     [=]
+             
+-- 0:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. Some graffiti has been scrawled here.
+It reads, "Through Brutality are the feeble destroyed." A runic totem is planted solidly in the 
+ground. A small mhun miner has been nailed upon a ridged, blood stained cross and left to perish. 
+The cadaverous figure here atop the Idol of Corruption seethes with hatred. A large school of 
+piranha swims here inside a deep, murky pool. A sewer grate looms darkly beneath your feet. There 
+are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along 
+the ground. There are 2 flail-wielding knights here. A look of disgust plastered across his face, 
+Mhaldorus intently surveys his surroundings. A great snowdrift blankets the area in a mantle of 
+wintry white. Lying flat on the ground is a key-shaped sigil. A flesh-wrought amalgamation prowls 
+restlessly, its mismatched limbs moving with eerie precision. Tasting the air with its long tongue, 
+a plated fernbeast claws at the ground in agitation. There are 2 phantom harp seals here. A logosmas
+stocking has been hung here, awaiting gifts. An elegant bloodstone bench is here. Augur Evisi, the 
+Veiled is here. She wields an abyssal, fissured longsword in her left hand and a jagged shield of 
+black stone and golden crystal in her right. You may ENTER SUBDIVISION from here.
+You see exits leading northeast, east (closed door), west (closed door), northwest, up, and down.
+What do you wish to examine?
+6280h, 8562m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+You open the door to the east.
+Arms of the Maldaathi. (indoors)
+-- v12453 ---
+        /
+ [=]  /
+\   /
+-[@]-[+]
+             
+ [=]
+             
+-- 1:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. A runic totem is planted 
+solidly in the ground. Plodding about with a lumbering stride, a heavy workhorse meanders here. A 
+ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Lying flat on the 
+ground is a key-shaped sigil. A sigil in the shape of a small, rectangular monolith is on the 
+ground. There are 5 Blackrock clerics here. A chisel rests on the ground. A suit of Mhaldorian 
+leather armour has been abandoned here. A logosmas stocking has been hung here, awaiting gifts. A 
+daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence 
+amidst the steady exhalation of crimson fog from slavering jaws.  You see a sign indicating there 
+are WARES for sale here.
+You see exits leading west (open door) and down (closed door).
+The door to the west slams shut.
+What do you wish to examine?
+6280h, 8532m ckdb-   
+You are panting softly.
+6280h, 8532m ckdb-   
+-+fs EMBED DISSIPATE=fs EMBED DISSIPATE---
+You retrieve your torus crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 8332m cekdb-  (1.56) 
+-+fs EMBED PALPITATION
+6280h, 8332m cekdb-   
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6280h, 8332m cekdb-   
+You are breathing lightly.
+6280h, 8332m cekdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+You have recovered equilibrium.=fs EMBED PALPITATION
+You retrieve your cylinder crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 8132m cekdb-  (1.56) 
+-+fs EMBED TREMORS
+6280h, 8132m cekdb-   
+You may once more shift your defensive posture.
+6280h, 8132m cekdb-   
+A low, thrumming vibration fills the air.
+6280h, 8132m cekdb-   
+You have recovered equilibrium.=fs EMBED TREMORS
+You retrieve your disc and egg crystals and spin them vigorously, causing them to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7909m cekdb-  (1.56) 
+-+fs EMBED ADDUCTION
+6280h, 7909m cekdb-   
+You have recovered your wind and are breathing normally once again.
+6280h, 7909m cekdb-   
+A vibration that hums irregularly fills the air.
+6280h, 7909m cekdb-   
+You have recovered equilibrium.=fs EMBED ADDUCTION
+You retrieve your disc and polyhedron crystals and spin them vigorously, causing them to hover in 
+the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7709m cekdb-  (1.56) 
+-+fs EMBED HARMONY
+6280h, 7709m cekdb-   
+As the tremors vibration embeds itself, a low rumbling can be heard.
+6280h, 7709m cekdb-   
+You have recovered equilibrium.=fs EMBED HARMONY
+You retrieve your egg and sphere crystals and spin them vigorously, causing them to hover in the 
+air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7509m cekdb-  (1.56) 
+-+fs EMBED CREEPS
+6280h, 7509m cekdb-   
+A feeling of oppression overcomes you, as though air were compressing into you.
+6280h, 7485m cekdb-   
+You have recovered equilibrium.=fs EMBED CREEPS
+You retrieve your torus crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7285m cekdb-  (1.56) 
+-+fs EMBED OSCILLATE
+6280h, 7285m cekdb-   
+You feel an aura of rebounding surround you.
+6280h, 7358m cekdb-   
+A pleasant harmony wafts by.
+6280h, 7527m cekdb-   
+You have recovered equilibrium.=fs EMBED OSCILLATE---
+You retrieve your diamond crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7327m cekdb-  (1.56) 
+-+fs EMBED DISORIENTATION
+6280h, 7327m cekdb-   
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+You have smoked the last traces of malachite in a polished marble pipe.
+6280h, 7325m cekdb-   
+The air is suddenly filled with tension.
+6280h, 7325m cekdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+You have recovered equilibrium.
+[Curing]: OUTRIFT MALACHITE
+You remove 1 malachite, bringing the total in the rift to 924.
+6280h, 7325m ckdb-   
+[Curing]: PUT MALACHITE IN 577156
+You fill your pipe with a pinch of ground malachite.
+6280h, 7325m ckdb-   =fs EMBED DISORIENTATION
+You retrieve your spiral crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7125m cekdb-  (1.56) 
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+6280h, 8562m cekdb-   
+-+fs EMBED ENERGISE
+6280h, 8562m cekdb-   
+A multi-toned, discordant music is faintly heard.
+6280h, 8562m cekdb-   
+6280h, 8562m cekdb-   
+You have recovered equilibrium.=fs EMBED ENERGISE
+You retrieve your polyhedron crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 8362m cekdb-  (1.56) 
+-+fs EMBED FOREST
+6280h, 8362m cekdb-   
+Your surroundings distort momentarily.
+6280h, 8362m cekdb-   
+You have recovered equilibrium.=fs EMBED FOREST
+You retrieve your diamond and pyramid crystals and spin them vigorously, causing them to hover in 
+the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 8162m cekdb-  (1.56) 
+-+fs EMBED GRAVITY
+6280h, 8162m cekdb-   
+A slightly charged, vibrating circle of energy appears on the ground and then fades from view.
+6280h, 8162m cekdb-   
+You may drink another health or mana elixir.
+6280h, 8140m cekdb-   
+You have recovered equilibrium.=fs EMBED GRAVITY
+You retrieve your egg and torus crystals and spin them vigorously, causing them to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7940m cekdb-  (1.56) 
+-+fs EMBED DISSONANCE
+6280h, 7940m cekdb-   
+A forest of small sharp crystals rises up from the ground.
+6280h, 7940m cekdb-   
+You have recovered equilibrium.=fs EMBED DISSONANCE
+You retrieve your cylinder, sphere, and spiral crystals and spin them vigorously, causing them to 
+hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7740m cekdb-  (1.56) 
+-+fs EMBED LULLABY
+6280h, 7740m cekdb-   
+6280h, 7740m cekdb-   
+You feel an aura of rebounding surround you.
+6280h, 7740m cekdb-   
+The dust in the air around you suddenly drops to the ground.
+6280h, 7740m cekdb-   
+You have recovered equilibrium.=fs EMBED LULLABY---
+You retrieve your pyramid crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7615m cekdb-  (1.56) 
+-+fs EMBED PLAGUE
+6280h, 8043m cekdb-   
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6280h, 8214m cekdb-   
+A dissonant hum fills the air.
+6280h, 8188m cekdb-   
+You have recovered equilibrium.=fs EMBED PLAGUE
+You retrieve your cube, pyramid, and spiral crystals and spin them vigorously, causing them to hover
+in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7988m cekdb-  (1.56) 
+-+fs TUNE HARMONY HEALING
+6280h, 7988m cekdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 7988m cekdb-   
+The air vibrates with a gentle, seductive crooning.
+6280h, 7988m cekdb-   
+You have recovered equilibrium.=fs TUNE HARMONY HEALING
+You tune your harmony vibration to heal afflictions.
+6280h, 7988m cekdb-  (1.95) 
+-+fs VIBES MUFFLE
+6280h, 7988m cekdb-   
+Your skin crawls as a feeling of filth permeates the air.
+6280h, 7988m cekdb-   
+You have recovered equilibrium.=fs VIBES MUFFLE
+You call upon the elements to muffle your crystalline vibrations.
+6280h, 7692m cekdb-  (2.73) 
+You have recovered equilibrium.
+6280h, 7690m ckdb-   
+You feel an aura of rebounding surround you.
+6280h, 7666m ckdb-   
+The door leading west is opened from the other side.
+Evisi arrives from the west.
+The door to the west slams shut.
+6280h, 7859m ckdb-   
+Evisi's hand leaves a rough-hewn crystalline sword to raise into a slow salute at you, her robes' 
+sleeve fluttering with the movement.
+6280h, 7930m ckdb-   
+The tolling of an enormous gong from within the Oniar Estate resounds as the solemn herald of a new 
+challenger!
+6280h, 8289m ckdb-   
+choices inside! Will also accept trades!"
+6280h, 8455m ckdb-   
+The tolling of an enormous gong from within the Oniar Estate resounds as the solemn herald of a new 
+challenger!
+6280h, 8514m ckdb-   
+neither of them are froot loops flavored individually, together they were."
+6280h, 8530m ckdb-   
+You nod your head at Evisi.
+6280h, 8537m ckdb-   
+A bone-chilling laugh rasps through the air, hollow and inhuman, fading into a lingering silence.
+6280h, 8537m ckdb-   ---
+The tolling of an enormous gong from within the Oniar Estate resounds as the solemn herald of a new 
+challenger!
+6280h, 8530m ckdb-   
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6280h, 8530m ckdb-   
+Arms of the Maldaathi. (indoors)
+-- v12453 ---
+        /
+ [=]  /
+\   /
+-[@]-[+]
+             
+ [=]
+             
+-- 1:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This illustrious shop 
+boasts walls of robust granite that stand as a testament to Strength and the Truths. Beneath, a 
+darkwood floor is adorned with a meticulously crafted rug depicting intricate battle scenes, a 
+masterpiece woven with threads that seem to tell tales of valour and conquest. Artfully placed 
+around the shop, mannequins donned in gleaming armour catch the ambient light, creating a 
+captivating display of martial prowess. Each piece, meticulously crafted, reflects the expert 
+artisanship that defines the Maldaathi knights. Iron sconces, housing torches that flicker with an 
+unwavering flame, cast a warm and inviting glow upon the space. One wall, adorned with a discreet 
+inscription in Qith from the Apocrypha, whispers one of the Truths in subtle silver letters. 
+Preserving the rich history of the Maldaathi knights, the proud guild flag hangs regally, a symbol 
+of their importance within the city of Mhaldor and a constant reminder of the honour and steadfast 
+courage that echoes through the ages. A runic totem is planted solidly in the ground. Plodding about
+with a lumbering stride, a heavy workhorse meanders here. A ladder of long, soft leaves comprises a 
+wispy Weaver's Fern along the ground. Lying flat on the ground is a key-shaped sigil. A sigil in the
+shape of a small, rectangular monolith is on the ground. There are 5 Blackrock clerics here. A 
+chisel rests on the ground. A suit of Mhaldorian leather armour has been abandoned here. A logosmas 
+stocking has been hung here, awaiting gifts. A daemonic hyena awaits in savage readiness, golden 
+eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from 
+slavering jaws. Exuding umbral menace, a phantom jaguar is crouched here. Augur Evisi, the Veiled is
+here. She wields an abyssal, fissured longsword in her left hand and a jagged shield of black stone 
+and golden crystal in her right.  You see a sign indicating there are WARES for sale here.
+You see exits leading west (closed door) and down (closed door).
+6280h, 8509m ckdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 8562m ckdb-   
+You have the following defences:
+You are extremely heavy and difficult to move.
+You are blind.
+You are deaf.
+Illuminated by the light of the moon.
+The vitality of the boar is energising you.
+Your wounds are being staunched by the moss tattoo.
+You are enchanted against magic damage.
+You are attuned to local telepathic interference.
+You are enduring the rigours of battle.
+You have insomnia, and cannot easily go to sleep.
+You are surrounded by a cloak of protection.
+You are coated in an insulating unguent.
+You are feeling extremely energetic.
+Your vision is heightened to see in the dark.
+You possess the sight of the third eye.
+Your resistance to damage by poison has been increased.
+You are enchanted against cold damage.
+You are watching the trees or rigging above for signs of movement.
+You are enchanted against fire damage.
+You are aware of movement on the ground.
+You are walking on a small cushion of air.
+You are enchanted against electric damage.
+You are aware of movement in the skies.
+You are tempered against fire damage.
+Your mind has been attuned to the realm of Death.
+Your senses are magically heightened.
+Your sense of time is heightened, and your reactions are speeded.
+You are protected from the fangs of serpents.
+You are attempting to avoid physical attacks.
+Diamond-hard skin protects you.
+Magically supple granite coats your body.
+You are surrounded by a non-conducting chargeshield.
+You have enhanced your vision to be able to see traces of lifeforce.
+Your fists are covered with dense granite.
+You are riding a phantom jaguar.
+You are benefitting from a 15% bonus to experience gain.
+You are benefitting from a 7% bonus to critical hits.
+You are protected by 35 defences.
+6280h, 8562m cekdb-  (0.39) 
+You have recovered equilibrium.
+6280h, 8562m ckdb-   
+The following beings are in your entourage:
+A phantom jaguar#676991.
+6280h, 8562m ckdb-   
+With a clenched fist you weave Earth, cable-thick flows sieving the ground underfoot like a 
+fisherman's net for that which will not move through a volition of its own. The ensnaring web 
+catches on something. Shrouds. And with a heave of effort both physical and mental, the ground 
+sunders with a groan and you draw forth entity from Conduit: a mighty stoneback.
+6280h, 8334m cekdb-  (3.12) 
+[System]: Prepended PARRY  HEAD to your eb queue.
+6280h, 8505m cekdb-   
+You have recovered equilibrium.=eb PARRY  HEAD
+You will now attempt to parry attacks to your head.
+6280h, 8505m ckdb-   
+You feel an aura of rebounding surround you.
+6280h, 8505m ckdb-   
+keneanung: WARNING: No exit to flee found, reusing west.
+Secluded copse.
+-- v42723 ---
+             
+             
+             
+     [+]
+             
+         [ ]
+        /   \
+-- -2:5:0 ---
+The sky lightens with the onset of dawn. A large beehive hangs down from the trees above.
+There are no obvious exits.
+The crystalline waters of Lake Narcisse shudder as a chorus of wolves, bears, and ravens erupts in 
+savage harmony, the wilds surging with predatory hunger.
+Siluria, Guardian of Narcisse shouts, "Tread lightly, Tabethys and Proficy. The wilds are hungry 
+this time of year."
+6280h, 8562m ckdb-   ---
+You channel Fire and calescence consumes your surroundings as you reach for both here and yet 
+elsewhere, clad now in black armour. Aldar armour, chaining you. Binding you. But to summon Fire you
+must claim it with might, and so you bestride the Burning Plains. Lava bubbles and roils about you 
+in the unceasing churn, and in a roar calling to battle a blade of brilliantine fire clashes with 
+your own. Back and forth you surge across the trails of magma, until with a shout of triumph your 
+blade slides home in your foe's chest. You step forwards, the lust for fire and fury raging rampant 
+in your claiming of the pact. With both hands you take up the body of the efreeti, and render it 
+unto the corporeal.
+6280h, 8336m cekdb-  (3.12) 
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6280h, 8336m cekdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 8378m cekdb-   
+Your target is now: Proficy (an adventurer)
+6280h, 8378m cekdb-   
+6280h, 8378m cekdb-   
+Proficy is now one of your enemies.
+6280h, 8378m cekdb-   
+You have recovered equilibrium.
+6280h, 8376m ckdb-   
+Proficy Ikari, Collector of Tithes (male Xoran).
+------------------------------------------------
+His date of birth is hidden by the sand of Aeon.
+He is ranked 9th in Achaea.
+He is the 6th ranked combatant with a rating of 310.
+He is an extremely credible character.
+He is not known for acts of infamy.
+He is the Dread Ecclesiarch of Transvital Corruption.
+He is a member of the Quisalis Mark.
+He is an Exsusiai in Mhaldor.
+He is a Crimson Paragon(5) in the army of Mhaldor.
+He is a member of the ruling council of Mhaldor, with the title of Viceroy.
+He is a member of the Infernal class.
+He is considered to be approximately 130% of your might.
+He is the Ebon Adjutant in the Divine Order of Sartan, the Malevolent.
+He is a mentor and able to take on proteges.
+His warcry: 'Truth is Eternal.'
+He has been divorced once.
+See HONOURS DEEDS PROFICY to view his 69 special honours.
+6280h, 8376m cekdb-  (1.56) 
+You have recovered equilibrium.
+6280h, 8518m ckdb-   
+Citizen                                                   Rank CT  Class
+-------                                                   ---- --  -----
+Proficy Ikari, Collector of Tithes                          6  On  Infernal
+6280h, 8518m ckdb-   
+Secluded copse.
+-- v42723 ---
+             
+             
+             
+     [+]
+             
+         [ ]
+        /   \
+-- -2:5:0 ---
+The sky lightens with the onset of dawn. Oaken sentinels grow tall and broad, reaching towards a 
+distant sun as they stretch their branches to encircle and encompass this quiet glade with a hushed 
+reverence. Soft grass carpets the ground, iridescent dewdrops clinging to each blade and stem like 
+miniature spheres of glass as they sparkle in the dappled radiance from above. In one corner of the 
+glen several large flat stones serve as makeshift seats next to a bubbling brook, a small school of 
+fish darting here and there beneath the crystal-clear surface of the waters in search of food. A 
+large beehive hangs down from the trees above. Exuding umbral menace, a phantom jaguar is crouched 
+here. A massive creature of rock and earth sits immobile as a stone. A fiery efreeti spins madly 
+here.
+There are no obvious exits.
+6280h, 8518m ckdb-   
+Holding an apperception stone aloft, you gaze into the depths, seeking out Proficy.
+The Oniar estate gates.
+-- v53525 ---
+\     |     /
+  \   |   /
+    \ | /
+     [+]
+             
+             
+             
+-- -1:-4:0 --
+The sky lightens with the onset of dawn. Ruffian, a vile dingo prowls here, baring his teeth at 
+anything that moves. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, 
+cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. Proficy Ikari, 
+Collector of Tithes is here, shrouded. His features are obscured by a darkened mask of rudimentary 
+iron beneath the raised hood of a grimly taloned cloak of copper-tinged samite. He wields Geryon, a 
+herculean tusk-carved warhammer in both hands.
+You see exits leading north, northeast, and northwest.
+6280h, 8512m cekdb-  (3.12) 
+You feel an aura of rebounding surround you.
+6280h, 8512m cekdb-   
+[System]: Prepended PARRY  HEAD to your eb queue.
+6280h, 8488m cekdb-   
+You have recovered equilibrium.=eb PARRY  HEAD
+You will now attempt to parry attacks to your head.
+6280h, 8562m ckdb-   
+You have the following defences:
+You are extremely heavy and difficult to move.
+You are blind.
+You are deaf.
+Illuminated by the light of the moon.
+The vitality of the boar is energising you.
+Your wounds are being staunched by the moss tattoo.
+You are enchanted against magic damage.
+You are attuned to local telepathic interference.
+You are enduring the rigours of battle.
+You have insomnia, and cannot easily go to sleep.
+You are surrounded by a cloak of protection.
+You are coated in an insulating unguent.
+You are feeling extremely energetic.
+Your vision is heightened to see in the dark.
+You possess the sight of the third eye.
+Your resistance to damage by poison has been increased.
+You are enchanted against cold damage.
+You are watching the trees or rigging above for signs of movement.
+You are enchanted against fire damage.
+You are aware of movement on the ground.
+You are walking on a small cushion of air.
+You are enchanted against electric damage.
+You are aware of movement in the skies.
+You are tempered against fire damage.
+Your mind has been attuned to the realm of Death.
+Your senses are magically heightened.
+Your sense of time is heightened, and your reactions are speeded.
+You are protected from the fangs of serpents.
+You are attempting to avoid physical attacks.
+Diamond-hard skin protects you.
+Magically supple granite coats your body.
+You are surrounded by a non-conducting chargeshield.
+You have enhanced your vision to be able to see traces of lifeforce.
+Your fists are covered with dense granite.
+You are protected from hand-held weapons with an aura of rebounding.
+You are riding a phantom jaguar.
+You will attempt to parry attacks to your head.
+You are benefitting from a 5% bonus to experience gain.
+You are benefitting from a 7% bonus to critical hits.
+You are protected by 37 defences.
+6280h, 8562m cekdb-  (0.39) 
+You have recovered equilibrium.
+6280h, 8542m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|SE|P MIRROR HERE=f STAND|STAND|SE|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+A break in the estate wall.
+-- v51723 ---
+             
+ [ ]
+             
+     [+]
+    /   \
+  /       \
+/           \
+-- -1:4:0 ---
+The sky lightens with the onset of dawn. Ruffian, a vile dingo prowls here, baring his teeth at 
+anything that moves. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, 
+cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. Proficy Ikari, 
+Collector of Tithes is here, shrouded. His features are obscured by a darkened mask of rudimentary 
+iron beneath the raised hood of a grimly taloned cloak of copper-tinged samite. He wields Geryon, a 
+herculean tusk-carved warhammer in both hands.
+You see exits leading southeast, southwest, and northwest.
+What do you wish to examine?
+6280h, 8542m ckdb-   
+Proficy attaches a flame-shaped sigil to a cube sigil.
+6280h, 8542m ckdb-   
+You feel sickened and weak by the aura of death emanating from Proficy.             -470 (magical) 
+5810h, 8542m ckdb-   
+5810h, 8538m ckdb-   
+Proficy's aura of weapons rebounding disappears.
+Proficy utters a low chant and hundreds of sickly white maggots dig their way out of the earth, 
+squirming over one another to spread out across the ground in a putrid mass.
+Proficy raises Geryon, a herculean tusk-carved warhammer above his head, necromantic energy 
+flickering wildly about the weapon. Then he drives it down into the ground at his feet in a muted 
+flash.
+Grisly skeletal hands thrust upwards from beneath the earth, clawing at the living.
+5810h, 8538m ckdb-   
+Proficy takes a long drag off his pipe.
+5935h, 8562m ckdb-   
+Proficy bursts into flame as a fiery efreeti spins into him.
+[bur 1.00]
+5935h, 8539m ckdb-   
+[bur 1.00]
+Proficy takes some salve from a vial and rubs it on his body.
+5935h, 8539m ckdb-   
+Proficy nods his head emphatically.
+5935h, 8537m ckdb-   
+You retrieve your disc and pentagon crystals and spin them vigorously, causing them to hover in the 
+air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+5935h, 8337m cekdb-  (1.56) 
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+5935h, 8337m cekdb-   
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy comes around with a terrible swing of Geryon, a herculean tusk-carved warhammer toward your 
+right leg.
+As Proficy's blow crunches into you, you perceive that he has dealt 24.1% dam-796 (physical blunt) 
+age to your right leg.
+You feel your strength begin to leech away at the touch of the profane weapon.
+Your leg almost gives out as the hammer crunches brutally into your ankle.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Proficy moves in to engage you.
+5139h, 8337m cekdb- [🥴 🧛 tor]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your aching, pain-wracked body is soothed and calmed.
+[Curing]: APPLY HEALTH TO LEGS
+You take some elixir from an oaken vial and rub it into your legs.
+The burning in your lower legs fades away.
+5139h, 8337m cekdb- [🥴]  
+A daemonic hyena snarls as she hurls herself at you, raking her claws acros-184 (physical cutting) s
+your face.
+4955h, 8337m cekdb- [🥴]  
+You have recovered equilibrium.
+4955h, 8337m ckdb- [🥴]  
+Your lungs have recovered enough to smoke another mineral or plant.
+4955h, 8337m ckdb- [🥴]  
+[Curing]: CLOT 53
+You clot your wounds 3 times.
+4955h, 8217m ckdb- [🥴]  
+Your target is now: Proficy (an adventurer)
+4955h, 8217m ckdb- [🥴]  
+5269h, 8292m ckdb- [🥴]  
+Proficy is already an enemy.
+5269h, 8292m ckdb- [🥴]  
+[System]: All queued commands cleared.+fs PVP=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Magma -> Proficy
+Earth: Brokenrightleg -> Proficy
+You send a spray of sparks to assault Proficy.
+(|||||||||||||||||---) 8437 88%
+5269h, 8141m cekdb- [🥴] (1.79) (|--) (|--)
+[bro 1.00]
+Proficy takes some salve from a vial and rubs it on his legs.
+5269h, 8141m cekdb- [🥴]  (|--) (|--)
+A barely heard tone echoes through the room.
+5269h, 8141m cekdb- [🥴]  (|--) (|--)
+You may eat another plant or mineral.
+5269h, 8141m cekdb- [🥴]  (|--) (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+5269h, 8141m cekdb-   (|--) (|--)
+[System]: All queued commands cleared.+fs VF
+5269h, 8141m cekdb-   (|--) (|--)
+You have recovered equilibrium.=fs VF
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+5269h, 8075m cekdb-  (1.56) (|--) (|--)
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy explodes upward from a low crouch, driving Geryon, a herculean tusk-carved warhammer toward 
+your torso.
+As Proficy's blow crunches into you, you perceive that he has dealt 24.1% dam-796 (physical blunt) 
+age to your torso.
+You feel your strength begin to leech away at the touch of the profane weapon.
+The breath is savagely driven from your lungs as the hammer crunches into your side.
+Your hearing is suddenly restored.
+4473h, 8075m cekb- [cra 🧛]  (|--) (|--)
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+You can breathe easily once again.
+4975h, 8562m cekb- [🧛]  (|--) (|--)
+[System]: All queued commands cleared.+fs PVP
+4975h, 8562m cekb- [🧛]  (|--) (|--)
+[Curing]: Scenario serpent ended.
+4975h, 8562m cekb- [🧛]  (|--) (|--)
+You may eat another plant or mineral.
+4975h, 8562m cekb- [🧛]  (|--) (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your aching, pain-wracked body is soothed and calmed.
+4975h, 8562m cekb-   (|--) (|--)
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -55 (physical cutting) 
+4920h, 8562m cekb-   (|--) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Bombard -> Proficy
+Air: Asthma -> Proficy
+Earth: Paralysis -> Proficy
+(|||||||||||||||||---) 8247 86%
+[clu 1.00]
+4920h, 8463m cekb-  (1.87) (|--) (||-) (|--)
+[par 1.00 ast 1.00 clu 1.00]
+You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+[par 1.00 ast 1.00 clu 1.00]
+4920h, 8463m cekb-   (|--) (||-) (|--)
+You may drink another health or mana elixir.
+4920h, 8463m cekb-   (|--) (||-) (|--)
+[par 1.00 ast 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+4920h, 8463m cekb-   (|--) (||-) (|--)
+You recoil in horror as countless maggots squirm over your flesh, burrowing into your pores.
+Your vision is flooded with light, and your face suddenly reddens.
+A chorus of vibrating tones can be heard.
+4920h, 8463m cekb- [🌑]  (|--) (||-) (|--)
+[par 1.00 ast 1.00 clu 1.00]
+Proficy eats a magnesium chip.
+[System]: All queued commands cleared.+fs PVP
+4920h, 8463m cekb- [🌑]  (|--) (||-) (|--)
+You may eat another plant or mineral.
+4920h, 8437m cekb- [🌑]  (|--) (||-) (|--)
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+No longer will the sunlight harm you.
+4920h, 8437m cekb-   (|--) (||-) (|--)
+Proficy bursts into flame as a fiery efreeti spins into him.
+[ast 1.00 clu 1.00 bur 1.00]
+4920h, 8437m cekb-   (|--) (||-) (|--)
+Proficy bares his teeth in a rictus of fury, drawing himself up to his full height.
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy's aura of weapons rebounding disappears.
+[ast 1.00 clu 1.00 bur 1.00]
+Proficy comes around with a terrible swing of Geryon, a herculean tusk-carved warhammer toward your 
+right leg.
+As Proficy's blow crunches into you, you perceive that he has dealt 24.1% dam-796 (physical blunt) 
+age to your right leg.
+You feel your strength begin to leech away at the touch of the profane weapon.
+Your leg almost gives out as the hammer crunches brutally into your ankle.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+4124h, 8437m cekb- [🥴 🧛 tor]  (|--) (||-) (|--)
+Proficy takes some salve from a vial and rubs it on his body.
+[Curing]: APPLY HEALTH TO LEGS
+You take some elixir from an oaken vial and rub it into your legs.
+The burning in your lower legs fades away.
+[Curing]: CLOT 59
+You clot your wounds 3 times.
+[Curing]: Scenario serpent triggered.
+4124h, 8317m cekb- [🥴 🧛]  (|--) (||-) (|--)
+[clu 1.00 ast 1.00]
+4124h, 8317m cekb- [🥴 🧛]  (|--) (||-) (|--)
+A look of extreme focus crosses the face of Proficy.
+4124h, 8317m cekb- [🥴 🧛]  (|--) (||-) (|--)
+[clu 1.00 ast 1.00]
+                                                                                           energise
+[clu 1.00 ast 1.00]
+4249h, 8488m cekb- [🥴 🧛]  (|--) (||-) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Shalestorm (start) -> Proficy
+(||||||||||||||||||--) 8756 91%
+[clu 1.00 ast 1.00]
+4249h, 8356m cekb- [🥴 🧛] (1.87) (|--) (||-) (|--)
+[clu 1.00 ast 1.00]
+Proficy eats an aurum flake.
+Proficy takes a long drag off his pipe.
+4249h, 8356m cekb- [🥴 🧛]  (|--) (||-) (|--)
+[clu 1.00]
+A daemonic hyena lets loose a wooping cackle as it lunges at you, sinking its-193 (physical blunt)  
+teeth into your flesh.
+4056h, 8356m cekb- [🥴 🧛]  (|--) (||-) (|--)
+You may eat another plant or mineral.
+4056h, 8356m cekb- [🥴 🧛]  (|--) (||-) (|--)
+[clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+4056h, 8356m cekb- [🥴 🧛]  (|--) (||-) (|--)
+                                                                                        palpitation
+4056h, 8356m cekb- [🥴 🧛]  (|--) (||-) (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your aching, pain-wracked body is soothed and calmed.
+[Curing]: Scenario serpent ended.
+[clu 1.00]
+4056h, 8356m cekb- [🥴]  (|--) (||-) (|--)
+[System]: All queued commands cleared.+fs PVP
+4056h, 8356m cekb- [🥴]  (|--) (||-) (|--)
+[clu 1.00]
+You feel an aura of rebounding surround you.
+4056h, 8356m cekb- [🥴]  (|--) (||-) (|--)                                                -6 (raw) 
+You bleed 6 health.
+4050h, 8356m cekb- [🥴]  (|--) (||-) (|--)
+                                                                                          oscillate
+4050h, 8356m cekb- [🥴]  (|--) (||-) (|--)
+[System]: All queued commands cleared.+fs STAFF CAST SCINTILLA AT PROFICY
+4050h, 8356m cekb- [🥴]  (|--) (||-) (|--)
+[System]: All queued commands cleared.+fs STAFF CAST SCINTILLA AT PROFICY
+4050h, 8356m cekb- [🥴]  (|--) (||-) (|--)
+[clu 1.00]
+[clu 1.00]
+[clu 1.00]
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -46 (physical cutting) 
+4004h, 8356m cekb- [🥴]  (|--) (||-) (|--)
+You have recovered equilibrium.=fs STAFF CAST SCINTILLA AT PROFICY---
+As you point an exquisite Mhaldorian staff of sterling silver at Proficy, a scintilla of bright, 
+burning light shoots out, striking him with focused elemental power.
+You sense a combustive spark take hold of Proficy.
+4004h, 8256m cekb- [🥴] (1.56) (|--) (||-) (|--)
+You may eat another plant or mineral.
+4004h, 8256m cekb- [🥴]  (|--) (||-) (|--)
+Proficy takes a drink from an obfuscated crystal vial.
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy comes around with a terrible swing of Geryon, a herculean tusk-carved warhammer toward your 
+right leg.
+As Proficy's blow crunches into you, you perceive that he has dealt 24.1% dam-796 (physical blunt) 
+age to your right leg.
+Your very blood rebels against the profane touch of Geryon, a herculean tusk-carved warhammer.
+Your leg almost gives out as the hammer crunches brutally into your ankle.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+3208h, 8256m cekb- [🥴 🩸 tor]  (|--) (||-) (|--)
+[clu 1.00]
+(|||||||||||||||||||-) 9470 99%
+[clu 1.00]
+3208h, 8190m cekb- [🥴 🩸 tor]  (|--) (||-) (|--)
+You feel sickened and weak by the aura of death emanating from Proficy.             -470 (magical) 
+2738h, 8190m cekb- [🥴 🩸 tor]  (|--) (||-) (|--)
+[Curing]: Scenario serpent triggered.
+2738h, 8190m cekb- [🥴 🩸 tor]  (|--) (||-) (|--)
+[clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+2738h, 8190m cekb- [🥴 🩸 tor]  (|--) (||-) (|--)
+You may eat another bit of irid moss or potash.
+2738h, 8166m cekb- [🥴 🩸 tor]  (|--) (||-) (|--)
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+3240h, 8562m cekb- [🥴 🩸 tor]  (|--) (||-) (|--)                                           tremors
+3240h, 8562m cekb- [🥴 🩸 tor]  (|--) (||-)
+A daemonic hyena lets loose a wooping cackle as it lunges at you, sinking its teeth into your flesh.
+Your shield completely absorbs the damage.
+Fire lashes out from a Shield of Absorption, ravaging the unsuspecting form of a daemonic hyena with
+its insatiable fury.
+Damage dealt: 442 (fire).
+3240h, 8562m cekb- [🥴 🩸 tor]  (|--) (||-)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Proficy
+The skin of Proficy begins to dry and crack as he grows pale.
+You send a spray of sparks to assault Proficy.
+Water: Frostbite -> Proficy
+(|||||||||||||||||---) 8515 89%
+[clu 1.00]
+3240h, 8466m cekb- [🥴 🩸 tor] (1.79) (|--) (||-) (|--) (|--)
+[fro 1.00 wea 1.00 clu 1.00 nau 1.00]
+Your lungs have recovered enough to smoke another mineral or plant.
+You may eat another plant or mineral.
+3240h, 8466m cekb- [🥴 🩸 tor]  (|--) (||-) (|--) (|--)
+Proficy takes some salve from a vial and rubs it on his skin.
+Proficy eats a ferrum flake.
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+Your blood regains its ability to clot.
+You may drink another health or mana elixir.
+3240h, 8466m cekb- [🥴 tor]  (|--) (||-) (|--) (|--)
+[clu 1.00 wea 1.00]
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+[clu 1.00 wea 1.00]
+4317h, 8466m cekb- [🥴 tor]  (|--) (||-) (|--) (|--)
+[System]: All queued commands cleared.+fs PVP
+4317h, 8464m cekb- [🥴 tor]  (|--) (||-) (|--) (|--)
+[clu 1.00 wea 1.00]
+[System]: All queued commands cleared.+fs PVP
+4317h, 8464m cekb- [🥴 tor]  (|--) (||-) (|--) (|--)
+Huge boulders hammer at Proficy as they materialise from the very air.
+Shalestorm: Broken left arm -> Proficy
+4631h, 8537m cekb- [🥴 tor]  (|--) (||-) (|--) (|--)
+[wea 1.00 bro 1.00 clu 1.00]
+Proficy bursts into flame as a fiery efreeti spins into him.
+[clu 1.00 wea 1.00 bro 1.00 bur 1.00]
+4631h, 8537m cekb- [🥴 tor]  (|--) (||-) (|--) (|--)
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy comes around with a terrible swing of Geryon, a herculean tusk-carved warhammer toward your 
+right leg.
+As Proficy's blow crunches into you, you perceive that he has dealt 24.1% dam-638 (physical blunt) 
+age to your right leg.
+You feel your strength begin to leech away at the touch of the profane weapon.
+Your leg almost gives out as the hammer crunches brutally into your ankle.
+3993h, 8537m cekb- [🥴 🧛 tor]  (|--) (||-) (|--) (|--)
+[clu 1.00 wea 1.00 bro 1.00 bur 1.00]
+[clu 1.00 wea 1.00 bro 1.00 bur 1.00]
+                                                                                            lullaby
+3993h, 8537m cekb- [🥴 🧛 tor]  (|--) (||-) (|--) (|--)
+                                                                                          dissipate
+You may eat another plant or mineral.
+3993h, 8537m cekb- [🥴 🧛 tor]  (|--) (||-) (|--) (|--)
+Proficy takes some salve from a vial and rubs it on his body.
+Proficy eats an aurum flake.
+Proficy clenches his fists and grits his teeth.
+Proficy eats a potash crystal.ILLUSION
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your aching, pain-wracked body is soothed and calmed.
+3993h, 8537m cekb- [🥴 tor]  (|--) (||-) (|--) (|--)
+[wea 0.50 bro 1.00 clu 0.50]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Proficy
+The skin of Proficy begins to dry and crack as he grows pale.
+Fire: Scalded > Burning -> Proficy
+Water: Stuttering -> Proficy
+(||||||||||||||------) 6803 71%
+[wea 0.50 bro 1.00 clu 0.50]
+3993h, 8441m cekb- [🥴 tor] (1.79) (|--) (||-) (||-) (||-)
+[wea 1.00 clu 1.00 nau 1.00 bro 1.00 bur 1.00]performing burning
+[wea 1.00 clu 1.00 nau 1.00 stu 1.00 bro 1.00 bur 1.00]performing burning
+A look of extreme focus crosses the face of Proficy.
+3993h, 8441m cekb- [🥴 tor]  (|--) (||-) (||-) (||-)
+[wea 1.00 clu 1.00 nau 1.00 bro 1.00 bur 1.00]performing burning
+The harmony vibration soothes your afflictions.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+3993h, 8441m cekb- [tor]  (|--) (||-) (||-) (||-)
+Flames ignite all over the body of Proficy, fanned to intensity in an instant.
+3993h, 8441m cekb- [tor]  (|--) (||-) (||-) (||-)
+[wea 1.00 clu 1.00 nau 1.00 bro 1.00 bur 1.00]♨ performing burning
+[wea 1.00 clu 1.00 nau 1.00 bro 1.00 bur 1.00]♨ performing burning
+[wea 1.00 clu 1.00 nau 1.00 bro 1.00 bur 1.00]♨ performing burning
+[Curing]: Scenario serpent ended.
+3993h, 8441m cekb- [tor]  (|--) (||-) (||-) (||-)
+[System]: All queued commands cleared.+fs PVP
+3993h, 8441m cekb- [tor]  (|--) (||-) (||-) (||-)
+[wea 1.00 clu 1.00 nau 1.00 bro 1.00 bur 1.00]♨ performing burning
+[wea 1.00 clu 1.00 nau 1.00 bro 1.00 bur 1.00]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+3993h, 8441m cekb- [tor]  (|--) (||-) (||-) (||-)
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -53 (physical cutting) 
+3940h, 8441m cekb- [tor]  (|--) (||-) (||-) (||-)                                            creeps
+3940h, 8439m cekb- [tor]  (|--) (||-) (||-) (||-)
+[wea 1.00 clu 1.00 nau 1.00 shy 1.00 bro 1.00 bur 1.00]♨ performing burning
+                                                                                         dissonance
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+You bleed 37 health.
+3903h, 8439m cekb- [🥴 tor]  (||-) (||-) (||-)
+Proficy takes a drink from an obfuscated crystal vial.
+[Curing]: Scenario serpent triggered.
+[wea 1.00 nau 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]♨ performing burning
+3903h, 8439m cekb- [🥴 tor]  (||-) (||-) (||-)
+[wea 1.00 nau 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]♨ performing burning
+[wea 1.00 nau 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]♨ performing burning
+(|||||||||||||||||||-) 9362 98%
+[wea 1.00 nau 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]♨ performing burning
+3903h, 8373m cekb- [🥴 tor]  (||-) (||-) (||-)
+A daemonic hyena snarls as she hurls herself at you, raking her claws across -212 (physical blunt) 
+your face.
+3691h, 8373m cekb- [🥴 tor]  (||-) (||-) (||-)
+You may eat another plant or mineral.
+3691h, 8346m cekb- [🥴 tor]  (||-) (||-) (||-)
+Proficy takes some salve from a vial and rubs it on his body.
+The fires consuming Proficy diminish somewhat.
+Proficy eats a ferrum flake.
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[Curing]: Scenario serpent ended.
+3691h, 8346m cekb- [tor]  (||-) (||-) (||-)
+[wea 1.00 nau 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You bend your will upon Proficy, attempting to rouse a conflagration to consume him, but to no 
+avail.
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+You may not assess someone again so soon after doing so previously.
+3691h, 8246m cekb- [tor] (1.83) (||-) (||-) (||-)
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+You recoil in horror as countless maggots squirm over your flesh, burrowing into your pores.
+A sense of extreme nausea washes over you.
+3691h, 8246m cekb- [🤢 tor]  (||-) (||-) (||-)                                               plague
+3691h, 8246m cekb- [🤢 tor]  (||-) (||-) (||-)
+[Curing]: Scenario serpent triggered.
+3691h, 8246m cekb- [🤢 tor]  (||-) (||-) (||-)
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+Proficy comes around with a terrible swing of Geryon, a herculean tusk-carved warhammer toward your 
+right leg.
+As Proficy's blow crunches into you, you perceive that he has dealt 24.1% damage to your right leg.
+---------------------
+| RIGHT LEG DAMAGED |
+---------------------                                                        -638 (physical blunt) 
+Geryon, a herculean tusk-carved warhammer carves into your right leg, cleaving to the bone.
+Your very blood rebels against the profane touch of Geryon, a herculean tusk-carved warhammer.
+Your leg almost gives out as the hammer crunches brutally into your ankle.
+Proficy drops into a low crouch, sweeping Geryon, a herculean tusk-carved warhammer beneath your 
+guard and tangling it with your legs.
+You lose purchase on a phantom jaguar.
+3053h, 8246m cekb- [rl2 🩸 🤢 pro tor]  (||-) (||-) (||-)
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+3053h, 8246m cekb- [rl2 🩸 🤢 pro tor]  (||-) (||-) (||-)
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+[wea 1.00 clu 1.00 shy 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+3053h, 8246m cekb- [rl2 🩸 🤢 pro tor]  (||-) (||-) (||-)
+A look of extreme focus crosses the face of Proficy.
+[Curing]: APPLY RESTORATION TO LEGS
+You take out some salve and quickly rub it on your legs.
+3053h, 8246m cekb- [rl2 🩸 🤢 pro tor]  (||-) (||-) (||-)
+[wea 1.00 clu 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+3053h, 8246m cekb- [rl2 🩸 🤢 pro tor]  (||-) (||-) (||-)
+[wea 1.00 clu 1.00 bur 1.00 bro 1.00 dis 1.00]performing burning
+You may drink another health or mana elixir.
+3053h, 8246m cekb- [rl2 🩸 🤢 pro tor]  (||-) (||-) (||-)
+You may eat another plant or mineral.
+3053h, 8246m cekb- [rl2 🩸 🤢 pro tor]  (|--) (||-) (||-)
+Proficy takes some salve from a vial and rubs it on his body.
+Proficy eats an aurum flake.
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+Your blood regains its ability to clot.
+[Curing]: CLOT 165
+You clot your wounds 9 times.
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+4276h, 7886m cekb- [rl2 🤢 pro tor]  (|--) (||-) (||-)
+[clu 0.50 wea 0.50 bro 1.00 dis 1.00]
+You may eat another bit of irid moss or potash.
+4276h, 7886m cekb- [rl2 🤢 pro tor]  (|--) (||-) (||-)
+You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+[clu 0.50 wea 0.50 bro 1.00 dis 1.00]
+4276h, 7886m cekb- [rl2 🤢 pro tor]  (|--) (||-) (||-)
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+You have recovered equilibrium.
+4778h, 8562m ckb- [rl2 🤢 pro tor]  (|--) (||-) (||-)
+You take out some salve and quickly rub it on your legs.
+The salve dissolves and quickly disappears after you apply it.
+4778h, 8562m ckb- [rl2 🤢 pro tor]  (|--) (||-) (||-)
+Huge boulders hammer at Proficy as they materialise from the very air.
+Shalestorm: Broken right arm -> Proficy
+You can no longer maintain your shalestorm against Proficy.
+[clu 0.50 wea 0.50 bro 1.00 dis 1.00]
+Boulders cease materialising to pummel Proficy.
+4778h, 8562m ckb- [rl2 🤢 pro tor]  (||-) (||-)
+[wea 0.50 clu 0.50 bro 1.00 bro 1.00 dis 1.00]
+You peer about yourself dubiously.
+4778h, 8562m ckb- [rl2 🤢 pro tor]  (||-) (||-)                                           oscillate
+4778h, 8562m ckb- [rl2 🤢 pro tor]  (||-) (||-)
+You cannot contain the convulsions in your stomach any longer and double over, r-671 (unblockable) 
+etching violently.
+4107h, 8562m ckb- [rl2 🤢 pro tor]  (||-) (||-)
+[wea 0.50 clu 0.50 bro 1.00 bro 1.00 dis 1.00]
+[wea 0.50 clu 0.50 bro 1.00 bro 1.00 dis 1.00]
+A daemonic hyena lets loose a wooping cackle as it lunges at you, sinking its teeth into your flesh.
+Your telesense defence is torn to tatters by her jaws.                       -175 (physical blunt) 
+Proficy bursts into flame as a fiery efreeti spins into him.
+[wea 0.50 clu 0.50 bur 1.00 bro 1.00 bro 1.00 dis 1.00]
+3932h, 8562m ckb- [rl2 🤢 pro tor]  (||-) (||-)
+You may eat another plant or mineral.
+3932h, 8562m ckb- [rl2 🤢 pro tor]  (||-) (||-)
+Proficy eats a plumbum flake.
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+Your stomach becalms itself.
+[Curing]: Scenario serpent ended.
+4057h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+[wea 0.50 clu 0.50 bur 1.00 bro 1.00 bro 1.00 dis 1.00]
+[wea 0.50 clu 0.50 bur 1.00 bro 1.00 bro 1.00 dis 1.00]
+[wea 0.50 clu 0.50 bur 1.00 bro 1.00 bro 1.00 dis 1.00]
+Proficy takes some salve from a vial and rubs it on his body.
+[System]: All queued commands cleared.+fs PVP
+4057h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+[wea 0.50 clu 0.50 bro 1.00 bro 1.00 dis 1.00]
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -48 (physical cutting) 
+4009h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+                                                                                     disorientation
+4009h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+[wea 0.50 clu 0.50 diz 1.00 bro 1.00 bro 1.00 dis 1.00]
+You feel an aura of rebounding surround you.
+4009h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+You may utilise the tree tattoo again.
+4009h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+                                                                                           energise
+4009h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+In an uninterrupted motion, Proficy slides Geryon, a herculean tusk-carved warhammer into a wyrm 
+hide baldric.
+4009h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+4009h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+[wea 0.50 clu 0.50 diz 1.00 bro 1.00 bro 1.00 dis 1.00]
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+4009h, 8562m ckb- [🥴 rl2 pro tor]  (||-) (||-)
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+The agonising pain in your lower legs recedes somewhat.
+4009h, 8562m ckb- [🥴 rl2 pro tor]  (||-) (||-)
+You may eat another plant or mineral.
+4009h, 8562m ckb- [🥴 rl2 pro tor]  (||-) (||-)
+[wea 0.50 clu 0.50 diz 1.00 bro 1.00 bro 1.00 dis 1.00]
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[Curing]: Scenario serpent ended.
+4009h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+Proficy takes some salve from a vial and rubs it on his arms.
+4009h, 8562m ckb- [rl2 pro tor]  (||-) (||-)
+[wea 0.50 clu 0.50 bro 1.00 diz 1.00 dis 1.00]
+Your right leg feels stronger and healthier.
+You may apply another salve to yourself.
+4009h, 8562m ckb- [↘ pro tor]  (||-) (||-)
+You bleed 11 health.
+3998h, 8562m ckb- [↘ pro tor]  (||-) (||-)
+Proficy eats an aurum flake.
+[Curing]: APPLY MENDING TO LEGS
+You take out some salve and quickly rub it on your legs.
+The bones in your right leg mend.
+[Curing]: STAND
+You stand up.
+[Curing]: TELESENSE ON
+You attune your mind to local telepathic interference.
+[Curing]: VAULT 676991
+You easily vault onto the back of a phantom jaguar.
+With a growl only you can hear, a phantom jaguar shifts to adjust to your position.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+You weave earth into a pebble and send it hurtling into the left arm of Proficy with bone-breaking 
+force.
+Earth: Brokenleftleg -> Proficy
+(||||||||||||||||||--) 8775 92%
+[wea 0.50 clu 0.50 bro 1.00 diz 1.00 dis 1.00]
+3998h, 8436m cekb- [tor] (1.79) (|--) (||-) (||-)
+[dis 1.00 bro 1.00 diz 1.00 bro 1.00]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+3998h, 8436m cekb- [tor]  (|--) (||-) (||-)
+[dis 1.00 bro 1.00 diz 1.00 bro 1.00]
+[System]: All queued commands cleared.+fs PVP
+3998h, 8436m cekb- [tor]  (|--) (||-) (||-)
+[dis 1.00 bro 1.00 diz 1.00 bro 1.00]
+[System]: All queued commands cleared.+fs PVP
+3998h, 8436m cekb- [tor]  (|--) (||-) (||-)
+You may drink another health or mana elixir.
+You may apply another salve to yourself.
+3998h, 8436m cekb- [tor]  (|--) (||-) (||-)
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+5208h, 8436m cekb- [tor]  (|--) (||-) (||-)
+A daemonic hyena lets loose a wooping cackle as it lunges at you, sinking its teeth into your flesh.
+Your groundwatch defence is torn to tatters by her jaws.
+Your shield completely absorbs the damage.
+A Shield of Absorption grows hot, its building power growing ever greater.
+5208h, 8436m cekb- [tor]  (|--) (||-) (||-)
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+5208h, 8436m cekb- [tor]  (|--) (||-) (||-)
+You may eat another plant or mineral.
+5208h, 8436m cekb- [tor]  (|--) (||-) (||-)
+[dis 1.00 bro 1.00 diz 1.00 bro 1.00]
+[Curing]: RIFTEAT CALAMINE
+You eat a calamine crystal.
+[Curing]: GROUNDWATCH ON
+You begin to keep a watchful eye on the ground below.
+5208h, 8436m cekb- [tor]  (|--) (||-) (||-)
+[dis 1.00 bro 1.00 diz 1.00 bro 1.00]
+Proficy takes some salve from a vial and rubs it on his legs.
+5208h, 8436m cekb- [tor]  (|--) (||-) (||-)
+[bro 1.00 diz 1.00 dis 1.00]
+                                                                                          dissipate
+5208h, 8436m cekb- [tor]  (|--) (||-) (||-)
+Your lungs have recovered enough to smoke another mineral or plant.
+5208h, 8436m cekb- [tor]  (|--) (|--) (||-)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Bombard -> Proficy
+Air: Asthma -> Proficy
+Earth: Paralysis -> Proficy
+(|||||||||||||||||---) 8109 85%
+[clu 1.00 bro 1.00 diz 1.00 dis 1.00]
+5208h, 8337m cekb- [tor] (1.87) (|--) (||-) (|--) (||-)
+[ast 1.00 clu 1.00 par 1.00 bro 1.00 diz 1.00 dis 1.00]
+[ast 1.00 clu 1.00 par 1.00 bro 1.00 diz 1.00 dis 1.00]
+[ast 1.00 clu 1.00 par 1.00 bro 1.00 diz 1.00 dis 1.00]
+[System]: All queued commands cleared.+fs PVP
+5208h, 8337m cekb- [tor]  (|--) (||-) (|--) (||-)
+Proficy eats a magnesium chip.
+5208h, 8337m cekb- [tor]  (|--) (||-) (|--) (||-)
+[clu 1.00 ast 1.00 bro 1.00 diz 1.00 dis 1.00]
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+5522h, 8412m cekb- [tor]  (|--) (||-) (|--) (||-)
+Proficy eats a potash crystal.ILLUSION
+5522h, 8412m cekb- [tor]  (|--) (||-) (|--) (||-)
+[clu 1.00 ast 1.00 bro 1.00 diz 1.00 dis 1.00]
+You yelp in pain as Ruffian, an Infernal dingo bashes you.                    -65 (physical blunt) 
+5457h, 8412m cekb- [tor]  (|--) (||-) (|--) (||-)
+[clu 1.00 ast 1.00 bro 1.00 diz 1.00 dis 1.00]
+You may eat another plant or mineral.
+You may eat another bit of irid moss or potash.
+5457h, 8412m cekb- [tor]  (|--) (||-) (|--) (||-)
+Proficy takes some salve from a vial and rubs it on his arms.
+5457h, 8388m cekb- [tor]  (|--) (||-) (|--) (||-)
+[clu 1.00 ast 1.00 diz 1.00 dis 1.00]
+Proficy bursts into flame as a fiery efreeti spins into him.
+[clu 1.00 bur 1.00 ast 1.00 diz 1.00 dis 1.00]
+5457h, 8388m cekb- [tor]  (|--) (||-) (|--) (||-)
+A look of extreme focus crosses the face of Proficy.
+5457h, 8388m cekb- [tor]  (|--) (||-) (|--) (||-)
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]
+5457h, 8388m cekb- [tor]  (|--) (||-) (|--) (||-)                                       palpitation
+5457h, 8388m cekb- [tor]  (|--) (||-) (|--) (||-)
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+5457h, 8388m cekb- [🥴 tor]  (|--) (||-) (|--) (||-)
+                                                                                            lullaby
+Proficy clenches his fists and grits his teeth.
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+5457h, 8388m cekb- [tor]  (|--) (||-) (|--) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Magma -> Proficy
+Earth: Crackedribs -> Proficy
+Fire: Scalded > Burning -> Proficy
+(||||||||||||||------) 6894 72%
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]
+5457h, 8262m cekb- [tor] (1.79) (|--) (|||) (|--) (||-)
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]performing burning
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]performing burning
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]performing burning
+Proficy takes some elixir from an obfuscated crystal vial and rubs it into his torso.
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]performing burning
+5457h, 8262m cekb- [tor]  (|--) (|||) (|--) (||-)
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]performing burning
+Proficy takes some salve from a vial and rubs it on his body.
+The fires consuming Proficy diminish somewhat.
+5457h, 8262m cekb- [tor]  (|--) (|||) (|--) (||-)
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]performing burning
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]performing burning
+You feel sickened and weak by the aura of death emanating from Proficy.             -470 (magical) 
+4987h, 8262m cekb- [tor]  (|--) (|||) (|--) (||-)
+A daemonic hyena snarls as she hurls herself at you, raking her claws across -224 (physical blunt) 
+your face.
+4763h, 8262m cekb- [tor]  (|--) (|||) (|--) (||-)
+[System]: All queued commands cleared.+fs STAFF CAST SCINTILLA AT PROFICY
+4763h, 8262m cekb- [tor]  (|--) (|||) (|--) (||-)
+<< Proficy leaves to the southeast. >>
+Seeking fresher meat, a daemonic hyena bounds away to the southeast with animalistic savagery.
+4763h, 8262m cekb- [tor]  (|--) (|||) (|--) (||-)
+You recoil in horror as countless maggots squirm over your flesh, burrowing into your pores.
+A sense of extreme nausea washes over you.
+4763h, 8262m cekb- [🤢 tor]  (|--) (|||) (|--) (||-)
+[Curing]: Scenario serpent triggered.
+4763h, 8262m cekb- [🤢 tor]  (|--) (|||) (|--) (||-)
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]performing burning
+The aural world fades to silence.
+4763h, 8262m cekdb- [🤢 tor]  (|--) (|||) (|--) (||-)
+[System]: All queued commands cleared.+fs PVP
+4763h, 8262m cekdb- [🤢 tor]  (|--) (|||) (|--) (||-)
+You may eat another plant or mineral.
+4763h, 8262m cekdb- [🤢 tor]  (|--) (|||) (|--) (||-)
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+Your stomach becalms itself.
+[Curing]: Scenario serpent ended.
+4763h, 8262m cekdb- [tor]  (|--) (|||) (|--) (||-)
+[clu 1.00 ast 1.00 bur 1.00 dis 1.00]performing burning                                   -9 (raw) 
+You bleed 9 health.
+4754h, 8262m cekdb- [tor]  (|--) (|||) (|--) (||-)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You form a lash of fire, and send it speeding to the southeast to scorch the flesh of Proficy.
+You may drink another health or mana elixir.
+4754h, 8182m cekdb- [tor] (3.12) (|--) (|||) (|--) (||-)
+You are not the member of any party.
+4754h, 8182m cekdb- [tor]  (|--) (|||) (|--) (||-)
+[Curing]: APPLY HEALTH TO LEGS
+You take some elixir from an oaken vial and rub it into your legs.
+The agonising pain in your lower legs recedes somewhat.
+4754h, 8182m cekdb- [tor]  (|--) (|||) (|--) (||-)
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|ELEMENTAL 
+BULWARK ME|TOUCH SHIELD
+4754h, 8182m cekdb- [tor]  (|--) (|||) (|--) (||-)
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+4754h, 8182m cekdb- [🥴 tor]  (|--) (|||) (|--) (||-)
+[Curing]: Scenario serpent triggered.
+4754h, 8182m cekdb- [🥴 tor]  (|--) (|||) (|--) (||-)
+You yelp in pain as Ruffian, an Infernal dingo bashes you.                    -61 (physical blunt) 
+4693h, 8182m cekdb- [🥴 tor]  (|--) (|||) (|--) (||-)
+You may eat another plant or mineral.
+4693h, 8182m cekdb- [🥴 tor]  (|--) (|||) (|--) (||-)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+[Curing]: Scenario serpent ended.
+5195h, 8562m cekdb- [tor]  (|--) (|||) (|--) (||-)
+You may eat another plant or mineral.
+5320h, 8562m cekdb- [tor]  (|--) (|||) (|--) (||-)
+You have recovered equilibrium.=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|ELEMENTAL BULWARK 
+ME|TOUCH SHIELD
+You have no nose.
+A hulking stoneback makes a deep rumbling sound from within itself, and a magical shield flares into
+being to surround you.
+You must regain equilibrium first.
+5320h, 8562m cekdb- [tor] (2.81) (|--) (|||) (|--) (||-)
+You are already concentrating on regaining equilibrium.
+5320h, 8562m cekdb- [tor]  (|--) (|||) (|--) (||-)
+[System]: All queued commands cleared.+fs RESTORE
+5320h, 8562m cekdb- [tor]  (|--) (|||) (|--) (||-)
+You feel an aura of rebounding surround you.
+5320h, 8562m cekdb- [tor]  (|--) (|||) (|--) (||-)
+You may drink another health or mana elixir.
+5320h, 8560m cekdb- [tor]  (|--) (|||) (|--) (||-)
+[Curing]: APPLY HEALTH TO LEGS
+You take some elixir from an oaken vial and rub it into your legs.
+The burning in your lower legs fades away.
+5320h, 8560m cekdb-   (|--) (|||) (|--) (||-)
+Ruffian, an Infernal dingo hurls himself futilely at your shield, becoming enraged as he is unable 
+to strike at you.
+5320h, 8560m cekdb-   (|||) (||-)
+Ruffian, an Infernal dingo looks up suddenly before fading away.
+5320h, 8560m cekdb-   (|||) (||-)                                                         -2 (raw) 
+You bleed 2 health.
+5318h, 8560m cekdb-   (|||) (||-)
+You have recovered equilibrium.=fs RESTORE
+Energy wreathes itself about your body to heal your limbs.
+5318h, 8465m cekdb-  (2.34) (|||) (||-)
+A break in the estate wall.
+-- v51723 ---
+             
+ [ ]
+             
+     [+]
+    /   \
+  /       \
+/           \
+-- -1:4:0 ---
+The sky lightens with the onset of dawn. The great wall of the Oniar estate lies shattered here, 
+blasted outwards by an unknown force. From without creeps in the verdant forest, vines of thriving 
+ivy leaves curling over stone blocks in their inexorable growth towards the mansion beyond. What 
+looks like a faint path - or at least a lessening of the foliage - is visible beyond the wall, 
+trailing off as it vanishes into the viridescent depths of the Eastern Ithmia. Exuding umbral 
+menace, a phantom jaguar is crouched here. A massive creature of rock and earth sits immobile as a 
+stone. A fiery efreeti spins madly here. Resting on the ground is a cube-shaped silver sigil. A 
+small forest of sharpened crystals protrudes from the ground. Hands of rotting flesh and white bone 
+push up from the ground.
+You see exits leading southeast, southwest, and northwest.
+5318h, 8465m cekdb-   (|||) (||-)
+You may eat another bit of irid moss or potash.
+5632h, 8540m cekdb-   (||-) (|--)
+You may utilise the tree tattoo again.
+5632h, 8540m cekdb-   (||-) (|--)
+[System]: All queued commands cleared.+f STAND|CAST REFLECTION AT ME
+5632h, 8540m cekdb-   (||-) (|--)
+You have recovered equilibrium.=f STAND|CAST REFLECTION AT ME
+You are not fallen or kneeling.
+You cast a spell of reflection over yourself.
+5632h, 8507m cekdb-  (2.34) (||-) (|--)
+You may drink another health or mana elixir.
+5632h, 8507m cekdb-   (||-) (|--)
+>> Proficy, riding Ruffian, an Infernal dingo, arrives from the southeast. <<
+Crimson fog billows about the monstrous figure of a daemonic hyena padding in from the southeast.
+5632h, 8483m cekdb-   (||-) (|--)
+Proficy brings Caym, a horrific diamond-edged bastard sword down in a single diagonal stroke, 
+carving cleanly through your aura of rebounding.
+Proficy continues his assault, coming around for a second blow that scythes straight through your 
+magical shield.
+The blow staggers you off balance.
+5632h, 8483m cexkdb-   (1.7)(||-) (|--)
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+5632h, 8483m cexkdb-   (||-) (|--)
+You have recovered equilibrium.
+5632h, 8483m cxkdb-   (||-) (|--)
+[System]: All queued commands cleared.+fs PVP
+5632h, 8483m cxkdb-   (||-) (|--)
+A daemonic hyena lashes out at you with a well-placed attack.
+One of your reflections has been destroyed! You have 0 left.
+5632h, 8483m cxkdb-   (||-) (|--)
+Your lungs have recovered enough to smoke another mineral or plant.
+You have recovered balance on all limbs.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Shalestorm (start) -> Proficy
+(||||||||||||||||||||) 9527 100%
+5632h, 8351m cekdb-  (1.87) (||-) (|--)
+Proficy screams in pain as the sharp crystals pierce his body.
+Proficy is knocked off his feet by the heaving ground.                                      tremors
+You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+5632h, 8351m cekdb-   (||-) (|--)
+Proficy stands up.
+Proficy's aura of weapons rebounding disappears.
+Proficy easily vaults onto the back of Ruffian, an Infernal dingo.
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy unleashes a terrible blow at your left arm with Caym, a horrific diamond-edged bastard 
+sword.
+As Proficy carves into you, you perceive that he has dealt 13.1% damage to -925 (physical cutting) 
+your left arm.
+You feel your strength begin to leech away at the touch of the profane weapon.
+A sharp spike of pain lances down your left arm as the blade impacts your wrist.
+You feel your energy robbed from you as lethargy overtakes you.
+Proficy moves in to engage you.
+4707h, 8351m cekdb- [🧛 🛌 wri]  (||-) (|--)
+[System]: All queued commands cleared.+fs PVP
+4707h, 8351m cekdb- [🧛 🛌 wri]  (||-) (|--)
+Proficy takes a long drag off his pipe.
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your aching, pain-wracked body is soothed and calmed.
+[Curing]: APPLY HEALTH TO ARMS
+You take some elixir from an oaken vial and rub it into your arms.
+You feel bones snapping back into place in your arms.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+5209h, 8562m cekdb- [🛌]  (||-) (|--)
+You feel sickened and weak by the aura of death emanating from Proficy.             -470 (magical) 
+[System]: All queued commands cleared.+fs STAFF CAST SCINTILLA AT PROFICY
+4739h, 8562m cekdb- [🛌]  (||-) (|--)                                                   palpitation
+4739h, 8562m cekdb- [🛌]  (||-) (|--)
+                                                                                          dissipate
+4864h, 8562m cekdb- [🛌]  (||-) (|--)
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -43 (physical cutting) 
+4821h, 8562m cekdb- [🛌]  (||-) (|--)
+You have recovered equilibrium.=fs STAFF CAST SCINTILLA AT PROFICY
+As you point an exquisite Mhaldorian staff of sterling silver at Proficy, a scintilla of bright, 
+burning light shoots out, striking him with focused elemental power.
+You sense a combustive spark take hold of Proficy.
+4821h, 8462m cekdb- [🛌] (1.7) (||-) (|--)
+You may eat another plant or mineral.
+4821h, 8462m cekdb- [🛌]  (||-) (|--)
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+The lethargy evaporates, leaving you full of energy.
+4821h, 8462m cekdb-   (||-) (|--)
+[System]: All queued commands cleared.+fs PVP
+4821h, 8440m cekdb-   (||-) (|--)
+Proficy looks about bemusedly.
+4821h, 8440m cekdb-   (||-) (|--)
+[con 1.00]                                                                                   plague
+4821h, 8440m cekdb-   (||-) (|--)
+A look of extreme focus crosses the face of Proficy.
+4821h, 8440m cekdb-   (||-) (|--)
+Proficy shifts into a more aggressive stance.
+Proficy explodes upward from a low crouch, driving Caym, a horrific diamond-edged bastard sword 
+toward your torso.
+As Proficy carves into you, you perceive that he has dealt 6.5% damage to y-612 (physical cutting) 
+our torso.
+You feel your strength begin to leech away at the touch of the profane weapon.
+Lances of pain radiate from your chest as the blade smashes into your ribs.
+Your hearing is suddenly restored.
+4209h, 8440m cekb- [cra 🧛]  (||-) (|--)
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Your aching, pain-wracked body is soothed and calmed.
+4209h, 8440m cekb- [cra]  (||-) (|--)
+[Curing]: Scenario serpent ended.
+4209h, 8440m cekb- [cra]  (||-) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Proficy
+The skin of Proficy begins to dry and crack as he grows pale.
+Fire: Scalded > Burning -> Proficy
+Water: Frostbite -> Proficy
+(|||||||||||||||-----) 7176 75%
+4209h, 8344m cekb- [cra] (1.79) (||-) (|--) (||-)
+[wea 1.00 nau 1.00 bur 1.00]performing burning
+[fro 1.00 wea 1.00 nau 1.00 bur 1.00]performing burning
+Proficy takes some salve from a vial and rubs it on his skin.
+Proficy eats a ferrum flake.
+Proficy takes a drink from an obfuscated crystal vial.
+4209h, 8344m cekb- [cra]  (||-) (|--) (||-)
+[wea 1.00 bur 1.00]performing burning
+You may eat another plant or mineral.
+4209h, 8344m cekb- [cra]  (||-) (|--) (||-)
+You may not assess someone again so soon after doing so previously.
+4209h, 8344m cekb- [cra]  (||-) (|--) (||-)
+[Curing]: RIFTEAT CALAMINE
+You eat a calamine crystal.
+4209h, 8344m cekb- [cra]  (||-) (|--) (||-)
+[wea 1.00 bur 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+4209h, 8344m cekb- [cra]  (||-) (|--) (||-)
+[wea 1.00 bur 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+4209h, 8344m cekb- [cra]  (||-) (|--) (||-)
+Proficy bursts into flame as a fiery efreeti spins into him.
+[wea 1.00 bur 1.00]performing burning
+4209h, 8344m cekb- [cra]  (||-) (|--) (||-)
+Huge boulders hammer at Proficy as they materialise from the very air.
+Shalestorm: Broken left arm -> Proficy
+4209h, 8344m cekb- [cra]  (||-) (|--) (||-)
+[wea 1.00 bro 1.00 bur 1.00]performing burning                                             energise
+4209h, 8344m cekb- [cra]  (||-) (|--) (||-)
+[wea 1.00 bro 1.00 bur 1.00]performing burning
+[wea 1.00 bro 1.00 bur 1.00]performing burning
+[wea 1.00 bro 1.00 bur 1.00]performing burning
+You may drink another health or mana elixir.
+4209h, 8342m cekb- [cra]  (||-) (|--) (||-)
+You bleed 47 health.
+4162h, 8342m cekb- [cra]  (||-) (|--) (||-)
+[Curing]: APPLY HEALTH TO TORSO
+You take some elixir from an oaken vial and rub it into your torso.
+It becomes somewhat easier to draw breath.
+4162h, 8342m cekb- [cra]  (||-) (|--) (||-)
+Proficy takes some salve from a vial and rubs it on his body.
+Proficy eats an aurum flake.
+4162h, 8340m cekb- [cra]  (||-) (|--) (||-)
+[bro 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Proficy
+The skin of Proficy begins to dry and crack as he grows pale.
+Fire: Blistered -> Proficy
+Water: Stuttering -> Proficy
+(|||||||||||||-------) 6647 69%
+[bro 1.00]
+You may eat another plant or mineral.
+4162h, 8244m cekb- [cra] (1.79) (||-) (||-) (|||)
+[nau 1.00 wea 1.00 bro 1.00 stu 1.00]                                                     oscillate
+4162h, 8244m cekb- [cra]  (||-) (||-) (|||)
+Proficy eats a potash crystal.ILLUSION
+4162h, 8244m cekb- [cra]  (||-) (||-) (|||)
+[nau 1.00 wea 1.00 bro 1.00 stu 1.00]
+A daemonic hyena lets loose a wooping cackle as it lunges at you, sinking its teeth into your flesh.
+Your blindness defence is torn to tatters by her jaws.                     -165 (physical cutting) 
+3997h, 8244m cek- [cra]  (||-) (||-) (|||)
+You recoil in horror as countless maggots squirm over your flesh, burrowing into your pores.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Flames ignite all over the body of Proficy, fanned to intensity in an instant.
+3997h, 8244m cek- [🥴 cra]  (||-) (||-) (|||)
+[wea 1.00 nau 1.00 stu 1.00 bro 1.00 bur 1.00]performing burning
+[wea 1.00 nau 1.00 stu 1.00 bro 1.00 bur 1.00]performing burning
+                                                                                     disorientation
+4311h, 8319m cek- [🥴 cra]  (||-) (||-) (|||)
+[wea 1.00 nau 1.00 stu 1.00 bro 1.00 diz 1.00 bur 1.00]performing burning
+A look of extreme focus crosses the face of Proficy.
+[Curing]: RIFTEAT ARSENIC
+You eat an arsenic pellet.
+Your eyes dim as you lose your sight.
+[Curing]: Scenario serpent triggered.
+4311h, 8319m cekb- [🥴 cra]  (||-) (||-) (|||)
+[wea 1.00 diz 0.50 nau 1.00 stu 0.50 bro 1.00 bur 1.00]performing burning
+[wea 1.00 diz 0.50 nau 1.00 stu 0.50 bro 1.00 bur 1.00]performing burning
+You yelp in pain as Ruffian, an Infernal dingo bashes you.                    -64 (physical blunt) 
+4247h, 8319m cekb- [🥴 cra]  (||-) (||-) (|||)
+[wea 1.00 diz 0.50 nau 1.00 stu 0.50 bro 1.00 bur 1.00]
+[wea 1.00 diz 0.50 nau 1.00 stu 0.50 bro 1.00 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+4247h, 8290m cekb- [🥴 cra]  (||-) (||-) (|||)
+You may eat another bit of irid moss or potash.
+4247h, 8290m cekb- [🥴 cra]  (||-) (||-) (|||)
+[wea 1.00 diz 0.50 nau 1.00 stu 0.50 bro 1.00 bur 1.00]
+[wea 1.00 diz 0.50 nau 1.00 stu 0.50 bro 1.00 bur 1.00]
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+4749h, 8562m cekb- [🥴 cra]  (||-) (||-) (|||)
+The aural world fades to silence.
+4749h, 8562m cekdb- [🥴 cra]  (||-) (||-) (|||)
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy unleashes a terrible blow at your left leg with Caym, a horrific diamond-edged bastard 
+sword.
+As Proficy carves into you, you perceive that he has dealt 13.1% damage to -741 (physical cutting) 
+your left leg.
+You feel the strength simply drain out of you, a mad sense of unease pervading your mind and setting
+your hands to trembling.
+As the blade bites into your lower left leg, it traces a line of agonising pain.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+4008h, 8562m cekdb- [🥴 cra 👀 tor 😩]  (||-) (||-) (|||)
+Proficy takes some salve from a vial and rubs it on his body.
+Proficy eats a ferrum flake.
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Aaaahhh. No one is out to get you after all.
+4008h, 8396m cekdb- [🥴 cra tor 😩]  (||-) (||-) (|||)
+[diz 0.50 wea 1.00 bro 1.00 stu 0.50]
+You feel an aura of rebounding surround you.
+4008h, 8396m cekdb- [🥴 cra tor 😩]  (||-) (||-) (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+You: Magma -> Proficy
+Earth: Crackedribs -> Proficy
+(|||||||||||||-------) 6504 68%
+[diz 0.50 wea 1.00 bro 1.00 stu 0.50]
+You may eat another plant or mineral.
+4008h, 8270m cekdb- [🥴 cra tor 😩] (1.79) (|||) (||-) (|||)
+[diz 0.50 wea 1.00 bro 1.00 stu 0.50]
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+4008h, 8270m cekdb- [cra tor 😩]  (|||) (||-) (|||)                                          creeps
+Your hearing is suddenly restored.
+4008h, 8270m cekb- [cra tor 😩]  (|||) (||-) (|||)
+[wea 1.00 diz 0.50 shy 1.00 bro 1.00 stu 0.50]
+                                                                                         dissonance
+4008h, 8270m cekb- [cra tor 😩]  (|||) (||-) (|||)
+[wea 1.00 diz 0.50 shy 1.00 stu 0.50 bro 1.00 dis 1.00]
+4008h, 8270m cekb- [cra tor 😩]  (|||) (||-) (|||)
+[wea 1.00 diz 0.50 shy 1.00 stu 0.50 bro 1.00 dis 1.00]
+[wea 1.00 diz 0.50 shy 1.00 stu 0.50 bro 1.00 dis 1.00]
+Proficy takes some salve from a vial and rubs it on his arms.
+Proficy clenches his fists and grits his teeth.
+4008h, 8268m cekb- [cra tor 😩]  (|||) (||-) (|||)
+[wea 1.00 diz 0.50 stu 0.50 shy 1.00 dis 1.00]
+[System]: All queued commands cleared.+fs PVP
+[wea 1.00 diz 0.50 stu 0.50 shy 1.00 dis 1.00]
+4008h, 8268m cekb- [cra tor 😩]  (|||) (||-) (|||)
+Proficy takes some elixir from an obfuscated crystal vial and rubs it into his torso.
+[wea 1.00 diz 0.50 stu 0.50 shy 1.00 dis 1.00]
+A look of extreme focus crosses the face of Proficy.
+4008h, 8268m cekb- [cra tor 😩]  (|||) (||-) (|||)
+[wea 1.00 shy 0.50 stu 0.25 diz 0.25 dis 1.00]
+[wea 1.00 shy 0.50 stu 0.25 diz 0.25 dis 1.00]
+[wea 1.00 shy 0.50 stu 0.25 diz 0.25 dis 1.00]
+Proficy eats an aurum flake.
+Your lungs have recovered enough to smoke another mineral or plant.
+4008h, 8268m cekb- [cra tor 😩]  (|||) (||-) (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Emanation Fire -> Proficy
+(|||||||||||---------) 5400 56%
+[diz 0.25 stu 0.25 shy 0.50 dis 1.00]
+You may eat another plant or mineral.
+4008h, 8136m cekb- [cra tor 😩] (1.87) (|||) (||-)
+[shy 0.50 bur 1.00 stu 0.25 diz 0.25 dis 1.00]performing burning
+[shy 0.50 bur 1.00 stu 0.25 diz 0.25 dis 1.00]♨ 
+[shy 0.50 bur 1.00 stu 0.25 diz 0.25 dis 1.00]♨ 
+[shy 0.50 bur 1.00 stu 0.25 diz 0.25 dis 1.00]♨ 
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+4008h, 8136m cekb- [cra tor]  (|||) (||-)
+You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+[shy 0.50 bur 1.00 stu 0.25 diz 0.25 dis 1.00]♨ 
+4008h, 8136m cekb- [cra tor]  (|||) (||-)
+Your mind is able to focus once again.
+4008h, 8136m cekb- [cra tor]  (|||) (||-)
+Proficy takes some salve from a vial and rubs it on his body.
+The fires consuming Proficy diminish somewhat.
+4008h, 8136m cekb- [cra tor]  (|||) (||-)
+[shy 0.50 bur 1.00 stu 0.25 diz 0.25 dis 1.00]performing burning
+[shy 0.50 bur 1.00 stu 0.25 diz 0.25 dis 1.00]performing burning
+[shy 0.50 bur 1.00 stu 0.25 diz 0.25 dis 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+4008h, 8136m cekb- [cra tor]  (|||) (||-)
+You may drink another health or mana elixir.
+4008h, 8136m cekb- [cra tor]  (|||) (||-)
+Huge boulders hammer at Proficy as they materialise from the very air.
+Shalestorm: Broken right leg -> Proficy
+4008h, 8136m cekb- [cra tor]  (||-) (||-)
+[bro 1.00 diz 0.25 stu 0.25 bur 1.00 shy 0.50 dis 1.00]performing burning
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+5179h, 8136m cekb- [cra tor]  (||-) (||-)
+[bro 1.00 diz 0.25 stu 0.25 bur 1.00 shy 0.50 dis 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+5179h, 8136m cekb- [cra tor]  (||-) (||-)
+Proficy bursts into flame as a fiery efreeti spins into him.
+[bro 1.00 diz 0.25 stu 0.25 bur 1.00 shy 0.50 dis 1.00]performing burning
+5179h, 8136m cekb- [cra tor]  (||-) (||-)
+[bro 1.00 diz 0.25 stu 0.25 bur 1.00 shy 0.50 dis 1.00]performing burning
+                                                                                          dissipate
+5179h, 8136m cekb- [cra tor]  (||-) (||-)
+[bro 1.00 diz 0.25 stu 0.25 bur 1.00 shy 0.50 dis 1.00]performing burning
+Proficy eats a plumbum flake.
+5179h, 8136m cekb- [cra tor]  (||-) (||-)
+[bro 1.00 bur 1.00 dis 1.00]performing burning
+You yelp in pain as Ruffian, an Infernal dingo bashes you.
+Your shield completely absorbs the damage.
+A Shield of Absorption grows hot, its building power growing ever greater.
+5179h, 8136m cekb- [cra tor]  (||-) (||-)
+You bleed 28 health.
+5151h, 8109m cekb- [cra tor]  (||-) (||-)                                                    plague
+5151h, 8109m cekb- [cra tor]  (||-) (||-)
+You may eat another plant or mineral.
+5151h, 8109m cekb- [cra tor]  (||-) (||-)
+[Curing]: RIFTEAT CALAMINE
+You eat a calamine crystal.
+5151h, 8109m cekb- [cra tor]  (||-) (||-)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Proficy
+You send a spray of sparks to assault Proficy.
+(|||||||-------------) 3798 39%
+[bro 1.00 bur 1.00 dis 1.00]performing burning
+5151h, 7963m cekb- [cra tor] (1.87) (||-) (||-) (|--)
+[bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+[bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+Proficy takes some salve from a vial and rubs it on his legs.
+Proficy, riding Ruffian, an Infernal dingo, gathers the reins and jumps off to the southeast.
+Seeking fresher meat, a daemonic hyena bounds away to the southeast with animalistic savagery.
+5151h, 7963m cekb- [cra tor]  (||-) (||-) (|--)
+[bur 1.00 dis 1.00]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+5151h, 7963m cekb- [cra tor]  (||-) (||-) (|--)
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+5151h, 7963m cekb- [🥴 cra tor]  (||-) (||-) (|--)
+[bur 1.00 dis 1.00]♨ performing burning
+[bur 1.00 dis 1.00]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+5151h, 7963m cekb- [🥴 cra tor]  (||-) (||-) (|--)
+[bur 1.00 dis 1.00]♨ performing burning
+You may eat another plant or mineral.
+5276h, 8134m cekb- [🥴 cra tor]  (||-) (||-) (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+A prickly, stinging sensation spreads through your body.
+5276h, 8134m cekb- [cra 🐶 tor]  (||-) (||-) (|--)
+You may eat another bit of irid moss or potash.
+5276h, 8134m cekb- [cra 🐶 tor]  (||-) (||-) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You are not the member of any party.
+5276h, 8134m ckb- [cra 🐶 tor]  (||-) (||-) (|--)
+You may eat another plant or mineral.
+5276h, 8134m ckb- [cra 🐶 tor]  (||-) (||-) (|--)
+You may drink another health or mana elixir.
+5276h, 8134m ckb- [cra 🐶 tor]  (||-) (|--) (|--)
+[Curing]: APPLY HEALTH TO LEGS
+You take some elixir from an oaken vial and rub it into your legs.
+The burning in your lower legs fades away.
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+The stinging feeling fades.
+[Curing]: Scenario serpent ended.
+5276h, 8134m ckb- [cra]  (||-) (|--) (|--)
+The aural world fades to silence.
+5276h, 8134m ckdb- [cra]  (||-) (|--) (|--)
+You recoil in horror as countless maggots squirm over your flesh, burrowing into your pores.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+[Curing]: Scenario serpent triggered.
+5276h, 8114m ckdb- [🥴 cra]  (||-) (|--) (|--)
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|ELEMENTAL 
+BULWARK ME|TOUCH SHIELD=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|ELEMENTAL BULWARK ME|TOUCH 
+SHIELD
+You have no nose.
+A hulking stoneback makes a deep rumbling sound from within itself, and a magical shield flares into
+being to surround you.
+You must regain equilibrium first.
+5276h, 8114m cekdb- [🥴 cra] (2.81) (||-) (|--) (|--)
+You may eat another plant or mineral.
+5590h, 8189m cekdb- [🥴 cra]  (||-) (|--) (|--)
+You are already concentrating on regaining equilibrium.
+5590h, 8189m cekdb- [🥴 cra]  (||-) (|--) (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[Curing]: Scenario serpent ended.
+5590h, 8189m cekdb- [cra]  (|--) (|--) (|--)
+You feel an aura of rebounding surround you.
+5590h, 8189m cekdb- [cra]  (|--) (|--) (|--)                                             -14 (raw) 
+You bleed 14 health.
+5576h, 8189m cekdb- [cra]  (|--) (|--) (|--)
+[System]: All queued commands cleared.+fs RESTORE
+5576h, 8189m cekdb- [cra]  (|--) (|--) (|--)
+You may utilise the tree tattoo again.
+5576h, 8189m cekdb- [cra]  (|--) (|--) (|--)
+You may eat another plant or mineral.
+5576h, 8189m cekdb- [cra]  (|--) (|--) (|--)
+Your hearing is suddenly restored.
+5576h, 8189m cekb- [cra]  (|--) (|--) (|--)
+[Curing]: RIFTEAT CALAMINE
+You eat a calamine crystal.
+5576h, 8189m cekb- [cra]  (|--) (|--) (|--)
+You have recovered equilibrium.=fs RESTORE
+Energy wreathes itself about your body to heal your limbs.
+You can breathe easily once again.
+5576h, 8123m cekb-  (2.34) (|--) (|--) (|--)
+You may drink another health or mana elixir.
+5576h, 8123m cekb-   (|--) (|--) (|--)
+You may eat another plant or mineral.
+5576h, 8101m cekb-   (|--) (|--) (|--)
+A break in the estate wall.
+-- v51723 ---
+             
+ [ ]
+             
+     [+]
+    /   \
+  /       \
+/           \
+-- -1:4:0 ---
+The sky lightens with the onset of dawn. The great wall of the Oniar estate lies shattered here, 
+blasted outwards by an unknown force. From without creeps in the verdant forest, vines of thriving 
+ivy leaves curling over stone blocks in their inexorable growth towards the mansion beyond. What 
+looks like a faint path - or at least a lessening of the foliage - is visible beyond the wall, 
+trailing off as it vanishes into the viridescent depths of the Eastern Ithmia. Exuding umbral 
+menace, a phantom jaguar is crouched here. A massive creature of rock and earth sits immobile as a 
+stone. A fiery efreeti spins madly here. Resting on the ground is a cube-shaped silver sigil. A 
+small forest of sharpened crystals protrudes from the ground. Hands of rotting flesh and white bone 
+push up from the ground.
+You see exits leading southeast, southwest, and northwest.
+5576h, 8101m cekb-   (|--) (|--)
+You can no longer maintain your shalestorm against Proficy.
+[bur 1.00 dis 1.00]♨ performing burning
+5576h, 8101m cekb-   (|--)
+[System]: Prepended PARRY  HEAD to your eb queue.
+5576h, 8097m cekb-   (|--)
+You have recovered equilibrium.=eb PARRY  HEAD
+You will now attempt to parry attacks to your head.
+5576h, 8097m ckb-   (|--)
+The aural world fades to silence.
+5576h, 8097m ckdb-   (|--)                                                                -1 (raw) 
+You bleed 1 health.
+5575h, 8097m ckdb-   (|--)
+The following vibrations reside here:
+Vibration      Owner           Timer
+--------------------------------------------------------------------------
+Reverberation  Tabethys        2341
+Dissipate      Tabethys        2322
+Palpitation    Tabethys        2324
+Tremors        Tabethys        2325
+Adduction      Tabethys        2327
+Harmony        Tabethys        2329
+Creeps         Tabethys        2330
+Oscillate      Tabethys        2332
+Disorientation Tabethys        2334
+Energise       Tabethys        2335
+Forest         Tabethys        2337
+Gravity        Tabethys        2338
+Dissonance     Tabethys        2340
+Lullaby        Tabethys        2341
+Plague         Tabethys        443
+5700h, 8241m cekdb-  (0.78) 
+You have recovered equilibrium.
+6014h, 8316m ckdb-   
+>> Proficy, riding Ruffian, an Infernal dingo, arrives from the southeast. <<
+Crimson fog billows about the monstrous figure of a daemonic hyena padding in from the southeast.
+6014h, 8316m ckdb-   
+Proficy's aura of weapons rebounding disappears.
+Proficy brings Caym, a horrific diamond-edged bastard sword down in a single diagonal stroke, 
+carving cleanly through your aura of rebounding.
+Proficy continues his assault, coming around for a second blow that scythes straight through your 
+magical shield.
+The blow staggers you off balance.
+6014h, 8316m cxkdb-   (1.7)
+Proficy takes a long drag off his pipe.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6014h, 8316m cxkdb-   
+Proficy screams in pain as the sharp crystals pierce his body.
+Proficy is knocked off his feet by the heaving ground.                                      tremors
+A sharp crack emanates from the left arm and right leg of Proficy as they violently snap.
+6014h, 8316m cxkdb-                                                                          plague
+6014h, 8316m cxkdb-   
+[System]: All queued commands cleared.+fs PVP
+6014h, 8316m cxkdb-   
+Proficy takes some salve from a vial and rubs it on his legs.
+6014h, 8316m cxkdb-   
+                                                                                           energise
+[System]: All queued commands cleared.+fs PVP
+6014h, 8294m cxkdb-   
+                                                                                          dissipate
+6014h, 8294m cxkdb-   
+You yelp in pain as Ruffian, an Infernal dingo bashes you.                    -60 (physical blunt) 
+5954h, 8294m cxkdb-                                                                          creeps
+5954h, 8294m cxkdb-   
+[shy 1.00]
+                                                                                         dissonance
+[shy 1.00]
+[shy 1.00]
+5954h, 8294m cxkdb-   
+[shy 1.00 dis 1.00]
+Your lungs have recovered enough to smoke another mineral or plant.
+You have recovered balance on all limbs.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Magma -> Proficy
+Earth: Brokenrightleg -> Proficy
+You send a spray of sparks to assault Proficy.
+(||||||||||||||||----) 7954 83%
+[shy 1.00 dis 1.00]
+5954h, 8168m cekdb-  (1.79) (|--) (|--)
+[bro 1.00 shy 1.00 dis 1.00]
+Proficy eats a plumbum flake.
+5954h, 8168m cekdb-   (|--) (|--)
+[dis 1.00 bro 1.00]
+[dis 1.00 bro 1.00]
+A daemonic hyena lets loose a wooping cackle as it lunges at you, sinking its teeth into your flesh.
+Your telesense defence is torn to tatters by her jaws.                     -195 (physical cutting) 
+5759h, 8168m cekdb-   (|--) (|--)
+[System]: All queued commands cleared.+fs PVP
+5759h, 8168m cekdb-   (|--) (|--)
+Proficy takes some salve from a vial and rubs it on his legs.
+[Curing]: TELESENSE ON
+You attune your mind to local telepathic interference.
+5759h, 8168m cekdb-   (|--) (|--)
+[dis 1.00]
+Proficy stands up.
+[dis 1.00]
+[dis 1.00]
+5759h, 8168m cekdb-   (|--) (|--)
+[dis 1.00]
+[System]: All queued commands cleared.+fs PVP
+5759h, 8168m cekdb-   (|--) (|--)
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy unleashes a terrible blow at your left arm with Caym, a horrific diamond-edged bastard 
+sword.
+As Proficy carves into you, you perceive that he has dealt 13.1% damage to -925 (physical cutting) 
+your left arm.
+You feel your strength begin to leech away at the touch of the profane weapon.
+A sharp spike of pain lances down your left arm as the blade impacts your wrist.
+You feel your energy robbed from you as lethargy overtakes you.
+Proficy moves in to engage you.
+4834h, 8168m cekdb- [🧛 🛌 wri]  (|--) (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your aching, pain-wracked body is soothed and calmed.
+[Curing]: APPLY HEALTH TO ARMS
+You take some elixir from an oaken vial and rub it into your arms.
+You feel bones snapping back into place in your arms.
+4834h, 8168m cekdb- [🛌]  (|--) (|--)
+[dis 1.00]
+[System]: All queued commands cleared.+fs PVP
+4834h, 8168m cekdb- [🛌]  (|--) (|--)
+                                                                                            lullaby
+4834h, 8168m cekdb- [🛌]  (|--) (|--)
+Proficy clenches his fists and grits his teeth.
+4834h, 8168m cekdb- [🛌]  (|--) (|--)
+[dis 1.00]
+You feel sickened and weak by the aura of death emanating from Proficy.             -470 (magical) 
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+4866h, 8562m cekdb- [🛌]  (|--) (|--)
+[dis 1.00]
+Proficy takes some salve from a vial and rubs it on his arms.
+Proficy eats a plumbum flake.
+4866h, 8562m cekdb- [🛌]  (|--) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Bombard -> Proficy
+Air: Asthma -> Proficy
+Earth: Paralysis -> Proficy
+(|||||||||||||||-----) 7288 76%
+[clu 1.00]
+4866h, 8463m cekdb- [🛌] (2.04) (|--) (||-) (|--)
+[par 1.00 ast 1.00 clu 1.00]
+                                                                                     disorientation
+You may eat another plant or mineral.
+4866h, 8463m cekdb- [🛌]  (|--) (||-) (|--)
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+The lethargy evaporates, leaving you full of energy.
+4866h, 8463m cekdb-   (|--) (||-) (|--)
+[par 1.00 ast 1.00 diz 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+4866h, 8463m cekdb-   (|--) (||-) (|--)
+[par 1.00 ast 1.00 diz 1.00 clu 1.00]
+Proficy bursts into flame as a fiery efreeti spins into him.
+[clu 1.00 par 1.00 ast 1.00 diz 1.00 bur 1.00]
+4866h, 8463m cekdb-   (|--) (||-) (|--)
+Proficy takes a drink from an obfuscated crystal vial.
+[System]: All queued commands cleared.+fs PVP
+4866h, 8463m cekdb-   (|--) (||-) (|--)
+(||||||||||||||||||--) 8720 91%
+[clu 1.00 par 1.00 ast 1.00 diz 1.00 bur 1.00]
+4866h, 8397m cekdb-   (|--) (||-) (|--)
+                                                                                          oscillate
+[clu 1.00 par 1.00 ast 1.00 diz 1.00 bur 1.00]
+[clu 1.00 par 1.00 ast 1.00 diz 1.00 bur 1.00]
+Proficy takes some salve from a vial and rubs it on his body.
+Proficy eats a magnesium chip.
+4866h, 8374m cekdb-   (|--) (||-) (|--)
+[ast 1.00 diz 1.00 clu 1.00]
+A daemonic hyena lets loose a wooping cackle as it lunges at you, sinking its-205 (physical blunt)  
+teeth into your flesh.
+4661h, 8374m cekdb-   (|--) (||-) (|--)
+You may eat another plant or mineral.
+4661h, 8374m cekdb-   (|--) (||-) (|--)
+Proficy easily vaults onto the back of Ruffian, an Infernal dingo.
+4661h, 8374m cekdb-   (|--) (||-) (|--)
+Proficy bares his teeth in a rictus of fury, drawing himself up to his full height.
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy unleashes a terrible blow at your left leg with Caym, a horrific diamond-edged bastard 
+sword.
+As Proficy carves into you, you perceive that he has dealt 13.1% damage to -925 (physical cutting) 
+your left leg.
+You feel the strength simply drain out of you, a mad sense of unease pervading your mind and setting
+your hands to trembling.
+As the blade bites into your lower left leg, it traces a line of agonising pain.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+3736h, 8374m cekdb- [🥴 👀 tor 😩]  (|--) (||-) (|--)
+Proficy eats a potash crystal.ILLUSION
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Aaaahhh. No one is out to get you after all.
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+The burning in your lower legs fades away.
+3736h, 8208m cekdb- [🥴]  (|--) (||-) (|--)
+[ast 1.00 diz 1.00 clu 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Shalestorm (start) -> Proficy
+(|||||||||||||||||||-) 9482 99%
+[ast 1.00 diz 1.00 clu 1.00]
+3736h, 8076m cekdb- [🥴] (1.87) (|--) (||-) (|--)
+[ast 1.00 diz 1.00 clu 1.00]
+                                                                                        palpitation
+3736h, 8076m cekdb- [🥴]  (|--) (||-) (|--)
+Ruffian, an Infernal dingo wounds you with a glancing cut.                    -51 (physical blunt) 
+3685h, 8076m cekdb- [🥴]  (|--) (||-) (|--)
+[Curing]: Scenario serpent ended.
+3685h, 8076m cekdb- [🥴]  (|--) (||-) (|--)
+[System]: All queued commands cleared.+fs STAFF CAST SCINTILLA AT PROFICY
+3685h, 8076m cekdb- [🥴]  (|--) (||-) (|--)
+[ast 1.00 diz 1.00 clu 1.00]
+[ast 1.00 diz 1.00 clu 1.00]
+You bleed 34 health.
+3651h, 8076m cekdb- [🥴]  (|--) (||-) (|--)
+You may drink another health or mana elixir.
+3651h, 8076m cekdb- [🥴]  (|--) (||-) (|--)
+You recoil in horror as countless maggots squirm over your flesh, burrowing into your pores.
+Your vision is flooded with light, and your face suddenly reddens.
+3776h, 8247m cekdb- [🥴 🌑]  (|--) (||-) (|--)
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+[Curing]: Scenario serpent triggered.
+5354h, 8247m cekdb- [🥴 🌑]  (|--) (||-) (|--)
+Proficy eats an aurum flake.
+5354h, 8247m cekdb- [🥴 🌑]  (|--) (||-) (|--)
+[ast 0.50 diz 1.00 clu 0.50]
+You may eat another plant or mineral.
+5354h, 8247m cekdb- [🥴 🌑]  (|--) (||-) (|--)
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+No longer will the sunlight harm you.
+[Curing]: Scenario serpent ended.
+5354h, 8247m cekdb- [🥴]  (|--) (||-) (|--)
+You have recovered equilibrium.=fs STAFF CAST SCINTILLA AT PROFICY
+As you point an exquisite Mhaldorian staff of sterling silver at Proficy, a scintilla of bright, 
+burning light shoots out, striking him with focused elemental power.
+You sense a combustive spark take hold of Proficy.
+5354h, 8147m cekdb- [🥴] (1.56) (|--) (||-) (|--)
+[ast 0.50 diz 1.00 clu 0.50]
+[System]: All queued commands cleared.+fs PVP
+5354h, 8147m cekdb- [🥴]  (|--) (||-) (|--)
+Your mind is able to focus once again.
+5354h, 8147m cekdb- [🥴]  (|--) (||-) (|--)
+Proficy sways unsteadily, before tumbling in a sprawl from the back of Ruffian, an Infernal dingo.
+Proficy screams in pain as the sharp crystals pierce his body.
+5354h, 8147m cekdb- [🥴]  (|--) (||-) (|--)
+[ast 0.50 diz 1.00 clu 0.50]
+[ast 0.50 diz 1.00 clu 0.50]
+A daemonic hyena snarls as she hurls herself at you, raking her claws acros-201 (physical cutting) s
+your face.
+5153h, 8147m cekdb- [🥴]  (|--) (||-) (|--)
+A look of extreme focus crosses the face of Proficy.
+5153h, 8147m cekdb- [🥴]  (|--) (||-) (|--)
+[ast 0.50 clu 0.50]
+You may eat another plant or mineral.
+5153h, 8147m cekdb- [🥴]  (|--) (||-) (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+5153h, 8147m cekdb-   (|--) (||-) (|--)
+A sharp crack emanates from the left arm and left leg of Proficy as they violently snap.
+5153h, 8147m cekdb-   (|--) (||-) (|--)                                                      plague
+5153h, 8147m cekdb-   (|--) (||-) (|--)
+You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+[ast 0.50 clu 0.50]
+You feel an aura of rebounding surround you.
+5153h, 8147m cekdb-   (|--) (||-) (|--)
+Proficy takes some salve from a vial and rubs it on his legs.
+5153h, 8147m cekdb-   (|--) (||-) (|--)
+[ast 0.50 clu 0.50]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+You: Dehydrate -> Proficy
+The skin of Proficy begins to dry and crack as he grows pale.
+Fire: Scalded > Burning -> Proficy
+Water: Frostbite -> Proficy
+(||||||||||||||------) 6894 72%
+[ast 0.50 clu 0.50]
+5153h, 8023m cekdb-  (1.79) (|--) (||-) (|--) (||-)
+[wea 1.00 clu 0.50 ast 0.50 nau 1.00 bur 1.00]performing burning
+[wea 1.00 clu 0.50 fro 1.00 ast 0.50 nau 1.00 bur 1.00]performing burning
+Proficy bursts into flame as a fiery efreeti spins into him.
+[wea 1.00 clu 0.50 fro 1.00 ast 0.50 nau 1.00 bur 1.00]performing burning
+5153h, 8021m cekdb-   (|--) (||-) (|--) (||-)
+Proficy eats a ferrum flake.
+Proficy takes a drink from an obfuscated crystal vial.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+5153h, 8021m cekdb-   (|--) (||-) (|--) (||-)
+[wea 1.00 clu 0.50 fro 1.00 ast 0.50 bur 1.00]performing burning
+You may eat another bit of irid moss or potash.
+5153h, 8021m cekdb-   (|--) (||-) (|--) (||-)
+You may not assess someone again so soon after doing so previously.
+5153h, 8021m cekdb-   (|--) (||-) (|--) (||-)
+Huge boulders hammer at Proficy as they materialise from the very air.
+Shalestorm: Broken right arm -> Proficy
+[wea 1.00 clu 0.50 fro 1.00 ast 0.50 bur 1.00]performing burning
+5467h, 8096m cekdb-   (|--) (||-) (|--) (||-)
+[wea 1.00 clu 0.50 fro 1.00 bro 1.00 ast 0.50 bur 1.00]performing burning
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -44 (physical cutting) 
+5423h, 8096m cekdb-   (|--) (||-) (|--) (||-)
+[System]: All queued commands cleared.+fs PVP
+5423h, 8096m cekdb-   (|--) (||-) (|--) (||-)
+Proficy stands up.
+[wea 1.00 clu 0.50 fro 1.00 bro 1.00 ast 0.50 bur 1.00]performing burning
+[wea 1.00 clu 0.50 fro 1.00 bro 1.00 ast 0.50 bur 1.00]performing burning
+5423h, 8096m cekdb-   (|--) (||-) (|--) (||-)
+                                                                                          dissipate
+5423h, 8096m cekdb-   (|--) (||-) (|--) (||-)
+[wea 1.00 clu 0.50 fro 1.00 bro 1.00 ast 0.50 bur 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+5423h, 8096m cekdb-   (|--) (||-) (|--) (||-)
+Proficy leaps majestically to the southeast.
+Seeking fresher meat, a daemonic hyena bounds away to the southeast with animalistic savagery.
+5423h, 8096m cekdb-   (|--) (||-) (|--) (||-)
+You may eat another plant or mineral.
+5423h, 8096m cekdb-   (|--) (||-) (|--) (||-)
+[wea 1.00 clu 0.50 fro 1.00 bro 1.00 ast 0.50 bur 1.00]performing burning
+[wea 1.00 clu 0.50 fro 1.00 bro 1.00 ast 0.50 bur 1.00]performing burning
+[wea 1.00 clu 0.50 fro 1.00 bro 1.00 ast 0.50 bur 1.00]performing burning
+Your lungs have recovered enough to smoke another mineral or plant.
+5423h, 8096m cekdb-   (|--) (||-) (|--) (||-)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You are not the member of any party.
+5423h, 8096m ckdb-   (|--) (||-) (|--) (||-)
+You may drink another health or mana elixir.
+5423h, 8096m ckdb-   (|--) (||-) (|--) (||-)
+[wea 1.00 clu 0.50 fro 1.00 bro 1.00 ast 0.50 bur 1.00]performing burning
+You bleed 4 health.
+5419h, 8094m ckdb-   (|--) (||-) (|--) (||-)
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -43 (physical cutting) 
+5376h, 8064m ckdb-   (||-) (|--) (||-)
+[  LUA  ] - object: <holospam> function:<Key29>
+            <[string "Key: holospam"]:1: bad argument #1 to 'ipairs' (table expected, got nil)>
+You can no longer maintain your shalestorm against Proficy.
+5376h, 8064m ckdb-   (|--) (||-)
+You recoil in horror as countless maggots squirm over your flesh, burrowing into your pores.
+Your limbs grow heavy and you groan feebly.
+5376h, 8064m ckdb- [😩]  (|--) (||-)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+5376h, 8064m ckdb-   (|--) (||-)
+{ 15 }
+-+fs CAST HOLOCAUST 15=fs CAST HOLOCAUST 15
+You fashion a holocaust globe out of pure elemental fire, and set the magical timer on it for 15 
+seconds.
+5501h, 7235m cekdb-  (4.69) (|--) (||-)
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+5501h, 8562m cekdb-   (|--) (||-)
+You may eat another plant or mineral.
+5501h, 8533m cekdb-   (|--) (||-)                                                         -4 (raw) 
+You bleed 4 health.
+5497h, 8533m cekdb-   (|--) (||-)
+You feel an aura of rebounding surround you.
+5497h, 8533m cekdb-   (|--)
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -55 (physical cutting) 
+5442h, 8533m cekdb-   (|--)
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|ELEMENTAL 
+BULWARK ME|TOUCH SHIELD
+5442h, 8533m cekdb-   (|--)
+You may utilise the tree tattoo again.
+5442h, 8533m cekdb-   (|--)
+Ruffian, an Infernal dingo looks up suddenly before fading away.
+5442h, 8533m cekdb-   (|--)
+You may drink another health or mana elixir.
+5756h, 8539m cekdb-   (|--)
+You have recovered equilibrium.=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|ELEMENTAL BULWARK 
+ME|TOUCH SHIELD
+You have no nose.
+A hulking stoneback makes a deep rumbling sound from within itself, and a magical shield flares into
+being to surround you.
+You must regain equilibrium first.
+5756h, 8539m cekdb-  (2.81) (|--)
+You are already concentrating on regaining equilibrium.
+5756h, 8539m cekdb-   (|--)
+You bleed 5 health.
+5751h, 8539m cekdb-   (|--)
+>> Proficy, riding Ruffian, an Infernal dingo, arrives from the southeast. <<
+Crimson fog billows about the monstrous figure of a daemonic hyena padding in from the southeast.
+5751h, 8539m cekdb-   (|--)
+Proficy brings Caym, a horrific diamond-edged bastard sword down in a single diagonal stroke, 
+carving cleanly through your aura of rebounding.
+Proficy continues his assault, coming around for a second blow that scythes straight through your 
+magical shield.
+The blow staggers you off balance.
+5751h, 8539m cexkdb-   (1.8)(|--)
+You feel sickened and weak by the aura of death emanating from Proficy.             -470 (magical) 
+5281h, 8537m cexkdb-   (|--)
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+5281h, 8537m cexkdb-   (|--)
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -51 (physical cutting) 
+5230h, 8537m cexkdb-   (|--)
+You have recovered equilibrium.
+5230h, 8537m cxkdb-   (|--)
+You recoil in horror as countless maggots squirm over your flesh, burrowing into your pores.
+You feel your energy robbed from you as lethargy overtakes you.
+5230h, 8537m cxkdb- [🛌]  (|--)                                                              plague
+5230h, 8537m cxkdb- [🛌]  (|--)
+[System]: All queued commands cleared.+fs PVP
+5230h, 8537m cxkdb- [🛌]  (|--)
+Proficy eats an aurum flake.
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+The lethargy evaporates, leaving you full of energy.
+5230h, 8537m cxkdb-   (|--)
+You have recovered balance on all limbs.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Magma -> Proficy
+Earth: Brokenleftleg -> Proficy
+Fire: Scalded > Burning -> Proficy
+(|||||||||||||||||---) 8136 85%
+5230h, 8385m cekdb-  (1.79) (|--) (||-)
+[bur 1.00 bro 1.00]performing burning
+[bur 1.00 bro 1.00]performing burning
+Your lungs have recovered enough to smoke another mineral or plant.
+5230h, 8385m cekdb-   (|--) (||-)
+A daemonic hyena lets loose a wooping cackle as it lunges at you, sinking its teeth into your flesh.
+Your third eye defence is torn to tatters by her jaws.                     -196 (physical cutting) 
+5034h, 8385m cekdb-   (|--) (||-)
+Proficy takes some salve from a vial and rubs it on his legs.
+[Curing]: THIRDEYE
+You now possess the gift of the third eye.
+5034h, 8365m cekdb-   (|--) (||-)
+[bur 1.00]performing burning
+[bur 1.00]performing burning
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy unleashes a terrible blow at your left leg with Caym, a horrific diamond-edged bastard 
+sword.
+As Proficy carves into you, you perceive that he has dealt 13.1% damage to -925 (physical cutting) 
+your left leg.
+You feel your strength begin to leech away at the touch of the profane weapon.
+As the blade bites into your lower left leg, it traces a line of agonising pain.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Proficy moves in to engage you.
+4109h, 8365m cekdb- [🥴 🧛 tor]  (|--) (||-)
+[System]: All queued commands cleared.+fs PVP
+4109h, 8365m cekdb- [🥴 🧛 tor]  (|--) (||-)
+[bur 1.00]performing burning
+[bur 1.00]performing burning
+[Curing]: APPLY HEALTH TO LEGS
+You take some elixir from an oaken vial and rub it into your legs.
+The burning in your lower legs fades away.
+[Curing]: CLOT 52
+You clot your wounds 3 times.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+4611h, 8562m cekdb- [🧛]  (|--) (||-)
+[System]: All queued commands cleared.+fs PVP
+4611h, 8562m cekdb- [🧛]  (|--) (||-)
+[Curing]: Scenario serpent ended.
+4611h, 8562m cekdb- [🧛]  (|--) (||-)
+You may eat another plant or mineral.
+4611h, 8562m cekdb- [🧛]  (|--) (||-)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your aching, pain-wracked body is soothed and calmed.
+4611h, 8562m cekdb-   (|--) (||-)
+Proficy screams in pain as the sharp crystals pierce his body.
+Proficy is knocked off his feet by the heaving ground.                                      tremors
+4611h, 8562m cekdb-   (|--) (||-)
+[bur 1.00]performing burning
+                                                                                          dissipate
+4611h, 8562m cekdb-   (|--) (||-)
+[bur 1.00]performing burning
+Proficy takes some salve from a vial and rubs it on his body.
+4736h, 8562m cekdb-   (|--) (||-)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Proficy
+Fire: Blistered -> Proficy
+(||||||||||||||||----) 7989 83%
+4736h, 8416m cekdb-  (1.87) (|--) (|||)
+[bur 1.00]performing burning
+[bur 1.00]performing burning
+                                                                                     disorientation
+4736h, 8416m cekdb-   (|--) (|||)
+[diz 1.00 bur 1.00]performing burning
+[diz 1.00 bur 1.00]performing burning
+[diz 1.00 bur 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+4736h, 8416m cekdb-   (|--) (|||)
+You may eat another plant or mineral.
+4736h, 8416m cekdb-   (|--) (|||)
+[System]: All queued commands cleared.+fs PVP
+4736h, 8416m cekdb-   (|--) (|||)
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -46 (physical cutting) 
+4690h, 8416m cekdb-   (|--) (|||)                                                         -5 (raw) 
+You bleed 5 health.
+4685h, 8416m cekdb-   (|--) (|||)
+*******************************************************************************
+The holocaust globe ominously stops pulsing for a fraction of a second, and then explodes into a 
+fiery conflagration that consumes all around it.
+*******************************************************************************
+                                                                                      -2444 (fire) 
+2241h, 8416m cekdb-   (|--) (|||)
+Proficy stands up.
+[diz 1.00 bur 1.00]performing burning
+[diz 1.00 bur 1.00]performing burning
+2241h, 8416m cekdb-   (|--) (|||)
+Proficy takes a drink from an obfuscated crystal vial.
+Proficy eats a potash crystal.
+2241h, 8416m cekdb-   (|--) (|||)
+[diz 1.00 bur 1.00]performing burning
+Proficy easily vaults onto the back of Ruffian, an Infernal dingo.
+2241h, 8416m cekdb-   (|--) (|||)
+(||||||||||||||------) 6967 73%
+[diz 1.00 bur 1.00]performing burning
+2241h, 8350m cekdb-   (|--) (|||)
+[diz 1.00 bur 1.00]performing burning
+An expression of calculated focus crosses the face of Proficy, and he shifts his feet slightly wider
+apart.
+Proficy unleashes a terrible blow at your left leg with Caym, a horrific diamond-edged bastard 
+sword.
+As Proficy carves into you, you perceive that he has dealt 13.1% damage to -925 (physical cutting) 
+your left leg.
+You feel a tightening sensation grow in your lungs.
+As the blade bites into your lower left leg, it traces a line of agonising pain.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+1316h, 8350m cekdb- [😤 🥴 tor]  (|--) (|||)
+Proficy takes some salve from a vial and rubs it on his body.
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[Curing]: Scenario serpent triggered.
+1316h, 8350m cekdb- [😤 tor]  (|--) (|||)
+[diz 1.00]
+Proficy bursts into flame as a fiery efreeti spins into him.
+[diz 1.00 bur 1.00]
+1316h, 8350m cekdb- [😤 tor]  (|--) (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Emanation Fire -> Proficy
+You may not assess someone again so soon after doing so previously.
+1316h, 8262m cekdb- [😤 tor] (1.87) (|--)
+[diz 1.00 bur 1.00]performing burning
+[diz 1.00 bur 1.00]♨ performing burning
+[diz 1.00 bur 1.00]♨ performing burning
+[diz 1.00 bur 1.00]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+1630h, 8337m cekdb- [😤 tor]  (|--)
+[diz 1.00 bur 1.00]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+1630h, 8337m cekdb- [😤 tor]  (|--)
+[diz 1.00 bur 1.00]♨ performing burning
+Proficy takes some salve from a vial and rubs it on his body.
+The fires consuming Proficy diminish somewhat.
+You may eat another plant or mineral.
+1630h, 8337m cekdb- [😤 tor]  (|--)
+[diz 1.00 bur 1.00]performing burning
+[diz 1.00 bur 1.00]performing burning
+You may drink another health or mana elixir.
+1630h, 8337m cekdb- [😤 tor]  (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+[Curing]: Scenario serpent ended.
+3154h, 8337m cekdb- [tor]  (|--)
+You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+[diz 1.00 bur 1.00]performing burning
+3154h, 8337m cekdb- [tor]  (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Proficy
+You send a spray of sparks to assault Proficy.
+(|||||||||-----------) 4327 45%
+[diz 1.00 bur 1.00]performing burning
+3154h, 8191m cekdb- [tor] (1.87) (|--) (|--)
+[diz 1.00 bur 1.00]♨ performing burning
+[diz 1.00 bur 1.00]♨ performing burning
+Proficy's aura of weapons rebounding disappears.
+[diz 1.00 bur 1.00]♨ performing burning
+Proficy wreathes his hand in black lightning, delivering a savage backhand to your face that sends 
+the profane energy ripping through your body.                                         -1137 (cold) 
+Proficy swings his weapon in a wide arc.
+You cry out in pain as you are clipped by the blade.                       -960 (physical cutting) 
+Your hearing is suddenly restored.
+1057h, 8191m cekb- [tor]  (|--) (|--)
+Proficy takes a long drag off his pipe.
+[Curing]: CLOT 80
+You clot your wounds 4 times.
+1057h, 8031m cekb- [tor]  (|--) (|--)
+[shy 1.00 diz 1.00 bur 1.00]♨ performing burning
+                                                                                         dissonance
+1057h, 8031m cekb- [tor]  (|--) (|--)
+[shy 1.00 bur 1.00 diz 1.00 dis 1.00]♨ performing burning
+A daemonic hyena lets loose a wooping cackle as it lunges at you, sinking its-227 (physical blunt)  
+teeth into your flesh.
+830h, 8031m cekb- [tor]  (|--) (|--)
+Proficy eats a plumbum flake.
+830h, 8031m cekb- [tor]  (|--) (|--)
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]♨ performing burning
+(||||||||||----------) 4803 50%
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]♨ performing burning
+830h, 7965m cekb- [tor]  (|--) (|--)
+Proficy takes some salve from a vial and rubs it on his body.
+The fires consuming Proficy diminish somewhat.
+830h, 7965m cekb- [tor]  (|--) (|--)
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]performing burning
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]performing burning
+You may eat another bit of irid moss or potash.
+830h, 7965m cekb- [tor]  (|--) (|--)
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]performing burning
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+1332h, 8562m cekb- [tor]  (|--) (|--)
+You may eat another plant or mineral.
+1332h, 8562m cekb- [tor]  (|--) (|--)
+[System]: All queued commands cleared.+fs PVP
+1332h, 8562m cekb- [tor]  (|--) (|--)
+You yelp in pain as Ruffian, an Infernal dingo bashes you.                    -65 (physical blunt) 
+1267h, 8562m cekb- [tor]  (|--) (|--)
+[Curing]: RIFTEAT CALAMINE
+You eat a calamine crystal.
+1267h, 8562m cekb- [tor]  (|--) (|--)
+A sharp crack emanates from the left arm and right leg of Proficy as they violently snap.
+1267h, 8562m cekb- [tor]  (|--) (|--)                                                        plague
+1267h, 8562m cekb- [tor]  (|--) (|--)
+You feel an aura of rebounding surround you.
+1267h, 8562m cekb- [tor]  (|--) (|--)
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]performing burning
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]performing burning
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+You: Firelash -> Proficy
+Fire: Scalded > Burning -> Proficy
+(||||||--------------) 3318 34%
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]performing burning
+1267h, 8416m cekb- [tor] (1.87) (|--) (||-)
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]♨ performing burning
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]♨ performing burning
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]♨ performing burning
+Proficy takes a drink from an obfuscated crystal vial.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+1267h, 8416m cekb- [tor]  (|--) (||-)
+[diz 0.50 bur 1.00 shy 0.50 dis 1.00]♨ performing burning
+Proficy touches a tree of life tattoo.
+1267h, 8416m cekb- [tor]  (|--) (||-)
+[diz 0.25 bur 1.00 shy 0.25 dis 0.50]♨ performing burning
+You may not assess someone again so soon after doing so previously.
+1267h, 8416m cekb- [tor]  (|--) (||-)
+Proficy takes some salve from a vial and rubs it on his legs.
+Proficy eats a plumbum flake.
+[diz 0.25 bur 1.00 shy 0.25 dis 0.50]♨ performing burning
+1267h, 8389m cekb- [tor]  (|--) (||-)
+[bur 1.00]♨ performing burning
+You recoil in horror as countless maggots squirm over your flesh, burrowing into your pores.
+A sense of extreme nausea washes over you.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+1267h, 8389m cekb- [🥴 🤢 tor]  (|--) (||-)
+[System]: All queued commands cleared.+fs PVP
+1267h, 8389m cekb- [🥴 🤢 tor]  (|--) (||-)
+[bur 1.00]♨ performing burning
+[Curing]: Scenario serpent triggered.
+1267h, 8389m cekb- [🥴 🤢 tor]  (|--) (||-)
+[System]: All queued commands cleared.+fs PVP
+1267h, 8389m cekb- [🥴 🤢 tor]  (|--) (||-)                                               -9 (raw) 
+You bleed 9 health.
+1258h, 8389m cekb- [🥴 🤢 tor]  (|--) (||-)
+You may eat another plant or mineral.
+1258h, 8389m cekb- [🥴 🤢 tor]  (|--) (||-)
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+Your stomach becalms itself.
+1258h, 8389m cekb- [🥴 tor]  (||-)                                                          lullaby
+1258h, 8389m cekb- [🥴 tor]  (||-)
+Proficy bursts into flame as a fiery efreeti spins into him.
+[bur 1.00]♨ performing burning
+1258h, 8389m cekb- [🥴 tor]  (||-)
+Proficy clenches his fists and grits his teeth.
+1258h, 8389m cekb- [🥴 tor]  (||-)
+The aural world fades to silence.
+1258h, 8389m cekdb- [🥴 tor]  (||-)
+Your lungs have recovered enough to smoke another mineral or plant.
+1258h, 8389m cekdb- [🥴 tor]  (||-)
+Proficy eats a potash crystal.ILLUSION
+1258h, 8389m cekdb- [🥴 tor]  (||-)
+[bur 1.00]♨ performing burning
+                                                                                           energise
+1258h, 8389m cekdb- [🥴 tor]  (||-)
+[bur 1.00]♨ performing burning
+[bur 1.00]♨ performing burning
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You bend your will upon Proficy, and command that he burn.
+[bur 1.00]♨ 
+(|||||||||-----------) 4613 48%
+[bur 1.00]♨ performing burning
+You may drink another health or mana elixir.
+1258h, 8223m cekdb- [🥴 tor] (1.83) (||-)
+Proficy takes some salve from a vial and rubs it on his body.
+The fires consuming Proficy diminish somewhat.
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+2441h, 8223m cekdb- [🥴 tor]  (||-)
+[bur 1.00]♨ performing burning
+[bur 1.00]♨ performing burning
+2441h, 8223m cekdb- [🥴 tor]  (||-)
+[bur 1.00]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+2441h, 8223m cekdb- [🥴 tor]  (||-)                                                     palpitation
+2441h, 8223m cekdb- [🥴 tor]  (||-)
+You may eat another plant or mineral.
+2441h, 8223m cekdb- [🥴 tor]  (||-)
+[bur 1.00]♨ performing burning
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[Curing]: Scenario serpent ended.
+2441h, 8223m cekdb- [tor]  (||-)
+Proficy wreathes his hand in black lightning, delivering a savage backhand to your face that sends 
+the profane energy ripping through your body.                                         -1137 (cold) 
+Proficy swings his weapon in a wide arc.
+You cry out in pain as you are clipped by the blade.                       -960 (physical cutting) 
+Your hearing is suddenly restored.
+344h, 8223m cekb- [tor]  (||-)
+[System]: All queued commands cleared.+fs PVP
+344h, 8223m cekb- [tor]  (||-)
+[Curing]: CLOT 80
+You clot your wounds 4 times.
+344h, 8063m cekb- [tor]  (||-)
+Ruffian, an Infernal dingo wounds you with a glancing cut.                  -56 (physical cutting) 
+288h, 8063m cekb- [tor]  (||-)
+Proficy takes some salve from a vial and rubs it on his body.
+The fires consuming Proficy diminish somewhat.
+288h, 8063m cekb- [tor]  (||-)
+[bur 1.00]performing burning
+[bur 1.00]performing burning
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Proficy
+Fire: Burning -> Proficy
+(||||||--------------) 3272 34%
+[bur 1.00]
+288h, 7917m cekb- [tor] (1.87) (|||)
+[bur 1.00]♨ 
+[bur 1.00]♨ 
+[bur 1.00]♨ 
+                                                                                          oscillate
+288h, 7917m cekb- [tor]  (|||)
+You may eat another plant or mineral.
+413h, 8088m cekb- [tor]  (|||)
+[Curing]: RIFTEAT CALAMINE
+You eat a calamine crystal.
+[bur 1.00]♨ 
+413h, 8088m cekb- [tor]  (|||)
+[System]: All queued commands cleared.+fs PVP
+413h, 8088m cekb- [tor]  (|||)
+Proficy takes a drink from an obfuscated crystal vial.
+413h, 8060m cekb- [tor]  (|||)
+[bur 1.00]♨ 
+(||||||||||||--------) 5896 61%
+[bur 1.00]♨ performing burning
+413h, 7994m cekb- [tor]  (|||)
+A daemonic hyena lets loose a wooping cackle as it lunges at you, sinking its teeth into your flesh.
+Your treewatch defence is torn to tatters by her jaws.                       -215 (physical blunt) 
+198h, 7994m cekb- [tor]  (|||)
+You may eat another bit of irid moss or potash.
+198h, 7994m cekb- [tor]  (|||)
+You feel sickened and weak by the aura of death emanating from Proficy.             -198 (magical) 
+You were afflicted with blindness and torntendons when you died.
+You have been slain by Proficy.
+You store 3 magnesium, bringing the total in the rift to 1305.
+You store 5 ferrum, bringing the total in the rift to 1153.
+You store 5 aurum, bringing the total in the rift to 3845.
+You store 3 plumbum, bringing the total in the rift to 1672.
+**********************************************************
+You have been defeated and are thrown out of the Arena.
+**********************************************************
+Arms of the Maldaathi. (indoors)
+-- v12453 ---
+        /
+ [=]  /
+\   /
+-[@]-[+]
+             
+ [=]
+             
+-- 1:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. A runic totem is planted 
+solidly in the ground. Plodding about with a lumbering stride, a heavy workhorse meanders here. A 
+ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Lying flat on the 
+ground is a key-shaped sigil. A sigil in the shape of a small, rectangular monolith is on the 
+ground. There are 5 Blackrock clerics here. A chisel rests on the ground. A suit of Mhaldorian 
+leather armour has been abandoned here. A logosmas stocking has been hung here, awaiting gifts. A 
+daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence 
+amidst the steady exhalation of crimson fog from slavering jaws.  You see a sign indicating there 
+are WARES for sale here.
+You see exits leading west (closed door) and down (closed door).
+keneanung: WARNING: No exit to flee found, reusing northwest.
+Your combat rating decreases by -40.

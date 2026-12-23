@@ -1,0 +1,551 @@
+# Source: the game's news board classleads, public API https://api.achaea.com/news/classleads/<id>.json (fetched 2026-12-15), the posts of 2022 that came before the first judged post (id below 176).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST classleads 94 1641226080 {"from": "Makarios, the Meticulous", "subject": "The many headed beast of classleads", "to": "Everyone"}
+We're pleased to kick off the year with some classleads. Some big changes for druids in particular in this batch:
+
+Aeonics
+-------
+* DISTORTIONS are now wiped on assuming ELEMENTAL LORD or DRAGON form.
+
+Anathema
+--------
+* Death by MANALEECH damage via PRESENCE now has a deathsight.
+
+Attainment
+----------
+* BATTLERAGE RAMPART for EARTH LORDS is no longer blocked by your target being shielded.
+
+Conjuration
+-----------
+* The component costs of STAR sigils have been changed. See the abfile for details.
+
+Elementalism
+-----------
+* You can no longer MUFFLE RETARDATION vibrations.
+
+Ignition
+--------
+* You may now ASHSTEP on the plane of fire as if there is a permanent ASH RAIN.
+
+Metamorphosis
+-------------
+* (Druid): HYDRA clamps have had their limb damage reduced from 30% to 24%.
+* (Druid): New wyvern ability: FRENZY. This one is a big change, see the abfile for details.
+* (Druid): BLAZE now has an additional function, permitting situational parry bypass. See the abfile for details.
+* Forest enemies now lose all of the benefits from the TRUEMORPH ability.
+
+Propagation
+-----------
+* Forest enemies can no longer assume the VIRIDIAN.
+
+Puppetry/Vodun
+--------------
+* STATUS now only requires 1 fashion. It now consumes balance if you try to status a puppet/doll of someone while the doll is less than 15 fashions and the target is not in your room.
+
+Subterfuge
+----------
+* EVADE now has a somewhat longer balance if the serpent is not hidden. If hidden, it remains as before.
+
+Tekura
+------
+* There is now a very short stun to a target when a tekura attack breaks a limb against them while they are PRONE.
+
+Weaponmastery
+-------------
+* (Two handed): CONTINUATION now has a 7 second cooldown and has had its battlefury balance significantly reduced. Functionally you can continuation the same amount as previously, it just won't lock your offense out for so long when you do it.
+
+Woodlore
+--------
+* The no summoning forest animals as a forest enemy now actually works. Think of all the missed opportunities.
+
+Misc
+----
+* Random cure abilities (tree, passives, actives etc) will now try to cure a humour similar to eating a ginger if no other afflictions are present to be cured by said method.
+
+Enjoy!
+
+Penned by My hand on the 10th of Valnuary, in the year 877 AF.
+
+=====POST classleads 95 1641240780 {"from": "Makarios, the Meticulous", "subject": "Going out on a limb.", "to": "Everyone"}
+Two more changes for you all:
+
+Misc
+----
+* Changing race will now recalculate your taken limb damage. So if you have 40% damage to your left leg, then change into an elemental lord, your left leg will recalculate to be 40% of your new max health's value.
+* The limb damage dealt line is now to two decimal places rather than one.
+
+Enjoy!
+
+Penned by My hand on the 14th of Valnuary, in the year 877 AF.
+
+=====POST classleads 96 1642176060 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+Having emerged from my unanticipated incapacitation, here are some more classleads for you all:
+
+Metamorphosis
+-------------
+* New standalone HYDRA ability: FUROR.
+* You can no longer THROW weapons when in HYDRA morph. This should only apply to weapons, not to things like boomerangs/bombs/etc.
+* CURARE is now in the list of venoms that HYDRA morph can SECRETE natively.
+
+Occultism
+---------
+* DISTORT AURA now conveys a small amount of mitigation vs denizen damage. The abfile has also been clarified.
+
+Tarot
+-----
+* The DEVIL will no longer trigger AEON off of another AEON fling, given this is now  useless.
+
+Tekura
+------
+* ROUNDHOUSE now breaks prismatic barriers when in RAT stance.
+* The balance penalty on RAT stance has been removed.
+* ROUNDHOUSE now prones when it breaks a shield/prismatic barrier against a target who also has a damaged torso (mild or serious trauma).
+
+Misc
+----
+* WAND OF REFLECTION now tracks its cooldown on the caster and is one hour in duration.
+* SWINGING UP has had its balance slightly increased.
+
+Enjoy!
+
+Penned by My hand on the 24th of Scarlatan, in the year 878 AF.
+
+=====POST classleads 97 1642724520 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+Its that time again!
+
+Aeonics
+-------
+* New ability: HINDSIGHT.
+* New addition to the DISTORTION ability: see the abfiles for details. Essentially allows the removal of distortions.
+
+Duress
+------
+* UPDRAFT now goes through prismatic barriers and magical shields.
+
+Ignition
+--------
+* The cooldown on BLISTER firing on movement has been reduced.
+* Spark decays slightly slower now.
+
+Subterfuge
+----------
+* The maximum reduction in balance which can be achieved for the FLAY ability through dex is now less substantial.
+
+Swashbuckling
+-------------
+* The HEARTSFURY stance now conveys a chance to bypass all room hinders. This does not apply to elevation changes, just to standard movement.
+
+Weaving
+-------
+* Slightly reduced the raw damage component of weaving attacks vs players (does not apply to flurry).
+
+Woodlore
+--------
+* The RAVEN animal now has a slower consistent tick rather than having a random chance to fire on a much faster tick. Only newly summoned ravens will be impacted by this, so you may want to dismiss any current ones you have out at the time of this posting.
+
+Enjoy!
+
+Penned by My hand on the 1st of Mayan, in the year 878 AF.
+
+=====POST classleads 98 1644941460 {"from": "Makarios, the Meticulous", "subject": "In chasing perfection.", "to": "Everyone"}
+Some more updates for you all.
+
+Apostasy
+--------
+* DEMON TRACE now fires on a tick rather than on movement. It doesn't fire if they haven't moved, so you won't get constantly spammed out.
+
+Kaido
+-----
+* ENFEEBLE and CRIPPLE auras have been separated. Functionally this has a few implications:
+- ENFEEBLE no longer locks out vivisect or CRIPPLE.
+- CRIPPLE no longer locks out ENFEEBLE or ABSOLVE/DICTATE/CATHARSIS/INCINERATE.
+- TRAMPLE no longer locks out a ton of random stuff, just VIVISECT.
+
+Spirituality
+------------
+* ANGEL TRACE now fires on a tick rather than on movement. It doesn't fire if they haven't moved, so you won't get constantly spammed out.
+
+Telepathy
+---------
+* MIND SENSE now has an internal cooldown. Still balance/equilibrium free.
+
+Warrior Tert
+------------
+* OBSERVE/SCENT now incurs an eq cost.
+* REPORT no longer shows the loyals room if the loyal is tracking someone - instead it shows the target's current/max health. Report shows the room as previously when the loyal is not tracking.
+
+Enjoy!
+
+Penned by My hand on the 16th of Mayan, in the year 880 AF.
+
+=====POST classleads 99 1645009560 {"from": "Makarios, the Meticulous", "subject": "Not to distract, but...", "to": "Everyone"}
+Some more changes today, as well as some adjustments to the last batch - thanks to everyone who gave feedback.
+
+Anathema
+--------
+* Eating GOLDENSEAL/PLUMBUM now applies a very short cooldown in which HORROR won't increment from passive fear ticks. This cooldown does not apply to WILLBREAK or PRESENCE ticks however, as these are predictable.
+
+Knight terts
+------------
+* REPORT will now show the health of the target your loyal is attacking as well as the one they are tracking (track is checked first, then slay).
+* REPORT can now take an optional location argument FALCON REPORT LOCATION for instance. This will tell you the location of your loyal regardless of if it is tracking or not, but when specified this will incur an equilibrium cost.
+
+Subterfuge
+----------
+* New ability: DISTRACTION. Highly experimental, we'll see how this goes.
+
+Telepathy
+---------
+* MIND SENSE can now take up to five targets. MIND SENSE <p1> [p2] [...p5].
+
+Enjoy!
+
+Penned by My hand on the 10th of Sarapin, in the year 881 AF.
+
+=====POST classleads 100 1645576860 {"from": "Makarios, the Meticulous", "subject": "Subverting expectations.", "to": "Everyone"}
+Two more changes for you all, one a first big step on attempting to make the Pariah class more useful in teams and one just tuning up an ability which didn't turn out to be as strong as intended. Here we go:
+
+Memorium
+--------
+* New ritual: THE RITUAL OF SUBVERSION. This might get... interesting.
+
+Shindo
+------
+* PERFECTION has seen significant upgrades. It is now more likely to fire in general, and many of the things that blocked it before no longer do (notably, this includes PARALYSIS).
+
+Enjoy!
+
+Penned by My hand on the 18th of Valnuary, in the year 881 AF.
+
+=====POST classleads 101 1645643340 {"from": "Makarios, the Meticulous", "subject": "Are you weary of changes?", "to": "Everyone"}
+Some more changes!
+
+Oppression
+----------
+* RELENTLESS now reduces your chance to be impacted by the STUPIDITY affliction.
+
+Pestilence
+----------
+* EXTRACT now strips shield if one is present instead of conveying the plague on the burrowed swarm. If there is no shield, it conveys the plague as before.
+* WEARINESS now serves as clumsiness-style hinder for pestilence attacks.
+
+Misc
+----
+* Sipping IMMUNITY now hits you with loki if you sip it when you do not have the voyria affliction.
+
+
+Enjoy!
+
+=====POST classleads 102 1648658880 {"from": "Makarios, the Meticulous", "subject": "Some updates", "to": "Everyone"}
+Some more updates for you all:
+
+Apostasy
+--------
+* CORRUPT has had some less commonly picked afflictions moved from the lowest bracket of impact to the middle bracket, and healthleech has been added to the highest bracket of impact (this last one is just for synergy with infernals in teams).
+
+Metamorphosis
+-------------
+* WREATHE no longer resets the flame building timer on use.
+
+Weaponmastery
+-------------
+* SHIELDSTRIKE LOW now takes balance if done normally. It acts as previously when done off balance following a weaponmastery combo (essentially meaning shieldstrike low must come post combo rather than before as previously).
+
+Venom
+-----
+* The LIGHTWALL modifier on darkshade now scales down as the darkshade stage increases. Essentially it ramps quickly initially, slows down as it approaches the paralysis tick stage, then slows down further while paralysis is ticking passively. (TLDR: darkshade kills you slower under lightwall now).
+
+Enjoy!
+
+Penned by My hand on the 23rd of Scarlatan, in the year 884 AF.
+
+=====POST classleads 103 1652796540 {"from": "Makarios, the Meticulous", "subject": "Some changes.", "to": "Everyone"}
+A few general updates:
+
+Domination
+----------
+* CALL ENTITIES now has a slightly longer balance than previously, but is now on its own balance rather than equilibrium.
+
+Excision
+--------
+* FLARE has had its cost reduced.
+
+Voicecraft
+----------
+* CANTATA now breaks prismatic barriers.
+
+Misc
+----
+* MASOCHISM ticks now drop prismatic barriers.
+
+I've refactored prismatic as part of this to let us add blocking afflictions and similar down the line if needed, so if you notice anything unusual with any of your prismatic skills drop me a message. I don't expect any issues, but just in case.
+
+Enjoy!
+
+Penned by My hand on the 22nd of Aeguary, in the year 888 AF.
+
+=====POST classleads 104 1654005120 {"from": "Makarios, the Meticulous", "subject": "A heart as cold as stone", "to": "Everyone"}
+Some balance adjustments for you all:
+
+Propagation
+-----------
+* Curing HEARTSEED now clears all torso damage you possess. It does not clear mild/serious internal trauma - the goal of this change is to make the Sylvan have to commit to their execution like other prep based classes, and not hold the torso damage until things go right.
+* LACERATED THROAT now contributes towards the damage formula on a heartseed cure more than other afflictions.
+
+Sculpting
+---------
+* The UNYIELDING STONE artefact power has been changed. It no longer conveys a 10% limb damage bonus to all attacks: rather, it conveys a 20% damage to all attacks not aimed at the legs. This functionally pushes POWDERISE into a four hit break against non leg-based limbs while keeping legs at five.
+
+Enjoy!
+
+Penned by My hand on the 8th of Scarlatan, in the year 889 AF.
+
+=====POST classleads 105 1655108100 {"from": "Makarios, the Meticulous", "subject": "Some updates.", "to": "Everyone"}
+Some more updates to start you off this week:
+
+Domination
+----------
+* New ability: COVENANT.
+
+Excision
+--------
+* New ability: CONDEMN.
+
+Necromancy
+----------
+* VIVISECT now bypasses STARBURST.
+
+Oppression
+-----------
+* VIVISECT now bypasses STARBURST.
+
+Misc
+----
+* The corpses of URN MOUNTS now must be in a player's inventory, or they will be destroyed.
+* LACERATED THROAT can no longer be cured through non-salve methods (tree, passives, etc).
+
+Enjoy!
+
+Penned by My hand on the 14th of Scarlatan, in the year 890 AF.
+
+=====POST classleads 106 1656803400 {"from": "Makarios, the Meticulous", "subject": "Good jera!", "to": "Everyone"}
+Groves
+------
+* ELEVATE on self now respects VERTIGO. (Yes, this probably needs more changes, but this was more unintended behaviour than anything else.)
+
+Pestilence
+----------
+* WEARINESS has had its hinder rate against pestilence reduced.
+
+Runelore
+--------
+* All runeblade effects excluding HUGALAZ are now more likely to fire for two handed weapons.
+* PITHAKHAN now always fires when striking a target with a DAMAGED HEAD.
+* New ability: CONFIGURATION. This is a very significant change, see the ability file for details.
+* New ability: BISECT.
+* New ability: ADAPT.
+* ISAZ has undergone some alterations. See the ability file for details.
+* TIWAZ has undergone some alterations. See the ability file for details.
+* NAUTHIZ has undergone some alterations. See the ability file for details.
+
+Tarot
+-----
+* We've made some changes to how we handle some ability files internally, which has made the RUINATE information much saner. Ruinate details are now visible in the relevant ability files once the RUINATE ability is unlocked. The giant abfile has been slain.
+
+Woodlore
+--------
+* The FOX now does increased bleeding against a target suffering from HAEMOPHILIA.
+* The WOLF now does increased damage against an UNDEAF target.
+
+Enjoy!
+
+Penned by My hand on the 9th of Mayan, in the year 891 AF.
+
+=====POST classleads 107 1658763480 {"from": "Makarios, the Meticulous", "subject": "Some changes", "to": "Everyone"}
+A few changes for you all:
+
+Chivalry
+--------
+* DUEL no longer fails to find a target in some scenarios when you would expect it to work.
+
+Devotion
+--------
+* INQUISITION no longer requires both arms are free to cast, just that one is.
+
+Runelore
+--------
+* BISECT has had its instakill health requirement threshold reduced from 25% to 20%.
+
+Misc
+----
+* The URN corpse wipe checks now account for corpses held by people who are in the composer (these weren't wiping previously, this now counts as offline).
+
+Enjoy!
+
+Penned by My hand on the 3rd of Chronos, in the year 893 AF.
+
+=====POST classleads 108 1665535860 {"from": "Makarios, the Meticulous", "subject": "The firelord is dead", "to": "Everyone"}
+A big batch of changes for you all, including the attempt to bring some sanity to the Occultist class. I expect we will still need to tweak a few things after seeing it out in the wild, but it should be much easier to adjust going forward now that all the power isn't tied up in the terror that was Pyradius. The ENDURE ability is highly experimental, so I'll be monitoring that closely and may remove it if it proves not to work as I'm hoping it will. Anyhow:
+
+Anathema
+--------
+* You can no longer EXTINCTION both legs or both arms at once. You must split the limb type.
+
+Apostasy
+--------
+* The cost of DEMON BECKON has been reduced (quite considerably).
+
+Charnel
+-------
+* STILL now blocks more than one communication every three seconds, rather than one every four.
+* STILL now blocks communication into the room from external sources, though not out of it (since this communication is still subject to the primary still effect). Little bit of an oversight in the initial implementation.
+
+Devotion
+--------
+* PIETY now has a third person message when it fires (applies to hallowed as well for Excision).
+
+Domination
+----------
+* FIRELORD has been repurposed. (Yes, this means no more instant firelord/enlighten frustration.)
+* DISLOYALTY no longer hinders command, since this is not really viable for most classes. WEARINESS does instead.
+* Nin'Kharsag's command is now gated by asthma only, not asthma and addiction.
+* EERION no longer scales to insane speeds off of aff count. Its now a flat equilibrium cost and made a little faster if WHISPERINGMADNESS is on the target.
+* WEAKENED MIND can no longer decide to not randomly cure itself on a focus.
+
+Occultism
+---------
+* ENLIGHTEN conditions moved from 5 afflictions to 6 normally, and from 4 with whisperingmadness to 5 with whisperingmadness.
+* INSTILL now does 3% hp/mana damage. This is raised to 6% if you hold a Glaaki derived truename (corpse ones do not do this).
+* WHISPERINGMADNESS no longer gives a focus affliction when you focus. It is just a focus balance extender now.
+* BODYWARP has been expanded significantly. See the abfile for details.
+* AGUE now freezes twice if a target has more than one restoration broken limb.
+* New ability: REGRESS.
+* New ability: COMPEL.
+* new ability: INTERLINK.
+* ENLIGHTEN now credits the occultist with the kill when they die to alternative sources.
+
+Oppression
+----------
+* BLOODLUST can now push you above maximum health and mana when it fires, up to a cap of 150% of your max.
+
+Pestilence
+----------
+* WEARINESS no longer stops pestilence attacks against a target suffering from a prone state (entangled, paralysed, etc).
+
+Runelore
+--------
+* ISAZ has had its balance knock on hindering an escape reduced. Its still a little more than other room hinders due to it being inferior in several ways, but  its less stark a difference than it was previously.
+
+Shadowmancy
+-----------
+* Depthswalkers now inately see in the dark for... obvious reasons.
+
+Spirituality
+------------
+* JUDGEMENT now lets you cleanse someone of enlightenment. Naturally, they still die, but the Occultist will not get credit. Judging in this way bypasses situations where you otherwise would be immune to judgement.
+
+Subterfuge
+----------
+* When you EVADE from a room, all of your pinshots will be yanked loose of your happless victims.
+
+Survival
+--------
+* New ability: ENDURE.
+
+Tarot (all death tarot changes also apply to Jester's)
+-----
+* HIEROPHANT is now jester specific.
+* HERETIC has been added to Occultist tarot.
+* TYRANNY has been reworked.
+* DEATH tarot now gives a layer of freeze when you RUB it on someone, though can only chill them up to shivering.
+* When you RUB death, you gain an additional rub for each condition you meet from: paralysed, aeon, entangled, stunned.
+* DEATH has been added to the list of more nitch instakills that bypass STARBURST.
+* CREATOR can now be ruinated.
+
+Tekura
+------
+* CAT stance has had its speed penalty removed.
+
+Weaponmastery
+-------------
+* Switching specialisation via the artefact insignia has had its times changed. Level 1 is now 12 hours, level 2 is now 1 hour, level 3 is now 1 minute. Still respecting aggression cooldown, naturally.
+
+Misc
+----
+* The TENDERSKIN now does some health damage when applying salves and not under the INQUISITION affliction.
+
+Enjoy!
+
+Penned by My hand on the 7th of Sarapin, in the year 900 AF.
+
+=====POST classleads 109 1667142240 {"from": "Makarios, the Meticulous", "subject": "Some changes.", "to": "Everyone"}
+While we're testing the dual blunt changes, here are a few more tweaks to tide you all over:
+
+Excision
+--------
+* ARC now does 30% less damage against targets who have the preaching defence when the paladin has the RETRIBUTION defence active.
+
+Propagation
+-----------
+* The willpower cost of THORNREND has been reduced against denizens.
+
+Vision
+------
+* SQUINT's cooldowns no longer apply when recent PVP aggression hasn't taken place.
+
+Woodlore
+--------
+* FIRSTAID now reduces the mana cost of clot (pre impaleslash and similar) as well as its old functionality.
+* ENRAGE BADGER now gives addiction. If the target already has addiction, it gives nausea. It continues to give bleed in both cases, same values as previously.
+
+Zeal
+----
+* The recite balance of PURGE has been reduced.
+
+Misc
+----
+* Yank style attacks (boomerangs etc) now have a list of things that block them conditionally. Impale blocks them 100% of the time, pinshot blocks them 33% of the time, transfixation blocks them 33% of the time. I'll be monitoring these and adjusting as appropriate.
+
+
+Penned by My hand on the 1st of Valnuary, in the year 901 AF.
+
+=====POST classleads 110 1669049220 {"from": "Makarios, the Meticulous", "subject": "Some changes", "to": "Everyone"}
+Some more updates. Dual blunt is having some teething testing tribulations, but in the meantime:
+
+Conjuration
+-----------
+* WHIRLWINDS OF VASTAR now have an additional function, see the abfile for details. This is a wings nerf and it would be best to familiarise yourself with it if you pk at all (or if people want to pk you).
+
+Seafaring
+---------
+* BRIBE is now halved in cost if performed by a CHAMPION, an ASSASSIN, or against someone you have an active CITY BOUNTY against.
+
+Tattoos
+-------
+* TALON can now pull people out of the TALISMAN KNOCKER rooms from outside the cave.
+
+Weaving
+-------
+* Prone on UNWEAVE is now more gated. It will always give the prone on unweave spirit still, but only give the prone on the other two in the event that the other is present (so unweave body only prones if they also have unweave mind, etc).
+
+Enjoy!
+
+Penned by My hand on the 5th of Miraman, in the year 903 AF.
+
+=====POST classleads 111 1670254560 {"from": "Makarios, the Meticulous", "subject": "Dwi-", "to": "Everyone"}
+A couple of patches:
+
+Reclamation
+-----------
+* CONSTRICT now blocks the activation of DRAGONFLEX and VOICECRAFT DWINNU.
+
+Weaving
+-------
+* UNWEAVE BODY/MIND can now be cured by actives/passives if no other afflictions are present, similar to humours. In the event both humours and unweavings are present, humours are still cured first.
+
+Enjoy!
+
+Penned by My hand on the 15th of Scarlatan, in the year 904 AF.
+

@@ -1,0 +1,550 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 21,
+    "MEDIUM": 2,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 478
+     },
+     {
+      "ability": "Freeze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_freeze_710.txt:1",
+      "row": 59
+     },
+     {
+      "ability": "Carve",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_carve_2903.txt:1",
+      "row": 165
+     }
+    ],
+    "votes": {
+     "Apostate": 0.83,
+     "Druid": 1.08,
+     "Infernal": 0.25,
+     "Magi": 9.58,
+     "Priest": 1.0,
+     "Sentinel": 0.67
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 32,
+   "name": "Tabethys",
+   "on_us": 0
+  },
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 18,
+    "MEDIUM": 1,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 4
+     },
+     {
+      "ability": "Carve",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_carve_2903.txt:1",
+      "row": 184
+     },
+     {
+      "ability": "Spin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_spin_748.txt:1",
+      "row": 185
+     }
+    ],
+    "votes": {
+     "Druid": 0.42,
+     "Infernal": 0.25,
+     "Magi": 7.83,
+     "Paladin": 0.25,
+     "Serpent": 1.0,
+     "Sylvan": 0.42
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 20,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 6,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/021_Druid_Class_Grab.lua:35",
+      "row": 1628
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/021_Druid_Class_Grab.lua:37",
+      "row": 1632
+     },
+     {
+      "ability": "Roar",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/dragoncraft_roar_1555.txt:1",
+      "row": 782
+     }
+    ],
+    "votes": {
+     "Dragon": 0.5,
+     "Druid": 12.81,
+     "Infernal": 0.31,
+     "Paladin": 0.31,
+     "Priest": 0.5,
+     "Sentinel": 0.67
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 20,
+   "name": "Lauryyn",
+   "on_us": 8
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 13
+     }
+    ],
+    "votes": {
+     "Druid": 0.5,
+     "Infernal": 0.25,
+     "Paladin": 0.25,
+     "Runewarden": 0.25,
+     "Unnamable": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 8,
+   "name": "Valkyri",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Blademaster|Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Temple",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_temple_271.txt:1",
+      "row": 829
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.5,
+     "Druid": 0.25,
+     "Priest": 0.5,
+     "Sentinel": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Grounde",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Priest|Psion",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Ripples",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/spirituality_ripples_1025.txt:1",
+      "row": 8
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.17,
+     "Dragon": 0.33,
+     "Druid": 0.17,
+     "Infernal": 0.17,
+     "Priest": 0.5,
+     "Psion": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Miriew",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Armali",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Dense",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Path",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_path_2485.txt:1",
+      "row": 231
+     }
+    ],
+    "votes": {
+     "Monk": 1.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Treacherous",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Xylarys",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 10
+     },
+     {
+      "ability": "Embrace",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_embrace_2926.txt:1",
+      "row": 535
+     }
+    ],
+    "votes": {
+     "Druid": 0.75,
+     "Pariah": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Ysindrolir",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 62,
+  "MEDIUM": 9,
+  "UNKNOWN": 35,
+  "chat": 0,
+  "generic": 179
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-06_120238_Aegoth.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Lauryyn",
+ "sha1": "f3a81603337d33cbf4fa03a7409fbc1b7c083183",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 6,
+   "rows": [
+    281,
+    321,
+    1120,
+    1558,
+    1609,
+    1697
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    84,
+    98,
+    107,
+    122
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    412,
+    707,
+    743,
+    1619
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    704,
+    1060,
+    1095,
+    1429
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    501,
+    603,
+    989
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    178
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    470
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    526
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [8, "Miriew", "LOW", ["NAME Priest/Ripples"]],
+  [10, "Ysindrolir", "LOW", ["NAME Druid/Lash"]],
+  [13, "Valkyri", "LOW", ["NAME Druid/Lash"]],
+  [59, "Tabethys", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze", "NAME Magi/Spin"]],
+  [84, "Tabethys", "UNKNOWN", []],
+  [87, "Aegoth", "LOW", ["NAME Serpent/Emerge"]],
+  [98, "Tabethys", "UNKNOWN", []],
+  [107, "Tabethys", "UNKNOWN", []],
+  [115, "Aegoth", "LOW", ["NAME Serpent/Emerge"]],
+  [122, "Tabethys", "UNKNOWN", []],
+  [158, "Tabethys", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [161, "Tabethys", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [163, "Tabethys", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [165, "Tabethys", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Magi/Spin"]],
+  [166, "Tabethys", "LOW", ["NAME Magi/Spin"]],
+  [167, "Tabethys", "LOW", ["NAME Magi/Spin"]],
+  [168, "Tabethys", "LOW", ["NAME Magi/Spin"]],
+  [169, "Tabethys", "LOW", ["NAME Magi/Spin"]],
+  [170, "Tabethys", "LOW", ["NAME Magi/Spin"]],
+  [171, "Tabethys", "LOW", ["NAME Magi/Spin"]],
+  [172, "Tabethys", "LOW", ["NAME Magi/Spin"]],
+  [173, "Tabethys", "LOW", ["NAME Magi/Spin"]],
+  [174, "Tabethys", "LOW", ["NAME Magi/Spin"]],
+  [176, "Tabethys", "LOW", ["NAME Magi/Spin"]],
+  [178, "Tabethys", "UNKNOWN", []],
+  [184, "Aegoth", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Magi/Spin"]],
+  [185, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [186, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [187, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [188, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [189, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [190, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [191, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [192, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [193, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [195, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [196, "Aegoth", "LOW", ["NAME Magi/Embed"]],
+  [231, "Treacherous", "LOW", ["NAME Monk/Path"]],
+  [239, "Treacherous", "LOW", ["NAME Monk/Path"]],
+  [247, "Treacherous", "LOW", ["NAME Monk/Path"]],
+  [281, "Xylarys", "UNKNOWN", []],
+  [321, "Xylarys", "UNKNOWN", []],
+  [412, "Dense", "UNKNOWN", []],
+  [466, "Tabethys", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze", "NAME Magi/Spin"]],
+  [470, "Miriew", "UNKNOWN", []],
+  [478, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [482, "Grounde", "LOW", ["NAME Priest/Ripples"]],
+  [500, "Grounde", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [501, "Valkyri", "UNKNOWN", []],
+  [526, "Aegoth", "UNKNOWN", []],
+  [529, "Aegoth", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [535, "Ysindrolir", "LOW", ["NAME Pariah/Embrace", "NAME Druid/Embrace"]],
+  [538, "Miriew", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping", "NAME Infernal/Ravage"]],
+  [576, "Miriew", "LOW", ["NAME Psion/Vanish"]],
+  [579, "Miriew", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [583, "Tabethys", "UNKNOWN", []],
+  [603, "Valkyri", "UNKNOWN", []],
+  [704, "Tabethys", "UNKNOWN", []],
+  [707, "Dense", "UNKNOWN", []],
+  [743, "Dense", "UNKNOWN", []],
+  [750, "Tabethys", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sylvan/Formicary"]],
+  [782, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [814, "Lauryyn", "LOW", ["NAME Druid+Sentinel/Furor", "NAME Infernal+Paladin+Runewarden+Unnamable/Furor"]],
+  [815, "Lauryyn", "UNKNOWN", []],
+  [827, "Grounde", "UNKNOWN", []],
+  [828, "Tabethys", "UNKNOWN", []],
+  [829, "Grounde", "LOW", ["NAME Blademaster/Temple"]],
+  [862, "Armali", "UNKNOWN", []],
+  [864, "Tabethys", "LOW", ["NAME Sentinel/Butterfly", "NAME Priest/Care"]],
+  [866, "Armali", "UNKNOWN", []],
+  [879, "Armali", "UNKNOWN", []],
+  [945, "Aegoth", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sylvan/Formicary"]],
+  [989, "Valkyri", "UNKNOWN", []],
+  [1022, "Lauryyn", "LOW", ["NAME Druid+Sentinel/Furor", "NAME Infernal+Paladin+Runewarden+Unnamable/Furor"]],
+  [1023, "Lauryyn", "UNKNOWN", []],
+  [1060, "Armali", "UNKNOWN", []],
+  [1095, "Grounde", "UNKNOWN", []],
+  [1120, "Lauryyn", "UNKNOWN", []],
+  [1200, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1204, "Lauryyn", "LOW", ["NAME Priest/Ripples"]],
+  [1205, "Aegoth", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sylvan/Formicary"]],
+  [1372, "Tabethys", "UNKNOWN", []],
+  [1429, "Valkyri", "UNKNOWN", []],
+  [1440, "Aegoth", "LOW", ["NAME Magi/Breath", "NAME Psion/Expand", "NAME Druid/Expand"]],
+  [1558, "Xylarys", "UNKNOWN", []],
+  [1604, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [1609, "Lauryyn", "UNKNOWN", []],
+  [1619, "Dense", "UNKNOWN", []],
+  [1628, "Lauryyn", "MEDIUM", ["CAPTURED Druid/(class signature)"]],
+  [1629, "Lauryyn", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1632, "Lauryyn", "MEDIUM", ["CAPTURED Druid/(class signature)"]],
+  [1634, "Lauryyn", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1669, "Tabethys", "LOW", ["NAME Druid/Lash"]],
+  [1677, "Valkyri", "UNKNOWN", []],
+  [1681, "Lauryyn", "MEDIUM", ["CAPTURED Druid/(class signature)"]],
+  [1683, "Lauryyn", "MEDIUM", ["CAPTURED Druid/(class signature)"]],
+  [1697, "Lauryyn", "UNKNOWN", []],
+  [1757, "Tabethys", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Apostate/Sight"]],
+  [1779, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1781, "Lauryyn", "UNKNOWN", []],
+  [1782, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1850, "Lauryyn", "MEDIUM", ["CAPTURED Druid/(class signature)"]],
+  [1852, "Lauryyn", "MEDIUM", ["CAPTURED Druid/(class signature)"]],
+  [2046, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [2187, "Tabethys", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Unnamable/Scent"]]
+ ]
+}

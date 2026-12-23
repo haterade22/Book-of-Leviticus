@@ -1,0 +1,9 @@
+18.7 Emotes and Emotions
+
+       PREV |                                                   | NEXT
+       18.6 | DRAGONS                          Special Emotions | 18.7.1
+
+(See also HELP RACIAL EMOTES, HELP EMOTIONS, HELP EMOTICONS, HELP EMOTING)
+
+To find an emote that contains a certain word, SEARCHEMOTE <term>.
+To see what any of these emotes look like, simply SHOWEMOTE <emote>.

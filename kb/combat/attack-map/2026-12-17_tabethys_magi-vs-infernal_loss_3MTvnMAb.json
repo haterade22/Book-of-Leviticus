@@ -1,0 +1,308 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Infernal",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 47,
+    "MEDIUM": 12,
+    "UNKNOWN": 18
+   },
+   "inferred": {
+    "class": "Infernal",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Infernal",
+      "grade": "STATED",
+      "row": 267
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Infernal",
+      "grade": "STATED",
+      "row": 989
+     }
+    ],
+    "votes": {
+     "Druid": 1.07,
+     "Infernal": 2.39,
+     "Magi": 7.67,
+     "Paladin": 2.39,
+     "Runewarden": 26.39,
+     "Unnamable": 4.39
+    },
+    "why": "STATED: the game's citizens table, row 989"
+   },
+   "lines": 77,
+   "name": "Proficy",
+   "on_us": 38
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Druid|Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Hyena",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/malignity_hyena_2971.txt:1",
+      "row": 1913
+     }
+    ],
+    "votes": {
+     "Druid": 0.5,
+     "Infernal": 0.5,
+     "Sentinel": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Crimson",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Runewarden",
+      "grade": "STATED",
+      "row": 268
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.5
+    },
+    "why": "STATED: the game's citizens table, row 268"
+   },
+   "lines": 1,
+   "name": "Evisi",
+   "on_us": 1
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 51,
+  "MEDIUM": 12,
+  "UNKNOWN": 18,
+  "chat": 1,
+  "generic": 88
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-infernal_loss_3MTvnMAb.txt",
+ "logger": "Tabethys",
+ "logger_check": {
+  "file_class": "Magi",
+  "name": "Tabethys",
+  "table": [
+   {
+    "class": "Magi",
+    "row": 271
+   }
+  ],
+  "verdict": "AGREE"
+ },
+ "main_attacker": "Proficy",
+ "sha1": "250561e8ac7fc8c59d62b511b2b086709f0cbffd",
+ "stated": {
+  "Antoninus": [
+   {
+    "class": "Jester",
+    "row": 270
+   }
+  ],
+  "Evisi": [
+   {
+    "class": "Runewarden",
+    "row": 268
+   }
+  ],
+  "Proficy": [
+   {
+    "class": "Infernal",
+    "row": 267
+   },
+   {
+    "class": "Infernal",
+    "row": 989
+   }
+  ],
+  "Tabethys": [
+   {
+    "class": "Magi",
+    "row": 271
+   }
+  ],
+  "Ysindrolir": [
+   {
+    "class": "Magi",
+    "row": 269
+   }
+  ]
+ },
+ "top_unknown": [
+  {
+   "count": 4,
+   "rows": [
+    1435,
+    2162,
+    2484,
+    3063
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1944,
+    2538,
+    2890
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1256,
+    2540
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1778,
+    2168
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    2965,
+    3108
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1104
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1110
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1165
+   ]
+  }
+ ],
+ "lines": [
+  [811, "Evisi", "LOW", ["NAME Alchemist/Robes"]],
+  [1104, "Proficy", "UNKNOWN", []],
+  [1110, "Proficy", "UNKNOWN", []],
+  [1112, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1119, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1136, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1138, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1143, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1165, "Proficy", "UNKNOWN", []],
+  [1193, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1195, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1253, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1256, "Proficy", "UNKNOWN", []],
+  [1261, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1263, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1346, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1348, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1414, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1419, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1421, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1435, "Proficy", "UNKNOWN", []],
+  [1525, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1527, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1599, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1628, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve"]],
+  [1750, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1760, "Proficy", "LOW", ["NAME Magi/Lullaby"]],
+  [1778, "Proficy", "UNKNOWN", []],
+  [1913, "Crimson", "LOW", ["NAME Infernal/Hyena", "NAME Druid+Sentinel/Hyena"]],
+  [1915, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve"]],
+  [1917, "Proficy", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault", "NAME Sentinel/Scythe", "NAME Monk/Scythe"]],
+  [1938, "Proficy", "LOW", ["NAME Unnamable/Scream"]],
+  [1939, "Proficy", "LOW", ["NAME Magi/Tremors"]],
+  [1944, "Proficy", "UNKNOWN", []],
+  [1947, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1949, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1954, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1996, "Proficy", "UNKNOWN", []],
+  [1997, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1999, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2041, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2118, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2120, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2162, "Proficy", "UNKNOWN", []],
+  [2168, "Proficy", "UNKNOWN", []],
+  [2220, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2393, "Crimson", "LOW", ["NAME Infernal/Hyena", "NAME Druid+Sentinel/Hyena"]],
+  [2396, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve"]],
+  [2398, "Proficy", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault", "NAME Sentinel/Scythe", "NAME Monk/Scythe"]],
+  [2406, "Proficy", "LOW", ["NAME Unnamable/Scream"]],
+  [2407, "Proficy", "LOW", ["NAME Magi/Tremors"]],
+  [2463, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2465, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2470, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2484, "Proficy", "UNKNOWN", []],
+  [2517, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2538, "Proficy", "UNKNOWN", []],
+  [2540, "Proficy", "UNKNOWN", []],
+  [2543, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2545, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2616, "Proficy", "LOW", ["NAME Unnamable/Scream"]],
+  [2654, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2685, "Proficy", "UNKNOWN", []],
+  [2756, "Crimson", "LOW", ["NAME Infernal/Hyena", "NAME Druid+Sentinel/Hyena"]],
+  [2758, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve"]],
+  [2760, "Proficy", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault", "NAME Sentinel/Scythe", "NAME Monk/Scythe"]],
+  [2807, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2809, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2814, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2843, "Proficy", "LOW", ["NAME Unnamable/Scream"]],
+  [2844, "Proficy", "LOW", ["NAME Magi/Tremors"]],
+  [2890, "Proficy", "UNKNOWN", []],
+  [2898, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2900, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2913, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2963, "Proficy", "LOW", ["NAME Psion/Backhand", "NAME Runewarden/Deliver", "NAME Unnamable/Deliver"]],
+  [2965, "Proficy", "UNKNOWN", []],
+  [3060, "Proficy", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3063, "Proficy", "UNKNOWN", []],
+  [3106, "Proficy", "LOW", ["NAME Psion/Backhand", "NAME Runewarden/Deliver", "NAME Unnamable/Deliver"]],
+  [3108, "Proficy", "UNKNOWN", []]
+ ]
+}

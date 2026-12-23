@@ -1,0 +1,16 @@
+2.2.8 Renouncing things
+
+       PREV |                                                   | NEXT
+      2.2.7 | Newbie Warning Messages            What to do now | 2.3
+
+The RENOUNCE command takes four forms in Achaea:
+
+RENOUNCE GRACE   - see HELP GRACE
+RENOUNCE MENTOR  - see HELP MENTORS
+RENOUNCE PROTEGE - see HELP FORMENTORS
+RENOUNCE PATRON  - to quit your divine order (see HELP QUIT for other things)
+RENOUNCE LAY MEMBERSHIP - to quit as an order lay member
+
+RENOUNCE BLESSING  - Renounce the blessings of the devotional.
+
+(See also: HELP REJECT)

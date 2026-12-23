@@ -1,0 +1,9 @@
+6.9 READING
+
+       PREV |                                                   | NEXT
+        6.8 | SHOPS                                     WRITING | 6.10
+
+There are a number of different kinds of readable objects in Achaea. Simply
+typing READ <object> will let you read whatever is contained in or on them.
+
+(See also HELP JOURNAL)

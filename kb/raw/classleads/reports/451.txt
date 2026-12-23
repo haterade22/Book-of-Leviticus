@@ -1,0 +1,19 @@
+# classlead show 451  (2026-12-17T05:39:22Z)
+Report #451
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Vodun          Ability     : Status
+-------------------------------------------------------------------------------
+Problem:
+Psion recently got a better discern that shows exact bleed amount. which could also help shaman out some and shaman vodun status should show bleeding amount to help with vodun bleed from afar.
+-------------------------------------------------------------------------------
+Solution #1:
+add the bleed number similar to psion to vodun status/summary instead of having to discern for it so shaman can see bleeding amount through the doll.
+Solution #2:
+shaman doesnt need exact number of bleed, just give them the ability to see the regular bleed lines from discern through doll.
+Solution #3:
+solution 1, but also add the exact amount to curses Discern, or just have the exact amount on curses Discern with the ambiguous amount on vodun status.
+-------------------------------------------------------------------------------
+Decision:
+We'll give some bleed feedback on status, form tbd
+-------------------------------------------------------------------------------

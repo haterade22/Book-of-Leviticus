@@ -1,0 +1,18 @@
+# classlead show 373  (2026-12-17T05:38:31Z)
+Report #373
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved in Principle
+Skill       : Domination     Ability     : Feed
+-------------------------------------------------------------------------------
+Problem:
+The feed ability doesn't offer the opponent any real counterplay to it besides turtling or leaning on hinder, which pushes duels towards an un-fun cycle of the opponent turtling until feed is over and the occultist turtling until feed is off cooldown. It's also difficult to balance entity attack rates to be fast enough to be worthwhile and not so fast that they become overpowered. Bubonis is a good recent example of this problem.
+-------------------------------------------------------------------------------
+Solution #1:
+Re-purpose feed into a tertiary ability that doesn't use or require equilibrium/balance/entity balance with a 10s cooldown and a 0.5% karma cost, that immediately procs an entity's primebonded effect. For example: PRIMEBOND FEED GREMLIN AT TARGET would cause the gremlin to the target its primebonded effect, dizziness.
+Solution #2:
+Solution 1, but using feed immediately destroys the entity after its effect is applied. However FEED can be used on any entity in the room, not just those that are primebonded. This or solution 1 would give the occultist greater agency in affliction timing and selection while moving away from the cycle of turtling around its cooldown.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+I agree feed hasn't really landed. I am however  pretty dubious on adding a balance free action of this nature - I'm very conscious this could get pretty crazy particularly with compel potentially becoming more readily available where you could see compel->eq action->feed->entity all in one round which isn't reasonable. I'm happy to discuss a potential feed rework though, I think the general idea its trying to solve is good, just the implementation that is the problem
+-------------------------------------------------------------------------------

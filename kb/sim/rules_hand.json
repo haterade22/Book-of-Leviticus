@@ -1,0 +1,844 @@
+{
+  "about": "The rules of the whole-fight engine that live only in prose. tools/kb_rules.py joins them with the rules it reads from clocks.json, afflictions.json, venoms.yaml, the curing priorities and ACTIVE_CURE_BLOCKERS, and writes kb/sim/rules.json and rules.md. Tags: MEASURED (counted from log rows), READ (stated in a file or the code), WIKI (the wiki only), PLAYER (a player said so), ASSUMED (nothing supports it yet). Every ASSUMED, PLAYER and WIKI rule has alternatives, so a sweep can run each one. Sources are 1-based editor lines.",
+  "rules": [
+    {
+      "id": "channel.eat.blocked_by",
+      "value": [
+        "anorexia"
+      ],
+      "tag": "READ",
+      "source": "kb/afflictions/cure-channels.md:19"
+    },
+    {
+      "id": "channel.salve.blocked_by",
+      "value": [
+        "slickness"
+      ],
+      "tag": "READ",
+      "source": "kb/afflictions/cure-channels.md:20"
+    },
+    {
+      "id": "channel.smoke.blocked_by",
+      "value": [
+        "asthma"
+      ],
+      "tag": "READ",
+      "source": "kb/afflictions/cure-channels.md:21"
+    },
+    {
+      "id": "channel.focus.blocked_by",
+      "value": [
+        "impatience"
+      ],
+      "tag": "READ",
+      "source": "kb/afflictions/cure-channels.md:23"
+    },
+    {
+      "id": "channel.tree.blocked_by",
+      "value": [
+        "paralysis"
+      ],
+      "tag": "READ",
+      "source": "kb/afflictions/cure-channels.md:24"
+    },
+    {
+      "id": "channel.eat.lungs_items",
+      "value": [
+        "pear",
+        "calcite"
+      ],
+      "tag": "MEASURED",
+      "n": 29,
+      "source": "kb/afflictions/cure-channels.md:35",
+      "note": "eaten, but they spend the lungs clock (29 of 29)"
+    },
+    {
+      "id": "cure.options_join",
+      "value": "or",
+      "tag": "READ",
+      "source": "kb/afflictions/cure-channels.md:23",
+      "note": "the groups of cure_options are alternatives: focus alone cures anorexia. kb_affliction_db.py joins them with 'and' (kb/CONFLICTS.md #60)"
+    },
+    {
+      "id": "focus.order",
+      "value": "mental first, anorexia last",
+      "alt": [
+        "anorexia first"
+      ],
+      "tag": "READ",
+      "source": "tools/kb_replay.py:431; kb/afflictions/cure-channels.md:23",
+      "note": "LOCK_EXITS: focus cures anorexia, or a mental first"
+    },
+    {
+      "id": "tree.cures",
+      "value": "one random affliction",
+      "tag": "READ",
+      "source": "kb/afflictions/cure-channels.md:24"
+    },
+    {
+      "id": "tree.pick",
+      "value": "random",
+      "alt": [
+        "priority"
+      ],
+      "tag": "ASSUMED",
+      "source": "kb/afflictions/cure-channels.md:24",
+      "note": "uniform over the curable afflictions up. A run with --median takes the top priority instead, so it has no draw"
+    },
+    {
+      "id": "tree.policy",
+      "value": "now",
+      "alt": [
+        "hold"
+      ],
+      "tag": "ASSUMED",
+      "source": "tools/sim/forward.lua:155-167",
+      "note": "the victim touches the tree whenever it is up and an affliction is up; hold keeps it for a softlock"
+    },
+    {
+      "id": "ssc.delay.gain",
+      "value": {
+        "median": 0.104,
+        "sd": 0.052,
+        "min": 0.006,
+        "p10": 0.064,
+        "p90": 0.198,
+        "max": 0.202
+      },
+      "alt": [
+        "ssc.delay.gain.Saibel"
+      ],
+      "tag": "MEASURED",
+      "n": 23,
+      "usable": true,
+      "source": "kb/sim/events.json race[]: the delay of each DSTAB whose 'down' is false (az 9, Z5 5, g 2, X 7)",
+      "note": "the SSC delay when an affliction lands on an OPEN channel: the strike to the first eat before the next attack, for a DSTAB that found the eat up (a PHASE of 0 takes its sign from the row order, kb_events.phase_at). Per log: az 0.104 (n=9), Z5 0.094 (n=5), g 0.106 (n=2), X 0.120 (n=7). It holds the logger's own reaction too, not a pure SSC delay (kb/sim/events.md). One row with no eat clock known (g 126, down null, 0.018) is in neither case. The engine draws it by rule draw.shape and holds it at 0.001 s or more (victim.lua V.delay). It replaces ssc.delay (0.10-0.18 uniform, two logs' 'may eat' to eat, foundations.md:192), which ran for both cases. The alternative is one opponent's, seen from our seat: rule ssc.delay.gain.Saibel (--ssc-gain saibel), never the default. tools/test_kb_rules.py re-derives it"
+    },
+    {
+      "id": "ssc.delay.return",
+      "value": {
+        "median": 0.145,
+        "sd": 0.074,
+        "min": 0.0,
+        "p10": 0.05,
+        "p90": 0.239,
+        "max": 0.458
+      },
+      "tag": "MEASURED",
+      "n": 163,
+      "usable": true,
+      "source": "kb/sim/events.json race[]: the delay of each DSTAB whose 'down' is true (az 27, Z5 38, g 20, X 78)",
+      "note": "the SSC delay when a channel comes back with an affliction WAITING: the eat's return line to the first eat before the next attack, for a DSTAB that found the eat down. Per log: az 0.157, Z5 0.175, g 0.158, X 0.100. The engine also uses it when the affliction that shut a channel is cured (the tree after paralysis); no log measures that case, so there it is ASSUMED by analogy. A 0.000 is a cure in the return's own packet; the engine holds a delay at 0.001 s or more. Saibel's forced eat to eat (n=18, median 1.670, from our seat) fits a clock of about 1.50-1.54 plus a reaction of about 0.16, but our seat cannot see her recovery, so no per-opponent alternative is given (lens TC5). tools/test_kb_rules.py re-derives it"
+    },
+    {
+      "id": "ssc.delay.gain.Saibel",
+      "value": {
+        "median": 0.055,
+        "sd": 0.034,
+        "min": 0.005,
+        "p10": 0.007,
+        "p90": 0.094,
+        "max": 0.216
+      },
+      "alt": [
+        0.005,
+        0.055,
+        0.216
+      ],
+      "tag": "MEASURED",
+      "n": 9,
+      "usable": false,
+      "source": "kb/raw/logs/ours/2026-11-07_164635_Saibel.log:315-320,361-366,403-408,449-454,748-753,966-971,1060-1067,1101-1105,1408-1412",
+      "note": "ONE opponent's open-channel reaction, seen from our seat (the 2026-11-07 spar): our paralysis line ('Horror overcomes Saibel's face') to her next magnesium eat, at each landing that came 1.506 s or more after her last herb (her shortest herb eat-to-eat; potash is moss, on its own clock) or before her first. All 9 landings that pass that cut are here, 0.005-0.216: 8 of them within 0.064 s, and FL 1060-1067 at 0.216. The cut is the only selection. Five landings came inside her forced herb eat-to-eat (1.506-1.759, n=18): FL 1408 at 1.514 s after her last herb, FL 966 at 1.530, FL 1101 at 1.566, FL 748 at 1.600 and FL 1060 at 1.610. So for each of them her eat may still have been down, and the delay a return. Which one was is not known. A per-opponent ALTERNATIVE to ssc.delay.gain, swept with --ssc-gain saibel, never a default: 'eat up' is inferred, because our seat cannot see her recovery, and the holdout waits for a victim-seat log (plan, Holdout). n=9, so it is swept min..max. tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "draw.shape",
+      "value": "quantiles: linear between lo, p10, median, p90 and hi, 10% of the draws in each tail; lo and hi are one p10-p90 width past p10 and p90, held inside min and max",
+      "alt": [
+        "normal: the median +/- 3 sd (three uniform draws), held inside min and max"
+      ],
+      "tag": "ASSUMED",
+      "source": "tools/sim/victim.lua (V.clock, V.tails)",
+      "note": "the shape of a drawn clock; --median takes the median and draws nothing, except in a fork: there a clock already running (a channel down at the row, a FLAY of the shield, a smoke for rebounding, an apply of the coating) takes the median of the part of its spread above the time already run, and that part rests on this shape (review R3-engine-2). The --seeds runs of a --median page draw too. A log's min and max are often a lost line or a slowing affliction (clock.rebounding: 0.026 and 250.253 around a median of 8.49; clock.focus max 4.992 against p90 2.542), so a tail never reaches them unless they lie within one width. --clock-draw normal runs the alternative"
+    },
+    {
+      "id": "ssc.phi",
+      "value": 0.6,
+      "alt": [
+        0.33,
+        1.0,
+        "uniform"
+      ],
+      "tag": "MEASURED",
+      "n": 27,
+      "source": "kb/mechanics/foundations.md:52-54; kb/afflictions/README.md:94-100; kb/CONFLICTS.md:91",
+      "note": "inside one herb the top affliction wins with this chance: aurum took asthma 16 of 27 with weariness up (foundations.md item 6). Our own eats say an herb takes one of its held afflictions at random (README section 3, CONFLICTS #107: ferrum nausea 17, lethargy 14, n=31), the alternative 'uniform' (1 / the held ones of the herb; theorycraft --phi uniform). Kept at 0.6: tools/kb_sim.py and the frozen forward.lua run it, and a two-affliction herb cannot tell 0.6 from uniform at these counts"
+    },
+    {
+      "id": "ssc.smoke_pick",
+      "value": "priority",
+      "alt": [
+        "pipe"
+      ],
+      "tag": "ASSUMED",
+      "source": "kb/afflictions/cure-channels.md:21; kb/CONFLICTS.md:91",
+      "note": "which held affliction a smoke takes. priority: the top one. pipe: priority picks the pipe (elm or valerian), and the pipe takes one of its held afflictions alike, as an eat does inside its herb (V3 since v4.7.707 splits a smoke that way, UNVERIFIED: our own records never held two afflictions of one pipe at a smoke). theorycraft --smoke-pick pipe runs it. A salve to one spot keeps its order (OURS, the same affliction each time; UNVERIFIED that it is never random)"
+    },
+    {
+      "id": "aff.confusion.eq",
+      "value": 2.0,
+      "tag": "READ",
+      "source": "kb/afflictions/database.md:278",
+      "note": "'Confusion extends your equilibrium recovery rates by 100%' (AFFLICTION SHOW). victim.lua V.eqCost doubles the victim's equilibrium costs (the shield, a class cure that spends equilibrium) while confusion is up. Whether the printed 'Equilibrium used' shows the doubled time is not known"
+    },
+    {
+      "id": "ssc.order",
+      "value": "package default priorities",
+      "alt": [
+        "asthma first",
+        "the logger's own table"
+      ],
+      "tag": "ASSUMED",
+      "source": "src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Default_Curing_Prios.lua",
+      "note": "the loggers ran their own tables (kb/sim/forward.md). The priority numbers are READ from the code; using them for a victim is ASSUMED"
+    },
+    {
+      "id": "class.fitness",
+      "tag": "READ",
+      "source": "kb/afflictions/class-cures.md:42,59-66",
+      "value": {
+        "classes": [
+          "Infernal",
+          "Paladin",
+          "Runewarden",
+          "Monk",
+          "Blademaster",
+          "Druid",
+          "Sentinel"
+        ],
+        "cures": [
+          "asthma"
+        ],
+        "blocked_by": [
+          "weariness"
+        ],
+        "needs": [
+          "bal",
+          "eq"
+        ],
+        "spends": {
+          "bal": 2.8
+        },
+        "lockout": "clock.fitness",
+        "while_paralysed": true
+      }
+    },
+    {
+      "id": "class.salt",
+      "tag": "READ",
+      "source": "kb/afflictions/class-cures.md:37",
+      "value": {
+        "classes": [
+          "Alchemist"
+        ],
+        "cures": "one",
+        "blocked_by": [
+          "stupidity"
+        ],
+        "needs": [
+          "eq"
+        ],
+        "spends": {
+          "eq": "class.salt.eq"
+        },
+        "lockout": "clock.salt"
+      },
+      "note": "which affliction salt takes is not known: random, as the tree. It needs and spends equilibrium (class.salt.eq)"
+    },
+    {
+      "id": "class.salt.eq",
+      "value": 2.55,
+      "alt": [
+        3.0
+      ],
+      "tag": "MEASURED",
+      "n": 7,
+      "source": "kb/raw/logs/2026-11-01_elmer_alchemist-vs-serpent_loss_Z5cyffxx.txt:497,824,1783,2232,4033,4497,4920",
+      "note": "'Equilibrium used: 2.55s.' three rows before each of the 7 'Directing the energy of salt' lines (two before 'Drawing upon the latent alchemical energies'). The wiki says 3.00 (kb/raw/wiki/Alchemy.wiki:92); Elmer's shield shows the same 0.85 ratio (3.40 of 4.00)"
+    },
+    {
+      "id": "class.accelerate",
+      "tag": "READ",
+      "source": "kb/afflictions/class-cures.md:40",
+      "value": {
+        "classes": [
+          "Depthswalker"
+        ],
+        "cures": "class.accelerate.cures",
+        "blocked_by": [
+          "recklessness"
+        ],
+        "needs": [
+          "eq"
+        ],
+        "spends": {
+          "eq": "class.accelerate.eq"
+        },
+        "lockout": "class.accelerate.lockout"
+      },
+      "note": "it needs and spends equilibrium: the prompt went from exT to xT (2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt rows 2086-2098)"
+    },
+    {
+      "id": "class.accelerate.cures",
+      "value": 1,
+      "alt": [
+        2
+      ],
+      "tag": "ASSUMED",
+      "source": "kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt:2088-2092",
+      "note": "one affliction, or two when boosted. The only fire in the four logs was boosted and took two (fratricide, asthma)"
+    },
+    {
+      "id": "class.accelerate.eq",
+      "value": 2.12,
+      "alt": [
+        1.5,
+        3.0
+      ],
+      "tag": "MEASURED",
+      "n": 1,
+      "usable": false,
+      "source": "kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt:2096",
+      "note": "'Equilibrium used: 2.12s.' after the one (boosted) fire. n=1, so it is swept"
+    },
+    {
+      "id": "class.accelerate.lockout",
+      "value": 19.45,
+      "alt": [
+        15.0,
+        19.45,
+        25.0
+      ],
+      "tag": "MEASURED",
+      "n": 1,
+      "usable": false,
+      "source": "kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt:2088,2097,2409",
+      "note": "the fire at 2088 (stamp 53743.36), a refusal at 2097, 'ACCELERATE BACK. You may accelerate time ...' at 2409 (53762.81). One fire, so it is swept"
+    },
+    {
+      "id": "class.dagaz",
+      "tag": "READ",
+      "source": "kb/afflictions/class-cures.md:183",
+      "value": {
+        "classes": [
+          "Runewarden"
+        ],
+        "passive": true,
+        "period": "clock.dagaz",
+        "cures": "one",
+        "first": [
+          "voyria"
+        ]
+      },
+      "note": "voyria first: azbErKcK rows 3856-3857"
+    },
+    {
+      "id": "class.dagaz.phase",
+      "value": "random",
+      "alt": [
+        "half a period"
+      ],
+      "tag": "ASSUMED",
+      "source": "kb/afflictions/class-cures.md:183",
+      "note": "when the rune ticks relative to the fight. --median puts the first tick at half a period"
+    },
+    {
+      "id": "class.cure.policy",
+      "value": "at once",
+      "alt": [
+        "hold"
+      ],
+      "tag": "ASSUMED",
+      "source": "kb/afflictions/class-cures.md:35-55",
+      "note": "the victim fires its class cure as soon as it is open and useful"
+    },
+    {
+      "id": "attack.dstab.venoms",
+      "value": 2,
+      "alt": [
+        1
+      ],
+      "tag": "WIKI",
+      "source": "kb/raw/wiki/Subterfuge.wiki:312",
+      "note": "the census on kb/sim/events.md counts the second-venom line ('Striking like a snake ...') against the pricks"
+    },
+    {
+      "id": "attack.shield",
+      "value": "blocks the attack",
+      "tag": "READ",
+      "source": "kb/raw/logs/2026-11-01_elmer_shikudo-vs-serpent_noresult_g-lD00-h.txt:24",
+      "note": "'<name>'s attack rebounds off your magical shield.'"
+    },
+    {
+      "id": "attack.rebounding",
+      "value": "the venoms rebound onto the attacker",
+      "tag": "READ",
+      "source": "kb/raw/logs/2026-11-01_claes_runewarden-vs-serpent_loss_azbErKcK.txt:523",
+      "note": "'The attack rebounds back onto <name>!'"
+    },
+    {
+      "id": "attack.flay",
+      "tag": "WIKI",
+      "source": "kb/raw/wiki/Subterfuge.wiki:76,80",
+      "value": "the attacker names what to strip: FLAY <target> SHIELD or REBOUNDING strips that one, a bare FLAY strips the sileris coating; the venom lands if neither shield nor rebounding is left",
+      "alt": [
+        "attack.flay.order"
+      ],
+      "note": ".claude/classes/serpent.md:813 reads the same. A bare FLAY in the logs (no 'flays away' line): g 945-948 and X 3189-3194 (the coating ripped, then the whip and paralysis). A named FLAY also takes the coating: rule attack.flay.coating. One that names a defence the target does not have: rule attack.flay.missing"
+    },
+    {
+      "id": "attack.flay.coating",
+      "value": "a FLAY that strips the shield or rebounding also strips the sileris coating",
+      "tag": "MEASURED",
+      "n": 23,
+      "source": "kb/raw/logs/2026-11-01_claes_runewarden-vs-serpent_loss_azbErKcK.txt:269-270,558,1169,2235,2465,2659,2931,3217,3598; kb/raw/logs/2026-11-01_elmer_shikudo-vs-serpent_noresult_g-lD00-h.txt:1244,2100; kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt:545,817,2190,2363,2509,2799,3461,3816,4105,4654,5162,5857",
+      "note": "23 of 23 FLAYs of the shield or rebounding made with the coating up ripped it in the same packet (az 9, g 2, X 12): 'The protective coating covering your skin is ripped away along with your protections.' None of the 33 made with it down printed that line. A FLAY that names a defence the target does not have: rule attack.flay.missing. tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "attack.flay.missing",
+      "value": "coating: a FLAY that names a shield or rebounding the target does not have strips the sileris coating, as a bare FLAY does, and its venom lands",
+      "alt": [
+        "nothing: it strips nothing, and its whip lands with the coating left up (the X 5328 reading)"
+      ],
+      "tag": "MEASURED",
+      "n": 1,
+      "source": "kb/raw/logs/ours/2026-11-07_164635_Saibel.log:282,302-316; kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt:5301-5317,5328-5330,5384-5386",
+      "note": "our seat, the 2026-11-07 spar: we sent 'flay Saibel rebounding curare' (FL 282). The game printed 'You try to flay a non-existent aura of rebounding from Saibel.' (FL 302), then 'The protective coating covering the skin of Saibel is ripped away with their protections.' (FL 305), the whip (FL 312) and the paralysis (FL 315), all in one packet. No apply line follows, and our bites met no coating after it. Against it, from a victim's seat: at X 5328 a whip landed with no strip line and the coating stayed up (the snake met it at X 5385), with the shield gone at X 5310 and rebounding at X 5313-5317. That command is not seen, so which defence it named, or whether it was a FLAY of one at all, is not known. One reading of both: a FLAY of a missing rebounding takes the coating and one of a missing shield does not. n=1 each way, so the conflict is open (kb/CONFLICTS.md). The engine runs the value; --flay-missing nothing runs the alternative, and the page prints a FLAY line when a run met the case. tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "attack.flay.order",
+      "value": "named",
+      "alt": [
+        "auto: shield, else rebounding, else sileris"
+      ],
+      "tag": "ASSUMED",
+      "source": "tools/sim/attackers.lua (A.apply, flay)",
+      "note": "named follows the wiki's syntax. auto is the engine's own order for a FLAY that names nothing (--flay-order auto): forward.lua has no FLAY of a defence (its strike() turns a shielded DSTAB into a one-venom FLAY)"
+    },
+    {
+      "id": "attack.bite",
+      "value": "one venom; sileris or fangbarrier blocks it",
+      "alt": [
+        "sileris does not block"
+      ],
+      "tag": "WIKI",
+      "source": "kb/raw/wiki/Venom.wiki:23; kb/raw/wiki/Subterfuge.wiki:80",
+      "note": "'BITE <target> [<venom>]' (Venom.wiki:23). Flaying the sileris coating is what lets the fangs sink in again (Subterfuge.wiki:80). The pet's bite meets 'the waxy coating' in all four logs (rule snake lines, kb/sim/events.md)"
+    },
+    {
+      "id": "attack.impulse",
+      "value": "IMPULSE <suggestion> <venom>: it needs the attacker's equilibrium and balance. The suggestion lands, then a bite of the venom (attack.impulse.venom). It spends equilibrium (attack.cost.own.impulse_eq) and the bite's balance. A shield blocks all of it; sileris or fangbarrier blocks the bite only",
+      "alt": [
+        "a shield blocks the bite only",
+        "it needs equilibrium only"
+      ],
+      "tag": "ASSUMED",
+      "source": "kb/raw/wiki/Hypnosis.wiki:46; kb/raw/abadmin/hypnosis_impulse_3251.txt; tools/sim/attackers.lua (A.apply, impulse)",
+      "note": "the wiki's IMPULSE takes no venom (Hypnosis.wiki:46); our form with a venom is rule attack.impulse.venom. In the spar all 13 were sent with balance and equilibrium both up, so no log tests whether it needs both. The game's record (ABADMIN 3251) has 'Pre checks: balance, equilibrium, and prone', which supports the value and is against the alt 'it needs equilibrium only'. The same record says 'Aggression type: aggressive (bypasses shield/prismatic)'. That is not the default value (non-aggressive: 2457 of the 2576 records with no Pre checks value, kb/classes/abadmin-vs-wiki.md, \"The Aggression type field\"), so it is against 'a shield blocks all of it': the suggestion goes through a shield. Whether the bite of our form does is not stated. The engine still runs the value, because no log shows an impulse on a shield or on the coating (kb/CONFLICTS.md #83). The engine refuses an impulse with no venom, or with a suggestion that is not a trivial one (attack.impulse.suggestions). With --gap queue the next action waits attack.cost.own.bite; with a numeric --gap it waits that gap, and a second impulse also waits for the attacker's equilibrium"
+    },
+    {
+      "id": "attack.impulse.venom",
+      "value": "delivers: a bite of the venom comes in the impulse's own packet",
+      "tag": "MEASURED",
+      "n": 13,
+      "source": "kb/raw/logs/ours/2026-11-07_164635_Saibel.log:569-575,613-617,1223-1227,1270-1274,1314-1320,1354-1357,1487-1491,1530-1534,1575-1579,1621-1627,1675-1680,1862-1866,1948-1952",
+      "note": "13 of 13 impulses ('You craft the impulse of <suggestion> in the mind of <target>.') had 'You sink your fangs into <target>, injecting just the proper amount of <venom>.' 0.000-0.007 s later (median 0.001), and the costs 'Equilibrium used: 1.44s.' and 'Balance used: 1.7s.' after them. This settles the plan's impulse.venom_arg. Equilibrium came back first 13 of 13, so the bite's balance gates the next round (attack.cost.own.impulse_eq, attack.cost.own.bite). tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "attack.impulse.suggestions",
+      "value": [
+        "amnesia",
+        "paranoia",
+        "loneliness",
+        "claustrophobia",
+        "stuttering",
+        "hallucinations",
+        "dementia",
+        "deadening",
+        "epilepsy",
+        "agoraphobia",
+        "masochism",
+        "recklessness",
+        "vertigo",
+        "confusion",
+        "stupidity"
+      ],
+      "tag": "READ",
+      "source": "kb/raw/wiki/Hypnosis.wiki:50,86-249; src_new/scripts/levi_ataxia/levi/levi_scripts/serpent/002_Serpent_Offense.lua:226-230 (TRIVIAL_SUGGESTIONS)",
+      "note": "the trivial suggestions, the only ones an IMPULSE can give ('one of the trivial suggestions', Hypnosis.wiki:50). The wiki's list (rows 86-249) and the package's TRIVIAL_SUGGESTIONS hold the same 15, in the same order. Clumsiness is a complex suggestion (Hypnosis.wiki:252-254), not a trivial one. The game says 'known to you': which ones this character knows (AB HYPNOSIS) is not captured. The engine refuses an impulse of any other word (tools/sim/attackers.lua A.parse). The spar used four of them: masochism 7, confusion 3, stupidity 2, recklessness 1. tools/test_kb_rules.py checks both lists"
+    },
+    {
+      "id": "reaction.monkshood",
+      "value": {
+        "conditionals": [
+          "asthma",
+          "masochism",
+          "weariness"
+        ],
+        "gives": [
+          "impatience"
+        ]
+      },
+      "alt": [
+        "off"
+      ],
+      "tag": "READ",
+      "source": "kb/raw/logs/ours/2026-11-23_083421_Xylarys.log:2911-2921; .claude/classes/serpent.md:550-554",
+      "note": "the game's EKANELIA list (2026-11-23, our seat): monkshood with asthma, masochism and weariness gives impatience. It matches the package's EKANELIA_TABLE. The engine fires it on a BITE, or on the bite of an impulse, when every conditional is up as the bite lands ('Reactions fire on the bite command', Venom.wiki:391). A DSTAB fires no reaction. 'Cons' (whether it spends the conditionals) is No in the list. The alternative 'off' turns it off. What the spar saw: rule reaction.monkshood.seen"
+    },
+    {
+      "id": "reaction.monkshood.seen",
+      "value": "8 of 10 monkshood bites fired the reaction: 'You sense the weakness in <target> as your monkshood takes hold.', then her impatience line",
+      "tag": "MEASURED",
+      "n": 10,
+      "source": "kb/raw/logs/ours/2026-11-07_164635_Saibel.log:1223-1231,1270-1278,1314-1320,1487-1495,1530-1538,1575-1583,1621-1631,1675-1680,1862-1870,1948-1956; 1297, 1655 (the cures before the two misses)",
+      "note": "all 7 masochism impulses fired it (FL 1229, 1324, 1551, 1596, 1643, 1943, 2033), each with 'Saibel shuffles her feet in boredom.' after it. Of the 2 confusion impulses, FL 1629 fired it and FL 1314 did not; the stupidity impulse at FL 1675 did not. Both misses came about 0.13 s after a cure that likely took a condition: a focus at FL 1297 (07.353, before the bite at 07.492) and a tree at FL 1655 (22.857, our tracker took asthma off; the bite came at 22.987). Our seat cannot see her afflictions, so the conditions stay ASSUMED (reaction.monkshood). 'takes hold' is not monkshood's alone: loki prints it too (FL 1359). The engine does not read this rule; tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "reaction.loki",
+      "value": {
+        "conditionals": [
+          "confusion",
+          "recklessness"
+        ],
+        "gives": [
+          "nausea",
+          "paralysis"
+        ]
+      },
+      "alt": [
+        "off"
+      ],
+      "tag": "READ",
+      "source": "kb/raw/logs/ours/2026-11-23_083421_Xylarys.log:2911-2921; .claude/classes/serpent.md:550-554",
+      "note": "the game's EKANELIA list (2026-11-23, our seat): loki with confusion and recklessness gives nausea and paralysis. It matches the package's EKANELIA_TABLE. The engine fires it on a BITE, or on the bite of an impulse, when every conditional is up as the bite lands ('Reactions fire on the bite command', Venom.wiki:391). A DSTAB fires no reaction. 'Cons' (whether it spends the conditionals) is No in the list. The alternative 'off' turns it off. In the spar 1 of 2 loki bites printed 'takes hold'. Loki's own random affliction is not modelled: the engine refuses loki in a DSTAB or a FLAY, and in a bite it lands only this reaction"
+    },
+    {
+      "id": "reaction.kalmia",
+      "value": {
+        "conditionals": [
+          "clumsiness",
+          "weariness"
+        ],
+        "gives": [
+          "slickness"
+        ]
+      },
+      "alt": [
+        "off"
+      ],
+      "tag": "READ",
+      "source": "kb/raw/logs/ours/2026-11-23_083421_Xylarys.log:2911-2921",
+      "note": "the game's EKANELIA list (2026-11-23, our seat): kalmia with clumsiness and weariness gives slickness; Bonus No, Cons No. Not modelled from the same list: curare (Cons Yes), voyria (gives disrupted), scytherus (camus, a bonus)"
+    },
+    {
+      "id": "reaction.aconite",
+      "value": {
+        "conditionals": [
+          "deadening",
+          "dementia"
+        ],
+        "gives": [
+          "paranoia"
+        ]
+      },
+      "alt": [
+        "off"
+      ],
+      "tag": "READ",
+      "source": "kb/raw/logs/ours/2026-11-23_083421_Xylarys.log:2911-2921",
+      "note": "the game's EKANELIA list (2026-11-23, our seat): aconite with deadening and dementia gives paranoia; Bonus No, Cons No. Not modelled from the same list: curare (Cons Yes), voyria (gives disrupted), scytherus (camus, a bonus)"
+    },
+    {
+      "id": "attack.cost.own.dstab",
+      "value": {
+        "median": 1.634,
+        "p10": 1.578,
+        "p90": 1.741,
+        "min": 1.553,
+        "max": 1.78,
+        "sd": 0.063
+      },
+      "alt": [
+        1.75
+      ],
+      "first_reply": 1.75,
+      "tag": "MEASURED",
+      "n": 24,
+      "usable": true,
+      "source": "kb/raw/logs/ours/2026-11-07_164635_Saibel.log:362-371 (the first), 450-458 (min), 749-760 (max), 1918-1924 (the last)",
+      "note": "our seat, the 2026-11-07 spar. From 'Balance used: 1.8s.' in the DSTAB's packet to the next 'You have recovered balance on all limbs.'; printed 1.8, stated 2.80 (Subterfuge/Doublestab). The median is 1.6335 (the middle pair 1.626 and 1.641); the sd is p90-p10 over 2.563, and the population sd is 0.061. The alt 1.75 (n=24) times the same recovery from the round's first reply ('[System]: Queued freestand commands cleared.'). Each attack.cost.own rule holds its first-reply value in the field first_reply too, and theorycraft --gap queue-late runs those values. Every cost line came in the round's second packet, about 0.09 s after the first reply, and where that step happens (our side or the server's) is open: it decides which of the two the server counts. From the cost line, 21 of the 52 cost lines in this log are within +-0.15 s of their printed value; from the first reply, 50 of 52. An input about our seat, not a refit (plan, Holdout). tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "attack.cost.own.bite",
+      "value": {
+        "median": 1.563,
+        "p10": 1.477,
+        "p90": 1.581,
+        "min": 1.463,
+        "max": 1.589,
+        "sd": 0.041
+      },
+      "alt": [
+        1.676
+      ],
+      "first_reply": 1.676,
+      "tag": "MEASURED",
+      "n": 13,
+      "usable": true,
+      "source": "kb/raw/logs/ours/2026-11-07_164635_Saibel.log:579-589 (the first, and min), 1539-1551 (max), 1957-1966 (the last)",
+      "note": "our seat: the bite of an IMPULSE with a venom. 'You sink your fangs into <target>, injecting ...' came in the impulse's packet 13 of 13. From 'Balance used: 1.7s.' to the next 'You have recovered balance on all limbs.'; printed 1.7, stated 1.90 (the game's record, ABADMIN 1275; the wiki's 4.00 is stale). We did not see a plain BITE, so its line and cost are not known. The alt 1.676 (n=13) times it from the round's first reply, as attack.cost.own.dstab does. The analysis gave 1.665 with n=12: it left out the last bite (2036-2045), which has no next round. tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "attack.cost.own.impulse_eq",
+      "value": {
+        "median": 1.242,
+        "p10": 1.201,
+        "p90": 1.289,
+        "min": 1.182,
+        "max": 1.334,
+        "sd": 0.034
+      },
+      "alt": [
+        1.353
+      ],
+      "first_reply": 1.353,
+      "tag": "MEASURED",
+      "n": 13,
+      "usable": true,
+      "source": "kb/raw/logs/ours/2026-11-07_164635_Saibel.log:572-587 (the first), 1624-1642 (min), 1576-1592 (max), 1949-1960 (the last)",
+      "note": "our seat: the IMPULSE's own equilibrium. From 'Equilibrium used: 1.44s.' to the next 'You have recovered equilibrium.'; printed 1.44, stated 1.70 (Hypnosis/Impulse). It runs beside the bite (attack.cost.own.bite): both cost lines come in one packet, and equilibrium came back first 13 of 13 (its max 1.334 is under the bite's min 1.463), so the bite's balance gates the next round. The alt 1.353 (n=13) times it from the round's first reply. tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "attack.cost.own.flay",
+      "value": 1.53,
+      "alt": [
+        1.48,
+        1.65,
+        2.0
+      ],
+      "first_reply": 1.65,
+      "tag": "MEASURED",
+      "n": 1,
+      "usable": false,
+      "source": "kb/raw/logs/ours/2026-11-07_164635_Saibel.log:316-328; kb/mechanics/clocks.json stated.opponents FLAY (min 1.48); kb/classes/abilities.json Subterfuge/Flay (2.00)",
+      "note": "our seat: one FLAY, at a rebounding that was not there ('You try to flay a non-existent aura of rebounding', line 302). From 'Balance used: 1.7s.' to the recovery; printed 1.7. n=1, not usable: swept 1.48-2.00, others' shortest FLAY gap to the stated cost, with 1.65 (from the round's first reply) between. tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "attack.cost.own.pinshot",
+      "value": 1.742,
+      "alt": [
+        1.742,
+        1.856
+      ],
+      "first_reply": 1.856,
+      "tag": "MEASURED",
+      "n": 1,
+      "usable": false,
+      "source": "kb/raw/logs/ours/2026-11-07_164635_Saibel.log:236-260 (cost line to recovery), 224-260 (first reply to recovery)",
+      "note": "our seat: the opener's PINSHOT. From 'Balance used: 1.8s.' to the recovery; printed 1.8, stated 3.00 (Subterfuge/Pinshot). n=1, not usable: swept from the cost line's 1.742 to the first reply's 1.856. tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "attack.gap.own",
+      "value": {
+        "median": 1.965,
+        "p10": 1.772,
+        "p90": 2.059,
+        "min": 1.66,
+        "max": 2.88
+      },
+      "alt": [
+        1.634,
+        1.83
+      ],
+      "tag": "MEASURED",
+      "n": 37,
+      "usable": false,
+      "source": "kb/raw/logs/ours/2026-11-07_164635_Saibel.log:302-354 (the first), 569-613 (min, after an IMPULSE), 1005-1053 (max: the 'say lol what' at 1028), 1910-1948 (the last); 260-261 (a held command ran 0.002 s after the recovery)",
+      "note": "our seat as played on 2026-11-07: raw rounds, one key press per round. Land to land: the strike line of each attack ('You quickly prick', 'You craft the impulse', 'You try to flay') to the next one, the pinshot opener left out. After a DSTAB 1.977 (n=24), after an IMPULSE 1.925 (n=12), after the FLAY 1.773. The spread is skewed (population sd 0.189), so draw.shape's quantiles fit it and a symmetric noise does not. Not usable (p90-p10 0.287, over 0.2): a gap is a choice as well as a cost. Alt 1.634 is the server-queue floor: our DSTAB cost (attack.cost.own.dstab), if a queued round fires as recovery arrives. Alt 1.83 is other Serpents' median (attack.gap.others.dstab). Our seat only: no Saibel number is a victim input. theorycraft --gap raw runs its median before every action (a drawn run adds the --gap-sd noise, not these quantiles); a numeric --gap does not read it. tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "attack.gap.own.sd",
+      "value": 0.09,
+      "alt": [
+        0.061,
+        0.0,
+        0.2
+      ],
+      "tag": "ASSUMED",
+      "source": "kb/mechanics/foundations.md:116; kb/raw/logs/ours/2026-11-07_164635_Saibel.log (the alt 0.061)",
+      "note": "the symmetric noise a drawn run adds to the gap (--gap-sd, default 0.09). 0.09 comes from a printed cost against its measured recovery (foundations.md:116: 89% within +-0.15 s, n=264). It is not a measure of our gap. On our Serpent seat the DSTAB cost line to recovery has a population sd of 0.061 (n=24, attack.cost.own.dstab), the first alternative. The raw land-to-land gap is skewed (population sd 0.189, n=37), and attack.gap.own holds its quantiles"
+    },
+    {
+      "id": "attack.give",
+      "value": "adds the named afflictions at once",
+      "alt": [
+        "off"
+      ],
+      "tag": "ASSUMED",
+      "source": "kb/mechanics/foundations.md:150-154",
+      "note": "a scripted supply with no attacker line: a hypnosis snap, a relapse, a timed impatience"
+    },
+    {
+      "id": "timed.hypochondria",
+      "value": {
+        "nausea": 3.12,
+        "lethargy": 6.2,
+        "impatience": 9.31
+      },
+      "alt": [
+        "off"
+      ],
+      "tag": "MEASURED",
+      "n": 5,
+      "usable": false,
+      "source": "kb/sim/events.json, census.<log>.suppliers.hypochondria.* (kb/sim/events.md, Suppliers)",
+      "note": "the pooled median of every sample in three logs (az, Z5, X; g has no step): nausea 3.124 (n=8, 3.09-3.15), lethargy 6.198 (n=7, 3.08-9.31), impatience 9.311 (n=5, 9.11-12.42). n is the smallest step's. Curing the hypochondria ends the chain. tools/test_kb_rules.py re-derives the medians from kb/sim/events.json"
+    },
+    {
+      "id": "timed.fratricide",
+      "value": {
+        "min": 2.0,
+        "max": 2.9
+      },
+      "tag": "MEASURED",
+      "n": 12,
+      "source": "kb/mechanics/foundations.md:152",
+      "note": "not yet used by the engine"
+    },
+    {
+      "id": "defence.shield.cost.Claes",
+      "value": 4.0,
+      "tag": "MEASURED",
+      "n": 13,
+      "source": "kb/raw/logs/2026-11-01_claes_runewarden-vs-serpent_loss_azbErKcK.txt:1258,1521,2041",
+      "note": "'Equilibrium used: 4.00s.' after all 13 of Claes's shields. That is the base cost in the game's record (kb/raw/abadmin/tattoos_shield_1476.txt: 4.00 seconds of equilibrium), so Claes shows no equilibrium speed-up"
+    },
+    {
+      "id": "defence.shield.cost.Elmer",
+      "value": 3.4,
+      "tag": "MEASURED",
+      "n": 12,
+      "source": "kb/raw/logs/2026-11-01_elmer_alchemist-vs-serpent_loss_Z5cyffxx.txt:36,663,1386; kb/raw/logs/2026-11-01_elmer_shikudo-vs-serpent_noresult_g-lD00-h.txt:445,2285",
+      "note": "3.40 s after 11 of Elmer's 12 shields (Z5 7, g 4); 2.89 s once (g row 2285). 3.40 is x0.85 of the base 4.00 (ABADMIN 1476), the size of an Aldar Diadem; which artefact or trait Elmer has is not known. 2.89 is x0.72, the factor our Monk shows in Rain"
+    },
+    {
+      "id": "defence.shield.cost.Nikita",
+      "value": 3.4,
+      "tag": "MEASURED",
+      "n": 10,
+      "source": "kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt:528,729,2146",
+      "note": "'Equilibrium used: 3.40s.' after all 10 of Nikita's shields: x0.85 of the base 4.00 (ABADMIN 1476); the cause is not known"
+    },
+    {
+      "id": "defence.shield.cost",
+      "value": 3.4,
+      "alt": [
+        2.89,
+        4.0
+      ],
+      "tag": "ASSUMED",
+      "source": "kb/sim/rules.json defence.shield.cost.*",
+      "note": "a victim with no logger: the cost two of the three loggers show. The game's base is 4.00 (ABADMIN 1476), the alt that Claes shows"
+    },
+    {
+      "id": "defence.shield.reraise",
+      "tag": "MEASURED",
+      "n": 19,
+      "usable": false,
+      "value": {
+        "median": 5.826,
+        "sd": 4.129,
+        "min": 2.59,
+        "p10": 3.238,
+        "p90": 13.821,
+        "max": 15.277
+      },
+      "alt": [
+        3.238,
+        5.826,
+        13.821
+      ],
+      "source": "kb/sim/events.json: a FLAY of the shield (flay.shield) to the next shield.up within 20 s",
+      "note": "19 of the 26 FLAYs of the shield in the four logs saw the shield again within 20 s; 7 did not, and the engine raises it again after every FLAY. Only a FLAY starts the re-raise: a shield down with no FLAY (the logger's own movement or action dropped it) stays down (review R3-fork-1, R3-fork-2). The next attack came first every time (1.48-2.53 s later). The engine draws from these quantiles (min, p10, median, p90, max). tools/test_kb_rules.py re-measures it"
+    },
+    {
+      "id": "defence.shield.while_paralysed",
+      "value": false,
+      "alt": [
+        true
+      ],
+      "tag": "MEASURED",
+      "n": 4,
+      "source": "tools/kb_sim.py:68; kb/combat/fights/2026-10-11_mystor_shikudo-vs-infernal-dwc_win_c.iJVmpL.md:626",
+      "note": "3 of 4 shield rows show paralysis cured first (the kb_sim.py comment; the four rows are not named in kb). Another log left 'TOUCH SHIELD works while paralysed' unresolved (the fight page, :626). kb_sim.py sweeps the alternative (row 'shield allowed while paralysed')"
+    },
+    {
+      "id": "defence.rebounding.delay",
+      "value": "clock.rebounding",
+      "tag": "MEASURED",
+      "source": "kb/mechanics/clocks.json, clocks.rebounding (n=528; kb/mechanics/foundations.md:148 gives the older n=67)",
+      "note": "the aura comes up this long after the smoke, and the smoke spends the lungs clock. n is the clock's"
+    },
+    {
+      "id": "defence.rebounding.smoke",
+      "value": [
+        "skullcap",
+        "malachite"
+      ],
+      "tag": "MEASURED",
+      "n": 49,
+      "source": "kb/sim/events.json streams: kb/raw/logs/2026-11-01_claes_runewarden-vs-serpent_loss_azbErKcK.txt (skullcap, 16), kb/raw/logs/2026-11-01_elmer_shikudo-vs-serpent_noresult_g-lD00-h.txt (malachite, 9), kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt (malachite, 24); first pair az 102 -> rebounding.up 8.52 s later",
+      "note": "the smoke items that raise rebounding. 48 of the 49 smokes of these items saw 'You feel an aura of rebounding surround you' 7.59-8.59 s later, before the next such smoke (g 2887 did not: the log ends). One of az's 16 is its firefly pipe's own line (az 573, after '[Curing]: SMOKE SKULLCAP'; the aura came at 743, 8.475 s later), which kb_events reads since review R3-docs-2. No smoke of another item (valerian, slippery elm, realgar) comes before a rebounding line without one of these first. A fork reads a logged smoke of these items as rebounding on its way (tools/theorycraft.py). tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "defence.sileris.harden",
+      "tag": "MEASURED",
+      "n": 43,
+      "usable": true,
+      "value": {
+        "median": 10.0,
+        "sd": 0.035,
+        "min": 9.753,
+        "p10": 9.947,
+        "p90": 10.037,
+        "max": 10.119
+      },
+      "source": "kb/sim/events.json streams: sileris.apply to the next sileris.up, before the next apply, in the four logs (az 12, Z5 9, g 7, X 15); first pair az 24 -> 10 s later",
+      "note": "the coating hardens this long after the apply line ('You apply a sileris berry' or 'a quicksilver droplet to yourself'). 6 of the 49 applies printed no hardening line before the next apply or the log's end (az 3616; Z5 1891, 4096, 4712, 4951, 5284). A hit before the 10 s mark does not explain it: 36 of the 43 that hardened took a bite or a FLAY in that time too. Slickness at the mark does: rule defence.sileris.slickness_harden. The engine does not re-apply the coating; a fork reads an apply with no hardening line yet as the coating on its way (tools/theorycraft.py, review R3-fork-8). tools/test_kb_rules.py re-measures it"
+    },
+    {
+      "id": "defence.sileris.slickness",
+      "value": "slickness that lands strips the sileris coating",
+      "tag": "MEASURED",
+      "n": 8,
+      "source": "kb/raw/logs/2026-11-01_elmer_alchemist-vs-serpent_loss_Z5cyffxx.txt:451,869,1262,1487,1861,4075; kb/raw/logs/2026-11-01_elmer_shikudo-vs-serpent_noresult_g-lD00-h.txt:1649; kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt:146",
+      "note": "8 of 8 slickness gains in a packet that starts with the coating up printed 'The protective covering coating your skin sloughs off.' in the same packet (X 144-146: the second venom, 'You have been afflicted with slickness.', then the slough line). No slickness with the coating up left it on. All 8 are DSTABs. The engine strips it on a DSTAB, a give or a FLAY's venom and prints sileris.down (tools/sim/attackers.lua); the give and the FLAY are by analogy, no log shows them. A BITE lands only with the coating down. Review R4-engine-1. tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "defence.sileris.slickness_harden",
+      "value": "an apply does not harden while slickness is on at its hardening time",
+      "tag": "MEASURED",
+      "n": 49,
+      "source": "kb/sim/events.json streams: each sileris.apply, and slickness on or off at the apply + 10 s; kb/raw/logs/2026-11-01_claes_runewarden-vs-serpent_loss_azbErKcK.txt:3616,3734; kb/raw/logs/2026-11-01_elmer_alchemist-vs-serpent_loss_Z5cyffxx.txt:1891,2308,2310,4096,4454,4712,4881,4951,5218,5284,5402",
+      "note": "0 of the 43 applies that hardened had slickness on at the apply + 10 s (10 of them took slickness in the wait, and it was cured before the mark). 5 of the 6 applies that never hardened had it on (az 3616; Z5 4096, 4712, 4951, 5284). The sixth, Z5 1891, had slickness cured at +9.90 (row 2308) and a new apply in that packet (row 2310). The engine raises no coating at the mark when slickness is on (tools/sim/fight.lua timed). tools/test_kb_rules.py re-counts it"
+    },
+    {
+      "id": "label.true",
+      "value": "kb_replay.is_true",
+      "tag": "READ",
+      "source": "tools/kb_replay.py:675-684",
+      "note": "softlock (asthma, slickness or bloodfire, anorexia), impatience or sandfever, paralysis, and the class cure shut"
+    }
+  ]
+}

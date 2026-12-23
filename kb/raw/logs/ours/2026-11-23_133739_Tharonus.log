@@ -1,0 +1,557 @@
+# LEVI fight log | version 4.7.512 | started 2026-11-23 13:37:39 | opponent Tharonus | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 39
+13:37:39.197 > queue addclear freestand dispel Tharonus
+13:37:39.197 > purge
+13:37:39.197 > g body
+13:37:39.197 > g gold
+13:37:39.197 > stand
+13:37:39.197 > wield shield dirk
+13:37:39.197 > dstab Tharonus curare kalmia
+13:37:39.272 | [System]: Queued freestand commands cleared.
+13:37:39.272 | [System]: Added DISPEL THARONUS to your freestand queue.
+13:37:39.272 | [System]: Running queued freestand command: DISPEL THARONUS
+13:37:39.273 | You point a finger at Tharonus to dispel all his illusions.
+13:37:39.273 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:39.367 | You purge every drop of venom from your bloodstream.
+13:37:39.368 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:39.368 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:39.369 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:39.370 | You are not fallen or kneeling.
+13:37:39.370 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:39.370 | You start to wield a Shield of Absorption in your left hand.
+13:37:39.372 | You start to wield Thoth's fang in your right hand.
+13:37:39.372 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:39.373 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:39.373 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:39.373 | You quickly prick Tharonus with your dirk.
+13:37:39.374 +tar paralysis
+13:37:39.374 +tar asthma
+13:37:39.374 > pt Tharonus: paralysis asthma
+13:37:39.374 | Cracks spider across the surface of the crimson shield surrounding Tharonus, before it abruptly winks out of existence.
+13:37:39.374 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:37:39.374 | Balance used: 1.8s.
+13:37:39.375 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:39.375 -tar anorexia
+13:37:39.375 | Tharonus eats an aurum flake.
+13:37:39.375 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:39.376 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:39.420 P H: Full, M: High, E: Full, W: Full cekdb-
+13:37:39.940 | Tharonus begins heaving against the caravan, pushing it off its course to the northwest.
+13:37:39.940 P H: Full, M: High, E: Full, W: Full cekdb-
+13:37:40.394 | You are panting softly.
+13:37:40.395 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:40.697 | Merador's aura of weapons rebounding disappears.
+13:37:40.697 | Merador raises his hands above his head, and tentacles spring out from the sides of his body and flail about of their own accord.
+13:37:40.697 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:40.962 | You have recovered balance on all limbs.
+13:37:40.962 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:41.006 > queue addclear freestand purge
+13:37:41.006 > g body
+13:37:41.006 > g gold
+13:37:41.006 > stand
+13:37:41.006 > wield shield dirk
+13:37:41.006 > dstab Tharonus kalmia vernalius
+13:37:41.048 | [System]: Queued freestand commands cleared.
+13:37:41.048 | [System]: Added PURGE to your freestand queue.
+13:37:41.048 | [System]: Running queued freestand command: PURGE
+13:37:41.048 | You purge every drop of venom from your bloodstream.
+13:37:41.049 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:41.132 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:41.132 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:41.132 | You are not fallen or kneeling.
+13:37:41.133 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:41.133 | You are already wielding a Shield of Absorption.
+13:37:41.133 | You are already wielding Thoth's fang.
+13:37:41.133 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:41.133 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:41.133 | You secrete vernalius and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:41.133 | You quickly prick Tharonus with your dirk.
+13:37:41.133 +tar asthma
+13:37:41.133 +tar weariness
+13:37:41.133 > pt Tharonus: asthma weariness
+13:37:41.135 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:37:41.135 | Balance used: 1.8s.
+13:37:41.135 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:41.175 -tar anorexia
+13:37:41.176 | Tharonus eats an aurum flake.
+13:37:41.177 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:41.268 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:41.353 -tar paralysis
+13:37:41.353 -tar asthma
+13:37:41.353 -tar weariness
+13:37:41.354 | Tharonus touches a tree of life tattoo.
+13:37:41.355 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:42.461 | You are breathing lightly.
+13:37:42.462 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:42.782 | You have recovered balance on all limbs.
+13:37:42.782 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:42.835 > queue addclear freestand purge
+13:37:42.835 > g body
+13:37:42.835 > g gold
+13:37:42.835 > stand
+13:37:42.835 > wield shield dirk
+13:37:42.835 > dstab Tharonus curare kalmia
+13:37:42.881 | [System]: Queued freestand commands cleared.
+13:37:42.881 | [System]: Added PURGE to your freestand queue.
+13:37:42.881 | [System]: Running queued freestand command: PURGE
+13:37:42.881 | You purge every drop of venom from your bloodstream.
+13:37:42.882 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:42.970 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:42.972 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:42.972 | You are not fallen or kneeling.
+13:37:42.972 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:42.973 | You are already wielding a Shield of Absorption.
+13:37:42.973 | You are already wielding Thoth's fang.
+13:37:42.974 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:42.974 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:42.974 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:42.974 | You quickly prick Tharonus with your dirk.
+13:37:42.974 +tar paralysis
+13:37:42.974 +tar asthma
+13:37:42.974 > pt Tharonus: paralysis asthma
+13:37:42.974 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:37:42.974 +tar paralysis
+13:37:42.975 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:37:42.975 | Balance used: 1.8s.
+13:37:42.975 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:43.015 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:43.108 -tar anorexia
+13:37:43.108 -tar paralysis
+13:37:43.108 | Tharonus eats a magnesium chip.
+13:37:43.109 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:44.055 P H: Full, M: High, E: Full, W: Full cekdb-
+13:37:44.056 | Tharonus begins heaving against the caravan, pushing it off its course to the northwest.
+13:37:44.056 P H: Full, M: High, E: Full, W: Full cekdb-
+13:37:44.393 | You have recovered your wind and are breathing normally once again.
+13:37:44.393 P H: Full, M: High, E: Full, W: Full cekdb-
+13:37:44.667 -tar anorexia
+13:37:44.667 | Tharonus eats an aurum flake.
+13:37:44.667 | You have recovered balance on all limbs.
+13:37:44.668 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:44.739 > queue addclear freestand purge
+13:37:44.739 > g body
+13:37:44.739 > g gold
+13:37:44.739 > stand
+13:37:44.739 > wield shield dirk
+13:37:44.739 > dstab Tharonus curare kalmia
+13:37:44.811 | [System]: Queued freestand commands cleared.
+13:37:44.811 | [System]: Added PURGE to your freestand queue.
+13:37:44.812 | [System]: Running queued freestand command: PURGE
+13:37:44.812 | You purge every drop of venom from your bloodstream.
+13:37:44.813 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:44.892 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:44.892 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:44.892 | You are not fallen or kneeling.
+13:37:44.892 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:44.892 | You are already wielding a Shield of Absorption.
+13:37:44.893 | You are already wielding Thoth's fang.
+13:37:44.893 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:44.893 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:44.893 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:44.893 | You quickly prick Tharonus with your dirk.
+13:37:44.893 +tar paralysis
+13:37:44.893 +tar asthma
+13:37:44.893 > pt Tharonus: paralysis asthma
+13:37:44.894 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:37:44.894 +tar paralysis
+13:37:44.894 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:37:44.894 | Balance used: 1.8s.
+13:37:44.894 P H: Full, M: High, E: High, W: High cekdb-
+13:37:44.934 P H: Full, M: High, E: High, W: High cekdb-
+13:37:45.181 | A dark stream of primal chaos flows out of your being.
+13:37:45.182 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:45.272 P H: Full, M: High, E: High, W: Full cekdb-
+13:37:45.690 +aff recklessness
+13:37:45.691 | A bubonis entity scuttles over to you and then suddenly leaps up, latching itself to your head.
+13:37:45.692 | Pain is something only the weak feel!
+13:37:45.692 P H: Full, M: Full, E: High, W: Full cekdb-
+13:37:45.692 -aff recklessness
+13:37:45.692 | [Curing]: FOCUS MIND
+13:37:45.693 | You focus your mind intently on curing your mental maladies.
+13:37:45.693 | Prudence rules your psyche once again.
+13:37:45.693 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.073 | You feel a tug at your earring as its mate is summoned.
+13:37:46.074 | Jessia, Sinit, and Titonus arrive, following Antoninus from the ether.
+13:37:46.074 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.156 +aff dizziness
+13:37:46.156 | The gremlin races between and around your legs, its eratic movement setting your head to spinning.
+13:37:46.158 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.262 -aff dizziness
+13:37:46.263 -tar anorexia
+13:37:46.263 | Tharonus eats an aurum flake.
+13:37:46.263 | [Curing]: RIFTEAT PLUMBUM
+13:37:46.263 | You eat a plumbum flake.
+13:37:46.264 | You are no longer dizzy.
+13:37:46.265 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.496 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:37:46.497 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.578 | You have recovered balance on all limbs.
+13:37:46.579 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.661 > queue addclear freestand purge
+13:37:46.661 > g body
+13:37:46.661 > g gold
+13:37:46.661 > stand
+13:37:46.661 > wield shield dirk
+13:37:46.661 > dstab Tharonus kalmia vernalius
+13:37:46.736 | Antoninus's aura of weapons rebounding disappears.
+13:37:46.736 | Antoninus lunges at Tharonus with long, flashing claws extended, tearing into his left leg ruthlessly.
+13:37:46.736 +tar paralysis
+13:37:46.736 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:37:46.736 | Drawing an enormous breath, Antoninus exhales, expelling a gale of wind with such force that Tharonus is knocked over.
+13:37:46.738 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.831 | [System]: Queued freestand commands cleared.
+13:37:46.831 | [System]: Added PURGE to your freestand queue.
+13:37:46.831 | [System]: Running queued freestand command: PURGE
+13:37:46.832 | You purge every drop of venom from your bloodstream.
+13:37:46.833 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.833 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.833 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.834 | You are not fallen or kneeling.
+13:37:46.834 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.834 | You are already wielding a Shield of Absorption.
+13:37:46.834 | You are already wielding Thoth's fang.
+13:37:46.834 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.835 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:46.835 | You secrete vernalius and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:46.835 | You quickly prick Tharonus with your dirk.
+13:37:46.835 +tar asthma
+13:37:46.835 +tar weariness
+13:37:46.835 > pt Tharonus: asthma weariness
+13:37:46.835 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:37:46.835 | Balance used: 1.8s.
+13:37:46.836 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.837 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.888 | Antoninus takes a long drag off his pipe.
+13:37:46.889 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.973 P H: Full, M: High, E: High, W: High cekdb-
+13:37:47.253 P H: Full, M: High, E: High, W: High cekdb-
+13:37:47.253 +aff prone
+13:37:47.253 > smoke malachite
+13:37:47.253 | The chimera's goat head rams into you and knocks you sprawling.
+13:37:47.254 P H: Full, M: High, E: High, W: High cekdb-
+13:37:47.303 | You take a long drag of malachite off your pipe.
+13:37:47.304 P H: Full, M: High, E: High, W: High cekdb-
+13:37:47.798 | You may eat another plant or mineral.
+13:37:47.799 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.004 -tar anorexia
+13:37:48.004 -tar paralysis
+13:37:48.004 | Tharonus eats a magnesium chip.
+13:37:48.005 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.093 -tar prone
+13:37:48.093 -tar paralysis
+13:37:48.093 -tar brokenleftleg
+13:37:48.093 -tar damagedleftleg
+13:37:48.093 -tar brokenrightleg
+13:37:48.093 -tar damagedrightleg
+13:37:48.093 -tar prone
+13:37:48.093 -tar paralysis
+13:37:48.093 | Tharonus stands up.
+13:37:48.094 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.095 | Tharonus easily vaults onto the back of a phantom grizzly bear.
+13:37:48.095 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.095 | Tharonus begins heaving against the caravan, pushing it off its course to the northwest.
+13:37:48.095 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.175 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.267 | Your mind is able to focus once again.
+13:37:48.268 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.269 | Sinit's aura of weapons rebounding disappears.
+13:37:48.269 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.383 | Sinit takes a long drag off an enamel bubble pipe.
+13:37:48.384 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.616 -aff prone
+13:37:48.617 | You have recovered balance on all limbs.
+13:37:48.618 | [Curing]: STAND
+13:37:48.618 | You stand up.
+13:37:48.619 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:48.747 > queue addclear freestand purge
+13:37:48.747 > g body
+13:37:48.747 > g gold
+13:37:48.747 > stand
+13:37:48.747 > wield shield dirk
+13:37:48.747 > dstab Tharonus gecko curare
+13:37:48.793 | [System]: Queued freestand commands cleared.
+13:37:48.794 | [System]: Added PURGE to your freestand queue.
+13:37:48.794 | [System]: Running queued freestand command: PURGE
+13:37:48.794 | You purge every drop of venom from your bloodstream.
+13:37:48.795 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:48.875 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:48.875 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:48.876 | You are not fallen or kneeling.
+13:37:48.876 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:48.876 | You are already wielding a Shield of Absorption.
+13:37:48.876 | You are already wielding Thoth's fang.
+13:37:48.876 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:48.877 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:48.877 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:48.877 | You quickly prick Tharonus with your dirk.
+13:37:48.877 +tar paralysis
+13:37:48.877 +tar slickness
+13:37:48.877 +tar paralysis
+13:37:48.877 > pt Tharonus: slickness paralysis
+13:37:48.877 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:37:48.877 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:37:48.877 +tar slickness
+13:37:48.877 -tar fangbarrier
+13:37:48.877 -tar sileris
+13:37:48.877 -tar fangbarrier
+13:37:48.877 -tar sileris
+13:37:48.877 | The protective coating covering the skin of Tharonus sloughs off.
+13:37:48.878 | Balance used: 1.8s.
+13:37:48.878 P H: Full, M: High, E: High, W: High cekdb-
+13:37:48.878 | Your lungs have recovered enough to smoke another mineral or plant.
+13:37:48.878 P H: Full, M: High, E: High, W: High cekdb-
+13:37:48.926 P H: Full, M: High, E: High, W: High cekdb-
+13:37:49.074 | Antoninus lunges at Tharonus with long, flashing claws extended, tearing into his left leg ruthlessly.
+13:37:49.074 +tar paralysis
+13:37:49.074 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:37:49.074 | Drawing an enormous breath, Antoninus exhales, expelling a gale of wind with such force that Tharonus is knocked over.
+13:37:49.075 P H: Full, M: High, E: High, W: High cekdb-
+13:37:49.170 P H: Full, M: High, E: High, W: High cekdb-
+13:37:49.586 -tar anorexia
+13:37:49.586 | Tharonus eats a magnesium chip.
+13:37:49.586 P H: Full, M: High, E: High, W: High cekdb-
+13:37:49.914 +aff masochism
+13:37:49.915 | You feel the urge to slash, cut, and bruise yourself.
+13:37:49.915 P H: Full, M: Full, E: High, W: High cekdb-
+13:37:49.915 -aff masochism
+13:37:49.916 | [Curing]: FOCUS MIND
+13:37:49.916 | You focus your mind intently on curing your mental maladies.
+13:37:49.916 | You no longer enjoy pain.
+13:37:49.916 P H: Full, M: High, E: High, W: High cekdb-
+13:37:49.993 | Merador leaves to the northwest.
+13:37:49.993 | Merador Bravi'os leaves to the northwest.
+13:37:49.994 P H: Full, M: High, E: High, W: High cekdb-
+13:37:50.092 | Lightning-quick, Titonus jabs Tharonus's right arm with a blackened Maldaathi war-scimitar.
+13:37:50.092 | An agonised expression contorts the face of Tharonus.
+13:37:50.092 | Lightning-quick, Titonus jabs Tharonus's right arm with an ancient scimitar.
+13:37:50.092 +tar paralysis
+13:37:50.092 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:37:50.092 | Titonus moves in to engage Tharonus.
+13:37:50.093 P H: Full, M: High, E: High, W: High cekdb-
+13:37:50.193 +tar haemophilia
+13:37:50.193 +tar paralysis
+13:37:50.194 P H: Full, M: High, E: High, W: High cekdb-
+13:37:50.566 | You have recovered balance on all limbs.
+13:37:50.566 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:50.740 > queue addclear freestand purge
+13:37:50.740 > g body
+13:37:50.740 > g gold
+13:37:50.740 > stand
+13:37:50.740 > wield shield dirk
+13:37:50.740 > impulse Tharonus masochism monkshood
+13:37:50.780 | [System]: Queued freestand commands cleared.
+13:37:50.781 | [System]: Added PURGE to your freestand queue.
+13:37:50.781 | [System]: Running queued freestand command: PURGE
+13:37:50.781 | You purge every drop of venom from your bloodstream.
+13:37:50.782 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:50.868 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:50.868 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:50.869 | You are not fallen or kneeling.
+13:37:50.869 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:50.869 | You are already wielding a Shield of Absorption.
+13:37:50.869 | You are already wielding Thoth's fang.
+13:37:50.870 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:50.870 +tar masochism
+13:37:50.870 | You craft the impulse of masochism in the mind of Tharonus.
+13:37:50.870 | Equilibrium used: 1.44s.
+13:37:50.870 | You feel the power of the venom monkshood flowing through your veins.
+13:37:50.871 +tar disloyalty
+13:37:50.871 | You sink your fangs into Tharonus, injecting just the proper amount of monkshood.
+13:37:50.871 +tar impatience
+13:37:50.871 | You sense the weakness in Tharonus as your monkshood takes hold.
+13:37:50.872 +tar impatience
+13:37:50.872 | Tharonus shuffles his feet in boredom.
+13:37:50.872 | Balance used: 1.7s.
+13:37:50.872 P H: Full, M: High, E: High, W: High ckdb-
+13:37:51.255 -tar anorexia
+13:37:51.256 | Tharonus eats a plumbum flake.
+13:37:51.257 | A look of extreme focus crosses the face of Tharonus.
+13:37:51.258 P H: Full, M: High, E: High, W: High ckdb-
+13:37:51.556 | Antoninus lunges at Tharonus with long, flashing claws extended, tearing into his left leg ruthlessly.
+13:37:51.556 +tar paralysis
+13:37:51.556 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:37:51.556 | Drawing an enormous breath, Antoninus exhales, expelling a gale of wind with such force that Tharonus is knocked over.
+13:37:51.558 P H: Full, M: High, E: Full, W: High ckdb-
+13:37:51.646 P H: Full, M: High, E: Full, W: High ckdb-
+13:37:52.055 | Lightning-quick, Titonus jabs Tharonus's right leg with a blackened Maldaathi war-scimitar.
+13:37:52.055 +tar healthleech
+13:37:52.055 | Tharonus lets out a groan as his life is siphoned by the might of Evil.
+13:37:52.055 | Titonus swings an ancient scimitar at Tharonus's right leg with all his might.
+13:37:52.055 +tar paralysis
+13:37:52.055 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:37:52.055 P H: Full, M: High, E: Full, W: High ckdb-
+13:37:52.141 | A large, rectangular gateway opens up near you, and as you hear the laughing voice of Merador, Tharonus is drawn through.
+13:37:52.142 P H: Full, M: High, E: Full, W: High ckdb-
+13:37:52.142 +tar healthleech
+13:37:52.142 +tar paralysis
+13:37:52.143 P H: Full, M: High, E: Full, W: High ckdb-
+13:37:52.220 | You have recovered equilibrium.
+13:37:52.221 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:52.313 | Your mind is able to focus once again.
+13:37:52.313 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:52.491 | You have recovered balance on all limbs.
+13:37:52.492 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:52.532 > queue addclear freestand purge
+13:37:52.532 > g body
+13:37:52.532 > g gold
+13:37:52.532 > stand
+13:37:52.532 > wield shield dirk
+13:37:52.532 > impulse Tharonus masochism monkshood
+13:37:52.651 | [System]: Queued freestand commands cleared.
+13:37:52.652 | [System]: Added PURGE to your freestand queue.
+13:37:52.652 | [System]: Running queued freestand command: PURGE
+13:37:52.652 | You purge every drop of venom from your bloodstream.
+13:37:52.653 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:52.734 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:52.735 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:52.735 | You are not fallen or kneeling.
+13:37:52.735 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:52.737 | You are already wielding a Shield of Absorption.
+13:37:52.737 | You are already wielding Thoth's fang.
+13:37:52.737 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:52.738 | Ahh, I am truly sorry, but I do not see anyone by that name here.
+13:37:52.738 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:54.247 +aff shyness
+13:37:54.248 | The bubonis entity cuts you slightly, and you become unbearably shy.
+13:37:54.249 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:54.341 -aff shyness
+13:37:54.342 | [Curing]: FOCUS MIND
+13:37:54.342 | You focus your mind intently on curing your mental maladies.
+13:37:54.342 | Your shyness has been cured. You can now face the world boldly.
+13:37:54.342 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:54.444 | Desitru, riding a black Zarathustran stallion, arrives from the northwest.
+13:37:54.446 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:54.911 > l
+13:37:54.963 | Lakeside highway. (road)
+13:37:54.964 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The rain pours down beneath the darkness of night, the clouds blotting out the heaven and stars. Roughly following the line of Lake Vundamere, the road bends northwest and east, while the southern edge of the highway shows the passage of the many feet that have detoured from their travels to enjoy the beauty of the lake for a time. Bits and pieces of debris remain along the roadway and you can see where the ground has been cleared in various spots for campfires, some still giving off smoke which drifts eastward in the breeze. This same breeze drives the little wavelets up along the pebbly shoreline, and creates wave foam in the rushes. A large cart rests here, stacked high with assorted containers secured with thick rope. There are 2 phantom grizzly bears here. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A black Zarathustran stallion stands stoically here, muscles shifting beneath his ebon coat. Marauder Desitru is riding on a black Zarathustran stallion. He wields a vorpal sword in his left hand and a solid northern buckler in his right. Disciple Jessia is here. She wields a Scimitar of Falcons in each hand. Warden Sinit d'Ivoire is riding on a phantom grizzly bear. The Golden Dragon Antoninus' imposing form looms. Khaqith Titonus Lichlord, the Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. His face is partially concealed beneath the raised hood of a daemon-skin cloak of the Black Hand. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right.
+13:37:54.965 | You see exits leading east, south, and northwest.
+13:37:54.965 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:55.342 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:37:55.343 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:55.850 +def rebounding
+13:37:55.851 > curing priority defence rebounding reset
+13:37:55.853 | You feel an aura of rebounding surround you.
+13:37:55.853 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:55.905 | You have set the 'rebounding' defence to the 0 priority.
+13:37:55.905 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:56.057 | Desitru, riding a black Zarathustran stallion, is swiftly carried into the skies and out of sight by dread wings of fathomless woe.
+13:37:56.058 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:56.363 -tar paralysis
+13:37:56.837 | Your mind is able to focus once again.
+13:37:56.838 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:56.839 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:56.964 | You suddenly perceive the vague outline of an aura of rebounding around Sinit.
+13:37:56.966 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:57.521 | Sinit's aura of weapons rebounding disappears.
+13:37:57.521 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:57.703 | Sinit takes a long drag off an enamel bubble pipe.
+13:37:57.703 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:57.763 -tar asthma
+13:37:57.763 -tar weariness
+13:37:57.763 -tar slickness
+13:37:57.877 > follow Antoninus
+13:37:57.942 | You begin to follow Antoninus.
+13:37:57.942 | Balance used: 0.5s.
+13:37:57.944 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:58.436 | You have recovered balance on all limbs.
+13:37:58.436 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:58.548 +aff confusion
+13:37:58.549 | The bubonis entity strokes your forehead and your thoughts are thrown into chaos.
+13:37:58.550 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:58.736 -aff confusion
+13:37:58.737 | [Curing]: FOCUS MIND
+13:37:58.737 | You focus your mind intently on curing your mental maladies.
+13:37:58.737 | The confusion lifts from your mind and it is clear once again.
+13:37:58.738 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:59.164 -tar haemophilia
+13:37:59.928 > unally Merador
+13:37:59.928 > enemy Merador
+13:37:59.928 > st Merador
+13:37:59.928 > settarget Merador
+13:37:59.930 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:37:59.976 | Merador is not currently an ally.
+13:37:59.978 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:38:00.056 | Merador is already an enemy.
+13:38:00.056 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:38:00.057 | Your target is now: Merador (an adventurer)
+13:38:00.057 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:38:00.057 | Your target is now: Merador (an adventurer)
+13:38:00.057 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:38:01.127 | Your mind is able to focus once again.
+13:38:01.128 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:01.701 > l
+13:38:01.786 | Lakeside highway. (road)
+13:38:01.788 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The rain pours down beneath the darkness of night, the clouds blotting out the heaven and stars. Roughly following the line of Lake Vundamere, the road bends northwest and east, while the southern edge of the highway shows the passage of the many feet that have detoured from their travels to enjoy the beauty of the lake for a time. Bits and pieces of debris remain along the roadway and you can see where the ground has been cleared in various spots for campfires, some still giving off smoke which drifts eastward in the breeze. This same breeze drives the little wavelets up along the pebbly shoreline, and creates wave foam in the rushes. A large cart rests here, stacked high with assorted containers secured with thick rope. There are 2 phantom grizzly bears here. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. Disciple Jessia is here. She wields a Scimitar of Falcons in each hand. Warden Sinit d'Ivoire is riding on a phantom grizzly bear. The Golden Dragon Antoninus' imposing form looms. Khaqith Titonus Lichlord, the Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. His face is partially concealed beneath the raised hood of a daemon-skin cloak of the Black Hand. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right.
+13:38:01.788 | You see exits leading east, south, and northwest.
+13:38:01.789 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:01.963 | You follow Antoninus northwest to Nearing Lake Vundamere.
+13:38:01.964 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:02.526 | You follow Antoninus west to Highway north of the Aureliana.
+13:38:02.528 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:02.919 | You follow Antoninus west to Passing the Aureliana Forest.
+13:38:02.920 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:03.403 | You follow Antoninus northwest to Highway skirting the Aureliana Forest.
+13:38:03.404 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:03.542 | You follow Antoninus northwest to Skirting the Aureliana Forest.
+13:38:03.542 | You are breathing lightly.
+13:38:03.542 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:03.828 -aff insomnia
+13:38:03.828 -def insomnia
+13:38:03.829 | The chimera's dragon head exhales a cloud of gas at you, and you feel sleepy.
+13:38:03.829 | Your insomnia has cleared up.
+13:38:03.830 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:04.253 -tar paralysis
+13:38:04.253 > cq all
+13:38:04.255 | Merador leaves to the west.
+13:38:04.255 | Merador Bravi'os leaves to the west.
+13:38:04.255 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:04.297 | [System]: All queued commands cleared.
+13:38:04.298 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:04.391 | Titonus has left the group.
+13:38:04.391 | Titonus, riding Mister Pemberton, an armoured badger, charges off to the west.
+13:38:04.392 | Seeking fresher meat, a daemonic hyena bounds away to the west with animalistic savagery.
+13:38:04.392 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:04.487 | You have recovered your wind and are breathing normally once again.
+13:38:04.488 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:04.640 > pt done
+13:38:04.680 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:05.231 | Antoninus's aura of weapons rebounding disappears.
+13:38:05.231 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:05.319 | Antoninus takes a long drag off his pipe.
+13:38:05.320 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:05.442 | You follow Antoninus west to East of the Shunai Bridge.
+13:38:05.443 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:05.524 -tar prone
+13:38:05.524 -tar paralysis
+13:38:05.524 -tar brokenleftleg
+13:38:05.524 -tar damagedleftleg
+13:38:05.524 -tar brokenrightleg
+13:38:05.524 -tar damagedrightleg
+13:38:05.524 -tar prone
+13:38:05.524 -tar paralysis
+13:38:05.524 | Merador stands up.
+13:38:05.525 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:05.525 | Titonus lashes out at Merador as he turns to flee.
+13:38:05.525 -tar paralysis
+13:38:05.525 > cq all
+13:38:05.527 | Merador leaves to the west.
+13:38:05.527 | Merador Bravi'os leaves to the west.
+13:38:05.527 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:05.566 | [System]: All queued commands cleared.
+13:38:05.566 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:06.298 | You suddenly perceive the vague outline of an aura of rebounding around Sinit.
+13:38:06.299 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:06.597 | You follow Antoninus west to Shunai Bridge.
+13:38:06.598 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:07.132 | You follow Antoninus west to Along the Prelatorian Highway.
+13:38:07.133 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:07.215 | Sinit's aura of weapons rebounding disappears.
+13:38:07.215 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:07.215 | Sinit takes a long drag off an enamel bubble pipe.
+13:38:07.216 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:08.102 | You follow Antoninus northwest to North of New Thera.
+13:38:08.103 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:08.977 | You follow Antoninus southeast to Along the Prelatorian Highway.
+13:38:08.979 P H: Full, M: High, E: High, W: High cexkdb-
+# stopped: nothing naming Tharonus for 60 s | 592 rows | 74.0 s

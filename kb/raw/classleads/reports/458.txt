@@ -1,0 +1,19 @@
+# classlead show 458  (2026-12-17T05:39:27Z)
+Report #458
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : -1
+Skill       :                Ability     : Strongholds
+-------------------------------------------------------------------------------
+Problem:
+Caravans are being hauled to strongholds and the commodities instantly transfer to the stronghold the moment they arrive. This is far too easy, and prevents opponents from trying to fight for the caravan once it arrives at the stronghold because it simply disappears into it.
+-------------------------------------------------------------------------------
+Solution #1:
+Make the commodity transfer a channelled action, preventing instant transfer of the commodities into the stronghold. This means that it can be interrupted by a fight for the caravan at the stronghold or by an opposing faction simply pushing it away/out of the room.
+Solution #2:
+Introduce a limit on how many commodities a stronghold can receive or hold from caravans within a given period. Strongholds can only accept a certain quantity of commodities per real life day. Once that limit is reached, further caravans cannot deposit their commodities until capacity becomes available. This forces players to consider alternative delivery routes and destinations and prevents strongholds from becoming bottomless, instantaneous commodity repositories.
+Solution #3:
+The stronghold must be free of hostile players for a specified period before the commodities can be transferred. If opposing factions enter the stronghold room during that period, or if there are active fights around the stronghold, the delivery is interrupted or suspended. The delivery resumes into a channelled action once the hostile presence has been dealt with.
+-------------------------------------------------------------------------------
+Decision:
+Strongholds' tie in to caravans serves a few purposes, but they are meant to act as an alternative endpoint for caravans, to help balance out varying geographies for cities, the placement of which was never intended as a balancing factor for things to be added in decades later. The problem as I see it is that delivering to a stronghold is possible during an ongoing fight. We will likely add some element of a channel to alleviate that issue. If you feel strongly about this or have ideas, feel free to comment on the classlead, and if you feel there are villages which are too easy to deliver to a nearby stronghold, comment that as well and we can look at rebalancing commodity yields.
+-------------------------------------------------------------------------------

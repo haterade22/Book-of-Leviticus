@@ -1,0 +1,54 @@
+9.80 Harvesting
+
+       PREV |                                                   | NEXT
+       9.79 | Gathering                             Ink Milling | 9.81
+
+Harvesting allows a skilled practitioner to reap nature's bounty in the form of
+curative plants.
+
+Gathering these plants is a simple process:
+
+HARVEST <plant>
+
+Assuming that you have knowledge to harvest that plant, you'll gain a number of
+herbs. The quantity that you harvest will be based upon the volume left on that
+plant.
+
+To aid in finding harvestable plants, you can use the following commands:
+
+PLANTS    - List the plants and their available bounty.
+PLANTS ON - Show plants in the room when you enter and LOOK.
+
+See also: HELP TRADESKILLS
+
+These are the abilities available in this skill
+-----------------------------------------------
+Harvest             The ability to harvest plants for Remedies.
+Ginseng             An herb that may purify the blood when eaten.
+Ash                 A swamp-dwelling tree with bark that restores sanity.
+Echinacea           The purple-coneflower that grows in the forests.
+Ginger              A low-lying forest plant.
+Burdock             A dark root of the burdock plant.
+Myrrh               A sticky bush that, when eaten, increases scholasticism.
+Planting            Planting herbs and plants in new locations.
+Bellwort            A wildflower that counters the effects of altruism.
+Sac                 The venom sac of a snake.
+Bloodroot           An underground root that can cure paralysis, among others.
+Hawthorn            The berry of the hill-dwelling hawthorn bush.
+Kuzu                The fast-growing jungle vine.
+Skullcap            This downy plant has an interesting effect when smoked.
+Slipper             The lady's slipper plant is found in the Savannah.
+Goldenseal          This Savannah-dwelling plant restores harmony when eaten.
+Valerian            A mountain-dwelling plant with smokeable properties.
+Bayberry            A hill-dwelling tree with valuable bark.
+Cohosh              The curiously white plant that induces insomnia.
+Lobelia             A beautiful scarlet wildflower with therapeutic properties.
+Pear                The fruit of the prickly pear cactus.
+Weed                The mind-altering cactus weed.
+Irid                Iridescent moss growing underground.
+Sileris             A lush, berry-bearing plant which grows in valleys.
+Kelp                The grass of the sea. It has strengthening attributes.
+Feathers            The feathers of various birds.
+Sidewinder          The powdered skin of a sidewinder.
+Kola                The nut of this jungle tree can keep you quite alert.
+Elm                 Slippery elm from the red elm tree.

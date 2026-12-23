@@ -1,0 +1,20 @@
+2.8.1 Seeing where you can go - exits from the current location
+
+       PREV | Looking and gaining               A list of basic | NEXT
+        2.8 | information about your                   commands | 2.9
+
+
+(See HELP BASE COMMANDS)
+
+Use the command X or EXITS to get a list of the exits available and visible to
+you from your current location. Exits may or may not have doors, which may be
+closed and/or locked. Exits may also be hidden, or require certain special
+activities to operate.
+
+X or EXITS provides part of the same information usually available to you when
+you enter a location or type LOOK or QL. Only the final line(s) relating to
+exits are shown, though.
+
+Exits may not visible to you due to weather conditions.
+
+(See HELP BASE COMMANDS)

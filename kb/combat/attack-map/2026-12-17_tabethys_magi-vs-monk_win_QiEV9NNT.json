@@ -1,0 +1,250 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Monk",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 44,
+    "MEDIUM": 18,
+    "UNKNOWN": 21
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "Incoming Attack Tracker",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/tekura_limb_attacks/019_Incoming_Attack_Tracker.lua:45",
+      "row": 89
+     },
+     {
+      "ability": "Incoming Attack Tracker",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/tekura_limb_attacks/019_Incoming_Attack_Tracker.lua:41",
+      "row": 92
+     },
+     {
+      "ability": "Incoming Attack Tracker",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/tekura_limb_attacks/019_Incoming_Attack_Tracker.lua:39",
+      "row": 412
+     }
+    ],
+    "votes": {
+     "Depthswalker": 3.0,
+     "Druid": 2.71,
+     "Magi": 7.5,
+     "Monk": 36.12,
+     "Sylvan": 2.46,
+     "Unnamable": 1.46
+    },
+    "why": "5 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 83,
+   "name": "Ilsevar",
+   "on_us": 34
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 1,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/011_Knight_DWC_Class_Grab.lua:43",
+      "row": 1597
+     }
+    ],
+    "votes": {
+     "Magi": 0.5,
+     "Runewarden": 2.0
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 6,
+   "name": "Belaziel",
+   "on_us": 2
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 45,
+  "MEDIUM": 19,
+  "UNKNOWN": 25,
+  "chat": 0,
+  "generic": 176
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-monk_win_QiEV9NNT.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Ilsevar",
+ "sha1": "2e99d367b2479204799099e0cff40c04707322a3",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 10,
+   "rows": [
+    63,
+    135,
+    368,
+    620,
+    855,
+    1051
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    643,
+    893,
+    1023
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1184,
+    1200,
+    1269
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    531,
+    760
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    78
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    399
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1069
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1311
+   ]
+  }
+ ],
+ "lines": [
+  [6, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [63, "Ilsevar", "UNKNOWN", []],
+  [78, "Ilsevar", "UNKNOWN", []],
+  [89, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [90, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [92, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [93, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [95, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [96, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [135, "Ilsevar", "UNKNOWN", []],
+  [160, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [177, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [178, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [181, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [182, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [184, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [185, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [259, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [260, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [263, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [264, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [266, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [267, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [270, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [368, "Ilsevar", "UNKNOWN", []],
+  [383, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [399, "Ilsevar", "UNKNOWN", []],
+  [409, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [410, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [412, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [413, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [454, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Flow"]],
+  [458, "Ilsevar", "LOW", ["NAME Depthswalker/Disperse"]],
+  [517, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [531, "Ilsevar", "UNKNOWN", []],
+  [550, "Ilsevar", "LOW", ["NAME Depthswalker/Disperse"]],
+  [620, "Ilsevar", "UNKNOWN", []],
+  [643, "Ilsevar", "UNKNOWN", []],
+  [746, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [760, "Ilsevar", "UNKNOWN", []],
+  [790, "Ilsevar", "LOW", ["NAME Depthswalker/Disperse"]],
+  [855, "Ilsevar", "UNKNOWN", []],
+  [893, "Ilsevar", "UNKNOWN", []],
+  [951, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1023, "Ilsevar", "UNKNOWN", []],
+  [1051, "Ilsevar", "UNKNOWN", []],
+  [1053, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1069, "Ilsevar", "UNKNOWN", []],
+  [1070, "Ilsevar", "LOW", ["NAME Druid+Sentinel/View"]],
+  [1184, "Belaziel", "UNKNOWN", []],
+  [1200, "Ilsevar", "UNKNOWN", []],
+  [1269, "Ilsevar", "UNKNOWN", []],
+  [1309, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Flow", "NAME Pariah/Scorpion", "NAME Monk/Scorpion"]],
+  [1311, "Ilsevar", "UNKNOWN", []],
+  [1313, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [1314, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1316, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [1317, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1319, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [1320, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1326, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1374, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [1376, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [1377, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1379, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [1380, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1421, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1450, "Ilsevar", "UNKNOWN", []],
+  [1497, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1500, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Flow"]],
+  [1584, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Shake"]],
+  [1597, "Belaziel", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1598, "Belaziel", "UNKNOWN", []],
+  [1601, "Ilsevar", "LOW", ["NAME Depthswalker/Disperse"]],
+  [1609, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Shake"]],
+  [1641, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1678, "Belaziel", "UNKNOWN", []],
+  [1691, "Ilsevar", "UNKNOWN", []],
+  [1766, "Belaziel", "UNKNOWN", []],
+  [1768, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1803, "Ilsevar", "LOW", ["NAME Depthswalker/Disperse"]],
+  [1866, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1927, "Ilsevar", "UNKNOWN", []],
+  [1956, "Ilsevar", "LOW", ["NAME Depthswalker/Disperse"]],
+  [2052, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2102, "Ilsevar", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2110, "Ilsevar", "UNKNOWN", []],
+  [2150, "Ilsevar", "LOW", ["NAME Unnamable/Devour", "NAME Dragon/Devour", "NAME Pariah/Devour"]],
+  [2162, "Ilsevar", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]]
+ ]
+}

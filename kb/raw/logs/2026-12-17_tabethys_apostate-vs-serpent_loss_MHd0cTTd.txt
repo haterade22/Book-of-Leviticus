@@ -1,0 +1,1646 @@
+7032h, 7321m -   
+[Curing]: ACTIVATE MAGIC RESISTANCE
+A swirling stream of heliotrope light emanates from a prismatic ring, surrounding you with a 
+shimmering aura.
+[Curing]: TELESENSE ON
+You attune your mind to local telepathic interference.
+[Curing]: INSOMNIA
+You clench your fists, grit your teeth, and banish all possibility of sleep.
+[Curing]: OUTR QUICKSILVER
+You remove 1 quicksilver, bringing the total in the rift to 145.
+[Curing]: APPLY QUICKSILVER
+You apply a quicksilver droplet to yourself.
+[Curing]: APPLY CALORIC
+You take out some salve and quickly rub it on your skin.
+A feeling of comfortable warmth spreads over you.
+[Curing]: RIFTEAT QUARTZ
+You eat a quartz grain.
+An instant feeling of excitement and edginess overcomes you.
+[Curing]: NIGHTSIGHT
+Your vision sharpens with light as you gain night sight.
+[Curing]: THIRDEYE
+You now possess the gift of the third eye.
+[Curing]: SIP VENOM
+You take a drink from a stygian vial.
+You feel a momentary dizziness as your resistance to damage by poison increases.
+[Curing]: ACTIVATE COLD RESISTANCE
+A frigid stream of cerulean light emanates from a prismatic ring, surrounding you with a frosty 
+aura.
+[Curing]: TREEWATCH ON
+You begin to keep a watchful eye on the treeline.
+[Curing]: ACTIVATE FIRE RESISTANCE
+A coruscating stream of sanguine light emanates from a prismatic ring, surrounding you with a 
+scintillating aura.
+[Curing]: GROUNDWATCH ON
+You begin to keep a watchful eye on the ground below.
+[Curing]: SIP LEVITATION
+You take a drink from a stygian vial.
+Your body begins to feel lighter and you feel that you are floating slightly.
+[Curing]: ACTIVATE ELECTRIC RESISTANCE
+A crackling stream of argentine light emanates from a prismatic ring, surrounding you with a 
+flickering aura.
+[Curing]: SKYWATCH ON
+You are now watching the skies.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+[Curing]: SIP FROST
+You take a drink from an elegant diamond vial.
+A chill runs over your icy skin.
+[Curing]: Scenario serpent ended.
+You may eat another plant or mineral.
+7032h, 7235m k-   
+Now prioritising the asthma affliction.
+7032h, 7235m k-   
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 7235m k-   
+[Curing]: RIFTEAT ARSENIC
+You eat an arsenic pellet.
+Your eyes dim as you lose your sight.
+7032h, 7235m kb-   
+[sli 0.33 man 0.33 dis 0.33]
+[sli 0.33 man 0.33 dis 0.33]
+Kalys takes a long drag off his pipe.
+Kalys applies a quicksilver droplet to himself.
+7032h, 7235m kb-   
+You may apply another salve to yourself.
+7032h, 7235m kb-   
+Post successful! Link: https://ada-young.com/pastebin/mJhsWLmM
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE
+7032h, 7235m kb-   
+You may utilise the tree tattoo again.
+7032h, 7235m kb-   
+You may drink another health or mana elixir.
+7032h, 7235m kb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 7235m kb-   
+You may eat another plant or mineral.
+7032h, 7235m kb-   
+Kalys fixes his gaze to yours and hisses a sharp command.
+You glance nervously around the room.
+Kalys sinks his fangs into your body and you wince in pain.
+The idea of eating or drinking is repulsive to you.
+7032h, 7235m kb- [🍽 💔]  
+[Curing]: APPLY EPIDERMAL TO BODY
+You take out some salve and quickly rub it on your body.
+Food is no longer repulsive to you.
+[Curing]: RIFTEAT ARGENTUM
+You eat an argentum flake.
+The awful loneliness leaves you.
+7032h, 7235m kb-   
+Kalys takes a long drag off his pipe.
+7032h, 7321m kb-   
+You have recovered equilibrium.
+[Curing]: VAULT 666498
+You easily vault onto the back of a phantom jaguar.
+With a growl only you can hear, a phantom jaguar shifts to adjust to your position.
+7032h, 7321m kb-   =f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+*BLOCK* | KALYS STOPS YOU FROM MOVING THAT WAY. | *BLOCK*
+What do you wish to examine?
+7032h, 7321m kb-   
+[Curing]: ENDURE
+You begin focusing on driving off attempts to paralyse you.
+[Curing]: TOUCH CLOAK
+You caress the tattoo and immediately you feel a cloak of protection surround you.
+7032h, 7321m cekb-  (0.85) 
+[System]: All queued commands cleared.+f STAND|STAND|SE|P MIRROR HERE
+7032h, 7321m cekb-   
+You may apply another salve to yourself.
+7032h, 7321m cekb-   
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+7032h, 7321m cekb- [🤷]  
+You have recovered equilibrium.=f STAND|STAND|SE|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+A wall blocks your way.
+What do you wish to examine?
+You may eat another plant or mineral.
+7032h, 7297m ckb- [🤷]  
+Kalys ceases to wield Thoth's fang in his left hand.
+Kalys ceases to wield Elentari's Scourge in his right hand.
+Kalys starts to wield a Lupine bow in his hands.
+7032h, 7297m ckb- [🤷]  
+[Curing]: RIFTEAT ARGENTUM
+You eat an argentum flake.
+You rid yourself of the insidious venom plaguing you.
+[Curing]: DEATHSIGHT
+You shut your eyes and concentrate on the Soulrealms. A moment later, you feel inextricably linked 
+with the realm of Death.
+[Curing]: TOUCH MINDSEYE
+Touching the mindseye tattoo, your senses are suddenly heightened.
+7032h, 7264m cekb-  (2.55) 
+Kalys ceases to wield a Lupine bow.
+Kalys starts to wield Thoth's fang in his left hand.
+Kalys starts to wield Elentari's Scourge in his right hand.
+7032h, 7264m cekb-   
+You remove 3 magnesium, bringing the total in the rift to 2464.
+You remove 5 ferrum, bringing the total in the rift to 1458.
+You remove 5 aurum, bringing the total in the rift to 4491.
+You remove 3 plumbum, bringing the total in the rift to 1867.
+7032h, 7264m cekb-   
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7264m cekb- [♿]  
+You remove 3 magnesium, bringing the total in the rift to 2461.
+You remove 5 ferrum, bringing the total in the rift to 1453.
+You remove 5 aurum, bringing the total in the rift to 4486.
+You remove 3 plumbum, bringing the total in the rift to 1864.
+7032h, 7264m cekb- [♿]  
+[System]: All queued commands cleared.+f STAND|STAND|OPEN DOOR SE|MOUNTJUMP SE|LEAP SE
+7032h, 7321m cekb- [♿]  
+You may eat another bit of irid moss or potash.
+7032h, 7321m cekb- [♿]  
+You may eat another plant or mineral.
+7032h, 7321m cekb- [♿]  
+Kalys: Doublestab -> You
+You feel your allergy to the sun going into temporary remission.
+Your vision is flooded with light, and your face suddenly reddens.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+7032h, 7321m cekb- [🥴 🌑 ♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+7032h, 7321m cekb- [🌑]  
+[Curing]: Scenario serpent ended.
+7032h, 7321m cekb- [🌑]  
+Kalys suddenly appears tired all of a sudden.
+7032h, 7321m cekb- [🌑]  
+[hyp 1.00]
+Kalys eats a stannum flake.
+7032h, 7321m cekb- [🌑]  
+You have recovered equilibrium.=f STAND|STAND|OPEN DOOR SE|MOUNTJUMP SE|LEAP SE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+There is no door to the southeast.
+You pull back the reins on your mount and jump off to the southeast.
+In the great cave. (indoors)
+-- v34871 ---
+             
+ [ ]-[ ] [ ]
+    \   /
+ [ ]-[+]
+      |
+     [ ]-[ ]
+             
+-- -1:2:-1 --
+An icewall is here, blocking passage to the northwest.
+You see exits leading northeast, south, west, and northwest.
+You cannot do that while mounted.
+7032h, 7321m cxkb- [🌑]  (1)
+[System]: All queued commands cleared.+f STAND|STAND|S|P MIRROR HERE
+7032h, 7317m cxkb- [🌑]  
+You may eat another plant or mineral.
+7032h, 7317m cxkb- [🌑]  
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+No longer will the sunlight harm you.
+7032h, 7317m cxkb-   
+You have recovered balance on all limbs.=f STAND|STAND|S|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+An expanding cavern. (indoors)
+-- v35085 ---
+    \   /
+ [ ]-[ ]
+      |
+     [+]-[ ]
+             
+             
+             
+-- -1:1:-1 --
+The ground is slick with ice. An icewall is here, blocking passage to the east.
+You see exits leading north and east.
+What do you wish to examine?
+7032h, 7317m ckb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Your mount slips and falls on the ice as you try to leave.
+What do you wish to examine?
+7032h, 7291m ckb-   
+[System]: All queued commands cleared.+f STAND|STAND|OUT|P MIRROR HERE=f STAND|STAND|OUT|P MIRROR 
+HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+There is no exit in that direction.
+What do you wish to examine?
+7032h, 7291m ckb-   
+You feel an aura of rebounding surround you.
+7032h, 7291m ckb-   
+You may eat another plant or mineral.
+7032h, 7291m ckb-   
+[Curing]: RIFTEAT CALAMINE
+You eat a calamine crystal.
+7032h, 7291m ckb-   
+-+fs WEAR RINGMAIL|WEAR CUIRASS|WEAR HELM=fs WEAR RINGMAIL|WEAR CUIRASS|WEAR HELM
+You are already wearing this item.
+You are already wearing this item.
+You are already wearing this item.
+7032h, 7291m ckb-   
+-+fs AVOID PHYSICAL=fs AVOID PHYSICAL
+You prepare yourself to avoid the brunt of physical attacks.
+7032h, 7291m ckb-   
+-+fs METABOLISE PARALYSIS=fs METABOLISE PARALYSIS
+You begin to focus upon advanced metabolisation of the paralysis affliction.
+7032h, 7291m cekb-  (2.55) 
+-+fs TRUESTARE
+7032h, 7291m cekb-   
+A grey-brown rattlesnake enters from the north.
+7032h, 7291m cekb-   
+An expanding cavern. (indoors)
+-- v35085 ---
+    \   /
+ [ ]-[ ]
+      |
+     [+]-[ ]
+             
+             
+             
+-- -1:1:-1 --
+The ground is slick with ice. Dying down to a smoulder, a small fire pit sits in the cavern's 
+centre, its glowing embers losing their bright orange colour and fading into charcoal. The passage 
+opens up to the north, and the sound of various voices muddled together originates from the same 
+direction. While yet soft, the consistent presence of travellers has packed down the earth in some 
+parts, and closer to the walls mud and large pebbles outline the cavern's sides. Water leaks out 
+from the cave roof and follows the curve of the walls along the ground, covering the stone in a 
+slick, slime-like substance as the fluid mixes with the various elements in the air and rock. An 
+icewall is here, blocking passage to the east. Exuding umbral menace, a phantom jaguar is crouched 
+here. A small grey-brown rattlesnake is coiled here, rattling menacingly. Crimson eyes burn ardently
+beneath the black crown of feathers encircling the head of a giant nycticorax.
+You see exits leading north and east.
+7032h, 7291m cekb-   
+The quicksilver hardens into a supple metallic shell.
+7032h, 7289m cekb-   
+You may eat another plant or mineral.
+7032h, 7289m cekb-   
+Kalys: Doublestab -> You
+The attack rebounds back onto Kalys!
+The attack rebounds off your aura of protection!+
+7032h, 7289m cekb-   
+[par 1.00]
+Kalys eats a magnesium chip.
+7032h, 7289m cekb-   
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+7032h, 7289m cekb-   
+A small grey-brown rattlesnake lunges for your throat, its fangs sinking into the waxy coating that 
+protects you.
+The protective barrier coating your skin begins to dissolve.
+7032h, 7289m cekb-   
+You have recovered equilibrium.=fs TRUESTARE
+A sharp pain spikes through your skull, before settling into a dull throbbing just behind your eyes.
+7032h, 7199m ckb-   
+-+fs LIFEVISION=fs LIFEVISION
+You narrow your eyes and blink rapidly, enhancing your vision to seek out sources of lifeforce in 
+others.
+7032h, 6799m cekb-  (2.97) 
+-+fs PUTREFACTION
+7032h, 6799m cekb-   
+Kalys eats an aurum flake.
+7032h, 6799m cekb-   
+Kalys's aura of weapons rebounding disappears.
+Kalys moves over to block the east exit.
+Kalys: Flay (rebounding) -> You
+The protective coating covering your skin is ripped away along with your protections.
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 6799m cekb- [♿]  
+Kalys takes a long drag off his pipe.
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: OUTR QUICKSILVER
+You remove 1 quicksilver, bringing the total in the rift to 144.
+[Curing]: APPLY QUICKSILVER
+You apply a quicksilver droplet to yourself.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+7032h, 6945m cekb-   
+The aural world fades to silence.
+7032h, 6945m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 6945m cekdb-   
+Kalys: Doublestab -> You
+Your limbs grow heavy and you groan feebly.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 6945m cekdb- [♿ 😩]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 6945m cekdb- [♿ 😩]  
+[Curing]: Scenario serpent triggered.
+7032h, 6945m cekdb- [♿ 😩]  
+You may eat another plant or mineral.
+7032h, 6945m cekdb- [♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: Scenario serpent ended.
+7032h, 7020m cekdb- [😩]  
+You have recovered equilibrium.=fs PVP
+You cannot order a mount to do that.
+Your daegger is not in your grasp.-
+[DEYES]: clumsy paralysis+
+Imposing your will on Hell itself, you summon forth a Baalzadeen to serve your whim.
+7032h, 6941m cexkdb- [😩] (1.7) (2)
+[par 1.00 clu 1.00]
+-+fs PUTREFACTION
+7032h, 6941m cexkdb- [😩]  
+You are not the member of any party.
+7032h, 6941m cexkdb- [😩]  
+Kalys eats a magnesium chip.
+[par 1.00 clu 1.00]
+7032h, 6941m cexkdb- [😩]  
+[clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 6941m cexkdb- [😩]  
+[clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 6941m cexkdb- [😩]  
+Kalys: Doublestab -> You
+You feel a tightening sensation grow in your lungs.
+A prickly stinging overcomes your body, fading away into numbness.
+You may eat another plant or mineral.
+7032h, 6920m cexkdb- [😤 ♿ 😩]  
+[clu 1.00]
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: No longer prioritising the asthma affliction.
+[Curing]: Scenario serpent triggered.
+7032h, 6920m cexkdb- [♿ 😩]  
+[clu 1.00]
+You have recovered equilibrium.
+7032h, 6920m cxkdb- [♿ 😩]  
+You have recovered balance on all limbs.
+7032h, 6920m ckdb- [♿ 😩]  
+Kalys eats an aurum flake.
+7032h, 6920m ckdb- [♿ 😩]  
+[System]: All queued commands cleared.+fs PVP
+7032h, 6920m ckdb- [♿ 😩]  
+[System]: All queued commands cleared.+fs PVP
+7032h, 6920m ckdb- [♿ 😩]  
+You may eat another plant or mineral.
+7032h, 6920m ckdb- [♿ 😩]  
+[System]: All queued commands cleared.+fs PVP
+7032h, 6920m ckdb- [♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: Scenario serpent ended.=fs PVP
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: clumsy paralysis+
+7032h, 6841m cxkdb- [😩]  (2)
+[par 1.00 clu 1.00]
+-+fs PUTREFACTION
+7032h, 6841m cxkdb- [😩]  
+[System]: All queued commands cleared.+fs PVP
+7032h, 6841m cxkdb- [😩]  
+You are not the member of any party.
+7032h, 6841m cxkdb- [😩]  
+[par 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 6841m cxkdb- [😩]  
+[par 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 6841m cxkdb- [😩]  
+[par 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 6841m cxkdb- [😩]  
+[par 1.00 clu 1.00]
+[par 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 6841m cxkdb- [😩]  
+Kalys eats a magnesium chip.
+Kalys misses you with his dirk by a hair.
+Striking like a snake, Kalys follows the first attack with another.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+7032h, 6841m cxkdb- [🥴 😩]  
+[clu 1.00]
+[Curing]: Scenario serpent triggered.
+7032h, 6841m cxkdb- [🥴 😩]  
+You may eat another plant or mineral.
+7032h, 6841m cxkdb- [🥴 😩]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+[Curing]: Scenario serpent ended.
+7032h, 6841m cxkdb- [🥴]  
+You may utilise the tree tattoo again.
+7032h, 6841m cxkdb- [🥴]  
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+7032h, 6841m cxkdb- [🥴 🤷]  
+You have recovered balance on all limbs.=fs PVP
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: impatience+ paralysis+
+7032h, 6765m cxkdb- [🥴 🤷]  (2)
+[par 1.00 clu 1.00 imp 1.00]hardpress
+-+fs PUTREFACTION
+7032h, 6765m cxkdb- [🥴 🤷]  
+You are not the member of any party.
+7032h, 6765m cxkdb- [🥴 🤷]  
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+You rid yourself of the insidious venom plaguing you.
+7032h, 6765m cxkdb- [🥴]  
+[par 1.00 clu 1.00 imp 1.00]hardpress
+[Curing]: Scenario serpent ended.
+[par 1.00 clu 1.00 imp 1.00]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 6765m cxkdb- [🥴]  
+[par 1.00 clu 1.00 imp 1.00]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 6743m cxkdb- [🥴]  
+Kalys eats a magnesium chip.
+[par 1.00 clu 1.00 imp 1.00]hardpress
+7032h, 6743m cxkdb- [🥴]  
+[clu 1.00 imp 1.00]hardpress
+Kalys: Doublestab -> You
+Your limbs grow heavy and you groan feebly.
+A prickly stinging overcomes your body, fading away into numbness.
+Kalys hunches his shoulders and lets out a soft hiss.
+7032h, 6743m cxkdb- [🥴 ♿ 😩]  
+[imp 0.50 clu 0.50]softpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 6743m cxkdb- [🥴 ♿ 😩]  
+[imp 0.50 clu 0.50]softpress
+[Curing]: Scenario serpent triggered.
+7032h, 6743m cxkdb- [🥴 ♿ 😩]  
+You may eat another plant or mineral.
+7032h, 6743m cxkdb- [🥴 ♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 6743m cxkdb- [🥴 😩]  
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+[imp 0.50 clu 0.50]softpress
+You feel an aura of rebounding surround you.
+7032h, 6743m cxkdb- [🥴 😩]  
+You have recovered balance on all limbs.=fs PVP---
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: asthmax paralysis+
+7032h, 6697m cxkdb- [🥴 😩]  (2)
+[par 1.00 imp 0.50 clu 0.50]softpress
+[par 1.00 imp 0.50 clu 0.50]softpress
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+-+fs PUTREFACTION
+7032h, 6697m cxkdb- [🥴 😩]  
+You are not the member of any party.
+7032h, 6697m cxkdb- [🥴 😩]  
+[par 1.00 imp 0.50 clu 0.50]softpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 6695m cxkdb- [🥴 😩]  
+Kalys eats a magnesium chip.
+7032h, 6695m cxkdb- [🥴 😩]  
+[imp 0.50 clu 0.50]softpress
+7032h, 6695m cxkdb- [🥴 😩]  
+Kalys's aura of weapons rebounding disappears.
+[imp 0.50 clu 0.50]softpress
+Kalys: Doublestab -> You
+You feel a tightening sensation grow in your lungs.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 6693m cxkdb- [😤 🥴 ♿ 😩]  
+[imp 0.50 clu 0.50]softpress
+Kalys takes a long drag off his pipe.
+[imp 0.50 clu 0.50]softpress
+7032h, 6693m cxkdb- [😤 🥴 ♿ 😩]  
+[imp 0.50 clu 0.50]softpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 6693m cxkdb- [😤 🥴 ♿ 😩]  
+The quicksilver hardens into a supple metallic shell.
+You may eat another plant or mineral.
+7032h, 6693m cxkdb- [😤 🥴 ♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 6693m cxkdb- [😤 🥴 😩]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 6839m cxkdb- [😤 🥴 😩]  
+[imp 0.50 clu 0.50]softpress
+[imp 0.50 clu 0.50]softpress
+You have recovered balance on all limbs.=fs PVP
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: asthma paralysis+
+7032h, 6760m cxkdb- [😤 🥴 😩]  (2)
+[par 1.00 ast 1.00 clu 0.50 imp 0.50]hardpress
+-+fs PUTREFACTION
+7032h, 6760m cxkdb- [😤 🥴 😩]  
+You are not the member of any party.
+7032h, 6760m cxkdb- [😤 🥴 😩]  
+Kalys eats a magnesium chip.
+7032h, 6760m cxkdb- [😤 🥴 😩]  
+[ast 1.00 clu 0.50 imp 0.50]hardpress
+[ast 1.00 clu 0.50 imp 0.50]hardpress
+Kalys: Doublestab -> You
+The protective covering coating your skin sloughs off.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 6738m cxkdb- [😤 🥴 ♿ 🧼 😩]  
+[ast 1.00 clu 0.50 imp 0.50]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 6738m cxkdb- [😤 🥴 ♿ 🧼 😩]  
+[ast 1.00 clu 0.50 imp 0.50]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 6738m cxkdb- [😤 🥴 ♿ 🧼 😩]  
+You may eat another plant or mineral.
+7032h, 6738m cxkdb- [😤 🥴 ♿ 🧼 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 6813m cxkdb- [😤 🥴 🧼 😩]  
+[ast 1.00 clu 0.50 imp 0.50]hardpress
+Kalys eats a plumbum flake.
+7032h, 6811m cxkdb- [😤 🥴 🧼 😩]  
+[ast 1.00]hardpress
+You have recovered balance on all limbs.=fs PVP
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: impatience+ paralysis+
+7032h, 6735m cxkdb- [😤 🥴 🧼 😩]  (2)
+[par 1.00 ast 1.00 imp 1.00]hardpress
+-+fs PUTREFACTION
+7032h, 6735m cxkdb- [😤 🥴 🧼 😩]  
+You are not the member of any party.
+7032h, 6735m cxkdb- [😤 🥴 🧼 😩]  
+You may eat another plant or mineral.
+7032h, 6735m cxkdb- [😤 🥴 🧼 😩]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+7032h, 6735m cxkdb- [😤 🥴 🧼]  
+Now prioritising the asthma affliction.
+7032h, 6735m cxkdb- [😤 🥴 🧼]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 6735m cxkdb- [😤 🥴 🧼]  
+[par 1.00 ast 1.00 imp 1.00]hardpress
+Kalys eats a magnesium chip.
+Kalys fixes his gaze to yours and hisses a sharp command.
+You grit your teeth, resolving to battle on through the mightiest blows.
+Kalys sinks his fangs into your body and you wince in pain.
+The idea of eating or drinking is repulsive to you.
+7032h, 7321m cxkdb- [🍽 😤 🥴 🤸 🧼]  
+[ast 1.00 imp 1.00]hardpress
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Prudence rules your psyche once again.
+7032h, 6569m cxkdb- [🍽 😤 🥴 🧼]  
+You have recovered balance on all limbs.=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH 
+SHIELD|TOUCH SHIELD
+You have no nose.
+You touch the tattoo and a nearly invisible magical shield forms around you.
+You must regain equilibrium first.
+You may eat another plant or mineral.
+7032h, 6569m cekdb- [🍽 😤 🥴 🧼] (3.4) 
+-+fs PUTREFACTION
+7032h, 6569m cekdb- [🍽 😤 🥴 🧼]  
+You are already concentrating on regaining equilibrium.
+7032h, 6569m cekdb- [🍽 😤 🥴 🧼]  
+A small grey-brown rattlesnake hurls itself against your shield in a futile attempt to harm you.
+7032h, 6569m cekdb- [🍽 😤 🥴 🧼]  
+[ast 1.00 imp 1.00]hardpress
+Kalys: Flay (shield) -> You
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+Hmmmm. Why must everything be so difficult to figure out?
+7032h, 6548m cekdb- [🍽 😤 🥴 🧼 🤪]  
+[ast 1.00 imp 1.00]hardpress
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 6548m cekdb- [🍽 😤 🥴 🧼 🤪]  
+Kalys eats a plumbum flake.
+7032h, 6548m cekdb- [🍽 😤 🥴 🧼 🤪]  
+[ast 1.00]hardpress
+Your mind is able to focus once again.
+7032h, 6548m cekdb- [🍽 😤 🥴 🧼 🤪]  
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Food is no longer repulsive to you.
+[Curing]: EAT AURUM
+You make a strangled meowing noise and quickly shut up in embarrassment.
+[Curing]: EAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: No longer prioritising the asthma affliction.
+[Curing]: SMOKE REALGAR
+You take a long drag of realgar off your pipe.
+Your glands cease their oily secretion.
+[Curing]: OUTR QUICKSILVER
+You remove 1 quicksilver, bringing the total in the rift to 143.
+[Curing]: APPLY QUICKSILVER
+You sweep across the floor, leaping and twirling like a true master.
+7032h, 6382m cekdb- [🥴 🤪]  
+[Curing]: APPLY QUICKSILVER
+You apply a quicksilver droplet to yourself.
+7032h, 6382m cekdb- [🥴 🤪]  
+[ast 1.00]hardpress
+You feel an aura of rebounding surround you.
+7032h, 6382m cekdb- [🥴 🤪]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 6382m cekdb- [🥴 🤪]  
+[ast 1.00]hardpress
+Kalys: Doublestab -> You
+The attack rebounds back onto Kalys!+
+The attack rebounds off your aura of protection!
+7032h, 6382m cekdb- [🥴 🤪]  
+[par 1.00 ast 1.00]hardpress
+Kalys eats a magnesium chip.
+7032h, 6382m cekdb- [🥴 🤪]  
+[ast 1.00]hardpress
+[ast 1.00]hardpress
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+[ast 1.00]hardpress
+7032h, 6382m cekdb- [🥴 🤪]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 6382m cekdb- [🥴 🤪]  
+You have recovered equilibrium.=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|TOUCH 
+SHIELD
+You have no nose.
+You touch the tattoo and a nearly invisible magical shield forms around you.
+You attempt to do a standing backflip, but merely stumble over your own feet.
+7032h, 6382m cekdb- [🥴 🤪] (3.4) 
+-+fs PUTREFACTION
+7032h, 6382m cekdb- [🥴 🤪]  
+You may eat another plant or mineral.
+7032h, 6382m cekdb- [🥴 🤪]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 6382m cekdb- [🥴 🤪]  
+[Curing]: EAT AURUM
+There is no exit in that direction.
+[Curing]: EAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[Curing]: Scenario serpent ended.
+7032h, 6382m cekdb- [🤪]  
+[ast 1.00]hardpress
+[  LUA  ] - object: <holospam> function:<Key29>
+            <[string "Key: holospam"]:1: bad argument #1 to 'ipairs' (table expected, got nil)>
+[System]: All queued commands cleared.+fs PVP
+7032h, 6382m cekdb- [🤪]  
+[ast 1.00]hardpress
+[ast 1.00]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 6382m cekdb- [🤪]  
+Kalys eats an aurum flake.
+7032h, 6382m cekdb- [🤪]  
+Kalys's aura of weapons rebounding disappears.
+Kalys: Flay (shield) -> You
+Your mind is able to focus once again.
+7032h, 6382m cekdb- [🤪]  
+Kalys takes a long drag off his pipe.
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+You aren't such a complete idiot anymore.
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+7032h, 7321m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb-   
+You may eat another plant or mineral.
+7032h, 7321m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb-   
+You may utilise the tree tattoo again.
+7032h, 7321m cekdb-   
+Kalys: Flay (rebounding) -> You
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7321m cekdb- [♿]  
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb- [♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+7032h, 7321m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7321m cekdb-   
+You have recovered equilibrium.=fs PVP
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: clumsy paralysis+
+7032h, 7242m cxkdb-   (2)
+[par 1.00 clu 1.00]
+[par 1.00 clu 1.00]
+-+fs PUTREFACTION
+7032h, 7317m cxkdb-   
+You are not the member of any party.
+7032h, 7317m cxkdb-   
+[System]: All queued commands cleared.+fs PVP
+7032h, 7317m cxkdb-   
+Kalys eats a magnesium chip.
+7032h, 7317m cxkdb-   
+[clu 1.00]
+[clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 7317m cxkdb-   
+Your mind is able to focus once again.
+7032h, 7317m cxkdb-   
+[clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 7317m cxkdb-   
+[clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 7317m cxkdb-   
+[clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 7317m cxkdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 7317m cxkdb-   
+You may eat another plant or mineral.
+7032h, 7317m cxkdb-   
+Kalys: Doublestab -> You
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7317m cxkdb- [🥴 ♿]  
+[clu 1.00]
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7317m cxkdb- [🥴]  
+[clu 1.00]
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+7032h, 7317m cxkdb- [🥴 🤷]  
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+7032h, 7317m cxkdb- [🤷]  
+Kalys eats an aurum flake.
+[Curing]: Scenario serpent ended.
+7032h, 7317m cxkdb- [🤷]  
+You have recovered balance on all limbs.=fs PVP
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: clumsy paralysis+
+7032h, 7238m cxkdb- [🤷]  (2)
+[par 1.00 clu 1.00]
+-+fs PUTREFACTION
+7032h, 7218m cxkdb- [🤷]  
+[par 1.00 clu 1.00]
+You are not the member of any party.
+7032h, 7218m cxkdb- [🤷]  
+[System]: All queued commands cleared.+fs PVP
+7032h, 7218m cxkdb- [🤷]  
+[par 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 7218m cxkdb- [🤷]  
+You may drink another health or mana elixir.
+7032h, 7218m cxkdb- [🤷]  
+[par 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 7218m cxkdb- [🤷]  
+[par 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 7216m cxkdb- [🤷]  
+You may eat another plant or mineral.
+7032h, 7216m cxkdb- [🤷]  
+[Curing]: RIFTEAT ARGENTUM
+You eat an argentum flake.
+You rid yourself of the insidious venom plaguing you.
+7032h, 7214m cxkdb-   
+[par 1.00 clu 1.00]
+[par 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+7032h, 7214m cxkdb-   
+Kalys eats a magnesium chip.
+Kalys: Doublestab -> You
+You feel your allergy to the sun going into temporary remission.
+Your vision is flooded with light, and your face suddenly reddens.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7214m cxkdb- [🌑 ♿]  
+[clu 1.00]
+[Curing]: Scenario serpent triggered.
+7032h, 7214m cxkdb- [🌑 ♿]  
+You have recovered balance on all limbs.
+7032h, 7214m ckdb- [🌑 ♿]  
+You may eat another plant or mineral.
+7032h, 7214m ckdb- [🌑 ♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: Scenario serpent ended.
+7032h, 7214m ckdb- [🌑]  
+=fs PVP
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: impatience+ paralysis+
+7032h, 7138m cxkdb- [🌑]  (2)
+[par 1.00 clu 1.00 imp 1.00]hardpress
+-+fs PUTREFACTION
+7032h, 7138m cxkdb- [🌑]  
+You are not the member of any party.
+7032h, 7138m cxkdb- [🌑]  
+[par 1.00 clu 1.00 imp 1.00]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 7138m cxkdb- [🌑]  
+[par 1.00 clu 1.00 imp 1.00]hardpress
+[par 1.00 clu 1.00 imp 1.00]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 7138m cxkdb- [🌑]  
+[par 1.00 clu 1.00 imp 1.00]hardpress
+Kalys eats a magnesium chip.
+7032h, 7138m cxkdb- [🌑]  
+[clu 1.00 imp 1.00]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 7138m cxkdb- [🌑]  
+You may once more shift your defensive posture.
+7032h, 7138m cxkdb- [🌑]  
+Kalys: Doublestab -> You
+Your limbs grow heavy and you groan feebly.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7138m cxkdb- [🌑 ♿ 😩]  
+[clu 1.00 imp 1.00]hardpress
+[Curing]: Scenario serpent triggered.
+7032h, 7138m cxkdb- [🌑 ♿ 😩]  
+The quicksilver hardens into a supple metallic shell.
+7032h, 7138m cxkdb- [🌑 ♿ 😩]  
+[clu 1.00 imp 1.00]hardpress
+You may eat another plant or mineral.
+7032h, 7136m cxkdb- [🌑 ♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7136m cxkdb- [🌑 😩]  
+[clu 1.00 imp 1.00]hardpress
+You have recovered balance on all limbs.=fs PVP
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: asthma paralysis+
+7032h, 7031m cxkdb- [🌑 😩]  (2)
+[par 1.00 ast 1.00 clu 1.00 imp 1.00]hardpress
+-+fs PUTREFACTION
+7032h, 7031m cxkdb- [🌑 😩]  
+You are not the member of any party.
+[par 1.00 ast 1.00 clu 1.00 imp 1.00]hardpress
+7032h, 7031m cxkdb- [🌑 😩]  
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+[par 1.00 ast 1.00 clu 1.00 imp 1.00]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 7031m cxkdb- [🌑 😩]  
+[par 1.00 ast 1.00 clu 1.00 imp 1.00]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 7031m cxkdb- [🌑 😩]  
+Kalys eats a magnesium chip.
+7032h, 7031m cxkdb- [🌑 😩]  
+[ast 1.00 clu 1.00 imp 1.00]hardpress
+[ast 1.00 clu 1.00 imp 1.00]hardpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 7031m cxkdb- [🌑 😩]  
+Kalys touches a tree of life tattoo.
+7032h, 7031m cxkdb- [🌑 😩]  
+[ast 0.67 clu 0.67 imp 0.67]hardpress
+Kalys's aura of weapons rebounding disappears.
+[ast 0.67 clu 0.67 imp 0.67]hardpress
+Kalys: Doublestab -> You
+You feel a tightening sensation grow in your lungs.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7031m cxkdb- [😤 🌑 ♿ 😩]  
+[ast 0.67 clu 0.67 imp 0.67]hardpress
+You may eat another plant or mineral.
+7032h, 7031m cxkdb- [😤 🌑 ♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7031m cxkdb- [😤 🌑 😩]  
+You feel an aura of rebounding surround you.
+[ast 0.67 clu 0.67 imp 0.67]hardpress
+7032h, 7031m cxkdb- [😤 🌑 😩]  
+You have recovered balance on all limbs.=fs PVP---
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: sicken paralysis+
+7032h, 6949m cxkdb- [😤 🌑 😩]  (2)
+[imp 0.67 par 1.00 man 1.00 ast 0.67 clu 0.67]lock
+-+fs PUTREFACTION
+7032h, 6949m cxkdb- [😤 🌑 😩]  
+Kalys eats a magnesium chip.
+7032h, 6949m cxkdb- [😤 🌑 😩]  
+[imp 0.67 ast 0.67 man 1.00 clu 0.67]lock
+[System]: All queued commands cleared.+fs PVP
+7032h, 6949m cxkdb- [😤 🌑 😩]  
+Kalys: Doublestab -> You
+The protective covering coating your skin sloughs off.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+A prickly stinging overcomes your body, fading away into numbness.
+Kalys hunches his shoulders and lets out a soft hiss.
+7032h, 6949m cxkdb- [😤 🌑 ♿ 🧼 😩]  
+[man 0.67 ast 0.44 clu 0.44 imp 0.44]hardpress
+Kalys takes a long drag off his pipe.
+7032h, 6949m cxkdb- [😤 🌑 ♿ 🧼 😩]  
+[clu 0.50 imp 0.50]softpress
+[clu 0.50 imp 0.50]softpress
+[System]: All queued commands cleared.+fs PVP
+7032h, 6949m cxkdb- [😤 🌑 ♿ 🧼 😩]  
+You may eat another plant or mineral.
+7032h, 7095m cxkdb- [😤 🌑 ♿ 🧼 😩]  
+7032h, 7095m cxkdb- [😤 🌑 ♿ 🧼 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7095m cxkdb- [😤 🌑 🧼 😩]  
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+7032h, 7095m cxkdb- [😤 🌑 🤷 🧼 😩]  
+[clu 0.50 imp 0.50]softpress
+Kalys eats a plumbum flake.
+7032h, 7095m cxkdb- [😤 🌑 🤷 🧼 😩]  
+You have recovered balance on all limbs.=fs PVP
+You cannot order a mount to do that.
+You cannot order a Baalzadeen to do that.
+Your daegger is not in your grasp.-
+[DEYES]: clumsy paralysis+
+7032h, 7063m cxkdb- [😤 🌑 🤷 🧼 😩]  (2)
+[par 1.00 clu 1.00]
+Kalys takes a long drag off his pipe.
+7032h, 7063m cxkdb- [😤 🌑 🤷 🧼 😩]  
+[par 1.00 clu 1.00]
+-+fs PUTREFACTION
+7032h, 7063m cxkdb- [😤 🌑 🤷 🧼 😩]  
+You are not the member of any party.
+7032h, 7063m cxkdb- [😤 🌑 🤷 🧼 😩]  
+You may eat another plant or mineral.
+7032h, 7063m cxkdb- [😤 🌑 🤷 🧼 😩]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+7032h, 7063m cxkdb- [😤 🌑 🤷 🧼]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 7063m cxkdb- [😤 🌑 🤷 🧼]  
+[par 1.00 clu 1.00]
+[par 1.00 clu 1.00]
+Kalys eats a magnesium chip.
+Kalys fixes his gaze to yours and hisses a sharp command.
+You grit your teeth, resolving to battle on through the mightiest blows.
+Kalys sinks his fangs into your body and you wince in pain.
+The idea of eating or drinking is repulsive to you.
+7032h, 7321m cxkdb- [🍽 😤 🌑 🤷 🤸 🧼]  
+[clu 1.00]
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Prudence rules your psyche once again.
+7032h, 6897m cxkdb- [🍽 😤 🌑 🤷 🧼]  
+You have recovered balance on all limbs.=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH 
+SHIELD|TOUCH SHIELD
+You have no nose.
+You touch the tattoo and a nearly invisible magical shield forms around you.
+You must regain equilibrium first.
+7032h, 6897m cekdb- [🍽 😤 🌑 🤷 🧼] (3.4) 
+-+fs PUTREFACTION
+7032h, 6897m cekdb- [🍽 😤 🌑 🤷 🧼]  
+You are already concentrating on regaining equilibrium.
+7032h, 6897m cekdb- [🍽 😤 🌑 🤷 🧼]  
+Now prioritising the asthma affliction.
+7032h, 6897m cekdb- [🍽 😤 🌑 🤷 🧼]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 6897m cekdb- [🍽 😤 🌑 🤷 🧼]  
+You may eat another plant or mineral.
+7032h, 6897m cekdb- [🍽 😤 🌑 🤷 🧼]  
+[clu 1.00]
+Kalys eats an aurum flake.
+Kalys: Flay (shield) -> You
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+Hmmmm. Why must everything be so difficult to figure out?
+7032h, 6897m cekdb- [🍽 😤 🌑 🤷 🧼 🤪]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 6897m cekdb- [🍽 😤 🌑 🤷 🧼 🤪]  
+You feel your mind fracturing under the remnants of an insidious compulsion.
+You grit your teeth, resolving to battle on through the mightiest blows.
+7032h, 7321m cekdb- [🍽 😤 🌑 🤷 🤸 🧼 🤪]  
+Now prioritising the asthma affliction.
+7032h, 7321m cekdb- [🍽 😤 🌑 🤷 🤸 🧼 🤪]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 7321m cekdb- [🍽 😤 🌑 🤷 🤸 🧼 🤪]  
+Your mind is able to focus once again.
+7032h, 7321m cekdb- [🍽 😤 🌑 🤷 🤸 🧼 🤪]  
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Food is no longer repulsive to you.
+[Curing]: EAT AURUM
+You sweep across the floor, leaping and twirling like a true master.
+[Curing]: EAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: No longer prioritising the asthma affliction.
+[Curing]: SMOKE REALGAR
+You grunt a bit and then let out a loud "OINK!"
+[Curing]: SMOKE REALGAR
+You take a long drag of realgar off your pipe.
+Your glands cease their oily secretion.
+[Curing]: OUTR QUICKSILVER
+You remove 1 quicksilver, bringing the total in the rift to 142.
+[Curing]: APPLY QUICKSILVER
+You apply a quicksilver droplet to yourself.
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+[Curing]: OUTR POTASH
+You remove 1 potash, bringing the total in the rift to 2331.
+[Curing]: EAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+7032h, 7321m cekdb- [🌑 🤷 🤸 🤪]  
+Kalys fixes his gaze to yours and hisses a sharp command.
+Your head spins as your mind is drowned in chaos and confusion.
+Kalys sinks his fangs into your body and you wince in pain.
+You are confused as to the effects of the venom.
+Your insomnia has cleared up.
+A sense of extreme nausea washes over you.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7321m cekdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+[Curing]: INSOMNIA
+Your state of paralysis prevents you from doing that.
+7032h, 7321m cekdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+Now prioritising the asthma affliction.
+7032h, 7321m cekdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 7321m cekdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+You sweep across the floor, leaping and twirling like a true master.
+You must regain equilibrium first.
+You do not bleed, my friend.
+You clench your fists, grit your teeth, and banish all possibility of sleep.
+You have added the MANALEECH affliction to your predicted afflictions list.
+7032h, 7321m cekdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+You have added the "focus" cure to the curing queue.
+7032h, 7321m cekdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+There is no need to predict that affliction - you know you have it already.
+7032h, 7321m cekdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+You are already concentrating on regaining equilibrium.
+7032h, 7321m cekdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+You may utilise the tree tattoo again.
+7032h, 7321m cekdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+You have recovered equilibrium.=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|TOUCH 
+SHIELD
+You have no nose.
+My friend, clearly you know little of the sultry tango, if you think that you can perform it without
+a partner.
+You waggle your eyebrows comically.
+7032h, 7321m ckdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+-+fs PUTREFACTION
+7032h, 7321m ckdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 7321m ckdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+You may eat another plant or mineral.
+7032h, 7321m ckdb- [🤔 🌑 🤷 🤢 ♿ 🤸 🤪]  
+[Curing]: SMOKE REALGAR
+My friend, clearly you know little of the sultry tango, if you think that you can perform it without
+a partner.
+[Curing]: SMOKE REALGAR
+You fall to your knees in worship.
+[Curing]: SMOKE REALGAR
+You take a long drag of realgar off your pipe.
+[Curing]: EAT FERRUM
+You wail like an old woman.
+[Curing]: EAT FERRUM
+You eat a ferrum flake.
+No longer will the sunlight harm you.
+7032h, 7321m ckdb- [🤔 🤷 🤢 ♿ 🤸 🤪]  
+Kalys: Doublestab -> You
+You feel a tightening sensation grow in your lungs.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼 🤪]  
+[System]: All queued commands cleared.+f STAND|STAND|OPEN DOOR E|MOUNTJUMP E|LEAP E
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼 🤪]  
+Your mind is able to focus once again.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼 🤪]  
+[Curing]: FOCUS
+You make a strangled meowing noise and quickly shut up in embarrassment.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼 🤪]  
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+You aren't such a complete idiot anymore.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼]  
+You feel your mind fracturing under the remnants of an insidious compulsion.
+Your head spins as your mind is drowned in chaos and confusion.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼]  
+You may eat another plant or mineral.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: No longer prioritising the asthma affliction.
+[Curing]: SMOKE REALGAR
+You take a long drag of realgar off your pipe.
+Your glands cease their oily secretion.
+7032h, 7321m ckdb- [🤔 🤷 🤢 ♿ 🤸]  
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+7032h, 7321m ckdb- [🤔 🤷 🤢 ♿ 🤸]  
+[System]: All queued commands cleared.+f STAND|STAND|OPEN DOOR N|MOUNTJUMP N|LEAP N
+7032h, 7321m ckdb- [🤔 🤷 🤢 ♿ 🤸]  
+Kalys: Doublestab -> You
+You feel a tightening sensation grow in your lungs.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼]  
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼]  
+You may drink another health or mana elixir.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼]  
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼]  
+You may eat another plant or mineral.
+7032h, 7321m ckdb- [😤 🤔 🤷 🤢 ♿ 🤸 🧼]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 7321m ckdb- [🤔 🤷 🤢 ♿ 🤸 🧼]  
+You are paralysed and cannot do that.
+7032h, 7321m ckdb- [🤔 🤷 🤢 ♿ 🤸 🧼]  
+[Curing]: SMOKE REALGAR
+You take a long drag of realgar off your pipe.
+Your glands cease their oily secretion.
+7032h, 7321m ckdb- [🤔 🤷 🤢 ♿ 🤸]  
+Your mind is able to focus once again.
+7032h, 7321m ckdb- [🤔 🤷 🤢 ♿ 🤸]  
+Frustratingly, your body won't respond to your call to action.
+7032h, 7321m ckdb- [🤔 🤷 🤢 ♿ 🤸]  
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Prudence rules your psyche once again.
+7032h, 7009m ckdb- [🤔 🤷 🤢 ♿]  
+Your state of paralysis prevents you from doing that.
+7032h, 7009m ckdb- [🤔 🤷 🤢 ♿]  
+You are paralysed and cannot do that.
+7032h, 7009m ckdb- [🤔 🤷 🤢 ♿]  
+Frustratingly, your body won't respond to your call to action.
+7032h, 7009m ckdb- [🤔 🤷 🤢 ♿]  
+You are paralysed and cannot do that.
+7032h, 7084m ckdb- [🤔 🤷 🤢 ♿]  
+You are paralysed and cannot do that.
+7032h, 7084m ckdb- [🤔 🤷 🤢 ♿]  
+Kalys's aura of weapons rebounding disappears.
+Kalys: Doublestab -> You
+You feel a tightening sensation grow in your lungs.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+You may eat another bit of irid moss or potash.
+7032h, 7084m ckdb- [😤 🤔 🤷 🤢 ♿ 🧼]  
+You are paralysed and cannot do that.
+7032h, 7084m ckdb- [😤 🤔 🤷 🤢 ♿ 🧼]  
+Kalys takes a long drag off his pipe.
+7032h, 7084m ckdb- [😤 🤔 🤷 🤢 ♿ 🧼]  
+You are paralysed and cannot do that.
+7032h, 7084m ckdb- [😤 🤔 🤷 🤢 ♿ 🧼]  
+You may eat another plant or mineral.
+7032h, 7082m ckdb- [😤 🤔 🤷 🤢 ♿ 🧼]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 7082m ckdb- [😤 🤔 🤷 🤢 ♿ 🧼]  
+You are paralysed and cannot do that.
+7032h, 7082m ckdb- [😤 🤔 🤷 🤢 ♿ 🧼]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: SMOKE REALGAR
+You take a long drag of realgar off your pipe.
+Your glands cease their oily secretion.
+7032h, 7082m ckdb- [🤔 🤷 🤢 ♿]  
+Your state of paralysis prevents you from doing that.
+7032h, 7082m ckdb- [🤔 🤷 🤢 ♿]  
+Frustratingly, your body won't respond to your call to action.
+7032h, 7082m ckdb- [🤔 🤷 🤢 ♿]  
+Your state of paralysis prevents you from doing that.
+7032h, 7082m ckdb- [🤔 🤷 🤢 ♿]  
+Your state of paralysis prevents you from doing that.
+7032h, 7082m ckdb- [🤔 🤷 🤢 ♿]  
+Frustratingly, your body won't respond to your call to action.
+7032h, 7082m ckdb- [🤔 🤷 🤢 ♿]  
+Frustratingly, your body won't respond to your call to action.
+7032h, 7082m ckdb- [🤔 🤷 🤢 ♿]  
+Your mind is able to focus once again.
+7032h, 7082m ckdb- [🤔 🤷 🤢 ♿]  
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+The confusion lifts from your mind and it is clear once again.
+7032h, 6916m ckdb- [🤷 🤢 ♿]  
+Kalys: Doublestab -> You
+You feel a tightening sensation grow in your lungs.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+7032h, 6916m ckdb- [😤 🥴 🤷 🤢 ♿]  
+Frustratingly, your body won't respond to your call to action.
+7032h, 6916m ckdb- [😤 🥴 🤷 🤢 ♿]  
+Your state of paralysis prevents you from doing that.
+7032h, 6916m ckdb- [😤 🥴 🤷 🤢 ♿]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 6894m ckdb- [😤 🥴 🤷 🤢 ♿]  
+You may eat another plant or mineral.
+7032h, 6894m ckdb- [😤 🥴 🤷 🤢 ♿]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+7032h, 6894m ckdb- [🥴 🤷 🤢 ♿]  
+You are paralysed and cannot do that.
+7032h, 6894m ckdb- [🥴 🤷 🤢 ♿]  
+Your state of paralysis prevents you from doing that.
+7032h, 6894m ckdb- [🥴 🤷 🤢 ♿]  
+You are paralysed and cannot do that.
+7032h, 6894m ckdb- [🥴 🤷 🤢 ♿]  
+Your state of paralysis prevents you from doing that.
+7032h, 6894m ckdb- [🥴 🤷 🤢 ♿]  
+You are paralysed and cannot do that.
+7032h, 6894m ckdb- [🥴 🤷 🤢 ♿]  
+You may drink another health or mana elixir.
+7032h, 6894m ckdb- [🥴 🤷 🤢 ♿]  
+Frustratingly, your body won't respond to your call to action.
+7032h, 6894m ckdb- [🥴 🤷 🤢 ♿]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|TOUCH SHIELD
+You have no nose.
+You touch the tattoo and a nearly invisible magical shield forms around you.
+You must regain equilibrium first.
+7032h, 6894m cekdb- [🥴 🤷 🤢 ♿] (3.4) 
+-+fs PUTREFACTION
+7032h, 6894m cekdb- [🥴 🤷 🤢 ♿]  
+You are already concentrating on regaining equilibrium.
+7032h, 6894m cekdb- [🥴 🤷 🤢 ♿]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 6894m cekdb- [🥴 🤷 🤢 ♿]  
+Kalys: Flay (shield) -> You
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+A prickly stinging overcomes your body, fading away into numbness.
+You may eat another plant or mineral.
+7032h, 6894m cekdb- [🥴 🤷 🤢 ♿]  
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+Your stomach becalms itself.
+7032h, 6894m cekdb- [🥴 🤷 ♿]  
+The quicksilver hardens into a supple metallic shell.
+7032h, 6894m cekdb- [🥴 🤷 ♿]  
+Your mind is able to focus once again.
+7032h, 6894m cekdb- [🥴 🤷 ♿]  
+Kalys: Doublestab -> You
+You feel a tightening sensation grow in your lungs.
+You feel your allergy to the sun going into temporary remission.
+Your vision is flooded with light, and your face suddenly reddens.
+7032h, 6894m cekdb- [😤 🥴 🌑 🤷 ♿]  
+You may eat another plant or mineral.
+7032h, 6894m cekdb- [😤 🥴 🌑 🤷 ♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 6894m cekdb- [😤 🥴 🌑 🤷]  
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+You rid yourself of the insidious venom plaguing you.
+7032h, 6894m cekdb- [😤 🥴 🌑]  
+A small grey-brown rattlesnake lunges for your throat, its fangs sinking into the waxy coating that 
+protects you.
+The protective barrier coating your skin begins to rapidly dissolve.
+7032h, 6894m cekdb- [😤 🥴 🌑]  
+You have recovered equilibrium.=fs PUTREFACTION
+You concentrate for a moment and your flesh begins to dissolve away, becoming slimy and wet.
+7032h, 6874m cekdb- [😤 🥴 🌑] (2.97) 
+-+fs SUMMON BAALZADEEN
+7032h, 6874m cekdb- [😤 🥴 🌑]  
+You must regain equilibrium first.
+7032h, 6874m cekdb- [😤 🥴 🌑]  
+You are already concentrating on regaining equilibrium.
+7032h, 6874m cekdb- [😤 🥴 🌑]  
+You must regain equilibrium first.
+7032h, 6874m cekdb- [😤 🥴 🌑]  
+You may eat another plant or mineral.
+7032h, 6874m cekdb- [😤 🥴 🌑]  
+You are already concentrating on regaining equilibrium.
+7032h, 6874m cekdb- [😤 🥴 🌑]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+7032h, 6874m cekdb- [🥴 🌑]  
+Kalys: Doublestab -> You
+The protective covering coating your skin sloughs off.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 6874m cekdb- [🥴 🌑 ♿ 🧼]  
+You must regain equilibrium first.
+7032h, 6874m cekdb- [🥴 🌑 ♿ 🧼]  
+You are already concentrating on regaining equilibrium.
+7032h, 6874m cekdb- [🥴 🌑 ♿ 🧼]  
+[Curing]: SMOKE REALGAR
+You take a long drag of realgar off your pipe.
+Your glands cease their oily secretion.
+7032h, 6874m cekdb- [🥴 🌑 ♿]  
+You must regain equilibrium first.
+7032h, 6874m cekdb- [🥴 🌑 ♿]  
+You are already concentrating on regaining equilibrium.
+7032h, 6874m cekdb- [🥴 🌑 ♿]  
+You must regain equilibrium first.
+7032h, 6874m cekdb- [🥴 🌑 ♿]  
+You are already concentrating on regaining equilibrium.
+7032h, 6874m cekdb- [🥴 🌑 ♿]  
+You must regain equilibrium first.
+7032h, 6874m cekdb- [🥴 🌑 ♿]  
+You are already concentrating on regaining equilibrium.
+7032h, 6874m cekdb- [🥴 🌑 ♿]  
+You may eat another plant or mineral.
+7032h, 6874m cekdb- [🥴 🌑 ♿]  
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+7032h, 6874m cekdb- [🥴 🌑 ♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: OUTR QUICKSILVER
+You remove 1 quicksilver, bringing the total in the rift to 141.
+[Curing]: APPLY QUICKSILVER
+You apply a quicksilver droplet to yourself.
+7032h, 6874m cekdb- [🥴 🌑]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 6874m cekdb- [🥴 🌑]  
+Kalys's aura of weapons rebounding disappears.
+Kalys: Doublestab -> You
+Your limbs grow heavy and you groan feebly.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 6874m cekdb- [🥴 🌑 ♿ 😩]  
+Kalys takes a long drag off his pipe.
+7032h, 6874m cekdb- [🥴 🌑 ♿ 😩]  
+You have recovered equilibrium.
+7032h, 7020m ckdb- [🥴 🌑 ♿ 😩]  
+[System]: All queued commands cleared.+f STAND|STAND|OPEN DOOR E|MOUNTJUMP E|LEAP E
+7032h, 7020m ckdb- [🥴 🌑 ♿ 😩]  
+You may eat another plant or mineral.
+7032h, 7075m ckdb- [🥴 🌑 ♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.=f STAND|STAND|OPEN DOOR E|MOUNTJUMP E|LEAP E
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+There is no door to the east.
+Your mount slips and falls on the ice as you try to leave.
+You cannot do that while mounted.
+7032h, 7075m cxkdb- [🥴 🌑 😩]  (0.9)
+-+fs SUMMON BAALZADEEN
+7032h, 7075m cxkdb- [🥴 🌑 😩]  
+You feel an aura of rebounding surround you.
+7032h, 7075m cxkdb- [🥴 🌑 😩]  
+Kalys: Flay (rebounding) -> You
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7075m cxkdb- [🥴 🌑 ♿ 😩]  
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+7032h, 7075m cxkdb- [🥴 🌑 ♿ 😩]  
+You have recovered balance on all limbs.
+7032h, 7075m ckdb- [🥴 🌑 ♿ 😩]  
+You may eat another plant or mineral.
+7032h, 7075m ckdb- [🥴 🌑 ♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.=fs SUMMON BAALZADEEN
+You call out, ordering your Baalzadeen to return to serve your whim.
+7032h, 7075m cekdb- [🥴 🌑 😩] (1.7) 
+-+fs DEMON ARMOUR
+7032h, 7075m cekdb- [🥴 🌑 😩]  
+[System]: All queued commands cleared.+f STAND|STAND|OPEN DOOR N|MOUNTJUMP N|LEAP N
+7032h, 7073m cekdb- [🥴 🌑 😩]  
+Kalys: Doublestab -> You
+You feel a tightening sensation grow in your lungs.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7071m cekdb- [😤 🥴 🌑 ♿ 😩]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 7071m cekdb- [😤 🥴 🌑 ♿ 😩]  
+You may eat another plant or mineral.
+7032h, 7071m cekdb- [😤 🥴 🌑 ♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7071m cekdb- [😤 🥴 🌑 😩]  
+You have recovered equilibrium.=f STAND|STAND|OPEN DOOR N|MOUNTJUMP N|LEAP N
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+There is no door to the north.
+Your mount slips and falls on the ice as you try to leave.
+You cannot do that while mounted.
+7032h, 7071m cxkdb- [😤 🥴 🌑 😩]  (0.9)
+-+fs DEMON ARMOUR
+7032h, 7071m cxkdb- [😤 🥴 🌑 😩]  
+[System]: All queued commands cleared.+f STAND|STAND|OPEN DOOR N|MOUNTJUMP N|LEAP N
+7032h, 7071m cxkdb- [😤 🥴 🌑 😩]  
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+7032h, 7071m cxkdb- [😤 🥴 🌑 🤷 😩]  
+Kalys fixes his gaze to yours and hisses a sharp command.
+An odd sensation descends upon you.
+Kalys sinks his fangs into your body and you wince in pain.
+You feel ugliness radiating from you.
+You shuffle your feet noisily, suddenly bored.
+7032h, 7071m cxkdb- [😤 🥴 🌑 🗡 🤷 ⏰ 😈 😩]  
+[Curing]: Scenario ekanelia triggered.
+Now prioritising the asthma affliction.
+7032h, 7071m cxkdb- [😤 🥴 🌑 🗡 🤷 ⏰ 😈 😩]  
+You have recovered balance on all limbs.=f STAND|STAND|OPEN DOOR N|MOUNTJUMP N|LEAP N
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+There is no door to the north.
+Your mount slips and falls on the ice as you try to leave.
+You cannot do that while mounted.
+7032h, 7071m cxkdb- [😤 🥴 🌑 🗡 🤷 ⏰ 😈 😩]  (0.9)
+-+fs DEMON ARMOUR
+7032h, 7051m cxkdb- [😤 🥴 🌑 🗡 🤷 ⏰ 😈 😩]  
+You may eat another plant or mineral.
+7032h, 7051m cxkdb- [😤 🥴 🌑 🗡 🤷 ⏰ 😈 😩]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+7032h, 7051m cxkdb- [😤 🌑 🗡 🤷 ⏰ 😈 😩]  
+You have recovered balance on all limbs.=fs DEMON ARMOUR
+You ask your Baalzadeen for its protection, and it summons a thin black protecting sheen over you.
+7032h, 7051m cekdb- [😤 🌑 🗡 🤷 ⏰ 😈 😩] (2.12) 
+-+fs DEMON SYPHON
+7032h, 7051m cekdb- [😤 🌑 🗡 🤷 ⏰ 😈 😩]  
+Kalys: Doublestab -> You
+The idea of eating or drinking is repulsive to you.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+7032h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 😩]  
+You must regain equilibrium first.
+7032h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 😩]  
+You are already concentrating on regaining equilibrium.
+7032h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 😩]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7032h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 😩]  
+You may eat another plant or mineral.
+7032h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 😩]  
+You feel your mind fracturing under the remnants of an insidious compulsion.
+An odd sensation descends upon you.
+7032h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 😩]  
+With the heel of your palm, you smack yourself upside the head.              -494 (physical blunt) 
+6538h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 😩]  
+You have recovered equilibrium.=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|TOUCH 
+SHIELD
+You have no nose.
+You touch the tattoo and a nearly invisible magical shield forms around you.
+You must regain equilibrium first.
+6538h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 😩] (3.4) 
+-+fs DEMON SYPHON
+6538h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 😩]  
+You are already concentrating on regaining equilibrium.
+6538h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 😩]  
+Kalys: Flay (shield) -> You
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+Hmmmm. Why must everything be so difficult to figure out?
+6538h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 🤪 😩]  
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+6538h, 7049m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 🤪 😩]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+6538h, 7027m cekdb- [🍽 😤 🌑 🗡 🤷 ⏰ 😈 🧼 🤪 😩]  
+Kalys's aura of weapons rebounding disappears.
+Kalys fixes his gaze to yours and hisses a sharp command.
+Your head spins as your mind is drowned in chaos and confusion.
+Kalys sinks his fangs into your body and you wince in pain.
+A prickly stinging overcomes your body, fading away into numbness.
+6538h, 7027m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩]  
+You feel an aura of rebounding surround you.
+6538h, 7027m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩]  
+Kalys takes a long drag off his pipe.
+6538h, 7027m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩]  
+You may utilise the tree tattoo again.                                                    -8 (raw) 
+You bleed 8 health.
+6530h, 7027m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩]  
+You have recovered equilibrium.=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|TOUCH 
+SHIELD
+You get down on one knee and serenade the world.
+You touch the tattoo and a nearly invisible magical shield forms around you.
+You are paralysed and cannot do that.
+7021h, 7248m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩] (5.1) 
+-+fs DEMON SYPHON
+7021h, 7248m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩]  
+Kalys: Flay (shield) -> You
+7021h, 7248m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩]  
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD
+7021h, 7248m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩]  
+You feel your mind fracturing under the remnants of an insidious compulsion.
+Your head spins as your mind is drowned in chaos and confusion.
+7021h, 7248m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩]  
+With the heel of your palm, you smack yourself upside the head.              -494 (physical blunt) 
+6527h, 7248m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩]  
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+6527h, 7219m cekdb- [🍽 😤 🤔 🌑 🗡 🤷 ⏰ 😈 ♿ 🧼 🤪 😩]  
+Kalys fixes his gaze to yours and hisses a sharp command.
+You are gripped with fear - you cannot leave the ground.
+Kalys sinks his fangs into your body and you wince in pain.
+Your head spins as your mind is drowned in chaos and confusion.
+6527h, 7219m cekdb- [🍽 😤 🤔 🌑 🗡 dis 🤷 ⏰ 😈 ♿ 🧼 🤪 🌪 😩]  
+[System]: All queued commands cleared.+eb STAND|EPITOMISE|TUMBLE N
+6527h, 7219m cekdb- [🍽 😤 🤔 🌑 🗡 dis 🤷 ⏰ 😈 ♿ 🧼 🤪 🌪 😩]  
+Kalys: Flay (rebounding) -> You
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+Your mind swims as dizziness overtakes you.
+6527h, 7219m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ 🧼 🤪 🌪 😩]  
+You feel your mind fracturing under the remnants of an insidious compulsion.
+You are gripped with fear - you cannot leave the ground.
+6527h, 7219m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ 🧼 🤪 🌪 😩]                         -8 (raw) 
+You bleed 8 health.
+6519h, 7219m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ 🧼 🤪 🌪 😩]  
+Kalys: Doublestab -> You
+Your insomnia has cleared up.
+You lose purchase on a phantom jaguar.
+You feel incredibly tired, and fall asleep immediately.
+6519h, 7219m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro sle 🧼 🤪 🌪 😩]  
+[Curing]: WAKE
+You open your eyes and yawn mightily.
+6519h, 7219m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 😩]  
+[Curing]: INSOMNIA
+You clench your fists, grit your teeth, and banish all possibility of sleep.
+6519h, 7153m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 😩]  
+6519h, 7153m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 😩]  
+With the heel of your palm, you smack yourself upside the head.              -494 (physical blunt) 
+6025h, 7124m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 😩]  
+You begin feeling slightly flushed.
+6025h, 7124m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+Kalys ceases to wield Thoth's fang in his left hand.
+Kalys starts to wield a jagged fae sword in his left hand.
+Kalys raises his sword over his head and begins to swing it in a wide circle, gaining speed as he 
+goes.
+6025h, 7124m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+6025h, 7124m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+6025h, 7124m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+6516h, 7319m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]                   -8 (raw) 
+You bleed 8 health.
+6508h, 7319m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+The last remnants of ice melt away.
+6508h, 7295m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+You smile with pleasure as you ram your fist into your jaw.
+Your shield completely absorbs the damage.
+6508h, 7295m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+Blood begins to slowly drip from your nose.
+6508h, 7295m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+Kalys begins to bear down on you with his whirling sword.
+6508h, 7295m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+6508h, 7295m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+You smile with pleasure as you ram your fist into your jaw.
+Your shield completely absorbs the damage.
+6508h, 7266m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+You cough suddenly, expelling black fluid with bits of what looks to be tissue suspended in it.
+6508h, 7266m cekdb- [🍽 😤 🤔 🌑 🗡 dis 💫 🤷 ⏰ 😈 ♿ pro 🧼 🤪 🌪 ☠ 😩]  
+A roar of triumph bursts from Kalys and with horrified realization, you watch as he brings his 
+whirling sword towards your neck, severing your head from your body. The last thing you see before 
+death is your own crumpling body, neck spitting blood like a fountain.
+[Curing]: No longer prioritising the asthma affliction.
+You have been slain by Kalys.
+You have lost 13125 experience.
+You store 6 magnesium, bringing the total in the rift to 2449.
+You store 9 ferrum, bringing the total in the rift to 1460.
+You store 7 aurum, bringing the total in the rift to 4483.
+You store 6 plumbum, bringing the total in the rift to 1870.

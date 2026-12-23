@@ -1,0 +1,354 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Runewarden",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 87,
+    "MEDIUM": 56,
+    "UNKNOWN": 45
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/030_Knight_DWB_Class_Grab.lua:35",
+      "row": 284
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/014_Runewarden_Class_Grab.lua:41",
+      "row": 291
+     },
+     {
+      "ability": "Deliver",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_deliver_536.txt:1",
+      "row": 261
+     }
+    ],
+    "votes": {
+     "Druid": 7.2,
+     "Infernal": 5.85,
+     "Magi": 7.0,
+     "Paladin": 5.85,
+     "Runewarden": 117.85,
+     "Unnamable": 5.85
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 188,
+   "name": "Antoninus",
+   "on_us": 156
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Forest",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_forest_772.txt:1",
+      "row": 1814
+     }
+    ],
+    "votes": {
+     "Magi": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Riverside",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 89,
+  "MEDIUM": 56,
+  "UNKNOWN": 45,
+  "chat": 0,
+  "generic": 141
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-runewarden_loss_de1vytPR.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Antoninus",
+ "sha1": "f9e3b81585afd141602326e90dd704e96733a30f",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 21,
+   "rows": [
+    1295,
+    1297,
+    1338,
+    1340,
+    1382,
+    1437
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    476,
+    691,
+    1149,
+    1495,
+    1805
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    1024,
+    2167,
+    2263,
+    2280
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    2425,
+    2427,
+    2825
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    67
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    489
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    696
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1088
+   ]
+  }
+ ],
+ "lines": [
+  [67, "Antoninus", "UNKNOWN", []],
+  [261, "Antoninus", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [284, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [285, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [288, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [289, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [291, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [294, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [348, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [349, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [352, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [353, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [411, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [413, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [464, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [465, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [467, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [468, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [470, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [476, "Antoninus", "UNKNOWN", []],
+  [489, "Antoninus", "UNKNOWN", []],
+  [516, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [519, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [520, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [522, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [523, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [525, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [592, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [593, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [595, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [596, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [691, "Antoninus", "UNKNOWN", []],
+  [693, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [696, "Antoninus", "UNKNOWN", []],
+  [999, "Antoninus", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1009, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1010, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1012, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1013, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1016, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1024, "Antoninus", "UNKNOWN", []],
+  [1055, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1088, "Antoninus", "UNKNOWN", []],
+  [1089, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1090, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1093, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1094, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1137, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1138, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1140, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1141, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1149, "Antoninus", "UNKNOWN", []],
+  [1281, "Antoninus", "UNKNOWN", []],
+  [1295, "Antoninus", "UNKNOWN", []],
+  [1297, "Antoninus", "UNKNOWN", []],
+  [1300, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1317, "Antoninus", "UNKNOWN", []],
+  [1331, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1338, "Antoninus", "UNKNOWN", []],
+  [1340, "Antoninus", "UNKNOWN", []],
+  [1378, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1379, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1382, "Antoninus", "UNKNOWN", []],
+  [1383, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1434, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1437, "Antoninus", "UNKNOWN", []],
+  [1438, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1440, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1443, "Antoninus", "UNKNOWN", []],
+  [1444, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1446, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1495, "Antoninus", "UNKNOWN", []],
+  [1500, "Antoninus", "UNKNOWN", []],
+  [1501, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1503, "Antoninus", "UNKNOWN", []],
+  [1504, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1590, "Antoninus", "UNKNOWN", []],
+  [1591, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1593, "Antoninus", "UNKNOWN", []],
+  [1594, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1604, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1644, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1645, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1716, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1717, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1721, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1724, "Antoninus", "UNKNOWN", []],
+  [1725, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1727, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1759, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1771, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1805, "Antoninus", "UNKNOWN", []],
+  [1813, "Antoninus", "LOW", ["NAME Druid/Lash"]],
+  [1814, "Riverside", "LOW", ["NAME Magi/Forest"]],
+  [1855, "Antoninus", "UNKNOWN", []],
+  [1871, "Antoninus", "UNKNOWN", []],
+  [1898, "Antoninus", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1919, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1920, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1922, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1925, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1926, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1928, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1932, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1944, "Antoninus", "LOW", ["NAME Druid/Lash"]],
+  [1993, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1994, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1996, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1997, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2000, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2020, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2022, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2025, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2038, "Antoninus", "LOW", ["NAME Druid/Lash"]],
+  [2155, "Antoninus", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [2167, "Antoninus", "UNKNOWN", []],
+  [2175, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2177, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2180, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2186, "Antoninus", "LOW", ["NAME Druid/Lash"]],
+  [2213, "Antoninus", "LOW", ["NAME Magi/Dissipate"]],
+  [2263, "Antoninus", "UNKNOWN", []],
+  [2280, "Antoninus", "UNKNOWN", []],
+  [2329, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2330, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2332, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2333, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2336, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2378, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2379, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2382, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2383, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2417, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2424, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2425, "Antoninus", "UNKNOWN", []],
+  [2426, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2427, "Antoninus", "UNKNOWN", []],
+  [2469, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2470, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2473, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2474, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2518, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2519, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2521, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2522, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2535, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2604, "Antoninus", "UNKNOWN", []],
+  [2698, "Antoninus", "UNKNOWN", []],
+  [2700, "Antoninus", "UNKNOWN", []],
+  [2720, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2723, "Antoninus", "UNKNOWN", []],
+  [2724, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2726, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2728, "Antoninus", "UNKNOWN", []],
+  [2729, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2732, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2775, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2776, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2779, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2780, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2820, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2821, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2824, "Antoninus", "UNKNOWN", []],
+  [2825, "Antoninus", "UNKNOWN", []],
+  [2847, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2854, "Antoninus", "UNKNOWN", []],
+  [2855, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2858, "Antoninus", "UNKNOWN", []],
+  [2859, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2908, "Antoninus", "UNKNOWN", []],
+  [2909, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2912, "Antoninus", "UNKNOWN", []],
+  [2913, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2947, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2964, "Antoninus", "UNKNOWN", []],
+  [2965, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2969, "Antoninus", "UNKNOWN", []],
+  [2970, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [3029, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3030, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [3074, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3075, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [3079, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3081, "Antoninus", "UNKNOWN", []],
+  [3082, "Antoninus", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [3084, "Antoninus", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3098, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3111, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [3144, "Antoninus", "LOW", ["NAME Druid/Lash"]],
+  [3145, "Riverside", "LOW", ["NAME Magi/Forest"]]
+ ]
+}

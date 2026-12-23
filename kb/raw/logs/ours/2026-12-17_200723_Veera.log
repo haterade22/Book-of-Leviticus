@@ -1,0 +1,3403 @@
+# LEVI fight log | version 4.7.737 | started 2026-12-17 20:07:23 | opponent Veera | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 16
+20:07:23.719 > queue addclear freestand dispel Veera
+20:07:23.719 > purge
+20:07:23.719 > remove bow
+20:07:23.719 > wield bow
+20:07:23.719 > pinshot Veera foot
+20:07:23.719 > wield shield dirk
+20:07:23.720 > dstab Veera xentio kalmia
+20:07:23.720 > order adder kill Veera
+20:07:23.760 | You may eat another plant or mineral.
+20:07:23.760 L any 41 n 8
+20:07:23.762 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+20:07:23.852 | [System]: Queued freestand commands cleared.
+20:07:23.853 | [System]: Added DISPEL VEERA to your freestand queue.
+20:07:23.853 L own 134 busy 5 burst 0 mud 39 | queue addclear freestand dispel Veera
+20:07:23.854 | [System]: Running queued freestand command: DISPEL VEERA
+20:07:23.854 | You point a finger at Veera to dispel all her illusions.
+20:07:23.855 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+20:07:23.856 | You purge every drop of venom from your bloodstream.
+20:07:23.857 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+20:07:23.857 | You aren't wearing an elegantly appointed ranger's bow.
+20:07:23.858 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+20:07:23.858 | You cease wielding a Shield of Absorption in your left hand.
+20:07:23.859 | You cease wielding Thoth's fang in your right hand.
+20:07:23.859 | You start to wield an elegantly appointed ranger's bow in your hands.
+20:07:23.860 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+20:07:23.860 | Drawing back on your bowstring, you take careful aim at Veera and let fly an arrow.
+20:07:23.861 | Your arrow slams into the foot of Veera.
+20:07:23.861 | Balance used: 2.8s.
+20:07:23.861 | A death adder lunges for the throat of Veera, fangs sinking into her fang barrier defence.
+20:07:23.862 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:23.862 | You must regain balance first.
+20:07:23.863 | wield shield dirk was added to your balance queue.
+20:07:23.863 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:23.864 | You must regain balance first.
+20:07:23.864 | dstab Veera xentio kalmia was added to your balance queue.
+20:07:23.865 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:23.865 | You must regain balance first.
+20:07:23.865 | order adder kill Veera was added to your balance queue.
+20:07:23.866 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:24.408 +aff clumsiness
+20:07:24.408 +aff paralysis
+20:07:24.408 > endure
+20:07:24.409 | Your left arm flops uselessly as Veera severs the muscles in it with a precise blow of her translucent sword.
+20:07:24.409 > curing prioaff damagedleftarm
+20:07:24.410 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your left arm.
+20:07:24.410 | Your paragon completely absorbs the damage.
+20:07:24.410 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:07:24.411 P H: Healthy, M: Full, E: High, W: Full cekdb-
+20:07:24.492 > endure stop
+20:07:24.492 -aff paralysis
+20:07:24.494 | [Curing]: RIFTEAT MAGNESIUM
+20:07:24.494 L any 86 n 3
+20:07:24.494 | You eat a magnesium chip.
+20:07:24.494 | Your muscles unlock; you are no longer paralysed.
+20:07:24.495 P H: Healthy, M: Full, E: High, W: Full cekdb-
+20:07:24.550 | You must regain balance first.
+20:07:24.550 | endure was added to your balance queue.
+20:07:24.552 P H: Healthy, M: Full, E: High, W: Full cekdb-
+20:07:24.552 | Now prioritising the damagedleftarm affliction.
+20:07:24.552 L own 143 busy 9 burst 1 mud 56 | curing prioaff damagedleftarm
+20:07:24.553 P H: Healthy, M: Full, E: High, W: Full cekdb-
+20:07:24.657 | You must regain balance first.
+20:07:24.657 | endure stop was added to your balance queue.
+20:07:24.658 P H: Healthy, M: Full, E: High, W: Full cekdb-
+20:07:25.942 | You may eat another plant or mineral.
+20:07:25.944 P H: Healthy, M: Full, E: Full, W: Full cekdb-
+20:07:26.030 -aff clumsiness
+20:07:26.031 | [Curing]: RIFTEAT AURUM
+20:07:26.031 | You eat an aurum flake.
+20:07:26.032 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+20:07:26.032 P H: Healthy, M: Full, E: Full, W: Full cekdb-
+20:07:26.445 +aff clumsiness
+20:07:26.446 +aff paralysis
+20:07:26.446 > endure
+20:07:26.446 | Your right arm flops uselessly as Veera severs the muscles in it with a precise blow of her translucent sword.
+20:07:26.448 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your right arm.
+20:07:26.448 | Health lost: 1318 (physical cutting).
+20:07:26.448 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:07:26.449 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:07:26.449 | [Curing]: CLOT 162
+20:07:26.449 | You clot your wounds 9 times.
+20:07:26.449 | [Curing]: SIP HEALTH
+20:07:26.450 | You take a drink from a stone vial.
+20:07:26.450 | The elixir heals and soothes you.
+20:07:26.450 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:07:26.496 | You must regain balance first.
+20:07:26.496 L any 50 n 1
+20:07:26.497 | endure was added to your balance queue.
+20:07:26.497 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:07:26.577 > curing priority defence endure reset
+20:07:26.577 +def endure
+20:07:26.577 -def endure
+20:07:26.577 > curing priority defence endure reset
+20:07:26.577 +def endure
+20:07:26.580 | You have recovered balance on all limbs.
+20:07:26.581 | [System]: Running queued balance command: WIELD SHIELD DIRK
+20:07:26.581 | Your state of paralysis prevents you from doing that.
+20:07:26.581 | [System]: Running queued balance command: DSTAB VEERA XENTIO KALMIA
+20:07:26.581 | You are paralysed and cannot do that.
+20:07:26.582 | [System]: Running queued balance command: ORDER ADDER KILL VEERA
+20:07:26.582 | You order a death adder to kill Veera.
+20:07:26.582 | A death adder obeys your command.
+20:07:26.582 | [System]: Running queued balance command: ENDURE
+20:07:26.582 | You begin focusing on driving off attempts to paralyse you.
+20:07:26.582 | [System]: Running queued balance command: ENDURE STOP
+20:07:26.582 | You cease focusing on driving off attempts to paralyse you.
+20:07:26.582 | [System]: Running queued balance command: ENDURE
+20:07:26.582 | You begin focusing on driving off attempts to paralyse you.
+20:07:26.583 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:26.642 | You have set the 'endure' defence to the 0 priority.
+20:07:26.642 L any 65 n 2
+20:07:26.643 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:26.734 | You have set the 'endure' defence to the 0 priority.
+20:07:26.735 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:26.768 > queue addclear freestand purge
+20:07:26.769 > order adder kill Veera
+20:07:26.769 > g body
+20:07:26.769 > g gold
+20:07:26.769 > stand
+20:07:26.769 > wield shield dirk
+20:07:26.769 > hypnotise Veera
+20:07:26.769 > dstab Veera xentio kalmia
+20:07:26.837 | [System]: Queued freestand commands cleared.
+20:07:26.837 L any 69 n 8
+20:07:26.837 | [System]: Added PURGE to your freestand queue.
+20:07:26.837 L own 69 busy 2 burst 0 mud 67 | queue addclear freestand purge
+20:07:26.838 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:26.924 | A death adder is already hostile towards Veera.
+20:07:26.925 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:26.926 | Paralysed as you are, your body is not able to pick up anything.
+20:07:26.926 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:26.927 | Paralysed as you are, your body is not able to pick up anything.
+20:07:26.927 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:26.928 | You are paralysed and unable to do that.
+20:07:26.928 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:26.928 | Your state of paralysis prevents you from doing that.
+20:07:26.929 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:26.929 | Your state of paralysis prevents you from doing that.
+20:07:26.930 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:26.930 | You are paralysed and cannot do that.
+20:07:26.931 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:27.576 | You may eat another plant or mineral.
+20:07:27.577 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:27.668 > endure stop
+20:07:27.668 -aff paralysis
+20:07:27.670 | [Curing]: RIFTEAT MAGNESIUM
+20:07:27.670 | You eat a magnesium chip.
+20:07:27.670 | Your muscles unlock; you are no longer paralysed.
+20:07:27.671 | [System]: Running queued freestand command: PURGE
+20:07:27.671 | You purge every drop of venom from your bloodstream.
+20:07:27.672 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:27.715 -def endure
+20:07:27.716 | You cease focusing on driving off attempts to paralyse you.
+20:07:27.716 L any 48 n 1
+20:07:27.717 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:28.306 > queue addclear freestand purge
+20:07:28.306 > order adder kill Veera
+20:07:28.306 > g body
+20:07:28.306 > g gold
+20:07:28.306 > stand
+20:07:28.306 > wield shield dirk
+20:07:28.306 > hypnotise Veera
+20:07:28.306 > dstab Veera xentio kalmia
+20:07:28.353 | [System]: Queued freestand commands cleared.
+20:07:28.353 L any 47 n 8
+20:07:28.353 | [System]: Added PURGE to your freestand queue.
+20:07:28.353 L own 47 busy 1 burst 0 mud 46 | queue addclear freestand purge
+20:07:28.354 | [System]: Running queued freestand command: PURGE
+20:07:28.354 | You purge every drop of venom from your bloodstream.
+20:07:28.355 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:28.445 | A death adder is already hostile towards Veera.
+20:07:28.446 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:28.447 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:28.448 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:28.448 | You are not fallen or kneeling.
+20:07:28.448 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:28.449 | You cease to wield an elegantly appointed ranger's bow.
+20:07:28.449 | You start to wield a Shield of Absorption in your left hand.
+20:07:28.449 | You start to wield Thoth's fang in your right hand.
+20:07:28.450 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:28.450 +tar hypnotising
+20:07:28.451 -tar hypnoseal
+20:07:28.451 | You prepare yourself to hypnotise your victim, Veera.
+20:07:28.451 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:28.452 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+20:07:28.452 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+20:07:28.452 | You quickly prick Veera with your dirk.
+20:07:28.453 +tar clumsiness
+20:07:28.453 +tar asthma
+20:07:28.453 | Striking like a snake, you prick Veera a second time with your dirk.
+20:07:28.453 | Balance used: 1.8s.
+20:07:28.454 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:28.539 -tar anorexia
+20:07:28.539 | Veera eats an aurum flake.
+20:07:28.542 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:28.542 +aff weariness
+20:07:28.542 +aff paralysis
+20:07:28.542 > endure
+20:07:28.543 | A terrible weariness overcomes you as Veera darts out her blade and drives the tip into you just beneath your left shoulder.
+20:07:28.543 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your left arm.
+20:07:28.543 | The golden glow that lights the eyes of Veera winks out.
+20:07:28.543 | Your shield completely absorbs the damage.
+20:07:28.544 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:07:28.544 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:28.590 | You must regain balance first.
+20:07:28.590 L any 48 n 1
+20:07:28.590 | endure was added to your balance queue.
+20:07:28.591 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:28.681 -tar asthma
+20:07:28.681 -tar clumsiness
+20:07:28.681 | Veera touches a tree of life tattoo.
+20:07:28.682 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:29.184 | The challenge issued to you by Veera has worn off.
+20:07:29.186 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:29.279 | You may eat another plant or mineral.
+20:07:29.280 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:29.280 > endure stop
+20:07:29.280 -aff paralysis
+20:07:29.281 | [Curing]: RIFTEAT MAGNESIUM
+20:07:29.281 | You eat a magnesium chip.
+20:07:29.281 | Your muscles unlock; you are no longer paralysed.
+20:07:29.282 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:29.364 | You must regain balance first.
+20:07:29.364 L any 84 n 1
+20:07:29.364 | endure stop was added to your balance queue.
+20:07:29.365 P H: Full, M: Full, E: High, W: High cekdb-
+20:07:29.542 | A death adder lunges for the throat of Veera, fangs sinking into her fang barrier defence.
+20:07:29.542 P H: Full, M: Full, E: Full, W: High cekdb-
+20:07:30.207 > curing priority defence endure reset
+20:07:30.207 +def endure
+20:07:30.207 -def endure
+20:07:30.208 | You have recovered balance on all limbs.
+20:07:30.209 | [System]: Running queued balance command: ENDURE
+20:07:30.209 | You begin focusing on driving off attempts to paralyse you.
+20:07:30.209 | [System]: Running queued balance command: ENDURE STOP
+20:07:30.209 | You cease focusing on driving off attempts to paralyse you.
+20:07:30.210 P H: Full, M: High, E: Full, W: High cexkdb-
+20:07:30.254 | You have set the 'endure' defence to the 0 priority.
+20:07:30.254 L any 47 n 1
+20:07:30.255 P H: Full, M: High, E: Full, W: High cexkdb-
+20:07:30.332 > queue addclear freestand purge
+20:07:30.332 > order adder kill Veera
+20:07:30.332 > g body
+20:07:30.332 > g gold
+20:07:30.332 > stand
+20:07:30.332 > wield shield dirk
+20:07:30.332 > dstab Veera xentio kalmia
+20:07:30.395 | [System]: Queued freestand commands cleared.
+20:07:30.395 L any 63 n 7
+20:07:30.395 | [System]: Added PURGE to your freestand queue.
+20:07:30.395 L own 63 busy 3 burst 1 mud 61 | queue addclear freestand purge
+20:07:30.396 | [System]: Running queued freestand command: PURGE
+20:07:30.396 | You purge every drop of venom from your bloodstream.
+20:07:30.397 P H: Full, M: High, E: Full, W: High cexkdb-
+20:07:30.489 | A death adder is already hostile towards Veera.
+20:07:30.490 P H: Full, M: High, E: Full, W: High cexkdb-
+20:07:30.492 P H: Full, M: High, E: Full, W: High cexkdb-
+20:07:30.493 P H: Full, M: High, E: Full, W: High cexkdb-
+20:07:30.494 | You are not fallen or kneeling.
+20:07:30.494 P H: Full, M: High, E: Full, W: High cexkdb-
+20:07:30.495 | You are already wielding a Shield of Absorption.
+20:07:30.495 | You are already wielding Thoth's fang.
+20:07:30.496 P H: Full, M: High, E: Full, W: High cexkdb-
+20:07:30.497 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+20:07:30.497 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+20:07:30.497 | You quickly prick Veera with your dirk.
+20:07:30.497 +tar clumsiness
+20:07:30.497 +tar asthma
+20:07:30.498 | Striking like a snake, you prick Veera a second time with your dirk.
+20:07:30.498 | Balance used: 1.8s.
+20:07:30.498 P H: Full, M: High, E: High, W: High cekdb-
+20:07:30.580 +aff asthma
+20:07:30.581 +aff paralysis
+20:07:30.581 > endure
+20:07:30.582 | A translucent dagger coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:07:30.582 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:07:30.582 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:07:30.582 | Health lost: 1234 (physical cutting).
+20:07:30.582 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:07:30.584 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:30.585 -tar anorexia
+20:07:30.585 | Veera eats an aurum flake.
+20:07:30.586 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:30.631 | You must regain balance first.
+20:07:30.631 L any 50 n 1
+20:07:30.631 | endure was added to your balance queue.
+20:07:30.632 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:30.725 +tar rebounding
+20:07:30.726 | You suddenly perceive the vague outline of an aura of rebounding around Veera.
+20:07:30.727 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:30.815 | You may eat another plant or mineral.
+20:07:30.816 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:30.909 | You may drink another health or mana elixir.
+20:07:30.910 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:31.000 > endure stop
+20:07:31.000 -aff paralysis
+20:07:31.001 | [Curing]: RIFTEAT MAGNESIUM
+20:07:31.002 | You eat a magnesium chip.
+20:07:31.002 | Your muscles unlock; you are no longer paralysed.
+20:07:31.003 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:31.004 +tar hypnotised
+20:07:31.004 -tar hypnoseal
+20:07:31.004 | You fix Veera with an entrancing stare, and smile in satisfaction as you realise that her mind is yours.
+20:07:31.005 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:31.051 | You must regain balance first.
+20:07:31.051 L any 51 n 1
+20:07:31.051 | endure stop was added to your balance queue.
+20:07:31.053 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:32.231 > curing priority defence endure reset
+20:07:32.231 +def endure
+20:07:32.231 -def endure
+20:07:32.233 | You have recovered balance on all limbs.
+20:07:32.233 | [System]: Running queued balance command: ENDURE
+20:07:32.233 | You begin focusing on driving off attempts to paralyse you.
+20:07:32.233 | [System]: Running queued balance command: ENDURE STOP
+20:07:32.233 | You cease focusing on driving off attempts to paralyse you.
+20:07:32.234 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:32.289 -tar anorexia
+20:07:32.290 | Veera eats an aurum flake.
+20:07:32.290 L any 59 n 1
+20:07:32.290 | You have set the 'endure' defence to the 0 priority.
+20:07:32.290 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:32.397 > queue addclear freestand purge
+20:07:32.397 > order adder kill Veera
+20:07:32.397 > g body
+20:07:32.397 > g gold
+20:07:32.398 > stand
+20:07:32.398 > wield shield whip
+20:07:32.398 > flay Veera rebounding curare
+20:07:32.398 > suggest Veera hypochondria
+20:07:32.452 | You may eat another plant or mineral.
+20:07:32.452 L any 55 n 8
+20:07:32.454 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:32.544 | [System]: Queued freestand commands cleared.
+20:07:32.544 | [System]: Added PURGE to your freestand queue.
+20:07:32.544 L own 147 busy 4 burst 0 mud 53 | queue addclear freestand purge
+20:07:32.544 | [System]: Running queued freestand command: PURGE
+20:07:32.544 | You purge every drop of venom from your bloodstream.
+20:07:32.545 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:32.545 -aff clumsiness
+20:07:32.546 | [Curing]: RIFTEAT AURUM
+20:07:32.547 | You eat an aurum flake.
+20:07:32.547 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+20:07:32.547 | A death adder is already hostile towards Veera.
+20:07:32.548 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:32.549 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:32.550 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:32.550 | You are not fallen or kneeling.
+20:07:32.551 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:32.551 | You are already wielding a Shield of Absorption.
+20:07:32.551 | You cease wielding Thoth's fang in your right hand.
+20:07:32.551 | You start to wield Elentari's Scourge in your right hand.
+20:07:32.552 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:32.552 | You secrete curare and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+20:07:32.552 -tar rebounding
+20:07:32.552 -tar shield
+20:07:32.552 -tar fangbarrier
+20:07:32.552 -tar sileris
+20:07:32.552 | You flay away Veera's aura of rebounding defence.
+20:07:32.552 -tar fangbarrier
+20:07:32.552 -tar sileris
+20:07:32.553 | The protective coating covering the skin of Veera is ripped away with their protections.
+20:07:32.553 -tar rebounding
+20:07:32.553 -tar shield
+20:07:32.553 +tar paralysis
+20:07:32.553 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+20:07:32.554 | Horror overcomes Veera's face as her body stiffens into paralysis.
+20:07:32.554 | Balance used: 1.7s.
+20:07:32.555 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:32.555 | You issue the suggestion, concealing it deep within Veera's mind.
+20:07:32.555 | Equilibrium used: 2.10s.
+20:07:32.556 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:32.557 | Health lost: 93 (raw).
+20:07:32.557 | You bleed 93 health.
+20:07:32.557 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:32.684 -tar asthma
+20:07:32.684 -tar asthma
+20:07:32.684 | Veera takes a long drag off her pipe.
+20:07:32.686 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:34.052 -tar anorexia
+20:07:34.052 -tar paralysis
+20:07:34.053 | Veera eats a magnesium chip.
+20:07:34.053 -tar slickness
+20:07:34.053 | Veera applies a quicksilver droplet to herself.
+20:07:34.055 P H: Healthy, M: High, E: Full, W: High ckdb-
+20:07:34.140 +aff unweavingbody (1)
+20:07:34.140 +aff paralysis
+20:07:34.140 > endure
+20:07:34.141 | A translucent lash coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:07:34.141 | Veera delivers a series of lashes against you with a translucent lash, and your muscles grow weak, lethargy overcoming you in a rush.
+20:07:34.141 | Health lost: 1234 (physical cutting).
+20:07:34.141 | Lightning explodes from the lash as it smashes into you, your body locking in agony as the current rips through your body.
+20:07:34.142 P H: Wounded, M: High, E: Full, W: High ckdb-
+20:07:34.143 | You may eat another plant or mineral.
+20:07:34.143 P H: Wounded, M: High, E: Full, W: High ckdb-
+20:07:34.195 | You have recovered balance on all limbs.
+20:07:34.195 L any 55 n 1
+20:07:34.196 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:07:34.277 | You must regain equilibrium first.
+20:07:34.278 | endure was added to your equilibrium queue.
+20:07:34.279 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:07:34.279 > endure stop
+20:07:34.279 -aff paralysis
+20:07:34.280 | [Curing]: RIFTEAT MAGNESIUM
+20:07:34.280 | You eat a magnesium chip.
+20:07:34.281 | Your muscles unlock; you are no longer paralysed.
+20:07:34.282 | [Curing]: SIP HEALTH
+20:07:34.282 | You take a drink from a stone vial.
+20:07:34.282 | The elixir heals and soothes you.
+20:07:34.282 | [Curing]: RIFTEAT POTASH
+20:07:34.283 | You eat a potash crystal.
+20:07:34.283 | You feel your health and mana replenished.
+20:07:34.285 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+20:07:34.322 > queue addclear freestand purge
+20:07:34.322 > wield shield dirk
+20:07:34.322 > dstab Veera xentio kalmia
+20:07:34.322 > seal Veera 3
+20:07:34.332 | You must regain equilibrium first.
+20:07:34.332 L any 53 n 5
+20:07:34.333 | endure stop was added to your equilibrium queue.
+20:07:34.334 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+20:07:34.417 | [System]: Queued freestand commands cleared.
+20:07:34.417 | [System]: Added PURGE to your freestand queue.
+20:07:34.417 L own 95 busy 6 burst 2 mud 52 | queue addclear freestand purge
+20:07:34.418 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+20:07:34.419 | You must regain equilibrium first.
+20:07:34.419 | wield shield dirk was added to your equilibrium queue.
+20:07:34.420 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+20:07:34.511 | You must regain equilibrium first.
+20:07:34.511 | dstab Veera xentio kalmia was added to your equilibrium queue.
+20:07:34.512 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+20:07:34.604 | You must regain equilibrium first.
+20:07:34.604 | seal Veera 3 was added to your equilibrium queue.
+20:07:34.605 P H: Healthy, M: Full, E: Full, W: High cxkdb-
+20:07:34.605 > curing priority defence endure reset
+20:07:34.605 +def endure
+20:07:34.605 -def endure
+20:07:34.606 | You have recovered equilibrium.
+20:07:34.606 | [System]: Running queued equilibrium command: ENDURE
+20:07:34.607 | You begin focusing on driving off attempts to paralyse you.
+20:07:34.607 | [System]: Running queued equilibrium command: ENDURE STOP
+20:07:34.607 | You cease focusing on driving off attempts to paralyse you.
+20:07:34.607 | [System]: Running queued equilibrium command: PURGE
+20:07:34.607 | You purge every drop of venom from your bloodstream.
+20:07:34.608 | [System]: Running queued equilibrium command: WIELD SHIELD DIRK
+20:07:34.608 | You are already wielding a Shield of Absorption.
+20:07:34.608 | You cease wielding Elentari's Scourge in your right hand.
+20:07:34.608 | You start to wield Thoth's fang in your right hand.
+20:07:34.608 | [System]: Running queued equilibrium command: DSTAB VEERA XENTIO KALMIA
+20:07:34.608 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+20:07:34.609 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+20:07:34.609 | You quickly prick Veera with your dirk.
+20:07:34.609 +tar clumsiness
+20:07:34.609 +tar asthma
+20:07:34.609 | Striking like a snake, you prick Veera a second time with your dirk.
+20:07:34.610 | Balance used: 1.8s.
+20:07:34.610 | [System]: Running queued equilibrium command: SEAL VEERA 3
+20:07:34.610 +tar hypnoseal
+20:07:34.610 | You draw Veera out of her hypnotic daze, your suggestions indelibly printed on her mind.
+20:07:34.610 | Equilibrium used: 1.70s.
+20:07:34.611 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:34.655 | You have set the 'endure' defence to the 0 priority.
+20:07:34.655 L any 50 n 1
+20:07:34.655 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:35.794 -tar anorexia
+20:07:35.795 | Veera eats an aurum flake.
+20:07:35.795 | You may eat another plant or mineral.
+20:07:35.796 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:35.895 -aff weariness
+20:07:35.896 | [Curing]: RIFTEAT AURUM
+20:07:35.896 | You eat an aurum flake.
+20:07:35.896 | Your limbs strengthen and you feel stronger.
+20:07:35.897 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:36.081 +aff unweavingmind (1)
+20:07:36.081 +aff prone
+20:07:36.081 > smoke malachite
+20:07:36.082 +aff paralysis
+20:07:36.082 > endure
+20:07:36.083 | Veera delivers a series of lashes against you with a translucent lash, and your thoughts scatter like leaves on the wind.
+20:07:36.083 | Your limbs overcome with sudden weakness, you sink to the ground.
+20:07:36.083 | Your shield completely absorbs the damage.
+20:07:36.083 | Lightning explodes from the lash as it smashes into you, your body locking in agony as the current rips through your body.
+20:07:36.085 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:36.198 | Your lungs are much too constricted to smoke.
+20:07:36.198 L any 117 n 2
+20:07:36.200 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:36.286 | You must regain balance first.
+20:07:36.286 | endure was added to your balance queue.
+20:07:36.287 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:36.287 > curing priority defence endure reset
+20:07:36.288 +def endure
+20:07:36.288 | You have recovered equilibrium.
+20:07:36.289 | You have recovered balance on all limbs.
+20:07:36.289 | [System]: Running queued balance command: ENDURE
+20:07:36.289 | You begin focusing on driving off attempts to paralyse you.
+20:07:36.290 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:36.337 | You have set the 'endure' defence to the 0 priority.
+20:07:36.337 L any 50 n 1
+20:07:36.340 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:36.482 > queue addclear freestand purge
+20:07:36.483 > order adder kill Veera
+20:07:36.483 > g body
+20:07:36.483 > g gold
+20:07:36.483 > stand
+20:07:36.483 > wield shield dirk
+20:07:36.483 > dstab Veera kalmia vernalius
+20:07:36.483 > snap Veera
+20:07:36.496 | You may utilise the tree tattoo again.
+20:07:36.496 L any 14 n 8
+20:07:36.498 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:36.581 | [System]: Queued freestand commands cleared.
+20:07:36.582 | [System]: Added PURGE to your freestand queue.
+20:07:36.582 L own 100 busy 8 burst 0 mud 11 | queue addclear freestand purge
+20:07:36.583 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:36.583 | A death adder is already hostile towards Veera.
+20:07:36.585 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:36.585 | Paralysed as you are, your body is not able to pick up anything.
+20:07:36.586 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:36.586 | Paralysed as you are, your body is not able to pick up anything.
+20:07:36.586 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:36.587 | You are paralysed and unable to do that.
+20:07:36.587 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:36.587 | Your state of paralysis prevents you from doing that.
+20:07:36.588 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:36.589 | You must be standing first.
+20:07:36.590 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:36.590 | Equilibrium used: 1.27s.
+20:07:36.590 -tar hypnotising
+20:07:36.590 -tar hypnotised
+20:07:36.590 +tar snapped
+20:07:36.591 -tar hypnoseal
+20:07:36.591 | You snap your fingers in front of Veera.
+20:07:36.592 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:37.260 -tar anorexia
+20:07:37.260 | Veera eats an aurum flake.
+20:07:37.261 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:37.419 | You may eat another plant or mineral.
+20:07:37.420 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:37.541 > endure stop
+20:07:37.541 -aff paralysis
+20:07:37.542 | [Curing]: RIFTEAT MAGNESIUM
+20:07:37.542 | You eat a magnesium chip.
+20:07:37.542 | Your muscles unlock; you are no longer paralysed.
+20:07:37.543 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:37.583 +tar fratricide
+20:07:37.584 | A death adder sinks its fangs into the neck of Veera, injecting a potent dose of toxin.
+20:07:37.584 L any 43 n 1
+20:07:37.585 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:37.671 | You must regain equilibrium first.
+20:07:37.672 | endure stop was added to your equilibrium queue.
+20:07:37.674 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:37.763 -aff asthma
+20:07:37.764 | [Curing]: TOUCH TREE
+20:07:37.764 | You touch the tree of life tattoo.
+20:07:37.766 | Your bronchial tubes open up and your asthma is cured.
+20:07:37.767 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:37.767 -aff prone
+20:07:37.768 | You have recovered equilibrium.
+20:07:37.768 | [Curing]: STAND
+20:07:37.768 | You stand up.
+20:07:37.769 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:37.769 -def endure
+20:07:37.769 | [System]: Running queued equilibrium command: PURGE
+20:07:37.770 | You purge every drop of venom from your bloodstream.
+20:07:37.770 | [System]: Running queued equilibrium command: ENDURE STOP
+20:07:37.770 | You cease focusing on driving off attempts to paralyse you.
+20:07:37.771 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:38.030 > queue addclear freestand purge
+20:07:38.030 > order adder kill Veera
+20:07:38.030 > g body
+20:07:38.030 > g gold
+20:07:38.030 > stand
+20:07:38.030 > wield shield dirk
+20:07:38.030 > dstab Veera xentio kalmia
+20:07:38.033 | Health lost: 42 (raw).
+20:07:38.033 L any 3 n 7
+20:07:38.033 | You bleed 42 health.
+20:07:38.033 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:38.101 -aff unweavingbody (1)
+20:07:38.101 +aff unweavingbody (2)
+20:07:38.101 > curing prioaff unweavingbody
+20:07:38.102 | You feel the weave of your physical form unravelling, your end drawing ever closer.
+20:07:38.102 | Health lost: 829 (unblockable).
+20:07:38.103 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:38.146 | [System]: Queued freestand commands cleared.
+20:07:38.146 L any 45 n 1
+20:07:38.146 | [System]: Added PURGE to your freestand queue.
+20:07:38.147 L own 116 busy 6 burst 0 mud 44 | queue addclear freestand purge
+20:07:38.147 | [System]: Running queued freestand command: PURGE
+20:07:38.147 | You purge every drop of venom from your bloodstream.
+20:07:38.148 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:38.148 | A death adder is already hostile towards Veera.
+20:07:38.149 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:38.150 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:38.151 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:38.151 | You are not fallen or kneeling.
+20:07:38.152 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:38.152 | You are already wielding a Shield of Absorption.
+20:07:38.152 | You are already wielding Thoth's fang.
+20:07:38.153 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:38.154 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+20:07:38.154 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+20:07:38.154 | You quickly prick Veera with your dirk.
+20:07:38.154 +tar clumsiness
+20:07:38.154 +tar asthma
+20:07:38.155 | Striking like a snake, you prick Veera a second time with your dirk.
+20:07:38.155 | Balance used: 1.8s.
+20:07:38.156 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:38.156 +aff clumsiness
+20:07:38.156 +aff paralysis
+20:07:38.156 > endure
+20:07:38.156 | A translucent sword coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:07:38.156 | Your right arm flops uselessly as Veera severs the muscles in it with a precise blow of her translucent sword.
+20:07:38.157 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your right arm.
+20:07:38.157 | Health lost: 1234 (physical cutting).
+20:07:38.157 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:07:38.158 P H: Wounded, M: High, E: High, W: High cekdb-
+20:07:38.202 | Now prioritising the unweavingbody affliction.
+20:07:38.202 L any 46 n 1
+20:07:38.202 L own 101 busy 17 burst 7 mud 45 | curing prioaff unweavingbody
+20:07:38.203 P H: Wounded, M: High, E: High, W: High cekdb-
+20:07:38.323 | You must regain balance first.
+20:07:38.324 | endure was added to your balance queue.
+20:07:38.326 P H: Wounded, M: High, E: High, W: High cekdb-
+20:07:38.714 | You may drink another health or mana elixir.
+20:07:38.715 P H: Wounded, M: High, E: High, W: High cekdb-
+20:07:38.928 | [Curing]: SIP HEALTH
+20:07:38.929 | You take a drink from a stone vial.
+20:07:38.929 | The elixir heals and soothes you.
+20:07:38.932 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:39.015 | You may eat another plant or mineral.
+20:07:39.017 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:39.112 -aff unweavingbody (2)
+20:07:39.113 | [Curing]: RIFTEAT FERRUM
+20:07:39.114 | You eat a ferrum flake.
+20:07:39.114 | The unnatural weakness of your muscles suddenly fades, your vitality resurging.
+20:07:39.114 | [Curing]: No longer prioritising the unweavingbody affliction.
+20:07:39.114 -tar anorexia
+20:07:39.115 | Veera eats an aurum flake.
+20:07:39.117 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:39.538 | You detect the subtle changes in expression as your hypochondria suggestion triggers in the mind of Veera.
+20:07:39.539 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:39.593 +tar hypochondria
+20:07:39.593 -tar snapped
+20:07:39.901 > curing priority defence endure reset
+20:07:39.901 +def endure
+20:07:39.903 | You have recovered balance on all limbs.
+20:07:39.903 | [System]: Running queued balance command: ENDURE
+20:07:39.904 | You begin focusing on driving off attempts to paralyse you.
+20:07:39.906 P H: Full, M: Full, E: High, W: High cexkdb-
+20:07:39.953 > queue addclear freestand purge
+20:07:39.954 > order adder kill Veera
+20:07:39.954 > g body
+20:07:39.954 > g gold
+20:07:39.954 > stand
+20:07:39.954 > wield shield dirk
+20:07:39.954 > hypnotise Veera
+20:07:39.954 > dstab Veera kalmia vernalius
+20:07:39.955 | You have set the 'endure' defence to the 0 priority.
+20:07:39.955 L any 54 n 9
+20:07:39.957 P H: Full, M: Full, E: High, W: High cexkdb-
+20:07:40.003 | [System]: Queued freestand commands cleared.
+20:07:40.003 | [System]: Added PURGE to your freestand queue.
+20:07:40.003 L own 50 busy 6 burst 1 mud 52 | queue addclear freestand purge
+20:07:40.005 P H: Full, M: Full, E: High, W: High cexkdb-
+20:07:40.089 | A death adder is already hostile towards Veera.
+20:07:40.090 P H: Full, M: Full, E: High, W: High cexkdb-
+20:07:40.092 | Paralysed as you are, your body is not able to pick up anything.
+20:07:40.093 P H: Full, M: Full, E: High, W: High cexkdb-
+20:07:40.093 | Paralysed as you are, your body is not able to pick up anything.
+20:07:40.094 P H: Full, M: Full, E: High, W: High cexkdb-
+20:07:40.095 | You are paralysed and unable to do that.
+20:07:40.096 P H: Full, M: Full, E: High, W: High cexkdb-
+20:07:40.096 | Your state of paralysis prevents you from doing that.
+20:07:40.098 P H: Full, M: Full, E: High, W: High cexkdb-
+20:07:40.098 | You are paralysed and cannot do that.
+20:07:40.100 P H: Full, M: Full, E: High, W: High cexkdb-
+20:07:40.101 | You are paralysed and cannot do that.
+20:07:40.102 P H: Full, M: Full, E: High, W: High cexkdb-
+20:07:40.183 -aff unweavingmind (1)
+20:07:40.183 +aff unweavingmind (2)
+20:07:40.183 > curing prioaff unweavingmind
+20:07:40.184 | Dizziness overcomes you as your mind continues to unravel.
+20:07:40.185 P H: Full, M: High, E: High, W: High cexkdb-
+20:07:40.228 | You may eat another bit of irid moss or potash.
+20:07:40.228 L any 45 n 1
+20:07:40.230 P H: Full, M: High, E: High, W: High cexkdb-
+20:07:40.323 | Now prioritising the unweavingmind affliction.
+20:07:40.323 L own 140 busy 7 burst 0 mud 43 | curing prioaff unweavingmind
+20:07:40.324 P H: Full, M: High, E: High, W: High cexkdb-
+20:07:40.324 +aff asthma
+20:07:40.324 +aff haemophilia
+20:07:40.325 | A translucent dagger coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:07:40.325 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:07:40.325 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:07:40.326 | Health lost: 1234 (physical cutting).
+20:07:40.326 | Blood sprays from your wounds as the blade tears into you, cleaving to the bone.
+20:07:40.328 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:40.723 | You may eat another plant or mineral.
+20:07:40.725 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:40.924 -aff unweavingmind (2)
+20:07:40.926 | [Curing]: RIFTEAT PLUMBUM
+20:07:40.926 | You eat a plumbum flake.
+20:07:40.926 | Your thoughts suddenly become crystal clear, the haze over your thoughts vanishing without a trace.
+20:07:40.926 | [Curing]: No longer prioritising the unweavingmind affliction.
+20:07:40.927 | Veera eats an argentum flake.
+20:07:40.928 -tar anorexia
+20:07:40.928 -tar anorexia
+20:07:40.929 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:41.198 +tar rebounding
+20:07:41.198 | You suddenly perceive the vague outline of an aura of rebounding around Veera.
+20:07:41.199 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:41.467 > queue addclear freestand purge
+20:07:41.468 > order adder kill Veera
+20:07:41.468 > g body
+20:07:41.468 > g gold
+20:07:41.468 > stand
+20:07:41.468 > wield shield whip
+20:07:41.468 > hypnotise Veera
+20:07:41.468 > flay Veera rebounding curare
+20:07:41.513 | [System]: Queued freestand commands cleared.
+20:07:41.513 L any 46 n 8
+20:07:41.513 | [System]: Added PURGE to your freestand queue.
+20:07:41.513 L own 46 busy 2 burst 0 mud 44 | queue addclear freestand purge
+20:07:41.514 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:41.593 | A death adder is already hostile towards Veera.
+20:07:41.594 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:41.594 | Paralysed as you are, your body is not able to pick up anything.
+20:07:41.595 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:41.595 | Paralysed as you are, your body is not able to pick up anything.
+20:07:41.596 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:41.596 | You are paralysed and unable to do that.
+20:07:41.597 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:41.597 | Frustratingly, your body won't respond to your call to action.
+20:07:41.597 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:41.598 | You are paralysed and cannot do that.
+20:07:41.598 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:41.598 | Frustratingly, your body won't respond to your call to action.
+20:07:41.599 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:42.216 +aff weariness
+20:07:42.216 +aff epilepsy
+20:07:42.217 -tar rebounding
+20:07:42.217 -tar shield
+20:07:42.217 -tar shield
+20:07:42.217 -tar rebounding
+20:07:42.217 | Veera's aura of weapons rebounding disappears.
+20:07:42.217 | A translucent sword coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:07:42.217 | A terrible weariness overcomes you as Veera darts out her blade and drives the tip into you just beneath your right shoulder.
+20:07:42.218 > curing prioaff damagedrightarm
+20:07:42.218 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your right arm.
+20:07:42.218 | Health lost: 1234 (physical cutting).
+20:07:42.218 | As the weapon strikes you, a concussive wave lashes out and slams into you with brain-rattling force.
+20:07:42.219 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:42.265 | Now prioritising the damagedrightarm affliction.
+20:07:42.265 L any 47 n 1
+20:07:42.265 L own 47 busy 2 burst 0 mud 47 | curing prioaff damagedrightarm
+20:07:42.266 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:42.356 -aff epilepsy
+20:07:42.357 | [Curing]: FOCUS MIND
+20:07:42.357 | You focus your mind intently on curing your mental maladies.
+20:07:42.357 | Your nerves suddenly calm down.
+20:07:42.358 -tar asthma
+20:07:42.358 -tar asthma
+20:07:42.358 | Veera takes a long drag off her pipe.
+20:07:42.359 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:42.490 | You may eat another plant or mineral.
+20:07:42.491 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:42.580 > endure stop
+20:07:42.581 -aff paralysis
+20:07:42.581 | [Curing]: RIFTEAT MAGNESIUM
+20:07:42.582 | You eat a magnesium chip.
+20:07:42.582 | Your muscles unlock; you are no longer paralysed.
+20:07:42.582 | Veera eats an argentum flake.
+20:07:42.582 -tar anorexia
+20:07:42.582 -tar anorexia
+20:07:42.582 | [System]: Running queued freestand command: PURGE
+20:07:42.583 | You purge every drop of venom from your bloodstream.
+20:07:42.583 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:42.630 -def endure
+20:07:42.630 | You cease focusing on driving off attempts to paralyse you.
+20:07:42.630 L any 50 n 1
+20:07:42.631 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:42.719 -tar clumsiness
+20:07:42.719 | Veera touches a tree of life tattoo.
+20:07:42.720 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:43.154 > queue addclear freestand purge
+20:07:43.154 > order adder kill Veera
+20:07:43.154 > g body
+20:07:43.154 > g gold
+20:07:43.154 > stand
+20:07:43.154 > wield shield dirk
+20:07:43.154 > dstab Veera curare kalmia
+20:07:43.201 | [System]: Queued freestand commands cleared.
+20:07:43.201 L any 47 n 7
+20:07:43.201 | [System]: Added PURGE to your freestand queue.
+20:07:43.201 L own 47 busy 1 burst 0 mud 45 | queue addclear freestand purge
+20:07:43.202 | [System]: Running queued freestand command: PURGE
+20:07:43.202 | You purge every drop of venom from your bloodstream.
+20:07:43.203 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:43.291 | A death adder is already hostile towards Veera.
+20:07:43.291 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:43.292 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:43.294 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:43.294 | You are not fallen or kneeling.
+20:07:43.294 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:43.295 | You are already wielding a Shield of Absorption.
+20:07:43.295 | You are already wielding Thoth's fang.
+20:07:43.295 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:43.296 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+20:07:43.296 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+20:07:43.296 | You stab your dirk quickly at Veera but miss by a hair.
+20:07:43.296 !tar miss
+20:07:43.296 +tar asthma
+20:07:43.296 | Striking like a snake, you prick Veera a second time with your dirk.
+20:07:43.296 | Balance used: 1.8s.
+20:07:43.297 P H: Wounded, M: High, E: High, W: High cekdb-
+20:07:43.297 | You may drink another health or mana elixir.
+20:07:43.297 P H: Wounded, M: High, E: High, W: High cekdb-
+20:07:43.536 -aff lightbind
+20:07:43.537 | The golden chains of light that bind you dissipate.
+20:07:43.538 P H: Wounded, M: High, E: High, W: High cekdb-
+20:07:43.538 | [Curing]: SIP HEALTH
+20:07:43.538 | You take a drink from a stone vial.
+20:07:43.539 | The elixir heals and soothes you.
+20:07:43.539 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:43.539 | Health lost: 155 (raw).
+20:07:43.540 | You bleed 155 health.
+20:07:43.540 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:44.051 +tar fangbarrier
+20:07:44.051 +tar sileris
+20:07:44.052 | A supple metallic shell of quicksilver has formed around Veera.
+20:07:44.052 | You may eat another plant or mineral.
+20:07:44.053 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:44.131 -aff clumsiness
+20:07:44.132 | [Curing]: RIFTEAT AURUM
+20:07:44.132 | You eat an aurum flake.
+20:07:44.132 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+20:07:44.134 -tar anorexia
+20:07:44.134 | Veera eats an aurum flake.
+20:07:44.135 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:44.364 +aff dizziness
+20:07:44.364 +aff stupidity
+20:07:44.364 +aff paralysis
+20:07:44.364 > endure
+20:07:44.365 | A translucent mace coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:07:44.365 | Pain explodes through your skull as Veera brings a translucent mace around in a savage backhanded blow to your face.
+20:07:44.365 > curing prioaff damagedhead
+20:07:44.365 | As Veera's blow crunches into you, you perceive that she has dealt 28.1% damage to your head.
+20:07:44.367 | Health lost: 1257 (physical blunt).
+20:07:44.367 | Lightning explodes from the mace as it smashes into you, your body locking in agony as the current rips through your body.
+20:07:44.368 P H: Wounded, M: High, E: High, W: High cekdb-
+20:07:44.427 | You must regain balance first.
+20:07:44.427 L any 63 n 2
+20:07:44.427 | endure was added to your balance queue.
+20:07:44.429 P H: Wounded, M: High, E: High, W: High cekdb-
+20:07:44.452 > cq all
+20:07:44.495 | Now prioritising the damagedhead affliction.
+20:07:44.495 L any 43 n 1
+20:07:44.495 L own 130 busy 7 burst 1 mud 43 | curing prioaff damagedhead
+20:07:44.496 P H: Wounded, M: High, E: High, W: High cekdb-
+20:07:44.586 | [System]: All queued commands cleared.
+20:07:44.586 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:44.812 | Your mind is able to focus once again.
+20:07:44.813 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:44.901 -aff stupidity
+20:07:44.902 | [Curing]: FOCUS MIND
+20:07:44.902 | You burp obscenely.
+20:07:44.902 | [Curing]: FOCUS MIND
+20:07:44.903 | [Curing]: FOCUS MIND
+20:07:44.903 | You focus your mind intently on curing your mental maladies.
+20:07:44.903 | You aren't such a complete idiot anymore.
+20:07:44.904 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:44.928 > l
+20:07:44.983 | Ruined copse.
+20:07:44.983 L any 55 n 1
+20:07:44.984 | You see exits leading southwest, west, and northwest.
+20:07:44.985 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:45.065 | You have recovered balance on all limbs.
+20:07:45.065 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:45.617 | You may eat another plant or mineral.
+20:07:45.618 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:45.705 | A death adder lunges for the throat of Veera, fangs sinking into her fang barrier defence.
+20:07:45.706 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:45.797 > endure stop
+20:07:45.798 -aff paralysis
+20:07:45.799 | [Curing]: RIFTEAT MAGNESIUM
+20:07:45.799 | You eat a magnesium chip.
+20:07:45.799 | Your muscles unlock; you are no longer paralysed.
+20:07:45.800 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:45.844 | You are not currently enduring attempts to paralyse you.
+20:07:45.844 L any 47 n 1
+20:07:45.846 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:46.040 > evade w
+20:07:46.242 | You slip away to the west and successfully evade your pursuers.
+20:07:46.242 L any 202 n 1
+20:07:46.242 | Corroded meadow.
+20:07:46.242 | The sky lightens with the onset of dawn. An ornate mirror stands here, its silver face reflecting cold light. A sigil in the shape of a small, rectangular monolith is on the ground.
+20:07:46.243 | You see exits leading north, east, south, and west.
+20:07:46.243 | Balance used: 2.8s.
+20:07:46.243 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:46.377 > evade w
+20:07:46.422 | You must regain balance first.
+20:07:46.422 L any 45 n 1
+20:07:46.422 | evade w was added to your balance queue.
+20:07:46.423 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:47.329 | You may eat another plant or mineral.
+20:07:47.329 | Your mind is able to focus once again.
+20:07:47.331 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:47.409 | Veera arrives from the east.
+20:07:47.410 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:47.522 -aff weariness
+20:07:47.522 -aff dizziness
+20:07:47.523 | [Curing]: RIFTEAT AURUM
+20:07:47.523 | You eat an aurum flake.
+20:07:47.523 | Your limbs strengthen and you feel stronger.
+20:07:47.523 | [Curing]: FOCUS MIND
+20:07:47.523 | You focus your mind intently on curing your mental maladies.
+20:07:47.523 | You are no longer dizzy.
+20:07:47.524 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:47.831 | You may drink another health or mana elixir.
+20:07:47.831 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:47.921 +aff damagedhead
+20:07:47.921 +aff stupidity
+20:07:47.921 +aff impatience
+20:07:47.921 > shrugging
+20:07:47.921 +aff prone
+20:07:47.921 > smoke malachite
+20:07:47.922 +aff paralysis
+20:07:47.922 > endure
+20:07:47.922 +aff lightbind
+20:07:47.922 | [Curing]: SIP HEALTH
+20:07:47.923 | You take a drink from a stone vial.
+20:07:47.923 | The elixir heals and soothes you.
+20:07:47.923 | Stars explode in front of your eyes as Veera smashes a translucent mace into the side of your head.
+20:07:47.923 | As Veera's blow crunches into you, you perceive that she has dealt 28.1% damage to your head.
+20:07:47.923 | Your mind feels suddenly dulled and slow.
+20:07:47.923 | Health lost: 1257 (physical blunt).
+20:07:47.924 | Lightning explodes from the mace as it smashes into you, your body locking in agony as the current rips through your body.
+20:07:47.924 | Golden chains of light coalesce in the hands of Veera, and she casts them out to bind you to her.
+20:07:47.925 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:47.929 > stand
+20:07:47.929 > evade n
+20:07:47.967 -aff haemophilia
+20:07:47.968 | Focusing inward, you purge your body of afflictions.
+20:07:47.968 L any 47 n 5
+20:07:47.968 | Your blood regains its ability to clot.
+20:07:47.968 | Equilibrium used: 1.36s.
+20:07:47.969 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:48.047 | Your lungs are much too constricted to smoke.
+20:07:48.047 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:48.048 | You must regain balance first.
+20:07:48.048 | endure was added to your balance queue.
+20:07:48.049 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:48.049 | You blink.
+20:07:48.050 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:48.051 | You must regain balance first.
+20:07:48.051 | evade n was added to your balance queue.
+20:07:48.052 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:48.142 | [Curing]: APPLY RESTORATION TO HEAD
+20:07:48.144 | You take out some salve and quickly rub it on your head.
+20:07:48.144 | [Curing]: CLOT 195
+20:07:48.144 | You clot your wounds 10 times.
+20:07:48.145 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:48.448 > stand
+20:07:48.448 > evade n
+20:07:48.502 | You sweep across the floor, leaping and twirling like a true master.
+20:07:48.502 L any 54 n 2
+20:07:48.504 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:48.594 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:48.675 > stand
+20:07:48.676 > evade n
+20:07:48.717 | You must regain balance first.
+20:07:48.717 L any 42 n 2
+20:07:48.717 | stand was added to your balance queue.
+20:07:48.718 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:48.809 | You must regain balance first.
+20:07:48.810 | evade n was added to your balance queue.
+20:07:48.811 P H: Healthy, M: High, E: High, W: High ckdb-
+20:07:48.898 > stand
+20:07:48.898 > evade n
+20:07:48.912 | You have recovered balance on all limbs.
+20:07:48.912 L any 14 n 2
+20:07:48.912 | [System]: Running queued balance command: EVADE W
+20:07:48.913 | You must regain equilibrium first.
+20:07:48.913 | evade w was added to your equilibrium queue.
+20:07:48.913 | [System]: Running queued balance command: ENDURE
+20:07:48.913 | You must regain equilibrium first.
+20:07:48.913 | endure was added to your equilibrium queue.
+20:07:48.913 | [System]: Running queued balance command: EVADE N
+20:07:48.913 | You must regain equilibrium first.
+20:07:48.914 | evade n was added to your equilibrium queue.
+20:07:48.914 | [System]: Running queued balance command: STAND
+20:07:48.914 | You must regain equilibrium first.
+20:07:48.914 | stand was added to your equilibrium queue.
+20:07:48.914 | [System]: Running queued balance command: EVADE N
+20:07:48.914 | You give up a round of applause.
+20:07:48.915 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:48.997 | You must regain equilibrium first.
+20:07:48.997 | stand was added to your equilibrium queue.
+20:07:48.998 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:48.998 | You must regain equilibrium first.
+20:07:48.998 | evade n was added to your equilibrium queue.
+20:07:48.998 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:49.116 | You may eat another plant or mineral.
+20:07:49.116 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:49.130 > stand
+20:07:49.131 > evade n
+20:07:49.173 | You must regain equilibrium first.
+20:07:49.173 L any 43 n 2
+20:07:49.174 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:49.262 | You must regain equilibrium first.
+20:07:49.263 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:49.320 > endure stop
+20:07:49.320 -aff paralysis
+20:07:49.322 | [Curing]: OUTR MAGNESIUM
+20:07:49.322 | You fondle yourself absently.
+20:07:49.322 | [Curing]: EAT MAGNESIUM
+20:07:49.322 | What do you want to eat?
+20:07:49.322 | [Curing]: OUTR MAGNESIUM
+20:07:49.323 | You remove 1 magnesium, bringing the total in the rift to 7537.
+20:07:49.323 | [Curing]: EAT MAGNESIUM
+20:07:49.323 | You eat a magnesium chip.
+20:07:49.323 | Your muscles unlock; you are no longer paralysed.
+20:07:49.324 P H: Healthy, M: High, E: High, W: High cxkdb-
+20:07:49.324 -aff prone
+20:07:49.325 | You have recovered equilibrium.
+20:07:49.325 | [Curing]: STAND
+20:07:49.325 | You stand up.
+20:07:49.326 P H: Healthy, M: High, E: High, W: High cexkdb-
+20:07:49.327 | 
+20:07:49.327 | [System]: Running queued equilibrium command: EVADE W
+20:07:49.328 | You slip away to the west and successfully evade your pursuers.
+20:07:49.328 | Dryad's gibbet.
+20:07:49.328 | The sky lightens with the onset of dawn.
+20:07:49.328 | You see exits leading northeast, east, and southeast.
+20:07:49.328 | Balance used: 2.8s.
+20:07:49.328 | [System]: Running queued equilibrium command: ENDURE
+20:07:49.328 | You must regain balance first.
+20:07:49.328 | endure was added to your balance queue.
+20:07:49.329 | [System]: Running queued equilibrium command: EVADE N
+20:07:49.329 | You must regain balance first.
+20:07:49.329 | evade n was added to your balance queue.
+20:07:49.329 | [System]: Running queued equilibrium command: STAND
+20:07:49.329 | You must regain balance first.
+20:07:49.329 | stand was added to your balance queue.
+20:07:49.329 | [System]: Running queued equilibrium command: STAND
+20:07:49.329 | You must regain balance first.
+20:07:49.329 | stand was added to your balance queue.
+20:07:49.329 | [System]: Running queued equilibrium command: EVADE N
+20:07:49.330 | Your mind is whirling with thoughts - you cannot settle down to sleep.
+20:07:49.343 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:49.343 L any 23 n 1
+20:07:49.349 > evade n
+20:07:49.491 | You blink.
+20:07:49.491 L any 142 n 1
+20:07:49.492 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:49.556 > evade n
+20:07:49.576 | You must regain balance first.
+20:07:49.576 L any 20 n 1
+20:07:49.576 | evade n was added to your balance queue.
+20:07:49.577 P H: Healthy, M: High, E: High, W: High cekdb-
+20:07:49.654 | You must regain balance first.
+20:07:49.655 | evade n was added to your balance queue.
+20:07:49.656 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:07:50.002 | Your mind is able to focus once again.
+20:07:50.003 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:07:50.841 | You may eat another plant or mineral.
+20:07:50.842 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:07:50.964 | Veera arrives from the east.
+20:07:50.965 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:07:50.966 -aff stupidity
+20:07:50.967 | [Curing]: OUTR PLUMBUM
+20:07:50.967 | You remove 1 plumbum, bringing the total in the rift to 5223.
+20:07:50.968 | [Curing]: EAT PLUMBUM
+20:07:50.968 | You eat a plumbum flake.
+20:07:50.968 | You aren't such a complete idiot anymore.
+20:07:50.969 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:07:51.346 > touch shield
+20:07:51.396 | You must regain balance first.
+20:07:51.396 L any 50 n 1
+20:07:51.396 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:07:51.619 +aff unweavingmind (1)
+20:07:51.619 +aff paralysis
+20:07:51.619 > endure
+20:07:51.620 -tar rebounding
+20:07:51.620 -tar shield
+20:07:51.620 -tar shield
+20:07:51.620 -tar rebounding
+20:07:51.620 | Veera's aura of weapons rebounding disappears.
+20:07:51.620 | A translucent lash coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:07:51.621 | Veera delivers a series of lashes against you with a translucent lash, and your thoughts scatter like leaves on the wind.
+20:07:51.621 | Health lost: 1234 (physical cutting).
+20:07:51.621 | Lightning explodes from the lash as it smashes into you, your body locking in agony as the current rips through your body.
+20:07:51.622 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:07:51.667 | You must regain balance first.
+20:07:51.667 L any 48 n 1
+20:07:51.668 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:07:51.756 -tar asthma
+20:07:51.757 -tar asthma
+20:07:51.757 | Veera takes a long drag off her pipe.
+20:07:51.757 | You may utilise the tree tattoo again.
+20:07:51.758 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:07:52.131 -aff damagedhead
+20:07:52.133 | Your head feels stronger and healthier.
+20:07:52.133 | [Curing]: No longer prioritising the damagedhead affliction.
+20:07:52.133 | You may apply another salve to yourself.
+20:07:52.135 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:07:52.136 > curing priority defence endure reset
+20:07:52.136 +def endure
+20:07:52.137 | You have recovered balance on all limbs.
+20:07:52.138 | [System]: Running queued balance command: ENDURE
+20:07:52.138 | You begin focusing on driving off attempts to paralyse you.
+20:07:52.138 | [System]: Running queued balance command: EVADE N
+20:07:52.138 | You can't evade in that direction.
+20:07:52.139 | [System]: Running queued balance command: STAND
+20:07:52.139 | You are paralysed and unable to do that.
+20:07:52.139 | [System]: Running queued balance command: STAND
+20:07:52.140 | You are paralysed and unable to do that.
+20:07:52.140 | [System]: Running queued balance command: EVADE N
+20:07:52.140 | You can't evade in that direction.
+20:07:52.141 | [System]: Running queued balance command: EVADE N
+20:07:52.141 | You can't evade in that direction.
+20:07:52.142 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:52.157 > touch shield
+20:07:52.189 | You have set the 'endure' defence to the 0 priority.
+20:07:52.189 L any 53 n 2
+20:07:52.190 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:07:52.280 > curing priority defence shield reset
+20:07:52.280 > curing priority slickness 25
+20:07:52.280 > curing priority paralysis 25
+20:07:52.280 +def shield
+20:07:52.281 | You touch the tattoo and a nearly invisible magical shield forms around you.
+20:07:52.281 | Equilibrium used: 3.40s.
+20:07:52.283 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:07:52.328 | You have set the 'shield' defence to the 0 priority.
+20:07:52.328 L any 48 n 3
+20:07:52.328 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:07:52.421 | You have set the 'slickness' affliction to the 25 priority.
+20:07:52.421 L own 141 busy 6 burst 3 mud 47 | curing priority slickness 25
+20:07:52.422 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:07:52.423 | You may drink another health or mana elixir.
+20:07:52.423 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:07:52.424 | You have set the 'paralysis' affliction to the 25 priority.
+20:07:52.424 L own 144 busy 9 burst 4 mud 47 | curing priority paralysis 25
+20:07:52.424 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:07:52.532 | You may eat another plant or mineral.
+20:07:52.534 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:07:52.534 -aff unweavingmind (1)
+20:07:52.535 | [Curing]: RIFTEAT PLUMBUM
+20:07:52.535 | You eat a plumbum flake.
+20:07:52.535 | Your thoughts suddenly become crystal clear, the haze over your thoughts vanishing without a trace.
+20:07:52.536 | [Curing]: SIP HEALTH
+20:07:52.536 | You take a drink from a stone vial.
+20:07:52.536 | The elixir heals and soothes you.
+20:07:52.537 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:53.692 > curing priority paralysis 3
+20:07:53.693 > curing priority slickness 3
+20:07:53.704 > l
+20:07:53.724 -def shield
+20:07:53.724 +aff unweavingbody (1)
+20:07:53.724 +aff haemophilia
+20:07:53.725 | The magical shield surrounding you explodes into translucent shards without visible cause or reason.
+20:07:53.725 L any 33 n 3
+20:07:53.726 | Veera delivers a series of lashes against you with a translucent lash, and your muscles grow weak, lethargy overcoming you in a rush.
+20:07:53.728 | Health lost: 1234 (physical cutting).
+20:07:53.728 | The spikes adorning the lash rip into your flesh, tearing bloody furrows.
+20:07:53.730 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:53.813 | You have set the 'paralysis' affliction to the 3 priority.
+20:07:53.813 L own 121 busy 9 burst 0 mud 31 | curing priority paralysis 3
+20:07:53.814 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:53.814 | You have set the 'slickness' affliction to the 3 priority.
+20:07:53.814 L own 121 busy 9 burst 1 mud 31 | curing priority slickness 3
+20:07:53.815 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:53.817 | Dryad's gibbet.
+20:07:53.817 | The sky lightens with the onset of dawn. The forest and underbrush fade to a barren hillock, with sparse grass and no wildlife. One lone dead tree stands propped up by great black stones, standing tall against the dead sky. From the corpse of the tree hangs another corpse. An iron gibbet, grisly container and coffin both, is suspended from iron chains. Inside the rusted sap stained prison is the corpse of a once lovely dryad, still wearing the tattered gown she must have worn to entice a thousand pining mortal men. Her flesh is dead and white as marble; her eyes picked clean by scavengers. She is not flesh, but more like petrified wood, and riddled with holes of insects nesting in her. Lady Veera Nithilar, Lord Marshal of the Baelgrim is here. She wields a Shield of Absorption in her left hand.
+20:07:53.817 | You see exits leading northeast, east, and southeast.
+20:07:53.818 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:54.028 | You may eat another plant or mineral.
+20:07:54.029 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:54.122 > endure stop
+20:07:54.122 -aff paralysis
+20:07:54.123 | [Curing]: RIFTEAT MAGNESIUM
+20:07:54.123 | You eat a magnesium chip.
+20:07:54.123 | Your muscles unlock; you are no longer paralysed.
+20:07:54.124 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:54.172 | You must regain equilibrium first.
+20:07:54.172 L any 50 n 1
+20:07:54.173 | endure stop was added to your equilibrium queue.
+20:07:54.174 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:54.282 -aff haemophilia
+20:07:54.283 | [Curing]: TOUCH TREE
+20:07:54.284 | You touch the tree of life tattoo.
+20:07:54.284 | Your blood regains its ability to clot.
+20:07:54.285 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:54.540 | Health lost: 10 (raw).
+20:07:54.541 | You bleed 10 health.
+20:07:54.543 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:55.535 -def endure
+20:07:55.536 | You have recovered equilibrium.
+20:07:55.537 | [System]: Running queued equilibrium command: ENDURE STOP
+20:07:55.537 | You cease focusing on driving off attempts to paralyse you.
+20:07:55.539 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:55.637 | You may eat another plant or mineral.
+20:07:55.639 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:55.722 -aff impatience
+20:07:55.723 | [Curing]: RIFTEAT PLUMBUM
+20:07:55.723 | You eat a plumbum flake.
+20:07:55.723 | You are patient once again.
+20:07:55.724 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:56.237 > touch shield
+20:07:56.304 > curing priority defence shield reset
+20:07:56.305 > curing priority slickness 25
+20:07:56.305 > curing priority paralysis 25
+20:07:56.305 +def shield
+20:07:56.306 | You touch the tattoo and a nearly invisible magical shield forms around you.
+20:07:56.306 L any 69 n 4
+20:07:56.306 | Equilibrium used: 3.40s.
+20:07:56.307 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:56.424 | You have set the 'shield' defence to the 0 priority.
+20:07:56.425 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:56.515 | You have set the 'slickness' affliction to the 25 priority.
+20:07:56.515 L own 210 busy 5 burst 2 mud 118 | curing priority slickness 25
+20:07:56.516 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:56.517 | You have set the 'paralysis' affliction to the 25 priority.
+20:07:56.517 L own 212 busy 7 burst 3 mud 118 | curing priority paralysis 25
+20:07:56.518 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:56.518 -def shield
+20:07:56.518 +aff prone
+20:07:56.518 > smoke malachite
+20:07:56.518 +aff paralysis
+20:07:56.518 > endure
+20:07:56.518 | A translucent battleaxe coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:07:56.519 | Veera brings a translucent battleaxe down in a powerful overhanded blow upon you.
+20:07:56.519 | The blow cleaves through your defences, shattering them and knocking you from your feet!
+20:07:56.519 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:07:56.520 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:56.561 | Your lungs are much too constricted to smoke.
+20:07:56.561 L any 43 n 2
+20:07:56.562 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:56.662 | You must regain equilibrium first.
+20:07:56.663 | endure was added to your equilibrium queue.
+20:07:56.663 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:56.920 | You may drink another health or mana elixir.
+20:07:56.921 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:57.133 > touch shield
+20:07:57.177 | You must regain equilibrium first.
+20:07:57.177 L any 44 n 1
+20:07:57.178 | touch shield was added to your equilibrium queue.
+20:07:57.179 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:57.285 | You may eat another plant or mineral.
+20:07:57.286 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:57.286 > curing priority slickness 3
+20:07:57.286 -aff asthma
+20:07:57.287 | [Curing]: RIFTEAT AURUM
+20:07:57.287 | You eat an aurum flake.
+20:07:57.287 | Your bronchial tubes open up and your asthma is cured.
+20:07:57.288 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:57.335 | You have set the 'slickness' affliction to the 3 priority.
+20:07:57.335 L any 49 n 1
+20:07:57.335 L own 49 busy 3 burst 0 mud 47 | curing priority slickness 3
+20:07:57.336 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:57.523 | Your body has recovered enough to shrug afflictions once again.
+20:07:57.524 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:57.525 > curing priority paralysis 3
+20:07:57.571 | You have set the 'paralysis' affliction to the 3 priority.
+20:07:57.571 L any 46 n 1
+20:07:57.571 L own 46 busy 1 burst 0 mud 44 | curing priority paralysis 3
+20:07:57.572 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:57.663 -aff unweavingbody (1)
+20:07:57.663 +aff unweavingbody (2)
+20:07:57.663 > curing prioaff unweavingbody
+20:07:57.664 | You feel the weave of your physical form unravelling, your end drawing ever closer.
+20:07:57.664 | Health lost: 829 (unblockable).
+20:07:57.665 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:57.708 | [Curing]: SIP HEALTH
+20:07:57.708 L any 45 n 1
+20:07:57.709 | You take a drink from a stone vial.
+20:07:57.710 | The elixir heals and soothes you.
+20:07:57.711 P H: Full, M: High, E: Full, W: High cxkdb-
+20:07:57.794 | Now prioritising the unweavingbody affliction.
+20:07:57.794 L own 131 busy 9 burst 1 mud 44 | curing prioaff unweavingbody
+20:07:57.795 P H: Full, M: High, E: Full, W: High cxkdb-
+20:07:58.168 > touch shield
+20:07:58.213 | You must regain equilibrium first.
+20:07:58.213 L any 45 n 1
+20:07:58.213 | touch shield was added to your equilibrium queue.
+20:07:58.214 P H: Full, M: High, E: Full, W: High cxkdb-
+20:07:58.581 +aff unweavingmind (1)
+20:07:58.582 +aff haemophilia
+20:07:58.584 | A translucent lash coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:07:58.584 | Veera delivers a series of lashes against you with a translucent lash, and your thoughts scatter like leaves on the wind.
+20:07:58.584 | Your limbs overcome with sudden weakness, you sink to the ground.
+20:07:58.584 | Health lost: 1234 (physical cutting).
+20:07:58.585 | The spikes adorning the lash rip into your flesh, tearing bloody furrows.
+20:07:58.585 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:58.868 | You may eat another plant or mineral.
+20:07:58.869 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:59.050 -aff unweavingbody (2)
+20:07:59.051 | [Curing]: RIFTEAT FERRUM
+20:07:59.052 | You eat a ferrum flake.
+20:07:59.052 | The unnatural weakness of your muscles suddenly fades, your vitality resurging.
+20:07:59.052 | [Curing]: No longer prioritising the unweavingbody affliction.
+20:07:59.053 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:07:59.648 > curing priority defence endure reset
+20:07:59.648 +def endure
+20:07:59.649 | You have recovered equilibrium.
+20:07:59.649 | [System]: Running queued equilibrium command: ENDURE
+20:07:59.650 | You begin focusing on driving off attempts to paralyse you.
+20:07:59.650 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:07:59.650 | You must be standing first.
+20:07:59.650 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:07:59.650 | You must be standing first.
+20:07:59.651 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:07:59.696 | You have set the 'endure' defence to the 0 priority.
+20:07:59.696 L any 48 n 1
+20:07:59.696 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:00.052 | Health lost: 5 (raw).
+20:08:00.053 | You bleed 5 health.
+20:08:00.054 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:00.190 +tar rebounding
+20:08:00.191 | You suddenly perceive the vague outline of an aura of rebounding around Veera.
+20:08:00.192 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:00.529 | You may eat another plant or mineral.
+20:08:00.530 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:00.641 > endure stop
+20:08:00.641 -aff paralysis
+20:08:00.641 -aff prone
+20:08:00.643 | [Curing]: RIFTEAT MAGNESIUM
+20:08:00.643 | You eat a magnesium chip.
+20:08:00.643 | Your muscles unlock; you are no longer paralysed.
+20:08:00.644 | [Curing]: STAND
+20:08:00.644 | You stand up.
+20:08:00.645 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:00.645 +aff asthma
+20:08:00.645 +aff clumsiness
+20:08:00.645 -tar rebounding
+20:08:00.645 -tar shield
+20:08:00.645 -tar shield
+20:08:00.645 -tar rebounding
+20:08:00.645 | Veera's aura of weapons rebounding disappears.
+20:08:00.645 | A translucent dagger coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:00.646 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:08:00.646 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:00.646 | Health lost: 1234 (physical cutting).
+20:08:00.646 | As the weapon strikes you, an incandescent burst of light explodes forth, dazing you.
+20:08:00.647 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:00.702 -def endure
+20:08:00.703 | You cease focusing on driving off attempts to paralyse you.
+20:08:00.703 L any 62 n 1
+20:08:00.704 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:00.817 -tar asthma
+20:08:00.817 -tar asthma
+20:08:00.818 | Veera takes a long drag off her pipe.
+20:08:00.818 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:01.023 > touch shield
+20:08:01.074 > curing priority defence shield reset
+20:08:01.074 > curing priority slickness 25
+20:08:01.074 > curing priority paralysis 25
+20:08:01.074 +def shield
+20:08:01.075 | You touch the tattoo and a nearly invisible magical shield forms around you.
+20:08:01.075 L any 52 n 4
+20:08:01.076 | Equilibrium used: 3.40s.
+20:08:01.077 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:01.143 | You have set the 'shield' defence to the 0 priority.
+20:08:01.143 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:01.234 | You have set the 'slickness' affliction to the 25 priority.
+20:08:01.234 L own 160 busy 6 burst 2 mud 67 | curing priority slickness 25
+20:08:01.235 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:01.235 | You have set the 'paralysis' affliction to the 25 priority.
+20:08:01.235 L own 161 busy 7 burst 3 mud 67 | curing priority paralysis 25
+20:08:01.237 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:01.866 > l
+20:08:01.922 | Dryad's gibbet.
+20:08:01.922 L any 56 n 1
+20:08:01.923 | The sky lightens with the onset of dawn. The forest and underbrush fade to a barren hillock, with sparse grass and no wildlife. One lone dead tree stands propped up by great black stones, standing tall against the dead sky. From the corpse of the tree hangs another corpse. An iron gibbet, grisly container and coffin both, is suspended from iron chains. Inside the rusted sap stained prison is the corpse of a once lovely dryad, still wearing the tattered gown she must have worn to entice a thousand pining mortal men. Her flesh is dead and white as marble; her eyes picked clean by scavengers. She is not flesh, but more like petrified wood, and riddled with holes of insects nesting in her. Lady Veera Nithilar, Lord Marshal of the Baelgrim is here. She wields a Shield of Absorption in her left hand.
+20:08:01.924 | You see exits leading northeast, east, and southeast.
+20:08:01.925 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:02.188 | You may eat another plant or mineral.
+20:08:02.188 | You may drink another health or mana elixir.
+20:08:02.189 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:02.367 > curing priority paralysis 3
+20:08:02.367 -aff asthma
+20:08:02.369 | [Curing]: RIFTEAT AURUM
+20:08:02.370 | You eat an aurum flake.
+20:08:02.371 | Your bronchial tubes open up and your asthma is cured.
+20:08:02.371 | [Curing]: SIP HEALTH
+20:08:02.371 | You take a drink from a stone vial.
+20:08:02.372 | The elixir heals and soothes you.
+20:08:02.372 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:02.418 | You have set the 'paralysis' affliction to the 3 priority.
+20:08:02.418 L any 51 n 1
+20:08:02.418 L own 51 busy 7 burst 0 mud 50 | curing priority paralysis 3
+20:08:02.419 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:02.482 > curing priority slickness 3
+20:08:02.587 -aff unweavingmind (1)
+20:08:02.587 +aff unweavingmind (2)
+20:08:02.588 > curing prioaff unweavingmind
+20:08:02.589 | Dizziness overcomes you as your mind continues to unravel.
+20:08:02.589 L any 107 n 2
+20:08:02.590 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:02.638 | You have set the 'slickness' affliction to the 3 priority.
+20:08:02.638 L own 156 busy 5 burst 1 mud 48 | curing priority slickness 3
+20:08:02.639 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:02.738 | Now prioritising the unweavingmind affliction.
+20:08:02.738 L own 150 busy 5 burst 2 mud 48 | curing prioaff unweavingmind
+20:08:02.739 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:02.739 -def shield
+20:08:02.739 +aff prone
+20:08:02.740 > smoke malachite
+20:08:02.740 +aff paralysis
+20:08:02.740 > endure
+20:08:02.740 | A translucent battleaxe coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:02.740 | Veera brings a translucent battleaxe down in a powerful overhanded blow upon you.
+20:08:02.740 | The blow cleaves through your defences, shattering them and knocking you from your feet!
+20:08:02.741 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:08:02.741 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:02.821 | You take a long drag of malachite off your pipe.
+20:08:02.821 L any 81 n 2
+20:08:02.822 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:02.920 | You must regain equilibrium first.
+20:08:02.920 | endure was added to your equilibrium queue.
+20:08:02.921 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:03.080 > stand
+20:08:03.080 > evade e
+20:08:03.166 | You must regain equilibrium first.
+20:08:03.166 L any 86 n 2
+20:08:03.166 | stand was added to your equilibrium queue.
+20:08:03.167 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:03.262 | You must regain equilibrium first.
+20:08:03.262 | evade e was added to your equilibrium queue.
+20:08:03.263 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:03.479 > stand
+20:08:03.480 > evade e
+20:08:03.553 | You must regain equilibrium first.
+20:08:03.553 L any 74 n 2
+20:08:03.553 | stand was added to your equilibrium queue.
+20:08:03.554 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:03.662 | You must regain equilibrium first.
+20:08:03.662 | evade e was added to your equilibrium queue.
+20:08:03.663 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:03.716 > stand
+20:08:03.717 > evade e
+20:08:03.758 | You must regain equilibrium first.
+20:08:03.758 L any 42 n 2
+20:08:03.758 | stand was added to your equilibrium queue.
+20:08:03.759 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:03.853 | You must regain equilibrium first.
+20:08:03.854 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:03.941 > stand
+20:08:03.941 > evade e
+20:08:03.956 | You may eat another plant or mineral.
+20:08:03.956 L any 15 n 2
+20:08:03.957 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:04.073 -aff unweavingmind (2)
+20:08:04.076 | [Curing]: RIFTEAT PLUMBUM
+20:08:04.076 | You eat a plumbum flake.
+20:08:04.076 | Your thoughts suddenly become crystal clear, the haze over your thoughts vanishing without a trace.
+20:08:04.076 | [Curing]: No longer prioritising the unweavingmind affliction.
+20:08:04.077 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:04.078 | You must regain equilibrium first.
+20:08:04.079 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:04.079 | You must regain equilibrium first.
+20:08:04.080 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:04.146 > stand
+20:08:04.146 > evade e
+20:08:04.205 | You must regain equilibrium first.
+20:08:04.205 L any 59 n 2
+20:08:04.206 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:04.340 | You must regain equilibrium first.
+20:08:04.341 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:04.368 > stand
+20:08:04.368 > evade e
+20:08:04.417 | Your lungs have recovered enough to smoke another mineral or plant.
+20:08:04.417 L any 49 n 2
+20:08:04.418 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:04.509 | You must regain equilibrium first.
+20:08:04.511 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:04.511 | You must regain equilibrium first.
+20:08:04.511 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:04.511 > curing priority defence endure reset
+20:08:04.511 +def endure
+20:08:04.512 | You have recovered equilibrium.
+20:08:04.513 | [System]: Running queued equilibrium command: ENDURE
+20:08:04.513 | You begin focusing on driving off attempts to paralyse you.
+20:08:04.513 | [System]: Running queued equilibrium command: STAND
+20:08:04.514 | You are paralysed and unable to do that.
+20:08:04.514 | [System]: Running queued equilibrium command: EVADE E
+20:08:04.514 | You must be standing first.
+20:08:04.514 | [System]: Running queued equilibrium command: STAND
+20:08:04.514 | You are paralysed and unable to do that.
+20:08:04.514 | [System]: Running queued equilibrium command: EVADE E
+20:08:04.514 | You must be standing first.
+20:08:04.515 | [System]: Running queued equilibrium command: STAND
+20:08:04.515 | You are paralysed and unable to do that.
+20:08:04.515 P H: Full, M: High, E: Full, W: High cexkdb-
+20:08:04.559 | You have set the 'endure' defence to the 0 priority.
+20:08:04.559 L any 48 n 1
+20:08:04.559 P H: Full, M: High, E: Full, W: High cexkdb-
+20:08:04.574 > stand
+20:08:04.574 > evade e
+20:08:04.617 | You are paralysed and unable to do that.
+20:08:04.617 L any 43 n 2
+20:08:04.617 P H: Full, M: High, E: Full, W: High cexkdb-
+20:08:04.739 | You must be standing first.
+20:08:04.740 P H: Full, M: High, E: Full, W: High cexkdb-
+20:08:04.740 +aff unweavingmind (1)
+20:08:04.740 +aff asthma
+20:08:04.740 | A translucent lash coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:04.741 | Veera delivers a series of lashes against you with a translucent lash, and your thoughts scatter like leaves on the wind.
+20:08:04.741 | Health lost: 1234 (physical cutting).
+20:08:04.741 | As the weapon strikes you, a wave of cloying vapour rolls over you, slithering into your lungs and causing your breath to falter.
+20:08:04.742 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:04.781 > stand
+20:08:04.782 > evade e
+20:08:04.859 | You are paralysed and unable to do that.
+20:08:04.859 L any 78 n 2
+20:08:04.860 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:04.943 | You must be standing first.
+20:08:04.945 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:05.495 > stand
+20:08:05.495 > evade e
+20:08:05.536 | You may eat another plant or mineral.
+20:08:05.536 L any 41 n 2
+20:08:05.537 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:05.628 > endure stop
+20:08:05.629 -aff paralysis
+20:08:05.629 -aff prone
+20:08:05.630 | [Curing]: RIFTEAT MAGNESIUM
+20:08:05.631 | You eat a magnesium chip.
+20:08:05.631 | Your muscles unlock; you are no longer paralysed.
+20:08:05.631 | [Curing]: STAND
+20:08:05.631 | You stand up.
+20:08:05.632 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:05.633 | You are not fallen or kneeling.
+20:08:05.633 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:05.636 | You slip away to the east and successfully evade your pursuers.
+20:08:05.636 | Corroded meadow.
+20:08:05.636 | The sky lightens with the onset of dawn. An ornate mirror stands here, its silver face reflecting cold light. A sigil in the shape of a small, rectangular monolith is on the ground.
+20:08:05.636 | You see exits leading north, east, south, and west.
+20:08:05.636 | Balance used: 2.8s.
+20:08:05.638 P H: Healthy, M: High, E: High, W: High cekdb-
+20:08:05.638 | Health lost: 85 (raw).
+20:08:05.639 | You bleed 85 health.
+20:08:05.639 P H: Healthy, M: High, E: High, W: High cekdb-
+20:08:05.669 > evade e
+20:08:05.686 | You must regain balance first.
+20:08:05.686 L any 58 n 2
+20:08:05.686 | endure stop was added to your balance queue.
+20:08:05.687 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:05.772 | You must regain balance first.
+20:08:05.772 | evade e was added to your balance queue.
+20:08:05.773 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:05.875 > evade e
+20:08:05.937 | You must regain balance first.
+20:08:05.937 L any 62 n 1
+20:08:05.938 | evade e was added to your balance queue.
+20:08:05.939 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:06.775 | You may drink another health or mana elixir.
+20:08:06.776 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:07.122 | You may eat another plant or mineral.
+20:08:07.123 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:07.205 | Veera arrives from the west.
+20:08:07.206 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:07.298 -aff clumsiness
+20:08:07.298 | [Curing]: RIFTEAT AURUM
+20:08:07.298 | You eat an aurum flake.
+20:08:07.299 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+20:08:07.300 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:07.390 +aff paralysis
+20:08:07.390 > endure
+20:08:07.391 | A translucent dagger coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:07.392 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:08:07.392 > curing prioaff damagedhead
+20:08:07.392 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:07.393 | Health lost: 1234 (physical cutting).
+20:08:07.393 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:08:07.394 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:08:07.450 | [Curing]: SIP HEALTH
+20:08:07.450 L any 60 n 2
+20:08:07.450 | You take a drink from a stone vial.
+20:08:07.450 | The elixir heals and soothes you.
+20:08:07.450 | [Curing]: RIFTEAT POTASH
+20:08:07.451 | You eat a potash crystal.
+20:08:07.451 | You feel your health and mana replenished.
+20:08:07.451 | You must regain balance first.
+20:08:07.451 | endure was added to your balance queue.
+20:08:07.452 P H: Full, M: Full, E: Full, W: High cekdb-
+20:08:07.544 | Now prioritising the damagedhead affliction.
+20:08:07.544 L own 152 busy 5 burst 1 mud 59 | curing prioaff damagedhead
+20:08:07.545 P H: Full, M: Full, E: Full, W: High cekdb-
+20:08:07.654 > unally Veera
+20:08:07.654 > enemy Veera
+20:08:07.654 > st Veera
+20:08:07.654 > settarget Veera
+20:08:07.713 | Veera is not currently an ally.
+20:08:07.713 L any 59 n 4
+20:08:07.713 P H: Full, M: Full, E: Full, W: High cekdb-
+20:08:07.797 | Veera is already an enemy.
+20:08:07.798 P H: Full, M: Full, E: Full, W: High cekdb-
+20:08:07.799 | Your target is now: Veera (an adventurer)
+20:08:07.799 P H: Full, M: Full, E: Full, W: High cekdb-
+20:08:07.800 | Your target is now: Veera (an adventurer)
+20:08:07.800 P H: Full, M: Full, E: Full, W: High cekdb-
+20:08:08.282 -def endure
+20:08:08.282 > curing priority defence endure reset
+20:08:08.282 +def endure
+20:08:08.283 | You have recovered balance on all limbs.
+20:08:08.283 | [System]: Running queued balance command: ENDURE STOP
+20:08:08.284 | You cease focusing on driving off attempts to paralyse you.
+20:08:08.284 | [System]: Running queued balance command: EVADE E
+20:08:08.284 | You are paralysed and cannot do that.
+20:08:08.284 | [System]: Running queued balance command: EVADE E
+20:08:08.284 | You are paralysed and cannot do that.
+20:08:08.284 | [System]: Running queued balance command: ENDURE
+20:08:08.284 | You begin focusing on driving off attempts to paralyse you.
+20:08:08.285 P H: Full, M: Full, E: Full, W: High cexkdb-
+20:08:08.327 | You may utilise the tree tattoo again.
+20:08:08.327 L any 45 n 1
+20:08:08.328 P H: Full, M: Full, E: Full, W: High cexkdb-
+20:08:08.417 | You have set the 'endure' defence to the 0 priority.
+20:08:08.418 P H: Full, M: Full, E: Full, W: High cexkdb-
+20:08:08.592 > queue addclear freestand purge
+20:08:08.592 > g body
+20:08:08.592 > g gold
+20:08:08.592 > stand
+20:08:08.592 > wield shield dirk
+20:08:08.592 > impulse Veera confusion curare
+20:08:08.656 | [System]: Queued freestand commands cleared.
+20:08:08.656 L any 64 n 6
+20:08:08.657 | [System]: Added PURGE to your freestand queue.
+20:08:08.657 L own 65 busy 3 burst 0 mud 63 | queue addclear freestand purge
+20:08:08.658 P H: Full, M: Full, E: Full, W: High cexkdb-
+20:08:08.744 | Paralysed as you are, your body is not able to pick up anything.
+20:08:08.745 P H: Full, M: Full, E: Full, W: High cexkdb-
+20:08:08.745 | Paralysed as you are, your body is not able to pick up anything.
+20:08:08.746 P H: Full, M: Full, E: Full, W: High cexkdb-
+20:08:08.746 | You are paralysed and unable to do that.
+20:08:08.747 P H: Full, M: Full, E: Full, W: High cexkdb-
+20:08:08.747 | You are paralysed and cannot do that.
+20:08:08.749 P H: Full, M: Full, E: Full, W: High cexkdb-
+20:08:08.749 | You are paralysed and cannot do that.
+20:08:08.750 P H: Full, M: Full, E: Full, W: High cexkdb-
+20:08:08.750 -aff unweavingmind (1)
+20:08:08.750 +aff unweavingmind (2)
+20:08:08.750 > curing prioaff unweavingmind
+20:08:08.751 | Dizziness overcomes you as your mind continues to unravel.
+20:08:08.751 P H: Full, M: High, E: Full, W: High cexkdb-
+20:08:08.792 | You may eat another plant or mineral.
+20:08:08.792 L any 42 n 1
+20:08:08.793 P H: Full, M: High, E: Full, W: High cexkdb-
+20:08:08.793 > endure stop
+20:08:08.793 -aff paralysis
+20:08:08.794 | [Curing]: RIFTEAT MAGNESIUM
+20:08:08.794 | You eat a magnesium chip.
+20:08:08.794 | Your muscles unlock; you are no longer paralysed.
+20:08:08.794 | [System]: Running queued freestand command: PURGE
+20:08:08.794 | You purge every drop of venom from your bloodstream.
+20:08:08.795 P H: Full, M: High, E: Full, W: High cexkdb-
+20:08:08.838 | Now prioritising the unweavingmind affliction.
+20:08:08.838 L any 45 n 1
+20:08:08.838 L own 88 busy 6 burst 0 mud 44 | curing prioaff unweavingmind
+20:08:08.839 P H: Full, M: High, E: Full, W: High cexkdb-
+20:08:08.935 -def endure
+20:08:08.935 | You cease focusing on driving off attempts to paralyse you.
+20:08:08.936 P H: Full, M: High, E: Full, W: High cexkdb-
+20:08:09.027 -aff asthma
+20:08:09.028 | [Curing]: TOUCH TREE
+20:08:09.028 | You touch the tree of life tattoo.
+20:08:09.028 | Your bronchial tubes open up and your asthma is cured.
+20:08:09.029 P H: Full, M: High, E: Full, W: High cexkdb-
+20:08:09.180 +aff unweavingbody (1)
+20:08:09.180 +aff prone
+20:08:09.180 > smoke malachite
+20:08:09.180 +aff paralysis
+20:08:09.180 > endure
+20:08:09.181 | A translucent lash coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:09.182 | Veera delivers a series of lashes against you with a translucent lash, and your muscles grow weak, lethargy overcoming you in a rush.
+20:08:09.182 | Your limbs overcome with sudden weakness, you sink to the ground.
+20:08:09.182 | Health lost: 1234 (physical cutting).
+20:08:09.182 | Lightning explodes from the lash as it smashes into you, your body locking in agony as the current rips through your body.
+20:08:09.183 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:09.243 | You take a long drag of malachite off your pipe.
+20:08:09.243 L any 63 n 2
+20:08:09.244 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:09.321 > curing priority defence endure reset
+20:08:09.322 +def endure
+20:08:09.323 | You begin focusing on driving off attempts to paralyse you.
+20:08:09.324 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:09.324 +tar rebounding
+20:08:09.324 | You suddenly perceive the vague outline of an aura of rebounding around Veera.
+20:08:09.325 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:09.397 -tar anorexia
+20:08:09.398 | Veera takes a drink from a ruby vial.
+20:08:09.398 L any 77 n 1
+20:08:09.398 | You have set the 'endure' defence to the 0 priority.
+20:08:09.399 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:09.568 -aff lightbind
+20:08:09.569 | The golden chains of light that bind you dissipate.
+20:08:09.569 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:10.123 > queue addclear freestand purge
+20:08:10.123 > g body
+20:08:10.123 > g gold
+20:08:10.123 > stand
+20:08:10.123 > wield shield whip
+20:08:10.124 > flay Veera rebounding curare
+20:08:10.170 | [System]: Queued freestand commands cleared.
+20:08:10.170 L any 47 n 6
+20:08:10.170 | [System]: Added PURGE to your freestand queue.
+20:08:10.170 L own 47 busy 2 burst 0 mud 45 | queue addclear freestand purge
+20:08:10.171 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:10.249 | Paralysed as you are, your body is not able to pick up anything.
+20:08:10.250 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:10.250 | Paralysed as you are, your body is not able to pick up anything.
+20:08:10.250 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:10.251 | You are paralysed and unable to do that.
+20:08:10.251 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:10.251 | Your state of paralysis prevents you from doing that.
+20:08:10.252 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:10.252 | You must be standing first.
+20:08:10.252 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:10.391 | You may eat another plant or mineral.
+20:08:10.393 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:10.560 -aff unweavingmind (2)
+20:08:10.561 | [Curing]: RIFTEAT PLUMBUM
+20:08:10.561 | You eat a plumbum flake.
+20:08:10.561 | Your thoughts suddenly become crystal clear, the haze over your thoughts vanishing without a trace.
+20:08:10.561 | [Curing]: No longer prioritising the unweavingmind affliction.
+20:08:10.561 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:10.747 | Your lungs have recovered enough to smoke another mineral or plant.
+20:08:10.749 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:11.060 | Health lost: 165 (raw).
+20:08:11.061 | You bleed 165 health.
+20:08:11.062 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:11.360 +aff unweavingmind (1)
+20:08:11.361 +aff asthma
+20:08:11.361 -tar rebounding
+20:08:11.361 -tar shield
+20:08:11.361 -tar shield
+20:08:11.361 -tar rebounding
+20:08:11.361 | Veera's aura of weapons rebounding disappears.
+20:08:11.361 | Veera delivers a series of lashes against you with a translucent lash, and your thoughts scatter like leaves on the wind.
+20:08:11.361 | Your limbs overcome with sudden weakness, you sink to the ground.
+20:08:11.361 | Health lost: 1234 (physical cutting).
+20:08:11.361 | As the weapon strikes you, a wave of cloying vapour rolls over you, slithering into your lungs and causing your breath to falter.
+20:08:11.363 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:11.363 -tar asthma
+20:08:11.363 -tar asthma
+20:08:11.364 | Veera takes a long drag off her pipe.
+20:08:11.365 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:11.683 > queue addclear freestand purge
+20:08:11.684 > g body
+20:08:11.684 > g gold
+20:08:11.684 > stand
+20:08:11.684 > wield shield dirk
+20:08:11.684 > dstab Veera curare kalmia
+20:08:11.750 | [System]: Queued freestand commands cleared.
+20:08:11.750 L any 67 n 6
+20:08:11.750 | [System]: Added PURGE to your freestand queue.
+20:08:11.750 L own 67 busy 2 burst 0 mud 65 | queue addclear freestand purge
+20:08:11.751 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:11.838 | Paralysed as you are, your body is not able to pick up anything.
+20:08:11.839 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:11.840 | Paralysed as you are, your body is not able to pick up anything.
+20:08:11.840 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:11.841 | You are paralysed and unable to do that.
+20:08:11.842 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:11.842 | You are paralysed and cannot do that.
+20:08:11.843 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:11.843 | You must be standing first.
+20:08:11.845 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:11.930 | You may drink another health or mana elixir.
+20:08:11.931 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:12.024 | [Curing]: SIP HEALTH
+20:08:12.024 | You take a drink from a stone vial.
+20:08:12.024 | The elixir heals and soothes you.
+20:08:12.025 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:12.177 | You may eat another plant or mineral.
+20:08:12.178 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:12.374 > endure stop
+20:08:12.374 -aff paralysis
+20:08:12.374 -aff prone
+20:08:12.375 | [Curing]: RIFTEAT MAGNESIUM
+20:08:12.376 | You eat a magnesium chip.
+20:08:12.376 | Your muscles unlock; you are no longer paralysed.
+20:08:12.376 | [Curing]: STAND
+20:08:12.376 | You stand up.
+20:08:12.377 | [System]: Running queued freestand command: PURGE
+20:08:12.377 | You purge every drop of venom from your bloodstream.
+20:08:12.378 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:12.465 -def endure
+20:08:12.465 | You cease focusing on driving off attempts to paralyse you.
+20:08:12.465 L any 91 n 1
+20:08:12.466 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:13.153 -aff unweavingbody (1)
+20:08:13.153 +aff unweavingbody (2)
+20:08:13.153 > curing prioaff unweavingbody
+20:08:13.154 | You feel the weave of your physical form unravelling, your end drawing ever closer.
+20:08:13.154 | Health lost: 829 (unblockable).
+20:08:13.155 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:13.200 | Now prioritising the unweavingbody affliction.
+20:08:13.200 L any 47 n 1
+20:08:13.200 L own 47 busy 3 burst 0 mud 46 | curing prioaff unweavingbody
+20:08:13.201 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:13.287 > l
+20:08:13.338 | Corroded meadow.
+20:08:13.338 L any 51 n 1
+20:08:13.339 | The sky lightens with the onset of dawn. Silence fills the grey and dusty field, ringed with trees devoid of leaves. The light that filters through the greenery here is pale and wan, and does little to chase the shadows away. The vegetation here is thinning and sparse, that which remains is nearing the end of its days. The source of the corruption here stands at the edge of the field, an ornate mirror hung from the thickest tree. The grass shrinks back from the mirror, and the tree itself seems to lean away, as if repelled by the mirror itself. An ornate mirror stands here, its silver face reflecting cold light. A sigil in the shape of a small, rectangular monolith is on the ground. Lady Veera Nithilar, Lord Marshal of the Baelgrim is here. She wields a Shield of Absorption in her left hand.
+20:08:13.339 | You see exits leading north, east, south, and west.
+20:08:13.340 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:13.419 | You may eat another bit of irid moss or potash.
+20:08:13.420 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:13.573 +aff unweavingspirit (1)
+20:08:13.573 +aff prone
+20:08:13.574 > smoke malachite
+20:08:13.574 +aff paralysis
+20:08:13.574 > endure
+20:08:13.574 +aff lightbind
+20:08:13.574 | Veera delivers a series of lashes against you with a translucent lash, and the very fabric of your being violently rebels against your mortal flesh.
+20:08:13.575 | Your limbs overcome with sudden weakness, you sink to the ground.
+20:08:13.575 | Health lost: 1234 (physical cutting).
+20:08:13.575 | Lightning explodes from the lash as it smashes into you, your body locking in agony as the current rips through your body.
+20:08:13.575 | Golden chains of light coalesce in the hands of Veera, and she casts them out to bind you to her.
+20:08:13.577 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:13.578 | [Curing]: RIFTEAT POTASH
+20:08:13.578 | You eat a potash crystal.
+20:08:13.578 | You feel your health and mana replenished.
+20:08:13.578 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:13.622 | Your lungs are much too constricted to smoke.
+20:08:13.622 L any 48 n 2
+20:08:13.623 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:13.715 > curing priority defence endure reset
+20:08:13.715 +def endure
+20:08:13.716 | You begin focusing on driving off attempts to paralyse you.
+20:08:13.717 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:13.769 | You have set the 'endure' defence to the 0 priority.
+20:08:13.769 L any 54 n 1
+20:08:13.769 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:13.855 | You may eat another plant or mineral.
+20:08:13.857 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:13.955 -aff unweavingbody (2)
+20:08:13.956 | [Curing]: RIFTEAT FERRUM
+20:08:13.956 | You eat a ferrum flake.
+20:08:13.956 | The unnatural weakness of your muscles suddenly fades, your vitality resurging.
+20:08:13.956 | [Curing]: No longer prioritising the unweavingbody affliction.
+20:08:13.957 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:14.770 > stand
+20:08:14.770 > evade s
+20:08:14.824 | You are paralysed and unable to do that.
+20:08:14.824 L any 54 n 2
+20:08:14.824 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:14.911 | You must be standing first.
+20:08:14.912 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:15.127 > stand
+20:08:15.127 > evade s
+20:08:15.169 | You are paralysed and unable to do that.
+20:08:15.169 L any 42 n 2
+20:08:15.169 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.256 | You must be standing first.
+20:08:15.258 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.342 > stand
+20:08:15.342 > evade s
+20:08:15.348 -aff unweavingmind (1)
+20:08:15.348 +aff unweavingmind (2)
+20:08:15.348 > curing prioaff unweavingmind
+20:08:15.349 | Dizziness overcomes you as your mind continues to unravel.
+20:08:15.349 L any 7 n 3
+20:08:15.349 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.394 | You are paralysed and unable to do that.
+20:08:15.395 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.489 | You must be standing first.
+20:08:15.490 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.490 | Now prioritising the unweavingmind affliction.
+20:08:15.490 L own 142 busy 5 burst 2 mud 46 | curing prioaff unweavingmind
+20:08:15.491 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.566 > stand
+20:08:15.566 > evade s
+20:08:15.582 | You may eat another plant or mineral.
+20:08:15.582 L any 16 n 2
+20:08:15.583 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.691 | You are paralysed and unable to do that.
+20:08:15.692 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.692 -aff unweavingmind (2)
+20:08:15.692 | [Curing]: RIFTEAT PLUMBUM
+20:08:15.693 | You eat a plumbum flake.
+20:08:15.693 | Your thoughts suddenly become crystal clear, the haze over your thoughts vanishing without a trace.
+20:08:15.693 | [Curing]: No longer prioritising the unweavingmind affliction.
+20:08:15.693 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.773 | You must be standing first.
+20:08:15.773 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.796 > stand
+20:08:15.796 > evade s
+20:08:15.838 | You are paralysed and unable to do that.
+20:08:15.838 L any 42 n 2
+20:08:15.839 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:15.928 | You must be standing first.
+20:08:15.929 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:16.015 > stand
+20:08:16.015 > evade s
+20:08:16.020 +aff unweavingmind (1)
+20:08:16.021 +aff clumsiness
+20:08:16.022 | Veera delivers a series of lashes against you with a translucent lash, and your thoughts scatter like leaves on the wind.
+20:08:16.022 L any 7 n 2
+20:08:16.022 | Health lost: 1234 (physical cutting).
+20:08:16.022 | As the weapon strikes you, an incandescent burst of light explodes forth, dazing you.
+20:08:16.023 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:16.113 | You are paralysed and unable to do that.
+20:08:16.114 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:16.114 | You must be standing first.
+20:08:16.115 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:16.237 > stand
+20:08:16.237 > evade s
+20:08:16.278 | You are paralysed and unable to do that.
+20:08:16.278 L any 41 n 2
+20:08:16.279 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:16.360 | You must be standing first.
+20:08:16.361 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:16.445 > stand
+20:08:16.445 > evade s
+20:08:16.453 | You may drink another health or mana elixir.
+20:08:16.453 L any 8 n 2
+20:08:16.454 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:16.455 | [Curing]: SIP HEALTH
+20:08:16.455 | You take a drink from a stone vial.
+20:08:16.455 | The elixir heals and soothes you.
+20:08:16.455 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:16.493 | You are paralysed and unable to do that.
+20:08:16.493 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:16.494 | You must be standing first.
+20:08:16.495 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:16.554 | Health lost: 180 (raw).
+20:08:16.555 | You bleed 180 health.
+20:08:16.555 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:16.668 > stand
+20:08:16.668 > evade s
+20:08:16.711 | You are paralysed and unable to do that.
+20:08:16.711 L any 43 n 2
+20:08:16.711 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:16.796 | You must be standing first.
+20:08:16.797 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:16.914 > stand
+20:08:16.914 > evade s
+20:08:16.954 | You are paralysed and unable to do that.
+20:08:16.954 L any 40 n 2
+20:08:16.955 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.048 | You must be standing first.
+20:08:17.049 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.122 > stand
+20:08:17.122 > evade s
+20:08:17.164 | You are paralysed and unable to do that.
+20:08:17.164 L any 42 n 2
+20:08:17.165 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.247 | You must be standing first.
+20:08:17.248 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.248 | You may eat another plant or mineral.
+20:08:17.249 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.327 > stand
+20:08:17.327 > evade s
+20:08:17.370 | You are paralysed and unable to do that.
+20:08:17.370 L any 43 n 2
+20:08:17.371 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.451 | You must be standing first.
+20:08:17.452 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.529 > endure stop
+20:08:17.529 > curing prioaff asthma
+20:08:17.529 -aff paralysis
+20:08:17.529 -aff prone
+20:08:17.530 | [Curing]: RIFTEAT MAGNESIUM
+20:08:17.530 | You eat a magnesium chip.
+20:08:17.530 | Your muscles unlock; you are no longer paralysed.
+20:08:17.531 | [Curing]: STAND
+20:08:17.531 | You stand up.
+20:08:17.531 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.532 -aff unweavingspirit (1)
+20:08:17.532 +aff unweavingspirit (2)
+20:08:17.532 | You feel a terrible chill as you are drawn ever closer to the Finality's unforgiving grasp.
+20:08:17.532 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.535 > evade s
+20:08:17.599 -def endure
+20:08:17.600 | You cease focusing on driving off attempts to paralyse you.
+20:08:17.600 L any 71 n 3
+20:08:17.601 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.684 | Now prioritising the asthma affliction.
+20:08:17.684 L own 155 busy 8 burst 1 mud 70 | curing prioaff asthma
+20:08:17.685 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:17.687 | You slip away to the south and successfully evade your pursuers.
+20:08:17.688 | Tarry morass.
+20:08:17.688 | The sky lightens with the onset of dawn.
+20:08:17.688 | You see exits leading north, northeast, south, and northwest.
+20:08:17.689 | Balance used: 2.8s.
+20:08:17.690 P H: Healthy, M: High, E: High, W: High cekdb-
+20:08:17.724 > evade s
+20:08:17.764 > curing priority defence rebounding reset
+20:08:17.765 +def rebounding
+20:08:17.766 | You feel an aura of rebounding surround you.
+20:08:17.766 L any 42 n 2
+20:08:17.766 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:17.809 | You must regain balance first.
+20:08:17.809 | evade s was added to your balance queue.
+20:08:17.810 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:17.902 | You have set the 'rebounding' defence to the 0 priority.
+20:08:17.903 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:17.922 > evade s
+20:08:17.980 | You must regain balance first.
+20:08:17.980 L any 58 n 1
+20:08:17.981 | evade s was added to your balance queue.
+20:08:17.982 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:18.899 | Naz futilely gasps one final time for air before dying, slain by Sir Voc Desmijr, Hand of the God-King in Ainghaeal's Nest.
+20:08:18.899 | Kill breakdown for Naz (1): Voc.
+20:08:18.900 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:18.987 | Veera arrives from the north.
+20:08:18.988 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:19.066 | You may eat another plant or mineral.
+20:08:19.067 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:19.072 > queue addclear free s
+20:08:19.118 +aff unweavingbody (1)
+20:08:19.118 +aff prone
+20:08:19.118 > smoke malachite
+20:08:19.119 +aff paralysis
+20:08:19.119 > endure
+20:08:19.119 > curing prioaff paralysis
+20:08:19.120 | Veera delivers a series of lashes against you with a translucent lash, and your muscles grow weak, lethargy overcoming you in a rush.
+20:08:19.120 L any 48 n 4
+20:08:19.120 | Your limbs overcome with sudden weakness, you sink to the ground.
+20:08:19.120 | Health lost: 1234 (physical cutting).
+20:08:19.120 | Lightning explodes from the lash as it smashes into you, your body locking in agony as the current rips through your body.
+20:08:19.121 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:19.163 -aff clumsiness
+20:08:19.164 | [Curing]: RIFTEAT AURUM
+20:08:19.164 | You eat an aurum flake.
+20:08:19.164 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+20:08:19.165 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:19.166 | [System]: Queued free commands cleared.
+20:08:19.167 | [System]: Added S to your free queue.
+20:08:19.167 L own 95 busy 8 burst 0 mud 45 | queue addclear free s
+20:08:19.168 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:19.246 R repeat round not sent (the same round waits in the game's queue: sent 0.17 s ago off balance, no queue line ran since): queue addclear free s
+20:08:19.254 | Your lungs are much too constricted to smoke.
+20:08:19.255 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:19.255 | You must regain balance first.
+20:08:19.255 | endure was added to your balance queue.
+20:08:19.255 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:19.256 | Now prioritising the paralysis affliction.
+20:08:19.256 L own 137 busy 10 burst 3 mud 45 | curing prioaff paralysis
+20:08:19.256 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:19.434 R repeat round not sent (the same round waits in the game's queue: sent 0.36 s ago off balance, no queue line ran since): queue addclear free s
+20:08:19.523 | You may eat another bit of irid moss or potash.
+20:08:19.524 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:19.627 R repeat round not sent (the same round waits in the game's queue: sent 0.56 s ago off balance, no queue line ran since): queue addclear free s
+20:08:19.836 +tar rebounding
+20:08:19.836 | You suddenly perceive the vague outline of an aura of rebounding around Veera.
+20:08:19.838 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:19.968 -aff unweavingmind (1)
+20:08:19.969 +aff unweavingmind (2)
+20:08:19.969 > curing prioaff unweavingmind
+20:08:19.969 | Dizziness overcomes you as your mind continues to unravel.
+20:08:19.970 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:20.013 | Now prioritising the unweavingmind affliction.
+20:08:20.013 L any 44 n 1
+20:08:20.013 L own 44 busy 2 burst 0 mud 44 | curing prioaff unweavingmind
+20:08:20.014 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:20.378 > curing priority defence endure reset
+20:08:20.378 +def endure
+20:08:20.379 | You have recovered balance on all limbs.
+20:08:20.380 | [System]: Running queued balance command: EVADE S
+20:08:20.380 | You must be standing first.
+20:08:20.380 | [System]: Running queued balance command: EVADE S
+20:08:20.380 | You must be standing first.
+20:08:20.380 | [System]: Running queued balance command: ENDURE
+20:08:20.381 | You begin focusing on driving off attempts to paralyse you.
+20:08:20.382 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:20.426 | You have set the 'endure' defence to the 0 priority.
+20:08:20.426 L any 48 n 1
+20:08:20.427 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:20.585 | You may eat another plant or mineral.
+20:08:20.586 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:20.737 -aff unweavingmind (2)
+20:08:20.738 | [Curing]: RIFTEAT PLUMBUM
+20:08:20.738 | You eat a plumbum flake.
+20:08:20.738 | Your thoughts suddenly become crystal clear, the haze over your thoughts vanishing without a trace.
+20:08:20.739 | [Curing]: No longer prioritising the unweavingmind affliction.
+20:08:20.740 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:20.826 | You may drink another health or mana elixir.
+20:08:20.827 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:20.863 > stand
+20:08:20.863 > evade s
+20:08:20.943 | You are paralysed and unable to do that.
+20:08:20.943 L any 80 n 2
+20:08:20.943 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.028 | You must be standing first.
+20:08:21.029 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.117 +aff unweavingmind (1)
+20:08:21.118 -tar rebounding
+20:08:21.118 -tar shield
+20:08:21.118 -tar shield
+20:08:21.118 -tar rebounding
+20:08:21.118 | Veera's aura of weapons rebounding disappears.
+20:08:21.119 | Veera delivers a series of lashes against you with a translucent lash, and your thoughts scatter like leaves on the wind.
+20:08:21.119 | Your limbs overcome with sudden weakness, you sink to the ground.
+20:08:21.119 | Your shield completely absorbs the damage.
+20:08:21.119 | As the weapon strikes you, a wave of cloying vapour rolls over you, slithering into your lungs and causing your breath to falter.
+20:08:21.120 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.155 > stand
+20:08:21.155 > evade s
+20:08:21.196 -tar asthma
+20:08:21.196 -tar asthma
+20:08:21.196 | Veera takes a long drag off her pipe.
+20:08:21.196 L any 41 n 2
+20:08:21.196 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.290 | You are paralysed and unable to do that.
+20:08:21.291 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.292 | You must be standing first.
+20:08:21.293 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.386 > stand
+20:08:21.386 > evade s
+20:08:21.429 | You are paralysed and unable to do that.
+20:08:21.429 L any 43 n 2
+20:08:21.429 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.520 | You must be standing first.
+20:08:21.521 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.521 -aff unweavingspirit (2)
+20:08:21.521 +aff unweavingspirit (3)
+20:08:21.521 | You feel a terrible chill as you are drawn ever closer to the Finality's unforgiving grasp.
+20:08:21.522 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.607 > stand
+20:08:21.608 > evade s
+20:08:21.702 | You are paralysed and unable to do that.
+20:08:21.702 L any 94 n 2
+20:08:21.702 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.786 | You must be standing first.
+20:08:21.787 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.805 > stand
+20:08:21.805 > evade s
+20:08:21.851 | You are paralysed and unable to do that.
+20:08:21.851 L any 46 n 2
+20:08:21.851 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.941 | You must be standing first.
+20:08:21.942 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:21.984 > stand
+20:08:21.984 > evade s
+20:08:22.068 | Health lost: 190 (raw).
+20:08:22.068 L any 84 n 2
+20:08:22.069 | You bleed 190 health.
+20:08:22.069 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:22.160 | You are paralysed and unable to do that.
+20:08:22.161 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:22.161 | You must be standing first.
+20:08:22.162 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:22.166 > stand
+20:08:22.166 > evade s
+20:08:22.207 | You may eat another plant or mineral.
+20:08:22.207 L any 41 n 2
+20:08:22.208 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:22.287 | You are paralysed and unable to do that.
+20:08:22.288 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:22.288 | You must be standing first.
+20:08:22.289 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:22.340 > stand
+20:08:22.340 > evade s
+20:08:22.381 > endure stop
+20:08:22.381 > curing prioaff asthma
+20:08:22.381 -aff paralysis
+20:08:22.381 -aff prone
+20:08:22.382 | [Curing]: RIFTEAT MAGNESIUM
+20:08:22.382 L any 42 n 4
+20:08:22.382 | You eat a magnesium chip.
+20:08:22.383 | Your muscles unlock; you are no longer paralysed.
+20:08:22.383 | [Curing]: STAND
+20:08:22.383 | You stand up.
+20:08:22.384 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:22.384 | [System]: Running queued free command: S
+20:08:22.384 | The chains of light that bind you sharply constrict, halting your progress.
+20:08:22.385 | Balance used: 1.2s.
+20:08:22.385 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:22.427 | You must regain balance first.
+20:08:22.427 | stand was added to your balance queue.
+20:08:22.430 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:22.430 | You must regain balance first.
+20:08:22.430 | evade s was added to your balance queue.
+20:08:22.431 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:22.517 > evade s
+20:08:22.518 | You must regain balance first.
+20:08:22.518 | endure stop was added to your balance queue.
+20:08:22.519 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:22.519 | Now prioritising the asthma affliction.
+20:08:22.519 L own 138 busy 11 burst 3 mud 0 | curing prioaff asthma
+20:08:22.520 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:22.607 | You must regain balance first.
+20:08:22.607 L any 90 n 1
+20:08:22.607 | evade s was added to your balance queue.
+20:08:22.608 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:22.689 > evade s
+20:08:22.736 | You must regain balance first.
+20:08:22.736 L any 47 n 1
+20:08:22.736 | evade s was added to your balance queue.
+20:08:22.737 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:22.847 > evade s
+20:08:22.904 | You must regain balance first.
+20:08:22.904 L any 57 n 1
+20:08:22.905 | evade s was added to your balance queue.
+20:08:22.907 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:23.012 > evade s
+20:08:23.018 | You may utilise the tree tattoo again.
+20:08:23.018 L any 6 n 1
+20:08:23.018 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:23.105 -aff asthma
+20:08:23.105 -aff unweavingspirit (3)
+20:08:23.105 +aff unweavingspirit (2)
+20:08:23.106 -aff unweavingbody (1)
+20:08:23.106 +aff unweavingbody (2)
+20:08:23.106 > curing prioaff unweavingbody
+20:08:23.107 | [Curing]: TOUCH TREE
+20:08:23.107 | You touch the tree of life tattoo.
+20:08:23.107 | Your bronchial tubes open up and your asthma is cured.
+20:08:23.107 | [Curing]: No longer prioritising the asthma affliction.
+20:08:23.107 | [Curing]: SMOKE CINNABAR
+20:08:23.107 | You take a long drag of cinnabar off your pipe.
+20:08:23.107 | Your spirit's frailty becomes less pronounced.
+20:08:23.108 | You feel the weave of your physical form unravelling, your end drawing ever closer.
+20:08:23.108 | Health lost: 829 (unblockable).
+20:08:23.108 | You must regain balance first.
+20:08:23.109 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:08:23.151 +aff asthma
+20:08:23.151 +aff paralysis
+20:08:23.151 > endure
+20:08:23.152 | A translucent dagger coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:23.152 L any 46 n 2
+20:08:23.152 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:08:23.153 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:23.153 | Health lost: 1234 (physical cutting).
+20:08:23.153 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:08:23.154 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:08:23.185 > evade s
+20:08:23.194 | Now prioritising the unweavingbody affliction.
+20:08:23.194 L any 9 n 1
+20:08:23.194 L own 88 busy 6 burst 1 mud 42 | curing prioaff unweavingbody
+20:08:23.195 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:08:23.278 | You must regain balance first.
+20:08:23.278 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:08:23.279 | You must regain balance first.
+20:08:23.279 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:08:23.279 | [Curing]: SIP HEALTH
+20:08:23.279 | You take a drink from a stone vial.
+20:08:23.279 | The elixir heals and soothes you.
+20:08:23.280 | [Curing]: RIFTEAT POTASH
+20:08:23.280 | You eat a potash crystal.
+20:08:23.280 | You feel your health and mana replenished.
+20:08:23.280 P H: Healthy, M: Full, E: Full, W: High cekdb-
+20:08:23.346 > evade s
+20:08:23.390 | You must regain balance first.
+20:08:23.391 L any 44 n 1
+20:08:23.391 P H: Healthy, M: High, E: Full, W: High cekdb-
+20:08:23.480 -def endure
+20:08:23.482 | You have recovered balance on all limbs.
+20:08:23.483 | [System]: Running queued balance command: STAND
+20:08:23.483 | You are paralysed and unable to do that.
+20:08:23.484 | [System]: Running queued balance command: EVADE S
+20:08:23.485 | You are paralysed and cannot do that.
+20:08:23.485 | [System]: Running queued balance command: ENDURE STOP
+20:08:23.485 | You cease focusing on driving off attempts to paralyse you.
+20:08:23.485 | [System]: Running queued balance command: EVADE S
+20:08:23.486 | You are paralysed and cannot do that.
+20:08:23.486 | [System]: Running queued balance command: EVADE S
+20:08:23.487 | You are paralysed and cannot do that.
+20:08:23.487 | [System]: Running queued balance command: EVADE S
+20:08:23.488 | You are paralysed and cannot do that.
+20:08:23.489 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:23.607 > evade s
+20:08:23.712 | You are paralysed and cannot do that.
+20:08:23.712 L any 105 n 1
+20:08:23.713 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:23.785 > evade s
+20:08:23.808 | You may eat another plant or mineral.
+20:08:23.808 L any 23 n 1
+20:08:23.809 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:23.903 | You are paralysed and cannot do that.
+20:08:23.904 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:24.053 -aff haemophilia
+20:08:24.054 | [Curing]: RIFTEAT FERRUM
+20:08:24.054 | You eat a ferrum flake.
+20:08:24.055 | Your blood regains its ability to clot.
+20:08:24.055 | [Curing]: CLOT 265
+20:08:24.055 | You clot your wounds 14 times.
+20:08:24.056 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:24.314 > l
+20:08:24.362 | Tarry morass.
+20:08:24.362 L any 48 n 1
+20:08:24.363 | The sky lightens with the onset of dawn. Standing water here has settled into the earth, creating a stagnant swamp of muck and mire. The trees here, ill-accustomed to the mud in which they stand, have gone to rot and ruin. Few still stand straight, the weight of their sodden decaying timber tipping them aside in the mud. Here and there a tree has fallen over entirely, making a home for countless filthy denizens of the swamp. Lady Veera Nithilar, Lord Marshal of the Baelgrim is here. She wields a Shield of Absorption in her left hand.
+20:08:24.363 | You see exits leading north, northeast, south, and northwest.
+20:08:24.364 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:24.576 | Your lungs have recovered enough to smoke another mineral or plant.
+20:08:24.577 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:25.090 -aff unweavingmind (1)
+20:08:25.090 +aff unweavingmind (2)
+20:08:25.091 | Dizziness overcomes you as your mind continues to unravel.
+20:08:25.092 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:25.229 +aff damagedhead
+20:08:25.229 +aff stupidity
+20:08:25.229 +aff impatience
+20:08:25.230 > shrugging
+20:08:25.230 +aff prone
+20:08:25.230 > smoke malachite
+20:08:25.230 +aff haemophilia
+20:08:25.231 | A translucent mace coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:25.231 | Stars explode in front of your eyes as Veera smashes a translucent mace into the side of your head.
+20:08:25.231 | As Veera's blow crunches into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:25.231 | Your mind feels suddenly dulled and slow.
+20:08:25.231 | Health lost: 1257 (physical blunt).
+20:08:25.231 | The spikes adorning the mace rip into your flesh, tearing bloody furrows.
+20:08:25.232 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:25.310 | [Curing]: APPLY RESTORATION TO HEAD
+20:08:25.310 L any 80 n 2
+20:08:25.311 | You take out some salve and quickly rub it on your head.
+20:08:25.312 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:25.405 | As horrible thoughts fill your mind, you begin to sob uncontrollably.
+20:08:25.406 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:25.407 | Your lungs are much too constricted to smoke.
+20:08:25.408 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:25.492 -aff unweavingspirit (2)
+20:08:25.492 +aff unweavingspirit (3)
+20:08:25.493 | You feel a terrible chill as you are drawn ever closer to the Finality's unforgiving grasp.
+20:08:25.495 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:25.584 | You may eat another plant or mineral.
+20:08:25.586 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:25.707 > curing prioaff unweavingmind
+20:08:25.707 -aff unweavingbody (2)
+20:08:25.707 | [Curing]: OUTR FERRUM
+20:08:25.708 | [Curing]: EAT FERRUM
+20:08:25.709 | What do you want to eat?
+20:08:25.709 | [Curing]: OUTR FERRUM
+20:08:25.709 | You remove 1 ferrum, bringing the total in the rift to 5609.
+20:08:25.709 | [Curing]: EAT FERRUM
+20:08:25.709 | You eat a ferrum flake.
+20:08:25.709 | The unnatural weakness of your muscles suddenly fades, your vitality resurging.
+20:08:25.711 | [Curing]: No longer prioritising the unweavingbody affliction.
+20:08:25.711 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:25.755 | Now prioritising the unweavingmind affliction.
+20:08:25.755 L any 48 n 1
+20:08:25.755 L own 48 busy 5 burst 0 mud 46 | curing prioaff unweavingmind
+20:08:25.756 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:25.845 > touch shield
+20:08:25.958 | You waggle your eyebrows comically.
+20:08:25.958 L any 113 n 1
+20:08:25.958 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:26.441 > touch shield
+20:08:26.483 | You fondle yourself absently.
+20:08:26.484 L any 42 n 1
+20:08:26.485 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:26.669 > touch shield
+20:08:26.735 | You must be standing first.
+20:08:26.735 L any 66 n 1
+20:08:26.736 > shrugging
+20:08:26.737 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:26.779 -aff stupidity
+20:08:26.780 | Focusing inward, you purge your body of afflictions.
+20:08:26.780 L any 44 n 1
+20:08:26.780 | You aren't such a complete idiot anymore.
+20:08:26.780 | Equilibrium used: 1.36s.
+20:08:26.781 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:26.846 > touch shield
+20:08:26.927 | You must regain equilibrium first.
+20:08:26.927 L any 81 n 1
+20:08:26.927 | touch shield was added to your equilibrium queue.
+20:08:26.928 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:27.037 > touch shield
+20:08:27.084 | You must regain equilibrium first.
+20:08:27.084 L any 47 n 1
+20:08:27.084 | touch shield was added to your equilibrium queue.
+20:08:27.085 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:27.169 | You may eat another plant or mineral.
+20:08:27.169 | A translucent dagger coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:27.170 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:08:27.170 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:27.170 | Health lost: 1234 (physical cutting).
+20:08:27.170 | Blood sprays from your wounds as the blade tears into you, cleaving to the bone.
+20:08:27.171 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:08:27.226 > touch shield
+20:08:27.262 -aff impatience
+20:08:27.263 | [Curing]: RIFTEAT PLUMBUM
+20:08:27.263 L any 37 n 1
+20:08:27.263 | You eat a plumbum flake.
+20:08:27.263 | You are patient once again.
+20:08:27.265 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:08:27.354 | You must regain equilibrium first.
+20:08:27.354 | touch shield was added to your equilibrium queue.
+20:08:27.356 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:08:27.421 > touch shield
+20:08:27.466 | You must regain equilibrium first.
+20:08:27.466 L any 45 n 1
+20:08:27.467 | touch shield was added to your equilibrium queue.
+20:08:27.469 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:08:27.576 | Health lost: 185 (raw).
+20:08:27.576 | You bleed 185 health.
+20:08:27.577 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:08:27.616 > touch shield
+20:08:27.705 | You may drink another health or mana elixir.
+20:08:27.705 L any 89 n 1
+20:08:27.706 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:08:27.791 | You must regain equilibrium first.
+20:08:27.791 | touch shield was added to your equilibrium queue.
+20:08:27.792 P H: Wounded, M: High, E: Full, W: High cxkdb-
+20:08:27.868 > touch shield
+20:08:27.884 | [Curing]: SIP HEALTH
+20:08:27.884 L any 16 n 1
+20:08:27.884 | You take a drink from a stone vial.
+20:08:27.884 | The elixir heals and soothes you.
+20:08:27.885 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:27.967 | You must regain equilibrium first.
+20:08:27.967 | touch shield was added to your equilibrium queue.
+20:08:27.969 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:28.058 > touch shield
+20:08:28.100 | You must regain equilibrium first.
+20:08:28.100 L any 42 n 1
+20:08:28.102 P H: Healthy, M: High, E: Full, W: High cxkdb-
+20:08:28.195 | You have recovered equilibrium.
+20:08:28.195 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:08:28.196 | You must be standing first.
+20:08:28.196 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:08:28.196 | You must be standing first.
+20:08:28.196 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:08:28.196 | You must be standing first.
+20:08:28.197 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:08:28.197 | You must be standing first.
+20:08:28.197 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:08:28.197 | You must be standing first.
+20:08:28.198 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:08:28.198 | You must be standing first.
+20:08:28.198 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:28.242 > touch shield
+20:08:28.284 | You must be standing first.
+20:08:28.284 L any 42 n 1
+20:08:28.285 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:28.428 > touch shield
+20:08:28.474 | You must be standing first.
+20:08:28.474 L any 46 n 1
+20:08:28.476 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:28.615 > touch shield
+20:08:28.728 | You must be standing first.
+20:08:28.728 L any 113 n 1
+20:08:28.730 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:28.821 | You may eat another plant or mineral.
+20:08:28.822 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:29.005 -aff unweavingmind (2)
+20:08:29.007 | [Curing]: RIFTEAT PLUMBUM
+20:08:29.007 | You eat a plumbum flake.
+20:08:29.007 | Your thoughts suddenly become crystal clear, the haze over your thoughts vanishing without a trace.
+20:08:29.007 | [Curing]: No longer prioritising the unweavingmind affliction.
+20:08:29.008 P H: Healthy, M: High, E: Full, W: High cexkdb-
+20:08:29.130 > l
+20:08:29.156 +aff bloodfire
+20:08:29.156 +aff nausea
+20:08:29.156 +aff anorexia
+20:08:29.156 +aff clumsiness
+20:08:29.157 | You may eat another bit of irid moss or potash.
+20:08:29.157 L any 27 n 1
+20:08:29.158 | The blood that flows from your wounds spontaneously bursts aflame, your skin bubbling and charring beneath its unnatural heat.
+20:08:29.158 | Health lost: 359 (fire).
+20:08:29.158 | A translucent sword coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:29.159 | With a brutal thrust of a translucent sword, Veera sinks her weapon into your guts, ripping it free in a spray of crimson.
+20:08:29.159 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your torso.
+20:08:29.159 | Health lost: 1234 (physical cutting).
+20:08:29.159 | As the weapon strikes you, an incandescent burst of light explodes forth, dazing you.
+20:08:29.160 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:29.237 -aff anorexia
+20:08:29.240 | [Curing]: FOCUS MIND
+20:08:29.241 | You focus your mind intently on curing your mental maladies.
+20:08:29.241 | Food is no longer repulsive to you.
+20:08:29.241 | [Curing]: RIFTEAT POTASH
+20:08:29.241 | You eat a potash crystal.
+20:08:29.241 | You feel your health and mana replenished.
+20:08:29.241 | Tarry morass.
+20:08:29.241 | The sky lightens with the onset of dawn. Standing water here has settled into the earth, creating a stagnant swamp of muck and mire. The trees here, ill-accustomed to the mud in which they stand, have gone to rot and ruin. Few still stand straight, the weight of their sodden decaying timber tipping them aside in the mud. Here and there a tree has fallen over entirely, making a home for countless filthy denizens of the swamp. Lady Veera Nithilar, Lord Marshal of the Baelgrim is here. She wields a Shield of Absorption in her left hand.
+20:08:29.242 | You see exits leading north, northeast, south, and northwest.
+20:08:29.243 > curing prioaff asthma
+20:08:29.243 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:29.319 -aff damagedhead
+20:08:29.320 | Your head feels stronger and healthier.
+20:08:29.320 L any 77 n 1
+20:08:29.320 | You may apply another salve to yourself.
+20:08:29.321 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:29.409 | Now prioritising the asthma affliction.
+20:08:29.409 L own 166 busy 5 burst 1 mud 75 | curing prioaff asthma
+20:08:29.410 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:29.506 -aff unweavingspirit (3)
+20:08:29.506 +aff unweavingspirit (4)
+20:08:29.507 | You feel a terrible chill as you are drawn ever closer to the Finality's unforgiving grasp.
+20:08:29.508 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:29.629 +tar rebounding
+20:08:29.629 | You suddenly perceive the vague outline of an aura of rebounding around Veera.
+20:08:29.631 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:30.536 | You may eat another plant or mineral.
+20:08:30.538 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:30.542 > stand
+20:08:30.542 > evade s
+20:08:30.587 -aff clumsiness
+20:08:30.590 | [Curing]: RIFTEAT AURUM
+20:08:30.590 L any 48 n 2
+20:08:30.590 | You eat an aurum flake.
+20:08:30.591 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+20:08:30.592 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:30.670 | You are paralysed and unable to do that.
+20:08:30.671 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:30.672 | You must be standing first.
+20:08:30.673 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:30.732 > stand
+20:08:30.732 > evade s
+20:08:30.781 | You are paralysed and unable to do that.
+20:08:30.781 L any 49 n 2
+20:08:30.781 > curing prioaff asthma
+20:08:30.782 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:30.829 | You must be standing first.
+20:08:30.829 L any 48 n 1
+20:08:30.831 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:30.918 > stand
+20:08:30.919 > evade s
+20:08:30.920 | Now prioritising the asthma affliction.
+20:08:30.920 L own 139 busy 7 burst 2 mud 0 | curing prioaff asthma
+20:08:30.922 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:30.969 | You are paralysed and unable to do that.
+20:08:30.969 L any 51 n 2
+20:08:30.969 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:31.062 | You must be standing first.
+20:08:31.064 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:31.112 > stand
+20:08:31.113 > evade s
+20:08:31.256 | You are paralysed and unable to do that.
+20:08:31.256 L any 144 n 2
+20:08:31.257 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:31.318 > stand
+20:08:31.318 > evade s
+20:08:31.362 | You must be standing first.
+20:08:31.362 L any 44 n 2
+20:08:31.363 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+20:08:31.364 -tar rebounding
+20:08:31.364 -tar shield
+20:08:31.364 -tar shield
+20:08:31.364 -tar rebounding
+20:08:31.364 | Veera's aura of weapons rebounding disappears.
+20:08:31.364 | In a blur of motion Veera rushes at you, her blade rending your flesh in a devastating flurry of 4 strikes.
+20:08:31.364 | Health lost: 5968 (physical cutting).
+20:08:31.365 | As the weapon strikes you, a wave of cloying vapour rolls over you, slithering into your lungs and causing your breath to falter.
+20:08:31.367 P H: Dying, M: Full, E: Full, W: High cexkdb-
+20:08:31.456 | You are paralysed and unable to do that.
+20:08:31.457 P H: Dying, M: Full, E: Full, W: High cexkdb-
+20:08:31.457 | You must be standing first.
+20:08:31.458 P H: Dying, M: Full, E: Full, W: High cexkdb-
+20:08:31.458 -tar asthma
+20:08:31.458 -tar asthma
+20:08:31.459 | Veera takes a long drag off her pipe.
+20:08:31.460 P H: Dying, M: Full, E: Full, W: High cexkdb-
+20:08:31.509 > stand
+20:08:31.509 > evade s
+20:08:31.551 | You are paralysed and unable to do that.
+20:08:31.551 L any 42 n 2
+20:08:31.553 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:31.639 | You must be standing first.
+20:08:31.641 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:31.641 | Your mind is able to focus once again.
+20:08:31.642 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:31.700 > stand
+20:08:31.700 > evade s
+20:08:31.742 | You are paralysed and unable to do that.
+20:08:31.742 L any 42 n 2
+20:08:31.743 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:31.828 | You must be standing first.
+20:08:31.829 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:31.899 > stand
+20:08:31.899 > evade s
+20:08:31.945 | You are paralysed and unable to do that.
+20:08:31.945 L any 46 n 2
+20:08:31.946 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:32.033 | You must be standing first.
+20:08:32.034 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:32.123 | You may eat another plant or mineral.
+20:08:32.124 | You may drink another health or mana elixir.
+20:08:32.124 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:32.215 -aff asthma
+20:08:32.215 -aff unweavingspirit (4)
+20:08:32.215 +aff unweavingspirit (3)
+20:08:32.216 | [Curing]: RIFTEAT AURUM
+20:08:32.217 | You eat an aurum flake.
+20:08:32.217 | Your bronchial tubes open up and your asthma is cured.
+20:08:32.217 | [Curing]: No longer prioritising the asthma affliction.
+20:08:32.217 | [Curing]: SMOKE CINNABAR
+20:08:32.218 | You take a long drag of cinnabar off your pipe.
+20:08:32.218 | Your spirit's frailty becomes less pronounced.
+20:08:32.218 | [Curing]: SIP HEALTH
+20:08:32.218 | You take a drink from a stone vial.
+20:08:32.218 | The elixir heals and soothes you.
+20:08:32.220 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:33.060 | Health lost: 310 (raw).
+20:08:33.060 | You bleed 310 health.
+20:08:33.061 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:33.513 > say dang
+20:08:33.561 -aff unweavingspirit (3)
+20:08:33.561 +aff unweavingspirit (4)
+20:08:33.562 | You feel a terrible chill as you are drawn ever closer to the Finality's unforgiving grasp.
+20:08:33.562 L any 49 n 1
+20:08:33.563 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:33.643 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:33.643 +aff asthma
+20:08:33.643 +aff clumsiness
+20:08:33.644 | A translucent dagger coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:33.644 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:08:33.644 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:33.644 | Health lost: 1234 (physical cutting).
+20:08:33.644 | As the weapon strikes you, an incandescent burst of light explodes forth, dazing you.
+20:08:33.645 > curing prioaff asthma
+20:08:33.645 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:33.690 | Your lungs have recovered enough to smoke another mineral or plant.
+20:08:33.690 L any 45 n 1
+20:08:33.692 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:33.783 | Now prioritising the asthma affliction.
+20:08:33.783 L own 138 busy 6 burst 1 mud 43 | curing prioaff asthma
+20:08:33.786 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:33.787 | You may eat another plant or mineral.
+20:08:33.790 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:33.874 -aff clumsiness
+20:08:33.875 | [Curing]: RIFTEAT AURUM
+20:08:33.875 | You eat an aurum flake.
+20:08:33.875 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+20:08:33.876 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:34.592 -aff lightbind
+20:08:34.592 | The golden chains of light that bind you dissipate.
+20:08:34.593 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:35.123 | You may eat another bit of irid moss or potash.
+20:08:35.124 P H: Dying, M: Full, E: Full, W: High cexkdb-
+20:08:35.208 | [Curing]: RIFTEAT POTASH
+20:08:35.208 | You eat a potash crystal.
+20:08:35.208 | You feel your health and mana replenished.
+20:08:35.209 > curing prioaff asthma
+20:08:35.210 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+20:08:35.261 | Now prioritising the asthma affliction.
+20:08:35.261 L any 52 n 1
+20:08:35.261 L own 52 busy 2 burst 0 mud 51 | curing prioaff asthma
+20:08:35.262 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+20:08:35.355 | You may eat another plant or mineral.
+20:08:35.356 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+20:08:35.357 -aff asthma
+20:08:35.357 -aff unweavingspirit (4)
+20:08:35.357 +aff unweavingspirit (3)
+20:08:35.358 | [Curing]: RIFTEAT AURUM
+20:08:35.359 | You eat an aurum flake.
+20:08:35.359 | Your bronchial tubes open up and your asthma is cured.
+20:08:35.359 | [Curing]: No longer prioritising the asthma affliction.
+20:08:35.359 | [Curing]: SMOKE CINNABAR
+20:08:35.359 | You take a long drag of cinnabar off your pipe.
+20:08:35.360 | Your spirit's frailty becomes less pronounced.
+20:08:35.361 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+20:08:35.613 +aff asthma
+20:08:35.613 +aff clumsiness
+20:08:35.614 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:08:35.614 > curing prioaff damagedhead
+20:08:35.614 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:35.614 | Health lost: 1234 (physical cutting).
+20:08:35.614 | As the weapon strikes you, an incandescent burst of light explodes forth, dazing you.
+20:08:35.615 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:35.689 | Now prioritising the damagedhead affliction.
+20:08:35.689 L any 75 n 1
+20:08:35.689 L own 75 busy 1 burst 0 mud 74 | curing prioaff damagedhead
+20:08:35.691 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:36.594 > touch shield
+20:08:36.610 > shrugging
+20:08:36.610 | Your body has recovered enough to shrug afflictions once again.
+20:08:36.610 L any 16 n 2
+20:08:36.612 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:36.654 | You must be standing first.
+20:08:36.655 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:36.846 | You may drink another health or mana elixir.
+20:08:36.846 > curing prioaff asthma
+20:08:36.847 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:36.848 | Your lungs have recovered enough to smoke another mineral or plant.
+20:08:36.849 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:36.889 > endure stop
+20:08:36.889 -aff paralysis
+20:08:36.890 | Focusing inward, you purge your body of afflictions.
+20:08:36.890 L any 44 n 2
+20:08:36.891 | Your muscles unlock; you are no longer paralysed.
+20:08:36.891 | Equilibrium used: 1.36s.
+20:08:36.893 P H: Dying, M: High, E: Full, W: High cxkdb-
+20:08:36.934 | [Curing]: SIP HEALTH
+20:08:36.936 | You take a drink from a stone vial.
+20:08:36.936 | The elixir heals and soothes you.
+20:08:36.936 | You may eat another plant or mineral.
+20:08:36.937 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:36.937 | Now prioritising the asthma affliction.
+20:08:36.937 L own 91 busy 10 burst 0 mud 45 | curing prioaff asthma
+20:08:36.938 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:37.015 | You must regain equilibrium first.
+20:08:37.015 | endure stop was added to your equilibrium queue.
+20:08:37.016 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:37.108 | You may utilise the tree tattoo again.
+20:08:37.109 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:37.109 -aff clumsiness
+20:08:37.109 -aff asthma
+20:08:37.109 -aff unweavingspirit (3)
+20:08:37.109 +aff unweavingspirit (2)
+20:08:37.110 | [Curing]: RIFTEAT AURUM
+20:08:37.111 | You eat an aurum flake.
+20:08:37.111 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+20:08:37.111 | [Curing]: TOUCH TREE
+20:08:37.111 | You touch the tree of life tattoo.
+20:08:37.111 | Your bronchial tubes open up and your asthma is cured.
+20:08:37.111 | [Curing]: No longer prioritising the asthma affliction.
+20:08:37.111 | [Curing]: SMOKE CINNABAR
+20:08:37.111 | You take a long drag of cinnabar off your pipe.
+20:08:37.111 | Your spirit's frailty becomes less pronounced.
+20:08:37.112 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:37.118 > touch shield
+20:08:37.159 | You must regain equilibrium first.
+20:08:37.159 L any 41 n 1
+20:08:37.159 | touch shield was added to your equilibrium queue.
+20:08:37.160 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:37.298 > touch shield
+20:08:37.343 | You must regain equilibrium first.
+20:08:37.343 L any 45 n 1
+20:08:37.343 | touch shield was added to your equilibrium queue.
+20:08:37.344 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:37.591 -aff unweavingspirit (2)
+20:08:37.591 +aff unweavingspirit (3)
+20:08:37.592 | You feel a terrible chill as you are drawn ever closer to the Finality's unforgiving grasp.
+20:08:37.594 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:37.684 +aff asthma
+20:08:37.684 +aff paralysis
+20:08:37.684 > endure
+20:08:37.684 +aff lightbind
+20:08:37.685 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:08:37.685 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:37.685 | Your shield completely absorbs the damage.
+20:08:37.685 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:08:37.685 | Golden chains of light coalesce in the hands of Veera, and she casts them out to bind you to her.
+20:08:37.687 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:37.692 > touch shield
+20:08:37.788 | You must regain equilibrium first.
+20:08:37.788 L any 104 n 2
+20:08:37.789 | endure was added to your equilibrium queue.
+20:08:37.791 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:37.872 | You must regain equilibrium first.
+20:08:37.872 | touch shield was added to your equilibrium queue.
+20:08:37.874 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:37.883 > touch shield
+20:08:37.927 | You must regain equilibrium first.
+20:08:37.927 L any 44 n 1
+20:08:37.928 | touch shield was added to your equilibrium queue.
+20:08:37.929 P H: Maimed, M: High, E: Full, W: High cxkdb-
+20:08:38.140 > curing priority defence endure reset
+20:08:38.140 +def endure
+20:08:38.142 | You have recovered equilibrium.
+20:08:38.143 | [System]: Running queued equilibrium command: ENDURE STOP
+20:08:38.144 | You are not currently enduring attempts to paralyse you.
+20:08:38.145 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:08:38.145 | You must be standing first.
+20:08:38.145 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:08:38.145 | You must be standing first.
+20:08:38.146 | [System]: Running queued equilibrium command: ENDURE
+20:08:38.146 | You begin focusing on driving off attempts to paralyse you.
+20:08:38.146 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:08:38.146 | You must be standing first.
+20:08:38.147 | [System]: Running queued equilibrium command: TOUCH SHIELD
+20:08:38.147 | You must be standing first.
+20:08:38.149 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:38.222 > touch shield
+20:08:38.234 | You have set the 'endure' defence to the 0 priority.
+20:08:38.234 L any 94 n 2
+20:08:38.235 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:38.320 | You must be standing first.
+20:08:38.321 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:38.562 > touch shield
+20:08:38.571 | Health lost: 805 (raw).
+20:08:38.571 L any 9 n 1
+20:08:38.572 | You bleed 805 health.
+20:08:38.573 > curing prioaff asthma
+20:08:38.573 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:38.616 | Your lungs have recovered enough to smoke another mineral or plant.
+20:08:38.617 L any 44 n 1
+20:08:38.618 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:38.707 | You may eat another plant or mineral.
+20:08:38.708 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:38.709 | You must be standing first.
+20:08:38.709 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:38.754 > touch shield
+20:08:38.787 | Now prioritising the asthma affliction.
+20:08:38.787 L any 33 n 1
+20:08:38.787 L own 214 busy 4 burst 1 mud 32 | curing prioaff asthma
+20:08:38.789 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:38.889 | You must be standing first.
+20:08:38.891 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:38.972 -aff asthma
+20:08:38.973 -aff unweavingspirit (3)
+20:08:38.973 +aff unweavingspirit (2)
+20:08:38.974 | [Curing]: RIFTEAT AURUM
+20:08:38.974 | You eat an aurum flake.
+20:08:38.974 | Your bronchial tubes open up and your asthma is cured.
+20:08:38.975 | [Curing]: No longer prioritising the asthma affliction.
+20:08:38.975 | [Curing]: SMOKE CINNABAR
+20:08:38.976 | You take a long drag of cinnabar off your pipe.
+20:08:38.976 | Your spirit's frailty becomes less pronounced.
+20:08:38.977 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:39.072 > touch shield
+20:08:39.115 | You must be standing first.
+20:08:39.115 L any 43 n 1
+20:08:39.117 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:39.257 > touch shield
+20:08:39.315 | You must be standing first.
+20:08:39.315 L any 58 n 1
+20:08:39.317 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:39.772 > l
+20:08:39.855 | Tarry morass.
+20:08:39.855 L any 83 n 1
+20:08:39.856 | The sky lightens with the onset of dawn. Standing water here has settled into the earth, creating a stagnant swamp of muck and mire. The trees here, ill-accustomed to the mud in which they stand, have gone to rot and ruin. Few still stand straight, the weight of their sodden decaying timber tipping them aside in the mud. Here and there a tree has fallen over entirely, making a home for countless filthy denizens of the swamp. Lady Veera Nithilar, Lord Marshal of the Baelgrim is here. She wields a Shield of Absorption in her left hand.
+20:08:39.856 | You see exits leading north, northeast, south, and northwest.
+20:08:39.858 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:39.954 +tar rebounding
+20:08:39.954 | You suddenly perceive the vague outline of an aura of rebounding around Veera.
+20:08:39.956 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:40.074 +aff damagedhead
+20:08:40.074 +aff stupidity
+20:08:40.075 +aff asthma
+20:08:40.075 -tar rebounding
+20:08:40.075 -tar shield
+20:08:40.075 -tar shield
+20:08:40.076 -tar rebounding
+20:08:40.076 | Veera's aura of weapons rebounding disappears.
+20:08:40.076 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:08:40.076 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:40.076 | Your mind feels suddenly dulled and slow.
+20:08:40.077 | Health lost: 1234 (physical cutting).
+20:08:40.077 | Blood sprays from your wounds as the blade tears into you, cleaving to the bone.
+20:08:40.078 > curing prioaff asthma
+20:08:40.078 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:40.129 | Now prioritising the asthma affliction.
+20:08:40.129 L any 51 n 1
+20:08:40.129 L own 51 busy 1 burst 0 mud 51 | curing prioaff asthma
+20:08:40.130 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:40.234 -aff stupidity
+20:08:40.236 | [Curing]: FOCUS MIND
+20:08:40.236 | You focus your mind intently on curing your mental maladies.
+20:08:40.236 | You aren't such a complete idiot anymore.
+20:08:40.236 -tar asthma
+20:08:40.237 -tar asthma
+20:08:40.237 | Veera takes a long drag off her pipe.
+20:08:40.238 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:40.407 | Your lungs have recovered enough to smoke another mineral or plant.
+20:08:40.408 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:40.409 | You may eat another plant or mineral.
+20:08:40.410 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:40.603 -aff asthma
+20:08:40.603 -aff unweavingspirit (2)
+20:08:40.603 +aff unweavingspirit (1)
+20:08:40.605 | [Curing]: RIFTEAT AURUM
+20:08:40.605 | You eat an aurum flake.
+20:08:40.606 | Your bronchial tubes open up and your asthma is cured.
+20:08:40.606 | [Curing]: No longer prioritising the asthma affliction.
+20:08:40.606 | [Curing]: SMOKE CINNABAR
+20:08:40.606 | You take a long drag of cinnabar off your pipe.
+20:08:40.607 | Your spirit's frailty becomes less pronounced.
+20:08:40.608 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:40.943 > stand
+20:08:40.943 > evade s
+20:08:40.994 | You are paralysed and unable to do that.
+20:08:40.994 L any 51 n 2
+20:08:40.995 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:41.085 | You must be standing first.
+20:08:41.086 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:41.153 > stand
+20:08:41.153 > evade s
+20:08:41.191 | You may eat another bit of irid moss or potash.
+20:08:41.191 L any 38 n 2
+20:08:41.193 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:41.281 | You are paralysed and unable to do that.
+20:08:41.282 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:41.283 | You must be standing first.
+20:08:41.284 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:41.284 | You may drink another health or mana elixir.
+20:08:41.285 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:41.391 | [Curing]: SIP HEALTH
+20:08:41.391 | You take a drink from a stone vial.
+20:08:41.392 | The elixir heals and soothes you.
+20:08:41.392 | [Curing]: RIFTEAT POTASH
+20:08:41.392 | You eat a potash crystal.
+20:08:41.392 | You feel your health and mana replenished.
+20:08:41.393 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+20:08:41.465 > stand
+20:08:41.465 > evade s
+20:08:41.594 | You are paralysed and unable to do that.
+20:08:41.594 L any 129 n 2
+20:08:41.595 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+20:08:41.681 -aff unweavingspirit (1)
+20:08:41.681 +aff unweavingspirit (2)
+20:08:41.682 | You feel a terrible chill as you are drawn ever closer to the Finality's unforgiving grasp.
+20:08:41.682 | You must be standing first.
+20:08:41.683 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:41.686 > stand
+20:08:41.686 > evade s
+20:08:41.754 | You are paralysed and unable to do that.
+20:08:41.754 L any 68 n 2
+20:08:41.755 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:41.856 | You must be standing first.
+20:08:41.858 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:41.893 > stand
+20:08:41.893 > evade s
+20:08:41.954 | You are paralysed and unable to do that.
+20:08:41.954 L any 61 n 2
+20:08:41.955 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.042 | You must be standing first.
+20:08:42.043 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.043 +aff asthma
+20:08:42.043 +aff clumsiness
+20:08:42.043 | A sharp pain across your throat and a sudden lack of breath comes moments before you register the retreat of Veera, bloody dagger in hand.
+20:08:42.044 > curing prioaff damagedhead
+20:08:42.044 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:42.045 | Your shield completely absorbs the damage.
+20:08:42.045 | As the weapon strikes you, an incandescent burst of light explodes forth, dazing you.
+20:08:42.046 > curing prioaff asthma
+20:08:42.046 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.091 | Your lungs have recovered enough to smoke another mineral or plant.
+20:08:42.091 L any 47 n 2
+20:08:42.092 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.096 > stand
+20:08:42.096 > evade s
+20:08:42.137 | Now prioritising the damagedhead affliction.
+20:08:42.137 L any 41 n 2
+20:08:42.137 L own 93 busy 6 burst 0 mud 40 | curing prioaff damagedhead
+20:08:42.138 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.138 | Now prioritising the asthma affliction.
+20:08:42.138 L own 92 busy 5 burst 1 mud 40 | curing prioaff asthma
+20:08:42.138 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.138 | You may eat another plant or mineral.
+20:08:42.140 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.228 | You are paralysed and unable to do that.
+20:08:42.229 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.229 | You must be standing first.
+20:08:42.230 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.230 -aff asthma
+20:08:42.230 -aff unweavingspirit (2)
+20:08:42.230 +aff unweavingspirit (1)
+20:08:42.231 | [Curing]: RIFTEAT AURUM
+20:08:42.231 | You eat an aurum flake.
+20:08:42.231 | Your bronchial tubes open up and your asthma is cured.
+20:08:42.231 | [Curing]: No longer prioritising the asthma affliction.
+20:08:42.231 | [Curing]: SMOKE CINNABAR
+20:08:42.231 | You take a long drag of cinnabar off your pipe.
+20:08:42.231 | Your spirit's frailty becomes less pronounced.
+20:08:42.233 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.306 > stand
+20:08:42.306 > evade s
+20:08:42.419 | You are paralysed and unable to do that.
+20:08:42.419 L any 113 n 2
+20:08:42.419 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.507 | You must be standing first.
+20:08:42.509 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.517 > stand
+20:08:42.517 > evade s
+20:08:42.581 | You are paralysed and unable to do that.
+20:08:42.581 L any 64 n 2
+20:08:42.582 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.667 | You must be standing first.
+20:08:42.669 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.669 | Your mind is able to focus once again.
+20:08:42.671 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.792 > stand
+20:08:42.792 > evade s
+20:08:42.863 | You are paralysed and unable to do that.
+20:08:42.863 L any 71 n 2
+20:08:42.863 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:42.941 | You must be standing first.
+20:08:42.943 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:43.047 > stand
+20:08:43.047 > evade s
+20:08:43.090 | You are paralysed and unable to do that.
+20:08:43.090 L any 43 n 2
+20:08:43.091 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:43.175 | You must be standing first.
+20:08:43.177 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:43.321 > stand
+20:08:43.322 > evade s
+20:08:43.371 | You are paralysed and unable to do that.
+20:08:43.371 L any 50 n 2
+20:08:43.372 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:43.455 | You must be standing first.
+20:08:43.457 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:43.573 > stand
+20:08:43.573 > evade s
+20:08:43.616 | You are paralysed and unable to do that.
+20:08:43.616 L any 43 n 2
+20:08:43.617 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:43.703 | You must be standing first.
+20:08:43.705 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:43.765 > stand
+20:08:43.765 > evade s
+20:08:43.797 | Your lungs have recovered enough to smoke another mineral or plant.
+20:08:43.797 L any 32 n 2
+20:08:43.799 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:43.799 -aff unweavingspirit (1)
+20:08:43.799 | [Curing]: SMOKE CINNABAR
+20:08:43.800 | You take a long drag of cinnabar off your pipe.
+20:08:43.800 | You feel your fundamental essence stabilise, your spiritual energy surging with new strength.
+20:08:43.800 | You may eat another plant or mineral.
+20:08:43.801 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+20:08:43.890 | You are paralysed and unable to do that.
+20:08:43.891 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:43.892 | You must be standing first.
+20:08:43.893 P H: Wounded, M: High, E: Full, W: High cexkdb-
+20:08:43.955 > stand
+20:08:43.955 > evade s
+20:08:43.983 > endure stop
+20:08:43.983 -aff paralysis
+20:08:43.983 -aff prone
+20:08:43.983 +aff impatience
+20:08:43.983 +aff prone
+20:08:43.983 > smoke malachite
+20:08:43.983 +aff asthma
+20:08:43.984 | [Curing]: RIFTEAT MAGNESIUM
+20:08:43.984 L any 29 n 4
+20:08:43.984 | You eat a magnesium chip.
+20:08:43.985 | Your muscles unlock; you are no longer paralysed.
+20:08:43.985 | [Curing]: STAND
+20:08:43.985 | You stand up.
+20:08:43.985 | A translucent mace coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:43.985 | Stars explode in front of your eyes as Veera smashes a translucent mace into the side of your head.
+20:08:43.986 | As Veera's blow crunches into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:43.986 | Health lost: 1257 (physical blunt).
+20:08:43.986 | As the weapon strikes you, a wave of cloying vapour rolls over you, slithering into your lungs and causing your breath to falter.
+20:08:43.987 > curing prioaff asthma
+20:08:43.987 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:44.074 -aff prone
+20:08:44.075 | You stand up.
+20:08:44.075 L any 88 n 1
+20:08:44.075 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:44.076 | Health lost: 1155 (raw).
+20:08:44.077 | You bleed 1155 health.
+20:08:44.077 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:44.159 | You slip away to the south and successfully evade your pursuers.
+20:08:44.159 | Murky waters.
+20:08:44.160 | The sky lightens with the onset of dawn.
+20:08:44.161 | You see a single exit leading north.
+20:08:44.161 | Balance used: 2.8s.
+20:08:44.163 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:44.163 | You must regain balance first.
+20:08:44.164 | endure stop was added to your balance queue.
+20:08:44.165 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:44.165 | Your lungs have not yet recovered enough to allow you to smoke.
+20:08:44.166 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:44.167 | Now prioritising the asthma affliction.
+20:08:44.167 L own 180 busy 19 burst 4 mud 91 | curing prioaff asthma
+20:08:44.168 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:44.444 > l
+20:08:44.518 | Murky waters.
+20:08:44.518 L any 74 n 1
+20:08:44.518 | The sky lightens with the onset of dawn. Countless insects buzz over this shallow pool within the swamp, causing a droning wall of sound that abuses your ears. Together with the fetid smell of the water, the sensory assault is overwhelming. The fallen trees and few rocks that protude from the water are covered with slimy mud, rendering attempts to gain purchase upon them futile.
+20:08:44.518 | You see a single exit leading north.
+20:08:44.519 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:45.254 | Your lungs have recovered enough to smoke another mineral or plant.
+20:08:45.255 P H: Maimed, M: Full, E: Full, W: High cekdb-
+20:08:45.487 | You may eat another plant or mineral.
+20:08:45.489 P H: Maimed, M: High, E: Full, W: High cekdb-
+20:08:45.579 -aff asthma
+20:08:45.580 | [Curing]: RIFTEAT AURUM
+20:08:45.580 | You eat an aurum flake.
+20:08:45.580 | Your bronchial tubes open up and your asthma is cured.
+20:08:45.580 | [Curing]: No longer prioritising the asthma affliction.
+20:08:45.581 P H: Maimed, M: High, E: Full, W: High cekdb-
+20:08:45.863 | You may drink another health or mana elixir.
+20:08:45.863 P H: Maimed, M: High, E: Full, W: High cekdb-
+20:08:45.864 | [Curing]: SIP HEALTH
+20:08:45.865 | You take a drink from a stone vial.
+20:08:45.866 | The elixir heals and soothes you.
+20:08:45.867 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:08:45.988 | Veera arrives from the north.
+20:08:45.989 P H: Wounded, M: High, E: Full, W: High cekdb-
+20:08:46.388 +aff dizziness
+20:08:46.388 +aff stupidity
+20:08:46.388 +aff paralysis
+20:08:46.388 > endure
+20:08:46.389 | Pain explodes through your skull as Veera brings a translucent mace around in a savage backhanded blow to your face.
+20:08:46.390 | As Veera's blow crunches into you, you perceive that she has dealt 28.1% damage to your head.
+20:08:46.390 | Health lost: 1257 (physical blunt).
+20:08:46.391 | Lightning explodes from the mace as it smashes into you, your body locking in agony as the current rips through your body.
+20:08:46.392 P H: Maimed, M: High, E: Full, W: High cekdb-
+20:08:46.435 | You must regain balance first.
+20:08:46.435 L any 47 n 1
+20:08:46.436 | endure was added to your balance queue.
+20:08:46.437 P H: Maimed, M: High, E: Full, W: High cekdb-
+20:08:46.530 > evade n
+20:08:46.577 | You fondle yourself absently.
+20:08:46.577 L any 47 n 1
+20:08:46.578 P H: Maimed, M: High, E: Full, W: High cekdb-
+20:08:46.747 > evade n
+20:08:46.775 | Your body has recovered enough to shrug afflictions once again.
+20:08:46.775 L any 27 n 1
+20:08:46.776 P H: Maimed, M: High, E: Full, W: High cekdb-
+20:08:46.855 | You fondle yourself absently.
+20:08:46.856 P H: Maimed, M: High, E: Full, W: High cekdb-
+20:08:46.856 -def endure
+20:08:46.857 | You have recovered balance on all limbs.
+20:08:46.857 | [System]: Running queued balance command: ENDURE STOP
+20:08:46.857 | You cease focusing on driving off attempts to paralyse you.
+20:08:46.858 | [System]: Running queued balance command: ENDURE
+20:08:46.858 | You sweep across the floor, leaping and twirling like a true master.
+20:08:46.859 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:46.942 > evade n
+20:08:46.946 | You cannot contain the convulsions in your stomach any longer and double over, retching violently.
+20:08:46.946 L any 4 n 1
+20:08:46.946 | Health lost: 904 (unblockable).
+20:08:46.947 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:47.049 | You may eat another plant or mineral.
+20:08:47.050 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:47.106 > evade n
+20:08:47.134 | You take a long draught of the venom colocasia, hoping to quench your thirst.
+20:08:47.134 L any 28 n 1
+20:08:47.136 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:47.224 | You are paralysed and cannot do that.
+20:08:47.225 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:47.296 > evade n
+20:08:47.301 > endure stop
+20:08:47.302 -aff paralysis
+20:08:47.303 | [Curing]: EAT MAGNESIUM
+20:08:47.303 L any 7 n 2
+20:08:47.303 | You eat a magnesium chip.
+20:08:47.303 | Your muscles unlock; you are no longer paralysed.
+20:08:47.304 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:47.305 | You may eat another bit of irid moss or potash.
+20:08:47.306 P H: Maimed, M: High, E: Full, W: High cexkdb-
+20:08:47.351 | You slip away to the north and successfully evade your pursuers.
+20:08:47.351 | Tarry morass.
+20:08:47.351 | The sky lightens with the onset of dawn.
+20:08:47.351 | You see exits leading north, northeast, south, and northwest.
+20:08:47.351 | Balance used: 2.8s.
+20:08:47.353 P H: Maimed, M: High, E: High, W: High cekdb-
+20:08:47.442 | You must regain balance first.
+20:08:47.442 | endure stop was added to your balance queue.
+20:08:47.443 P H: Maimed, M: High, E: High, W: High cekdb-
+20:08:47.444 | [Curing]: OUTR POTASH
+20:08:47.444 | You remove 1 potash, bringing the total in the rift to 5896.
+20:08:47.444 | [Curing]: EAT POTASH
+20:08:47.444 | You burp obscenely.
+20:08:47.445 P H: Maimed, M: High, E: High, W: High cekdb-
+20:08:47.466 > evade n
+20:08:47.511 | You must regain balance first.
+20:08:47.511 L any 45 n 1
+20:08:47.511 | evade n was added to your balance queue.
+20:08:47.513 P H: Maimed, M: High, E: High, W: High cekdb-
+20:08:47.605 | [Curing]: EAT POTASH
+20:08:47.606 | You eat a potash crystal.
+20:08:47.606 | You feel your health and mana replenished.
+20:08:47.607 P H: Maimed, M: Full, E: High, W: High cekdb-
+20:08:47.631 > evade n
+20:08:47.673 | You stumble and poke yourself in the eye.
+20:08:47.673 L any 42 n 1
+20:08:47.674 P H: Maimed, M: Full, E: High, W: High cekdb-
+20:08:48.499 | Veera arrives from the south.
+20:08:48.501 P H: Maimed, M: High, E: High, W: High cekdb-
+20:08:48.711 +tar rebounding
+20:08:48.711 | You suddenly perceive the vague outline of an aura of rebounding around Veera.
+20:08:48.712 P H: Maimed, M: High, E: High, W: High cekdb-
+20:08:48.801 | You may eat another plant or mineral.
+20:08:48.802 P H: Maimed, M: High, E: High, W: High cekdb-
+20:08:48.897 +aff anorexia
+20:08:48.897 +aff paralysis
+20:08:48.897 > endure
+20:08:48.898 -tar rebounding
+20:08:48.898 -tar shield
+20:08:48.898 -tar shield
+20:08:48.898 -tar rebounding
+20:08:48.898 | Veera's aura of weapons rebounding disappears.
+20:08:48.899 | The blood that flows from your wounds spontaneously bursts aflame, your skin bubbling and charring beneath its unnatural heat.
+20:08:48.899 | Health lost: 359 (fire).
+20:08:48.899 | A translucent sword coalesces in Veera's hands, firming as it gains substance beyond the incorporeal.
+20:08:48.899 | With a brutal thrust of a translucent sword, Veera sinks her weapon into your guts, ripping it free in a spray of crimson.
+20:08:48.900 > curing prioaff mildtrauma
+20:08:48.900 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your torso.
+20:08:48.900 | Health lost: 1234 (physical cutting).
+20:08:48.901 | Your body locks up as lightning explodes from the blade as it hacks into you.
+20:08:48.902 > curing prioaff anorexia
+20:08:48.902 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:48.949 | You must regain balance first.
+20:08:48.949 L any 52 n 3
+20:08:48.949 | endure was added to your balance queue.
+20:08:48.951 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:49.034 | Now prioritising the mildtrauma affliction.
+20:08:49.034 L own 134 busy 6 burst 1 mud 51 | curing prioaff mildtrauma
+20:08:49.035 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:49.036 | Now prioritising the anorexia affliction.
+20:08:49.036 L own 134 busy 6 burst 2 mud 51 | curing prioaff anorexia
+20:08:49.037 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:49.037 -tar asthma
+20:08:49.037 -tar asthma
+20:08:49.037 | Veera takes a long drag off her pipe.
+20:08:49.038 -tar anorexia
+20:08:49.038 | Veera takes a drink from a ruby vial.
+20:08:49.038 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:49.581 | Health lost: 1215 (raw).
+20:08:49.582 | You bleed 1215 health.
+20:08:49.583 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:49.741 > evade s
+20:08:49.805 | You must regain balance first.
+20:08:49.805 L any 64 n 1
+20:08:49.806 | evade s was added to your balance queue.
+20:08:49.807 P H: Dying, M: High, E: High, W: High cekdb-
+20:08:49.914 > evade s
+20:08:49.977 | You must regain balance first.
+20:08:49.977 L any 63 n 1
+20:08:49.977 | evade s was added to your balance queue.
+20:08:49.978 P H: Dying, M: High, E: Full, W: High cekdb-
+20:08:50.085 > curing priority defence endure reset
+20:08:50.085 +def endure
+20:08:50.087 | You have recovered balance on all limbs.
+20:08:50.088 | [System]: Running queued balance command: ENDURE STOP
+20:08:50.088 | You are not currently enduring attempts to paralyse you.
+20:08:50.088 | [System]: Running queued balance command: EVADE N
+20:08:50.088 | You are paralysed and cannot do that.
+20:08:50.088 | [System]: Running queued balance command: ENDURE
+20:08:50.089 | You begin focusing on driving off attempts to paralyse you.
+20:08:50.089 | [System]: Running queued balance command: EVADE S
+20:08:50.089 | You are paralysed and cannot do that.
+20:08:50.089 | [System]: Running queued balance command: EVADE S
+20:08:50.089 | You make a strangled meowing noise and quickly shut up in embarrassment.
+20:08:50.090 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:50.116 > evade s
+20:08:50.136 | You have set the 'endure' defence to the 0 priority.
+20:08:50.136 L any 51 n 2
+20:08:50.137 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:50.216 | You are paralysed and cannot do that.
+20:08:50.217 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:50.298 | You may drink another health or mana elixir.
+20:08:50.299 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:50.303 > evade s
+20:08:50.351 | You are paralysed and cannot do that.
+20:08:50.351 L any 48 n 1
+20:08:50.352 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:50.507 > evade s
+20:08:50.554 | You are paralysed and cannot do that.
+20:08:50.554 L any 47 n 1
+20:08:50.555 > curing prioaff anorexia
+20:08:50.555 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:50.605 | Now prioritising the anorexia affliction.
+20:08:50.605 L any 50 n 1
+20:08:50.606 L own 50 busy 0 burst 1 mud 49 | curing prioaff anorexia
+20:08:50.607 P H: Dying, M: High, E: Full, W: High cexkdb-
+20:08:51.124 -def insulation
+20:08:51.124 -def cloak
+20:08:51.125 -def coldresist
+20:08:51.125 -def electricresist
+20:08:51.125 -def fireresist
+20:08:51.125 -def temperance
+20:08:51.125 -def groundwatch
+20:08:51.125 -def insomnia
+20:08:51.125 -aff insomnia
+20:08:51.125 -def kola
+20:08:51.125 -def levitating
+20:08:51.125 -def magicresist
+20:08:51.125 -def nightsight
+20:08:51.125 -def thirdeye
+20:08:51.125 -def poisonresist
+20:08:51.125 -def deathsight
+20:08:51.125 -def lifevision
+20:08:51.125 -def mindseye
+20:08:51.125 -def lipreading
+20:08:51.125 -def scales
+20:08:51.125 -def fangbarrier
+20:08:51.125 -def weaving
+20:08:51.126 -def rebounding
+20:08:51.126 -def endure
+20:08:51.126 -aff blindness
+20:08:51.126 -def blindness
+20:08:51.126 -aff deafness
+20:08:51.126 -def deafness
+20:08:51.126 -aff haemophilia
+20:08:51.127 -aff bloodfire
+20:08:51.127 -aff nausea
+20:08:51.127 -aff lightbind
+20:08:51.127 -aff damagedhead
+20:08:51.128 -aff clumsiness
+20:08:51.128 -aff impatience
+20:08:51.128 -aff dizziness
+20:08:51.128 -aff stupidity
+20:08:51.129 -aff anorexia
+20:08:51.129 > endure stop
+20:08:51.129 -aff paralysis
+20:08:51.133 | With a brutal thrust of a translucent sword, Veera sinks her weapon into your guts, ripping it free in a spray of crimson.
+20:08:51.133 | As Veera carves into you, you perceive that she has dealt 28.1% damage to your torso.
+20:08:51.134 | Health lost: 145 (physical cutting).
+20:08:51.134 | You were afflicted with anorexia, blindness, bloodfire, clumsiness, damagedhead, deafness, dizziness, haemophilia, impatience, lightbind, nausea, paralysis, and stupidity when you died.
+20:08:51.134 | [Curing]: No longer prioritising the anorexia affliction.
+20:08:51.135 | You have been slain by Veera.
+20:08:51.135 | You store 1 magnesium, bringing the total in the rift to 7538.
+20:08:51.135 | You store 1 plumbum, bringing the total in the rift to 5224.
+20:08:51.135 | You store 1 ferrum, bringing the total in the rift to 5610.
+20:08:51.135 | You store 1 potash, bringing the total in the rift to 5897.
+20:08:51.135 | **********************************************************
+20:08:51.136 | You have been defeated and are thrown out of the Arena.
+20:08:51.136 | **********************************************************
+20:08:51.136 | The spectator stands of the Colosseum Diabolus. (indoors)
+20:08:51.136 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Festive boughs of holly are decked out in your surroundings. Bright red berries peek out from the holly. A sprig of mistletoe has been hung here. A runic totem is planted solidly in the ground. A stalwart basalt pedestal bears a gleaming bronze plaque aloft, declaring the Champion of Baelgrim.
+20:08:51.136 | You see a single exit leading south.
+20:08:51.137 P H: Full, M: Full, E: Full, W: Full ex-
+20:08:51.137 | You may utilise the tree tattoo again.
+20:08:51.138 P H: Full, M: Full, E: Full, W: Full ex-
+20:08:51.174 +def insulation
+20:08:51.174 +def cloak
+20:08:51.174 +def coldresist
+20:08:51.174 +def electricresist
+20:08:51.174 +def fireresist
+20:08:51.174 +def temperance
+20:08:51.175 +def groundwatch
+20:08:51.175 +aff insomnia
+20:08:51.175 +def insomnia
+20:08:51.175 +def kola
+20:08:51.175 +def levitating
+20:08:51.175 +def magicresist
+20:08:51.175 +def nightsight
+20:08:51.175 +def thirdeye
+20:08:51.175 +def poisonresist
+20:08:51.176 | [Curing]: APPLY CALORIC
+20:08:51.176 L any 47 n 1
+20:08:51.177 | You take out some salve and quickly rub it on your skin.
+20:08:51.177 | A feeling of comfortable warmth spreads over you.
+20:08:51.177 | [Curing]: TOUCH CLOAK
+20:08:51.177 | You caress the tattoo and immediately you feel a cloak of protection surround you.
+20:08:51.177 | Equilibrium used: 0.85s.
+20:08:51.178 | [Curing]: ACTIVATE COLD RESISTANCE
+20:08:51.179 | A frigid stream of cerulean light emanates from a prismatic ring, surrounding you with a frosty aura.
+20:08:51.179 | [Curing]: RIFTEAT CALAMINE
+20:08:51.179 | You eat a calamine crystal.
+20:08:51.179 | [Curing]: ACTIVATE ELECTRIC RESISTANCE
+20:08:51.180 | A crackling stream of argentine light emanates from a prismatic ring, surrounding you with a flickering aura.
+20:08:51.180 | [Curing]: OUTR QUICKSILVER
+20:08:51.180 | You remove 1 quicksilver, bringing the total in the rift to 9098.
+20:08:51.180 | [Curing]: APPLY QUICKSILVER
+20:08:51.180 | You apply a quicksilver droplet to yourself.
+20:08:51.180 | [Curing]: ACTIVATE FIRE RESISTANCE
+20:08:51.181 | A coruscating stream of sanguine light emanates from a prismatic ring, surrounding you with a scintillating aura.
+20:08:51.181 | [Curing]: SIP FROST
+20:08:51.181 | You take a drink from a stygian vial.
+20:08:51.181 | A chill runs over your icy skin.
+20:08:51.181 | [Curing]: GROUNDWATCH ON
+20:08:51.181 | You begin to keep a watchful eye on the ground below.
+20:08:51.182 | [Curing]: INSOMNIA
+20:08:51.182 | You clench your fists, grit your teeth, and banish all possibility of sleep.
+20:08:51.182 | [Curing]: RIFTEAT QUARTZ
+20:08:51.182 | You eat a quartz grain.
+20:08:51.182 | An instant feeling of excitement and edginess overcomes you.
+20:08:51.182 | [Curing]: SIP LEVITATION
+20:08:51.182 | You take a drink from an obfuscated crystal vial.
+20:08:51.182 | Your body begins to feel lighter and you feel that you are floating slightly.
+20:08:51.183 | [Curing]: ACTIVATE MAGIC RESISTANCE
+20:08:51.183 | A swirling stream of heliotrope light emanates from a prismatic ring, surrounding you with a shimmering aura.
+20:08:51.183 | [Curing]: NIGHTSIGHT
+20:08:51.183 | Your vision sharpens with light as you gain night sight.
+20:08:51.183 | [Curing]: THIRDEYE
+20:08:51.184 | You now possess the gift of the third eye.
+20:08:51.184 | [Curing]: SIP VENOM
+20:08:51.184 | You take a drink from an elegant diamond vial.
+20:08:51.184 | You feel a momentary dizziness as your resistance to damage by poison increases.
+20:08:51.185 P H: Full, M: High, E: Full, W: Full cxk-
+20:08:51.214 | You must regain equilibrium first.
+20:08:51.215 | endure stop was added to your equilibrium queue.
+20:08:51.215 P H: Full, M: High, E: Full, W: Full cxk-
+20:08:51.895 | You have recovered equilibrium.
+20:08:51.896 | [System]: Running queued equilibrium command: ENDURE STOP
+20:08:51.897 | You are not currently enduring attempts to paralyse you.
+20:08:51.898 P H: Full, M: Full, E: Full, W: Full cexk-
+20:08:52.004 +def deathsight
+20:08:52.004 +def lifevision
+20:08:52.005 | [Curing]: DEATHSIGHT
+20:08:52.005 | You shut your eyes and concentrate on the Soulrealms. A moment later, you feel inextricably linked with the realm of Death.
+20:08:52.005 | [Curing]: LIFEVISION
+20:08:52.007 | You narrow your eyes and blink rapidly, enhancing your vision to seek out sources of lifeforce in others.
+20:08:52.007 | Equilibrium used: 2.97s.
+20:08:52.007 P H: Full, M: High, E: Full, W: High cxk-
+20:08:52.114 | You may apply another salve to yourself.
+20:08:52.115 P H: Full, M: High, E: Full, W: High cxk-
+20:08:52.627 | You may eat another plant or mineral.
+20:08:52.628 P H: Full, M: High, E: Full, W: High cxk-
+20:08:52.773 +aff blindness
+20:08:52.773 +def blindness
+20:08:52.774 | [Curing]: RIFTEAT ARSENIC
+20:08:52.774 | You eat an arsenic pellet.
+20:08:52.775 | Your eyes dim as you lose your sight.
+20:08:52.775 > touch mindseye
+20:08:52.776 P H: Full, M: High, E: Full, W: High cxkb-
+20:08:52.818 | You must regain equilibrium first.
+20:08:52.818 L any 43 n 1
+20:08:52.819 | touch mindseye was added to your equilibrium queue.
+20:08:52.820 P H: Full, M: High, E: Full, W: High cxkb-
+20:08:53.599 | You may eat another bit of irid moss or potash.
+20:08:53.600 P H: Full, M: High, E: Full, W: High cxkb-
+20:08:54.387 | You may eat another plant or mineral.
+20:08:54.389 P H: Full, M: High, E: Full, W: High cxkb-
+20:08:54.473 +aff deafness
+20:08:54.473 +def deafness
+20:08:54.474 | The aural world fades to silence.
+20:08:54.475 P H: Full, M: High, E: Full, W: High cxkdb-
+20:08:54.840 +def mindseye
+20:08:54.842 | You have recovered equilibrium.
+20:08:54.842 | [System]: Running queued equilibrium command: TOUCH MINDSEYE
+20:08:54.842 | Touching the mindseye tattoo, your senses are suddenly heightened.
+20:08:54.843 | Equilibrium used: 2.55s.
+20:08:54.843 P H: Full, M: High, E: Full, W: High cxkdb-
+# result L | name Leviticus | oppclass Psion
+# stopped: we died | 3414 rows | 92.0 s

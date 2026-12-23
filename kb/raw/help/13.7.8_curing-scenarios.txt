@@ -1,0 +1,38 @@
+13.7.8 Curing Scenarios
+
+       PREV |                            Adventurer vs. Denizen | NEXT
+     13.7.7 | Entanglement                               Combat | 13.8
+
+A curing scenario watches for a situation you describe, such as having paralysis and asthma while off herb balance. When the situation starts, the scenario runs a CURING command for you. When it ends, the scenario can run another command to put things back. Type CURING SCENARIO to see how to set one up.
+
+A scenario's command is what you would type after CURING. You can join up to five commands with a "/", and they run in order. Scenarios are checked after the rest of your curing has run, so a change made by a scenario usually applies from your next cure onwards.
+
+Conditions are afflictions separated by spaces. Join afflictions with a slash when any one of them will do. Add a number to a stacking affliction to need at least that many stacks, so burning3 means three or more stacks of burning. You can also require a minimum number of afflictions with AFFCOUNT, or being off a curing balance with NOBAL.
+
+Example: prioritise slickness while you have paralysis, asthma and slickness, along with either clumsiness or weariness.
+
+   CURING SCENARIO NEW slick prioaff slickness
+   CURING SCENARIO EXIT slick prioaff none
+   CURING SCENARIO AFFS slick paralysis asthma slickness clumsiness/weariness
+   CURING SCENARIO ENABLE slick
+
+Example: prioritise sipping mana over health while you have guilt.
+
+   CURING SCENARIO NEW guilt priority mana
+   CURING SCENARIO EXIT guilt priority health
+   CURING SCENARIO AFFS guilt guilt
+   CURING SCENARIO ENABLE guilt
+
+Example: add tree to your queue while you have asthma, clumsiness and weariness, and take it back out once you don't.
+
+   CURING SCENARIO NEW tree queue add touch tree
+   CURING SCENARIO EXIT tree queue remove touch tree
+   CURING SCENARIO AFFS tree asthma clumsiness weariness
+   CURING SCENARIO ENABLE tree
+
+You can have up to 20 scenarios. Between them, your enabled scenarios can look for 15 afflictions, with at most 10 in a single scenario.
+
+With CURING REPORTING ON, you will see a message whenever one of your scenarios starts or ends.
+
+       PREV |                            Adventurer vs. Denizen | NEXT
+     13.7.7 | Entanglement                               Combat | 13.8

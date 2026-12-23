@@ -1,0 +1,17 @@
+# classlead show 464  (2026-12-17T05:39:31Z)
+Report #464
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Runelore       Ability     : Runeblades
+-------------------------------------------------------------------------------
+Problem:
+SNB falls short on Runeblade benefits due to their single delivery. Nairat has no viability (pre softlock to confusion), doesn't do enough damage for hugalaz to contribute, halved pithakhan. Eihwaz is fine.
+-------------------------------------------------------------------------------
+Solution #1:
+Shields can now be sketched as Runeblades. Eihwaz has no effect on shields.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+I'm in favour of double runeblades being a perk of the dual weapon specs
+-------------------------------------------------------------------------------

@@ -1,0 +1,31 @@
+# The maintainer's own client, 2026-12-16 13:18 Central, Mhaldor, Taproom of the Worm and Grub (room 12497). Read through the
+# Mudlet MCP (getLines). Game lines verbatim; the MCP read and the mapper's own lines are left out.
+Proprietor: Drogo, a travelling merchant.
+--------(Item)------(Description)------------------------------(Stock)--(Price)
+        flagon32771 ale (flagon)                                50      20gp
+        flagon38310 mead (flagon)                               50      25gp
+         glass46209 tequila (shot glass)                        50      20gp
+        brains57880 a plate of fried pork brains and blood sa    5     185gp
+        pastry61023 a savoury bloodworm pastry                  10     135gp
+      biscuits64453 hardtack biscuits                           25     115gp
+         stick81416 the Bertram special                         50     185gp
+       python162704 roasted python                              50     195gp
+        steak208532 raw mhun steak                               5     205gp
+        meats246417 a bowl of tender, sauteed meats of indist   10     225gp
+      innards251705 a delicious bowl consisting of mixed shee    5     145gp
+        salad253879 lycopod salad topped with blue-veined che   10     160gp
+       tongue254263 a boiled abomination tongue drenched in g    8     175gp
+         dish354962 a small dish of blood pudding                5     145gp
+       rabbit467711 a roasted rabbit                            20     100gp
+Syntax: DIRECTORY <search>
+Nothing matching 'meat' was found.
+Price          Item description                 Shop
+--------------------------------------------------------------------------------
+225gp          a bowl of tender, sauteed meats  (Taproom of the Worm and Grub)
+--------------------------------------------------------------------------------
+Balance used: 2.9s.
+You get 5000 gold sovereigns from a wyrmskin pack.
+You put 25000 gold sovereigns in a wyrmskin pack.
+You are dismayed as the corpse of a knight of the Siroccian Order turns to dust in your hands.
+# Note: the shop name in parentheses on the DIRECTORY row is the mapper's echo (trigger 052), not the game's raw row
+# (kb/raw/live/2026-12-16_elixsum-ir-directory.txt, live check 216). "meat" found nothing; "meats" found the bowl.

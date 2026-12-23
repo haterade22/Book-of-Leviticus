@@ -1,0 +1,610 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Runewarden",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 217,
+    "MEDIUM": 55,
+    "UNKNOWN": 52
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/011_Knight_DWC_Class_Grab.lua:47",
+      "row": 365
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/011_Knight_DWC_Class_Grab.lua:39",
+      "row": 370
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/011_Knight_DWC_Class_Grab.lua:45",
+      "row": 645
+     }
+    ],
+    "votes": {
+     "Alchemist": 22.62,
+     "Infernal": 8.9,
+     "Magi": 23.13,
+     "Paladin": 8.9,
+     "Runewarden": 123.9,
+     "Unnamable": 8.9
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 324,
+   "name": "Mizik",
+   "on_us": 240
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Druid|Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Falcon",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_falcon_511.txt:1",
+      "row": 2126
+     },
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 4619
+     }
+    ],
+    "votes": {
+     "Druid": 0.58,
+     "Infernal": 0.58,
+     "Runewarden": 0.33
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Fire",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 220,
+  "MEDIUM": 55,
+  "UNKNOWN": 52,
+  "chat": 0,
+  "generic": 341
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-runewarden_loss_JzCW3K8c.txt",
+ "logger": "Tabethys",
+ "logger_check": {
+  "file_class": "Magi",
+  "name": "Tabethys",
+  "table": [
+   {
+    "class": "Magi",
+    "row": 76
+   },
+   {
+    "class": "Magi",
+    "row": 128
+   }
+  ],
+  "verdict": "AGREE"
+ },
+ "main_attacker": "Mizik",
+ "sha1": "184515a0a4372a598d963aec4cd0ffe476f7fd66",
+ "stated": {
+  "Acolyte": [
+   {
+    "class": "Blademaster",
+    "row": 77
+   },
+   {
+    "class": "Blademaster",
+    "row": 129
+   }
+  ],
+  "Antoninus": [
+   {
+    "class": "Jester",
+    "row": 73
+   },
+   {
+    "class": "Jester",
+    "row": 125
+   }
+  ],
+  "Leviticus": [
+   {
+    "class": "Bard",
+    "row": 71
+   },
+   {
+    "class": "Bard",
+    "row": 123
+   }
+  ],
+  "Pharaus": [
+   {
+    "class": "Runewarden",
+    "row": 75
+   },
+   {
+    "class": "Runewarden",
+    "row": 127
+   }
+  ],
+  "Steward": [
+   {
+    "class": "Depthswalker",
+    "row": 74
+   },
+   {
+    "class": "Depthswalker",
+    "row": 126
+   }
+  ],
+  "Tabethys": [
+   {
+    "class": "Magi",
+    "row": 76
+   },
+   {
+    "class": "Magi",
+    "row": 128
+   }
+  ],
+  "Titonus": [
+   {
+    "class": "Infernal",
+    "row": 79
+   },
+   {
+    "class": "Infernal",
+    "row": 131
+   }
+  ],
+  "Ysindrolir": [
+   {
+    "class": "Apostate",
+    "row": 72
+   },
+   {
+    "class": "Apostate",
+    "row": 124
+   }
+  ]
+ },
+ "top_unknown": [
+  {
+   "count": 12,
+   "rows": [
+    258,
+    572,
+    1271,
+    1511,
+    2766,
+    2814
+   ]
+  },
+  {
+   "count": 11,
+   "rows": [
+    310,
+    526,
+    1055,
+    1221,
+    1590,
+    2041
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    791,
+    1542,
+    2487,
+    3526,
+    4063,
+    4341
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    470,
+    2376,
+    3561,
+    4020,
+    4269,
+    4605
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    164,
+    319,
+    609,
+    873,
+    1131
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1044,
+    2178,
+    5641
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1995,
+    2947,
+    3268
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    3619,
+    3673,
+    3863
+   ]
+  }
+ ],
+ "lines": [
+  [164, "Mizik", "UNKNOWN", []],
+  [166, "Mizik", "LOW", ["NAME Runewarden/Sketch"]],
+  [176, "Mizik", "LOW", ["NAME Bard/Flourish", "NAME Runewarden/Sketch", "NAME Runewarden/Uruz"]],
+  [177, "Mizik", "LOW", ["NAME Runewarden/Sketch"]],
+  [179, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [195, "Mizik", "LOW", ["NAME Runewarden/Dagaz", "NAME Bard/Flourish", "NAME Runewarden/Sketch"]],
+  [198, "Mizik", "LOW", ["NAME Runewarden/Sketch"]],
+  [226, "Mizik", "LOW", ["NAME Runewarden/Eihwaz", "NAME Bard/Flourish", "NAME Runewarden/Sketch"]],
+  [227, "Mizik", "LOW", ["NAME Runewarden/Sketch"]],
+  [253, "Mizik", "UNKNOWN", []],
+  [256, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [258, "Mizik", "UNKNOWN", []],
+  [260, "Mizik", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [307, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [309, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [310, "Mizik", "UNKNOWN", []],
+  [319, "Mizik", "UNKNOWN", []],
+  [360, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [364, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [365, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [366, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [369, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [370, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [371, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [427, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [428, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [469, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [470, "Mizik", "UNKNOWN", []],
+  [471, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [472, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [496, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [523, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [524, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [526, "Mizik", "UNKNOWN", []],
+  [569, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [571, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [572, "Mizik", "UNKNOWN", []],
+  [609, "Mizik", "UNKNOWN", []],
+  [644, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [645, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [646, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [649, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [650, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [651, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [656, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [707, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [708, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [709, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [712, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [713, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [714, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [791, "Mizik", "UNKNOWN", []],
+  [873, "Mizik", "UNKNOWN", []],
+  [944, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [945, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [947, "Mizik", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1044, "Mizik", "UNKNOWN", []],
+  [1053, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [1055, "Mizik", "UNKNOWN", []],
+  [1119, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [1122, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [1123, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1131, "Mizik", "UNKNOWN", []],
+  [1144, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1167, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1168, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [1169, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1170, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1219, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [1221, "Mizik", "UNKNOWN", []],
+  [1268, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [1270, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [1271, "Mizik", "UNKNOWN", []],
+  [1282, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1340, "Mizik", "LOW", ["NAME Magi/Breath"]],
+  [1420, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1421, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1440, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1509, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1511, "Mizik", "UNKNOWN", []],
+  [1542, "Mizik", "UNKNOWN", []],
+  [1576, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1588, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [1590, "Mizik", "UNKNOWN", []],
+  [1624, "Mizik", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [1627, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1630, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [1631, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1729, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1828, "Mizik", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [1993, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1995, "Mizik", "UNKNOWN", []],
+  [2039, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2041, "Mizik", "UNKNOWN", []],
+  [2043, "Mizik", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2126, "Fire", "LOW", ["NAME Runewarden/Falcon", "NAME Druid/Lash", "NAME Infernal/Ravage"]],
+  [2165, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [2167, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2178, "Mizik", "UNKNOWN", []],
+  [2226, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [2228, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2229, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2277, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2278, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2279, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2282, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2283, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2284, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2302, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2337, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2339, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2375, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [2376, "Mizik", "UNKNOWN", []],
+  [2377, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [2379, "Mizik", "UNKNOWN", []],
+  [2436, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2450, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2452, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2487, "Mizik", "UNKNOWN", []],
+  [2562, "Mizik", "LOW", ["NAME Runewarden/Sketch"]],
+  [2564, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2571, "Mizik", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault"]],
+  [2599, "Mizik", "LOW", ["NAME Runewarden/Dagaz", "NAME Bard/Flourish", "NAME Runewarden/Sketch"]],
+  [2600, "Mizik", "LOW", ["NAME Runewarden/Sketch"]],
+  [2651, "Mizik", "LOW", ["NAME Bard/Flourish", "NAME Runewarden/Sketch", "NAME Runewarden/Uruz"]],
+  [2654, "Mizik", "LOW", ["NAME Runewarden/Sketch"]],
+  [2667, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2691, "Mizik", "LOW", ["NAME Runewarden/Eihwaz", "NAME Bard/Flourish", "NAME Runewarden/Sketch"]],
+  [2754, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2763, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [2766, "Mizik", "UNKNOWN", []],
+  [2768, "Mizik", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2810, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [2813, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2814, "Mizik", "UNKNOWN", []],
+  [2859, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2860, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2862, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2863, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2892, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2907, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2909, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2944, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2946, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2947, "Mizik", "UNKNOWN", []],
+  [3009, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3010, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3011, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3014, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3015, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3016, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3039, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3061, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3062, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3065, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3066, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3151, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3160, "Fire", "LOW", ["NAME Runewarden/Falcon", "NAME Druid/Lash", "NAME Infernal/Ravage"]],
+  [3223, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [3226, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [3257, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3266, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [3268, "Mizik", "UNKNOWN", []],
+  [3302, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [3304, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3305, "Mizik", "UNKNOWN", []],
+  [3370, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3371, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3374, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3375, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3393, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3426, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3427, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3430, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3431, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3483, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3485, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3526, "Mizik", "UNKNOWN", []],
+  [3557, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3560, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [3561, "Mizik", "UNKNOWN", []],
+  [3562, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [3564, "Mizik", "UNKNOWN", []],
+  [3618, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3619, "Mizik", "UNKNOWN", []],
+  [3670, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [3672, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3673, "Mizik", "UNKNOWN", []],
+  [3706, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3723, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3724, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3725, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3728, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3729, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3730, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3861, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [3863, "Mizik", "UNKNOWN", []],
+  [3866, "Mizik", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [3908, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [3910, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3911, "Mizik", "UNKNOWN", []],
+  [3963, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3965, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3971, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4019, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4020, "Mizik", "UNKNOWN", []],
+  [4021, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4023, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4063, "Mizik", "UNKNOWN", []],
+  [4099, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4116, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4118, "Mizik", "UNKNOWN", []],
+  [4163, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4165, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4166, "Mizik", "UNKNOWN", []],
+  [4198, "Mizik", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault"]],
+  [4233, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4235, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4242, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4268, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4269, "Mizik", "UNKNOWN", []],
+  [4270, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4272, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4320, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4322, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4323, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4341, "Mizik", "UNKNOWN", []],
+  [4374, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4438, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4440, "Mizik", "UNKNOWN", []],
+  [4465, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4487, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4489, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4536, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4538, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4539, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4576, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4578, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4581, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4604, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4605, "Mizik", "UNKNOWN", []],
+  [4606, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4607, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4610, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4611, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4619, "Fire", "LOW", ["NAME Druid/Lash", "NAME Infernal/Ravage"]],
+  [4658, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4660, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4661, "Mizik", "UNKNOWN", []],
+  [4696, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4700, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4701, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4702, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4705, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4706, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4707, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4758, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4760, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4761, "Mizik", "UNKNOWN", []],
+  [4812, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4813, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4814, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4815, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4831, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4864, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4865, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4866, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4867, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4868, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4932, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4934, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [4935, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [4990, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4991, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4994, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4995, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5005, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5047, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5048, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5051, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5052, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5109, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5111, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5112, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [5147, "Mizik", "UNKNOWN", []],
+  [5151, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5186, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5188, "Mizik", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [5189, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5246, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5247, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5250, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5251, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5286, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5304, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5305, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5308, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5309, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5366, "Mizik", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [5367, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5368, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5426, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5427, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5431, "Mizik", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [5433, "Mizik", "LOW", ["NAME Runewarden/Battlecry", "NAME Unnamable/Battlecry", "NAME Infernal/Battlecry"]],
+  [5456, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5481, "Mizik", "UNKNOWN", []],
+  [5485, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5486, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5489, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5490, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5524, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5525, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5528, "Mizik", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5529, "Mizik", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5575, "Mizik", "UNKNOWN", []],
+  [5578, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [5583, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5610, "Mizik", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [5611, "Mizik", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5641, "Mizik", "UNKNOWN", []],
+  [5645, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5647, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [5658, "Mizik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5667, "Mizik", "UNKNOWN", []],
+  [5668, "Mizik", "LOW", ["NAME Alchemist/Iron"]],
+  [5688, "Mizik", "LOW", ["NAME Alchemist/Ears", "NAME Blademaster/Ears", "NAME Magi/Lightning"]]
+ ]
+}

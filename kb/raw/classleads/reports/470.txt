@@ -1,0 +1,16 @@
+# classlead show 470  (2026-12-17T05:39:35Z)
+Report #470
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Groves         Ability     : Formicary
+-------------------------------------------------------------------------------
+Problem:
+Formicaries currently exist in an odd design space for PVP. They are a replacement for totems, but unlike totems do not decay in certain areas outside of the village ( IE. groves) and can only be tuned to ELEUSIS or FOREST enemies. They have no marks denoting who placed it, and they are always on as long as they are empowered. Formicaries also inform ALL druids and sylvans that a formicary is being alchemisted, which assumably can be defended by anyone in said classes. This feels like an incredibly large grey area for seeking retribution. It is both a personal grove defense and an org defense. It is also frankly annoying to anyone who is forest enemied and needs to travel through any of these groves. I would like to address a few of these issues.
+-------------------------------------------------------------------------------
+Solution #1:
+Formicaries (Outside of Eleusis) remain dormant until activated by a druid or sylvan. This will work very similarly to forestbind where a druid/sylvan activates the formicaries in a single forest for a duration X number of hours. It will give everyone in the area a message saying X person has activated the formicaries from their slumber so there is clear indication of who has activated the area. Additionally formicaries will automatically wake from slumber during beacons against Eleusis and during extermination/calcinate attempts.
+Solution #2:
+Same as solution 1, but formicaries should receive stronger effects in addition to the changes in solution 1 as they would no longer always be active.
+Solution #3:
+Formicaries decay in groves to avoid this entire headache. Im not a fan of this solution, but it does solve the above problem.
+-------------------------------------------------------------------------------

@@ -1,0 +1,267 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Monk",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 57,
+    "MEDIUM": 45,
+    "UNKNOWN": 31
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/006_Monk_Class_Grab.lua:53",
+      "row": 2
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/006_Monk_Class_Grab.lua:55",
+      "row": 8
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/006_Monk_Class_Grab.lua:45",
+      "row": 12
+     }
+    ],
+    "votes": {
+     "Druid": 3.42,
+     "Infernal": 3.92,
+     "Monk": 90.17,
+     "Paladin": 3.92,
+     "Runewarden": 3.92,
+     "Unnamable": 3.92
+    },
+    "why": "8 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 133,
+   "name": "Dominius",
+   "on_us": 92
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 57,
+  "MEDIUM": 45,
+  "UNKNOWN": 31,
+  "chat": 0,
+  "generic": 183
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-10-11_runewarden-snb-vs-shikudo_defender.txt",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Dominius",
+ "sha1": "5ba05e949fa2a4c3d618e8efc70a3dab6e691b26",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 4,
+   "rows": [
+    990,
+    1558,
+    1936,
+    2116
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1784,
+    1811,
+    1849
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1823,
+    1832,
+    1840
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    314,
+    1227
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    535,
+    1434
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1745,
+    1773
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1778,
+    1822
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1786,
+    1855
+   ]
+  }
+ ],
+ "lines": [
+  [2, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [3, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [8, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [12, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [168, "Dominius", "LOW", ["NAME Infernal/Agony", "NAME Sentinel/Impale", "NAME Blademaster/Impale"]],
+  [203, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [204, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [210, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [211, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [216, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [248, "Dominius", "UNKNOWN", []],
+  [268, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [270, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [271, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [276, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [314, "Dominius", "UNKNOWN", []],
+  [315, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [316, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [319, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [320, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [324, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [326, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [386, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [387, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [391, "Dominius", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Momentum", "NAME Alchemist/Solar"]],
+  [393, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [398, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [399, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [430, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [431, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [435, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [436, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [441, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [442, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [487, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [488, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [492, "Dominius", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Momentum", "NAME Alchemist/Solar"]],
+  [494, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [535, "Dominius", "UNKNOWN", []],
+  [547, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [548, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [552, "Dominius", "LOW", ["NAME Sentinel/Brace"]],
+  [553, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [558, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [559, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [604, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [605, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [609, "Dominius", "LOW", ["NAME Sentinel/Brace"]],
+  [610, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [614, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [615, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [637, "Dominius", "UNKNOWN", []],
+  [701, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [702, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [708, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [709, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [714, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [759, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [760, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [766, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [767, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [772, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [935, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [936, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [945, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [946, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [951, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [990, "Dominius", "UNKNOWN", []],
+  [1006, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1008, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1009, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1014, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1057, "Dominius", "UNKNOWN", []],
+  [1219, "Dominius", "UNKNOWN", []],
+  [1227, "Dominius", "UNKNOWN", []],
+  [1228, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1230, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1231, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1235, "Dominius", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Momentum", "NAME Alchemist/Solar"]],
+  [1237, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1288, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1292, "Dominius", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Momentum", "NAME Alchemist/Solar"]],
+  [1294, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1299, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1300, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1341, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1345, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1346, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1351, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1352, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1395, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1399, "Dominius", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Momentum", "NAME Alchemist/Solar"]],
+  [1401, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1405, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1406, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1434, "Dominius", "UNKNOWN", []],
+  [1454, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1458, "Dominius", "LOW", ["NAME Sentinel/Brace"]],
+  [1463, "Dominius", "MEDIUM", ["CAPTURED Monk/(class signature)"]],
+  [1464, "Dominius", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1558, "Dominius", "UNKNOWN", []],
+  [1561, "Dominius", "LOW", ["NAME Druid+Sylvan/Flow", "NAME Monk/Kata", "NAME Monk/Transition"]],
+  [1683, "Dominius", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1722, "Dominius", "UNKNOWN", []],
+  [1733, "Dominius", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1745, "Dominius", "UNKNOWN", []],
+  [1747, "Dominius", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [1748, "Dominius", "UNKNOWN", []],
+  [1749, "Dominius", "LOW", ["NAME Blademaster/Knees"]],
+  [1766, "Dominius", "LOW", ["NAME Blademaster/Knees"]],
+  [1773, "Dominius", "UNKNOWN", []],
+  [1778, "Dominius", "UNKNOWN", []],
+  [1780, "Dominius", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [1784, "Dominius", "UNKNOWN", []],
+  [1786, "Dominius", "UNKNOWN", []],
+  [1798, "Dominius", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [1809, "Dominius", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [1811, "Dominius", "UNKNOWN", []],
+  [1822, "Dominius", "UNKNOWN", []],
+  [1823, "Dominius", "UNKNOWN", []],
+  [1828, "Dominius", "UNKNOWN", []],
+  [1832, "Dominius", "UNKNOWN", []],
+  [1840, "Dominius", "UNKNOWN", []],
+  [1843, "Dominius", "UNKNOWN", []],
+  [1845, "Dominius", "UNKNOWN", []],
+  [1849, "Dominius", "UNKNOWN", []],
+  [1853, "Dominius", "UNKNOWN", []],
+  [1855, "Dominius", "UNKNOWN", []],
+  [1856, "Dominius", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [1858, "Dominius", "UNKNOWN", []],
+  [1863, "Dominius", "LOW", ["NAME Alchemist/Mouth", "NAME Druid+Sylvan/Shake"]],
+  [1936, "Dominius", "UNKNOWN", []],
+  [2116, "Dominius", "UNKNOWN", []]
+ ]
+}

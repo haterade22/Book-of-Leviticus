@@ -1,0 +1,919 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 47,
+    "MEDIUM": 5,
+    "UNKNOWN": 18
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:37",
+      "row": 2921
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:35",
+      "row": 2922
+     },
+     {
+      "ability": "Paean",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/composition_paean_3170@2026-12-16.txt:1",
+      "row": 290
+     }
+    ],
+    "votes": {
+     "Bard": 21.5,
+     "Depthswalker": 2.62,
+     "Magi": 0.97,
+     "Pariah": 3.4,
+     "Psion": 1.5,
+     "Sylvan": 0.68
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 70,
+   "name": "Eoka",
+   "on_us": 10
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 38,
+    "MEDIUM": 0,
+    "UNKNOWN": 19
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 73
+     },
+     {
+      "ability": "Reflection",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_reflection_703.txt:1",
+      "row": 121
+     },
+     {
+      "ability": "Freeze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_freeze_710.txt:1",
+      "row": 282
+     }
+    ],
+    "votes": {
+     "Bard": 1.0,
+     "Druid": 1.81,
+     "Magi": 4.02,
+     "Priest": 2.5,
+     "Sentinel": 1.42,
+     "Sylvan": 3.14
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 57,
+   "name": "Dunn",
+   "on_us": 5
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 14,
+    "MEDIUM": 0,
+    "UNKNOWN": 25
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 785
+     },
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 2765
+     },
+     {
+      "ability": "Energy",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/groves_energy_412.txt:1",
+      "row": 3354
+     }
+    ],
+    "votes": {
+     "Druid": 1.96,
+     "Infernal": 0.4,
+     "Magi": 1.53,
+     "Paladin": 0.4,
+     "Runewarden": 0.4,
+     "Sylvan": 1.46
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 39,
+   "name": "Titonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 35,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Druid|Pariah",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Howl",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_howl_331.txt:1",
+      "row": 55
+     }
+    ],
+    "votes": {
+     "Alchemist": 1.5,
+     "Blademaster": 1.5,
+     "Druid": 4.67,
+     "Pariah": 4.67,
+     "Priest": 0.5,
+     "Sentinel": 4.67
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 37,
+   "name": "Ysindrolir",
+   "on_us": 0
+  },
+  {
+   "claims": [
+    {
+     "class": "Runewarden",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 18,
+    "MEDIUM": 7,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/011_Knight_DWC_Class_Grab.lua:43",
+      "row": 4
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:43",
+      "row": 5
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 9
+     }
+    ],
+    "votes": {
+     "Blademaster": 2.75,
+     "Druid": 0.71,
+     "Infernal": 0.5,
+     "Paladin": 0.5,
+     "Psion": 1.75,
+     "Runewarden": 14.5
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 36,
+   "name": "Desitru",
+   "on_us": 12
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 12,
+    "MEDIUM": 0,
+    "UNKNOWN": 22
+   },
+   "inferred": {
+    "class": "Jester",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Fashion",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/puppetry_fashion_625.txt:1",
+      "row": 426
+     },
+     {
+      "ability": "Somersault",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_somersault_3152.txt:1",
+      "row": 1033
+     }
+    ],
+    "votes": {
+     "Bard": 1.0,
+     "Infernal": 0.42,
+     "Jester": 1.5,
+     "Paladin": 0.42,
+     "Runewarden": 0.42,
+     "Shaman": 0.75
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 34,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 16,
+    "MEDIUM": 0,
+    "UNKNOWN": 15
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Footwork",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_footwork_3164.txt:1",
+      "row": 1374
+     }
+    ],
+    "votes": {
+     "Bard": 2.5,
+     "Druid": 0.65,
+     "Infernal": 0.95,
+     "Magi": 0.5,
+     "Paladin": 0.45,
+     "Psion": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 31,
+   "name": "Agathon",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 12,
+    "MEDIUM": 1,
+    "UNKNOWN": 13
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:37",
+      "row": 3049
+     },
+     {
+      "ability": "Drive",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_drive_2083.txt:1",
+      "row": 77
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.42,
+     "Blademaster": 1.67,
+     "Infernal": 0.42,
+     "Paladin": 0.42,
+     "Psion": 1.25,
+     "Runewarden": 2.42
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 26,
+   "name": "Merador",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 17
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 1695
+     },
+     {
+      "ability": "Freeze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_freeze_710.txt:1",
+      "row": 2348
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.25,
+     "Druid": 0.17,
+     "Magi": 0.67,
+     "Psion": 0.25,
+     "Sentinel": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 20,
+   "name": "Tharonus",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 6,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Flurry",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaving_flurry_2704.txt:1",
+      "row": 560
+     },
+     {
+      "ability": "Embrace",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_embrace_2926.txt:1",
+      "row": 2624
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.25,
+     "Blademaster": 0.25,
+     "Druid": 0.5,
+     "Infernal": 0.25,
+     "Monk": 0.25,
+     "Paladin": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 11,
+   "name": "Ronoa",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 2,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 2980
+     },
+     {
+      "ability": "Freeze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_freeze_710.txt:1",
+      "row": 2912
+     }
+    ],
+    "votes": {
+     "Druid": 0.17,
+     "Magi": 4.17,
+     "Sentinel": 0.17
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 4,
+   "name": "Samhirket",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 202,
+  "MEDIUM": 15,
+  "UNKNOWN": 148,
+  "chat": 0,
+  "generic": 388
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-09_101957_Desitru.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Desitru",
+ "sha1": "9f9c7252ddbcbe114923b08189e45fa9096b55c3",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 12,
+   "rows": [
+    1207,
+    1255,
+    1842,
+    2152,
+    2195,
+    2511
+   ]
+  },
+  {
+   "count": 11,
+   "rows": [
+    1378,
+    1506,
+    1576,
+    1622,
+    1696,
+    2006
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    78,
+    300,
+    469,
+    568,
+    867,
+    1106
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    524,
+    741,
+    2201,
+    2234,
+    2318,
+    2464
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    1505,
+    1575,
+    1621,
+    2004,
+    2169,
+    2295
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    1603,
+    1720,
+    1794,
+    1921,
+    2359,
+    2523
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    783,
+    937,
+    2030,
+    2449,
+    2674,
+    2726
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    1022,
+    1326,
+    1910,
+    2184,
+    2587,
+    3201
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Desitru", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5, "Desitru", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [9, "Desitru", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [44, "Agathon", "UNKNOWN", []],
+  [45, "Dunn", "LOW", ["NAME Bard/Footwork"]],
+  [49, "Ronoa", "UNKNOWN", []],
+  [51, "Ronoa", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [55, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [57, "Eoka", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault", "NAME Apostate/Drain", "NAME Priest/Drain"]],
+  [64, "Eoka", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [73, "Dunn", "LOW", ["NAME Magi/Breath"]],
+  [74, "Merador", "UNKNOWN", []],
+  [77, "Merador", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [78, "Titonus", "UNKNOWN", []],
+  [84, "Dunn", "UNKNOWN", []],
+  [108, "Desitru", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [109, "Desitru", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [110, "Desitru", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [121, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [123, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [165, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [173, "Agathon", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [175, "Agathon", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [176, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [185, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [186, "Ronoa", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [187, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [191, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [197, "Ysindrolir", "LOW", ["NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [198, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [207, "Merador", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [218, "Desitru", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [232, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [238, "Agathon", "UNKNOWN", []],
+  [239, "Dunn", "LOW", ["NAME Bard/Footwork"]],
+  [247, "Dunn", "UNKNOWN", []],
+  [250, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [251, "Ronoa", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [252, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [263, "Dunn", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier", "NAME Alchemist/Iron"]],
+  [265, "Dunn", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [273, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [278, "Merador", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [282, "Dunn", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [283, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [286, "Desitru", "UNKNOWN", []],
+  [287, "Desitru", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [289, "Eoka", "UNKNOWN", []],
+  [290, "Eoka", "LOW", ["NAME Bard/Paean"]],
+  [291, "Eoka", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [298, "Titonus", "LOW", ["NAME Runewarden/Battlecry", "NAME Unnamable/Battlecry", "NAME Infernal/Battlecry"]],
+  [299, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [300, "Titonus", "UNKNOWN", []],
+  [301, "Desitru", "UNKNOWN", []],
+  [302, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [329, "Eoka", "LOW", ["NAME Depthswalker/Divine", "NAME Monk/Divine", "NAME Apostate/Essence"]],
+  [331, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [340, "Agathon", "UNKNOWN", []],
+  [341, "Agathon", "LOW", ["NAME Infernal/Hellforge", "NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [342, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [345, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [351, "Merador", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Monk/Path"]],
+  [356, "Ronoa", "UNKNOWN", []],
+  [358, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [361, "Desitru", "UNKNOWN", []],
+  [362, "Desitru", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Monk/Path"]],
+  [365, "Dunn", "UNKNOWN", []],
+  [370, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [371, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [380, "Ronoa", "UNKNOWN", []],
+  [385, "Ronoa", "UNKNOWN", []],
+  [393, "Eoka", "LOW", ["NAME Bard/Paean"]],
+  [394, "Eoka", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [418, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [426, "Antoninus", "LOW", ["NAME Jester/Fashion", "NAME Shaman/Fashion"]],
+  [435, "Agathon", "UNKNOWN", []],
+  [436, "Agathon", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Devastate", "NAME Infernal/Hellforge"]],
+  [443, "Dunn", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [445, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [455, "Eoka", "LOW", ["NAME Bard/Paean"]],
+  [456, "Eoka", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [457, "Eoka", "LOW", ["NAME Pariah/Guide"]],
+  [467, "Titonus", "LOW", ["NAME Runewarden/Battlecry", "NAME Unnamable/Battlecry", "NAME Infernal/Battlecry"]],
+  [469, "Titonus", "UNKNOWN", []],
+  [489, "Antoninus", "LOW", ["NAME Serpent/Appraise", "NAME Runewarden/Glance", "NAME Unnamable/Glance"]],
+  [494, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [511, "Desitru", "UNKNOWN", []],
+  [512, "Desitru", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [513, "Desitru", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [517, "Desitru", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [524, "Dunn", "UNKNOWN", []],
+  [536, "Ysindrolir", "LOW", ["NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [541, "Dunn", "UNKNOWN", []],
+  [555, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [558, "Eoka", "LOW", ["NAME Bard/Paean"]],
+  [559, "Eoka", "LOW", ["NAME Psion/Flurry"]],
+  [560, "Ronoa", "LOW", ["NAME Psion/Flurry", "NAME Druid+Sentinel/Shatter", "NAME Psion/Shatter"]],
+  [564, "Agathon", "LOW", ["NAME Infernal/Hellforge"]],
+  [566, "Agathon", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [568, "Agathon", "UNKNOWN", []],
+  [569, "Desitru", "UNKNOWN", []],
+  [655, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [664, "Merador", "UNKNOWN", []],
+  [665, "Merador", "UNKNOWN", []],
+  [680, "Desitru", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [684, "Desitru", "LOW", ["NAME Priest/Shine"]],
+  [714, "Eoka", "LOW", ["NAME Magi/Breath"]],
+  [715, "Eoka", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [718, "Dunn", "UNKNOWN", []],
+  [728, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [741, "Dunn", "UNKNOWN", []],
+  [772, "Merador", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Monk/Path"]],
+  [776, "Ronoa", "UNKNOWN", []],
+  [780, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [783, "Titonus", "UNKNOWN", []],
+  [785, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [800, "Desitru", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [840, "Eoka", "LOW", ["NAME Bard/Paean"]],
+  [841, "Eoka", "LOW", ["NAME Psion/Flurry"]],
+  [842, "Ronoa", "LOW", ["NAME Psion/Flurry", "NAME Druid+Sentinel/Shatter", "NAME Psion/Shatter"]],
+  [843, "Dunn", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [858, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [865, "Agathon", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [867, "Agathon", "UNKNOWN", []],
+  [871, "Dunn", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [937, "Titonus", "UNKNOWN", []],
+  [945, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [965, "Desitru", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [974, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [992, "Eoka", "UNKNOWN", []],
+  [1002, "Ysindrolir", "LOW", ["NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [1022, "Desitru", "UNKNOWN", []],
+  [1033, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [1043, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [1073, "Desitru", "LOW", ["NAME Blademaster/Preparation"]],
+  [1075, "Desitru", "UNKNOWN", []],
+  [1076, "Desitru", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [1077, "Desitru", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1083, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [1104, "Agathon", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1106, "Agathon", "UNKNOWN", []],
+  [1168, "Dunn", "UNKNOWN", []],
+  [1171, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [1178, "Merador", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [1183, "Eoka", "UNKNOWN", []],
+  [1184, "Eoka", "LOW", ["NAME Bard/Elegy"]],
+  [1185, "Eoka", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [1186, "Eoka", "LOW", ["NAME Pariah/Guide"]],
+  [1203, "Desitru", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [1207, "Antoninus", "UNKNOWN", []],
+  [1241, "Merador", "UNKNOWN", []],
+  [1249, "Eoka", "LOW", ["NAME Bard/Ghazal"]],
+  [1250, "Eoka", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [1255, "Ysindrolir", "UNKNOWN", []],
+  [1326, "Desitru", "UNKNOWN", []],
+  [1374, "Agathon", "LOW", ["NAME Bard/Footwork"]],
+  [1376, "Tharonus", "UNKNOWN", []],
+  [1378, "Agathon", "UNKNOWN", []],
+  [1381, "Agathon", "LOW", ["NAME Bard/Footwork"]],
+  [1383, "Merador", "UNKNOWN", []],
+  [1384, "Agathon", "LOW", ["NAME Bard/Footwork"]],
+  [1386, "Agathon", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [1403, "Agathon", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1404, "Agathon", "UNKNOWN", []],
+  [1412, "Agathon", "UNKNOWN", []],
+  [1457, "Desitru", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [1466, "Desitru", "UNKNOWN", []],
+  [1482, "Desitru", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [1485, "Eoka", "LOW", ["NAME Bard/Paean"]],
+  [1486, "Eoka", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [1498, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1500, "Titonus", "UNKNOWN", []],
+  [1502, "Dunn", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [1503, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1505, "Tharonus", "UNKNOWN", []],
+  [1506, "Agathon", "UNKNOWN", []],
+  [1513, "Dunn", "UNKNOWN", []],
+  [1515, "Dunn", "LOW", ["NAME Druid+Sentinel/Wreathe"]],
+  [1540, "Merador", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [1557, "Desitru", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [1575, "Tharonus", "UNKNOWN", []],
+  [1576, "Agathon", "UNKNOWN", []],
+  [1594, "Agathon", "LOW", ["NAME Bard/Footwork"]],
+  [1601, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [1603, "Titonus", "UNKNOWN", []],
+  [1606, "Titonus", "UNKNOWN", []],
+  [1621, "Tharonus", "UNKNOWN", []],
+  [1622, "Agathon", "UNKNOWN", []],
+  [1637, "Agathon", "LOW", ["NAME Bard/Footwork"]],
+  [1649, "Ysindrolir", "LOW", ["NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [1651, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [1673, "Desitru", "UNKNOWN", []],
+  [1695, "Tharonus", "LOW", ["NAME Magi/Breath"]],
+  [1696, "Agathon", "UNKNOWN", []],
+  [1699, "Agathon", "UNKNOWN", []],
+  [1704, "Dunn", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [1705, "Dunn", "UNKNOWN", []],
+  [1707, "Dunn", "LOW", ["NAME Druid+Sentinel/Wreathe"]],
+  [1709, "Eoka", "LOW", ["NAME Bard/Elegy"]],
+  [1710, "Eoka", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [1720, "Titonus", "UNKNOWN", []],
+  [1722, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1728, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [1747, "Merador", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [1749, "Desitru", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [1751, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [1764, "Dunn", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1767, "Desitru", "UNKNOWN", []],
+  [1772, "Desitru", "LOW", ["NAME Pariah/Embrace", "NAME Druid/Embrace"]],
+  [1789, "Eoka", "UNKNOWN", []],
+  [1790, "Eoka", "UNKNOWN", []],
+  [1794, "Titonus", "UNKNOWN", []],
+  [1795, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1801, "Tharonus", "UNKNOWN", []],
+  [1809, "Agathon", "LOW", ["NAME Pariah/Embrace", "NAME Druid/Embrace"]],
+  [1838, "Dunn", "UNKNOWN", []],
+  [1842, "Antoninus", "UNKNOWN", []],
+  [1848, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1849, "Titonus", "UNKNOWN", []],
+  [1910, "Dunn", "UNKNOWN", []],
+  [1921, "Titonus", "UNKNOWN", []],
+  [1922, "Titonus", "UNKNOWN", []],
+  [1936, "Dunn", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [1941, "Dunn", "UNKNOWN", []],
+  [1953, "Antoninus", "UNKNOWN", []],
+  [1955, "Antoninus", "LOW", ["NAME Serpent/Appraise", "NAME Runewarden/Glance", "NAME Unnamable/Glance"]],
+  [1957, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [1973, "Dunn", "UNKNOWN", []],
+  [2004, "Tharonus", "UNKNOWN", []],
+  [2005, "Antoninus", "UNKNOWN", []],
+  [2006, "Antoninus", "UNKNOWN", []],
+  [2008, "Tharonus", "UNKNOWN", []],
+  [2020, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [2030, "Titonus", "UNKNOWN", []],
+  [2031, "Titonus", "UNKNOWN", []],
+  [2046, "Ysindrolir", "LOW", ["NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [2050, "Dunn", "LOW", ["NAME Monk/Surge"]],
+  [2092, "Tharonus", "UNKNOWN", []],
+  [2093, "Antoninus", "UNKNOWN", []],
+  [2094, "Antoninus", "UNKNOWN", []],
+  [2102, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [2152, "Merador", "UNKNOWN", []],
+  [2158, "Eoka", "UNKNOWN", []],
+  [2159, "Eoka", "LOW", ["NAME Bard/Paean"]],
+  [2160, "Eoka", "LOW", ["NAME Psion/Flurry"]],
+  [2161, "Antoninus", "LOW", ["NAME Alchemist/Field", "NAME Psion/Flurry", "NAME Druid+Sentinel/Shatter"]],
+  [2169, "Tharonus", "UNKNOWN", []],
+  [2170, "Antoninus", "UNKNOWN", []],
+  [2171, "Antoninus", "UNKNOWN", []],
+  [2184, "Tharonus", "UNKNOWN", []],
+  [2195, "Antoninus", "UNKNOWN", []],
+  [2201, "Eoka", "UNKNOWN", []],
+  [2229, "Antoninus", "LOW", ["NAME Jester/Fashion", "NAME Shaman/Fashion"]],
+  [2234, "Eoka", "UNKNOWN", []],
+  [2254, "Merador", "UNKNOWN", []],
+  [2255, "Merador", "UNKNOWN", []],
+  [2275, "Dunn", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2281, "Dunn", "LOW", ["NAME Depthswalker/Disperse", "NAME Dragon/Stream"]],
+  [2295, "Tharonus", "UNKNOWN", []],
+  [2296, "Antoninus", "UNKNOWN", []],
+  [2297, "Antoninus", "UNKNOWN", []],
+  [2306, "Merador", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [2318, "Eoka", "UNKNOWN", []],
+  [2339, "Eoka", "LOW", ["NAME Bard/Paean"]],
+  [2340, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [2341, "Eoka", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [2342, "Eoka", "LOW", ["NAME Pariah/Guide"]],
+  [2348, "Tharonus", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [2359, "Titonus", "UNKNOWN", []],
+  [2360, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2381, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [2388, "Tharonus", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [2394, "Tharonus", "UNKNOWN", []],
+  [2395, "Antoninus", "UNKNOWN", []],
+  [2415, "Dunn", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [2416, "Dunn", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Druid+Sentinel/Wreathe"]],
+  [2417, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [2419, "Dunn", "UNKNOWN", []],
+  [2423, "Antoninus", "UNKNOWN", []],
+  [2425, "Merador", "UNKNOWN", []],
+  [2426, "Merador", "UNKNOWN", []],
+  [2432, "Eoka", "LOW", ["NAME Bard/Ghazal"]],
+  [2434, "Eoka", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [2437, "Antoninus", "UNKNOWN", []],
+  [2441, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [2443, "Ysindrolir", "LOW", ["NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [2449, "Titonus", "UNKNOWN", []],
+  [2450, "Titonus", "UNKNOWN", []],
+  [2452, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2464, "Eoka", "UNKNOWN", []],
+  [2482, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [2486, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Pariah/Still"]],
+  [2496, "Antoninus", "UNKNOWN", []],
+  [2497, "Antoninus", "UNKNOWN", []],
+  [2502, "Merador", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [2504, "Antoninus", "UNKNOWN", []],
+  [2511, "Tharonus", "UNKNOWN", []],
+  [2513, "Eoka", "LOW", ["NAME Bard/Paean"]],
+  [2514, "Eoka", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [2515, "Eoka", "LOW", ["NAME Pariah/Guide"]],
+  [2523, "Titonus", "UNKNOWN", []],
+  [2524, "Titonus", "UNKNOWN", []],
+  [2534, "Antoninus", "UNKNOWN", []],
+  [2541, "Dunn", "UNKNOWN", []],
+  [2542, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [2543, "Dunn", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Druid+Sentinel/Wreathe"]],
+  [2544, "Dunn", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2558, "Eoka", "UNKNOWN", []],
+  [2574, "Merador", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [2587, "Dunn", "UNKNOWN", []],
+  [2599, "Eoka", "LOW", ["NAME Bard/Elegy"]],
+  [2600, "Eoka", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [2601, "Eoka", "LOW", ["NAME Pariah/Guide"]],
+  [2608, "Titonus", "UNKNOWN", []],
+  [2609, "Titonus", "UNKNOWN", []],
+  [2624, "Ronoa", "LOW", ["NAME Pariah/Embrace", "NAME Druid/Embrace"]],
+  [2630, "Merador", "UNKNOWN", []],
+  [2631, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [2644, "Eoka", "LOW", ["NAME Bard/Gusheh"]],
+  [2645, "Eoka", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [2646, "Eoka", "LOW", ["NAME Pariah/Guide"]],
+  [2647, "Eoka", "UNKNOWN", []],
+  [2656, "Eoka", "UNKNOWN", []],
+  [2674, "Titonus", "UNKNOWN", []],
+  [2681, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2685, "Eoka", "UNKNOWN", []],
+  [2693, "Samhirket", "UNKNOWN", []],
+  [2703, "Tharonus", "UNKNOWN", []],
+  [2707, "Merador", "LOW", ["NAME Psion/Backhand", "NAME Blademaster/Temple"]],
+  [2717, "Tharonus", "UNKNOWN", []],
+  [2718, "Antoninus", "UNKNOWN", []],
+  [2719, "Antoninus", "UNKNOWN", []],
+  [2722, "Eoka", "LOW", ["NAME Bard/Paean"]],
+  [2723, "Eoka", "LOW", ["NAME Bard/Flick"]],
+  [2726, "Titonus", "UNKNOWN", []],
+  [2727, "Titonus", "UNKNOWN", []],
+  [2739, "Antoninus", "UNKNOWN", []],
+  [2765, "Titonus", "LOW", ["NAME Druid/Lash"]],
+  [2766, "Dunn", "UNKNOWN", []],
+  [2822, "Tharonus", "UNKNOWN", []],
+  [2829, "Merador", "UNKNOWN", []],
+  [2841, "Tharonus", "UNKNOWN", []],
+  [2855, "Eoka", "UNKNOWN", []],
+  [2900, "Eoka", "UNKNOWN", []],
+  [2912, "Samhirket", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze", "NAME Magi/Spin"]],
+  [2920, "Eoka", "UNKNOWN", []],
+  [2921, "Eoka", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [2922, "Eoka", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [2923, "Eoka", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2957, "Eoka", "UNKNOWN", []],
+  [2980, "Samhirket", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2982, "Ysindrolir", "LOW", ["NAME Priest/Ripples"]],
+  [2997, "Eoka", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [2998, "Eoka", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [2999, "Eoka", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3038, "Samhirket", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3039, "Ysindrolir", "UNKNOWN", []],
+  [3045, "Merador", "UNKNOWN", []],
+  [3049, "Merador", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3078, "Dunn", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [3090, "Eoka", "LOW", ["NAME Bard/Elegy"]],
+  [3091, "Eoka", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [3093, "Eoka", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3201, "Dunn", "UNKNOWN", []],
+  [3354, "Titonus", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Apostate/Sear", "NAME Priest/Sear"]]
+ ]
+}

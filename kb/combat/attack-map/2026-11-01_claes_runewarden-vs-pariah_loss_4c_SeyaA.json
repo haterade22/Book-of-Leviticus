@@ -1,0 +1,237 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Pariah",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 67,
+    "MEDIUM": 30,
+    "UNKNOWN": 10
+   },
+   "inferred": {
+    "class": "Pariah",
+    "client_call": [
+     {
+      "class": "Pariah",
+      "row": 43
+     }
+    ],
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:41",
+      "row": 40
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:43",
+      "row": 94
+     },
+     {
+      "ability": "Leech",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/memorium_leech_2864.txt:1",
+      "row": 17
+     }
+    ],
+    "votes": {
+     "Apostate": 4.58,
+     "Druid": 7.62,
+     "Pariah": 64.08,
+     "Priest": 6.46,
+     "Sentinel": 7.5,
+     "Serpent": 1.62
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 107,
+   "name": "Reyl",
+   "on_us": 60
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 67,
+  "MEDIUM": 30,
+  "UNKNOWN": 10,
+  "chat": 5,
+  "generic": 141
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_claes_runewarden-vs-pariah_loss_4c_SeyaA.txt",
+ "logger": "Claes",
+ "logger_check": null,
+ "main_attacker": "Reyl",
+ "sha1": "8f9941f7afd1bdd5e37553924aecd2fefa9e7864",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 2,
+   "rows": [
+    1162,
+    1318
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1366,
+    2461
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    3
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    23
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    288
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1281
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1879
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1908
+   ]
+  }
+ ],
+ "lines": [
+  [3, "Reyl", "UNKNOWN", []],
+  [17, "Reyl", "LOW", ["NAME Pariah/Leech", "NAME Apostate/Leech", "NAME Jester/Leech"]],
+  [23, "Reyl", "UNKNOWN", []],
+  [40, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [67, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [94, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [119, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [125, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [168, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [172, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [211, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [256, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [262, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [288, "Reyl", "UNKNOWN", []],
+  [317, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [323, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [373, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [379, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [413, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [419, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [451, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [457, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [502, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [551, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [754, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [785, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [792, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [815, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [856, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [860, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [884, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [890, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [928, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [934, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [972, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [979, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1015, "Reyl", "LOW", ["NAME Priest/Lift"]],
+  [1016, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [1060, "Reyl", "LOW", ["NAME Priest/Lift"]],
+  [1062, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1128, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [1162, "Reyl", "UNKNOWN", []],
+  [1176, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1224, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [1230, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1281, "Reyl", "UNKNOWN", []],
+  [1318, "Reyl", "UNKNOWN", []],
+  [1340, "Reyl", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1366, "Reyl", "UNKNOWN", []],
+  [1477, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1503, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [1533, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1561, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [1567, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1598, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [1604, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [1645, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [1670, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [1676, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Skein", "NAME Apostate/Trace"]],
+  [1678, "Reyl", "LOW", ["NAME Druid+Sylvan/Sever", "NAME Depthswalker/Sever", "NAME Psion/Sever"]],
+  [1709, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [1715, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scarab", "NAME Apostate/Trace"]],
+  [1750, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [1756, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1879, "Reyl", "UNKNOWN", []],
+  [1908, "Reyl", "UNKNOWN", []],
+  [1945, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1985, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [2028, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [2062, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2068, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [2116, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2120, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [2167, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [2224, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2231, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [2277, "Reyl", "LOW", ["NAME Priest/Lift"]],
+  [2278, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [2311, "Reyl", "LOW", ["NAME Priest/Lift"]],
+  [2313, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [2324, "Reyl", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [2355, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2362, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [2461, "Reyl", "UNKNOWN", []],
+  [2501, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [2526, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [2558, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2565, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [2609, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2613, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [2646, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [2687, "Reyl", "LOW", ["NAME Priest/Lift"]],
+  [2689, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [2716, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2723, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [2740, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2746, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [2798, "Reyl", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [2801, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2808, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [2842, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2848, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [2867, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [2922, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [2930, "Reyl", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [2998, "Reyl", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [3004, "Reyl", "LOW", ["NAME Druid+Sentinel/Snap"]]
+ ]
+}

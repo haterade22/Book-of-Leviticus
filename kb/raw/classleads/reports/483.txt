@@ -1,0 +1,19 @@
+# classlead show 483  (2026-12-17T05:39:44Z)
+Report #483
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Pranks         Ability     : Timers
+-------------------------------------------------------------------------------
+Problem:
+Bombs are part of Jester's offensive toolkit, but they are actually extremely difficult to use effectively because they require setup that isn't worth using or can be simply put in a pack. Nothing is preventing an opponent from simply prefixing "Put bomb in pack" to the front of every command they send which means realistically the Jester is looking at hoping they catch them off balance or expending their offensive fashions on breaking arms which in turns sets them back and often the bombs are a means to gain ground to begin with. There has been a history of many attempts to solve this over the years with classleads that have all been rejected for being overboard, but the issue does exist. The aim of this classlead isn't to make bombs more powerful than they currently are, but to make dismissing bombs not free. As it is, simply prefixing it winds up costing the jester balance and commodities at no cost or penalty to yourself.
+-------------------------------------------------------------------------------
+Solution #1:
+Timed bombs can no longer be placed in packs or handed back without the timers skill. This still leaves dropping them as an option or shielding to prevent followup, but removes the ability to freely or cheaply swat off the attempt. I included giving back here because we don't want ot just move the issue from one place to another.
+Solution #2:
+Timed bombs incur a balance cost to put in packs. It shouldn't be excessive, but it shouldn't be trivial either because the aim is to de-incentivize prefixing every action with "put bomb in pack" enough that doing it can cost the opponent their own window of opportunity. Dropping it is still free, but it means both parties get hit. Putting it in a pack remains an option, but doing so means it adds time to your setup. Giving timed bombs already has a balance cost associated which we can use as a baseline and decide if a steeper one is warranted without the relevant skill.
+Solution #3:
+Remove the balance cost for giving bombs away for jester. This is probably less ideal, but it would at least allow the jester to transfer it when needed opposed to delivering it in advance during tight windows.
+-------------------------------------------------------------------------------
+Decision:
+483 should make bombs more useable and precision timers have always been problematic historically, no plans to change this
+-------------------------------------------------------------------------------

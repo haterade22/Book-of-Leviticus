@@ -1,0 +1,94 @@
+{
+ "_doc": "The Magi kill routes ('forks') the fork run compares (magi_sim.py --forks). picker: a magi_sim picker spec. room: the vibrations embedded in the room before the fight (a preparation the fork needs; the cost is our time before the fight, not in it). Each fork's prerequisites, timing, counters and switch signals: .claude/classes/magi.md 'Adaptive forks'. The now-* rows are today's code (004) for comparison.",
+ "forks": [
+  {
+   "id": "F1-fire",
+   "name": "fire, salve lock, destroy",
+   "picker": "lua:tools/sim/magi/pickers/fork_fire.lua",
+   "room": []
+  },
+  {
+   "id": "F2-glaciate",
+   "name": "slick, freeze ladder, glaciate",
+   "picker": "lua:tools/sim/magi/pickers/fork_glaciate.lua",
+   "room": []
+  },
+  {
+   "id": "F3-leech",
+   "name": "focus lock + healthleech (drill)",
+   "picker": "lua:tools/sim/magi/pickers/fork_leech.lua",
+   "room": []
+  },
+  {
+   "id": "F3b-leech-ov",
+   "name": "leech lock + overload",
+   "picker": "lua:tools/sim/magi/pickers/fork_leech_overload.lua",
+   "room": [
+    "oscillate",
+    "disorientation"
+   ]
+  },
+  {
+   "id": "F4-converge",
+   "name": "dissonance 4 + convergence",
+   "picker": "lua:tools/sim/magi/pickers/fork_converge.lua",
+   "room": [
+    "dissonance",
+    "creeps",
+    "disorientation"
+   ]
+  },
+  {
+   "id": "F5-torso",
+   "name": "calcify, trauma, earth emanation",
+   "picker": "lua:tools/sim/magi/pickers/fork_torso.lua",
+   "room": []
+  },
+  {
+   "id": "F6-damage",
+   "name": "emanations + stormhammer",
+   "picker": "lua:tools/sim/magi/pickers/fork_damage.lua",
+   "room": []
+  },
+  {
+   "id": "F7-adaptive",
+   "name": "the decision model",
+   "picker": "lua:tools/sim/magi/pickers/fork_adaptive.lua",
+   "room": [
+    "dissonance"
+   ]
+  },
+  {
+   "id": "now-ww",
+   "name": "004 water route (ww)",
+   "picker": "004:src_new/scripts/levi_ataxia/levi/levi_scripts/mage/004_Magi_Offense.lua:waterroute",
+   "room": []
+  },
+  {
+   "id": "now-lock",
+   "name": "004 lock (cc)",
+   "picker": "004:src_new/scripts/levi_ataxia/levi/levi_scripts/mage/004_Magi_Offense.lua:lock",
+   "room": []
+  },
+  {
+   "id": "now-water",
+   "name": "004 glaciate (vv)",
+   "picker": "004:src_new/scripts/levi_ataxia/levi/levi_scripts/mage/004_Magi_Offense.lua:water",
+   "room": []
+  },
+  {
+   "id": "now-fire",
+   "name": "004 fire (xx)",
+   "picker": "004:src_new/scripts/levi_ataxia/levi/levi_scripts/mage/004_Magi_Offense.lua:fire",
+   "room": []
+  },
+  {
+   "id": "now-adaptive",
+   "name": "004 adaptive (xx since phase 2)",
+   "picker": "004:src_new/scripts/levi_ataxia/levi/levi_scripts/mage/004_Magi_Offense.lua:adaptive",
+   "room": [
+    "dissonance"
+   ]
+  }
+ ]
+}

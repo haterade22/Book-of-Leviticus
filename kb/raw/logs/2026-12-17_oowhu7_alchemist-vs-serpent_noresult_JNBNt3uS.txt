@@ -1,0 +1,127 @@
+8514h, 5723m, 37520e, 26639w ecdbk 19%- 23:46:24.692  BR: [0|0|0|0|0|0] 
+[ AFF  ]  clumsiness
+[ AFF  ]  paralysis
+Sohl quickly pricks you with his dirk.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Striking like a snake, Sohl follows the first attack with another.
+A prickly stinging overcomes your body, fading away into numbness.
+Sohl hunches his shoulders and lets out a soft hiss.
+Processed Cures(impatience)
+ Clearing Queue  (0.104s)
+8514h, 5723m, 37520e, 26639w ecdbk 19%- 23:46:24.796  BR: [0|0|0|0|0|0] [cl par]
+[ AFF  ]  Clumsiness
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+    (i)8514h, 5723m, 37520e, 26663w ecdbk 19%- 23:46:24.891  BR: [0|0|0|0|0|0] [par](outr 1 aurum)
+You remove 1 aurum, bringing the total in the rift to 860.
+8514h, 5723m, 37520e, 26663w ecdbk 19%- 23:46:25.186  BR: [0|0|0|0|0|0] [par]
+You may manipulate another's humours once more.
+Sohl eats an antimony flake.
+8514h, 5798m, 37520e, 26669w ecdbk 19%- 23:46:25.389  BR: [0|0|0|0|0|0] [par]
+You have recovered balance on all limbs. (2.405s)
+8514h, 6113m, 37520e, 26669w excdbk 19%- 23:46:26.219  BR: [0|0|0|0|0|0] [par]
+You may eat another plant or mineral.
+8514h, 6098m, 37520e, 26669w excdbkh 19%- 23:46:26.474  BR: [0|0|0|0|0|0] [par](-15m, 0.2%) 
+[ AFF  ]  weariness
+[ AFF  ]  darkshade
+Sohl quickly pricks you with his dirk.
+Your limbs grow heavy and you groan feebly.
+Striking like a snake, Sohl follows the first attack with another.
+Your vision is flooded with light, and your face suddenly reddens.
+8514h, 6098m, 37520e, 26669w excdbkh 19%- 23:46:26.569  BR: [0|0|0|0|0|0] [wea dark par]
+                                                           (1.886s)[ AFF  ]  Paralysis
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You will now attempt to parry attacks to your right leg.
+Reaching into the mind of your homunculus, you command it to attack Sohl.
+A diminutive homunculus resembling Blonk stares menacingly at Sohl, its eyes flashing brightly.
+You glower at Sohl, preparing to assault his humours. You make a gesture toward him, grabbing at the
+ether strand binding you.
+You redirect Sohl's internal fluids, tempering his sanguine humour.
+Looking over Sohl, you see that:
+His sanguine humour has been tempered a total of 2 times.
+His health is at 7716 out of 7716.100%|||||||||||||||||||||||||||||| 100% hp
+His mana is at 7521 out of 7531.99.867215509229%    |||||||||||||||||||||||||||||- 99% mana
+He is not bleeding.
+You glower at Sohl, preparing to assault his humours. You make a gesture toward him, grabbing at the
+ether strand binding you.
+Horror overcomes Sohl's face as his body stiffens into paralysis.
+Processed Affliction(Paralysis)
+Balance used: 2.6s.
+You send ripples throughout Sohl's body, wracking his phlegmatic and sanguine humours.asthma
+ paralysis
+Processed Affliction(Asthma)
+wrack Sohl paralysis was added to your balance queue.
+You remove 1 magnesium, bringing the total in the rift to 817.
+8514h, 5898m, 37520e, 26614w ecdbkh 19%- 23:46:26.994  BR: [0|0|0|0|0|0] [wea dark]
+You may study the physiological composition of your subjects once again.
+8514h, 5898m, 37520e, 26614w ecdbkh 19%- 23:46:27.205  BR: [0|0|0|0|0|0] [wea dark]
+Sohl eats a magnesium chip.
+Processed Cures(paralysis)
+8514h, 5898m, 37520e, 26614w ecdbkh 19%- 23:46:27.651  BR: [0|0|0|0|0|0] [wea dark]8514h, 5898m, 
+37520e, 26614w ecdbkh 19%- 23:46:27.652  BR: [0|0|0|0|0|0] [wea dark]
+You may manipulate another's humours once more.
+You may eat another plant or mineral.
+8514h, 5898m, 37520e, 26614w ecdbkh 19%- 23:46:28.357  BR: [0|0|0|0|0|0] [wea dark]
+                                                          (1.868s)[ AFF  ]  Weariness
+[ AFF  ]  clumsiness
+[ AFF  ]  paralysis
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+Sohl quickly pricks you with his dirk.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Striking like a snake, Sohl follows the first attack with another.
+A prickly stinging overcomes your body, fading away into numbness.
+         (i)8514h, 5898m, 37520e, 26614w ecdbkh 19%- 23:46:28.445  BR: [0|0|0|0|0|0] [dark cl
+ par](outr 1 aurum)
+You remove 1 aurum, bringing the total in the rift to 858.
+8514h, 5898m, 37520e, 26614w ecdbkh 19%- 23:46:28.662  BR: [0|0|0|0|0|0] [dark cl par]
+You have recovered balance on all limbs. (2.648s)
+8514h, 5898m, 37520e, 26638w excdbkh 19%- 23:46:29.383  BR: [0|0|0|0|0|0] [dark cl par]
+Sohl eats an aurum flake.
+Processed Cures(asthma)
+8514h, 5898m, 37520e, 26638w excdbkh 19%- 23:46:29.412  BR: [0|0|0|0|0|0] [dark cl par]8514h, 5898m, 
+37520e, 26638w excdbkh 19%- 23:46:29.413  BR: [0|0|0|0|0|0] [dark cl par] (0 malachite left)
+You feel an aura of rebounding surround you.
+8514h, 5898m, 37520e, 26638w excdbkrh 19%- 23:46:29.818  BR: [0|0|0|0|0|0] [dark cl par]
+You may eat another plant or mineral. (1.635s)
+8514h, 5898m, 37520e, 26638w excdbkrh 19%- 23:46:29.918  BR: [0|0|0|0|0|0] [dark cl par]
+ (1.64s)[ AFF  ]  Paralysis
+[ AFF  ]  Clumsiness
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You will now attempt to parry attacks to your left leg.
+Your aura of weapons rebounding disappears.
+Reaching into the mind of your homunculus, you command it to attack Sohl.
+A diminutive homunculus resembling Blonk stares menacingly at Sohl, its eyes flashing brightly.
+You glower at Sohl, preparing to assault his humours. You make a gesture toward him, grabbing at the
+ether strand binding you.
+You redirect Sohl's internal fluids, tempering his phlegmatic humour.
+Looking over Sohl, you see that:
+His phlegmatic humour has been tempered a total of 1 times.
+His sanguine humour has been tempered a total of 2 times.
+His health is at 7716 out of 7716.100%|||||||||||||||||||||||||||||| 100% hp
+His mana is at 7391 out of 7531.98.141017129199%    |||||||||||||||||||||||||||||- 98% mana
+He is not bleeding.
+Equilibrium used: 2.55s.
+Drawing upon the latent alchemical energies, you sketch out a symbol in the air with your finger in
+the shape of a bisected circle.
+Directing the energy of salt, you surround yourself with a primal aura, purging yourself of
+ailments.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+You glower at Sohl, preparing to assault his humours. You make a gesture toward him, grabbing at the
+ether strand binding you.
+Balance used: 1.7s.
+You send ripples throughout Sohl's body, wracking his sanguine humour.
+Horror overcomes Sohl's face as his body stiffens into paralysis.
+Processed Affliction(Paralysis)
+8514h, 5538m, 37520e, 26563w [s ohl] ckdb---s07:52:26.03--(i)8514h, 5538m, 37520e, 26563w cdbkrh 19%
+- 23:46:30.139  BR: [0|0|0|0|0|0] [dark](-360m, 5.9%) (outr 1 magnesium)
+(svof): Warning - sileris isn't back yet, we might've been tricked. Going to see if we get bitten.
+You may study the physiological composition of your subjects once again.
+8514h, 5538m, 37520e, 26563w cdbkrh 19%- 23:46:30.198  BR: [0|0|0|0|0|0] [dark]
+ 

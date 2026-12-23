@@ -1,0 +1,553 @@
+name: Build & Validate
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    name: Validate Lua & Version
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Lua 5.1
+        run: sh .github/scripts/install-lua51.sh
+
+      - name: Syntax check all Lua files
+        run: |
+          echo "=== Checking Lua syntax ==="
+          errors=0
+          while IFS= read -r file; do
+            if ! luac5.1 -p "$file" 2>/dev/null; then
+              echo "SYNTAX ERROR: $file"
+              luac5.1 -p "$file" || true
+              errors=$((errors + 1))
+            fi
+          done < <(find src_new -name '*.lua' -type f)
+          echo "=== Checked $(find src_new -name '*.lua' -type f | wc -l) files, $errors errors ==="
+          if [ $errors -gt 0 ]; then exit 1; fi
+
+      - name: Check for orphaned calls into disabled scripts
+        run: python3 tools/check_orphans.py
+
+      - name: Test the orphan checker
+        run: python3 -B tools/test_check_orphans.py
+
+      - name: Check trigger patterns fit on one wrapped line
+        run: python3 tools/check_wrap.py
+
+      - name: Test the pattern gate
+        run: python3 -B tools/test_check_wrap.py
+
+      - name: Check pronoun slots name the fae form
+        run: python3 -B tools/check_pronouns.py --check
+
+      - name: Test the pronoun gate
+        run: python3 -B tools/test_check_pronouns.py
+
+      - name: Check that one command runs one alias
+        run: python3 -B tools/check_alias_clash.py --check
+
+      - name: Test the alias gate
+        run: python3 -B tools/test_check_alias_clash.py
+
+      - name: Check the offence pairs across herbs
+        run: python3 -B tools/check_herb_pairs.py --check
+
+      - name: Test the herb-pair gate
+        run: python3 -B tools/test_check_herb_pairs.py
+
+      - name: Check one cure charge per target cure line
+        run: python3 -B tools/check_cure_lines.py
+
+      - name: Test the cure-line gate
+        run: python3 -B tools/test_check_cure_lines.py
+
+      - name: Check that every block line of our attack is stamped and every hit counter has a verdict
+        run: python3 -B tools/blocked_hits_census.py --check
+
+      - name: Test the blocked-hit gate
+        run: python3 -B tools/test_blocked_hits_census.py
+
+      - name: Check the clocks page and the scoreboard match the logs
+        run: python3 -B tools/kb_timing.py --check
+
+      - name: Test the log parser and the clocks
+        run: python3 -B tools/test_kb_timing.py
+
+      - name: Check the replay page matches the logs
+        run: python3 -B tools/kb_replay.py --check
+
+      - name: Test the replay of the deaths
+        run: python3 -B tools/test_kb_replay.py
+
+      # The import fails the build if lupa has no Lua 5.1. Without it, kb_sim.py --check exits 2 (NOT RUN).
+      - name: Install lupa for the simulator
+        run: |
+          pip install lupa==2.8 --quiet
+          python3 -c "import lupa.lua51"
+
+      - name: Check the simulator page matches its inputs
+        run: python3 -B tools/kb_sim.py --check
+
+      - name: Test the simulator tool
+        run: python3 -B tools/test_kb_sim.py
+
+      - name: Check the whole-fight rules match their sources
+        run: python3 -B tools/kb_rules.py --check
+
+      - name: Test the whole-fight rules
+        run: python3 -B tools/test_kb_rules.py
+
+      - name: Check that no filed fight log holds chat
+        run: python3 -B tools/check_chat_in_raw.py --check
+
+      - name: Test the chat filter, its gate and the importer's filing
+        run: python3 -B tools/test_chat_filter.py
+
+      - name: Check every simulator parameter against its kb source
+        run: python3 -B tools/check_sim_sources.py
+
+      - name: Test the simulator source gate
+        run: python3 -B tools/test_check_sim_sources.py
+
+      - name: Check the Serpent census and race table match the logs
+        run: python3 -B tools/kb_events.py --check
+
+      - name: Test the census and the race table
+        run: python3 -B tools/test_kb_events.py
+
+      - name: Test the fight corpus (current with the logs and the lens, every row, and end to end)
+        run: python3 -B tools/test_fight_corpus.py
+
+      - name: Test the theorycraft CLI and the whole-fight engine
+        run: python3 -B tools/test_theorycraft.py
+
+      - name: Test the Magi duel simulator (the real 004 picks, its rounds, the log replays)
+        run: python3 -B tools/test_magi_sim.py
+
+      - name: Test the Pariah attacker of the whole-fight engine (its forks, its victim rules, the decision model)
+        run: python3 -B tools/test_pariah_sim.py
+
+      - name: Test the kbcapture importer (ABADMIN and artefact routes)
+        run: python3 -B tools/test_kb_capture_import.py
+
+      - name: Test the HELP scroll tool
+        run: python3 -B tools/test_kb_help.py
+
+      - name: Check the HELP index is current and kb/raw/help matches its manifest
+        run: python3 -B tools/kb_help.py --check
+
+      - name: Check the ABADMIN pages match kb/raw/ab
+        run: python3 -B tools/kb_abadmin.py --check
+
+      - name: Test the ABADMIN generator
+        run: python3 -B tools/test_kb_abadmin.py
+
+      - name: Check the affliction database matches the newest AFFLICTION SHOW captures
+        run: python3 -B tools/kb_affliction_db.py --check
+
+      - name: Test the affliction database generator
+        run: python3 -B tools/test_kb_affliction_db.py
+
+      - name: Check the class threat matrix has a row for every class and is current
+        run: python3 -B tools/kb_threat_matrix.py --check
+
+      - name: Check the weapon-venom gap page is current
+        run: python3 -B tools/kb_venom_gaps.py --check
+
+      - name: Test the class threat matrix tool
+        run: python3 -B tools/test_kb_threat_matrix.py
+
+      - name: Check the class dossier index is current and every dossier bullet has a source
+        run: python3 -B tools/kb_dossiers.py --check
+
+      - name: Test the class dossier index and query tool
+        run: python3 -B tools/test_kb_dossiers.py
+
+      - name: Check the classlead pages and findings
+        run: python3 -B tools/kb_classleads.py --check
+
+      - name: Test the classlead database tool
+        run: python3 -B tools/test_kb_classleads.py
+
+      - name: Check the card database
+        run: python3 -B tools/kb_cards.py --check
+
+      - name: Check the AF calendar formula of the lore pages
+        run: python3 -B tools/kb_lore_dating.py --check
+
+      - name: Test the AF calendar gate
+        run: python3 -B tools/test_kb_lore_dating.py
+
+      # The test compares our own schema validator against the reference one. Without it the test exits 2 (NOT RUN).
+      - name: Install jsonschema for the card database
+        run: |
+          pip install jsonschema==4.26.0 --quiet
+          python3 -c "import jsonschema"
+
+      - name: Test the card database tool
+        run: python3 -B tools/test_kb_cards.py
+
+      - name: Test the fight-log importer
+        run: python3 -B tools/test_fightlog_import.py
+
+      - name: Test the decision-log importer
+        run: python3 -B tools/test_decision_import.py
+
+      - name: Test the wade analysis
+        run: python3 -B tools/test_wade_analysis.py
+
+      - name: Test the fault detectors and their hand-off
+        run: python3 -B tools/test_faults.py
+
+      - name: Min-max database (self-test)
+        run: python3 -B tools/test_minmax_db.py
+
+      - name: Test the raw wade records
+        run: python3 -B tools/test_wade_raw.py
+
+      - name: Check that no new live-check row lacks its proof entry
+        run: python3 -B tools/live_proof.py missing
+
+      - name: Check the file paths that added doc lines cite
+        run: python3 -B tools/check_doc_paths.py
+
+      - name: Test the doc path check
+        run: python3 -B tools/test_check_doc_paths.py
+
+      - name: Scan every tracked file for secrets
+        run: python3 -B tools/check_secrets.py
+
+      - name: Test the secret scan
+        run: python3 -B tools/test_check_secrets.py
+
+      - name: Check the player stats file
+        run: python3 -B tools/player_stats.py --check
+
+      - name: Test the player stats tool
+        run: python3 -B tools/test_player_stats.py
+
+      - name: Test the publisher of the public repository
+        run: python3 -B tools/test_publish_public.py
+
+      - name: Test the Mudlet client
+        run: python3 -B tools/test_mudlet_lua.py
+
+      - name: Test the python-stdin hook and its settings guard
+        run: python3 -B tools/test_hook_python_stdin.py
+
+      - name: Test the delete-guard hook (report mode) and its settings entry
+        run: python3 -B tools/test_hook_delete_guard.py
+
+      - name: Test the number-labels Stop hook
+        run: python3 -B tools/test_hook_number_labels.py
+
+      - name: Test the repeat-fault record
+        run: python3 -B tools/test_repeats.py
+
+      - name: Test the live proof collector
+        run: python3 -B tools/test_live_proof.py
+
+      - name: Test the news watcher
+        run: python3 -B tools/test_news_watch.py
+
+      - name: Test the whole way of a shared fight
+        run: python3 -B tools/fight_share_e2e.py
+
+      - name: Test the live-first class gate
+        run: python3 -B tools/test_class_fresh.py
+
+      - name: Test the weapon-venom gap page
+        run: python3 -B tools/test_kb_venom_gaps.py
+
+      - name: Test the strategy analyst
+        run: python3 -B tools/test_wade_strategy.py
+      - name: Test the class metrics
+        run: python3 -B tools/test_class_metrics.py
+      - name: Test the death replay generator
+        run: python3 -B tools/test_death_replay.py
+
+      - name: Check boon line tags and captured evidence
+        run: python3 -B tools/check_boon_lines.py
+
+      - name: Test the denizen death records
+        run: python3 -B tools/test_denizen_deaths.py
+
+      - name: Check the denizen table of the package
+        run: python3 -B tools/mob_db.py --check
+
+      - name: Test the denizen database
+        run: python3 -B tools/test_mob_db.py
+
+      - name: Test the boon facts tool
+        run: python3 -B tools/test_boon_facts.py
+
+      - name: Test the chat import and lessons tools
+        run: python3 -B tools/test_chat_lessons.py
+
+      - name: Test the judges of the process register
+        run: python3 -B tools/test_check_processes.py
+
+      - name: Check the attack map matches the logs
+        run: python3 -B tools/kb_attack_map.py --check
+
+      - name: Test the attack map
+        run: python3 -B tools/test_kb_attack_map.py
+
+      - name: Test the opponent model
+        run: python3 -B tools/test_opponent_model.py
+
+      - name: Check the live opponent model's data matches the kb layers
+        run: python3 -B tools/opponent_live_data.py --check
+
+      - name: Test the live opponent model against the offline learner
+        run: python3 -B tools/test_opponent_live.py
+
+      - name: Test the PvP scorecard
+        run: python3 -B tools/test_pvp_scorecard.py
+
+      - name: Test the defend and leave advice on our filed fights
+        run: python3 -B tools/test_fight_state_replay.py
+
+      - name: Test the parry simulator
+        run: python3 -B tools/test_parry_sim.py
+
+      - name: Test the Bard fork simulator (its parameters' sources, the mechanics, the Salisa check)
+        run: python3 -B tools/test_bard_sim.py
+
+      - name: Test the Shaman solo simulator (its parameters' sources, the swiftcurse charge, the real 028's smoke run)
+        run: python3 -B tools/test_shaman_sim.py
+
+      - name: Test the Psion solo simulator (its parameters' sources, the real 001's round, the unweaving model)
+        run: python3 -B tools/test_psion_sim.py
+
+      - name: Test the group truelock simulator (a smoke run, its parameters' sources)
+        run: python3 -B tools/test_group_sim.py
+      - name: Test the Serpent solo fork simulator (a smoke run, the shipped route module, the openings, its parameters' sources)
+        run: python3 -B tools/test_serpent_sim.py
+      - name: Test the Dragon solo fork simulator (a smoke run, the shipped route module and its order, the openings, its parameters' sources)
+        run: python3 -B tools/test_dragon_sim.py
+      - name: Test the Tekura solo simulator (a smoke run, the shipped tekura/002, the victim's limb rules and kills, its parameters' sources)
+        run: python3 -B tools/test_tekura_sim.py
+      - name: Test the Apostate fork simulator (its parameters' sources, the mechanics, the 120 s stress run, the Arcturus calibration)
+        run: python3 -B tools/test_apostate_sim.py
+
+      - name: Check the boon-by-class table against its data
+        run: python3 -B tools/boon_synergy.py --check
+
+      - name: Test the boon-by-class tool
+        run: python3 -B tools/test_boon_synergy.py
+
+      - name: Check that every boon has a row in the use census
+        run: python3 -B tools/boon_use.py --check
+
+      - name: Test the boon use census tool
+        run: python3 -B tools/test_boon_use.py
+
+      - name: Test the food use tool
+        run: python3 -B tools/test_food_use.py
+
+      - name: Check the recklessness consumers against the battlerage census
+        run: python3 -B tools/boon_battlerage.py --check
+
+      - name: Check CLAUDE.md is within its byte ceiling
+        run: python3 -B tools/check_context_budget.py
+
+      - name: Test the byte budget and the moves check
+        run: python3 -B tools/test_check_context_budget.py
+
+      - name: Check the UI style manual against the code
+        run: python3 -B tools/check_style_guide.py
+
+      - name: Test the UI style gate
+        run: python3 -B tools/test_check_style_guide.py
+
+      - name: Test the release commands
+        run: python3 -B tools/test_release.py
+
+      - name: Test the session claims
+        run: python3 -B tools/test_claim.py
+
+      - name: Test the task ledger
+        run: python3 -B tools/test_task_ledger.py
+
+      - name: Test the shared store of two computers
+        run: python3 -B tools/test_shared_store.py
+
+      - name: Test the rule that picks the review's checklists
+        run: python3 -B tools/test_review_scope.py
+
+      - name: Test the review's files and their scheduled refresh
+        run: python3 -B tools/test_review_refresh.py
+
+      - name: Test the git pre-push hook
+        run: python3 -B tools/test_githooks.py
+
+      - name: Check version consistency
+        run: |
+          echo "=== Checking version sync ==="
+          V_TXT=$(cat version.txt | tr -d '[:space:]')
+          V_MFILE=$(python3 -c "import json; print(json.load(open('muddler_project/mfile'))['version'])" | tr -d '[:space:]')
+          V_YAML=$(grep -o 'ataxiaVersion = \\"[^\\]*' src_new/scripts/_groups.yaml | grep -o '[0-9][0-9.]*')
+
+          echo "version.txt:    $V_TXT"
+          echo "mfile:          $V_MFILE"
+          echo "_groups.yaml:   $V_YAML"
+
+          if [ "$V_TXT" != "$V_MFILE" ] || [ "$V_TXT" != "$V_YAML" ]; then
+            echo "ERROR: Version mismatch!"
+            exit 1
+          fi
+          echo "All 3 versions match: $V_TXT"
+
+          # Every released version has a changelog heading in the one format that tools read.
+          # This checks that the heading exists, not that the entry is complete.
+          if ! grep -qE "^## [0-9]{4}-[0-9]{2}-[0-9]{2} - v${V_TXT//./[.]}[: ]" CHANGELOG.md; then
+            echo "ERROR: CHANGELOG.md has no heading '## <date> - v$V_TXT: <title>'"
+            exit 1
+          fi
+          echo "CHANGELOG.md has the heading for v$V_TXT"
+
+      - name: Run unit tests
+        run: |
+          echo "=== Running unit tests ==="
+          lua5.1 src_new/tests/test_runner.lua
+
+      - name: Validate YAML files
+        run: |
+          echo "=== Checking YAML files ==="
+          pip install pyyaml --quiet
+          python3 -c "
+          import yaml, glob, sys
+          errors = 0
+          for f in glob.glob('src_new/**/_groups.yaml', recursive=True):
+              try:
+                  yaml.safe_load(open(f))
+              except yaml.YAMLError as e:
+                  print(f'YAML ERROR: {f}: {e}')
+                  errors += 1
+          print(f'Checked {len(glob.glob(\"src_new/**/_groups.yaml\", recursive=True))} YAML files, {errors} errors')
+          sys.exit(1 if errors else 0)
+          "
+
+      # After the step above: the converter imports yaml.
+      - name: Test the Muddler converter
+        run: python3 -B tools/test_convert_to_muddler.py
+
+      # After the two installs above: it reads the lessons with lupa and the aliases with the converter.
+      - name: Check the tutorial names only commands and keys that work
+        run: python3 -B tools/tutorial_pages.py --check
+
+      - name: Test the tutorial gate
+        run: python3 -B tools/test_tutorial_pages.py
+
+      # It takes the scripts from the converter and runs them with lupa, so it is after the two installs too.
+      - name: Check that every script loads in an empty profile
+        run: python3 -B tools/check_load.py
+
+      - name: Test the load check
+        run: python3 -B tools/test_check_load.py
+
+      - name: Check that every alias, key and trigger body runs without an error
+        run: python3 -B tools/check_bodies.py
+
+      - name: Test the gate of the bodies
+        run: python3 -B tools/test_check_bodies.py
+
+      - name: Check that an import into a running session loses and doubles nothing
+        run: python3 -B tools/check_import.py
+
+      - name: Test the import gate
+        run: python3 -B tools/test_check_import.py
+
+      - name: Test the replay of recorded fights
+        run: python3 -B tools/test_replay_fights.py
+
+      # Last: it needs lupa and pyyaml, and it fails when a step here has no row in
+      # tools/ci_steps.json (the list that tools/ci_local.py runs before a push).
+      - name: Test the local runner against this workflow
+        run: python3 -B tools/test_ci_local.py
+
+  build:
+    name: Build Package
+    runs-on: ubuntu-latest
+    needs: validate
+    if: startsWith(github.ref, 'refs/tags/v')
+    steps:
+      - uses: actions/checkout@v4
+
+      # A tag on the commit before the bump built a "v4.7.313" package that said 4.7.312 (2026-09-16).
+      # .githooks/pre-push refuses that push; this is the same check for a push that skipped the hook.
+      - name: Check the tag is this tree's version
+        run: |
+          V_TXT=$(cat version.txt | tr -d '[:space:]')
+          if [ "$GITHUB_REF_NAME" != "v$V_TXT" ]; then
+            echo "ERROR: tag $GITHUB_REF_NAME is on a commit whose version.txt says $V_TXT"
+            exit 1
+          fi
+          echo "Tag $GITHUB_REF_NAME matches version.txt"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '8'
+
+      - name: Download Muddler
+        # 2026-09-14: GitHub served a 504 page for this asset and a bare `curl -L -o` saved it as
+        # the zip, so the v4.7.302 tag build failed twice on infrastructure with the code green.
+        # --fail turns an HTTP error into a non-zero exit, --retry rides out a transient outage
+        # (--retry-all-errors covers 5xx, which curl does not retry by default), and `unzip -tq`
+        # proves it is an archive before anything depends on it.
+        run: |
+          curl --fail --location --retry 8 --retry-delay 15 --retry-all-errors             -o muddler.zip https://github.com/demonnic/muddler/releases/download/1.1.0/muddle-shadow-1.1.0.zip
+          unzip -tq muddler.zip
+          unzip -q muddler.zip -d muddler-bin
+          chmod +x muddler-bin/muddle-shadow-1.1.0/bin/muddle
+
+      - name: Install Python dependencies
+        run: pip install pyyaml --quiet
+
+      - name: Convert source to Muddler format
+        run: python tools/convert_to_muddler.py --src src_new --output muddler_project
+
+      - name: Build with Muddler
+        run: |
+          cd muddler_project
+          ../muddler-bin/muddle-shadow-1.1.0/bin/muddle
+
+      # The same package under its old name. Each copy from before v4.7.586 downloads
+      # releases/latest/download/Levi_Ataxia.mpackage, so a release without that asset stops
+      # the updates of every such player. Never remove it. tools/test_release.py checks this file.
+      - name: Copy the package to its old name
+        run: cp muddler_project/build/Book_of_Leviticus.mpackage muddler_project/build/Levi_Ataxia.mpackage
+
+      - name: Upload package artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Book_of_Leviticus-${{ github.ref_name }}
+          path: muddler_project/build/Book_of_Leviticus.mpackage
+
+      - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: The Book of Leviticus ${{ github.ref_name }}
+          files: |
+            muddler_project/build/Book_of_Leviticus.mpackage
+            muddler_project/build/Levi_Ataxia.mpackage
+          fail_on_unmatched_files: true
+          generate_release_notes: true

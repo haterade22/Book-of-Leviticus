@@ -1,0 +1,19 @@
+# classlead show 414  (2026-12-17T05:38:58Z)
+Report #414
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Spiritlore     Ability     : Coagulate
+-------------------------------------------------------------------------------
+Problem:
+Although Shaman technically has a sleeplock via blight sleep, it is easily removed as an option by a simple trigger to insomnia on blight.
+-------------------------------------------------------------------------------
+Solution #1:
+Give coagulate the ability to give hypersomnia.
+Solution #2:
+allow insomnia to drain mana if the ability is used even when they have the defence up. This can help lower their mana for soulrend
+Solution #3:
+All of the above
+-------------------------------------------------------------------------------
+Decision:
+This is good, solution 1
+-------------------------------------------------------------------------------

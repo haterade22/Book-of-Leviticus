@@ -1,0 +1,183 @@
+19.25.3 Shop of Wonders 5 - 10
+
+       PREV |                              Discontinued Shop of | NEXT
+    19.25.2 | Shop of Wonders 1 - 4                     Wonders | 19.25.4
+
+(see also: HELP ARTEFACTS, HELP ARTEFACT TRANSFERS, HELP ARTEFACT TRADEINS)
+
+Artefacts are special items that can be purchased only with Bound Credits. Unless otherwise stated, artefacts can be purchased in Merentesh's series of shops in Delos. They will reset into your inventory frequently, which means they cannot be loaned out, or stolen(!), for very long. Some only work for the owner. They never decay. They cannot be changed to reset to anyone else's inventory, so do not buy artefacts of any kind if you intend to sell them.
+
+This file is for Shop of Wonders items that are 5 to 10 Mayan Crowns, respectively. See HELP SHOP OF WONDERS1 or HELP 19.25.2
+Housing-related Wonders items can be found in HELP HOUSE OF WONDERS
+Discontinued stock can be found in HELP DISCONTINUED SHOP OF WONDERS
+
+Note About Stacking
+-------------------
+Artefact effects (for similar artefacts) don't combine or stack. If you have, say, a Collar of Ceylon and a Collar of Agatheis, then only one will boost damage of a magical nature. If you have a Logosian Ring and a Mayan Ring, then only one will increase the value of sipping a health elixir. In general, the best item rules, but there may be exceptions. So don't count on having two artefacts and somehow stacking their effects.
+
+
+All items purchased in the Shop of Wonders with Mayan Crowns are resetting and
+non-decay. They also have no trade-in credit value and cannot be refunded.
+
+Items purchased with GOLD in the Shop of Wonders are NOT resetting nor
+non-decay.
+
+The Shop of Wonders can be found among the other artefact shops in Delos.
+
+Gifting items from the Shop of Wonders
+--------------------------------------
+To purchase an item as a gift for another character, use this syntax: BUY
+<item> AS GIFT FOR <person> [MAIL]. If you include 'MAIL' at the end, it will
+be delivered via the postal service.
+
+An album of preservation:                                     6 Mayan Crowns
+ - Have a slew of images from the Obsidian disc that you'd like to keep forever? Well now you can, this album will eternally preserve images kept within it! Simply PUT your photos in the album and they'll be safe from the ravages of time.
+Holds up to five frozen images.
+
+A pitted ankh:                                                5 Mayan Crowns
+ - One can never be too careful with one's identity. This mysterious artefact will prevent anyone from being able to chameleon the owner when worn.
+
+A badge of returning:                                         5 Mayan Crowns
+ - Attaching this to any collared mount or artefact pet will reduce the reset time by 50%. (The item is destroyed upon use.)
+
+A massive war beetle:                                         5 Mayan Crowns
+ - This legendary steed is innately collared and will return to its owner after death.
+
+A scrying bowl:                                               6 Mayan Crowns
+ - SCRY FOR <person> while you have this bowl to see not only that person's specific location, but the area he or she is in as well.
+
+A chain of black iron:                                        5 Mayan Crowns
+ - Wearing one of these chains will increase the amount of karma that the owner recovers. This effect applies to the karma obtained from studying a karmic item.
+
+A bloodsteel chain:                                           5 Mayan Crowns
+ - Wearing one of these chains will increase the amount of life essence that the owner recovers. This effect applies to the daily recovery of life essence (assuming you're in the realms).
+
+A chain of burnished gold:                                    5 Mayan Crowns
+ - Wearing one of these chains will increase the amount of devotion that the owner recovers. This effect applies to the daily recovery of devotion (assuming you're in the realms).
+
+A miniature enchanted stone circle:                           5 Mayan Crowns
+ - DROP CIRCLE and SKIP AROUND CIRCLE for an on demand trip to Annwyn! Skipping is restricted to the owner only, but they can be followed. Will not work if: not on the Sapience continent, on a ship, not on the prime plane.
+
+A clasp of vocal intensity:                                   6 Mayan Crowns
+ - Imbued with power over the wind itself, preventing the owner's voice from being drowned out in blustery conditions.
+
+A crest of the Crafting Council:                              6 Mayan Crowns
+ - Possession of this official token allows its owner to DESIGN SUBMIT, DESIGN VIEW, DESIGN LIST, and pickup an approved design from anywhere in the world!
+
+A golden honeycomb:                                           9 Mayan Crowns
+ - DROP this in your grove, and you will be able to HARVEST from your hive twice as often as normal.
+
+A humgii-shaped deconstructor:                                7 Mayan Crowns
+ - This mechanical marvel will deconstruct your crafted items (clothing, jewellery, and food) and get approximately half of the commodities returned to you. Just DECONSTRUCT <item>!
+
+A drop of Yen-Sorte's blood:                                  7 Mayan Crowns
+ - Ingesting this gruesome keepsake of the great battle master will grant the owner base-level mastery of all current publicly available weapon proficiencies. This item is consumed upon use.
+
+A stardust flask:                                             10 Mayan Crowns
+ - SHAKE FLASK will give the user the starburst defence.
+Can be activated once every three achaean days.
+No need for an open tattoo slot.
+
+A stone flowerpot:                                            5 Mayan Crowns
+ - A new twist on an old favourite, this flowerpot will grow a selection of 10 beautiful (and different from the standard pot) flowers every Achaean month! The best thing about this new pot is that it is customisable!
+Want new flowers in it? Only one type of flower? Not a problem! (Contact customisations@achaea.com for more information on modifications.)
+
+A greater viewing glass:                                      6 Mayan Crowns
+ - Same as the lesser viewing glass, but it will also let you see what the adventurer is wearing as well! Also respects artefacts such as the Orb of Suppression.
+
+A chrono gyre:                                                6 Mayan Crowns
+ - Ensure that an artefact you own will last an entire day before resetting back to you.
+This can only be used by its owner on an artefact that you own.
+WAVE <gyre> OVER <item>
+
+A jar of silt:                                                7 Mayan Crowns
+ - SHAKE JAR AT HARBOUR to attune this jar. Any tokens of Charybdis (including bronze) that you use afterwards will deposit you at your chosen harbour!
+Shaking has a 24 hour cooldown.
+Simply shake the jar at another harbour to change the designation (provided it is off cooldown).
+This will only work for mainland Sapience and Meropis harbours.
+
+A grisly carving knife:                                       6 Mayan Crowns
+ - This gruesome tool is perfect for fine slicing actions. This knife will allow you to SLICE EAR FROM <DECAPITATED HEAD> to create a keepsake of your kill.
+
+
+A maritime ledger:                                            5 Mayan Crowns
+ - This hardy leather ledger will keep track of the current ship trading deals at the different ports around Achaea. Simply READing it will display the desired cargo and rewards for that month.
+
+A crude gut cord necklace:                                    5 Mayan Crowns
+ - Simply THREAD <a shrunken head or removed ear> ONTO <necklace> and you'll have a lasting memory of your conquests.
+ - Heads threaded onto this necklace will last 30 months from the time they are added, as opposed to their standard decay time.
+ - Note: This necklace can only hold 10 grisly trophies at a time.
+
+
+A golden quill nib:                                           8 Mayan Crowns
+ - Empowered by an ancient Seleucarian enchantment, this item has a 50% chance to copy the current tarot inscription to another blank card in your inventory.
+
+An enchanted pebble:                                          7 Mayan Crowns
+ - Possession of this artefact allows the owner to make use of the continental portals between the Sea Lion Cove harbour (Sapience) and Rageteeth Beach (Meropis)!
+
+A shimmering tetracontakaidigonal prism:                      7 Mayan Crowns
+ - Squint around corners! For example: SQUINT SOUTH WEST.
+Note: only allows squinting around one corner, SQUINT WEST SOUTH WEST will not work
+
+A blood-soaked record:                                        5 Mayan Crowns
+ - Keep track of the date, victim, and nature of up to 50 adventurer kills!
+   - RECORD KILL          - Use this command within 1 minute of landing a
+                            killing blow on another adventurer to record the
+                            details of the kill.
+   - RECORD VIEW          - An overview of your grisly achievements.
+   - RECORD VIEW <page>   - Read further details about a kill.
+   - RECORD WRITE <page>  - Add a comment along-side the grisly trophy.
+   - RECORD ERASE         - Wash your ledger clean of all kills and comments.
+
+A vicarious sigil:                                            8 Mayan Crowns
+ - ATTACH <sigil> TO <earring/linked bag> to a paired artefact (providing you hold the master) and once per year you can change the ownership of the partnered item without charge.
+   - CHANGE PARTNER <itemID> TO <new partner>
+   - This currently works for Earrings of Sinope and the Box of Sharing.
+   - Once attached, this sigil cannot be removed from an item.
+
+A golden slingshot:                                           5 Mayan Crowns
+ - Allows the owner to SLINGSHOT lit firecrackers into the air, allowing any in the area to see the explosion.
+
+A cleverly packed, deconstructed tent:                        6 Mayan Crowns
+ - - ASSEMBLE TENT in an outdoors location (wilderness, subdivision, cities, House estates, temples, and ships do not count).
+- ENTER TENT and enjoy increased willpower and endurance regeneration whilst within.
+- Anyone can enter your tent, they afford no protection from attack or location abilities.
+- DISASSEMBLE TENT when you are done using it!
+- Tents will not reset while assembled, you must disassemble them first.
+- Tents cannot be customised.
+- Use TENTS to discover where you so forgetfully left it last.
+
+
+A bronze token of Charybdis:                                  5 Mayan Crowns
+ - This imbued token will either halve the time required for a SHIPRETURN or remove the willpower and endurance cost from SHIP RESCUE ME once per Achaean day.
+
+A hunting wasp:                                               6 Mayan Crowns
+ - - This ruthless insect shall pursue that person for two minutes, reporting upon their location whenever they try to move away from it.
+- PUSH <WASP> <TARGET> while in the same area with your target.
+- If you send it out to find someone in an area and they are not there, it goes on cooldown for two minutes.
+- If it successfully finds someone, it goes on cooldown for one hour.
+
+A petite ceramic urn:                                         10 Mayan Crowns
+ - These urns contain the spirits of champion's steeds from across the lands. This item will be transformed into a city-specific description when purchased by a member of a city.
+- RUB URN and it will summon one of twelve spectral mounts for 24 hours at a time. In addition to having a limited mount, each of the steeds can be ORDERed to GO HOME to carry their rider across the lands to their home.
+- Mount possibilities are as follows:
+   Animal                    Home
+   -------------------------------------
+   A giant spectral owl      Actar
+   A phantom grizzly bear    Bitterfork
+   A hulking phantom spider  Darkenwood
+   A mighty ghost basilisk   Aalen Forest
+   A phantom ankheg          Azdun Forest
+   A ghost mule              Moghedu
+   A phantom sea turtle      Shastaan
+   A phantom jaguar          New Hope
+   A phantom donkey          Delos
+   A mammoth apparition      The Frozen Tundra
+   A spectral gorilla        Dun Valley
+   A phantom harp seal       Sea Lion Cove
+
+A Dwarven drinking horn:                                      8 Mayan Crowns
+ - DRINK HORN and enjoy 30 seconds of being absolutely smashed, but you won't trigger totems or runes! This drinking has a 25 minute cooldown.
+
+       PREV |                              Discontinued Shop of | NEXT
+    19.25.2 | Shop of Wonders 1 - 4                     Wonders | 19.25.4

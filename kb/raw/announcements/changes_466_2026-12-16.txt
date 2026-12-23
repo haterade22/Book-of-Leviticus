@@ -1,0 +1,16 @@
+# Source: the game's news board changes, post 466, public API https://api.achaea.com/news/changes/466.json (fetched 2026-12-16).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-16 19:55 UTC | Subject: AUDIT and Friends
+# Below the blank line: the message field, unedited.
+
+
+It is Wednesday, the 16th of December, and the following changes have been implemented:
+
+ - Players will now automatically INRIFT ALL upon logging out or disconnecting.
+
+ - AUDIT HEALTH and AUDIT MANA now exist.
+
+ - Purchasing the renown shop xp bonus while you already have it active will no longer set it to one hour, losing any leftover bonus from the first purchase. Instead it will extend the bonus by an additional hour.
+
+ - Nausea is now considered a physical affliction for the purposes of the Occultist Readaura skill.
+
+Published by my decree on the 4th of Sarapin, in the year 1022 AF.

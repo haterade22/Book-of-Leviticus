@@ -1,0 +1,66 @@
+# Source: the game's news board announce, post 5875, public API https://api.achaea.com/news/announce/5875.json (fetched 2026-12-21).
+# From: Herald Edra, the Mycorizael Swarm | To: Everyone | Posted: 2026-12-19 00:22 UTC | Subject: Mnemosyne Updates: December 2026
+# Below the blank line: the message field, unedited.
+
+As of this post, we have reset the RANKINGS MNEMOSYNE board. The Season Two rankings have been preserved and can now be viewed with RANKINGS MNEMOSYNE INFINITE SEASON 2. Congratulations to Thiev for taking first place, Alyzar for second, and Gavai for third! Well done, everyone!
+
+Now for the new updates and mechanics!
+
+Wading Modes
+------------
+
+A Mnemosyne run is now waded under a specific mode, and each mode keeps its own separate rankings. If you do not specify a mode, you will wade in Infinite mode, the default Mnemosyne experience.
+
+INFINITE  - The original Mnemosyne experience: endlessly scaling ripples, ranked by how deep you get.
+ASCENSION - A Mnemosyne experience with an end point. Fight your way to ripple 100 and overcome a final challenge to unlock the next Ascension level, each of which adds increasingly difficult modifiers to your run.
+
+The WADE MNEMOSYNE syntax now accepts an optional mode. At present the only mode you can specify is Ascension, but the syntax will support future modes that change the Mnemosyne further.
+
+Syntax: WADE MNEMOSYNE [ASCENSION <level>]
+
+
+Ascension
+---------
+
+Ascension is a Mnemosyne Trial with a finish line. Fight and gather boons on your way to ripple 100, where you will face an Apex ripple: the most dangerous memories the river holds. Clear the Apex and your run ends in victory, unlocking the next Ascension level for you to face.
+
+Each Ascension level adds a new difficulty modifier, which stacks with those of every level before it. These range from raising the level of denizens to adding new afflictions you must manage, and more! You'll have to dive into the depths to discover exactly what terrors await you.
+
+Each Ascension level has its own ranking board. Runs that clear the Apex always rank above those that don't, and are ordered by fastest clear time. Runs that fall short are ordered by the deepest ripple reached.
+
+That's right, clear times are now tracked in the Ascension mode! Your clear time keeps running for as long as your wade is active, including during boon selection and while you are in the hub room. Only time spent stilled is not counted.
+
+Rankings
+--------
+
+As mentioned above, each mode and Ascension level has its own ranking board. RANKINGS MNEMOSYNE shows the current season's Infinite rankings by default.
+
+RANKINGS MNEMOSYNE                     - Infinite rankings.
+RANKINGS MNEMOSYNE ASCENSION <level>   - Rankings for that Ascension level.
+RANKINGS MNEMOSYNE <person> [<mode>]   - A person's best run in that mode.
+
+Add SEASON <number> to see a past season, or ALLTIME for the all-time board.
+
+Syntax: RANKINGS MNEMOSYNE [<person>] [ASCENSION <level>] [SEASON <number>|ALLTIME]
+
+Divine Shrines and Avatars
+--------------------------
+
+While wading in Ascension mode, completing ripples fills your Divinity meter, which you can see on WADE STATUS. When your Divinity reaches 100%, the Mnemosyne will manifest a shrine to a Fallen God (or something else!) in your next hub room, offering to make you Their avatar.
+
+Once a shrine has appeared, you may:
+
+SHRINE SANCTIFY
+- Accept the shrine's power and rise as Their avatar(*). Avatars gain a significant boost to their stats, along with unique boons.
+- You may only be the avatar of one God at a time. Sanctifying a new shrine replaces your current avatar.
+- Sanctifying replaces your boon selection for that ripple, but the power gained is well worth it.
+
+(*) Some powers beyond the Fallen Gods still linger in the depths of Memory. Their shrines will not make you an avatar, but something comparable.
+
+SHRINE PREVIEW
+- View the unique boons you will gain should you embrace the shrine's power.
+
+SHRINE REBUKE
+- Reject the shrine and continue on as you are, with a normal boon selection.
+
+Penned by My hand on the 6th of Aeguary, in the year 1022 AF.

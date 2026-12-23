@@ -1,0 +1,1442 @@
+# LEVI fight log | version 4.7.524 | started 2026-11-25 09:53:16 | opponent Crixos | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 67
+09:53:16.839 > queue addclear freestand dispel Crixos
+09:53:16.839 > purge
+09:53:16.839 > g body
+09:53:16.839 > g gold
+09:53:16.839 > stand
+09:53:16.839 > wield shield dirk
+09:53:16.839 > dstab Crixos kalmia vernalius
+09:53:16.889 -def rebounding
+09:53:16.890 | [System]: Queued freestand commands cleared.
+09:53:16.890 | [System]: Added DISPEL CRIXOS to your freestand queue.
+09:53:16.890 | [System]: Running queued freestand command: DISPEL CRIXOS
+09:53:16.890 | Your aura of weapons rebounding disappears.
+09:53:16.890 | You point a finger at Crixos to dispel all his illusions.
+09:53:16.891 P H: Full, M: High, E: Full, W: Full cexkd-
+09:53:16.982 | You purge every drop of venom from your bloodstream.
+09:53:16.983 P H: Full, M: High, E: Full, W: Full cexkd-
+09:53:16.983 P H: Full, M: High, E: Full, W: Full cexkd-
+09:53:16.984 P H: Full, M: High, E: Full, W: Full cexkd-
+09:53:16.984 | You are not fallen or kneeling.
+09:53:16.984 P H: Full, M: High, E: Full, W: Full cexkd-
+09:53:16.984 | You are already wielding a Shield of Absorption.
+09:53:16.984 | You are already wielding Thoth's fang.
+09:53:16.985 P H: Full, M: High, E: Full, W: Full cexkd-
+09:53:16.985 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:53:16.985 | You secrete vernalius and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:53:16.985 | You quickly prick Crixos with your dirk.
+09:53:16.985 +tar asthma
+09:53:16.985 +tar weariness
+09:53:16.985 > pt Crixos: asthma weariness
+09:53:16.985 | Striking like a snake, you prick Crixos a second time with your dirk.
+09:53:16.985 | Balance used: 1.8s.
+09:53:16.986 P H: Full, M: High, E: High, W: Full cekd-
+09:53:16.986 | [Curing]: SMOKE MALACHITE
+09:53:16.986 | You take a long drag of malachite off your pipe.
+09:53:16.987 P H: Full, M: High, E: High, W: Full cekd-
+09:53:17.032 P H: Full, M: High, E: High, W: Full cekd-
+09:53:17.119 | Agathon's aura of weapons rebounding disappears.
+09:53:17.119 | Agathon moves in to engage Crixos.
+09:53:17.120 P H: Full, M: High, E: High, W: High cekd-
+09:53:17.258 | Agathon takes a long drag off an enamel bubble pipe.
+09:53:17.260 P H: Full, M: High, E: High, W: High cekd-
+09:53:17.450 | Agathon eats an arsenic pellet.
+09:53:17.451 P H: Full, M: High, E: High, W: High cekd-
+09:53:17.451 | Akri stands up.
+09:53:17.451 P H: Full, M: High, E: High, W: High cekd-
+09:53:17.451 | Akri's aura of weapons rebounding disappears.
+09:53:17.452 | As the gaze of Akri falls upon Antoninus, he stumbles but seems to recover without visible issue.
+09:53:17.452 P H: Full, M: High, E: High, W: High cekd-
+09:53:17.542 | A razor-beaked falcon rips out a chunk of Antoninus's flesh with its beak.
+09:53:17.543 | A daemonic hyena snarls as she hurls herself at Crixos, raking her claws across his face.
+09:53:17.543 P H: Full, M: High, E: High, W: High cekd-
+09:53:17.633 | Akri takes a long drag off her pipe.
+09:53:17.634 P H: Full, M: High, E: High, W: High cekd-
+09:53:17.750 | You may eat another plant or mineral.
+09:53:17.751 P H: Full, M: High, E: High, W: High cekd-
+09:53:17.844 +aff blindness
+09:53:17.844 +def blindness
+09:53:17.844 | [Curing]: RIFTEAT ARSENIC
+09:53:17.845 | You eat an arsenic pellet.
+09:53:17.845 | Your eyes dim as you lose your sight.
+09:53:17.845 P H: Full, M: High, E: High, W: High cekdb-
+09:53:18.397 -tar anorexia
+09:53:18.398 | Crixos eats an aurum flake.
+09:53:18.398 P H: Full, M: High, E: High, W: High cekdb-
+09:53:18.491 | Your lungs have recovered enough to smoke another mineral or plant.
+09:53:18.491 P H: Full, M: High, E: High, W: High cekdb-
+09:53:18.696 | Antoninus cocks back his arm and throws a Deisian stiletto at Crixos.
+09:53:18.697 +tar slickness
+09:53:18.697 -tar fangbarrier
+09:53:18.697 -tar sileris
+09:53:18.697 -tar fangbarrier
+09:53:18.697 -tar sileris
+09:53:18.697 | The protective coating covering the skin of Crixos sloughs off.
+09:53:18.697 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+09:53:18.697 | You have recovered balance on all limbs.
+09:53:18.698 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:18.787 +tar slickness
+09:53:18.787 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:18.807 > queue addclear freestand purge
+09:53:18.807 > g body
+09:53:18.807 > g gold
+09:53:18.807 > stand
+09:53:18.807 > wield shield dirk
+09:53:18.807 > impulse Crixos masochism monkshood
+09:53:18.853 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:53:18.853 | Agathon lunges toward Crixos, but stumbles off balance as if expecting some barrier.
+09:53:18.853 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:18.944 | [System]: Queued freestand commands cleared.
+09:53:18.944 | [System]: Added PURGE to your freestand queue.
+09:53:18.945 | [System]: Running queued freestand command: PURGE
+09:53:18.945 | You purge every drop of venom from your bloodstream.
+09:53:18.945 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:18.946 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:18.946 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:18.947 | You are not fallen or kneeling.
+09:53:18.947 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:18.947 | You are already wielding a Shield of Absorption.
+09:53:18.947 | You are already wielding Thoth's fang.
+09:53:18.947 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:18.947 +tar masochism
+09:53:18.947 | You craft the impulse of masochism in the mind of Crixos.
+09:53:18.947 | Equilibrium used: 1.44s.
+09:53:18.948 | You feel the power of the venom monkshood flowing through your veins.
+09:53:18.948 +tar disloyalty
+09:53:18.948 | You sink your fangs into Crixos, injecting just the proper amount of monkshood.
+09:53:18.948 +tar impatience
+09:53:18.948 | You sense the weakness in Crixos as your monkshood takes hold.
+09:53:18.948 +tar impatience
+09:53:18.948 | Crixos shuffles his feet in boredom.
+09:53:18.948 | Balance used: 1.7s.
+09:53:18.949 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.127 | Crixos has writhed free of his entanglement by ropes.
+09:53:19.128 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.128 -tar prone
+09:53:19.128 -tar paralysis
+09:53:19.128 -tar brokenleftleg
+09:53:19.128 -tar damagedleftleg
+09:53:19.128 -tar brokenrightleg
+09:53:19.128 -tar damagedrightleg
+09:53:19.128 -tar prone
+09:53:19.128 -tar paralysis
+09:53:19.128 +tar slickness
+09:53:19.128 | Crixos stands up.
+09:53:19.129 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.129 | Crixos slashes into Antoninus with a Scimitar of Eagles.
+09:53:19.129 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+09:53:19.129 | Crixos swings a Scimitar of Eagles at Antoninus with all his might.
+09:53:19.129 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.220 > pt Crixos used EPITOMISE - switch targets for 6 seconds!
+09:53:19.220 | Crixos moves with the grace of the wind, his stance the epitome of perfection beneath the flurry of blows.
+09:53:19.221 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.267 | Antoninus eats a magnesium chip.
+09:53:19.268 | Crixos touches a tree of life tattoo.
+09:53:19.268 -tar asthma
+09:53:19.268 -tar asthma
+09:53:19.268 | Crixos takes a long drag off his pipe.
+09:53:19.268 -tar slickness
+09:53:19.268 -tar paralysis
+09:53:19.268 | Crixos applies a quicksilver droplet to himself.
+09:53:19.268 | Antoninus cocks back his arm and throws a Deisian stiletto at Crixos.
+09:53:19.268 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+09:53:19.269 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.348 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.348 +tar anorexia
+09:53:19.348 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.442 -tar slickness
+09:53:19.442 -tar bloodfire
+09:53:19.442 -tar slickness
+09:53:19.442 -tar bloodfire
+09:53:19.442 -tar slickness
+09:53:19.442 | Crixos takes some salve from a vial and rubs it on his body.
+09:53:19.442 | You may eat another plant or mineral.
+09:53:19.443 | Lightning-quick, Arador jabs Akri with a Scimitar of Eagles.
+09:53:19.443 | Arador swings a Scimitar of Eagles at Akri with all his might.
+09:53:19.443 | Horror overcomes Akri's face as her body stiffens into paralysis.
+09:53:19.443 | Arador moves in to engage Akri.
+09:53:19.443 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.529 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.529 | The runic configuration upon a Scimitar of Eagles in the grasp of Crixos flashes bright!
+09:53:19.529 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.612 | Antoninus suddenly seems less dexterous, his reactions becoming noticeably slower.
+09:53:19.612 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.612 | Antoninus takes a drink from a quartz crystal vial.
+09:53:19.613 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.709 | Akri eats a magnesium chip.
+09:53:19.710 | Akri takes a drink from an elegant diamond vial.
+09:53:19.710 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.800 | Antoninus cocks back his arm and throws a Deisian stiletto at Crixos.
+09:53:19.800 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+09:53:19.801 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.895 | Akri touches a tree of life tattoo.
+09:53:19.896 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.896 +tar asthma
+09:53:19.897 P H: Full, M: High, E: High, W: High ckdb-
+09:53:19.897 +tar rebounding
+09:53:19.897 | You suddenly perceive the vague outline of an aura of rebounding around Crixos.
+09:53:19.898 P H: Full, M: High, E: High, W: High ckdb-
+09:53:20.008 -tar anorexia
+09:53:20.009 | Crixos eats a plumbum flake.
+09:53:20.009 | A look of extreme focus crosses the face of Crixos.
+09:53:20.009 P H: Full, M: High, E: High, W: Full ckdb-
+09:53:20.215 | You have recovered equilibrium.
+09:53:20.215 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:20.550 | A razor-beaked falcon dives at Antoninus, raking his face with its talons.
+09:53:20.550 | A daemonic hyena lets loose a wooping cackle as she lunges at Crixos, sinking her fangs into his flesh.
+09:53:20.550 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:20.551 | You have recovered balance on all limbs.
+09:53:20.551 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:53:20.551 | Agathon whirls a Hellforge Hammer above his head, before delivering a single terrible blow to Crixos's aura of rebounding.
+09:53:20.551 | Granting Crixos no respite, Agathon brings a Hellforge Hammer back around to deliver a crushing blow.
+09:53:20.551 | A Hellforge Hammer trembles in the hand of Agathon as it strikes Crixos, a sanguine mist engulfing its wielder.
+09:53:20.551 | An agonised expression contorts the face of Crixos.
+09:53:20.551 P H: Full, M: High, E: High, W: Full cexkdb-
+09:53:20.564 > queue addclear freestand purge
+09:53:20.564 > g body
+09:53:20.564 > g gold
+09:53:20.564 > stand
+09:53:20.564 > wield shield whip
+09:53:20.564 > flay Crixos rebounding curare
+09:53:20.606 | Antoninus takes a drink from a quartz crystal vial.
+09:53:20.607 P H: Full, M: High, E: High, W: Full cexkdb-
+09:53:20.687 | [System]: Queued freestand commands cleared.
+09:53:20.688 | [System]: Added PURGE to your freestand queue.
+09:53:20.688 | [System]: Running queued freestand command: PURGE
+09:53:20.688 | You purge every drop of venom from your bloodstream.
+09:53:20.688 P H: Full, M: High, E: High, W: Full cexkdb-
+09:53:20.689 P H: Full, M: High, E: High, W: Full cexkdb-
+09:53:20.689 P H: Full, M: High, E: High, W: Full cexkdb-
+09:53:20.689 | You are not fallen or kneeling.
+09:53:20.689 P H: Full, M: High, E: High, W: Full cexkdb-
+09:53:20.690 | You are already wielding a Shield of Absorption.
+09:53:20.690 | You cease wielding Thoth's fang in your right hand.
+09:53:20.690 | You start to wield Elentari's Scourge in your right hand.
+09:53:20.690 P H: Full, M: High, E: High, W: Full cexkdb-
+09:53:20.690 | Even as you begin your attack Crixos is in motion, confounding your attempt with preternatural grace.
+09:53:20.690 | Balance used: 2.0s.
+09:53:20.691 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:20.783 | Akri slashes her hand at Antoninus, who suddenly appears to be moving in slow motion.
+09:53:20.783 P H: Full, M: High, E: Full, W: Full cekdb-
+09:53:21.040 | Crixos swings a Scimitar of Eagles at Antoninus with all his might.
+09:53:21.040 | Crixos slashes into Antoninus with a Scimitar of Eagles.
+09:53:21.040 | The protective coating covering the skin of Antoninus sloughs off.
+09:53:21.040 P H: Full, M: High, E: Full, W: Full cekdb-
+09:53:21.262 | Arador slashes into Akri with a Scimitar of Eagles.
+09:53:21.262 | Arador swings a Scimitar of Eagles at Akri with all his might.
+09:53:21.262 | Horror overcomes Akri's face as her body stiffens into paralysis.
+09:53:21.262 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:21.358 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:21.465 | Akri eats a magnesium chip.
+09:53:21.465 -tar anorexia
+09:53:21.465 | Crixos takes a drink from a black-walnut vial.
+09:53:21.465 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:21.589 -tar anorexia
+09:53:21.590 | Crixos eats an aurum flake.
+09:53:21.590 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:22.245 | Gavai arrives from the north.
+09:53:22.246 P H: Full, M: Full, E: Full, W: High cekdb-
+09:53:22.470 | You have recovered balance on all limbs.
+09:53:22.471 | In an uninterrupted motion, Agathon slides a Hellforge Hammer into a black leather baldric.
+09:53:22.471 | A colossal rusted sword of dread flies free from a black leather baldric as Agathon swiftly draws it.
+09:53:22.471 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:53:22.471 | Agathon whips a colossal rusted sword of dread in a savage blow toward Crixos's right arm.
+09:53:22.471 | A colossal rusted sword of dread trembles in the hand of Agathon as it strikes Crixos, a sanguine mist engulfing its wielder.
+09:53:22.471 +tar paralysis
+09:53:22.471 | Horror overcomes Crixos's face as his body stiffens into paralysis.
+09:53:22.471 | The sickening crunch of bone can be heard as the blade smashes into the right arm of Crixos.
+09:53:22.472 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:22.561 | A look of extreme focus crosses the face of Antoninus.
+09:53:22.562 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:22.605 > queue addclear freestand purge
+09:53:22.605 > g body
+09:53:22.605 > g gold
+09:53:22.605 > stand
+09:53:22.605 > wield shield whip
+09:53:22.605 > flay Crixos rebounding gecko
+09:53:22.651 | [System]: Queued freestand commands cleared.
+09:53:22.651 | [System]: Added PURGE to your freestand queue.
+09:53:22.652 | [System]: Running queued freestand command: PURGE
+09:53:22.652 | You purge every drop of venom from your bloodstream.
+09:53:22.652 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:22.750 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:22.750 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:22.750 | You are not fallen or kneeling.
+09:53:22.750 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:22.751 | You are already wielding a Shield of Absorption.
+09:53:22.751 | You are already wielding Elentari's Scourge.
+09:53:22.751 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:22.751 | You secrete gecko and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+09:53:22.751 -tar rebounding
+09:53:22.751 -tar shield
+09:53:22.751 -tar rebounding
+09:53:22.751 -tar shield
+09:53:22.751 | You try to flay a non-existent aura of rebounding from Crixos.
+09:53:22.751 > pt Crixos: Rebounding Down
+09:53:22.752 > pt Crixos: Shield Down
+09:53:22.752 -tar rebounding
+09:53:22.752 -tar shield
+09:53:22.752 +tar slickness
+09:53:22.752 > pt Crixos: slickness
+09:53:22.752 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+09:53:22.752 | Balance used: 1.7s.
+09:53:22.752 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:22.802 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:22.890 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:22.890 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:22.985 | Akri eats an aurum flake.
+09:53:22.985 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:23.106 | Crixos moves with preternatural grace, confounding Gavai with his perfect footwork.
+09:53:23.106 | Crixos moves with preternatural grace, confounding Gavai with his perfect footwork.
+09:53:23.106 | A death adder slithers into the room and curls affectionately around Gavai's leg.
+09:53:23.108 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:23.196 -tar anorexia
+09:53:23.197 | Crixos eats an aurum flake.
+09:53:23.197 -tar asthma
+09:53:23.197 -tar asthma
+09:53:23.197 | Crixos takes a long drag off his pipe.
+09:53:23.197 | Crixos inhales and begins holding his breath.
+09:53:23.198 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:23.198 | Lightning-quick, Arador jabs Akri with a Scimitar of Eagles.
+09:53:23.198 | Arador swings a Scimitar of Eagles at Akri with all his might.
+09:53:23.198 | Horror overcomes Akri's face as her body stiffens into paralysis.
+09:53:23.198 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:23.199 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:23.460 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+09:53:23.461 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:23.555 | A razor-beaked falcon dives at Antoninus, raking his face with its talons.
+09:53:23.555 | A daemonic hyena snarls as she hurls herself at Akri, raking her claws across her face.
+09:53:23.555 P H: Full, M: Full, E: High, W: High cekdb-
+09:53:24.100 | Akri inhales and begins holding her breath.
+09:53:24.100 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:24.393 | You have recovered balance on all limbs.
+09:53:24.393 P H: Full, M: Full, E: High, W: Full cexkdb-
+09:53:24.522 > queue addclear freestand purge
+09:53:24.522 > order adder kill Crixos
+09:53:24.522 > g body
+09:53:24.522 > g gold
+09:53:24.522 > stand
+09:53:24.523 > wield shield dirk
+09:53:24.523 > dstab Crixos kalmia vernalius
+09:53:24.571 | [System]: Queued freestand commands cleared.
+09:53:24.571 | [System]: Added PURGE to your freestand queue.
+09:53:24.571 | [System]: Running queued freestand command: PURGE
+09:53:24.572 | You purge every drop of venom from your bloodstream.
+09:53:24.572 P H: Full, M: Full, E: High, W: Full cexkdb-
+09:53:24.654 | A death adder will not follow your orders.
+09:53:24.655 P H: Full, M: Full, E: High, W: Full cexkdb-
+09:53:24.655 P H: Full, M: Full, E: High, W: Full cexkdb-
+09:53:24.656 P H: Full, M: Full, E: High, W: Full cexkdb-
+09:53:24.656 | You are not fallen or kneeling.
+09:53:24.656 P H: Full, M: Full, E: High, W: Full cexkdb-
+09:53:24.656 | You are already wielding a Shield of Absorption.
+09:53:24.656 | You cease wielding Elentari's Scourge in your right hand.
+09:53:24.656 | You start to wield Thoth's fang in your right hand.
+09:53:24.658 P H: Full, M: Full, E: High, W: Full cexkdb-
+09:53:24.658 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:53:24.658 | You secrete vernalius and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:53:24.658 | You quickly prick Crixos with your dirk.
+09:53:24.658 +tar asthma
+09:53:24.658 +tar weariness
+09:53:24.658 > pt Crixos: asthma weariness
+09:53:24.658 | Striking like a snake, you prick Crixos a second time with your dirk.
+09:53:24.658 | Crixos exhales loudly.
+09:53:24.659 | Balance used: 1.8s.
+09:53:24.659 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:24.727 | Akri eats a magnesium chip.
+09:53:24.727 | Akri exhales loudly.
+09:53:24.728 | Akri lashes out with a swift, reaping blow at Antoninus.
+09:53:24.728 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+09:53:24.728 | As the weapon strikes Antoninus, the contact area begins to rot before your eyes.
+09:53:24.729 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:24.805 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:53:24.805 > pt Akri used EPITOMISE - switch targets for 6 seconds!
+09:53:24.805 | Akri moves with the grace of the wind, her stance the epitome of perfection beneath the flurry of blows.
+09:53:24.805 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:53:24.922 -tar anorexia
+09:53:24.922 | Crixos eats a magnesium chip.
+09:53:24.923 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:53:25.012 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:53:25.146 | Gavai points an accusatory finger at Crixos.
+09:53:25.146 | Crixos moves with preternatural grace, confounding Gavai with his perfect footwork.
+09:53:25.146 | Arador slashes into Akri with a Scimitar of Eagles.
+09:53:25.146 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+09:53:25.146 | Arador slashes into Akri with a Scimitar of Eagles.
+09:53:25.146 | Horror overcomes Akri's face as her body stiffens into paralysis.
+09:53:25.147 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:53:25.226 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:53:25.314 | In an uninterrupted motion, Agathon slides a colossal rusted sword of dread into a black leather baldric.
+09:53:25.314 | A Hellforge Hammer flies free from a black leather baldric as Agathon swiftly draws it.
+09:53:25.314 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:53:25.314 | Agathon explodes up from a low crouching stance, driving a Hellforge Hammer in a two-handed thrust toward Crixos.
+09:53:25.314 | A Hellforge Hammer trembles in the hand of Agathon as it strikes Crixos, a sanguine mist engulfing its wielder.
+09:53:25.314 | An agonised expression contorts the face of Crixos.
+09:53:25.314 > curing priority paralysis 25
+09:53:25.314 | Crixos doubles over as the hammer savagely crunches into his ribcage.
+09:53:25.315 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:53:25.316 | You suddenly perceive the vague outline of an aura of rebounding around Arador.
+09:53:25.316 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:25.316 +tar nodeaf
+09:53:25.316 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:25.316 | Crixos eats a potash crystal.
+09:53:25.316 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:25.445 | You have set the 'paralysis' affliction to the 25 priority.
+09:53:25.446 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:25.526 +def rebounding
+09:53:25.526 | You suddenly perceive the vague outline of an aura of rebounding around Gavai.
+09:53:25.526 | You feel an aura of rebounding surround you.
+09:53:25.526 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:25.743 | You suddenly perceive the vague outline of an aura of rebounding around Agathon.
+09:53:25.743 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:26.135 | You suddenly perceive the vague outline of an aura of rebounding around Akri.
+09:53:26.135 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:26.227 | A look of extreme focus crosses the face of Antoninus.
+09:53:26.227 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:26.324 | Akri eats a magnesium chip.
+09:53:26.325 | You have recovered balance on all limbs.
+09:53:26.325 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:26.326 > curing priority paralysis 3
+09:53:26.446 | You have set the 'paralysis' affliction to the 3 priority.
+09:53:26.448 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:26.488 > queue addclear freestand purge
+09:53:26.488 > order adder kill Crixos
+09:53:26.488 > g body
+09:53:26.488 > g gold
+09:53:26.488 > stand
+09:53:26.488 > wield shield dirk
+09:53:26.488 > impulse Crixos masochism monkshood
+09:53:26.533 -tar anorexia
+09:53:26.533 | Crixos eats a magnesium chip.
+09:53:26.534 | Crixos razes Antoninus's aura of rebounding with a Scimitar of Eagles.
+09:53:26.534 | Lightning-quick, Crixos jabs Antoninus with a Scimitar of Eagles.
+09:53:26.534 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:26.614 | [System]: Queued freestand commands cleared.
+09:53:26.614 | [System]: Added PURGE to your freestand queue.
+09:53:26.614 | [System]: Running queued freestand command: PURGE
+09:53:26.614 | You purge every drop of venom from your bloodstream.
+09:53:26.616 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:26.616 | A razor-beaked falcon dives at Antoninus, raking his face with its talons.
+09:53:26.616 | A daemonic hyena snarls as she hurls herself at Akri, raking her claws across her face.
+09:53:26.616 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:26.617 | A death adder will not follow your orders.
+09:53:26.617 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:26.617 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:26.617 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:26.617 | You are not fallen or kneeling.
+09:53:26.617 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:26.617 | You are already wielding a Shield of Absorption.
+09:53:26.617 | You are already wielding Thoth's fang.
+09:53:26.618 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:26.618 -def rebounding
+09:53:26.618 | Your aura of weapons rebounding disappears.
+09:53:26.618 | Even as you begin your attack Crixos is in motion, confounding your attempt with preternatural grace.
+09:53:26.618 | Balance used: 2.0s.
+09:53:26.618 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:26.695 | [Curing]: SMOKE MALACHITE
+09:53:26.695 | You take a long drag of malachite off your pipe.
+09:53:26.696 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:26.792 | Akri's aura of weapons rebounding disappears.
+09:53:26.792 | Akri lashes out with a swift, reaping blow at Antoninus.
+09:53:26.792 | As the weapon strikes Antoninus, the contact area begins to rot before your eyes.
+09:53:26.792 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:26.877 | Akri takes a long drag off her pipe.
+09:53:26.877 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:26.961 | Arador's aura of weapons rebounding disappears.
+09:53:26.961 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+09:53:26.961 | Arador swings a Scimitar of Eagles at Akri with all his might.
+09:53:26.961 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+09:53:26.961 | Arador swings a Scimitar of Eagles at Akri with all his might.
+09:53:26.962 | Horror overcomes Akri's face as her body stiffens into paralysis.
+09:53:26.962 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:27.053 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:27.054 | Akri takes a drink from an elegant diamond vial.
+09:53:27.054 | Arador takes a long drag off his pipe.
+09:53:27.054 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:27.054 | Gavai's aura of weapons rebounding disappears.
+09:53:27.054 | Crixos moves with preternatural grace, confounding Gavai with his perfect footwork.
+09:53:27.054 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:27.260 | Gavai takes a long drag off a ruby-studded pipe.
+09:53:27.260 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:27.485 > echo Crixos's wrist fractures relapsed lethargy.
+09:53:27.485 +tar lethargy
+09:53:27.559 | Crixos's wrist fractures relapsed lethargy.
+09:53:27.559 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:27.797 | Agathon's aura of weapons rebounding disappears.
+09:53:27.797 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:53:27.798 | Agathon lunges toward Crixos, but stumbles off balance as if expecting some barrier.
+09:53:27.798 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:27.894 | Agathon takes a long drag off an enamel bubble pipe.
+09:53:27.894 | Akri eats a magnesium chip.
+09:53:27.895 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:27.995 -tar anorexia
+09:53:27.996 | Crixos eats a ferrum flake.
+09:53:27.997 P H: Full, M: High, E: Full, W: Full cekdb-
+09:53:28.133 | Your lungs have recovered enough to smoke another mineral or plant.
+09:53:28.134 P H: Full, M: High, E: Full, W: Full cekdb-
+09:53:28.462 | You have recovered balance on all limbs.
+09:53:28.464 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:28.508 > queue addclear freestand purge
+09:53:28.508 > order adder kill Crixos
+09:53:28.508 > g body
+09:53:28.508 > g gold
+09:53:28.508 > stand
+09:53:28.508 > wield shield dirk
+09:53:28.508 > impulse Crixos masochism monkshood
+09:53:28.578 | [System]: Queued freestand commands cleared.
+09:53:28.579 | [System]: Added PURGE to your freestand queue.
+09:53:28.579 | [System]: Running queued freestand command: PURGE
+09:53:28.579 | You purge every drop of venom from your bloodstream.
+09:53:28.579 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:28.675 | A death adder will not follow your orders.
+09:53:28.676 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:28.677 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:28.677 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:28.677 | You are not fallen or kneeling.
+09:53:28.678 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:28.678 | Crixos slashes into Antoninus with a Scimitar of Eagles.
+09:53:28.678 | Crixos swings a Scimitar of Eagles at Antoninus with all his might.
+09:53:28.678 | The sleizak rune flashes bright upon a Scimitar of Eagles in the hand of Crixos.
+09:53:28.678 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:28.678 | You are already wielding a Shield of Absorption.
+09:53:28.678 | You are already wielding Thoth's fang.
+09:53:28.679 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:28.679 +tar masochism
+09:53:28.679 | You craft the impulse of masochism in the mind of Crixos.
+09:53:28.679 | Equilibrium used: 1.44s.
+09:53:28.679 | Even as you begin your attack Crixos is in motion, confounding your attempt with preternatural grace.
+09:53:28.679 | Balance used: 2.0s.
+09:53:28.679 P H: Full, M: High, E: Full, W: Full ckdb-
+09:53:28.766 | A look of extreme focus crosses the face of Crixos.
+09:53:28.766 | Akri lashes out with a swift, reaping blow at Antoninus.
+09:53:28.766 | The face of Antoninus contorts in pain.
+09:53:28.766 P H: Full, M: High, E: Full, W: Full ckdb-
+09:53:28.864 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+09:53:28.864 | Lightning-quick, Arador jabs Akri with a Scimitar of Eagles.
+09:53:28.864 | Akri lets out a groan as her life is siphoned by the might of Evil.
+09:53:28.864 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+09:53:28.864 | Arador slashes into Akri with a Scimitar of Eagles.
+09:53:28.864 | Horror overcomes Akri's face as her body stiffens into paralysis.
+09:53:28.866 P H: Full, M: High, E: Full, W: Full ckdb-
+09:53:28.953 | Agathon moves in to engage Crixos.
+09:53:28.953 P H: Full, M: High, E: Full, W: Full ckdb-
+09:53:28.954 P H: Full, M: High, E: Full, W: Full ckdb-
+09:53:29.096 | Akri moves with preternatural grace, confounding Gavai with her perfect footwork.
+09:53:29.098 P H: Full, M: High, E: Full, W: Full ckdb-
+09:53:29.219 +tar fangbarrier
+09:53:29.220 +tar sileris
+09:53:29.220 | A supple metallic shell of quicksilver has formed around Crixos.
+09:53:29.220 P H: Full, M: High, E: Full, W: Full ckdb-
+09:53:29.575 | Akri eats a magnesium chip.
+09:53:29.575 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:29.710 | A razor-beaked falcon dives at Antoninus, raking his face with its talons.
+09:53:29.710 | A daemonic hyena lets loose a wooping cackle as she lunges at Akri, sinking her fangs into her flesh.
+09:53:29.711 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:29.796 -tar anorexia
+09:53:29.796 | Crixos eats an aurum flake.
+09:53:29.797 -tar asthma
+09:53:29.797 -tar asthma
+09:53:29.797 | Crixos takes a long drag off his pipe.
+09:53:29.797 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:29.892 | A look of extreme focus crosses the face of Antoninus.
+09:53:29.892 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:29.987 -tar anorexia
+09:53:29.987 | Crixos takes a drink from a black-walnut vial.
+09:53:29.987 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:30.106 | You have recovered equilibrium.
+09:53:30.106 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:30.318 > echo Crixos's cracked ribs relapsed sensitivity.
+09:53:30.318 +tar sensitivity
+09:53:30.365 | Crixos's cracked ribs relapsed sensitivity.
+09:53:30.366 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:30.487 | Crixos no longer moves with such sublime alacrity.
+09:53:30.487 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:30.591 | Agathon shifts into a more aggressive stance.
+09:53:30.591 | Agathon unleashes a devastating blow with a Hellforge Hammer toward Crixos's left leg.
+09:53:30.591 -tar nausea
+09:53:30.591 | Crixos parries the attack with a deft manoeuvre.
+09:53:30.591 | The hands of the grave seize Crixos, preventing his escape.
+09:53:30.592 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:30.708 | You have recovered balance on all limbs.
+09:53:30.708 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:30.793 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+09:53:30.793 | Lightning-quick, Arador jabs Akri with a Scimitar of Eagles.
+09:53:30.793 | An agonised expression contorts the face of Akri.
+09:53:30.793 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+09:53:30.793 | Arador swings a Scimitar of Eagles at Akri with all his might.
+09:53:30.793 | Horror overcomes Akri's face as her body stiffens into paralysis.
+09:53:30.793 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:30.884 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:30.904 > queue addclear freestand purge
+09:53:30.904 > order adder kill Crixos
+09:53:30.904 > g body
+09:53:30.904 > g gold
+09:53:30.904 > stand
+09:53:30.904 > wield shield dirk
+09:53:30.904 > dstab Crixos curare kalmia
+09:53:30.949 | Akri eats a potash crystal.
+09:53:30.950 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:31.045 | [System]: Queued freestand commands cleared.
+09:53:31.045 | [System]: Added PURGE to your freestand queue.
+09:53:31.045 | [System]: Running queued freestand command: PURGE
+09:53:31.045 | You purge every drop of venom from your bloodstream.
+09:53:31.046 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:31.046 | A death adder will not follow your orders.
+09:53:31.046 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:31.047 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:31.047 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:31.048 | You are not fallen or kneeling.
+09:53:31.048 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:31.048 | You are already wielding a Shield of Absorption.
+09:53:31.048 | You are already wielding Thoth's fang.
+09:53:31.048 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:31.049 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:53:31.049 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:53:31.049 | You quickly prick Crixos with your dirk.
+09:53:31.049 +tar paralysis
+09:53:31.049 +tar asthma
+09:53:31.049 > pt Crixos: paralysis asthma
+09:53:31.049 | Striking like a snake, you prick Crixos a second time with your dirk.
+09:53:31.049 +tar paralysis
+09:53:31.049 | Horror overcomes Crixos's face as his body stiffens into paralysis.
+09:53:31.049 | Balance used: 1.8s.
+09:53:31.049 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.127 | Gavai points an accusatory finger at Akri.
+09:53:31.127 | Akri moves with preternatural grace, confounding Gavai with her perfect footwork.
+09:53:31.128 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.217 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.623 | Akri eats a magnesium chip.
+09:53:31.623 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.633 | Akri lays into Antoninus with a terrible blow from Agith'maal's ire.
+09:53:31.633 | Antoninus has been slain by Akri.
+09:53:31.633 | Agathon has left the group.
+09:53:31.633 | A starburst tattoo flares and bathes Antoninus in red light.
+09:53:31.633 | The corpse of a shade of nature falls from Antoninus's person.
+09:53:31.633 | The corpse of a shade of might falls from Antoninus's person.
+09:53:31.633 | The corpse of a shade of magic falls from Antoninus's person.
+09:53:31.633 | The corpse of a shade of nature falls from Antoninus's person.
+09:53:31.633 | The corpse of a shade of nature falls from Antoninus's person.
+09:53:31.633 | The corpse of a shade of nature falls from Antoninus's person.
+09:53:31.633 | The corpse of a shade of might falls from Antoninus's person.
+09:53:31.633 | The corpse of a shade of might falls from Antoninus's person.
+09:53:31.633 | The corpse of a shade of magic falls from Antoninus's person.
+09:53:31.633 | The corpse of a shade of magic falls from Antoninus's person.
+09:53:31.633 | The corpse of a shade of might falls from Antoninus's person.
+09:53:31.633 | The corpse of a ghast falls from Antoninus's person.
+09:53:31.633 | The corpse of a ghast falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of an accursed skeleton falls from Antoninus's person.
+09:53:31.635 | The corpse of a cursed phantasm falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a decaying lich falls from Antoninus's person.
+09:53:31.635 | The corpse of Ulgase, the lich crone falls from Antoninus's person.
+09:53:31.635 | The corpse of a decaying lich falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a decaying lich falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a cursed phantasm falls from Antoninus's person.
+09:53:31.635 | The corpse of a cursed phantasm falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a cursed phantasm falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a cursed phantasm falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.635 | The corpse of a decaying lich falls from Antoninus's person.
+09:53:31.635 | The corpse of a decaying lich falls from Antoninus's person.
+09:53:31.635 | The corpse of a decaying lich falls from Antoninus's person.
+09:53:31.635 | The corpse of a shambling zombie falls from Antoninus's person.
+09:53:31.636 | The corpse of a flesh-eating slug falls from Antoninus's person.
+09:53:31.636 | The corpse of a vicious ghast falls from Antoninus's person.
+09:53:31.636 | The corpse of a vicious ghast falls from Antoninus's person.
+09:53:31.636 | The corpse of a vicious ghast falls from Antoninus's person.
+09:53:31.636 | The corpse of a vicious ghast falls from Antoninus's person.
+09:53:31.636 | The corpse of an accursed skeleton falls from Antoninus's person.
+09:53:31.636 | The corpse of a vicious ghast falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian sentry falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian sentry falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian noblewoman falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian noblewoman falls from Antoninus's person.
+09:53:31.636 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian noblewoman falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of Maros, Captain of the Royal Guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian noblewoman falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian nobleman falls from Antoninus's person.
+09:53:31.637 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian nobleman falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian nobleman falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian nobleman falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian royal guard falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian bureaucrat falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian nobleman falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian bureaucrat falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian bureaucrat falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian sentry falls from Antoninus's person.
+09:53:31.638 | The corpse of an Arcadian sentry falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian nobleman falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.639 | The corpse of Narvus, the caterer falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian auctioneer falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian woman falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian man falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian woman falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.639 | The corpse of Suthaine, the bookbinder falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.639 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian merchant falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian sentry falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian sentry falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.640 | The corpse of Parmenides, the Arcadian philosopher falls from Antoninus's person.
+09:53:31.640 | The corpse of King Iasius falls from Antoninus's person.
+09:53:31.640 | The corpse of Isidore, the librarian falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian sentry falls from Antoninus's person.
+09:53:31.640 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian student falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian sentry falls from Antoninus's person.
+09:53:31.641 | The corpse of an Arcadian sentry falls from Antoninus's person.
+09:53:31.642 | The corpse of an Arcadian archer falls from Antoninus's person.
+09:53:31.642 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.642 | As the weapon strikes Antoninus, the contact area begins to rot before your eyes.
+09:53:31.642 | Antoninus presses a tarot to his forehead, producing a wan smile.
+09:53:31.643 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.643 | Antoninus eats an aurum flake.
+09:53:31.643 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.643 | Antoninus applies a quicksilver droplet to himself.
+09:53:31.643 | Akri takes a drink from an elegant diamond vial.
+09:53:31.643 -tar anorexia
+09:53:31.643 -tar paralysis
+09:53:31.643 | Crixos eats a magnesium chip.
+09:53:31.644 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.664 | The hands of the grave seize Crixos, preventing his escape.
+09:53:31.664 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.756 | The inguz rune flashes bright upon a Scimitar of Eagles in the hand of Crixos.
+09:53:31.756 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.757 | A coruscating stream of sanguine light emanates from sunless hope, surrounding Antoninus with a scintillating aura.
+09:53:31.757 | A frigid stream of cerulean light emanates from sunless hope, surrounding Antoninus with a frosty aura.
+09:53:31.757 | A crackling stream of argentine light emanates from sunless hope, surrounding Antoninus with a flickering aura.
+09:53:31.757 | A swirling stream of heliotrope light emanates from sunless hope, surrounding Antoninus with a shimmering aura.
+09:53:31.757 P H: Full, M: High, E: High, W: High cekdb-
+09:53:31.846 | Antoninus clenches his fists and grits his teeth.
+09:53:31.846 P H: Full, M: High, E: High, W: High cekdb-
+09:53:32.016 | Antoninus takes a drink from a quartz crystal vial.
+09:53:32.017 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:32.219 | Antoninus takes a drink from a quartz crystal vial.
+09:53:32.220 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:32.415 | Antoninus takes a drink from a quartz crystal vial.
+09:53:32.415 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:32.486 > echo Crixos's wrist fractures relapsed lethargy.
+09:53:32.486 +tar lethargy
+09:53:32.532 | Crixos's wrist fractures relapsed lethargy.
+09:53:32.534 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:32.709 | Antoninus eats a quartz grain.
+09:53:32.710 | The hands of the grave seize Crixos, preventing his escape.
+09:53:32.710 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:32.798 | You have recovered balance on all limbs.
+09:53:32.798 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+09:53:32.798 | Arador swings a Scimitar of Eagles at Akri with all his might.
+09:53:32.798 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+09:53:32.798 | Arador slashes into Akri with a Scimitar of Eagles.
+09:53:32.798 | Horror overcomes Akri's face as her body stiffens into paralysis.
+09:53:32.800 P H: Full, M: Full, E: High, W: Full cexkdb-
+09:53:32.800 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:32.894 | A daemonic hyena snarls as she hurls herself at Akri, raking her claws across her face.
+09:53:32.895 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:32.906 > queue addclear freestand purge
+09:53:32.906 > order adder kill Crixos
+09:53:32.906 > g body
+09:53:32.906 > g gold
+09:53:32.906 > stand
+09:53:32.906 > wield shield dirk
+09:53:32.906 > dstab Crixos gecko curare
+09:53:32.952 | [System]: Queued freestand commands cleared.
+09:53:32.952 | [System]: Added PURGE to your freestand queue.
+09:53:32.952 | [System]: Running queued freestand command: PURGE
+09:53:32.952 | You purge every drop of venom from your bloodstream.
+09:53:32.952 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:33.052 | A death adder will not follow your orders.
+09:53:33.052 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:33.053 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:33.053 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:33.053 | You are not fallen or kneeling.
+09:53:33.055 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:33.055 | You are already wielding a Shield of Absorption.
+09:53:33.055 | You are already wielding Thoth's fang.
+09:53:33.056 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:33.056 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:53:33.056 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:53:33.056 | You quickly prick Crixos with your dirk.
+09:53:33.056 +tar paralysis
+09:53:33.056 +tar slickness
+09:53:33.056 +tar paralysis
+09:53:33.056 > pt Crixos: slickness paralysis
+09:53:33.056 | Horror overcomes Crixos's face as his body stiffens into paralysis.
+09:53:33.057 | Striking like a snake, you prick Crixos a second time with your dirk.
+09:53:33.057 +tar slickness
+09:53:33.057 -tar fangbarrier
+09:53:33.057 -tar sileris
+09:53:33.057 -tar fangbarrier
+09:53:33.057 -tar sileris
+09:53:33.057 | The protective coating covering the skin of Crixos sloughs off.
+09:53:33.057 | Balance used: 1.8s.
+09:53:33.057 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:33.057 | Akri eats a magnesium chip.
+09:53:33.058 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:33.109 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:33.197 | Akri moves with preternatural grace, confounding Gavai with her perfect footwork.
+09:53:33.197 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:53:33.197 | Agathon swings a Hellforge Hammer down upon Crixos with a vicious overhand strike.
+09:53:33.198 | A Hellforge Hammer trembles in the hand of Agathon as it strikes Crixos, a sanguine mist engulfing its wielder.
+09:53:33.198 | An agonised expression contorts the face of Crixos.
+09:53:33.198 > curing priority paralysis 25
+09:53:33.198 | Crixos staggers back as the hammer catches him a glancing blow to the head.
+09:53:33.198 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:33.199 | Antoninus takes some salve from a vial and rubs it on his skin.
+09:53:33.199 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:33.199 +tar nausea
+09:53:33.199 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:33.249 | You have set the 'paralysis' affliction to the 25 priority.
+09:53:33.250 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:33.439 | Antoninus eats an arsenic pellet.
+09:53:33.440 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:33.440 -tar anorexia
+09:53:33.440 | Crixos eats a magnesium chip.
+09:53:33.441 -tar paralysis
+09:53:33.441 | Crixos touches a tree of life tattoo.
+09:53:33.441 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:33.442 | A death adder lunges for the throat of Akri, fangs sinking into her fang barrier defence.
+09:53:33.442 P H: Full, M: Full, E: High, W: Full cekdb-
+09:53:33.667 -tar asthma
+09:53:33.667 -tar asthma
+09:53:33.667 | Crixos takes a long drag off his pipe.
+09:53:33.667 -tar slickness
+09:53:33.667 -tar paralysis
+09:53:33.667 | Crixos applies a quicksilver droplet to himself.
+09:53:33.668 P H: Full, M: High, E: High, W: High cekdb-
+09:53:33.825 | Crixos inhales and begins holding his breath.
+09:53:33.826 P H: Full, M: High, E: High, W: High cekdb-
+09:53:34.008 | Akri touches a tree of life tattoo.
+09:53:34.009 P H: Full, M: High, E: High, W: High cekdb-
+09:53:34.111 | Antoninus takes a puppet roughly resembling Crixos from a wyvernskin pack.
+09:53:34.112 | Antoninus starts to wield a puppet roughly resembling Crixos in his left hand.
+09:53:34.112 | With an appraising glance at Crixos, Antoninus shapes the arms and legs of a rough puppet.
+09:53:34.112 P H: Full, M: High, E: High, W: High cekdb-
+09:53:34.196 | Akri lashes out with a swift, reaping blow at Antoninus.
+09:53:34.196 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+09:53:34.196 | As the weapon strikes Antoninus, the contact area begins to rot before your eyes.
+09:53:34.196 P H: Full, M: High, E: High, W: High cekdb-
+09:53:34.199 > curing priority paralysis 3
+09:53:34.237 | Antoninus takes a drink from a quartz crystal vial.
+09:53:34.237 | Antoninus eats a potash crystal.
+09:53:34.237 P H: Full, M: High, E: High, W: High cekdb-
+09:53:34.321 | You have set the 'paralysis' affliction to the 3 priority.
+09:53:34.322 P H: Full, M: High, E: High, W: High cekdb-
+09:53:34.630 | Akri eats an aurum flake.
+09:53:34.630 | Arador gathers his breath and hurls a piercing battlecry towards Akri.
+09:53:34.630 +tar prone stun
+09:53:34.630 > pt Akri: Stunned Proned
+09:53:34.630 | Akri falls to her knees and clutches her ears as the shaft of sound strikes her.
+09:53:34.630 | Arador whips a Scimitar of Eagles in a controlled arc toward Akri.
+09:53:34.631 P H: Full, M: High, E: High, W: High cekdb-
+09:53:34.684 P H: Full, M: High, E: High, W: High cekdb-
+09:53:34.761 P H: Full, M: High, E: High, W: High cekdb-
+09:53:34.763 | You have recovered balance on all limbs.
+09:53:34.763 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:34.797 > queue addclear freestand purge
+09:53:34.797 > order adder kill Crixos
+09:53:34.797 > g body
+09:53:34.797 > g gold
+09:53:34.797 > stand
+09:53:34.797 > wield shield dirk
+09:53:34.797 > impulse Crixos confusion kalmia
+09:53:34.840 | Crixos puts a monolith sigil into a dragonskin pack.
+09:53:34.841 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:34.842 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:34.842 | Antoninus takes a long drag off his pipe.
+09:53:34.842 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:34.927 | [System]: Queued freestand commands cleared.
+09:53:34.927 | [System]: Added PURGE to your freestand queue.
+09:53:34.927 | [System]: Running queued freestand command: PURGE
+09:53:34.927 | You purge every drop of venom from your bloodstream.
+09:53:34.928 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:34.928 | A death adder will not follow your orders.
+09:53:34.928 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:34.929 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:34.929 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:34.929 | You are not fallen or kneeling.
+09:53:34.929 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:34.929 | You are already wielding a Shield of Absorption.
+09:53:34.929 | You are already wielding Thoth's fang.
+09:53:34.930 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:34.930 +tar confusion
+09:53:34.930 | You craft the impulse of confusion in the mind of Crixos.
+09:53:34.930 +tar confusion
+09:53:34.930 | Crixos looks about bemusedly.
+09:53:34.930 | Equilibrium used: 1.44s.
+09:53:34.930 | You feel the power of the venom kalmia flowing through your veins.
+09:53:34.930 +tar asthma
+09:53:34.930 | You sink your fangs into Crixos, injecting just the proper amount of kalmia.
+09:53:34.930 | Crixos exhales loudly.
+09:53:34.930 | Balance used: 1.7s.
+09:53:34.931 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.039 | Antoninus eats an aurum flake.
+09:53:35.040 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.040 -tar anorexia
+09:53:35.040 | Crixos eats a ferrum flake.
+09:53:35.041 | A look of extreme focus crosses the face of Crixos.
+09:53:35.041 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.174 +def rebounding
+09:53:35.174 | You feel an aura of rebounding surround you.
+09:53:35.174 | Akri moves with preternatural grace, confounding Gavai with her perfect footwork.
+09:53:35.175 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.316 > echo Crixos's cracked ribs relapsed sensitivity.
+09:53:35.316 +tar sensitivity
+09:53:35.338 | You suddenly perceive the vague outline of an aura of rebounding around Akri.
+09:53:35.339 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.430 | Crixos's cracked ribs relapsed sensitivity.
+09:53:35.431 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.515 | Crixos puts a monolith sigil into a dragonskin pack.
+09:53:35.515 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.611 | You suddenly perceive the vague outline of an aura of rebounding around Arador.
+09:53:35.611 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.697 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:53:35.697 | Agathon swings a Hellforge Hammer down upon Crixos with a vicious overhand strike.
+09:53:35.697 | A Hellforge Hammer trembles in the hand of Agathon as it strikes Crixos, a sanguine mist engulfing its wielder.
+09:53:35.697 | An agonised expression contorts the face of Crixos.
+09:53:35.697 > curing priority paralysis 25
+09:53:35.697 | Crixos staggers back as the hammer catches him a glancing blow to the head.
+09:53:35.697 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.743 | You suddenly perceive the vague outline of an aura of rebounding around Gavai.
+09:53:35.744 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.828 | You have set the 'paralysis' affliction to the 25 priority.
+09:53:35.829 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.829 -tar anorexia
+09:53:35.829 | Crixos takes a drink from a black-walnut vial.
+09:53:35.830 | Crixos eats a potash crystal.
+09:53:35.830 P H: Full, M: High, E: High, W: High ckdb-
+09:53:35.988 | Antoninus rubs his hands together greedily.
+09:53:35.988 P H: Full, M: High, E: High, W: Full ckdb-
+09:53:36.100 | A razor-beaked falcon rips out a chunk of Antoninus's flesh with its beak.
+09:53:36.100 | A daemonic hyena lets loose a wooping cackle as she lunges at Akri, sinking her fangs into her flesh.
+09:53:36.101 P H: Full, M: High, E: High, W: Full ckdb-
+09:53:36.187 | Crixos puts a monolith sigil into a dragonskin pack.
+09:53:36.187 P H: Full, M: High, E: High, W: Full ckdb-
+09:53:36.271 | You have recovered equilibrium.
+09:53:36.271 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:36.357 | Antoninus begins to somersault towards the north.
+09:53:36.358 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:36.358 | You suddenly perceive the vague outline of an aura of rebounding around Agathon.
+09:53:36.358 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:36.443 | Agathon takes a drink from an oaken vial.
+09:53:36.443 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:36.529 | You have recovered balance on all limbs.
+09:53:36.530 P H: Full, M: High, E: High, W: Full cexkdb-
+09:53:36.619 | Antoninus eats a magnesium chip.
+09:53:36.619 -tar anorexia
+09:53:36.619 | Crixos eats a ferrum flake.
+09:53:36.620 P H: Full, M: High, E: High, W: Full cexkdb-
+09:53:36.625 > queue addclear freestand purge
+09:53:36.625 > order adder kill Crixos
+09:53:36.625 > g body
+09:53:36.625 > g gold
+09:53:36.625 > stand
+09:53:36.625 > wield shield dirk
+09:53:36.625 > impulse Crixos masochism monkshood
+09:53:36.670 | Akri stands up.
+09:53:36.671 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:36.708 > curing priority paralysis 3
+09:53:36.750 | [System]: Queued freestand commands cleared.
+09:53:36.750 | [System]: Added PURGE to your freestand queue.
+09:53:36.751 | [System]: Running queued freestand command: PURGE
+09:53:36.751 | You purge every drop of venom from your bloodstream.
+09:53:36.751 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:36.751 | A death adder will not follow your orders.
+09:53:36.752 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:36.752 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:36.752 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:36.752 | You are not fallen or kneeling.
+09:53:36.752 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:36.752 | You are already wielding a Shield of Absorption.
+09:53:36.752 | You are already wielding Thoth's fang.
+09:53:36.753 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:36.753 -def rebounding
+09:53:36.753 | Your aura of weapons rebounding disappears.
+09:53:36.753 +tar masochism
+09:53:36.753 | You craft the impulse of masochism in the mind of Crixos.
+09:53:36.753 | Equilibrium used: 1.44s.
+09:53:36.753 | You feel the power of the venom monkshood flowing through your veins.
+09:53:36.753 +tar disloyalty
+09:53:36.753 | You sink your fangs into Crixos, injecting just the proper amount of monkshood.
+09:53:36.753 +tar impatience
+09:53:36.753 | You sense the weakness in Crixos as your monkshood takes hold.
+09:53:36.753 +tar impatience
+09:53:36.753 | Crixos shuffles his feet in boredom.
+09:53:36.753 | Balance used: 1.7s.
+09:53:36.753 P H: Full, M: High, E: High, W: High ckdb-
+09:53:36.755 | Akri no longer moves with such sublime alacrity.
+09:53:36.755 P H: Full, M: High, E: High, W: High ckdb-
+09:53:36.841 | [Curing]: SMOKE MALACHITE
+09:53:36.841 | You take a long drag of malachite off your pipe.
+09:53:36.841 | Akri eats an aurum flake.
+09:53:36.841 | Akri takes a drink from an elegant diamond vial.
+09:53:36.842 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:36.842 | You have set the 'paralysis' affliction to the 3 priority.
+09:53:36.842 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:36.926 | There suddenly appear to be three versions of Akri, with no evidence for which is the real one.
+09:53:36.926 | Akri grows older before your eyes.
+09:53:36.927 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:37.225 | Gavai's aura of weapons rebounding disappears.
+09:53:37.225 | Gavai points an accusatory finger at Akri.
+09:53:37.225 | Akri seems to jolt to a halt suddenly as Gavai flays her.
+09:53:37.225 | A reflection of Akri blinks out of existence.
+09:53:37.225 | The protective coating covering the skin of Akri is ripped away along with her protections.
+09:53:37.226 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:37.333 | Gavai takes a long drag off a ruby-studded pipe.
+09:53:37.333 | Akri applies a quicksilver droplet to herself.
+09:53:37.335 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:37.416 | Agathon lashes out at Crixos as he turns to flee.
+09:53:37.416 | Crixos is swiftly carried into the skies and out of sight by a pair of atavian wings.
+09:53:37.417 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:37.457 > unally Akri
+09:53:37.457 > enemy Akri
+09:53:37.457 > st Akri
+09:53:37.457 > settarget Akri
+09:53:37.457 > pt target: Akri
+09:53:37.530 | Akri is not currently an ally.
+09:53:37.531 > curing priority defence rebounding reset
+09:53:37.531 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:37.579 | Akri is now one of your enemies.
+09:53:37.579 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:37.579 | Your target is now: Akri (an adventurer)
+09:53:37.580 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:37.580 | Your target is now: Akri (an adventurer)
+09:53:37.580 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:37.581 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:37.687 | You have set the 'rebounding' defence to the 0 priority.
+09:53:37.687 P H: Full, M: High, E: Full, W: High ckdb-
+09:53:38.026 | You have recovered equilibrium.
+09:53:38.027 | Arador's aura of weapons rebounding disappears.
+09:53:38.027 | Arador gathers his breath and hurls a piercing battlecry towards Akri.
+09:53:38.027 | The attack harmlessly passes through one of Akri's reflections.
+09:53:38.027 | Arador whips a Scimitar of Eagles in a controlled arc toward Akri.
+09:53:38.027 | A Scimitar of Eagles trembles in the hand of Arador as it strikes Akri, a sanguine mist engulfing its wielder.
+09:53:38.028 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:38.122 +tar nodeaf
+09:53:38.123 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:38.201 | Arador takes a long drag off his pipe.
+09:53:38.202 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:38.284 | You have recovered balance on all limbs.
+09:53:38.284 | Agathon's aura of weapons rebounding disappears.
+09:53:38.285 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:53:38.285 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:38.285 | Your lungs have recovered enough to smoke another mineral or plant.
+09:53:38.286 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:38.320 > queue addclear freestand dispel Akri
+09:53:38.320 > purge
+09:53:38.320 > order adder kill Akri
+09:53:38.320 > g body
+09:53:38.320 > g gold
+09:53:38.320 > stand
+09:53:38.320 > wield shield dirk
+09:53:38.320 > dstab Akri curare kalmia
+09:53:38.365 | Antoninus eats a calamine crystal.
+09:53:38.365 | Agathon takes a long drag off an enamel bubble pipe.
+09:53:38.365 -tar anorexia
+09:53:38.365 | Akri eats an aurum flake.
+09:53:38.365 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:38.459 | [System]: Queued freestand commands cleared.
+09:53:38.459 | [System]: Added DISPEL AKRI to your freestand queue.
+09:53:38.459 | [System]: Running queued freestand command: DISPEL AKRI
+09:53:38.459 | You point a finger at Akri to dispel all her illusions.
+09:53:38.460 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:38.460 | You purge every drop of venom from your bloodstream.
+09:53:38.461 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:38.461 | A death adder will not follow your orders.
+09:53:38.461 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:38.462 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:38.462 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:38.463 | You are not fallen or kneeling.
+09:53:38.463 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:38.463 | You are already wielding a Shield of Absorption.
+09:53:38.463 | You are already wielding Thoth's fang.
+09:53:38.464 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:38.464 +aff asthma
+09:53:38.464 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:53:38.464 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:53:38.464 | You quickly prick Akri with your dirk.
+09:53:38.464 | A reflection of Akri blinks out of existence.
+09:53:38.464 | Striking like a snake, you prick Akri a second time with your dirk.
+09:53:38.464 +tar rebounding
+09:53:38.464 | The attack rebounds back onto you!
+09:53:38.464 +tar rebounding
+09:53:38.464 | You feel a tightening sensation grow in your lungs.
+09:53:38.464 | Balance used: 1.8s.
+09:53:38.466 P H: Full, M: High, E: High, W: High cekdb-
+09:53:38.555 -aff asthma
+09:53:38.555 | [Curing]: RIFTEAT AURUM
+09:53:38.555 | You eat an aurum flake.
+09:53:38.556 | Your bronchial tubes open up and your asthma is cured.
+09:53:38.556 P H: Full, M: High, E: High, W: High cekdb-
+09:53:38.697 | You are dismayed as the corpse of a leukaurum malagma turns to dust in your hands.
+09:53:38.698 P H: Full, M: High, E: High, W: High cekdb-
+09:53:38.865 | A look of extreme focus crosses the face of Antoninus.
+09:53:38.865 P H: Full, M: High, E: High, W: High cekdb-
+09:53:39.010 -tar rebounding
+09:53:39.010 -tar shield
+09:53:39.010 -tar rebounding
+09:53:39.011 -tar shield
+09:53:39.011 -tar shield
+09:53:39.011 -tar rebounding
+09:53:39.011 | Akri's aura of weapons rebounding disappears.
+09:53:39.011 | Drawing herself up to her full height, Akri speaks a terrible word of power.
+09:53:39.011 | Akri fades from existence.
+09:53:39.011 P H: Full, M: High, E: High, W: High cekdb-
+09:53:39.371 | Antoninus's somersault takes him out of the room to the north.
+09:53:39.371 P H: Full, M: High, E: High, W: High cekdb-
+09:53:39.372 | Gavai ceases to wield Elentari's Scourge in his left hand.
+09:53:39.372 | Gavai starts to wield a timeworn serpent's dirk in his left hand.
+09:53:39.372 P H: Full, M: High, E: High, W: High cekdb-
+09:53:39.458 P H: Full, M: High, E: High, W: High cekdb-
+09:53:39.653 | A razor-beaked falcon flaps its powerful wings and departs.
+09:53:39.654 P H: Full, M: High, E: High, W: High cekdb-
+09:53:40.106 | You may eat another plant or mineral.
+09:53:40.106 P H: Full, M: High, E: High, W: Full cekdb-
+09:53:40.205 | You have recovered balance on all limbs.
+09:53:40.205 P H: Full, M: High, E: High, W: Full cexkdb-
+09:53:41.445 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:53:41.446 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:41.597 > l
+09:53:41.667 | Cottonwood-choked trail.
+09:53:41.668 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. Huge, craggy trees sprout from earth and cluster together in tight formation. The grey bark-covered branches mingle high above in the overhead canopy, while large leaves dance in the breezes that blow through the forest. The gentle rustling of the wind through these large cottonwood leaves is complemented by the faraway trickle of the Zaphar river, which is just visible between the trunks, appearing as a silver serpent that winds through the Ithmia. The line of cottonwoods continues onward toward the river, their stately forms becoming smaller and smaller as they extend into the distance. A lush, viridian plant flourishes amongst the surrounding vegetation. Bursting through the earth in natural dominion, a magnificent cherry tree weeps translucent, pale blossoms in silent reverence to the Earthmother. There are 2 daemonic hyenas here. The opaque form of a phantom harp seal drifts here. There are 2 blood steeds here. A vicious death adder is here, hood flared in warning. There are 4 corpses of a shade of nature here. There are 4 corpses of a shade of might here. There are 3 corpses of a shade of magic here. There are 2 corpses of a ghast here. There are 13 corpses of a shambling zombie here. There are 2 corpses of an accursed skeleton here. There are 5 corpses of a cursed phantasm here. There are 6 corpses of a decaying lich here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. A large, slimy brown slug curls into a tight ball here, dead. There are 5 corpses of a vicious ghast here. There are 9 corpses of an Arcadian sentry here. There are 18 corpses of an Arcadian archer here. There are 4 corpses of an Arcadian noblewoman here. There are 16 corpses of an Arcadian royal guard here. The bloody corpse of Maros lies here, his lifeless blue eyes staring up towards the sky. There are 6 corpses of an Arcadian nobleman here. There are 3 corpses of an Arcadian bureaucrat here. There are 14 corpses of an Arcadian merchant here. With parchment clutched in hand, Narvus lies here, dead. The final gavel has pounded for this Atavian auctioneer, whose corpse lies here upon the ground. There are 2 corpses of an Arcadian woman here. The butchered corpse of an Atavian man lies here. Suthaine's rotund figure has collapsed here, one of his beloved books clutched in his dead fingers. There are 24 corpses of an Arcadian student here. The crumpled body of Parmenides lies here, broken and bleeding. The lifeless corpse of King Iasius is sprawled here, graceless in death. Isidore lies here with her face frozen in the rictus of death, her spectacles shattered nearby. Hands of rotting flesh and white bone push up from the ground. The surroundings are distorted, as if viewed through water. An unnatural darkness cloaks the location. Gavai Aris'nova, the Jamala is here. His features are obscured by Revelation's Guise. He wields a timeworn serpent's dirk in his left hand and a Shield of Absorption in his right. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands. Sir Arador Aristata, Knight of Mhaldor is riding on a blood steed. He wields a Scimitar of Eagles in each hand.
+09:53:41.668 | You see exits leading north, east, and southwest.
+09:53:41.668 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:42.238 > clearqueue all
+09:53:42.238 > touch brazier Akri
+09:53:42.245 | Antoninus arrives from the north.
+09:53:42.245 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:42.340 | [System]: All queued commands cleared.
+09:53:42.340 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:42.340 | I do not recognise anything called that here.
+09:53:42.340 | Equilibrium used: 0.85s.
+09:53:42.342 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:42.448 | Antoninus touches a mindseye tattoo.
+09:53:42.449 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:43.069 | You have recovered equilibrium.
+09:53:43.070 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:43.318 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+09:53:43.318 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:43.683 | A razor-beaked falcon swoops down from the skies to land beside you.
+09:53:43.684 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:43.904 | Arador leaves, but somehow reappears back where he started, looking confused.
+09:53:43.905 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:53:44.397 > glance n
+09:53:44.457 | Equilibrium used: 0.42s.
+09:53:44.457 | Glancing to the north, you see:
+09:53:44.457 | Skirting the edge of Western Ithmia. (road)
+09:53:44.457 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. A large cart rests here, stacked high with assorted containers secured with thick rope. A sigil in the shape of a small, rectangular monolith is on the ground.
+09:53:44.457 | You see exits leading north, northeast, east, south, and southwest.
+09:53:44.458 P H: Full, M: Full, E: Full, W: Full cxkdb-
+09:53:44.782 | You have recovered equilibrium.
+09:53:44.782 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:44.906 | Antoninus takes a monolith sigil from a box of stasis.
+09:53:44.906 | Antoninus drops a monolith sigil.
+09:53:44.906 | Antoninus attaches a flame-shaped sigil to a monolith sigil.
+09:53:44.907 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:44.992 | Antoninus narrows his eyes and then blinks rapidly, several times.
+09:53:44.992 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:45.270 > curing priority defence rebounding reset
+09:53:45.270 +def rebounding
+09:53:45.271 | You feel an aura of rebounding surround you.
+09:53:45.271 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:45.320 | You have set the 'rebounding' defence to the 0 priority.
+09:53:45.321 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:45.462 | A razor-beaked falcon dives at Antoninus, raking his face with its talons.
+09:53:45.463 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:53:45.821 | You suddenly perceive the vague outline of an aura of rebounding around Gavai.
+09:53:45.821 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:45.945 > fullsense
+09:53:46.005 | You seek out all mental presences within your reach:
+09:53:46.009 | You sense Gavai at Cottonwood-choked trail.
+09:53:46.009 | You sense Antoninus at Cottonwood-choked trail.
+09:53:46.009 | You sense Agathon at Cottonwood-choked trail.
+09:53:46.009 | You sense Arador at Cottonwood-choked trail.
+09:53:46.009 | Equilibrium used: 3.40s.
+09:53:46.010 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:46.256 | Arador, riding a blood steed, leaves to the north.
+09:53:46.256 | Seeking fresher meat, a daemonic hyena bounds away to the north with animalistic savagery.
+09:53:46.256 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:46.820 | You suddenly perceive the vague outline of an aura of rebounding around Agathon.
+09:53:46.821 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:47.119 > l
+09:53:47.189 | Cottonwood-choked trail.
+09:53:47.190 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. Huge, craggy trees sprout from earth and cluster together in tight formation. The grey bark-covered branches mingle high above in the overhead canopy, while large leaves dance in the breezes that blow through the forest. The gentle rustling of the wind through these large cottonwood leaves is complemented by the faraway trickle of the Zaphar river, which is just visible between the trunks, appearing as a silver serpent that winds through the Ithmia. The line of cottonwoods continues onward toward the river, their stately forms becoming smaller and smaller as they extend into the distance. A lush, viridian plant flourishes amongst the surrounding vegetation. Bursting through the earth in natural dominion, a magnificent cherry tree weeps translucent, pale blossoms in silent reverence to the Earthmother. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. The opaque form of a phantom harp seal drifts here. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. A vicious death adder is here, hood flared in warning. There are 4 corpses of a shade of nature here. There are 4 corpses of a shade of might here. There are 3 corpses of a shade of magic here. There are 2 corpses of a ghast here. There are 13 corpses of a shambling zombie here. There are 2 corpses of an accursed skeleton here. There are 5 corpses of a cursed phantasm here. There are 6 corpses of a decaying lich here. A pile of unbelievably large bones rests here as a testament to the death of some terrible creature. A large, slimy brown slug curls into a tight ball here, dead. There are 5 corpses of a vicious ghast here. There are 9 corpses of an Arcadian sentry here. There are 18 corpses of an Arcadian archer here. There are 4 corpses of an Arcadian noblewoman here. There are 16 corpses of an Arcadian royal guard here. The bloody corpse of Maros lies here, his lifeless blue eyes staring up towards the sky. There are 6 corpses of an Arcadian nobleman here. There are 3 corpses of an Arcadian bureaucrat here. There are 14 corpses of an Arcadian merchant here. With parchment clutched in hand, Narvus lies here, dead. The final gavel has pounded for this Atavian auctioneer, whose corpse lies here upon the ground. There are 2 corpses of an Arcadian woman here. The butchered corpse of an Atavian man lies here. Suthaine's rotund figure has collapsed here, one of his beloved books clutched in his dead fingers. There are 24 corpses of an Arcadian student here. The crumpled body of Parmenides lies here, broken and bleeding. The lifeless corpse of King Iasius is sprawled here, graceless in death. Isidore lies here with her face frozen in the rictus of death, her spectacles shattered nearby. A razor-beaked falcon looms overhead, seeking prey. A sigil in the shape of a small, rectangular monolith is on the ground. Hands of rotting flesh and white bone push up from the ground. The surroundings are distorted, as if viewed through water. An unnatural darkness cloaks the location. Gavai Aris'nova, the Jamala is here. His features are obscured by Revelation's Guise. He wields a timeworn serpent's dirk in his left hand and a Shield of Absorption in his right. Sir Antoninus Nithilar is here. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands.
+09:53:47.190 | You see exits leading north, east, and southwest.
+09:53:47.190 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:48.128 | Antoninus touches a cloak tattoo.
+09:53:48.128 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:48.487 | The falcon dives at Antoninus, ripping apart his aura of rebounding with its talons.
+09:53:48.489 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:48.681 | Antoninus takes a long drag off his pipe.
+09:53:48.681 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:48.996 > follow Antoninus
+09:53:49.062 | You must regain equilibrium first.
+09:53:49.063 | follow Antoninus was added to your equilibrium queue.
+09:53:49.063 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:49.286 | Antoninus picks up 50 archer corpses.
+09:53:49.286 P H: Full, M: High, E: Full, W: High cxkdb-
+09:53:49.412 | You have recovered equilibrium.
+09:53:49.412 | [System]: Running queued equilibrium command: FOLLOW ANTONINUS
+09:53:49.412 | You begin to follow Antoninus.
+09:53:49.412 | Balance used: 0.5s.
+09:53:49.412 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:49.712 | Gavai leaves to the southwest.
+09:53:49.712 | A death adder vanishes to the southwest.
+09:53:49.712 P H: Full, M: High, E: Full, W: High cekdb-
+09:53:49.797 | You have recovered balance on all limbs.
+09:53:49.797 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:51.696 | Antoninus picks up 50 merchant corpses.
+09:53:51.696 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:51.696 | A razor-beaked falcon rips out a chunk of Antoninus's flesh with its beak.
+09:53:51.697 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:52.642 | Antoninus picks up 50 archer corpses.
+09:53:52.643 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:54.361 | Gavai arrives from the southwest.
+09:53:54.361 | Slithering in, a death adder arrives from the southwest.
+09:53:54.362 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:54.745 | A razor-beaked falcon rips out a chunk of Antoninus's flesh with its beak.
+09:53:54.746 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:54.896 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:57.185 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+09:53:57.186 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:57.789 | A razor-beaked falcon dives at Antoninus, raking his face with its talons.
+09:53:57.789 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:53:58.969 | Gavai ceases to wield a timeworn serpent's dirk in his left hand.
+09:53:58.969 | Gavai starts to wield Elentari's Scourge in his left hand.
+09:53:58.969 | Gavai's aura of weapons rebounding disappears.
+09:53:58.969 | Gavai slips behind a razor-beaked falcon and garrotes her with his whip.
+09:53:58.970 P H: Full, M: High, E: Full, W: High cexkdb-
+09:53:59.065 | You follow Antoninus north to Cottonwood-choked trail.
+09:53:59.066 P H: Full, M: High, E: High, W: High cexkdb-
+09:53:59.778 | A razor-beaked falcon swoops down from the skies to land beside you.
+09:53:59.778 P H: Full, M: High, E: High, W: High cexkdb-
+09:54:00.463 | The armour clad form of Arador begins to glow with heat.
+09:54:00.464 P H: Full, M: High, E: High, W: Full cexkdb-
+09:54:00.758 > pt need to be on the same ones
+09:54:00.826 | A razor-beaked falcon flaps its powerful wings and departs.
+09:54:00.827 P H: Full, M: High, E: High, W: Full cexkdb-
+09:54:00.922 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:01.381 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:01.888 | A razor-beaked falcon swoops down from the skies to land beside you.
+09:54:01.889 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:02.094 | Antoninus begins to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with his free hand.
+09:54:02.094 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:02.839 | A razor-beaked falcon flaps its powerful wings and departs.
+09:54:02.840 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:03.466 | Gavai arrives from the south.
+09:54:03.466 | Slithering in, a death adder arrives from the south.
+09:54:03.468 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:54:03.822 | A razor-beaked falcon swoops down from the skies to land beside you.
+09:54:03.823 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:54:03.980 | A razor-beaked falcon rips out a chunk of Gavai's flesh with its beak.
+09:54:03.980 P H: Full, M: Full, E: Full, W: High cexkdb-
+09:54:06.146 | Gavai slips behind a razor-beaked falcon and garrotes her with his whip.
+09:54:06.146 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:54:06.988 | A razor-beaked falcon rips out a chunk of Gavai's flesh with its beak.
+09:54:06.988 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:07.501 | Gavai slips behind a razor-beaked falcon and garrotes her with his whip.
+09:54:07.502 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:07.642 | You suddenly perceive the vague outline of an aura of rebounding around Gavai.
+09:54:07.643 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:08.919 | Gavai's aura of weapons rebounding disappears.
+09:54:08.920 | Gavai slips behind a razor-beaked falcon and garrotes her with his whip.
+09:54:08.920 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:08.920 | Gavai takes a long drag off a ruby-studded pipe.
+09:54:08.921 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:09.114 | Arador begins heaving against the caravan, pushing it off its course to the southwest.
+09:54:09.114 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:10.288 | Gavai slips behind a razor-beaked falcon and garrotes her with his whip.
+09:54:10.288 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:11.582 | Loudly proclaiming her eternal loyalty to Lord Kemnast, a veteran Death Knight commander extricates her heavy claymores from the nearly-bisected corpse of Wyverex.
+09:54:11.582 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:11.676 | Gavai slips behind a razor-beaked falcon and garrotes her with his whip.
+09:54:11.678 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:12.074 | A razor-beaked falcon flaps its powerful wings and departs.
+09:54:12.075 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:13.928 | A nearly invisible magical shield forms around Antoninus.
+09:54:13.929 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:54:14.027 | The caravan rumbles off to the southwest.
+09:54:14.027 | Arador, riding a blood steed, leaves to the southwest.
+09:54:14.027 | Seeking fresher meat, a daemonic hyena bounds away to the southwest with animalistic savagery.
+09:54:14.028 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:54:14.778 | Agathon's aura of weapons rebounding disappears.
+09:54:14.779 | Agathon moves over to block the east exit.
+09:54:14.779 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:14.869 | Agathon takes a long drag off an enamel bubble pipe.
+09:54:14.869 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:14.870 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:17.255 > l
+09:54:17.309 | An undead colonel demonstrates the unmatched skill of the upper echelons of the Death Knights by spearing Wyverex and eating his heart.
+09:54:17.309 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:17.410 | Skirting the edge of Western Ithmia. (road)
+09:54:17.410 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. The surface of the road is slightly better here than on other parts of the pathway. The dense forests of the Western Ithmia stretch, lush and overflowing with flora and fauna, southwards, while a vast, grassy plain spreads away far to the north. From where you stand, it is obvious that the road has been recently seen to as a few pot holes have been filled in with dirt. A sigil in the shape of a small, rectangular monolith is on the ground. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. The opaque form of a phantom harp seal drifts here. A vicious death adder is here, hood flared in warning. Gavai Aris'nova, the Jamala is here, hidden. His features are obscured by Revelation's Guise. He wields Elentari's Scourge in his left hand and a Shield of Absorption in his right. Sir Antoninus Nithilar is here. He is juggling a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands.
+09:54:17.411 | You see exits leading north, northeast, east, south, and southwest.
+09:54:17.411 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:17.484 | You suddenly perceive the vague outline of an aura of rebounding around Gavai.
+09:54:17.484 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:17.604 | Gavai leaves to the southwest.
+09:54:17.604 | A death adder vanishes to the southwest.
+09:54:17.604 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:18.892 | Gavai arrives from the southwest.
+09:54:18.892 | Slithering in, a death adder arrives from the southwest.
+09:54:18.892 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:19.144 | Antoninus puts his fingers in his mouth and lets out a high-pitched whistle.
+09:54:19.144 | A blood steed trots in with head high.
+09:54:19.144 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:19.862 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:20.539 | Gavai's aura of weapons rebounding disappears.
+09:54:20.539 | Gavai raises his hands dramatically and summons an icewall to the east.
+09:54:20.540 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:20.739 | Gavai takes a long drag off a ruby-studded pipe.
+09:54:20.740 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:22.971 | Antoninus easily vaults onto the back of a blood steed.
+09:54:22.972 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:23.366 | You suddenly perceive the vague outline of an aura of rebounding around Agathon.
+09:54:23.367 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:23.481 | Gavai raises his hands dramatically and summons an icewall to the north.
+09:54:23.481 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:24.398 | Antoninus's aura of weapons rebounding disappears.
+09:54:24.398 | Antoninus sends a lash of fire to strike the ground.
+09:54:24.399 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:54:24.451 > pt need to be on same target
+09:54:24.481 | A large wall of ice explodes into a storm of fragments, lacerating all in the location.
+09:54:24.481 | Your shield completely absorbs the damage.
+09:54:24.481 > queue addclearfull freestand leap pt need to be on same target
+09:54:24.481 | Agathon stops you from moving that way.
+09:54:24.481 | The creeping shadows are unable to draw you from your location.
+09:54:24.481 | Agathon has left the group.
+09:54:24.481 | Agathon, riding a phantom harp seal, is dragged to the east by a vortex of shadows.
+09:54:24.481 | Seeking fresher meat, a daemonic hyena bounds away to the east with animalistic savagery.
+09:54:24.481 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:54:24.482 | Antoninus takes a long drag off his pipe.
+09:54:24.482 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:54:24.531 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:54:24.616 | [System]: All queued commands cleared.
+09:54:24.616 | [System]: Added LEAP PT NEED TO BE ON SAME TARGET to your freestand queue.
+09:54:24.616 | [System]: Running queued freestand command: LEAP PT NEED TO BE ON SAME TARGET
+09:54:24.617 | There is no exit in that direction.
+09:54:24.617 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:54:25.904 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:54:27.306 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:27.831 | A wall of rough stone rises from the earth to block the exit to the east.
+09:54:27.833 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:29.227 | You suddenly perceive the vague outline of an aura of rebounding around Gavai.
+09:54:29.228 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:30.810 | A wall of rough stone to the east fractures suddenly before collapsing.
+09:54:30.811 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:30.942 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:31.515 | Agathon tumbles in from the east.
+09:54:31.516 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:31.783 | Agathon eats a plumbum flake.
+09:54:31.783 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:31.880 | Gavai leaves to the southwest.
+09:54:31.880 | A death adder vanishes to the southwest.
+09:54:31.881 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:32.960 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+09:54:32.962 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:33.515 | Agathon eats an arsenic pellet.
+09:54:33.515 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:33.594 | Gavai arrives from the southwest.
+09:54:33.594 | Slithering in, a death adder arrives from the southwest.
+09:54:33.596 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:33.870 | Agathon touches a cloak tattoo.
+09:54:33.871 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:34.835 | A wall of rough stone rises from the earth to block the exit to the east.
+09:54:34.836 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:54:35.285 | Gavai's aura of weapons rebounding disappears.
+09:54:35.285 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:35.383 | Gavai takes a long drag off a ruby-studded pipe.
+09:54:35.383 | Tiny red heart-shaped bubbles rise steadily from a ruby-studded pipe, and float freely through the air.
+09:54:35.384 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:35.694 | Antoninus's aura of weapons rebounding disappears.
+09:54:35.694 | Antoninus moves over to block the east exit.
+09:54:35.694 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:35.780 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:35.876 | Antoninus takes a long drag off his pipe.
+09:54:35.877 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:35.972 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:36.063 | Agathon no longer moves with such sublime alacrity.
+09:54:36.063 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:36.064 | A nearly invisible magical shield forms around Antoninus.
+09:54:36.064 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:36.148 | A nearly invisible magical shield forms around Agathon.
+09:54:36.148 P H: Full, M: High, E: Full, W: High cexkdb-
+09:54:36.459 | You suddenly perceive the vague outline of an aura of rebounding around Agathon.
+09:54:36.459 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:54:37.895 P H: Full, M: High, E: Full, W: High cexkdb-
+# stopped: nothing naming Crixos for 60 s | 1505 rows | 82.0 s

@@ -1,0 +1,12 @@
+# ab apostasy puncture  (2026-12-17T06:31:33Z)
+Puncture (Apostasy)  ABADMIN ID: 202          Known: No (1662 lessons required)
+-------------------------------------------------------------------------------
+Syntax:            DAEGGER PUNCTURE <target>
+Works on/against:  Adventurers
+Cooldown:          2.15 seconds of balance
+Details:
+By letting your daegger guide your hand, you may pierce the skin of an
+opponent, delivering a venom from the daemon's tip. Your daegger is able
+to identify and navigate your target's defences, allowing this attack to
+bypass any aura of rebounding surrounding him.
+-------------------------------------------------------------------------------

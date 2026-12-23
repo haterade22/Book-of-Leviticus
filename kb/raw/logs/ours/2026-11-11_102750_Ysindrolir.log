@@ -1,0 +1,456 @@
+# LEVI fight log | version 4.7.487 | started 2026-11-11 10:27:50 | opponent Ysindrolir | our class Serpent | attacked by Magi | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 11
+10:27:50.128 | Ysindrolir weaves fire and earth in a complex pattern and magma boils into existence in a bubbling tide which crashes down upon you in a wash of heat and pain.
+10:27:50.128 | Health lost: 638 (fire).
+10:27:50.129 | A lance of pain radiates from your left leg as it snaps beneath the ravages of some arcane force.
+10:27:50.129 | The temperance defence which protects you burns away at the will of Ysindrolir.
+10:27:50.129 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:50.175 | Ysindrolir takes a long drag off his pipe.
+10:27:50.175 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:50.191 > glance nw
+10:27:50.230 | You have set the 'paralysis' affliction to the 1 priority.
+10:27:50.230 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:50.307 | Equilibrium used: 0.42s.
+10:27:50.307 | Glancing to the northwest, you see:
+10:27:50.307 | Rock-strewn wasteland. (road)
+10:27:50.307 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Only the occasional, fleeting star is visible past the dark clouds blanketing the sky above. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A wooden cross stands nearby, its posts caked in dried blood. A young, undulating lycopod sapling is planted firmly in the ground here. A lightwall stands here, shining with such intensity that you fear should your vision stray too close you might lose all sight. A noble hippogriff flaps its wings in agitation here. Hissing its discontent, a menacing boomslang snake advances. Hands of rotting flesh and white bone push up from the ground.
+10:27:50.308 | You see exits leading north, southeast, south, and west.
+10:27:50.309 P H: Healthy, M: High, E: Full, W: High xkb-
+10:27:50.539 | You have recovered equilibrium.
+10:27:50.540 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:50.780 | Arador arrives, following Antoninus from the southwest.
+10:27:50.780 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:50.963 | Arador leaves, following Antoninus to the east.
+10:27:50.964 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:51.604 | Fists clenched, Makaeyla focuses on you with a deadly look in her eyes.
+10:27:51.605 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:51.957 | Arador arrives, following Antoninus from the east.
+10:27:51.958 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:52.049 +aff clumsiness
+10:27:52.050 | The air thrums about Ysindrolir as he weaves Elemental Earth, a flurry of rocks materialising to batter and disorient you.
+10:27:52.050 | Health lost: 790 (physical blunt).
+10:27:52.050 | You clutch at your throat as an invisible noose snaps close about your neck.
+10:27:52.050 | A wave of arcane force slams into you, your bones shuddering and your vision swimming.
+10:27:52.051 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:52.051 | A hideous abomination wails in torment as it limps in from the southwest.
+10:27:52.051 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:52.519 | You are no longer stunned.
+10:27:52.520 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:52.796 | Antoninus makes a beckoning motion.
+10:27:52.797 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:52.909 | Antoninus makes a beckoning motion.
+10:27:52.910 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.414 | Antoninus makes a beckoning motion.
+10:27:53.415 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.498 | Antoninus makes a beckoning motion.
+10:27:53.499 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.499 | Antoninus makes a beckoning motion.
+10:27:53.499 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.596 | Antoninus makes a beckoning motion.
+10:27:53.598 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.598 | Antoninus makes a beckoning motion.
+10:27:53.598 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.598 | Antoninus makes a beckoning motion.
+10:27:53.599 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.716 | Antoninus makes a beckoning motion.
+10:27:53.718 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.808 | Antoninus makes a beckoning motion.
+10:27:53.809 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.809 | Antoninus makes a beckoning motion.
+10:27:53.809 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.809 | Antoninus makes a beckoning motion.
+10:27:53.810 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:53.810 | Antoninus makes a beckoning motion.
+10:27:53.810 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:54.011 | The powers of Elemental Earth conform to the will of Ysindrolir, and with a thunderous roar boulders begin materialising from the air itself to hammer relentlessly at your body.
+10:27:54.012 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:54.734 | Wailing in despair and torment, a hideous abomination limps to the south.
+10:27:54.734 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:55.275 | Wailing in despair and torment, a hideous abomination limps to the south.
+10:27:55.275 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:55.418 > say kill me
+10:27:55.490 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:56.011 -def insulation
+10:27:56.011 +aff sensitivity
+10:27:56.011 +aff frostbite
+10:27:56.012 | Ysindrolir raises a hand towards you and blasts you with cold, frigid air.
+10:27:56.012 | Health lost: 765 (cold).
+10:27:56.012 | A vicious wind rises, slashing air and grit flaying at your body and leaving you sensitive and raw.
+10:27:56.012 | A wave of freezing water materialises as if from nothing, crashing down on you.
+10:27:56.012 | A pervasive numbness begins to spread throughout your extremities.
+10:27:56.012 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:56.171 | Agathon arrives from the northwest.
+10:27:56.172 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:56.254 | Ysindrolir takes a drink from a moonstone vial.
+10:27:56.255 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:56.594 | Leaping forwards with lightning speed, Makaeyla strikes you in the chest with a single, powerful blow. Its rhythm interrupted by her precise attack, your heartbeat begins to fluctuate erratically, a painful pressure building in your arteries.
+10:27:56.594 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:56.940 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:57.094 P H: Healthy, M: High, E: Full, W: High exkb-
+10:27:57.262 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:57.315 > say locked
+10:27:57.401 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:57.490 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:57.617 P H: Healthy, M: Full, E: Full, W: High exkb-
+10:27:57.971 +aff burning (1)
+10:27:57.971 +aff nausea
+10:27:57.971 -aff burning (1)
+10:27:57.971 +aff burning (2)
+10:27:57.971 +aff stuttering
+10:27:57.971 | Ysindrolir weaves fire and water as he directs his arcane might against you.
+10:27:57.971 | You feel your skin dry and crack, your throat becoming parched and your stomach roiling.
+10:27:57.971 | Fires ignite across your failing body.
+10:27:57.972 | Health lost: 1025 (fire).
+10:27:57.972 | A wave of heat rolls over you from the direction of Ysindrolir, and flames ignite upon your skin.
+10:27:57.972 | The fires consuming your flesh begin to crackle with greater intensity.
+10:27:57.972 | Health lost: 622 (fire).
+10:27:57.972 | A flurry of icicles materialise to slice at you in a hail of freezing daggers.
+10:27:57.972 | Health lost: 485 (cold).
+10:27:57.972 P H: Wounded, M: Full, E: Full, W: High exkb-
+10:27:58.177 +aff brokenleftarm
+10:27:58.177 | Huge boulders relentlessly hammer at you as they materialise from the very air.
+10:27:58.177 | One of the boulders smashes into your left arm with a sickening crack.
+10:27:58.177 | You cease to wield a Lupine bow.
+10:27:58.178 | Health lost: 696 (physical blunt).
+10:27:58.178 P H: Maimed, M: Full, E: Full, W: High exkb-
+10:27:58.717 | You suddenly perceive the vague outline of an aura of rebounding around Ysindrolir.
+10:27:58.717 P H: Maimed, M: Full, E: Full, W: High exkb-
+10:27:59.209 | A great weight seems to have been lifted from Makaeyla.
+10:27:59.210 P H: Maimed, M: Full, E: Full, W: High exkb-
+10:27:59.302 | Makaeyla takes some salve from a vial and rubs it on her skin.
+10:27:59.302 P H: Maimed, M: Full, E: Full, W: High exkb-
+10:27:59.558 | Fists clenched, Makaeyla focuses on you with a deadly look in her eyes.
+10:27:59.559 P H: Maimed, M: Full, E: Full, W: High exkb-
+10:28:00.010 +aff crackedribs (1)
+10:28:00.010 +aff blistered
+10:28:00.012 | Ysindrolir's aura of weapons rebounding disappears.
+10:28:00.012 | Ysindrolir weaves fire and earth in a complex pattern and magma boils into existence in a bubbling tide which crashes down upon you in a wash of heat and pain.
+10:28:00.012 | Health lost: 978 (fire).
+10:28:00.012 | Your ribs give way under the force of a terrible invisible blow.
+10:28:00.012 | A searing spark ignites within your chest, the insidious heat spreading like wildfire and causing your skin to bubble and blister.
+10:28:00.013 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:00.114 | Ysindrolir takes a long drag off his pipe.
+10:28:00.116 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:00.425 | Flames lick around you - you are on fire!
+10:28:00.425 | Health lost: 224 (fire).
+10:28:00.426 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:00.650 > l
+10:28:00.717 | Wasteland. (road)
+10:28:00.717 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Only the occasional, fleeting star is visible past the dark clouds blanketing the sky above. Starved-looking growths resembling saplings litter the dreary landscape, emaciated trunks bending forward to drag brittle twigs along the ground. The hungry, twisted figures crawl feebly across the wasted earth, gazing despairingly towards the distant city of Evil. Outside of dirty black bones, the lack of animal life submerges the area in a deathly quiet, excepting the creak and groan of the surrounding tree-figures. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A decaying corpse has been impaled here upon a fifteen foot stake. The broken fragments of a basalt altar litter the ground around the massive form of a bloodsteel stalagmite. Hands of rotting flesh and white bone push up from the ground. Sir Antoninus Nithilar is here. He wields a vorpal sword in his left hand and a timeless Mhaldorian buckler in his right. Proselyte Makaeyla is here. Her features are obscured by a nightmarish black mask with bloody slashes. Adherent Ysindrolir is here. His face is partially concealed beneath the raised hood of a royal purple wanderer's cloak. He wields a solid Theran cavalry shield in his left hand and an elemental staff in his right. Khovroth Agathon is here. He wields a colossal rusted sword of dread in both hands. Sir Arador Aristata, Knight of Mhaldor is here. He wields a Scimitar of Eagles in each hand.
+10:28:00.717 | You see exits leading east, south, southwest, and northwest.
+10:28:00.719 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:01.161 | A hideous abomination wails in torment as it limps in from the south.
+10:28:01.162 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:01.248 -aff impatience
+10:28:01.248 | The harmony vibration soothes your afflictions.
+10:28:01.248 | You are patient once again.
+10:28:01.249 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:01.333 -aff stuttering
+10:28:01.334 | [Curing]: FOCUS MIND
+10:28:01.334 | You focus your mind intently on curing your mental maladies.
+10:28:01.334 | Your tongue will finally obey your commands properly.
+10:28:01.335 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:01.920 +aff healthleech
+10:28:01.920 | The air thrums about Ysindrolir as he weaves Elemental Earth, a flurry of rocks materialising to batter and disorient you.
+10:28:01.920 | Health lost: 962 (physical blunt).
+10:28:01.920 | Breath stutters in your breast, and weakness crawls into every limb.
+10:28:01.922 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:02.004 | Agathon's aura of weapons rebounding disappears.
+10:28:02.006 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+10:28:02.006 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:02.126 | A great gurgling sound is heard as Agathon takes a long drag from an enamel bubble pipe. A series of shining bubbles erupt from the bowl of his pipe.
+10:28:02.127 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:03.168 +aff brokenrightleg
+10:28:03.169 | Huge boulders relentlessly hammer at you as they materialise from the very air.
+10:28:03.169 | One of the boulders smashes into your right leg with a sickening crack.
+10:28:03.169 | Health lost: 696 (physical blunt).
+10:28:03.169 | You are now moderately resonant with the Elemental Plane of Earth.
+10:28:03.170 P H: Maimed, M: Full, E: Full, W: High exkb-
+10:28:03.455 | Your sense of smell is assaulted by the smell of horse manure.
+10:28:03.456 P H: Maimed, M: Full, E: Full, W: High exkb-
+10:28:03.682 | Your mind is able to focus once again.
+10:28:03.682 P H: Maimed, M: Full, E: Full, W: High exkb-
+10:28:03.834 -aff anorexia
+10:28:03.834 -aff sensitivity
+10:28:03.834 | [Curing]: FOCUS MIND
+10:28:03.835 | You focus your mind intently on curing your mental maladies.
+10:28:03.835 | Food is no longer repulsive to you.
+10:28:03.835 | [Curing]: RIFTEAT AURUM
+10:28:03.835 | You eat an aurum flake.
+10:28:03.835 | The stinging feeling fades.
+10:28:03.835 | [Curing]: SIP HEALTH
+10:28:03.835 | You take a drink from a stone vial.
+10:28:03.835 | The elixir heals and soothes you.
+10:28:03.835 | [Curing]: RIFTEAT POTASH
+10:28:03.835 | You eat a potash crystal.
+10:28:03.836 | You feel your health and mana replenished.
+10:28:03.836 > curing prioaff asthma
+10:28:03.836 P H: Wounded, M: High, E: Full, W: High exkb-
+10:28:03.879 | Now prioritising the asthma affliction.
+10:28:03.880 P H: Wounded, M: High, E: Full, W: High exkb-
+10:28:03.975 > curing priority slickness 1
+10:28:03.975 +aff shivering
+10:28:03.975 +aff anorexia
+10:28:03.976 | Ysindrolir raises a hand towards you and blasts you with cold, frigid air.
+10:28:03.976 | Health lost: 765 (cold).
+10:28:03.977 | Ysindrolir makes no motion or word, but a roiling nausea rolls through you, a terrible dizziness and rejection as bile fills the back of your throat.
+10:28:03.977 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:04.021 | You have set the 'slickness' affliction to the 1 priority.
+10:28:04.022 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:04.190 +aff sensitivity
+10:28:04.192 | A prickly, stinging sensation spreads through your body.
+10:28:04.193 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:04.558 | Leaping forwards with lightning speed, Makaeyla strikes you in the chest with a single, powerful blow. Its rhythm interrupted by her precise attack, your heartbeat begins to fluctuate erratically, a painful pressure building in your arteries.
+10:28:04.559 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:04.654 +aff disrupted
+10:28:04.655 | You have a particularly intense shiver.
+10:28:04.656 P H: Maimed, M: High, E: Full, W: High xkb-
+10:28:04.796 -aff disrupted
+10:28:04.796 | [Curing]: CONCENTRATE
+10:28:04.797 | You begin intense concentration to restore your equilibrium.
+10:28:04.797 | Equilibrium used: 1.70s.
+10:28:04.797 P H: Maimed, M: High, E: Full, W: High xkb-
+10:28:04.906 | A nearly invisible magical shield forms around Agathon.
+10:28:04.907 P H: Maimed, M: High, E: Full, W: High xkb-
+10:28:05.095 | The bubbles spewn from an enamel bubble pipe burst. *POP*  *POP*   *POP*
+10:28:05.096 P H: Maimed, M: High, E: Full, W: High xkb-
+10:28:05.313 | Fists clenched, Makaeyla focuses on you with a deadly look in her eyes.
+10:28:05.314 P H: Maimed, M: High, E: Full, W: High xkb-
+10:28:05.404 | You may eat another plant or mineral.
+10:28:05.405 P H: Maimed, M: High, E: Full, W: High xkb-
+10:28:05.833 +aff waterbonds
+10:28:05.833 | Even as the wave of cold passes over you Ysindrolir twitches his staff, and a web of fluid spins into being to bind you.
+10:28:05.835 | Health lost: 1000 (cold).
+10:28:05.835 P H: Maimed, M: High, E: Full, W: High xkb-
+10:28:05.944 | Ysindrolir takes a drink from a moonstone vial.
+10:28:05.944 P H: Maimed, M: High, E: Full, W: High xkb-
+10:28:06.241 | Your mind is able to focus once again.
+10:28:06.241 P H: Maimed, M: High, E: Full, W: High xkb-
+10:28:06.332 -aff anorexia
+10:28:06.332 -aff clumsiness
+10:28:06.332 | [Curing]: FOCUS MIND
+10:28:06.332 | You focus your mind intently on curing your mental maladies.
+10:28:06.332 | Food is no longer repulsive to you.
+10:28:06.334 | [Curing]: RIFTEAT AURUM
+10:28:06.334 | You eat an aurum flake.
+10:28:06.334 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+10:28:06.334 > curing prioaff asthma
+10:28:06.334 P H: Maimed, M: High, E: Full, W: High xkb-
+10:28:06.370 | You have recovered equilibrium.
+10:28:06.370 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:06.454 | Now prioritising the asthma affliction.
+10:28:06.455 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:06.582 P H: Maimed, M: High, E: Full, W: High exkb-
+10:28:06.661 | Health lost: 844 (unblockable).
+10:28:06.662 P H: Dying, M: High, E: Full, W: High exkb-
+10:28:07.570 -def groundwatch
+10:28:07.570 -def poisonresist
+10:28:07.570 -def levitating
+10:28:07.570 -def coldresist
+10:28:07.570 -def electricresist
+10:28:07.570 -def thirdeye
+10:28:07.570 -def fireresist
+10:28:07.570 -def magicresist
+10:28:07.570 -def nightsight
+10:28:07.570 -def mindseye
+10:28:07.570 -def deathsight
+10:28:07.570 -def lifevision
+10:28:07.570 -def lipreading
+10:28:07.570 -def weaving
+10:28:07.570 -def scales
+10:28:07.570 -def kola
+10:28:07.570 -def selfishness
+10:28:07.570 -def endure
+10:28:07.570 -def rebounding
+10:28:07.570 -aff blindness
+10:28:07.570 -def blindness
+10:28:07.570 > endure stop
+10:28:07.572 > curing priority paralysis 3
+10:28:07.572 > curing prioaff asthma
+10:28:07.572 -aff paralysis
+10:28:07.572 > curing prioaff asthma
+10:28:07.572 -aff prone
+10:28:07.572 > curing priority asthma 7
+10:28:07.572 > curing priority fratricide 25
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff asthma
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff slickness
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff weariness
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff fratricide
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff scalded
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff brokenleftleg
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff frostbite
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff burning (2)
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff nausea
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff brokenleftarm
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff crackedribs (1)
+10:28:07.572 > curing prioaff healthleech
+10:28:07.572 -aff blistered
+10:28:07.573 -aff healthleech
+10:28:07.573 -aff brokenrightleg
+10:28:07.573 -aff shivering
+10:28:07.573 > curing priority slickness 3
+10:28:07.573 -aff sensitivity
+10:28:07.573 -aff waterbonds
+10:28:07.573 | 
+10:28:07.573 | The sky above grows dark as Ysindrolir calls upon powerful magics. Raising his hands balefully, he causes lightning bolts, the hammer of the storm, to shoot from his hands and slam into you.
+10:28:07.573 | Health lost: 1630 (electricity).
+10:28:07.573 | [Curing]: No longer prioritising the asthma affliction.
+10:28:07.574 | You have been slain by Ysindrolir.
+10:28:07.574 | You have lost 1750 experience.
+10:28:07.574 | You store 1 ferrum, bringing the total in the rift to 4201.
+10:28:07.576 > curing off
+10:28:07.577 | A phantom grizzly bear falls out of your inventory.
+10:28:07.577 | The corpse of Mystor falls out of your inventory.
+10:28:07.577 | A total of 3460 golden sovereigns fall from your lifeless hands.
+10:28:07.577 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.577 > curing off
+10:28:07.578 | [System]: Running queued free command: TOUCH TENTACLE VROX
+10:28:07.578 | You are dead and cannot do that.
+10:28:07.578 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.607 > curing off
+10:28:07.609 | Antoninus picks up the corpse of Leviticus.
+10:28:07.609 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.653 > curing off
+10:28:07.654 | You are dead and cannot do that.
+10:28:07.655 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.655 > curing off
+10:28:07.655 | You have set the 'paralysis' affliction to the 3 priority.
+10:28:07.655 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.655 > curing off
+10:28:07.655 | Now prioritising the asthma affliction.
+10:28:07.656 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.656 > curing off
+10:28:07.656 | Now prioritising the asthma affliction.
+10:28:07.656 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.656 > curing off
+10:28:07.656 | You have set the 'asthma' affliction to the 7 priority.
+10:28:07.657 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.657 > curing off
+10:28:07.657 | You have set the 'fratricide' affliction to the 25 priority.
+10:28:07.657 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.657 > curing off
+10:28:07.657 | Now prioritising the healthleech affliction.
+10:28:07.657 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.658 > curing off
+10:28:07.658 | Now prioritising the healthleech affliction.
+10:28:07.658 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.658 > curing off
+10:28:07.658 | Now prioritising the healthleech affliction.
+10:28:07.658 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.658 > curing off
+10:28:07.658 | Now prioritising the healthleech affliction.
+10:28:07.659 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.659 > curing off
+10:28:07.659 | Now prioritising the healthleech affliction.
+10:28:07.659 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.659 > curing off
+10:28:07.659 | Now prioritising the healthleech affliction.
+10:28:07.660 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.660 > curing off
+10:28:07.660 | Now prioritising the healthleech affliction.
+10:28:07.660 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.660 > curing off
+10:28:07.660 | Now prioritising the healthleech affliction.
+10:28:07.660 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.660 > curing off
+10:28:07.660 | Now prioritising the healthleech affliction.
+10:28:07.660 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.660 > curing off
+10:28:07.660 | Now prioritising the healthleech affliction.
+10:28:07.662 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.662 > curing off
+10:28:07.662 | Now prioritising the healthleech affliction.
+10:28:07.662 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.662 > curing off
+10:28:07.662 | Now prioritising the healthleech affliction.
+10:28:07.662 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.662 > curing off
+10:28:07.663 | You have set the 'slickness' affliction to the 3 priority.
+10:28:07.663 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.663 > curing off
+10:28:07.663 | Curing disabled.
+10:28:07.663 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.663 | Curing disabled.
+10:28:07.663 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.707 | Curing disabled.
+10:28:07.708 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.793 | Curing disabled.
+10:28:07.795 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.795 | Curing disabled.
+10:28:07.796 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.796 | Curing disabled.
+10:28:07.796 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.796 | Curing disabled.
+10:28:07.797 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.797 | Curing disabled.
+10:28:07.797 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.797 | Curing disabled.
+10:28:07.797 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.797 | Curing disabled.
+10:28:07.798 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.798 | Curing disabled.
+10:28:07.798 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.798 | Curing disabled.
+10:28:07.798 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.798 | Curing disabled.
+10:28:07.799 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.799 | Curing disabled.
+10:28:07.799 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.799 | Curing disabled.
+10:28:07.799 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.799 | Curing disabled.
+10:28:07.800 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.800 | Curing disabled.
+10:28:07.800 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.800 | Curing disabled.
+10:28:07.800 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.801 | Curing disabled.
+10:28:07.801 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.801 | Curing disabled.
+10:28:07.801 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.801 | Curing disabled.
+10:28:07.801 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.802 | Curing disabled.
+10:28:07.802 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.802 | Curing disabled.
+10:28:07.802 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.872 P H: Dead, M: High, E: Full, W: High ex-
+10:28:07.950 | You may eat another plant or mineral.
+10:28:07.952 P H: Dead, M: High, E: Full, W: High ex-
+10:28:08.300 | You may drink another health or mana elixir.
+10:28:08.300 P H: Dead, M: High, E: Full, W: High ex-
+10:28:08.652 | You suddenly perceive the vague outline of an aura of rebounding around Ysindrolir.
+10:28:08.653 P H: Dead, M: High, E: Full, W: High ex-
+10:28:08.737 | Your mind is able to focus once again.
+10:28:08.737 P H: Dead, M: High, E: Full, W: High ex-
+10:28:09.772 | You may eat another bit of irid moss or potash.
+10:28:09.773 P H: Dead, M: High, E: Full, W: High ex-
+10:28:10.175 | You feel that you have recovered enough to absorb frost elixirs once again.
+10:28:10.175 P H: Dead, M: High, E: Full, W: High ex-
+10:28:10.318 | Makaeyla returns to a relaxed position, ceasing her attack.
+10:28:10.319 P H: Dead, M: High, E: Full, W: High ex-
+10:28:10.450 | Ysindrolir takes a drink from a moonstone vial.
+10:28:10.450 P H: Dead, M: High, E: Full, W: High ex-
+10:28:10.542 | Agathon picks up the corpse of Mystor.
+10:28:10.542 P H: Dead, M: High, E: Full, W: High ex-
+10:28:10.649 | You suddenly perceive the vague outline of an aura of rebounding around Agathon.
+10:28:10.649 P H: Dead, M: High, E: Full, W: High ex-
+10:28:11.459 | Agathon picks up 3460 gold sovereigns.
+10:28:11.459 P H: Dead, M: High, E: Full, W: High ex-
+10:28:11.762 | Agathon puts some gold sovereigns in a wyvernskin pack.
+10:28:11.763 P H: Dead, M: High, E: Full, W: High ex-
+10:28:11.847 > say dont death strike
+10:28:11.903 P H: Dead, M: High, E: Full, W: High ex-
+# stopped: we died | 463 rows | 22.0 s

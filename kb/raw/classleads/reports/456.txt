@@ -1,0 +1,19 @@
+# classlead show 456  (2026-12-17T05:39:26Z)
+Report #456
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Pestilence     Ability     : Virulence
+-------------------------------------------------------------------------------
+Problem:
+Virulence is an appropriately terrifying ability but its current iteration reflects some hasty changes from its initial overtuned implementation. Virulence is balanced by a long equilibrium cost, not being an expose-able higher sorcery, a cooldown, and of course the plagues present requirement. There are two areas where virulence could be improved. First, the Mycalium + Sandfever implementation is clearly a holdover from when the ability was more spammable. Not only is there no realistic way for a Pariah to ever apply the latter two solo, and I've never been in a team fight and thought, "this is fun, but I wish the Pariah could blackout me." Second, all the balancing mechanics while absolutely appropriate for high-plague Virulence make low-plague virulence less of an option than it could be. Third, while Virulence-Locks are currently viable against some classes, they are completely ineffective against several class cures a Pariah has no way of countering, or no way of countering except a transpose 3 seconds after the virulence.
+-------------------------------------------------------------------------------
+Solution #1:
+Have the equilibrium cost for Virulence decrease with fewer plagues on the target. The equilibrium would remain the same at four and five plagues, but be progressively faster at 3 and 2 plagues respectively. The cooldown would also remain in place. This would allow a Pariah to, on a reasonable cooldown, weave in afflictions like Healthleech, Sunallergy and Dizziness at the cost of a modest equilibrium (and the loss of an expose if they couple it with a higher sorcery). You could also attempt to use it to lock someone by applying slickness with 2-3 plagues followed by a tranpose, but the window to do this would only be slightly shorter than it is today.
+Solution #2:
+Change the command for Virulence to be VIRULENCE <Target> [Stupidity/Recklessness/Confusion]. Virulence against a target with Mycalium and Sandfever would then give Dizziness OR the specified affliction. This would allow Pariahs to lock Alchemists, Depthwalkers, Magi and Dragons, at the cost of not applying dizziness and thus risking the target walking away if unparalysed. This combined with some resolution in Classlead 419 that enables proning would let Pariahs lock just about every class.
+Solution #3:
+Por que no los dos? Also, the AB text for Virulence refers to it as a "higher sorcery" a number of times and that's confusing, since it isn't anymore (can't be used with an expose, not listed under the highers in the AB list).
+-------------------------------------------------------------------------------
+Decision:
+Solution 1, put it in the 'scary classleads potentially' list. Might get reverted if it turns out to be crazy
+-------------------------------------------------------------------------------

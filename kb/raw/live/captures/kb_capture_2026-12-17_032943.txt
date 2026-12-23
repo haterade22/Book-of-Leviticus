@@ -1,0 +1,140 @@
+##### KBCAPTURE 2026-12-17T09:29:27Z | ab bladedance
+Abilities in Bladedance:
+-------------------------------------------------------------------------------
+
+Rapier Techniques
+Harmonise            The first step of the dance.
+Gripping             Strong hands will save your life.
+Jab                  Control the distance.
+Tune                 Just the right pitch.
+Punctuate            Emphasis is key.
+Hound                The dance isn't over.
+Tonal                First the edge, next the sound.
+Flick                Sometimes steel, sometimes song.
+Flourish             You're mesmerising, you are.
+Highsun              A high point of the day.
+Heelsnap             Two legs are for amateurs.
+Sunrise              Down goes your partner.
+Sunset               Light on falling steel.
+Deathfrombelow       From earth to sky with blade and voice.
+
+Dance Moves
+Footwork             Poetry in motion.
+Backflip             You make it look so easy.
+Acrobatics           Stay light, stay mobile.
+Dodging              For the toughest of crowds.
+Tempo                Timing is everything.
+Hawkstep             Move and strike, move and strike.
+Somersault           Keep it moving.
+Wavedance            For never do you tire.
+Balancing            Poise weeps at your perfection.
+Encircle             Work with an ally to encircle foes.
+Harrying             The show is not over.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T09:29:28Z | ab composition
+Abilities in Composition:
+-------------------------------------------------------------------------------
+
+The performing arts
+Performance          The fundamentals of the stage.
+Refrain              The blade sings.
+Cadence              As the music plays on.
+Symphony             You are the maestro.
+Crescendo            The rising swell of song.
+Duet                 Such harmony profound.
+Finale               The curtain falls.
+
+Songs
+Paean                And off to war they went.
+Bhajan               That dread which stokes the fear.
+Nomos                That most disciplined resolve.
+Gusheh               Of joy and feasts with friends.
+Ode                  For heroes do we sing.
+Ghazal               So sweet the love sublime.
+Elegy                Weep for the dead.
+Prosodion            Of grandeur most Divine.
+
+Movements
+Prelude              Before the beginning.
+Aria                 You'll keep this party going.
+Maqam                To lend keenness to blades unsheathed.
+Scherzo              Through thick and thin.
+Sonata               To unburden all with ears to hear.
+Pastorale            To soothe the mind and soul.
+Rondo                Onwards we march.
+Nocturne             For silent you will be not.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T09:29:28Z | ab sagas
+Abilities in Sagas:
+-------------------------------------------------------------------------------
+Scene                Ambience is everything.
+
+Storytelling
+Recite               Once upon a time...
+Gossip               You'll never believe what I heard...
+Countermand          No, this is how it went.
+Prologue             Delay the conclusion.
+Troubadour           Where ever the story takes you.
+
+Grand Tales
+Ethian               Flee the falling star.
+Reckoning            Arcanum undone.
+Snowstears           The freezing waters came.
+Jadeicon             When dream turns to nightmare.
+Haidar               Of great escape and glory.
+Divinechild          To take the power for One's own.
+Eternalnight         And no sun did shine.
+Vertani              Empire's wrath unleashed.
+Magisterion          And so the dead did stir and...
+Redsea               The oceans ran as blood.
+Genesis              All things controlled
+Accord               Betrayal most foul.
+Descent              Of renegades and sorrow.
+Haskor               The Hero made divine.
+Endbringer           The day when Death did die.
+Imperator            From beyond the flow of time.
+Deathsheart          To give everything and more.
+Worldreaver          Annihilation.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T09:29:29Z | ab woe
+Abilities in Woe:
+-------------------------------------------------------------------------------
+Recite               Listen now of the Prince most dread.
+Inferno              Of an origin most malign.
+Chaoswars            So let us speak of ambitions great.
+Nishnatoba           The end of the beginning.
+Enheduanna           Weep for what was lost.
+Tribunal             For Justice must be served.
+Seleucar             Of darkness roused from maddened depths.
+Taug                 A doom on Gruul's line.
+Savant               Of vengeance in the making.
+Chaoslords           Of uplifting and twisted rule.
+Tiamenjiara          Of lies and deeds most dire.
+Sh'fah               An ancient foe cast down.
+Scene                Bring the tales of Woe to life.
+Infamy               A silver tongue to topple empires.
+Khalas               For nothing of remorse was known.
+Memory               The lines of past and present thin.
+Thoth                Of Death alive but not.
+Duel                 A triumvirate new and broken.
+Condemned            That coldest dish so served.
+Slith                Of friendship slain by duty.
+Mortals              United at the last.
+Siege                A city fallen and besieged.
+March                A prelude to the beginning and the end.
+Pantheon             Divine wrath unleashed.
+Prologue             Master the dramatic pause.
+Funeral              The tale to end all tales.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END

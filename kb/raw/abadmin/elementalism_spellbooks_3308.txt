@@ -1,0 +1,22 @@
+Ability: Spellbooks (Record #3308)
+Associated skill: Elementalism
+Skillpoints required: 60000
+Blurb: Cast from the pages of a spellbook.
+Syntax: CAST FROM <spellbook> [AT <target>]
+Abfile:
+This ability allows you to read and cast directly from spellbooks.
+This will cast the spell that the book contains at your current
+resonance level.
+If the book does not contain a spell at your resonance level, it will
+instead cast the book's origin spell.
+SPELLBOOK READ will give additional reading options, including the
+ability to filter by element, resonance combination, or even map out all
+the resonances in the book by resonance.
+Useable on: none
+Pre checks:
+Ability range: none
+Aggression type: non-aggressive
+Requires arms: 0
+Requires legs: 0
+Useable entangled: No
+Useable paralysed: No

@@ -1,0 +1,254 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Sentinel",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 50,
+    "MEDIUM": 62,
+    "UNKNOWN": 15
+   },
+   "inferred": {
+    "class": "Sentinel",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:41",
+      "row": 190
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:53",
+      "row": 317
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:51",
+      "row": 881
+     }
+    ],
+    "votes": {
+     "Druid": 4.64,
+     "Infernal": 3.14,
+     "Paladin": 3.14,
+     "Pariah": 3.14,
+     "Runewarden": 3.14,
+     "Sentinel": 125.5
+    },
+    "why": "8 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 127,
+   "name": "Grulk",
+   "on_us": 107
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 50,
+  "MEDIUM": 62,
+  "UNKNOWN": 15,
+  "chat": 48,
+  "generic": 91
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-08-19_leviticus_blademaster-vs-sentinel_loss_Sentinel.txt",
+ "logger": "Leviticus",
+ "logger_check": null,
+ "main_attacker": "Grulk",
+ "sha1": "d7d14e06c2ae8d08b1d2311acdc41811fa0145c1",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 4,
+   "rows": [
+    151,
+    377,
+    985,
+    2659
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    18,
+    22
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    2568,
+    2678
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    110
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    370
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    839
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1098
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1467
+   ]
+  }
+ ],
+ "lines": [
+  [18, "Grulk", "UNKNOWN", []],
+  [22, "Grulk", "UNKNOWN", []],
+  [110, "Grulk", "UNKNOWN", []],
+  [151, "Grulk", "UNKNOWN", []],
+  [190, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [191, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [228, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [229, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [277, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [317, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [370, "Grulk", "UNKNOWN", []],
+  [371, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [372, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [377, "Grulk", "UNKNOWN", []],
+  [422, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [423, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [442, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [443, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [486, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [487, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [526, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [527, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [576, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [577, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [611, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [612, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [662, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [663, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [684, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [685, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [722, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [723, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [770, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [771, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [831, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [832, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [839, "Grulk", "UNKNOWN", []],
+  [881, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [976, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [977, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [985, "Grulk", "UNKNOWN", []],
+  [1014, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1015, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1035, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1036, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1073, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1074, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1098, "Grulk", "UNKNOWN", []],
+  [1099, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1104, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1140, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1175, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1211, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1212, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1232, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1275, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1277, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1339, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1340, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1380, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1431, "Grulk", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [1435, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1436, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1467, "Grulk", "UNKNOWN", []],
+  [1491, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1492, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1515, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1517, "Grulk", "UNKNOWN", []],
+  [1572, "Grulk", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [1576, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1577, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1589, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1590, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1628, "Grulk", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [1643, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1676, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1677, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1715, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1716, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1769, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1771, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1812, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1813, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1839, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1840, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1887, "Grulk", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [1897, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1898, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1921, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1922, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1955, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1956, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1987, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1988, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2021, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2026, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2056, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2057, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2072, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2073, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2160, "Grulk", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [2163, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2164, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2207, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2208, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2244, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2245, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2269, "Grulk", "UNKNOWN", []],
+  [2283, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2349, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2350, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2405, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2412, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2466, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2467, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2506, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2507, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2568, "Grulk", "UNKNOWN", []],
+  [2584, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2586, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2659, "Grulk", "UNKNOWN", []],
+  [2678, "Grulk", "UNKNOWN", []],
+  [2692, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2693, "Grulk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2737, "Grulk", "LOW", ["NAME Druid+Sentinel/Jaguar"]],
+  [2740, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2813, "Grulk", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]]
+ ]
+}

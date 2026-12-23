@@ -1,0 +1,28 @@
+17.1.2 FREEZE TAG
+
+       PREV |                                  THE GAME OF FROG | NEXT
+     17.1.1 | FREE FOR ALLS                             BAITING | 17.1.3
+
+The rules of the game are simple: If you are frozen three times, you are out of
+the game. The last person still in wins. Every thirty seconds or so, you will
+recover one 'freeze'. Typing FREEZES will show you how many times you have been
+frozen.
+
+In order to freeze someone in your location, simply type FREEZE <adventurer>.
+In order to freeze someone NOT in your location, but within your line-of-sight,
+type FREEZE <adventurer> <direction>. If you are hit by a freezewand, you will
+lose the use of your wand for a short period of time.
+
+An added twist to freeze tag is that there is a fairy that will chase after the
+last person to try to freeze someone else. If it catches that person, it will
+freeze him or her once.
+
+Note that by standing in the spectator stands off of the Arena staging area,
+you will be able to see when someone freezes someone else.
+
+Summary of commands:
+JOIN FREEZETAG                  : Joins the game.
+FREEZE <adventurer>             : Freezes an adventurer in your location.
+FREEZE <adventurer> <direction> : Freezes an adventurer in the given direction.
+FREEZES                         : See how many times you have been frozen.
+ES/EVENTSTATUS                  : See information on the game's participants.

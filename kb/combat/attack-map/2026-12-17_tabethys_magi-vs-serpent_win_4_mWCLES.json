@@ -1,0 +1,465 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Serpent",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 41,
+    "MEDIUM": 20,
+    "UNKNOWN": 149
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:45",
+      "row": 221
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:41",
+      "row": 496
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:39",
+      "row": 498
+     }
+    ],
+    "votes": {
+     "Blademaster": 4.1,
+     "Druid": 2.75,
+     "Infernal": 1.0,
+     "Pariah": 4.83,
+     "Sentinel": 2.75,
+     "Serpent": 40.0
+    },
+    "why": "3 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 210,
+   "name": "Gavai",
+   "on_us": 94
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 11,
+   "name": "Junction",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Path",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_path_2485.txt:1",
+      "row": 1646
+     }
+    ],
+    "votes": {
+     "Monk": 2.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Windy",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Path",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_path_2485.txt:1",
+      "row": 2259
+     }
+    ],
+    "votes": {
+     "Monk": 1.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Granite",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 48,
+  "MEDIUM": 20,
+  "UNKNOWN": 160,
+  "chat": 0,
+  "generic": 159
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-serpent_win_4_mWCLES.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Gavai",
+ "sha1": "722bb807013df0bf76e6c26fef085778070ff4b4",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 66,
+   "rows": [
+    72,
+    79,
+    95,
+    122,
+    139,
+    187
+   ]
+  },
+  {
+   "count": 27,
+   "rows": [
+    78,
+    94,
+    138,
+    186,
+    216,
+    263
+   ]
+  },
+  {
+   "count": 15,
+   "rows": [
+    840,
+    918,
+    1018,
+    1042,
+    1065,
+    1098
+   ]
+  },
+  {
+   "count": 11,
+   "rows": [
+    1612,
+    2179,
+    2246,
+    2335,
+    2346,
+    2630
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    353,
+    610,
+    2528,
+    2721,
+    2995,
+    3551
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    2749,
+    2830,
+    2947,
+    3023,
+    3424,
+    3730
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    2479,
+    3377,
+    3682,
+    3702,
+    3776,
+    3908
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    71,
+    121,
+    414,
+    649,
+    689,
+    1590
+   ]
+  }
+ ],
+ "lines": [
+  [68, "Gavai", "LOW", ["NAME Druid+Sentinel/Sprint"]],
+  [71, "Gavai", "UNKNOWN", []],
+  [72, "Gavai", "UNKNOWN", []],
+  [76, "Gavai", "UNKNOWN", []],
+  [78, "Gavai", "UNKNOWN", []],
+  [79, "Gavai", "UNKNOWN", []],
+  [94, "Gavai", "UNKNOWN", []],
+  [95, "Gavai", "UNKNOWN", []],
+  [121, "Gavai", "UNKNOWN", []],
+  [122, "Gavai", "UNKNOWN", []],
+  [126, "Gavai", "LOW", ["NAME Pariah/Scourge"]],
+  [138, "Gavai", "UNKNOWN", []],
+  [139, "Gavai", "UNKNOWN", []],
+  [140, "Gavai", "LOW", ["NAME Pariah/Scourge"]],
+  [142, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [185, "Gavai", "LOW", ["NAME Blademaster/Preparation"]],
+  [186, "Gavai", "UNKNOWN", []],
+  [187, "Gavai", "UNKNOWN", []],
+  [216, "Gavai", "UNKNOWN", []],
+  [217, "Gavai", "UNKNOWN", []],
+  [221, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [245, "Gavai", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [263, "Gavai", "UNKNOWN", []],
+  [264, "Gavai", "UNKNOWN", []],
+  [268, "Gavai", "LOW", ["NAME Blademaster/Shoulder"]],
+  [311, "Gavai", "UNKNOWN", []],
+  [312, "Gavai", "UNKNOWN", []],
+  [336, "Gavai", "UNKNOWN", []],
+  [337, "Gavai", "UNKNOWN", []],
+  [353, "Gavai", "UNKNOWN", []],
+  [370, "Gavai", "UNKNOWN", []],
+  [371, "Gavai", "UNKNOWN", []],
+  [372, "Gavai", "LOW", ["NAME Pariah/Scourge"]],
+  [374, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [414, "Gavai", "UNKNOWN", []],
+  [415, "Gavai", "UNKNOWN", []],
+  [459, "Gavai", "UNKNOWN", []],
+  [460, "Gavai", "UNKNOWN", []],
+  [464, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [494, "Gavai", "UNKNOWN", []],
+  [495, "Gavai", "UNKNOWN", []],
+  [496, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [498, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [529, "Gavai", "UNKNOWN", []],
+  [530, "Gavai", "UNKNOWN", []],
+  [532, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [585, "Gavai", "UNKNOWN", []],
+  [586, "Gavai", "UNKNOWN", []],
+  [589, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [610, "Gavai", "UNKNOWN", []],
+  [649, "Gavai", "UNKNOWN", []],
+  [650, "Gavai", "UNKNOWN", []],
+  [651, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [653, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [689, "Gavai", "UNKNOWN", []],
+  [690, "Gavai", "UNKNOWN", []],
+  [692, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [695, "Gavai", "LOW", ["NAME Blademaster/Shoulder"]],
+  [722, "Gavai", "UNKNOWN", []],
+  [723, "Gavai", "UNKNOWN", []],
+  [762, "Gavai", "UNKNOWN", []],
+  [763, "Gavai", "UNKNOWN", []],
+  [767, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [840, "Gavai", "UNKNOWN", []],
+  [841, "Gavai", "UNKNOWN", []],
+  [842, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [844, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [918, "Gavai", "UNKNOWN", []],
+  [919, "Gavai", "UNKNOWN", []],
+  [978, "Gavai", "UNKNOWN", []],
+  [979, "Gavai", "UNKNOWN", []],
+  [984, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1018, "Gavai", "UNKNOWN", []],
+  [1019, "Gavai", "UNKNOWN", []],
+  [1021, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1042, "Gavai", "UNKNOWN", []],
+  [1043, "Gavai", "UNKNOWN", []],
+  [1045, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1065, "Gavai", "UNKNOWN", []],
+  [1066, "Gavai", "UNKNOWN", []],
+  [1098, "Gavai", "UNKNOWN", []],
+  [1099, "Gavai", "UNKNOWN", []],
+  [1133, "Gavai", "UNKNOWN", []],
+  [1134, "Gavai", "UNKNOWN", []],
+  [1139, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1176, "Gavai", "UNKNOWN", []],
+  [1177, "Gavai", "UNKNOWN", []],
+  [1220, "Gavai", "UNKNOWN", []],
+  [1221, "Gavai", "UNKNOWN", []],
+  [1222, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1224, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1249, "Gavai", "UNKNOWN", []],
+  [1250, "Gavai", "UNKNOWN", []],
+  [1251, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1253, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1294, "Gavai", "UNKNOWN", []],
+  [1295, "Gavai", "UNKNOWN", []],
+  [1298, "Gavai", "UNKNOWN", []],
+  [1338, "Gavai", "UNKNOWN", []],
+  [1339, "Gavai", "UNKNOWN", []],
+  [1343, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1376, "Gavai", "UNKNOWN", []],
+  [1377, "Gavai", "UNKNOWN", []],
+  [1422, "Gavai", "UNKNOWN", []],
+  [1423, "Gavai", "UNKNOWN", []],
+  [1426, "Gavai", "LOW", ["NAME Pariah/Scourge"]],
+  [1428, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1450, "Gavai", "UNKNOWN", []],
+  [1451, "Gavai", "UNKNOWN", []],
+  [1499, "Gavai", "UNKNOWN", []],
+  [1500, "Gavai", "UNKNOWN", []],
+  [1526, "Gavai", "UNKNOWN", []],
+  [1527, "Gavai", "UNKNOWN", []],
+  [1528, "Gavai", "LOW", ["NAME Pariah/Scourge"]],
+  [1530, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1590, "Gavai", "UNKNOWN", []],
+  [1591, "Gavai", "UNKNOWN", []],
+  [1598, "Gavai", "UNKNOWN", []],
+  [1612, "Junction", "UNKNOWN", []],
+  [1646, "Windy", "LOW", ["NAME Monk/Path"]],
+  [1993, "Gavai", "UNKNOWN", []],
+  [2179, "Junction", "UNKNOWN", []],
+  [2203, "Windy", "LOW", ["NAME Monk/Path"]],
+  [2231, "Gavai", "UNKNOWN", []],
+  [2246, "Junction", "UNKNOWN", []],
+  [2259, "Granite", "LOW", ["NAME Monk/Path"]],
+  [2267, "Gavai", "UNKNOWN", []],
+  [2280, "Gavai", "UNKNOWN", []],
+  [2335, "Junction", "UNKNOWN", []],
+  [2346, "Junction", "UNKNOWN", []],
+  [2384, "Gavai", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [2399, "Gavai", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault"]],
+  [2429, "Gavai", "UNKNOWN", []],
+  [2430, "Gavai", "UNKNOWN", []],
+  [2479, "Gavai", "UNKNOWN", []],
+  [2480, "Gavai", "UNKNOWN", []],
+  [2507, "Gavai", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault"]],
+  [2528, "Gavai", "UNKNOWN", []],
+  [2536, "Gavai", "UNKNOWN", []],
+  [2537, "Gavai", "UNKNOWN", []],
+  [2542, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [2545, "Gavai", "LOW", ["NAME Blademaster/Shoulder"]],
+  [2615, "Gavai", "UNKNOWN", []],
+  [2630, "Junction", "UNKNOWN", []],
+  [2683, "Gavai", "UNKNOWN", []],
+  [2684, "Gavai", "UNKNOWN", []],
+  [2721, "Gavai", "UNKNOWN", []],
+  [2727, "Gavai", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault"]],
+  [2749, "Gavai", "UNKNOWN", []],
+  [2750, "Gavai", "UNKNOWN", []],
+  [2778, "Gavai", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault"]],
+  [2795, "Gavai", "UNKNOWN", []],
+  [2796, "Gavai", "UNKNOWN", []],
+  [2830, "Gavai", "UNKNOWN", []],
+  [2831, "Gavai", "UNKNOWN", []],
+  [2835, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2878, "Gavai", "UNKNOWN", []],
+  [2879, "Gavai", "UNKNOWN", []],
+  [2917, "Gavai", "UNKNOWN", []],
+  [2918, "Gavai", "UNKNOWN", []],
+  [2922, "Gavai", "LOW", ["NAME Blademaster/Shoulder"]],
+  [2947, "Gavai", "UNKNOWN", []],
+  [2948, "Gavai", "UNKNOWN", []],
+  [2949, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2951, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2995, "Gavai", "UNKNOWN", []],
+  [3023, "Gavai", "UNKNOWN", []],
+  [3024, "Gavai", "UNKNOWN", []],
+  [3028, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [3069, "Gavai", "UNKNOWN", []],
+  [3070, "Gavai", "UNKNOWN", []],
+  [3071, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [3073, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [3108, "Windy", "LOW", ["NAME Monk/Path"]],
+  [3152, "Granite", "LOW", ["NAME Monk/Path"]],
+  [3223, "Granite", "LOW", ["NAME Monk/Path"]],
+  [3258, "Windy", "LOW", ["NAME Monk/Path"]],
+  [3281, "Junction", "UNKNOWN", []],
+  [3307, "Gavai", "UNKNOWN", []],
+  [3308, "Gavai", "UNKNOWN", []],
+  [3377, "Gavai", "UNKNOWN", []],
+  [3378, "Gavai", "UNKNOWN", []],
+  [3385, "Gavai", "LOW", ["NAME Blademaster/Shoulder"]],
+  [3404, "Gavai", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault"]],
+  [3424, "Gavai", "UNKNOWN", []],
+  [3425, "Gavai", "UNKNOWN", []],
+  [3452, "Gavai", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault"]],
+  [3505, "Gavai", "UNKNOWN", []],
+  [3506, "Gavai", "UNKNOWN", []],
+  [3542, "Gavai", "UNKNOWN", []],
+  [3551, "Gavai", "UNKNOWN", []],
+  [3601, "Junction", "UNKNOWN", []],
+  [3646, "Junction", "UNKNOWN", []],
+  [3682, "Gavai", "UNKNOWN", []],
+  [3683, "Gavai", "UNKNOWN", []],
+  [3702, "Gavai", "UNKNOWN", []],
+  [3703, "Gavai", "UNKNOWN", []],
+  [3730, "Gavai", "UNKNOWN", []],
+  [3731, "Gavai", "UNKNOWN", []],
+  [3758, "Gavai", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault"]],
+  [3776, "Gavai", "UNKNOWN", []],
+  [3777, "Gavai", "UNKNOWN", []],
+  [3781, "Gavai", "LOW", ["NAME Blademaster/Shoulder"]],
+  [3817, "Gavai", "UNKNOWN", []],
+  [3818, "Gavai", "UNKNOWN", []],
+  [3852, "Gavai", "UNKNOWN", []],
+  [3864, "Gavai", "UNKNOWN", []],
+  [3865, "Gavai", "UNKNOWN", []],
+  [3886, "Gavai", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault"]],
+  [3908, "Gavai", "UNKNOWN", []],
+  [3909, "Gavai", "UNKNOWN", []],
+  [3910, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [3912, "Gavai", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [3930, "Gavai", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [3943, "Gavai", "LOW", ["NAME Magi/Energise"]],
+  [4006, "Gavai", "UNKNOWN", []],
+  [4007, "Gavai", "UNKNOWN", []],
+  [4072, "Junction", "UNKNOWN", []],
+  [4280, "Gavai", "UNKNOWN", []],
+  [4281, "Gavai", "UNKNOWN", []],
+  [4288, "Gavai", "UNKNOWN", []],
+  [4290, "Junction", "UNKNOWN", []],
+  [4349, "Gavai", "UNKNOWN", []],
+  [4350, "Gavai", "UNKNOWN", []],
+  [4420, "Gavai", "UNKNOWN", []],
+  [4421, "Gavai", "UNKNOWN", []],
+  [4425, "Gavai", "LOW", ["NAME Blademaster/Shoulder"]],
+  [4454, "Gavai", "LOW", ["NAME Shaman/Blind", "NAME Apostate/Blind", "NAME Monk/Blind"]]
+ ]
+}

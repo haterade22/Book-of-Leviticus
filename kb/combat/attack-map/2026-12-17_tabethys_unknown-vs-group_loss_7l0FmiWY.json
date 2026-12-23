@@ -1,0 +1,211 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 14,
+    "MEDIUM": 1,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/005_Blademaster_Class_Grab.lua:35",
+      "row": 78
+     },
+     {
+      "ability": "Chin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_chin_273.txt:1",
+      "row": 76
+     },
+     {
+      "ability": "Iron",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/alchemy_iron_4.txt:1",
+      "row": 101
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.75,
+     "Blademaster": 4.22,
+     "Infernal": 0.8,
+     "Paladin": 0.8,
+     "Runewarden": 0.8,
+     "Unnamable": 0.8
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 16,
+   "name": "Dunn",
+   "on_us": 10
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Druid|Sentinel",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Gaze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_gaze_359.txt:1",
+      "row": 81
+     },
+     {
+      "ability": "Snap",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_snap_335.txt:1",
+      "row": 265
+     }
+    ],
+    "votes": {
+     "Druid": 1.0,
+     "Magi": 0.75,
+     "Sentinel": 1.0,
+     "Sylvan": 0.75
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 7,
+   "name": "Tharonus",
+   "on_us": 7
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 4,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:41",
+      "row": 309
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:39",
+      "row": 311
+     }
+    ],
+    "votes": {
+     "Serpent": 8.0
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 5,
+   "name": "Mizik",
+   "on_us": 3
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Icewall",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_icewall_729.txt:1",
+      "row": 388
+     }
+    ],
+    "votes": {
+     "Bard": 0.25,
+     "Jester": 0.25,
+     "Magi": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Antoninus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 23,
+  "MEDIUM": 5,
+  "UNKNOWN": 2,
+  "chat": 0,
+  "generic": 5
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_unknown-vs-group_loss_7l0FmiWY.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Dunn",
+ "sha1": "25c8f8e7aa0a9dc534fca681e350886703360063",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    182
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    291
+   ]
+  }
+ ],
+ "lines": [
+  [76, "Dunn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [78, "Dunn", "MEDIUM", ["CAPTURED Blademaster/(class signature)"]],
+  [81, "Tharonus", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [87, "Tharonus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [99, "Dunn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [101, "Dunn", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [123, "Tharonus", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [131, "Tharonus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [144, "Dunn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [146, "Dunn", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [175, "Dunn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [177, "Dunn", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [182, "Mizik", "UNKNOWN", []],
+  [197, "Tharonus", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [204, "Tharonus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [208, "Dunn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [210, "Dunn", "LOW", ["NAME Blademaster/Chest"]],
+  [231, "Antoninus", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [241, "Dunn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [243, "Dunn", "LOW", ["NAME Serpent/Snake"]],
+  [265, "Tharonus", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [289, "Dunn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [291, "Dunn", "UNKNOWN", []],
+  [309, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [311, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [318, "Dunn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [320, "Dunn", "LOW", ["NAME Blademaster/Groin", "NAME Druid/Lash", "NAME Sylvan/Targeting"]],
+  [335, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [337, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [388, "Antoninus", "LOW", ["NAME Magi/Icewall"]]
+ ]
+}

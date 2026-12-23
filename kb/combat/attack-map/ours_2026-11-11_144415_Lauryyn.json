@@ -1,0 +1,909 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 23,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Aiming",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_aiming_532.txt:1",
+      "row": 215
+     },
+     {
+      "ability": "Yank",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_yank_376.txt:1",
+      "row": 1995
+     }
+    ],
+    "votes": {
+     "Dragon": 1.75,
+     "Infernal": 1.75,
+     "Paladin": 1.75,
+     "Runewarden": 1.75,
+     "Serpent": 1.92,
+     "Unnamable": 1.75
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 27,
+   "name": "Antoninus",
+   "on_us": 2
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 26,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 702
+     },
+     {
+      "ability": "Hamstring",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_hamstring_270.txt:1",
+      "row": 932
+     }
+    ],
+    "votes": {
+     "Blademaster": 3.25,
+     "Infernal": 1.62,
+     "Paladin": 1.62,
+     "Psion": 1.75,
+     "Runewarden": 1.62,
+     "Unnamable": 1.62
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 27,
+   "name": "Surin",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 1,
+    "UNKNOWN": 20
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:43",
+      "row": 1915
+     },
+     {
+      "ability": "Firewall",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_firewall_721.txt:1",
+      "row": 1273
+     }
+    ],
+    "votes": {
+     "Magi": 2.5
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 22,
+   "name": "Tabethys",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 14,
+    "MEDIUM": 0,
+    "UNKNOWN": 7
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Roar",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/dragoncraft_roar_1555.txt:1",
+      "row": 155
+     },
+     {
+      "ability": "Yank",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_yank_376.txt:1",
+      "row": 567
+     },
+     {
+      "ability": "Blind",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/curses_blind_1352.txt:1",
+      "row": 570
+     }
+    ],
+    "votes": {
+     "Dragon": 0.67,
+     "Druid": 1.82,
+     "Infernal": 0.33,
+     "Paladin": 0.83,
+     "Runewarden": 0.83,
+     "Sentinel": 1.32
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 21,
+   "name": "Lauryyn",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 14,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Psion",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Perception",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/psionics_perception_2752.txt:1",
+      "row": 564
+     }
+    ],
+    "votes": {
+     "Alchemist": 2.0,
+     "Bard": 0.5,
+     "Druid": 1.0,
+     "Psion": 3.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 18,
+   "name": "Armali",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 12,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Sketch",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/runelore_sketch_1133.txt:1",
+      "row": 593
+     },
+     {
+      "ability": "Flourish",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_flourish_3151.txt:1",
+      "row": 644
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 1190
+     }
+    ],
+    "votes": {
+     "Bard": 0.75,
+     "Blademaster": 0.35,
+     "Druid": 1.17,
+     "Psion": 0.25,
+     "Runewarden": 2.35,
+     "Sentinel": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 17,
+   "name": "Pharaus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 15,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Druid|Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Eagle",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_eagle_387.txt:1",
+      "row": 1061
+     },
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 1120
+     }
+    ],
+    "votes": {
+     "Druid": 1.33,
+     "Magi": 0.71,
+     "Monk": 1.33,
+     "Paladin": 1.26,
+     "Sentinel": 0.96,
+     "Sylvan": 0.71
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 16,
+   "name": "Fendo",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 1469
+     }
+    ],
+    "votes": {
+     "Druid": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 13,
+   "name": "Ildiko",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Infernal|Unnamable",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Maul",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/dominion_maul_3266.txt:1",
+      "row": 661
+     },
+     {
+      "ability": "Drive",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_drive_2083.txt:1",
+      "row": 1344
+     }
+    ],
+    "votes": {
+     "Druid": 0.38,
+     "Infernal": 0.46,
+     "Paladin": 0.33,
+     "Runewarden": 0.33,
+     "Sentinel": 0.38,
+     "Unnamable": 0.46
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 12,
+   "name": "Ficus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Jester|Shaman",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Concussion",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/puppetry_concussion_653.txt:1",
+      "row": 585
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.25,
+     "Druid": 0.33,
+     "Jester": 0.5,
+     "Sentinel": 0.33,
+     "Serpent": 0.33,
+     "Shaman": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 11,
+   "name": "Minkai",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 9,
+   "name": "Talo",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Jester|Occultist",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lust",
+      "grade": "LOW",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/lust/001_Tarot_Lust.lua:36",
+      "row": 885
+     }
+    ],
+    "votes": {
+     "Jester": 1.25,
+     "Occultist": 1.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Sohl",
+   "on_us": 5
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Apostate|Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Vomiting",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/curses_vomiting_1368.txt:1",
+      "row": 987
+     }
+    ],
+    "votes": {
+     "Apostate": 0.25,
+     "Blademaster": 0.17,
+     "Dragon": 0.17,
+     "Paladin": 0.25,
+     "Runewarden": 0.25,
+     "Shaman": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Kushy",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Druid|Sentinel",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Yank",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_yank_376.txt:1",
+      "row": 1905
+     }
+    ],
+    "votes": {
+     "Druid": 0.17,
+     "Sentinel": 0.17,
+     "Serpent": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Archaeon",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Druid|Pariah",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Scourge",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/pestilence_scourge_2894.txt:1",
+      "row": 1343
+     }
+    ],
+    "votes": {
+     "Druid": 0.33,
+     "Pariah": 0.33,
+     "Sentinel": 0.33
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Valkyn",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Depthswalker|Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Divine",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/aeonics_divine_2405.txt:1",
+      "row": 1679
+     }
+    ],
+    "votes": {
+     "Depthswalker": 0.25,
+     "Monk": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Archaosa",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Trendric",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 1,
+   "name": "Makaeyla",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 1,
+   "name": "Mizik",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 131,
+  "MEDIUM": 1,
+  "UNKNOWN": 82,
+  "chat": 0,
+  "generic": 331
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-11_144415_Lauryyn.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Sohl",
+ "sha1": "eee397d8743d0bb7e64b6823a7db69f6da2fafa5",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 20,
+   "rows": [
+    240,
+    283,
+    312,
+    330,
+    347,
+    376
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    1557,
+    1629,
+    1822,
+    1845,
+    1847,
+    1889
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    138,
+    739,
+    1128,
+    1570
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    310,
+    533,
+    802,
+    1533
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    1471,
+    1476,
+    1690,
+    1692
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    447,
+    1928,
+    1969
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    896,
+    1390,
+    1497
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1091,
+    1094,
+    1141
+   ]
+  }
+ ],
+ "lines": [
+  [116, "Trendric", "UNKNOWN", []],
+  [138, "Ildiko", "UNKNOWN", []],
+  [155, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [195, "Trendric", "UNKNOWN", []],
+  [215, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [240, "Tabethys", "UNKNOWN", []],
+  [250, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [277, "Minkai", "LOW", ["NAME Druid+Sentinel/Yank", "NAME Serpent/Yank"]],
+  [283, "Tabethys", "UNKNOWN", []],
+  [306, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [310, "Minkai", "UNKNOWN", []],
+  [312, "Tabethys", "UNKNOWN", []],
+  [327, "Antoninus", "UNKNOWN", []],
+  [330, "Tabethys", "UNKNOWN", []],
+  [342, "Antoninus", "UNKNOWN", []],
+  [347, "Tabethys", "UNKNOWN", []],
+  [357, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [376, "Tabethys", "UNKNOWN", []],
+  [393, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [401, "Tabethys", "UNKNOWN", []],
+  [410, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [434, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [441, "Tabethys", "UNKNOWN", []],
+  [447, "Fendo", "UNKNOWN", []],
+  [454, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [458, "Tabethys", "UNKNOWN", []],
+  [483, "Ildiko", "UNKNOWN", []],
+  [487, "Ildiko", "UNKNOWN", []],
+  [491, "Ildiko", "UNKNOWN", []],
+  [533, "Minkai", "UNKNOWN", []],
+  [550, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [564, "Armali", "LOW", ["NAME Psion/Perception"]],
+  [567, "Lauryyn", "LOW", ["NAME Druid+Sentinel/Yank", "NAME Serpent/Yank"]],
+  [570, "Lauryyn", "LOW", ["NAME Shaman/Blind", "NAME Apostate/Blind", "NAME Monk/Blind"]],
+  [575, "Tabethys", "UNKNOWN", []],
+  [585, "Minkai", "LOW", ["NAME Jester/Concussion", "NAME Shaman/Concussion"]],
+  [587, "Minkai", "LOW", ["NAME Jester/Concussion", "NAME Shaman/Concussion"]],
+  [593, "Pharaus", "LOW", ["NAME Runewarden/Sketch"]],
+  [595, "Antoninus", "UNKNOWN", []],
+  [596, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [603, "Armali", "LOW", ["NAME Alchemist/Repress"]],
+  [604, "Armali", "LOW", ["NAME Alchemist/Repress"]],
+  [605, "Lauryyn", "UNKNOWN", []],
+  [626, "Tabethys", "UNKNOWN", []],
+  [644, "Pharaus", "LOW", ["NAME Bard/Flourish", "NAME Runewarden/Sketch", "NAME Runewarden/Thurisaz"]],
+  [646, "Pharaus", "LOW", ["NAME Runewarden/Sketch"]],
+  [661, "Ficus", "LOW", ["NAME Unnamable/Maul", "NAME Infernal/Maul", "NAME Druid+Sentinel/Maul"]],
+  [685, "Armali", "LOW", ["NAME Alchemist/Repress"]],
+  [686, "Armali", "LOW", ["NAME Druid/Lash"]],
+  [691, "Pharaus", "LOW", ["NAME Bard/Flourish", "NAME Runewarden/Sketch", "NAME Runewarden/Thurisaz"]],
+  [698, "Pharaus", "LOW", ["NAME Runewarden/Sketch"]],
+  [701, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [702, "Surin", "LOW", ["NAME Druid/Lash", "NAME Blademaster/Sternum"]],
+  [705, "Ficus", "LOW", ["NAME Unnamable/Maul", "NAME Infernal/Maul", "NAME Druid+Sentinel/Maul"]],
+  [706, "Armali", "LOW", ["NAME Druid/Lash"]],
+  [713, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [727, "Armali", "LOW", ["NAME Alchemist/Repress"]],
+  [739, "Ildiko", "UNKNOWN", []],
+  [743, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [744, "Surin", "LOW", ["NAME Druid/Lash", "NAME Blademaster/Sternum"]],
+  [761, "Pharaus", "LOW", ["NAME Bard/Flourish", "NAME Runewarden/Sketch", "NAME Runewarden/Thurisaz"]],
+  [764, "Pharaus", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [802, "Minkai", "UNKNOWN", []],
+  [810, "Armali", "LOW", ["NAME Psion/Perception"]],
+  [838, "Kushy", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping", "NAME Infernal/Ravage"]],
+  [839, "Armali", "LOW", ["NAME Bard/Footwork"]],
+  [848, "Ildiko", "UNKNOWN", []],
+  [866, "Tabethys", "UNKNOWN", []],
+  [885, "Sohl", "LOW", ["CAPTURED Jester+Occultist/Lust"]],
+  [896, "Armali", "UNKNOWN", []],
+  [898, "Tabethys", "UNKNOWN", []],
+  [931, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [932, "Surin", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [943, "Sohl", "LOW", ["CAPTURED Jester+Occultist/Lust"]],
+  [958, "Tabethys", "UNKNOWN", []],
+  [987, "Kushy", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [989, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [991, "Surin", "LOW", ["NAME Druid/Lash", "NAME Blademaster/Sternum"]],
+  [1000, "Kushy", "LOW", ["NAME Runewarden/Observe", "NAME Paladin/Observe"]],
+  [1023, "Sohl", "LOW", ["CAPTURED Jester+Occultist/Lust"]],
+  [1035, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [1040, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1046, "Surin", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1047, "Tabethys", "UNKNOWN", []],
+  [1061, "Fendo", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1062, "Fendo", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1064, "Fendo", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1091, "Surin", "UNKNOWN", []],
+  [1094, "Kushy", "UNKNOWN", []],
+  [1114, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1115, "Surin", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1120, "Fendo", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Monk/Path"]],
+  [1128, "Armali", "UNKNOWN", []],
+  [1133, "Armali", "LOW", ["NAME Psion/Perception"]],
+  [1137, "Minkai", "UNKNOWN", []],
+  [1141, "Antoninus", "UNKNOWN", []],
+  [1163, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [1168, "Ficus", "LOW", ["NAME Depthswalker/Disperse", "NAME Dragon/Stream"]],
+  [1170, "Ficus", "UNKNOWN", []],
+  [1190, "Pharaus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1211, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [1225, "Talo", "UNKNOWN", []],
+  [1251, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1252, "Ficus", "UNKNOWN", []],
+  [1253, "Surin", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1265, "Armali", "LOW", ["NAME Psion/Perception"]],
+  [1273, "Tabethys", "LOW", ["NAME Magi/Firewall"]],
+  [1277, "Pharaus", "LOW", ["NAME Druid+Sentinel/Wreathe"]],
+  [1279, "Pharaus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1284, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [1303, "Ficus", "UNKNOWN", []],
+  [1306, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1307, "Surin", "LOW", ["NAME Druid/Lash", "NAME Blademaster/Sternum"]],
+  [1311, "Sohl", "LOW", ["CAPTURED Jester+Occultist/Lust"]],
+  [1324, "Fendo", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1325, "Fendo", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1327, "Fendo", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1343, "Valkyn", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1344, "Ficus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [1345, "Pharaus", "LOW", ["NAME Druid+Sentinel/Wreathe"]],
+  [1347, "Pharaus", "UNKNOWN", []],
+  [1352, "Ficus", "LOW", ["NAME Unnamable/Maul", "NAME Infernal/Maul", "NAME Druid+Sentinel/Maul"]],
+  [1353, "Tabethys", "UNKNOWN", []],
+  [1357, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [1359, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1360, "Ficus", "UNKNOWN", []],
+  [1361, "Surin", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1368, "Fendo", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1369, "Fendo", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1373, "Ficus", "UNKNOWN", []],
+  [1379, "Ficus", "LOW", ["NAME Runewarden/Observe", "NAME Paladin/Observe"]],
+  [1390, "Armali", "UNKNOWN", []],
+  [1391, "Pharaus", "LOW", ["NAME Druid/Lash"]],
+  [1405, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [1407, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [1411, "Armali", "UNKNOWN", []],
+  [1444, "Lauryyn", "LOW", ["NAME Druid+Sentinel/Furor", "NAME Infernal+Paladin+Runewarden+Unnamable/Furor"]],
+  [1445, "Lauryyn", "UNKNOWN", []],
+  [1448, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1449, "Surin", "LOW", ["NAME Druid/Lash", "NAME Blademaster/Sternum"]],
+  [1457, "Tabethys", "UNKNOWN", []],
+  [1463, "Fendo", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Monk/Path"]],
+  [1469, "Ildiko", "LOW", ["NAME Druid/Lash"]],
+  [1471, "Ildiko", "UNKNOWN", []],
+  [1476, "Ildiko", "UNKNOWN", []],
+  [1481, "Ficus", "LOW", ["NAME Apostate/Sight", "NAME Monk/Sight", "NAME Blademaster/Sight"]],
+  [1485, "Sohl", "LOW", ["CAPTURED Jester+Occultist/Lust"]],
+  [1497, "Pharaus", "UNKNOWN", []],
+  [1517, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [1523, "Lauryyn", "LOW", ["NAME Druid+Sentinel/Furor", "NAME Infernal+Paladin+Runewarden+Unnamable/Furor"]],
+  [1524, "Valkyn", "UNKNOWN", []],
+  [1525, "Lauryyn", "UNKNOWN", []],
+  [1533, "Minkai", "UNKNOWN", []],
+  [1537, "Tabethys", "UNKNOWN", []],
+  [1557, "Talo", "UNKNOWN", []],
+  [1560, "Lauryyn", "LOW", ["NAME Druid+Sentinel/Furor", "NAME Infernal+Paladin+Runewarden+Unnamable/Furor"]],
+  [1561, "Lauryyn", "UNKNOWN", []],
+  [1564, "Lauryyn", "LOW", ["NAME Druid/Refresh"]],
+  [1570, "Archaosa", "UNKNOWN", []],
+  [1580, "Fendo", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1581, "Fendo", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1585, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [1596, "Tabethys", "UNKNOWN", []],
+  [1602, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1603, "Surin", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1615, "Lauryyn", "LOW", ["NAME Druid+Sentinel/Furor", "NAME Infernal+Paladin+Runewarden+Unnamable/Furor"]],
+  [1616, "Lauryyn", "UNKNOWN", []],
+  [1623, "Fendo", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1624, "Fendo", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1629, "Talo", "UNKNOWN", []],
+  [1636, "Valkyn", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1639, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1640, "Surin", "LOW", ["NAME Druid/Lash", "NAME Blademaster/Sternum"]],
+  [1647, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [1663, "Fendo", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Monk/Path"]],
+  [1667, "Lauryyn", "LOW", ["NAME Runewarden/Observe", "NAME Paladin/Observe"]],
+  [1674, "Surin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1675, "Surin", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1677, "Lauryyn", "UNKNOWN", []],
+  [1679, "Archaosa", "LOW", ["NAME Depthswalker/Divine", "NAME Monk/Divine"]],
+  [1681, "Lauryyn", "UNKNOWN", []],
+  [1688, "Ildiko", "LOW", ["NAME Druid/Lash"]],
+  [1690, "Ildiko", "UNKNOWN", []],
+  [1692, "Ildiko", "UNKNOWN", []],
+  [1695, "Lauryyn", "LOW", ["NAME Shaman/Blind", "NAME Apostate/Blind", "NAME Monk/Blind"]],
+  [1699, "Lauryyn", "LOW", ["NAME Runewarden/Observe", "NAME Paladin/Observe"]],
+  [1816, "Ildiko", "UNKNOWN", []],
+  [1818, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [1822, "Pharaus", "UNKNOWN", []],
+  [1828, "Talo", "UNKNOWN", []],
+  [1842, "Tabethys", "UNKNOWN", []],
+  [1845, "Talo", "UNKNOWN", []],
+  [1847, "Pharaus", "UNKNOWN", []],
+  [1854, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [1883, "Archaeon", "UNKNOWN", []],
+  [1889, "Talo", "UNKNOWN", []],
+  [1899, "Antoninus", "LOW", ["NAME Runewarden/Aiming", "NAME Unnamable/Aiming", "NAME Infernal/Aiming"]],
+  [1904, "Armali", "LOW", ["NAME Psion/Perception"]],
+  [1905, "Archaeon", "LOW", ["NAME Druid+Sentinel/Yank", "NAME Serpent/Yank"]],
+  [1915, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1928, "Archaeon", "UNKNOWN", []],
+  [1935, "Talo", "UNKNOWN", []],
+  [1956, "Armali", "LOW", ["NAME Psion/Perception"]],
+  [1967, "Minkai", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [1969, "Minkai", "UNKNOWN", []],
+  [1982, "Armali", "LOW", ["NAME Psion/Perception"]],
+  [1983, "Minkai", "LOW", ["NAME Druid+Sentinel/Yank", "NAME Serpent/Yank"]],
+  [1995, "Antoninus", "LOW", ["NAME Druid+Sentinel/Yank", "NAME Serpent/Yank"]],
+  [2003, "Antoninus", "LOW", ["NAME Alchemist/Cascade", "NAME Apostate/Sight", "NAME Monk/Sight"]],
+  [2005, "Talo", "UNKNOWN", []],
+  [2006, "Pharaus", "UNKNOWN", []],
+  [2024, "Talo", "UNKNOWN", []],
+  [2060, "Makaeyla", "UNKNOWN", []],
+  [2078, "Mizik", "UNKNOWN", []]
+ ]
+}

@@ -1,0 +1,46 @@
+# Source: the maintainer's own client (Leviticus, a Bard, Mhaldor), 2026-12-16 about 17:40 Central, asked through Mudlet's MCP: CURINGSET SWITCH <missing>, CURING PRIORITY DEFENCE LIST, DIAGNOSE, ASTRONOMY STATUS. Verbatim (the last 7 lines are unrelated game text that arrived with the answer).
+> curingset switch zzznoset
+You have no such set.
+
+> curing priority defence list
+Your defence priorities for curing set normal:
+acrobatics     : 25
+blindness      : 25
+insulation     : 25
+cloak          : 25
+coldresist     : 25
+deafness       : 25
+deathsight     : 25
+electricresist : 25
+fangbarrier    : 25
+fireresist     : 25
+temperance     : 25
+gripping       : 25
+insomnia       : 25
+kola           : 25
+levitating     : 25
+lifevision     : 25
+magicresist    : 25
+mindseye       : 25
+nightsight     : 25
+speed          : 25
+thirdeye       : 25
+tune           : 25
+poisonresist   : 25
+
+> diagnose
+You are:
+blind.
+deaf.
+Equilibrium used: 0.85s.
+I cannot fathom the meaning of "astronomy".
+
+> astronomy status
+I cannot fathom the meaning of "astronomy".
+A contemplative hum carries from the direction of Delos amidst the rustling of administrative paperwork.
+Certimene, the class administrator shouts, "Should either Reyl or Arcturus find their chosen profession to be inadequate
+after this squabble, they are free to stop by my office!"
+You may trade in a scintillating gem of the Ocean and receive 2 Bound Credits for the trade.
+To complete this trade in, enter: ARTEFACT 196532 TRADEIN CONFIRM
+use it, read CLHELP RENOWN!"
+Ability: Symbology (Record #1)

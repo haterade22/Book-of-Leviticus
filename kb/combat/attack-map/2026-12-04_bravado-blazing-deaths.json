@@ -1,0 +1,21 @@
+{
+ "actors": [],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 0,
+  "generic": 0
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-04_bravado-blazing-deaths.txt",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "c588b4734e6030aece33f22b1ff3e37588885ea0",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+ ]
+}

@@ -1,0 +1,40 @@
+# ab venom  (2026-12-17T11:12:43Z)
+Abilities in Venom:
+-------------------------------------------------------------------------------
+Secrete              The ancient ability of producing venom.
+Bite                 Sinking your fangs into an unfortunate victim.
+Purge                Cleansing your venom sacs of poison.
+Shrugging            Resist the detrimental effects of venoms.
+Sumac                Minor damage.
+Xentio               Loss of coordination.
+Oleander             Blindness.
+Eurypteria           Gives the victim delusions of invulnerability.
+Kalmia               Inhibits the respiratory system.
+Digitalis            Causes unbearable shyness.
+Darkshade            Makes the victim allergic to sunlight.
+Curare               A venom of muscular paralysis.
+Epteth               Shrivel up the arms of your unlucky victim.
+Prefarar             Increase the recipient's sensitivity.
+Monkshood            Disfigure your victim, causing disloyalty in those around.
+Euphorbia            Induces spasmodic vomiting.
+Colocasia            Gives blindness and deafness.
+Oculus               Forces the recipient's eyelids open.
+Camus                A more powerful version of Sumac.
+Vernalius            A venom that weakens the muscles.
+Epseth               Cause the legs of your victim to become useless.
+Larkspur             Causes great dizziness.
+Slike                Give the curse of anorexia to your victim.
+Voyria               The deadliest venom known to mankind.
+Delphinium           Put your victim to sleep.
+Transcretion         The ability to instantly secrete a venom.
+Notechis             Induce haemophilia in a target.
+Vardrax              Grants an insatiable addiction.
+Loki                 An unpredictable toxin.
+Aconite              Cause sheer stupidity in your opponent.
+Selarnia             Forcing your victim back into mortal form.
+Gecko                Causes the recipient to become foully oily.
+Scytherus            A venom that thins the blood.
+Nechamandra          A venom that chills the veins.
+Ekanelia             A lethality profound.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

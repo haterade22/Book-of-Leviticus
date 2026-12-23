@@ -1,0 +1,211 @@
+{
+ "_doc": "Victim classes for the Bard fork simulator. What differs between them is what our Bard has to beat: the class cures (kb/afflictions/class-cures.md, 'Active cures' and 'Passive cures'; kb/classes/threat-matrix.json rows, own_cures). Every victim cures through server-side curing (kb/sim/rules.json), parries (Weaponry is everyone's: kb/raw/help/9.28_weaponry.txt), keeps rebounding up by smoking and may raise a shield (params shield_start, shield_reraise). Cure kinds: one = one affliction by priority from the random-cure pool; asthma / paralysis = that one only; all = every affliction; bellwort = one affliction of the bellwort herb. A lockout names a params.json key. blocked_by: the affliction that stops the cure (class-cures.md). Diminished stops every active cure (kb/raw/abadmin/bladedance_highsun_3165.txt:19-20).",
+ "victims": [
+  {
+   "id": "Monk",
+   "row": "Monk/Tekura",
+   "cures": [
+    {
+     "name": "fitness",
+     "kind": "asthma",
+     "blocked_by": [
+      "weariness"
+     ],
+     "lockout": "lockout_fitness"
+    }
+   ]
+  },
+  {
+   "id": "Runewarden",
+   "row": "Runewarden",
+   "cures": [
+    {
+     "name": "fitness",
+     "kind": "asthma",
+     "blocked_by": [
+      "weariness"
+     ],
+     "lockout": "lockout_fitness"
+    },
+    {
+     "name": "rage",
+     "kind": "bellwort",
+     "blocked_by": [],
+     "lockout": "lockout_active"
+    },
+    {
+     "name": "dagaz",
+     "kind": "one",
+     "passive": true,
+     "period": "passive_period"
+    }
+   ]
+  },
+  {
+   "id": "Blademaster",
+   "row": "Blademaster",
+   "cures": [
+    {
+     "name": "fitness",
+     "kind": "asthma",
+     "blocked_by": [
+      "weariness"
+     ],
+     "lockout": "lockout_fitness"
+    },
+    {
+     "name": "alleviate",
+     "kind": "one",
+     "blocked_by": [
+      "paralysis"
+     ],
+     "lockout": "lockout_active"
+    },
+    {
+     "name": "phoenix",
+     "kind": "all",
+     "blocked_by": [
+      "prone"
+     ],
+     "lockout": "lockout_phoenix",
+     "min_affs": 4
+    }
+   ]
+  },
+  {
+   "id": "Serpent",
+   "row": "Serpent",
+   "cures": [
+    {
+     "name": "shrugging",
+     "kind": "one",
+     "blocked_by": [
+      "weariness"
+     ],
+     "lockout": "lockout_active"
+    }
+   ]
+  },
+  {
+   "id": "Magi",
+   "row": "Magi",
+   "cures": [
+    {
+     "name": "bloodboil",
+     "kind": "one",
+     "blocked_by": [
+      "haemophilia"
+     ],
+     "lockout": "lockout_active"
+    },
+    {
+     "name": "harmony",
+     "kind": "one",
+     "passive": true,
+     "period": "passive_period"
+    }
+   ]
+  },
+  {
+   "id": "Passive",
+   "row": "Apostate",
+   "cures": [
+    {
+     "name": "syphon",
+     "kind": "one",
+     "passive": true,
+     "period": "passive_period"
+    }
+   ],
+   "classes": [
+    "Apostate (syphon)",
+    "Priest (healing)",
+    "Pariah (leech)",
+    "Bard (hallelujah)"
+   ],
+   "note": "the four classes whose only class cure is one passive cure about every 10 s (kb/afflictions/class-cures.md:22): in this model they are the same victim, so one row"
+  },
+  {
+   "id": "Psion",
+   "row": "Psion",
+   "cures": [
+    {
+     "name": "expunge",
+     "kind": "impatience_first",
+     "blocked_by": [
+      "confusion"
+     ],
+     "lockout": "lockout_active"
+    }
+   ]
+  },
+  {
+   "id": "Depthswalker",
+   "row": "Depthswalker",
+   "cures": [
+    {
+     "name": "accelerate",
+     "kind": "one",
+     "blocked_by": [
+      "recklessness"
+     ],
+     "lockout": "lockout_accelerate"
+    }
+   ]
+  },
+  {
+   "id": "Alchemist",
+   "row": "Alchemist",
+   "cures": [
+    {
+     "name": "salt",
+     "kind": "one",
+     "blocked_by": [
+      "stupidity"
+     ],
+     "lockout": "lockout_salt"
+    }
+   ]
+  },
+  {
+   "id": "Jester",
+   "row": "Jester",
+   "cures": [
+    {
+     "name": "fool",
+     "kind": "three",
+     "blocked_by": [
+      "paralysis",
+      "prone"
+     ],
+     "lockout": "lockout_fool",
+     "min_affs": 3
+    },
+    {
+     "name": "sun",
+     "kind": "one",
+     "passive": true,
+     "period": "passive_period"
+    }
+   ]
+  },
+  {
+   "id": "Sprucebruce",
+   "row": "Apostate",
+   "sanity": true,
+   "note": "the victim of Salisa's two logs: Apostate (syphon), shield and deafness up at the start, parried a limb but no parry line was seen (kb/combat/fights/2026-12-16_sprucebruce_vs-bard-salisa.md:26, 146)",
+   "shield_start": 1.0,
+   "p_reraise": 0.0,
+   "p_deaf": 1.0,
+   "p_parry": 0.0,
+   "cures": [
+    {
+     "name": "syphon",
+     "kind": "one",
+     "passive": true,
+     "period": "passive_period"
+    }
+   ]
+  }
+ ]
+}

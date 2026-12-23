@@ -1,0 +1,197 @@
+19.25 Promotional Items
+
+       PREV |                                                   | NEXT
+      19.24 | Talismans                             The FaeShop | 19.25.1
+
+Promotions are common across the Iron Realms, and those in Achaea are especially
+rewarding. Whether it be lesson packages, artefact bundles, tiered credit
+bonuses... Achaea has had it all. But, what sets Achaea above the rest? The
+unique rewards that come alongside these promotions!
+
+
+If you're looking for something that used to be on this list, visit HELP 19 for a full list of updated helps regarding promotional items!
+
+
+Below are the notable promotional items that continue to exist, or are currently in rotation:
+
+An amber firefly
+   - This magical creature will send messages at your behest.
+   - TURN FIREFLY <message> to set the message, and PUSH FIREFLY TOWARD
+     <person> to deliver the message.
+
+An artefact discount voucher
+   - Ranging in value, this voucher entitles you to a discount upon purchasing
+     an artefact. To use it, simply have it in your inventory when you buy the
+     artefact of your choice.
+   - This can be traded in for 3 lessons: ARTEFACT <voucherID> TRADEIN
+
+A transfer chain
+   - Cover the cost of transferring an artefact power!
+   - Simply have the chain in your inventory when you next transfer an
+     artefact power and the chain will be consumed in lieu of credit cost!
+   - If the item the artefact is moving to is decaying and/or not resetting,
+     this item will also cover the resetting and non-decay costs normally
+     incurred.
+     See HELP ARTEFACT POWERS for commands and details on the transfer process.
+
+An interlocked cache
+   - This is a Talisman cache and will open for particular talisman sets.
+   - OPEN CACHE to see which sets you can open it for.
+   - OPEN CACHE FOR <setname> to open the cache and get a talisman piece!
+   - See HELP TALISMAN and the TALISMAN command for all talisman related
+     information.
+
+A glowing interlocked cache
+   - This operates the same way as a regular interlocked cache, but it will
+     instead award 2 talisman pieces, one of which is guaranteed to be rare.
+
+A clay chip
+   - This chip trades in to the value of 30 unbound credits!
+   - ARTEFACT <ID> TRADEIN to do so!
+
+
+Various figurines for battling
+   - BATTLE CHALLENGE WITH <ID> to initiate a battle
+   - BATTLE ACCEPT WITH <rep> to accept a challenge.
+
+A Globe of Terrifying Continents
+   - Upon opening, these globes will reward you with any number of exciting
+     prizes!
+
+A Globe of the Faerie Court
+   - Upon opening, these globes will reward you with any number of exciting
+     prizes!
+   - See ANNOUNCE NEWS #5012 for all the details.
+
+A Shining Teardrop
+   - Shining teardrops are a currency item that can be spent in the FAESHOP!
+   - Buying items from the FAESHOP as gifts will cost 3 additional teardrops.
+
+Humgii Racing Tickets
+   - For more information please see HELP RACING.
+   - To see how many tickets you currently possess check your CREDIT REPORT.
+
+A fake moustache
+   - WEAR, TURN, and PULL for various styles and effects!
+
+
+A miniature flagon on a chain
+   - You may TURN this pendant to be teleported to the Iron Alehouse.
+
+A prismatic token
+   - When the Wheel of Fortune is present in Achaea, this token will grant you
+     a single spin.
+
+A supreme scrapper trainer's token
+   - This token can be exchanged for almost any minipet found in the
+     COLLECTION lists!
+   - PROMO REDEEM <tokenID> FOR <minipet single name>
+   - E.G PROMO REDEEM 12345 FOR giraffe
+   - This minipet will come crated and available to trade!
+   
+A shattered token
+   - Redeem this token for any promotional talisman piece.
+   - PROMO REDEEM <tokenID> FOR <talisman piece short name>
+
+A silver stocking
+   - This stocking allows you to receive a gift once every year via PULL
+     ITEM FROM STOCKING.
+
+A silver token
+   - These are redeemable for a resetting and description customisation on a
+     single item.
+
+A stocking
+   - Stockings come in 4 varieties: Logosmas, Fancy, Grand, and Extravagant.
+   - You may either HANG STOCKING FOR ME or HANG STOCKING FOR <adventurer>. You
+     can also HANG STOCKING FOR <adventurer> ANONYMOUS to give someone a secret
+     surprise!
+   - Once hung, Ironbeard will appear at midnight and fill the stocking with
+     gifts.
+   - To see all of your stockings, simply use the STOCKINGS command. If filled
+     by Ironbeard you can then find your stocking and OPEN STOCKING to see what
+     gifts are inside!
+
+Artefact upgrade token
+   - 50 credit worth towards the upgrade of any artefact or artefact power.
+
+A smoked glass flask/Amber ampoule
+   - The smoked glass flask is an artefact version of the amber ampoules.
+   - TURN to change which race it will feature.
+   - The race choices will accumulate as the new ampoules are made available.
+   - Use on a blank and bantam goblin minipet.
+   - SHAKE FLASK <minipetID> to utilise this strange item.
+   - This will cause the goblinoid to take on various traits of the race.
+
+A survivalist's bandana
+   - This bandana increases your constitution by 1 and increases how much a
+     health elixir heals you by 10%.
+   - These are the regular artefact powers and can be upgraded in game.
+   - These do not stack with existing constitution(#) or health_sip(#)
+     artefacts.
+
+A cabalist's cowl
+   - This cowl cuts your karma usage for all Occultism Abilities by half.
+
+A platinum dragon scale
+   - This holy scale cuts all devotion usage by half.
+
+A Sartanic Vambrace
+   - This bloodsteel vambrace cuts all necromantic essence usage by half.
+
+A token of notoriety
+   - This token allows the owner five additional slots on his or her enemy and
+     ally lists.
+
+A Sorcerous Bangle
+   - This bangle holds the faster_eq(1) power and the magic_damage(1) powers.
+   - These are the regular artefact powers and can be upgraded in game.
+   - These do not stack with existing faster_eq(#) or magic_damage(#)
+     artefacts.
+
+A Gladiator's Medal
+   - This medal holds the reserves(1) power and the criticals(1) powers.
+   - These are the regular artefact powers and can be upgraded in game.
+   - These do not stack with existing reserves(#) or criticals(#) artefacts.
+
+A polished silver stamp
+   - This holds the commodity_market and mine_capacity(1) powers.
+   - mine_capacity(1) can be upgraded.
+
+An intricate silver leaf cage
+   - This holds the fluid_expansion(1) and rift_expand(1) powers.
+   - Both can be upgraded.
+
+An onyx ouroboros statuette
+   - This holds the batch_enchantments and batch_tattoos powers.
+
+* Lesser Stone of Wonder has been added at the 700cr tier! These items will allow you to REDEEM <stone> FOR <item>, where the item is one of these discontinued Shop of Wonders items:
+   Item Name    SoW Artefact
+   ---------    ------------
+   Portfolio    A crafter's portfolio (Allows crafters to preserve up to 100 designs)
+   Jar          A fluvian jar (Fills with 100 draughts of water, allows squashing fires, scrubbing off stink, clearing graffiti and many other uses).
+   Hippogriff   A charcoal hippogriff (Legendary flying steed with a Collar of Lupus (resets to your inventory))
+   - Lesser stones trade in for 333 bound credits.
+ 
+* Greater Stone of Wonders has been added at the 1000cr tier. Allowing redemption for the following discontinued Shop of Wonder items:
+   Item Name    SoW Artefact
+   ---------    ------------
+   Kris         A sacrificial kris (Allows offering to your favourite Divine from anywhere)
+   Pipe         A diamond pipe (Grants 15 puffs from herbs or minerals, up from 10)
+   Sceptre      A sceptre of Aqueous Mastery (Allows the owner to flood rooms and part water in watery rooms)
+   - Greater stones trade in for 666 bound credits.
+
+
+Magical love arrows
+   - These arrows can be used to SHOOT <player> WITH LOVE and mark yourself
+     as a future recipient of a gift from Eros.
+   - PROMO_ARROWS: This command shows you how many arrows you have, and how
+     many you have shot.
+
+
+----------
+Alongside these promotional items, unique and special artefacts are also sold
+in the Shop of Wonders (HELP SOW) on the isle of Delos.
+
+       PREV |                                                   | NEXT
+      19.24 | Talismans                             The FaeShop | 19.25.1

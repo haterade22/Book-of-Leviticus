@@ -1,0 +1,252 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Infernal",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 104,
+    "MEDIUM": 0,
+    "UNKNOWN": 18
+   },
+   "inferred": {
+    "class": "Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Duality [DSL]",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_duality_523@2026-12-16.txt",
+      "row": 271
+     },
+     {
+      "ability": "Fitness [FITNESS]",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_fitness_520.txt",
+      "row": 962
+     },
+     {
+      "ability": "Undercut [UNDERCUT]",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_undercut_2480.txt",
+      "row": 2858
+     }
+    ],
+    "votes": {
+     "Blademaster": 4.39,
+     "Infernal": 9.39,
+     "Monk": 4.64,
+     "Paladin": 6.0,
+     "Runewarden": 9.14,
+     "Unnamable": 9.14
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 122,
+   "name": "Agathon",
+   "on_us": 3
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 104,
+  "MEDIUM": 0,
+  "UNKNOWN": 18,
+  "chat": 0,
+  "generic": 461
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-10-11_mystor_shikudo-vs-infernal-dwc_win_c.iJVmpL.txt",
+ "logger": "Mystor",
+ "logger_check": null,
+ "main_attacker": "Agathon",
+ "sha1": "2ab96d409fb44c1d52542a8b582cea9d4f4004d7",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    357,
+    482,
+    1607
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    358,
+    483,
+    1608
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    818,
+    2163,
+    3637
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    3850,
+    3853,
+    3877
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    150
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    163
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    169
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    2126
+   ]
+  }
+ ],
+ "lines": [
+  [150, "Agathon", "UNKNOWN", []],
+  [163, "Agathon", "UNKNOWN", []],
+  [169, "Agathon", "UNKNOWN", []],
+  [271, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [322, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [357, "Agathon", "UNKNOWN", []],
+  [416, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [482, "Agathon", "UNKNOWN", []],
+  [519, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [612, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [689, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [751, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [863, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [962, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [972, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [978, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1016, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1048, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1049, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1058, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1168, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [1172, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1180, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1183, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1190, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1197, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1346, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [1436, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [1533, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [1607, "Agathon", "UNKNOWN", []],
+  [1746, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1756, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1757, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1758, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1759, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1760, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1761, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1767, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1770, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1773, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1776, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1787, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1793, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [1889, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [1977, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [2060, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [2126, "Agathon", "UNKNOWN", []],
+  [2139, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [2235, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2273, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2276, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2283, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2296, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2310, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2313, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2316, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2322, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2325, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2326, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2327, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2328, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2329, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2330, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2354, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2360, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2365, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2368, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [2496, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [2572, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [2629, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [2716, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [2768, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [2858, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Undercut [UNDERCUT]"]],
+  [2935, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3159, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3241, "Agathon", "LOW", ["SOURCE Apostate/Vivisect [VIVISECT]", "SOURCE Infernal/Vivisect [VIVISECT]"]],
+  [3322, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3484, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3526, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3562, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3624, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3705, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3715, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3726, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3737, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3744, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3759, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3766, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3795, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3805, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3815, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3822, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3833, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3846, "Agathon", "LOW", ["SOURCE Infernal+Paladin+Runewarden+Unnamable/Duality [DSL]"]],
+  [3850, "Agathon", "UNKNOWN", []],
+  [3853, "Agathon", "UNKNOWN", []],
+  [3877, "Agathon", "UNKNOWN", []],
+  [3920, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [3923, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [3926, "Agathon", "UNKNOWN", []],
+  [3929, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [3932, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [3935, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [3992, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [3999, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [4006, "Agathon", "LOW", ["SOURCE Runewarden/Fitness [FITNESS]", "SOURCE Unnamable/Fitness [FITNESS]", "SOURCE Monk/Fitness [FITNESS]"]],
+  [4016, "Agathon", "UNKNOWN", []],
+  [358, "Agathon", "UNKNOWN", []],
+  [483, "Agathon", "UNKNOWN", []],
+  [818, "Agathon", "UNKNOWN", []],
+  [1173, "Agathon", "LOW", ["NAME Magi/Breath"]],
+  [1345, "Agathon", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1608, "Agathon", "UNKNOWN", []],
+  [2084, "Agathon", "LOW", ["NAME Monk/Kata"]],
+  [2138, "Agathon", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [2163, "Agathon", "UNKNOWN", []],
+  [2767, "Agathon", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [2865, "Agathon", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [3242, "Agathon", "LOW", ["NAME Blademaster/Chest"]],
+  [3563, "Agathon", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [3637, "Agathon", "UNKNOWN", []],
+  [4040, "Agathon", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]]
+ ]
+}

@@ -1,0 +1,2098 @@
+(Party): You say, "They should target me first."
+02:16:26.12 H:7801 M:6763 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -11mp
+You have recovered equilibrium.
+02:16:26.45 H:7801 M:6763 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (0.33s)
+A thick fog descends upon the locale.
+
+02:16:27.74 H:7801 M:6763 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "I'm jester."
+02:16:29.48 H:7801 M:6763 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): Jarpa says, "Kalys at Servant quarters."
+02:16:30.53 H:7801 M:6735 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -28mp
+(Party): Jarpa says, "Aodfionn at Servant quarters."
+02:16:30.53 H:7801 M:6735 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;FLING SUN AT GROUND to your free queue.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;FLING SUN AT GROUND
+Your prismatic barrier dissolves into nothing.
+You will now attempt to parry attacks to your left leg.
+You lazily toss the card to the ground, where a small, very bright globe of light floats up to
+illuminate the surroundings.
+Balance used: 2.8s.
+02:16:31.50 H:7801 M:6735 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Curing activated.
+02:16:31.52 H:7801 M:6735 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Narrowing your eyes, you squint off toward the west.
+A private study. (indoors)
+Everything about you is obscured by a heavy fog. A portrait hangs from one wall, damaged by blade
+and fire alike.
+A grand foyer in the Oniar estate. (indoors)
+Everything about you is obscured by a heavy fog. An icewall is here, blocking passage to the
+northeast.
+You can see no further.
+02:16:32.72 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  +55mp
+Jarpa's aura of weapons rebounding disappears.
+02:16:33.80 H:7801 M:6776 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -14mp
+Jarpa takes a long drag off his pipe.
+(Party): Jarpa says, "Mind Locking: Aodfionn."
+02:16:33.89 H:7801 M:6776 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You may weave another barrier of prismatic light about your person.
+02:16:34.05 H:7801 M:6776 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+02:16:34.21 H:7801 M:6776 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (2.71s)
+Your aura of weapons rebounding disappears.
+Your action causes the nearly invisible magical shield around you to fade away.
+You move over to block the west exit.
+02:16:37.82 H:7801 M:6748 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -28mp
+(Party): You say, "West blocked."
+02:16:37.86 H:7801 M:6748 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): Jarpa says, "MIND LOCKED Aodfionn."
+02:16:37.87 H:7801 M:6748 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+02:16:37.97 H:7801 M:6748 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Your lungs have recovered enough to smoke another mineral or plant.
+02:16:39.47 H:7801 M:6748 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You are already wearing this item.
+You are already wearing this item.
+You are already wearing this item.
+02:16:39.49 H:7801 M:6748 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Queued eb commands cleared.
+[System]: Added STAND STAND; STAND; TOUCH SHIELD to your eb queue.
+[System]: Running queued eb command: STAND STAND; STAND; TOUCH SHIELD
+You touch the tattoo and a nearly invisible magical shield forms around you.
+Equilibrium used: 3.40s.
+02:16:40.77 H:7801 M:6738 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -10mp
+You have set the 'paralysis' affliction to the 24 priority.
+You have set the 'pyramides' affliction to the 24 priority.
+02:16:40.80 H:7801 M:6738 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND; STRUM LYRE;CURING OFF to your free queue.
+02:16:41.17 H:7801 M:6738 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+The ground beneath begins to rumble softly.
+02:16:41.31 H:7801 M:6738 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:16:42.40 H:7801 M:6790 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  +52mp
+You have set the 'paralysis' affliction to the 1 priority.
+You have set the 'pyramides' affliction to the 1 priority.
+02:16:44.04 H:7801 M:6790 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered equilibrium.
+[System]: Running queued free command: STAND;STAND; STRUM LYRE;CURING OFF
+You strum a Lasallian lyre, and a prismatic barrier forms around you.
+Equilibrium used: 3.40s.
+Curing disabled.
+02:16:44.13 H:7801 M:6790 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (0s)
+As the ground continues to quake, jagged cracks appear in the ground.
+02:16:44.32 H:7801 M:6790 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+The ground beneath begins to rumble softly.
+02:16:44.79 H:7801 M:6790 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You feel an aura of rebounding surround you.
+02:16:46.46 H:7801 M:6760 x Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -30mp
+You have recovered equilibrium.
+02:16:47.55 H:7801 M:6760 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (1.09s)
+(Party): You say, "I guess we get to know who the target is."
+02:16:47.64 H:7801 M:6760 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+As the ground continues to quake, jagged cracks appear in the ground.
+02:16:47.85 H:7801 M:6760 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+A spout of molten lava surges from the depths of the earth itself with a mighty roar, battering
+Jarpa's body with excruciating force.
+02:16:48.34 H:7801 M:6760 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa takes a drink from an oaken vial.
+Jarpa eats a potash crystal.
+02:16:48.57 H:7801 M:6760 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Your prismatic barrier dissolves into nothing.
+You shuffle a tarot card inscribed with the High Priestess out of your deck, bringing the total
+number of remaining cards to 108.
+Raising the High Priestess tarot over your head, parallel to the ground, you release it. It
+instantly expands and moves downward, healing Jarpa as his body passes through it.
+Balance used: 2.8s.
+02:16:49.98 H:7801 M:6760 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Curing activated.
+02:16:50.00 H:7801 M:6760 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+The ground beneath begins to rumble softly.
+02:16:51.00 H:7801 M:6730 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -30mp
+The light of the sun tarot soothes your afflictions.
+02:16:51.22 H:7801 M:6730 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+A spout of molten lava surges from the depths of the earth itself with a mighty roar, battering
+Jarpa's body with excruciating force.
+02:16:51.81 H:7801 M:6730 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You may weave another barrier of prismatic light about your person.
+02:16:52.14 H:7801 M:6730 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You must regain balance first.
+fling priestess at jarpa was added to your balance queue.
+02:16:52.38 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  +60mp
+You have recovered balance on all limbs.
+[System]: Running queued balance command: FLING PRIESTESS AT JARPA
+Raising the High Priestess tarot over your head, parallel to the ground, you release it. It
+instantly expands and moves downward, healing Jarpa as his body passes through it.
+Balance used: 2.8s.
+02:16:52.72 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (2.74s)
+As the ground continues to quake, jagged cracks appear in the ground.
+The ground beneath begins to rumble softly.
+02:16:53.93 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+02:16:55.60 H:7801 M:6762 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -28mp    (2.88s)
+As the ground continues to quake, jagged cracks appear in the ground.
+02:16:56.93 H:7801 M:6762 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Raising the High Priestess tarot over your head, parallel to the ground, you release it. It
+instantly expands and moves downward, healing Jarpa as his body passes through it.
+Balance used: 2.8s.
+02:16:57.29 H:7801 M:6762 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+A spout of molten lava surges from the depths of the earth itself with a mighty roar, battering
+Jarpa's body with excruciating force.
+02:16:57.94 H:7801 M:6762 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa takes a drink from an oaken vial.
+Jarpa eats a potash crystal.
+02:16:58.03 H:7801 M:6762 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You must regain balance first.
+fling priestess at jarpa was added to your balance queue.
+02:16:59.02 H:7801 M:6744 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -18mp
+You have recovered balance on all limbs.
+[System]: Running queued balance command: FLING PRIESTESS AT JARPA
+Raising the High Priestess tarot over your head, parallel to the ground, you release it. It
+instantly expands and moves downward, healing Jarpa as his body passes through it.
+Balance used: 2.8s.
+02:17:00.03 H:7801 M:6744 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (2.74s)
+A spout of molten lava surges from the depths of the earth itself with a mighty roar, battering
+Jarpa's body with excruciating force.
+02:17:00.94 H:7801 M:6734 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -10mp
+Narrowing your eyes, you squint off toward the west.
+A private study. (indoors)
+Everything about you is obscured by a heavy fog. A portrait hangs from one wall, damaged by blade
+and fire alike.
+A grand foyer in the Oniar estate. (indoors)
+Everything about you is obscured by a heavy fog. An icewall is here, blocking passage to the
+northeast.
+You can see no further.
+02:17:01.80 H:7801 M:6734 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You must regain balance first.
+fling priestess at jarpa was added to your balance queue.
+02:17:02.66 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  +56mp
+You have recovered balance on all limbs.
+[System]: Running queued balance command: FLING PRIESTESS AT JARPA
+Raising the High Priestess tarot over your head, parallel to the ground, you release it. It
+instantly expands and moves downward, healing Jarpa as his body passes through it.
+Balance used: 2.8s.
+02:17:02.90 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (2.87s)
+Jarpa's aura of weapons rebounding disappears.
+02:17:03.82 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa takes a long drag off his pipe.
+02:17:04.04 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+02:17:05.65 H:7801 M:6780 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -10mp    (2.75s)
+Kalys yells, "Bring yo asses."
+02:17:07.64 H:7801 M:6760 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -20mp
+Narrowing your eyes, you squint off toward the west.
+A private study. (indoors)
+Everything about you is obscured by a heavy fog. A portrait hangs from one wall, damaged by blade
+and fire alike.
+A grand foyer in the Oniar estate. (indoors)
+Everything about you is obscured by a heavy fog. An icewall is here, blocking passage to the
+northeast.
+You can see no further.
+02:17:10.37 H:7801 M:6760 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. Absent the disuse evident elsewhere within the
+Oniar estate, silken sheets and pillows lie in disarray upon a grand, canopied bed, surrounded by 
+thick rugs in overlapping layers that completely conceal the floor beneath. Their gold and silver 
+filaments glitter under the light flowing through a grand window enshrouded by diaphanous satin 
+curtains, just enough to obscure yet offering tantalising hints of the forest vista beyond with each 
+shift in the breeze. A sturdy wooden desk is pushed against one wall, its polished mahogany frame a 
+sharp contrast to the pale hues elsewhere within the chamber. Standing still as a statue, a blood 
+steed has fixed its fiery red eyes on some movement in the distance. A globe of light is here 
+hovering. Aspirant Jarpa, the Lantern Warden is here. His features are obscured by a mask of 
+lifevision.
+You see a single exit leading west.
+Jarpa bows his head, and presses his fingers to his temples.
+02:17:10.61 H:7801 M:6736 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+02:17:10.61 H:7801 M:6736 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+The light of the sun tarot soothes your afflictions.
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;FLING SUN AT GROUND to your free queue.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;FLING SUN AT GROUND
+You will now attempt to parry attacks to your left leg.
+You lazily toss the card to the ground, where a small, very bright globe of light floats up to
+illuminate the surroundings.
+Balance used: 2.8s.
+02:17:11.35 H:7801 M:6736 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:17:12.53 H:7801 M:6736 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+02:17:14.13 H:7801 M:6790 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  +54mp    (2.78s)
+You yell, "Step into my sun tarot boy."
+02:17:15.12 H:7801 M:6774 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -16mp
+Jarpa's aura of weapons rebounding disappears.
+02:17:15.38 H:7801 M:6774 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Narrowing your eyes, you squint off toward the west.
+A private study. (indoors)
+Everything about you is obscured by a heavy fog. A portrait hangs from one wall, damaged by blade
+and fire alike.
+A grand foyer in the Oniar estate. (indoors)
+Everything about you is obscured by a heavy fog. An icewall is here, blocking passage to the
+northeast.
+You can see no further.
+02:17:16.30 H:7801 M:6764 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -10mp
+The ground beneath begins to rumble softly.
+02:17:17.14 H:7801 M:6764 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+As the ground continues to quake, jagged cracks appear in the ground.
+02:17:20.11 H:7801 M:6746 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -18mp
+A beam of prismatic light suddenly shoots into the room.
+++PRISM IN++
+++PRISM IN++
+++PRISM IN++
+02:17:23.73 H:7801 M:6790 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  +44mp
+A spout of molten lava surges from the depths of the earth itself with a mighty roar, battering
+Jarpa's body with excruciating force.
+02:17:24.10 H:7801 M:6790 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+The plane of prismatic light disappears.
+02:17:24.88 H:7801 M:6790 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Narrowing your eyes, you squint off toward the west.
+A private study. (indoors)
+Everything about you is obscured by a heavy fog. A portrait hangs from one wall, damaged by blade
+and fire alike.
+A grand foyer in the Oniar estate. (indoors)
+Everything about you is obscured by a heavy fog. An icewall is here, blocking passage to the
+northeast.
+You can see no further.
+02:17:28.04 H:7801 M:6761 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -29mp
+Raising the High Priestess tarot over your head, parallel to the ground, you release it. It
+instantly expands and moves downward, healing Jarpa as his body passes through it.
+Balance used: 2.8s.
+02:17:29.41 H:7801 M:6761 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[west - Aodfionn, Kalys (2)]
+02:17:30.54 H:7801 M:6751 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -10mp
+Someone approaches through the fog.
+02:17:30.65 H:7801 M:6751 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys is attempting to hypnotise Jarpa!
+02:17:30.65 H:7801 M:6751 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys ceases to wield a Lupine bow.
+Kalys starts to wield Thoth's fang in his left hand.
+Kalys starts to wield Elentari's Scourge in his right hand.
+02:17:30.79 H:7801 M:6751 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+The protective coating covering the skin of Jarpa is ripped away along with his protections.
+Kalys snaps his wrist in a practiced motion, bringing Elentari's Scourge back around to strike at
+Jarpa a second time.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+02:17:30.82 H:7801 M:6751 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+A small grey-brown rattlesnake sinks its fangs into the neck of Jarpa, injecting a potent dose of
+toxin.
+02:17:31.08 H:7801 M:6736 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -15mp
+Aodfionn's aura of weapons rebounding disappears.
+An expression of calculated focus crosses the face of Aodfionn, and he shifts his feet slightly
+wider apart.
+Aodfionn whips a colossal sword of volcanic materials in a savage blow toward Jarpa's right leg.
+Jarpa almost falls as the blade savagely bites into his lower right leg.
+02:17:31.25 H:7801 M:6736 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Aodfionn takes a long drag off his pipe.
+[Algernon]: Detecting smoke for rebounding
+02:17:31.28 H:7801 M:6736 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+The light of the sun tarot soothes your afflictions.
+02:17:31.43 H:7801 M:6736 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Aodfionn moves in to engage Jarpa.
+02:17:31.44 H:7801 M:6736 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+02:17:32.21 H:7801 M:6736 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (2.8s)
+Jarpa eats a bloodroot leaf.
+Jarpa takes some elixir from an oaken vial and rubs it into his legs.
+Jarpa applies a quicksilver droplet to himself.
+Jarpa takes a long drag off his pipe.
+Jarpa eats a potash crystal.
+02:17:32.34 H:7801 M:6736 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys quickly pricks Jarpa with his dirk.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+02:17:32.35 H:7801 M:6736 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa touches a tree of life tattoo.
+02:17:32.49 H:7801 M:6736 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN KALMIA to your free queue.
+[System]: Running queued free command: STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN KALMIA
+You will now attempt to parry attacks to your head.
+Your aura of weapons rebounding disappears.
+Your action causes the nearly invisible magical shield around you to fade away.
+You rub some kalmia on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Aodfionn.
+You pluck a Deisian stiletto from the air as it spins past.
+[Algernon]: ----- Processed aff: asthma -----      A
+Balance used: 0.5s.
+02:17:32.94 H:7801 M:6736 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Aodfionn: asthma."
+02:17:32.97 H:7801 M:6736 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+Aodfionn eats a piece of kelp.
+[Algernon]: Failsafe 1 aff eat:
+[Algernon]: ----- Processed cure: asthma -----     
+02:17:33.08 H:7801 M:6736 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+02:17:33.40 H:7801 M:6736 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (0.46s)
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN KALMIA to your free queue.
+[System]: Running queued free command: STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN KALMIA
+You will now attempt to parry attacks to your head.
+You rub some kalmia on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Aodfionn.
+You pluck a Deisian stiletto from the air as it spins past.
+[Algernon]: ----- Processed aff: asthma -----      A
+Balance used: 0.5s.
+02:17:33.44 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  +54mp
+Aodfionn touches a tree of life tattoo.
+[Algernon]: ----- Processed cure: asthma -----     
+< < < < <|******* TREE TOUCHED!! *******| > > > > >
+< < < < <|******* TREE TOUCHED!! *******| > > > > >
+02:17:33.50 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Aodfionn: asthma."
+02:17:33.51 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa eats an aurum flake.
+You have recovered balance on all limbs.
+Aodfionn shifts into a more aggressive stance.
+Aodfionn swings a colossal sword of volcanic materials down upon Jarpa with a vicious overhand
+strike.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+Jarpa staggers as the blade strikes him in the side of the head.
+02:17:33.92 H:7801 M:6790 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (0.48s)
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN KALMIA to your free queue.
+[System]: Running queued free command: STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN KALMIA
+You will now attempt to parry attacks to your head.
+You rub some kalmia on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Aodfionn.
+You pluck a Deisian stiletto from the air as it spins past.
+[Algernon]: ----- Processed aff: asthma -----      A
+Balance used: 0.5s.
+02:17:33.97 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Aodfionn: asthma."
+02:17:33.00 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys moves over to block the west exit.
+Kalys quickly pricks Jarpa with his dirk.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+02:17:34.17 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Queued free commands cleared.
+[System]: Added STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE DAGGER DAGGER DAGGER to
+your free queue.
+02:17:34.35 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE
+DAGGER DAGGER DAGGER
+You will now attempt to parry attacks to your left leg.
+You aren't wielding anything.
+You begin to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with your free
+hand.
+Balance used: 1.5s.
+02:17:34.37 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (0.4s)
+Your lungs have recovered enough to smoke another mineral or plant.
+02:17:34.57 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Aodfionn eats a piece of kelp.
+[Algernon]: Failsafe 1 aff eat:
+[Algernon]: ----- Processed cure: asthma -----     
+02:17:34.67 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Aodfionn moves with the grace of the wind, his stance the epitome of perfection beneath the flurry
+of blows.
+02:17:35.10 H:7801 M:6773 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -17mp
+Jarpa eats a bloodroot leaf.
+02:17:35.50 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -10mp
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG; SLIP AODFIONN MICKEY to your free queue.
+02:17:35.74 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG; SLIP AODFIONN MICKEY
+You will now attempt to parry attacks to your left leg.
+You quickly slip Aodfionn a mickey.
+Balance used: 1.8s.
+02:17:35.91 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (1.54s)
+Jarpa points a wand of reflection at himself.
+4 reflections of him appear!
+Kalys quickly pricks Jarpa with his dirk.
+A reflection of Jarpa blinks out of existence.
+ATTACK AVOIDED
+ATTACK AVOIDED
+ATTACK AVOIDED
+The attack harmlessly passes through one of Jarpa's reflections.
+02:17:36.32 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Queued free commands cleared.
+[System]: Added STAND; STAND;PARRY LEFT LEG;SLIP AODFIONN ITCHPOWDER to your free queue.
+02:17:36.80 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+An expression of calculated focus crosses the face of Aodfionn, and he shifts his feet slightly
+wider apart.
+Aodfionn swings a colossal sword of volcanic materials down upon Jarpa with a vicious overhand
+strike.
+The attack harmlessly passes through one of Jarpa's reflections.
+02:17:37.42 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND; STAND;PARRY LEFT LEG;SLIP AODFIONN ITCHPOWDER
+You will now attempt to parry attacks to your left leg.
+You quickly slip Aodfionn some itching powder.
+Balance used: 1.8s.
+02:17:37.61 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (1.7s)
+(Party): You say, "Itchpowder on Aodfionn."
+02:17:37.63 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+02:17:37.77 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Aodfionn moves in to engage Jarpa.
+02:17:38.11 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys's aura of weapons rebounding disappears.
+Kalys fixes his eyes to those of Jarpa and utters a low hiss.
+Kalys sinks his fangs into one of Jarpa's reflections.
+A reflection of Jarpa blinks out of existence.
+ATTACK AVOIDED
+ATTACK AVOIDED
+ATTACK AVOIDED
+02:17:38.45 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys takes a long drag off his pipe.
+02:17:38.50 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT AODFIONN KALMIA to your free
+queue.
+02:17:38.50 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Added STAND;STAND; THROW DAGGER AT AODFIONN GECKO to your free queue.
+02:17:38.50 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Added STAND;STAND; THROW DAGGER AT AODFIONN SLIKE to your free queue.
+02:17:38.50 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+A small grey-brown rattlesnake lashes out at Jarpa with a well-placed attack.
+The attack harmlessly passes through one of Jarpa's reflections.
+02:17:39.16 H:7801 M:6763 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa plucks at the strings on an elegant rosewood citole, and a bright, jovial tune accompanies the
+weaving of a prismatic barrier around him.
+02:17:39.44 H:7801 M:6747 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -16mp
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT
+AODFIONN KALMIA
+You will now attempt to parry attacks to your left leg.
+I see no "dagger" to take.
+You rub some kalmia on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Aodfionn.
+You pluck a Deisian stiletto from the air as it spins past.
+[Algernon]: ----- Processed aff: asthma -----      A
+Balance used: 0.5s.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT AODFIONN GECKO
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+throw dagger at Aodfionn gecko was added to your balance queue.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT AODFIONN SLIKE
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+throw dagger at Aodfionn slike was added to your balance queue.
+02:17:39.46 H:7801 M:6747 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Aodfionn: asthma."
+02:17:39.50 H:7801 M:6747 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Aodfionn pops a mickey into his mouth.
+[Algernon]: ----- Processed aff: nausea -----      A N
+02:17:39.66 H:7801 M:6747 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Aodfionn: nausea."
+02:17:39.69 H:7801 M:6747 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You suddenly perceive the vague outline of an aura of rebounding around Aodfionn.
+
+ REBOUNDING UP!! 
+ 
+02:17:39.84 H:7801 M:6747 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys fixes his eyes to those of Jarpa and utters a low hiss.
+A glazed look descends over the features of Jarpa.
+You have recovered balance on all limbs.
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: THROW DAGGER AT AODFIONN GECKO
+You rub some gecko on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Aodfionn.
+The protective coating covering the skin of Aodfionn sloughs off.
+[Algernon]: ----- Processed aff: slickness -----      S A N
+You pluck a Deisian stiletto from the air as it spins past.
+Balance used: 0.5s.
+[System]: Running queued balance command: STAND
+You must regain balance first.
+stand was added to your balance queue.
+[System]: Running queued balance command: STAND
+You must regain balance first.
+stand was added to your balance queue.
+[System]: Running queued balance command: THROW DAGGER AT AODFIONN SLIKE
+You must regain balance first.
+throw dagger at Aodfionn slike was added to your balance queue.
+02:17:39.99 H:7801 M:6747 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Aodfionn: slickness."
+02:17:40.02 H:7801 M:6747 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Aodfionn's aura of weapons rebounding disappears.
+02:17:40.24 H:7801 M:6747 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: THROW DAGGER AT AODFIONN SLIKE
+You rub some slike on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Aodfionn.
+You pluck a Deisian stiletto from the air as it spins past.
+[Algernon]: ----- Processed aff: anorexia -----      S A N A
+Balance used: 0.5s.
+02:17:40.48 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -10mp   
+ (0.48999999999999s)
+Aodfionn suddenly starts scratching at an itch like mad.
+[Algernon]: ----- Processed aff: impatience -----      S A I N A
+02:17:40.49 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Aodfionn: anorexia."
+02:17:40.51 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Aodfionn: impatience."
+02:17:40.51 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Queued free commands cleared.
+[System]: Added STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE DAGGER DAGGER DAGGER to
+your free queue.
+02:17:40.54 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:17:40.81 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE
+DAGGER DAGGER DAGGER
+You will now attempt to parry attacks to your left leg.
+You aren't wielding anything.
+You begin to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with your free
+hand.
+Balance used: 1.5s.
+02:17:40.96 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (0.48s)
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN VERNALIUS to your free queue.
+02:17:41.22 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys fixes his eyes to those of Jarpa and utters a low hiss.
+02:17:41.34 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You feel an aura of rebounding surround you.
+02:17:41.59 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa drives a clenched fist into his gut.
+All of Jarpa's reflections wink out of existence!
+Jarpa's prismatic barrier dissolves into nothing.
+02:17:42.05 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa fondles himself absently.
+Jarpa takes some elixir from an oaken vial and rubs it into his head.
+Jarpa eats an aurum flake.
+A look of extreme focus crosses the face of Jarpa.
+Jarpa eats a potash crystal.
+02:17:42.22 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+A supple metallic shell of quicksilver has formed around Jarpa.
+02:17:42.28 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+A glazed look descends over the features of Jarpa.
+02:17:42.48 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN VERNALIUS
+You will now attempt to parry attacks to your head.
+Your aura of weapons rebounding disappears.
+You rub some vernalius on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Aodfionn.
+You pluck a Deisian stiletto from the air as it spins past.
+[Algernon]: ----- Processed aff: weariness -----      S A W I N A
+Balance used: 0.5s.
+02:17:42.49 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (1.53s)
+(Party): You say, "Aodfionn: weariness."
+02:17:42.51 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+
+< < < < <|******* TREE UP IN 5!! *******| > > > > >
+< < < < <|******* TREE UP IN 5!! *******| > > > > >
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+02:17:42.58 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa seems to jolt to a halt suddenly as Kalys flays him.
+The protective coating covering the skin of Jarpa is ripped away along with his protections.
+Kalys snaps his wrist in a practiced motion, bringing Elentari's Scourge back around to strike at
+Jarpa a second time.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+02:17:42.78 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa takes a long drag off his pipe.
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN CURARE to your free queue.
+02:17:42.96 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN CURARE
+You will now attempt to parry attacks to your head.
+You rub some curare on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Aodfionn.
+Horror overcomes Aodfionn's face as his body stiffens into paralysis.
+[Algernon]: ----- Processed aff: paralysis -----      S P A W I N A
+You pluck a Deisian stiletto from the air as it spins past.
+Balance used: 0.5s.
+02:17:43.00 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (0.51s)
+(Party): You say, "Aodfionn: paralysis."
+02:17:43.04 H:7801 M:6737 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+02:17:43.46 H:7801 M:6723 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -14mp    (0.46s)
+Aodfionn suddenly starts scratching at an itch like mad.
+02:17:43.48 H:7801 M:6790 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  +67mp
+Aodfionn no longer moves with such sublime alacrity.
+02:17:43.49 H:7801 M:6790 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN VOYRIA to your free queue.
+[System]: Running queued free command: STAND;STAND;PARRY HEAD;THROW DAGGER AT AODFIONN VOYRIA
+You will now attempt to parry attacks to your head.
+You rub some voyria on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Aodfionn.
+You pluck a Deisian stiletto from the air as it spins past.
+[Algernon]: ----- Processed aff: voyria -----      S P A W I N A V
+Balance used: 0.5s.
+02:17:43.50 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Aodfionn: voyria."
+02:17:43.58 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa eats a bloodroot leaf.
+Jarpa applies a quicksilver droplet to himself.
+Jarpa twitches spasmodically.
+02:17:43.98 H:7801 M:6790 e Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You have recovered balance on all limbs.
+02:17:43.99 H:7801 M:6790 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]    (0.49s)
+Your lungs have recovered enough to smoke another mineral or plant.
+02:17:44.15 H:7801 M:6790 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys quickly pricks Jarpa with his dirk.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+02:17:44.92 H:7801 M:6790 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Aodfionn suddenly starts scratching at an itch like mad.
+02:17:46.50 H:7801 M:6780 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -10mp
+Jarpa eats a bloodroot leaf.
+A look of extreme focus crosses the face of Jarpa.
+02:17:46.56 H:7801 M:6780 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa touches a tree of life tattoo.
+02:17:46.75 H:7801 M:6780 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Ok aodfionn dead."
+02:17:46.85 H:7801 M:6780 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+02:17:46.98 H:7801 M:6780 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+
+[Algernon]: Tree is back up according to my tracking.
+Kalys's aura of weapons rebounding disappears.
+Kalys quickly pricks Jarpa with his dirk.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+02:17:47.14 H:7801 M:6780 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys takes a long drag off his pipe.
+02:17:47.15 H:7801 M:6780 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa draws a deep, measured breath.
+02:17:47.20 H:7801 M:6780 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa takes a long drag off his pipe.
+02:17:47.23 H:7801 M:6780 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa takes some salve from a vial and rubs it on his body.
+02:17:47.35 H:7801 M:6766 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -14mp
+A small grey-brown rattlesnake sinks its fangs into the neck of Jarpa, injecting a potent dose of
+toxin.
+02:17:47.36 H:7801 M:6766 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa takes some elixir from an oaken vial and rubs it into his head.
+Jarpa eats an aurum flake.
+02:17:48.15 H:7801 M:6766 ex Mo:0 [aodfionn]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Your target is now: Kalys (an adventurer)
+[Algernon]: Now following fitness aff route.
+[Algernon]: Reset affs for: Kalys
+[Algernon]: Now following default aff route.
+02:17:48.23 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys is already an enemy.
+02:17:48.25 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+You aren't wielding anything.
+You hold no "puppet".
+You hold no "puppet".
+02:17:48.26 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+
+[Algernon]: Now following fitness aff route.
+I cannot fathom the meaning of "fury".
+02:17:48.34 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Automatic sipping of healing elixirs activated.
+02:17:48.35 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+(Party): You say, "Target: Kalys."
+02:17:48.35 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Jarpa eats a potash crystal.
+02:17:48.54 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+Kalys quickly pricks Jarpa with his dirk.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+Kalys snaps his fingers in front of Jarpa.
+02:17:48.86 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+[System]: Queued free commands cleared.
+[System]: Added STAND; STAND;PARRY LEFT LEG; TAKE {KALYS} FROM PACK; WIELD {KALYS};FASHION PUPPET OF
+KALYS to your free queue.
+[System]: Running queued free command: STAND; STAND;PARRY LEFT LEG; TAKE {KALYS} FROM PACK; WIELD
+{KALYS};FASHION PUPPET OF KALYS
+You will now attempt to parry attacks to your left leg.
+A wyvernskin pack doesn't contain that.
+What do you wish to wield?
+With a little laugh, you sink your fingers into the wood and shape it into the rough semblance of a
+humanoid.
+Balance used: 1.8s.
+02:17:49.38 H:7801 M:6733 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]  -33mp
+02:17:49.38 H:7801 M:6733 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+02:17:49.40 H:7801 M:6733 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats a bloodroot leaf.
+02:17:49.91 H:7801 M:6733 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+A nearly invisible magical shield forms around Jarpa.
+02:17:49.92 H:7801 M:6733 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa seems to jolt to a halt suddenly as Kalys flays him.
+Kalys snaps his wrist in a practiced motion, bringing Elentari's Scourge back around to strike at
+Jarpa a second time.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+02:17:50.55 H:7801 M:6723 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -10mp
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;FLING HANGEDMAN AT KALYS to your free queue.
+02:17:50.73 H:7801 M:6723 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa doubles over, vomiting violently.
+02:17:50.83 H:7801 M:6723 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Prepended WIELD {KALYS} to your free queue.
+02:17:50.90 H:7801 M:6723 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You have recovered balance on all limbs.
+[System]: Running queued free command: WIELD {KALYS}
+You start to wield a puppet roughly resembling Kalys in your left hand.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;FLING HANGEDMAN AT KALYS
+You will now attempt to parry attacks to your left leg.
+You toss the Hanged Man tarot card at Kalys and as it reaches him, a huge mass of rope bursts out of
+it to entrap and hinder him.
+Balance used: 2.8s.
+02:17:51.13 H:7801 M:6723 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]    (1.75s)
+You feel an aura of rebounding surround you.
+02:17:51.15 H:7801 M:6723 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:17:51.51 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -14mp
+The light of the sun tarot soothes your afflictions.
+02:17:51.52 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats a bloodroot leaf.
+02:17:51.53 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Aodfionn suddenly starts scratching at an itch like mad.
+02:17:52.51 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): You say, "Aodfionn: impatience."
+02:17:52.56 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;FLING FOOL AT JARPA to your free queue.
+02:17:52.73 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats an aurum flake.
+02:17:53.23 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa's aura of weapons rebounding disappears.
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+02:17:53.38 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa takes a long drag off his pipe.
+Kalys eats a plumbum flake.
+[Algernon]: You have caused an error: callback - algernon.herb()
+Kalys takes a drink from a sapphire crystal vial.
+(Party): Jarpa says, "Impatience on Kalys."
+[Algernon]: ----- Processed aff: impatience -----      I
+02:17:53.47 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Stupidity on Kalys."
+[Algernon]: ----- Processed aff: stupidity -----      I S
+02:17:53.48 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Blood begins to slowly drip from Aodfionn's nose.
+02:17:53.50 H:7801 M:6709 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+A supple metallic shell of quicksilver has formed around Jarpa.
+02:17:53.94 H:7801 M:6784 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  +75mp
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;FLING FOOL AT JARPA
+You will now attempt to parry attacks to your left leg.
+You press the Fool tarot to Jarpa's forehead.
+Balance used: 2.8s.
+02:17:53.95 H:7801 M:6784 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]    (2.82s)
+Kalys quickly pricks Jarpa with his dirk.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+Kalys hunches his shoulders and lets out a soft hiss.
+[Algernon]: ----- Processed cure: stupidity -----      I
+02:17:54.18 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  +6mp
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;FLING HANGEDMAN AT KALYS to your free queue.
+02:17:54.22 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats a bloodroot leaf.
+02:17:54.83 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+A small grey-brown rattlesnake lunges for the throat of Jarpa, fangs sinking into his fang barrier
+defence.
+02:17:55.50 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -10mp
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+
+ REBOUNDING UP!! 
+ 
+02:17:55.66 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -18mp
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+02:17:55.70 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys eats a plumbum flake.
+[Algernon]: Failsafe 1 aff eat:
+[Algernon]: ----- Processed cure: impatience -----     
+02:17:55.77 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Impatience on Kalys."
+[Algernon]: ----- Processed aff: impatience -----      I
+02:17:55.84 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Stupidity on Kalys."
+[Algernon]: ----- Processed aff: stupidity -----      I S
+02:17:55.84 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa jerks as his coordination becomes briefly disrupted.
+02:17:55.87 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys's aura of weapons rebounding disappears.
+Kalys quickly pricks Jarpa with his dirk.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+02:17:56.01 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys takes a long drag off his pipe.
+[Algernon]: Detecting smoke for rebounding
+02:17:56.15 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats a bloodroot leaf.
+02:17:56.34 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;FLING HANGEDMAN AT KALYS
+You will now attempt to parry attacks to your left leg.
+Your aura of weapons rebounding disappears.
+You toss the Hanged Man tarot card at Kalys and as it reaches him, a huge mass of rope bursts out of
+it to entrap and hinder him.
+Balance used: 2.8s.
+02:17:56.74 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]    (2.79s)
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+02:17:56.92 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Queued free commands cleared.
+[System]: Added STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE DAGGER DAGGER DAGGER to
+your free queue.
+02:17:56.92 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys eats a plumbum flake.
+[Algernon]: ----- Processed cure: stupidity -----      I
+02:17:57.33 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys takes a drink from a sapphire crystal vial.
+02:17:57.92 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+02:17:58.37 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats an aurum flake.
+02:17:58.42 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Your lungs have recovered enough to smoke another mineral or plant.
+02:17:58.48 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Aodfionn coughs suddenly, expelling black fluid with bits of what looks to be tissue suspended in
+it.
+02:17:58.50 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Impatience on Kalys."
+02:17:58.57 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Stupidity on Kalys."
+[Algernon]: ----- Processed aff: stupidity -----      I S
+02:17:58.57 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys waggles his eyebrows comically.
+Kalys eats a plumbum flake.
+[Algernon]: ----- Processed cure: stupidity -----      I
+A look of extreme focus crosses the face of Kalys.
+[Algernon]: ----- Processed cure: impatience -----     
+[Algernon]: ----- Processed aff: stupidity -----      S
+[Algernon]: ----- Processed cure: stupidity -----     
+02:17:59.03 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT KALYS KALMIA to your free
+queue.
+02:17:59.28 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Added STAND;STAND; THROW DAGGER AT KALYS GECKO to your free queue.
+02:17:59.28 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Added STAND;STAND; THROW DAGGER AT KALYS SLIKE to your free queue.
+02:17:59.28 H:7801 M:6762 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT KALYS
+KALMIA
+You will now attempt to parry attacks to your left leg.
+I see no "dagger" to take.
+You must have whatever you wish to throw wielded.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT KALYS GECKO
+You must have whatever you wish to throw wielded.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT KALYS SLIKE
+You must have whatever you wish to throw wielded.
+02:17:59.58 H:7801 M:6762 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]    (2.84s)
+Jarpa suddenly appears tired all of a sudden.
+02:17:59.89 H:7801 M:6745 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -17mp
+Kalys blinks.
+02:17:59.89 H:7801 M:6745 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys sweeps across the floor, leaping and twirling like a true master.
+Kalys quickly pricks Jarpa with his dirk.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+02:17:59.00 H:7801 M:6745 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats a bloodroot leaf.
+02:18:00.08 H:7801 M:6745 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys touches a tree of life tattoo.
+< < < < <|******* TREE TOUCHED!! *******| > > > > >
+< < < < <|******* TREE TOUCHED!! *******| > > > > >
+02:18:00.65 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -10mp
+[System]: Queued free commands cleared.
+[System]: Added STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE DAGGER DAGGER DAGGER to
+your free queue.
+[System]: Running queued free command: STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE
+DAGGER DAGGER DAGGER
+You will now attempt to parry attacks to your left leg.
+You cease wielding a puppet roughly resembling Kalys in your left hand.
+You begin to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with your free
+hand.
+Balance used: 1.5s.
+02:18:00.71 H:7801 M:6735 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+02:18:00.75 H:7801 M:6735 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa touches a tree of life tattoo.
+Kalys looks around vainly for a partner to tango with.
+Kalys eats a plumbum flake.
+Kalys eats a potash crystal.
+02:18:00.87 H:7801 M:6735 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Impatience on Kalys."
+[Algernon]: ----- Processed aff: impatience -----      I
+02:18:00.87 H:7801 M:6735 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Stupidity on Kalys."
+[Algernon]: ----- Processed aff: stupidity -----      I S
+02:18:00.87 H:7801 M:6735 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Aodfionn suddenly starts scratching at an itch like mad.
+02:18:01.52 H:7801 M:6735 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats some prickly ash bark.
+Jarpa clenches his fists and grits his teeth.
+02:18:01.69 H:7801 M:6735 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys quickly pricks Jarpa with his dirk.
+The protective coating covering the skin of Jarpa sloughs off.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+02:18:01.77 H:7801 M:6735 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:18:01.93 H:7801 M:6735 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You have recovered balance on all limbs.
+02:18:02.21 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]    (1.5s)
+Kalys eats a plumbum flake.
+[Algernon]: ----- Processed cure: stupidity -----      I
+Kalys takes a drink from a sapphire crystal vial.
+02:18:02.52 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa's aura of weapons rebounding disappears.
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+02:18:03.14 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats an aurum flake.
+Jarpa takes a long drag off his pipe.
+Jarpa applies a quicksilver droplet to himself.
+02:18:03.25 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Impatience on Kalys."
+02:18:03.28 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Stupidity on Kalys."
+[Algernon]: ----- Processed aff: stupidity -----      I S
+02:18:03.28 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Aodfionn trembles slightly as a yellow jaundice begins to creep through his now-pale features.
+02:18:03.50 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+A small grey-brown rattlesnake sinks its fangs into the neck of Jarpa, injecting a potent dose of
+toxin.
+02:18:03.55 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  +55mp
+Kalys grunts a bit and then lets out a loud "OINK!"
+Kalys fixes his eyes to those of Jarpa and utters a low hiss.
+Kalys sinks his fangs into Jarpa's body.
+02:18:03.59 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+A look of extreme focus crosses the face of Jarpa.
+Jarpa eats a potash crystal.
+02:18:03.74 H:7801 M:6776 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -14mp
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT KALYS KALMIA to your free
+queue.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT KALYS
+KALMIA
+You will now attempt to parry attacks to your left leg.
+I see no "dagger" to take.
+You rub some kalmia on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Kalys.
+You pluck a Deisian stiletto from the air as it spins past.
+[Algernon]: ----- Processed aff: asthma -----      A I S
+Balance used: 0.5s.
+02:18:03.92 H:7801 M:6776 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Added STAND;STAND; THROW DAGGER AT KALYS GECKO to your free queue.
+02:18:03.92 H:7801 M:6776 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Added STAND;STAND; THROW DAGGER AT KALYS SLIKE to your free queue.
+02:18:03.92 H:7801 M:6776 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): You say, "Kalys: asthma."
+02:18:03.94 H:7801 M:6776 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys stumbles and pokes himself in the eye.
+02:18:03.98 H:7801 M:6776 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys eats a plumbum flake.
+[Algernon]: ----- Processed cure: stupidity -----      A I
+A look of extreme focus crosses the face of Kalys.
+[Algernon]: ----- Processed cure: impatience -----      A
+[Algernon]: ----- Processed aff: stupidity -----      A S
+[Algernon]: ----- Processed cure: stupidity -----      A
+02:18:04.09 H:7801 M:6776 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT KALYS GECKO
+You rub some gecko on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Kalys.
+The protective coating covering the skin of Kalys sloughs off.
+[Algernon]: ----- Processed aff: slickness -----      S A
+You pluck a Deisian stiletto from the air as it spins past.
+Balance used: 0.5s.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT KALYS SLIKE
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+throw dagger at Kalys slike was added to your balance queue.
+02:18:04.39 H:7801 M:6776 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]    (0.47s)
+Aodfionn suddenly starts scratching at an itch like mad.
+02:18:04.55 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  +14mp
+Kalys sweeps across the floor, leaping and twirling like a true master.
+02:18:04.55 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): You say, "Kalys: slickness."
+02:18:04.56 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): You say, "Aodfionn: impatience."
+02:18:04.59 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+
+ REBOUNDING UP!! 
+ 
+02:18:04.67 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You have recovered balance on all limbs.
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: THROW DAGGER AT KALYS SLIKE
+You rub some slike on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Kalys.
+You pluck a Deisian stiletto from the air as it spins past.
+[Algernon]: ----- Processed aff: anorexia -----      S A A
+Balance used: 0.5s.
+02:18:04.86 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]    (0.47s)
+Jarpa eats a ginseng root.
+Jarpa takes a long drag off his pipe.
+(Party): You say, "Kalys: anorexia."
+02:18:04.89 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys pulls down his pants and moons the world.
+[Algernon]: ----- Processed cure: anorexia -----      S A
+[Algernon]: ----- Processed aff: stupidity -----      S A S
+Kalys's aura of weapons rebounding disappears.
+Kalys fixes his eyes to those of Jarpa and utters a low hiss.
+Kalys sinks his fangs into Jarpa's body.
+02:18:05.26 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa takes a drink from an oaken vial.
+02:18:05.33 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You have recovered balance on all limbs.
+02:18:05.36 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]    (0.5s)
+Kalys hugs himself compassionately.
+02:18:05.37 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You feel an aura of rebounding surround you.
+02:18:05.44 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Queued free commands cleared.
+[System]: Added STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE DAGGER DAGGER DAGGER to
+your free queue.
+[System]: Running queued free command: STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE
+DAGGER DAGGER DAGGER
+You will now attempt to parry attacks to your left leg.
+You aren't wielding anything.
+You begin to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with your free
+hand.
+Balance used: 1.5s.
+02:18:05.45 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -10mp
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+He misses.
+02:18:05.56 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Impatience on Kalys."
+[Algernon]: ----- Processed aff: impatience -----      S A S I
+02:18:05.70 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+A look of extreme focus crosses the face of Jarpa.
+02:18:06.07 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats a ferrum flake.
+02:18:06.69 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT KALYS KALMIA to your free
+queue.
+02:18:06.75 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Added STAND;STAND; THROW DAGGER AT KALYS GECKO to your free queue.
+02:18:06.76 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Added STAND;STAND; THROW DAGGER AT KALYS SLIKE to your free queue.
+02:18:06.76 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT KALYS
+KALMIA
+You will now attempt to parry attacks to your left leg.
+I see no "dagger" to take.
+Your aura of weapons rebounding disappears.
+You rub some kalmia on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Kalys.
+You pluck a Deisian stiletto from the air as it spins past.
+Balance used: 0.5s.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT KALYS GECKO
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+throw dagger at Kalys gecko was added to your balance queue.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT KALYS SLIKE
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+throw dagger at Kalys slike was added to your balance queue.
+02:18:06.90 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): You say, "Kalys: asthma."
+02:18:06.93 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+02:18:07.09 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You have recovered balance on all limbs.
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: THROW DAGGER AT KALYS GECKO
+I do not recognise anything called that here.
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: THROW DAGGER AT KALYS SLIKE
+Ahh, I am truly sorry, but I do not see anyone by that name here.
+02:18:07.36 H:7801 M:6780 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]    (0.46s)
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. Standing still as a statue, a blood steed has fixed
+its fiery red eyes on some movement in the distance. A globe of light is here hovering. Spreading 
+its majestic golden wings, a giant eagle searches the ground with piercing eyes. Aspirant Jarpa, the 
+Lantern Warden is here. His features are obscured by a mask of lifevision. Sir Aodfionn 
+Wintermourne, the Knight Warden is riding on a giant eagle. His features are obscured by a mask of 
+lifevision. He wields a colossal sword of volcanic materials in both hands.
+You see a single exit leading west.
+02:18:07.47 H:7801 M:6780 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Aodfionn suddenly starts scratching at an itch like mad.
+02:18:07.57 H:7801 M:6780 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eases himself out of the Scorpion stance.
+Jarpa tries to leave, but you block him from moving that way.
+02:18:07.98 H:7801 M:6765 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -15mp
+Jarpa eats a lobelia seed.
+02:18:08.28 H:7801 M:6765 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You watch in horror as blood begins to seep from every pore in Aodfionn's body.
+02:18:08.50 H:7801 M:6765 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Your lungs have recovered enough to smoke another mineral or plant.
+02:18:08.62 H:7801 M:6765 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+A look of extreme focus crosses the face of Jarpa.
+02:18:08.67 H:7801 M:6765 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+
+< < < < <|******* TREE UP IN 5!! *******| > > > > >
+< < < < <|******* TREE UP IN 5!! *******| > > > > >
+Aodfionn suddenly starts scratching at an itch like mad.
+02:18:10.57 H:7801 M:6755 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -10mp
+(Party): You say, "Aodfionn gonna die."
+02:18:11.36 H:7801 M:6755 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+The light of the sun tarot soothes your afflictions.
+02:18:11.56 H:7801 M:6755 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Narrowing your eyes, you squint off toward the west.
+A private study. (indoors)
+Everything about you is obscured by a heavy fog. A portrait hangs from one wall, damaged by blade
+and fire alike.
+You can see no further.
+02:18:12.06 H:7801 M:6741 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -14mp
+(Market): Synbios says, "Fallenelders pieces on sale, and paying well for manaspoolwinding. Details
+at AD 199."
+02:18:12.26 H:7801 M:6741 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats a potash crystal.
+02:18:12.68 H:7801 M:6741 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+A supple metallic shell of quicksilver has formed around Jarpa.
+02:18:13.25 H:7801 M:6741 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:18:13.40 H:7801 M:6741 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Aodfionn backs away and eases off.
+Aodfionn begins to convulse, and as his mouth opens in a silent scream, you hear a loud snapping as
+his back shatters from the sheer force of the spasms.
+You have slain Aodfionn.
+Aodfionn departs into the fog and is gone.
+02:18:13.56 H:7801 M:6741 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+
+[Algernon]: Tree is back up according to my tracking.
+You feel an aura of rebounding surround you.
+02:18:15.60 H:7801 M:6780 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  +39mp
+Narrowing your eyes, you squint off toward the west.
+A private study. (indoors)
+Everything about you is obscured by a heavy fog. A portrait hangs from one wall, damaged by blade
+and fire alike.
+A grand foyer in the Oniar estate. (indoors)
+Everything about you is obscured by a heavy fog. An icewall is here, blocking passage to the
+northeast.
+You can see no further.
+02:18:16.20 H:7801 M:6763 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -17mp
+Jarpa's aura of weapons rebounding disappears.
+02:18:20.76 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -28mp
+(Party): You say, "Ok now we chill and deal with kalys."
+02:18:20.79 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+(Party): Jarpa says, "Mind Locking: Kalys."
+02:18:20.83 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa takes a long drag off his pipe.
+02:18:20.88 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[west - Kalys (1)]
+02:18:21.06 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. Absent the disuse evident elsewhere within the
+Oniar estate, silken sheets and pillows lie in disarray upon a grand, canopied bed, surrounded by 
+thick rugs in overlapping layers that completely conceal the floor beneath. Their gold and silver 
+filaments glitter under the light flowing through a grand window enshrouded by diaphanous satin 
+curtains, just enough to obscure yet offering tantalising hints of the forest vista beyond with each 
+shift in the breeze. A sturdy wooden desk is pushed against one wall, its polished mahogany frame a 
+sharp contrast to the pale hues elsewhere within the chamber. Standing still as a statue, a blood 
+steed has fixed its fiery red eyes on some movement in the distance. A globe of light is here 
+hovering. Aspirant Jarpa, the Lantern Warden is here. His features are obscured by a mask of 
+lifevision.
+You see a single exit leading west.
+02:18:21.17 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Someone approaches through the fog.
+A grey-brown rattlesnake enters from the west.
+02:18:21.59 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys fixes his eyes to those of Jarpa and utters a low hiss.
+Jarpa glances nervously around the room.
+02:18:21.59 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+A look of extreme focus crosses the face of Jarpa.
+02:18:21.64 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+
+ REBOUNDING UP!! 
+ 
+02:18:22.91 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Kalys's aura of weapons rebounding disappears.
+Kalys quickly pricks Jarpa with his dirk.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+02:18:23.12 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa eats a bloodroot leaf.
+Kalys takes a long drag off his pipe.
+[Algernon]: ----- Processed cure: asthma -----      S S I
+[Algernon]: Trying to trace back where we went wrong... trying kelp cure
+[Algernon]: ----- Processed aff:  -----      S S I 
+[Algernon]: ----- Processed cure: slickness -----      S I 
+02:18:23.17 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+Jarpa touches a tree of life tattoo.
+02:18:23.37 H:7801 M:6735 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]
+[System]: Queued free commands cleared.
+[System]: Added STAND; STAND;PARRY LEFT LEG; TAKE {KALYS} FROM PACK; WIELD {KALYS};FASHION PUPPET OF
+KALYS to your free queue.
+[System]: Running queued free command: STAND; STAND;PARRY LEFT LEG; TAKE {KALYS} FROM PACK; WIELD
+{KALYS};FASHION PUPPET OF KALYS
+You will now attempt to parry attacks to your left leg.
+A wyvernskin pack doesn't contain that.
+You start to wield a puppet roughly resembling Kalys in your left hand.
+Your aura of weapons rebounding disappears.
+While you hastily examine Kalys, you mould the fledgling puppet a bit, further defining the arms and
+legs.
+Balance used: 1.8s.
+02:18:23.39 H:7801 M:6702 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[1]  -33mp
+02:18:23.40 H:7801 M:6702 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+02:18:23.42 H:7801 M:6702 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+02:18:23.60 H:7801 M:6702 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+
+[Algernon]: Now following fitness aff route.
+[Algernon]: Reset affs for: Kalys
+Jarpa blinks slowly, and begins to tremble.
+02:18:24.78 H:7801 M:6761 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  +59mp
+(Party): Jarpa says, "MIND LOCKED Kalys."
+02:18:24.78 H:7801 M:6761 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys moves over to block the west exit.
+Kalys quickly pricks Jarpa with his dirk.
+The protective coating covering the skin of Jarpa sloughs off.
+Kalys follows up the first attack with another, his dirk piercing the flesh of Jarpa.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+02:18:24.99 H:7801 M:6761 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Your lungs have recovered enough to smoke another mineral or plant.
+You have recovered balance on all limbs.
+02:18:25.14 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  +29mp    (1.75s)
+Jarpa eats a bloodroot leaf.
+Jarpa takes a long drag off his pipe.
+Jarpa applies a quicksilver droplet to himself.
+02:18:25.17 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys fixes his eyes to those of Jarpa and utters a low hiss.
+Jarpa is gripped with fear, staring out with terrified eyes.
+Kalys sinks his fangs into Jarpa's body.
+02:18:27.11 H:7801 M:6780 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -10mp
+Jarpa eats a ferrum flake.
+A look of extreme focus crosses the face of Jarpa.
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;FLING HANGEDMAN AT KALYS to your free queue.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;FLING HANGEDMAN AT KALYS
+You will now attempt to parry attacks to your left leg.
+You toss the Hanged Man tarot card at Kalys and as it reaches him, a huge mass of rope bursts out of
+it to entrap and hinder him.
+Balance used: 2.8s.
+02:18:27.19 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+02:18:27.86 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A small grey-brown rattlesnake sinks its fangs into the neck of Jarpa, injecting a potent dose of
+toxin.
+02:18:27.93 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+(Party): Jarpa says, "Impatience on Kalys."
+[Algernon]: ----- Processed aff: impatience -----      I
+02:18:27.97 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+(Party): Jarpa says, "Stupidity on Kalys."
+[Algernon]: ----- Processed aff: stupidity -----      I S
+02:18:27.97 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys eats a plumbum flake.
+[Algernon]: ----- Processed cure: stupidity -----      I
+A look of extreme focus crosses the face of Kalys.
+[Algernon]: ----- Processed cure: impatience -----     
+[Algernon]: ----- Processed aff: stupidity -----      S
+[Algernon]: ----- Processed cure: stupidity -----     
+Kalys takes a drink from a sapphire crystal vial.
+02:18:28.03 H:7801 M:6780 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Jarpa eats a lobelia seed.
+02:18:28.81 H:7801 M:6760 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -20mp
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:18:29.36 H:7801 M:6760 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys breaks down and sobs uncontrollably.
+[Algernon]: You have caused an error: callback - algernon.focus()
+[Algernon]: ----- Processed aff: stupidity -----      S
+02:18:29.45 H:7801 M:6760 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys eats a plumbum flake.
+[Algernon]: Failsafe 1 aff eat:
+[Algernon]: ----- Processed cure: stupidity -----     
+02:18:29.62 H:7801 M:6760 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You have recovered balance on all limbs.
+02:18:29.85 H:7801 M:6760 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]    (2.66s)
+Jarpa seems to jolt to a halt suddenly as Kalys flays him.
+Kalys snaps his wrist in a practiced motion, bringing Elentari's Scourge back around to strike at
+Jarpa a second time.
+Horror overcomes Jarpa's face as his body stiffens into paralysis.
+Jarpa eats a bloodroot leaf.
+Jarpa takes a long drag off his pipe.
+02:18:30.33 H:7801 M:6760 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;FLING HANGEDMAN AT KALYS to your free queue.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;FLING HANGEDMAN AT KALYS
+You will now attempt to parry attacks to your left leg.
+You toss the Hanged Man tarot card at Kalys and as it reaches him, a huge mass of rope bursts out of
+it to entrap and hinder him.
+Balance used: 2.8s.
+02:18:30.51 H:7801 M:6750 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -10mp
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+He misses.
+02:18:30.64 H:7801 M:6750 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+(Party): Jarpa says, "Impatience on Kalys."
+[Algernon]: ----- Processed aff: impatience -----      I
+02:18:30.76 H:7801 M:6750 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys eats a plumbum flake.
+[Algernon]: Failsafe 1 aff eat:
+[Algernon]: ----- Processed cure: impatience -----     
+02:18:31.30 H:7801 M:6750 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+
+ REBOUNDING UP!! 
+ 
+02:18:31.69 H:7801 M:6750 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+The light of the sun tarot soothes your afflictions.
+02:18:31.90 H:7801 M:6750 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You feel an aura of rebounding surround you.
+02:18:32.10 H:7801 M:6750 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Jarpa eats a potash crystal.
+02:18:32.47 H:7801 M:6736 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -14mp
+You have recovered balance on all limbs.
+02:18:33.23 H:7801 M:6736 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]    (2.72s)
+Jarpa tries to leave, but you block him from moving that way.
+02:18:33.54 H:7801 M:6736 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+An icewall suddenly forms to the west.
+02:18:34.74 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  +54mp
+A supple metallic shell of quicksilver has formed around Jarpa.
+02:18:35.16 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. Absent the disuse evident elsewhere within the
+Oniar estate, silken sheets and pillows lie in disarray upon a grand, canopied bed, surrounded by 
+thick rugs in overlapping layers that completely conceal the floor beneath. Their gold and silver 
+filaments glitter under the light flowing through a grand window enshrouded by diaphanous satin 
+curtains, just enough to obscure yet offering tantalising hints of the forest vista beyond with each 
+shift in the breeze. A sturdy wooden desk is pushed against one wall, its polished mahogany frame a 
+sharp contrast to the pale hues elsewhere within the chamber. Standing still as a statue, a blood 
+steed has fixed its fiery red eyes on some movement in the distance. A globe of light is here 
+hovering. An icewall is here, blocking passage to the west. Aspirant Jarpa, the Lantern Warden is 
+here. His features are obscured by a mask of lifevision.
+You see a single exit leading west.
+02:18:35.68 H:7801 M:6780 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+(Party): You say, "I got you."
+02:18:37.03 H:7801 M:6762 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -18mp
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:18:38.82 H:7801 M:6762 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. Absent the disuse evident elsewhere within the
+Oniar estate, silken sheets and pillows lie in disarray upon a grand, canopied bed, surrounded by 
+thick rugs in overlapping layers that completely conceal the floor beneath. Their gold and silver 
+filaments glitter under the light flowing through a grand window enshrouded by diaphanous satin 
+curtains, just enough to obscure yet offering tantalising hints of the forest vista beyond with each 
+shift in the breeze. A sturdy wooden desk is pushed against one wall, its polished mahogany frame a 
+sharp contrast to the pale hues elsewhere within the chamber. Standing still as a statue, a blood 
+steed has fixed its fiery red eyes on some movement in the distance. A globe of light is here 
+hovering. An icewall is here, blocking passage to the west. Aspirant Jarpa, the Lantern Warden is 
+here. His features are obscured by a mask of lifevision.
+You see a single exit leading west.
+02:18:40.39 H:7801 M:6762 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Jarpa's aura of weapons rebounding disappears.
+02:18:41.19 H:7801 M:6733 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -29mp
+Jarpa takes a long drag off his pipe.
+02:18:41.38 H:7801 M:6733 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You concentrate your mind and engage your ability of hypersight.
+Equilibrium used: 2.55s.
+02:18:42.14 H:7801 M:6733 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. Absent the disuse evident elsewhere within the
+Oniar estate, silken sheets and pillows lie in disarray upon a grand, canopied bed, surrounded by 
+thick rugs in overlapping layers that completely conceal the floor beneath. Their gold and silver 
+filaments glitter under the light flowing through a grand window enshrouded by diaphanous satin 
+curtains, just enough to obscure yet offering tantalising hints of the forest vista beyond with each 
+shift in the breeze. A sturdy wooden desk is pushed against one wall, its polished mahogany frame a 
+sharp contrast to the pale hues elsewhere within the chamber. Standing still as a statue, a blood 
+steed has fixed its fiery red eyes on some movement in the distance. A globe of light is here 
+hovering. An icewall is here, blocking passage to the west. Aspirant Jarpa, the Lantern Warden is 
+here. His features are obscured by a mask of lifevision.
+You see a single exit leading west.
+02:18:43.06 H:7801 M:6733 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A small grey-brown rattlesnake slithers into the room and curls affectionately around Kalys's leg.
+02:18:43.61 H:7801 M:6733 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A small grey-brown rattlesnake lunges for the throat of Jarpa, fangs sinking into his fang barrier
+defence.
+02:18:44.03 H:7801 M:6790 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  +57mp
+You have recovered equilibrium.
+02:18:44.69 H:7801 M:6774 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -16mp    (0.66s)
+Jarpa eats a potash crystal.
+02:18:44.74 H:7801 M:6774 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;FLING HANGEDMAN AT KALYS to your free queue.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;FLING HANGEDMAN AT KALYS
+You will now attempt to parry attacks to your left leg.
+Your aura of weapons rebounding disappears.
+You toss the Hanged Man tarot card at Kalys and as it reaches him, a huge mass of rope bursts out of
+it to entrap and hinder him.
+Balance used: 2.8s.
+02:18:45.44 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+02:18:45.50 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Your lungs have recovered enough to smoke another mineral or plant.
+02:18:46.00 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+02:18:47.92 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+(Party): Jarpa says, "Impatience on Kalys."
+[Algernon]: ----- Processed aff: impatience -----      I
+02:18:47.99 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+(Party): Jarpa says, "Stupidity on Kalys."
+[Algernon]: ----- Processed aff: stupidity -----      I S
+02:18:48.00 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys takes a drink from a sapphire crystal vial.
+02:18:48.11 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You have recovered balance on all limbs.
+02:18:48.22 H:7801 M:6774 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]    (2.78s)
+Kalys giggles happily.
+02:18:48.48 H:7801 M:6774 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT KALYS KALMIA to your free
+queue.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT KALYS
+KALMIA
+You will now attempt to parry attacks to your left leg.
+I see no "dagger" to take.
+You rub some kalmia on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Kalys.
+You pluck a Deisian stiletto from the air as it spins past.
+[Algernon]: ----- Processed aff: asthma -----      A I S
+Balance used: 0.5s.
+02:18:48.59 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[System]: Added STAND;STAND; THROW DAGGER AT KALYS GECKO to your free queue.
+02:18:48.60 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[System]: Added STAND;STAND; THROW DAGGER AT KALYS SLIKE to your free queue.
+02:18:48.60 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+(Party): You say, "Kalys: asthma."
+02:18:48.62 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys eats an aurum flake.
+[Algernon]: ----- Processed cure: asthma -----      I S
+02:18:48.69 H:7801 M:6774 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT KALYS GECKO
+You rub some gecko on a Deisian stiletto.
+You cock back your arm and throw a Deisian stiletto at Kalys.
+The protective coating covering the skin of Kalys sloughs off.
+[Algernon]: ----- Processed aff: slickness -----      S I S
+You pluck a Deisian stiletto from the air as it spins past.
+Balance used: 0.5s.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT KALYS SLIKE
+You must regain balance first.
+stand was added to your balance queue.
+You must regain balance first.
+stand was added to your balance queue.
+You must have whatever you wish to throw wielded.
+02:18:49.02 H:7801 M:6758 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -16mp    (0.43s)
+(Party): You say, "Kalys: slickness."
+02:18:49.05 H:7801 M:6758 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys takes a long drag off his pipe.
+[Algernon]: ----- Processed cure: slickness -----      I S
+Kalys hugs himself compassionately.
+02:18:49.11 H:7801 M:6758 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You have recovered balance on all limbs.
+[System]: Running queued balance command: STAND
+[System]: Running queued balance command: STAND
+02:18:49.55 H:7801 M:6758 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]    (0.52999999999999s)
+[System]: Queued free commands cleared.
+[System]: Added STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE DAGGER DAGGER DAGGER to
+your free queue.
+[System]: Running queued free command: STAND; STAND; PARRY LEFT LEG;JUGGLE STOP;UNWIELD ALL; JUGGLE
+DAGGER DAGGER DAGGER
+You will now attempt to parry attacks to your left leg.
+You cease wielding a puppet roughly resembling Kalys in your left hand.
+You begin to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with your free
+hand.
+Balance used: 1.5s.
+02:18:49.88 H:7801 M:6758 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:18:49.88 H:7801 M:6758 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys attempts to do a standing backflip, but merely stumbles over his own feet.
+02:18:49.99 H:7801 M:6758 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys waggles his eyebrows comically.
+02:18:50.08 H:7801 M:6758 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Tears fill Kalys's eyes and begin to slowly run down his face.
+02:18:50.30 H:7801 M:6758 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys eats a plumbum flake.
+[Algernon]: ----- Processed cure: stupidity -----      I
+"The voices! The voices! Get them out of my head!!" Kalys moans, holding his head.
+Kalys burps obscenely.
+A look of extreme focus crosses the face of Kalys.
+[Algernon]: ----- Processed cure: impatience -----     
+[Algernon]: ----- Processed aff: stupidity -----      S
+[Algernon]: ----- Processed cure: stupidity -----     
+02:18:50.50 H:7801 M:6758 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys lets out a loud, long "MOOOOOOOOOOO!"
+02:18:50.57 H:7801 M:6748 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -10mp
+Jarpa's aura of weapons rebounding disappears.
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+02:18:50.81 H:7801 M:6748 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Jarpa takes a long drag off his pipe.
+Kalys flaps his arms madly.
+Kalys eats a potash crystal.
+(Party): Jarpa says, "Impatience on Kalys."
+[Algernon]: ----- Processed aff: impatience -----      I
+02:18:50.88 H:7801 M:6748 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+(Party): Jarpa says, "Stupidity on Kalys."
+[Algernon]: ----- Processed aff: stupidity -----      I S
+02:18:50.88 H:7801 M:6748 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys grunts a bit and then lets out a loud "OINK!"
+02:18:50.90 H:7801 M:6748 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys touches a tree of life tattoo.
+[Algernon]: ----- Processed cure: stupidity -----      I
+< < < < <|******* TREE TOUCHED!! *******| > > > > >
+< < < < <|******* TREE TOUCHED!! *******| > > > > >
+Kalys applies a quicksilver droplet to himself.
+02:18:51.08 H:7801 M:6748 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You have recovered balance on all limbs.
+02:18:51.22 H:7801 M:6748 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]    (1.34s)
+The outline of Kalys fades away to the west.
+02:18:51.57 H:7801 M:6748 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+The light of the sun tarot soothes your afflictions.
+02:18:51.98 H:7801 M:6748 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A small grey-brown rattlesnake lunges for the throat of Jarpa, fangs sinking into his fang barrier
+defence.
+02:18:52.10 H:7801 M:6748 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT KALYS KALMIA to your free
+queue.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;TAKE DAGGER; THROW DAGGER AT KALYS
+KALMIA
+You will now attempt to parry attacks to your left leg.
+I see no "dagger" to take.
+You detect nothing here by that name.
+02:18:52.41 H:7801 M:6748 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[System]: Added STAND;STAND; THROW DAGGER AT KALYS GECKO to your free queue.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT KALYS GECKO
+You cannot see that being here.
+02:18:52.41 H:7801 M:6748 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[System]: Added STAND;STAND; THROW DAGGER AT KALYS SLIKE to your free queue.
+[System]: Running queued free command: STAND;STAND; THROW DAGGER AT KALYS SLIKE
+Nothing can be seen here by that name.
+02:18:52.41 H:7801 M:6748 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. Standing still as a statue, a blood steed has fixed
+its fiery red eyes on some movement in the distance. A globe of light is here hovering. An icewall 
+is here, blocking passage to the west. A small grey-brown rattlesnake is coiled here, rattling 
+menacingly. Aspirant Jarpa, the Lantern Warden is here. His features are obscured by a mask of 
+lifevision.
+You see a single exit leading west.
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. Standing still as a statue, a blood steed has fixed
+its fiery red eyes on some movement in the distance. A globe of light is here hovering. An icewall 
+is here, blocking passage to the west. A small grey-brown rattlesnake is coiled here, rattling 
+menacingly. Aspirant Jarpa, the Lantern Warden is here. His features are obscured by a mask of 
+lifevision.
+You see a single exit leading west.
+02:18:52.57 H:7801 M:6748 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+02:18:52.58 H:7801 M:6748 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You feel an aura of rebounding surround you.
+02:18:53.98 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  +42mp
+A blast of icy air rushes in from the west, a thick layer of frost forming upon the ground at its
+passing.
+02:18:54.46 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You grip your sides and chortle madly.
+02:18:55.31 H:7801 M:6790 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. The ground is slick with ice. Absent the disuse
+evident elsewhere within the Oniar estate, silken sheets and pillows lie in disarray upon a grand, 
+canopied bed, surrounded by thick rugs in overlapping layers that completely conceal the floor 
+beneath. Their gold and silver filaments glitter under the light flowing through a grand window 
+enshrouded by diaphanous satin curtains, just enough to obscure yet offering tantalising hints of 
+the forest vista beyond with each shift in the breeze. A sturdy wooden desk is pushed against one 
+wall, its polished mahogany frame a sharp contrast to the pale hues elsewhere within the chamber. 
+Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the 
+distance. A globe of light is here hovering. An icewall is here, blocking passage to the west. A 
+small grey-brown rattlesnake is coiled here, rattling menacingly. Aspirant Jarpa, the Lantern Warden 
+is here. His features are obscured by a mask of lifevision.
+You see a single exit leading west.
+02:18:55.76 H:7801 M:6780 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+(Party): You say, "Ok."
+02:18:58.49 H:7801 M:6776 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -4mp
+Jarpa draws himself up to full height and roars aloud, adopting the bear stance.
+02:18:59.17 H:7801 M:6776 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+No worries. You're not a selfish bastard as is.
+02:18:59.34 H:7801 M:6776 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:18:59.35 H:7801 M:6776 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+
+< < < < <|******* TREE UP IN 5!! *******| > > > > >
+< < < < <|******* TREE UP IN 5!! *******| > > > > >
+Jarpa's aura of weapons rebounding disappears.
+02:19:00.92 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -10mp
+Jarpa takes a long drag off his pipe.
+02:19:01.03 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. The ground is slick with ice. Absent the disuse
+evident elsewhere within the Oniar estate, silken sheets and pillows lie in disarray upon a grand, 
+canopied bed, surrounded by thick rugs in overlapping layers that completely conceal the floor 
+beneath. Their gold and silver filaments glitter under the light flowing through a grand window 
+enshrouded by diaphanous satin curtains, just enough to obscure yet offering tantalising hints of 
+the forest vista beyond with each shift in the breeze. A sturdy wooden desk is pushed against one 
+wall, its polished mahogany frame a sharp contrast to the pale hues elsewhere within the chamber. 
+Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the 
+distance. A globe of light is here hovering. An icewall is here, blocking passage to the west. 
+Aspirant Jarpa, the Lantern Warden is here. His features are obscured by a mask of lifevision.
+You see a single exit leading west.
+02:19:01.33 H:7801 M:6752 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A grey-brown rattlesnake enters from the west.
+02:19:02.20 H:7801 M:6736 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -16mp
+(Party): You say, "How about this."
+02:19:02.99 H:7801 M:6736 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. The ground is slick with ice. Absent the disuse
+evident elsewhere within the Oniar estate, silken sheets and pillows lie in disarray upon a grand, 
+canopied bed, surrounded by thick rugs in overlapping layers that completely conceal the floor 
+beneath. Their gold and silver filaments glitter under the light flowing through a grand window 
+enshrouded by diaphanous satin curtains, just enough to obscure yet offering tantalising hints of 
+the forest vista beyond with each shift in the breeze. A sturdy wooden desk is pushed against one 
+wall, its polished mahogany frame a sharp contrast to the pale hues elsewhere within the chamber. 
+Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the 
+distance. A globe of light is here hovering. An icewall is here, blocking passage to the west. A 
+small grey-brown rattlesnake is coiled here, rattling menacingly. Aspirant Jarpa, the Lantern Warden 
+is here. His features are obscured by a mask of lifevision.
+You see a single exit leading west.
+02:19:03.57 H:7801 M:6736 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY HEAD;TAKE CONCUSSION FROM BOX;TAKE WEB FROM BOX;TIMER CONCUSSION
+3;TIMER WEB 3;GIVE CONCUSSION TO KALYS;GIVE WEB TO KALYS; FLING HANGEDMAN AT KALYS to your free 
+queue.
+[System]: Running queued free command: STAND;STAND;PARRY HEAD;TAKE CONCUSSION FROM BOX;TAKE WEB FROM
+BOX;TIMER CONCUSSION 3;TIMER WEB 3;GIVE CONCUSSION TO KALYS;GIVE WEB TO KALYS; FLING HANGEDMAN AT 
+KALYS
+You will now attempt to parry attacks to your head.
+You take a concussion bomb from a box of stasis.
+You take a web bomb from a box of stasis.
+Your aura of weapons rebounding disappears.
+You set the bomb's timer for 6 seconds.
+Balance used: 0.5s.
+You must regain balance first.
+timer web 3 was added to your balance queue.
+You must regain balance first.
+give concussion to Kalys was added to your balance queue.
+You must regain balance first.
+give web to Kalys was added to your balance queue.
+You must regain balance first.
+fling hangedman at Kalys was added to your balance queue.
+02:19:04.52 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  +54mp
+Jarpa eats a potash crystal.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+02:19:04.56 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+
+[Algernon]: Tree is back up according to my tracking.
+You have recovered balance on all limbs.
+[System]: Running queued balance command: TIMER WEB 3
+You set the bomb's timer for 4 seconds.
+Balance used: 0.5s.
+[System]: Running queued balance command: GIVE CONCUSSION TO KALYS
+You must regain balance first.
+give concussion to Kalys was added to your balance queue.
+[System]: Running queued balance command: GIVE WEB TO KALYS
+You must regain balance first.
+give web to Kalys was added to your balance queue.
+[System]: Running queued balance command: FLING HANGEDMAN AT KALYS
+You must regain balance first.
+fling hangedman at Kalys was added to your balance queue.
+02:19:04.95 H:7801 M:6790 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]    (0.43s)
+You have recovered balance on all limbs.
+[System]: Running queued balance command: GIVE CONCUSSION TO KALYS
+I do not recognise anything called that here.
+[System]: Running queued balance command: GIVE WEB TO KALYS
+I do not recognise anything called that here.
+[System]: Running queued balance command: FLING HANGEDMAN AT KALYS
+You cannot see that being here.
+02:19:05.49 H:7801 M:6776 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -14mp    (0.54s)
+A luxurious bedchamber. (indoors)
+Everything about you is obscured by a heavy fog. The ground is slick with ice. Standing still as a
+statue, a blood steed has fixed its fiery red eyes on some movement in the distance. A globe of 
+light is here hovering. An icewall is here, blocking passage to the west. A small grey-brown 
+rattlesnake is coiled here, rattling menacingly. Aspirant Jarpa, the Lantern Warden is here. His 
+features are obscured by a mask of lifevision.
+You see a single exit leading west.
+02:19:05.56 H:7801 M:6776 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Your lungs have recovered enough to smoke another mineral or plant.
+02:19:06.06 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -10mp
+[System]: Queued eb commands cleared.
+[System]: Added STAND STAND; STAND; TOUCH SHIELD to your eb queue.
+[System]: Running queued eb command: STAND STAND; STAND; TOUCH SHIELD
+You touch the tattoo and a nearly invisible magical shield forms around you.
+Equilibrium used: 3.40s.
+02:19:06.22 H:7801 M:6766 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You have set the 'paralysis' affliction to the 24 priority.
+You have set the 'pyramides' affliction to the 24 priority.
+02:19:06.25 H:7801 M:6766 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+RECEIVED THIS AFFLICTION: WEBBED
+A web bomb blows up in your hands!
+It throws strands of sticky webbing over you.
+You have been afflicted with webbed.
+02:19:08.04 H:7801 M:6790 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {webb}  +24mp
+[Curing]: WRITHE
+You begin to struggle free of your entanglement.
+Balance used: 0.9s.
+02:19:08.14 H:7801 M:6790  Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {webb}
+A small grey-brown rattlesnake hurls itself against your shield in a futile attempt to harm you.
+02:19:08.41 H:7801 M:6790  Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {webb}
+You have recovered balance on all limbs.
+02:19:08.95 H:7801 M:6790 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {webb}    (4s)
+You suck thoughtfully on your teeth.
+02:19:09.30 H:7801 M:6776 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {webb}  -14mp
+CURED THIS AFFLICTION: WEBBED
+You have writhed free of your entanglement by webs.
+02:19:09.36 H:7801 M:6776 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Jarpa bows his head, and presses his fingers to his temples.
+02:19:09.46 H:7801 M:6776 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You have set the 'paralysis' affliction to the 1 priority.
+You have set the 'pyramides' affliction to the 1 priority.
+02:19:09.49 H:7801 M:6776 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You suddenly perceive the vague outline of an aura of rebounding around Jarpa.
+02:19:09.53 H:7801 M:6776 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You have recovered equilibrium.
+02:19:09.58 H:7801 M:6776 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]    (0.050000000000001s)
+A concussion bomb blows up in your hands!
+Its concussion wave slams into you, stunning you momentarily.
+02:19:10.03 H:7801 M:6776 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys's aura of weapons rebounding disappears.
+Kalys moves over to block the west exit.
+The protective coating covering your skin is ripped away along with your protections.
+02:19:11.22 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -10mp
+Kalys takes a long drag off his pipe.
+[Algernon]: Detecting smoke for rebounding
+02:19:11.39 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You are too stunned to be able to do anything.
+02:19:11.43 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You are no longer stunned.
+02:19:11.88 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+The light of the sun tarot soothes your afflictions.
+02:19:12.04 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[Curing]: OUTR QUICKSILVER
+You remove 1 quicksilver, bringing the total in the rift to 2684.
+[Curing]: APPLY QUICKSILVER
+You apply a quicksilver droplet to yourself.
+02:19:12.07 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Kalys's attack rebounds off your magical shield.
+02:19:12.91 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You feel an aura of rebounding surround you.
+02:19:13.04 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Jarpa takes a drink from an oaken vial.
+Jarpa eats a potash crystal.
+02:19:13.31 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND; STRUM LYRE;CURING OFF to your free queue.
+[System]: Running queued free command: STAND;STAND; STRUM LYRE;CURING OFF
+You strum a Lasallian lyre, and a prismatic barrier forms around you.
+Equilibrium used: 3.40s.
+Curing disabled.
+02:19:14.08 H:7801 M:6790 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  +24mp
+Kalys flays away your shield defence.
+02:19:14.56 H:7801 M:6790 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+RECEIVED THIS AFFLICTION: MASOCHISM
+Kalys fixes his gaze to yours and hisses a sharp command.
+You have been afflicted with masochism.
+An odd sensation descends upon you.
+Kalys's attack is repelled by your prismatic barrier.
+02:19:16.72 H:7801 M:6790 x Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {maso}
+You have recovered equilibrium.
+02:19:17.49 H:7801 M:6775 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {maso}  -15mp    (0.77s)
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY HEAD;TAKE CONCUSSION FROM BOX;TAKE WEB FROM BOX;TIMER CONCUSSION
+3;TIMER WEB 3;GIVE CONCUSSION TO KALYS;GIVE WEB TO KALYS; FLING HANGEDMAN AT KALYS to your free 
+queue.
+[System]: Running queued free command: STAND;STAND;PARRY HEAD;TAKE CONCUSSION FROM BOX;TAKE WEB FROM
+BOX;TIMER CONCUSSION 3;TIMER WEB 3;GIVE CONCUSSION TO KALYS;GIVE WEB TO KALYS; FLING HANGEDMAN AT 
+KALYS
+Your prismatic barrier dissolves into nothing.
+You will now attempt to parry attacks to your head.
+You take a concussion bomb from a box of stasis.
+You take a web bomb from a box of stasis.
+Your aura of weapons rebounding disappears.
+You set the bomb's timer for 6 seconds.
+Balance used: 0.5s.
+You must regain balance first.
+timer web 3 was added to your balance queue.
+You must regain balance first.
+give concussion to Kalys was added to your balance queue.
+You must regain balance first.
+give web to Kalys was added to your balance queue.
+You must regain balance first.
+fling hangedman at Kalys was added to your balance queue.
+02:19:17.95 H:7801 M:6775 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {maso}
+Curing activated.
+02:19:17.98 H:7801 M:6775 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {maso}
+CURED THIS AFFLICTION: MASOCHISM
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+You no longer enjoy pain.
+You have cured the masochism affliction.
+02:19:18.14 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -166mp
+RECEIVED THIS AFFLICTION: CLUMSINESS
+RECEIVED THIS AFFLICTION: PARALYSIS
+Kalys quickly pricks you with his dirk.
+You have been afflicted with clumsiness.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Striking like a snake, Kalys follows the first attack with another.
+You have been afflicted with paralysis.
+A prickly stinging overcomes your body, fading away into numbness.
+02:19:18.15 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {para}{clum}
+CURED THIS AFFLICTION: PARALYSIS
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+02:19:18.34 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}
+You remove 1 magnesium, bringing the total in the rift to 6446.
+02:19:18.36 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}
+You have recovered balance on all limbs.
+[System]: Running queued balance command: TIMER WEB 3
+You set the bomb's timer for 6 seconds.
+Balance used: 0.5s.
+[System]: Running queued balance command: GIVE CONCUSSION TO KALYS
+You must regain balance first.
+give concussion to Kalys was added to your balance queue.
+[System]: Running queued balance command: GIVE WEB TO KALYS
+You must regain balance first.
+give web to Kalys was added to your balance queue.
+[System]: Running queued balance command: FLING HANGEDMAN AT KALYS
+You must regain balance first.
+fling hangedman at Kalys was added to your balance queue.
+02:19:18.45 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}    (0.5s)
+CURED THIS AFFLICTION: CLUMSINESS
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+You have cured the clumsiness affliction.
+02:19:18.54 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+02:19:18.77 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You have recovered balance on all limbs.
+[System]: Running queued balance command: GIVE CONCUSSION TO KALYS
+You give a concussion bomb to Kalys.
+Balance used: 0.2s.
+[System]: Running queued balance command: GIVE WEB TO KALYS
+You must regain balance first.
+give web to Kalys was added to your balance queue.
+[System]: Running queued balance command: FLING HANGEDMAN AT KALYS
+You must regain balance first.
+fling hangedman at Kalys was added to your balance queue.
+02:19:18.97 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]    (0.52s)
+You have recovered balance on all limbs.
+[System]: Running queued balance command: GIVE WEB TO KALYS
+You give a web bomb to Kalys.
+Balance used: 0.2s.
+[System]: Running queued balance command: FLING HANGEDMAN AT KALYS
+You must regain balance first.
+fling hangedman at Kalys was added to your balance queue.
+02:19:19.18 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]    (0.21s)
+You have recovered balance on all limbs.
+[System]: Running queued balance command: FLING HANGEDMAN AT KALYS
+You toss the Hanged Man tarot card at Kalys and as it reaches him, a huge mass of rope bursts out of
+it to entrap and hinder him.
+Balance used: 2.8s.
+02:19:19.37 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]    (0.19s)
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+
+ REBOUNDING UP!! 
+ 
+02:19:19.91 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You may eat another plant or mineral.
+02:19:19.97 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+You may weave another barrier of prismatic light about your person.
+02:19:20.07 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Your lungs have recovered enough to smoke another mineral or plant.
+02:19:20.25 H:7801 M:6609 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+Your mind is able to focus once again.
+02:19:20.58 H:7801 M:6599 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]  -10mp
+[System]: Queued free commands cleared.
+[System]: Added STAND;STAND;PARRY LEFT LEG;CURING OFF; WIND JACK-IN-THE-BOX FOR KALYS to your free
+queue.
+02:19:20.87 H:7801 M:6599 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+RECEIVED THIS AFFLICTION: CLUMSINESS
+RECEIVED THIS AFFLICTION: PARALYSIS
+Kalys's aura of weapons rebounding disappears.
+Kalys quickly pricks you with his dirk.
+You have been afflicted with clumsiness.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Striking like a snake, Kalys follows the first attack with another.
+You have been afflicted with paralysis.
+A prickly stinging overcomes your body, fading away into numbness.
+02:19:21.44 H:7801 M:6599 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {para}{clum}
+CURED THIS AFFLICTION: PARALYSIS
+Kalys takes a long drag off his pipe.
+[Algernon]: Detecting smoke for rebounding
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+02:19:21.57 H:7801 M:6581 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}  -18mp
+You remove 1 magnesium, bringing the total in the rift to 6445.
+02:19:21.60 H:7801 M:6581 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}
+The quicksilver hardens into a supple metallic shell.
+02:19:22.07 H:7801 M:6581 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}
+You have recovered balance on all limbs.
+[System]: Running queued free command: STAND;STAND;PARRY LEFT LEG;CURING OFF; WIND JACK-IN-THE-BOX
+FOR KALYS
+You will now attempt to parry attacks to your left leg.
+Curing disabled.
+You set the jack-in-the-box on the ground and quickly wind it with its handle while whispering,
+'Kalys.' The cheerful music of a lute begins to emanate from it.
+Balance used: 1.8s.
+02:19:22.15 H:7801 M:6581 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}    (2.78s)
+A concussion bomb blows up in Kalys's hands!
+02:19:23.07 H:7801 M:6581 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}
+The tolling of an enormous gong from within the Oniar Estate resounds as the solemn herald of a new
+challenger for the pairs queue!
+02:19:23.16 H:7801 M:6581 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}
+You may eat another plant or mineral.
+02:19:23.18 H:7801 M:6581 e Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}
+You have recovered balance on all limbs.
+02:19:23.99 H:7801 M:6581 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}    (1.84s)
+A web bomb blows up in Kalys's hands!
+02:19:24.08 H:7801 M:6581 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}
+A small grey-brown rattlesnake lunges for your throat, its fangs sinking into the waxy coating that
+protects you.
+The protective barrier coating your skin begins to dissolve.
+02:19:24.87 H:7801 M:6656 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}  +75mp
+Jarpa's aura of weapons rebounding disappears.
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+He misses.
+02:19:26.51 H:7801 M:6631 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}  -25mp
+Jarpa takes a long drag off his pipe.
+Kalys eats a plumbum flake.
+[Algernon]: Failsafe 1 aff eat:
+[Algernon]: ----- Processed cure: impatience -----     
+02:19:26.61 H:7801 M:6631 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}
+(Party): Jarpa says, "Impatience on Kalys."
+[Algernon]: ----- Processed aff: impatience -----      I
+02:19:26.63 H:7801 M:6631 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}
+Your skullcap aura is prevented from coming up by your furious winding.
+02:19:27.24 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {clum}  +135mp
+RECEIVED THIS AFFLICTION: DARKSHADE
+RECEIVED THIS AFFLICTION: PARALYSIS
+Kalys quickly pricks you with his dirk.
+You have been afflicted with darkshade.
+You feel your allergy to the sun going into temporary remission.
+Your vision is flooded with light, and your face suddenly reddens.
+Striking like a snake, Kalys follows the first attack with another.
+You have been afflicted with paralysis.
+A prickly stinging overcomes your body, fading away into numbness.
+02:19:28.03 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {para}{dark}{clum}
+The music of the jack-in-the-box becomes faster and more frantic and a loud voice from within yells,
+"Kalys, I'm a-cooomiiiiing!"
+02:19:28.16 H:7801 M:6766 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {para}{dark}{clum}
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+
+ REBOUNDING UP!! 
+ 
+02:19:30.06 H:7801 M:6750 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2] {para}{dark}{clum}  -16mp
+RECEIVED THIS AFFLICTION: ASTHMA
+RECEIVED THIS AFFLICTION: WEARINESS
+Kalys's aura of weapons rebounding disappears.
+Kalys quickly pricks you with his dirk.
+You have been afflicted with asthma.
+You feel a tightening sensation grow in your lungs.
+Striking like a snake, Kalys follows the first attack with another.
+You have been afflicted with weariness.
+Your limbs grow heavy and you groan feebly.
+02:19:30.21 H:7801 M:6750 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+ {wear}{asth}{para}{dark}{clum}
+Jarpa spins into the air and throws a whirlwind kick towards Kalys.
+He connects to the head!
+Jarpa throws his force behind a palmstrike to Kalys's face.
+Jarpa throws his force behind a palmstrike to Kalys's face.
+02:19:30.31 H:7801 M:6750 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+ {wear}{asth}{para}{dark}{clum}
+Kalys eats a plumbum flake.
+[Algernon]: Failsafe 1 aff eat:
+[Algernon]: ----- Processed cure: impatience -----     
+Kalys sweeps across the floor, leaping and twirling like a true master.
+Kalys takes some salve from a vial and rubs it on his head.
+
+KALYS APPLIED SALVE TO HEAD!
+ 
+A look of extreme focus crosses the face of Kalys.
+Kalys takes a long drag off his pipe.
+[Algernon]: Detecting smoke for rebounding
+Kalys takes a drink from a sapphire crystal vial.
+02:19:30.38 H:7801 M:6750 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+ {wear}{asth}{para}{dark}{clum}
+(Party): Jarpa says, "Impatience on Kalys."
+[Algernon]: ----- Processed aff: impatience -----      I
+02:19:30.43 H:7801 M:6750 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+ {wear}{asth}{para}{dark}{clum}
+(Party): Jarpa says, "Stupidity on Kalys."
+[Algernon]: ----- Processed aff: stupidity -----      I S
+02:19:30.43 H:7801 M:6750 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+ {wear}{asth}{para}{dark}{clum}
+RECEIVED THIS AFFLICTION: SLICKNESS
+Kalys quickly pricks you with his dirk.
+You have been afflicted with slickness.
+The protective covering coating your skin sloughs off.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+Striking like a snake, Kalys follows the first attack with another.
+A prickly stinging overcomes your body, fading away into numbness.
+Kalys hunches his shoulders and lets out a soft hiss.
+[Algernon]: ----- Processed cure: stupidity -----      I
+02:19:31.83 H:7801 M:6724 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+ {slic}{wear}{asth}{para}{dark}{clum}  -26mp
+CURED THIS AFFLICTION: ASTHMA
+The light of the sun tarot soothes your afflictions.
+Your bronchial tubes open up and your asthma is cured.
+You have cured the asthma affliction.
+02:19:32.19 H:7801 M:6724 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+ {slic}{wear}{para}{dark}{clum}
+You may utilise the tree tattoo again.
+02:19:32.49 H:7801 M:6724 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+ {slic}{wear}{para}{dark}{clum}
+RECEIVED THIS AFFLICTION: FRATRICIDE
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+You have been afflicted with fratricide.
+Something subtle and yet insidious overcomes you.
+02:19:33.12 H:7801 M:6724 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[2]
+ {frat}{slic}{wear}{para}{dark}{clum}
+The top of the jack-in-the-box flips open, and up pops a jester puppet with razor-sharp teeth.
+Growing to sudden, improbable size, the spring-loaded puppet rips Kalys's head off with a single 
+bite.
+ KILLED: Kalys 
+
+[Algernon]: Now following fitness aff route.
+[Algernon]: Reset affs for: Kalys
+Kalys departs into the fog and is gone.
+02:19:33.20 H:7801 M:6724 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+ {frat}{slic}{wear}{para}{dark}{clum}
+You look around triumphantly and realise your team has completely vanquished the opposing team. Your
+team has WON the party duel!
+02:19:33.20 H:7801 M:6724 ex Mo:0 [kalys]-[Bleed]:0 [0|0|0|0|0|0] F:[0]
+ 

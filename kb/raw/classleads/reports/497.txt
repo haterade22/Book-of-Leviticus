@@ -1,0 +1,15 @@
+# classlead show 497  (2026-12-17T05:39:53Z)
+Report #497
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Physiology     Ability     : Humourism
+-------------------------------------------------------------------------------
+Problem:
+An alchemist's typical attack uses multiple abilities but always generally starts with TEMPER into educing and/or wracking, so it flows: temper / educe / wrack. When hitting a shielded target, TEMPER knocks balance, which means that the alchemist will be knocked off balance before the part of their standard combo where the shield break would come (educe copper), unless they change the structure of their standard attack by leaving out TEMPER so that EDUCE COPPER can be used. It isn't the biggest deal, but it is very annoying that our combo cannot shield break without adjusting it.
+-------------------------------------------------------------------------------
+Solution #1:
+Make TEMPER fail into shields but not knock balance.
+Solution #2:
+Make TEMPER bypass shield.
+Solution #3:
+-------------------------------------------------------------------------------

@@ -1,0 +1,345 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 16,
+    "MEDIUM": 0,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Footwork",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_footwork_3164.txt:1",
+      "row": 101
+     }
+    ],
+    "votes": {
+     "Apostate": 0.33,
+     "Bard": 4.5,
+     "Depthswalker": 0.5,
+     "Druid": 0.75,
+     "Shaman": 0.33,
+     "Unnamable": 0.58
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 24,
+   "name": "Akri",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 20
+   },
+   "inferred": {
+    "class": "Druid|Sentinel",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Snap",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_snap_335.txt:1",
+      "row": 492
+     }
+    ],
+    "votes": {
+     "Druid": 0.25,
+     "Sentinel": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 21,
+   "name": "Gavai",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Spin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_spin_748.txt:1",
+      "row": 506
+     }
+    ],
+    "votes": {
+     "Bard": 0.75,
+     "Jester": 0.75,
+     "Magi": 1.5,
+     "Priest": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 15,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 6,
+    "MEDIUM": 0,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Footwork",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_footwork_3164.txt:1",
+      "row": 1075
+     }
+    ],
+    "votes": {
+     "Apostate": 0.17,
+     "Bard": 1.0,
+     "Blademaster": 0.42,
+     "Druid": 0.75,
+     "Psion": 0.25,
+     "Sentinel": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 15,
+   "name": "Crixos",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Infernal|Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Drive",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_drive_2083.txt:1",
+      "row": 176
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 311
+     },
+     {
+      "ability": "Hellforge",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_hellforge_2829.txt:1",
+      "row": 495
+     }
+    ],
+    "votes": {
+     "Druid": 0.35,
+     "Infernal": 0.51,
+     "Paladin": 0.51,
+     "Runewarden": 0.51,
+     "Sylvan": 0.35,
+     "Unnamable": 0.51
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 10,
+   "name": "Agathon",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 37,
+  "MEDIUM": 0,
+  "UNKNOWN": 48,
+  "chat": 0,
+  "generic": 95
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-25_095448_Akri.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Akri",
+ "sha1": "e290c11ee0bcfe6e8f35643092b7558180b117a0",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 6,
+   "rows": [
+    44,
+    238,
+    487,
+    560,
+    622,
+    991
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    56,
+    745,
+    855,
+    872,
+    1138
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    45,
+    490,
+    623
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    47,
+    491,
+    624
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    505,
+    577,
+    695
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    365,
+    379
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    428,
+    594
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    494,
+    626
+   ]
+  }
+ ],
+ "lines": [
+  [44, "Gavai", "UNKNOWN", []],
+  [45, "Gavai", "UNKNOWN", []],
+  [46, "Akri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [47, "Gavai", "UNKNOWN", []],
+  [49, "Crixos", "LOW", ["NAME Druid/Lash"]],
+  [50, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [56, "Crixos", "UNKNOWN", []],
+  [72, "Akri", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [101, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [108, "Agathon", "LOW", ["NAME Serpent/Emerge", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [161, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [172, "Agathon", "UNKNOWN", []],
+  [175, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [176, "Agathon", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sylvan/Energy", "NAME Infernal/Hellforge"]],
+  [238, "Gavai", "UNKNOWN", []],
+  [241, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [250, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [301, "Agathon", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [304, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [311, "Agathon", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [315, "Akri", "UNKNOWN", []],
+  [364, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [365, "Antoninus", "UNKNOWN", []],
+  [366, "Antoninus", "UNKNOWN", []],
+  [371, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [379, "Antoninus", "UNKNOWN", []],
+  [383, "Akri", "LOW", ["NAME Unnamable/Hunger"]],
+  [384, "Akri", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [425, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [428, "Antoninus", "UNKNOWN", []],
+  [432, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [442, "Akri", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [457, "Akri", "UNKNOWN", []],
+  [487, "Gavai", "UNKNOWN", []],
+  [490, "Gavai", "UNKNOWN", []],
+  [491, "Gavai", "UNKNOWN", []],
+  [492, "Gavai", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [494, "Agathon", "UNKNOWN", []],
+  [495, "Agathon", "LOW", ["NAME Infernal/Hellforge", "NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [502, "Akri", "UNKNOWN", []],
+  [505, "Antoninus", "UNKNOWN", []],
+  [506, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [560, "Gavai", "UNKNOWN", []],
+  [563, "Gavai", "UNKNOWN", []],
+  [575, "Akri", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [577, "Antoninus", "UNKNOWN", []],
+  [578, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [594, "Antoninus", "UNKNOWN", []],
+  [598, "Akri", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [622, "Gavai", "UNKNOWN", []],
+  [623, "Gavai", "UNKNOWN", []],
+  [624, "Gavai", "UNKNOWN", []],
+  [626, "Agathon", "UNKNOWN", []],
+  [627, "Agathon", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Devastate", "NAME Infernal/Hellforge"]],
+  [630, "Akri", "UNKNOWN", []],
+  [644, "Akri", "UNKNOWN", []],
+  [678, "Akri", "UNKNOWN", []],
+  [695, "Antoninus", "UNKNOWN", []],
+  [696, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [717, "Akri", "UNKNOWN", []],
+  [718, "Akri", "UNKNOWN", []],
+  [731, "Gavai", "UNKNOWN", []],
+  [745, "Gavai", "UNKNOWN", []],
+  [754, "Crixos", "UNKNOWN", []],
+  [788, "Gavai", "UNKNOWN", []],
+  [802, "Crixos", "UNKNOWN", []],
+  [855, "Crixos", "UNKNOWN", []],
+  [872, "Gavai", "UNKNOWN", []],
+  [882, "Antoninus", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [885, "Crixos", "UNKNOWN", []],
+  [971, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [973, "Agathon", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [987, "Crixos", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [991, "Gavai", "UNKNOWN", []],
+  [992, "Gavai", "UNKNOWN", []],
+  [993, "Crixos", "UNKNOWN", []],
+  [1014, "Crixos", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [1040, "Crixos", "UNKNOWN", []],
+  [1054, "Crixos", "UNKNOWN", []],
+  [1070, "Crixos", "UNKNOWN", []],
+  [1075, "Crixos", "LOW", ["NAME Bard/Footwork"]],
+  [1086, "Crixos", "LOW", ["NAME Bard/Footwork"]],
+  [1088, "Crixos", "LOW", ["NAME Apostate/Sight", "NAME Monk/Sight", "NAME Blademaster/Sight"]],
+  [1138, "Gavai", "UNKNOWN", []],
+  [1170, "Gavai", "UNKNOWN", []]
+ ]
+}

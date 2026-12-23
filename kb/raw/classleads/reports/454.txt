@@ -1,0 +1,16 @@
+# classlead show 454  (2026-12-17T05:39:24Z)
+Report #454
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Pervasion      Ability     : Latch
+-------------------------------------------------------------------------------
+Problem:
+Waterlord is strong in groups because in group people are not focusing on waterlord curing priorities. In dueling, fighting anyone who prioritizes correctly you basically cannot get anywhere. The focuslock is not great and to complicate this issue even further if they have a passive/active then it becomes even more impossible.
+-------------------------------------------------------------------------------
+Solution #1:
+add hypochondria to latch2
+Solution #2:
+add hypochondria to latch3
+Solution #3:
+add bloodshift to flux
+-------------------------------------------------------------------------------

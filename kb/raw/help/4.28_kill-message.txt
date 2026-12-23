@@ -1,0 +1,12 @@
+4.28 Kill Message
+
+       PREV |                                 THE STATE OF YOUR | NEXT
+       4.27 | Adventures                              CHARACTER | 5
+
+If you have acquired special items or ranks that offer unique covers to your
+traditional deathsights, you can use the KILLMESSAGE or KILLMSG command to
+choose which you wish to enable (or none at all)!
+
+ KILLMSG ENABLE <deathsight>    - Enable a particular deathsight.
+ KILLMSG DISABLE <deathsight>   - Disable a particular deathsight.
+ KILLMSG LIST                   - List your deathsight options!

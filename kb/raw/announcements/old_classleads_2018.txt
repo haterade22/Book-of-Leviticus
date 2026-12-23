@@ -1,0 +1,601 @@
+# Source: the game's news board classleads, public API https://api.achaea.com/news/classleads/<id>.json (fetched 2026-12-15), the posts of 2018 that came before the first judged post (id below 176).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST classleads 17 1515415260 {"from": "Makarios, the Meticulous", "subject": "Combat adjustments", "to": "Everyone"}
+I've just loaded up a batch of combat adjustments. Here are the details:
+
+Devotion
+--------
+* DELIVER is now half cost in terms of devotion and equilibrium when performed against someone in the local area.
+
+Harmonics
+---------
+* SYMPHONY has been added to the skill.
+
+Ignition
+--------
+* FLAMEWHIP has had its damage slightly increased.
+* FLAMEWHIP when modified by primalwill now flares a brand twice if present, and gives paralysis+sensitivity (as per its health requirements) if no brand is present.
+
+Sculpting
+--------
+* The penalty for Titan fading has been adjusted down slightly.
+
+Misc
+----
+* Several elemental lord attacks that bypassed reflections and didn't generate kai have been fixed.
+
+Enjoy!
+
+Penned by My hand on the 11th of Miraman, in the year 761 AF.
+
+=====POST classleads 18 1517564940 {"from": "Makarios, the Meticulous", "subject": "Classleads for 2018 q1: batch 1", "to": "Everyone"}
+We're pleased to bring you the first batch of classleads from the latest round. Here are all the details:
+Duress
+------
+* GALE now delivers MANALEECH when it successfully strips shield.
+
+Ignition
+--------
+* FLAMEWHIP will now deliver PARALYSIS and SENSITIVITY if the target lacks the TEMPERANCE defence.
+* FLAMEWHIP has had its willpower cost reduced when targeting denizens.
+* When moving from your CRUCIBLE to an adjacent location via COMET, your crucible shall move into that new location assuming another crucible is not already present in the new location.
+* The spark requirement for NOVA has been reduced from MAJOR to MODERATE.
+* BRAND now has a different message when flared at its maximum possible number of stacks.
+* Passing through a FIREWALL when LEAVING a room with a CRUCIBLE in it will deal 25% more damage on the firewall effect to non Fire Elementals.
+
+Pervasion
+---------
+* PURIFY is now blocked by weariness.
+* WRECK changed to give STUPIDITY and RECKLESSNESS from STUPIDITY and DIZZINESS.
+
+Sculpting
+--------
+* TITAN has had its duration increased and cooldown reduced (up to 20 seconds and 7 minutes respectively). The relevant artefact still adds 5 seconds to the duration and knocks 3 minutes off the cooldown.
+* JUGGERNAUT will now disrupt all propped totems in a location upon entering.
+* CRUNCH and PULVERISE can no longer build shaping against player loyals.
+
+Shikudo
+-------
+* You can no longer build kata when attacking loyals of a player.
+* Slightly reduced the health damage modifier on OAK FORM.
+* Slightly reduced flat health damage components on various attacks, to make the damage less oppressive against low max health targets.
+
+Misc
+----
+* GEMS OF TRANSMUTATION now work when in Elemental form.
+
+Enjoy!
+
+Penned by My hand on the 8th of Miraman, in the year 763 AF.
+
+=====POST classleads 19 1518022560 {"from": "Makarios, the Meticulous", "subject": "Classleads for 2018 q1: batch 2", "to": "Everyone"}
+We're pleased to bring you the second batch of classleads from the Elemental Lord round. Here are all the details:
+
+Duress
+------
+* EFFERVESCENCE will now notify the air lord when it affects someone, though it will not reveal which effect was conveyed.
+* Having 2 or more PRESSURE stacks now hinders DASH and similar abilities.
+
+Ignition
+--------
+* FLASHPOINT SEVER has been added.
+
+Pervasion
+---------
+* The artefact power FLUVIAL_FURY has had its damage modifier increased from 5% to 7%.
+* Sped up BLADE when targeted at denizens for the purposes of dealing damage.
+
+Sculpting
+---------
+* POWDERISE against a leg will now only prone is at max shaping.
+* POWDERISE against the head has had its stun scaling tweaked down a little at higher shaping levels.
+
+Misc
+----
+* COALESCE can now take you from your home Elemental Plane to outside the cave on Prime. This takes twice as long as going from Prime to Elemental.
+
+Enjoy!
+
+Penned by My hand on the 10th of Phaestian, in the year 763 AF.
+
+=====POST classleads 20 1518433620 {"from": "Makarios, the Meticulous", "subject": "Classleads for 2018 q1: batch 3", "to": "Everyone"}
+We're pleased to bring you the penultimate batch of classleads from 2018 q1. Here are all the details:
+
+Duress
+------
+* Increased the mitigation offered by TEMPEST. We might have to do more here depending on how this pans out.
+* BUFFET damage has been increased vs denizen targets.
+
+Sculpting
+---------
+* New ability: BELLOW.
+* New ability: LEAP.
+* BURY has had its damage type changed to UNBLOCKABLE.
+* BURY now increases its damage on each consecutive use on the same target, presuming it comes within a short window of another BURY. This caps at around 50% of maximum health.
+
+Enjoy!
+
+Penned by My hand on the 24th of Sarapin, in the year 764 AF.
+
+=====POST classleads 21 1519067340 {"from": "Makarios, the Meticulous", "subject": "Bugfixes and tweaks", "to": "Everyone"}
+We've just loaded up a batch of combat relevant bugfixes/ability tweaks. Here are all the details:
+Aeonics
+-------
+* HASTE no longer stacks with APOSTASY FURY. Fury takes priority in this instance as the bonus it conveys is higher.
+
+Duress
+------
+* SOAR no longer bypasses the ORB OF CONFINEMENT city improvement.
+
+Pervasion
+---------
+* DROWN can now be performed in any flooded location at its previous speed. The water level being raised or the location being underwater speed up the channel slightly.
+
+Physiology
+----------
+* Alchemists can now CULTIVATE NUCLEUS outside of a lab.
+
+Sculpting
+---------
+* The issue where POWDERISE was still proning in all cases when targeted at the left leg has been fixed.
+
+Shadowmancy
+-----------
+* VORTEX now respects balance and prone statuses, in line with other beckons.
+
+Shindo
+------
+* MEDITATE's cooldown now persists through logout and shows up on the COOLDOWNS output.
+
+Terminus
+--------
+* The mysterious case of LITANY only being cancelled by hinders at the end of the channel when the depthswalker also possessed the shield defence has been fixed. Don't ask.
+
+Enjoy!
+
+Penned by My hand on the 25th of Lupar, in the year 764 AF.
+
+=====POST classleads 22 1521560460 {"from": "Makarios, the Meticulous", "subject": "Starbursts", "to": "Everyone"}
+We've just loaded up a change to how starbursts function. This is part one of some adjustments to resurrection, we'll also be taking a look at self resurrection mechanics.
+
+- Starbursts no longer fade on being TOUCHED. Rather they persist until they fire. This functionally means the number of starburst resurrections a person can have has dropped from 2 to 1.
+
+- As a result, all starburst defences have been cleared. You will need to reink a starburst to reobtain it, sorry about that.
+
+- The starburst defence gaining message has changed, to be more in line with the new functionality.
+
+We'll be closely monitoring this in the coming days and weeks to ensure there are no unexpected complications.
+
+Penned by My hand on the 16th of Mayan, in the year 766 AF.
+
+=====POST classleads 23 1522079280 {"from": "Makarios, the Meticulous", "subject": "Priest updates and combat patches", "to": "Everyone"}
+We've just loaded up some fairly significant changes to the PRIEST class along with some standard patches. Regarding priests, the aim here was to bring their offensive capabilities into line with a more modern standard, and remove the significant script burden imposed on users of the healing skill. Here are all the details:
+
+Aeonics
+-------
+* DISTORTIONS now vanish on the death of the caster.
+
+Devotion
+--------
+* New ability: CONGREGATION.
+* VISIONS now gives SHYNESS and DEMENTIA instead of HALLUCINATIONS and DEMENTIA.
+
+Formulation
+-----------
+* The passive damage to the alchemist while under the influence of MAYOLOGY is now multiplied by the number of people with MAYOLOGY active in their room.
+
+Healing
+-------
+* FIREDISRUPT is no longer focussable.
+* AIRDISRUPT has had its effect changed to deal health and mana damage on hellsight ticks, rather than on attempts to smoke.
+* SPIRITLASH no longer scales off of aff count. Rather, you may now SPIRITLASH <target> <element> to deliver various effects if that elements disrupt is present on the target.
+* New ability: SERENDIPITY.
+* Trying to heal someone who is not present now incurs a short healing balance knock.
+* BEDEVILAURA now only requires the spirit channel to put up.
+
+Puppetry
+--------
+* New addition to STATUS: PUPPET SUMMARY.
+
+Spirituality
+------------
+* You may now specify the aff from the CHASTEN BODY or standard pool. Note that you cannot specify the special affs (justice/impatience): those must be accessed via the previous method.
+* ANGEL SAP now does mana drain scaling to affliction count rather than a flat amount.
+
+Vodun
+-----
+* New addition to STATUS: VODUN SUMMARY.
+
+Enjoy!
+
+Penned by My hand on the 9th of Ero, in the year 767 AF.
+
+=====POST classleads 24 1524210120 {"from": "Makarios, the Meticulous", "subject": "Classleads for 2018 q2: Batch 1", "to": "Everyone"}
+We're pleased to bring you the first batch of classleads for the second quarter of 2018. There are some pretty significant ones in this batch, so we will be closely monitoring them to ensure no problems arise. Here are the changes:
+
+Aeonics
+-------
+* The balance knock of DISTORTION has been reduced.
+* DISTORTION while the caster is not aged has the standard room hinder fire rate instead of the slightly reduced one of previously.
+* AEON now has a delay on the speed being stripped. This should always happen before you recover balance if you are the one doing the stripping of the speed.
+
+Crystalism
+----------
+* HARMONY's passive curing aspect now has a less consistent tick rate (it will fire less often).
+
+Formulation
+-----------
+* INCENDIARY ticks will no longer trigger deliverance.
+* CONCUSSIVE now diminishes in potency for each person it throws from a location. So each subsequent person has a less likely chance of being thrown, essentially.
+* MAYOLOGY now extends your herb and elixir balance when it is active.
+
+Healing
+-------
+* SPIRITLASH has been sped up.
+
+Metamorphosis
+-------------
+* MIGHT has been sped up.
+* AMBUSH has been slightly sped up.
+
+Necromancy
+----------
+* The windup period of BLACKWIND has been increased slightly.
+
+Occultism
+---------
+* The windup period of ASTRALFORM has been increased slightly.
+* PINCHAURA SPEED now has a delay on the speed being stripped. This should always happen before you recover balance if you are the one doing the stripping of the speed.
+
+Propagation
+-----------
+* PROPAGATE is no longer an aggressive action.
+* PROPAGATE has had its cooldown reduced.
+* When in VIRIDIAN form, Sylvan's gain access to ENVENOM natively.
+
+Puppetry
+--------
+* SLOW now has a delay on the speed being stripped. This should always happen before you recover balance if you are the one doing the stripping of the speed.
+
+Shadowmancy
+-----------
+* TIMELOOP will only boost instills if the instill user was the one to deliver the timeloop affliction.
+* REDEEM now only wipes the shadow some of the time. If you possess the artefact phylactery, this chance is reduced to 0.
+* ARTEFACT PHYLACTERIES now add a chance for the shadow not to fade when utilising SHADOW STEP.
+
+Subterfuge
+----------
+* PINSHOT has had its fire rate increased slightly, to bring it in line with other room hinders.
+
+Spirituality
+------------
+* Afflictions from allies no longer have reduced scaling for the purposes of ANGEL SAP.
+
+Swashbuckling
+-------------
+* HEARTSFURY is no longer strippable.
+
+Tarot
+-----
+* AEON now has a delay on the speed being stripped. This should always happen before you recover balance if you are the one doing the stripping of the speed.
+* You may now ACTIVATE HERMIT <tag> to tag a hermit card with a specific tag. You may then FLING HERMIT AT GROUND <tag> to specify that hermit in particular. This does not interfere with the old hermit syntax/useage - that still works the same.
+* ACTIVATE HERMIT will now pick an unset hermit in your inventory if possible. If all of the hermits in your inventory are set already, it will pick the first one it finds as previously.
+* The HERMITS output now shows the tag for a hermit if set.
+
+Voicecraft
+----------
+* LIMERICK and EPIC have been removed from the list of songs that SONGBIRD can cause to happen passively.
+
+Vodun
+-----
+* SLOW now has a delay on the speed being stripped. This should always happen before you recover balance if you are the one doing the stripping of the speed.
+
+Misc
+----
+* Various room hinders now fire less aggressively if the caster is out of the effect's room. Those affected are: AEONICS DISTORTION, DEVOTION PIETY, NECROMANCY GRAVEHANDS, and SUBTERFUGE PINSHOT.
+* In light of the delay on speed being stripped, speeds time to come up as been halved to maintain the status quo for these mechanics. This does have some consequences, but they're positive ones.
+* Improved how serverside curing handles the speed defence.
+* DIVE no longer acts as a bypass method for the TENSION affliction.
+
+Enjoy!
+
+Penned by My hand on the 1st of Ero, in the year 769 AF.
+
+=====POST classleads 25 1527033960 {"from": "Makarios, the Meticulous", "subject": "A small batch", "to": "Everyone"}
+We've just put live a small batch of classleads. More to come soon, but for now:
+
+Devotion
+--------
+* INQUISITION now increases the amount of mana sap drains. This is applied after the standard calculation, so it will not boost a 0 affliction sap.
+
+Evileye
+-------
+* WILLPOWER costs on EVILEYE have been reduced.
+
+Formulation
+-----------
+* The CORROSIVE compound now has a much greater chance to fire if thrown in room. This is not necessarily 100% (as some compound alterations can influence this significantly), but in most cases it is now vastly superior.
+
+Groves
+------
+* PANACEA now ticks faster if initiated when in VIRIDIAN form by a sylvan. It remains unchanged for druids.
+
+Skirmishing
+-----------
+* You may no longer SAY while PETRIFIED. This includes for RIDE HOME, DUANATHAR, and other such say-triggered escapes.
+
+Spiritlore
+----------
+* TARNEL now has a chance to go on cooldown for 30 seconds when used. This replaces the old functionality where the binding could break on use.
+
+Survival
+--------
+* New ability: BLUNDER.
+
+Enjoy!
+
+Penned by My hand on the 9th of Sarapin, in the year 772 AF.
+
+=====POST classleads 26 1527124500 {"from": "Makarios, the Meticulous", "subject": "What you want to hear", "to": "Everyone"}
+With the conclusion of the latest event, we bring you two classlead changes:
+
+Devotion
+--------
+* New ability: purify.
+
+Spiritlore
+----------
+* New spirit: ADCHACHEL (outcast class).
+
+Enjoy!
+
+Penned by My hand on the 9th of Daedalan, in the year 772 AF.
+
+=====POST classleads 27 1527892740 {"from": "Makarios, the Meticulous", "subject": "More classleads", "to": "Everyone"}
+We're pleased to bring you another batch of classleads for this quarter. Here are all the details:
+
+Apostasy
+--------
+* CORRUPT can now take an optional affliction as an argument. If that affliction is on the target at time of use, it will not be cured along with all other corrupt afflictions.
+
+Devotion
+--------
+* RITE OF PRAYER now blocks necromancers from participating, rather than blocking devotionists.
+
+Formulation
+-----------
+* MAYOLOGY now only modifies the balance and equilibrium times for physiology and alchemy abilities.
+
+Pervasion
+---------
+* TIDALWAVE now hits room hinders if not moving from or to a water room (flooded counts).
+
+Puppetry
+--------
+* PUNCTURE now correctly masks its anorexia to serverside curing.
+
+Twoarts
+-------
+* Increased the accuracy on ARM, LEG, and CENTRE SLASHES.
+
+Voicecraft
+----------
+* SERVERSIDE CURING will no longer attempt to put up ARIA if you are off voice balance or deaf.
+
+Weaponry
+--------
+* Classes that use certain weapons are now not more affected by CLUMSINESS than non weapon users. Classes affected are: Blademaster (all blade attacks), dual cutting knights, and priest (smite).
+
+Misc
+----
+* SERVERSIDE CURING will now raise SELFISHNESS when prone.
+
+Enjoy!
+
+Penned by My hand on the 22nd of Chronos, in the year 772 AF.
+
+=====POST classleads 28 1528434480 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+I'm pleased to bring you another batch of classleads. Here are all the details:
+
+Apostasy
+--------
+* Demons summoned via BLOODPACT now automatically hostile to the target.
+
+Duress
+------
+* Slightly increased the damage of BUFFET when targeted at denizens.
+
+Healing
+-------
+* New ability: BENEDICTION.
+
+Occultism
+---------
+* TRUENAME now strips prismatic or speed. This functionally means if you truename someone who is behind a prismatic barrier, that barrier is broken but if they have the speed defence present they will not be aeoned.
+* You can no longer RUB LIFESTONEs while ENLIGHTENED.
+
+Skirmishing
+----------
+* GOUGE now delivers WEARINESS instead of SENSITIVITY.
+
+Swashbuckling
+-------------
+* DEATHFROMABOVE now does increased damage against a target that is already prone.
+
+Tattoos
+-------
+* Ticking tattoos now become automatically active upon inking completion.
+
+Twoarts
+-------
+* More tweaks to blademaster accuracy to bring this up to par with other classes.
+
+Misc
+----
+* The MIND WARDEN trait now functions the same as HEALTH INSPECTOR, in that it does not require balance/eq to use but has an internal cooldown.
+* URN MOUNTS will always incur a balance when hitting room hinder, as with standard movement.
+
+Enjoy!
+
+=====POST classleads 29 1531080420 {"from": "Makarios, the Meticulous", "subject": "More updates", "to": "Everyone"}
+We're pleased to bring you another batch of updates. Here are all the details:
+
+Apostasy
+--------
+* PENTAGRAM lifetimes have been made more consistent.
+* SEAR, REST,and MINDREAD now all accept an optional REST argument.
+
+Artifice
+--------
+* PUMMEL now has a deathsight.
+
+Elementalism
+------------
+* MAGMASPHERE now has a specially coloured message, similar to holocaust.
+
+Groves
+------
+* LIGHTNING will now show a message when it is blocked by an intervening timewell
+
+Metamorphosis
+-------------
+* Morphs with the DIG power can now dig in digsites without a shovel.
+
+Puppetry
+--------
+* FASHION will now respect your active class when determining whether you already possess a puppet or doll of a player.
+
+Runelore
+--------
+* There is now a ten second cooldown between messages from SMUDGING EMPOWERED totems.
+
+Sculpting
+---------
+* Earth elemental lords can now DIG in digsites without a shovel.
+
+Shadowmancy
+-----------
+* When MANIFESTing a weapon, you may now additionally specify the hand it should appear in by appending LEFT/RIGHT.
+
+Shikudo
+-------
+* FRONTKICK now respects mounted - so frontkick dismounts, if not mounted frontkick will prone.
+
+Tattoos
+-------
+* The extra tattoo slots unlocked by learning tattoos are now tied to explicit abilities in the skill
+
+Vodun
+-----
+* FASHION will now respect your active class when determining whether you already possess a puppet or doll of a player.
+
+Weaponmastery
+------------
+* (Dual blunt): ASSAULT has been slowed down.
+
+Weaponry
+--------
+* Inline venoms now work for throwing weapons in a direction.
+
+Weatherweaving
+--------------
+* FULMINATION now has a specially coloured message, similar to holocaust.
+
+Misc
+----
+* When PLUCKing feathers, you will now pull all at once.
+* Worn clothes that were already visible when carrying a shimmering orb can now be examined more closely.
+* EVENTSTATUS now accepts an additional UNCOLOURED argument (e.g., ES DELOS UNCOLOURED).
+
+Enjoy!
+
+Penned by My hand on the 7th of Chronos, in the year 775 AF.
+
+=====POST classleads 30 1538041020 {"from": "Makarios, the Meticulous", "subject": "More combat adjustments", "to": "Everyone"}
+We've just loaded up a small batch of combat tweaks. Here are the details:
+
+Apostasy
+--------
+* The chance of FIENDS giving haemophilia has been slightly increased.
+
+Pervasion
+---------
+* DOWNPOUR now does progressively less damage if cast within a small window following a previous cast. This only comes into play with multiple casters.
+* DOWNPOUR now incurs a longer balance when doing its maximum damage (i.e. on a fully frozen target).
+
+Sculpting
+---------
+* POWDERISE has been slowed down.
+* POWDERISE now does 25% more limb damage.
+* POWDERISE has had its damage increased to keep dps the same given the slowdown. This has slightly increased burst potential.
+
+Shikudo
+-------
+* KATA now decays if no kata form is performed for some time. Each form resets this timer. This timer is fairly long currently as the intent is more to stop people moving around with prepared kata rather than to cause mid fight resets (20 seconds).
+* In light of the above, the limitation that kata would not build against loyal mobs has been reverted.
+
+Weaponmastery
+------------
+* UNDERCUT has had its limb damage made equivalent to a single slash.
+* UNDERCUT has had its failure balance penalty reduced slightly.
+
+Enjoy!
+
+Penned by My hand on the 12th of Aeguary, in the year 782 AF.
+
+=====POST classleads 31 1538292480 {"from": "Makarios, the Meticulous", "subject": "Tremble, greyfaces", "to": "Everyone"}
+Jesters rejoice: we've just added a new ability to pranks. AB PRANKS GALLOWSHUMOUR contains all the details.
+
+Enjoy!
+
+Penned by My hand on the 7th of Ero, in the year 782 AF.
+
+=====POST classleads 32 1546018140 {"from": "Makarios, the Meticulous", "subject": "Some changes", "to": "Everyone"}
+To herald in the new year, here are some combat adjustments.
+
+Evileye
+-------
+* Only the FIRST stare in a DEADEYES attack will now be influenced by clumsiness, similar to other combo attacks.
+
+Groves
+------
+* Sped up REJUVENATION.
+
+Healing
+-------
+* EARTH SPIRITLASH can now be targeted at the ARMS or LEGS. If not specified, it remains random.
+* When DIAGNOSING someone that isn't yourself you may perform such while off balance/eq. This naturally still respects the diagnose cooldown.
+
+Metamorphosis
+-------------
+* Sped up TRUMPET.
+* Moved TRUMPET to BALANCE from EQUILIBRIUM.
+* HYDRA BIND is now unique in that it costs both head balance and standard balance. This balance is relatively short to still permit bind to be used as a parry bypass tool, but it is my hope that this makes it less obnoxious to fight against (and less trivial to stack with other entangles). We will make further changes if this does not work out.
+
+Reclamation
+-----------
+* Sped up REGROWTH.
+
+Shindo
+------
+* VITIATE now has a chance to block regeneration ticks while active. Note this is purely level-based regen, it doesn't impact skills or external regeneration sources.
+
+Skirmishing
+-----------
+* HAEMOPHILIA now functions as parry bypass for SPEAR attacks.
+* There is now a message to the attacker when their DOUBLESTRIKE delivers EPILEPSY.
+
+Spirituality
+------------
+* INQUISITION now boosts ANGEL SAP similarly to disrupts (but to a somewhat greater extent).
+
+Weaponmastery
+-------------
+* (Dual Blunt): Slightly slowed down SINGLE WHIRL.
+
+Enjoy!
+
+Penned by My hand on the 1st of Lupar, in the year 789 AF.
+

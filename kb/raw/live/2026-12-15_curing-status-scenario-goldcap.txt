@@ -1,0 +1,78 @@
+# Captured live 2026-12-15 about 05:42 (local time), the maintainer's Serpent, v4.7.680. Commands, in order: CURING STATUS, CURING SCENARIO,
+# CURING TREE SCENARIO, GOLDCAP, COOLDOWNS, AFFLICTION SHOW DAMAGEDHEAD. Prompt rows and our own echoes are left out; nothing else is changed.
+
+Curing Status:
+------------------------------------------------------------------------------
+Enabled:                   Yes
+Reporting commands:        Yes
+Sipping:                   Yes
+Affliction Curing:         Yes
+Defence Upkeep:            Yes
+Curing Method:             Transmutation
+Fallback Curing:           Yes
+Custom Curing Priority:    Yes
+Custom Defence Priority:   Yes
+Health/Mana Priority:      Health
+Sip health at:             80%
+Sip mana at:               75%
+Eat moss below health:     70%
+Eat moss below mana:       70%
+Use focus:                 Yes
+Focus over herbs:          Yes
+Focus with guilt:          No
+Focus with fulminated:     No
+Use tree:                  Yes
+Use clot:                  Yes
+Clot at:                   100 bleeding
+Clot to:                   0 bleeding
+Use insomnia:              Yes
+Will cure fractures above: 70% health
+Will use mana above:       45% mana
+Will clot health until:    20% health
+Batch actions:             Yes
+Use Kaido Transmute:       No
+------------------------------------------------------------------------------
+Syntax:
+  CURING SCENARIO LIST
+  CURING SCENARIO NEW <name> <curing command>
+  CURING SCENARIO DELETE <name>
+  CURING SCENARIO SHOW <name>
+  CURING SCENARIO ENABLE|DISABLE <name>
+  CURING SCENARIO ENTER <name> <curing command>
+  CURING SCENARIO EXIT <name> <curing command|none>
+  CURING SCENARIO AFFS <name> <condition> [condition] [...]
+  CURING SCENARIO NOBAL <name> <SALVE|HERB|SIP|FOCUS|SMOKE>
+  CURING SCENARIO AFFCOUNT <name> <count|none>
+A scenario runs its ENTER command once when all of its conditions are met, and its EXIT command once when they stop 
+being met. Conditions are checked after the rest of your curing has run.
+Conditions are afflictions separated by spaces, and all of them are needed. Join conditions with a slash when any one of
+them will do. Add a number to a stacking affliction to need at least that many stacks. Write 'def:' as a prefix to look 
+for a defence, and put ! in front of a condition to need it to be absent. For example:
+  CURING SCENARIO AFFS execute prone mangledleftleg/mangledrightleg !def:rebounding
+Commands are the part after CURING. Separate up to 5 of them with a slash to run them in order, for example:
+  CURING SCENARIO NEW exampleScenario prioaff impatience/queue add touch tree
+Syntax:
+  CURING TREE SCENARIO NEW <name>
+  CURING TREE SCENARIO DELETE <name>
+  CURING TREE SCENARIO LIST
+  CURING TREE SCENARIO SHOW <name>
+  CURING TREE SCENARIO ENABLE <name>
+  CURING TREE SCENARIO DISABLE <name>
+  CURING TREE SCENARIO AFFLICTIONS <name> <aff1> [aff2] [...]
+  CURING TREE SCENARIO NOBAL <name> <SALVE|HERB|SIP|FOCUS|SMOKE>
+  CURING TREE SCENARIO AFFCOUNT <scenario> <count>
+You have made 189592 out of 450000 gold this month.
+Current cooldowns:
+--------------------------------------------------------------------------------
+Faceless Coin:                2 hours, 17 minutes, and 8 seconds.
+Affliction:         A damaged head
+Diagnose:           has a partially damaged head.
+Afflicted msg:      Your head is greatly damaged from the beating.
+Cured msg:          Your head feels stronger and healthier.
+Cure(s):            Apply Restoration To Head
+Description:        Having a damaged head will cause your mind to falter.
+NoRandomCure:       Yes
+WhisperingMadness:  No
+Enlighten:          No
+Tzantza:            No
+Accentato:          No

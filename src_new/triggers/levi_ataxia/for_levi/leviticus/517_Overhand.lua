@@ -1,0 +1,71 @@
+--[[mudlet
+type: trigger
+name: Overhand
+hierarchy:
+- Levi_Ataxia
+- For Levi
+- leviticus
+- Ataxia
+- Combat/Aff Tracking
+- Add Afflictions
+- Classes K-S
+- Psion
+attributes:
+  isActive: 'yes'
+  isFolder: 'no'
+  isTempTrigger: 'no'
+  isMultiline: 'yes'
+  isPerlSlashGOption: 'no'
+  isColorizerTrigger: 'no'
+  isFilterTrigger: 'no'
+  isSoundTrigger: 'no'
+  isColorTrigger: 'no'
+  isColorTriggerFg: 'no'
+  isColorTriggerBg: 'no'
+triggerType: 0
+conditonLineDelta: 1
+mStayOpen: 0
+mCommand: ''
+packageName: ''
+mFgColor: '#ff0000'
+mBgColor: '#ffff00'
+mSoundFile: ''
+colorTriggerFgColor: '#000000'
+colorTriggerBgColor: '#000000'
+patterns:
+- pattern: ^You bring a translucent mace around in a savage overhand strike, smashing it into the (?:face|head) of (\w+).$
+  type: 1
+- pattern: '1'
+  type: 5
+- pattern: ^.*$
+  type: 1
+]]--
+
+local person = multimatches[1][2]
+-- This trigger reads its outcome line and gives on it: no next-line link for these gives, and a block on this line is
+-- stamped (ataxia/017 ataxia_outcomeLine; review HIGH 1, 2026-12-17).
+local blockedOutcome = ataxia_outcomeLine and ataxia_outcomeLine(person) or nil
+if isTargeted(person) and not blockedOutcome then  -- a reflected or parried weave gives nothing
+	if multimatches[3][1] ~= "Your blow strikes "..person.." but is robbed of much of its impact by your faulty technique." then
+		moveCursor(0, getLineNumber()-1)
+		if lb[target].hits["head"] >= 75 then
+			tarAffed("impatience", "stupidity", "prone")
+    elseif haveAff("prone") then
+      tarAffed("impatience")
+		else
+			tarAffed("stupidity", "prone")
+		end
+		send("contemplate "..target,false)		
+		moveCursorEnd()	
+		
+		psion_bleedAdd("20")
+		
+	end
+end
+
+if tAffs.prone then
+if ataxia_partyCallAllowed(target) then ataxia_partyAffs(target, "impatience") end
+else 
+if ataxia_partyCallAllowed(target) then ataxia_partyAffs(target, "prone stupidity") end
+end
+

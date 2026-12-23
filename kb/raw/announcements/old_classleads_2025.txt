@@ -1,0 +1,1630 @@
+# Source: the game's news board classleads, public API https://api.achaea.com/news/classleads/<id>.json (fetched 2026-12-15), the posts of 2025 that came before the first judged post (id below 176).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST classleads 136 1735812900 {"from": "Makarios, the Meticulous", "subject": "More changes.", "to": "Everyone"}
+Twoarts
+------
+* MAJOR CHANGE: INTERNAL BLEEDING, the affliction given by IMPALESLASH is now a restoration cure to torso that cures at the bottom of said cure stack always (so below internal trauma and heartseed). It is no longer a timed cure.
+* In addition, clotting under INTERNAL BLEEDING is now unmodified mana drain (the willpower drain is still modifiable).
+
+Misc
+----
+* Added CURING KAIDOTRANSMUTE MINIMUM <amount> by request - this basically is a way to tell the system not to transmute less than a certain value. So if you set it to 50 you'll never transmute under 50, to avoid constantly transmuting tiny amounts.
+* I had to change some things with the arena command, as certain actions were not correctly being gated. If you encounter not being able to do things you could previously (and that you should have been able to do...), let me know.
+
+
+Penned by My hand on the 7th of Sarapin, in the year 965 AF.
+
+=====POST classleads 137 1736614020 {"from": "Makarios, the Meticulous", "subject": "Changes", "to": "Everyone"}
+Sagas
+-----
+* New ability: SCENE.
+
+Woe
+---
+* New ability: SCENE.
+
+Misc
+----
+* Personal landmark allowances (both default and purchaseable) have been increased.
+* The matic legend card effect no longer fires upon battlerage damage over time attacks, to avoid wasting it by mistake.
+
+
+Penned by My hand on the 4th of Chronos, in the year 965 AF.
+
+=====POST classleads 138 1739177400 {"from": "Makarios, the Meticulous", "subject": "Changes", "to": "Everyone"}
+Anathema
+-------
+* Non-unnamables can now see the ablist even if they've not unlocked Anathema. A little unintuitive, but there's no other way to make the abilities easily viewable.
+
+
+Bladedance
+---------
+* HOUND can now be performed from the side position as well as the back.
+
+Metamorphosis
+-------------
+* MAUL vs denizens has been sped up.
+
+Zeal
+----
+* FRAGILITY is no longer consumed when hitting with an untargeted attack.
+
+
+Penned by My hand on the 16th of Daedalan, in the year 968 AF.
+
+=====POST classleads 139 1741304160 {"from": "Makarios, the Meticulous", "subject": "Classleads.", "to": "Everyone"}
+The first batch of classleads from this round are here! As always if you notice anything odd or behaving out of the ordinary, just drop me a message and I'll look into it. More to come soon, but:
+
+Aeonics
+-------
+* The DISTORTION falloff in affectiveness now respects max age, so higher age will have it kick in later.
+
+Anathema
+--------
+* HORROR is now a lobelia cure rather than a goldenseal one.
+
+Bladedance
+----------
+* EARWORM's 3p cure line has changed, as it was overlapping with RETRIBUTION's one.
+
+Devotion
+--------
+* PIETY has had its eq cost reduced.
+* You can now RECLAIM the rites of mutual allies.
+* Rites of CONVOCATION no longer have the increased decay aspect of rites when the caster is out of room.
+
+Domination
+----------
+* DANAEUS now actively gives clumsiness on command instead of vertigo.
+
+Duress
+------
+* PRESSURE now hinders SHINDO BOUNDING similar to other leap style abilities.
+
+Formulation
+-----------
+* You can no longer throw phials into indoors rooms while flying, you fiends.
+
+Metamorphosis
+-------------
+* Augmented WYVERN MAULs will now bypass shield of absorption style effects against prone targets.
+
+Necromancy
+----------
+* GRAVEHANDS now has a 3p message when it stops someone leaving.
+
+Physiology
+----------
+* TORSO now fires on elevation changes such as flight along with standard movement attempts.
+
+Shindo
+------
+* BURST now does more damage/bleed against someone with a damaged head. This does stack with the prone bonus but has diminishing returns.
+
+Spirituality
+------------
+* SMITE limb damage has been increased.
+
+Tarot
+-----
+* RUINATE has been sped up.
+* RUINATE CREATOR is no longer a channel, but still has a delay.
+* The dreaded RUINATE WHEEL AEON is no more. It now blacks out instead. This might be fairly lackluster now, but I think will have some more value once the other reports go in this round (note: message change on wheel final stage, just be aware).
+
+Telepathy
+---------
+* Custom emotes are now suppressed to witnessers under MIND ISOLATE.
+
+Twoarts
+-------
+* DRAWSLASH limb damage no longer scales to max health.
+
+Weaponmastery
+------------
+* (Dual Cutting): RAZESLASH now has a negative speed modifier (so its slower, still scales with weapon speed but worse than other attacks).
+* (Two Handed): OVERWHELM's window of opportunity has been made slightly longer.
+
+Zeal
+----
+* New ability: ORATION.
+
+Misc
+----
+* You now see when (and how much) limb damage you have taken, if it is not hidden in some manner (i.e. blackout for example).
+* Denizen shields now have a line when they drop through various hidden means.
+* Nausea passive damage reduced pretty significantly. This actually received a stealth buff (not by design) when the unblockable damage changes went in, so the overcorrection here was a little more significant than I anticipated. I've increased the tick rate slightly (ten seconds to nine), but overall dps is down somewhat and burst is down significantly. Nutrition damage is unchanged for now, but I'll keep an eye on it.
+* Applying salves while afflicted with slickness now doesn't show a 3p message.
+* Removing TANKS via DISARM or CAPTURE mechanics now respect more safe commands during their mandatory channel actions.
+* Passive curing messaging has been rewritten, so please let me know if you see anything odd as a result. As a consequence, there is now a message when generosity cures someone of an affliction:
+- When generosity cures someone of something, they see a special 1p message and everyone else sees the 3p message of the passive curing source (so no new 3p lines), but you'll know it was generosity that cured you).
+- If it only has a 1p (we don't have many of these left, but there are some), you only get a 1p when generosity cures you - the room sees nothing.
+- There is now a 2p message to the person afflicted with generosity when that generosity causes them to passively heal someone else.
+- All generosity lines are only shown if a heal actually takes place. To minimise spam, if generosity blocks your passive cure but does not heal anyone, no lines are shown.
+
+Enjoy!
+
+Penned by My hand on the 5th of Daedalan, in the year 970 AF.
+
+=====POST classleads 140 1741718340 {"from": "Makarios, the Meticulous", "subject": "Psions.", "to": "Everyone"}
+Psion is getting its own post here because there are a few things to unpack. The spoiler is that Psion is now influenced by rebounding, but there were a fair few considerations here which guided implementation:
+- Avoiding players from having to collect all new lines for Psion attacks if they just want to carry on mostly as they were. As many of you know, Psion attacks have the strike built into the message.
+- Making it clear what attack rebounded for people who care about that at high levels of play.
+- Not impacting Psion finishers/late game.
+- Making reflections not as powerful vs Psion.
+
+To that end:
+- The following Psion weapons now all hit and reflect off of aura of rebounding:
+* Backhand
+* Overhand
+* Deathblow
+* Lightsteal
+* Exsanguinate
+* Hamstring
+* Puncture
+* Sever
+Note: unweaves and flurry do not rebound. This is by design. Miriads do not rebound (we could add this, but I feel this is fine to keep the ability strong as its not overperforming at all currently). Attacks that rebound do not fire the prepare (we could, but again: I feel that would be too punishing at an initial pass).
+
+The lines for all these attacks remain unchanged, but there are new lines for each of them when they rebound. If you don't care, no new lines required here. If you do, they're there. The line for sever and hamstring is the same currently, just differentiated on the limb (arms for sever, legs for hamstring).
+
+Additional changes:
+* Cleave now strips rebounding alongside shield. It does not prone when it only strips rebounding, but does whenever a shield is stripped (whether in isolation or alongside the rebounding).
+* Small cleave message change when it strips something. The miss message remains as-is.
+* New prepare: INSUBSTANTIAL. This bypasses auras of rebounding and reflections at the cost of the prepare hit.
+
+
+Let me know if anything looks off!
+
+Penned by My hand on the 20th of Ero, in the year 970 AF.
+
+=====POST classleads 141 1741981560 {"from": "Makarios, the Meticulous", "subject": "The show must go on.", "to": "Everyone"}
+The next batch of classleads are now live. This should be most of the bard changes from this round, though I might look at some other small changes time permitting outside the scope of reports:
+
+Bladedance
+---------
+* New ability: WAVEDANCE.
+
+Composition
+-----------
+* REFRAIN now has a chance to fail from the front position if the bard has weariness.
+
+Sagas
+-----
+* New ability: TROUBADOR.
+* The silence effect of SNOWSTEARS has been made longer (six seconds to ten).
+
+Tekura
+------
+* BLOCK has been added to the skill.
+
+Telepathy
+----------
+* RADIANCE eq cost increased from four seconds to twenty. That is not a typo.
+
+Twoarts
+-------
+* Weariness has been added to INFUSEFIRE. Originally I was going to remove the ablaze, but I think this still has value and its not overly strong given the other constraints in play.
+
+Woe
+---
+* New ability: MARCH.
+
+Misc
+----
+* Some new artefacts from reports (see announce #5664).
+
+Enjoy!
+
+Penned by My hand on the 18th of Phaestian, in the year 970 AF.
+
+=====POST classleads 142 1742074440 {"from": "Makarios, the Meticulous", "subject": "More classleads.", "to": "Everyone"}
+More classleads cometh!
+
+Domination
+----------
+* New ability: FEED.
+
+Formulation
+-----------
+* CONCUSSIVE now derives several benefits depending on how you've altered it using the ALTERATION ability. High POTENCY will cause the alchemist who threw it to have their mass always ignored when determining whether they should be thrown or not, but the other benefits are left as an exercise for the scientists among you to discover.
+
+Memorium
+--------
+* SCALES removed from NEST transitions.
+* SKEIN added to NEST transitions.
+* SKEIN removed from SCALES transitions.
+* BEAR added to SCALES transitions.
+* SCALES removed from SCARAB transitions.
+* Some explanation for the above: this is to give pariah better access to both of the core hinders (clumsy/weary) early in the fight progression. I don't envision any more need for transition removals now, so this is almost certainly the final version now sans logograph additions down the line. So to Pariahs, its a buff, but probably annoying in the immediate to update. As with all things of the sands, power comes at a price...
+
+Skirmishing
+-----------
+* TRIP now determines limb damage based on weapon damage.
+
+Sublimation
+-----------
+* NOCTURNE now becomes unhinderable after the second message. Stop it early or its happening.
+* Small change on the second NOCTURNE 3p message.
+
+Misc
+----
+* FROZEN now longer extends the balance cost of tumble-style abilities. We can extend this to other things now if needed.
+* Removing a SHACKLE ARTEFACT under aggression cooldown will now set your density defence to expire in three seconds (we might tune this value a little more seeing how this pans out, but three is a good place to start is my feeling). Removing while not under aggression strips density immediately as previously.
+
+Enjoy!
+
+Penned by My hand on the 19th of Chronos, in the year 970 AF.
+
+=====POST classleads 143 1742522160 {"from": "Makarios, the Meticulous", "subject": "Classleads.", "to": "Everyone"}
+This should be all of the sentinel classleads!
+
+Bard
+----
+* Removed the deprecated STANCE entry of bard gmcp charstats. I'd like to add stuff in for bard here, but the needing target context for a lot of this makes it very easy to make this information misleading in a gmcp manner. Something I'm thinking about, though.
+
+Dragoncraft
+-----------
+* LEAP sped up a bit. Still not as fast as the artied one or certain other leaps, but no reason it had to be so slow.
+
+Metamorphosis
+-------------
+* (Sentinel): New JAGUAR power: BLOODSCENT.
+* (Sentinel): New jaguar power: DISCERNMENT (note: longer eq than other discern style abilities).
+
+Skirmishing
+-----------
+* SKULLBASH damage reduced slightly. I am happy to revisit this and make more changes if its still too good for the investment, but I'm conscious we're making a fair few changes to sentinel here and don't want to muddy the waters too much.
+
+Spiritlore
+----------
+* New ability: KHENTIMEN. Some lore suspicions likely confirmed with this one...
+
+Woodlore
+--------
+* When you lay a SNARE or NOOSE, any SNARE or NOOSE in the opposite direction from the adjoining room is wiped.
+* You can now LAY traps directly, without preassembling. You can still assemble because this is actually cheaper (In hindsight I recall this is why we did it). Essentially, to illustrate: three rope at trans will get you four snare traps if you assemble. When laying directly, one rope will get you one snare (obviously, since you can't lay more than one). So laying directly is more convenient, but slightly more expensive commodity wise just by its nature.
+
+Misc
+----
+* Various major forest areas are now more likely to roll the FLUX conquest condition.
+* LEAP style skills (including MOUNTJUMP) are no longer sped up by the nimble trait or other racial benefits.
+
+Enjoy!
+
+=====POST classleads 144 1742726280 {"from": "Makarios, the Meticulous", "subject": "More classleads.", "to": "Everyone"}
+More classleads! No real unifying theme this time:
+
+Memorium
+--------
+* New ability: QUARREL. A bit of explanation here: I originally approved Pariah's to use artefact bows, but really did not like the flavour implications. So they get a LoS ability instead and it will scale its damage to any artefact bow with shooting in your inventory. A little different to normal but keeps the original intention intact. The default damage/speed/accuracy is equivalent to a darkbow using SHOOT.
+
+Sublimation
+-----------
+* The MASTER_OF_SCIENCE artefact power now cuts the RESIGN cooldown to one hour from twenty four, in addition to its previous functionality.
+
+Subterfuge
+----------
+* AIM now incurs a balance rather than a channel, so its less ping dependent and you can use it with the queueing system.
+
+Weaponmastery
+------------
+* Untargeted ARC damage has been reduced slightly. I don't want to go full on take the eq+untargeted arc nuke away here as I think it still has a place, but it is overperforming currently compared to where I would like it to be. Something I'll be monitoring a bit more closely.
+* (Dual cutting): UNDERCUT can no longer miss if the target has NAUSEA.
+* (Sword and shield): New ability: ANTICIPATE.
+
+Misc
+----
+* You may now RELAX LIFEVISION.
+* Increased the rest bonus from sundered pennon somewhat (around a thirty percent increase).
+* Cut the cooldown on sundered pennon from four hours to two.
+* ATLATL damage reduced a bit (its still a lot, but not... quite as much).
+* ATLATL costs increased (level one to level two on all pieces).
+
+Enjoy!
+
+Penned by My hand on the 25th of Scarlatan, in the year 971 AF.
+
+=====POST classleads 145 1742862360 {"from": "Makarios, the Meticulous", "subject": "Classleads.", "to": "Everyone"}
+And more classleads...
+
+Artifice
+--------
+* STAFFCAST now has half the willpower cost when using it with a RAPIDITY crystal.
+* New elemental staves will now have a much longer decay time. This isn't retroactive, but the next one you will make will last around three times as long.
+
+Composition
+-----------
+* BHAJAN FINALE now only gives the afflictions at a baseline. It gives the focus knock if the head is broken at the time of finale.
+* New ability: DUET.
+
+Crystalism
+----------
+* Tracked down the problem with DISSONANCE, it will now always cure last as intended.
+* VIBES now notify you when they hit someone. This applies to most, but not all: notably ADDUCTION and GRAVITY are excluded. These messages are only given when you're in room with the vibration in question.
+
+Elementalism
+------------
+* EMANATE EARTH now gives CALCIFIED TORSO instead of CALCIFIED SKULL.
+* Casting EMANATE EARTH against someone with SERIOUS INTERNAL TRAUMA now slays them outright.
+
+Occultism
+---------
+* ENLIGHTEN now supplies a message to the caster when it is successful if an ignore is in place between either of the two parties (as the shout may be concealed in this case).
+
+Shikudo
+-------
+* You can now append TRANSITION <form> to a combo command to perform the transition inline post attack resolution.
+
+Weaving
+-------
+* People with the weaving skill no longer need to wield a weapon to parry.
+
+Enjoy!
+
+Penned by My hand on the 12th of Valnuary, in the year 971 AF.
+
+=====POST classleads 146 1743247380 {"from": "Makarios, the Meticulous", "subject": "Heresy, I say.", "to": "Everyone"}
+This should be all of the Priest specific changes this round:
+
+Devotion
+--------
+* The INQUISITION ability has been deleted.
+* BLOODSWORN now checks its upkeep requirements under slightly different rules:
+- If the bloodsworn area in the same area, and if an area exists, that is fine.
+- If there is not an area (for example, you're in the wilderness), then they must be in the same room as previously for the connection to not tick down.
+
+Ignition
+--------
+* Your CRUCIBLE will now move with you if you ASHSTEP from it to a new location.
+
+Priest general
+--------------
+* INQUISITION is no longer a timed affliction.
+* INQUISITION now has alternate cure conditions: it instantly heals once you do not have PRONE, GUILT, and SPIRITBURN.
+* The blurb for the INQUISITION affliction has been updated (for AFFLICTION SHOW and similar).
+
+Runelore
+--------
+* FEHU now gives two levels of sleep and can strip the KOLA defence.
+
+Zeal
+----
+* New REBUKE: HERESY.
+
+Enjoy!
+
+Penned by My hand on the 19th of Glacian, in the year 971 AF.
+
+=====POST classleads 147 1743268320 {"from": "Makarios, the Meticulous", "subject": "Classleads.", "to": "Everyone"}
+And more classleads!
+
+Alchemy
+-------
+* SILVER now always strips phase in the case when it previously had a chance to fail to.
+
+Chivalry
+--------
+* RALLY no longer removes members of the Knight's Guild from the user's entourage when utilised.
+
+Elementalism
+------------
+* ERODE now takes an optional [MAINTAIN] argument, to preserve your resonance with the Elemental Planes instead of decrementing them (decrementing is still the default).
+
+Excision
+--------
+* HELLSIGHT no longer gives slickness alongside the HELLSIGHT affliction on cast.
+
+Oppression
+----------
+* Untargeted ARC now accepts inline hellforge weapon investments.
+* There is now a message when TORMENT gives healthleech. As a result, the message to the target receiving healthleech from this ability has changed.
+* RAMPAGE now incurs a balance cost as the abfile falsely indicated it did.
+* The balance cost for RAMPAGE in the ability file has been reduced slightly.
+- A comment here: my original intent for this skill was that it would serve as a leap style skill that would bypass rng hinders. Unfortunately the balance cost was never being incurred, so it was more serving as a straight instant bypass of walls/hinders. I considered adding a monolith check like hunt, but felt it wasn't appropriate given there are some key differentiations between the requirements for rampage and its closest analogue (Excision Hunt). Ultimately, I decided that my original intent is still the right direction for the ability and class as a whole and so have gone with this change.
+
+Weaponmastery
+------------
+* (Sword and shield): New SHIELD STRIKE: DEFENCES.
+* (Relevant specs): DISEMBOWEL has under gone a formula rework. The first 15 str now count a little more towards the calculation, which means you affectively hit the insta threshold with torso a little sooner. Higher strength people should now find that they very rarely miss a disembowel kill with torso damage (if you're passed twenty, they're very dead now where this wasn't always the case).
+
+Misc
+----
+* You may now PREVAIL while mounted, and it will auto dismount you on the transformation completing.
+
+Enjoy!
+
+Penned by My hand on the 25th of Glacian, in the year 971 AF.
+
+=====POST classleads 148 1743630540 {"from": "Makarios, the Meticulous", "subject": "Classleads.", "to": "Everyone"}
+A smaller batch here, but some fairly major meta ones. Reports might slow down a little bit now as I think we're going to look at tackling serpent and magi next, which will be big testing required batches.
+
+Elementalism
+-----------
+* SKIN defences are no longer strippable.
+
+Memorium
+--------
+* SHIELD LOGOGRAPH is no longer strippable.
+
+Shadowmancy
+-----------
+* I've rolled back the timeloop cures after x ticks change. Upon review, this really hasn't worked out how I'd hoped so I think its just a case of square peg round hole and trying to make it work isn't the right direction.
+
+Striking
+--------
+* VOIDFIST manadrain increased somewhat.
+
+Weatherweaving
+-------------
+* AERIAL now respects room hinder by default. You may add the OVERCHARGE argument to bypass room hinder for fifteen arcane power.
+
+Weaving
+-------
+* SECONDSKIN is no longer strippable.
+
+Misc
+----
+* Stupidity no longer functions under aeon effects.
+* STUN now blocks the command initiation under aeon style effects, not the command resolution.
+* AMNESIA now blocks the command initiation under aeon style effects, not the command resolution.
+- Note: I'm generally fine with aeon style effects across the board, but I want commands to matter here. Losing to commands failing when the command is so heavily gated feels bad so that is something we will be moving away from.
+
+Enjoy!
+
+=====POST classleads 149 1746143460 {"from": "Makarios, the Meticulous", "subject": "Major serpent patch.", "to": "Everyone"}
+Here is the next batch of combat changes (mostly serpent here!).
+
+Anathema
+--------
+* Fixed some weird issues with TONGUES. Should function as expected now.
+
+Domination
+----------
+* Significantly cut the duration of FEED (30s to 18s).
+
+General
+-------
+- Major refactors of various venom and hypnosis things to make them easier to work with going forward. This should all be invisible player side.
+- Sileris timer has been extended to ten seconds (how long it takes for it to come up).
+
+Hypnosis
+--------
+- You can now SUGGEST and SEAL off balance.
+- Hypnosis all works inline. I.E:
+* DSTAB MAKARIOS CURARE KALMIA IMPATIENCE to dstab curare+kalmia and suggest impatience.
+* DSTAB MAKARIOS CURARE KALMIA SEAL 3 to dstab with curare + kalmia and seal a trance for 3 seconds.
+* Sub bite/flay for dstab as appropriate, it all works.
+- The serpent is now informed when their hypnosis trance ticks a suggestion on a target, if they are in room.
+- Hypnosis suggestions have been split into two categories: trivial and complex.
+- New hypnosis ability: IMPULSE. This is an eq based ability that lets you fire a trivial suggestion on a target without a trance or similar.
+* Note: this possesses illusion functionality, so you can impulse then bite off equilibrium.
+- IMPULSE supports inline bite. I.E: IMPULSE MAKARIOS MASOCHISM CURARE to impulse with masochism and bite with curare.
+- The ablist has undergone major revisions (mostly layout so its just easier to read and such).
+- DISRUPT no longer fades after a time delay, it must be concentrated off.
+- SEAL now has a minimum seal time of three seconds. Tickrate is unchanged. Unless the target has deadening at the time of sealing, in which case:
+* Seal has a minimum time of one second and the tickrate drops to a fixed three seconds. Fixed in this case means the inate randomness to hypnosis tickrate is removed in this situation.
+
+Subterfuge
+-----------
+- Snake pet reworked. It now strips sileris, and if no sileris, gives the new aff (see loki).
+- FLAY SILERIS now applies a venom from the whip similar to rebounding.
+- FLAY rebounding/shield now also strips sileris in the case where it strips the targeted defence (so if you flay rebounding and strip rebounding, you also get sileris).
+- The SNAKE loyal now immediately strikes your target on a successful PINSHOT.
+- EXECUTE now bypasses STARBURST.
+
+Venom
+-----
+- New trans venom ability: ekanelia.
+* Functionally, this gives you a list of options. Each option has a set of conditions, a trigger, and a result. If you bite with the trigger venom when all conditions are true, the result happens. Ekanelia results relapse under the scytherus venom.
+- Loki bite reworked. It now gives a new serpent unique affliction, and does the old rng venom effect if bitten on top of said affliction. This new affliction:
+* Is a major negative poison resist debuff.
+* Causes impulses to relapse if used when they have said affliction (think similar to scytherus, but for the impulse part of the combo).
+- Transcretion moved down in the skill significantly.
+- Envenoming with transcretion is no longer a hacky mess and is not treat as its own command similar to standard envenom. The implications of this is that it no longer counts as a command for the purposes of aeon or stupidity/etc.
+- BITE now hits shields (though not in PVE).
+
+Enjoy!
+
+Penned by My hand on the 23rd of Valnuary, in the year 974 AF.
+
+=====POST classleads 150 1747587120 {"from": "Makarios, the Meticulous", "subject": "More serpent tweaks.", "to": "Everyone"}
+A few more serpent tweaks now that we've seen more of serpent shake out in the wild:
+
+Subterfuge
+----------
+* PINSHOT balance time reduced when performed from hiding (so the first pinshot balance is faster when ambushing etc).
+* NOOSE damage massively increased (around double). This should now actually be fatal if caught with it.
+
+Venom
+-----
+* Impatience EKANELIA now requires weariness in addition to previous requirements.
+
+Enjoy!
+
+Penned by My hand on the 23rd of Glacian, in the year 975 AF.
+
+=====POST classleads 151 1749215640 {"from": "Makarios, the Meticulous", "subject": "Some changes.", "to": "Everyone"}
+Ignition
+--------
+* FLAMEWHIP now has firelash functionality against RECLAMATION VINES.
+
+Runelore
+--------
+* Fixed a bug letting people sidestep ADAPT with particular wield syntaxes.
+* ADAPT now only comes into play if the weapons you are switching between have different configurations. If the configurations are identical, then switching is now free and the configuration is immediately active.
+
+Misc
+----
+* GENEROSITY now blocks the ability to order mobs to give you things.
+
+Enjoy!
+
+Penned by My hand on the 25th of Scarlatan, in the year 977 AF.
+
+=====POST classleads 152 1750256220 {"from": "Makarios, the Meticulous", "subject": "Changes.", "to": "Everyone"}
+Some more changes (some generally applicable ones agnostic of class here, so take note):
+
+Avoidance
+---------
+* WEARINESS now impacts the value of dex while you are afflicted with it. Functionally, each point of dex is worth less towards the avoidance-based calculations while weariness is on you.
+* Trait-based (Rajamala and Light Stepper) avoidance buffs now have diminishing returns with one another, and don't help you as much when you push into extreme avoidance ranges. Basically, these can help you push into the high ranges, but once you get there their value will start dropping off rapidly.
+
+Bladedance
+----------
+* Various bladedance attacks have been sped up slightly.
+
+Domination
+----------
+* FEED has had the speed formula reworked. It should tick a little slower now (still very fast, but the new breathing room should help with the oppressiveness).
+
+Dragoncraft
+-----------
+* REND accuracy has been increased.
+* ENMESH duration increased slightly (two seconds, so enough time to get in a second rend in theory).
+
+Hypnosis
+--------
+* There is now a cooldown (starting upon snap) before a new trance may be secured against a target. This cooldown starts at the beginning of the trance and not the end as to incentivise longer hypno chains and to mitigate the ability to keep someone in hypochondria hell. It is short and is not intended to be overly intrusive, so longer hypno chains will notice it very little if at all.
+
+Tekura
+------
+* Tekura damage has undergone some major revisions. In general, tekura damage (both limb and health) has gone up slightly.
+* Knuckles artefacts were previously only applying to the flat portion of attack damage, which in the age of much higher health totals was fairly mediocre. They are now brought into line with other artefacts and apply to the percentage part of the attack as well. This is a nontrivial increase to artefacted tekura output.
+* PSA: I looked at armbands for accuracy purposes and these are very good, no changes needed.
+- Note: these taken together are a pretty major jump in Tekura's output. In practice it mostly puts them back to where they were before various non-tekura specific changes that they didn't really keep up with, but I will be keeping an eye on them.
+
+Misc
+----
+* SCYTHERUS and FRATRICIDE now must be present at the time of relapse in all cases for the relapse to occur.
+
+Enjoy!
+
+Penned by My hand on the 13th of Scarlatan, in the year 978 AF.
+
+=====POST classleads 153 1753718700 {"from": "Makarios, the Meticulous", "subject": "A small patch (serpent and some tweaks).", "to": "Everyone"}
+This is a small patch aimed primarily at adjusting serpent now that its had plenty of time to provide us with data (during its brutal rampage over the despairing corpses of its myriad victims). We won't be looking at the lock side of things currently, as this seems mostly in line with expectations. The ginseng strategies are definitely overperforming, a large part being just how many different kill conditions feed into that cure tree, and consequently that is where we are aiming changes at.
+
+Shadowmancy
+-----------
+* The mana drain at three and up of the core depthswalker afflictions for the RETRIBUTION capstone has been increased.
+- Depthswalker is getting this as they will lose a little aff pressure from one of these changes, and I've been inclined for a while to make retribution a little better than it was after the last nerf to it overcorrected somewhat.
+
+Venom
+-----
+* FRATRICIDE has been moved from a ginseng cure to a lobelia one.
+
+Misc
+----
+* LETHARGY has been removed from the HYPOCHONDRIA list. The entire duration of the aff's tick cycle remains unchanged (so impatience comes in at the same time as previously).
+
+
+Weaponmastery
+------------
+* (Sword and board): CLUB has had a very slight increase to the stun duration (you likely will not notice it). This was to fix an edge case where the stun could occasionally end a fraction too early and permit a writhe out of the impale where it was not intended to be possible.
+
+Thank you for all of your feedback!
+
+Penned by My hand on the 24th of Valnuary, in the year 981 AF.
+
+=====POST classleads 154 1753964760 {"from": "Makarios, the Meticulous", "subject": "Serpent hotfix.", "to": "Everyone"}
+It seems I unfortunately missed the mark on the hypochondria change and actually ended up basically making it way better. Apologies for a change so soon after the last one, but this was definitely not the intent:
+
+Hypnosis
+--------
+* LETHARGY has been swapped with nausea as a suggestion.
+
+Misc
+----
+* HYPOCHONDRIA's order is now nausea, lethargy, impatience.
+
+This should meet my intent from last patch which was to slow down the ginseng pressure by 1 and keep impatience availability where it was in terms of ttk. By cutting lethargy it let you drop the full hypochondria order through venoms and enable impatience immediately, which was not intended.
+
+That one is on me.
+
+Penned by My hand on the 18th of Chronos, in the year 981 AF.
+
+=====POST classleads 155 1755021300 {"from": "Makarios, the Meticulous", "subject": "Pay to lose, apparently...", "to": "Everyone"}
+This is just a quick patch to tone down  a couple of Occultist things I've observed over the last little while, and to fix what might be the bug of the year (though has been a long standing one, it only was realised today).
+
+Domination
+----------
+* CHIMERA stun attack no longer prones, because it already has a prone attack on the other head.
+* CHIMERA STUN duration has been reduced to be less of a massive fight swing.
+* BUBONIS gains a lesser benefit in attack speed bonus under feed. This was always intended to benefit other routes primarily rather than pushing the already very good one into new heights of... domination.
+
+Memorium
+--------
+* New ability: BLASPHEMY. Essentially just a one command way to combo tracing and pestilence.
+
+Misc
+----
+* ... artefact leadropes no longer make hostile occultist entities stick with you when you leap or similar. Sometimes, artefacts are apparently not the answer.
+
+Enjoy!
+
+Penned by My hand on the 10th of Chronos, in the year 982 AF.
+
+=====POST classleads 156 1756615080 {"from": "Makarios, the Meticulous", "subject": "Some updates.", "to": "Everyone"}
+There will be some larger magi changes coming, but they require a bit more refinement before I'm entirely happy with them.
+
+Crystalism
+----------
+* STRIDULATING has undergone a full rework:
+- The old functionality is entirely gone.
+- The duration has gone up from six seconds to fifteen.
+- A stridulating person now periodically has hostile vibrations from the casting magi coalesce on their person (approximately every three seconds). Some vibes are excluded from this:
+* Retardation/silence: same reason mostly here, I don't want to see this used to dive groups and instant bring fundamentally game changing vibrations on top of them from an allied magi giving you stridulating.
+* Portal/alarm/grounding: these don't count as hostile.
+* Cataclysm: convenience, the magi almost certainly doesn't want this flying all over the place.
+- It can now be cured by bellwort, though not tree. The intent here is you can cure it while running if so inclined (so vibes don't just stick to you without recourse), but it won't eat your tree or similar and make magi stacks deeper as a consequence. It is a very low priority by default in serverside, adjust based on your preference.
+- Note some differences to crystalism focus: duplicate vibes are not wiped upon stridulating, they're just skipped. It can also bring reverberation currently, but I will be monitoring this closely and may change this if it proves problematic (in group contexts mostly).
+- Your own stridulating will not work for you, because I know at least one of you will try.
+
+Elementalism
+------------
+* Basic elemental attacks have had their damage reduced a little across the board.
+* Emanations (except earth which is already about where I'd want it) have had their damage increased slightly to offset this. Essentially, the constant damage is lower but the periodic burst is higher, should be easier to work around for more fragile people.
+
+Metamorphosis
+-------------
+* MAUL has been sped up slightly in PVE.
+
+Venom
+-----
+* EKANELIA has had support added for consuming an affliction from the conditional list upon its firing. This is to facilitate making the big ticket hits less of a downward spiral you can't really hope to get out of once it gets going. This will all show up under EKANELIA CONSIDER, similar to bonuses.
+* The CURARE ekanelia (causing hypochondria) now consumes the hypersomnia. This should make curing decisions matter more in the closing phase.
+
+Misc
+----
+* Fire and ice afflictions no longer cure one another. I believe I have got all of the instances of this happening, but if you come across one which has been missed, please do message me.
+
+Enjoy!
+
+Penned by My hand on the 3rd of Miraman, in the year 984 AF.
+
+=====POST classleads 157 1756973760 {"from": "Makarios, the Meticulous", "subject": "Get cracking.", "to": "Everyone"}
+Two more changes!
+
+Excision
+--------
+* CONDEMN has had its balance reduced (six seconds to four). Should help two h a little bit since you'll be able to roll into tenderskin a little faster. Still more to do here, but I think this is a good place to start.
+- As a general note on my inclination for direction here, I think it isn't really worth trying to make two h push damnation - it doesn't mesh well with two h and concentrates even more on the head which is generally just going to be a losing prospect for paladin and (I suspect) would ultimately just become a bit of a meme. Instead, I'm going to lean more into the tenderskin interactions for this spec.
+
+Weaponmastery
+-------------
+* (Two handed/dual blunt): members of these specs now perceive when fractures give afflictions in their room (note: when they afflict, not when they tick). The initial hit does not show this message, as this is manifestly apparent from the attack in question already.
+
+Enjoy!
+
+Penned by My hand on the 2nd of Lupar, in the year 984 AF.
+
+=====POST classleads 158 1757945280 {"from": "Makarios, the Meticulous", "subject": "Snap classleads.", "to": "Everyone"}
+Here are the changes from the snap classlead round, as well as some others:
+
+Bladedance
+----------
+* Refrain is now hindered by clumsiness instead of weariness. The first person message to the caster has changed in the event of a failure.
+
+Domination
+----------
+* Command is now hindered by clumsiness instead of weariness. The first person message to the caster has changed in the event of a failure.
+
+Evileye
+--------
+* Evileye now correctly unmasks the hinder affliction in the event of a failure.
+
+Hypnosis
+--------
+* SNAP now requires and incurs equilibrium, similar to suggest.
+* SNAP can now be processed inline (i.e. DSTAB MAKARIOS CURARE KALMIA SNAP).
+
+Necromancy
+----------
+* BLACKWIND may no longer be performed within the Oniar arena.
+
+Occultism
+---------
+* ASTRALFORM may no longer be performed within the Oniar arena.
+
+Pestilence
+----------
+* Swarm abilities are now hindered by clumsiness instead of weariness. First and third person messages have changed in the event of a failure.
+
+Venom
+-----
+* SHRUGGING is moved into a comboable active (so happens post dstab not pre) and incurs an equilibrium.
+* SHRUGGING can now be processed inline (i.e. DSTAB MAKARIOS CURARE KALMIA SHRUGGING).
+* SHRUGGING has had its cooldown reduced from thirteen seconds to ten.
+* Resolved various bugs surrounding scytherus combined with ekanelia.
+* A new ekanelia has been added ([ACONITE] requiring DEADENING + DEMENTIA = PARANOIA). Essentially better focus lock support.
+
+Vision
+------
+* SEARCH has had its balance cost reduced.
+
+Zeal
+----
+* Recite is now hindered by clumsiness instead of weariness. The first person message to the caster has changed in the event of a failure.
+* Zeal now correctly unmasks the hinder affliction in the event of a failure.
+
+Misc
+----
+* HYPOCHONDRIA becomes a lobelia cure.
+* General note: weariness is no longer going to serve as a clumsiness hinder for some classes. This is being unified and clumsiness will fill this role universally.
+
+Enjoy!
+
+Penned by My hand on the 22nd of Ero, in the year 985 AF.
+
+=====POST classleads 159 1759759800 {"from": "Makarios, the Meticulous", "subject": "Further updates.", "to": "Everyone"}
+Some more changes.
+
+Artifice
+--------
+* ASHBEAST has undergone a rework.
+
+Elementalism
+-----------
+* DESTROY has been added to the skill.
+
+Emulation
+---------
+* New servitor: Varthiis. This is to serve as a reflections counter.
+
+Occultism
+---------
+* TIMEWARP must now hit a CATACLYSM vibration twice in order to destroy it. This timer resets after around half a minute or so.
+
+Pranks
+-----
+* Sped up VENT slightly.
+
+Runelore
+--------
+* UPROOT is now considerably faster in your own city against totems not claimed by said city.
+
+Misc
+----
+* Fixed some issues with frostbite not functioning in some contexts.
+
+Enjoy!
+
+Penned by My hand on the 25th of Daedalan, in the year 987 AF.
+
+=====POST classleads 160 1759815240 {"from": "Makarios, the Meticulous", "subject": "And more changes.", "to": "Everyone"}
+I'm going to start including the classlead report numbers where relevant in these, just so people can review them. I'm Also going to stop deleting reports and keep the resolved ones around going forward so people can review things post fact more easily. I'll set up some kind of archival before the next round so the list doesn't become a nightmare to parse through. We likely should have done this a long time ago!
+
+Anathema
+--------
+* (200) Being prone and paralysed (both, not one or the other) will cause presence not to tick. I do not love this solution, but finding something that everyone has access to and that only really comes into play post lock was surprisingly challenging. I'm open to revising this condition, but this should patch the issue until a better idea makes itself known.
+
+Crystalism
+----------
+* (84) FOREST can now be destabilised for room wide bleeding. Very narrow use case, but it was missing from the list and perhaps this can be used.
+* (critical) The destabilise abfile vibe list is now alphabetic.
+
+Elementalism
+------------
+* (bug) Fixed an issue with DEHYDRATE left over from the old freeze/burning interaction.
+
+Propagation
+-----------
+* (175) I did this a while ago apparently but didn't update the abfile (so possibly did not announce it). THORNREND now supports inline for all three of venoms, limb, and propagation for arms. The abfile now reflects this.
+* (261) VINEWREATHE duration reduced by ten seconds (twenty five to fifteen).
+* (261) VINEWREATHE no longer cuts thornrend damage in half.
+* (261) THORNREND has had its damage increased slightly so that it always preps in five hits (sometimes could round down to six previously).
+
+Spiritlore
+----------
+* (113) SOULREND now has other afflictions which can modify it in addition to manaleech. See the abfile for specifics.
+
+Vision
+------
+* (114) SECRETS no longer can be performed while impatient. I've gone back and forth on the secrets issue a lot over the years, but ultimately I think there is value in retaining this to keep an element of nondeterminism at the higher tiers, particularly with how automation has improved over the years. That said, I think its worth this being more of a transient benefit or something opted in for with a more fragile focus stack and not something which sticks under impatience for prolong periods.
+
+Enjoy!
+
+Penned by My hand on the 15th of Aeguary, in the year 987 AF.
+
+=====POST classleads 161 1762531980 {"from": "Makarios, the Meticulous", "subject": "Dex patch.", "to": "Everyone"}
+PLEASE REFER TO ANNOUNCE POST 5735 before READING THIS POST. IF YOU DO NOT, THIS WILL MAKE ABSOLUTELY NO SENSE.
+
+Alchemy
+-------
+* IRON is now dodgeable.
+
+Anathema
+--------
+* Nothing is dodgeable.
+
+Apostasy
+--------
+* HUNT is no longer a dex roll to evade the ticks and will instead be a consistent skill based roll.
+
+Artifice
+---------
+* STAFFCAST is now dodgeable when not under convergence (very high accuracy).
+
+Bladedance
+----------
+* All basic bladedance attacks are now dodgeable.
+* Conditional bladedance damage is not dodgeable (i.e. the extra damage dealt when striking an already damaged limb).
+* EARWORM damage is not dodgeable.
+
+Charnel
+-------
+* Nothing in Charnel is dodgeable.
+
+Composition
+-----------
+* Nothing in composition is dodgeable.
+
+Crystalism
+----------
+* Nothing in Crystalism is dodgeable.
+
+Curses
+------
+* Nothing in Curses is dodgeable.
+
+Devotion
+-------
+* Nothing in Devotion is dodgeable.
+
+Discipline and clones
+----------
+* Nothing is dodgeable.
+
+Domination
+----------
+* Nothing in domination is dodgeable.
+
+Dragoncraft
+-----------
+* Everything that was dodgeable under the old system is dodgeable under the new one.
+
+Duress
+-------
+* Nothing in Duress is dodgeable, due to being asphyxiation damage. See announce for commentary.
+
+Elementalism
+------------
+* BOMBARD is now dodgeable.
+* DEEPFREEZE is now dodgeable(AOE, extremely accurate).
+* FREEZE is now dodgeable.
+* FULMINATE is now dodgeable.
+* HAILSTORM is now dodgeable(AOE).
+*
+* MAGMA is now dodgeable.
+* STORMHAMMER is still not dodgeable. I may revisit this, but I feel this generally serves more of a closer roll still. I'm aware this one might be a somewhat contentious choice.
+
+Emulation
+---------
+* Nothing in Emulation is dodgeable.
+
+Excision
+---------
+* Nothing in Excision is dodgeable.
+
+Formulation
+-----------
+* Nothing in formulation is dodgeable.
+
+Groves
+------
+* Nothing in groves is dodgeable.
+
+Hypnosis
+--------
+* Nothing in Hypnosis is dodgeable.
+
+Ignition
+--------
+* Nothing in ignition is currently dodgeable. This will change, but it will require further discussion.
+
+Kaido
+-----
+* Nothing in Kaido is dodgeable.
+
+Memorium
+--------
+* WRACK is now dodgeable unless it has any kind of plague modifier on the damage.
+
+Metamorphosis
+-------------
+* All HYDRA attacks are now dodgeable.
+* All misc morph attacks that were previously dodgeable under the old system are dodgeable under the new one.
+* Failed INCINERATE is now dodgeable.
+* INFERNO is now dodgeable (AOE).
+* MAUL remains dodgeable under the new system in contexts it was dodgeable before. Maul augmentations remain undodgeable. General MAUL accuracy has gone up slightly, though not by much.
+* SHRED is now dodgeable.
+* STAMPEDE is now dodgeable.
+* Wyvern FRENZY is now dodgeable.
+
+Necromancy
+----------
+* DECAY is now dodgeable.
+* TAINT is now dodgeable.
+* VENGEANCE is not currently dodgeable, as this is unblockable damage. To be discussed in upcoming classlead round.
+
+Occultism
+---------
+* BODYWARP is now dodgeable.
+* CHAOSRAYS is now dodgeable(AOE).
+* INSTILL is now dodgeable (unless you have a Glaaki truename).
+* WARP is now dodgeable (when not used at ranged).
+* Not that this probably ever came up, but fixed an assumedly ancient bug where if you got truenamed under level 30 instead of doing reduced damage, it did the reduced damage then did the full damage anyway. Those poor newbies.
+
+Oppression
+----------
+* nothing is dodgeable.
+
+Pervasion
+---------
+* All of Pervasion damage is now dodgeable (unless in a context you cannot dodge).
+
+Pestilence
+----------
+* All pestilence damage is now dodgeable, except for SACRIFICE which joins the undodgeable AOE club.
+
+Physiology
+----------
+* None of physiology is dodgeable.
+
+Pranks
+------
+* BOP remains dodgeable in contexts it was before.
+* BACKHANDSPRING is now dodgeable.
+* HANDSPRING is now dodgeable.
+* VENT is now dodgeable.
+
+Propagation
+-----------
+* LACERATE is now dodgeable, unless they already have a slashed throat.
+* THORNREND is now dodgeable.
+
+Psionics
+--------
+* Nothing in Psionics is dodgeable.
+
+Puppetry
+--------
+* Nothing in Puppetry is dodgeable.
+
+Reclamation
+-----------
+* LASH is now dodgeable (AOE).
+
+Sagas
+-----
+* Nothing in Sagas is dodgeable.
+
+Sculpting
+---------
+* POWDERISE is now dodgeable.
+
+Shadowmancy
+------------
+* REAP and CULL are now dodgeable. This does not apply to the conditional aspects of the attacks (such as degeneration capstone).
+
+Shikudo
+-------
+* Functionally all of shikudo is now dodgeable. Exceptions apply in the cases where nothing is dodgeable (prone/SoA bypassing attacks).
+
+Skirmishing
+-----------
+* Everything that was dodgeable under the old system is dodgeable under the new one.
+
+Spiritlore
+----------
+* Nothing in Spiritlore is dodgeable.
+
+Spirituality
+------------
+* Everything that was dodgeable under the old system is dodgeable under the new one.
+
+Sublimation
+-----------
+* COMBUSTION is now dodgeable (AOE).
+
+Subterfuge
+----------
+* GARROTE vs players remains dodgeable against standing targets, though it is now a skill based roll and not a dex one. It is likely slightly more accurate in this case as a result, but that isn't saying much as it is still very inaccurate in this case.
+
+Tarot
+-----
+* Nothing in Tarot is dodgeable.
+
+Tekura
+-------
+* Everything that was dodgeable under the old system is dodgeable under the new one. Things that were conditionally guaranteed to miss still miss (so axk, throws if not prone etc).
+
+Telepathy
+----------
+* CRUSH without a mindlock is now dodgeable.
+
+Terminus
+--------
+* TOOROS is not dodgeable, as it has built in cooldowns already.
+* Tuad is now dodgeable (AOE, very high accuracy though).
+
+Twoarts
+-------
+* All of twoarts that was dodgeable under the old system remains dodgeable under the new system.
+* MULTISLASH has been reworked to be a roll independent of target's dex for the subsequent slash chances (it gets harder to make each subsequent slash roll).
+
+Venom
+-----
+* Nothing in Venom is dodgeable.
+
+Vodun
+-----
+* Nothing in Vodun is dodgeable. Yes, shaman cannot be dodged.
+
+Weaponmastery
+------------
+* If noted, flat tohit means the abilities do not scale to weapon tohit. The default behaviour is they do.
+* Everything that was dodgeable under the old system is dodgeable under the new one.
+* ARC is now dodgeable(AOE). This tohit is flat.
+* LUNGE is now dodgeable. This tohit is flat.
+
+Weatherweaving
+--------------
+* HAILSTONE is now dodgeable.
+* WATERSPOUT is now dodgeable.
+
+Weaving
+-------
+* All weaving weapon attacks are now dodgeable, excluding FLURRY as this is covered by one of the general undodgeable cases (ignores SoA).
+
+Zeal
+----
+* PURGE is now dodgeable.
+
+Misc
+----
+* Being afflicted with AEON no longer makes you immune to dodging. This was previously introduced to make the jester aeonlock more reliable, and this is no longer necessary with the dexterity update.
+* All clumsiness involving weapons has been moved to a standard roll system. Previously this was a modifier on tohit into dex, which could result in either clumsiness being utterly crippling or utterly inaffective.
+* WEARINESS no longer reduces the value of dex in the new dodge calculations - this was a patch fix that is no longer needed.
+* The GUISE talisman has had its damage type changed from unblockable to psychic.
+* The GUISE talisman proc is now dodgeable(AOE).
+* The CRUCIBLE talisman proc is now dodgeable (AOE).
+
+Penned by My hand on the 16th of Phaestian, in the year 989 AF.
+
+=====POST classleads 162 1763142840 {"from": "Herald Edra, the Mycorizael Swarm", "subject": "PvE Expansion", "to": "Everyone"}
+Alchemy
+-------
+ * IRON no longer gains bonus damage if the caster has the NIMBLE trait.
+
+Anathema
+--------
+ * SCREAM can now be used against denizens. Naturally, this attack does no damage to most chaos entities.
+ * SCREAM scales with intelligence and the magic_damage artefact power against denizens.
+
+Apostasy
+--------
+ * SEAR can now be used against denizens. See the AB file for details.
+ * SEAR scales with intelligence and the magic_damage artefact power against denizens.
+
+Bladedance
+----------
+ * FLICK can now be used against denizens. See the AB file for details.
+ * FLICK scales with dexterity and rapier stats when used against denizens.
+ * JAB now deals CUTTING damage rather than BLUNT damage against denizens.
+
+Devotion
+--------
+ * PURITY can now be used against denizens and its flavour-text has been updated. Naturally, this attack does no damage to angels.
+ * PURITY scales with intelligence and the magic_damage artefact power against denizens.
+
+Domination
+----------
+ * LYCANTHA can now be used against denizens. See the AB file for details.
+ * LYCANTHA scales with intelligence against denizens.
+
+Dragoncraft
+-----------
+ * BLAST now scales with intelligence and the magic_damage artefact power against denizens. It did not scale at all previously, so even without any intelligence boosts you should find this does significantly more damage now.
+ * REND can now be used against denizens.
+ * REND scales with strength against denizens.
+ * BLAST has had its damage slightly increased against denizens.
+
+Duress
+------
+ * SCOUR can now be used against denizens.
+ * ZEPHYR can now be used against denizens.
+ * STRANGLE can now be used against denizens.
+ * All relapsing attacks in Duress scale with intelligence and the magic_damage artefact power.
+ * The relapsing portion of BUFFET, SCOUR, ZEPHYR, and STRANGLE now scale with intelligence and magic_damage against denizens. Previously these did not, which meant that Airlords only got partial benefit from their stat-scaling.
+ * The damage of all duress skills has been slightly increased against denizens.
+
+Excision
+--------
+ * CONFRONT can now be used against denizens. This always deals FIRE damage.
+ * CONFRONT scales with intelligence and the magic_damage artefact power against denizens.
+
+Ignition
+--------
+ * FLAMEWHIP now deals bonus damage against denizens when invoked.
+ *  Note that using the INVOKE parameter without the requisite spark level will no longer work against denizens.
+
+Metamorphosis
+-------------
+ * BASILISK GAZE can now be used against denizens. See the AB file for details.
+ * BASILISK GAZE scales with intelligence and the magic_damage artefact power against denizens.
+ * HYDRA SNAP can now be used against denizens. This can still be done off-balance from any group 1 ability (Bite, Flame, or Freeze).
+ * HYDRA SNAP scales with strength against denizens.
+ * HYDRA BITE can now be used against denizens.
+ * HYDRA BITE scales with strength against denizens.
+ * HYDRA FLAME can now be used against denizens.
+ * HYDRA FLAME scales with intelligence and the magic_damage artefact power against denizens.
+ * HYDRA FREEZE can now be used against denizens.
+ * HYDRA FREEZE scales with intelligence and the magic_damage artefact power against denizens.
+ * While active, WYVERN WREATHE now grants bonus damage to MAUL and changes it damage type from CUTTING to FIRE against denizens.
+ * MAUL  has had its damage slightly increased against denizens.
+
+Necromancy
+----------
+ * TAINT can now be used against denizens. Naturally, this attack does no damage to demons or daemons.
+ * TAINT scales with intelligence and the magic_damage artefact power against denizens.
+
+Oppression
+----------
+ * QUASH can now be used against denizens. This does strip magical shields against denizens.
+ * QUASH scales with intelligence and the magic_damage artefact power against denizens.
+
+Pervasion
+---------
+ * DRENCH and CHOKE can now be used against denizens.
+ * All skills in Pervasion scale with intelligence and both the magic_damage and fluvial_fury artefact powers against denizens.
+ * BLADE now deals reduced damage to account for the ability to use two damage spells simultaneously via FLUX
+ * BLADE now deals CUTTING damage rather than ASPHYXIATION against denizens.
+
+Pestilence
+----------
+ * STING can now be used against denizens. Note that this does not benefit from MEMORIUM EXPOSE and always costs and requires equilibrium against denizens.
+ * STING scales with intelligence and the magic_damage artefact power against denizens.
+
+Physiology
+----------
+ * WRACK can now be used against denizens. See the AB file for details.
+ * WRACK scales with intelligence and the magic_damage artefact power against denizens.
+
+Pranks
+-------
+ * GALLOWSHUMOUR can now be used against denizens. See the AB file for details as this skill is much different when targeting a denizen.
+ * GALLOWSHUMOUR scales with intelligence and the magic_damage artefact against denizens.
+ * BOP has had its damage slightly increased against denizens.
+
+Runelore
+--------
+ * BISECT can now be used against denizens. Note that the instant-kill effect does not apply to denizens.
+ * The lightning damage dealt by BISECT against denizens scales with intelligence and the magic_damage artefact.
+ * The cutting damage dealt by BISECT against denizens scales with strength.
+
+Sculpting
+---------
+ * AVALANCHE can now be used against denizens. See the AB file for details.
+ * AVALANCHE scales with intelligence and the magic_damage artefact power against denizens.
+ * PASTE can now be used against denizens when in Titan form. See the AB file for details.
+ * PASTE does not scale with any stats or artefact powers when used against denizens in Titan form.
+
+Shindo
+-------
+ * BURST has had its damage slightly increased against denizens.
+
+Skirmishing
+-----------
+ * LACERATE, GOUGE, and DOUBLESTRIKE can now be used against denizens.
+ * All Skirmishing skills scale with strength and your weapon's damage and speed stats.
+ * The damage of all skirmishing skills has been slightly increased against denizens.
+
+Striking
+--------
+ * STERNUM can now be used against denizens either standalone or INLINE with a sword attack.
+ * STERNUM scales with strength against denizens.
+ * You can now generate shin by striking denizens, though the amount is greatly reduced against denizens. Note that you cannot generate shin against player loyals or city guards.
+
+Spiritlore
+----------
+ * ARIUS now deals COLD damage rather than MAGICAL against denizens.
+
+Spirituality
+------------
+ * SEAR can now be used against denizens. See the AB file for details.
+ * SEAR scales with intelligence and the magic_damage artefact power against denizens.
+ * SMITE now deals BLUNT damage rather than CUTTING against denizens.
+ * SMITE has had its damage slightly increased against denizens.
+
+Tekura
+-------
+ * Tekura punches and kicks have had their damage slightly increased against denizens.
+
+Terminus
+--------
+ * LAIAD's damage boost against denizens has been slightly increased and will now cause your Shadowmancy attacks to deal UNBLOCKABLE damage against denizens.
+
+Twoarts
+-------
+ * MULTISLASH can now be used against denizens.
+ * MULTISLASH scales with strength and artefact band level against denizens.
+ * Using any INFUSE skill now increases the damage of your next sword attack against a denizen and convert its damage to the corresponding type.
+ * The damage dealt by DRAWSLASH against denizens has been adjusted to accomodate for the ability to combo it with a strike.
+
+Weaponmastery
+-------------
+ * SLAUGHTER against denizens now deals BLUNT damage when wielding a warhammer rather than CUTTING.
+ * SLAUGHTER now deals bonus damage when under the effects of BATTLEFURY FOCUS PRECISION.
+ * DSL has had its damage slightly increased against denizens.
+ * WHIRL and DOUBLEWHIRL (DwB) have had their damage slightly increased against denizens.
+ * SLICE and SMASH (SnB) have had their damage slightly increased against denizens.
+
+Weatherweaving
+--------------
+ * STATIC, THUNDERCLAP, RAZORWIND, CYCLONE, WATERSPOUT, and HAILSTONE can now be used against denizens both via CAST and SYNCHRONISE.
+ * The damage values of these spells against denizens have been adjusted to account for the ability to use two damage spells simultaneously via SYNCHRONISE.
+ * All spells in Weatherweaving scale with intelligence and the magic_damage artefact power against denizens.
+ * Note that there is still no benefit to using OVERCHARGE against denizens.
+ * WINDWHIP now deals CUTTING damage rather than UNBLOCKABLE against denizens.
+
+Weaving
+-------
+ * The damage dealt by weaving attacks has been slightly increased against denizens.
+
+Penned by My hand on the 11th of Miraman, in the year 990 AF.
+
+=====POST classleads 163 1763303520 {"from": "Herald Edra, the Mycorizael Swarm", "subject": "PvE Fixes & Tweaks", "to": "Everyone"}
+Curses
+-------
+* We've fixed a bug with  SWIFTCURSE BLEED where it was considered an equilibrium-based attack in certain places and thus was having its damage re-calculated for players with the faster_eq artefact.
+
+Domination
+----------
+* The willpower cost when using LYCANTHA against denizens has been reduced.
+
+Metamorphosis
+-------------
+* The willpower cost when using GAZE against denizens has been reduced.
+
+Physiology
+----------
+* WRACK no longer bypasses denizen shields.
+
+Striking
+--------
+* STERNUM can now be used after TWOARTS RAZE against denizens.
+
+Twoarts
+-------
+ * Using an infusion with MULTISLASH now converts all three slashes to the infused damage type against denizens. Note that the damage bonus still only applies to the first slash.
+
+Misc
+----
+* The KILL command now prioritizes WRACK over EDUCE IRON for alchemists.
+
+Penned by My hand on the 5th of Ero, in the year 990 AF.
+
+=====POST classleads 164 1765243380 {"from": "Herald Edra, the Mycorizael Swarm", "subject": "I bet you thought these were PvP changes!", "to": "Everyone"}
+Aeonics
+-------
+* DETERIORATE can now be used against denizens. See the AB file for details.
+* DETERIORATE scales with dexterity and the magic_damage artefact power against denizens.
+* DEGENERATE can now be used against denizens. See the AB file for details.
+* DEGENERATE scales with dexterity and the magic_damage artefact power against denizens.
+
+Apostasy
+--------
+* SHADOWSTRIKE can now be used against denizens. See the AB file for details.
+* SHADOWSTRIKE scales with intelligence against denizens.
+
+Attainment
+----------
+* Paladin's PUNISHMENT battlerage now deals bonus damage to denizens suffering from the RECKLESSNESS affliction rather than WEAKNESS.
+* Unnamable's ONSLAUGHT battlerage now deals bonus damage to denizens suffering from the CHARMED affliction rather than STUN.
+
+Bladedance
+----------
+ * Bladedance attacks against denizens now deal bonus damage if done from the back position. The AB file for FOOTWORK has been updated to include this detail.
+
+Devotion
+--------
+* PENITENCE can now be used against denizens. See the AB file for details and associated synergy.
+
+Discipline
+----------
+* New ability: RAKE. This is a denizen-only ability, see the AB file for details.
+
+Domination
+----------
+* COMMAND HOUND will now raze shields against denizens if you possess a primebond with Lycantha. See the AB file for details.
+
+Dominion
+--------
+* New ability: MAUL. This is a denizen-only ability, see the AB file for details.
+
+Malignity
+---------
+* New ability: MAUL. This is a denizen-only ability, see the AB file for details.
+
+Necromancy
+----------
+* SOULSTORM can now be used against denizens. See the AB file for details and associated synergy.
+
+Occultism
+---------
+* ATTEND can now be used against denizens. See the AB file for details.
+* ATTEND scales with intelligence and the magic_damage artefact power against denizens.
+* CLEANSEAURA can now be used against denizens. See the AB file for details and associated synergy.
+
+Pranks
+------
+* GALLOWSHUMOUR no longer scales with the magic_damage artefact power against denizens.
+* GALLOWSHUMOUR now scales off the higher of your intelligence or strength when used against denizens and its damage has been adjusted to compensate.
+
+Skirmishing
+-----------
+* SKULLBASH can now be used against denizens. See the AB file for details.
+* SKULLBASH scales with strength and your weapon's damage and speed stats.
+
+Spirituality
+------------
+* The HERESY defence now causes SMITE to raze denizen shields when active. See the AB file for details.
+
+Twoarts
+-------
+* MULTISLASH now gains increased damage from shin infusions for all three strikes, though the modifier is slightly reduced compared to drawslash.
+
+Valour
+------
+* New ability: RAKE. This is a denizen-only ability, see the AB file for details.
+
+Venom
+-----
+* NECHAMANDRA can now be used as an alternative to CAMUS or SUMAC against denizens. This venom deals COLD damage.
+
+Weaponmastery
+-------------
+* WHIRL and DOUBLEWHIRL now deal BLUNT damage rather than CUTTING.
+
+Woodlore
+--------
+* New ability: BUSHWHACK. This is a denizen-only ability, see the AB file for details.
+
+Penned by My hand on the 19th of Aeguary, in the year 992 AF.
+
+=====POST classleads 165 1765303440 {"from": "Makarios, the Meticulous", "subject": "Classleads.", "to": "Everyone"}
+Here is the first batch of classleads from the last round of 2025:
+
+Aeonics
+-------
+* (admin) DISTORTION has been brought in line with other static room hinders. Previously we audited room hinders and made their balance knocks unmodified, consequently reducing them all at the same time. Distortion was made unmodified but not reduced, hence was hitting for a much higher balance knock than other hinders.
+
+Anathema
+--------
+* (269) Epicentre of alien life in Ashtan has been added to the list of PIERCE locations.
+
+Apostasy
+-------
+* (266) STRIP is now base two seconds equilibrium.
+
+Charnel
+-------
+* (172) For each two crypt expansions purchased, crypt tablet capacity now increases by one.
+
+Composition
+-----------
+* (57) SONATA now always fires for allies as well as the bard.
+
+Groves
+------
+* (323) LIGHTNING is no longer blocked by time-distorting effects in line with other magical ranged attacks.
+* (150) An artefact staff used for PORTABILITY no longer does the unnecessary unwielding/removal of the fist sigil, since it does just stay in your hands anyway.
+* (303) When creating a new temporary grove, the time remaining is set back to a higher value. It is not fully reset, but does not carry over the remaining time from the last temporary grove any longer (so you'll always get some window of opportunity from a newly planted grove).
+
+Kaido
+-----
+* (170) The CRIPPLE immunity window has been lowered from four seconds to three. I'm aware you could still hit this, but I'm not comfortable lowering it further and feel this is still substantially in spirit with the request, and should address most of the edge cases.
+* (admin) The aura from a recent ENFEEBLE now strictly only blocks vital-based instakills, it no longer blocks ENFEEBLE itself. This ability is nowhere near as powerful as it was in the past given the change to how it functions against a standing target, so locking it out in this manner is unnecessary. These recent enfeeble auras do stack, so chaining enfeebles will extend the lockout timer for vital-based instakills.
+
+Physiology
+----------
+* (308) SINGLE WRACK can now miss due to clumsiness.
+* The mana threshold for SULFUR HOMUNCULUS to disrupt has been reduced from 75% to 70%.
+
+Psionics
+----------
+* (79) EXPUNGE is now blocked by having a mangled head as well as confusion.
+
+Reclamation
+-----------
+* (286) OMNISCIENCE no longer picks up phased movement.
+
+Runelore
+--------
+* (98) PITHAKHAN has had its mana drain against target's with a broken head increased( 10% to 13%).
+* (201) KENA now fires if target mana below 40%, rather than 20%.
+
+
+Sculpting
+---------
+* (54) CALCIFY timers should now be more accurate and resolve slightly slower.
+
+Shikudo
+-------
+* (122) There is now a 3p line when LIVESTRIKE blacks out.
+
+Spirituality
+------------
+* (252) SAP is now faster against a prone target for nimble priests. See classlead 252 for context.
+* (266) STRIP is now base two seconds equilibrium.
+
+Tekura
+------
+* (85) SIDEKICK now does the same limb damage as other tekura kicks (functionally a minor reduction, but should add a degree of consistency for counting purposes). Health damage remains unchanged.
+
+Twoarts
+-------
+* (171) All sword attacks now correctly use the limb scaled values rather than a couple of them still pulling from old health-based values. I.e. attacks are now consistent limb damage against all targets.
+
+Warrior tertiaries:
+------------------
+* (46) RAGE has undergone a rework. Rather than continuing to chip away at what it can cure, we've reworked this. It no longer has any restrictions upon what afflictions it can cure and retribution no longer blocks its use, but the affliction cured is now reapplied after around 3.5 seconds (when the rage 'fades'). The cooldown has been increased, and the idea is that rather than this functioning as a random cure ability on classes that already have a lot going for them in this regard, it will serve as a combo disrupter with a high skill ceiling. Note that though this is not relevant currently, stacks will be preserved when the affliction is reapplied.
+* (39) RAGE now respects random-cure-ability on afflictions. Consequently, it does not interact with PYRE any longer.
+
+Weaponmastery
+-------------
+* (260) (Dual blunt): ASSAULT TORSO does much less against an unbroken torso. Damage vs a level one broken torso is slightly higher than previously stock assault torso, and damage against a mangled torso is mucher higher (don't get hit with a mangled torso assault, you won't have a good time).
+* (255) (Dual cutting): MASTERY has had its armour bypassing potential cut from 20% to 15%.
+
+Woe
+---
+* (316) PANTHEON has had its cooldown cut in half (to thirty minutes).
+* (311) VENGEANCE from SAVANT now has an expiration timer, though it is long (mostly so it does just eventually go away on its own).
+* (313) ENHEDUANNA cooldown reduced from five minutes to one minute.
+
+Misc
+----
+* (311) You may now RELAX VENGEANCE (or SAVANT).
+* (56) POURING water on people specifically incurs some restrictions standard pour oes not. It requires you be able to act (on balance, not paralysed etc), and incurs a balance cost on its use. Alas, the days of escaping damnation by vigorously pouring water over yourself have come to an end.
+* (310) Things that stop SQUINT <direction> now also stop WHO <direction>. This most significantly applies to walls.
+* (176) Fixed an issue where balances going through a certain balance consuming method weren't showing up to the seebalances config. Most significantly applies to room hinders, but some abilities as well (like alchemist wrack).
+* (203) You now require at least one unbroken arm to have denizens give you items via the ORDER command.
+
+Enjoy!
+
+Penned by My hand on the 11th of Miraman, in the year 992 AF.
+
+=====POST classleads 166 1765897200 {"from": "Herald Edra, the Mycorizael Swarm", "subject": "Some more PvE Updates", "to": "Everyone"}
+Devotion
+--------
+* HANDS can now be used against denizens. See the note in the MISC section for details.
+
+Dragoncraft
+-----------
+* DRAGONROAR can now be used against denizens.
+* DRAGONROAR scales with intelligence and the magic_damage artefact power against denizens.
+
+Excision
+--------
+* SUSTAIN can now be used against denizens. See the note in the MISC section for details.
+
+Groves
+------
+* New Ability: THORNLASH. This is a denizen-only ability, see the AB file for details.
+
+Ignition
+--------
+* PYROFLARE can now be used against denizens.
+* PYROFLARE scales with intelligence and the magic_damage artefact power against denizens.
+
+Kaido
+-----
+* KAICHOKE can now be used against denizens. See the AB file for details.
+* KAICHOKE scales with intelligence and the magic_damage artefact power against denizens.
+
+Pervasion
+---------
+* LIFESTREAM can now be used against denizens. See the note in the MISC section for details.
+
+Pestilence
+----------
+* New Ability: DEVOUR. This is a denizen-only ability, see the AB file for details.
+* DEVOUR scales with intelligence and the magic_damage artefact power against denizens.
+
+Propagation
+-----------
+* BLOODROOT ARMS now causes your thornrends to deal bonus damage against hindered denizens. See the AB file for details.
+* SILERIS ARMS now causes your thornrends to deal cutting damage against denizens.
+* SKULLCAP ARMS now causes your thornrends to bypass, but not strip, the magical shield defense on denizens.
+
+Sublimation
+-----------
+*  New Ability: POTENTIATE. This is a PvE focused ability, see the AB file for details.
+
+Subterfuge
+----------
+* BACKSTAB can now be used against denizens.
+* BACKSTAB scales with strength against denizens.
+
+Tarot
+-----
+* PRIESTESS can now be used against denizens. See the note in the MISC section for details.
+
+Misc
+----
+* The duration of the debuffs given by CLEANSEAURA, SOULSTORM, and PENITENCE against denizens has been doubled.
+* MALIGNITY MAUL, DOMINION MAUL, DISCIPLINE RAKE, and VALOUR RAKE no longer use balance or equilibrium when cast. The damage of these skills has been slightly lowered to compensate.
+* NOTE: All denizen healing abilities are NOT percentile and instead restore a base amount plus a random flat bonus. This means that the visible percentage restored may vary drastically based on the maximum health of the denizen.
+
+Penned by My hand on the 25th of Chronos, in the year 992 AF.
+
+=====POST classleads 167 1767206880 {"from": "Makarios, the Meticulous", "subject": "More classleads (fear the mighty firelash)", "to": "Everyone"}
+Some classleads to round out 2025 (have a great new year!):
+
+Charnel
+-------
+* (190) CRYPTBOUND will now cause the Pariah to embrace somewhat faster, and they shall no longer possess divine grace upon resurrection.
+
+Elementalism
+------------
+* (55) FIRELASH has been sped up in several contexts (also applies to various enchantments and similar):
+- Lash ground is now 3.0 seconds base, down from 5.0.
+- Lash wall is now 3.5 seconds base, down from 4.0.
+ Lash vines is now 3.6 seconds base, down from 4.0.
+* (96) New spell: METEORITE.
+
+Excision
+---------
+* (148) Increased the window of opportunity to activate MARTYR slightly.
+
+Formulation
+-----------
+* (bug) Fixed an issue with high POTENCY CONCUSSIVE FORMULA.
+
+Oppression
+----------
+* (50) DEMENTIA, HYPERSOMNIA, and IMPATIENCE have been cut from the INFESTATION list. I will monitor and potentially cut CONFUSION as well, but I am inclined that this low rate passive focus may be useful as something you can offensively adapt off of, so am leaving it for now.
+
+Pervasion
+---------
+* (239) QUENCH has been sped up (3.0 seconds to 2.0).
+
+Survival
+--------
+* (146) LEAP has been added to the skill, though with a much slower balance than all other forms of LEAP.
+* (259) DOUSE GROUND now costs balance even when it fails (2.0s instead of 3.0s for a successful douse).
+
+Twoarts
+-------
+* (185) DOYA now increases limb damage.
+
+Misc
+----
+* (194) The SPEED defence no longer clears on death.
+
+Enjoy!
+
+Penned by My hand on the 14th of Sarapin, in the year 994 AF.
+

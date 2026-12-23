@@ -1,0 +1,15 @@
+# classlead show 418  (2026-12-17T05:39:01Z)
+Report #418
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Groves         Ability     : Summon
+-------------------------------------------------------------------------------
+Problem:
+With the advent of formicaries and calcinating, grove summon has become an easy win on the forestals side when a calcination is taking place as the one trying to remove the formicary cannot move without interrupting the channel. Since this is an aggressive action there is no ability to pre-shield to block the summon either. This removes the risk from the defender side as they can summon and stay hidden while doing it. The calcinate channel itself takes 15 minutes without a runic glove and around 8 with so it is a long time to have to defend against when this is in play.
+-------------------------------------------------------------------------------
+Solution #1:
+Use the ability repress to block the ability for grove summon in the room that the formicary is being attacked (creating an alchemical aura or something) in to force an interaction. The repress should last the amount of time it takes for the formicary to be removed which is 15 minutes.
+Solution #2:
+The more boring solution is make monolith block grove summon.
+Solution #3:
+-------------------------------------------------------------------------------

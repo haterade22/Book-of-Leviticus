@@ -1,0 +1,16 @@
+# classlead show 410  (2026-12-17T05:38:55Z)
+Report #410
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Subterfuge     Ability     : Hide
+-------------------------------------------------------------------------------
+Problem:
+Hide has lost its place in combat. It takes nearly 4 seconds of balance to put up, and anyone can strip it with SEARCH. No other ability open to everyone strips another class's defenses like that. Before, tracking an evading serpent took a star sigil, and both it and SEARCH cost the enemy balance. Hypersight now does the same tracking passively, for free, against any serpent carrying your afflictions or recent damage. What's left is a 1.8s hidden evade or 2.8 unhidden one. That's more than two doublestabs of venoms, slower than 1s mountjump, and no harder to follow. Hiding now costs the serpent time and gives nothing back.
+-------------------------------------------------------------------------------
+Solution #1:
+Make evade's balance the same whether or not you're hidden. Hidden evade is no longer harder to track than unhidden evade, and every player has an innate ability strip it, or can star sigil, so the extra cost for evading unhidden no longer has a reason to exist.
+Solution #2:
+Cut hide's balance cost roughly in half. Once a serpent is pulled out of hiding, getting back into it shouldn't cost nearly 4 seconds when the payoff is this small.
+Solution #3:
+Rework Colocasia so it disables the target's hypersight for a few seconds. A serpent who lands it can evade without being tracked for free, so the opponent has to spend balance on a star sigil or SEARCH to answer. Those counter's already have a cost, and this solution keeps them.
+-------------------------------------------------------------------------------

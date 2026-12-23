@@ -1,0 +1,16 @@
+# classlead show 437  (2026-12-17T05:39:13Z)
+Report #437
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Weaponmastery  Ability     : Hew
+-------------------------------------------------------------------------------
+Problem:
+When a Dual Cutting or Dual Blunt knight gets parried or hits rebounding on one swing, they lose 2.2 seconds of momentum, meaning the defender gets one curing cycle to reset. When a 2H knight suffers the exact same defensive check, the defender gets two full curing cycles (3.5+ seconds) to restore limbs, smoke/eat, and reestablish parry/rebounding. Completely resetting the 2H knight's setup from scratch. Additionally, unlike most classes where a single miss reduces an affliction stack by 50% for one short balance, a single miss for 2H represents 100% of that offensive output killing for nearly four seconds. Modern Achaean combat has accelerated in both affliction output and passive/active limb restoration. A 2H knights kill route relies on tightly chained momentum. A single failed check breaks the chain so severely that the knight cannot recover without disengaging and recovering entirely.
+-------------------------------------------------------------------------------
+Solution #1:
+Adjust the "To-Hit" statistic on 2h weapons to significantly increase the chance it has to land its strikes. The current clumsiness affliction plants a static miss factor on the player. This may need re-investigating in order to retore balance amongst the diverse classes and affliction outputs. My thoughts are that a static clumsiness rate applies, EXCEPT on weapons that have a to-hit statistic. These statistics should reduce the static clumsiness rate.
+Solution #2:
+significantly reduce the cooldown on the Discipline ability, affording opportunity to limit the afflictions oppressive capabilities against this specialization.
+Solution #3:
+Allow either the damage portion to go through OR the fracture portion to go through from a strike effected by clumsiness. I recommend the damage portion to be mitigated, else the SoA will still play a part into completely nullifying the attack.
+-------------------------------------------------------------------------------

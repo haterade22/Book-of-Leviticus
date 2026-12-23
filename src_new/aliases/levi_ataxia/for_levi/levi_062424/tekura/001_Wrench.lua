@@ -1,0 +1,35 @@
+--[[mudlet
+type: alias
+name: Wrench
+hierarchy:
+- Levi_Ataxia
+- Classes
+- Monk
+- Tekura
+attributes:
+  isActive: 'yes'
+  isFolder: 'no'
+regex: ^wr(ra|la|h|t)?$
+command: ''
+packageName: ''
+]]--
+
+if matches[2] then
+local location
+local limbstable = {
+["ra"] = "right arm",
+["la"] = "left arm",
+["t"] = "torso",
+["h"] = "head"
+}
+ 
+for k, v in pairs(limbstable) do
+    if k == tostring(matches[2]) then
+        location = v
+        break
+    end
+end
+if not location then return ataxiaEcho("Name the limb: wr ra, la, t or h.") end
+send("queue add eqbal wrt " .. target .. " " .. location) -- you will want to add the venom part .. " " .. venom)
+ 
+end

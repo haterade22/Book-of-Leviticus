@@ -1,0 +1,344 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Dragon",
+     "source": "file name (the opponent's class)",
+     "verdict": "DISAGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 18,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Stoneback",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_stoneback_2054.txt:1",
+      "row": 3599
+     },
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 3985
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.5,
+     "Apostate": 0.25,
+     "Druid": 1.88,
+     "Magi": 2.25,
+     "Sentinel": 1.67,
+     "Sylvan": 0.96
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 23,
+   "name": "Belaziel",
+   "on_us": 12
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 13,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 3623
+     },
+     {
+      "ability": "Stoneback",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_stoneback_2054.txt:1",
+      "row": 3625
+     }
+    ],
+    "votes": {
+     "Druid": 0.67,
+     "Magi": 4.67,
+     "Monk": 0.25,
+     "Pariah": 0.25,
+     "Sylvan": 0.67
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 15,
+   "name": "Ilsevar",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Efreeti",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_efreeti_736.txt:1",
+      "row": 118
+     }
+    ],
+    "votes": {
+     "Dragon": 0.12,
+     "Magi": 1.0,
+     "Pariah": 0.12,
+     "Psion": 0.12,
+     "Unnamable": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 7,
+   "name": "Unity",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Alchemist",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Iron",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/alchemy_iron_4.txt:1",
+      "row": 847
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Ship",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Arms",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Mizik",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Maelstrom",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_maelstrom_2510.txt:1",
+      "row": 884
+     }
+    ],
+    "votes": {
+     "Monk": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Token",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 36,
+  "MEDIUM": 0,
+  "UNKNOWN": 22,
+  "chat": 0,
+  "generic": 54
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-dragon_win_u7UW34N2.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Belaziel",
+ "sha1": "52302d9569ad87000ed75de6561342d36973176c",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 4,
+   "rows": [
+    513,
+    644,
+    1309,
+    1883
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1366,
+    1930
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    3516,
+    3640
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    3781,
+    4073
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    17
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    141
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    179
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    213
+   ]
+  }
+ ],
+ "lines": [
+  [17, "Unity", "UNKNOWN", []],
+  [66, "Unity", "LOW", ["NAME Unnamable/Devour", "NAME Dragon/Devour", "NAME Pariah/Devour"]],
+  [118, "Unity", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [141, "Unity", "UNKNOWN", []],
+  [145, "Unity", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [179, "Unity", "UNKNOWN", []],
+  [213, "Unity", "UNKNOWN", []],
+  [513, "Arms", "UNKNOWN", []],
+  [644, "Arms", "UNKNOWN", []],
+  [730, "Ship", "UNKNOWN", []],
+  [731, "Ship", "UNKNOWN", []],
+  [747, "Ship", "UNKNOWN", []],
+  [748, "Token", "UNKNOWN", []],
+  [847, "Ship", "LOW", ["NAME Alchemist/Iron"]],
+  [884, "Token", "LOW", ["NAME Monk/Maelstrom"]],
+  [891, "Ship", "UNKNOWN", []],
+  [1309, "Arms", "UNKNOWN", []],
+  [1366, "Mizik", "UNKNOWN", []],
+  [1883, "Arms", "UNKNOWN", []],
+  [1930, "Mizik", "UNKNOWN", []],
+  [3516, "Belaziel", "UNKNOWN", []],
+  [3596, "Belaziel", "LOW", ["WIKI Alchemist/Impose"]],
+  [3599, "Belaziel", "LOW", ["NAME Magi/Stoneback"]],
+  [3612, "Ilsevar", "LOW", ["NAME Pariah/Scorpion", "NAME Monk/Scorpion"]],
+  [3614, "Belaziel", "LOW", ["NAME Magi/Stoneback"]],
+  [3623, "Ilsevar", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Magi/Stoneback"]],
+  [3625, "Ilsevar", "LOW", ["NAME Magi/Stoneback"]],
+  [3627, "Ilsevar", "LOW", ["NAME Magi/Stoneback"]],
+  [3632, "Belaziel", "LOW", ["NAME Priest/Care", "NAME Druid+Sentinel/Gaze"]],
+  [3635, "Ilsevar", "UNKNOWN", []],
+  [3640, "Belaziel", "UNKNOWN", []],
+  [3669, "Ilsevar", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Magi/Stoneback"]],
+  [3671, "Ilsevar", "LOW", ["NAME Magi/Stoneback"]],
+  [3673, "Ilsevar", "LOW", ["NAME Magi/Stoneback"]],
+  [3698, "Belaziel", "LOW", ["NAME Magi/Stoneback"]],
+  [3703, "Ilsevar", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Magi/Stoneback"]],
+  [3705, "Ilsevar", "LOW", ["NAME Magi/Stoneback"]],
+  [3707, "Ilsevar", "LOW", ["NAME Magi/Stoneback"]],
+  [3742, "Ilsevar", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Magi/Stoneback"]],
+  [3744, "Ilsevar", "LOW", ["NAME Magi/Stoneback"]],
+  [3746, "Ilsevar", "LOW", ["NAME Magi/Stoneback"]],
+  [3774, "Belaziel", "UNKNOWN", []],
+  [3781, "Belaziel", "UNKNOWN", []],
+  [3798, "Belaziel", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [3853, "Belaziel", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [3904, "Belaziel", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [3923, "Belaziel", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [3979, "Belaziel", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [3982, "Belaziel", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3985, "Belaziel", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [4007, "Ilsevar", "UNKNOWN", []],
+  [4050, "Belaziel", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [4062, "Belaziel", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4065, "Belaziel", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [4073, "Belaziel", "UNKNOWN", []],
+  [4157, "Belaziel", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [4163, "Belaziel", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4166, "Belaziel", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]]
+ ]
+}

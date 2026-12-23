@@ -1,0 +1,23 @@
+# Source: the game's news board announce, post 5874, public API https://api.achaea.com/news/announce/5874.json (fetched 2026-12-18).
+# From: Ictinus, the Architect | To: Everyone | Posted: 2026-12-18 11:23 UTC | Subject: The Great Shipmate Purge
+# Below the blank line: the message field, unedited.
+
+Hi folks,
+
+As we continue to refine and refactor various legacy systems, one of our chief objectives is to reduce the amount of replica (item) bloat in the game. We've tackled this with decaying riftables, consumable items, etc in the past but a major sore thumb has been shipmates, which are responsible for something like 7% of all items in the game and a huge source of bloat.
+
+Thanks to Rhivona, we've now converted all shipmates into their own system and they are therefore no longer "real" denizens. Swashbucklers remain as-is for now and crewmates were already "data" versions, so are also unaffected.
+
+In the future our plan is to take a comprehensive look at crew as a whole and develop it into a much more robust and interesting system. But for the time being, your shipmates will be affected in the following ways:
+
+- They can no longer be killed as they do not "exist" in the same way.
+- Descriptions have been preserved, including lines on LOOK and the ability to PROBE/EXAMINE them.
+- Any effigies or pirate eyepatches used have also been preserved in the new descs.
+- In cases where someone had multiple effigies, we took the majority style to carry forward.
+- All other mechanical functionality is unaffected.
+
+Unfortunately that does mean we will be retiring the effigy and eyepatch items for the time being. If you currently own one of these and would like a refund, please file an issue and we will handle it for you ASAP.
+
+Please BUG anything that looks weird!
+
+Penned by My hand on the 18th of Daedalan, in the year 1022 AF.

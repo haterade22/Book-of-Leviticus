@@ -1,0 +1,61 @@
+19.10.33 Jester Artefacts
+
+       PREV |                                                   | NEXT
+   19.10.32 | Infernal Artefacts                 Magi Artefacts | 19.10.34
+
+(see also: HELP ARTEFACTS, HELP ARTEFACT TRANSFERS, HELP ARTEFACT TRADEINS)
+
+Artefacts are special items that can be purchased only with Bound Credits. Unless otherwise stated, artefacts can be purchased in Merentesh's series of shops in Delos. They will reset into your inventory frequently, which means they cannot be loaned out, or stolen(!), for very long. Some only work for the owner. They never decay. They cannot be changed to reset to anyone else's inventory, so do not buy artefacts of any kind if you intend to sell them.
+
+Note About Stacking
+-------------------
+Artefact effects (for similar artefacts) don't combine or stack. If you have, say, a Collar of Ceylon and a Collar of Agatheis, then only one will boost damage of a magical nature. If you have a Logosian Ring and a Mayan Ring, then only one will increase the value of sipping a health elixir. In general, the best item rules, but there may be exceptions. So don't count on having two artefacts and somehow stacking their effects.
+
+
+A miniature toolkit:                                          500 Credits
+Artefact power: trapmaster
+ - Give the owner access to the TRAPS and DISARM abilities. If owner is Sentinel or Jester, DISARM will never fail.
+ - Disarm does have a chance to fail, if it fails, you will be hit by the trap as if you moved through it. If you are successful, the trap will be disarmed and you will receive any of the commodities used when it was created.
+ - If you are of the Sentinel or Jester class, this item removes the failure chance on disarming other people's traps! (This extra effect only applies if you have learned the Disarm ability in Woodlore/Pranks.)
+
+A prankster's blackjack:                                      350 Credits
+ - Artefact Jester blackjack - 66/220/220
+
+A Carnivalis blackjack:                                       800 Credits
+ - Artefact Jester blackjack - 69/230/230
+
+A Pandora's blackjack:                                        1600 Credits
+ - Artefact Jester blackjack - 72/240/240
+
+A small wheel of Nimickian farmstead cheese:                  100 Credits
+Artefact power: mouse_lure
+ - This cheese increases how many suicide mice a jester can keep by 1.
+
+A wedge of Shamtotan cheddar:                                 300 Credits
+Artefact power: mouse_lure
+ - This cheese increases how many suicide mice a jester can keep by 2.
+
+A compact chunk of creamy Combatia cheese:                    500 Credits
+Artefact power: mouse_lure
+ - This cheese increases how many suicide mice a jester can keep by 3.
+
+Gloves of Serendipity:                                        250 Credits
+Artefact power: bomb_duplication
+ - Occasionally duplicate a bomb when constructing.
+
+A quill of inscribing:                                        250 Credits
+Artefact power: faster_inscribe
+ - This quill doubles the speed at which you may inscribe tarot cards.
+
+A golden cube:                                                350 Credits
+Artefact power: jester_props
+ - Removes the gold cost of a Jester's PROPS.
+
+A mote in a jar:                                              450 Credits
+Artefact power: tenacious_tarot
+ - Increased duration on Sun and Tower tarot effects.
+
+
+
+       PREV |                                                   | NEXT
+   19.10.32 | Infernal Artefacts                 Magi Artefacts | 19.10.34

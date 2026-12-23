@@ -1,0 +1,74 @@
+{
+ "actors": [],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 2,
+  "generic": 0
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-16_tabethys_magi-vs-misadventure_loss_y2H~LHFz.txt",
+ "logger": "Tabethys",
+ "logger_check": {
+  "file_class": "Magi",
+  "name": "Tabethys",
+  "table": [
+   {
+    "class": "Magi",
+    "row": 709
+   }
+  ],
+  "verdict": "AGREE"
+ },
+ "main_attacker": null,
+ "sha1": "9f8144ecf646747f73bf55522401fc8e84eb8721",
+ "stated": {
+  "Aegoth": [
+   {
+    "class": "Magi",
+    "row": 704
+   }
+  ],
+  "Makaeyla": [
+   {
+    "class": "Blademaster",
+    "row": 710
+   }
+  ],
+  "Pharaus": [
+   {
+    "class": "Magi",
+    "row": 706
+   }
+  ],
+  "Ronoa": [
+   {
+    "class": "Infernal",
+    "row": 708
+   }
+  ],
+  "Solenne": [
+   {
+    "class": "Apostate",
+    "row": 707
+   }
+  ],
+  "Sprucebruce": [
+   {
+    "class": "Apostate",
+    "row": 705
+   }
+  ],
+  "Tabethys": [
+   {
+    "class": "Magi",
+    "row": 709
+   }
+  ]
+ },
+ "top_unknown": [],
+ "lines": [
+ ]
+}

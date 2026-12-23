@@ -1,0 +1,4 @@
+# Full ABADMIN sweeps of the whole id list: one line per sweep, 'YYYY-MM-DD  note'. Read by tools/class_fresh.py.
+# A record the sweep found unchanged leaves no dated file, so the sweep is written here (python -B tools/class_fresh.py --note-sweep DATE NOTE).
+2026-11-13  the first full run, ids 1-3296 (kb/raw/abadmin/README.md)
+2026-12-16  the full re-capture, 24 records changed (kb/raw/abadmin/README.md, 'The re-capture of 2026-12-16')

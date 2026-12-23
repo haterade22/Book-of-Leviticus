@@ -1,0 +1,19 @@
+# classlead show 407  (2026-12-17T05:38:53Z)
+Report #407
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : -1
+Skill       : Crystalism     Ability     : Heat
+-------------------------------------------------------------------------------
+Problem:
+Heat vibe is inconsistent and fuliginous with how it works. Infuse ice doesn't check if heat vibes exist, deep freeze is stopped by it, hugalaz is stopped, Shindo blizzard destroys heat vibes, etc etc. This classlead aims to streamline heat vibe in order to make it consistent with use.
+-------------------------------------------------------------------------------
+Solution #1:
+Allow heat vibe to prevent ALL sources of giving shivering/frozen.
+Solution #2:
+To add counterplay that can be available to all classes that use freeze, allow DEEPFREEZE to temporarily pause the heat vibration for about 5-10 seconds, giving a sufficient window to employ an execute
+Solution #3:
+Something else that will make Tarakin happy, like making it raise the temperature to 10 instead of 8
+-------------------------------------------------------------------------------
+Decision:
+Things not being blocked by heat vibration are in fact a bug. Its meant to stop everything that freezes
+-------------------------------------------------------------------------------

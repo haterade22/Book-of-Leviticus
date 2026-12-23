@@ -1,0 +1,27 @@
+{
+  "_doc": "The ten scenarios of .tmp/debate/magi/facts.md ('Scenarios'), as victim profiles. Fields the engine reads: prio (SSC priority overrides, lower first), never_cure (afflictions the victim leaves), shield (raises a shield at a drawn time and again after each strip), insulation (insulation up at the start and kept up), lag {p, lo, hi, refuse_p} (our rounds), instant_cure (cured 0.1 s after landing, no channel used), lock_aware (focus takes anorexia first, the tree takes a lock piece first), hp_known false (no reading of the target's health), start (the state at t=0). check: kill = kill rate >= pass_kill_rate; destroy_first = the first cast is destroy in >= 90% of fights; destroy_share = no gate, the cell shows Dn (destroy first in n% of fights); safe = no destroy refused above 40% and kill rate >= pass_kill_rate.",
+  "pass_kill_rate": 0.5,
+  "scenarios": [
+    {"id": "S1", "name": "default SSC", "source": "assumption", "check": "kill"},
+    {"id": "S2", "name": "burns before limbs", "source": "PLAYER", "check": "kill",
+     "prio": {"burning": 1, "burning4": 1, "burning5": 1}},
+    {"id": "S3", "name": "never cures calcified torso", "source": "PLAYER", "check": "kill",
+     "never_cure": ["calcifiedtorso"]},
+    {"id": "S4", "name": "shield mid-route", "source": "PLAYER", "check": "kill", "shield": true},
+    {"id": "S5", "name": "insulation up", "source": "WIKI", "check": "kill", "insulation": true},
+    {"id": "S6", "name": "late rounds / refusals", "source": "OURS fade", "check": "kill",
+     "lag": {"p": 0.25, "lo": 1.0, "hi": 3.0, "refuse_p": 0.1}},
+    {"id": "S7", "name": "instant stutter/asthma cure", "source": "assumption", "check": "kill",
+     "instant_cure": ["stuttering", "asthma"]},
+    {"id": "S8", "name": "tree/focus off lock", "source": "assumption", "check": "kill", "lock_aware": true},
+    {"id": "S9", "name": "health unknown", "source": "OURS routeTargetHP", "check": "safe", "hp_known": false},
+    {"id": "S10a", "name": "low health under our 35", "source": "WIKI 40, ours 35 (004 destroyThreshold :71)",
+     "check": "destroy_first", "start": {"hp": [30, 34], "burns": 2, "conflagrated": true}},
+    {"id": "S10b", "name": "low health 35-40, fresh", "source": "WIKI 40, ours 35: the game allows destroy, our gate does not",
+     "check": "destroy_share", "start": {"hp": [35, 40], "burns": 2, "conflagrated": true}},
+    {"id": "S11", "name": "leaves to heal (walks)", "source": "ANOTHER PLAYER: Belaziel left Tabethys's room 7 times at readings 29-97% and came back healed (ZRskcmIb, branch tabethys, SINGLE); below/rate/away/heal ASSUMPTION",
+     "check": "kill", "cap": 180, "leave": {"below": 40, "rate": 0.02, "away": [15, 25], "heal": 2.0, "leap_p": 0.0}},
+    {"id": "S12", "name": "leaves to heal (leaps bonds)", "source": "as S11; a Dragon LEAP went through the bond 2 times of 7 tries (ZRskcmIb 4225, 4487 against five futile struggles, SINGLE)",
+     "check": "kill", "cap": 180, "leave": {"below": 40, "rate": 0.02, "away": [15, 25], "heal": 2.0, "leap_p": 0.3}}
+  ]
+}

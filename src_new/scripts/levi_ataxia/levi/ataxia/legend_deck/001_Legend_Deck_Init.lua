@@ -1,0 +1,114 @@
+--[[mudlet
+type: script
+name: Legend Deck Init
+hierarchy:
+- Levi_Ataxia
+- LEVI
+- Ataxia
+- Ataxia
+- Legend Deck
+attributes:
+  isActive: 'yes'
+  isFolder: 'no'
+packageName: ''
+]]--
+
+--[[
+    ============================================================================
+    LEGEND DECK MANAGER - INITIALIZATION
+    ============================================================================
+    Initializes the ldm namespace and its configuration.
+
+    Loads BEFORE 002_Legend_Deck_DB.lua (which populates ldm.db).
+    ============================================================================
+]]--
+
+ldm = ldm or {}
+ldm.version = "2.0"
+if ldm.enabled == nil then ldm.enabled = true end -- an import keeps `ldm off`; a start reads the saved word (ldm.load)
+
+-- Live deck state: card -> {charges, max_charges, charge_timer}
+-- Populated by ldm.initDeck() from ldm.db defaults, updated by triggers
+ldm.deck = ldm.deck or {}
+
+-- Configuration
+ldm.config = ldm.config or {
+    hide_jokers = true,
+    debug = false,
+    echoDraws = true,
+}
+
+-- Parser state (for ldeck list output)
+ldm.state = ldm.state or {
+    parsing = false,
+    parsedCards = {},
+}
+
+-- Favorites (marked with arrow in display)
+ldm.favorites = ldm.favorites or {"Bakios", "Polyhymnia"}
+
+-- Cooldown tracking for auto-draw (card -> epoch when available)
+ldm.cooldowns = ldm.cooldowns or {}
+
+-- Display colors
+ldm.cols = {
+    pri       = "<white>",
+    sec       = "<blue>",
+    combat    = "<red>",
+    travel    = "<magenta>",
+    utility   = "<white>",
+    bashing   = "<yellow>",
+    seafaring = "<cyan>",
+    style     = "<pink>",
+    souls     = "<slate_grey>",
+    joker     = "<purple>",
+}
+
+-- =============================================================================
+-- DECK INITIALIZATION
+-- =============================================================================
+
+--[[
+    Initialize ldm.deck from ldm.db defaults.
+    Only adds entries for cards not already in ldm.deck (preserves loaded state).
+    Called after ldm.db is populated (002) and after ldm.load() (004).
+]]--
+function ldm.initDeck()
+    if not ldm.db then return end
+    for key, card in pairs(ldm.db) do
+        if not ldm.deck[key] then
+            ldm.deck[key] = {
+                charges      = card.max or 0,
+                max_charges  = card.max or 0,
+                charge_timer = 0,
+            }
+        else
+            -- Ensure max_charges stays in sync with db
+            ldm.deck[key].max_charges = card.max or ldm.deck[key].max_charges
+        end
+    end
+end
+
+--[[
+    Reset all card charges to their max values.
+]]--
+function ldm.resetCharges()
+    if not ldm.db then return end
+    for key, card in pairs(ldm.db) do
+        ldm.deck[key] = {
+            charges      = card.max or 0,
+            max_charges  = card.max or 0,
+            charge_timer = 0,
+        }
+    end
+end
+
+-- =============================================================================
+-- INIT MESSAGE
+-- =============================================================================
+
+if Algedonic and Algedonic.Echo then
+    Algedonic.Echo("<cyan>Legend Deck Manager v" .. ldm.version .. "<white> initialized.")
+else
+    cecho("<cyan>Legend Deck Manager v" .. ldm.version .. "<white> initialized.\n")
+end

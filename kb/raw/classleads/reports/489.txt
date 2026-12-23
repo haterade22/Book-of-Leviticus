@@ -1,0 +1,15 @@
+# classlead show 489  (2026-12-17T05:39:48Z)
+Report #489
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Telepathy      Ability     : Sapience
+-------------------------------------------------------------------------------
+Problem:
+Sapience is a bit of a relic ability from the days when the game had less direction and much worse balancing. I think the two biggest problems are invasion of privacy and unmasking a huge amount of combat information. Personally I don't care about the former (though it's a common complaint), so I'm focusing on the latter. Sapience gives a chance to see parry, it gives perfect salve information that no other class gets, it gives perfect illusion detection, it gives the monk information on what you're trying to do when you attack into paralysis/hinder/out of room - they can see what venoms you use and which limb you target and so on. It's also ridiculously spammy and basically requires a scripted framework to parse the useful information out and take advantage of it. I don't think that monk needs this huge advantage when both monk variants are already strong and viable classes with very broad toolkits. There are some clever and cool uses of sapience for group combat such as intercepting the enemy's plan and warning your party beforehand.
+-------------------------------------------------------------------------------
+Solution #1:
+Add outgoing communications such as tells, party, city, army to telepathy listen and delete sapience.
+Solution #2:
+Make sapience stop reporting when the target is in the same room as the monk. There's precedent with radiance working this way, make it something like the proximity to target drowns out the mental link. This leaves all group and many 1v1 use cases but stops the flood of free, perfect and unncessary information that monks currently get
+Solution #3:
+-------------------------------------------------------------------------------

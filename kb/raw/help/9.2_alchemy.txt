@@ -1,0 +1,43 @@
+9.2 ALCHEMY
+
+       PREV |                                                   | NEXT
+        9.1 | AEONICS                                  ANATHEMA | 9.3
+
+Alchemy is the primary study of the Alchemists, focusing on the manipulation of
+the ether and the alchemical energies that flow through it. The main focus of
+the skill is based upon drawing upon the latent alchemical energies via
+Symbology to direct the power of the alchemical primes and metals. Further
+aspects of Alchemy involve the extraction of the three primes; salt, sulphur,
+and mercury; from the earth itself, and synthesising these substances into
+various metals. The skilled practitioner of Alchemy will even find it possible
+to transmute flesh into varying substances, culminating in the ability to
+encase another completely in gold.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Symbology           Draw upon the alchemical energies.
+Metallurgy          Reduction to the six alchemical metals.
+Primes              Isolation of alchemical primes.
+Lead                Density from the lowest of the metals.
+Seek                Find another through the ether.
+Robes               The mystic garb of the Alchemist.
+Iron                Strike with the power of iron.
+Salt                The first prime will cleanse your body.
+Tin                 Tin will grant you a reflective barrier.
+Copper              Shatter an enemy's defence with copper's energies.
+Extispicy           The future is found in unexpected places.
+Sulphur             The second prime will quicken your healing.
+Displace            Drag another through the ether.
+Silver              The light of silver reveals all.
+Phlogistication     Burn your enemy from the inside out.
+Gold                The highest of the metals allows you to share your wisdom.
+Etherchannel        Part the ether for expedient travel.
+Repress             Repress the empowerment of the forestal formicaries.
+Calcinate           Burn formicaries to the ground.
+Mercury             The third prime will bolster your mind.
+Astronomy           The power of the cosmos is yours.
+Vitrification       Turn an opponent's skin into glass.
+Decompound          A way to devolve Talisman Pieces into pure gold.
+Revivification      Grant life to the deceased.
+Disrupt             Send ripples through the ether.
+Aurification        Immortalise your enemies in gleaming gold.

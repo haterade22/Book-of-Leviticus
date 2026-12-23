@@ -1,0 +1,9 @@
+# swarms  (2026-12-17T05:51:50Z)
+ID         Size             Infested with   Status
+-------------------------------------------------------------------------------
+rebbies    large            rebbies         Neutral
+mycalium   large            mycalium        Neutral
+pyramides  large            pyramides       Neutral
+flushings  large            flushings       Neutral
+sandfever  large            sandfever       Neutral
+-------------------------------------------------------------------------------

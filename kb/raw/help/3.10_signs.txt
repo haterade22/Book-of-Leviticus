@@ -1,0 +1,7 @@
+3.10 SIGNS
+
+       PREV |                                                   | NEXT
+        3.9 | READ                                    MESSAGING | 3.11
+
+You occasionally see signs when you type LOOK in a room. You may READ SIGN to
+see if there is anything readable by you on them.

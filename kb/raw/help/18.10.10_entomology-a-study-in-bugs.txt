@@ -1,0 +1,20 @@
+18.10.10 Entomology - a study in BUGs
+
+       PREV |                                                   | NEXT
+    18.10.9 | Flagon, Chalice, Goblet                   Plinths | 18.10.11
+
+Entomology is the study of BUGS. We ask those of you who detect interesting
+specimens to report those specimens using the entomological command: BUG.
+
+On the occasion of the Weaving of Skills, 1 Mayan, 432, I extend a Weaver's
+thanks to the following intrepid entomologists whose service went above and
+beyond the call of duty:
+
+Alinoe, Blackharp, Fonetic,
+Gaetano, Korben, Kunama,
+Nexas, Saltaern, and Thalamir.
+
+Alone among mortals, you know what you did to help. Thank you.
+
+
+(See HELP BUGS)

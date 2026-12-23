@@ -1,0 +1,14 @@
+# Source: the game's news board changes, post 448, public API https://api.achaea.com/news/changes/448.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-11-24 17:13 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Tuesday, the 24th of November, and the following changes have been implemented:
+
+ - Player kills will now award experience to all who assist rather than just the killer. Experience is distributed by a rough estimate of contribution. This may see some adjustments in how contribution is estimated in the future.
+
+ - New players will no longer be able to advance beyond level 30 without first confirming they are prepared to transcend novicehood.
+
+ - WHATNOW has been revamped to help guide new players along their journey!
+
+Published by my decree on the 24th of Aeguary, in the year 1020 AF.

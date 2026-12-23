@@ -1,0 +1,9 @@
+# artefact power show entourage_flight  (2026-11-24T23:22:37Z)
+The entourage_flight artefact power:
+--------------------------------------------------------------------------------
+Levels:                  None
+Owner only:              No
+Must be worn:            No
+Owned:                   a flying carpet (582366)
+Price:                   300
+--------------------------------------------------------------------------------

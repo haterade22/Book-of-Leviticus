@@ -1,0 +1,1424 @@
+# Source: the game's news board changes, public API https://api.achaea.com/news/changes/<id>.json (fetched 2026-12-15), the posts of 2026 that came before the first judged post (id below 441).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST changes 354 1768294800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 13th of January, and the following changes have been implemented:
+
+ - Puzzling cases of affcount not tracking correctly in tree scenarios should be resolved.
+
+ - Clan permissions have been updated to match HELP ORGHELP, namely that "any rank above (i.e. lower P-number) the set position level will be able to access as well" In other words, if a CLHELP scroll has permission P2 set, both P2 and P1 can see it, but not P3.
+
+ - Various issues with beacons moving to locations they should not under flux have been patched.
+
+Published by my decree on the 16th of Sarapin, in the year 995 AF.
+
+=====POST changes 355 1769504400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 27th of January, and the following changes have been implemented:
+
+ - We now have HELP SCREENREADER, which also redirects with HELP VIP and HELP VISUALIMPAIRED
+
+ - It is now possible to log in to the Achaea wiki again.
+
+ - The following command is henceforth available, by decree of Goose Thera: DESIGN <sketch> COMMENT <comment>
+
+Published by my decree on the 2nd of Aeguary, in the year 996 AF.
+
+=====POST changes 356 1770109200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 3rd of February, and the following changes have been implemented:
+
+ - HELP BOUNTIES has been updated to reflect the (existing, not new) policy about not filing successive bounties.
+
+Published by my decree on the 20th of Phaestian, in the year 996 AF.
+
+=====POST changes 357 1770714000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 10th of February, and the following changes have been implemented:
+
+ - Concoctorial strands are now available for purchase in the Misc Artefact shop in Delos.
+
+Published by my decree on the 13th of Miraman, in the year 997 AF.
+
+=====POST changes 358 1770763920 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 10th of February, and the following changes have been implemented:
+
+ - Numerous adjustments have been made to the frequency and volume of mining commodity spawns. In particular, high pain-point commodities such as silver and gems should be more abundant as a result. Please report any oddities.
+
+Published by my decree on the 2nd of Scarlatan, in the year 997 AF.
+
+=====POST changes 359 1771318800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 17th of February, and the following changes have been implemented:
+
+ - Almost all harbours that did not have tokens+food for sale now stock both.
+
+Published by my decree on the 6th of Glacian, in the year 997 AF.
+
+=====POST changes 360 1771923600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 24th of February, and the following changes have been implemented:
+
+ - Schlandis has returned to Xhaiden Dale once more.
+
+Published by my decree on the 22nd of Scarlatan, in the year 998 AF.
+
+=====POST changes 361 1772041680 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 25th of February, and the following changes have been implemented:
+
+ - Chaghut should now drop gear in similar amounts / styles as similar high end zones.
+
+ - The Ioje Strumpet quest in the Air Lord questline has been updated to make the minimums costs more obvious.
+
+ - OVERWHELM, PSIBLAST, DRAGONSPIT, OVERRIDE, DRAGONBLAZE, DRAGONSPARK, and DRAGONCHILL (various battlerages for different dragon colours) now deal UNBLOCKABLE damage rather than BLUNT.
+
+ - Fixed an issue where the above battlerage attacks were incorrectly scaling with the strength stat. Battlerage damage is intended to scale only with player level, up to a defined cap. As a result of this correction and standardisation with other battlerage abilities, these attacks may now deal slightly less damage than before.
+
+ - PESTILENCE DEVOUR and STING can now be used against denizens without a free hand available. You still need to have a free hand to use any pestilence skills in PvP, but seeing as this could be accomplished via mass wielding/unwielding while hunting, we decided this restriction should not apply to PvE.
+
+Published by my decree on the 5th of Valnuary, in the year 998 AF.
+
+=====POST changes 362 1772475000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 2nd of March, and the following changes have been implemented:
+
+ - Various quests and denizen reactions in Myrinia have been updated to reflect your character's chosen pronouns, rather than your gender at character creation.
+
+ - Bazaar shops will no longer display 3rd person messages when purchases are made.
+
+ - The "destroyer" bonus from Iron Elite Memberships now grows at 0.2% crit rate per consecutive month, up from 0.15%, this means at 5 stacks it is now a full 1% bonus, up from 0.75%.
+
+ - Note: AUDIT may still not display these correctly due to rounding issues with Rapture.
+
+ - The DESTROYER bonus now additionally stacks with the LUCKY and AIM TO KILL traits.
+
+ - The Underrealm now has a proper alert for entering it much like other OPEN PK planes/areas. For clarity: ALL of the Underrealm, including Raia'dalam is an open pk zone.
+
+Published by my decree on the 25th of Glacian, in the year 998 AF.
+
+=====POST changes 363 1773020580 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 9th of March, and the following changes have been implemented:
+
+ - The area beneath Yggdrasil's branches where the ettins dwell can now be referred to as the shortname "ettins" instead of the previously obtuse developer name.
+
+ - HELP 19 has been majorly updated as we make room for more promo items. Most notably this includes a major tidy up of the larger HELP PROMO ITEMS and adding the Legend Deck cards by collection, instead of one giant help file.
+
+ - HELP GLITTERING MUD and HELP SPARKLING SNOW now both exist.
+
+ - The owner of a shop sign can now ADJUST <sign> <text> up to 125 characters and the text specified will show on LOOK/entering the room instead of the generic read sign line.
+
+ - Bazaar shops now have a 30 second delay between purchases (increased from 15-20) as browsing goods is now much easier than before.
+
+ - HELP POLYMEGAHEDRAL DICE is now correctly up to date with the prizes.
+
+ - Birdbaths and gnomes obtained from past bazaars now function as intended when properly exposed to rain.
+
+Published by my decree on the 2nd of Ero, in the year 999 AF.
+
+=====POST changes 364 1773107520 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 10th of March, and the following changes have been implemented:
+
+ - The perpetually labouring leopard within Caer Witrin can now theoretically be aided in her birthing by adventurers once again.
+
+ - HELP CONSUMABLES now exists for easier access to information on promotional consumables.
+
+ - HELP GIFTBAGS now exists.
+
+ - HELP PROMO ITEMS is now even shorter and easier to read.
+
+ - Quest 179 is now a little more generous on xp/renown.
+
+ - Various quests which continued to award Underrealm barrier shards will no longer do so.
+
+ - Nacleur should be a bit more robust in responsiveness toward those who have wandered off from the start of the Earth quests.
+
+ - It is now possible to pick up the barrel for Nanero's quest in Loramere, provided you are the person he gave it to.
+
+ - HELP DISCONTINUED PROMO ITEMS now exists.
+
+Published by my decree on the 1st of Valnuary, in the year 999 AF.
+
+=====POST changes 365 1773133200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 10th of March, and the following changes have been implemented:
+
+ - The King Stag will now properly resist attacks until the conditions are met!
+
+Published by my decree on the 8th of Valnuary, in the year 999 AF.
+
+=====POST changes 366 1773738000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 17th of March, and the following changes have been implemented:
+
+ - HELP SHOP OF WONDERS has been (mercifully) split into two files.
+
+ - Various HELP indexes (9-18) have  been cleaned up and updated.
+
+ - Plushes now cost 50 cloth to craft, up from the accidentally low amount of 10.
+
+Published by my decree on the 1st of Daedalan, in the year 1000 AF.
+
+=====POST changes 367 1774007340 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 20th of March, and the following changes have been implemented:
+
+ - INSIGHT has been updated to reflect the latest world events surrounding memory.
+
+ - Those who are cutoff from the Wellspring will no longer be able to manually TAP WELLSPRING to regain Wellspring energy. They will be able to use the energy they already have, but will be unable to gain more either passively or manually.
+
+Published by my decree on the 1st of Scarlatan, in the year 1000 AF.
+
+=====POST changes 368 1774342800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 24th of March, and the following changes have been implemented:
+
+ - After years of toiling away by the mhun funded by Hashan, the Eastern Road finally has a bridge again linking it to Tasur'ke.
+
+Published by my decree on the 19th of Lupar, in the year 1000 AF.
+
+=====POST changes 369 1774538820 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 26th of March, and the following changes have been implemented:
+
+ - Headless corpses will now decay in stockrooms and through other forms of stasis.
+
+Published by my decree on the 23rd of Chronos, in the year 1000 AF.
+
+=====POST changes 370 1775247060 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 3rd of April, and the following changes have been implemented:
+
+ - The weird text formatting of ads is no more! They should now behave much more typically and no longer insert line breaks throughout your inputted text. NOTE: any ads that were previously taken out before this post will likely need updating if their descriptions were designed for the old format.
+
+Published by my decree on the 20th of Ero, in the year 1001 AF.
+
+=====POST changes 371 1775672580 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 8th of April, and the following changes have been implemented:
+
+ - Some additional tweaks:
+
+ - Sirens are now 'an enchanting Siren' on look.
+
+ - Cities are now origin options.
+
+ - Adryn's Keep is now an origin option.
+
+ - Zanzibaar's age restriction on origin is now correct and no longer inverted.
+
+Published by my decree on the 13th of Glacian, in the year 1001 AF.
+
+=====POST changes 372 1775987160 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 12th of April, and the following changes have been implemented:
+
+ - The badjokes from the recent contest have now been added to the ability!
+
+Published by my decree on the 25th of Daedalan, in the year 1002 AF.
+
+=====POST changes 373 1776451320 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 17th of April, and the following changes have been implemented:
+
+ - The output of GEAR LIST now includes a green asterisk next to any gear you currently have equipped.
+
+ - The output of GEAR LIST now includes a column for the gear's slot and set (or lack thereof).
+
+ - A note has been added to the syntax output of GEAR to clarify that filters can be stacked when using GEAR LIST.
+
+ - Human Yudhishthira's trinket (a Conclavist's robe hem) now grants 5% bonus damage (reduced from its previous value).
+
+ - Human Yudhishthira's trinket (a Conclavist's robe hem) now lasts twice as many months on average before decaying (duration still varies).
+
+ - The Grandmaster of the Quisalis' trinket (a tenebrous punch dagger) now grants 30% bonus damage with its effect (increased from 15% previously).
+
+ - A steam behemoth's trinket (a blistered steam sac) now has an 8% proc chance (reduced from its previous value).
+
+ - Trinkets dropped by honour bosses in the Elemental Fringes now grant their bonuses everywhere (no longer restricted to the Elemental Fringes).
+
+ - The Fae Courtier's Ensemble set bonus now inflicts AMNESIA instead of CHARM.
+
+ - Aigra's trinket (a sphere of magma) now pierces 100% of fire resistance rather than 50%.
+
+ - Tizane's trinket (a blood-crusted syringe) now pierces 100% of poison resistance rather than 50%.
+
+ - Zigana's trinket (an experimental tincture) now no longer reduces bleeding but instead grants health and poison resistance.
+
+ - Oberion's trinket (a buckawn-bone amulet) now provides a flat 40% chance to avoid denizen webbings.
+
+ - Volatile damage effects no longer disable on-hit damage effects while on cooldown.
+
+Published by my decree on the 4th of Lupar, in the year 1002 AF.
+
+=====POST changes 374 1776527880 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 18th of April, and the following changes have been implemented:
+
+ - Yuthka, the daemonic serpent now drops a unique trinket when slain.
+
+ - The shadow dragon now drops a unique trinket when slain.
+
+ - The shadow dragon now has a deathsight when slain.
+
+Published by my decree on the 25th of Lupar, in the year 1002 AF.
+
+=====POST changes 375 1776762000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 21st of April, and the following changes have been implemented:
+
+ - City Guides and leadership position holders will no longer earn passive renown while in a bed.
+
+Published by my decree on the 15th of Glacian, in the year 1002 AF.
+
+=====POST changes 376 1777366800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 28th of April, and the following changes have been implemented:
+
+ - STUPIDITY is now a valid keyword for Shaman curse related commands as an alternative to the existing STUPID keyword.
+
+Published by my decree on the 8th of Ero, in the year 1003 AF.
+
+=====POST changes 377 1778601900 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 12th of May, and the following changes have been implemented:
+
+ - Room owners that wish for a statue or sculpture may now place their plinth, requisition the material, and then APPOINT SCULPTOR <person> FOR <plinth>, allowing that person to select which NDS is applied to the plinth for further embellishment.
+
+ - Completed statues and sculptures will no longer be able to be picked up, to prevent the use of statues as javelins.
+
+Published by my decree on the 1st of Lupar, in the year 1004 AF.
+
+=====POST changes 378 1778957160 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 16th of May, and the following changes have been implemented:
+
+ - The influence of the Underworld no longer forces one to embrace death and no longer prevents starburst tattoos and other similar effects.
+
+Published by my decree on the 24th of Glacian, in the year 1004 AF.
+
+=====POST changes 379 1778978160 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 17th of May, and the following changes have been implemented:
+
+ - HELP CHAMPFAQ now exists!
+
+Published by my decree on the 5th of Mayan, in the year 1004 AF.
+
+=====POST changes 380 1779181200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 19th of May, and the following changes have been implemented:
+
+ - The whirlpool will no longer request a shell of a poharaehe. If that is your current task submit a BUG report to get it reset.
+
+Published by my decree on the 12th of Daedalan, in the year 1005 AF.
+
+=====POST changes 381 1779495420 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 23rd of May, and the following changes have been implemented:
+
+ - The Aegean Arena (the Proving Grounds) has returned an additional neutral arena! You can find it in the Sirrocian Mountains west of room v3003.
+
+Published by my decree on the 24th of Scarlatan, in the year 1005 AF.
+
+=====POST changes 382 1779573360 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 23rd of May, and the following changes have been implemented:
+
+ - RECOLLECT SURRENDER is now a command for the whirlpool quests, allowing you to surrender your assigned task once your cooldown resolves.
+
+Published by my decree on the 20th of Ero, in the year 1005 AF.
+
+=====POST changes 383 1780390800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 2nd of June, and the following changes have been implemented:
+
+ - You can now use AUDIT while sleeping.
+
+Published by my decree on the 22nd of Aeguary, in the year 1006 AF.
+
+=====POST changes 384 1780995600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 9th of June, and the following changes have been implemented:
+
+ - You can now see any specific characteristics that someone has set (bald, hair, eyes, complexion, height, or build) when you LOOK at them, in addition to the LOOK <person> <characteristic> syntax.
+
+Published by my decree on the 15th of Chronos, in the year 1006 AF.
+
+=====POST changes 385 1781017860 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 9th of June, and the following changes have been implemented:
+
+ - After a lengthy discussion on discord we have modified the way description characteristics are displayed. Rather than adding them to the end of someone's description you will see a note letting you know that there is more to see should you wish. They are also now MXP enabled.
+
+Published by my decree on the 21st of Chronos, in the year 1006 AF.
+
+=====POST changes 386 1781600400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 16th of June, and the following changes have been implemented:
+
+ - Ties can now be crafted by tailors.
+
+Published by my decree on the 8th of Scarlatan, in the year 1007 AF.
+
+=====POST changes 387 1782059460 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 21st of June, and the following changes have been implemented:
+
+ - The "dungeoneer" gear set is now available as random drops from the Mnemosyne.
+
+ - Balam Agab's boon has been renamed to "Baron's Bro" in order to respect character limits.
+
+ - Baron's Bro cooldown reduced to 20 seconds (was 45).
+
+ - Temporal Anomaly now has a 5 second cooldown on procs.
+
+ - Fae-Lapse now has a 5 second cooldown on procs.
+
+ - Cleave now correctly fails if there is only one denizen present instead of hitting the original target.
+
+ - Echo of Nemuritoaure transfix cooldown increased from 5 to 7 seconds.
+
+ - Embracing death from the Mnemosyne will now cause you to revive on Meropis, not Sapience.
+
+ - Reckless Rage now correctly prevents blood shields in addition to regular shields.
+
+ - Numerous legendary tier boons that were incorrectly available from level 1 ripples have now been properly assigned to higher tier ripples.
+
+ - Various boons that previously did not have messages on proc now do.
+
+ - Various Mnemosyne denizens now have unique deathsights.
+
+ - The "Predator" affix has been disabled pending a rework of its effects.
+
+ - The "Agoraphobic" affix now additionally carries a chance to be struck by lightning.
+
+ - The "Claustrophobic" affix now additionally carries a chance to be launched upward and concussed.
+
+ - New affix: Alchemical.
+
+ - New affix: Mindworm.
+
+ - New affix: Iceblood.
+
+ - New affix: Necromantic.
+
+ - New affix: Outcast.
+
+ - Many adjustments have been made to affixes regarding the minimum and maximum ripple level that will cause them to appear, with more difficult ones leaning toward deeper ripples and more trivial ones falling off at later stages.
+
+ - "Epidemic" balance bonus now correctly applies.
+
+ - Customisation rewards from the memory shop now show a preview of how they will appear when using MEMSHOP SHOW.
+
+ - The "Agoraphobic" and "Claustrophobic" affixes are now, sadly, mutually exclusive from one another.
+
+ - The no squint/glance rule now also applies to observe.
+
+ - New affix: Meldscorned.
+
+ - The Mnemosyne hourglass item can no longer be used in arenas.
+
+ - The Mnemosyne hourglass item now correctly transports the user to the correct location.
+
+ - Laurel and Stave should no longer spam the user.
+
+ - Bodybuilder and Expansive Mind no longer reset their accumulated stacks upon starting a new ripple.
+
+ - New affix: Dream of Tavarius.
+
+ - Fireproof, Iceproof, Snakeblood, Blank Mind, Grounded, Expansive Lungs, Null Magic, and Steel Skin affixes are now all mutually exclusive with each other.
+
+ - Damage dealt by boon effects will now correctly trigger on-death effects.
+
+ - Infernal Tome descriptors should no longer be generically available to all without the talisman.
+
+ - Mnemosyne forging descriptors should now properly be restricted to those with the correct item.
+
+Published by my decree on the 10th of Chronos, in the year 1007 AF.
+
+=====POST changes 388 1782202440 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 23rd of June, and the following changes have been implemented:
+
+ - The "Airborne" affix is now also mutually exclusive with "Claustrophobic."
+
+ - Inevitable End should now correctly restrict criticals to the lowest level.
+
+ - "Alchemical" and "Meldscorned" now have an internal cooldown on firing to prevent against rapid fire procs on multiple damage instances in the same second.
+
+ - "Alchemical" and "Meldscorned" are now mutually exclusive from each other.
+
+ - Phocine flyers are no longer quite so disruptive.
+
+ - Many missing merman messages merged.
+
+ - "Famine" now has an internal cooldown on firing.
+
+ - Mnemosynian versions of Pri'alysh moor grouse are no longer cowardly.
+
+ - Bars of soap must now be interacted with using "soap" due to conflicts with "bar".
+
+ - New boon: "Death's Demise".
+
+ - Mnemosynian versions of Vashnarian condors are no longer cowardly.
+
+ - Xorani fire breath is now modifiable balance in Mnemosyne and Vengeance of Starhome's blurb is updated to reflect the intended balance reduction.
+
+ - Elementals in the Mnemosyne no longer affect your reputation with their respective Planes.
+
+ - "Deluge" is now mutually exclusive with "Airborne."
+
+ - New boon: "Might of Sycaerunax".
+
+ - All the lost ships have returned to the Dragon's Maw harbour.
+
+ - The shop at the Dragon's Maw harbour no longer causes the wilderness map to merge with fog of creation rooms.
+
+ - "Legacy of the Vigil" now functions as intended.
+
+ - Many boons that did not have messages when firing (particularly permanent defences reasserting themselves), now do.
+
+ - "Paean" now correctly applies for the intended duration.
+
+ - "Miracle" blurb updated to clarify that it applies only to active cure usage.
+
+ - "Reckless Rage" when echoed should reflect the correct value now.
+
+ - RANKINGS MNEMOSYNE [NUMBER] now works properly.
+
+ - Manifested nightmares should no longer spawn more of themselves upon death.
+
+ - New affix: Torrential.
+
+ - Adventurer and Explorer gloves with effects that increase your damage against certain denizen types now carry a higher baseline value (4% for Explorer, 7% for Adventurer), and a higher cap on the range possible.
+
+ - All Adventurer and Explorer gloves with effects that increase damage against denizens that are already owned by players have been updated to the new baseline values (4% for Explorer and 7% for Adventurer). Future drops of these will roll within the range as intended.
+
+ - New boon: Death Stare.
+
+Published by my decree on the 24th of Glacian, in the year 1007 AF.
+
+=====POST changes 389 1782354660 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 25th of June, and the following changes have been implemented:
+
+ - "Ceylon's Resolve" will no longer be offered to those without the Maya figurine.
+
+ - "Gravedigger" will no longer be offered to those without the sycophantic shoulder cape.
+
+ - Zombies are now a bit less painful in the Mnemosyne.
+
+ - Ormyrr priests fire attack reduced in damage output.
+
+ - Ormyrr should no longer prevent tumbling with "Acrobat."
+
+ - Three new boons, Dragonsoul, Strength of Lessers, and Resilience of Lessers, have been added to the Mnemosyne. These are meant to offer increased defenses for lesserform runs.
+
+ - Additional racial boons have been added for Dwarf, Horkval, Rajamala, and Tsol'aa.
+
+Published by my decree on the 16th of Sarapin, in the year 1008 AF.
+
+=====POST changes 390 1782491760 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 26th of June, and the following changes have been implemented:
+
+ - "Haemophiliac" now triggers from killing a denizen to avoid some problematic interactions.
+
+ - Wraiths of the admiralty now respect parry.
+
+ - Terminus fulcrum now can be placed in ripples.
+
+ - Psionics projection (and terminus fulcrum) can no longer be placed in the hub room.
+
+ - Prism and brazier boons no longer work against bosses.
+
+ - The temporal atrophy critical dot gear effect now ticks 4 times and has an internal cooldown on proc of 4 seconds. This should alleviate some issues with excessive DoT stacking causing strange behaviour with denizen kills and other oddities.
+
+ - Mnemosyne mobs now drop gold (50% reduced value to non Mnemosyne mobs currently, we'll monitor this).
+
+Published by my decree on the 4th of Aeguary, in the year 1008 AF.
+
+=====POST changes 391 1782514020 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 26th of June, and the following changes have been implemented:
+
+ - The following patterns/blueprints are now available for crafters: kitbag, bunting, lamp, lantern, chandelier, mirror, and armchair.
+
+ - BOON CONTEMPLATE and similar now includes the maximum number of times an echoable boon can echo.
+
+ - Mobs can no longer summon you out of the hub immediately when you die (as undeniably entertaining as this was).
+
+ - Total pause minutes are now set back to max every ten floors (so at ten, twenty, etc.). So you can get to ripple twelve, pause for twenty hours or what have you, come back, do another eight ripples and then be able to pause for twenty four hours before collapse again.
+
+ - "Second Wind" is now only available from  ripple two.
+
+ - Your first boon selection in a Mnemosyne trial is now guaranteed to show you only options related to your class and race. Future boon choices beyond the first are unchanged.
+
+ - Mnemosyne denizens now drop gold equal to roughly 25% of the open-world equivalent.
+
+ - Mnemosyne denizens offer more experience when slain.
+
+ - Over 40 new class and racial boons have been added to the Mnemosyne. Any current runs in progress should restart to get access to the full selection of boons.
+
+Published by my decree on the 11th of Aeguary, in the year 1008 AF.
+
+=====POST changes 392 1782690540 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 28th of June, and the following changes have been implemented:
+
+ - "Roll Hide" is now a rare boon, up from uncommon.
+
+ - The memory shop reward, a coalescent mist, will now change the following additional items: Belt, talisman, amulet, goggles, gauntlet, staff, diadem, cape.
+
+ - "Wrath and Righteousness" now carries a cooldown of one hour.
+
+ - Adjusted the damage output of manifested nightmares.
+
+ - Mnemosyne ripples will now award renown every 10 ripples in addition to the entry level adventures at 1, 5, and 10 ripples.
+
+ - Various bugfixes with affixes, particularly those present only in high level ripples.
+
+ - Adjusted the damage of tash'la interceptors.
+
+ - Nuskuwe lava wyrms no longer flee from combat in their Mnemosyne incarnations due to a persistent bug with charm.
+
+ - HELP 14 now also accepts 'HELP PVE' and has been consolidated to include various adjacent files of note.
+
+ - "Blade of Celestia" proc change significantly increased.
+
+Published by my decree on the 10th of Scarlatan, in the year 1008 AF.
+
+=====POST changes 393 1782951120 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 2nd of July, and the following changes have been implemented:
+
+ - Crafted plushes can now be embroidered. Normal embroidery rules and processes apply.
+
+ - Fullsense was intended to be 2.5 seconds equilibrium only if you were both a blademaster or monk who owned a veil. It is now correctly respecting this, not always giving the bonus (so it is slower for everyone else as intended).
+
+ - "Rose of Pain" no longer gives burning on kill but instead reduces fire resistance to resolve some conflicts.
+
+ - "Restoration" now restores 25% willpower and endurance, up from 10.
+
+ - "Impetuous" now additionally increases health and mana elixir potency by 25% while active, and its balance bonus is increased to 25%.
+
+ - "Furious Speed" now additionally reduces all damage taken by 20%.
+
+ - "Resourceful" should now correctly restore class resource, not deplete it.
+
+ - Fulcrums are now correctly wiped from ripples upon completion (or failure, but lets stay positive!)
+
+ - The rose of pain boon now applies its benefits (and not just the penalties, tough life)
+
+ - The cavalry boon should behave as expected now.
+
+ - Dungeons now wipe nonmobs more aggressively on ripple complete (so icewalls and similar no longer pursue you into the hub room). Noteably also removes the ability to trick the dungeon into moving a psionic projection into the hub, you fiends.
+
+ - Wading and invading are now considered hostile acts (so drop reflections etc and cannot be done while graced).
+
+ - Conqueror boon now calculates off of relative percentage health, not flat values.
+
+ - Death's Demise now removes your death's cape bonus when you take the boon, not when you next kill a mob.
+
+ - The stone stomach boon now actually disables vitals sip. Be warned...
+
+ - Accumulating health/mana bonuses are now preserved through wade pauses. Unfortunately this will reset any that are currently in progress, so if this really matters to you for a current run let us know and we'll sort something out for you.
+
+ - The halfthought boon is now correctly only available to monks.
+
+ - Duplicate bosses should no longer occasionally spawn.
+
+Published by my decree on the 7th of Lupar, in the year 1008 AF.
+
+=====POST changes 394 1783015860 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 2nd of July, and the following changes have been implemented:
+
+ - Wrath and righteousness will no longer cure permanent afflictions or remove permanent defences.
+
+ - Boons that lose trackers and similar no longer work on bosses.
+
+ - The Vitalising Tincture boon now carries a 20 second cooldown before you can benefit from it again.
+
+ - Fixed a longstanding bug in serverside curing where if you had any incurable affliction for some reason it'd consider all future affs on lower priorities incurable too, but only if it was in the next slot internally. This applied in and outside of dungeons and has probably been around a very long time, so will likely resolve some weird edge case behaviours that randomly seemed to show up without rhyme or reason.
+
+ - Being in the Mnemosyne now counts as being exempt from the Oniar queue, similar to Underworld/Annwyn.
+
+ - Boons that make you immune to an affliction now override ones that make you have that affliction permanently. Rejoice.
+
+ - Flood and elemental surge (from Artificing) no longer defeat the 'frozen ground is here to stay' rule in Mnemosyne.
+
+Published by my decree on the 25th of Lupar, in the year 1008 AF.
+
+=====POST changes 395 1783069200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 3rd of July, and the following changes have been implemented:
+
+ - Some immunity boons have been increased by one tier level of rarity.
+
+ - "Crushing" now applies only one fracture.
+
+ - New affix at level 45+: "Rimewrought."
+
+ - New affix at level 35: "Venomous."
+
+ - "Haemophiliac" bleeding reduced to be more consistent.
+
+ - "Haemophiliac" resource cost increase now works as intended.
+
+ - "Convocation" is now a rare boon.
+
+ - "Resourceful" now correctly restores class resource instead of depleting it.
+
+ - "Careless Whisperer" and "Truther" are now mutually exclusive.
+
+ - Various boons with inverted flags (aka something restores instead of drains or vice versa), fixed.
+
+Published by my decree on the 15th of Phaestian, in the year 1008 AF.
+
+=====POST changes 396 1783116780 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 3rd of July, and the following changes have been implemented:
+
+ - The promo item, a handful of sparkling snow, will now change the following additional items: Belt, talisman, amulet, goggles, gauntlet(s), staff, diadem, cape.
+
+ - "Famine" has been reworked: Now a chance to trigger the hunger effect, no longer causes permanent nausea, but reduces healing done by 20% in addition.
+
+ - New affix at level 35+: "Splinterbark."
+
+ - "Shattered Glass" now provides a shield for 3 seconds, instead of a prismatic barrier for 5 seconds.
+
+ - New affix at level 45+: "Heretical." Mutually exclusive with Dreambound/cursed/wracked.
+
+Published by my decree on the 3rd of Chronos, in the year 1008 AF.
+
+=====POST changes 397 1783414800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 7th of July, and the following changes have been implemented:
+
+ - The crystalline hourglass will now only work from the Prime Material Plane, and respects monolith.
+
+ - Mobs now 'act' faster as you descend deeper into the Mnemosyne. This is non attack based actions like tracking, mob attack rate and other combat actions remains as before.
+
+ - Forgeweaver boon now works for dragons.
+
+Published by my decree on the 11th of Sarapin, in the year 1009 AF.
+
+=====POST changes 398 1783461120 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 7th of July, and the following changes have been implemented:
+
+ - The 'Peaceful' affix in the Mnemosyne that once prevented battlerage afflictions has been disabled.
+
+ - "Sword of Creation" now additionally makes Dawnhand last forever.
+
+ - "Vengeance of Starhome" now correctly stacks its damage increase.
+
+ - There is now an extra affix applied to dungeons that reach the formidable ripple 100 mark.
+
+ - There is now support for specific ability checks on boons beyond just having a given skill, so situations like tooros boons showing up for Depthswalkers who haven't researched conquest should no longer happen.
+
+ - There is now support for boon chains, (i.e. having x boon unlocks the ability for y boon to show up which unlocks the ability for z boon to show up... etc).
+
+ - New affix at ripple 100: "Iconoclast." Replaces Heretical. Note: not mutually exclusive with Dreamcursed. Beware.
+
+ - Various Mnemosynian wyrms that had no resistances now do.
+
+ - Ramean can now, obviously, fly.
+
+ - Various bosses and denizens in the Mnemosyne, along with their overworld counterparts, now have appropriate damage resistances.
+
+Published by my decree on the 23rd of Sarapin, in the year 1009 AF.
+
+=====POST changes 399 1783572120 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 9th of July, and the following changes have been implemented:
+
+ - The "Exsanguinate" affix (Ripple 150+) no longer causes corrupted humours but instead does something different!
+
+ - Fixed an issue with "Heretical" and "Iconoclastic" affixes preventing the priests being spawned in rooms beyond the current wader's.
+
+ - "Heretical" is now a level 60+ affix.
+
+ - Manifested nightmares resists and health has been reduced.
+
+ - Druid's boon 'Symbiotic Swarm' now requires you to have the wildgrowth defence active and its proc chance and damage has been increased.
+
+ - Priest's boon 'Celestial' now requires the hunt heresy defence to be active.
+
+ - Added new Earthlord boon: Landslide
+
+ - Added new Firelord boon: Spark of Kkractle
+
+ - Added new Bard boons: Shadow Tempo, Warmarch, and Songstep (Legendary)
+
+ - Added new Depthswalker boons: Timequake, Herald of Infirmity
+
+ - Added new Priest boons: Visions of Hell, Righteous Brand
+
+ - Added new Paladin boons: Holy Consecration, Crusader
+
+ - Added new Unnamable boons: Horror's Embrace and Shimite's Blessing
+
+ - Added new Apostate boon: Deathtempest
+
+ - Added new Occultist boons: Entropic Unmaking, Mutilation, A Feast Upon Creation (Legendary)
+
+ - Added new Pariah boons: Eternity, Lord of Flies (Legendary)
+
+ - Added new Jester boons: Motley Bop, Wallop
+
+ - Added new Serpent boons: Searing Light, Serpentine
+
+ - Added new Druid/Sentinel boons: Feral Awakening (Legendary), plus four related and unlocked boons
+
+ - Added new Dragon boon: Krenindalan Storm (Legendary)
+
+ - Added new Blademaster boon: Legend of Man and Blade (Legendary)
+
+ - Addew new Magi boon: Hot Springs
+
+ - The 'Reaped' Boon is no longer pariah only and can now be rolled by all intelligence based classes, including within the first boon offering.
+
+ - New legendary boon added 'Reaver'. This can be rolled by all strength and dexterity based classes, including within the first boon offering.
+
+ - Please Note: Reaper, Reaver, and Reaped are all mutually exclusive with one another.
+
+ - The 'Pinpoint' boon now echoes up to 8 times.
+
+ - Depthswalker's 'Flashforward' boon now grants bonus damage instead of dexterity.
+
+Published by my decree on the 4th of Aeguary, in the year 1009 AF.
+
+=====POST changes 400 1783765140 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 11th of July, and the following changes have been implemented:
+
+ - Giacinto's resistances are now significantly lower.
+
+ - "Oracle" is now rare, down from legendary.
+
+ - "Gravedigger" will no longer be offered if "Death's Demise" is chosen.
+
+ - The Dungeoneer gear set bonus now provides 20% resistance penetration in place of the previous effect.
+
+ - When moving to the hub at the beginning of the next ripple, players are now fully healed. This will solve issues with permanent afflictions from affixes etc carrying over when they shouldn't.
+
+ - Issues involving the heraldric divisions "tierced per bend" and "tierced per bend sinister" not recognising tertiary tinctures have been resolved.
+
+ - Ioje is now a valid Origin.
+
+ - When a quest is added to your log, the id will also now be specified.
+
+Published by my decree on the 8th of Scarlatan, in the year 1009 AF.
+
+=====POST changes 401 1784019600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 14th of July, and the following changes have been implemented:
+
+ - The Dungeoneer gear set now has two additional pieces in the gloves and chest slots.
+
+ - The Dungeoneer gear set pieces are now effective only within the Mnemosyne.
+
+ - The Dungeoneer gear set now has two additional pieces in the boots slot.
+
+ - Bladedance flourish now works against mobs.
+
+Published by my decree on the 4th of Lupar, in the year 1009 AF.
+
+=====POST changes 402 1784309580 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 17th of July, and the following changes have been implemented:
+
+ - The frequency of Giacinto's transfix attack in the Mnemosyne has been reduced.
+
+ - The 'Haemophiliac' affix no longer increases willpower costs by 20%, it now only increases mana costs.
+
+ - Errant dust elementals no longer prone before dealing limb damage to the head, meaning you can now parry the limb damage from this attack.
+
+ - The 'Prey on the Weak' affix in the Mnemosyne that gives mobs the ability to critically strike you alongside permanent sensitivity will now only appear in ripples 100+.
+
+ - A new affix 'Tenderised Flesh' has been added to replace 'Prey on the Weak' at ripples 50+.
+
+Published by my decree on the 9th of Glacian, in the year 1009 AF.
+
+=====POST changes 403 1784409060 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 18th of July, and the following changes have been implemented:
+
+ - The promo item, a handful of glittering mud will now change into these additional items: cloak, cape, diadem, talisman, amulet, gauntlets, googles, staff, and robes.
+
+ - A new Memory Shop reward item is now available: an ancient whetstone. Like the glittering mud, sparkling snow and the coelescent mist, an ancient whetstone can be applied to certain resetting items, just this time it is all weapons! The list of available items is as follows: blackjack, splinter, scythe, phylactery, rapier, dagger, knuckles, mace, mirror, trident, spear, handaxe, knife, dirk, lash, fangs, battleaxe, scimitar, morningstar, flail, sword, warhammer, or longsword.
+
+Published by my decree on the 12th of Mayan, in the year 1009 AF.
+
+=====POST changes 404 1784852880 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 24th of July, and the following changes have been implemented:
+
+ - Manifested nightmares in Mnemosyne wades no longer enrage by default.
+
+ - Canopic jars may no longer be clasped in the Mnemosyne.
+
+ - Balance and equilibrium bonuses from boons are now calculated multiplicatively with one another, rather than additively. In effect, this means that stacking multiple balance related boons will be slightly less effective. (e.g. 30%+20%+20% no longer adds up to a 70% faster recovery, but instead compounds to about 55%)
+
+ - The Priest boon 'Celestial' now additionally delivers the battlerage sensitivity affliction when it procs.
+
+ - The Occultist boon 'Entropic Unmaking' now gives a long lasting battlerage sensitivity affliction instead of its previous effect to better synergise with attend.
+
+ - The Apostate boon 'Daemonform' now requires you to have the truestare defence active to benefit from its effect.
+
+Published by my decree on the 10th of Scarlatan, in the year 1010 AF.
+
+=====POST changes 405 1785078780 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 26th of July, and the following changes have been implemented:
+
+ - Denizens in the Mnemosyne no longer gain immunity to stun, fear, and charm upon reaching a high enough level.
+
+ - Boss floors can no longer roll the 'Endless Wrath' affix that makes all mobs enrage.
+
+ - The battlerage CHARM affliction has been reworked. It now gives denizens a 20% chance to miss their attack (similar to the clumsy affliction) and reduces their damage dealt by 20% (similar to the weakness affliction). HELP BATTLERAGE has been updated to reflect this.
+
+ - Some context for the above change. Charm has long been considered an underwhelming battlerage affliction outside of niche scenarios, and has been a technical nightmare for us to support. This rework turns charm into a straightforward defensive option that stacks with other battlerage afflictions with the aim of giving it a clearer role in PvE combat.
+
+Published by my decree on the 23rd of Valnuary, in the year 1010 AF.
+
+=====POST changes 406 1785542160 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 31st of July, and the following changes have been implemented:
+
+ - Paragons can now be referred to by the paragon name. For example, INSERT CRUCIOUS INTO FULLPLATE will now work instead of having to know your crucious paragon's ID.
+
+ - When under a reckless-style condition (and you know you're reckless, undetected masked reckless does not apply for the purposes of this change) hard vital overrides that force a health sip even when mana priority is in effect no longer apply. This should mean you can now set to sip mana as priority in serverside and being reckless won't cause you to constantly sip health instead.
+
+ - Training dummies can no longer be critically hit.
+
+ - Dreamcursed change to spawn reduced and volume of spawns adjusted.
+
+Published by my decree on the 1st of Sarapin, in the year 1011 AF.
+
+=====POST changes 407 1785834000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 4th of August, and the following changes have been implemented:
+
+ - Serverside is now more absolute in its refusal to focus when you've told it not to under guilt. Previously it could still do so if certain conditions were met.
+
+ - Afflictions given via boons can no longer become masked to serverside under certain situations, so they should now always be respected.
+
+ - Bows, elemental staffs and stilettos have been added to an ancient whetstone reward from the memory shop.
+
+Published by my decree on the 7th of Miraman, in the year 1011 AF.
+
+=====POST changes 408 1786055880 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 6th of August, and the following changes have been implemented:
+
+ - Followers are now correctly lost upon invading the Mnemosyne.
+
+ - The 'Ceylon's Resolve' boon now only carries forward damage dealt by critical hits and clears the stored damage when your maya figurine procs, meaning it no longers carries forward all damage dealt across multiple mobs.
+
+ - There is a now a coloured line to indicate the presence of a lava environment in a room.
+
+ - The cold resistance malus and fire resistance buffs of being underwater have been halved. (-20% cold resistance and +30% fire resistance)
+
+ - Boons that deal damage such as Agoraphobic and Claustrophobic can no longer proc themselves multiple times in a row.
+
+ - 'Morudai', 'Homebound', and 'Seclusion' now set your health to 200% of its maximum in addition to its previous effects, but can only proc once per ripple. They are also Uncommon now instead of Rare.
+
+ - Runewarden's 'Thunderclap' boon is now Rare instead of Uncommon.
+
+ - The 'Haemophiliac' and 'Exsanguinated' affixes now remove the willpower cost of clot and also do not apply their bleeding if you already bleed for a certain amount of your maximum health (the amount varies on the affix).
+
+Published by my decree on the 19th of Ero, in the year 1011 AF.
+
+=====POST changes 409 1786352400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 10th of August, and the following changes have been implemented:
+
+ - "Bodybuilder" no longer echoes.
+
+ - "Bodybuilder" now increases health by 2 points per kill (was 3), and no longer reduces mana.
+
+ - "Expansive Mind" is no longer echoable.
+
+ - "Expansive Mind" now increases mana by 2 points per kill (was 3), and no longer reduces health.
+
+ - "Corrupted Cold" now only imposes permanent tenderskin (was dehydration + tenderskin).
+
+ - "Coarse Flesh" permanent timeflux has been changed to permanent dehydration instead.
+
+ - "Shattered Glass" no longer causes you to bleed.
+
+ - Denizens in Mnemosyne wades now become resistant to critical hits at ripples 150+.
+
+ - The attack speed cap for denizens in the Mnemosyne has been increased at ripples 150+.
+
+ - There is now an additional affix for those who manage to go as far as ripple 200+ in the Mnemosyne. (5 affixes total at 200+)
+
+ - "Master of Harmony" is now a rare tier boon (was legendary).
+
+ - "Master of Harmony" bubble duration reduced to 5 seconds, and now additionally causes 5% health in bleeding on proc.
+
+ - Puppetry and Vodun leech no longer distribute the experience gained from kills in the Mnemosyne.
+
+Published by my decree on the 1st of Chronos, in the year 1011 AF.
+
+=====POST changes 410 1786475640 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 11th of August, and the following changes have been implemented:
+
+ - Spiritshields now function for all players in Mnemosyne, not just for the people they can benefit in open play.
+
+ - The calcified affliction should now resolve around the expected time, 4.2s.
+
+ - Bard's Elegy composition should now properly restrict the celerity of enemies who hear it.
+
+ - For Sublimation alchemists, overdrawing identity will now properly refresh identity for the duration.
+
+ - Thornrend should no longer randomly target limbs when no limb is provided and no limb is targetted via AB SURVIVAL TARGETING.
+
+ - Scattering rotting remains while phased will now unphase the scatterer.
+
+Published by my decree on the 10th of Glacian, in the year 1011 AF.
+
+=====POST changes 411 1786718520 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 14th of August, and the following changes have been implemented:
+
+ - In ret vibes, certain instant commands (e.g. echo, setalias) will no longer cause serverside curing to override the current command in transit.
+
+ - Following someone through various means of teleportation should no longer follow them $dir
+
+ - Serverside curing will now handle the case where a stackable affliction has a base-level priority equivalent to the default affliction priority, while a priority is set for a certain count of stacks. E.g. you can now have CURING PRIORITY BURNING 8 and CURING PRIORITY BURNING5 2 in the priority list together without issues. Burning 1 through 4 would be handled with the base-affliction priority.
+
+ - Thirsty faced urn should now work as advertised.
+
+ - Fixed an issue with setting priority for multiple stacking afflictions where one affliction's count could carry over to the next.
+
+ - Various channels have been adjusted to be less sensitive to player input. Some will see minor improvements: dragonforming, JITB, CTF/KOTH planting/uprooting, and immunity. Others will see major improvements in allowing config/curing/echo/alias commands: Alchemist reave, Priest judge, Apostate eliminate, Serpent execute, Blademaster deathstrike, interacting with karma items, Alchemist etherchannel, Metamorphosis spring, Necromancy desecration, Necromancy transverse, and last but not least, behead.
+
+ - The Ka'doloki harbour should no longer experience conflicts with ships on and off the wilderness map.
+
+ - The shop at the Ka'doloki harbour is now a denizen shop: ASK the atavian there for their WARES as normal.
+
+Published by my decree on the 3rd of Daedalan, in the year 1012 AF.
+
+=====POST changes 412 1787043600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 18th of August, and the following changes have been implemented:
+
+ - Engage should no longer randomly drop.
+
+ - Some particularly rare dragon talisman pieces should drop more often.
+
+Published by my decree on the 18th of Scarlatan, in the year 1012 AF.
+
+=====POST changes 413 1787080620 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 18th of August, and the following changes have been implemented:
+
+ - Ormyrr no longer unphase players.
+
+ - Giant crows are now somewhat less deadly.
+
+ - The "Fae-lapse" boon no longer fades instantly and it is now a RARE boon.
+
+ - CURING AEONLIKERET has been added to configure serverside curing to work similarly in aeon and ret without the need for aeoncommand.
+
+ - Ground runes will now respect forced enemy conditions, not just enemy lists.
+
+ - You can now submit quest related bugs using QUESTBUG <ridiculously detailed description of problem>. This will help us categorize bugs and focus our work and get bugs handled more quickly.
+
+ - Bug reports will no longer expire. Ever. May Sarapis have mercy on our souls.
+
+ - Harvestable plant growth rates and room-maximums have been increased by roughly 50% across the board. Praise Gaia!
+
+ - Runelore runeblade configuration empowerment has been reworked slightly. Empowerment is now per-runeblade, and will auto-empower when sketching a configuration (can still be cleared with EMPOWER PRIORITY CLEAR). This means that all current empowerment priorities have been cleared and must be re-set per weapon at this time. Existing runeblades with configurations will not have the default empowerment priority set. For visibility, RUNEBLADESLIST now exists to see your runeblades, their main rune, configuration, and empower priorities. Main rune decay times now match ruenblade empower duration (100 months).
+
+Published by my decree on the 3rd of Ero, in the year 1012 AF.
+
+=====POST changes 414 1787648400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 25th of August, and the following changes have been implemented:
+
+ - Added new config - CURING CLOTTO
+
+ - Added batch clotting (see AB SURVIVIAL CLOTTING for details).
+
+ - Dying to a knockback attack in the Mnemosyne should now behave more sanely.
+
+ - Getting stuck in a ripple with no denizens should be less likely.
+
+ - RUNEBLADESLIST output now lists configuration runes in the proper order.
+
+ - The classlead changes for Kkractlebrand serverside curing and Woe Chaoswars were reverted temporarily but should now be in effect.
+
+Published by my decree on the 11th of Mayan, in the year 1012 AF.
+
+=====POST changes 415 1787679120 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 25th of August, and the following changes have been implemented:
+
+ - We have corrected a truly grievous oversight: there is now a "bro" emote.
+
+ - You can now add relevant items and/or denizens to bug reports using BUGDETAIL <bug id> <item/denizen id>. This will help us resolve bugs faster since we won't have to go looking for the denizen or item IDs ourselves. Future updates will add various search abilities based on these details as well.
+
+ - Empire urn mounts can now be referenced like other urn mounts, via urn/<player>
+
+Published by my decree on the 19th of Mayan, in the year 1012 AF.
+
+=====POST changes 416 1787763840 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 26th of August, and the following changes have been implemented:
+
+ - The garden may now comment on bugs in a way visible to players, and be notified when mortals comment on bugs via BUGAPPEND. Additionally, typing in BUG now shows BUG syntax.
+
+Published by my decree on the 18th of Sarapin, in the year 1013 AF.
+
+=====POST changes 417 1787850960 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 27th of August, and the following changes have been implemented:
+
+ - Fixed a bug preventing balance recovery boons from modifying the arm balance for monks.
+
+ - The Psion boon 'Prophet of Creation' should now properly negate a denizen's next attack.
+
+ - Fixed a bug that caused damage immunities granted from boons to sometimes not apply.
+
+ - Serverside curing will now only display the message for not being able to cure something due to broken arms/entangle/etc. one time.
+
+ - Serverside curing will no longer eat moss/potash when under the effect of boons which disable them.
+
+ - Serverside curing will now drop elemental resistances from your defence priorities rather than spamming attempts to put them up when you don't have the enchantment.
+
+ - Serverside curing will no longer spam cures while asleep. Particularly, this should improve when under the effect of the Restoral boon.
+
+ - CURING REJECTION is now detailed in CURING
+
+ - You may now STOP in ret vibes without incurring the standard delay.
+
+ - Serverside curing will no longer eat all your calcite/pear if you predict the pressure affliction
+
+Published by my decree on the 17th of Daedalan, in the year 1013 AF.
+
+=====POST changes 418 1787942040 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 28th of August, and the following changes have been implemented:
+
+ - Added BUG PRIO, which allows you to select one bug which is your highest priority bug. See BUG for more details.
+
+Published by my decree on the 17th of Aeguary, in the year 1013 AF.
+
+=====POST changes 419 1788006540 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 29th of August, and the following changes have been implemented:
+
+ - The voyage of sight should be working properly again.
+
+ - AUDIT output has been rewritten to show both the flat value for resistances and now also the multiplicative running total, to give a more accurate effective value. Many values given are now also more accurate.
+
+Published by my decree on the 10th of Miraman, in the year 1013 AF.
+
+=====POST changes 420 1788229860 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 1st of September, and the following changes have been implemented:
+
+ - Limbs, health, and mana will now reset upon entering any arena. Additionally, the lifesteal defence granted by the sycophantic shoulder cape will be stripped on entry to arenas.
+
+ - TALISMANSEARCH will now allow you to search over talismans, similar to ARTSEARCH for artifacts.
+
+ - The boon 'Negotiator' now grants 1 reroll per boon claimed, respecting the 3 reroll cap. Instead of granting 5 rerolls once.
+
+Published by my decree on the 22nd of Ero, in the year 1013 AF.
+
+=====POST changes 421 1788281040 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 1st of September, and the following changes have been implemented:
+
+ - Vitality will no longer be put on a permanent session cooldown if it triggers while wading the mnemosyne.
+
+ - The boon 'Negotiator' no longer grants a reroll on every ripple alongside its original effect. Instead, it grants access to a new boon 'Renegotiate' which grants you a reroll and always appears in your boon offerings.
+
+Published by my decree on the 11th of Valnuary, in the year 1013 AF.
+
+=====POST changes 422 1788858000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 8th of September, and the following changes have been implemented:
+
+ - SHIPRETURN is no longer possible phased.
+
+ - Serverside curing will now respect defences that are stripped while under the effects of blackout.
+
+ - Various typo fixes along with a change to the line for missing with a thrown weapon.
+
+Published by my decree on the 21st of Sarapin, in the year 1014 AF.
+
+=====POST changes 423 1788903360 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 8th of September, and the following changes have been implemented:
+
+ - Corpses from denizens killed in the Mnemosyne now have a cap on their maximum essence value.
+
+Published by my decree on the 9th of Daedalan, in the year 1014 AF.
+
+=====POST changes 424 1788990900 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 9th of September, and the following changes have been implemented:
+
+ - Alchemists can now strike out against the formicaries of Eleusis. Read AB ALCHEMY REPRESS and AB ALCHEMY CALCINATE to learn more.
+
+ - Fixed an issue causing high level mobs to continue being worth small amounts of gold even past the GOLDCAP.
+
+ - The parasite affliction now correctly disables natural health and mana regeneration when given by a denizen.
+
+Published by my decree on the 8th of Aeguary, in the year 1014 AF.
+
+=====POST changes 425 1789462800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 15th of September, and the following changes have been implemented:
+
+ - the Capsule talisman (tlalaiad in moderngods) can no longer be used as titan.
+
+ - You can now use AUDIT CRITRATE to see a breakdown of your critical hit rate. AUDIT CRITICAL still shows your critical hit bonus.
+
+ - Upon disconnecting from within the Mnemosyne, adventurers will be returned to their depths upon reconnecting, provided it has has not already collapsed.
+
+ - The Mnemosyne should no longer strip defences again some time after leaving it.
+
+ - Commodity distribution has been tweaked slightly to ensure tiny lodes no longer spawn.
+
+Published by my decree on the 14th of Lupar, in the year 1014 AF.
+
+=====POST changes 426 1789496160 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 15th of September, and the following changes have been implemented:
+
+ - We have fixed a lot of bugs concerning envenoming arrows. Be aware of changing behavior, things working that didn't before, and of course the possibility of things that worked before that no longer do.
+
+ - You can now envenom arrows inline with the shoot command - SHOOT <target> [<direction>] [<venom>]. This will automatically use envenomed arrows in your quiver if you have them or pull venom from a vial if not. NOTE: While envenoming separately will envenom 5 arrows per sip, using the inline command will use 1 sip per arrow! Serpents who are able to secrete arrows will use arrows from their quiver first, and then secrete venom if your quiver doesn't have envenomed arrows.
+
+Published by my decree on the 23rd of Lupar, in the year 1014 AF.
+
+=====POST changes 427 1789758720 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 18th of September, and the following changes have been implemented:
+
+ - The indifference affliction now prevents battlerage generation as well as the use of battlerage abilities.
+
+ - The clumsiness affliction now grants a 33% chance for a battlerage ability to fail. This still consumes rage and places the ability on cooldown.
+
+ - Health and mana are now correctly masked in QSC while you have the recklessness affliction.
+
+ - The 'Corrupted Cold' boon now grants permanent indifference instead of permanent tenderskin.
+
+ - The cooldown on kai enfeeble imposed by the 'Spirit Rend' boon is now 30 seconds instead of 60.
+
+ - The 'Spirit and Soul' boon is now rare instead of legendary.
+
+ - The monk boon 'Kevadrin's Patience' has been reworked and renamed to 'Patience of Mind'.
+
+ - The monk boon 'Halfthought' has been reworked and renamed to 'Spiritguard'.
+
+Published by my decree on the 21st of Glacian, in the year 1014 AF.
+
+=====POST changes 428 1789759620 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 18th of September, and the following changes have been implemented:
+
+ - The 'Ogre's Strike' boon now reduced critical chance by 1% instead of 2%.
+
+ - The 'Ogre's Speed' boon now reduced critical chance by 3% instead of 4%.
+
+ - New Boon Added: Passionate
+
+Published by my decree on the 21st of Glacian, in the year 1014 AF.
+
+=====POST changes 429 1789940400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 20th of September, and the following changes have been implemented:
+
+ - Rhivona was released briefly from the clutches of Niflheim to grant HE ARMS RESET.
+
+ - The HEALTH, HP and MANA commands now also masked by recklessness... Monsters.
+
+ - Health and mana sip cures can now be added to the curing queue, e.g. CURING QUEUE ADD SIP HEALTH, CURING QUEUE ADD APPLY HEALTH TO TORSO
+
+ - Fixed some edge cases where metabolise could prevent two of the same affliction sourced from a single player.
+
+Published by my decree on the 21st of Sarapin, in the year 1015 AF.
+
+=====POST changes 430 1790025660 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 21st of September, and the following changes have been implemented:
+
+ - Attempting to prospect for commodities that can't be found in lodes will now result in a failure rather than sending out a doomed prospecting crew.
+
+ - Uncurable afflictions will no longer cause other stacking afflictions of lower priority to be ignored by serverside curing.
+
+ - Fixed a bug with the Blademaster combo boon having a shorter equilibrium cost than intended.
+
+ - Fixed a bug where the damage dealt by the Blademaster combo boon was incorrectly triggering on-hit boon effects.
+
+Published by my decree on the 20th of Daedalan, in the year 1015 AF.
+
+=====POST changes 431 1790287500 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 24th of September, and the following changes have been implemented:
+
+ - The Dragon breath boon 'Thundercry' has been renamed to 'Thunderspark' and now afflicts with recklessness instead of fear.
+
+ - The bard combo boon no longer requires 'Songstep' and instead requires the 'Flow State' boon.
+
+ - A class-based combo boon has been added for each of the four Elemental Lords.
+
+ - New generic boon added: Stoneform
+
+ - The magi boon 'Earthen Weights' has been removed.
+
+Published by my decree on the 18th of Scarlatan, in the year 1015 AF.
+
+=====POST changes 432 1790672400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 29th of September, and the following changes have been implemented:
+
+ - NoRandomCure is now shown on affliction show, to reflect if an affliction can be cured vs methods such as actives and passives that target afflictions.
+
+ - Cadmus curse references have been removed from affliction show and affliction list outputs, as its not in the game currently.
+
+Published by my decree on the 24th of Phaestian, in the year 1015 AF.
+
+=====POST changes 433 1790704260 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 29th of September, and the following changes have been implemented:
+
+ - Players may now see the abilities of various weaponmastery specialisations via AB 2h, dwc, snb, or dwb (or by using their longform equivalent e.g. AB DUALBLUNT).
+
+ - ARTIFACT POWER SHOW <power> will now show if you already own a power, and what items it is on if so.
+
+ - Number of seats may now be specified for designs.
+
+ - Fireplace design sketchs now default to be containers as required.
+
+ - For a small fee, designers may now conceal/reveal body parts for a design after the approval process, if it is of the appropriate type.
+
+Published by my decree on the 8th of Chronos, in the year 1015 AF.
+
+=====POST changes 434 1790777100 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 30th of September, and the following changes have been implemented:
+
+ - The cooldown on the Wrath and Righteousness boon is now reduced by 5 minutes per echo, rather than 10 minutes.
+
+ - Fixed an issue with bonus affix count from ripples 200+ not applying (as noted in Changes #409).
+
+ - There is now an additional affix for those of you who manage the colossal feat of ripples 300+.
+
+ - Denizens in the Mnemosyne will now block some forms of magical travel and tumbling at ripples 350+.
+
+ - Fixed a bug with the Eternal Spark boon increasing fire resistance rather than ignoring it.
+
+ - Fixed a bug with Terror of the Skies applying to boss denizens.
+
+Published by my decree on the 4th of Glacian, in the year 1015 AF.
+
+=====POST changes 435 1791760860 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 11th of October, and the following changes have been implemented:
+
+ - AUDIT now includes a lot more endurance and willpower regens and drains. Continue to send in bug reports for any that appear to be missing.
+
+ - The AUDIT command will now show a range of values whenever the actual value involves a random roll, though in most cases the actual likelihood of each value in the range will still be hidden.
+
+ - The platinum whistle should no longer fetch stabled mounts.
+
+ - Jousting messages now show your opponent's lance (classlead 138).
+
+ - The first action taken during a joust now has greater impact.
+
+ - Other various jousting bug fixes.
+
+ - Tentative changes for jousting: TURN effect has been adjusted slightly, and lance stats matter a bit more.
+
+Published by my decree on the 2nd of Chronos, in the year 1016 AF.
+
+=====POST changes 436 1791882000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 13th of October, and the following changes have been implemented:
+
+ - Skywatch and treewatch will no longer show an adventurer leaving before they descend.
+
+ - Groves Vigour and Panacaea are no longer considered offensive actions.
+
+Published by my decree on the 10th of Glacian, in the year 1016 AF.
+
+=====POST changes 437 1792264920 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 17th of October, and the following changes have been implemented:
+
+ - Formicaries are no longer able to hinder the movement of phased adventurers.
+
+ - Denizens in the Mnemosyne now have a cap on the amount of gold they can drop, regardless of their scaled level. The ripple at which this cap takes effect varies with each denizen's base strength, but you can generally expect gold drops to stop increasing above ripple 25.
+
+ - Dungeoneer gear no longer drops automatically in the Mnemosyne.
+
+ - The price of gear in the MEMORYSHOP has increased from 30 threads to 100 threads.
+
+ - A new crate of dungeoneer gear is now available in the MEMORYSHOP for 150 threads.
+
+ - The adventure "Complete five ripples of the Mnemosyne" has been removed.
+
+ - The adventure "Complete ten ripples of the Mnemosyne" now rewards 400 renown.
+
+ - The completion logic for Mnemosyne adventures has been reworked. Players must now clear a cumulative total of 10 ripples to receive the rewards, rather than clearing a ripple divisible by 10. If you notice inconsistent behaviour related to this please file a BUG.
+
+ - Some context for the changes above. We've been monitoring Mnemosyne rewards for some time and while we want it to remain rewarding, we do recognise that it has grown to be the best source of rewards for most things. These adjustments target three specific areas of rewards: gold, gear, and renown. We will continue to monitor these changes and may make further adjustments in the future, if needed.
+
+Published by my decree on the 16th of Aeguary, in the year 1017 AF.
+
+=====POST changes 438 1792348500 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 18th of October, and the following changes have been implemented:
+
+ - Special spectator functionality for the Delos arena has been temporarily disabled while we investigate a bug.
+
+ - Gmcp add/remove defence events for the tempo defence now include the type of the tempo. e.g. tempo(vivace).
+
+Published by my decree on the 15th of Miraman, in the year 1017 AF.
+
+=====POST changes 439 1792594620 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 21st of October, and the following changes have been implemented:
+
+ - You can now store gold, and only gold, in tailored wallets.
+
+ - CURING SCENARIOS has been added. See HELP CURING SCENARIO for additional context.
+
+ - CURING TREE SCENARIO has been removed, but CURING TREE ON/OFF retains the same functionality. Existing tree scenarios have been converted to generic scenarios. NOTE: tree scenarios may have been disabled as part of this change, so please verify your scenarios are enabled as expected.
+
+ - Survey reports should no longer include areas that will not spawn a caravan.
+
+Published by my decree on the 8th of Valnuary, in the year 1017 AF.
+
+=====POST changes 440 1792776480 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 23rd of October, and the following changes have been implemented:
+
+ - Several bugs have been fixed concerning the leadrope artefact. Most notably, denizens loyal to someone other than the leadrope holder will now be lost on leap, tumble, and other forms of movement that normally cause followers to be lost.
+
+ - UPCOMING has been expanded to include personal events. Full syntax can be found in UPCOMING HELP. The primary intent behind this is that you can also invite others to your personal events and invitees can RSVP yes or no. Each adventurer is currently limited to no more than 5 personal upcoming events at a time. Please only use these for events that you want to invite other adventurers to attend. For personal events that are just for you, use the REMINDER system.
+
+ - You can now enter UPCOMING event times in either GMT or Achaean time.
+
+ - UPCOMING INFO will now show GMT time, local time if CONFIG TIMEZONE is set, and also Achaean date/time.
+
+ - NOTE: UPCOMING times have always been subject to a potential for lag and shifting over time, especially over long periods of time. This has not changed. Continue to be vigilant in communicating specific dates and times as events draw close to occurring.
+
+Published by my decree on the 8th of Phaestian, in the year 1017 AF.
+

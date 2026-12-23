@@ -1,0 +1,47 @@
+Pasted by the maintainer 2026-12-14 (v4.7.663 live). Verbatim except repeated prompt lines trimmed.
+
+Wading the Mnemosyne.
+There are no obvious exits.
+As the Mnemosyne stretches ever on into the tides of Memory, you see flickers of power that may aid you in the trials to come:
+--------------------------------------------------------------------------------
+Psychic Mastery:              Your psychic damage is increased by 15% and you gain 10% psychic resistance.
+Crystal Blue Protection:      Upon killing a denizen, you have a 10% chance of gaining the prismatic defence for 5 seconds.
+Aurum Scales:                 Gain 25% resistance to psychic damage.
+Restoration:                  Restore your resources instead.
+--------------------------------------------------------------------------------
+BOON CLAIM <boon name> to pick one of the options.
+
+You feel a surge of energy course through your body as a sycophantic shoulder cape feeds upon the lifeforce of your fallen foe.
+Balance used: 2.8s.
+You eat a calamine crystal.
+
+(MNEM): [explore] grid swept -- patrolling for a boss / straggler until the boon screen.
+(LEVI): Still in Mnemosyne -- holding the bash curing set through the basher stop.
+[Armour]: Basher disabled -- swapping to 'pvp'
+(LEVI): Bashing finished. Started at (133 (79.16%) / 3706351g) and bashed for 2.19 minutes.
+[Armour]: Basher disabled -- swapping to 'pvp'
+[Armour]: Already swapping. Please wait.
+(MNEM): [explore] off (nowhere left to patrol).
+You have recovered your wind and are breathing normally once again.
+08:06:27:640 [9832] [98] |(478221)|[]
+You have no free trait slots.
+(the line "You have no free trait slots." 8 times in all, 08:06:27.683 to 08:06:27.777)
+--------------------------------------------------------------------------------
+You are holding:
+Misc:
+   paragon343178       a serendipitous paragon
+   pryall514756        a paragon u-notch pry tool
+   paragon424404       a nacreous deltahedral paragon
+   paragon417591       an aeneaous paragon
+...
+[Armour]: Swapping to 'pvp':
+[Armour]:   1: icosagon (20% crit boost) -> metalliferous (7.5% shifting resist)
+[Armour]:   2: metalliferous (7.5% shifting resist) -> deltahedral (morph, 10min CD)
+[Armour]:   3: crucious (crit multiplier) -> aeneaous (absorption)
+You pry out an auspicious icosagon paragon and retrieve it from the armour.
+You pry out a resonate metalliferous paragon and retrieve it from the armour.
+You pry out a crucious paragon and retrieve it from the armour.
+You insert your paragon into the embrasure.  (x3)
+(MNEM): cape: measured the reset -- first drop 241 s after
+
+The maintainer: "the basher should be paused not turned off here"

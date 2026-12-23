@@ -1,0 +1,154 @@
+14.10 Gear and Loot
+
+       PREV |                                                   | NEXT
+       14.9 | Foray Bounties                       Gear Trading | 14.11
+
+Whilst hunting in Achaea you may find yourself coming into possession of some gear: specialist equipment obtained from and designed for hunting and exploration. In many ways similar to artefacts, gear pieces each hold distinct effects which provide various bonuses and augmentations while hunting enemies or while travelling about the land in search of quests and other adventure.
+
+Note: Interacting with gear is done via the GEAR command. These are not items in the traditional sense and thus do not bloat your inventory. They are entirely distinct.  While equipped, however, your specialist gear will be revealed descriptively to those who LOOK at you.
+
+
+Acquiring Gear
+--------------
+
+Most commonly, gear can be obtained from denizens in the world when slain. Almost every area in Achaea that is worth hunting has the chance for its denizens to relinquish a piece of loot when slain. Other sources of gear include completing the toughest quests and defeating the most difficult denizens, whose rare trinkets and keepsakes contain among some of the most valuable and powerful effects.
+
+Some of these items may be distinctly flavoured for the area where they are obtained (Annwyn or the Underworld, for example), but many are simply the spoils of adventuring now left in your hands to enjoy.
+
+ GEAR LIST <filters> (filters being ALL, EQUIPPED, UNEQUIPPED, RESTORABLE, TRANSFORMABLE, or a slot)
+ 	- Displays your acquired gear based on your specific parameters.
+
+   *The list is grouped by tag, alphabetically, untagged, then junk last. Within each group it's sorted by effect, highest value first.
+
+
+Gear Slots
+----------
+
+Gear pieces all adhere to a specific "slot" in which they can be worn. Typically these include the head, hands, feet, chest, and trinket slots. Only one item can be equipped in each slot.
+ 
+ GEAR EQUIP <gear|set|tag>
+
+ GEAR UNEQUIP <gear|set|tag>
+  - Equips or unequips a piece of gear, or a set
+
+ GEAR [HIDE|REVEAL]
+  - Hides or reveals the appearance of gear on your person.
+
+
+Gear Effects and Sets
+----------
+
+All gear items carry their own independent effects and bonuses. These range in magnitude based on rarity, the set (if any), and an element of randomness in addition. The types of effects on items vary wildly, ranging from additional damage on your attacks to specific resistances, granular bonuses against certain denizen types, and a plethora of more distinct powers, such as that akin to the Rageblade relic of old...
+
+GEAR PROBE <gear>
+	- Examine a piece of gear to learn its slot, its rarity, its set (if any), remaining decay time, any constraints on where or how it operates (for instance a certain environment, area, or amount of battlerage), and of course its effect.
+
+GEAR SHOWOFF <gear> [FULL]
+	- Show off the description of a piece of gear to all present.
+	- FULL will additionally reveal the effect to those present.
+
+Some pieces combine to provide an extra benefit when worn as a full set. Sets typically consist of four pieces, with the trinket slot excluded. When probing a piece of gear, you will be able to determine which set, if any, it belongs to.
+
+GEAR [UNIQUE]TAG <gear> <tag>
+	- Tag your gear with a name for ease of handling.
+
+GEAR PREVIEW <set>
+	- While holding at least one piece from a set, view the bonus effect for that set, whether or not you currently have it equipped.
+
+
+Tagging Gear
+---------
+
+GEAR UNTAG <gear...> removes tags.
+	- It is possible to untag multiple at once, separated by spaces.
+	- Example: GEAR UNTAG 5 6 1
+
+GEAR JUNK <gear...> tags pieces as junk.
+
+GEAR DEDUP <gear|ALL> tags as junk any untagged, unequipped, unpreserved piece that another piece outclasses.
+	- Outclassed means the same slot, set and constraint, the same or lower rarity, and the same effects at the same or lower values.
+	- Multi-effect pieces are skipped from consideration on DEDUP due to complexity and no reasonable way to resolve a comparison.
+
+GEAR CLEANUP JUNK [CONFIRM] shows what would be scrapped, then scraps all junk on CONFIRM. It skips equipped and preserved pieces and warns when the ephemera cap would waste some of the value.
+
+(Note: A piece tagged junk needs no confirmation to scrap on its own.
+RESTORABLE and TRANSFORMABLE are also valid filters.)
+
+
+Rarity
+------
+
+Rarity determines the potential magnitude of its effect when obtained. Gear items come in three possible tiers of rarity: Common, Rare, and Remnant.
+
+	- Rarity has its own band of values, meaning that when considering two like for like pieces, the higher rarity should always outclass the lower.
+	- Rare piece effects will always be at the maximum end of the possible range, derived from the base item.
+	- Remnants will always go above the maximum effect range.
+	- Rarity does not affect decay time.
+
+
+Scrap
+-----
+
+Surplus gear pieces can be scrapped to obtain arcane ephemera. This unique material can then be utilised in transformation (via Augmentation) or restoration (via Armoursmithing), either via trade (see HELP GEAR TRADING), or directly if you possess the abilities yourself.
+
+GEAR SCRAP <piece#>
+	- Break down a piece of gear into arcane ephemera.
+	- The amount generated is based on the remaining decay time on the piece.
+
+GEAR LIST ALL
+	- Show your full list of gear as well as any ephemera obtained.
+	- Ephemera cannot be accumulated beyond 999 units.
+
+GEAR [UN]PRESERVE <tag>
+	- Flag (or unflag) a gear so as not to be scrapped
+
+
+Restoring and Transforming Gear
+-------------------------------
+
+Armoursmiths and those skilled with Augmentation will be able to offer their services in a gear trade to restore and transform gear. This costs the owner an amount of arcane ephemera.
+
+Restoration will restore your piece up to its maximum original decay time, while Transformation will attempt to reroll a piece's effect into another from those available within its set and slot.
+
+In cases where the same affix is rolled as the original, the magnitude will still be generated fresh.
+
+A piece of gear may only be restored up to three times, and transforming is limited to once per piece, but does not use up restoration charges.
+
+Note: trinkets cannot be transformed.
+
+
+Transform:
+
+GEAR TRANSFORM <gear> rerolls the piece within its slot. It upgrades common to rare 1% of the time and rare to remnant 0.1%.
+
+GEAR TRANSFORM <gear> INTO <slot> changes the piece to another slot in the same set. Not allowed to/from trinkets.
+
+  * Each piece can be transformed once, and transforming does not use up any of its 3 restorations.
+
+GEAR REVERT <gear>, within 60 seconds, undoes the transform, including any rarity upgrade. The transform still counts as used.
+
+
+Costs and values:
+
+RESTORE adds the piece's full maximum on top of what's left. It can only be used once the piece has decayed below its maximum, and it charges for all the months it adds.
+
+SCRAP gives two thirds of what it used to. Restoring a piece and then scrapping it can't make a profit.
+
+
+
+
+Gear Trading/Giving:
+-----------------
+
+Trading gear between adventurers uses a unique interface in order to facilitate the exchange of pieces. When engaging in a trade proposal, you will enter negotiation with the other party and be prompted on how to proceed. This does not follow typical Achaea item exchanges and gear does not behave like typical items.
+
+
+Giving gear:
+
+GEAR GIVE <gear> [TO] <person> hands a piece to someone in the room without opening a trade. It refuses equipped gear and doesn't work while you're mid-trade.
+
+
+*HELP GEAR TRADING contains full details on exchanging gear and should be consulted next.
+
+       PREV |                                                   | NEXT
+       14.9 | Foray Bounties                       Gear Trading | 14.11

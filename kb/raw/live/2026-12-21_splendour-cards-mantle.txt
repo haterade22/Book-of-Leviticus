@@ -1,0 +1,310 @@
+-- SELECTED rows of the maintainer's raw wade record of 2026-12-21 (Leviticus, a Runewarden, Season 3, v4.7.776 loaded): %LOCALAPPDATA%/LEVI/wades-raw/Leviticus Dom Profile/2026-12-21_094634_Runewarden.log and _part2.log.
+-- OURS. The rows are verbatim; rows between them are left out, and so is all talk. `>` is a command that we sent, `|` a line of the game,
+-- `V` a change of our vitals, `P` the prompt, `+aff`/`-aff`/`+def`/`-def` what GMCP said. The headings are ours.
+
+== The boon Splendour, and Oxygenated before it ==
+11:02:01.660 | Oxygenated:                   You are immune to the asthma affliction.
+11:02:29.624 > boon claim Oxygenated
+...
+11:34:55.687 | With every required boon now in hand, the mist of the Mnemosyne parts and bestows upon you another: Splendour.
+11:34:56.687 > boon contemplate Splendour
+11:34:56.736 | Splendour:
+11:34:56.736 | Rarity:             rare
+11:34:56.736 | Category:           Defence
+11:34:56.736 | Can echo:           No
+11:34:56.736 | Unlocked By:        Miracle and Prodigy
+11:34:56.736 | Your class-related active curing ability now heals you for 10% of your maximum health in additional to its other effects.
+
+== FITNESS with no asthma, Splendour held: 7 that ran ==
+11:51:30.819 > fitness
+11:51:30.937 | You are already quite fit.
+11:51:30.937 | Balance used: 1.8s.
+11:51:31.960 V charstats=Bleed:91/Rage:45/Spec:SwordandShield/Ferocity:0/empower:1 hp=23142 wp=49040
+...
+11:51:37.735 V charstats=Bleed:0/Rage:45/Spec:SwordandShield/Ferocity:0/empower:1 hp=22568
+11:51:37.737 | Health lost: 4 (raw).
+11:51:37.769 > fitness
+11:51:37.820 | You are already quite fit.
+11:51:37.821 | Balance used: 1.8s.
+11:51:38.100 V charstats=Bleed:125/Rage:45/Spec:SwordandShield/Ferocity:0/empower:1 hp=21684
+11:51:38.103 | Health lost: 884 (physical cutting).
+11:51:38.278 V charstats=Bleed:0/Rage:45/Spec:SwordandShield/Ferocity:0/empower:1 hp=27474 mp=9015 wp=48986
+11:51:38.282 | [Curing]: SIP HEALTH
+...
+11:52:42.109 V hp=16033
+11:52:42.110 | [Curing]: SIP HEALTH
+11:52:42.547 V charstats=Bleed:492/Rage:0/Spec:SwordandShield/Ferocity:0/empower:1 hp=17406 mp=578 wp=49050
+11:52:42.937 | [System]: Running queued balance command: FITNESS
+11:52:42.937 | You are already quite fit.
+11:52:42.937 | Balance used: 1.8s.
+11:52:43.556 V hp=16506
+11:52:43.557 | Health lost: 900 (psychic).
+11:52:43.761 V hp=15606
+11:52:43.764 | Health lost: 900 (psychic).
+11:52:43.848 V charstats=Bleed:482/Rage:0/Spec:SwordandShield/Ferocity:0/empower:1 hp=15114
+11:52:43.849 | Health lost: 492 (raw).
+...
+11:52:45.171 > fitness
+11:52:45.218 | You are already quite fit.
+11:52:45.219 | Balance used: 1.8s.
+11:52:46.627 V hp=12750 mp=2775
+11:52:46.629 | Health lost: 900 (psychic).
+11:52:46.631 | Health lost: 1464 (raw).
+11:52:46.744 V hp=11850 mp=2062
+11:52:46.746 | Health lost: 900 (psychic).
+...
+11:52:55.722 V hp=23358
+11:52:55.723 | [Curing]: SIP HEALTH
+11:52:56.807 > fitness
+11:52:56.879 | You are already quite fit.
+11:52:56.879 | Balance used: 1.8s.
+...
+11:52:59.368 > fitness
+11:52:59.419 | You are already quite fit.
+11:52:59.420 | Balance used: 1.8s.
+11:52:59.938 V hp=25555 mp=2613
+11:52:59.939 | [Curing]: RIFTEAT POTASH
+11:53:00.287 V hp=24109 mp=4784
+11:53:00.290 | Health lost: 1446 (magical).
+11:53:00.387 V charstats=Bleed:299/Rage:0/Spec:SwordandShield/Ferocity:0/empower:1 hp=23801
+11:53:00.388 | Health lost: 308 (raw).
+...
+11:54:12.525 V hp=23162 wp=49248
+11:54:13.282 > fitness
+11:54:13.323 V bal=0 hp=24520 wp=49278
+11:54:13.324 | You are already quite fit.
+11:54:13.325 | Balance used: 1.8s.
+
+== FITNESS stopped by weariness (5 such sends, 11:52:09 to 11:52:37) ==
+11:52:09.333 > fitness
+11:52:09.471 +aff weariness
+11:52:09.472 | Your body is too weary to perform such a feat.
+
+== The mantle of the Hunter's Avatar: every flare ==
+10:20:19.134 | Your mantle of power flares about you, annihilating the impurities of form.
+10:20:51.129 | Your mantle of power flares about you, annihilating the impurities of form.
+10:21:55.202 | Your mantle of power flares about you, annihilating the impurities of form.
+10:22:27.186 | Your mantle of power flares about you, annihilating the impurities of form.
+10:29:23.451 | Your mantle of power flares about you, annihilating the impurities of form.
+10:29:39.365 | Your mantle of power flares about you, annihilating the impurities of form.
+10:29:55.447 | Your mantle of power flares about you, annihilating the impurities of form.
+10:32:51.610 | Your mantle of power flares about you, annihilating the impurities of form.
+10:35:15.600 | Your mantle of power flares about you, annihilating the impurities of form.
+10:35:31.658 | Your mantle of power flares about you, annihilating the impurities of form.
+10:36:03.664 | Your mantle of power flares about you, annihilating the impurities of form.
+10:36:35.673 | Your mantle of power flares about you, annihilating the impurities of form.
+10:36:51.669 | Your mantle of power flares about you, annihilating the impurities of form.
+10:37:39.678 | Your mantle of power flares about you, annihilating the impurities of form.
+10:38:11.724 | Your mantle of power flares about you, annihilating the impurities of form.
+10:38:27.826 | Your mantle of power flares about you, annihilating the impurities of form.
+10:38:59.802 | Your mantle of power flares about you, annihilating the impurities of form.
+10:39:31.785 | Your mantle of power flares about you, annihilating the impurities of form.
+10:40:19.724 | Your mantle of power flares about you, annihilating the impurities of form.
+10:40:35.775 | Your mantle of power flares about you, annihilating the impurities of form.
+10:41:07.849 | Your mantle of power flares about you, annihilating the impurities of form.
+10:41:23.835 | Your mantle of power flares about you, annihilating the impurities of form.
+10:41:39.767 | Your mantle of power flares about you, annihilating the impurities of form.
+10:42:11.779 | Your mantle of power flares about you, annihilating the impurities of form.
+10:42:59.880 | Your mantle of power flares about you, annihilating the impurities of form.
+10:43:15.779 | Your mantle of power flares about you, annihilating the impurities of form.
+10:46:11.883 | Your mantle of power flares about you, annihilating the impurities of form.
+10:46:27.815 | Your mantle of power flares about you, annihilating the impurities of form.
+10:46:43.861 | Your mantle of power flares about you, annihilating the impurities of form.
+10:48:03.881 | Your mantle of power flares about you, annihilating the impurities of form.
+10:52:04.062 | Your mantle of power flares about you, annihilating the impurities of form.
+10:57:08.184 | Your mantle of power flares about you, annihilating the impurities of form.
+10:57:24.222 | Your mantle of power flares about you, annihilating the impurities of form.
+10:57:41.056 | Your mantle of power flares about you, annihilating the impurities of form.
+10:58:28.906 | Your mantle of power flares about you, annihilating the impurities of form.
+10:59:48.929 | Your mantle of power flares about you, annihilating the impurities of form.
+11:00:04.994 | Your mantle of power flares about you, annihilating the impurities of form.
+11:03:32.964 | Your mantle of power flares about you, annihilating the impurities of form.
+11:04:36.990 | Your mantle of power flares about you, annihilating the impurities of form.
+11:09:25.336 | Your mantle of power flares about you, annihilating the impurities of form.
+11:13:25.335 | Your mantle of power flares about you, annihilating the impurities of form.
+11:13:57.367 | Your mantle of power flares about you, annihilating the impurities of form.
+11:15:17.416 | Your mantle of power flares about you, annihilating the impurities of form.
+11:22:13.552 | Your mantle of power flares about you, annihilating the impurities of form.
+11:35:17.683 | Your mantle of power flares about you, annihilating the impurities of form.
+11:36:37.795 | Your mantle of power flares about you, annihilating the impurities of form.
+11:37:09.717 | Your mantle of power flares about you, annihilating the impurities of form.
+11:40:37.758 | Your mantle of power flares about you, annihilating the impurities of form.
+11:41:41.876 | Your mantle of power flares about you, annihilating the impurities of form.
+11:42:13.799 | Your mantle of power flares about you, annihilating the impurities of form.
+11:42:29.755 | Your mantle of power flares about you, annihilating the impurities of form.
+11:43:33.788 | Your mantle of power flares about you, annihilating the impurities of form.
+11:45:57.871 | Your mantle of power flares about you, annihilating the impurities of form.
+11:48:05.962 | Your mantle of power flares about you, annihilating the impurities of form.
+11:48:21.849 | Your mantle of power flares about you, annihilating the impurities of form.
+11:48:37.933 | Your mantle of power flares about you, annihilating the impurities of form.
+11:48:53.867 | Your mantle of power flares about you, annihilating the impurities of form.
+11:49:09.859 | Your mantle of power flares about you, annihilating the impurities of form.
+11:50:29.861 | Your mantle of power flares about you, annihilating the impurities of form.
+11:51:17.969 | Your mantle of power flares about you, annihilating the impurities of form.
+11:51:33.855 | Your mantle of power flares about you, annihilating the impurities of form.
+11:51:49.886 | Your mantle of power flares about you, annihilating the impurities of form.
+11:52:05.876 | Your mantle of power flares about you, annihilating the impurities of form.
+11:52:21.931 | Your mantle of power flares about you, annihilating the impurities of form.
+11:52:37.988 | Your mantle of power flares about you, annihilating the impurities of form.
+11:52:53.869 | Your mantle of power flares about you, annihilating the impurities of form.
+11:53:09.866 | Your mantle of power flares about you, annihilating the impurities of form.
+11:53:25.877 | Your mantle of power flares about you, annihilating the impurities of form.
+11:53:41.892 | Your mantle of power flares about you, annihilating the impurities of form.
+11:53:57.874 | Your mantle of power flares about you, annihilating the impurities of form.
+11:54:13.942 | Your mantle of power flares about you, annihilating the impurities of form.
+11:54:29.995 | Your mantle of power flares about you, annihilating the impurities of form.
+11:54:45.995 | Your mantle of power flares about you, annihilating the impurities of form.
+11:56:05.951 | Your mantle of power flares about you, annihilating the impurities of form.
+11:56:37.979 | Your mantle of power flares about you, annihilating the impurities of form.
+11:56:54.054 | Your mantle of power flares about you, annihilating the impurities of form.
+11:57:10.003 | Your mantle of power flares about you, annihilating the impurities of form.
+11:57:25.997 | Your mantle of power flares about you, annihilating the impurities of form.
+11:59:19.476 | Your mantle of power flares about you, annihilating the impurities of form.
+11:59:35.505 | Your mantle of power flares about you, annihilating the impurities of form.
+
+== The mantle: what it cured, three samples ==
+11:42:13.797 -aff flushings
+11:42:13.799 | Your mantle of power flares about you, annihilating the impurities of form.
+11:42:13.799 | The prickling in your skin fades and you feel blessedly cool.
+...
+10:29:39.363 -aff brokenrightleg
+10:29:39.365 | Your mantle of power flares about you, annihilating the impurities of form.
+10:29:39.365 | The bones in your right leg mend.
+...
+11:48:21.840 -def fangbarrier
+11:48:21.842 | A lesser blue treemite latches onto your arm, poison pumping into your body as you feel bone crack under the strain.
+11:48:21.843 | Your right arm breaks with a loud crack.
+11:48:21.843 | Health lost: 933 (poison).
+11:48:21.844 | Your blood seethes as deadly venom infects your system.
+11:48:21.844 | The protective covering coating your skin sloughs off.
+11:48:21.845 | You are confused as to the effects of the venom.
+11:48:21.848 -aff aeon
+11:48:21.849 | Your mantle of power flares about you, annihilating the impurities of form.
+11:48:21.849 | The curse of the Aeon wears off and you return to the normal timestream.
+
+== Matic by hand, next door to four denizens ==
+11:42:13.628 > ldeck draw matic
+11:42:13.698 | ldeck draw matic was added to your equilibrium queue.
+11:42:14.260 +def maticlegend
+11:42:14.270 | [System]: Running queued equilibrium command: LDECK DRAW MATIC
+11:42:14.270 | You draw a card from your deck, looking upon the solemn face of Matic Ridley. Lethal clarity overcomes you, a determination to strike once and strike true.
+11:42:14.271 | A card depicting Matic Ridley, The Salvation may be used 2 more times before its potential will need to be restored.
+11:42:14.273 | Balance used: 1.2s.
+...
+11:42:23.387 -def maticlegend
+11:42:23.388 | You rake your claws across a dryad handmaiden, tearing deeply into her mortal form.
+11:42:23.389 | You have scored a WORLD-SHATTERING CRITICAL hit!!!
+11:42:23.389 | Damage dealt: 56706 (physical cutting).
+11:42:23.390 | You have slain a dryad handmaiden, retrieving the corpse.
+11:42:23.390 | You have gained 377 experience.
+11:42:23.393 | Balance used: 1.2s.
+
+== Matic and Xylthus from our own round; the LAST charge has another line, and the draw goes out again ==
+11:50:27.002 > queue addclearfull freestand ldeck draw matic
+11:50:27.150 +def maticlegend
+11:50:27.151 | [System]: Added LDECK DRAW MATIC to your freestand queue.
+11:50:27.151 | [System]: Running queued freestand command: LDECK DRAW MATIC
+11:50:27.152 | You draw a card from your deck, looking upon the solemn face of Matic Ridley. Lethal clarity overcomes you, a determination to strike once and strike true.
+11:50:27.152 | A card depicting Matic Ridley, The Salvation may be used 1 more times before its potential will need to be restored.
+11:50:27.153 | Balance used: 1.2s.
+...
+11:54:41.332 > queue addclearfull freestand ldeck draw matic
+11:54:41.551 +def maticlegend
+11:54:41.552 | [System]: Added LDECK DRAW MATIC to your freestand queue.
+11:54:41.553 | [System]: Running queued freestand command: LDECK DRAW MATIC
+11:54:41.553 | You draw a card from your deck, looking upon the solemn face of Matic Ridley. Lethal clarity overcomes you, a determination to strike once and strike true.
+11:54:41.553 | All of the potential for a card depicting Matic Ridley, The Salvation has been expended for the moment.
+11:54:41.553 | Balance used: 2.5s.
+11:54:41.876 > queue addclearfull freestand ldeck draw matic
+11:54:42.014 | [System]: Added LDECK DRAW MATIC to your freestand queue.
+11:54:42.190 > queue addclearfull freestand ldeck draw matic
+11:54:42.246 | [System]: Added LDECK DRAW MATIC to your freestand queue.
+11:54:42.511 > queue addclearfull freestand ldeck draw matic
+11:54:42.592 | [System]: Added LDECK DRAW MATIC to your freestand queue.
+...
+11:54:44.366 > queue addclearfull freestand ldeck draw alcibiades matic
+11:54:44.453 | [System]: Added LDECK DRAW ALCIBIADES MATIC to your freestand queue.
+11:54:44.454 | [System]: Running queued freestand command: LDECK DRAW ALCIBIADES MATIC
+11:54:44.467 | You draw forth a card depicting Alcibiades, The Archmage from your deck, utilising its power to restore a card depicting Matic Ridley, The Salvation.
+11:54:44.467 | All of the potential for a card depicting Alcibiades, The Archmage has been expended for the moment.
+...
+11:55:41.108 -def maticlegend
+11:55:41.109 | The legend of the Salvation departs you, your ability to land lethal blows returning to your standard capacity for dealing death.
+
+== Xylthus: one round's draw ran twice (two charges in 0.15 s); no balance line ==
+11:47:51.536 > queue addclearfull freestand ldeck draw xylthus 345609
+11:47:51.542 | [System]: Running queued freestand command: LDECK DRAW XYLTHUS 345609
+11:47:51.542 | You draw forth a card depicting Xylthus, the Outcast, displaying it to a lesser yellow treemite.
+11:47:51.543 | Chains burst forth from the card, binding a lesser yellow treemite.
+11:47:51.543 | A card depicting Xylthus, the Outcast may be used 2 more times before its potential will need to be restored.
+11:47:51.693 | [System]: Added LDECK DRAW XYLTHUS 345609 to your freestand queue.
+11:47:51.694 | [System]: Running queued freestand command: LDECK DRAW XYLTHUS 345609
+11:47:51.695 | You draw forth a card depicting Xylthus, the Outcast, displaying it to a lesser yellow treemite.
+11:47:51.695 | Chains burst forth from the card, binding a lesser yellow treemite.
+11:47:51.695 | A card depicting Xylthus, the Outcast may be used 1 more times before its potential will need to be restored.
+
+== Xylthus: the last charge, then the refusal ==
+11:48:38.040 > queue addclearfull freestand ldeck draw xylthus 220954
+11:48:38.203 | [System]: Added LDECK DRAW XYLTHUS 220954 to your freestand queue.
+11:48:38.451 > queue addclearfull freestand ldeck draw xylthus 220954
+11:48:38.452 > queue addclearfull freestand ldeck draw xylthus 220954
+11:48:38.453 > queue addclearfull freestand ldeck draw xylthus 220954
+11:48:38.502 | [System]: Running queued freestand command: LDECK DRAW XYLTHUS 220954
+11:48:38.502 | You draw forth a card depicting Xylthus, the Outcast, displaying it to a lesser black treemite.
+11:48:38.503 | Chains burst forth from the card, binding a lesser black treemite.
+11:48:38.503 | All of the potential for a card depicting Xylthus, the Outcast has been expended for the moment.
+11:48:38.605 | [System]: Added LDECK DRAW XYLTHUS 220954 to your freestand queue.
+11:48:38.605 | [System]: Running queued freestand command: LDECK DRAW XYLTHUS 220954
+11:48:38.614 | A card depicting Xylthus, the Outcast currently lacks the power to invoke its stored potential.
+11:48:38.618 | [System]: Added LDECK DRAW XYLTHUS 220954 to your freestand queue.
+11:48:38.619 | [System]: Running queued freestand command: LDECK DRAW XYLTHUS 220954
+11:48:38.626 | A card depicting Xylthus, the Outcast currently lacks the power to invoke its stored potential.
+11:48:38.630 | [System]: Added LDECK DRAW XYLTHUS 220954 to your freestand queue.
+11:48:38.630 | [System]: Running queued freestand command: LDECK DRAW XYLTHUS 220954
+11:48:38.637 | A card depicting Xylthus, the Outcast currently lacks the power to invoke its stored potential.
+
+== Morimbuul by hand; no balance line ==
+11:42:19.503 > ldeck draw morimbuul
+11:42:19.583 | You draw forth a card depicting Morimbuul, the Bound, suffusing you with the unrestrained wrath of the Daemon Tutor.
+11:42:19.584 | A card depicting Morimbuul, the Bound may be used 2 more times before its potential will need to be restored.
+11:42:19.595 P H: Full, M: Full, E: Full, W: High cexkdb-
+
+== Nicator by hand, and the experience of one kind of denizen before and after ==
+11:50:04.592 > ldeck draw nicator
+11:50:04.638 +def nicatorlegend
+11:50:04.640 | You draw forth a card with the image of Lord Nicator from your deck, a great surge of confidence filling you as you gaze upon the depiction of the emperor of humanity.
+11:50:04.640 | A card depicting Lord Nicator, The Chosen One may be used 4 more times before its potential will need to be restored.
+11:50:04.640 | Balance used: 1.6s.
+...
+11:39:31.505 | You have slain an accursed skeleton, retrieving the corpse.
+11:39:31.507 | You have gained 334 experience.
+...
+11:50:13.963 | You have slain an accursed skeleton, retrieving the corpse.
+11:50:13.963 | You have gained 348 experience.
+
+== LDECK LIST: paged; a spent card shows 1 in the last column ==
+11:53:20.104 > ldeck list
+11:53:20.177 | Name                 Charges    Max Charges     Charge Timer        
+11:53:20.177 | -------------------------------------------------------------------------------
+11:53:20.186 | Matic                1          3               1
+11:53:20.192 | Xylthus              0          3               1
+11:53:20.192 | Yozhik               3          3               0
+11:53:20.192 | Yudhishthira         4          4               0
+11:53:20.192 | [Type MORE if you wish to continue reading. (94% shown)]
+11:53:20.905 > more
+11:53:20.952 | [File continued via MORE]
+11:53:20.953 | Yuthka               4          4               0
+11:53:20.953 | Zh'risia             3          3               0
+11:53:20.953 | -------------------------------------------------------------------------------
+
+== The game's own rarities (BOON CLAIMED, and one BOON CONTEMPLATE) ==
+11:51:55.670 | Homebound                      1          uncommon
+11:51:55.683 | Mana Powered                   1          legendary
+11:51:55.684 | Oxygenated                     1          rare
+11:52:00.354 | [File continued via MORE]
+11:52:00.355 | Splendour                      1          rare
+11:52:00.355 | Lady Luck's Legacy             1          legendary
+11:52:00.356 | Luck of Spades                 1          rare
+...
+11:39:35.859 | Lady Luck's Legacy:
+11:39:35.861 | Rarity:             legendary

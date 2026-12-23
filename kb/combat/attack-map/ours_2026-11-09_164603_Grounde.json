@@ -1,0 +1,475 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 11,
+    "MEDIUM": 0,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": "Bard|Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Footwork",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_footwork_3164.txt:1",
+      "row": 634
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.38,
+     "Bard": 1.0,
+     "Dragon": 0.38,
+     "Druid": 0.38,
+     "Paladin": 1.0,
+     "Runewarden": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 19,
+   "name": "Sprucebruce",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Blind",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/curses_blind_1352.txt:1",
+      "row": 427
+     },
+     {
+      "ability": "Temple",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_temple_271.txt:1",
+      "row": 431
+     }
+    ],
+    "votes": {
+     "Apostate": 0.07,
+     "Bard": 0.25,
+     "Blademaster": 1.07,
+     "Druid": 0.07,
+     "Jester": 0.25,
+     "Monk": 0.57
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 16,
+   "name": "Grounde",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Magi|Sylvan",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 123
+     }
+    ],
+    "votes": {
+     "Magi": 1.0,
+     "Sylvan": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 9,
+   "name": "Harkon",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Blademaster|Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Neck",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_neck_266.txt:1",
+      "row": 65
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.1,
+     "Blademaster": 1.5,
+     "Depthswalker": 0.25,
+     "Druid": 1.5,
+     "Infernal": 0.1,
+     "Magi": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 9,
+   "name": "Pharaus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Depthswalker|Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 34
+     }
+    ],
+    "votes": {
+     "Depthswalker": 1.0,
+     "Druid": 1.0,
+     "Unnamable": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 7,
+   "name": "Saibel",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Generosity",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/hypnosis_generosity_1335.txt:1",
+      "row": 788
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.1,
+     "Infernal": 0.35,
+     "Paladin": 0.35,
+     "Runewarden": 0.35,
+     "Serpent": 0.5,
+     "Unnamable": 0.35
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Infernal|Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Whirl",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_whirl_2096.txt:1",
+      "row": 496
+     }
+    ],
+    "votes": {
+     "Infernal": 0.25,
+     "Paladin": 0.25,
+     "Runewarden": 0.25,
+     "Unnamable": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Valkyri",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Dragon",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Mouth",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/physiology_mouth_33.txt:1",
+      "row": 551
+     },
+     {
+      "ability": "Glide",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/dragoncraft_glide_2826.txt:1",
+      "row": 802
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.12,
+     "Dragon": 0.38,
+     "Druid": 0.12,
+     "Magi": 0.25,
+     "Psion": 0.25,
+     "Sylvan": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Xylarys",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Trendric",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Elaniara",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 42,
+  "MEDIUM": 0,
+  "UNKNOWN": 39,
+  "chat": 0,
+  "generic": 142
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-09_164603_Grounde.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Grounde",
+ "sha1": "ca06b87139dbde944ff71313c8b314f8943114bf",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 6,
+   "rows": [
+    813,
+    929,
+    936,
+    937,
+    938,
+    939
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    42,
+    223,
+    477,
+    524,
+    558
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    43,
+    119,
+    301,
+    508,
+    610
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    142,
+    413,
+    515,
+    581
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    254,
+    422
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    469,
+    623
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    69
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    190
+   ]
+  }
+ ],
+ "lines": [
+  [33, "Saibel", "LOW", ["NAME Unnamable/Hunger"]],
+  [34, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [42, "Sprucebruce", "UNKNOWN", []],
+  [43, "Sprucebruce", "UNKNOWN", []],
+  [47, "Sprucebruce", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [65, "Pharaus", "LOW", ["NAME Blademaster/Neck"]],
+  [67, "Pharaus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Momentum", "NAME Alchemist/Solar"]],
+  [69, "Grounde", "UNKNOWN", []],
+  [70, "Pharaus", "LOW", ["NAME Druid/Lash"]],
+  [94, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [95, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [99, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [119, "Harkon", "UNKNOWN", []],
+  [123, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [142, "Grounde", "UNKNOWN", []],
+  [177, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [188, "Pharaus", "LOW", ["NAME Blademaster/Neck"]],
+  [190, "Grounde", "UNKNOWN", []],
+  [191, "Pharaus", "UNKNOWN", []],
+  [193, "Pharaus", "LOW", ["NAME Druid/Lash"]],
+  [223, "Sprucebruce", "UNKNOWN", []],
+  [224, "Sprucebruce", "LOW", ["NAME Alchemist/Mouth", "NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [235, "Grounde", "UNKNOWN", []],
+  [254, "Valkyri", "UNKNOWN", []],
+  [301, "Harkon", "UNKNOWN", []],
+  [305, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [312, "Saibel", "UNKNOWN", []],
+  [313, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [371, "Pharaus", "LOW", ["NAME Blademaster/Neck"]],
+  [373, "Pharaus", "LOW", ["NAME Depthswalker/Blur", "NAME Magi/Spin"]],
+  [375, "Pharaus", "LOW", ["NAME Druid/Lash"]],
+  [408, "Grounde", "UNKNOWN", []],
+  [413, "Grounde", "UNKNOWN", []],
+  [422, "Valkyri", "UNKNOWN", []],
+  [427, "Grounde", "LOW", ["NAME Shaman/Blind", "NAME Apostate/Blind", "NAME Monk/Blind"]],
+  [430, "Grounde", "UNKNOWN", []],
+  [431, "Grounde", "LOW", ["NAME Blademaster/Temple"]],
+  [454, "Xylarys", "UNKNOWN", []],
+  [460, "Xylarys", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [469, "Trendric", "UNKNOWN", []],
+  [477, "Sprucebruce", "UNKNOWN", []],
+  [478, "Sprucebruce", "LOW", ["NAME Alchemist/Mouth", "NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [479, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [496, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [499, "Grounde", "UNKNOWN", []],
+  [500, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [508, "Harkon", "UNKNOWN", []],
+  [512, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [515, "Grounde", "UNKNOWN", []],
+  [517, "Sprucebruce", "LOW", ["NAME Runewarden/Observe", "NAME Paladin/Observe"]],
+  [524, "Xylarys", "UNKNOWN", []],
+  [527, "Grounde", "UNKNOWN", []],
+  [542, "Grounde", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [545, "Grounde", "UNKNOWN", []],
+  [546, "Grounde", "LOW", ["NAME Blademaster/Temple"]],
+  [551, "Xylarys", "LOW", ["NAME Alchemist/Mouth", "NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [558, "Sprucebruce", "UNKNOWN", []],
+  [559, "Sprucebruce", "LOW", ["NAME Alchemist/Mouth", "NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [564, "Sprucebruce", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [569, "Sprucebruce", "LOW", ["NAME Runewarden/Observe", "NAME Paladin/Observe"]],
+  [581, "Sprucebruce", "UNKNOWN", []],
+  [588, "Grounde", "LOW", ["NAME Monk/Surge"]],
+  [610, "Harkon", "UNKNOWN", []],
+  [612, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [623, "Trendric", "UNKNOWN", []],
+  [634, "Sprucebruce", "LOW", ["NAME Bard/Footwork"]],
+  [638, "Sprucebruce", "LOW", ["NAME Runewarden/Observe", "NAME Paladin/Observe"]],
+  [653, "Sprucebruce", "LOW", ["NAME Bard/Footwork"]],
+  [659, "Sprucebruce", "LOW", ["NAME Runewarden/Observe", "NAME Paladin/Observe"]],
+  [668, "Sprucebruce", "UNKNOWN", []],
+  [763, "Antoninus", "UNKNOWN", []],
+  [788, "Antoninus", "LOW", ["NAME Serpent/Generosity"]],
+  [800, "Trendric", "UNKNOWN", []],
+  [802, "Xylarys", "LOW", ["NAME Dragon/Glide", "NAME Psion/Launch"]],
+  [813, "Elaniara", "UNKNOWN", []],
+  [816, "Elaniara", "UNKNOWN", []],
+  [929, "Saibel", "UNKNOWN", []],
+  [936, "Sprucebruce", "UNKNOWN", []],
+  [937, "Harkon", "UNKNOWN", []],
+  [938, "Valkyri", "UNKNOWN", []],
+  [939, "Antoninus", "UNKNOWN", []]
+ ]
+}

@@ -1,0 +1,6 @@
+# OURS, Mudlet's main window, 2026-12-22, the maintainer (Mhaldor), after the last life of a wade. The game's own lines, the others left out.
+16:42:52  The Mnemosyne releases its hold, weaving 615 shimmering threads into your possession.
+16:42:52  Darkness consumes the world without, the foul stench of decay and grave dust filling your nostrils. Labyrinthine corridors stretch before you, their stygian gloam an all-encompassing shroud across the Soulrealms. You bestride the endless halls with purpose, every step a challenge and every junction a choice already made.
+          (texts at 16:43:01, :11, :21, :31, :41, :51, 16:44:01, :11, :21, :31, :41, :51, 16:45:01, :11; health 0 all the time)
+16:45:21  With grim expectation you turn and walk towards the fissure once more. You reach the boundary, step across, and awaken with a gasp, abandoned on a cold stone floor in the completion of your task. Your bargain fulfilled, you cautiously rise to your feet with fresh determination, walking forwards and into the promise of a new life absent the pitiable weakness of your last.
+16:45:21  (the prompt shows 8963 health; 150 s after the death)

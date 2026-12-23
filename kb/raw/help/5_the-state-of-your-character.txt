@@ -1,0 +1,32 @@
+5 THE STATE OF YOUR CHARACTER
+
+       PREV |                                                   | NEXT
+          4 | YOUR CHARACTER                             HEALTH | 5.1
+
+5.1    Health           The measure of your physical health.
+   5.1.1  Health regen     Regenerating health.
+   5.2    Mana             The measure of your mental reserves.
+   5.3    Endurance        A stat that measures long-term physical fatigue.
+   5.4    Willpower        A stat that measures long-term mental fatigue.
+   5.5    Death            Death will seek ye out.
+   5.6    Embracing Death  How to return to life after dying.
+   5.7    Resurrection     Other methods of returning to life when dead.
+   5.8    Bleeding         Bleeding from wounds.
+   5.9    Hunger           All must eat to survive.
+   5.10   Myrrh            Increasing the efficiency of your lessons.
+   5.11   Breathing        Running out of breath and how to prevent it.
+   5.12   Recovery         Recovering health and mana.
+   5.13   Warcry           The mark of every warrior.
+   5.14   Rankings         The top-ranked adventurers, by experience.
+   5.15   Sleeping         Sleeping, it's not just for cats.
+   5.16   Ageing           Perpetual youth!
+   5.17   Bloodlines       Record your blood relatives.
+   5.18   Motto            The mark of the refined Achaean.
+   5.19   Common Sense     A few pithy words.
+   5.20   Infamy           Become one of the Infamous.
+   5.20.1 Infamy Loss      How long does it really take?
+   5.21   Accent or Voice  People judge you by how you talk!
+   5.22   Poses            A way to custom set how people see you in a room.
+   5.23   Custom Deathsight and Descriptions
+                           How to switch between your available deathsights and descriptions.
+   5.24   Goldcap          Gold generation and you!

@@ -1,0 +1,66 @@
+8.1.99.1 Excommuncation
+
+       PREV |                                                   | NEXT
+     8.1.99 | FACTIONAL CLASSES            The Houses of Achaea | 8.2
+
+EXCOMMUNICATION AND FACTIONAL SEVERANCE
+
+(See also: HELP FACTIONAL CLASSES, HELP CLASS LIST, HELP CHANGING CLASS)
+
+Certain skills in Achaea draw their power from sources intrinsically tied to the realm's ideologies, Divine, or city-states. Unlike many other skills, access to these powers is a privilege that those entrusted with their stewardship may revoke.
+
+Though excommunication traditionally refers to the severance of devotional powers, several factions possess comparable means of restricting the powers under their purview.
+
+EXCOMMUNICATION (TARGOSSAS)
+---------------------------
+Applicable classes: Priest, Paladin
+Applicable skills: Devotion, Excision
+Authority: Deacon of Celestia
+
+Excommunication prevents the adventurer from replenishing their devotion reserves, making devotion-based abilities increasingly unavailable. Priests may additionally lose access to abilities that rely upon their connection to their guardian angel.
+
+ANATHEMA (MHALDOR)
+-----------------
+Applicable classes: Apostate, Infernal
+Applicable skills: Necromancy, Oppression
+Authority: Dread Ecclesiarch of Transvital Corruption
+
+Anathema prevents the adventurer from replenishing the life essence needed to use many abilities associated with Necromancy and Oppression.
+
+WELLSPRING SEVERANCE (HASHAN)
+----------------------------
+Applicable class: Alchemist
+Applicable skill: Sublimation
+Authority: Seneschal of Hashan
+
+Those who act against Hashan or otherwise violate the conditions under which they may practise Sublimation may have their connection to the Wellspring severed. This renders the powers of Sublimation unavailable, including the passive benefits afforded by the skill.
+
+EXILE (ASHTAN)
+--------------
+Applicable class: Occultist, Unnamable
+Applicable skill: Domination, Anathema
+Authority: Ruinous Intercessor of Interplanar Dominion
+
+Through Ashtan's relationship with the Chaos Court, the Ruinous Intercessor can exile practitioners who turn their chaotic powers against the Seat of Chaos, making certain skills unavailable.
+
+FORESTAL POWERS (ELEUSIS)
+------------------------
+Applicable classes: Druid, Sentinel, Sylvan
+Authority: High Warden of Nature
+
+
+Those declared enemies of the forests: Grove users will find their ability to evoke sunlight-draining skills severely impacted, as will other skills. Sentinels will find, among other things, that they cannot summon their animals.
+
+IMPORTANT CONSIDERATIONS
+------------------------
+Learning a factional skill does not guarantee unrestricted access to its powers. Adventurers who practise these skills, regardless of their citizenship, should familiarise themselves with the expectations of the faction from which their powers originate.
+
+The circumstances under which these restrictions may be imposed are determined by the respective factions and their governing authorities. Adventurers should not assume that a lack of warning constitutes permission to act contrary to a faction's interests.
+
+Those who have had their powers restricted should approach the appropriate authority regarding the possibility of reinstatement. Restoration should not be assumed or considered an entitlement. Additionally, there will be no refunding of artefacts or lessons for unavailable classes due to excommunication.
+
+(See also: HELP FACTIONALS, HELP TARGOSSAS, HELP MHALDOR,
+HELP HASHAN, HELP ASHTAN, HELP ELEUSIS)
+
+       PREV |                                                   | NEXT
+     8.1.99 | FACTIONAL CLASSES            The Houses of Achaea | 8.2

@@ -1,0 +1,21 @@
+{
+ "actors": [],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 5,
+  "generic": 0
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-07_soldier-osterrych-death.txt",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "20defab9e0d9b686e2df9bd22564183f9e947897",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+ ]
+}

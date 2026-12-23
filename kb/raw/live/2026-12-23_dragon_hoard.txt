@@ -1,0 +1,142 @@
+# Captured live 2026-12-23 09:34 to 09:43 (local time): the way to the lair of the blue dragons, the hoard, the change of form. Prompt rows, LEVI's own rows and
+# rows of other players are left out; "##" rows are ours. Ours is an Elder Dragon (it can take each colour); the times are OURS (Aldar Diadem worn).
+
+## 09:36:37 DRAGONFORM BLUE, as a Runewarden, on Mhaldor Road
+Invoking the power that the line of Sycaerunax grants you, you will forth the Dragon within, and a Blue light begins to
+emanate from your very soul.
+Equilibrium used: 3.40s.
+Balance used: 3.7s.
+As the Blue light shining from you grows to an intensity that threatens to blind lesser beings, the mighty Dragon
+quickly subsumes your physical form, and raw power floods your mind.
+
+Reveling in your total mastery of the form, you beat your mighty wings, throw your massive head back, and roar your
+challenge to the world. You are Dragon!
+You send your falcon winging away to a safe haven.
+A razor-beaked falcon flaps its powerful wings and departs.
+
+## 09:38:06 the room of GOTO 38724, in Dragonform
+Watery heart of the crater. (indoors)
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Vines have overtaken this location. Currents
+stream all around in a constant flow of cool water within this flooded crater. Far below the surface, the ground is a
+mix of glass and tightly packed earth, with jutting protrusions of stone and shining crystalline pillars rising up from
+the wounded landscape. The extrusions resemble liquid flying up from a pool that has frozen in mid-air, the result of
+incredible heat and pressure at the moment the formations were shaped. In all directions the crater slopes upward at a
+progressively steeper gradation, moving from a gentle rise to a vertical cliff face where, far above, the surface of the
+lake is a gently rippling ceiling. Ashaxei's Mirror rises from the lake bed, reflecting light in a dazzling array of
+colour. A spectral owl swoops here on silent wings.
+You see exits leading southeast, south, up, and through Ashaxei's Mirror.
+
+## 09:38:09 ROAR, in that room
+You let loose a mighty roar and instantly your vision swims with hues of brilliant blue. As your surrounds whirl, you
+find yourself within the lair of the blue dragons, perfectly at home among your draconic kin.
+Within the lair of the blue dragons. (indoors)
+You see exits leading northeast, east, and up.
+
+## 09:34:48 HOARD in lesser form on Mhaldor Road, and 09:37 the same in Dragonform there
+I cannot fathom the meaning of "hoard".
+
+##HOARD BOONS
+Your glorious wealth would permit you to invest in the following boons:
+Boon                 Cost
+-------------------------------------------------------------------------------
+Draconic will        50000
+Draconic fortitude   50000
+Draconic fury        100000
+-------------------------------------------------------------------------------
+
+Currently, we have invested our glorious wealth to obtain the following boons:
+Draconic intellect
+
+##HOARD
+Syntax:
+   HOARD WEALTH
+   HOARD ENDOW <gold>
+   HOARD BOONS
+   HOARD INVEST <boon>
+
+##HOARD WEALTH (before)
+Your glorious hoard currently consists of 340785161 gold sovereigns.
+
+##HOARD INVEST with no boon
+Spend your glorious wealth to gain what draconic boon?
+
+## 09:40:21 HOARD INVEST DRACONIC FURY (the maintainer)
+An image of the blue dragon hoard overwhelms you, and when it fades, you feel empowered with a sense of critical focus.
+Equilibrium used: 8.50s.
+
+## 09:40:42
+##HOARD BOONS
+Your glorious wealth would permit you to invest in the following boons:
+Boon                 Cost
+-------------------------------------------------------------------------------
+Draconic will        50000
+Draconic fortitude   50000
+-------------------------------------------------------------------------------
+
+Currently, we have invested our glorious wealth to obtain the following boons:
+Draconic intellect
+Draconic fury
+
+##HOARD WEALTH (after)
+Your glorious hoard currently consists of 340685161 gold sovereigns.
+
+## the lair, room 55282
+Within the lair of the blue dragons. (indoors)
+Innumerable rents and gouges score the walls and floor of this vast chamber, the jagged stumps of smashed stalactites
+and powdery residue of destroyed boulders littering the ground. Morsels of battered, distorted and melted metal and
+leather encase the multitude of bare white bones piled up in untidy heaps around the edges of the cavern, rusted and
+bent weapons poking their ends impotently from within. A massive obelisk of bright cerulean marble stands sentinel in
+the centre of the chamber, its mirror-smooth surface utterly unblemished, despite the devastation of its surroundings.
+You see exits leading northeast, east, and up.
+
+## DEF, raw, in Dragonform in Mhaldor, 09:41 (LEVI hides these rows on the screen). Before the investment the critical hits were 11%; in the lair DEF said 15% experience.
+You have the following defences:
+You are extremely heavy and difficult to move.
+You are blind.
+You are deaf.
+The endurance of the great ox flows through you.
+Mentally bolstered by the power of the megalith.
+Illuminated by the light of the moon.
+Your wounds are being staunched by the moss tattoo.
+The vitality of the boar is energising you.
+You are coated in an insulating unguent.
+You are surrounded by a cloak of protection.
+You are enchanted against cold damage.
+You are enchanted against electric damage.
+You are enchanted against fire damage.
+You are tempered against fire damage.
+You have insomnia, and cannot easily go to sleep.
+You are feeling extremely energetic.
+You are walking on a small cushion of air.
+You are enchanted against magic damage.
+Your vision is heightened to see in the dark.
+You possess the sight of the third eye.
+Your resistance to damage by poison has been increased.
+Your sense of time is heightened, and your reactions are speeded.
+Your mind has been attuned to the realm of Death.
+You have enhanced your vision to be able to see traces of lifeforce.
+Your senses are magically heightened.
+You are feeling quite selfish.
+You are protected from the fangs of serpents.
+You are attempting to avoid physical attacks.
+You are resonating with Ethian's energy.
+You are benefitting from a 27% bonus to experience gain.
+You are benefitting from a 13% bonus to critical hits.
+You have a critical hit bonus lasting 6 hours and 50 minutes.
+You have a critical hit penalty lasting 1 hour and 22 minutes.
+You are protected by 31 defences.
+Currently, we have invested our glorious wealth to obtain the following boons:
+Draconic intellect
+Draconic fury
+Equilibrium used: 0.42s.
+Your strength is 22.
+Your dexterity is 17.
+Your intelligence is 22.
+Your constitution is 24.
+You have recovered equilibrium.
+
+## 09:42:01 LESSERFORM
+Your draconic form melts away, leaving you suddenly weaker and more vulnerable.
+Your race is now that of Human.
+Equilibrium used: 4.25s.
+Balance used: 4.6s.

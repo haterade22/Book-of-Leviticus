@@ -1,0 +1,10 @@
+# ab evileye sleep  (2026-12-17T06:31:32Z)
+Sleep (Evileye)  ABADMIN ID: 110              Known: No (4309 lessons required)
+-------------------------------------------------------------------------------
+Syntax:            STARE <target> SLEEP
+Works on/against:  Adventurers
+Cooldown:          1.90 seconds of balance
+Resource:          55 mana
+Details:
+Put an enemy to sleep, or remove their sleep defences.
+-------------------------------------------------------------------------------

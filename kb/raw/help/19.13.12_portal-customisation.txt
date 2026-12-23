@@ -1,0 +1,29 @@
+19.13.12 Portal Customisation
+
+       PREV | Battlerage                                        | NEXT
+   19.13.11 | Customisation                             HOUSING | 20
+
+Command summary:
+----------------
+        ARTEFACT <artefact> CUSTOMISE SET <msgtype> <message>
+        ARTEFACT <artefact> CUSTOMISE SHOW [msgtype]
+        ARTEFACT <artefact> CUSTOMISE SUBMIT <msgtype|ALL>
+
+
+In order to begin the process of customising your wand of portals, start with the command ARTEFACT PORTALS CUSTOMISE SHOW. This returns:
+
+Type              Description                                      Cost
+------------------------------------------------------------------------------
+local_initiate1p  The 1st person portal initiation message.        100
+local_initiate3p  The 3rd person portal initiation message.        100
+remote_initiate   The 3rd person initiation message at the other e 100
+local_complete    The portal opening in the initiation room.       100
+remote_complete   The portal opening in the target room.           100
+short_desc        The short description of the created portal.     100
+long_desc         The long description of the created portal.      100
+extended_desc     The extended description of the created portal.  100
+-------------------------------------------------------------------------------
+
+From here, you will need to use ARTEFACT PORTALS CUSTOMISE SET <messagetype> <message>. Each message has a minimum length of 10 characters, and the maximum length is much longer, but be aware that any length per message type that is more than a few sentences is likely to be rejected.
+
+**Also note: Do not use your character's name in the 3p descriptions, use the caster variable $(name$) instead. Gendered references should be replaced with $(his$) and $(he$), even if your character is female/fae.

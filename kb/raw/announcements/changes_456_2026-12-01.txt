@@ -1,0 +1,14 @@
+# Source: the game's news board changes, post 456, public API https://api.achaea.com/news/changes/456.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-01 11:05 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Tuesday, the 1st of December, and the following changes have been implemented:
+
+ - Only reports without a result assigned to them now count towards your submission limit.
+
+ - Battlefury speed/precision can now be added inline at the end of a weaponmastery attack (OVERHAND MAKARIOS CURARE SPEED).
+
+ - Shields can now be empowered as runicarmour.
+
+Published by my decree on the 11th of Chronos, in the year 1020 AF.

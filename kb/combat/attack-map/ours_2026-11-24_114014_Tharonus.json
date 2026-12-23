@@ -1,0 +1,590 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 21,
+    "MEDIUM": 0,
+    "UNKNOWN": 12
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Gaze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_gaze_359.txt:1",
+      "row": 479
+     },
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 481
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.62,
+     "Druid": 2.58,
+     "Magi": 2.33,
+     "Pariah": 0.5,
+     "Sentinel": 1.75,
+     "Sylvan": 2.33
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 33,
+   "name": "Dunn",
+   "on_us": 20
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 23,
+    "MEDIUM": 4,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 1072
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 1148
+     },
+     {
+      "ability": "Freeze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_freeze_710.txt:1",
+      "row": 74
+     }
+    ],
+    "votes": {
+     "Apostate": 0.5,
+     "Druid": 0.17,
+     "Magi": 18.17,
+     "Priest": 0.5,
+     "Sentinel": 0.17
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 29,
+   "name": "Tabethys",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 9,
+    "MEDIUM": 0,
+    "UNKNOWN": 14
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Footwork",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_footwork_3164.txt:1",
+      "row": 208
+     }
+    ],
+    "votes": {
+     "Bard": 2.0,
+     "Blademaster": 0.52,
+     "Infernal": 0.27,
+     "Paladin": 0.27,
+     "Runewarden": 0.77,
+     "Unnamable": 0.27
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 23,
+   "name": "Desitru",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 6,
+    "MEDIUM": 1,
+    "UNKNOWN": 13
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:37",
+      "row": 533
+     },
+     {
+      "ability": "Flurry",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaving_flurry_2704.txt:1",
+      "row": 534
+     },
+     {
+      "ability": "Symphony",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/composition_symphony_3181.txt:1",
+      "row": 537
+     }
+    ],
+    "votes": {
+     "Bard": 3.5,
+     "Jester": 0.25,
+     "Priest": 0.5,
+     "Psion": 0.75
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 20,
+   "name": "Eoka",
+   "on_us": 5
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 13
+   },
+   "inferred": {
+    "class": "Depthswalker|Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 223
+     }
+    ],
+    "votes": {
+     "Depthswalker": 0.5,
+     "Druid": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 15,
+   "name": "Layta",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 14
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 14,
+   "name": "Tharonus",
+   "on_us": 5
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Druid|Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Bear",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/memorium_bear_2870.txt:1",
+      "row": 233
+     }
+    ],
+    "votes": {
+     "Druid": 0.12,
+     "Monk": 0.12,
+     "Pariah": 0.12,
+     "Sentinel": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 12,
+   "name": "Pharaus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": "Druid|Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Resistance",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_resistance_537.txt:1",
+      "row": 2879
+     }
+    ],
+    "votes": {
+     "Druid": 0.07,
+     "Infernal": 0.07,
+     "Monk": 0.07,
+     "Paladin": 0.07,
+     "Runewarden": 0.07,
+     "Sentinel": 0.07
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 9,
+   "name": "Harkon",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Care",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/spirituality_care_1031.txt:1",
+      "row": 248
+     }
+    ],
+    "votes": {
+     "Jester": 0.25,
+     "Priest": 1.5,
+     "Shaman": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Titonus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 67,
+  "MEDIUM": 5,
+  "UNKNOWN": 91,
+  "chat": 0,
+  "generic": 178
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-24_114014_Tharonus.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Dunn",
+ "sha1": "fe5c6f387b78b256c7cd39dbff1c194e70595423",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 14,
+   "rows": [
+    83,
+    352,
+    392,
+    610,
+    769,
+    784
+   ]
+  },
+  {
+   "count": 12,
+   "rows": [
+    46,
+    61,
+    110,
+    116,
+    156,
+    236
+   ]
+  },
+  {
+   "count": 12,
+   "rows": [
+    144,
+    903,
+    986,
+    1009,
+    1334,
+    1361
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    2773,
+    2788,
+    2967,
+    2993,
+    3244,
+    3340
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    140,
+    301,
+    1097,
+    1343,
+    1647,
+    1853
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    172,
+    316,
+    1143,
+    1436,
+    1701,
+    1863
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    884,
+    1044,
+    1045,
+    1781,
+    1782
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1084,
+    1172,
+    1416
+   ]
+  }
+ ],
+ "lines": [
+  [44, "Desitru", "UNKNOWN", []],
+  [45, "Desitru", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [46, "Desitru", "UNKNOWN", []],
+  [61, "Pharaus", "UNKNOWN", []],
+  [74, "Tabethys", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze", "NAME Magi/Spin"]],
+  [83, "Tharonus", "UNKNOWN", []],
+  [109, "Desitru", "UNKNOWN", []],
+  [110, "Desitru", "UNKNOWN", []],
+  [116, "Pharaus", "UNKNOWN", []],
+  [122, "Desitru", "UNKNOWN", []],
+  [127, "Desitru", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [140, "Harkon", "UNKNOWN", []],
+  [144, "Desitru", "UNKNOWN", []],
+  [152, "Desitru", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [156, "Pharaus", "UNKNOWN", []],
+  [172, "Desitru", "UNKNOWN", []],
+  [208, "Desitru", "LOW", ["NAME Bard/Footwork"]],
+  [212, "Desitru", "UNKNOWN", []],
+  [215, "Desitru", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [223, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [233, "Pharaus", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [236, "Pharaus", "UNKNOWN", []],
+  [248, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [275, "Desitru", "LOW", ["NAME Bard/Footwork"]],
+  [288, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [297, "Pharaus", "UNKNOWN", []],
+  [301, "Harkon", "UNKNOWN", []],
+  [302, "Harkon", "UNKNOWN", []],
+  [303, "Desitru", "LOW", ["NAME Bard/Footwork"]],
+  [314, "Desitru", "UNKNOWN", []],
+  [316, "Desitru", "UNKNOWN", []],
+  [345, "Desitru", "LOW", ["NAME Bard/Footwork"]],
+  [352, "Desitru", "UNKNOWN", []],
+  [357, "Layta", "UNKNOWN", []],
+  [392, "Antoninus", "UNKNOWN", []],
+  [479, "Dunn", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [480, "Dunn", "UNKNOWN", []],
+  [481, "Dunn", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [532, "Eoka", "UNKNOWN", []],
+  [533, "Eoka", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [534, "Eoka", "LOW", ["NAME Psion/Flurry", "NAME Bard/Punctuate"]],
+  [535, "Eoka", "LOW", ["NAME Psion/Flurry"]],
+  [536, "Eoka", "LOW", ["NAME Priest/Glory"]],
+  [537, "Eoka", "LOW", ["NAME Bard/Symphony"]],
+  [610, "Layta", "UNKNOWN", []],
+  [769, "Pharaus", "UNKNOWN", []],
+  [784, "Harkon", "UNKNOWN", []],
+  [802, "Eoka", "UNKNOWN", []],
+  [809, "Eoka", "LOW", ["NAME Bard/Prosodion"]],
+  [812, "Dunn", "LOW", ["NAME Blademaster/Preparation"]],
+  [820, "Dunn", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [821, "Dunn", "UNKNOWN", []],
+  [824, "Dunn", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [884, "Dunn", "UNKNOWN", []],
+  [885, "Dunn", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [888, "Dunn", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [903, "Eoka", "UNKNOWN", []],
+  [931, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [942, "Pharaus", "UNKNOWN", []],
+  [969, "Dunn", "UNKNOWN", []],
+  [986, "Dunn", "UNKNOWN", []],
+  [993, "Eoka", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [1009, "Eoka", "UNKNOWN", []],
+  [1044, "Tharonus", "UNKNOWN", []],
+  [1045, "Tharonus", "UNKNOWN", []],
+  [1049, "Eoka", "UNKNOWN", []],
+  [1051, "Pharaus", "UNKNOWN", []],
+  [1055, "Eoka", "UNKNOWN", []],
+  [1072, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1075, "Tabethys", "LOW", ["NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [1084, "Tharonus", "UNKNOWN", []],
+  [1097, "Harkon", "UNKNOWN", []],
+  [1129, "Antoninus", "LOW", ["NAME Jester/Fashion", "NAME Shaman/Fashion"]],
+  [1139, "Eoka", "UNKNOWN", []],
+  [1141, "Pharaus", "UNKNOWN", []],
+  [1143, "Eoka", "UNKNOWN", []],
+  [1148, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1163, "Eoka", "UNKNOWN", []],
+  [1172, "Tharonus", "UNKNOWN", []],
+  [1196, "Tharonus", "UNKNOWN", []],
+  [1239, "Dunn", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [1240, "Dunn", "UNKNOWN", []],
+  [1244, "Dunn", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1334, "Tharonus", "UNKNOWN", []],
+  [1343, "Harkon", "UNKNOWN", []],
+  [1361, "Eoka", "UNKNOWN", []],
+  [1416, "Tharonus", "UNKNOWN", []],
+  [1436, "Tharonus", "UNKNOWN", []],
+  [1442, "Dunn", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [1443, "Dunn", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1446, "Dunn", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1465, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [1468, "Pharaus", "UNKNOWN", []],
+  [1496, "Dunn", "UNKNOWN", []],
+  [1531, "Eoka", "UNKNOWN", []],
+  [1557, "Dunn", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [1558, "Dunn", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1561, "Dunn", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1575, "Tharonus", "UNKNOWN", []],
+  [1581, "Tharonus", "UNKNOWN", []],
+  [1591, "Tharonus", "UNKNOWN", []],
+  [1592, "Pharaus", "UNKNOWN", []],
+  [1628, "Antoninus", "UNKNOWN", []],
+  [1647, "Harkon", "UNKNOWN", []],
+  [1653, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1701, "Dunn", "UNKNOWN", []],
+  [1723, "Dunn", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [1724, "Dunn", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1727, "Dunn", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1729, "Tharonus", "UNKNOWN", []],
+  [1781, "Desitru", "UNKNOWN", []],
+  [1782, "Desitru", "UNKNOWN", []],
+  [1785, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1837, "Dunn", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [1853, "Harkon", "UNKNOWN", []],
+  [1855, "Tabethys", "UNKNOWN", []],
+  [1857, "Dunn", "UNKNOWN", []],
+  [1863, "Dunn", "UNKNOWN", []],
+  [1867, "Desitru", "UNKNOWN", []],
+  [1933, "Dunn", "UNKNOWN", []],
+  [2023, "Dunn", "UNKNOWN", []],
+  [2460, "Eoka", "UNKNOWN", []],
+  [2514, "Tabethys", "UNKNOWN", []],
+  [2773, "Layta", "UNKNOWN", []],
+  [2783, "Layta", "UNKNOWN", []],
+  [2788, "Layta", "UNKNOWN", []],
+  [2804, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [2809, "Layta", "UNKNOWN", []],
+  [2822, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [2825, "Layta", "UNKNOWN", []],
+  [2879, "Harkon", "LOW", ["NAME Runewarden/Resistance", "NAME Unnamable/Resistance", "NAME Monk/Resistance"]],
+  [2880, "Desitru", "LOW", ["NAME Runewarden/Bisect"]],
+  [2882, "Titonus", "UNKNOWN", []],
+  [2886, "Dunn", "LOW", ["NAME Monk/Batter", "NAME Blademaster/Neck", "NAME Jester/Throttle"]],
+  [2891, "Eoka", "UNKNOWN", []],
+  [2896, "Dunn", "LOW", ["NAME Pariah/Scourge"]],
+  [2916, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [2927, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [2940, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [2955, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [2965, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [2967, "Layta", "UNKNOWN", []],
+  [2989, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [2993, "Layta", "UNKNOWN", []],
+  [3019, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3056, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3065, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3075, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3103, "Tharonus", "UNKNOWN", []],
+  [3120, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3132, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3151, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3230, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3244, "Layta", "UNKNOWN", []],
+  [3246, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3264, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3272, "Tabethys", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [3286, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3340, "Layta", "UNKNOWN", []],
+  [3343, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [3353, "Titonus", "UNKNOWN", []],
+  [3359, "Layta", "UNKNOWN", []],
+  [3377, "Layta", "UNKNOWN", []]
+ ]
+}

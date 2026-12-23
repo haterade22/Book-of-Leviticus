@@ -1,0 +1,489 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 40,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Alchemist",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 195
+     },
+     {
+      "ability": "Gold",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/alchemy_gold_13.txt:1",
+      "row": 196
+     },
+     {
+      "ability": "Silver",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/alchemy_silver_11.txt:1",
+      "row": 296
+     }
+    ],
+    "votes": {
+     "Alchemist": 10.0,
+     "Blademaster": 1.05,
+     "Infernal": 1.22,
+     "Paladin": 1.22,
+     "Runewarden": 1.22,
+     "Unnamable": 1.22
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 51,
+   "name": "Proficy",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 10,
+    "MEDIUM": 0,
+    "UNKNOWN": 37
+   },
+   "inferred": {
+    "class": "Unnamable",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Cascade",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/physiology_cascade_3276.txt:1",
+      "row": 55
+     },
+     {
+      "ability": "Drive",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_drive_2083.txt:1",
+      "row": 157
+     }
+    ],
+    "votes": {
+     "Apostate": 0.42,
+     "Blademaster": 0.5,
+     "Infernal": 0.38,
+     "Jester": 0.42,
+     "Shaman": 0.42,
+     "Unnamable": 0.52
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 47,
+   "name": "Kaden",
+   "on_us": 0
+  },
+  {
+   "claims": [
+    {
+     "class": "Runewarden",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 29,
+    "MEDIUM": 7,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/011_Knight_DWC_Class_Grab.lua:43",
+      "row": 1094
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/014_Runewarden_Class_Grab.lua:41",
+      "row": 1349
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 1097
+     }
+    ],
+    "votes": {
+     "Druid": 2.69,
+     "Magi": 0.75,
+     "Monk": 2.81,
+     "Paladin": 2.72,
+     "Runewarden": 14.39,
+     "Sentinel": 2.52
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 41,
+   "name": "Crixos",
+   "on_us": 36
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 15
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Shoulder",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_shoulder_259.txt:1",
+      "row": 93
+     }
+    ],
+    "votes": {
+     "Bard": 0.25,
+     "Blademaster": 0.5,
+     "Druid": 0.12,
+     "Magi": 0.25,
+     "Pariah": 0.12,
+     "Sentinel": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 18,
+   "name": "Gavai",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Pariah",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Still",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_still_2935.txt:1",
+      "row": 1632
+     }
+    ],
+    "votes": {
+     "Bard": 0.25,
+     "Jester": 0.25,
+     "Pariah": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 13,
+   "name": "Akri",
+   "on_us": 9
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Terza",
+   "on_us": 1
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 84,
+  "MEDIUM": 7,
+  "UNKNOWN": 81,
+  "chat": 1,
+  "generic": 159
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_apostate-vs-runewarden_loss_Os9e6eNs.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Crixos",
+ "sha1": "b40c7e2a71abd0829bb5ef3d45f1a003f4a6bb5d",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 6,
+   "rows": [
+    99,
+    112,
+    119,
+    374,
+    497,
+    954
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    1302,
+    1409,
+    1541,
+    1893,
+    2017,
+    2033
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    32,
+    88,
+    213,
+    287,
+    362
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    326,
+    327,
+    1571,
+    1863,
+    1984
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    61,
+    265,
+    1740,
+    1794
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    76,
+    946,
+    1147,
+    1585
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    237,
+    1113,
+    1131,
+    1199
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    71,
+    1087,
+    1761
+   ]
+  }
+ ],
+ "lines": [
+  [10, "Gavai", "UNKNOWN", []],
+  [32, "Gavai", "UNKNOWN", []],
+  [34, "Gavai", "LOW", ["NAME Serpent/Adder", "NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [55, "Kaden", "LOW", ["NAME Alchemist/Cascade", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [61, "Proficy", "UNKNOWN", []],
+  [62, "Proficy", "LOW", ["NAME Blademaster/Nose"]],
+  [71, "Proficy", "UNKNOWN", []],
+  [76, "Kaden", "UNKNOWN", []],
+  [88, "Gavai", "UNKNOWN", []],
+  [91, "Gavai", "UNKNOWN", []],
+  [92, "Gavai", "UNKNOWN", []],
+  [93, "Gavai", "LOW", ["NAME Blademaster/Shoulder"]],
+  [99, "Kaden", "UNKNOWN", []],
+  [112, "Kaden", "UNKNOWN", []],
+  [119, "Kaden", "UNKNOWN", []],
+  [157, "Kaden", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [195, "Proficy", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Alchemist/Silver"]],
+  [196, "Proficy", "LOW", ["NAME Alchemist/Gold", "NAME Alchemist/Silver"]],
+  [199, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [213, "Gavai", "UNKNOWN", []],
+  [214, "Gavai", "UNKNOWN", []],
+  [216, "Gavai", "UNKNOWN", []],
+  [231, "Gavai", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [232, "Proficy", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [237, "Kaden", "UNKNOWN", []],
+  [238, "Kaden", "LOW", ["NAME Alchemist/Cascade", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [244, "Proficy", "UNKNOWN", []],
+  [258, "Kaden", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [264, "Kaden", "UNKNOWN", []],
+  [265, "Kaden", "UNKNOWN", []],
+  [287, "Gavai", "UNKNOWN", []],
+  [288, "Gavai", "UNKNOWN", []],
+  [289, "Gavai", "UNKNOWN", []],
+  [295, "Proficy", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [296, "Proficy", "LOW", ["NAME Alchemist/Silver"]],
+  [297, "Proficy", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [298, "Proficy", "LOW", ["NAME Alchemist/Gold"]],
+  [326, "Gavai", "UNKNOWN", []],
+  [327, "Proficy", "UNKNOWN", []],
+  [347, "Kaden", "UNKNOWN", []],
+  [355, "Proficy", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [356, "Proficy", "LOW", ["NAME Alchemist/Silver"]],
+  [357, "Proficy", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [358, "Proficy", "LOW", ["NAME Alchemist/Gold"]],
+  [362, "Gavai", "UNKNOWN", []],
+  [363, "Gavai", "UNKNOWN", []],
+  [364, "Gavai", "UNKNOWN", []],
+  [367, "Proficy", "LOW", ["NAME Druid/Lash"]],
+  [374, "Crixos", "UNKNOWN", []],
+  [487, "Terza", "UNKNOWN", []],
+  [497, "Kaden", "UNKNOWN", []],
+  [618, "Kaden", "UNKNOWN", []],
+  [946, "Kaden", "UNKNOWN", []],
+  [954, "Kaden", "UNKNOWN", []],
+  [1011, "Proficy", "LOW", ["NAME Alchemist/Silver"]],
+  [1013, "Proficy", "LOW", ["NAME Alchemist/Gold"]],
+  [1016, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1059, "Proficy", "LOW", ["NAME Alchemist/Silver"]],
+  [1062, "Proficy", "LOW", ["NAME Alchemist/Gold"]],
+  [1086, "Kaden", "LOW", ["NAME Blademaster/Knees"]],
+  [1087, "Kaden", "UNKNOWN", []],
+  [1094, "Crixos", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1095, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1097, "Crixos", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1112, "Kaden", "UNKNOWN", []],
+  [1113, "Kaden", "UNKNOWN", []],
+  [1114, "Kaden", "UNKNOWN", []],
+  [1124, "Proficy", "LOW", ["NAME Alchemist/Silver"]],
+  [1125, "Proficy", "LOW", ["NAME Alchemist/Gold"]],
+  [1130, "Kaden", "UNKNOWN", []],
+  [1131, "Kaden", "UNKNOWN", []],
+  [1145, "Kaden", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [1147, "Crixos", "UNKNOWN", []],
+  [1158, "Kaden", "UNKNOWN", []],
+  [1161, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1163, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1192, "Proficy", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Alchemist/Silver"]],
+  [1193, "Proficy", "LOW", ["NAME Alchemist/Gold"]],
+  [1194, "Kaden", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [1199, "Kaden", "UNKNOWN", []],
+  [1217, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1218, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1223, "Kaden", "UNKNOWN", []],
+  [1244, "Kaden", "UNKNOWN", []],
+  [1247, "Kaden", "UNKNOWN", []],
+  [1250, "Proficy", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [1251, "Proficy", "LOW", ["NAME Alchemist/Silver"]],
+  [1252, "Proficy", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [1253, "Proficy", "LOW", ["NAME Alchemist/Gold"]],
+  [1277, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1279, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1296, "Kaden", "LOW", ["NAME Shaman/Reckless", "NAME Apostate/Reckless", "NAME Jester/Reckless"]],
+  [1302, "Akri", "UNKNOWN", []],
+  [1307, "Kaden", "UNKNOWN", []],
+  [1323, "Akri", "UNKNOWN", []],
+  [1348, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1349, "Crixos", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1351, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1386, "Proficy", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze", "NAME Alchemist/Silver"]],
+  [1387, "Proficy", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [1388, "Proficy", "LOW", ["NAME Alchemist/Gold"]],
+  [1390, "Proficy", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [1409, "Akri", "UNKNOWN", []],
+  [1432, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1435, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1468, "Kaden", "UNKNOWN", []],
+  [1473, "Akri", "UNKNOWN", []],
+  [1487, "Proficy", "LOW", ["NAME Alchemist/Silver"]],
+  [1488, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1514, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1517, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1541, "Akri", "UNKNOWN", []],
+  [1552, "Proficy", "LOW", ["NAME Alchemist/Silver"]],
+  [1553, "Proficy", "LOW", ["NAME Alchemist/Gold"]],
+  [1561, "Akri", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [1571, "Proficy", "UNKNOWN", []],
+  [1575, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1576, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1585, "Crixos", "UNKNOWN", []],
+  [1610, "Kaden", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1616, "Proficy", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze", "NAME Alchemist/Silver"]],
+  [1617, "Proficy", "LOW", ["NAME Alchemist/Gold"]],
+  [1632, "Akri", "LOW", ["NAME Pariah/Still"]],
+  [1647, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1650, "Crixos", "LOW", ["NAME Unnamable/Scream", "NAME Apostate/Sight", "NAME Monk/Sight"]],
+  [1654, "Kaden", "UNKNOWN", []],
+  [1699, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1700, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1705, "Crixos", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1714, "Akri", "UNKNOWN", []],
+  [1722, "Proficy", "UNKNOWN", []],
+  [1726, "Proficy", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [1734, "Akri", "UNKNOWN", []],
+  [1740, "Kaden", "UNKNOWN", []],
+  [1744, "Crixos", "UNKNOWN", []],
+  [1745, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1747, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1748, "Crixos", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1761, "Kaden", "UNKNOWN", []],
+  [1763, "Kaden", "UNKNOWN", []],
+  [1793, "Kaden", "UNKNOWN", []],
+  [1794, "Kaden", "UNKNOWN", []],
+  [1805, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1806, "Crixos", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1808, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1809, "Crixos", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1841, "Terza", "UNKNOWN", []],
+  [1843, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1845, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1847, "Crixos", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1849, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1850, "Crixos", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1863, "Proficy", "UNKNOWN", []],
+  [1879, "Kaden", "UNKNOWN", []],
+  [1886, "Kaden", "UNKNOWN", []],
+  [1888, "Kaden", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [1893, "Akri", "UNKNOWN", []],
+  [1910, "Kaden", "UNKNOWN", []],
+  [1918, "Kaden", "UNKNOWN", []],
+  [1921, "Kaden", "UNKNOWN", []],
+  [1936, "Crixos", "UNKNOWN", []],
+  [1937, "Crixos", "LOW", ["NAME Alchemist/Ears", "NAME Blademaster/Ears", "NAME Magi/Lightning"]],
+  [1945, "Akri", "UNKNOWN", []],
+  [1960, "Proficy", "UNKNOWN", []],
+  [1961, "Proficy", "UNKNOWN", []],
+  [1967, "Proficy", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [1968, "Proficy", "UNKNOWN", []],
+  [1974, "Proficy", "UNKNOWN", []],
+  [1984, "Kaden", "UNKNOWN", []],
+  [2017, "Akri", "UNKNOWN", []],
+  [2033, "Akri", "UNKNOWN", []],
+  [2041, "Crixos", "LOW", ["NAME Alchemist/Ears", "NAME Blademaster/Ears", "NAME Magi/Lightning"]]
+ ]
+}

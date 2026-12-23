@@ -1,0 +1,227 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 1270
+     }
+    ],
+    "votes": {
+     "Magi": 2.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 7,
+   "name": "Titonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Alchemist|Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Iron",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/alchemy_iron_4.txt:1",
+      "row": 616
+     },
+     {
+      "ability": "Burn",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/puppetry_burn_639.txt:1",
+      "row": 621
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.56,
+     "Infernal": 0.06,
+     "Jester": 0.06,
+     "Paladin": 0.06,
+     "Pariah": 0.5,
+     "Priest": 0.56
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Antoninus",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Pariah",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Still",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_still_2935.txt:1",
+      "row": 3185
+     }
+    ],
+    "votes": {
+     "Pariah": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Arador",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Havyn",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Pariah",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Still",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_still_2935.txt:1",
+      "row": 677
+     }
+    ],
+    "votes": {
+     "Pariah": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Sylvgei",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 10,
+  "MEDIUM": 0,
+  "UNKNOWN": 11,
+  "chat": 0,
+  "generic": 194
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-02_122916_Antoninus.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Antoninus",
+ "sha1": "099bc9ba11d7b7705eab28de4ceadec85898df84",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    629,
+    630,
+    631
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1378,
+    1382,
+    1385
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    680,
+    3194
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    581
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    3187
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    3189
+   ]
+  }
+ ],
+ "lines": [
+  [239, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [581, "Antoninus", "UNKNOWN", []],
+  [616, "Antoninus", "LOW", ["NAME Alchemist/Iron"]],
+  [621, "Antoninus", "LOW", ["NAME Jester/Burn", "NAME Shaman/Burn", "NAME Priest/Burn"]],
+  [625, "Antoninus", "LOW", ["NAME Pariah/Still"]],
+  [629, "Arador", "UNKNOWN", []],
+  [630, "Arador", "UNKNOWN", []],
+  [631, "Arador", "UNKNOWN", []],
+  [677, "Sylvgei", "LOW", ["NAME Pariah/Still"]],
+  [680, "Sylvgei", "UNKNOWN", []],
+  [1270, "Titonus", "LOW", ["NAME Magi/Breath"]],
+  [1378, "Titonus", "UNKNOWN", []],
+  [1382, "Titonus", "UNKNOWN", []],
+  [1385, "Titonus", "UNKNOWN", []],
+  [1978, "Titonus", "LOW", ["NAME Magi/Breath"]],
+  [2623, "Titonus", "LOW", ["NAME Magi/Breath"]],
+  [2820, "Titonus", "LOW", ["NAME Magi/Breath"]],
+  [3185, "Arador", "LOW", ["NAME Pariah/Still"]],
+  [3187, "Havyn", "UNKNOWN", []],
+  [3189, "Havyn", "UNKNOWN", []],
+  [3194, "Arador", "UNKNOWN", []]
+ ]
+}

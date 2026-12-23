@@ -1,0 +1,180 @@
+2.9 A list of basic commands
+
+       PREV | Looking and gaining                               | NEXT
+        2.8 | information about your        Slitting Your Wrist | 2.9.1
+
+Information about your Character
+--------------------------------
+AB <skillname>      : See what abilities you have in a skill.
+CREDITS             : See various syntax related to credits, such as converting.
+DEF,DEFENCES        : This will list various defences that you may have.
+DEFENCES BRIEF      : Show a less verbose list of defences that you may have.
+FEELINGS            : See how the Gods, or Villages, feel about you currently.
+I,INVENTORY,EQ      : Lists the equipment you possess.
+INFO INV,II         : Lists the unique, identifying numbers of your equipment.
+SCORE/STAT          : Gives you the most basic information about your character.
+SHOW                : Combines pretty much everything below. See HELP SHOW.
+SKILLS              : List what skills you have.
+STATUS STATS        : Shows some information about your kills and deaths.
+WIELDED             : See what you are wielding.
+
+
+Communication commands
+----------------------
+CMSG                : Clear your message.
+DELMSG              : Delete a message.
+DELMSG ALL          : Delete all your messages.
+EMOTE               : Send text to everyone in the room.
+IGNORE <person>     : Begin to ignore, or, if you're already ignoring, stop ignoring, a person. Stops messages, tells, directed says, and targeted emotes. (HELP IGNORE for a complete list of what it stops and doesn't stop.)
+MESSAGES            : See a summary of your messages.
+MSG                 : Send a message to someone.
+NEWBIE              : Speak on the newbie channel.
+NEWBIEOFF           : Turn the newbie channel off.
+NEWBIEON            : Turn the newbie channel on.
+NEWS                : Type HELP NEWS to get information about the news.
+SAY or ' or "       : Say something to everyone in your location. Note that there are some other verbs that work similarly to say. For instance: sing, whine, mutter, snarl, and scream.
+SHOUT               : Shout something out for everyone in the land to hear.
+SHOUTSOFF           : Stop listening to shouts.
+SHOUTSON            : Resume listening to shouts.
+SHOWMSG             : See a message in full detail.
+SHOWTELL <#>        : Shows a tell from your history.
+TELL                : Remote communication with another adventurer. This can also be done just by typing an adventurer's name followed by the text you wish to send.
+TELLS               : Lists the last fifty tells received.
+TELLSOFF            : Stop listening to tells.
+TELLSON             : Start listening to tells.
+YELL                : Yell something to everyone in your immediate area.
+YELLSOFF            : Stop listening to yells.
+YELLSON             : Resume listening to yells.
+
+
+Movement commands
+-----------------
+WALK TO <landmark>  : Walk to a landmark. See HELP LANDMARKS and see HELP MOVEMENT for more on movement.
+
+
+Item-related commands
+---------------------
+BREAK               : Destroys certain fragile items.
+CLOSE               : CLOSE DOOR DOWN (etc). Doors MAY be locked open.
+DRAW                : Draw a sword from a worn scabbard. You may also DRAW <scabbard> to draw from a specific scabbard.
+DRAW SALUTE         : Draw a sword from a scabbard in a salute. You may also DRAW <scabbard> SALUTE.
+DRAW STRONG         : Draw a sword from a worn scabbard with a flashy slash. You may also DRAW <scabbard> STRONG.
+DROP                : Drops an item: DROP 50 ASH, DROP ASH, DROP GROUP ASH
+EX, EXAMINE         : See what a creature looks like, or how tough it is.
+GET                 : Gets something from the ground or a container: GET 50 ASH, GET 50 ASH FROM CHEST, GET GROUP ASH FROM LETTER
+GIVE                : Give an item to another being: GIVE 50 ASH TO ACHILLES You can also give a group of items (HELP GROUPING): GIVE GROUP ASH TO ALASHI For gold, always use the amount: GIVE 1000 GOLD TO PUXI
+KNOCK               : Indicates your presence on one side of a door.
+LIGHT               : Firecrackers, Pipes, and LOTS of other things!
+LOCK                : Have the proper key, then LOCK DOOR <direction>.
+OPEN                : To open a door, use OPEN DOOR N(ORTH). Only unlocked doors!
+P, PROBE            : Information about something and what's inside it.
+POINT               : POINT <thing> AT <whoorwhat>. Must be holding the thing.
+PULL, PUSH          : Could be useful almost anywhere.
+PUT                 : Put an item in something: PUT 33 GOLD IN PACK, PUT GOLD IN SATCHEL
+READ                : Books, signs, plaques, inscriptions, etc.
+REMOVE              : Remove an item that you are wearing.
+RING, SHAKE         : Could be useful almost anywhere.
+SHEATHE             : Sheathe a sword in a worn scabbard. Note that you may also SHEATHE <scabbard> to sheathe a sword in a specific scabbard.
+SMELL, TASTE        : Food, drinks, elixirs, and sometimes other things.
+THROW               : see HELP THROWING.
+TOUCH               : Could be useful almost anywhere.
+TURN                : Could be useful almost anywhere.
+UNLOCK              : Have the proper key, then UNLOCK DOOR <direction>.
+UNWIELD             : Cease wielding an item.
+WEAR                : Wear an item that you hold.
+WIELD               : Wield an item (HELP WIELDING). WIELD LEFT or WIELD RIGHT for handedness, or use WIELD <item> [item]. You can use names or item numbers.
+
+
+Commands to gain information about the world
+----------------------------------------------
+BRIEF               : Get only short descriptions of a room when moving around.
+BW,QW               : (BriefWho, QuickWho) A shorter WHO listing.
+CONSIDER            : Learn more about your foe.
+CRAFTERWHO          : A list of online tailors, jewellers, heralds, and cooks.
+EXITS, X            : Lists only the visible exits from your current location.
+INFO HERE, IH       : See the unique item numbers of the things in your location.
+LOOK, L             : A full description of the location you are in.
+QL                  : (QuickLook) An abbreviated description of your location.
+RACEWHO, RWHO       : A who list for people of your race.
+VERBOSE             : Get long descriptions of rooms when moving around.
+WARES               : See what is for sale in a shop. See HELP SHOPS for more.
+WHO                 : Shows who is in the game, if visible to you.
+WHO HERE            : See a brief listing of the people in your location.
+
+
+Some combat-related commands
+----------------------------------
+APPLY               : Used to apply salves to your body. For instance, APPLY MENDING SALVE TO ARMS. See HELP HEAL for extended information on healing.
+COMPOSE             : Purge fear from yourself.
+CONCENTRATE         : Regain internal equilibrium if you have lost it.
+DRINK/SIP/QUAFF     : Drink, sip, or quaff a liquid, such as a healing elixir or other liquid.
+KICK                : Kick something. Also a weak attack.
+KILL                : Use a class attack on a denizen.
+MEDITATE/MED        : Regain mana.
+MOTTO               : Declaim your motto.
+PUNCH               : Punch something. A weak attack.
+SET MOTTO           : Set your motto. Can warcry or motto, but not both.
+SET WARCRY          : Set your warcry. Can warcry or motto, but not both.
+SETTARGET, ST       : Set a target, allowing you to just enter an attack command, rather than specifying a target each time.
+SLEEP               : Regain health.
+STAND               : Stand up if you have fallen down.
+WARCRY              : Scream out your warcry.
+WRITHE              : Escape from hindering entanglements.
+
+
+Some house-related commands (You may see the others with HOUSE AUTHORITY)
+-------------------------------------------------------------------------
+HOUSE MEMBERS       : View the active members in your house.
+HOUSEDISFAVOUR      : Place a black mark against a fellow housemember.
+HOUSEFAVOUR         : Formally honour a fellow housemember.
+HOUSETELL, HT       : Tell something to everyone who is online and in your house.
+HWHO                : See who from your HOUSE is online.
+QUIT <housename>    : Quits your house.
+
+
+Some city-related commands
+--------------------------
+CITIZENS            : See every active member of your city.
+CITIZENS DORMANT    : See the dormant members of your city.
+CITYTELL, CT        : Tell something to everyone who online and a member of your city.
+CWHO                : See who is online from your city.
+
+
+Other commands of general usefulness
+------------------------------------
+!                   : Repeat your last command.
+ALLY                : Declare someone your ally.
+BIRTHDAYS           : Shows you who has a birthday today.
+CHARACTERS          : Displays helpful information about your registration and account.
+CONFIG PAGELENGTH   : Set the max number of lines to be displayed at once when reading long scrolls.
+DATE                : See the Achaean date.
+DELETE              : Permanently destroy your character, except customers.
+DEPOSIT             : Deposit some money in a bank. (see HELP BANKING)
+DESCRIBE SELF       : Add a personal touch to your description.
+EAT                 : Eat a piece of food.
+ENEMY               : Declare someone your enemy.
+FLIPCOIN            : Flip a coin. Heads or tails? Only Hermes, God of rogues and gamblers, knows.
+HONOURS             : Gives you some information about another adventurer.
+LEARN               : Commence a lesson in a skill from a denizen or adventurer. (see HELP LEARNING)
+NAME <denizen>      : Name your loyal denizens! Costs 1000 gold.
+NAMECHANGE          : Allows you to change your name, provided you have played under 50 hours, and have not changed it before.
+PASSWORD            : Change your password.
+PLANTS ON/OFF       : Whether or not you see growing plants.
+PORTALS             : If you are a newbie and have any Godly rescues left, this will teleport you to a room full of portals. (STATUS will tell you if you have any left.)
+QUIT, QQ            : Leave Achaea, for now.
+RANKINGS            : See a list of the top-ranked adventurers.
+RATS                : Toggle whether or not you see rats.
+REGISTER            : Register your personal details with the system.
+REINCARNATE         : You may reincarnate once for free during your lifetime. Doing so allows you to choose a new race. You must be dead to reincarnate. The syntax is REINCARNATE INTO <race>. HELP REINCARNATE for more information.
+SCRUB               : When you are particularly smelly, scrubbing yourself in a river or lake is quite effective.
+SCRUB WALLS         : With a full bucket of water, scrub city walls of graffiti.
+STAREDOWN           : Stare down another adventurer, if of a lower level.
+TIME                : See the real time.
+UNALLY              : Remove someone from your allies list.
+UNENEMY             : Remove someone from your enemies list.
+WEATHER ON/OFF      : Whether or not you see general weather conditions.
+WITHDRAW            : Withdraw some money from your account.
+
+
+       PREV | Looking and gaining                               | NEXT
+        2.8 | information about your        Slitting Your Wrist | 2.9.1

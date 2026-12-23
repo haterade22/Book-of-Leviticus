@@ -1,0 +1,317 @@
+# LEVI fight log | version 4.7.638 | started 2026-12-08 15:16:29 | opponent Merador | our class Runewarden | attacked by Occultist | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 20
+15:16:29.785 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:29.785 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:29.786 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:29.875 | Mizik inhales and begins holding his breath.
+15:16:29.876 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:29.968 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:29.968 | Mizik exhales loudly.
+15:16:29.968 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:30.064 | Mizik inhales and begins holding his breath.
+15:16:30.064 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:30.155 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:30.246 | Tiny snapping sounds emanate from a headless corpse, devoid of identity, growing more numerous as hundreds of tiny lycopods sprout forth, multiplying until the body is carpeted in sharp leaves and barbed vines.
+15:16:30.247 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:30.278 > queue addclear free s
+15:16:30.322 -tar anorexia
+15:16:30.322 -tar paralysis
+15:16:30.322 | Dunn eats a magnesium chip.
+15:16:30.322 -tar rebounding
+15:16:30.322 -tar shield
+15:16:30.322 -tar rebounding
+15:16:30.322 -tar shield
+15:16:30.322 -tar shield
+15:16:30.322 -tar rebounding
+15:16:30.322 | Dunn's aura of weapons rebounding disappears.
+15:16:30.323 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:30.403 | [System]: Queued free commands cleared.
+15:16:30.403 | [System]: Added S to your free queue.
+15:16:30.406 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:30.493 -tar asthma
+15:16:30.493 -tar asthma
+15:16:30.493 | Dunn takes a long drag off his pipe.
+15:16:30.494 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:30.495 | Mystor scoops up a headless corpse.
+15:16:30.495 | Mystor points an imperious finger at Dunn.
+15:16:30.495 +tar paralysis
+15:16:30.495 | Horror overcomes Dunn's face as his body stiffens into paralysis.
+15:16:30.495 P H: Full, M: High, E: Full, W: High, 14R cekdb-
+15:16:31.063 | You suddenly perceive the vague outline of an aura of rebounding around Tharonus.
+15:16:31.064 P H: Full, M: Full, E: Full, W: High, 14R cekdb-
+15:16:31.068 | You have recovered balance on all limbs.
+15:16:31.068 | [System]: Running queued free command: S
+15:16:31.068 | Northern end of the Great Southern Road. (road)
+15:16:31.068 | Cerulean waters preside, fathom and depths stirred to roiling currents by the pervasive will of Neraeos Pelagia, Lord of the Sea. The stars glimmer down, broken only upon occasion by thin wisps of clouds.
+15:16:31.068 | You see exits leading north and southeast.
+15:16:31.068 | You drop back and ease the engagement.
+15:16:31.069 P H: Full, M: Full, E: High, W: High, 14R cexkdb-
+15:16:31.536 +tar impatience
+15:16:31.538 P H: Full, M: Full, E: High, W: Full, 14R cexkdb-
+15:16:31.620 > leap s
+15:16:31.679 | There is no exit in that direction.
+15:16:31.679 P H: Full, M: Full, E: High, W: Full, 14R cexkdb-
+15:16:32.476 -tar impatience
+15:16:32.476 -tar confusion
+15:16:32.476 -tar epilepsy
+15:16:32.476 -tar stupidity
+15:16:32.476 -tar masochism
+15:16:32.476 -tar dizziness
+15:16:33.005 > say *mhaldorian Duanatharan.
+15:16:33.151 | High above the clouds. (indoors)
+15:16:33.151 | You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, and down.
+15:16:33.151 P H: Full, M: Full, E: Full, W: Full, 14R cexkdb-
+15:16:33.228 | Your rage fades away.
+15:16:33.228 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:34.550 -tar paralysis
+15:16:35.193 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:35.309 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:35.433 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:35.629 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:36.173 | You may command your falcon to rake your foes once more.
+15:16:36.174 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:38.054 > class switch serpent
+15:16:38.148 | You have been aggressive too recently to switch class.
+15:16:38.149 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:40.580 | Mystor drops in two pieces as Dunn Lichlord, Avatar of Ruin bisects faen with a single stroke.
+15:16:40.581 | Kill breakdown for Mystor (4): Tharonus, Merador, Dunn, and Mizik.
+15:16:40.581 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:41.022 > class list
+15:16:41.068 | Available class slots:
+15:16:41.068 | --------------------------------------------------------------------------------
+15:16:41.068 | Primary:                 Blademaster
+15:16:41.068 | Slot 2:                  Monk
+15:16:41.068 | Slot 3:                  Runewarden        (** Current **)
+15:16:41.068 | Slot 4:                  Psion
+15:16:41.068 | Slot 5:                  Serpent
+15:16:41.068 | Slot 6:                  Infernal
+15:16:41.070 | Slot 7:                  Depthswalker
+15:16:41.070 | Slot 8:                  Pariah
+15:16:41.070 | Slot 9:                  Magi
+15:16:41.070 | Slot 10:                 Apostate
+15:16:41.070 | Slot 11:                 Shaman
+15:16:41.070 | Slot 12:                 Bard
+15:16:41.070 | Slot 13:                 Alchemist
+15:16:41.070 | Slot 14:                 Jester
+15:16:41.070 | Slot 15:                 (Empty)
+15:16:41.070 | Slot 16:                 (Empty)
+15:16:41.070 | --------------------------------------------------------------------------------
+15:16:41.070 | You have used a total of 14 of your available 16 slots.
+15:16:41.070 | You must not be aggressive for another 7 minutes and 47 seconds.
+15:16:41.071 | 
+15:16:41.071 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:42.811 > l
+15:16:42.861 | High above the clouds. (indoors)
+15:16:42.862 | You are high in the atmosphere, well above the clouds you can see far below. Though one would expect it to be quite cold, great magic must be at work here, as the temperature is comfortable and the air is breathable. A razor-beaked falcon looms overhead, seeking prey.
+15:16:42.862 | You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, and down.
+15:16:42.863 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:47.618 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:47.618 | Mystor expires due to the malign machinations of Merador Bravi'os.
+15:16:47.618 | Kill breakdown for Mystor (4): Tharonus, Dunn, Mizik, and Merador.
+15:16:47.618 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:16:56.570 > curing priority defence boartattoo reset 
+15:16:56.611 | You have set the 'boartattoo' defence to the 0 priority.
+15:16:56.611 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:05.666 | Faur flies up from the ground, carried by pristine wings adorned with sprigs of holly that flare with power.
+15:17:05.667 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:09.808 > l
+15:17:09.910 | High above the clouds. (indoors)
+15:17:09.911 | You are high in the atmosphere, well above the clouds you can see far below. Though one would expect it to be quite cold, great magic must be at work here, as the temperature is comfortable and the air is breathable. A razor-beaked falcon looms overhead, seeking prey. WarChieftain Faur Ironson is here. He wields a Stonereaver battleaxe in each hand.
+15:17:09.911 | You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, and down.
+15:17:09.912 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:11.179 > def
+15:17:11.427 | You have the following defences:
+15:17:11.427 | The endurance of the great ox flows through you.
+15:17:11.427 | Mentally bolstered by the power of the megalith.
+15:17:11.427 | Illuminated by the light of the moon.
+15:17:11.427 | Your wounds are being staunched by the moss tattoo.
+15:17:11.427 | The vitality of the boar is energising you.
+15:17:11.427 | You are coated in an insulating unguent.
+15:17:11.427 | You are surrounded by a cloak of protection.
+15:17:11.427 | You are enchanted against cold damage.
+15:17:11.427 | You are enchanted against electric damage.
+15:17:11.427 | You are enchanted against fire damage.
+15:17:11.427 | You are tempered against fire damage.
+15:17:11.427 | You have insomnia, and cannot easily go to sleep.
+15:17:11.427 | You are feeling extremely energetic.
+15:17:11.428 | You are walking on a small cushion of air.
+15:17:11.428 | You are enchanted against magic damage.
+15:17:11.428 | Your vision is heightened to see in the dark.
+15:17:11.428 | You are resisting magical damage.
+15:17:11.428 | You possess the sight of the third eye.
+15:17:11.428 | Your resistance to damage by poison has been increased.
+15:17:11.428 | Your body is weathering the storm of life a little better.
+15:17:11.428 | You are extremely heavy and difficult to move.
+15:17:11.428 | You are blind.
+15:17:11.428 | You are deaf.
+15:17:11.428 | Your sense of time is heightened, and your reactions are speeded.
+15:17:11.428 | Your mind has been attuned to the realm of Death.
+15:17:11.428 | Your hands are gripping your wielded items tightly.
+15:17:11.428 | You have enhanced your vision to be able to see traces of lifeforce.
+15:17:11.428 | Your senses are magically heightened.
+15:17:11.429 | Your actions are cloaked in secrecy.
+15:17:11.429 | You are protected from the fangs of serpents.
+15:17:11.429 | You are attempting to avoid physical attacks.
+15:17:11.429 | You will attempt to parry attacks to your left leg.
+15:17:11.429 | You are benefitting from a 15% bonus to experience gain.
+15:17:11.429 | You are benefitting from a 13% bonus to critical hits.
+15:17:11.429 | You have a critical hit bonus lasting 12 hours and 34 minutes.
+15:17:11.429 | You have a critical hit penalty lasting 1 hour and 27 minutes.
+15:17:11.429 > show str
+15:17:11.429 > show dex
+15:17:11.429 > show int
+15:17:11.429 > show con
+15:17:11.429 | You are protected by 34 defences.
+15:17:11.429 | Currently, we have invested our glorious wealth to obtain the following boons:
+15:17:11.429 | Draconic fury
+15:17:11.429 | Draconic intellect
+15:17:11.429 | Equilibrium used: 0.42s.
+15:17:11.430 P H: Full, M: Full, E: Full, W: Full cxkdb-
+15:17:11.431 >  
+15:17:11.519 | Your strength is 16.
+15:17:11.520 P H: Full, M: Full, E: Full, W: Full cxkdb-
+15:17:11.597 | Your dexterity is 14.
+15:17:11.598 P H: Full, M: Full, E: Full, W: Full cxkdb-
+15:17:11.599 | Your intelligence is 15.
+15:17:11.600 P H: Full, M: Full, E: Full, W: Full cxkdb-
+15:17:11.600 | Your constitution is 20.
+15:17:11.601 P H: Full, M: Full, E: Full, W: Full cxkdb-
+15:17:11.601 P H: Full, M: Full, E: Full, W: Full cxkdb-
+15:17:11.690 | You have recovered equilibrium.
+15:17:11.690 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:12.280 > queue addclear free d
+15:17:12.334 | [System]: Queued free commands cleared.
+15:17:12.334 | [System]: Added D to your free queue.
+15:17:12.334 | [System]: Running queued free command: D
+15:17:12.334 | Above the clouds over central Sapience. (indoors)
+15:17:12.334 | You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, and down.
+15:17:12.335 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:12.538 > queue addclear free d
+15:17:12.595 | [System]: Queued free commands cleared.
+15:17:12.595 | [System]: Added D to your free queue.
+15:17:12.595 | [System]: Running queued free command: D
+15:17:12.596 | On the clouds. (indoors)
+15:17:12.596 | A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Festooned with trinkets and treasures, an elaborately designed shop cart stands proudly. A logosmas stocking has been hung here, awaiting gifts. A temporary cart has been setup here, with a sign indicating there are CART WARES for sale. 
+15:17:12.596 | You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, up, down, and in.
+15:17:12.597 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:12.947 > queue addclear free d
+15:17:13.317 | [System]: Queued free commands cleared.
+15:17:13.317 | [System]: Added D to your free queue.
+15:17:13.318 | [System]: Running queued free command: D
+15:17:13.318 | Steep mountainside.
+15:17:13.318 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Many of the stars are disguised behind looming clouds, tracing their slow paths across the sphere of the heavens. The broken fragments of a basalt altar litter the ground around the massive form of a bloodsteel stalagmite.
+15:17:13.318 | You see exits leading west, up, and in.
+15:17:13.319 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:13.768 > queue addclear free d
+15:17:13.826 | [System]: Queued free commands cleared.
+15:17:13.826 | [System]: Added D to your free queue.
+15:17:13.826 | [System]: Running queued free command: D
+15:17:13.826 | There is no exit in that direction.
+15:17:13.827 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:14.436 > queue addclear free w
+15:17:14.623 | [System]: Queued free commands cleared.
+15:17:14.623 | [System]: Added W to your free queue.
+15:17:14.623 | [System]: Running queued free command: W
+15:17:14.623 | Treacherous mountain path. (road)
+15:17:14.623 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Many of the stars are disguised behind looming clouds, tracing their slow paths across the sphere of the heavens. A young, undulating lycopod sapling is planted firmly in the ground here.
+15:17:14.625 | You see exits leading east and down.
+15:17:14.625 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:14.741 > queue addclear free d
+15:17:14.805 | [System]: Queued free commands cleared.
+15:17:14.806 | [System]: Added D to your free queue.
+15:17:14.806 | [System]: Running queued free command: D
+15:17:14.806 | Treacherous mountain path. (road)
+15:17:14.806 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Many of the stars are disguised behind looming clouds, tracing their slow paths across the sphere of the heavens. There is a small group of chunks of animal fat here. There are 2 pieces of meat in a group here. Tsurrok, Adherent of the Truths is here, shrouded.
+15:17:14.807 | You see exits leading up and down.
+15:17:14.808 | You are breathing lightly.
+15:17:14.808 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:14.966 > queue addclear free d
+15:17:15.067 | [System]: Queued free commands cleared.
+15:17:15.067 | [System]: Added D to your free queue.
+15:17:15.068 | [System]: Running queued free command: D
+15:17:15.068 | Treacherous mountain path. (road)
+15:17:15.068 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Many of the stars are disguised behind looming clouds, tracing their slow paths across the sphere of the heavens.
+15:17:15.068 | You see exits leading up and down.
+15:17:15.069 | You are breathing lightly.
+15:17:15.069 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:15.197 > queue addclear free d
+15:17:15.295 | [System]: Queued free commands cleared.
+15:17:15.296 | [System]: Added D to your free queue.
+15:17:15.296 | [System]: Running queued free command: D
+15:17:15.296 | Now now, don't be so hasty!
+15:17:15.296 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:15.411 | You have recovered your wind and are breathing normally once again.
+15:17:15.412 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:15.757 > queue addclear free d
+15:17:15.808 | [System]: Queued free commands cleared.
+15:17:15.808 | [System]: Added D to your free queue.
+15:17:15.808 | [System]: Running queued free command: D
+15:17:15.808 | Before two towering mountains. (road)
+15:17:15.808 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Many of the stars are disguised behind looming clouds, tracing their slow paths across the sphere of the heavens. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A runic totem is planted solidly in the ground. A decaying corpse has been impaled here upon a fifteen foot stake. A sigil in the shape of a small, rectangular monolith is on the ground. The tormented form of a hideous abomination writhes here.
+15:17:15.810 | You see exits leading north, southwest, and up.
+15:17:15.810 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:16.134 | Wailing in despair and torment, a hideous abomination limps to the southwest.
+15:17:16.135 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:16.799 > queue addclear free n
+15:17:16.857 | [System]: Queued free commands cleared.
+15:17:16.858 | [System]: Added N to your free queue.
+15:17:16.858 | [System]: Running queued free command: N
+15:17:16.858 | The gates of Mhaldor.
+15:17:16.859 | You see exits leading east, south, west, and up.
+15:17:16.860 P H: Full, M: Full, E: High, W: Full cexkdb-
+15:17:20.346 > pt I'll wait at Gates
+15:17:20.400 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:27.213 | Three deadly slices from Withering Hope send Belaziel from life into death.
+15:17:27.213 | Kill breakdown for Belaziel (4): Dunn, Desitru, Merador, and Mizik.
+15:17:27.214 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:29.908 | Distant, otherworldly screeching flares from the shattered depths of the Sunderlands as Ildiko lays Ryvin aside in the name of Progress.
+15:17:29.908 | Kill breakdown for Ryvin (3): Ildiko, Kuriel, and Minkai.
+15:17:29.909 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:37.105 | Belaziel drops in two pieces as Dunn Lichlord, Avatar of Ruin bisects him with a single stroke.
+15:17:37.106 | Kill breakdown for Belaziel (3): Merador, Dunn, and Mizik.
+15:17:37.106 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:43.860 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:54.019 > pt aye
+15:17:54.066 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:17:59.087 | Proficy, riding Ruffian, an Infernal dingo, gallops in from the up.
+15:17:59.088 | Crimson fog billows about the monstrous figure of a daemonic hyena padding in from the ether.
+15:17:59.088 | A great spectral owl swoops in from the ether on silent wings.
+15:17:59.088 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:00.217 | You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+15:18:00.218 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:01.893 | Proficy ceases to favour his left leg.
+15:18:01.894 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:04.864 | Proficy exhales loudly.
+15:18:04.866 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:04.952 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:05.600 | Proficy inhales and begins holding his breath.
+15:18:05.600 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:06.775 | Savaged by Lord Arcanum, Belaziel Shin, the Shadowmancer's fell dagger, the mutilated shadow of Mizik dissipates as its owner is ripped from life.
+15:18:06.775 | Kill breakdown for Mizik (5): Armali, Ildiko, Kuriel, Minkai, and Belaziel.
+15:18:06.776 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:12.011 | Proficy ceases to favour his right leg.
+15:18:12.012 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:12.665 | Keeping the head as a trophy, Archon Tharonus has collapsed Armali's skull, bringing her to an agonising end.
+15:18:12.665 | Kill breakdown for Armali (3): Mizik, Tharonus, and Dunn.
+15:18:12.665 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:13.207 > l
+15:18:13.267 | The gates of Mhaldor.
+15:18:13.269 | You see exits leading east, south, west, and up.
+15:18:13.270 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:15.120 > follow Proficy
+15:18:15.193 | You begin to follow Proficy.
+15:18:15.193 | Balance used: 0.5s.
+15:18:15.194 P H: Full, M: Full, E: Full, W: Full cekdb-
+15:18:15.642 | You have recovered balance on all limbs.
+15:18:15.642 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:17.880 | Minkai Shin calls upon the fury of Sllshya, consigning Tharonus to a watery demise.
+15:18:17.880 | Kill breakdown for Tharonus (4): Belaziel, Kuriel, Minkai, and Ilmakiur.
+15:18:17.881 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:33.360 | Proficy paces impatiently back and forth.
+15:18:33.362 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:35.066 | Kuriel Al'Jafri, Pirate King calls upon the fury of Sllshya, consigning Desitru to a watery demise.
+15:18:35.066 | Kill breakdown for Desitru (5): Belaziel, Ilmakiur, Ildiko, Kuriel, and Minkai.
+15:18:35.067 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:18:37.109 P H: Full, M: Full, E: Full, W: Full cexkdb-
+# stopped: nothing naming Merador for 60 s | 333 rows | 128.0 s

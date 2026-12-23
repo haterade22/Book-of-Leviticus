@@ -1,0 +1,1116 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "file name (the opponent's class)",
+     "verdict": "CONFLICT"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 111,
+    "MEDIUM": 2,
+    "UNKNOWN": 22
+   },
+   "inferred": {
+    "class": "Psion",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Psion",
+      "grade": "STATED",
+      "row": 1032
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Psion",
+      "grade": "STATED",
+      "row": 1090
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Psion",
+      "grade": "STATED",
+      "row": 3073
+     }
+    ],
+    "votes": {
+     "Infernal": 5.11,
+     "Magi": 14.5,
+     "Paladin": 5.11,
+     "Psion": 9.03,
+     "Runewarden": 5.11,
+     "Unnamable": 5.61
+    },
+    "why": "STATED: the game's citizens table, row 3156"
+   },
+   "lines": 135,
+   "name": "Veera",
+   "on_us": 74
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 23,
+    "MEDIUM": 3,
+    "UNKNOWN": 13
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Magi",
+      "grade": "STATED",
+      "row": 1029
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Magi",
+      "grade": "STATED",
+      "row": 1087
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Magi",
+      "grade": "STATED",
+      "row": 3069
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.6,
+     "Magi": 10.0,
+     "Monk": 0.6,
+     "Priest": 0.65,
+     "Psion": 0.6,
+     "Runewarden": 0.9
+    },
+    "why": "STATED: the game's citizens table, row 3152"
+   },
+   "lines": 39,
+   "name": "Pharaus",
+   "on_us": 4
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 30
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Serpent",
+      "grade": "STATED",
+      "row": 1027
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Serpent",
+      "grade": "STATED",
+      "row": 1085
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Serpent",
+      "grade": "STATED",
+      "row": 3067
+     }
+    ],
+    "votes": {
+     "Druid": 0.33,
+     "Pariah": 0.33,
+     "Sentinel": 0.33,
+     "Serpent": 0.5
+    },
+    "why": "STATED: the game's citizens table, row 1085"
+   },
+   "lines": 33,
+   "name": "Gavai",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 18
+   },
+   "inferred": {
+    "class": "Apostate",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 1031
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 1089
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 3072
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.5,
+     "Magi": 0.5,
+     "Priest": 0.5
+    },
+    "why": "STATED: the game's citizens table, row 3155"
+   },
+   "lines": 21,
+   "name": "Sprucebruce",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 15
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 15,
+   "name": "Bank",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 14,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Forest",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_forest_772.txt:1",
+      "row": 466
+     }
+    ],
+    "votes": {
+     "Magi": 7.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 14,
+   "name": "Edge",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Infernal|Unnamable",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Deliver",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_deliver_536.txt:1",
+      "row": 816
+     },
+     {
+      "ability": "Drive",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_drive_2083.txt:1",
+      "row": 2785
+     },
+     {
+      "ability": "Agony",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_agony_2844.txt:1",
+      "row": 2819
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.17,
+     "Infernal": 0.88,
+     "Paladin": 0.38,
+     "Runewarden": 0.38,
+     "Serpent": 0.5,
+     "Unnamable": 0.88
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 12,
+   "name": "Belaziel",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 9,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Druid|Sentinel",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Roar",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/dragoncraft_roar_1555.txt:1",
+      "row": 252
+     },
+     {
+      "ability": "Yank",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_yank_376.txt:1",
+      "row": 284
+     },
+     {
+      "ability": "Bear",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/memorium_bear_2870.txt:1",
+      "row": 3099
+     }
+    ],
+    "votes": {
+     "Dragon": 1.0,
+     "Druid": 1.52,
+     "Monk": 0.1,
+     "Paladin": 0.1,
+     "Sentinel": 1.52,
+     "Serpent": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 12,
+   "name": "Lauryyn",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Relentless",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_relentless_2830.txt:1",
+      "row": 229
+     }
+    ],
+    "votes": {
+     "Infernal": 1.0,
+     "Psion": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 7,
+   "name": "Armali",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 7
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 7,
+   "name": "Events",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 6,
+   "name": "Among",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 5,
+   "name": "Broken",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Path",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_path_2485.txt:1",
+      "row": 154
+     }
+    ],
+    "votes": {
+     "Monk": 2.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Windy",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Efreeti",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_efreeti_736.txt:1",
+      "row": 2453
+     }
+    ],
+    "votes": {
+     "Magi": 2.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Ranik",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Depthswalker",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Ascend",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shadowmancy_ascend_2380.txt:1",
+      "row": 1810
+     }
+    ],
+    "votes": {
+     "Depthswalker": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Treyal",
+   "on_us": 1
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 183,
+  "MEDIUM": 5,
+  "UNKNOWN": 129,
+  "chat": 0,
+  "generic": 393
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-magi_win_M4bvn9rZ.txt",
+ "logger": "Tabethys",
+ "logger_check": {
+  "file_class": "Magi",
+  "name": "Tabethys",
+  "table": [
+   {
+    "class": "Magi",
+    "row": 1030
+   },
+   {
+    "class": "Magi",
+    "row": 1088
+   },
+   {
+    "class": "Magi",
+    "row": 3071
+   },
+   {
+    "class": "Magi",
+    "row": 3154
+   }
+  ],
+  "verdict": "AGREE"
+ },
+ "main_attacker": "Veera",
+ "sha1": "e46b7ac8a446c503f89f0c4b2edf8afd4c14da34",
+ "stated": {
+  "Gavai": [
+   {
+    "class": "Serpent",
+    "row": 1027
+   },
+   {
+    "class": "Serpent",
+    "row": 1085
+   },
+   {
+    "class": "Serpent",
+    "row": 3067
+   },
+   {
+    "class": "Serpent",
+    "row": 3150
+   }
+  ],
+  "Historian": [
+   {
+    "class": "Serpent",
+    "row": 3160
+   }
+  ],
+  "Pharaus": [
+   {
+    "class": "Magi",
+    "row": 1029
+   },
+   {
+    "class": "Magi",
+    "row": 1087
+   },
+   {
+    "class": "Magi",
+    "row": 3069
+   },
+   {
+    "class": "Magi",
+    "row": 3152
+   }
+  ],
+  "Razeen": [
+   {
+    "class": "Apostate",
+    "row": 1033
+   },
+   {
+    "class": "Apostate",
+    "row": 1091
+   },
+   {
+    "class": "Apostate",
+    "row": 3074
+   },
+   {
+    "class": "Apostate",
+    "row": 3157
+   }
+  ],
+  "Revenant": [
+   {
+    "class": "Runewarden",
+    "row": 1034
+   },
+   {
+    "class": "Runewarden",
+    "row": 1092
+   },
+   {
+    "class": "Runewarden",
+    "row": 3075
+   },
+   {
+    "class": "Runewarden",
+    "row": 3158
+   }
+  ],
+  "Saibel": [
+   {
+    "class": "Serpent",
+    "row": 3070
+   },
+   {
+    "class": "Serpent",
+    "row": 3153
+   }
+  ],
+  "Sarek": [
+   {
+    "class": "Pariah",
+    "row": 1028
+   },
+   {
+    "class": "Pariah",
+    "row": 1086
+   },
+   {
+    "class": "Pariah",
+    "row": 3068
+   },
+   {
+    "class": "Pariah",
+    "row": 3151
+   }
+  ],
+  "Sprucebruce": [
+   {
+    "class": "Apostate",
+    "row": 1031
+   },
+   {
+    "class": "Apostate",
+    "row": 1089
+   },
+   {
+    "class": "Apostate",
+    "row": 3072
+   },
+   {
+    "class": "Apostate",
+    "row": 3155
+   }
+  ],
+  "Tabethys": [
+   {
+    "class": "Magi",
+    "row": 1030
+   },
+   {
+    "class": "Magi",
+    "row": 1088
+   },
+   {
+    "class": "Magi",
+    "row": 3071
+   },
+   {
+    "class": "Magi",
+    "row": 3154
+   }
+  ],
+  "Veera": [
+   {
+    "class": "Psion",
+    "row": 1032
+   },
+   {
+    "class": "Psion",
+    "row": 1090
+   },
+   {
+    "class": "Psion",
+    "row": 3073
+   },
+   {
+    "class": "Psion",
+    "row": 3156
+   }
+  ],
+  "Ysindrolir": [
+   {
+    "class": "Magi",
+    "row": 1035
+   },
+   {
+    "class": "Magi",
+    "row": 1093
+   },
+   {
+    "class": "Magi",
+    "row": 3076
+   },
+   {
+    "class": "Magi",
+    "row": 3159
+   }
+  ]
+ },
+ "top_unknown": [
+  {
+   "count": 15,
+   "rows": [
+    517,
+    651,
+    686,
+    841,
+    992,
+    1043
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    2550,
+    2743,
+    2766,
+    2789,
+    2815,
+    9900
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    3576,
+    3616,
+    3644,
+    3645,
+    3687,
+    3688
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    5075,
+    5381,
+    5660,
+    7364,
+    7787,
+    8070
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    727,
+    1159,
+    1175,
+    1189,
+    1203,
+    1217
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    2575,
+    2654,
+    7113,
+    9426,
+    9708,
+    9909
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    5984,
+    8663,
+    9443,
+    9649,
+    10109,
+    10166
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    4471,
+    4517,
+    4565,
+    4670,
+    5245
+   ]
+  }
+ ],
+ "lines": [
+  [21, "Gavai", "UNKNOWN", []],
+  [154, "Windy", "LOW", ["NAME Monk/Path"]],
+  [229, "Armali", "LOW", ["NAME Infernal/Relentless"]],
+  [252, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [282, "Armali", "LOW", ["NAME Psion/Perception"]],
+  [284, "Lauryyn", "LOW", ["NAME Druid+Sentinel/Yank", "NAME Serpent/Yank"]],
+  [316, "Windy", "LOW", ["NAME Monk/Path"]],
+  [466, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [517, "Bank", "UNKNOWN", []],
+  [651, "Bank", "UNKNOWN", []],
+  [686, "Bank", "UNKNOWN", []],
+  [727, "Events", "UNKNOWN", []],
+  [743, "Armali", "UNKNOWN", []],
+  [751, "Pharaus", "UNKNOWN", []],
+  [763, "Pharaus", "UNKNOWN", []],
+  [765, "Pharaus", "UNKNOWN", []],
+  [775, "Armali", "UNKNOWN", []],
+  [780, "Pharaus", "UNKNOWN", []],
+  [782, "Armali", "UNKNOWN", []],
+  [793, "Lauryyn", "UNKNOWN", []],
+  [816, "Belaziel", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [841, "Bank", "UNKNOWN", []],
+  [992, "Bank", "UNKNOWN", []],
+  [1043, "Bank", "UNKNOWN", []],
+  [1102, "Bank", "UNKNOWN", []],
+  [1148, "Broken", "UNKNOWN", []],
+  [1159, "Events", "UNKNOWN", []],
+  [1175, "Events", "UNKNOWN", []],
+  [1189, "Events", "UNKNOWN", []],
+  [1203, "Events", "UNKNOWN", []],
+  [1217, "Events", "UNKNOWN", []],
+  [1231, "Events", "UNKNOWN", []],
+  [1280, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [1294, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [1392, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [1492, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [1534, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [1577, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [1593, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [1610, "Armali", "UNKNOWN", []],
+  [1662, "Bank", "UNKNOWN", []],
+  [1792, "Armali", "LOW", ["NAME Infernal/Relentless"]],
+  [1810, "Treyal", "LOW", ["NAME Depthswalker/Ascend"]],
+  [1871, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [1882, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [1967, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [1981, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [1992, "Bank", "UNKNOWN", []],
+  [2049, "Veera", "LOW", ["NAME Druid/Lash"]],
+  [2083, "Bank", "UNKNOWN", []],
+  [2123, "Bank", "UNKNOWN", []],
+  [2150, "Bank", "UNKNOWN", []],
+  [2242, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [2290, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [2337, "Bank", "UNKNOWN", []],
+  [2453, "Ranik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2463, "Ranik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2468, "Ranik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2509, "Ranik", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2521, "Belaziel", "UNKNOWN", []],
+  [2523, "Gavai", "UNKNOWN", []],
+  [2536, "Veera", "LOW", ["NAME Druid/Lash", "NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2549, "Gavai", "UNKNOWN", []],
+  [2550, "Gavai", "UNKNOWN", []],
+  [2551, "Belaziel", "LOW", ["NAME Serpent/Flay"]],
+  [2552, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [2575, "Belaziel", "UNKNOWN", []],
+  [2630, "Veera", "LOW", ["NAME Unnamable/Scream"]],
+  [2654, "Belaziel", "UNKNOWN", []],
+  [2742, "Gavai", "UNKNOWN", []],
+  [2743, "Gavai", "UNKNOWN", []],
+  [2744, "Gavai", "UNKNOWN", []],
+  [2745, "Gavai", "UNKNOWN", []],
+  [2765, "Gavai", "UNKNOWN", []],
+  [2766, "Gavai", "UNKNOWN", []],
+  [2767, "Gavai", "UNKNOWN", []],
+  [2768, "Gavai", "UNKNOWN", []],
+  [2770, "Belaziel", "LOW", ["NAME Alchemist/Mouth", "NAME Druid+Sylvan/Shake"]],
+  [2785, "Belaziel", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2788, "Gavai", "UNKNOWN", []],
+  [2789, "Gavai", "UNKNOWN", []],
+  [2790, "Gavai", "UNKNOWN", []],
+  [2791, "Gavai", "UNKNOWN", []],
+  [2806, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Runewarden/Deliver", "NAME Unnamable/Deliver"]],
+  [2813, "Gavai", "LOW", ["NAME Serpent/Hypnotise"]],
+  [2814, "Gavai", "UNKNOWN", []],
+  [2815, "Gavai", "UNKNOWN", []],
+  [2816, "Gavai", "UNKNOWN", []],
+  [2817, "Belaziel", "UNKNOWN", []],
+  [2818, "Gavai", "UNKNOWN", []],
+  [2819, "Belaziel", "LOW", ["NAME Infernal/Agony", "NAME Unnamable/Scream"]],
+  [2820, "Belaziel", "LOW", ["NAME Infernal/Agony", "NAME Unnamable/Scream"]],
+  [2821, "Belaziel", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [2823, "Belaziel", "UNKNOWN", []],
+  [2903, "Windy", "LOW", ["NAME Monk/Path"]],
+  [2975, "Bank", "UNKNOWN", []],
+  [3099, "Lauryyn", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [3105, "Lauryyn", "UNKNOWN", []],
+  [3106, "Lauryyn", "LOW", ["NAME Druid+Sentinel/View"]],
+  [3140, "Treyal", "UNKNOWN", []],
+  [3176, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [3182, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [3195, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [3199, "Lauryyn", "LOW", ["NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [3351, "Lauryyn", "UNKNOWN", []],
+  [3440, "Windy", "LOW", ["NAME Monk/Path"]],
+  [3550, "Sprucebruce", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3559, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3562, "Sprucebruce", "LOW", ["NAME Priest/Ripples"]],
+  [3567, "Sprucebruce", "UNKNOWN", []],
+  [3575, "Sprucebruce", "UNKNOWN", []],
+  [3576, "Sprucebruce", "UNKNOWN", []],
+  [3586, "Sprucebruce", "UNKNOWN", []],
+  [3614, "Sprucebruce", "UNKNOWN", []],
+  [3616, "Sprucebruce", "UNKNOWN", []],
+  [3625, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3628, "Sprucebruce", "LOW", ["NAME Blademaster/Chest"]],
+  [3644, "Sprucebruce", "UNKNOWN", []],
+  [3645, "Sprucebruce", "UNKNOWN", []],
+  [3661, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3674, "Sprucebruce", "UNKNOWN", []],
+  [3685, "Sprucebruce", "UNKNOWN", []],
+  [3687, "Sprucebruce", "UNKNOWN", []],
+  [3688, "Sprucebruce", "UNKNOWN", []],
+  [3699, "Pharaus", "LOW", ["NAME Priest/Smite", "NAME Monk/Willow"]],
+  [3706, "Pharaus", "UNKNOWN", []],
+  [3710, "Sprucebruce", "UNKNOWN", []],
+  [3711, "Sprucebruce", "UNKNOWN", []],
+  [3720, "Pharaus", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [3725, "Pharaus", "UNKNOWN", []],
+  [3737, "Sprucebruce", "UNKNOWN", []],
+  [3741, "Sprucebruce", "UNKNOWN", []],
+  [3742, "Sprucebruce", "UNKNOWN", []],
+  [3764, "Pharaus", "UNKNOWN", []],
+  [3766, "Pharaus", "UNKNOWN", []],
+  [3800, "Bank", "UNKNOWN", []],
+  [3847, "Edge", "LOW", ["NAME Magi/Forest"]],
+  [3958, "Windy", "LOW", ["NAME Monk/Path"]],
+  [3988, "Sprucebruce", "UNKNOWN", []],
+  [4028, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [4030, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [4078, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [4080, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [4122, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [4124, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [4177, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [4234, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4263, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [4265, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [4406, "Veera", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [4471, "Veera", "UNKNOWN", []],
+  [4472, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4517, "Veera", "UNKNOWN", []],
+  [4518, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4565, "Veera", "UNKNOWN", []],
+  [4566, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4610, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve"]],
+  [4648, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4670, "Veera", "UNKNOWN", []],
+  [4671, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4751, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4903, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4967, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5025, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5075, "Veera", "UNKNOWN", []],
+  [5082, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [5084, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [5157, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [5172, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve"]],
+  [5187, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5245, "Veera", "UNKNOWN", []],
+  [5246, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5292, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5311, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Alchemist/Mouth"]],
+  [5328, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5381, "Veera", "UNKNOWN", []],
+  [5392, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5445, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [5459, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5522, "Veera", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [5583, "Veera", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [5599, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5660, "Veera", "UNKNOWN", []],
+  [5662, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Alchemist/Mouth"]],
+  [5688, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [5790, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve"]],
+  [5848, "Veera", "LOW", ["NAME Psion/Projection"]],
+  [5984, "Among", "UNKNOWN", []],
+  [5991, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6023, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6055, "Veera", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [6057, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6094, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [6100, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6154, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [6156, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [6221, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [6270, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [6324, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6375, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [6399, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [6454, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [6456, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [6530, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [6575, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6642, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve"]],
+  [6650, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [6684, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [6686, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [6735, "Veera", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [6765, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [6771, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [6816, "Veera", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [6877, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [6904, "Veera", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [6960, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [6978, "Veera", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [7051, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [7113, "Veera", "UNKNOWN", []],
+  [7153, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7164, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [7191, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7256, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [7258, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [7296, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [7325, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [7364, "Veera", "UNKNOWN", []],
+  [7393, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7457, "Veera", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [7459, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7470, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [7534, "Veera", "UNKNOWN", []],
+  [7536, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7642, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7646, "Veera", "LOW", ["NAME Magi/Energise"]],
+  [7717, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [7787, "Veera", "UNKNOWN", []],
+  [7830, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [7908, "Veera", "UNKNOWN", []],
+  [7910, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [7916, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [8070, "Veera", "UNKNOWN", []],
+  [8130, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8206, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [8218, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8284, "Veera", "UNKNOWN", []],
+  [8286, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8356, "Veera", "UNKNOWN", []],
+  [8410, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [8439, "Veera", "LOW", ["NAME Psion/Rally"]],
+  [8570, "Veera", "UNKNOWN", []],
+  [8663, "Among", "UNKNOWN", []],
+  [8846, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [8877, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8931, "Veera", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [8933, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [8943, "Veera", "LOW", ["NAME Magi/Lullaby"]],
+  [8980, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [8988, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [9040, "Veera", "UNKNOWN", []],
+  [9112, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [9131, "Veera", "LOW", ["NAME Priest/Will"]],
+  [9183, "Veera", "LOW", ["NAME Psion/Rally"]],
+  [9206, "Veera", "UNKNOWN", []],
+  [9212, "Veera", "LOW", ["NAME Alchemist/Mouth", "NAME Druid+Sylvan/Shake"]],
+  [9233, "Veera", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [9265, "Veera", "LOW", ["NAME Psion/Projection"]],
+  [9426, "Veera", "UNKNOWN", []],
+  [9443, "Among", "UNKNOWN", []],
+  [9461, "Broken", "UNKNOWN", []],
+  [9625, "Broken", "UNKNOWN", []],
+  [9649, "Among", "UNKNOWN", []],
+  [9708, "Veera", "UNKNOWN", []],
+  [9899, "Gavai", "UNKNOWN", []],
+  [9900, "Gavai", "UNKNOWN", []],
+  [9903, "Gavai", "UNKNOWN", []],
+  [9904, "Gavai", "UNKNOWN", []],
+  [9909, "Veera", "UNKNOWN", []],
+  [9938, "Gavai", "UNKNOWN", []],
+  [9939, "Gavai", "UNKNOWN", []],
+  [9942, "Veera", "LOW", ["NAME Serpent/Flay"]],
+  [9943, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [9962, "Gavai", "UNKNOWN", []],
+  [9963, "Gavai", "UNKNOWN", []],
+  [9966, "Gavai", "UNKNOWN", []],
+  [9967, "Gavai", "UNKNOWN", []],
+  [10109, "Among", "UNKNOWN", []],
+  [10127, "Broken", "UNKNOWN", []],
+  [10144, "Broken", "UNKNOWN", []],
+  [10166, "Among", "UNKNOWN", []],
+  [10226, "Pharaus", "UNKNOWN", []],
+  [10229, "Pharaus", "UNKNOWN", []],
+  [10232, "Pharaus", "LOW", ["NAME Shaman/Blind", "NAME Apostate/Blind", "NAME Monk/Blind"]],
+  [10240, "Pharaus", "LOW", ["NAME Psion/Expand", "NAME Druid/Expand", "NAME Unnamable/Presence"]],
+  [10243, "Pharaus", "LOW", ["NAME Runewarden/Falcon"]],
+  [10293, "Pharaus", "LOW", ["NAME Alchemist/Silver"]],
+  [10294, "Pharaus", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [10298, "Pharaus", "UNKNOWN", []],
+  [10302, "Pharaus", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [10442, "Veera", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [10445, "Pharaus", "LOW", ["NAME Blademaster/Chin"]],
+  [10657, "Pharaus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Priest/Protection"]],
+  [10690, "Pharaus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Priest/Protection"]],
+  [10717, "Pharaus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Priest/Protection"]],
+  [10776, "Pharaus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Priest/Protection"]],
+  [10903, "Pharaus", "LOW", ["NAME Magi/Lullaby"]],
+  [10958, "Pharaus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [11011, "Pharaus", "LOW", ["NAME Magi/Disorientation"]],
+  [11138, "Pharaus", "UNKNOWN", []],
+  [11145, "Pharaus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [11153, "Pharaus", "LOW", ["NAME Psion/Vanish"]],
+  [11212, "Pharaus", "UNKNOWN", []],
+  [11218, "Pharaus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [11228, "Pharaus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [11279, "Pharaus", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Druid+Sentinel/Wreathe"]],
+  [11287, "Pharaus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [11306, "Pharaus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]]
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 1,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 4
+     }
+    ],
+    "votes": {
+     "Magi": 2.0
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 1,
+   "name": "Ysindrolir",
+   "on_us": 1
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 1,
+  "UNKNOWN": 0,
+  "chat": 0,
+  "generic": 5
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-11_102901_Ysindrolir.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Ysindrolir",
+ "sha1": "80f696af103902de480c74cc26363728051bbbc9",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+  [4, "Ysindrolir", "MEDIUM", ["CAPTURED Magi/(class signature)"]]
+ ]
+}

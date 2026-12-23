@@ -1,0 +1,9 @@
+# artefact power show jester_props  (2026-11-24T23:22:49Z)
+The jester_props artefact power:
+--------------------------------------------------------------------------------
+Levels:                  None
+Owner only:              Yes
+Must be worn:            No
+Owned:                   a golden cube (264718)
+Price:                   350
+--------------------------------------------------------------------------------

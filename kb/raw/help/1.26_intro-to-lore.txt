@@ -1,0 +1,73 @@
+1.26 Intro to Lore
+
+       PREV |                                                   | NEXT
+       1.25 | Intro to Sailing                   Basic Commands | 2
+
+Achaea has a rich history spanning ancient civilisations, legendary figures, Divine interventions, and world-changing 
+events. Whether you dream of becoming a historian, philosopher, researcher, or author, there's plenty to discover! You 
+don't need a special class or skill to become a scholar, just curiosity and a willingness to learn.
+
+PART ONE: LEARNING THE HISTORY
+
+Achaea's history stretches back to the Creation of the world and encompasses the rise and fall of great empires, wars 
+between the Gods, and the deeds of countless adventurers. HELP HISTORY (or HELP 16) is an excellent starting point, with
+information on the mythos, the Seleucarian Empire, and more recent events. The Achaea Wiki also contains historical 
+timelines and articles on important people, places, and events.
+
+Remember that history is sometimes told from different perspectives! Consider who recorded an event and whether their 
+account might be influenced by their beliefs or allegiances.
+
+Useful HELP files: HISTORY, MYTHOS, SELEUCAR, MODERNHISTORY
+
+
+PART TWO: RESEARCH AND DISCOVERY
+
+Libraries throughout Achaea contain books, journals, manuscripts, and other written works. Some belong to cities, 
+Houses, or Divine Orders, while others are maintained by individual adventurers. HELP LIBRARIES explains how to use 
+these collections, including borrowing books with CHECKOUT <book> and returning them with CHECKIN <book>. You can also 
+research historical events through the NEWS system. READNEWS EVENTS <number> lets you examine accounts of past events, 
+while SEARCHNEWS helps locate articles on particular subjects.
+
+During the celebrations of Year 1000, hundreds of memories were revealed throughout Achaea, allowing adventurers to 
+witness moments from the past. Some appear as ethereal mists in locations across the world, while memories of the Gods 
+can be viewed at the Crown of Uphimmin, high within Yggdrasil.
+
+Use MEMORY REMINISCE when standing within a location touched by Memory, or MEMORY LIST and MEMORY RECALL <memory> at the
+Crown of Uphimmin to explore Divine recollections. These memories offer fascinating glimpses into forgotten history, 
+legendary events, and even different perspectives on familiar tales.
+Don't hesitate to speak with other scholars, librarians, or knowledgeable adventurers. Some of Achaea's most interesting
+stories are preserved in personal accounts and organisational records!
+
+Useful HELP files: LIBRARIES, JOURNALS, NEWS, MEMORY, UPHIMMIN
+
+
+PART THREE: BECOMING A SCHOLAR
+
+Once you've discovered something interesting, why not contribute your own work? Scholars can write histories, essays, 
+poetry, philosophical arguments, and accounts of their adventures. Journals, manuscripts, and books allow you to record 
+your research and share it with others. You might even work with an existing library to preserve your writings for 
+future generations. Cities, Houses, and clans may also offer opportunities to participate in lectures, debates, research
+projects, or literary events. Don't be afraid to organise something yourself!
+
+Remember to distinguish established history from speculation or personal interpretation. A good scholar asks questions, 
+considers different perspectives, and recognises that not every mystery has an answer.
+
+Useful HELP files: JOURNALS, LIBRARIES, NEWS, EDITOR
+
+
+COMMON TERMS
+Scholar: An adventurer devoted to learning, research, or intellectual pursuits.
+Historian: Someone who studies and records past events.
+Lore: The established history, mythology, and knowledge of Achaea.
+Manuscript: A written work that can preserve research, stories, or other information.
+Library: A collection of books and written works available for reading or borrowing.
+Memory: A preserved glimpse of the past that adventurers can witness.
+Uphimmin: The sixth tier of Yggdrasil, home to the Realm of Memory.
+AF: After the Fall, the dating system used for Achaean history.
+IC: In Character, knowledge or information obtained within the game world.
+OOC: Out of Character, information obtained outside the game world.
+
+To read any HELP file, simply type HELP <topic>, such as HELP HISTORY or HELP MEMORY.
+
+       PREV |                                                   | NEXT
+       1.25 | Intro to Sailing                   Basic Commands | 2

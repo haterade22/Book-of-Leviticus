@@ -1,0 +1,66 @@
+9.11 Devotion
+
+       PREV |                                                   | NEXT
+       9.10 | Curses                                 Domination | 9.12
+
+Devotion is arguably the personal hallmark of the Bloodsworns Priests and arms
+them with many tools with which to fight the enemies of truth and righteousness.
+Through the power of their faith the priest enacts a holy inquisition to ensure that the enemies
+of Good are duly punished for their crimes.
+
+Devotion also offers access to the holy rites, a large group of offensive and
+defensive tools that can not only offer visions of hell to their foe, pacify
+the chaotic, summon forth demons and dazzling light to torment their opponent,
+but can also revitalise allies, resurrect fellow believers, and swear the blood
+oath to create a powerful bond.
+
+Devotion is considered a resource and can be gained passively on a daily basis or
+by immolating the corpses of the fallen in the Flame of Yggdrasil, snatching
+souls from the harrowing journey to the Finality.
+
+These are the abilities available in this skill
+-----------------------------------------------
+General Abilities:
+Enlightenment       Look into the soul of someone.
+Hands               Lay hands on a person to heal him.
+Parting             Water will pull apart to make way for your blessed self.
+Preaching           Show an adventurer the beauty of belief.
+Truth               Dispel illusions with the power of your devotion.
+Rites               List what rites are active.
+Sustenance          The Gods will provide for you.
+Inspiration         Gain an infusion of divinely-inspired strength.
+Bliss               Give an adventurer a glimpse of paradise.
+Pilgrimage          Travel to someone in a Rite of Pilgrimage.
+Purity              Damage the Unholy.
+Chaoscalm           Attack the chaotic nature of a chaos entity, pacifying it.
+Visions             Condemn your foe with horrific visions.
+Warding             Drive your enemies off with overwhelming fear.
+Force               Make an adventurer follow your wish.
+Piety               Bind those around you with the force of ultimate piety.
+Dazzle              Confuse and dazzle an opponent.
+Demons              Summon demons to torment the unrighteous.
+Sloth               The sin of sloth is yours to condemn.
+Allsight            Gain insight into all movement into and out of holy areas.
+Healing             A powerful healing ability.
+Well-being          A rite to keep those nearby fed and rested.
+Convocation         Call to you someone in a Rite of Convocation.
+Revitalisation      A rite to heal health and mana.
+Deliverance         Deliver a target unto you.
+Cleansing           Rid your enemies of their unclean aspects.
+Reclaim             Reclaim one of your rites.
+Prayer              Pray for the salvation of your congregation.
+Banishment          Send the unholy Chaos entities back to their hell.
+Fasting             Rob them of their will to eat.
+Resurrection        Grant life anew to a slain believer.
+Illuminate          Illuminate your path.
+Purify              Cleanse the land of necromantic corruption.
+Bloodsworn          Bond with another via a blood oath.
+
+Priest specific Specialisation: 
+Penitence           Condemn the unfaithful to eternal penance.
+Congregation        Beckon forth the holy rites.
+
+Paladin specific Specialisation: 
+Hellsight           Give an adventurer a glimpse of Hell.
+Fervour             Call rites to you in the heat of battle.
+Damnation           Curse the eternal soul of your victim.

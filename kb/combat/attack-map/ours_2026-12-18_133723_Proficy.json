@@ -1,0 +1,254 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 55,
+    "MEDIUM": 77,
+    "UNKNOWN": 12
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:35",
+      "row": 53
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:45",
+      "row": 293
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:37",
+      "row": 1089
+     }
+    ],
+    "votes": {
+     "Blademaster": 2.17,
+     "Druid": 3.31,
+     "Infernal": 3.98,
+     "Paladin": 3.98,
+     "Runewarden": 157.98,
+     "Unnamable": 3.98
+    },
+    "why": "5 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 144,
+   "name": "Proficy",
+   "on_us": 129
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 55,
+  "MEDIUM": 77,
+  "UNKNOWN": 12,
+  "chat": 0,
+  "generic": 126
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-18_133723_Proficy.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Proficy",
+ "sha1": "1d8225d3202814b92397131407a74fafa0dc012b",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    202,
+    464,
+    5584
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1929,
+    4310,
+    5416
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    3420,
+    6379,
+    7127
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    705
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1389
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    3999
+   ]
+  }
+ ],
+ "lines": [
+  [53, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [56, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [115, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [202, "Proficy", "UNKNOWN", []],
+  [203, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [283, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [293, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [376, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [464, "Proficy", "UNKNOWN", []],
+  [465, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [528, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [531, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [705, "Proficy", "UNKNOWN", []],
+  [873, "Proficy", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sylvan/Energy"]],
+  [1033, "Proficy", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [1086, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1089, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1091, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1248, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1304, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1307, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1389, "Proficy", "UNKNOWN", []],
+  [1674, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1676, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1786, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1842, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1911, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1917, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1929, "Proficy", "UNKNOWN", []],
+  [2005, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2083, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2149, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2153, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2241, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2244, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2253, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2334, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2338, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2469, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2472, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2578, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2581, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2679, "Proficy", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2680, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2683, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2691, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2779, "Proficy", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2780, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2783, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2860, "Proficy", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [2861, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2864, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2941, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2944, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3039, "Proficy", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3040, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3043, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3052, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3149, "Proficy", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3150, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3153, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3212, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3215, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3237, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3240, "Proficy", "LOW", ["NAME Blademaster/Knees"]],
+  [3249, "Proficy", "LOW", ["NAME Alchemist/Disrupt", "NAME Serpent/Disrupt", "NAME Monk/Disrupt"]],
+  [3347, "Proficy", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3349, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3352, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3357, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3420, "Proficy", "UNKNOWN", []],
+  [3549, "Proficy", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3551, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3554, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3557, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [3690, "Proficy", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3692, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3696, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3801, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3804, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3848, "Proficy", "LOW", ["NAME Druid/Lash"]],
+  [3999, "Proficy", "UNKNOWN", []],
+  [4119, "Proficy", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sylvan/Energy"]],
+  [4204, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4207, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [4292, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4310, "Proficy", "UNKNOWN", []],
+  [4373, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4469, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4479, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4567, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4666, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4727, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4830, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4863, "Proficy", "LOW", ["NAME Alchemist/Disrupt", "NAME Serpent/Disrupt", "NAME Monk/Disrupt"]],
+  [4951, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5017, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5026, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5094, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5181, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5280, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5364, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5378, "Proficy", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Momentum", "NAME Magi/Spin"]],
+  [5416, "Proficy", "UNKNOWN", []],
+  [5473, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5584, "Proficy", "UNKNOWN", []],
+  [5585, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5674, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5677, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5769, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5794, "Proficy", "LOW", ["NAME Priest/Shine"]],
+  [5849, "Proficy", "LOW", ["NAME Alchemist/Disrupt", "NAME Serpent/Disrupt", "NAME Monk/Disrupt"]],
+  [5875, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5935, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6025, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6114, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6133, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6184, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6269, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6334, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6338, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6379, "Proficy", "UNKNOWN", []],
+  [6492, "Proficy", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6496, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6499, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [6567, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6643, "Proficy", "LOW", ["NAME Druid/Lash"]],
+  [6772, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6775, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [6900, "Proficy", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [6901, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [6948, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [7027, "Proficy", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [7028, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [7037, "Proficy", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Momentum", "NAME Magi/Spin"]],
+  [7081, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [7127, "Proficy", "UNKNOWN", []],
+  [7249, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [7252, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [7412, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [7469, "Proficy", "LOW", ["NAME Blademaster/Knees"]],
+  [7475, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [7541, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [7561, "Proficy", "LOW", ["NAME Druid/Lash"]]
+ ]
+}

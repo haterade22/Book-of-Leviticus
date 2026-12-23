@@ -1,0 +1,19 @@
+# classlead show 486  (2026-12-17T05:39:46Z)
+Report #486
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved in Principle
+Skill       : Weaving        Ability     : All
+-------------------------------------------------------------------------------
+Problem:
+Psion is an extremely oppressive class with a relatively shallow affliction pool. It can pressure multiple paths at once, though at the cost of having relatively shallow spread of afflictions based on what you can give, how quickly you can give the afflictions, and how the opponent can deny a path based on a single herb eat. This is fine, and the overall pattern of its abilities are acceptable to build a kill. The issue is that Psions slow speed and relatively shallow affliction pool leads to issues when they are outpaced by opponent afflictions that can leave clumsiness gated behind either paralysis or multiple kelp. For example, an opponent can use back-to-back paralysis and clumsy or paralysis and kelp, leading to the psion missing up to three attacks in a row, and therefore negating its offense off a single priority target. Psions weave abilities are approximately 2 - 2.1s with nimble and deliver two afflictions (three if a head break). This means that a single miss with clumsiness grants the opponent the opportunity to eat two herbs within that balance. This can be paralysis and a required cure, or two of a required cure (such as goldenseal for unweavingmind and impatience, or ginseng for haemophilia and unweavingbody etc.) Multiple misses essentially resets the Psions momentum, completely removing the threat, and requires them to then try and build from scratch again, making the class suffer singificantly against anything able to beat its affliction output before even bringing into the equation active and passive curing. This allows the opponent to build their own offense while maximising their defense simply by applying clumsiness behind paralysis and / or their own kill route. While Psion can attempt to stick clumsiness, it will almost always lose the affliction race due to the longer times for its abilities, something that is not felt by other momentum classes. While there is the ability to mitigate clumsiness with a weave, this still does not resolve the problem of multiple eats wi
+-------------------------------------------------------------------------------
+Solution #1:
+Similar to Shaman, decrease the chance of Psion being impacted by clumsiness dependent on the number of afflictions on the target, or by a certain combination of afflictions - e.g. an unweave at 2 stacks or N afflictions on the target.
+Solution #2:
+Slightly speed up Psions balance recovery on a clumsiness proc to mitigate their shallow affliction pool and affliction rate.
+Solution #3:
+Have clumsiness procs scale off your level of transcendence, with a diminishing chance based on how high it is. The greater your level of transcendence, the less the risk of Psion missing due to clumsiness becomes.
+-------------------------------------------------------------------------------
+Decision:
+Tldr: psion gets hit badly by clumsiness and some mitigating afflictions/state might be warrented. Could be transcendence scales down clumsy rate as it goes up, could be an unweave (scale down rate as stacks increase), etc. I think this is a good idea in general for the class, thoughts welcome on direction
+-------------------------------------------------------------------------------

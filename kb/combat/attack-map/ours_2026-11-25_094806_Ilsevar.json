@@ -1,0 +1,241 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 13,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Eagle",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_eagle_387.txt:1",
+      "row": 46
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 51
+     }
+    ],
+    "votes": {
+     "Druid": 1.33,
+     "Magi": 0.33,
+     "Monk": 1.33,
+     "Paladin": 1.43,
+     "Sentinel": 1.33,
+     "Sylvan": 0.33
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 13,
+   "name": "Arador",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 10
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 10,
+   "name": "Ilsevar",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Infernal|Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Devastate",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_devastate_2076.txt:1",
+      "row": 81
+     },
+     {
+      "ability": "Hellforge",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_hellforge_2829.txt:1",
+      "row": 204
+     },
+     {
+      "ability": "Carve",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_carve_2903.txt:1",
+      "row": 235
+     }
+    ],
+    "votes": {
+     "Druid": 0.17,
+     "Infernal": 0.43,
+     "Monk": 0.17,
+     "Paladin": 0.43,
+     "Runewarden": 0.43,
+     "Unnamable": 0.43
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 7,
+   "name": "Agathon",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Spin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_spin_748.txt:1",
+      "row": 66
+     }
+    ],
+    "votes": {
+     "Magi": 1.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Antoninus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 21,
+  "MEDIUM": 0,
+  "UNKNOWN": 15,
+  "chat": 0,
+  "generic": 20
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-25_094806_Ilsevar.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "3a0f2a82762735429ac05fc7778425bc5fec42fe",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    59,
+    73,
+    129
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    80,
+    203
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    56
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    85
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    126
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    140
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    208
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    224
+   ]
+  }
+ ],
+ "lines": [
+  [46, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [47, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [48, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [50, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [51, "Arador", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [56, "Ilsevar", "UNKNOWN", []],
+  [59, "Antoninus", "UNKNOWN", []],
+  [66, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [73, "Antoninus", "UNKNOWN", []],
+  [74, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [80, "Agathon", "UNKNOWN", []],
+  [81, "Agathon", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Devastate", "NAME Infernal/Hellforge"]],
+  [85, "Ilsevar", "UNKNOWN", []],
+  [126, "Ilsevar", "UNKNOWN", []],
+  [129, "Antoninus", "UNKNOWN", []],
+  [132, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [138, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [140, "Ilsevar", "UNKNOWN", []],
+  [141, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [191, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [193, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [203, "Agathon", "UNKNOWN", []],
+  [204, "Agathon", "LOW", ["NAME Infernal/Hellforge", "NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [208, "Ilsevar", "UNKNOWN", []],
+  [224, "Ilsevar", "UNKNOWN", []],
+  [225, "Ilsevar", "UNKNOWN", []],
+  [226, "Ilsevar", "UNKNOWN", []],
+  [235, "Agathon", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve"]],
+  [294, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [295, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [351, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [353, "Ilsevar", "UNKNOWN", []],
+  [354, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [360, "Agathon", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [407, "Ilsevar", "UNKNOWN", []],
+  [413, "Agathon", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]]
+ ]
+}

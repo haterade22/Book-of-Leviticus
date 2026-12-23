@@ -1,0 +1,15 @@
+6.10 WRITING
+
+       PREV |                               Using the Editor in | NEXT
+        6.9 | READING                                    Achaea | 6.10.1
+
+
+It is possible to write on many different types of objects throughout the land,
+but each requires its own method. To write on jewellery, armour, and weapons,
+you must have reached the level of Transcendent in the Jewellery skill. Writing
+upon clothing requires the level of Transcendent in the Tailoring skill. You
+may also write in your own personal journal, and you may write on letters,
+scrolls, and manuscripts. (See HELP JOURNALS and HELP MAIL.) Finally, you
+may write on various newsboards. (See HELP NEWS.) For all these types of
+writing, you will need to learn how to use the Achaean editor. (See HELP
+EDITOR.)

@@ -1,0 +1,56 @@
+# Source: pasted by the maintainer, 2026-12-22 about 13:40 CST ("here are more divine boons"). The game's boon text; which shrine offers each one is not in the paste. Verbatim, but for the line wraps of the dividers.
+Pure Harmony:
+----------------------------------------------------------------------
+Rarity:             legendary
+Category:           Defence
+Can echo:           No
+
+When you defeat a denizen, you will gain a bubble of serenity for 10 
+seconds.
+
+"You hunger for reckless carnage and the slaughter of innocents. We 
+shall not endure it."
+----------------------------------------------------------------------
+Arbiter of Justice:
+--------------------------------------------------------------------------------
+Rarity: legendary
+Category: Offence
+Can echo: No
+
+You will strike back at attackers when struck, dealing damage based on your damage taken. This effect has a 5 seconds cooldown.
+
+"Treachery. Sedition. Murder. True justice demands iron, Proteus said. For Him I made Myself blind. The crowned glory of virtue. Was He right?"
+--------------------------------------------------------------------------------
+Soulbleed:
+--------------------------------------------------------------------------------
+Rarity:             divine
+Category:           Offence
+Can echo:           No
+
+Denizens you slay erupt in an explosion of soulbleed, damaging all 
+other denizens in your location.
+
+"This is not Thoth's design. This is not Ayar's design. This is 
+Ugrach's design."
+--------------------------------------------------------------------------------
+Font of Creation:
+--------------------------------------------------------------------------------
+Rarity:             divine
+Category:           Defence
+Can echo:           No
+
+Damage dealt by denizens depletes your mana rather than health. If an attack reduces you
+to 0 mana, you die.
+
+"Love to move. Magic to firm."
+--------------------------------------------------------------------------------
+Sin Eater:
+--------------------------------------------------------------------------------
+Rarity:             divine
+Category:           Offence
+Can echo:           No
+
+You deal 10% more damage for every affliction you suffer from.
+
+"See yourself for the sinner that you are. Tremble in terror of the truth."
+--------------------------------------------------------------------------------

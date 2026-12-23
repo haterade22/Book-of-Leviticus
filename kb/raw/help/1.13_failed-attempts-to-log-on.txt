@@ -1,0 +1,16 @@
+1.13 Failed attempts to log on
+
+       PREV | Your Password:              About hacking of your | NEXT
+       1.12 | protecting it, losing i                adventurer | 1.14
+
+What do to if you ever see this message while logging on to your adventurer:
+
+INFO: Since you last logged on, there have been x failed attempt(s) to log on
+this adventurer. The last was from: 11-111-111-111.users.bigisp.net.
+
+1) Do not file an ISSUE asking who the person was that did this. We will not
+tell you that information anyway.
+
+2) Review HELP PASSWORD to make sure you have a safe and secure password.
+
+3) Review HELP HACKING to see what else you can do in repeated cases.

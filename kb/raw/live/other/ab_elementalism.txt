@@ -1,0 +1,61 @@
+# ab elementalism  (2026-12-17T05:51:44Z)
+Abilities in Elementalism:
+-------------------------------------------------------------------------------
+General Abilities:
+Channel              Open conduits to the Elemental Realms.
+Light                Light up your surroundings.
+Fortification        Protect your open channels from attack.
+Scry                 Locate another adventurer.
+Resonance            The Elemental Planes are at your fingertips.
+Erode                Destroy the defences of your opponent.
+Binding              The magic of channel binding.
+Pebble               Hurl a pebble to break one of your foe's limbs.
+Deepfreeze           Cast a spell of extreme cold at your enemies.
+Illusion             Cast an illusion of your choosing.
+Simultaneity         Parallel channeling.
+Stormhammer          Call down the wrath of the storm upon multiple enemies.
+Destroy              A sliver of the Primal Fire.
+Holocaust            Create a delayed explosion of immense power.
+Magmasphere          A delayed eruption of magmatic fury.
+
+Higher Order Spells
+Hypothermia          The freezing touch of Sllshya.
+Shalestorm           A downpour of stone.
+Firestorm            The very world shall burn at your command.
+Glaciate             A doom of Maklak's make.
+Conflagrate          Summon forth a terrible conflagration.
+Emanation            The elements unleashed.
+Purity               Life's water will ever run clear.
+Convergence          Unbounded arcane might.
+
+Resonant Spells
+Gust                 Blow someone in a direction with a gust of wind.
+Firelash             Attack with elemental fire.
+Freeze               Chill another adventurer.
+Geyser               Knock someone out of the trees or the sky.
+Dehydrate            Make them vulnerable to the consuming flame.
+Fulminate            Fry your enemies with awesome bolts of lightning.
+Bombard              A trivial application of Air and Earth.
+Mudslide             A sludge to send them sprawling.
+Meteorite            To sunder that which wards.
+Magma                Rock to boil and bubble.
+Transfix             Mesmerise your target into inaction.
+
+Spells of Warding and Protection
+Reflection           Create a distracting illusion of yourself.
+Stonefist            Coat your fists with rock to keep better grip on your staff.
+Stoneskin            Create a protective but supple layer of stone around you.
+Chargeshield         Create a magical shield to resist electric damage.
+Bloodboil            Boil off that which afflicts you.
+Diamondskin          Give your skin diamond-like hardening.
+
+Terrain Manipulation
+Firewall             Create a wall of elemental fire.
+Fog                  Conjure up obscuring fog.
+Hellfumes            Create choking fumes in your surroundings.
+Flood                Drown a location in water.
+Quake                Open cracks in the ground to drain away water.
+Icewall              Conjure up an obstructing icewall.
+Hailstorm            Call down a hailstorm to pummel everyone else in the room.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

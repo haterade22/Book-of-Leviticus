@@ -1,0 +1,120 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Monk",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 14,
+    "MEDIUM": 12,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "Incoming Attack Tracker",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/tekura_limb_attacks/019_Incoming_Attack_Tracker.lua:43",
+      "row": 7
+     },
+     {
+      "ability": "Incoming Attack Tracker",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/tekura_limb_attacks/019_Incoming_Attack_Tracker.lua:37",
+      "row": 12
+     },
+     {
+      "ability": "Incoming Attack Tracker",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/tekura_limb_attacks/019_Incoming_Attack_Tracker.lua:49",
+      "row": 103
+     }
+    ],
+    "votes": {
+     "Druid": 1.0,
+     "Infernal": 1.06,
+     "Monk": 24.0,
+     "Paladin": 1.06,
+     "Runewarden": 1.06,
+     "Unnamable": 1.06
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 31,
+   "name": "Kuririn",
+   "on_us": 25
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 14,
+  "MEDIUM": 12,
+  "UNKNOWN": 5,
+  "chat": 1,
+  "generic": 4
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_unknown_blademaster-vs-monk_win_KtdftABt.txt",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Kuririn",
+ "sha1": "9a0ac04b718031ed97ea170a0c53ed21638e2864",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 4,
+   "rows": [
+    51,
+    133,
+    204,
+    256
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    245
+   ]
+  }
+ ],
+ "lines": [
+  [7, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [9, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [12, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [13, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [16, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [17, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [51, "Kuririn", "UNKNOWN", []],
+  [52, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [53, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [58, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [59, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [62, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [63, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [103, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [104, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [107, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [108, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [111, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [112, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [133, "Kuririn", "UNKNOWN", []],
+  [161, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [162, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [165, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [166, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [169, "Kuririn", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [170, "Kuririn", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [204, "Kuririn", "UNKNOWN", []],
+  [245, "Kuririn", "UNKNOWN", []],
+  [256, "Kuririn", "UNKNOWN", []],
+  [324, "Kuririn", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [348, "Kuririn", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault", "NAME Alchemist/Mouth", "NAME Blademaster/Nose"]]
+ ]
+}

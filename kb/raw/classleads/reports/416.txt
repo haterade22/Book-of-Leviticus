@@ -1,0 +1,17 @@
+# classlead show 416  (2026-12-17T05:38:59Z)
+Report #416
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Avoidance      Ability     : Metabolise
+-------------------------------------------------------------------------------
+Problem:
+Metabolise does not show up as a defence in either the list or GMCP so the only way to know you have set it is to eat the equilibrium cost to set it again or track it via clientside, which is not ideal.
+-------------------------------------------------------------------------------
+Solution #1:
+Add metabolise as a defence to the defence list and GMCP. Additionally, if it can be added Similar to parrying (You are metabolising the X affliction.) it would be the most beneficial.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+We'll add to defences and gmcp
+-------------------------------------------------------------------------------

@@ -1,0 +1,195 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Depthswalker",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 36,
+    "LOW": 18,
+    "MEDIUM": 9,
+    "UNKNOWN": 12
+   },
+   "inferred": {
+    "class": "Depthswalker",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "Distortion [CHRONO DISTORTION]",
+      "grade": "HIGH",
+      "origin": "kb/raw/abadmin/aeonics_distortion_2426.txt",
+      "row": 35
+     },
+     {
+      "ability": "Loop [CHRONO ASSERT]",
+      "grade": "HIGH",
+      "origin": "kb/raw/abadmin/aeonics_loop_2422.txt",
+      "row": 56
+     },
+     {
+      "ability": "Dilation [CHRONO DILATION]",
+      "grade": "HIGH",
+      "origin": "kb/raw/abadmin/aeonics_dilation_2414.txt",
+      "row": 58
+     }
+    ],
+    "votes": {
+     "Depthswalker": 126.0,
+     "Druid": 0.75,
+     "Jester": 3.75,
+     "Occultist": 3.75,
+     "Sentinel": 0.75
+    },
+    "why": "36 HIGH lines, 9 agreeing MEDIUM lines"
+   },
+   "lines": 75,
+   "name": "Belaziel",
+   "on_us": 2
+  }
+ ],
+ "counts": {
+  "HIGH": 36,
+  "LOW": 18,
+  "MEDIUM": 9,
+  "UNKNOWN": 12,
+  "chat": 1,
+  "generic": 144
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-10-11_mystor_shikudo-vs-depthswalker_loss_EveP2TVe.txt",
+ "logger": "Mystor",
+ "logger_check": null,
+ "main_attacker": "Belaziel",
+ "sha1": "b9b552bbe055469b209121afe3ba2d4fedffea8b",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 5,
+   "rows": [
+    332,
+    419,
+    522,
+    525,
+    624
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    31,
+    44
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    47
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    141
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    251
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    370
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1098
+   ]
+  }
+ ],
+ "lines": [
+  [28, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [31, "Belaziel", "UNKNOWN", []],
+  [35, "Belaziel", "HIGH", ["SOURCE Depthswalker/Distortion [CHRONO DISTORTION]"]],
+  [42, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [44, "Belaziel", "UNKNOWN", []],
+  [47, "Belaziel", "UNKNOWN", []],
+  [53, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [56, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [57, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO LOOP]"]],
+  [58, "Belaziel", "HIGH", ["SOURCE Depthswalker/Dilation [CHRONO DILATION]"]],
+  [155, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [161, "Belaziel", "HIGH", ["SOURCE Depthswalker/Attune [SHADOW ATTUNE]"]],
+  [165, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [166, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [246, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [253, "Belaziel", "HIGH", ["SOURCE Depthswalker/Attune [SHADOW ATTUNE]"]],
+  [254, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [255, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [361, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [367, "Belaziel", "HIGH", ["SOURCE Depthswalker/Attune [SHADOW ATTUNE]"]],
+  [368, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO LOOP]"]],
+  [371, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [442, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [448, "Belaziel", "HIGH", ["SOURCE Depthswalker/Attune [SHADOW ATTUNE]"]],
+  [449, "Belaziel", "MEDIUM", ["SOURCE Depthswalker/Atrophy [SHADOW INSTILL]", "SOURCE Depthswalker/Degeneration [SHADOW INSTILL]", "SOURCE Depthswalker/Depression [SHADOW INSTILL]"]],
+  [450, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [451, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [558, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [564, "Belaziel", "HIGH", ["SOURCE Depthswalker/Attune [SHADOW ATTUNE]"]],
+  [565, "Belaziel", "MEDIUM", ["SOURCE Depthswalker/Atrophy [SHADOW INSTILL]", "SOURCE Depthswalker/Degeneration [SHADOW INSTILL]", "SOURCE Depthswalker/Depression [SHADOW INSTILL]"]],
+  [566, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [567, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [651, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [657, "Belaziel", "HIGH", ["SOURCE Depthswalker/Attune [SHADOW ATTUNE]"]],
+  [658, "Belaziel", "MEDIUM", ["SOURCE Depthswalker/Atrophy [SHADOW INSTILL]", "SOURCE Depthswalker/Degeneration [SHADOW INSTILL]", "SOURCE Depthswalker/Depression [SHADOW INSTILL]"]],
+  [659, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [660, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [759, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [765, "Belaziel", "MEDIUM", ["SOURCE Depthswalker/Atrophy [SHADOW INSTILL]", "SOURCE Depthswalker/Degeneration [SHADOW INSTILL]", "SOURCE Depthswalker/Depression [SHADOW INSTILL]"]],
+  [766, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [767, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [846, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [852, "Belaziel", "HIGH", ["SOURCE Depthswalker/Attune [SHADOW ATTUNE]"]],
+  [853, "Belaziel", "MEDIUM", ["SOURCE Depthswalker/Atrophy [SHADOW INSTILL]", "SOURCE Depthswalker/Degeneration [SHADOW INSTILL]", "SOURCE Depthswalker/Depression [SHADOW INSTILL]"]],
+  [854, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [855, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [901, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [907, "Belaziel", "HIGH", ["SOURCE Depthswalker/Attune [SHADOW ATTUNE]"]],
+  [908, "Belaziel", "MEDIUM", ["SOURCE Depthswalker/Atrophy [SHADOW INSTILL]", "SOURCE Depthswalker/Degeneration [SHADOW INSTILL]", "SOURCE Depthswalker/Depression [SHADOW INSTILL]"]],
+  [909, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [910, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [952, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [958, "Belaziel", "MEDIUM", ["SOURCE Depthswalker/Atrophy [SHADOW INSTILL]", "SOURCE Depthswalker/Degeneration [SHADOW INSTILL]", "SOURCE Depthswalker/Depression [SHADOW INSTILL]"]],
+  [959, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [960, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [978, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [984, "Belaziel", "MEDIUM", ["SOURCE Depthswalker/Atrophy [SHADOW INSTILL]", "SOURCE Depthswalker/Degeneration [SHADOW INSTILL]", "SOURCE Depthswalker/Depression [SHADOW INSTILL]"]],
+  [985, "Belaziel", "HIGH", ["SOURCE Depthswalker/Loop [CHRONO ASSERT]"]],
+  [986, "Belaziel", "HIGH", ["SOURCE Depthswalker/Reap [SHADOW REAP]"]],
+  [1085, "Belaziel", "LOW", ["SOURCE Jester+Occultist/Universe [TOUCH]"]],
+  [1097, "Belaziel", "HIGH", ["SOURCE Depthswalker/Tooros [INTONE TOOROS]"]],
+  [1101, "Belaziel", "HIGH", ["SOURCE Depthswalker/Dictate [SHADOW DICTATE]"]],
+  [141, "Belaziel", "UNKNOWN", []],
+  [145, "Belaziel", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [162, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [241, "Belaziel", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [251, "Belaziel", "UNKNOWN", []],
+  [332, "Belaziel", "UNKNOWN", []],
+  [354, "Belaziel", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [370, "Belaziel", "UNKNOWN", []],
+  [419, "Belaziel", "UNKNOWN", []],
+  [522, "Belaziel", "UNKNOWN", []],
+  [525, "Belaziel", "UNKNOWN", []],
+  [624, "Belaziel", "UNKNOWN", []],
+  [1098, "Belaziel", "UNKNOWN", []]
+ ]
+}

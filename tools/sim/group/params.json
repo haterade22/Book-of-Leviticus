@@ -1,0 +1,20 @@
+{
+  "_doc": "Every number the group truelock simulator (tools/sim/group/group_sim.py) uses. tag: BASE (a game record's cost: kb/classes/abadmin.json), ANOTHER PLAYER (another player's log), MAINTAINER, MODEL (no source: a choice of the model, swept or named in the doc). The victim's cure clocks, channels and SSC priorities come from kb/sim/rules.json through tools/theorycraft.py, and its class cures from tools/pariah_sim.py victim_model. Every result is MODEL, UNCHECKED.",
+  "victim_hp": {"value": 5775, "tag": "ANOTHER PLAYER", "source": "tools/sim/pariah.lua P.VICTIM_HP (Claes's logs)"},
+  "heal_per_s": {"value": 134, "tag": "ANOTHER PLAYER", "source": "tools/sim/pariah.lua P.HEAL_SIP 600 / P.HEAL_BAL 4.47"},
+  "truelock_kill": {"value": 6.0, "tag": "MODEL", "source": "none: a truelocked target dies to the group's damage or an instakill in this long; swept with --set truelock_kill=3,10"},
+  "seen": {"value": 0.6, "tag": "MODEL", "source": "none: the share of an ally's landed pieces that reaches our tracker by a party call (triggers 426, 428, 436); swept 0 to 1"},
+  "damage_hit": {"value": 700, "tag": "MODEL", "source": "none: the damage of a damage action (Pariah sting 463-774, tools/sim/pariah.lua, is the scale)"},
+  "lock_hit": {"value": 250, "tag": "MODEL", "source": "none: the damage of an action that gives pieces"},
+  "horizon": {"value": 90.0, "tag": "MODEL", "source": "none"},
+  "period": {"value": {"Serpent": 2.8, "Apostate": 2.3, "Shaman": 2.2, "Pariah": 1.73, "Magi": 2.4, "Bard": 2.5, "Infernal": 2.8, "Runewarden": 2.8, "Alchemist": 2.8, "Depthswalker": 2.8, "Psion": 2.5, "Monk": 2.5, "Blademaster": 1.5, "Monk-Tekura": 1.5, "Monk-Shikudo": 2.1, "Dragon": 2.5},
+             "tag": "BASE where named, else MODEL",
+             "source": "DSTAB 2.80 (abadmin 1235), DEADEYES 2.30 (95), CURSE 2.20 (1345), TRUEWRACK 2.80 (38), MUDSLIDE 2.30 / FULMINATE 2.40 (3144, 720); Pariah 1.73 is ANOTHER PLAYER's trace gap (tools/sim/pariah.lua TRACE_GAP); Blademaster 1.50 is POMMELSTRIKE (243), the round that carries a lock strike (wave B2); our Monk-Tekura seat 1.50 is MIND IMPATIENCE (920), its lock round, and our Monk-Shikudo seat 2.1 is ANOTHER PLAYER (Mystor's combo balance, kb/combat/shikudo.md:414; wave B3); Dragon 2.50 is REND (1557), the round that carries a venom and the delayed curse (wave B3); Infernal/Runewarden DSL, Depthswalker REAP, Bard, Psion, Monk: MODEL (the records give no cost: Doubleslash 525, Reap 2387, Refrain 3172)"},
+  "rw_period": {"value": {"Runewarden-DWC": 1.94, "Runewarden-SnB": 2.0, "Runewarden-2H": 3.0},
+                "tag": "ANOTHER PLAYER where named, else MODEL",
+                "source": "DWC: Arcturus's median gap between attacks, 1.937 s (n=217), .claude/classes/runewarden.md:1373; SnB: other knights' combinations every 1.8 to 2.2 s, .claude/classes/runewarden.md:1233; 2H: MODEL (HEW: 'Balance cost varies based on weapon speed', kb/raw/abadmin/weaponmastery_hew_2069.txt)"},
+  "bm_slash": {"value": 2.5, "tag": "BASE", "source": "LEGSLASH 2.50 s of balance (abadmin 237): the Blademaster damage round (leg prep), and every round of its sr before wave B2"},
+  "reso_fade": {"value": 8.5, "tag": "OURS", "source": ".claude/classes/magi.md, Resonance System: a plane loses one level 8.4 to 8.7 s after the last cast on it (47 fades, our logs 2026-12-01/02); a further level each 8.5 s more is MODEL"},
+  "chain_hold": {"value": 10.0, "tag": "MODEL", "source": "none: how long our Magi seat counts fulminated, epilepsy and dizziness as on the target (the victim model does not cure them)"},
+  "eq_factor": {"value": 1.0, "tag": "MODEL", "source": "every seat at BASE: ours would be x0.85 (CLAUDE.md rule 5); the comparison is between our policies, so one factor for all"}
+}

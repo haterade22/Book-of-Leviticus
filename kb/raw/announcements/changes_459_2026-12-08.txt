@@ -1,0 +1,26 @@
+# Source: the game's news board changes, post 459, public API https://api.achaea.com/news/changes/459.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-08 01:03 UTC | Subject: Qol updates: Renown, Heraldry, Questing
+# Below the blank line: the message field, unedited.
+
+
+It is Tuesday, the 8th of December, and the following changes have been implemented:
+
+ - There are now charges available for: scarab(s), tash'la, will-o-wisp, key(s), runestone(s), holocaust globe(s).
+
+ - Rejoice, enchanted snowballs will no longer melt away in your hands, over and over again.
+
+ - Adventurers under level 30 will now accumulate renown, though they will not be told when they are rewarded. This is an effort to help them start accumulating renown without overwhelming them with all the various systems they are being introduced to.
+
+ - First time quest completions now reward triple renown of further completions and ignore level restrictions. This should make exploring new areas and attempting to complete new quests much more rewarding!
+
+ - Incomplete or unapproved quests will no longer show in area quest totals, nor will the adventurer's journal reference them.
+
+ - The renown shop wares have been organized into categories alongside more options for credit amounts!
+
+ - Sparkling snow can now be found on the renown shop.
+
+ - Bronze giftboxes now have Prosperian Attractors listed as one of their prize options.
+
+ - Goggles of Whitesight are now a bronze giftbox prize, not silver.
+
+Published by my decree on the 18th of Miraman, in the year 1021 AF.

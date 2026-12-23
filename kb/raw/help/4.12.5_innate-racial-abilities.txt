@@ -1,0 +1,90 @@
+4.12.5 Innate Racial Abilities
+
+       PREV |                                                   | NEXT
+     4.12.4 | Racial Stats Reference                   LANGUAGE | 4.13
+
+Every race in Achaea has unique traits and abilities that set it apart
+from others. In addition to these traits, each race now receives a
+natural bonus equivalent to a level 1 artefact power, giving adventurers
+useful advantages without needing to purchase an artefact!
+
+
+PART ONE: UNDERSTANDING YOUR RACE
+
+Each race has different starting statistics in Strength, Dexterity,
+Constitution, and Intelligence, along with its own racial traits. At
+level 10, you can also choose a racial specialisation to adjust your
+statistics. Use RACE SPECIALISATION LIST to see your options. Your
+racial artefact bonus is separate from these specialisations and is
+granted automatically. You don't need to purchase, activate, or learn
+anything to benefit from it!
+
+Useful HELP files: RACES, RACESTATS, SPECIALISATION
+
+
+
+PART TWO: RACIAL ARTEFACT BONUSES
+
+Each race receives the equivalent of a level 1 artefact power:
+Human - Improved health sipping
+Siren - Increased intelligence
+Grook - Faster equilibrium recovery
+Tash'la - Increased reserves
+Dwarf - Increased constitution
+Tsol'aa - Improved mana regeneration
+Rajamala - Increased dexterity
+Fayad - Improved mana sipping
+Troll - Increased strength
+Satyr - Improved health regeneration
+Mhun - Improved endurance regeneration
+Xoran - Increased magical damage
+
+Horkval and Atavians instead receive improvements to their existing
+racial abilities:
+
+Horkval - LEAP recovers as quickly as with chitin greaves.
+Atavian - Wings perform like a ring of flying.
+Wingless Atavians - Gain underwater breathing equivalent to a fishscale
+tunic.
+
+You can view your racial bonus at the bottom of ARTEFACT POWER LIST
+OWNED, provided you don't already have an equivalent or better power.
+
+Useful HELP files: ARTEFACTS, ARTEFACT POWERS, RACES
+
+
+
+PART THREE: IMPORTANT THINGS TO KNOW
+
+Racial bonuses are fixed at level 1 and cannot be upgraded directly. If
+you want a stronger version, you'll need to obtain the corresponding
+level 2 or 3 artefact. If you already own an equivalent artefact, its
+power takes priority over your racial bonus. These bonuses do not stack!
+
+Racial artefact bonuses also have a few restrictions:
+
+- They do not apply while in Dragon or Elemental Lord form.
+- They do not function during honourable duels.
+- Changes to statistics may take up to a minute to appear after logging
+in.
+
+Useful HELP files: ARTEFACTS, REINCARNATION, DRAGONS
+
+
+COMMON TERMS
+
+Race: Your character's species, which determines starting statistics and
+racial traits.
+Racial Trait: An ability or benefit unique to your race.
+Racial Specialisation: A choice available at level 10 that adjusts your
+statistics.
+Artefact: A special item or power that provides additional benefits.
+Equilibrium: The recovery period required between certain actions.
+Regeneration: The automatic recovery of resources such as health, mana,
+or endurance.
+
+NOTE: To read any HELP file, simply type HELP <topic>, such as
+HELP HUMAN or HELP RACES.
+
+       PREV |                                                   | NEXT
+     4.12.4 | Racial Stats Reference                   LANGUAGE | 4.13

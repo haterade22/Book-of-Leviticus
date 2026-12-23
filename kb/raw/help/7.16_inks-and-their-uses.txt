@@ -1,0 +1,16 @@
+7.16 INKS AND THEIR USES
+
+       PREV |                                                   | NEXT
+       7.15 | Refills from Seasone                BODY PIERCING | 7.17
+
+Inks come in several colours, including red, blue, yellow, green, purple,
+and gold, though others may also exist.  They are used in tattoos (see
+HELP TATTOOS) and in the sketching of Runes (see HELP RUNELORE).
+
+A list of tattoos can be found in the store of VINCI in Delos. Type WARES
+to see what Vinci has to offer. For those with Tattooing skill, using
+AB TATTOOS <tattooname> will describe the tattoo and what inks it requires.
+
+Vinci's Tattooing parlour can be reached from the Delosian Bridge by going
+northeast, east, and north. It can also be reached by going west and northwest
+from the Ring of Portals.

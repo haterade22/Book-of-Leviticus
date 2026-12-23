@@ -1,0 +1,80 @@
+9.84 Toxicology
+
+       PREV |                                                   | NEXT
+       9.83 | Shipfitting                         Transmutation | 9.85
+
+Toxicology is the creation of deadly toxins from a variety of sources. These
+toxins can be envenomed upon weapons to deliver ailments and afflictions to an
+enemy.
+
+Based on what you're making these toxins from, there are two methods for
+formulating them:
+
+BREWING     - For plant-based toxins.
+COMPOUNDING - For mineral-based toxins.
+ 
+Each AB help file will list both the plant and mineral ingredients for each
+toxin.
+
+Brewing
+-------
+Have the ingredients and a pot in your rift or inventory and:
+
+BREW <# batches> <toxin> IN <pot>
+
+You may brew multiple batches of a toxin at once. Multiply the number of each
+ingredient by the number of batches you want up to fifty batches.
+
+Compounding
+-----------
+Have the ingredients and an alembic in your rift or inventory and:
+
+COMPOUND <# batches> <toxin> IN <alembic>
+
+You may compound multiple batches of a toxin at once. Multiply the number of
+each ingredient by the number of batches you want up to fifty batches.
+
+Batches
+-------
+Each batch contains 40 sips. Those who have reached the Transcendent rank and
+gained the Economy ability will produce 50 sips in each batch.
+
+Pouring Toxins
+--------------
+To transfer toxins from your pot or alembic, simply:
+
+POUR [# of sips] <container|fluid> IN|INTO <container|RIFT>
+
+These are the abilities available in this skill
+-----------------------------------------------
+Brewing             Combine herbs and other ingredients into potent venoms.
+Compounding         Combine minerals and primes into potent venoms.
+Xentio              Loss of coordination.
+Oleander            Blindness.
+Eurypteria          Gives the victim delusions of invulnerability.
+Kalmia              Inhibits the respiratory system.
+Digitalis           Causes unbearable shyness.
+Darkshade           Makes the victim allergic to sunlight.
+Curare              A venom of muscular paralysis.
+Epteth              Shrivel up the arms of your unlucky victim.
+Prefarar            Increase the recipient's sensitivity.
+Monkshood           Disfigure your victim, causing disloyalty in those around.
+Euphorbia           Induces spasmodic vomiting.
+Colocasia           Gives blindness and deafness.
+Oculus              Forces the recipient's eyelids open.
+Vernalius           A venom that weakens the muscles.
+Epseth              Cause the legs of your victim to become useless.
+Larkspur            Causes great dizziness.
+Slike               Give the curse of anorexia to your victim.
+Voyria              The deadliest venom known to mankind.
+Delphinium          Put your victim to sleep.
+Vardrax             Grants an insatiable addiction.
+Loki                An unpredictable toxin.
+Aconite             Cause sheer stupidity in your opponent.
+Selarnia            Forcing your victim back into mortal form.
+Gecko               Causes the recipient to become foully oily.
+Economy             Efficient production.
+
+
+       PREV |                                                   | NEXT
+       9.83 | Shipfitting                         Transmutation | 9.85

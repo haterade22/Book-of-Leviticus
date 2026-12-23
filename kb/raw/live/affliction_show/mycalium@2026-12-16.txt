@@ -1,0 +1,11 @@
+# affliction show mycalium  (2026-12-16, about 19:00-20:30 Central, through Mudlet's MCP; PARTIAL CAPTURE: the record's last line (CadmusCurse) was not captured, nor any wrapped continuation line that is not shown)
+Affliction:         Mycalium
+Diagnose:           plagued with a corruption of the mind.
+Afflicted msg:      Your thoughts cloud as a strange sense of displacement overcomes you.
+Cured msg:          Your thoughts suddenly crystallise, the insidious whispers falling abruptly silent.
+Cure(s):            Eat Goldenseal / Eat Plumbum
+NoRandomCure:       No
+WhisperingMadness:  No
+Enlighten:          No
+Tzantza:            No
+Accentato:          No

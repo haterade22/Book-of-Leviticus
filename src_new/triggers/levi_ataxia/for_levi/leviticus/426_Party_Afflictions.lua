@@ -1,0 +1,148 @@
+--[[mudlet
+type: trigger
+name: Party Afflictions
+hierarchy:
+- Levi_Ataxia
+- For Levi
+- leviticus
+- Ataxia
+- Combat/Aff Tracking
+- Add Afflictions
+- Third Person
+attributes:
+  isActive: 'yes'
+  isFolder: 'no'
+  isTempTrigger: 'no'
+  isMultiline: 'no'
+  isPerlSlashGOption: 'no'
+  isColorizerTrigger: 'no'
+  isFilterTrigger: 'no'
+  isSoundTrigger: 'no'
+  isColorTrigger: 'no'
+  isColorTriggerFg: 'no'
+  isColorTriggerBg: 'no'
+triggerType: 0
+conditonLineDelta: 0
+mStayOpen: 0
+mCommand: ''
+packageName: ''
+mFgColor: '#ff0000'
+mBgColor: '#ffff00'
+mSoundFile: ''
+colorTriggerFgColor: '#000000'
+colorTriggerBgColor: '#000000'
+patterns:
+- pattern: '^\(Party\)\: (\w+) says\, "(\w+) hit with (\w+)."$'
+  type: 1
+- pattern: '^\(Party\)\: (\w+) says, "(\w+) has (\w+)."$'
+  type: 1
+- pattern: '^\(Party\)\: (\w+) says, "(\w+) has been hit with (\w+)."$'
+  type: 1
+- pattern: '^\(Party\)\: (\w+) says, "Rended (\w+)''s .+ with (\w+)."$'
+  type: 1
+- pattern: '^\(Party\): (\w+) says, "(\w+) wracked: (\w+)."$'
+  type: 1
+- pattern: '^\(Party\): (\w+) says, "Afflicted (\w+): (\w+)."$'
+  type: 1
+- pattern: '^\(Party\): (\w+) says, "(\w+): (\w+) (\w+)."$'
+  type: 1
+- pattern: '^\(Party\): (\w+) says, "(\w+): (\w+) (\w+) (\w+) (\w+)."$'
+  type: 1
+- pattern: '^\(Party\): (\w+) says, "(\w+) - ((?:\[\w+\] ?)+)(?: - \d+%HP)?\.?"$'
+  type: 1
+- pattern: '^\(Party\): (\w+) says, "(\w+): (\w+)\."$'
+  type: 1
+- pattern: '^\(Party\): (\w+) says, "(\w+): (\w+) (\w+) (\w+)\."$'
+  type: 1
+- pattern: '^\(Party\): (\w+) says, "(\w+): (\w+(?: \w+){4,11})\."$'
+  type: 1
+]]--
+
+-- Every called word goes through paAff (ataxia/001_Miscellaneous_Aff_Tracking_Methods): it turns a
+-- venom name into its affliction (curare -> paralysis) and adds that with tarAffed, so V3 holds it
+-- and a cure can take it off. Until the 2026-11-08 deep review (H2) the raw word also went to
+-- tarAffed and confirmAffV2 (= applyAffV3), two or three times over, which put "curare" into V3 as
+-- an affliction of its own, while paAff wrote the real one to tAffs alone. The target is the second
+-- name in every pattern (matches[3]) and the called words follow it. A Serin-only copy of the
+-- "has" pattern, with the target first, is gone: the "has" pattern reads Serin's lines too, and
+-- that copy's run reached isTargeted(matches[4]) = isTargeted(nil), which threw.
+-- The last pattern is a bracket list of any length: "Mizik - [sensitivity] [paralysis] - 42%HP."
+-- (Titonus, kb/raw/live/party-calls-bracket_2026-11-19.txt). Its third capture holds every
+-- bracket, so each bracketed word is read from it.
+-- A "T: words." call (1 to 4 words; the 1- and 3-word shapes since v4.7.505, seen from Layta and
+-- Pharaus in kb/raw/live/party-calls-bracket_2026-11-19.txt) is loose enough to be party chat, so
+-- each word must be a known affliction or venom (ataxia_isCalledAff). A word that is not is echoed
+-- and left out; the rest of the call still counts.
+local colonCall = line and line:find('^%(Party%): %w+ says, "%w+: ') ~= nil
+-- "T: deafness stripped." (our 462) and "T: stripped deafness." (our 636) say that the DEFENCE went: it is taken off.
+-- Until now the call SET it, and the next sensitivity counted as a strip of a deafness he did not have.
+local STRIPPABLE = { deafness = true, blindness = true }
+local stripped = {}
+if colonCall then
+  local said = {}
+  for word in (line:match(': (.-)%.?"$') or ""):lower():gmatch("%a+") do said[#said + 1] = word end
+  for i, word in ipairs(said) do
+    if word == "stripped" then
+      if STRIPPABLE[said[i - 1] or ""] then stripped[said[i - 1]] = true
+      elseif STRIPPABLE[said[i + 1] or ""] then stripped[said[i + 1]] = true
+      end
+    end
+  end
+end
+
+local function give(word)
+  if word:lower() == "and" then return end -- our own shape since v4.7.797: "Titonus: paralysis and asthma."
+  if next(stripped) then
+    if word:lower() == "stripped" then return end
+    if stripped[word:lower()] then erAff(word:lower()) return end
+  end
+  if colonCall and not ataxia_isCalledAff(word) then
+    ataxiaEcho("Party call: '" .. word .. "' is not a known affliction - not added.")
+    return
+  end
+  paAff(word)
+  -- Who lands what on our target now: the group lock engine's observation (ataxia/012, ataxiaGroupLock.observe).
+  if ataxiaGroupLock and ataxiaGroupLock.observe then ataxiaGroupLock.observe(matches[2], word, matches[3]) end
+end
+
+-- "Ada: Hamstring faded." (our own striking/001 sends it) says that it ENDED.
+local over = colonCall and line:match(': (%w+) faded%."')
+
+if matches[3] and isTargeted(matches[3]) then
+  if over then
+    if ataxia_isCalledAff(over) then ataxia_tarAffFaded(over:lower()) end
+  elseif matches[4] and matches[4]:find("[", 1, true) then
+    for aff in matches[4]:gmatch("%[(%w+)%]") do
+      paAff(aff)
+      -- A bracket list is the caller's tracker view of the target, not what he just landed: a report.
+      if ataxiaGroupLock and ataxiaGroupLock.observe then ataxiaGroupLock.observe(matches[2], aff, matches[3], "report") end
+    end
+  else
+    if matches[4] and matches[4]:find(" ", 1, true) then
+      -- Five to twelve words in one capture (the last pattern): a sentence of chat has the same shape. The line counts
+      -- when every word is a known affliction or a number, or when it has our own shape ("... X and Y", Y known) and at
+      -- least half of its words are known; then an unknown word ("clumsy", "unweavebody") is echoed and left out, as in
+      -- a short call, and the rest still counts (review of v4.7.797: one such word dropped a whole merged call).
+      local all = {}
+      for word in matches[4]:gmatch("%w+") do
+        if not (next(stripped) and word:lower() == "stripped") then all[#all + 1] = word end
+      end
+      local n = #all
+      local function known(w) return stripped[w:lower()] or ataxia_isCalledAff(w) end
+      local ours = n >= 3 and all[n - 1]:lower() == "and" and known(all[n])
+      local words, good = {}, 0
+      for _, word in ipairs(all) do
+        if word:lower() ~= "and" and not tonumber(word) then
+          words[#words + 1] = word
+          if known(word) then good = good + 1 end
+        end
+      end
+      if not (good == #words or (ours and good * 2 >= #words)) then return end
+      for _, word in ipairs(words) do give(word) end
+    else
+      for i = 4, 7 do
+        if matches[i] then give(matches[i]) end
+      end
+    end
+  end
+end

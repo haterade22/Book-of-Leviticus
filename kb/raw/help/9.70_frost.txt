@@ -1,0 +1,10 @@
+9.70 Frost
+
+       PREV |                                                   | NEXT
+       9.69 | Fitness                                 Galvanism | 9.71
+
+Frost represents the body's ability to resist extreme cold.
+As you increase generally, your resistance to cold-based attacks
+will increase.
+
+The frost miniskill is available to all adventurers above level ten.

@@ -1,0 +1,214 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Magi|Sylvan",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 201
+     }
+    ],
+    "votes": {
+     "Magi": 0.75,
+     "Sylvan": 0.75
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Druid|Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Bear",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/memorium_bear_2870.txt:1",
+      "row": 251
+     }
+    ],
+    "votes": {
+     "Druid": 0.12,
+     "Monk": 0.12,
+     "Pariah": 0.12,
+     "Sentinel": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Tharonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 325
+     },
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 535
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.1,
+     "Druid": 1.0,
+     "Infernal": 0.1,
+     "Magi": 0.5,
+     "Paladin": 0.1,
+     "Sylvan": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Titonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Bard|Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Accord",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/sagas_accord_3200.txt:1",
+      "row": 45
+     }
+    ],
+    "votes": {
+     "Bard": 0.1,
+     "Druid": 0.1,
+     "Occultist": 0.1,
+     "Sentinel": 0.1,
+     "Unnamable": 0.1
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Merador",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 10,
+  "MEDIUM": 0,
+  "UNKNOWN": 10,
+  "chat": 0,
+  "generic": 27
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-23_133739_Tharonus.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "fe28404f719c4b1657a6128bde18bbf6b4dd1f59",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    40,
+    124,
+    253
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    198,
+    305,
+    371
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    364
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    379
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    380
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    475
+   ]
+  }
+ ],
+ "lines": [
+  [40, "Tharonus", "UNKNOWN", []],
+  [45, "Merador", "LOW", ["NAME Bard/Accord", "NAME Druid+Sentinel/Spring", "NAME Unnamable/Tentacles"]],
+  [124, "Tharonus", "UNKNOWN", []],
+  [198, "Antoninus", "UNKNOWN", []],
+  [201, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [251, "Tharonus", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [253, "Tharonus", "UNKNOWN", []],
+  [305, "Antoninus", "UNKNOWN", []],
+  [308, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [325, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [327, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [330, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [364, "Tharonus", "UNKNOWN", []],
+  [371, "Antoninus", "UNKNOWN", []],
+  [374, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [377, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [379, "Tharonus", "UNKNOWN", []],
+  [380, "Titonus", "UNKNOWN", []],
+  [475, "Merador", "UNKNOWN", []],
+  [535, "Titonus", "LOW", ["NAME Druid/Lash"]]
+ ]
+}

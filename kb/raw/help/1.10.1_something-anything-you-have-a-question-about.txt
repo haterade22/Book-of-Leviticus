@@ -1,0 +1,31 @@
+1.10.1 Something/Anything you have a question about
+
+       PREV |                                                   | NEXT
+       1.10 | The Achaean Help System                  Helpedit | 1.10.2
+
+
+Help on Almost Anything
+-----------------------
+Achaea provides nearly a thousand scrolls full of help for almost everything
+imaginable. If you need help on something, or don't understand something, try
+
+  HELP <thatthing>
+  HOW DO I <whatever>?
+  WHAT IS A <thing>?
+  WHERE IS <something>?
+
+
+Examples
+--------
+Not sure what a 'shift' is? Try HELP SHIFT. Same with a polearm. Or a Tabard.
+Where do you find rats, or a rat buyer? Try HELP RATS.
+
+What are the newbie quests? Try HELP NEWBIE QUESTS.
+
+
+HOW DO I ...?
+-------------
+Not sure how to do something? Ask this way:  HOW DO I <whatever>.
+
+HOW DO I JOIN A CITY?
+HOW DO I CHANGE CLASSES?

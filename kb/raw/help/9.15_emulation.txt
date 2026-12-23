@@ -1,0 +1,40 @@
+9.15 Emulation
+
+       PREV |                                                   | NEXT
+       9.14 | Elementalism                              Evileye | 9.16
+
+The Relics of Proteus were something that both fascinated and confounded the
+Aldar. As tools of violence and augmentation they were unsurpassed when fully
+attuned to a user (a bonding impossible to all save those they were designed
+for), and yet their means of creation was something outside of their
+understanding, coming as it did from the inscrutable hand of Proteus Himself.
+This lack of knowing drove many Firstborn to seek the secrets of these creations,
+a journey which brought them both great victories and terrible losses.
+ 
+The art of Emulation is the remnants of the research that those Aldar stored
+within Saar-elan and Nur. Though their goal of replicating a relic of Proteus
+was never attained, several of their effects could be emulated to either lesser
+degrees or in some cases vastly divergent ones.
+ 
+Be it the martyr's lifebond or the ghastly reprise, knowledge and strength both
+grand and terrible remains buried within the unfinished work of the Aldar.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Guidedstrike        Luck is a power all its own.
+Wavesurge           The might of the raging waters.
+Soulmark            Some marks cannot be washed away.
+Upheaval            Tremors and tribulations.
+Companion           Before the fall.
+Destruction         Elemental fury to ravage and rage.
+Imposition          Your word against their will.
+Barter              There is power in such things.
+Discordance         A fluxing of chaotic power.
+Rupture             Bleed them dry.
+Clarity             Mind over all.
+Reprise             It's not over yet.
+Wrath               Unleash your fury.
+Lightbind           Some things must not walk free.
+Lifebond            The martyr's calling.
+Painshift           Your pain, your gain.
+Indomitability      The shadow of the Battlemaster.

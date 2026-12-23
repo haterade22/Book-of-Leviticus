@@ -1,0 +1,745 @@
+# Source: the game's news board classleads, public API https://api.achaea.com/news/classleads/<id>.json (fetched 2026-12-15), the posts of 2019 that came before the first judged post (id below 176).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST classleads 33 1548114900 {"from": "Makarios, the Meticulous", "subject": "Classleads 2019 q1: first batch", "to": "Everyone"}
+We're pleased to bring you the first batch of classleads for the initial quarter of 2019. Here are all the details:
+
+Artefacts
+---------
+* MORPHING ARMOUR has had its cooldowns significantly reduced. One hour for level one, twenty minutes for level two, ten minutes for level three.
+
+Duress
+------
+* BUFFET now relapses against the same target that it previously hit for additional damage after 2 seconds.
+* EFFERVESCENCE now gives a room wide message when it ends. This shows at all elevations.
+
+Evileye
+-------
+* COWARDICE will no longer cancel tumble on hindered opponents. Note that the old functionality can still be achieved with comboed screech: I feel the opportunity cost of this is high enough that it is fine to retain.
+
+Formulation
+-----------
+* HOMUNCULI now explode upon both the activation of MAYOLOGY and the periodic ticks of damage that occur.
+
+Psionics
+--------
+* MANIPULATE is now blocked by the CONFUSION affliction.
+
+Seafaring
+---------
+* WAVESCYTHE has had its range significantly increased.
+* The SHIELD seaspell now scales up in cost by 200 for each use in the last minute. Note that each use resets the minute timer and this caps at an additional 800 cost (on top of the base value).
+
+Spiritlore
+----------
+* AELKESH has had its reduction of willpower cost on the bleed curse increased when attuned.
+
+Spirituality
+------------
+* Reduced how much power an angel must be on to be summoned from 15 to 5% of its maximum.
+
+Striking
+--------
+* VOIDFIST no longer clears upon being impaled.
+* VOIDFIST has had its duration brought in line with other elemental fist attacks.
+* VOIDFIST now causes strikes to deal some mana damage on successfully landing: this replaces the old functionality.
+* Shin generation is halved when striking a VOIDFISTED opponent.
+
+Subterfuge
+----------
+* You may now summon your snake while off balance, though this incurs a longer equilibrium cost.
+* The COLOURS ability is now learned much earlier in the skill.
+
+Vision
+------
+* The equilibrium cost of DEATHSIGHT has been removed. It still requires you be on equilibrium to activate, however.
+
+Weaponmastery
+-------------
+* (Dual Blunt): ASSAULT TORSO now has a faster balance than ASSAULT HEAD.
+* (Sword and Board): the damage against denizens has been increased.
+
+Weaponry
+--------
+* You can now THROW items with SELFISHNESS active.
+
+Weaving
+-------
+* UNWEAVE now does damage.
+
+Enjoy!
+
+Penned by My hand on the 8th of Valnuary, in the year 791 AF.
+
+=====POST classleads 34 1548983700 {"from": "Makarios, the Meticulous", "subject": "Classleads 2019 q1: batch 2", "to": "Everyone"}
+We've just loaded up a quick batch of classleads from our first round of this year. Here are the details:
+
+Psionics
+--------
+* New ability: SHATTER.
+* TRANSCEND now charges when fighting denizens. We may have to adjust the rate here to be separate to the one for players, its something I'll monitor.
+* You can now PSI UNLINK when at full health and mana to break an active psionic link. This incurs a substantial equilibrium cost.
+
+Shadowmancy
+-----------
+* STRIKE now advances an active ATTUNE on a target by one second when it strips a shield. If there is only one second left on the timer, it will not be advanced.
+
+Spiritlore
+----------
+* SYVIS now tells you when the affliction relapses on your target.
+
+Misc
+----
+* The number of soldiers that must be present in a raid to prevent the timer ticking down twice as fast has been reduced from FIVE to TWO.
+* The critical hits generated via the MATIC legend card will no longer be modified by the crucious paragon (and as a result will not occasionally be dropped down to obliterating critical hits, they'll always be annihilating or higher).
+
+
+Enjoy!
+
+Penned by My hand on the 24th of Miraman, in the year 792 AF.
+
+=====POST classleads 35 1549204920 {"from": "Makarios, the Meticulous", "subject": "Classleads 2019 q1: batch 3", "to": "Everyone"}
+We're pleased to bring you the next batch of classleads for the first quarter. Here are the details:
+
+Duress
+------
+* BUFFET has had its damage reworked. It now does slightly less at base but scales off of the various smoke afflictions air lords can give as well as off of PRESSURE stacks. This is currently only the initial hit, the relapse remains a constant value and has not been changed.
+
+Emulation
+---------
+* You may now ENACT COMPANION DISMANTLE to destroy an animated servitor.
+
+Psionics
+--------
+* Added CONTEMPLATION to the skill.
+* New ability: PERCEPTION.
+
+Weaving
+-------
+* DECAPITATE can now be done with woven weapons if you have a hand free and are not wielding an appropriate weapon in the first place.
+
+Misc
+----
+* Relaxed the command limitations on the underworld shroud talisman channel somewhat.
+* The underworld shroud talisman being active now has a chance to block your presence on FULLSENSE.
+
+Enjoy!
+
+Penned by My hand on the 10th of Valnuary, in the year 792 AF.
+
+=====POST classleads 36 1550362440 {"from": "Makarios, the Meticulous", "subject": "A small change", "to": "Everyone"}
+After many mutterings that one day we'd like to do this...
+
+A major priest rework is now live. The class now plays very differently to previously. Here are the broad strokes:
+
+Devotion
+--------
+* HELLSIGHT has become paladin only.
+* INQUISITION has undergone fairly major changes - see the abfile for details.
+* VISIONS now gives dementia by default and shyness if dementia is already present.
+
+Healing
+-------
+* The skill has been deleted.
+
+Spirituality
+------------
+* SPIRITUAL MACES have had their stats adjusted. Level three remains unchanged, but unartefacted through to level two are now faster than previously.
+* The JUDGE lines have changed.
+* CHASTEN no longer consumes equilibrium when following a SMITE or SMASH.
+* SMASH has had its balance cost changed.
+* SPIRITWRACK has been removed for the time being.
+* Targeted SEAR now gives sensitivity if the target is already ablaze. It also does some fire damage in this situation.
+* The final affliction on CHASTEN BODY has been changed from justice to manaleech.
+* Smite damage (limb and health) have undergone major formula changes.
+* ANGEL CARE is now a consistent ten second tick.
+
+Zeal
+----
+* The skill has been added.
+* Spiritshields now function when the priest isn't in room as they did in the past, though only against denizen sourced attacks. Player attacks still require the priest to be in the target's location to convey the bonus.
+
+Enjoy!
+
+Penned by My hand on the 6th of Lupar, in the year 793 AF.
+
+=====POST classleads 37 1551190560 {"from": "Makarios, the Meticulous", "subject": "Small weaving patch", "to": "Everyone"}
+I've just made a change to the defensive value offered by WEAVING SECONDSKIN. These numbers were a little overtuned compared to other class defences, and should now be more in line.
+
+Penned by My hand on the 11th of Scarlatan, in the year 794 AF.
+
+=====POST classleads 38 1552381440 {"from": "Makarios, the Meticulous", "subject": "Combat updates", "to": "Everyone"}
+A quick batch of combat changes for you all. Here are the details:
+
+Curses
+------
+* The 1st person CURSE line is now more indicative of what you're doing.
+
+Duress
+------
+* Those in MISTRAL can now bypass unlocked doors with a channel. See the ability file for details.
+
+Emulation
+---------
+* COMPANION servitors now incur a balance cost when commanded to act when in the same room as the Psion. Remote remains balanceless, as their is a restation cost in that case.
+
+Necromancy
+----------
+* Those in BLACKWIND can now bypass unlocked doors with a channel. See the ability file for details.
+
+Occultism
+---------
+* Those in ASTRALFORM can now bypass unlocked doors with a channel. See the ability file for details.
+
+Psionics
+--------
+* You can now DESTROY your own projections remotely. This is a channeled action.
+
+Spiritlore
+----------
+* The mana cutoff for fashions on MALIGUS has been raised and the amount of mana they must be missing per fashion to be gained has been reduced. As a consequence, the number of fashions gained if manaleech is present has been significantly increased to make this a more worthwhile time investment.
+
+Weaving
+-------
+* MIRIADS now respect divine grace.
+
+Enjoy!
+
+Penned by My hand on the 17th of Ero, in the year 795 AF.
+
+=====POST classleads 39 1553159700 {"from": "Makarios, the Meticulous", "subject": "Manipulate", "to": "Everyone"}
+Just a quick note to those of you that it may impact: PSIONICS MANIPULATE had a bug where it would permit the use of aliases to be performed. This was not intended and was causing issues, so this is no longer possible.
+
+Penned by My hand on the 8th of Aeguary, in the year 796 AF.
+
+=====POST classleads 40 1553730060 {"from": "Makarios, the Meticulous", "subject": "Some further changes", "to": "Everyone"}
+Just a few small adjustments to tide you all over:
+
+Apostasy
+--------
+* DEMON REFUGE has been slightly sped up.
+* A monolith sigil will now prevent the initiation of DEMON REFUGE, but not the completion.
+
+Curses
+------
+* Regular curses are now impacted less by clumsy. Curses influenced by SWIFTCURSE remain unchanged.
+
+Emulation
+---------
+* The change to make SERVITOR ACT consume balance has been changed to a cooldown. It still requires balance, but no longer consumes it.
+
+Spirituality
+------------
+* ANGEL REFUGE has been slightly sped up.
+* A monolith sigil will now prevent the initiation of ANGEL REFUGE, but not the completion.
+
+Talismans
+---------
+* Adjusted the ATLATL damage formula a little to provide some more survival leeway from stacking atlatls.
+
+Weaponmastery
+-------------
+* (Sword and Shield): the shield portion of combination attacks will no longer rebound from magical shields in the case where you raze rebounding and a magical shield is present. There is far too much shield in this notation.
+
+Enjoy!
+
+Penned by My hand on the 16th of Phaestian, in the year 796 AF.
+
+=====POST classleads 41 1557013320 {"from": "Makarios, the Meticulous", "subject": "Classleads for 2019 q2: batch 1", "to": "Everyone"}
+With a moment to breathe, we've just loaded up the first batch of classleads for this quarter. Here are all the details:
+
+Duress
+------
+* EFFERVESCENCE now deals exclusively smoke balance knocks of various lengths. We'll see how this goes.
+* MISTRAL is no longer forceable.
+
+Emulation
+---------
+* LIGHTBIND has had 3 seconds shaved off of its duration.
+* LIGHTBIND now has a per target cooldown - in practice this works out to be about 2.5-3.5 seconds after lightbind naturally fades.
+
+Ignition
+--------
+* STREAM has had its damage increased.
+
+Kaido
+-----
+* SURGE has had its duration increased and cost decreased.
+
+Reclamation
+-----------
+* Network effects will no longer persist through entering the editor, DRAGONFORMing, or PREVAILing.
+
+Terminus
+-------
+* TOOROS has had its damage decreased.
+
+Enjoy!
+
+=====POST classleads 42 1557451200 {"from": "Makarios, the Meticulous", "subject": "Classleads for 2019 q2: batch 2", "to": "Everyone"}
+We've just loaded up the second batch of classleads for this quarter. Here are all the details:
+
+Domination
+---------
+* Base damage of LYCANTHA has been reduced. This should bring the up front dps more into line with other classes - the scaling currently remains unchanged, but I'm happy to revisit this if required.
+
+Elementalism
+------------
+* MAGMASPHERE will now always break at least one limb upon detonation.
+
+Ignition
+--------
+* VAPOURISE now flares brands when it successfully strips a magical shield.
+
+Occultism
+---------
+* INSTILL now shows the affliction delivered to the user.
+
+Psionics
+--------
+* Durations of VANISH have been increased slightly. Ten additional seconds for partial, five for total.
+* You can no longer PSI MANIPULATE the use of GEMS OF NEGATION.
+
+Twoarts
+-------
+* ARASH no longer makes you take more damage vs denizens than vs players.
+* ARASH has had its penalty vs denizen-sourced damage reduced.
+
+Zeal
+----
+* PURGE now does increased damage against a target with the SPIRITBURN affliction. This affliction is consumed in the process.
+* There is now an optional argument to permit the delaying of SALVATION, causing the effect to activate two seconds later rather than immediately.
+
+Enjoy!
+
+Penned by My hand on the 19th of Daedalan, in the year 800 AF.
+
+=====POST classleads 43 1560201120 {"from": "Makarios, the Meticulous", "subject": "Classleads for 2019 q2: batch 3", "to": "Everyone"}
+Along with Sublimation, here are the next batch of classleads from this round:
+
+Dragoncraft
+-----------
+* Red dragons have had a very minor increase to their fire damage. After some testing I feel the already on fire bonus effect offers fairly comparable benefit compared to other dragon types.
+* Black dragons have also had their damage slightly increased, as they lagged a bit behind everyone else with no bonus effect.
+
+Duress
+------
+* STORMFRONT no longer has a cooldown for the Airlord to cast. See misc section for further details.
+
+Emulation
+---------
+* GUIDED STRIKE has had its duration increased from five minutes to six minutes.
+
+Ignition
+--------
+* SLOUGH and the TREE tattoo will no longer cure the ABLAZE affliction when in Fire Lord form.
+* NOVA now has a new deathsight.
+* LATENCY now strips frost for fifteen seconds, rather than ten at the low level brand thresholds. The higher level strips remain at twenty and thirty seconds.
+* COMET now stuns a target not protected by the frost defence. This stun is somewhat longer than the one conveyed via PRIMALWILL, but the two do not stack.
+* LASSO now gains the PRIMALWILL balance disrupt in the event it is used on someone not protected by the frost defence.
+* VAPOURISE is now twice as fast against a target lacking the frost defence. This might need further adjustment, but we'll see.
+
+Shadowmancy
+----------
+* REAP now includes the scythe in the attack lines.
+
+Spiritlore
+----------
+* Shamanic totems now give entangled similar to regular totems. They now also give paralysis.
+
+Swashbuckling
+-------------
+* ENVENOM is now learned earlier in the skill.
+
+Twoarts
+-------
+* INFUSEEARTH has been added to the skill.
+
+Zeal
+----
+* LIGHT moved to a personal cooldown rather than a room one.
+* LIGHT cooldown reduced from 30 seconds to 25.
+
+Misc
+----
+* The delay on the SPEED defence coming up has been increased to 3 seconds, up from 2.5.
+* Magic travelblock effects (DURESS STORMFRONT and the PAZUZU legend card) now apply a five minute cooldown to the room. This applies to both, so if someone stormfronts you cannot immediately chain a pazuzu card when it ends.
+
+Enjoy!
+
+Penned by My hand on the 6th of Phaestian, in the year 802 AF.
+
+=====POST classleads 44 1561571220 {"from": "Makarios, the Meticulous", "subject": "More classleads.", "to": "Everyone"}
+We've just loaded up another batch of classleads. Here are all the details:
+
+Artifice
+--------
+* Vibe/golem disparity influencing golem balance has been removed, as in practice this was never really happening and serving only to confuse people.
+* DEHYDRATE has had its duration slightly increased, to permit time for an additional attack before it expires.
+
+Emulation
+---------
+* DESTRUCTION no longer works in room - it is strictly a line of sight attack now.
+* DESTRUCTION has had its chance of doing the various different types of effects adjusted somewhat.
+
+Ignition
+--------
+* BLISTER now applies its movement damage for each room moved via DASH style skills, rather than just once.
+* BLISTER now does some damage in addition to giving the affliction.
+* New ability: ASHRAIN. This is intended to function as the transcendent ability for Fire Lords, as they were somewhat lacking in this department.
+
+Pervasion
+---------
+* TIDALWAVE now only bypasses room hinder if the current room you're moving from is flooded in some form, rather than if the current or target one is.
+
+Physiology
+----------
+* REAVEs balance time now scales to count of humours similar to completion time.
+
+Pranks
+------
+* JUGGLING now has the built in accuracy bonus of the THROWING weaponry skill. These two bonuses do not stack, this serves only to make jesters not have to invest into weaponry heavily for basic functionality.
+
+Psionics
+--------
+* Added PSI PROJECTION LOCATE.
+
+Runelore
+--------
+* You can no longer STAND TOTEMs in artefact tents.
+
+Shadowmancy
+-----------
+* Raised the PVE damage modifier for scythe attacks.
+
+Shikudo
+-------
+* SPINKICK will now immediately mangle the head of a prone opponent with a level 1 head break.
+
+Skirmishing
+-----------
+* TRIP now bypasses parry when the target is afflicted with HAEMOPHILIA.
+
+Spiritlore
+----------
+* The passive resists conveyed by attuning spirits have all been increased to more sane levels.
+
+Weaving
+-------
+* FLURRY vs denizens now has a range of damage it can deal.
+* HAMSTRING has had its limb damage reduced. I'll be monitoring things going forward and adjusting further as necessary.
+
+Misc
+----
+* Golden phials now have a tradein value (they'll trade in for 50 bound credits via PROMO TRADEIN).
+* All class-based illusion skills have had their default illusion length raised from 160 characters to 250.
+* WORLDBURN will now require a shrine to be huge for it to effect in said shrine's influence. It can be started from any shrine still.
+
+Enjoy!
+
+Penned by My hand on the 11th of Mayan, in the year 803 AF.
+
+=====POST classleads 45 1564365180 {"from": "Makarios, the Meticulous", "subject": "Some combat updates", "to": "Everyone"}
+Alongside the other larger updates, we have a small batch of combat changes for you all. Here are the details:
+
+Devotion
+--------
+* When a devotionist dies, any rites they possess will be shifted to their BLOODSWORN's ownership, assuming said bloodsworn is online.
+
+Propagation
+-----------
+* Inlining envenoming for THORNREND will now always work in retardation.
+
+Sculpting
+---------
+* QUAKE can now be enhanced at two momentum rather than at four.
+
+Spirituality
+------------
+* New ability: LIFT.
+
+Voicecraft
+-----------
+* CANTATA has now had its voice balance made static. This means it will not scale like other songs.
+
+Weaving
+-------
+* Slightly increased Psion PVE damage.
+
+Misc
+----
+* GEMS OF CLOAKING now last for 20 minutes with a 2 hour cooldown rather than 10 minutes with a one hour cooldown, to permit more useful useage of the concealment window.
+
+Enjoy!
+
+Penned by My hand on the 11th of Valnuary, in the year 806 AF.
+
+=====POST classleads 46 1566390420 {"from": "Makarios, the Meticulous", "subject": "Some combat updates.", "to": "Everyone"}
+A small batch of combat updates for you all:
+
+Crystalism
+----------
+* EMBED will now automatically outrift and spin crystals as appropriate. Retardation vibration interactions remain unchanged: this does not permit immediate embedding in such a situation.
+
+Kaido
+-----
+* KAI CHOKE has had its damage significantly reduced against targets without one of: a damaged/mangled head, a damaged/mangled torso, or mind clamp.
+
+Physiology
+----------
+* REVIVIFICATION will now pull salt from the rift if there is insufficient quantities in the inventory to perform the ability.
+
+Shadowmancy
+-----------
+* CULL has had its balance cost increased.
+
+Striking
+-------
+* You may now append a strike to a twoarts slash to perform them both in one command. For example: LEGSLASH LUCAINE LEFT STERNUM. The old functionality remains, for instances where you wish to delay a strike slightly.
+* Inline strikes will function under retardation to bring blademaster in line with similar combo classes.
+
+Misc
+----
+* The PEACE affliction is now focusable.
+
+Enjoy!
+
+Penned by My hand on the 22nd of Scarlatan, in the year 808 AF.
+
+=====POST classleads 47 1566633180 {"from": "Makarios, the Meticulous", "subject": "Another batch of combat updates.", "to": "Everyone"}
+Another quick batch of combat updates for you all:
+
+Crystalism
+----------
+* You will now gain more FACETS per folded pearl.
+
+Occultism
+---------
+* TRUENAMEs gained via corpses now deal magical damage rather than unblockable. Glaaki names remain unchanged.
+
+Weaponmastery
+-------------
+* (Dual Cutting): DSL now functions similar to other attacks in that only the first slash is affected by the CLUMSINESS affliction.
+
+Weatherweaving
+--------------
+* DISTURB has had its balance cost reduced.
+* DISTURB will have its balance cost halved for those with the STORMBORN artefact power, in addition to said power's current effect.
+
+Misc
+----
+* ATLATLS now require at least 5 rooms of distance between you and the target at the time of throwing. Once its in the air distance isn't a factor anymore.
+* Auction veil items now only work for the owner.
+* The YEARN dagger now decays in stasis containers/stockrooms. If you find a way to avoid the decay of these, please file a bug report.
+
+Enjoy!
+
+Penned by My hand on the 14th of Lupar, in the year 808 AF.
+
+=====POST classleads 48 1569418140 {"from": "Makarios, the Meticulous", "subject": "Classleads 2019 q4: batch 1", "to": "Everyone"}
+We're pleased to bring you the first batch of classleads for the final round of 2019! Here are the details:
+
+Dragoncraft
+-----------
+* WEARINESS has been added to the list of afflictions available to single affliction DRAGONCURSE.
+
+Duress
+------
+* The channel time on SKYHAMMER has been reduced.
+
+Emulation
+---------
+* Rejoice, for I have removed the timed aspect of GUIDED STRIKE.
+
+Ignition
+--------
+* CREMATION has had its cooldown reduced from thirty minutes to ten.
+* CREMATION now only applies its cooldown if it successfully forces the target to embrace death.
+* You may now only have one CREMATION on a person at a time, in light of these changes.
+
+Pervasion
+---------
+* DOWNPOUR no longer prones an unprone target.
+* DOWNPOUR must now be the first attack in a flux - it can still be comboed, but it can never be the second attack of the two.
+
+Pranks
+------
+* New ability: VENT.
+* New ability: LIBERATE.
+
+Puppetry
+--------
+* New ability: TONGUETIE.
+
+Spiritlore
+----------
+* PROJECT has had its cooldown reduced from 30 seconds to 20 seconds.
+* PROJECT has had its balance time reduced.
+
+Sublimation
+-----------
+* PROBABILITY now has a third person message when it strips a starburst.
+
+Subterfuge
+----------
+* WORM CANCEL now has saner limitations on non valid inputs and is more in line with similar channels.
+* PINSHOT now does some cutting damage.
+
+Weaving
+-------
+* SECONDSKIN now conveys some additional resistance to cutting and blunt attacks sourced from denizen damage.
+
+Woodlore
+--------
+* LEMMING now targets shield before rebounding when ENRAGEd.
+* The horrendous ENRAGE system has been reworked. You no longer need an animal summoned to ENRAGE it. We may have to drop the animals you can have out at a time to one in light of this as it removes some of the tradeoffs, but we'll see how things pan out.
+
+Zeal
+----
+* GUILT is now learned earlier in the skill.
+
+Misc
+----
+* ENTERing artefact tents now respects room hinder.
+* WRAITH SHACKLES now have a shorter balance time to use.
+* Your per descriptor mastery is now displayed on the descriptors output.
+* The SILVERY TANK OF ENTICEMENT now respects balance/equilibrium. It can still pull prone individuals.
+
+Enjoy!
+
+Penned by My hand on the 2nd of Aeguary, in the year 811 AF.
+
+=====POST classleads 49 1570256100 {"from": "Makarios, the Meticulous", "subject": "Classleads 2019 q4: batch 2", "to": "Everyone"}
+We're pleased to bring you the second lot of classleads for the q4 round of 2019. Here are all the details:
+
+Metamorphosis
+-------------
+* In light of sentinel's increased affliction pressure, PETRIFY now requires five afflictions instead of four. The list remains unchanged.
+
+Sublimation
+-----------
+* THERMAL has been sped up.
+* ERUPTION now will not let you cast it against the same target if one is already coming, to avoid you constantly ruining your timer. You can cast it against a different target to restart the process, in the event your initial target leaves or similar.
+* ERUPTION is now much faster to complete when overdrawn, though the damage is slightly reduced to account for this.
+
+Tarot
+-----
+* The UNIVERSE now has some Meropis locations. As a consequence, this ability has been rewritten from scratch and is now self documenting. You may UNIVERSE LIST to see currently available universe locations. For example, UNIVERSE LIST will only show you the Meropis locations when on Meropis, as these are the only ones accessible from that continent.
+
+Terminus
+--------
+* BAHAR and HAR'BAIN have been switched in the ENVIRONMENTAL research tree.
+
+Misc
+----
+* You can now DISASSEMBLE other people's tents. There is a ten second interruptable channel for doing this if the tent does not belong to you.
+* You can now DISASSEMBLE tents with people in them. The people are kicked out into the outer room on this happening.
+* You can now DISASSEMBLE tents with non takeable items in them. If you find some special untakeable items that let you persist a tent, please let me know. Takeable items still prevent tent disassembling. I do acknowledge this allows people to persist tents by dropping something in them during combat, but I feel letting people disassemble tents with takeable items in them creates too many potential issues.
+* You can no longer IMPLANT totems in tents.
+* You can no longer raise shrines in tents.
+
+Enjoy!
+
+Penned by My hand on the 9th of Mayan, in the year 811 AF.
+
+=====POST classleads 50 1570960080 {"from": "Makarios, the Meticulous", "subject": "Classleads 2019 q4: batch 3", "to": "Everyone"}
+I've just loaded up the next lot of classlead changes for the 2019 q4 round. Here are the details:
+
+Aeonics
+-------
+* HAMSTRING now blocks DISPLACE.
+
+Domination
+----------
+* You will now receive a message when one of your entities is destroyed by a rite of banishment when you are not in the same room as said entity when this occurs.
+
+Emulation
+---------
+* There is now a third party message when LIGHTBIND is cured.
+
+Riding
+------
+* Like the ORDER command, VAULT and MOUNT now default to a loyal denizen before non loyal ones if possible.
+
+Twoarts
+-------
+* You will now automatically sheathe your blade upon an impale ending (this should happen in all cases, but if you encounter an obscure one where it does not occur, please file a bug report).
+
+Vodun
+-----
+* The fashion decay system has been rewritten, fixing a variety of strange loopholes. This also applies to puppetry.
+
+Misc
+----
+* Most non weapon-based classes have had their PVE damage increased. In some cases this is fairly significant, in others it is relatively minor.
+
+Enjoy!
+
+Penned by My hand on the 5th of Lupar, in the year 812 AF.
+
+=====POST classleads 51 1572562500 {"from": "Makarios, the Meticulous", "subject": "Some PVE changes.", "to": "Everyone"}
+Just a few more adjustments to some PVE attacks:
+
+Evileye
+-------
+* BLEED has had its PVE damage increased.
+
+Misc
+----
+* Sylvans and priests have had their PVE damage increased across the board.
+* Runewardens no longer do more PVE damage than paladins and infernals (infernals and paladins have been brought up, runewarden has not gone down).
+* The sword and shield and two handed knight specialisations have had their damage increased in PVE.
+
+Enjoy!
+
+Penned by My hand on the 24th of Sarapin, in the year 814 AF.
+
+=====POST classleads 52 1573774260 {"from": "Makarios, the Meticulous", "subject": "Small batch of changes.", "to": "Everyone"}
+Just a few quick classlead changes for you all. Here they are:
+
+Gathering
+---------
+* The chance to gather gold flakes alongside clay has been increased.
+
+Ignition
+--------
+* CREMATION has had its spark requirement reduced.
+
+Striking
+--------
+* DEATHSTRIKE now cancels tumble and prones on the second stage if the target has two broken arms at the time it occurs.
+
+Terminus
+--------
+* There is now an internal per target cooldown on being hit with a TOOROS word. This is entirely aimed at reducing what is intended as limited burst potential in teams, the cooldown is not long enough to influence back to back tooros from a single caster. (Basically, for the purposes of one v one combat, you can ignore this change.)
+
+Enjoy!
+
+Penned by My hand on the 10th of Aeguary, in the year 815 AF.
+
+=====POST classleads 53 1575313260 {"from": "Makarios, the Meticulous", "subject": "Tis the season", "to": "Everyone"}
+Another small set of classlead changes to tide you all over:
+
+Emulation
+---------
+* You can now BARTER for the endurance of others, though it is twice as expensive to do so.
+
+Shindo
+------
+* For a short time (around half a minute) following a successful PHOENIX, shin generation for that blademaster is halved.
+
+Subterfuge
+----------
+* GARROTE will now hit in more circumstances where the target is afflicted with physical afflictions.
+* GARROTE now does more damage against a target afflicted with ASTHMA.
+
+Misc
+----
+* YEARN daggers now knock a month of their decay time off each time they're used to sense a victim. These were intended to be much more transient than the relic equivalent.
+* You can now form a bubble via the frogskin talisman in a watery location that isn't underwater, though this method has a five minute cooldown (this cooldown does not prevent forming underwater as is currently possible).
+
+Enjoy!
+
+Penned by My hand on the 12th of Lupar, in the year 816 AF.
+

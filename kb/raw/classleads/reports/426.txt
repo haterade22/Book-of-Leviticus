@@ -1,0 +1,19 @@
+# classlead show 426  (2026-12-17T05:39:06Z)
+Report #426
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Artefacts      Ability     : Lightspire
+-------------------------------------------------------------------------------
+Problem:
+Lightspire illusions are incredibly spammable in combat due to the low pre-reduction one second cooldown. Combined with multiline illusions, this creates a problem. Misinterpreted illusions are very potent and intended counterplay to illusions (% chance to see illusions as fake) is reduced by their spammability. As a math example: if your chance to see through an illusion is 66%, the chance of seeing 2 in a row as false is 44%, 3 in a row is 29%, and so on. In the time most classes use two balances your chance of being fooled by an illusion is extremely high. While it's possible to code complex counters to illusion spammers, this is only necessary because the intended counters -don't really work-, and they don't work because illusions are too spammable. Combined with multi-line illusioning, you have a high chance to inject potent misinformation with little cost. Because this action can be taken prone (a time when traditionally most classes cannot take defensive actions), it's common to see this spamming whenever anyone goes prone. I think we can make illusions more reasonable by forcing their users to take a real risk using the ability and to choose their illusions carefully rather than spamming 3 illusions per action per second.
+-------------------------------------------------------------------------------
+Solution #1:
+Increase the illusion balance cost to 2.5s and remove the ability to use multiline illusions while under aggression cooldown.
+Solution #2:
+Disable the ability to use illusions while prone.
+Solution #3:
+Both solutions 1 and 2, but decrease the chance to successfully identify illusions to compensate.
+-------------------------------------------------------------------------------
+Decision:
+This is going to be unpopular, but I have no problem at all with automated offenses choking on something that is very obviously not real to a manual user
+-------------------------------------------------------------------------------

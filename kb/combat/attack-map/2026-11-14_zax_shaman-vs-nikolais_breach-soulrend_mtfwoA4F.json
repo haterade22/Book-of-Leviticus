@@ -1,0 +1,71 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 18
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 18,
+   "name": "Nikolais",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 18,
+  "chat": 0,
+  "generic": 17
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-14_zax_shaman-vs-nikolais_breach-soulrend_mtfwoA4F.txt",
+ "logger": "Zax",
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "b911758eaa548283ba1a61348ed2b54a49317dc1",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 18,
+   "rows": [
+    42,
+    110,
+    182,
+    238,
+    302,
+    366
+   ]
+  }
+ ],
+ "lines": [
+  [42, "Nikolais", "UNKNOWN", []],
+  [110, "Nikolais", "UNKNOWN", []],
+  [182, "Nikolais", "UNKNOWN", []],
+  [238, "Nikolais", "UNKNOWN", []],
+  [302, "Nikolais", "UNKNOWN", []],
+  [366, "Nikolais", "UNKNOWN", []],
+  [436, "Nikolais", "UNKNOWN", []],
+  [498, "Nikolais", "UNKNOWN", []],
+  [574, "Nikolais", "UNKNOWN", []],
+  [648, "Nikolais", "UNKNOWN", []],
+  [716, "Nikolais", "UNKNOWN", []],
+  [780, "Nikolais", "UNKNOWN", []],
+  [844, "Nikolais", "UNKNOWN", []],
+  [948, "Nikolais", "UNKNOWN", []],
+  [1022, "Nikolais", "UNKNOWN", []],
+  [1088, "Nikolais", "UNKNOWN", []],
+  [1158, "Nikolais", "UNKNOWN", []],
+  [1218, "Nikolais", "UNKNOWN", []]
+ ]
+}

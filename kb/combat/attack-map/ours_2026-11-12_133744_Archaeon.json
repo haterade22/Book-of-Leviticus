@@ -1,0 +1,315 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Eagle",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_eagle_387.txt:1",
+      "row": 33
+     },
+     {
+      "ability": "Yank",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_yank_376.txt:1",
+      "row": 139
+     },
+     {
+      "ability": "Drive",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_drive_2083.txt:1",
+      "row": 145
+     }
+    ],
+    "votes": {
+     "Druid": 1.06,
+     "Magi": 0.33,
+     "Monk": 0.4,
+     "Paladin": 0.4,
+     "Sentinel": 0.56,
+     "Sylvan": 0.4
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 7,
+   "name": "Arador",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Wreathe",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_wreathe_2164.txt:1",
+      "row": 46
+     },
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 49
+     }
+    ],
+    "votes": {
+     "Druid": 0.92,
+     "Magi": 0.17,
+     "Sentinel": 0.75,
+     "Sylvan": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Pharaus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Path",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_path_2485.txt:1",
+      "row": 141
+     }
+    ],
+    "votes": {
+     "Monk": 2.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Treacherous",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Alchemist|Apostate",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Cascade",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/physiology_cascade_3276.txt:1",
+      "row": 244
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.12,
+     "Apostate": 0.12,
+     "Blademaster": 0.12,
+     "Monk": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Dunn",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Bisect",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/runelore_bisect_3107.txt:1",
+      "row": 403
+     }
+    ],
+    "votes": {
+     "Druid": 0.17,
+     "Runewarden": 0.5,
+     "Sentinel": 0.17,
+     "Serpent": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Ysindrolir",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Archaeon",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lift",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/spirituality_lift_2808.txt:1",
+      "row": 271
+     }
+    ],
+    "votes": {
+     "Priest": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Havyn",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 20,
+  "MEDIUM": 0,
+  "UNKNOWN": 9,
+  "chat": 0,
+  "generic": 29
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-12_133744_Archaeon.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "9f17070ae57a33626ed2001887b350f1cf4e34e0",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 2,
+   "rows": [
+    93,
+    250
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    156,
+    220
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    30
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    47
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    52
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    100
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    438
+   ]
+  }
+ ],
+ "lines": [
+  [30, "Archaeon", "UNKNOWN", []],
+  [33, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [34, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [46, "Pharaus", "LOW", ["NAME Druid+Sentinel/Wreathe"]],
+  [47, "Pharaus", "UNKNOWN", []],
+  [48, "Pharaus", "LOW", ["NAME Druid+Sentinel/Wreathe"]],
+  [49, "Pharaus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [52, "Archaeon", "UNKNOWN", []],
+  [93, "Ysindrolir", "UNKNOWN", []],
+  [95, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [96, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [99, "Pharaus", "LOW", ["NAME Druid+Sentinel/Wreathe"]],
+  [100, "Pharaus", "UNKNOWN", []],
+  [138, "Ysindrolir", "LOW", ["NAME Druid+Sentinel/Yank", "NAME Serpent/Yank"]],
+  [139, "Arador", "LOW", ["NAME Druid+Sentinel/Yank", "NAME Serpent/Yank"]],
+  [141, "Treacherous", "LOW", ["NAME Monk/Path"]],
+  [145, "Arador", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle"]],
+  [156, "Dunn", "UNKNOWN", []],
+  [162, "Treacherous", "LOW", ["NAME Monk/Path"]],
+  [220, "Dunn", "UNKNOWN", []],
+  [238, "Treacherous", "LOW", ["NAME Monk/Path"]],
+  [243, "Arador", "LOW", ["NAME Druid/Lash"]],
+  [244, "Dunn", "LOW", ["NAME Alchemist/Cascade", "NAME Apostate/Sight", "NAME Monk/Sight"]],
+  [250, "Ysindrolir", "UNKNOWN", []],
+  [264, "Treacherous", "LOW", ["NAME Monk/Path"]],
+  [271, "Havyn", "LOW", ["NAME Priest/Lift"]],
+  [287, "Treacherous", "LOW", ["NAME Monk/Path"]],
+  [403, "Ysindrolir", "LOW", ["NAME Runewarden/Bisect"]],
+  [438, "Dunn", "UNKNOWN", []]
+ ]
+}

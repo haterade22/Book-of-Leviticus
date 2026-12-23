@@ -1,0 +1,64 @@
+# The player data pipeline (ledger T90)
+
+The maintainer, 2026-12-23: "how do players use the database and our analysis for their system that they get off of our github and how do we get their data
+and analysis while asking them for it automatically? the whole pipeline".
+
+**Step 1, state on 2026-12-23:** built without the download half: `tools/player_stats.py`, `data/levi-stats.json` in the package, the loader
+and its line on the boon screen (`.claude/projects/mnemosyne/10-wade-log.md`, "The numbers for every other player"). Open: the download from
+the public repository and `levi stats off`. Steps 2 to 4 are not started. The table below is the state before step 1.
+
+## The state on 2026-12-23
+
+| Step | Today |
+|---|---|
+| Record | Each player's LEVI writes its own wade journals (`<profile>/wades/*.jsonl`, `mnemosyne/020`). Works without us |
+| Analyse | `tools/wade_report.py` writes `<profile>/wades/insights.json`. It needs Python and this repository, so only the maintainer has that file |
+| Use | `R.insights()` (`mnemosyne/020`) feeds the boon scores, the rows on the boon screen and the damage shares. **For every other player it is empty**: they get the rules that we wrote into the code, and none of the measured numbers |
+| Send | `levi share` writes one cleaned file; the player attaches it to an issue by hand (`misc_scripts/061`). Nobody is asked for it |
+| Merge | Nothing reads such a file into a common database |
+
+## The pipeline
+
+```
+player's wades -> levi share (cleaned, only after a yes) -> receiver -> import + checks -> common database
+      ^                                                                                        |
+      +---- LEVI reads it <- stats file in the public repository and in the package <- statistics
+```
+
+### 1. Down: our numbers reach every player
+
+- `tools/player_stats.py` makes `data/levi-stats.json` from `insights.json`. A LIST OF WHAT MAY GO: `affn affw affs dmg off boon_usage procs focus shields resources stat_pools
+  abil`. Never `top`, `news`, `head`, `waves` (they speak about one player's deaths) and never `armour` (our own armour). It carries a format number, its date and the sample sizes.
+- The package holds that file, so a new install has it at once. LEVI also asks the public repository for a newer one, at most once a day; `levi stats off` stops that.
+- Order of use in `R.insights()`: the player's own `insights.json`, then the newer of the downloaded and the packaged file. The boon screen says whose numbers it shows.
+- It is data, never code: parsed as JSON, checked by type and size, and a bad file is ignored.
+
+### 2. The ask: one question, one answer, kept
+
+- After a finished wade LEVI asks once: what goes, what never goes, and three links: yes, no, show me the file. No answer = asked again after the next finished wade, three times at most.
+  A no is final until the player types `levi share on`.
+- Nothing leaves the computer without that yes. `levi share off` ends it at any time.
+
+### 3. Up: the receiver
+
+| Way | For the player | Cost and risk |
+|---|---|---|
+| A. An issue with the file attached (today) | a GitHub account and four clicks for each file | none; few will do it |
+| **B. A small upload service (Cloudflare Worker + R2)** | nothing after the yes | free at our size; the maintainer needs a Cloudflare account; limits on size, rate and format against junk |
+| C. A Discord webhook or a form | nothing | refused: the address is a secret in a public package, and the files are too big |
+
+Recommendation: B, with A as the way that always works. B needs the maintainer: the account is theirs.
+
+### 4. Merge
+
+- A planned tool, `player_import.py`: the format check, a limit on each number (a ripple of 1 to 100, a hit under 200% of the health), a duplicate check by content, a random id for each sender in place of a name.
+- Each row keeps its source: OURS or ANOTHER PLAYER (rule 5 of the knowledge base: their artefacts are not known). One sender counts for at most 25% of a number, and a number is
+  published only from three senders or from ours.
+- Then the statistics are made again, and step 1 sends them out with the next release and into the public repository.
+
+## Order of work
+
+1. Down (no decision needed; the download half waits for the public repository, T72).
+2. The ask, and `levi share on|off`, with way A behind it.
+3. The import, tested with our own share files.
+4. The receiver, when the maintainer has chosen it.

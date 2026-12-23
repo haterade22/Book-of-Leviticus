@@ -1,0 +1,134 @@
+11.2.1 Congregations
+
+       PREV |                                                   | NEXT
+       11.2 | Divine Orders               OFFERINGS AND SHRINES | 11.3
+
+(See also: HELP GODS, HELP DIVINE ORDERS, HELP TASKS)
+
+Congregations are religious organisations dedicated to the Gods of Achaea, offering adventurers opportunities to explore Divine teachings, participate in religious activities, and demonstrate devotion without requiring membership in a Divine Order.
+
+Each congregation represents the broader following of a particular God, formalising what were previously known as preorders and lay orders. They provide a more accessible introduction to religious roleplay while preserving the distinction and exclusivity of formal Order membership. Every congregation is overseen by its respective God, who determines its structure, requirements, and privileges. As such, no two congregations need operate in precisely the same way.
+
+JOINING A CONGREGATION
+
+The method of joining a congregation is determined entirely by its Divine patron.
+
+Some Gods may require prospective followers to speak with a particular denizen, complete a task or puzzle, or fulfil other requirements. Others may establish entirely different methods of admission. Discovering how to join is part of the experience! Seek out information about the God whose teachings interest you, speak with existing followers, or investigate places associated with Their worship.
+
+An adventurer may belong to only one congregation at a time.
+
+
+CONGREGATIONS AND DIVINE ORDERS
+
+Congregation membership is distinct from membership in a Divine Order.
+
+Divine Orders represent a deeper and more exclusive commitment to a God, with admission determined by the Divine. Joining a congregation does not automatically grant Order membership, nor does it guarantee future acceptance. Congregations instead provide opportunities to learn, participate, and demonstrate devotion without requiring direct admission into an Order.
+
+Members of congregations do not automatically gain access to Divine shrines or other Order-specific powers. Additional privileges, including access to temples, special items, and other benefits, may be granted at the Divine patron's discretion as the system develops.
+
+
+RANKS AND ADVANCEMENT
+
+Each congregation has its own ranks, with names and requirements determined by its patron.
+
+Congregations may also provide tasks through a system similar to Achaea's existing TASK system. These tasks can set expectations for members, encourage participation in religious activities, and provide a structured path for advancement. Promotion requirements and task availability vary between congregations. Members should consult their congregation's leadership or available organisational information for further guidance.
+
+
+COMMUNICATION AND MEMBERSHIP
+
+Congregations have their own communication channels, news, and membership lists, allowing followers to interact and organise independently of formal Divine Orders. Membership may also be kept secret where the Divine patron permits it, allowing congregations devoted to secrecy to preserve their followers' anonymity.
+
+Members may leave their congregation using RENOUNCE CONGREGATION.
+
+CONGREGATION COMMANDS
+The following commands are available to congregation members, subject to any applicable permissions.
+
+CONGREGATION HELP
+    View congregation information.
+
+COHELP
+    View congregation help files
+
+CONGREGATION STATUS
+CONGREGATION STATS
+    View congregation status and statistics.
+
+CONGREGATION MEMBERS [ACTIVE|DORMANT]
+    View congregation membership.
+
+CONGREGATION WHO
+CONWHO
+    See congregation members currently present.
+
+CONGREGATIONTELL <message>
+CONTELL <message>
+    Speak on the congregation channel.
+
+CONTELL HISTORY [<offset>]
+HISTORY CONTELL [<offset>]
+    Review previous congregation channel messages.
+
+CONTON
+CONTOFF
+    Enable or disable the congregation channel.
+
+RENOUNCE CONGREGATION
+    Leave your current congregation.
+
+CONGREGATION TASK
+    Access congregation task commands.
+
+LEADERSHIP COMMANDS
+
+The following commands are intended for members possessing the appropriate authority.
+
+CONGREGATION INDUCT <person>
+    Induct an adventurer into the congregation.
+
+CONGREGATION OUST <person>
+    Remove a member from the congregation.
+
+CONGREGATION BAN <person>
+CONGREGATION UNBAN <person>
+    Ban or unban an adventurer.
+
+CONGREGATION BANLIST
+    Review the congregation's banlist.
+
+TASK MANAGEMENT
+
+Authorised members may create and manage congregation tasks using the following commands.
+
+CONGREGATION TASK CREATE
+    Create a new congregation task.
+
+TASK <task#> SET BRIEF <text>
+    Set the task's brief description.
+
+TASK <task#> SET VERBOSE <text>
+    Set the task's detailed description.
+
+TASK <task#> ACTIVATE
+TASK <task#> DEACTIVATE
+    Enable or disable a task.
+
+CONGREGATION TASK LIST <person>
+    View the congregation tasks of a lower-ranked member.
+
+CONGREGATION TASK COMPLETE <task#> <person>
+    Mark a task completed for a lower-ranked member.
+
+IMPORTANT NOTES
+
+- Membership is restricted to one congregation at a time.
+- Each God determines how Their congregation operates.
+- Congregation membership does not guarantee Divine Order membership.
+- Shrine privileges are not automatically granted to congregation members.
+- Membership may be concealed where permitted by the Divine patron.
+- Ranks, tasks, and advancement requirements may differ considerably between congregations.
+- Congregation systems and privileges remain subject to Divine discretion.
+
+For additional information about the Gods of Achaea and Their Orders, consult HELP GODS and HELP DIVINE ORDERS.
+
+       PREV |                                                   | NEXT
+       11.2 | Divine Orders               OFFERINGS AND SHRINES | 11.3

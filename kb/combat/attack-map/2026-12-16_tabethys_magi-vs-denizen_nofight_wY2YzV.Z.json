@@ -1,0 +1,617 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Click",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 4130
+     }
+    ],
+    "votes": {
+     "Dragon": 0.07,
+     "Druid": 0.07,
+     "Infernal": 0.07,
+     "Magi": 1.0,
+     "Paladin": 0.07,
+     "Runewarden": 0.07
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Froedine",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Blademaster",
+      "grade": "STATED",
+      "row": 5438
+     }
+    ],
+    "votes": {
+     "Bard": 0.5
+    },
+    "why": "STATED: the game's citizens table, row 5438"
+   },
+   "lines": 3,
+   "name": "Makaeyla",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Bard|Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Await",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/subterfuge_await_1215.txt:1",
+      "row": 439
+     }
+    ],
+    "votes": {
+     "Bard": 0.2,
+     "Magi": 0.2,
+     "Pariah": 0.2,
+     "Priest": 0.2,
+     "Serpent": 0.2
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Nature",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Power",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 4084
+     }
+    ],
+    "votes": {
+     "Dragon": 0.07,
+     "Druid": 0.07,
+     "Infernal": 0.07,
+     "Magi": 0.5,
+     "Paladin": 0.07,
+     "Runewarden": 0.07
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Gobi",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Haeron",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Pharaus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Dazzle",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/devotion_dazzle_1058.txt:1",
+      "row": 1239
+     }
+    ],
+    "votes": {
+     "Priest": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Silver",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Sprucebruce",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Will",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/zeal_will_2755.txt:1",
+      "row": 942
+     }
+    ],
+    "votes": {
+     "Priest": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Talismans",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Touch",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Alchemist|Apostate",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Blaze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_blaze_2165.txt:1",
+      "row": 1320
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.1,
+     "Apostate": 0.1,
+     "Druid": 0.1,
+     "Magi": 0.1,
+     "Sentinel": 0.1
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Runewarden",
+      "grade": "STATED",
+      "row": 5439
+     }
+    ],
+    "votes": {},
+    "why": "STATED: the game's citizens table, row 5439"
+   },
+   "lines": 1,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 1,
+   "name": "Veldrin",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 13,
+  "MEDIUM": 0,
+  "UNKNOWN": 19,
+  "chat": 11,
+  "generic": 21
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-16_tabethys_magi-vs-denizen_nofight_wY2YzV.Z.txt",
+ "logger": "Tabethys",
+ "logger_check": {
+  "file_class": "Magi",
+  "name": "Tabethys",
+  "table": [
+   {
+    "class": "Magi",
+    "row": 1964
+   },
+   {
+    "class": "Magi",
+    "row": 1974
+   },
+   {
+    "class": "Magi",
+    "row": 2064
+   },
+   {
+    "class": "Magi",
+    "row": 2118
+   },
+   {
+    "class": "Magi",
+    "row": 3821
+   },
+   {
+    "class": "Magi",
+    "row": 3908
+   },
+   {
+    "class": "Magi",
+    "row": 5436
+   }
+  ],
+  "verdict": "AGREE"
+ },
+ "main_attacker": null,
+ "sha1": "20f3dd9c14dcd63d9cf231971369ae12b6cacfe7",
+ "stated": {
+  "Antoninus": [
+   {
+    "class": "Runewarden",
+    "row": 5439
+   }
+  ],
+  "Jems": [
+   {
+    "class": "Dragon",
+    "row": 1962
+   },
+   {
+    "class": "Dragon",
+    "row": 1972
+   },
+   {
+    "class": "Dragon",
+    "row": 2062
+   },
+   {
+    "class": "Dragon",
+    "row": 2116
+   },
+   {
+    "class": "Dragon",
+    "row": 3820
+   },
+   {
+    "class": "Dragon",
+    "row": 3907
+   },
+   {
+    "class": "Dragon",
+    "row": 5435
+   }
+  ],
+  "Leviticus": [
+   {
+    "class": "Apostate",
+    "row": 5437
+   }
+  ],
+  "Makaeyla": [
+   {
+    "class": "Blademaster",
+    "row": 5438
+   }
+  ],
+  "Maldrantus": [
+   {
+    "class": "Depthswalker",
+    "row": 5440
+   }
+  ],
+  "Proselyte": [
+   {
+    "class": "Apostate",
+    "row": 1963
+   },
+   {
+    "class": "Apostate",
+    "row": 1973
+   },
+   {
+    "class": "Apostate",
+    "row": 2063
+   },
+   {
+    "class": "Apostate",
+    "row": 2117
+   }
+  ],
+  "Tabethys": [
+   {
+    "class": "Magi",
+    "row": 1964
+   },
+   {
+    "class": "Magi",
+    "row": 1974
+   },
+   {
+    "class": "Magi",
+    "row": 2064
+   },
+   {
+    "class": "Magi",
+    "row": 2118
+   },
+   {
+    "class": "Magi",
+    "row": 3821
+   },
+   {
+    "class": "Magi",
+    "row": 3908
+   },
+   {
+    "class": "Magi",
+    "row": 5436
+   }
+  ]
+ },
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    1602,
+    1769,
+    4136
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    622,
+    649
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    5119,
+    5186
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    613
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    636
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    645
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    711
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    931
+   ]
+  }
+ ],
+ "lines": [
+  [439, "Nature", "LOW", ["NAME Serpent/Await", "NAME Magi/Flood", "NAME Bard/Refrain"]],
+  [613, "Sprucebruce", "UNKNOWN", []],
+  [622, "Power", "UNKNOWN", []],
+  [636, "Pharaus", "UNKNOWN", []],
+  [645, "Sprucebruce", "UNKNOWN", []],
+  [649, "Power", "UNKNOWN", []],
+  [670, "Makaeyla", "LOW", ["NAME Bard/Tune"]],
+  [711, "Pharaus", "UNKNOWN", []],
+  [931, "Makaeyla", "UNKNOWN", []],
+  [942, "Talismans", "LOW", ["NAME Priest/Will"]],
+  [1004, "Talismans", "LOW", ["NAME Priest/Will"]],
+  [1220, "Makaeyla", "UNKNOWN", []],
+  [1239, "Silver", "LOW", ["NAME Priest/Dazzle"]],
+  [1320, "Aegoth", "LOW", ["NAME Druid+Sentinel/Blaze", "NAME Magi/Holocaust", "NAME Apostate/Scorch"]],
+  [1602, "Click", "UNKNOWN", []],
+  [1769, "Click", "UNKNOWN", []],
+  [1785, "Nature", "UNKNOWN", []],
+  [2660, "Haeron", "UNKNOWN", []],
+  [2682, "Haeron", "UNKNOWN", []],
+  [4084, "Gobi", "LOW", ["NAME Magi/Breath"]],
+  [4130, "Froedine", "LOW", ["NAME Magi/Breath"]],
+  [4132, "Froedine", "LOW", ["NAME Magi/Breath"]],
+  [4136, "Click", "UNKNOWN", []],
+  [4587, "Froedine", "LOW", ["NAME Dragon/Rend", "NAME Infernal+Paladin+Runewarden+Unnamable/Rend", "NAME Druid+Sentinel/Wildcat"]],
+  [4658, "Gobi", "LOW", ["NAME Dragon/Rend", "NAME Infernal+Paladin+Runewarden+Unnamable/Rend", "NAME Druid+Sentinel/Wildcat"]],
+  [4745, "Veldrin", "UNKNOWN", []],
+  [4991, "Nature", "LOW", ["NAME Serpent/Await", "NAME Magi/Flood", "NAME Pariah/Passage"]],
+  [5092, "Power", "UNKNOWN", []],
+  [5119, "Touch", "UNKNOWN", []],
+  [5171, "Antoninus", "UNKNOWN", []],
+  [5186, "Touch", "UNKNOWN", []],
+  [5202, "Silver", "LOW", ["NAME Priest/Dazzle"]]
+ ]
+}

@@ -1,0 +1,16 @@
+# classlead show 412  (2026-12-17T05:38:57Z)
+Report #412
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Subterfuge     Ability     : Noose
+-------------------------------------------------------------------------------
+Problem:
+Noose is too slow and too restrictive to be affective. The serpent first must climb into the trees, then craft the noose and more using it, and only a lone target below can be chosen. If anyone else walks into the room during this long, tedious process, the attempt is ruined. Its most natural use, snagging someone who's out hunting, rarely works now- hunting and critical-hit artefacts let people clear a room and move on in moments. The serpent has to evade ahead of them and start the noose as soon as they walk in just for a chance to land it, which is a reach. Most players also have reflexes set up to block it the moment it starts, and anyone who sees it once will do inevitably do the same. With conditions this narrow, Noose almost never works and has become a curiosity and rarity of a joke, not a real Subterfuge tool.
+-------------------------------------------------------------------------------
+Solution #1:
+Give noose group combat use. It works in rooms with other people, and anyone walking in no longer ruins it. A serpent fighting alongside allies can hoist a single enemy up and disable them in that fight, making for a much more dramatic engagement, and allies of the target who arrive find their friend strung up and can try to get the down still. Noose becomes a real play in group fights instead of something only usable against a lone target.
+Solution #2:
+Speed up Noose and scale its speed with Clinging and/or dexterity. A serpent skilled at holding onto branches should be able to work the noose faster.
+Solution #3:
+Once the noose lands, the target can't break free on their own except by tumbling out of the room, which is already a play. The only other way out is an ally shaking the trees to knock the serpent down which breaks the noose. Clinging should also protect the serpent against tentacles and similar abilities that would pull them out of the trees. This way, shaking the trees becomes a deliberate counter, not one of several easy answers. Reflexes shouldn't undo a noose instantly, and the target still has a real way out- tumble or rely on their friends.
+-------------------------------------------------------------------------------

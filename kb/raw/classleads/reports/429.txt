@@ -1,0 +1,19 @@
+# classlead show 429  (2026-12-17T05:39:08Z)
+Report #429
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Oppression     Ability     : Anguish
+-------------------------------------------------------------------------------
+Problem:
+Infernals have several excellent choices for Hellforged armour buffs. This problem is not intended to solve a specific grievance, rather it is aimed at improving the one choice that falls significantly below all others to the point that it is essentially never used. By putting it on par with the others in functionality and utility, there is more of a decision to be made depending on circumstance.
+-------------------------------------------------------------------------------
+Solution #1:
+The ongoing damage effect can and should remain. Instead of the boon being a quicker respawn after death, this should passively increase the bleed delivered by any weaponmastery attacks. The intent here is that this will help power Agony to stack a little better, so long as the Infernal stays on the offensive. If the Infernal must stop swinging, meaning less bleed or affliction pressure, the ongoing passive damage will not be able to be healed enough in compensation. After the change to Agony procs from healthleech tics, Infernals have lost a bit of the design goal of "they heal better so long as they continue swinging", and this would bring it back somewhat.
+Solution #2:
+This is a more boring solution, but this hellforge effect could lower the threshold at which Agony procs, from 100/200 to 75/150. This feels significantly less interesting than Solution 1, even if functionally similar.
+Solution #3:
+Instead of the Bleed/Agony idea from Solution 1/2, both the Infernal and the room take the damage from this effect's tic. Essentially choosing to boost deathaura by taking additional damage yourself. If that is too extreme, their last hit target only could take the same damage every tic of this effect. This avoids it becoming a second deathaura by just limiting it to one target.
+-------------------------------------------------------------------------------
+Decision:
+My inbox definitely could not tank these proposed solutions
+-------------------------------------------------------------------------------

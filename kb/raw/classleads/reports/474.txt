@@ -1,0 +1,14 @@
+# classlead show 474  (2026-12-17T05:39:38Z)
+Report #474
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Venom          Ability     : Gecko
+-------------------------------------------------------------------------------
+Problem:
+Gecko removing sileris was a quality of life request from a time when Serpents could not maintain endless pressure. Bites are best positioned after curare/gecko, meaning sileris never needs to come into play. With bites currently in a status of overperformance, sileris must once again be made relevant.
+-------------------------------------------------------------------------------
+Solution #1:
+Gecko no longer strips sileris. Gecko prevents sileris from being applied and will prevent pending sileris from completing.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------

@@ -1,0 +1,30 @@
+# Source: the game's news board classleads, post 176, public API https://api.achaea.com/news/classleads/176.json (fetched 2026-12-15).
+# From: Makarios, the Meticulous | To: Everyone | Posted: 2026-09-16 15:20 UTC | Subject: More changes
+# Below the blank line: the message field, unedited.
+
+More changes!
+
+Bladedance
+---------
+* (265): New tempo: VIVACE.
+* (265): New ability: ENCIRCLE.
+
+Composition
+-----------
+* (161): You can now FINALE in place of a REFRAIN.
+
+Sagas
+-----
+* (59): New ability: PROLOGUE.
+
+Woe
+---
+* (59): New ability: PROLOGUE.
+
+Weaponmastery
+------------
+* (101): (Dual blunt): You can now append oppression invests to the end of relevant blunt attacks to do this inline.
+
+Enjoy!
+
+Penned by My hand on the 19th of Phaestian, in the year 1014 AF.

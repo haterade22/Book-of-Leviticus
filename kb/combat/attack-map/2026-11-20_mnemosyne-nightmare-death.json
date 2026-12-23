@@ -1,0 +1,21 @@
+{
+ "actors": [],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 13,
+  "generic": 0
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-20_mnemosyne-nightmare-death.txt",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "2eafef619fc37d075436087ec5a7dfb1bbdf01a1",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+ ]
+}

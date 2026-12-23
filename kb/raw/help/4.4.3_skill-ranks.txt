@@ -1,0 +1,26 @@
+4.4.3 Skill ranks
+
+       PREV |                                                   | NEXT
+      4.4.2 | THE ACHAEA SKILL SYSTEM                Miniskills | 4.4.4
+
+
+(See also: HELP CLASS RANKS)
+
+Skill ranks indicate a general level of competence in the skill. As you grow in
+power, the skill ranks will be harder and harder to attain. From lowest to
+highest, the following are all the skill ranks.
+
+  1)  Inept
+  2)  Novice
+  3)  Apprentice
+  4)  Capable
+  5)  Adept
+  6)  Skilled
+  7)  Gifted
+  8)  Expert
+  9)  Virtuoso
+ 10)  Fabled
+ 11)  Mythical
+ 12)  Transcendent
+
+(See also: HELP CLASS RANKS)

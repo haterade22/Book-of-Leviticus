@@ -1,0 +1,484 @@
+# LEVI fight log | version 4.7.487 | started 2026-11-12 13:37:44 | opponent Archaeon | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 23
+13:37:44.738 > impulse Archaeon masochism monkshood
+13:37:44.747 -tar anorexia
+13:37:44.747 -tar paralysis
+13:37:44.749 | Archaeon eats a magnesium chip.
+13:37:44.749 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:44.833 | [System]: Queued freestand commands cleared.
+13:37:44.833 | [System]: Added PURGE to your freestand queue.
+13:37:44.833 | [System]: Running queued freestand command: PURGE
+13:37:44.833 | You purge every drop of venom from your bloodstream.
+13:37:44.833 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:44.835 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:44.835 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:44.835 | You are not fallen or kneeling.
+13:37:44.835 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:44.835 | You are already wielding a Shield of Absorption.
+13:37:44.835 | You are already wielding Thoth's fang.
+13:37:44.837 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:44.837 +tar masochism
+13:37:44.837 | You craft the impulse of masochism in the mind of Archaeon.
+13:37:44.837 | Equilibrium used: 1.44s.
+13:37:44.837 | You feel the power of the venom monkshood flowing through your veins.
+13:37:44.837 +tar disloyalty
+13:37:44.837 | You sink your fangs into Archaeon, injecting just the proper amount of monkshood.
+13:37:44.837 +tar impatience
+13:37:44.837 | You sense the weakness in Archaeon as your monkshood takes hold.
+13:37:44.837 +tar impatience
+13:37:44.837 | Archaeon shuffles his feet in boredom.
+13:37:44.837 | Balance used: 1.7s.
+13:37:44.837 P H: Full, M: High, E: High, W: Full ckdb-
+13:37:45.449 | Lightning-quick, Arador jabs Archaeon with a Scimitar of Eagles.
+13:37:45.449 | Lightning-quick, Arador jabs Archaeon with a Scimitar of Eagles.
+13:37:45.449 +tar paralysis
+13:37:45.449 | Horror overcomes Archaeon's face as his body stiffens into paralysis.
+13:37:45.450 P H: Full, M: High, E: High, W: Full ckdb-
+13:37:45.541 P H: Full, M: High, E: High, W: Full ckdb-
+13:37:45.899 | Archaeon eats a potash crystal.
+13:37:45.899 P H: Full, M: High, E: High, W: Full ckdb-
+13:37:46.218 | You have recovered equilibrium.
+13:37:46.220 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.324 | A razor-beaked falcon dives at Archaeon, raking his face with its talons.
+13:37:46.325 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.325 | Pharaus ceases to wield a Mhaldorian sword.
+13:37:46.325 | Pharaus begins to wield a chain-wreathed scimitar with a daemonic guard in his left hand.
+13:37:46.325 | Pharaus begins to wield a daemon-forged scimitar bound in dark chains in his right hand.
+13:37:46.326 | Pharaus slashes into Archaeon with a chain-wreathed scimitar with a daemonic guard.
+13:37:46.326 | Lightning-quick, Pharaus jabs Archaeon with a daemon-forged scimitar bound in dark chains.
+13:37:46.326 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.437 +tar masochism
+13:37:46.437 | Archaeon uses his right foot to stomp on his left as hard as possible.
+13:37:46.437 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.521 -tar anorexia
+13:37:46.522 -tar paralysis
+13:37:46.522 | Archaeon eats a magnesium chip.
+13:37:46.522 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.523 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.609 | You have recovered balance on all limbs.
+13:37:46.609 | An arrow flies in towards Archaeon.
+13:37:46.609 | The arrow strikes Archaeon, gouging a deep and bloody wound.
+13:37:46.610 +tar paralysis
+13:37:46.610 | Horror overcomes Archaeon's face as his body stiffens into paralysis.
+13:37:46.611 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.640 > queue addclear freestand purge
+13:37:46.640 > g body
+13:37:46.640 > g gold
+13:37:46.640 > stand
+13:37:46.640 > wield shield dirk
+13:37:46.640 > dstab Archaeon gecko slike
+13:37:46.728 | [System]: Queued freestand commands cleared.
+13:37:46.729 | [System]: Added PURGE to your freestand queue.
+13:37:46.729 | [System]: Running queued freestand command: PURGE
+13:37:46.729 | You purge every drop of venom from your bloodstream.
+13:37:46.730 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.827 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.827 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.827 | You are not fallen or kneeling.
+13:37:46.827 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.828 | You are already wielding a Shield of Absorption.
+13:37:46.828 | You are already wielding Thoth's fang.
+13:37:46.828 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:46.828 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:46.828 | You secrete slike and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:37:46.828 | You quickly prick Archaeon with your dirk.
+13:37:46.828 +tar slickness
+13:37:46.828 +tar anorexia
+13:37:46.828 > pt Archaeon: slickness anorexia
+13:37:46.829 | Striking like a snake, you prick Archaeon a second time with your dirk.
+13:37:46.829 | Balance used: 1.8s.
+13:37:46.829 P H: Full, M: High, E: High, W: High cekdb-
+13:37:46.902 P H: Full, M: High, E: High, W: High cekdb-
+13:37:47.303 | Ysindrolir descends from above.
+13:37:47.303 P H: Full, M: High, E: High, W: High cekdb-
+13:37:47.393 | Lightning-quick, Arador jabs Archaeon with a Scimitar of Eagles.
+13:37:47.393 | Lightning-quick, Arador jabs Archaeon with a Scimitar of Eagles.
+13:37:47.393 P H: Full, M: High, E: High, W: High cekdb-
+13:37:47.470 P H: Full, M: High, E: High, W: High cekdb-
+13:37:48.344 | Pharaus slashes into Archaeon with a chain-wreathed scimitar with a daemonic guard.
+13:37:48.344 | Pharaus swings a daemon-forged scimitar bound in dark chains at Archaeon with all his might.
+13:37:48.344 | The final blow proves too much for Archaeon, who falls to the floor a broken, bloody mess.
+13:37:48.344 > cq all
+13:37:48.344 | Archaeon has been slain by Pharaus.
+13:37:48.345 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.387 | [System]: All queued commands cleared.
+13:37:48.388 P H: Full, M: High, E: Full, W: High cekdb-
+13:37:48.474 | You have recovered balance on all limbs.
+13:37:48.475 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:48.543 > queue addclear freestand purge
+13:37:48.543 > g body
+13:37:48.543 > g gold
+13:37:48.543 > stand
+13:37:48.543 > wield shield dirk
+13:37:48.543 > dstab Archaeon curare kalmia
+13:37:48.564 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:48.648 | [System]: Queued freestand commands cleared.
+13:37:48.649 | [System]: Added PURGE to your freestand queue.
+13:37:48.649 | [System]: Running queued freestand command: PURGE
+13:37:48.649 | You purge every drop of venom from your bloodstream.
+13:37:48.649 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:48.649 | You pick up the corpse of Archaeon.
+13:37:48.650 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:48.650 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:48.650 | You are not fallen or kneeling.
+13:37:48.650 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:48.651 | You are already wielding a Shield of Absorption.
+13:37:48.651 | You are already wielding Thoth's fang.
+13:37:48.651 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:48.651 | You detect nothing here by that name.
+13:37:48.651 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:48.735 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:48.932 | You suddenly perceive the vague outline of an aura of rebounding around Arador.
+13:37:48.933 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:49.337 | Arador's aura of weapons rebounding disappears.
+13:37:49.339 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:49.540 | Arador takes a long drag off his pipe.
+13:37:49.541 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:49.653 | Ysindrolir is violently yanked away by an invisible force.
+13:37:49.653 | Arador is violently yanked away by an invisible force.
+13:37:49.654 | You feel a violent yank as a force takes a hold of you.
+13:37:49.654 | Treacherous mountain path. (road)
+13:37:49.654 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. There are 54 pieces of meat in 3 groups here. There are 6 pieces of poultry in a group here. There are 108 chunks of animal fat in 2 groups here. With blazing eyes surveying the room, Zephariel smoulders here in disdain. Stretching its wings in an impressive display is an ebony pegasus, its dark coat absorbing the surrounding light. Whirling currents of air guard the figure of a capricious djinn. Arcs of lightning discharge violently from the stormforged form of the Elemental Lord Ysindrolir. His face is partially concealed beneath the raised hood of a royal purple wanderer's cloak. Dunn Lichlord, Avatar of Ruin is here. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a knurled mangrove staff in his right. Sir Arador Aristata, Knight of Mhaldor is here. He wields a Scimitar of Eagles in each hand.
+13:37:49.655 | You see exits leading up and down.
+13:37:49.655 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:49.893 | Arador raises a Scimitar of Eagles above his head, necromantic energy flickering wildly about the weapon. Then he drives it down into the ground at his feet in a muted flash.
+13:37:49.893 | Grisly skeletal hands thrust upwards from beneath the earth, clawing at the living.
+13:37:49.894 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:49.981 > unally Dunn
+13:37:49.981 > enemy Dunn
+13:37:49.981 > st Dunn
+13:37:49.981 > settarget Dunn
+13:37:49.983 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:50.026 | Dunn is not currently an ally.
+13:37:50.026 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:50.056 > l
+13:37:50.092 | Dunn is already an enemy.
+13:37:50.093 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:50.093 | Your target is now: Dunn (an adventurer)
+13:37:50.093 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:50.094 | Your target is now: Dunn (an adventurer)
+13:37:50.094 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:50.181 | Treacherous mountain path. (road)
+13:37:50.181 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. Cleft in twain, the craggy remains of an immense boulder flank the pathway amidst an outgrowth of twisted branches. Thick with ternate leaflets, each severely serrated, gnarled vine of blackened and cracked bark creeps among the exposed rockfaces. Suspended along their noxious stems, waxy bobs of grey berry-like drupes sway in baleful clusters. There are 54 pieces of meat in 3 groups here. There are 6 pieces of poultry in a group here. There are 108 chunks of animal fat in 2 groups here. With blazing eyes surveying the room, Zephariel smoulders here in disdain. Stretching its wings in an impressive display is an ebony pegasus, its dark coat absorbing the surrounding light. Whirling currents of air guard the figure of a capricious djinn. Hands of rotting flesh and white bone push up from the ground. Arcs of lightning discharge violently from the stormforged form of the Elemental Lord Ysindrolir. His face is partially concealed beneath the raised hood of a royal purple wanderer's cloak. Dunn Lichlord, Avatar of Ruin is here, sprawled on the floor. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a knurled mangrove staff in his right. Sir Arador Aristata, Knight of Mhaldor is here. He wields a Scimitar of Eagles in each hand.
+13:37:50.182 | You see exits leading up and down.
+13:37:50.182 P H: Full, M: High, E: High, W: Full cexkdb-
+13:37:50.422 | Dunn appears to become more firmly rooted to the ground.
+13:37:50.423 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:51.385 | An arrow flies in towards Dunn.
+13:37:51.385 | The arrow strikes Dunn, gouging a deep and bloody wound.
+13:37:51.385 +tar paralysis
+13:37:51.385 | Horror overcomes Dunn's face as his body stiffens into paralysis.
+13:37:51.385 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:51.537 -tar anorexia
+13:37:51.537 -tar paralysis
+13:37:51.538 | Dunn eats a magnesium chip.
+13:37:51.538 -tar anorexia
+13:37:51.538 | Dunn takes a drink from an elegant diamond vial.
+13:37:51.538 P H: Full, M: High, E: High, W: High cexkdb-
+13:37:52.066 -tar prone
+13:37:52.066 -tar paralysis
+13:37:52.066 -tar brokenleftleg
+13:37:52.066 -tar damagedleftleg
+13:37:52.066 -tar brokenrightleg
+13:37:52.066 -tar damagedrightleg
+13:37:52.066 -tar prone
+13:37:52.066 -tar paralysis
+13:37:52.066 | Dunn stands up.
+13:37:52.068 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:52.068 | A single, piercing note emanates from Dunn, a sound to set teeth on edge and glass to shattering.
+13:37:52.068 > ql
+13:37:52.068 -tar paralysis
+13:37:52.068 | A violent force suddenly takes hold of you and launches you high into the sky.
+13:37:52.068 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:52.136 | Flying above Treacherous mountain path. (road)
+13:37:52.136 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. Arcs of lightning discharge violently from the stormforged form of the Elemental Lord Ysindrolir. His face is partially concealed beneath the raised hood of a royal purple wanderer's cloak. Sir Arador Aristata, Knight of Mhaldor is here. He wields a Scimitar of Eagles in each hand.
+13:37:52.136 | You see exits leading up and down.
+13:37:52.137 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:53.212 | You see Arador wheel and dive earthwards, alighting easily on the ground far below.
+13:37:53.213 | Arador wanders into view directly below.
+13:37:53.213 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:53.289 | Ysindrolir's aura of weapons rebounding disappears.
+13:37:53.291 | Ysindrolir exhales loudly.
+13:37:53.291 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:53.368 | Ysindrolir inhales and begins holding his breath.
+13:37:53.368 | Ysindrolir takes a long drag off his pipe.
+13:37:53.368 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:53.479 +tar paralysis
+13:37:53.479 +tar healthleech
+13:37:53.479 +tar paralysis
+13:37:53.479 +tar healthleech
+13:37:53.481 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:53.535 -tar paralysis
+13:37:53.539 > unally Dunn
+13:37:53.539 > enemy Dunn
+13:37:53.539 > st Dunn
+13:37:53.539 > settarget Dunn
+13:37:53.539 > pt target: Dunn
+13:37:53.584 | Dunn is not currently an ally.
+13:37:53.584 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:53.668 | Dunn is already an enemy.
+13:37:53.669 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:53.669 | Your target is now: Dunn (an adventurer)
+13:37:53.669 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:53.670 | Your target is now: Dunn (an adventurer)
+13:37:53.670 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:53.671 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:53.783 | Ysindrolir exhales loudly.
+13:37:53.784 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:53.922 | Ysindrolir inhales and begins holding his breath.
+13:37:53.922 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:54.277 | Pharaus wanders into view directly below.
+13:37:54.278 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:37:54.596 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:54.928 > land
+13:37:54.939 | Ysindrolir exhales loudly.
+13:37:54.939 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:55.036 | You begin to descend, the wind whistling past you as the earth draws ever closer. You land easily, back on the ground again.
+13:37:55.036 | Treacherous mountain path. (road)
+13:37:55.036 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. There are 54 pieces of meat in 3 groups here. There are 6 pieces of poultry in a group here. There are 108 chunks of animal fat in 2 groups here. With blazing eyes surveying the room, Zephariel smoulders here in disdain. Stretching its wings in an impressive display is an ebony pegasus, its dark coat absorbing the surrounding light. Whirling currents of air guard the figure of a capricious djinn. A phantom sea turtle wafts here, his opaque fins outstretched to either side. A razor-beaked falcon looms overhead, seeking prey. Hands of rotting flesh and white bone push up from the ground. Dunn Lichlord, Avatar of Ruin is here. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a knurled mangrove staff in his right. Sir Arador Aristata, Knight of Mhaldor is here. He wields a Scimitar of Eagles in each hand. Na'vroth Pharaus Lichlord is riding on a phantom sea turtle. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a chain-wreathed scimitar with a daemonic guard in his left hand and a daemon-forged scimitar bound in dark chains in his right.
+13:37:55.036 | You see exits leading up and down.
+13:37:55.037 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:55.126 | Dunn puts on a scintillating pair of cascading wings.
+13:37:55.126 | Arador lashes out at Dunn as he turns to flee.
+13:37:55.127 | Dunn is swiftly carried into the skies and out of sight by a scintillating pair of cascading wings.
+13:37:55.127 | Tossing his head proudly, an ebony pegasus leaves to the ether.
+13:37:55.127 | A capricious djinn flows away to the ether.
+13:37:55.127 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:55.218 | Driden has stopped his own heart, killing himself instantly in The Matsuhama Arena.
+13:37:55.218 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:55.534 | Ysindrolir descends from above.
+13:37:55.535 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:56.904 | Havyn appears, a look of love in her eyes.
+13:37:56.904 | Pure evil fills the room as a Baalzadeen emerges.
+13:37:56.904 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:58.034 | You suddenly perceive the vague outline of an aura of rebounding around Arador.
+13:37:58.035 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:58.253 | Arador leaves to the down.
+13:37:58.253 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:37:59.310 | Pharaus, riding a phantom sea turtle, leaves to the up.
+13:37:59.310 | A razor-beaked falcon flaps its powerful wings and departs.
+13:37:59.310 P H: Full, M: High, E: Full, W: High cexkdb-
+13:37:59.875 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:00.605 > l
+13:38:00.665 | Treacherous mountain path. (road)
+13:38:00.665 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. Cleft in twain, the craggy remains of an immense boulder flank the pathway amidst an outgrowth of twisted branches. Thick with ternate leaflets, each severely serrated, gnarled vine of blackened and cracked bark creeps among the exposed rockfaces. Suspended along their noxious stems, waxy bobs of grey berry-like drupes sway in baleful clusters. There are 54 pieces of meat in 3 groups here. There are 6 pieces of poultry in a group here. There are 108 chunks of animal fat in 2 groups here. With blazing eyes surveying the room, Zephariel smoulders here in disdain. A Baalzadeen demon towers over you, filling you with dread. Twinned albino orbs gleam upon the hilt of a crimson-hued daegger as it exudes its malevolent presence across the surroundings. Hands of rotting flesh and white bone push up from the ground. Havyn d'Ivoire is here. She wields a Shield of Absorption in her left hand. Arcs of lightning discharge violently from the stormforged form of the Elemental Lord Ysindrolir. His face is partially concealed beneath the raised hood of a royal purple wanderer's cloak. The soul of Archaeon roams the land, bodiless.
+13:38:00.666 | You see exits leading up and down.
+13:38:00.666 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:38:00.750 | Pharaus, riding a phantom sea turtle, arrives from the up.
+13:38:00.750 | A razor-beaked falcon wings into the room with an angry cry.
+13:38:00.751 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:38:01.452 | Havyn lifts one hand to touch a black diamond and polished steel earring.
+13:38:01.453 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:38:01.856 | You suddenly perceive the vague outline of an aura of rebounding around Ysindrolir.
+13:38:01.856 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:38:02.690 | Pharaus, riding a phantom sea turtle, leaves to the down.
+13:38:02.690 | A razor-beaked falcon flaps its powerful wings and departs.
+13:38:02.691 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:02.997 | A look of true love crosses Havyn's face.
+13:38:02.998 | A look of purest love crosses Havyn's face, and Havyn is summoned away.
+13:38:02.998 | Exploding into flames, the Baalzadeen disappears from view.
+13:38:02.998 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:04.562 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:38:04.978 > queue addclear free d
+13:38:05.074 | [System]: Queued free commands cleared.
+13:38:05.074 | [System]: Added D to your free queue.
+13:38:05.074 | [System]: Running queued free command: D
+13:38:05.074 | Treacherous mountain path. (road)
+13:38:05.074 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. Like a mountain against the wind, a storm bull is standing here, motionless. A Baalzadeen demon towers over you, filling you with dread. Twinned albino orbs gleam upon the hilt of a crimson-hued daegger as it exudes its malevolent presence across the surroundings. Hands of rotting flesh and white bone push up from the ground. Havyn d'Ivoire is riding on a storm bull. She wields a Shield of Absorption in her left hand. Sir Arador Aristata, Knight of Mhaldor is here. He wields a Scimitar of Eagles in each hand.
+13:38:05.074 | You see exits leading up and down.
+13:38:05.074 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:38:05.942 > queue addclear free d
+13:38:05.993 | [System]: Queued free commands cleared.
+13:38:05.993 | [System]: Added D to your free queue.
+13:38:05.993 | [System]: Running queued free command: D
+13:38:05.993 | Before two towering mountains. (road)
+13:38:05.994 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A runic totem is planted solidly in the ground. A decaying corpse has been impaled here upon a fifteen foot stake. A sigil in the shape of a small, rectangular monolith is on the ground. A phantom sea turtle wafts here, his opaque fins outstretched to either side. A razor-beaked falcon looms overhead, seeking prey. Hands of rotting flesh and white bone push up from the ground. Historian Jurixe S. Nithilar, Scarlatti's Recall is here, hidden. She wields a Lupine bow in both hands. Na'vroth Pharaus Lichlord is riding on a phantom sea turtle. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a chain-wreathed scimitar with a daemonic guard in his left hand and a daemon-forged scimitar bound in dark chains in his right.
+13:38:05.994 | You see exits leading north, southwest, and up.
+13:38:05.994 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:38:07.091 | Ysindrolir arrives from the up.
+13:38:07.092 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:08.119 > def
+13:38:08.280 | You have the following defences:
+13:38:08.281 | Your vision is heightened to see in the dark.
+13:38:08.281 | You are enchanted against magic damage.
+13:38:08.281 | You are walking on a small cushion of air.
+13:38:08.281 | You are tempered against fire damage.
+13:38:08.281 | You are enchanted against cold damage.
+13:38:08.281 | You are surrounded by a cloak of protection.
+13:38:08.281 | You are enchanted against electric damage.
+13:38:08.281 | You are feeling extremely energetic.
+13:38:08.281 | You are enchanted against fire damage.
+13:38:08.281 | Your resistance to damage by poison has been increased.
+13:38:08.281 | You possess the sight of the third eye.
+13:38:08.281 | You are aware of movement on the ground.
+13:38:08.281 | You have insomnia, and cannot easily go to sleep.
+13:38:08.281 | Your senses are magically heightened.
+13:38:08.281 | You are extremely heavy and difficult to move.
+13:38:08.281 | You are blind.
+13:38:08.281 | Your sense of time is heightened, and your reactions are speeded.
+13:38:08.281 | You have enhanced your vision to be able to see traces of lifeforce.
+13:38:08.281 | Your mind has been attuned to the realm of Death.
+13:38:08.281 | You are feeling quite selfish.
+13:38:08.283 | Illuminated by the light of the moon.
+13:38:08.283 | The vitality of the boar is energising you.
+13:38:08.283 | You are lipreading to overcome deafness.
+13:38:08.283 | Cobra-like, you are weaving back and forth to dodge blows.
+13:38:08.283 | Serpentine scales protect your body.
+13:38:08.283 | Your wounds are being staunched by the moss tattoo.
+13:38:08.283 | You are coated in an insulating unguent.
+13:38:08.283 | You are protected from the fangs of serpents.
+13:38:08.283 | You are deaf.
+13:38:08.283 | You will attempt to parry attacks to your left leg.
+13:38:08.283 | You are benefitting from a 15% bonus to experience gain.
+13:38:08.283 | You are benefitting from a 12% bonus to critical hits.
+13:38:08.283 | You have a critical hit bonus lasting 7 hours and 37 minutes.
+13:38:08.284 > show str
+13:38:08.284 > show dex
+13:38:08.284 > show int
+13:38:08.284 > show con
+13:38:08.284 | You are protected by 31 defences.
+13:38:08.284 | Currently, we have invested our glorious wealth to obtain the following boons:
+13:38:08.284 | Draconic fury
+13:38:08.284 | Draconic intellect
+13:38:08.284 | Equilibrium used: 0.42s.
+13:38:08.284 P H: Full, M: High, E: Full, W: High cxkdb-
+13:38:08.285 >  
+13:38:08.343 | Your strength is 16.
+13:38:08.343 P H: Full, M: High, E: Full, W: High cxkdb-
+13:38:08.437 | Your dexterity is 15.
+13:38:08.437 P H: Full, M: High, E: Full, W: High cxkdb-
+13:38:08.437 | Your intelligence is 15.
+13:38:08.437 P H: Full, M: High, E: Full, W: High cxkdb-
+13:38:08.438 | Your constitution is 18.
+13:38:08.438 P H: Full, M: High, E: Full, W: High cxkdb-
+13:38:08.439 P H: Full, M: High, E: Full, W: High cxkdb-
+13:38:08.606 | You have recovered equilibrium.
+13:38:08.607 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:38:08.796 | Ysindrolir leaves to the north.
+13:38:08.797 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:38:11.865 | Havyn arrives, following Arador from the up.
+13:38:11.866 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:12.510 > avoid physical
+13:38:12.561 +def avoid
+13:38:12.561 | You prepare yourself to avoid the brunt of physical attacks.
+13:38:12.562 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:13.154 > l
+13:38:13.222 | Before two towering mountains. (road)
+13:38:13.223 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. Two towering mountains, their twisted peaks a dark penumbra against the miasmic sky, dominate this bleak terrain. Amidst boulders and crevasses filled with mist, a treacherous pathway winds between their twisted forms. The silhouette of Baelgrim Fortress looms upon the tallest precipice, its spires crowning the mountain isle like a diadem of ominous thorns. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A runic totem is planted solidly in the ground. A decaying corpse has been impaled here upon a fifteen foot stake. A sigil in the shape of a small, rectangular monolith is on the ground. A phantom sea turtle wafts here, his opaque fins outstretched to either side. A razor-beaked falcon looms overhead, seeking prey. Like a mountain against the wind, a storm bull is standing here, motionless. A Baalzadeen demon towers over you, filling you with dread. Twinned albino orbs gleam upon the hilt of a crimson-hued daegger as it exudes its malevolent presence across the surroundings. Hands of rotting flesh and white bone push up from the ground. Havyn d'Ivoire is riding on a storm bull. She wields a Shield of Absorption in her left hand. Sir Arador Aristata, Knight of Mhaldor is here. He wields a Scimitar of Eagles in each hand. Na'vroth Pharaus Lichlord is riding on a phantom sea turtle. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields a chain-wreathed scimitar with a daemonic guard in his left hand and a daemon-forged scimitar bound in dark chains in his right.
+13:38:13.223 | You see exits leading north, southwest, and up.
+13:38:13.224 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:38:16.044 > fullsense
+13:38:16.090 | You seek out all mental presences within your reach:
+13:38:16.090 | You sense Havyn at Before two towering mountains.
+13:38:16.090 | You sense Arador at Before two towering mountains.
+13:38:16.090 | You sense Makaeyla at Treacherous mountain path.
+13:38:16.090 | You sense Pharaus at Before two towering mountains.
+13:38:16.090 | Equilibrium used: 3.40s.
+13:38:16.091 P H: Full, M: High, E: Full, W: High cxkdb-
+13:38:17.610 > queue addclear free n
+13:38:17.661 | [System]: Queued free commands cleared.
+13:38:17.661 | [System]: Added N to your free queue.
+13:38:17.662 P H: Full, M: High, E: Full, W: High cxkdb-
+13:38:19.392 | You have recovered equilibrium.
+13:38:19.392 | [System]: Running queued free command: N
+13:38:19.392 | The gates of Mhaldor.
+13:38:19.393 | You see exits leading east, south, west, and up.
+13:38:19.394 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:20.023 > history deathsight
+13:38:20.103 | Deathsight History:
+13:38:20.103 | - 2026/11/12 17:41:22 - The flesh sloughs from Proficy's bones, his organs rendered into liquid before the glory of the Morning Star.
+13:38:20.104 | - 2026/11/12 17:41:22 - The flesh sloughs from Arador's bones, his organs rendered into liquid before the glory of the Morning Star.
+13:38:20.104 | - 2026/11/12 17:41:23 - The flesh sloughs from Titonus's bones, his organs rendered into liquid before the glory of the Morning Star.
+13:38:20.104 | - 2026/11/12 17:43:02 - His blood boiled, Talo has fallen victim to the malignant power of Servitor Tharonus.
+13:38:20.104 | - 2026/11/12 17:43:15 - Merador falls to the arrows of Sir Arador Aristata, Knight of Mhaldor.
+13:38:20.104 | - 2026/11/12 17:43:38 - A shower of gore heralds Mizik's demise within Sir Antoninus Nithilar's jaws, chewed up and spat out.
+13:38:20.104 | - 2026/11/12 17:43:43 - The tempestuous winds of Adherent Ysindrolir, Marked for Death have shorn the flesh from Mizik's bones.
+13:38:20.104 | - 2026/11/12 17:43:46 - Agony ushers Bartholomeus into a painful death, his stomach ruptured by the endless convulsions of a deadly venom.
+13:38:20.104 | - 2026/11/12 17:43:54 - Leeched of his life, Iktha has perished before Silver Sentry Vrox's terrible affliction.
+13:38:20.104 | - 2026/11/12 17:43:59 - Iktha falls to Imperial Sommelier Crixos, his body seared to a crisp by electric energy.
+13:38:20.104 | - 2026/11/12 17:44:17 - Leeched of his life, Arador has perished before Akri's terrible affliction.
+13:38:20.104 | - 2026/11/12 17:44:20 - Two swift, practised slashes from Sir Arador Aristata, Knight of Mhaldor abruptly end the life of Akri.
+13:38:20.104 | - 2026/11/12 17:44:24 - Akri crumples to the floor in a bloodied, twitching heap, laid low by Sir Antoninus Nithilar's titanic roar.
+13:38:20.105 | - 2026/11/12 17:46:02 - Ysindrolir drops in two pieces as Imperial Sommelier Crixos bisects him with a single stroke.
+13:38:20.105 | - 2026/11/12 17:47:44 - The singing edge of Khovroth Agathon's bastard sword has cut Crixos down with a broad, crescent arc.
+13:38:20.105 | - 2026/11/12 17:53:48 - Mizik has fallen prey to a Dyissan archer, pierced by fang, arrow, and a pair of golden eyes.
+13:38:20.105 | - 2026/11/12 17:54:36 - Mizik twitches and froths before going still at the feet of a Dyissan whelp, overwhelmed by fledgling venoms.
+13:38:20.105 | - 2026/11/12 17:58:25 - Lauryyn has been slain in The Collosea en Duir by Miriew Le'Yuet, Brother from another Boulder.
+13:38:20.105 | - 2026/11/12 18:14:06 - Neryssa has proven no match for the amphibious might of an agitated male glubber.
+13:38:20.105 | - 2026/11/12 18:15:27 - Melting into a pile of gore and bones, Titonus has succumbed to Sir Arador Aristata, Knight of Mhaldor's deathly emanations.
+13:38:20.105 | - 2026/11/12 18:17:10 - A manifested nightmare engulfs Austere within its shifting form, and moments later a new face appears amongst the countless features crowding its surface.
+13:38:20.105 | - 2026/11/12 18:18:18 - Austere has been burned from within by the scouring flames of Austere Diaboli, Master-at-Arms.
+13:38:20.105 | - 2026/11/12 18:19:17 - Austere has been burned from within by the scouring flames of Austere Diaboli, Master-at-Arms.
+13:38:20.105 | - 2026/11/12 18:19:54 - Austere has been burned from within by the scouring flames of Austere Diaboli, Master-at-Arms.
+13:38:20.105 | - 2026/11/12 18:20:01 - Kalys has severed Jakiro's head from his body with a mighty blow.
+13:38:20.105 | - 2026/11/12 18:35:11 - The flickering candle of Kuriel's life has been snuffed by the rising of the wine-dark sea as it also received his ship's twisted wreckage.
+13:38:20.105 | - 2026/11/12 18:35:33 - Distressing images from the Lemnian Sea override your senses as they depict the narrow escape from death at sea of the crew of HNS Verdict of the Court, captained by Kuriel, sent below by Last Word, captained by Landon.
+13:38:20.105 | - 2026/11/12 19:10:35 - As Eoka falls, a corrupted priest lifts her gaze for a single, searching moment. Finding no release, she bows her head and resumes her endless prayer.
+13:38:20.105 | - 2026/11/12 19:21:09 - Burnt horribly, Minkai has been lashed to death by Chikoo Manilkara, the Prophete of Reason's flame.
+13:38:20.105 | - 2026/11/12 19:22:41 - Jurixe drops in two pieces as Merador Bravi'os bisects her with a single stroke.
+13:38:20.105 | - 2026/11/12 19:22:51 - Jurixe drops in two pieces as Merador Bravi'os bisects her with a single stroke.
+13:38:20.105 | - 2026/11/12 19:23:31 - The sable edge of Marauder Desitru's scythe has sent Arador hurtling headlong into death.
+13:38:20.105 | - 2026/11/12 19:23:36 - Frantic death seizes Arador at the behest of Mizik Corten, High Sohtanate of the Inner Planes's terrible venom, his futile attempts to rid himself of it only making matters worse.
+13:38:20.105 | - 2026/11/12 19:23:46 - Savaged by Marauder Desitru's fell dagger, the mutilated shadow of Titonus dissipates as its owner is ripped from life.
+13:38:20.105 | - 2026/11/12 19:23:56 - Dunn has been slain by the might of Havyn d'Ivoire.
+13:38:20.107 | - 2026/11/12 19:23:57 - Savaged by Marauder Desitru's fell dagger, the mutilated shadow of Havyn dissipates as its owner is ripped from life.
+13:38:20.107 | - 2026/11/12 19:23:57 - Leviticus goes rigid as he is frozen solid by an errant frost elemental.
+13:38:20.107 | - 2026/11/12 19:24:06 - The sable edge of Marauder Desitru's scythe has sent Makaeyla hurtling headlong into death.
+13:38:20.107 | - 2026/11/12 19:24:22 - The sable edge of Marauder Desitru's scythe has sent Ysindrolir hurtling headlong into death.
+13:38:20.107 | - 2026/11/12 19:26:16 - Leviticus goes rigid as he is frozen solid by an errant frost elemental.
+13:38:20.107 | - 2026/11/12 19:28:03 - Scorching the firmament in sinister sanguine, a massive pyre blazes unto the heavens as Mizik's body is reduced to naught but ash before the inexorable wrath and flame of the Holocaust King.
+13:38:20.107 | - 2026/11/12 19:28:31 - Merador Bravi'os has cut Arador down with the deadly edge of his vorpal sword.
+13:38:20.107 | - 2026/11/12 19:28:39 - Two swift, practised slashes from Khaqith Titonus Lichlord, the Confessor of Mhaldor abruptly end the life of Merador.
+13:38:20.107 | - 2026/11/12 19:29:01 - Leviticus goes rigid as he is frozen solid by an errant frost elemental.
+13:38:20.107 | - 2026/11/12 19:29:39 - Desitru has stumbled for the last time, dealt a mortal blow from the edge of Ancient Crescent.
+13:38:20.107 | - 2026/11/12 19:29:44 - Desitru has discovered that no amount of cowardly flight can halt Sir Arador Aristata, Knight of Mhaldor's unstoppable advance.
+13:38:20.107 | - 2026/11/12 19:32:15 - Titonus has been overcome by Dunn Lichlord, Avatar of Ruin's arcane command of Elemental Water.
+13:38:20.107 | - 2026/11/12 19:32:48 - The mortal shell of Aegoth is destroyed at the command of Dunn Lichlord, Avatar of Ruin.
+13:38:20.107 | - 2026/11/12 19:33:46 - As his insides become his outsides, Dunn dies in a pile of his own bloodied entrails, victim of Sir Arador Aristata, Knight of Mhaldor's deadly prowess.
+13:38:20.107 | - 2026/11/12 19:33:57 - The sable edge of Marauder Desitru's scythe has sent Havyn hurtling headlong into death.
+13:38:20.107 | - 2026/11/12 19:34:43 - By the unwavering will of Adherent Ysindrolir, Marked for Death, the skull of Desitru has imploded.
+13:38:20.107 | - 2026/11/12 19:34:44 - Merador's features remain forever frozen in horror before the gelid bite of Ancient Crescent.
+13:38:20.107 | - 2026/11/12 19:35:55 - Kushy dies, his defences no match for the relentless might of Miriew Le'Yuet, Brother from another Boulder in The Collosea en Duir.
+13:38:20.107 | - 2026/11/12 19:35:55 - Frantic death seizes Aegoth at the behest of Mizik Corten, High Sohtanate of the Inner Planes's terrible venom, his futile attempts to rid himself of it only making matters worse.
+13:38:20.107 | - 2026/11/12 19:36:21 - Skin sloughing away in great sheets from his bones, Titonus has perished in absolute agony before Mizik Corten, High Sohtanate of the Inner Planes's ministrations.
+13:38:20.107 | - 2026/11/12 19:36:39 - Mizik falls to the arrows of Historian Jurixe S. Nithilar, Scarlatti's Recall.
+13:38:20.107 | - 2026/11/12 19:36:50 - Melting into a pile of gore and bones, Mizik has succumbed to Havyn d'Ivoire's deathly emanations.
+13:38:20.107 | - 2026/11/12 19:37:40 - In accordance with the traditions of the Quisalis Mark, Leviticus has assassinated Archaeon.
+13:38:20.107 | - 2026/11/12 19:37:47 - Two swift, practised slashes from Na'vroth Pharaus Lichlord abruptly end the life of Archaeon.
+13:38:20.108 | [Type MORE if you wish to continue reading. (98% shown)]
+13:38:20.109 P H: Full, M: High, E: High, W: High cexkdb-
+13:38:21.939 > more
+13:38:21.987 | [File continued via MORE]
+13:38:21.987 | - 2026/11/12 19:37:54 - Driden has stopped his own heart, killing himself instantly in The Matsuhama Arena.
+13:38:21.987 | 
+13:38:21.987 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:36.456 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:38.811 | Havyn arrives, following Arador from the south.
+13:38:38.812 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:38:39.925 > pt aye
+13:38:39.988 P H: Full, M: High, E: Full, W: High cexkdb-
+13:38:41.588 > queue addclear free n
+13:38:41.662 | [System]: Queued free commands cleared.
+13:38:41.662 | [System]: Added N to your free queue.
+13:38:41.662 | [System]: Running queued free command: N
+13:38:41.662 | There is no exit in that direction.
+13:38:41.663 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:38:42.259 > queue addclear free u
+13:38:42.316 | [System]: Queued free commands cleared.
+13:38:42.316 | [System]: Added U to your free queue.
+13:38:42.316 | [System]: Running queued free command: U
+13:38:42.316 | Mhaldor Road.
+13:38:42.317 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. A runic totem is planted solidly in the ground. There are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. There are 3 flail-wielding knights here. A wooden vat rests on a five-legged platform in the centre of the floor. There are 3 logosmas stockings here. A sigil in the shape of a small, rectangular monolith is on the ground. An obsidian eye sigil is here. A bustling marketplace fills the area, its merchants haggling with villagers over goods bound for the city.
+13:38:42.317 | You see exits leading up and down.
+13:38:42.317 P H: Full, M: High, E: High, W: Full cexkdb-
+13:38:42.652 | You may once more shift your defensive posture.
+13:38:42.653 P H: Full, M: High, E: High, W: Full cexkdb-
+13:38:51.469 > pt wait until I start throwing my legend cards around
+13:38:51.524 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:39:10.453 | You feel a tug at your earring as its mate is summoned.
+13:39:10.453 | Pharaus, riding a phantom sea turtle, appears, a look of love in his eyes.
+13:39:10.454 | A razor-beaked falcon wings into the room with an angry cry.
+13:39:10.454 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:39:13.457 P H: Full, M: High, E: Full, W: High cexkdb-
+# stopped: nothing naming Archaeon for 60 s | 503 rows | 96.0 s

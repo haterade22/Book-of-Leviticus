@@ -1,0 +1,87 @@
+9.20 Hypnosis
+
+       PREV |                                                   | NEXT
+       9.19 | Groves                                      Kaido | 9.21
+
+Where a skill like Venom is a naturally developed ability, and a skill like
+Subterfuge is an ability with many magical elements, Hypnosis is a science. It
+has long been known that our subconscious mind is a powerful force and that it
+can be influenced in mysterious ways, but until a forgotten Serpentlord
+discovered the principles of Hypnosis, there was no way to use it.
+
+With this skill, you will be able to sink someone into a hypnotic trance,
+possibly even without them realising it, and implant various subliminal
+suggestions. You then seal your victim's mind and implant a timer that
+determines how long after the hypnosis has been triggered until the suggestions
+start becoming active.
+
+
+HYPNOTISE <adventurer>
+     - Will start the process.
+
+SUGGEST <adventurer> <suggestion>
+     - Will implant a subconscious suggestion. You may implant as many
+       hypnotic suggestions as you wish while your victim is under your
+       trance.
+
+SEAL <adventurer> <time>
+     - Will seal the adventurer off and bring him out of his trance, the
+       time being the amount of time before the first hypnotic effect will
+       be activated after the snap.
+
+SNAP <adventurer>
+     - Will trigger the hypnosis. Note that _any_ adventurer can trigger
+       hypnotic suggestions this way.
+
+Starting a new hypnosis on a person will clear out all previous hypnotic
+suggestions, so be sure to implant all the suggestions you wish a person to
+have BEFORE sealing them.
+
+Note that only Analyse, Cleanse, Action, and Mesmerise have ability help
+scrolls. The rest are all suggestions, and you simply do SUGGEST <adventurer>
+<ability name>.
+
+These are the abilities available in this skill
+-----------------------------------------------
+
+Hypnotic techniques
+Hypnotise           Their minds are yours.
+Seal                Poised to strike.
+Analyse             Discover the implanted suggestions in someone.
+Impulse             Some pressure here, some manipulation there.
+Cleanse             Clean yourself or another of suggestions.
+Mesmerise           Much subtler, near-undetectable hypnosis.
+Imprint             Store the mental state of your subject.
+
+Trivial suggestions
+Amnesia             Causes the victim to forget to do his next action.
+Paranoia            They are out to get you, believe me.
+Loneliness          Fear of being left on your own.
+Claustrophobia      Fear of enclosed spaces.
+Stuttering          Anxious difficulty with speech.
+Hallucinations      Vivid hallucinations to plague your foe.
+Dementia            Hugely distorts victim's perception of the world.
+Deadening           Weakening of the mind.
+Epilepsy            Throw your victim's nervous system into disarray.
+Agoraphobia         Fear of open spaces.
+Masochism           The love of your own pain.
+Recklessness        Ignorance of health and disregard for well-being.
+Vertigo             Fear of heights.
+Confusion           Causes the mind to become confounded.
+Stupidity           Abject, stumbling idiocy.
+
+Complex suggestions
+Clumsiness          Inability to use weaponry effectively.
+Addiction           A terrible addiction.
+Pacifism            Loss of desire to cause anyone harm.
+Hypersomnia         A condition that prevents insomnia.
+Nausea              A distinctly miserable feeling.
+Anorexia            Loss of desire to eat.
+Disrupt             Destroy your opponent's mental equilibrium.
+Generosity          Indiscriminate, overwhelming generosity.
+Action              The ability to suggest an action of your choice.
+Hypochondria        The conviction that one is constantly afflicted.
+
+
+       PREV |                                                   | NEXT
+       9.19 | Groves                                      Kaido | 9.21

@@ -1,0 +1,48 @@
+9.66 Vision
+
+       PREV |                                                   | NEXT
+       9.65 | Tattoos                               CITY-STATES | 10
+
+Vision is a selection of abilities all related to your perception of the world
+around you. A human, dwarf, Tsol'aa, etc all naturally have certain methods of
+perception and Vision seeks to primarily increase your visual acuity. Starting
+off with simple tricks of observation, Vision will eventually give you the
+power of far-seeing, as well as the power to examine your subconscious and
+profit thereby.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Look                Gain knowledge of your immediate surroundings.
+Glance              See summarised information about your surroundings.
+List                Browse detailed information about items in your inventory.
+Secrets             Discover hidden exits.
+Squint              See extended distances in your line of sight.
+Nightsight          Use infravision to see in the dark.
+Flyers              Take notice of those in the skies.
+Tunnelvision        Focus your attention upon a single target.
+Observe             Gain information about your extended surroundings.
+Farsee              Attempt to locate another adventurer from afar.
+Recognition         Recognise shouted voices.
+Vigilance           Increase your awareness to danger.
+Treewatch           Watch the forest canopies for movement.
+Deathsight          Attune yourself to the Underworld.
+Search              Search your location for hidden beings.
+Skywatch            Watch the skies for movement.
+Groundwatch         Watch the ground for movement.
+Alertness           Heightened awareness of your surroundings.
+Rites               List what rites are active.
+Vibes               See what vibrations are in a room.
+Hypersight          See the actions of magically cloaked adventurers.
+Thirdeye            Give yourself the power of the third eye.
+Tattoos             Discover what tattoos are on another adventurer.
+Wormholes           The ability to sense wormholes in your location.
+Mapsight            Discern the coordinates of another within a subdivision.
+Contemplation       Perceive the state of another's mental strength.
+Telesense           Heighten your awareness to telepathic attempts.
+Appraise            View the contents of another adventurer's inventory.
+Compounds           See what compounds are active at your location.
+Angels              Gain information on the status of a Guardian Angel.
+Entities            Discover the whereabouts of any Chaos entities in the land.
+Loyals              Know where all your companions are.
+Innersight          Sense your experience more accurately.
+Softfocus           Allows you to see less detail.

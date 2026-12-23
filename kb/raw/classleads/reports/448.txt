@@ -1,0 +1,19 @@
+# classlead show 448  (2026-12-17T05:39:20Z)
+Report #448
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Spiritlore     Ability     : Aspar
+-------------------------------------------------------------------------------
+Problem:
+The affliction pool of Coagulate is currently pretty limited but the most used affliction here is slickness, Most of the rest of the afflictions here arent really worth pursuing because shaman's gated affliction is slickness so I think we should expand the pool to add a few more interesting options here.
+-------------------------------------------------------------------------------
+Solution #1:
+Look into adding afflictions that will help pressure mana for soulrend purposes. This can be an affliction that if present will make clotting cost more mana, you are trading off bleeding to give this affliction, this would make clotting on curing haemophilia instantly a choice either you clot instantly for a much steeper mana cost or you wait and risk recieving haemophilia again. Or this can be some variation of other afflictions that already exist that help pressure mana, or some sort of corrupted humors type thing to turn your bleeding damage into more mana damage.
+Solution #2:
+Look into adding afflictions that help buffer manaleech (hellsight, disloyalty)
+Solution #3:
+add some of the harder to reach class ab blockers and afflictions that are useful to soulrend, like confusion for the psion matchup (and soulrend), selarnia for the mirror, shyness, paranoia dementia.
+-------------------------------------------------------------------------------
+Decision:
+I get the intention here, but in general I think its going to be very hard to ever make slickness not the best option on coagulate. If wanting more offensive routes targeting other areas of the kit is likely a better idea
+-------------------------------------------------------------------------------

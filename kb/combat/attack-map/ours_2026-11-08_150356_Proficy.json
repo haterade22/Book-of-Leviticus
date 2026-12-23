@@ -1,0 +1,92 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Infernal",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "DISAGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 9,
+    "MEDIUM": 2,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/030_Knight_DWB_Class_Grab.lua:35",
+      "row": 4
+     },
+     {
+      "ability": "Perceive",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/groves_perceive_410.txt:1",
+      "row": 5
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 12
+     }
+    ],
+    "votes": {
+     "Druid": 1.42,
+     "Infernal": 0.52,
+     "Paladin": 0.52,
+     "Runewarden": 4.52,
+     "Sentinel": 0.5,
+     "Unnamable": 0.52
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 12,
+   "name": "Proficy",
+   "on_us": 12
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 9,
+  "MEDIUM": 2,
+  "UNKNOWN": 1,
+  "chat": 0,
+  "generic": 2
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-08_150356_Proficy.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Proficy",
+ "sha1": "b2f528ad3cee7f266fc08037501c7be04ef695e8",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    149
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [5, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [12, "Proficy", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [69, "Proficy", "LOW", ["NAME Druid+Sentinel/Blaze"]],
+  [70, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [75, "Proficy", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [76, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [144, "Proficy", "LOW", ["NAME Druid+Sentinel/Blaze"]],
+  [145, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [149, "Proficy", "UNKNOWN", []],
+  [150, "Proficy", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [185, "Proficy", "LOW", ["NAME Druid/Lash"]]
+ ]
+}

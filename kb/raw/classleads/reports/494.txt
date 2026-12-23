@@ -1,0 +1,16 @@
+# classlead show 494  (2026-12-17T05:39:51Z)
+Report #494
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Artefacts      Ability     : Olivebranch
+-------------------------------------------------------------------------------
+Problem:
+Olive branch is one of a number of defensive PK tools which are chain used to stall offense. While it does not stop afflictions, it is still an incredibly potent defensive option with few counters. Unlike other comparable defensive tools like wand of reflections or gem of transmutation, which have 1-2hr cooldowns, olive branch is highly available at 10 minutes and so often can be used more than once in engagements like beacons or raids.
+-------------------------------------------------------------------------------
+Solution #1:
+Increase olive branch cooldown to 30 minutes.
+Solution #2:
+Increase olive branch cooldown to 60 minutes.
+Solution #3:
+Change olive branch to a buffed numbness style effect.
+-------------------------------------------------------------------------------

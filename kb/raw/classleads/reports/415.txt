@@ -1,0 +1,18 @@
+# classlead show 415  (2026-12-17T05:38:59Z)
+Report #415
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Sublimation    Ability     : Potentiate
+-------------------------------------------------------------------------------
+Problem:
+While potentiate is a great boon for hunting, the one minute upkeep is tedious.
+-------------------------------------------------------------------------------
+Solution #1:
+Extend the time to be an hour or somee extended period of time.
+Solution #2:
+Make it a sort of stance type defence where it does not wear.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+We'll make this last longer.
+-------------------------------------------------------------------------------

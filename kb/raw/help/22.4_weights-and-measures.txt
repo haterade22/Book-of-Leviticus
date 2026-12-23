@@ -1,0 +1,16 @@
+22.4 Weights and Measures
+
+       PREV |                                                   | NEXT
+       22.3 | Punctuation                   Ships and Seafaring | 23
+
+Weights in Achaea are measured in pounds (lb) and ounces (oz). For the many who
+are more familiar with kilograms, we provide a short table of common
+conversions.
+
+Kilograms   Pounds   Ounces
+kg          lbs.     oz.
+
+4           9        144
+1           2.205     35.27
+0.450       1         16
+0.028       0.063      1

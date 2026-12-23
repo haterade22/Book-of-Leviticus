@@ -1,0 +1,51 @@
+19.25.8 Delos Bank Vault
+
+       PREV |                                                   | NEXT
+    19.25.7 | Logosmas Stockings            Polymegahedral Dice | 19.25.9
+
+DELOSBANK                    - view the board
+DELOSBANK PRIZES             - view remaining prizes
+DELOSBANK OPEN NUMBER <#>    - open a specific unopened vault
+DELOSBANK OPEN <x> <y>       - open an unopened vault by coordinates
+DELOSBANK OPENED             - list all opened vaults
+DELOSBANK CLOSED             - list vaults still to be opened
+DELOSBANK <number> / <x> <y> - view a specific vault
+~~~
+
+Keys to the vault can be obtained via the Achaea website, and visiting the bank in Delos (v38931) will allow you to open one of the vaults!
+
+The prize list that is hidden behind the locked doors is unchanging and listed below, but which door they are behind will be subject to change.
+
+Before you choose which door to open you can even see what has been won from already opened doors!
+
+When there are no prizes left on the board, the bank will reset the contents to full once more!
+
+The board will also reset when the special prize is claimed, as well as every in-game month on the 1st.
+
+5 doors will each conceal 25 scintillating gems,
+3 doors will each conceal a silver giftbox,
+10 doors will each conceal 40 credits (unbound),
+5 doors will each conceal 3 artefact discount vouchers,
+10 doors will each conceal a decorated sleeve
+3 doors will each conceal a Mayan crown,
+2 doors will each conceal two Mayan crowns,
+1 door will conceal 100 credits (unbound),
+1 doors will conceal 3 Mayan crowns,
+10 doors will each conceal a talisman cache (Blackwave, Contenders, Planes)
+2 doors will conceal 2 decorated sleeves,
+5 doors will each conceal a bronze giftbox,
+5 doors will each conceal a pair of artefact vials,
+1 door will conceal a phial of shimmering ink,
+and,
+1 door will conceal the special prize*
+
+The special prize varies and changes when the board resets; it will always be one of the following:
+
+800 credits
+A golden giftbox
+A platinum giftbox
+A token that can be redeemed for any talisman piece other than those in the miscellaneous set (PROMO
+REDEEM for syntax!)
+
+       PREV |                                                   | NEXT
+    19.25.7 | Logosmas Stockings            Polymegahedral Dice | 19.25.9

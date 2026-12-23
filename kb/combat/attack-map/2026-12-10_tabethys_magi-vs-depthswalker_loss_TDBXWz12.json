@@ -1,0 +1,423 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Depthswalker",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 15,
+    "MEDIUM": 34,
+    "UNKNOWN": 16
+   },
+   "inferred": {
+    "class": "Depthswalker",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/009_Depthswalker_Class_Grab.lua:35",
+      "row": 1846
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/009_Depthswalker_Class_Grab.lua:37",
+      "row": 1848
+     }
+    ],
+    "votes": {
+     "Depthswalker": 68.0,
+     "Druid": 0.17,
+     "Magi": 7.17,
+     "Sentinel": 0.17
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 65,
+   "name": "Belaziel",
+   "on_us": 40
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 20
+   },
+   "inferred": {
+    "class": "Apostate|Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Hunt",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/apostasy_hunt_161.txt:1",
+      "row": 682
+     }
+    ],
+    "votes": {
+     "Apostate": 0.25,
+     "Paladin": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 21,
+   "name": "Bridge",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Jester",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Jester",
+      "grade": "STATED",
+      "row": 522
+     }
+    ],
+    "votes": {
+     "Apostate": 0.5,
+     "Blademaster": 0.17,
+     "Jester": 0.25,
+     "Monk": 0.25,
+     "Serpent": 0.25,
+     "Shaman": 0.25
+    },
+    "why": "STATED: the game's citizens table, row 522"
+   },
+   "lines": 7,
+   "name": "Antoninus",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Palpitation",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_palpitation_752.txt:1",
+      "row": 2093
+     }
+    ],
+    "votes": {
+     "Magi": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 7,
+   "name": "Huge",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Blademaster",
+      "grade": "STATED",
+      "row": 521
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.5,
+     "Bard": 0.5,
+     "Druid": 0.12,
+     "Infernal": 0.12,
+     "Magi": 0.12,
+     "Sylvan": 0.12
+    },
+    "why": "STATED: the game's citizens table, row 521"
+   },
+   "lines": 5,
+   "name": "Sinit",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Great",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 24,
+  "MEDIUM": 34,
+  "UNKNOWN": 49,
+  "chat": 9,
+  "generic": 157
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-10_tabethys_magi-vs-depthswalker_loss_TDBXWz12.txt",
+ "logger": "Tabethys",
+ "logger_check": {
+  "file_class": "Magi",
+  "name": "Tabethys",
+  "table": [
+   {
+    "class": "Magi",
+    "row": 525
+   }
+  ],
+  "verdict": "AGREE"
+ },
+ "main_attacker": "Belaziel",
+ "sha1": "96e5ca737ee652d4b2022d39b1b0c180026858d0",
+ "stated": {
+  "Antoninus": [
+   {
+    "class": "Jester",
+    "row": 522
+   }
+  ],
+  "Khovroth": [
+   {
+    "class": "Apostate",
+    "row": 523
+   }
+  ],
+  "Leviticus": [
+   {
+    "class": "Runewarden",
+    "row": 524
+   }
+  ],
+  "Razeen": [
+   {
+    "class": "Apostate",
+    "row": 526
+   }
+  ],
+  "Sinit": [
+   {
+    "class": "Blademaster",
+    "row": 521
+   }
+  ],
+  "Tabethys": [
+   {
+    "class": "Magi",
+    "row": 525
+   }
+  ]
+ },
+ "top_unknown": [
+  {
+   "count": 6,
+   "rows": [
+    2243,
+    2809,
+    2938,
+    3622,
+    3864,
+    4006
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    2173,
+    2684,
+    3710,
+    3995,
+    4365
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    1886,
+    2625,
+    3820,
+    4469
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    760,
+    798
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    397
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    515
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    541
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    551
+   ]
+  }
+ ],
+ "lines": [
+  [220, "Sinit", "LOW", ["NAME Magi/Destroy", "NAME Druid+Sylvan/Guardian", "NAME Infernal/Ravage"]],
+  [271, "Antoninus", "LOW", ["NAME Apostate/Corrupt"]],
+  [395, "Antoninus", "LOW", ["NAME Jester/Listen", "NAME Serpent/Listen", "NAME Monk/Listen"]],
+  [397, "Sinit", "UNKNOWN", []],
+  [515, "Antoninus", "UNKNOWN", []],
+  [530, "Antoninus", "LOW", ["NAME Druid+Sentinel/Gaze", "NAME Blademaster/Shoulder"]],
+  [541, "Antoninus", "UNKNOWN", []],
+  [551, "Sinit", "UNKNOWN", []],
+  [616, "Antoninus", "LOW", ["NAME Jester/Listen", "NAME Serpent/Listen", "NAME Monk/Listen"]],
+  [623, "Sinit", "LOW", ["NAME Alchemist/Mouth"]],
+  [642, "Bridge", "UNKNOWN", []],
+  [676, "Bridge", "UNKNOWN", []],
+  [682, "Bridge", "LOW", ["NAME Apostate/Hunt", "NAME Paladin/Hunt"]],
+  [687, "Bridge", "UNKNOWN", []],
+  [695, "Bridge", "UNKNOWN", []],
+  [705, "Bridge", "UNKNOWN", []],
+  [719, "Bridge", "UNKNOWN", []],
+  [720, "Bridge", "UNKNOWN", []],
+  [727, "Bridge", "UNKNOWN", []],
+  [741, "Bridge", "UNKNOWN", []],
+  [742, "Bridge", "UNKNOWN", []],
+  [743, "Bridge", "UNKNOWN", []],
+  [746, "Bridge", "UNKNOWN", []],
+  [760, "Great", "UNKNOWN", []],
+  [775, "Bridge", "UNKNOWN", []],
+  [781, "Bridge", "UNKNOWN", []],
+  [784, "Bridge", "UNKNOWN", []],
+  [787, "Bridge", "UNKNOWN", []],
+  [798, "Great", "UNKNOWN", []],
+  [809, "Bridge", "UNKNOWN", []],
+  [826, "Bridge", "UNKNOWN", []],
+  [828, "Bridge", "UNKNOWN", []],
+  [834, "Bridge", "UNKNOWN", []],
+  [889, "Sinit", "LOW", ["NAME Bard/Flourish"]],
+  [1001, "Antoninus", "UNKNOWN", []],
+  [1832, "Belaziel", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [1846, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1848, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1886, "Belaziel", "UNKNOWN", []],
+  [1887, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1935, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1958, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2011, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2078, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2093, "Huge", "LOW", ["NAME Magi/Palpitation"]],
+  [2142, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2173, "Belaziel", "UNKNOWN", []],
+  [2181, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2200, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2243, "Huge", "UNKNOWN", []],
+  [2377, "Belaziel", "UNKNOWN", []],
+  [2378, "Belaziel", "UNKNOWN", []],
+  [2541, "Belaziel", "UNKNOWN", []],
+  [2545, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2553, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2555, "Belaziel", "UNKNOWN", []],
+  [2625, "Belaziel", "UNKNOWN", []],
+  [2626, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2667, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2675, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2684, "Belaziel", "UNKNOWN", []],
+  [2719, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2768, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2804, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2809, "Huge", "UNKNOWN", []],
+  [2836, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2886, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2934, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2938, "Huge", "UNKNOWN", []],
+  [2957, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2963, "Belaziel", "LOW", ["NAME Magi/Lullaby"]],
+  [3425, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3462, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [3465, "Belaziel", "UNKNOWN", []],
+  [3493, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [3503, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3597, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [3600, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [3622, "Huge", "UNKNOWN", []],
+  [3657, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [3705, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3710, "Belaziel", "UNKNOWN", []],
+  [3723, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [3775, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [3820, "Belaziel", "UNKNOWN", []],
+  [3821, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [3832, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3864, "Huge", "UNKNOWN", []],
+  [3880, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [3887, "Belaziel", "UNKNOWN", []],
+  [3947, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [3989, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3995, "Belaziel", "UNKNOWN", []],
+  [4006, "Huge", "UNKNOWN", []],
+  [4019, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [4351, "Belaziel", "UNKNOWN", []],
+  [4365, "Belaziel", "UNKNOWN", []],
+  [4367, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [4369, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [4392, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4411, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [4469, "Belaziel", "UNKNOWN", []],
+  [4470, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [4512, "Belaziel", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4515, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [4580, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [4634, "Belaziel", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]]
+ ]
+}

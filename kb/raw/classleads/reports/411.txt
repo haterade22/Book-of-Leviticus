@@ -1,0 +1,16 @@
+# classlead show 411  (2026-12-17T05:38:56Z)
+Report #411
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Subterfuge     Ability     : Pinshot
+-------------------------------------------------------------------------------
+Problem:
+Pinshot only gives a chance for movement to fail and many walk straight through it quite often. Using it pulls the serpent out of hiding, and putting Hide back up takes nearly 4 seconds of balance. Evading then yanks every pinshot off of the target. The serpent gives up a defense -hide- for a hidrance that often doesn't hold well at all, and loses that hindrance the moment it uses it for escaping via evade, which no other class deals with, and even specifically blademaster who also has evade. Pinshot has been strengthened over time to block mounting and elevation changes, yet its still unreliable and works against the class' own stealth and mobility, even after instituting the Hypersight buff.
+-------------------------------------------------------------------------------
+Solution #1:
+Pinshot no longer strips Hide. Hypersight can already track a serpent who has afflicted or damaged it's user, so stripping hide on pinshot isn't needed as a counter. Pinshot and hide should thematically work together, as does dstab or flay and hide.
+Solution #2:
+Make Pinshot a more reliable hindrance. Walking out of the room takes a fixed delay, or the percentage chance to fail moving is increased a bit. It is more often than not that pinshot targets get away with ease.
+Solution #3:
+Evading no longer yanks pinshots. Serpents are not bow fishing, so thematically it makes no sense. The pin runs its full duration whether or not the serpent leaves, so it stays a reliable hindrance and stops canceling the class' mobility.
+-------------------------------------------------------------------------------

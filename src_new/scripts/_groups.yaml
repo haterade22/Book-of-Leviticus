@@ -1,0 +1,694 @@
+version: 1
+packageType: scripts
+groups:
+- name: mudlet-mapper
+  packageName: mudlet-mapper
+  directory: mudlet-mapper
+  children:
+  - name: Mudlet Mapper
+    script: mudlet = mudlet or {}; mudlet.mapper_script = true
+    directory: mudlet-mapper/mudlet_mapper
+    children:
+    - name: Game-specific
+      script: '-------------------------------------------------
+
+        --         Put your Lua functions here.        --
+
+        --                                             --
+
+        -- Note that you can also use external Scripts --
+
+        -------------------------------------------------
+
+        '
+      directory: mudlet-mapper/mudlet_mapper/game-specific
+    - name: mm Mapping
+      script: '-------------------------------------------------
+
+        --         Put your Lua functions here.        --
+
+        --                                             --
+
+        -- Note that you can also use external Scripts --
+
+        -------------------------------------------------
+
+        '
+      directory: mudlet-mapper/mudlet_mapper/mm_mapping
+    - name: Test / one-time things
+      script: '-------------------------------------------------
+
+        --         Put your Lua functions here.        --
+
+        --                                             --
+
+        -- Note that you can also use external Scripts --
+
+        -------------------------------------------------
+
+        '
+      directory: mudlet-mapper/mudlet_mapper/test_one-time_things
+    - name: Wings and other fast travel
+      script: '-------------------------------------------------
+
+        --         Put your Lua functions here.        --
+
+        --                                             --
+
+        -- Note that you can also use external Scripts --
+
+        -------------------------------------------------
+
+        '
+      directory: mudlet-mapper/mudlet_mapper/wings_and_other_fast_travel
+    - name: Check for map updates
+      script: '-------------------------------------------------
+
+        --         Put your Lua functions here.        --
+
+        --                                             --
+
+        -- Note that you can also use external Scripts --
+
+        -------------------------------------------------
+
+        '
+      directory: mudlet-mapper/mudlet_mapper/check_for_map_updates
+- name: Sugardown Fields
+  packageName: Sugardown Fields
+  directory: sugardown_fields
+- name: Levi_Ataxia
+  packageName: Levi_Ataxia
+  directory: levi_ataxia
+  children:
+  - name: deletestuff
+    packageName: deletestuff
+    directory: levi_ataxia/deletestuff
+    children:
+    - name: deleteOldProfiles
+      packageName: deleteOldProfiles
+      directory: levi_ataxia/deletestuff/deleteoldprofiles
+  - name: Login
+    directory: levi_ataxia/levi/ataxia/login
+  - name: Harvesting/Crafting
+    script: '-------------------------------------------------
+
+      --         Put your Lua functions here.        --
+
+      --                                             --
+
+      -- Note that you can also use external Scripts --
+
+      -------------------------------------------------
+
+      '
+    directory: levi_ataxia/levi/ataxia/harvesting_crafting
+  - name: Gmcp Related
+    children:
+    - name: Rift
+      script: '-------------------------------------------------
+
+        --         Put your Lua functions here.        --
+
+        --                                             --
+
+        -- Note that you can also use external Scripts --
+
+        -------------------------------------------------
+
+        '
+      directory: levi_ataxia/levi/ataxia/rift
+    - name: Update Stuff
+      directory: levi_ataxia/levi/ataxia/update_stuff
+  - name: Shaman System
+    script: '-------------------------------------------------
+
+      --         Put your Lua functions here.        --
+
+      --                                             --
+
+      -- Note that you can also use external Scripts --
+
+      -------------------------------------------------
+
+      '
+    directory: levi_ataxia/levi/ataxia/shaman_system
+  - name: Misc Scripts
+    directory: levi_ataxia/levi/ataxia/misc_scripts
+  - name: System-related
+    children:
+    - name: Deffing
+      script: "function buildDefsTable()\n\tataxiaTables.defences = {}\n\n\tataxiaTables.defences = {\n\t\t--Curatives\n\t\
+        \tairpocket = \"airpocket\",\n\t\tblindness = \"blindness\",\n\t\tcaloric = \"insulation\",\n\t\tdeafness = \"deafness\"\
+        ,\n\t\tdeathsight = \"deathsight\",\n\t\tfangbarrier = \"fangbarrier\",\n\t\tfrost = \"temperance\",\n\t\tinsomnia\
+        \ = \"insomnia\",\n\t\tkola = \"kola\",\n\t\tlevitation = \"levitating\",\n\t\tmass = \"density\",\n\t\tparrying =\
+        \ \"parrying\",\n\t\trebounding = \"rebounding\",\n\t\tspeed = \"speed\",\n\t\tshield = \"shield\",\n\t\tthirdeye\
+        \ = \"thirdeye\",\n\t\tvenom = \"poisonresist\",\n\n\t\t--Alchemist\n\t\tastronomy = \"astronomy\",\n    compoundmask\
+        \ = \"compoundmask\",\n\t\tmercury = \"mercury\",\n\t\tsulphur = \"sulphur\",\n\t\ttin = \"tin\",\n\n\t\t--Blademaster\n\
+        \t\tconsciousness = \"consciousness\",\n\t\tshinclarity = \"shinclarity\",\n\t\tshinbinding = \"shinbinding\",\n\t\
+        \tshintrance = \"shintrance\",\n\t\tretaliation = \"retaliation\",\n    mindnet = \"mindnet\",\n    weathering = \"\
+        weathering\",\n\n\n\t\t--Apostate\n\t\tdemonarmour = \"demonarmour\",\n\t\ttruestare = \"truestare\",\n\t\t\n\t\t\
+        --Bard\n\t\taria = \"aria\",\n\t\tlay = \"lay\",\n\t\tsongbird = \"songbird\",\n\t\ttune = \"blade tune\",\n\t\theartsfury\
+        \ = \"heartsfury\",\n    acrobatics = \"acrobatics on\",\n    harrying = \"dance harrying\",\n\n\t\t--Depthswalker\n\
+        \t\tblur = \"blur\",\n\t\tbodyaugment = \"bodyaugment\",\n\t\tdisperse = \"disperse\",\n\t\tdurability = \"durability\"\
+        ,\n\t\tprecision = \"precision\",\n\t\tshadowveil = \"shadowveil\",\n    antiforce = \"antiforce\",\n\t\t\n\t\t--Dragon/Elemental\
+        \ Lord\n\t\tcohesion = \"cohesion\",\n\t\tdragonbreath = \"dragonbreath\",\n\t\tdragonarmour = \"dragonarmour\",\n\
+        \t\ttempest = \"tempest\",\n\t\tsusurrating = \"susurrating\",\n    fireshroud = \"fireshroud\",\n    extrusion =\
+        \ \"extrusion\",\n    strata = \"strata\",\n\t\t\n\t\t--Jester\n\t\tslippery = \"slippery\",\n\t\tbalancing = \"balancing\"\
+        ,\n\t\tacrobatics = \"acrobatics\",\n    \n    -- Knight\n    deflect = \"deflect\",\n    blademastery = \"blademastery\"\
+        ,\n\t\t\n    --Magi\n\t\tchargeshield = \"chargeshield\",\n\t\tdiamondskin = \"diamondskin\",\n\t\tstoneskin = \"\
+        stoneskin\",\n    simultaneity = \"simultaneity\",\n\n\t\t--Monk\n\t\tboostedregeneration = \"boosting\",\n\t\tkaitrance\
+        \ = \"kaitrance\",\n\t\thyperfocus = \"hyperfocus\",\n\t\tregeneration = \"regeneration\",\n\t\tshikudoform = \"shikudoform\"\
+        ,\n\t\tsplitmind = \"splitmind\",\n\t\tmindnet = \"mindnet\",\n    bodyblock = \"bodyblock\",\n    evadeblock = \"\
+        evadeblock\",\n    pinchblock = \"pinchblock\",\n    hypersense = \"hypersense\",\n    kaiboost = \"kaiboost\",\n\
+        \    mindcloak = \"mindcloak\", \n    \n    --pariah\n    shieldlogograph = \"shieldlogograph\",\n    accursedresolve\
+        \ = \"accursedresolve\",\n    leechlogograph = \"leechlogograph\",       \n\n\t\t--Necromancy\n\t\tdeathaura = \"\
+        deathaura\",\n\t\tlifevision = \"lifevision\",\n\t\tsoulcage = \"soulcage\",\n\t\tvengeance = \"vengeance\",\n\n\t\
+        \t--Occultist\n\t\tarctar = \"arctar\",\n\t\tdevilmark = \"devilmark\",\n\t\tdistortedaura = \"distortedaura\",\n\t\
+        \ttentacles = \"tentacles\",\n\n\t\t--Priest\n\t\twillpowerblessing = \"willpowerblessing\",\n\t\tenduranceblessing\
+        \ = \"enduranceblessing\",\n\t\tthermalshield = \"thermalshield\",\n\t\tfrostshield = \"frostshield\",\n\t\tearthshield\
+        \ = \"earthshield\",\n\n\t\t--Psion\n\t\tguidedstrike = \"guidedstrike\",\n\t\tpsitranscend = \"psitranscend\",\n\t\
+        \tsecondskin = \"secondskin\",\n\t\trupturesight = \"rupturesight\",\n    psicomprehend = \"psicomprehend\",\n   \
+        \ psibreakthrough = \"psibreakthrough\",
+    indomitability = \"indomitability\",
+    clarity = \"clarity\",\n\n\t\t--Sentinel\n\t\taffinity = \"affinity\",\n\t\tbarkskin = \"barkskin\"\
+        ,\n\t\tfirstaid = \"firstaid\",\n\t\tstealth = \"stealth\",\n    scouting = \"scouting\",\n    fleetness = \"fleetness\"\
+        ,\n    \n\n\t\t--Serpent\n     ghost = \"ghost\",\n     lipreading = \"lipreading\",\n     pacing = \"pacing\",\n\
+        \     scales = \"scales\",\n     weaving = \"weaving\",\n     secondsight = \"secondsight\",\n     hide = \"hiding\"\
+        ,\n\n\t\t--Shaman\n\t\tswiftcurse = \"swiftcurse\",\n    \n    --Sylvan\n    spinningstaff = \"spinningstaff\",\n\
+        \    viridian = \"viridian\",\n    \n    --Unnamable\n    bulk = \"bulk\",\n    mouths = \"mouths\",\n    joints =\
+        \ \"joints\",\n    eyes = \"eyes\",\n    unnamablepresence = \"unnamablepresence\",\n\n\t\t--Shared\n    avoid = \"\
+        avoid \" .. (ataxia.settings.avoidType or \"physical\"),\n    grookbubble = \"grookbubble\",\n\t\tconstitution = \"\
+        constitution\",\n    consciousness = \"consciousness\",\n\t\tcurseward = \"curseward\",\n\t\tgripping = \"gripping\"\
+        ,\n\t\tlifevision = \"lifevision\",\n\t\tnicatorlegend = \"nicatorlegend\",\n\t\tnightsight = \"nightsight\",\n\t\t\
+        resistance = \"resistance\",\n\t\ttoughness = \"toughness\",\n    shroud = \"shroud\",\n\t\tweathering = \"weathering\"\
+        ,\n\t\tvitality = \"vitality\",\n\t\tblocking = \"blocking\",\n\t\tcoldresist = \"coldresist\",\n\t\telectricresist\
+        \ = \"electricresist\",\n\t\tfireresist = \"fireresist\",\n\t\tmagicresist = \"magicresist\",\n\t\thypersight = \"\
+        hypersight\",\n\t\talertness = \"alertness\",\n\t\tvigilance = \"vigilance\",\n\t\tskywatch = \"skywatch\",\n\t\t\
+        treewatch = \"treewatch\",\n\t\tgroundwatch = \"groundwatch\",\n    selfishness = \"selfishness\",\n    heldbreath\
+        \ = \"heldbreath\",\n\n\t\t--Tattoos\n\t\tboartattoo = \"boartattoo\",\n\t\tcloak = \"cloak\",\n\t\tmegalithtattoo\
+        \ = \"megalithtattoo\",\n\t\tmindseye = \"mindseye\",\n\t\tmoontattoo = \"moontattoo\",\n\t\tmosstattoo = \"mosstattoo\"\
+        ,\n\n\t}\nend\n\nfunction find_defence(d)\n\tlocal def = d\n\tbuildDefsTable()\n\n\n\n\tfor defence, actual in pairs(ataxiaTables.defences)\
+        \ do\n\t\tif defence == def or actual == def then\n\t\t\treturn defence\n\t\tend\n\tend\nend\n\nfunction trueDef(def)\n\
+        \tlocal def = def:lower()\n\tbuildDefsTable()\n\n\tif def:find(\"parrying\") then\n\t\treturn \"parrying\"\n\telse\n\
+        \t\tfor defence, actual in pairs(ataxiaTables.defences) do\n\t\t\tif defence == def or actual == def then\n\t\t\t\t\
+        return defence\n\t\t\tend\n\t\tend\n\tend\n  return def\nend"
+      directory: levi_ataxia/levi/ataxia/deffing
+    - name: Curing Stuff
+      script: '-------------------------------------------------
+
+        --         Put your Lua functions here.        --
+
+        --                                             --
+
+        -- Note that you can also use external Scripts --
+
+        -------------------------------------------------
+
+        '
+      children:
+      - name: Can(x)
+        script: '-------------------------------------------------
+
+          --         Put your Lua functions here.        --
+
+          --                                             --
+
+          -- Note that you can also use external Scripts --
+
+          -------------------------------------------------
+
+          '
+        directory: levi_ataxia/levi/ataxia/can(x)
+      - name: Priority-related
+        children:
+        - name: Swaps
+          script: '-------------------------------------------------
+
+            --         Put your Lua functions here.        --
+
+            --                                             --
+
+            -- Note that you can also use external Scripts --
+
+            -------------------------------------------------
+
+            '
+          directory: levi_ataxia/levi/ataxia/swaps
+      - name: Fracture Management
+        script: '-------------------------------------------------
+
+          --         Put your Lua functions here.        --
+
+          --                                             --
+
+          -- Note that you can also use external Scripts --
+
+          -------------------------------------------------
+
+          '
+        directory: levi_ataxia/levi/ataxia/fracture_management
+    - name: Class Things
+      script: '-------------------------------------------------
+
+        --         Put your Lua functions here.        --
+
+        --                                             --
+
+        -- Note that you can also use external Scripts --
+
+        -------------------------------------------------
+
+        '
+      directory: levi_ataxia/levi/ataxia/class_things
+    - name: Self Limb Tracking
+      script: "--Initialise the tables.\nselfLimbDamage = selfLimbDamage or {\n\t[\"head\"] = {damage = 0},\n\t[\"torso\"\
+        ] = {damage = 0},\n\t[\"left arm\"] = {damage = 0},\n\t[\"right arm\"] = {damage = 0},\n\t[\"left leg\"] = {damage\
+        \ = 0},\n\t[\"right leg\"] = {damage = 0},\n\t\n\ttimers = {},\n\tlasthit = \"none\",\t\n}\n\nfunction resetMissLines()\n\
+        \tataxiaTables.missLines = {}\n\tataxiaTables.missLines = {\n\t\t\"You parry the attack with a deft manoeuvre.\",\
+        \ \n\t\t\"The attack rebounds back onto %w+!\", \n\t\t\"The attack rebounds onto %w+!\", \n\t\t\"The attack rebounds\
+        \ off your rebounding aura!\", \n\t\t\"%w+ misses you with \", \n\t\t\"You dodge nimbly out of the way.\", \n\t\t\"\
+        One of your reflections has been destroyed! You have %d+ left.\", \n\t\t\"You twist your body out of harm's way.\"\
+        , \n\t\t\"You quickly jump back, avoiding the attack.\", \n\t\t\"You frantically attempt to parry the attack of %w+,\
+        \ but succeed only in redirecting it.\", \n\t\t\"You move inside %w+'s guard, deflecting %w+ attack to one side with\
+        \ your forearm before countering with a swift blow to %w+ temple.\",\n\t}\nend\n\nfunction resetBladeMasterDamage()\n\
+        \tataxiaTemp.blademasterDamage = {}\n\tlocal health = ataxia.vitals.maxhp\n\tlocal breakp = 0\n\tif health < 3600\
+        \ then breakp = 7\n\telseif health < 4300 then breakp = 8\n\telseif health < 4900 then breakp = 9\n\telseif health\
+        \ < 5500 then breakp = 10\n\telseif health < 6200 then breakp = 11\n\telseif health < 6900 then breakp = 12\n\telseif\
+        \ health < 7600 then breakp = 13\n\telseif health < 8300 then breakp = 14\n\telse breakp = 15 end\n\t\n\tataxiaTemp.blademasterDamage.slash\
+        \ = (210/breakp)\n\tataxiaTemp.blademasterDamage.off = (150/breakp)\n\tataxiaTemp.blademasterDamage.compass = (200/breakp)\n\
+        end\n\nfunction resetKnightDamage()\n\tataxiaTemp.knightDamage = {}\n\tlocal health = ataxia.vitals.maxhp\n\t--snb\
+        \ calculation first\n\tlocal brk = 7\n\tif health > 3800 then\n\t\thealth = health - 3800\n\t\twhile health > 0 do\n\
+        \t\t\thealth = health - 450\n\t\t\tbrk = brk + 1\n\t\tend\n\tend\n\tataxiaTemp.knightDamage.snb = (100/brk)\n  local\
+        \ dwc = ((ataxia.vitals.maxhp-3800)/500)+9\n  ataxiaTemp.knightDamage.dwc = (100/dwc)\nend"
+      directory: levi_ataxia/levi/ataxia/self_limb_tracking
+    - name: Lua Matrix package
+      directory: levi_ataxia/levi/ataxia/lua_matrix_package
+  - name: Gui Stuff
+    script: "function Geyser.MiniConsole:clear()\n\tclearWindow(self.name)\nend\n\nfunction Geyser.MiniConsole:append()\n\t\
+      appendBuffer(self.name)\nend"
+    directory: levi_ataxia/levi/ataxia/gui_stuff
+  - name: Affliction Tracking Core
+    directory: levi_ataxia/levi/ataxia/affliction_tracking_core
+  - name: Ataxia NDB
+    script: '-------------------------------------------------
+
+      --         Put your Lua functions here.        --
+
+      --                                             --
+
+      -- Note that you can also use external Scripts --
+
+      -------------------------------------------------
+
+      '
+    directory: levi_ataxia/levi/ataxia/ataxia_ndb
+  - name: Legend Deck
+    directory: levi_ataxia/levi/ataxia/legend_deck
+  - name: Combat
+    script: "function calculateDictate(mana)\n\tlocal dicAff = {\"shadowmadness\", \"parasite\", \"retribution\", \"depression\"\
+      }\n\tlocal c = 0\n\tlocal dictPos = 40\n\tfor _,aff in pairs(dicAff) do\n\t\tif haveAff(aff) then\n\t\t\tc = c + 1\n\
+      \t\tend\n\tend\n\tif c > 0 then c = (c*5) end\n\tdictPos = dictPos + c\n\n\tif mana <= dictPos then\n\t\tcecho(\"<NavajoWhite>\
+      \ [<blue>\"..mana..\"%<NavajoWhite>|<LightSkyBlue>\"..dictPos..\"%<NavajoWhite>]\")\n\t\tataxia_boxEcho(string.upper(target)..\"\
+      \ CAN BE DICTATED\", \"black:DodgerBlue\")\n\telse\n\t\tcecho(\"<NavajoWhite> [<blue>\"..mana..\"%<NavajoWhite>|<LightSkyBlue>\"\
+      ..dictPos..\"%<NavajoWhite>]\")\n\tend\nend\n\nfunction depressionCount()\n\tlocal depAff = {\"depression\", \"nausea\"\
+      , \"hypochondria\"}\n\tlocal c = 0\n\tfor _, aff in pairs(depAff) do\n\t\tif haveAff(aff) then\n\t\t\tc = c + 1\n\t\t\
+      end\n\tend\n\treturn c\nend\n\nfunction targetAffCount()\n\tlocal ignore = {\"curseward\", \"prone\", \"blindness\"\
+      , \"deafness\", \"rebounding\", \"shield\", \"hierophant\", \"worms\"}\n\tlocal c = 0\n\tfor i,v in pairs(tAffs) do\n\
+      \t\tif not table.contains(ignore, i) then\n\t\t\tif v == true then\n\t\t\t\tc = c + 1\n\t\t\tend\n\t\tend\n\tend\n\t\
+      return c\nend"
+    children:
+    - name: Offensive Things
+      script: "function getLockingAffliction(type)\n\tlocal lockaff = {\n\t\tAlchemist = {\"stupidity\", \"stupid\"},\n\t\t\
+        Apostate = {\"voyria\", \"plague\"},\n    Pariah = {\"voyria\", \"plague\"},\n\t\tBard = {\"voyria\", \"plague\"},\n\
+        \t\tBlademaster = {\"weariness\", \"weariness\"},\n\t\tDepthswalker = {\"recklessness\", \"reckless\"},\n\t\tDruid\
+        \ = {\"weariness\", \"weariness\"},\n\t\tInfernal = {\"weariness\", \"weariness\"},\n\t\tJester = {\"paralysis\",\
+        \ \"paralyse\"},\n\t\tMagi = {\"haemophilia\", \"haemophilia\"},\n\t\tMonk = {\"weariness\", \"weariness\"},\n\t\t\
+        Occultist = {\"paralysis\", \"paralyse\"},\n\t\tPaladin = {\"weariness\", \"weariness\"},\n    Unnamable = {\"weariness\"\
+        , \"weariness\"},\n\t\tPriest = {\"voyria\", \"plague\"},\n\t\tPsion = {\"confusion\", \"confusion\"},\n\t\tRunewarden\
+        \ = {\"weariness\", \"weariness\"},\n\t\tSentinel = {\"weariness\", \"weariness\"},\n\t\tSerpent = {\"weariness\"\
+        , \"weariness\"},\n\t\tShaman = {\"paralysis\", \"paralyse\"},\n\t\tSylvan = {\"haemophilia\", \"haemophilia\"},\n\
+        \    Airlord = {\"weariness\", \"weariness\"},\n    Waterlord = {\"weariness\", \"weariness\"},\n    Earthlord = {\"\
+        weariness\", \"weariness\"},\n    Firelord = {\"weariness\", \"weariness\"},\n\t}\n\tif ataxiaNDB and ataxiaNDB_Exists(target)\
+        \ and ataxiaNDB.players[target] and ataxiaNDB.players[target].city ~= \"Underworld\" then\n\t\tlocal gClass = ataxiaNDB_getClass(target)\n\t\tif\
+        \ not gClass or not lockaff[gClass] then return nil end\n\t\tif\
+        \ type == \"name\" then\n\t\t\treturn lockaff[gClass][1]\n\t\telse\n\t\t\treturn lockaff[gClass][2]\n\t\tend\n\telse\n\
+        \t\tif type == \"name\" then\n\t\t\treturn \"paralysis\"\n\t\t\
+        else\n\t\t\treturn \"paralyse\"\n\t\tend\n\tend\nend"
+      children:
+      - name: Monk
+        script: "function monk_checkCombo(str)\n  local sp = ataxia.settings.separator or \"::\"\n  local aSplit = string.split(str,\
+          \ sp)\n  local shik, tekStr = true, \"\"\n  local comboList = false\n  for _, com in pairs(aSplit) do\n    if com:find(\"\
+          combo\") then\n      comboList = string.split(com)\n      break\n    end\n  end\n  \n  if comboList then\n    ataxiaTemp.shikCombo\
+          \ = {}\n    local kicks = {\"flashheel\", \"risingkick\", \"frontkick\", \"spinkick\", \"crescent\"}\n    local\
+          \ staff = {\"shatter\", \"thrust\", \"dart\", \"hiraku\", \"hiru\", \"ruku\", \"kuro\", \"livestrike\", \"nervestrike\"\
+          , \"needle\", \"jinzuku\"}\n    local tek = {\"hrs\", \"hkp\", \"snk\", \"jbp\", \"sdk\", \"ucp\", \"pmp\", \"hfp\"\
+          , \"cts\", \"rhk\", \"swk\", \"brs\",\n      \"slt\", \"mnk\", \"spp\", \"rts\", \"thk\", \"wrt\", \"axk\", \"scs\"\
+          , \"wwk\", \"blp\", \"bbt\", \"jpk\", \"drs\"}\n    local hit = \"\"\n    \n    for num, act in pairs(comboList)\
+          \ do\n      if table.contains(kicks, act) then\n        ataxiaTemp.shikCombo.kick = act\n      elseif table.contains(staff,\
+          \ act) then\n        if comboList[num+1] == \"light\" then\n          hit = act..\" light\"\n        else\n    \
+          \      hit = act\n        end\n        if ataxiaTemp.shikCombo.attackone then\n          ataxiaTemp.shikCombo.attacktwo\
+          \ = hit\n        else\n          ataxiaTemp.shikCombo.attackone = hit\n        end\n      elseif table.contains(tek,\
+          \ act) then\n        tekStr = tekStr..\" <green>(<NavajoWhite>\"..act\n        if comboList[num+1] == \"left\" or\
+          \ comboList[num+1] == \"right\" then\n          tekStr = tekStr..\" \"..comboList[num+1]\n        end\n        tekStr\
+          \ = tekStr..\"<green>)\"\n      end\n    end\n    if table.contains(comboList, \"sweep\") then\n      ataxiaTemp.shikCombo.attackone\
+          \ = \"sweep\"; ataxiaTemp.shikCombo.attacktwo = \"sweep\"\n    end\n    if not ataxiaBasher.enabled then\n     \
+          \ cecho(\"\\n<a_darkblue>[<DimGrey>\"..comboList[2]:upper()..\"<a_darkblue>]: \")\n      if tekStr == \"\" then\n\
+          \        cecho(\"<DimGrey>\"..(ataxiaTemp.shikCombo.kick and ataxiaTemp.shikCombo.kick..\" - \" or \"\"))\n    \
+          \    cecho(\"<DimGrey>\"..(ataxiaTemp.shikCombo.attackone and ataxiaTemp.shikCombo.attackone..\" - \" or \"\"))\n\
+          \        cecho(\"<DimGrey>\"..(ataxiaTemp.shikCombo.attacktwo and ataxiaTemp.shikCombo.attacktwo..\".\" or \".\"\
+          ))\n      else\n        cecho(\"<DimGrey>\"..tekStr..\".\")\n      end\n    end\n  end\nend"
+        directory: levi_ataxia/levi/ataxia/monk
+      - name: Limb Management
+        script: |-
+          function target_limbBroke(limb)
+          	local brk = "damaged"..string.gsub(limb, " ", "")
+          	tAffs[brk] = true
+          end
+
+          function targetLimbs_updateTimers(limbhit)
+          end
+
+          function limbCounter_textTag()
+          	return lb and lb.prompt and lb.prompt() or ""
+          end
+
+          function limbCounter_numberTag()
+          	return lb and lb.prompt and lb.prompt() or ""
+          end
+        directory: levi_ataxia/levi/ataxia/limb_management
+    - name: Curing
+      script: |-
+        curingTable = {
+        	goldenseal = {"depression", "sandfever", "stupidity", "epilepsy", "dizziness", "dissonance", "shyness", "impatience", "unweavingmind", "fulminated"},
+        	lobelia = {"fratricide", "recklessness", "vertigo", "spiritburn", "tenderskin", "loneliness", "claustrophobia", "masochism", "agoraphobia", "hypochondria"},
+        	bellwort = {"timeloop", "justice", "lovers", "peace", "pacified", "generosity", "indifference","diminished"},
+        	kelp = {"parasite", "weariness",  "asthma", "healthleech", "clumsiness", "sensitivity"},
+        	ash = {"confusion", "hypersomnia", "hallucinations", "paranoia", "dementia","crescendo",},
+        	ginseng = {"flushings", "lethargy", "haemophilia", "addiction", "nausea", "scytherus", "darkshade", "unweavingbody"},
+        }
+      directory: levi_ataxia/levi/ataxia/curing
+  - name: Basher
+    packageName: Basher Old
+    directory: levi_ataxia/levi/ataxia/basher
+    children:
+    - name: Bashing
+      script: "ataxiaBasher = ataxiaBasher or {}\nataxiaBasher.functions = ataxiaBasher.functions or {}\n\nfunction get_Battlerage()\n\
+        \tataxiaBasher.battlerage = {\n\t\tAlchemist = {\n\t\t\tsmall = \"throw miasma at \"..target, large = \"educe magnesium\
+        \ \"..target,\n\t\t\traze = \"throw caustic at \"..target,\n\t\t},\n\t\t\n\t\tApostate = {\n\t\t\tsmall = \"stare\
+        \ \"..target..\" convulsions\", large = \"daegger burrow \"..target,\n\t\t\traze = \"daegger pierce \"..target,specialuse\
+        \ = \"bloodlet \" ..target, \n      specialafflict = \"possess \" ..target, special = \"possess \" ..target\n    \
+        \  --Convulsions - Small Rage - 14 Rage | 16 Cooldown\n      -- Pierce - 17 rage\n      --Horrify - Gives Fear - 29\
+        \ Rage | 34 CD\n      -- Dagger burrow - Large Rage - 36 Rage | 23 CD (ABADMIN 2246)\n      --Bloodlet - Uses Sensitivity or Stun\
+        \ - 25 Rage | 23 Cooldown\n      --Possess - Gives Charm - 32 Rage | 43 CD\n      \n\t\t},\t\n\t\t\n\t\tBard = {\n\
+        \t\t\tsmall = \"moulinet \"..target,\tlarge = \"howlslash \"..target,\n      special2 = \"play charm at \"..target,\
+        \ special = \"play trill at \"..target\n\t\t},\n\n\t\tBlademaster = {\n\t\t\tsmall = \"leapstrike \"..target, large\
+        \ = \"spinslash \"..target,\n\t\t\traze = \"shin shatter \"..target, special = \"shin daze \"..target,\n      specialuse\
+        \ = \"strike \"..target..\" head\", specialafflict = \"nsl \" ..target,\n      --Headstrike (Strike Target Head) -\
+        \ Uses Recklessness or Fear\n      --Nerveslash - NSL Target - gives Weakness\n\t\t},\n\n\t\t[\"Black Dragon\"] =\
+        \ {\n\t\t\tsmall = \"dragonspit \"..target,\n\t\t\tlarge = \"override \"..target,\n\t\t\traze = \"dissolve \"..target,\n\
+        \      special = \"dragonfear \" ..target,\n\t\t},\n\t\t\n\t\t[\"Blue Dragon\"] = {\n\t\t\tsmall = \"dragonchill \"\
+        ..target,\n\t\t\tlarge = \"override \"..target,\n\t\t\traze = \"frostrive \"..target,\n      special = \"ague \"..target,\n\
+        \t\t},\n\t\t\n\t\tDepthswalker = {\n\t\t\tsmall = \"shadow drain \"..target, large = \"shadow lash \"..target,\n\t\
+        \t\traze = \"intone nakail \"..target,\n\t\t},\n    \n    Infernal = {\n      small = \"ravage \"..target, large =\
+        \ \"spike \"..target,\n      raze = \"shiver \"..target, special = \"soulshield\",\n    },\n\t\t\n\t\tJester = {\n\
+        \t\t\tsmall = \"noogie \"..target, large = \"ensconce firecracker on \"..target,\n\t\t\traze = \"throw jacks at \"\
+        ..target,\n\t\t},\n\t\t\n\t\tMagi = {\n\t\t\tsmall = \"cast windlash at \"..target, large = \"cast squeeze \"..target,\n\
+        \      special = \"cast dilation at \"..target,\n      specialafflict = \"cast stormbolt at \"..target, specialuse = \"cast firefall at \"..target,\n      raze = \"cast disintegrate at \"..target,\n      --Kit: Windlash(small,14) Dilation(special,35=aeon) Disintegrate(raze,17=DENIZEN shield)\n      --  Squeeze(large,36) Firefall(specialuse,25=bonus vs clumsy/reckless) Stormbolt(specialafflict,25=sensitivity).\n      --raze(disintegrate) is NOT fired -- magiBashing casts the free erode; see ataxiaBasher_magiBattlerage.\n      --Cast syntax: the game's records give \"cast X at\" for stormbolt/firefall/disintegrate (ABADMIN 2234/2232/2321).\n\t\t},\n\t\t\n\t\tMonk = { \n\t\t\tsmall = \"sbp \"..target,\t\t\t\
+        \tlarge = \"tnk \"..target,\n      raze = \"spk \"..target, special = \"mind scramble \" ..target,\n      specialafflict = \"rpst \"..target, specialuse = \"mind blast \"..target,\n      --Spinningbackfist (SBP) - Small - 14 Rage | 16s CD\n      --Splinterkick (SPK) - Shield break - 17 Rage | NOT used: Monk breaks shields with\n      --  the FREE shatter (Shikudo, works in any form) / rhk (Tekura). See monkBashing2.\n      --Scramble (MIND SCRAMBLE) - Gives Clumsiness - 22 Rage | 31s CD\n      --Mindblast (MIND BLAST) - Uses Weakness or Sensitivity - 25 Rage | 23s CD\n      --Ripplestrike (RPST) - Gives Inhibit (stops denizen healing) - 25 Rage | 27s CD\n      --NOTE: specialafflict/specialuse are INERT until a Monk-specific rotation reads\n      --  them - ataxiaBasher_standardBattlerage only fires small/large/special.\n\t\t},\n\t\tOccultist\
+        \ = {\n\t\t\tsmall = \"harry \"..target,\t\t\tlarge = \"chaosgate \"..target\n\t\t},\n    \n    Pariah = {\n     \
+        \ small = \"blood boil \"..target,  large = \"swarm feast \"..target,\n      raze = \"accursed scour \"..target, specialuse\
+        \ = \"trace spider \"..target,\n      specialafflict = \"accursed wail \"..target, special = \"accursed wail \"..target,\n\
+        \      --Trace Spider - Sensitive or Inhitbited\n      --Accursed Wail - Gives Clumsiness\n    },\n    \n    Paladin\
+        \ = {\n      small = \"harrow \"..target,\n      large = \"perform rite of shock at \"..target,\n      raze = \"faithrend\
+        \ \"..target,\n    },\n\t\t\n\t\tPriest = {\n\t\t\tsmall = \"angel torment \"..target,\n\t\t\tlarge = \"perform rite\
+        \ of desolation on \"..target,\n\t\t\traze = \"crack \"..target,\n\t\t},\n\t\t\n\t\tPsion = {\n\t\t\tsmall = \"weave\
+        \ barbedblade \"..target,\n\t\t\tlarge = \"weave whirlwind \"..target,\n      special = \"enact regrowth \"..target,\n\
+        \      raze = \"weave pulverise \"..target,\n\t\t},\n\t\t\n\t\tRunewarden = {\n\t\t\tsmall = \"collide \"..target,\t\
+        \tlarge = \"onslaught \"..target,\n\t\t\traze = \"fragment \"..target, special = \"bulwark\",\n\t\t},\n\n\t\tSentinel\
+        \ = {\n\t\t\tsmall = \"pester \"..target, \n\t\t\tlarge = \"skewer \"..target,\n\t\t},\n\n\t\tSerpent = {\n\t\t\t\
+        small = \"thrash \"..target,\n\t\t\tlarge = \"throatrip \"..target,\n\t\t\traze = \"excoriate \"..target,\n      special\
+        \ = \"obliviate \"..target,\t\t\n\t\t},\n\t\t\n\t\tShaman = {\n\t\t\tsmall = \"curse \"..target..\" corruption\",\n\
+        \t\t\tlarge = \"curse \"..target..\" haemorrhage\",\n\t\t\traze = \"curse \"..target..\" vulnerability\",\n      special\
+        \ = \"invoke korkma \"..target,\n      special2 = \"invoke cesaret \"..target,\n\t\t},\n\t\t\n\t\tSylvan = {\n\t\t\
+        \tsmall = \"cast torrent at \"..target,\n\t\t\tlarge = \"stonevine \"..target,\n\t\t},\n    \n    Unnamable = {\n\
+        \      small = \"unnamable shriek \"..target,\n      large = \"unnamable destroy \"..target,\n      raze = \"unnamable\
+        \ sunder \"..target,\n    },\n\t\t\n\t\t[\"Silver Dragon\"] = {\n\t\t\tsmall = \"overwhelm \"..target,\n\t\t\tlarge\
+        \ = \"dragonspark \"..target,\n\t\t\traze = \"splinter \"..target,\n\t\t},\n\t\t\n\t\t[\"Water Elemental\"] = {\n\t\
+        \t\tsmall = \"manifest icicles \"..target,\n\t\t\tlarge = \"manifest needlerain \"..target,\n\t\t},\n    \n\t\t[\"\
+        Air Elemental\"] = {\n\t\t\tsmall = \"manifest bolt \"..target, \n\t\t\tlarge = \"manifest pressurewave \"..target\n\
+        \t\t},\n    \n    [\"Fire Elemental\"] = {\n      small = \"manifest engulf \"..target,\n      large = \"manifest\
+        \ devastation \"..target,\n      raze = \"manifest wires \"..target,\n    },\n    \n    [\"Earth Elemental\"] = {\n\
+        \      small = \"terran smash \"..target,\n      large = \"terran flurry \"..target,\n      raze = \"terran charge\
+        \ \"..target,\n    },\n    \n    [\"Green Dragon\"] = {\n      small = \"dragonspit \"..target,\n      large = \"\
+        override \"..target,\n      raze = \"deteriorate \"..target,\n    }, \n    \n    [\"Red Dragon\"] = {\n      small\
+        \ = \"overwhelm \"..target,\n      large = \"dragonblaze \"..target,\n      raze = \"melt \"..target,\n    },\n  \
+        \  \n    [\"Golden Dragon\"] = {\n      small = \"overwhelm \"..target,\n      large = \"psiblast \"..target,\n  \
+        \    raze = \"psishatter \"..target,\n    },   \n\t}\nend\n\nfunction ataxiaBasher_elevatemob(mob)\n\tlocal area =\
+        \ ataxiaBasher_areaKey()\n\ttable.remove(ataxiaBasher.targetList[area], table.index_of(ataxiaBasher.targetList[area],\
+        \ mob))\n\ttable.insert(ataxiaBasher.targetList[area], 1, mob)\n\tataxiaEcho(\"Elevated priority of \"..mob..\".\"\
+        )\n\tataxia_saveSettings(false)\nend\n\nfunction ataxiaBasher_addmob(mob)\n\tlocal area = ataxiaBasher_areaKey()\n\t\
+        if not table.contains(ataxiaBasher.targetList[area], mob) then\n\t\ttable.insert(ataxiaBasher.targetList[area], mob)\n\
+        \t\tataxiaEcho(\"Added \"..mob..\" to \"..(area ~= \"\" and area or \"the Mnemosyne\")..\"'s target list.\")\n\telse\n\t\tataxiaEcho(\"That mob is already\
+        \ on the list.\")\n\tend\n\tataxia_saveSettings(false)\nend\n\nfunction ataxiaBasher_remmob(mob)\n\tlocal area = ataxiaBasher_areaKey()\n\
+        \tif table.contains(ataxiaBasher.targetList[area], mob) then\n\t\tfor i,v in pairs(ataxiaBasher.targetList[area])\
+        \ do\n\t\t\tif v == mob then\n\t\t\t\ttable.remove(ataxiaBasher.targetList[area], i)\n\t\t\t\tbreak\n\t\t\tend\n\t\
+        \tend\n\t\tataxiaEcho(\"Removed \"..mob..\" from \"..(area ~= \"\" and area or \"the Mnemosyne\")..\"'s target list.\")\n\telse\n\t\tataxiaEcho(\"That mob\
+        \ is not on the list.\")\n\tend\n\tataxia_saveSettings(false)\nend\n\nfunction ataxiaBasher_ignoremob(mob)\n\tif not\
+        \ table.contains(ataxiaBasher.mobIgnore, mob) then\n\t\ttable.insert(ataxiaBasher.mobIgnore, mob)\n\t\tataxiaEcho(\"\
+        Added \"..mob..\" to ignore list.\")\n\telse\n\t\tataxiaEcho(\"That mob is already on the list.\")\n\tend\n\tataxia_saveSettings(false)\n\
+        end\n\nfunction ataxiaBasher_unignoremob(mob)\n\tif table.contains(ataxiaBasher.mobIgnore, mob) then\n\t\tfor i,v\
+        \ in pairs(ataxiaBasher.mobIgnore) do\n\t\t\tif v == mob then\n\t\t\t\ttable.remove(ataxiaBasher.mobIgnore, i)\n\t\
+        \t\t\tbreak\n\t\t\tend\n\t\tend\n\t\tataxiaEcho(\"Removed \"..mob..\" from the ignore list.\")\n\telse\n\t\tataxiaEcho(\"\
+        That mob is not on the list.\")\n\tend\n\tataxia_saveSettings(false)\nend\n\nfunction ataxiaBasher_dangerAdd(mob)\n\
+        \tataxiaBasher.dangerList = ataxiaBasher.dangerList or {}\n\tif ataxiaBasher.dangerList[mob] then\n\t\tataxiaEcho(mob:title()..\"\
+        \ is already in the danger list.\")\n\telse\n\t\tataxiaBasher.dangerList[mob] = true\n\t\tataxiaEcho(\"Added \"..mob..\"\
+        \ to the danger list.\")\n\tend\nend\n\nfunction ataxiaBasher_dangerRemove(mob)\n\tataxiaBasher.dangerList = ataxiaBasher.dangerList\
+        \ or {}\n\tif ataxiaBasher.dangerList[mob] then\n\t\tataxiaBasher.dangerList[mob] = nil\n\t\tataxiaEcho(\"Removed\
+        \ \"..mob..\" from the danger list.\")\n\telse\n\t\tataxiaEcho(mob:title()..\" was not considered dangerous anyway.\"\
+        )\n\tend\nend\n\nfunction ataxiaBasher_shieldingRemove(mob)\n\tataxiaBasher.noShieldBreak = ataxiaBasher.noShieldBreak\
+        \ or {mobs = {}, threshold = 0}\n\tif ataxiaBasher.noShieldBreak.mobs[mob] then\n\t\tataxiaBasher.noShieldBreak.mobs[mob]\
+        \ = nil\n\t\tataxiaEcho(\"Removed \"..mob..\" from the shield-safety list.\")\n\telse\n\t\tataxiaEcho(mob:title()..\"\
+        \ was already recognised as being able to break shields.\")\n\tend\nend\n\nfunction ataxiaBasher_shieldingAdd(mob)\n\
+        \tataxiaBasher.noShieldBreak = ataxiaBasher.noShieldBreak or {mobs = {}, threshold = 0}\n\tif ataxiaBasher.noShieldBreak.mobs[mob]\
+        \ then\n\t\tataxiaEcho(mob:title()..\" is already in the shielding list.\")\n\telse\n\t\tataxiaBasher.noShieldBreak.mobs[mob]\
+        \ = true\n\t\tataxiaEcho(\"Added \"..mob..\" to the shielding list.\")\n\tend\nend\n\nfunction ataxiaBasher_alert(alerttype)\n\
+        \tif ataxiaTemp.playedAlarm then return end\n\tlocal alarm = alerttype:title()\n\tif not hasFocus() then \n\t\tplaySoundFile(getMudletHomeDir()..[[/Alerts/]]..alarm..[[.mp3]])\
+        \ \n\tend\n\t\n\tataxiaTemp.playedAlarm = tempTimer(3, [[ ataxiaTemp.playedAlarm = nil ]])\nend"
+      children:
+      - name: genRunning
+        script: "item_Pickup = {\n  --Creville Quests\n  \"a dirty scalpel\", \"a sewing needle\", \"soiled bandages\", \"a spool of yellowed thread\", \"a foul syringe\", \"a stained sheet\",\"a small blood ruby shard\",\n}\n\n-- The Bash Log line (section 11 of the UI style manual): a tag column in its family colour (ataxiagui.style.BASHTAG),\n-- the message in NavajoWhite, a detail in grey with its number in white. The caller never picks the tag colour.\n-- The style module is read here, at call time: misc_scripts/047 may not have loaded yet, and then the tag is grey.\n-- The old type names stay (a call site may use either); a name that is neither goes out as its own first four\n-- letters in grey, never an error.\nbashConsoleTags = {\n  attack = \"ATK\", denizen = \"DEN\", curing = \"CURE\", battlerage = \"BRG\", fishing = \"FISH\", hellforge = \"HELL\",\n  target = \"TGT\", gold = \"$$$$\", cape = \"CAPE\", balance = \"BAL\",\n}\n\n-- THE BASH LOG WINDOW WENT (v4.7.830; the maintainer, 2026-12-23: \"does the circle really do anything for us anymore? if not remove it and\n-- reuse that room!\"). What it said in a fight stands in the Limb Counter as figures (DPS, TAKEN, SESSION, the Mob bar), so those tags are\n-- not printed; a line that no figure holds (fishing, gathering, a bard's songs, an unknown tag) goes to the main window. Only the old layout\n-- (ataxia.usegui) still has a console.\nlocal bashConsoleCounted = { ATK = true, PEW = true, DEN = true, SIP = true, MOSS = true, BRG = true, CAPE = true, BAL = true, [\"$$$$\"] = true }\n-- No figure holds these (a charm that ended, a shield that went up, our bleeding): said when the game's own line was taken away, else that line says it.\nlocal bashConsoleInstead = { TGT = true, CURE = true }\n\nlocal function bashConsoleOut(text)\n  if not (ataxiagui and ataxiagui.bashConsole) then return false, \"no bash console is built\" end\n  ataxiagui.bashConsole:setFontSize(7)\n  ataxiagui.bashConsole:cecho(text)\n  return true\nend\n\nfunction bashConsoleLine(tag, msg, detail, gone)\n  local S = ataxiagui and ataxiagui.style\n  local families = S and S.BASHTAG or {}\n  local T = S and S.TEXT or {}\n  local key = tostring(tag == nil and \"BASH\" or tag)\n  key = bashConsoleTags[key] or key:upper()\n  local has = detail ~= nil and detail ~= \"\"\n  if not (ataxia and ataxia.usegui) then\n    if bashConsoleCounted[key] then return false, \"the Limb Counter counts it\" end\n    if bashConsoleInstead[key] and not gone then return false, \"the game's own line stands\" end\n    leviEcho(\"bash\", tostring(msg) .. (has and \" <grey>(<white>\" .. tostring(detail) .. \"<grey>)\" or \"\"))\n    return true\n  end\n  local text = \"\\n<\" .. (families[key] or T.tag or \"grey\") .. \">\" .. string.format(\"%-4s\", key:sub(1, 4)) .. \"| <\" .. (T.body or \"NavajoWhite\") .. \">\" .. tostring(msg)\n  if has then text = text .. \" <grey>(<white>\" .. tostring(detail) .. \"<grey>)\" end\n  return bashConsoleOut(text)\nend\n\n-- Text on the end of the last line of the old layout's console (no new line), in the body colour.\nfunction bashConsoleAppend(text, colour)\n  local S = ataxiagui and ataxiagui.style\n  if not (ataxia and ataxia.usegui) then return false, \"no bash console is built\" end\n  return bashConsoleOut(\" <\" .. (colour or (S and S.TEXT and S.TEXT.body) or \"NavajoWhite\") .. \">\" .. tostring(text))\nend\n\nfunction bashConsoleEcho(type, msg)\n  local gone = not ataxiaBasher.manual\n  if gone then\n    deleteFull()\n  end\n  return bashConsoleLine(type, msg, nil, gone)\nend\n\n-- The colour arguments are old and ignored: the tag decides the colour.\nfunction bashConsoleEchom(type, msg, colone, coltwo)\n  local gone = not ataxiaBasher.manual\n  if gone then\n    deleteFull()\n  end\n  return bashConsoleLine(type, msg, nil, gone)\nend\n\nfunction fishParse(what, pound, ounce)\n  local message = what:title()\n  message = message..\" - \"..(pound and pound..\"lb \" or \"\")..(ounce and ounce..\"oz\" or \"\")\n  bashConsoleEchom(\"FISH\", message)\nend"
+        directory: levi_ataxia/levi/ataxia/genrunning
+    - name: zData
+      packageName: zData
+      children:
+      - name: zData
+        script: "-------------------------------------------------\n--                                             --\n--\
+          \       Zulah's Hunting Database: zData       --\n--            Last Update: 3/17/22             --\n--        \
+          \                                     --\n-------------------------------------------------\n--                \
+          \                             --\n--                    Setup                    --\n--                        \
+          \                     --\n-------------------------------------------------\nataxia.data = ataxia.data or {}\n\nataxia.data.bardName\
+          \ = \"Leviticus\"\nataxia.data.bardVoice = \" with a grave voice\"\n\nfunction ataxia.data.echo(text)\n\thecho(rainbow(\"\\\
+          n\"..ataxia.data.bardName..\", appears strumming his lute to a tune of your greatness.\\nEager to record your recent hunt\
+          \ in lavish detail and song, \"..ataxia.data.bardName..\" frantically works his quill.\"))\n  cecho(\"\\n\\n<gold>\"..ataxia.data.bardName..\"\
+          <cyan> says to you\"..ataxia.data.bardVoice..\", \\\"Quite the slaughter you had at \"..text..\"\\\"\\n\\n\")\nend\n\n\
+          ataxia.data.deleteAble = false\n\ncreateStopWatch(\"zoneHuntWatch\")\nstopStopWatch(\"zoneHuntWatch\")\nresetStopWatch(\"\
+          zoneHuntWatch\")\n\nataxia.data.db = ataxia.data.db or {}\n\nataxia.data.defs = ataxia.data.defs or {}\n\nataxia.data.char = ataxia.data.char or {}\n\
+          ataxia.data.char = {\n  lastArea = \"NA\", \n  \n  tempTime = 0,\n  minuteTime = 0,\n  xpGains = 0,\n  rawExpGains = 0,\n  xpGainsMin = 0,\n\
+          \  killsPerMinute = 0, \n  \n  totalAttacks = 0,\n  crithits = 0,\n  crit1 = 0,\n  crit2 = 0,\n  crit3 = 0,\n  crit4\
+          \ = 0,\n  crit5 = 0,\n  crit6 = 0,\n  searedglyph = 0,\n  shield = 0,\n  paragon = 0,\n  mayafigure = 0,\n  \n \
+          \ ogold = 0,         -- old gold\n  gold = 0,\n  gpm = 0,          -- gold per minute\n  \n \txp = 0,\n  oxp = 0,\
+          \       --old xp\n  \n  str = 0,\n  dex = 0,\n  int = 0,\n  con = 0,\n  \n  killsCount = 0,\n  killList = {},\n\
+          \  \n  taliCount = 0,\n  taliList = {},\n  \n  when = 0,\n}\n\nataxia.data.classList =  {                            \
+          \                           -- List of classes for searching the database by class\n  [\"alchemist\"] = {[\"int\"\
+          ] = ataxia.data.char.int,},\n  [\"apostate\"] = {[\"int\"] = ataxia.data.char.int,},\n  [\"bard\"] = {[\"str\"] = ataxia.data.char.str,},\n\
+          \  [\"blademaster\"] = {[\"str\"] = ataxia.data.char.str,},\n  [\"depthswalker\"] = {[\"str\"] = ataxia.data.char.str,},\n \
+          \ [\"druid\"] = {[\"str\"] = ataxia.data.char.str,},\n  [\"infernal\"] = {[\"str\"] = ataxia.data.char.str,},\n  [\"jester\"\
+          ] = {[\"str\"] = ataxia.data.char.str,},\n  [\"magi\"] = {[\"int\"] = ataxia.data.char.int,},\n  [\"monk\"] = {[\"str\"] = ataxia.data.char.str,[\"\
+          int\"] = ataxia.data.char.int,},\n  [\"occultist\"] = {[\"int\"] = ataxia.data.char.int,},\n  [\"paladin\"] = {[\"str\"] = ataxia.data.char.str,},\n\
+          \  [\"pariah\"] = {[\"int\"] = ataxia.data.char.int,},\n  [\"priest\"] = {[\"int\"] = ataxia.data.char.int,},\n  [\"psion\"\
+          ] = {[\"str\"] = ataxia.data.char.str,[\"int\"] = ataxia.data.char.int,},\n  [\"runewarden\"] = {[\"str\"] = ataxia.data.char.str,},\n\
+          \  [\"sentinel\"] = {[\"str\"] = ataxia.data.char.str,},\n  [\"serpent\"] = {[\"dex\"] = ataxia.data.char.dex,},\n  [\"shaman\"\
+          ] = {[\"int\"] = ataxia.data.char.int,},\n  [\"sylvan\"] = {[\"int\"] = ataxia.data.char.int,},\n  \n  [\"unnamable\"] = {[\"\
+          str\"] = ataxia.data.char.str,},\n  \n  [\"red dragon\"] = {[\"str\"] = ataxia.data.char.str,[\"int\"] = ataxia.data.char.int,},\n\
+          \  [\"blue dragon\"] = {[\"str\"] = ataxia.data.char.str,[\"int\"] = ataxia.data.char.int,},\n  [\"gold dragon\"] = {[\"str\"\
+          ] = ataxia.data.char.str,[\"int\"] = ataxia.data.char.int,},\n  [\"silver dragon\"] = {[\"str\"] = ataxia.data.char.str,[\"int\"]\
+          \ = ataxia.data.char.int,},\n  [\"green dragon\"] = {[\"str\"] = ataxia.data.char.str,[\"int\"] = ataxia.data.char.int,},\n  [\"black\
+          \ dragon\"] = {[\"str\"] = ataxia.data.char.str,[\"int\"] = ataxia.data.char.int,},\n  [\"dragon\"] = \"na\",\n  [\"elemental\"\
+          ] = \"na\",                                                         \n}\n\n-- Backward-compat shim\nzData = ataxia.data"
+        directory: levi_ataxia/levi/ataxia/zdata
+  - name: Algedonic Defense 1.0
+    script: "-- Algedonic Defense namespace bootstrap (data only)\n-- All functions moved\
+      \ to 001_Anti_Priorities.lua\n\nAlgedonic = Algedonic or {}\n\nAlgedonic.whatcures\
+      \ = {\n    [\"kelp\"] = {\"asthma\", \"clumsiness\", \"sensitivity\", \"weariness\"\
+      , \"healthleech\", \"parasite\", \"rebbies\"},\n    [\"lobelia\"] = {\"agoraphobia\"\
+      , \"guilt\", \"spiritburn\", \"tenderskin\", \"claustrophobia\", \"loneliness\"\
+      , \"masochism\", \"recklessness\", \"vertigo\", \"hypochondria\", \"whisperingmadness\", \"fratricide\", \"horror\"},\n    [\"ash\"\
+      ] = {\"confusion\", \"dementia\", \"hallucinations\", \"hypersomnia\", \"paranoia\", \"crescendo\"\
+      },\n    [\"bellwort\"] = {\"retribution\",\"timeloop\", \"peace\",\"justice\"\
+      ,\"lovers\",\"generosity\",\"diminished\",\"pacified\",\"indifference\",\"pyre\",\"stridulating\"},\n    [\"goldenseal\"] = {\"dizziness\"\
+      , \"epilepsy\", \"impatience\", \"shyness\", \"stupidity\", \"depression\",\
+      \ \"shadowmadness\", \"mycalium\", \"sandfever\", \"unweavingmind\", \"dissonance\", \"fulminated\"\
+      },\n    [\"bloodroot\"] = {\"paralysis\", \"slickness\", \"pyramides\"},\n \
+      \   [\"ginseng\"] = {\"addiction\", \"darkshade\", \"haemophilia\", \"lethargy\"\
+      , \"nausea\", \"scytherus\", \"flushings\", \"unweavingbody\"},\n    [\"pear\"] = {\"pressure\"\
+      },\n    [\"ginger\"] = {\"temperedsanguine\", \"temperedcholeric\", \"temperedmelancholic\", \"temperedphlegmatic\"
+      },\n}\n\nAlgedonic.mystack = Algedonic.mystack or {\n    [\"kelp\"] = 0,\n\
+      \    [\"lobelia\"] = 0,\n    [\"ash\"] = 0,\n    [\"bellwort\"] = 0,\n    [\"\
+      goldenseal\"] = 0,\n    [\"bloodroot\"] = 0,\n    [\"ginseng\"] = 0,\n}\n\n\
+      Algedonic.AffCount = Algedonic.AffCount or 0"
+    directory: levi_ataxia/levi/levi_scripts/algedonic_defense_1.0
+  - name: Gear System
+    directory: levi_ataxia/levi/levi_scripts/gear_system
+  - name: Inventory
+    directory: levi_ataxia/levi/levi_scripts/inventory
+  - name: ZulahGUI - Saonji Edit
+    packageName: ZulahGUI - Saonji Edit
+    directory: levi_ataxia/levi/levi_scripts/zulahgui_-_saonji_edit
+    children:
+    - name: Room Items
+      directory: levi_ataxia/levi/levi_scripts/room_items
+    - name: zGUI Redux
+      script: "-------------------------------------------------\n-- Zulah GUI build \n-- 21/04/2021\n-- 4.0 - Forked by Saonji/Pyori.\n\
+        -- Full credit to Zulah, with his permission to use it.\n-- Note: saving if UserWindow won't bring back as UserWindow\
+        \ if reloading\n-- by Edru 7th October 2020\n-------------------------------------------------\nzgui = zgui or {}\n\
+        zgui.modules = zgui.modules or {}\nzCore = zCore or {}\nzgui.styles = {  \n    [\"greygroove\"] = \"background-color:rgba(0,0,0,0%);\
+        \ border: 5px groove grey;\",\n    [\"greengroove\"] = \"background-color:rgba(0,0,0,100%); border: 5px groove green;\"\
+        ,\n    \n    [\"dimgreyinset\"] = \"background-color:rgba(20,20,20,100%); border: 5px inset dimgray;\",\n    [\"greyinset\"\
+        ] = \"background-color:rgba(0,0,0,100%); border: 10px inset grey;\",\n    [\"greeninset\"] = \"background-color:rgba(0,0,0,100%);\
+        \ border: 5px inset green;\",\n    [\"chaosinset\"] = \"background-color:rgba(0,40,100,100%); border: 5px inset purple;\"\
+        ,\n    [\"chaosincet\"] = \"background-color:rgba(0,40,100,100%); border: 5px inset yellow;\",\n    \n    [\"greydouble\"\
+        ] = \"background-color:rgba(0,0,0,0%); border: 5px double grey;\",\n    [\"greendouble\"] = \"background-color:rgba(0,0,0,50%);\
+        \ border: 5px double green;\",    \n    [\"golddouble\"] = \"background-color:rgba(0,0,0,50%); border: 5px double\
+        \ gold;\",\n    \n    [\"darkmode\"] = \"background-color:rgba(5,5,5,100%); border: 2px groove rgba(10,10,10,100%);\"\
+        ,\n}\n\n-- Changes\n-- Room Windows use the same format that Ataxia's GUI does.\n-- Aff window uses the same as the\
+        \ prompt tag.\n-- Titles are removed by default; you can enable them by removing the -- in their scripts.\n-- Added\
+        \ a number of new modules over the default zgui, as well as removed a few."
+      children:
+      - name: Extra Code
+        packageName: convertToUserWindow
+        directory: levi_ataxia/levi/levi_scripts/extra_code
+      - name: Build Windows
+        directory: levi_ataxia/levi/levi_scripts/build_windows
+      - name: Logger
+        directory: levi_ataxia/levi/levi_scripts/logger
+      - name: Defences
+        children:
+        - name: GMCP Def Functions
+          directory: levi_ataxia/levi/levi_scripts/gmcp_def_functions
+      - name: Update Windows
+        directory: levi_ataxia/levi/levi_scripts/update_windows
+    - name: Mapper
+      children:
+      - name: WildWalker
+        script: wildernessLocations = wildernessLocations or {}
+        directory: levi_ataxia/levi/levi_scripts/wildwalker
+  - name: Leviticus
+    children:
+    - name: Locate Relay
+      directory: levi_ataxia/levi/levi_scripts/locate_relay
+    - name: Defence
+      directory: levi_ataxia/levi/levi_scripts/defence
+    - name: MONK
+      children:
+      - name: Tekura
+        directory: levi_ataxia/levi/levi_scripts/tekura
+      - name: SHIKUDO
+        children:
+        - name: TELEPATHY
+          directory: levi_ataxia/levi/levi_scripts/telepathy
+    - name: Blademaster
+      directory: levi_ataxia/levi/levi_scripts/blademaster
+    - name: DRAGON
+      script: '-------------------------------------------------
+
+        --         Put your Lua functions here.        --
+
+        --                                             --
+
+        -- Note that you can also use external scripts --
+
+        -------------------------------------------------
+
+        '
+      children:
+      - name: Dragon Offense
+        directory: levi_ataxia/levi/levi_scripts/dragon
+    - name: AzzysEnemyManagement
+      packageName: AzzysEnemyManagement
+      children:
+      - name: Enemy Management
+        directory: levi_ataxia/levi/levi_scripts/enemy_management
+    - name: Pariah
+      directory: levi_ataxia/levi/levi_scripts/pariah
+    - name: RuneWarden
+      children:
+      - name: DWB Runie
+        directory: levi_ataxia/levi/levi_scripts/dwb_runie
+      - name: DWC RUNIE
+        directory: levi_ataxia/levi/levi_scripts/dwc_runie
+    - name: Windows
+      directory: levi_ataxia/levi/levi_scripts/windows
+    - name: Psion
+      script: '-------------------------------------------------
+
+        --         Put your Lua functions here.        --
+
+        --                                             --
+
+        -- Note that you can also use external scripts --
+
+        -------------------------------------------------
+
+        '
+      directory: levi_ataxia/levi/levi_scripts/psion
+    - name: Bard
+      directory: levi_ataxia/levi/levi_scripts/bard
+    - name: SHAMAN
+      directory: levi_ataxia/levi/levi_scripts/shaman
+    - name: Global Script
+      directory: levi_ataxia/levi/levi_scripts/global_script
+    - name: Mage
+      directory: levi_ataxia/levi/levi_scripts/mage
+    - name: INFERNAL
+      children:
+      - name: DWC
+        directory: levi_ataxia/levi/levi_scripts/dwc
+    - name: Shikudo Script - Levi
+      packageName: Shikudo Script
+      children:
+      - name: Shikudo
+        script: '-------------------------------------------------
+
+          --         Put your Lua functions here.        --
+
+          --                                             --
+
+          -- Note that you can also use external Scripts --
+
+          -------------------------------------------------
+
+          '
+        directory: levi_ataxia/levi/levi_scripts/shikudo
+    - name: Serpent
+      directory: levi_ataxia/levi/levi_scripts/serpent
+    - name: APOSTATE
+      directory: levi_ataxia/levi/levi_scripts/apostate
+    - name: DEPTHSWALKER
+      directory: levi_ataxia/levi/levi_scripts/depthswalker
+    - name: Class Detect
+      directory: levi_ataxia/levi/levi_scripts/class_detect
+    - name: limb.1.2
+      packageName: limb.1.2
+      children:
+      - name: Limb
+        directory: levi_ataxia/levi/levi_scripts/limb
+  script: "ataxia = ataxia or {}\nataxiaTables = ataxiaTables or {}\nataxiaTemp = ataxiaTemp or {}\nataxiagui = ataxiagui or {}\nataxiaVersion = \"4.7.839\"\t\t\t\t\t\t--last was 4.3\n\
+    muteList = muteList or {}\n\nataxiaTables.limbData = ataxiaTables.limbData or {}\nataxiaTables.limbTimers = ataxiaTables.limbTimers or {}\nataxiaTables.fractureTimers = ataxiaTables.fractureTimers\
+    \ or {}\n\nataxia.defences = ataxia.defences or {}\nataxia.afflictions = ataxia.afflictions or\
+    \ {}\nataxia.vitals = ataxia.vitals or {}\n\nataxia.bals = ataxia.bals or {}\nataxia.bals.get = {\"bal\", \"eq\"}\nataxia.bals.used = ataxia.bals.used or\
+    \ {}\nataxia.bals.used.salve = true\nataxia.bals.timestamps = ataxia.bals.timestamps or {}\n\n\nfunction ataxia_Echo(text)\n\tataxiaEcho(text)\nend\n\nfunction ataxiaEcho(text)\n\tif leviEcho then return leviEcho(nil, text) end\n\tcecho(\"\\n(LEVI): \" .. tostring(text))\nend\n\n\n"
+- name: My_Package
+  packageName: My_Package
+  directory: my_package
+  children: []

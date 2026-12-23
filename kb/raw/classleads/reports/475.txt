@@ -1,0 +1,14 @@
+# classlead show 475  (2026-12-17T05:39:38Z)
+Report #475
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Hypnosis       Ability     : Impulse
+-------------------------------------------------------------------------------
+Problem:
+Serpent hits its strongest position immediately after sticking slickness, where offense optimally shifts strictly to bites and speeds up to 1.7s ignoring rebounding. While bites are acceptable at that speed, the advent of impulse overtunes bite softlocks with a limitless pool of mentals - think SNB if Smash high sped up to 1.7s. This makes slickness Serpent's most potent kill condition and renders the rest of the kit obsolete. Currently, the fight is effectively over on slickness stick and forces opponents to no longer fight back.
+-------------------------------------------------------------------------------
+Solution #1:
+Conservatively, Impulse base EQ is now 2.2s, 1.87s with diadem. This still outperforms any comparable softlock and may not be sufficient.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------

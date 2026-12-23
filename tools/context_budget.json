@@ -1,0 +1,25 @@
+{
+  "about": [
+    "Byte ceilings for the files an AI tool loads as instructions. See docs/adrs/002-knowledge-delivery-tiers.md and docs/plans/model-agnostic.md.",
+    "A ceiling only goes down: after a move out of the file, run tools/check_context_budget.py --lower.",
+    "strict true since 2026-11-13: an over-size file fails the check.",
+    "AGENTS.md is the canonical file for every tool. Codex stops at 32 KiB of instruction files (project_doc_max_bytes, learn.chatgpt.com/docs/agent-configuration/agents-md, read 2026-12-17), so its ceiling leaves 2 KiB for a global file.",
+    "CLAUDE.md and GEMINI.md are pointers (`@AGENTS.md`); CLAUDE.md also holds the Claude Code only sections."
+  ],
+  "strict": true,
+  "headroom": 2048,
+  "files": {
+    "AGENTS.md": {
+      "ceiling": 30500,
+      "target": 30500
+    },
+    "CLAUDE.md": {
+      "ceiling": 8000,
+      "target": 8000
+    },
+    "GEMINI.md": {
+      "ceiling": 1000,
+      "target": 1000
+    }
+  }
+}

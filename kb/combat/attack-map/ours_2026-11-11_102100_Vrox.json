@@ -1,0 +1,221 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Chest",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_chest_279.txt:1",
+      "row": 135
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Vrox",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Druid|Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Backhand",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaving_backhand_2373.txt:1",
+      "row": 65
+     }
+    ],
+    "votes": {
+     "Druid": 0.2,
+     "Magi": 0.2,
+     "Psion": 0.2,
+     "Sentinel": 0.2,
+     "Sylvan": 0.2
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Agathon",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Crixos",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Mystor",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 1,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 99
+     }
+    ],
+    "votes": {
+     "Magi": 2.0
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 3,
+   "name": "Tabethys",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 3,
+  "MEDIUM": 1,
+  "UNKNOWN": 16,
+  "chat": 0,
+  "generic": 27
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-11_102100_Vrox.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "aa6b20cf33af908b237c9f11824f74d3a5321f0d",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    76,
+    110,
+    218
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    66,
+    227
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    78,
+    81
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    5
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    26
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    45
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    82
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    166
+   ]
+  }
+ ],
+ "lines": [
+  [5, "Crixos", "UNKNOWN", []],
+  [26, "Vrox", "UNKNOWN", []],
+  [45, "Crixos", "UNKNOWN", []],
+  [65, "Agathon", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [66, "Agathon", "UNKNOWN", []],
+  [76, "Mystor", "UNKNOWN", []],
+  [78, "Vrox", "UNKNOWN", []],
+  [81, "Vrox", "UNKNOWN", []],
+  [82, "Vrox", "UNKNOWN", []],
+  [99, "Tabethys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [110, "Mystor", "UNKNOWN", []],
+  [135, "Vrox", "LOW", ["NAME Blademaster/Chest"]],
+  [166, "Crixos", "UNKNOWN", []],
+  [172, "Mystor", "UNKNOWN", []],
+  [187, "Tabethys", "UNKNOWN", []],
+  [191, "Tabethys", "UNKNOWN", []],
+  [207, "Crixos", "UNKNOWN", []],
+  [218, "Mystor", "UNKNOWN", []],
+  [226, "Agathon", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [227, "Agathon", "UNKNOWN", []]
+ ]
+}

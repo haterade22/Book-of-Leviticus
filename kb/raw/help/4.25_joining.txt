@@ -1,0 +1,21 @@
+4.25 Joining!
+
+       PREV |                                                   | NEXT
+       4.24 | Looting Corpses                    Joining a City | 4.25.1
+
+
+(To join a house or class, see HELP CERTIMENE)
+
+You can JOIN many things:
+
+JOIN QUISALIS MARK   - see HELP ASSASSINS
+JOIN IVORY MARK      - see HELP CHAMPIONS
+JOIN <gamename>      - see HELP WORLDWIDE GAMES
+                       and HELP OTHER GAMES
+JOIN COMBAT RANKINGS - see HELP COMBAT RANKINGS
+(for cities)         - see HELP JOINING A CITY
+
+
+(to join a house or class see HELP CERTIMENE or HELP JOINING A HOUSE)
+
+(see HELP ARENA for other things you can join)

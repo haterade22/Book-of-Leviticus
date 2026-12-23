@@ -1,0 +1,51 @@
+7.12 Clothing
+
+       PREV |                                                   | NEXT
+       7.11 | POCKETBELTS                               Outfits | 7.12.1
+
+(See also HELP CLOTHING TYPES, HELP OUTFITS, HELP BODY PIERCING)
+
+Clothing has importance to all Achaeans, though it is mostly decorative.
+Clothing does not provide protection in combat, for example, though armour
+does.
+
+
+Finding and Buying Clothing
+---------------------------
+In every city, and many denizen villages, you will find purveyors of clothing.
+Many are adventurers who practise the skill of tailoring. You are likely to
+find their wares in city shops, and you may also view a list of available
+tailors with CRAFTERWHO. Also see HELP TAILORING for information on making
+your own garments.
+
+
+Wearing and Removing
+--------------------
+To put on (wear) clothing, simply type WEAR <clothing>.
+To take off (remove) clothing, type REMOVE <clothing>.
+
+Sets of clothing can be combined into an outfit, allowing them to be worn and
+removed with a single command. HELP OUTFITS has more details on this
+functionality.
+
+Certain clothing items may have hoods, enabling you to RAISE HOOD or LOWER
+HOOD.
+
+Clothing Outfits
+----------------
+You can also assign clothing to outfits and wear or remove them in groups. HELP
+OUTFITS will tell you more.
+
+
+How Much Can You Wear?
+----------------------
+Be aware that each item of clothing is worn over a particular part of the body,
+with different parts of the body limiting how many articles of clothing may be
+worn. For instance, you can only wear one shirt, but you can wear up to ten rings.
+
+
+
+(See also HELP CLOTHING TYPES, HELP BODY PIERCING)
+
+       PREV |                                                   | NEXT
+       7.11 | POCKETBELTS                               Outfits | 7.12.1

@@ -1,0 +1,84 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Infernal|Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Drive",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_drive_2083.txt:1",
+      "row": 672
+     }
+    ],
+    "votes": {
+     "Infernal": 0.25,
+     "Paladin": 0.25,
+     "Runewarden": 0.25,
+     "Unnamable": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Saibel",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 2,
+  "MEDIUM": 0,
+  "UNKNOWN": 4,
+  "chat": 140,
+  "generic": 68
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-07_serpent-spar-saibel.txt",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "3613c7e19543b17a660e6167e309cd0eb0a2e06c",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    43
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    946
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    959
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1082
+   ]
+  }
+ ],
+ "lines": [
+  [43, "Saibel", "UNKNOWN", []],
+  [672, "Saibel", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [819, "Saibel", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [946, "Saibel", "UNKNOWN", []],
+  [959, "Saibel", "UNKNOWN", []],
+  [1082, "Saibel", "UNKNOWN", []]
+ ]
+}

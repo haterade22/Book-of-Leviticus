@@ -1,0 +1,15 @@
+# classlead show 199  (2026-12-17T05:36:35Z)
+Report #199
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       :                Ability     : General
+-------------------------------------------------------------------------------
+Problem:
+Clumsiness as it stands now leads to a lot of RNG in fights. You can go on a run of bad luck missing several in a row while your opponent misses none. At this point you need to reset or you are very behind and that is not fun for anyone
+-------------------------------------------------------------------------------
+Solution #1:
+Add a check to clumsy procs that searches for an outlier number of clumsy procs in a row and guarantees a next hit. You should not be missing 3+ attacks in a row.
+Solution #2:
+Reduce clumsiness rates across the board. We can do this progressively
+Solution #3:
+-------------------------------------------------------------------------------

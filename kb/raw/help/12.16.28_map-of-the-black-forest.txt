@@ -1,0 +1,90 @@
+12.16.28 Map of the Black Forest
+
+       PREV |                                                   | NEXT
+   12.16.27 | Map of Lodi                Map of Tasurke Village | 12.16.29
+
+______________________________________________________________________
+|/ Exits to:                      |            Key of Symbols       \|
+|  1- Central Wilderness          |                                  |
+|  2- New Thera                   |              |    N-S            |
+|  3- The Mesmerium               |              /    NE-SW          |
+|  4- Savannah                    |              -    W-E            |
+|  5- Aureliana Forest            |              \    NW-SE          |
+|  6- Sangre Plains               |              ^    UP-DOWN        |
+|                                 |            : or = IN-OUT         |
+|                                 |                                  |
+|                                 |            # Land room           |
+|                                 |            % Water room          |
+|                                 |            & Underwater room     |
+|                                 |            $ Shop room           |
+|                                 |            ? Inaccessible        |
+|                                 |            @ Wilderness exit     |
+|\________________________________|_________________________________/|
+
+                       2                 6                             
+                       |                  \                            
+                       #-#-#               %                           
+                        \| |               |                           
+                         #-#               |                           
+                           |               |                           
+                 #         #               %                           
+                 |         |                \                          
+                 #       #-#   #   #         %                         
+                 |       |     |  /         /                          
+                 #-#-#-#-#     #-# #       %                           
+                 |      \|       |  \      |                           
+                 #       #       #   #     |                           
+                         |       |  /      |                           
+                         #-#     #-#       %                           
+                         | |    /   \      |                           
+                         #-#   #     # %   |                           
+                        /  |  /      | |   |                           
+                   1-#-#   #-#       | %   %^3                         
+                           |         #  \  |                           
+                           #         |   % |                           
+                           |         |    \|                           
+                           #         #     %-3                         
+                            \        |    /                            
+                             #       #---%                             
+                             |      /   /                              
+                           #-#-#-#-#   /                               
+                          /|     |  \ /                                
+                         #-#     #   %                                 
+                           |     |\  |\                                
+                           #     # # | \                               
+                           |         |  \                              
+                           |         | # \                             
+                           |         %  \ \                            
+                         #-#         |   #-#-#                         
+                           |         |   |                             
+                           |         |   #---#                         
+                           |         |       |                         
+                           |         %---#   |                         
+                           |          \  |   |                         
+                           #           \ #-#-#                         
+                           |            \|                             
+                           |             %                             
+                           |             |\                            
+                           |             | %                           
+                           |             | |                           
+                         #-#             | %                           
+                           |             |  \                          
+                           |             |   %                         
+                           |             |   |                         
+                           |             |   %                         
+                           |             |   |                         
+                           #-#         #-#   %                         
+                             |            \   \                        
+                             |             #---%                       
+                             |             |    \                      
+                             |             4     % 5                   
+                             |                   |/                    
+                             4             4-----%                     
+                                                 |                     
+                                                 4                     
+
+
+Map by Soludra Ar'thela
+
+       PREV |                                                   | NEXT
+   12.16.27 | Map of Lodi                Map of Tasurke Village | 12.16.29

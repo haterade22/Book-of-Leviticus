@@ -1,0 +1,29 @@
+4.12.2 Reincarnation - Changing Race
+
+       PREV | The Vertani Culture: a                            | NEXT
+     4.12.1 | Compendium                  Racial Specialisation | 4.12.3
+
+(See also HELP RACES, HELP RACESTATS, HELP <racename>, and
+          HELP ARTEFACTS DEFENSIVE)
+
+
+If you find yourself unhappy with your race, change it!
+
+You can change your race once for free via reincarnation. See "How to Do it"
+below for details.
+
+If you want to reincarnate any time after that, you'll need a dagger of
+reincarnation or gem of transmutation (see HELP ARTEFACTS DEFENSIVE).
+
+
+How to Do it
+------------
+While dead(*), journey to the Flame of Yggdrasil, and REINCARNATE INTO <race>.
+Doing so allows you to choose a new race. You must be dead to reincarnate.
+
+If you are using a dagger of reincarnation, you should READ the dagger and SACRIFICE MYSELF to use the dagger.
+
+(*) Those level 10 and below do not need to die to reincarnate.
+
+(See also HELP RACES, HELP RACESTATS, HELP <racename>, and
+          HELP ARTEFACTS DEFENSIVE)

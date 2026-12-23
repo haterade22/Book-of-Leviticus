@@ -1,0 +1,415 @@
+# LEVI fight log | version 4.7.524 | started 2026-11-25 09:48:06 | opponent Ilsevar | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 33
+09:48:06.127 > queue addclear freestand dispel Ilsevar
+09:48:06.127 > purge
+09:48:06.127 > order adder kill Ilsevar
+09:48:06.127 > g body
+09:48:06.127 > g gold
+09:48:06.127 > stand
+09:48:06.127 > wield shield dirk
+09:48:06.127 > dstab Ilsevar curare kalmia
+09:48:06.178 -def rebounding
+09:48:06.178 | [System]: Queued freestand commands cleared.
+09:48:06.179 | [System]: Added DISPEL ILSEVAR to your freestand queue.
+09:48:06.179 | [System]: Running queued freestand command: DISPEL ILSEVAR
+09:48:06.179 | Your aura of weapons rebounding disappears.
+09:48:06.179 | You point a finger at Ilsevar to dispel all his illusions.
+09:48:06.179 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:06.269 | You purge every drop of venom from your bloodstream.
+09:48:06.269 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:06.269 | [Curing]: SMOKE MALACHITE
+09:48:06.269 | You take a long drag of malachite off your pipe.
+09:48:06.269 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:06.270 | A death adder will not follow your orders.
+09:48:06.270 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:06.270 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:06.271 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:06.271 | You are not fallen or kneeling.
+09:48:06.271 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:06.271 | You are already wielding a Shield of Absorption.
+09:48:06.271 | You are already wielding Thoth's fang.
+09:48:06.271 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:06.272 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:48:06.272 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:48:06.272 | You quickly prick Ilsevar with your dirk.
+09:48:06.272 +tar paralysis
+09:48:06.272 +tar asthma
+09:48:06.272 > pt Ilsevar: paralysis asthma
+09:48:06.273 | Striking like a snake, you prick Ilsevar a second time with your dirk.
+09:48:06.273 +tar paralysis
+09:48:06.273 | Horror overcomes Ilsevar's face as his body stiffens into paralysis.
+09:48:06.273 | Balance used: 1.8s.
+09:48:06.273 P H: Full, M: High, E: High, W: High cekdb-
+09:48:06.325 P H: Full, M: High, E: High, W: High cekdb-
+09:48:06.862 | Arador's aura of weapons rebounding disappears.
+09:48:06.863 | Arador begins to wield a Scimitar of Eagles in his left hand.
+09:48:06.863 | Arador begins to wield a Scimitar of Eagles in his right hand.
+09:48:06.863 | Lightning-quick, Arador jabs Ilsevar with a Scimitar of Eagles.
+09:48:06.863 | A Scimitar of Eagles trembles in the hand of Arador as it strikes Ilsevar, a sanguine mist engulfing its wielder.
+09:48:06.863 | Arador swings a Scimitar of Eagles at Ilsevar with all his might.
+09:48:06.863 | Arador moves in to engage Ilsevar.
+09:48:06.864 P H: Full, M: High, E: High, W: High cekdb-
+09:48:06.953 +tar nausea
+09:48:06.953 +tar clumsiness
+09:48:06.955 P H: Full, M: High, E: High, W: High cekdb-
+09:48:07.045 | Ilsevar takes some elixir from an oaken vial and rubs it into his legs.
+09:48:07.045 | Arador takes a long drag off his pipe.
+09:48:07.046 P H: Full, M: High, E: High, W: High cekdb-
+09:48:07.223 | Antoninus cocks back his arm and throws a Deisian stiletto at Ilsevar.
+09:48:07.223 +tar slickness
+09:48:07.223 -tar fangbarrier
+09:48:07.223 -tar sileris
+09:48:07.223 -tar fangbarrier
+09:48:07.223 -tar sileris
+09:48:07.223 | The protective coating covering the skin of Ilsevar sloughs off.
+09:48:07.223 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+09:48:07.224 P H: Full, M: High, E: High, W: High cekdb-
+09:48:07.332 P H: Full, M: High, E: High, W: High cekdb-
+09:48:07.332 +tar slickness
+09:48:07.332 P H: Full, M: High, E: High, W: High cekdb-
+09:48:07.696 | Your lungs have recovered enough to smoke another mineral or plant.
+09:48:07.697 P H: Full, M: High, E: High, W: High cekdb-
+09:48:07.697 | Antoninus cocks back his arm and throws a Deisian stiletto at Ilsevar.
+09:48:07.697 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+09:48:07.697 P H: Full, M: High, E: High, W: High cekdb-
+09:48:07.781 +tar weariness
+09:48:07.781 P H: Full, M: High, E: Full, W: High cekdb-
+09:48:07.872 -tar anorexia
+09:48:07.873 | Ilsevar eats a bloodroot leaf.
+09:48:07.873 | Agathon shifts into a more aggressive stance.
+09:48:07.874 | Agathon unleashes a devastating blow with a Hellforge Hammer toward Ilsevar's left leg.
+09:48:07.874 | A Hellforge Hammer trembles in the hand of Agathon as it strikes Ilsevar, a sanguine mist engulfing its wielder.
+09:48:07.874 | An agonised expression contorts the face of Ilsevar.
+09:48:07.874 > curing priority paralysis 25
+09:48:07.874 | Ilsevar almost falls as the hammer crunches home into the bones of his lower left leg.
+09:48:07.875 P H: Full, M: High, E: Full, W: High cekdb-
+09:48:07.875 +tar clumsiness
+09:48:07.875 P H: Full, M: High, E: Full, W: High cekdb-
+09:48:07.927 P H: Full, M: High, E: Full, W: High cekdb-
+09:48:08.017 | You have set the 'paralysis' affliction to the 25 priority.
+09:48:08.019 P H: Full, M: High, E: Full, W: High cekdb-
+09:48:08.019 | Ilsevar eats some irid moss.
+09:48:08.019 P H: Full, M: High, E: Full, W: High cekdb-
+09:48:08.020 | You have recovered balance on all limbs.
+09:48:08.020 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:08.113 > queue addclear freestand purge
+09:48:08.113 > order adder kill Ilsevar
+09:48:08.113 > g body
+09:48:08.113 > g gold
+09:48:08.113 > stand
+09:48:08.113 > wield shield dirk
+09:48:08.113 > impulse Ilsevar masochism monkshood
+09:48:08.168 | [System]: Queued freestand commands cleared.
+09:48:08.169 | [System]: Added PURGE to your freestand queue.
+09:48:08.169 | [System]: Running queued freestand command: PURGE
+09:48:08.169 | You purge every drop of venom from your bloodstream.
+09:48:08.170 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:08.255 | A death adder will not follow your orders.
+09:48:08.255 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:08.256 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:08.256 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:08.256 | You are not fallen or kneeling.
+09:48:08.256 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:08.257 | You are already wielding a Shield of Absorption.
+09:48:08.257 | You are already wielding Thoth's fang.
+09:48:08.257 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:08.257 +tar masochism
+09:48:08.257 | You craft the impulse of masochism in the mind of Ilsevar.
+09:48:08.257 | Equilibrium used: 1.44s.
+09:48:08.257 | You feel the power of the venom monkshood flowing through your veins.
+09:48:08.257 +tar disloyalty
+09:48:08.257 | You sink your fangs into Ilsevar, injecting just the proper amount of monkshood.
+09:48:08.257 +tar impatience
+09:48:08.257 | You sense the weakness in Ilsevar as your monkshood takes hold.
+09:48:08.259 +tar impatience
+09:48:08.259 | Ilsevar shuffles his feet in boredom.
+09:48:08.259 | Balance used: 1.7s.
+09:48:08.259 P H: Full, M: High, E: High, W: High ckdb-
+09:48:08.259 | Antoninus cocks back his arm and throws a Deisian stiletto at Ilsevar.
+09:48:08.259 +tar paralysis
+09:48:08.259 | Horror overcomes Ilsevar's face as his body stiffens into paralysis.
+09:48:08.259 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+09:48:08.260 P H: Full, M: High, E: High, W: High ckdb-
+09:48:08.260 | A daemonic hyena lets loose a wooping cackle as she lunges at Ilsevar, sinking her fangs into his flesh.
+09:48:08.260 P H: Full, M: High, E: High, W: High ckdb-
+09:48:08.261 +tar paralysis
+09:48:08.261 P H: Full, M: High, E: High, W: High ckdb-
+09:48:08.751 | Arador swings a Scimitar of Eagles at Ilsevar with all his might.
+09:48:08.752 | A Scimitar of Eagles trembles in the hand of Arador as it strikes Ilsevar, a sanguine mist engulfing its wielder.
+09:48:08.752 | Ilsevar sags like a puppet with its strings cut, his eyes twitching madly as he stares about in all directions.
+09:48:08.752 | Lightning-quick, Arador jabs Ilsevar with a Scimitar of Eagles.
+09:48:08.752 P H: Full, M: High, E: High, W: High ckdb-
+09:48:08.840 +tar weariness
+09:48:08.840 +tar paranoia
+09:48:08.840 +tar anorexia
+09:48:08.841 P H: Full, M: High, E: High, W: High ckdb-
+09:48:08.863 > curing priority paralysis 3
+09:48:08.905 | You have set the 'paralysis' affliction to the 3 priority.
+09:48:08.906 P H: Full, M: High, E: High, W: High ckdb-
+09:48:09.383 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+09:48:09.384 P H: Full, M: High, E: High, W: High ckdb-
+09:48:09.475 | You have recovered equilibrium.
+09:48:09.475 P H: Full, M: High, E: High, W: High cekdb-
+09:48:09.746 | You have recovered balance on all limbs.
+09:48:09.746 P H: Full, M: High, E: High, W: Full cexkdb-
+09:48:09.746 | A daemonic hyena lets loose a wooping cackle as she lunges at Ilsevar, sinking her fangs into his flesh.
+09:48:09.746 P H: Full, M: High, E: High, W: Full cexkdb-
+09:48:09.760 > queue addclear freestand purge
+09:48:09.760 > order adder kill Ilsevar
+09:48:09.760 > g body
+09:48:09.760 > g gold
+09:48:09.760 > stand
+09:48:09.760 > wield shield dirk
+09:48:09.760 > dstab Ilsevar gecko curare
+09:48:09.811 | [System]: Queued freestand commands cleared.
+09:48:09.811 | [System]: Added PURGE to your freestand queue.
+09:48:09.811 | [System]: Running queued freestand command: PURGE
+09:48:09.811 | You purge every drop of venom from your bloodstream.
+09:48:09.813 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:09.898 | A death adder will not follow your orders.
+09:48:09.899 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:09.900 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:09.900 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:09.900 | You are not fallen or kneeling.
+09:48:09.900 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:09.900 | You are already wielding a Shield of Absorption.
+09:48:09.900 | You are already wielding Thoth's fang.
+09:48:09.901 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:09.901 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:48:09.901 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:48:09.901 | You quickly prick Ilsevar with your dirk.
+09:48:09.901 +tar paralysis
+09:48:09.901 +tar slickness
+09:48:09.901 +tar paralysis
+09:48:09.901 > pt Ilsevar: slickness paralysis
+09:48:09.901 | Horror overcomes Ilsevar's face as his body stiffens into paralysis.
+09:48:09.901 | Striking like a snake, you prick Ilsevar a second time with your dirk.
+09:48:09.902 | Balance used: 1.8s.
+09:48:09.902 P H: Full, M: High, E: High, W: High cekdb-
+09:48:09.954 P H: Full, M: High, E: High, W: High cekdb-
+09:48:10.669 | Arador slashes into Ilsevar with a Scimitar of Eagles.
+09:48:10.669 | A Scimitar of Eagles trembles in the hand of Arador as it strikes Ilsevar, a sanguine mist engulfing its wielder.
+09:48:10.669 | Arador slashes into Ilsevar with a Scimitar of Eagles.
+09:48:10.669 P H: Full, M: High, E: High, W: High cekdb-
+09:48:10.754 +tar voyria
+09:48:10.754 +tar stupidity
+09:48:10.755 P H: Full, M: High, E: High, W: High cekdb-
+09:48:10.974 +tar rebounding
+09:48:10.975 | You suddenly perceive the vague outline of an aura of rebounding around Ilsevar.
+09:48:10.975 | You suddenly perceive the vague outline of an aura of rebounding around Agathon.
+09:48:10.975 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.303 | Agathon's aura of weapons rebounding disappears.
+09:48:11.303 | Agathon shifts into a more aggressive stance.
+09:48:11.304 | Agathon swings a Hellforge Hammer down upon Ilsevar with a vicious overhand strike.
+09:48:11.304 | The attack rebounds back onto Agathon!
+09:48:11.304 | Agathon staggers back as the hammer catches him a glancing blow to the head.
+09:48:11.304 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.305 | With the heel of his palm, Ilsevar smacks himself upside the head.
+09:48:11.305 > pt Slain Ilsevar
+09:48:11.305 > cq all
+09:48:11.305 | You have slain Ilsevar.
+09:48:11.305 | You have gained 190 experience.
+09:48:11.306 > cq all
+09:48:11.306 | A starburst tattoo flares and bathes Ilsevar in red light.
+09:48:11.307 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.307 | With the completion of your adventure, you feel your renown grow to new heights! (You gain 100 Renown.)
+09:48:11.307 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.307 | A daemonic hyena snarls as she hurls herself at Ilsevar, raking her claws across his face.
+09:48:11.307 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.353 | Ilsevar touches a mindseye tattoo.
+09:48:11.353 -tar slickness
+09:48:11.353 -tar paralysis
+09:48:11.353 | Ilsevar applies a sileris berry to himself.
+09:48:11.353 | Ilsevar clenches his fists and grits his teeth.
+09:48:11.353 | Ilsevar calls aloud abruptly.
+09:48:11.353 | Ilsevar begins to chant a rapid mantra.
+09:48:11.353 -tar asthma
+09:48:11.353 -tar asthma
+09:48:11.353 | Ilsevar takes a long drag off his pipe.
+09:48:11.353 | Ilsevar eats a kola nut.
+09:48:11.353 -tar slickness
+09:48:11.353 -tar bloodfire
+09:48:11.353 -tar slickness
+09:48:11.353 | Ilsevar takes some salve from a vial and rubs it on his skin.
+09:48:11.355 | Agathon takes some elixir from a leviathan carved vial and rubs it into his head.
+09:48:11.355 | Agathon eats a ferrum flake.
+09:48:11.355 | Agathon takes a long drag off an enamel bubble pipe.
+09:48:11.355 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.356 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.435 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.436 | [System]: All queued commands cleared.
+09:48:11.436 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.437 | [System]: All queued commands cleared.
+09:48:11.437 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.535 | Agathon touches a tree of life tattoo.
+09:48:11.535 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.536 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.617 | You have recovered balance on all limbs.
+09:48:11.617 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:11.734 > queue addclear freestand purge
+09:48:11.734 > order adder kill Ilsevar
+09:48:11.734 > g body
+09:48:11.734 > g gold
+09:48:11.734 > stand
+09:48:11.734 > wield shield dirk
+09:48:11.734 > dstab Ilsevar curare kalmia
+09:48:11.810 | [System]: Queued freestand commands cleared.
+09:48:11.810 | [System]: Added PURGE to your freestand queue.
+09:48:11.810 | [System]: Running queued freestand command: PURGE
+09:48:11.811 | You purge every drop of venom from your bloodstream.
+09:48:11.811 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:11.903 | A death adder will not follow your orders.
+09:48:11.904 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:11.905 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:11.905 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:11.905 | You are not fallen or kneeling.
+09:48:11.905 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:11.905 | You are already wielding a Shield of Absorption.
+09:48:11.905 | You are already wielding Thoth's fang.
+09:48:11.905 P H: Full, M: High, E: Full, W: High cexkdb-
+09:48:11.906 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:48:11.906 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:48:11.906 | You quickly prick Ilsevar with your dirk.
+09:48:11.906 +tar paralysis
+09:48:11.906 +tar asthma
+09:48:11.907 > pt Ilsevar: paralysis asthma
+09:48:11.907 | Striking like a snake, you prick Ilsevar a second time with your dirk.
+09:48:11.907 +tar paralysis
+09:48:11.907 | Horror overcomes Ilsevar's face as his body stiffens into paralysis.
+09:48:11.907 | Balance used: 1.8s.
+09:48:11.907 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.907 -tar anorexia
+09:48:11.907 -tar paralysis
+09:48:11.907 | Ilsevar eats a bloodroot leaf.
+09:48:11.907 | A crackling stream of argentine light emanates from a silver thumb ring, surrounding Ilsevar with a flickering aura.
+09:48:11.907 | A swirling stream of heliotrope light emanates from a mens gold initial ring, surrounding Ilsevar with a shimmering aura.
+09:48:11.908 P H: Full, M: High, E: High, W: High cekdb-
+09:48:11.958 P H: Full, M: High, E: High, W: High cekdb-
+09:48:12.260 -tar slickness
+09:48:12.260 -tar bloodfire
+09:48:12.260 -tar slickness
+09:48:12.260 | Ilsevar takes some salve from a vial and rubs it on his skin.
+09:48:12.260 P H: Full, M: High, E: High, W: High cekdb-
+09:48:12.596 | Arador slashes into Ilsevar with a Scimitar of Eagles.
+09:48:12.596 | Lightning-quick, Arador jabs Ilsevar with a Scimitar of Eagles.
+09:48:12.597 P H: Full, M: Full, E: High, W: High cekdb-
+09:48:12.681 +tar nausea
+09:48:12.681 +tar clumsiness
+09:48:12.681 P H: Full, M: Full, E: High, W: High cekdb-
+09:48:12.681 -tar anorexia
+09:48:12.681 | Ilsevar takes a drink from an oaken vial.
+09:48:12.683 P H: Full, M: Full, E: High, W: High cekdb-
+09:48:12.683 P H: Full, M: Full, E: High, W: High cekdb-
+09:48:12.770 | You are dismayed as the corpse of a golden malagma turns to dust in your hands.
+09:48:12.771 P H: Full, M: Full, E: High, W: High cekdb-
+09:48:13.541 | You have recovered balance on all limbs.
+09:48:13.542 P H: Full, M: Full, E: High, W: High cexkdb-
+09:48:13.545 > queue addclear freestand purge
+09:48:13.545 > order adder kill Ilsevar
+09:48:13.545 > g body
+09:48:13.545 > g gold
+09:48:13.545 > stand
+09:48:13.545 > wield shield dirk
+09:48:13.545 > dstab Ilsevar curare gecko
+09:48:13.607 | [System]: Queued freestand commands cleared.
+09:48:13.607 | [System]: Added PURGE to your freestand queue.
+09:48:13.608 | [System]: Running queued freestand command: PURGE
+09:48:13.608 | You purge every drop of venom from your bloodstream.
+09:48:13.608 P H: Full, M: Full, E: High, W: High cexkdb-
+09:48:13.692 | A death adder will not follow your orders.
+09:48:13.694 P H: Full, M: Full, E: High, W: High cexkdb-
+09:48:13.694 P H: Full, M: Full, E: High, W: High cexkdb-
+09:48:13.695 P H: Full, M: Full, E: High, W: High cexkdb-
+09:48:13.788 | You are not fallen or kneeling.
+09:48:13.789 P H: Full, M: Full, E: High, W: High cexkdb-
+09:48:13.789 -tar anorexia
+09:48:13.789 | Ilsevar eats an aurum flake.
+09:48:13.789 P H: Full, M: Full, E: High, W: High cexkdb-
+09:48:13.789 | You are already wielding a Shield of Absorption.
+09:48:13.789 | You are already wielding Thoth's fang.
+09:48:13.790 P H: Full, M: Full, E: High, W: Full cexkdb-
+09:48:13.790 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:48:13.790 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:48:13.790 | You quickly prick Ilsevar with your dirk.
+09:48:13.790 +tar paralysis
+09:48:13.790 +tar slickness
+09:48:13.790 > pt Ilsevar: paralysis slickness
+09:48:13.790 | Striking like a snake, you prick Ilsevar a second time with your dirk.
+09:48:13.790 +tar paralysis
+09:48:13.790 | Horror overcomes Ilsevar's face as his body stiffens into paralysis.
+09:48:13.790 | Balance used: 1.8s.
+09:48:13.791 P H: Full, M: Full, E: High, W: Full cekdb-
+09:48:13.843 P H: Full, M: Full, E: High, W: Full cekdb-
+09:48:13.929 -tar asthma
+09:48:13.929 -tar asthma
+09:48:13.929 | Ilsevar takes a long drag off his pipe.
+09:48:13.930 P H: Full, M: Full, E: High, W: Full cekdb-
+09:48:14.289 | A daemonic hyena snarls as she hurls herself at Ilsevar, raking her claws across his face.
+09:48:14.289 P H: Full, M: High, E: High, W: High cekdb-
+09:48:14.417 P H: Full, M: High, E: High, W: High cekdb-
+09:48:14.511 | Lightning-quick, Arador jabs Ilsevar with a Scimitar of Eagles.
+09:48:14.512 +tar healthleech
+09:48:14.512 | Ilsevar lets out a groan as his life is siphoned by the might of Evil.
+09:48:14.512 | Arador swings a Scimitar of Eagles at Ilsevar with all his might.
+09:48:14.512 P H: Full, M: High, E: High, W: High cekdb-
+09:48:14.512 +tar asthma
+09:48:14.512 +tar healthleech
+09:48:14.514 P H: Full, M: High, E: High, W: High cekdb-
+09:48:14.599 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:48:14.599 | Agathon lunges toward Ilsevar, but stumbles off balance as if expecting some barrier.
+09:48:14.599 P H: Full, M: High, E: High, W: High cekdb-
+09:48:14.690 +def rebounding
+09:48:14.690 | You feel an aura of rebounding surround you.
+09:48:14.691 P H: Full, M: High, E: High, W: High cekdb-
+09:48:15.241 -tar anorexia
+09:48:15.241 -tar paralysis
+09:48:15.241 | Ilsevar eats a bloodroot leaf.
+09:48:15.242 P H: Full, M: High, E: High, W: High cekdb-
+09:48:15.439 | You have recovered balance on all limbs.
+09:48:15.440 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:15.579 | You suddenly perceive the vague outline of an aura of rebounding around Arador.
+09:48:15.579 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:15.642 > queue addclear freestand purge
+09:48:15.642 > order adder kill Ilsevar
+09:48:15.642 > g body
+09:48:15.642 > g gold
+09:48:15.642 > stand
+09:48:15.642 > wield shield dirk
+09:48:15.642 > dstab Ilsevar curare gecko
+09:48:15.689 | [System]: Queued freestand commands cleared.
+09:48:15.689 | [System]: Added PURGE to your freestand queue.
+09:48:15.690 | [System]: Running queued freestand command: PURGE
+09:48:15.690 | You purge every drop of venom from your bloodstream.
+09:48:15.690 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:15.769 | A death adder will not follow your orders.
+09:48:15.769 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:15.770 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:15.770 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:15.770 | You are not fallen or kneeling.
+09:48:15.771 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:15.771 | You are already wielding a Shield of Absorption.
+09:48:15.771 | You are already wielding Thoth's fang.
+09:48:15.771 P H: Full, M: High, E: High, W: High cexkdb-
+09:48:15.771 -def rebounding
+09:48:15.771 | Your aura of weapons rebounding disappears.
+09:48:15.771 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:48:15.771 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:48:15.772 | You quickly prick Ilsevar with your dirk.
+09:48:15.772 +tar paralysis
+09:48:15.772 +tar slickness
+09:48:15.772 > pt Ilsevar: paralysis slickness
+09:48:15.772 | Striking like a snake, you prick Ilsevar a second time with your dirk.
+09:48:15.773 +tar paralysis
+09:48:15.773 | Horror overcomes Ilsevar's face as his body stiffens into paralysis.
+09:48:15.773 | Balance used: 1.8s.
+09:48:15.773 P H: Full, M: High, E: High, W: High cekdb-
+09:48:15.823 | Ilsevar ends his mantra as abruptly as it began.
+09:48:15.823 P H: Full, M: High, E: Full, W: High cekdb-
+09:48:15.824 | [Curing]: SMOKE MALACHITE
+09:48:15.824 | You take a long drag of malachite off your pipe.
+09:48:15.825 P H: Full, M: High, E: Full, W: High cekdb-
+09:48:15.912 P H: Full, M: High, E: Full, W: High cekdb-
+09:48:16.116 | Agathon moves in to engage Ilsevar.
+09:48:16.116 P H: Full, M: High, E: Full, W: High cekdb-
+# stopped: we killed Ilsevar | 444 rows | 10.0 s

@@ -1,0 +1,2996 @@
+6280h, 8562m ck-   (|--) (|--)
+Nothing can be seen here by that name.
+6280h, 8562m cek-  (4.69) (|--) (|--)
+[Curing]: INSOMNIA
+You clench your fists, grit your teeth, and banish all possibility of sleep.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+[Curing]: Scenario serpent ended.
+6280h, 8496m cek-   (|--) (|--)
+[System]: Prepended GET PEARL|GET GOLD|PUT GOLD IN PACK to your freestand queue.
+6280h, 8496m cek-   (|--) (|--)
+[fro 0.50 diz 1.00 dis 0.50]
+You may utilise the tree tattoo again.
+6280h, 8467m cek-   (|--) (|--)
+You may eat another plant or mineral.
+6280h, 8467m cek-   (|--) (|--)
+[Curing]: RIFTEAT ARSENIC
+You eat an arsenic pellet.
+Your eyes dim as you lose your sight.
+6280h, 8467m cekb-   (|--) (|--)
+Post successful! Link: https://ada-young.com/pastebin/d2oYb9Ob
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 8562m cekb-   (|--) (|--)
+You may eat another plant or mineral.
+6280h, 8562m cekb-   (|--) (|--)
+[Curing]: RIFTEAT CALAMINE
+You eat a calamine crystal.
+6280h, 8562m cekb-   (|--) (|--)
+You may eat another plant or mineral.
+6280h, 8562m cekb-   (|--) (|--)
+You have recovered equilibrium.=fs GET PEARL|GET GOLD|PUT GOLD IN PACK
+I see no "pearl" to take.
+I see no "gold" to take.
+You hold no "gold".
+6280h, 8542m ckb-   (|--) (|--)
+[fro 0.50 diz 1.00 dis 0.50]
+The aural world fades to silence.
+6280h, 8562m ckdb-   (|--) (|--)
+You feel an aura of rebounding surround you.
+6280h, 8540m ckdb-   
+[fro 0.50 diz 1.00 dis 0.50]
+6280h, 8562m ckdb-   
+6280h, 8562m ckdb-   
+Treyal dies, features contorted from the poison delivered by Lumarch Gaelyn, Hero in The Asterian 
+Jousting Grounds.
+6280h, 8532m ckdb-   
+Arivar gasps a final breath before succumbing to an ogre mage's magical power.
+6280h, 8562m ckdb-   
+An ogre brute has beaten Arivar to a bloody, lifeless pulp.
+6280h, 8507m ckdb-   
+-+fs EMBED DISSIPATE=fs EMBED DISSIPATE
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8562m ckdb-   
+-+fs EMBED PALPITATION=fs EMBED PALPITATION
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8562m ckdb-   
+-+fs EMBED TREMORS=fs EMBED TREMORS
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8562m ckdb-   
+-+fs EMBED ADDUCTION=fs EMBED ADDUCTION
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8562m ckdb-   
+-+fs EMBED HARMONY=fs EMBED HARMONY
+You retrieve your egg and sphere crystals and spin them vigorously, causing them to hover in the 
+air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 8362m cekdb-  (1.56) 
+-+fs EMBED CREEPS
+6280h, 8362m cekdb-   
+You have recovered equilibrium.=fs EMBED CREEPS
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8437m ckdb-   
+-+fs EMBED OSCILLATE=fs EMBED OSCILLATE
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8408m ckdb-   
+-+fs EMBED DISORIENTATION=fs EMBED DISORIENTATION
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8408m ckdb-   
+-+fs EMBED ENERGISE=fs EMBED ENERGISE
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8408m ckdb-   
+-+fs EMBED FOREST=fs EMBED FOREST
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8408m ckdb-   
+-+fs EMBED GRAVITY=fs EMBED GRAVITY
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8408m ckdb-   
+-+fs EMBED DISSONANCE=fs EMBED DISSONANCE
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8408m ckdb-   
+-+fs EMBED LULLABY=fs EMBED LULLABY
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8408m ckdb-   
+-+fs EMBED PLAGUE=fs EMBED PLAGUE
+You currently walk in Divine Grace and may neither be harmed nor harm another. To leave this state 
+of protection, you must RENOUNCE GRACE.
+6280h, 8408m ckdb-   
+-+fs TUNE HARMONY HEALING=fs TUNE HARMONY HEALING
+There is no harmony vibe here to tune.
+6280h, 8408m ckdb-   
+A pleasant harmony wafts by.
+6280h, 8408m ckdb-   
+-+fs VIBES MUFFLE=fs VIBES MUFFLE
+You call upon the elements to muffle your crystalline vibrations.
+6280h, 8142m cekdb-  (2.73) 
+6280h, 8142m cekdb-   
+You have recovered equilibrium.
+6280h, 8142m ckdb-   
+6280h, 8562m ckdb-   
+The shimmer of divine protection fades from around you.
+6280h, 8534m ckdb-   
+6280h, 8504m ckdb-   
+6280h, 8510m ckdb-   
+6280h, 8510m ckdb-   
+6280h, 8562m ckdb-   
+Occasional raindrops fall on your head as the drizzle continues.
+6280h, 8534m ckdb-   
+Audit records:
+Category                                  Value                           
+-------------------------------------------------------------------------------
+XP Bonus:                                   15%
+Critical Rate:                           49.38%
+Critical Hit Bonus:                       7.20%
+Celerity:                                     3
+Endurance:                       +9.97 to 19.95                          0
+Willpower:                      +11.94 to 23.88             -7.44 to 10.38
+Cutting:                                  54.5%
+Blunt:                                    57.5%
+Magical:                                  40.3%
+Fire:                                     37.7%
+Cold:                                     19.9%
+Poison:                                   29.2%
+Asphyxiation:                             11.9%
+Electricity:                              30.5%
+Psychic:                                  11.9%
+-------------------------------------------------------------------------------
+6280h, 8562m cexkdb-  (0.78) (1)
+You have recovered equilibrium.
+6280h, 8540m cxkdb-   
+You have recovered balance on all limbs.
+6280h, 8540m ckdb-   
+6280h, 8514m ckdb-   
+6280h, 8541m ckdb-   
+The tolling of an enormous gong from within the Oniar Estate resounds as the solemn herald of a new 
+challenger!
+6280h, 8541m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE=f STAND|STAND|W|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+There is no exit in that direction.
+What do you wish to examine?
+6280h, 8534m ckdb-   
+Focusing on the innate bond with your citymate, you set off south toward your goal.
+Mhaldor Road.
+-- v11102 ---
+      |
+     [ ]
+      |
+     [+]
+             
+             
+             
+-- 0:-1:4 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A runic totem is planted solidly in 
+the ground. A sigil in the shape of a small, rectangular monolith is on the ground.
+You see exits leading north and down.
+You are 5 rooms distant from your destination. (STOP to abort walking.)
+6280h, 8562m ckdb-   
+Focusing on the innate bond with your citymate, you set off down toward your goal.
+Mhaldor Road.
+-- v11101 ---
+             
+             
+             
+     [+]
+             
+     [=]
+             
+--- 0:0:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A sigil in the shape of a small, 
+rectangular monolith is on the ground. A runic totem is planted solidly in the ground.
+You see exits leading up and down.
+You are 4 rooms distant from your destination. (STOP to abort walking.)
+6280h, 8562m ckdb-   
+Focusing on the innate bond with your citymate, you set off down toward your goal.
+Mhaldor Road.
+-- v11097 ---
+             
+     [=]
+             
+     [+]
+             
+     [=]
+             
+-- 0:-1:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A runic totem is planted solidly in 
+the ground. A sigil in the shape of a small, rectangular monolith is on the ground. A large barracks
+is here providing the city's forces with rest and refuge.
+You see exits leading up and down.
+You are 3 rooms distant from your destination. (STOP to abort walking.)
+6280h, 8562m ckdb-   
+Focusing on the innate bond with your citymate, you set off down toward your goal.
+Mhaldor Road.
+-- v11096 ---
+             
+     [=]
+             
+     [+]
+             
+     [=]
+             
+-- 0:-2:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A runic totem is planted solidly in 
+the ground. A sigil in the shape of a small, rectangular monolith is on the ground.
+You see exits leading up and down.
+You are 2 rooms distant from your destination. (STOP to abort walking.)
+6280h, 8534m ckdb-   
+Focusing on the innate bond with your citymate, you set off down toward your goal.
+Mhaldor Road.
+-- v11095 ---
+             
+     [=]
+\           /
+  \  [+]  /
+    \   /
+ [S]-[@]-[S]
+             
+-- 0:-3:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. Some graffiti has been scrawled here.
+It reads, "No Non-Mhaldorians beyond this point." A rune resembling a horse has been sketched into 
+the ground here. A runic totem is planted solidly in the ground. Placed in preparatory memoriam, 
+implacable chiselwork marks this gravestone "PLOUTOS". A shimmering orb lies here, illuminating the 
+surrounding area with a slight glow. A large barracks is here providing the city's forces with rest 
+and refuge.
+You see exits leading up and down.
+You are 1 room distant from your destination. (STOP to abort walking.)
+6280h, 8534m ckdb-   
+Focusing on the innate bond with your citymate, you set off down toward your goal.
+Stygian Crossroads.
+-- v11090 ---
+\           /
+  \  [=]  /
+    \   /
+ [S]-[+]-[S]
+             
+     [=]
+             
+-- 0:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. Some graffiti has been scrawled here.
+It reads, "Through Brutality are the feeble destroyed." A runic totem is planted solidly in the 
+ground. A small mhun miner has been nailed upon a ridged, blood stained cross and left to perish. 
+The cadaverous figure here atop the Idol of Corruption seethes with hatred. A large school of 
+piranha swims here inside a deep, murky pool. A sewer grate looms darkly beneath your feet. There 
+are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along 
+the ground. There are 2 flail-wielding knights here. A look of disgust plastered across his face, 
+Mhaldorus intently surveys his surroundings. A great snowdrift blankets the area in a mantle of 
+wintry white. Lying flat on the ground is a key-shaped sigil. A flesh-wrought amalgamation prowls 
+restlessly, its mismatched limbs moving with eerie precision. Tasting the air with its long tongue, 
+a plated fernbeast claws at the ground in agitation. A gilded pike with the decapitated heads of 
+Talo, Amranu, Naytorlin, Mizik, Miriew, Pharaus, and Erishka has been erected here. A sigil in the 
+shape of a small, rectangular monolith is on the ground. Standing still as a statue, a blood steed 
+has fixed its fiery red eyes on some movement in the distance. The opaque form of a phantom harp 
+seal drifts here. A Baalzadeen demon towers over you, filling you with dread. An elegant bloodstone 
+bench is here. Legendary 'SB' Sprucebruce, Jagganeth of His Legion is riding on a phantom harp seal.
+He wields a Shield of Absorption in his left hand. Slave Sarek, Pestilent Disciple is here. He 
+wields a leaf-bladed ritual knife in his left hand. You may ENTER SUBDIVISION from here.
+You see exits leading northeast, east (closed door), west (closed door), northwest, up, and down.
+You have arrived at your destination!
+keneanung: Priority list changed to:
+	a Baalzadeen
+6280h, 8534m ckdb-   
+You are panting softly.
+6280h, 8534m ckdb-   
+Sprucebruce bursts into flame as a fiery efreeti spins into him.
+[bur 1.00]
+6280h, 8532m ckdb-   
+Sprucebruce takes some salve from a vial and rubs it on his body.
+6280h, 8532m ckdb-   
+You are breathing lightly.
+6280h, 8532m ckdb-   
+You have recovered your wind and are breathing normally once again.
+6280h, 8500m ckdb-   ---
+As you point an exquisite Mhaldorian staff of sterling silver at Sprucebruce, a scintilla of bright,
+burning light shoots out, striking him with focused elemental power.
+You sense a combustive spark take hold of Sprucebruce.
+(||||||||||||||||||--) 5430 90%
+6280h, 8334m cekdb-  (1.56) 
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6280h, 8334m cekdb-   
+You have recovered equilibrium.
+6280h, 8334m ckdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+5789h, 8409m ckdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+5789h, 8409m ckdb-   
+5789h, 8409m ckdb-   
+Flames ignite all over the body of Sprucebruce, fanned to intensity in an instant.
+5914h, 8551m ckdb-   
+[bur 1.00]
+[bur 1.00]
+Sprucebruce takes some salve from a vial and rubs it on his body.
+5914h, 8551m ckdb-   
+5914h, 8551m ckdb-   
+Sprucebruce bursts into flame as a fiery efreeti spins into him.
+[bur 1.00]
+5914h, 8551m ckdb-   
+5914h, 8551m ckdb-   
+Sprucebruce takes some salve from a vial and rubs it on his body.
+In a moment of forgiveness, you declare that you have no enemies.
+5914h, 8551m ckdb-   
+You feel an aura of rebounding surround you.
+5914h, 8522m ckdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+5789h, 8535m ckdb-   
+The water inside the murky pool stirs and bubbles with a sudden, swift and violent motion.
+6228h, 8562m ckdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+5737h, 8530m ckdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+5789h, 8529m ckdb-   
+5914h, 8562m ckdb-   
+5914h, 8535m ckdb-   
+6228h, 8562m ckdb-   
+do I go from here?"
+6228h, 8562m ckdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+5789h, 8530m ckdb-   
+6228h, 8562m ckdb-   
+6228h, 8562m ckdb-   
+6228h, 8540m ckdb-   
+You close your eyes momentarily and extend the range of your vision, seeking out the presence of 
+Mortus.
+You see that Mortus is located at North of New Thera in the Central Wilderness.  (1299)
+From your knowledge, that room is in Central Wilderness.
+6228h, 8540m cekdb-  (0.78) 
+You have recovered equilibrium.
+6228h, 8540m ckdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+Mhaldor Road.
+-- v11089 ---
+    \   /
+ [S]-[@]-[S]
+             
+     [+]
+             
+ [ ]-[^]-[ ]
+      |
+-- 0:-5:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A runic totem is planted solidly in 
+the ground. There are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy 
+Weaver's Fern along the ground. There are 3 flail-wielding knights here. A wooden vat rests on a 
+five-legged platform in the centre of the floor. A sigil in the shape of a small, rectangular 
+monolith is on the ground. An obsidian eye sigil is here. A bustling marketplace fills the area, its
+merchants haggling with villagers over goods bound for the city.
+You see exits leading up and down.
+keneanung: Priority list changed to:
+5737h, 8538m ckdb-   (4 - down)
+The gates of Mhaldor.
+-- v11400 ---
+             
+     [=]
+             
+ [ ]-[+]-[ ]
+      |
+             
+             
+-- 0:-6:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. Some graffiti has been scrawled here.
+It reads, "Through Subjugation shall His word be law." A runic totem is planted solidly in the 
+ground. A baleful apostate looms here, her daemonic companion at one side, and unholy daegger 
+hovering at the other. An enormous slab of volcanic obsidian towers over this area, the regulations 
+of Mhaldor etched upon its face. An occupied iron gibbet, suspended from a wooden gallows, creaks 
+ominously in the breeze. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the 
+ground. There are 2 flail-wielding knights here. An enormous slab of volcanic obsidian towers over 
+this area, the laws of Mhaldor etched upon its face. There are 2 malignant baalhuezen here. Taller 
+than some houses, a cart waits here. The broken fragments of a basalt altar litter the ground around
+the massive form of a bloodsteel stalagmite. A sigil in the shape of a small, rectangular monolith 
+is on the ground. Resting here with a haughty expression is a golden gryphon. A huge statue of the 
+Scimitar of Yen-Sorte stands here, thrusting skywards. Distradhith Pharaus Lichlord is here. His 
+features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He 
+wields Akanthos, an obsidian staff bound in willow in his left hand and a chained buckler of 
+volcanic glass bearing the arms of Sartan in his right.
+You see exits leading east, south, west, and up.
+5737h, 8538m ckdb-   (3 - s)
+Before two towering mountains. (road)
+-- v10577 ---
+             
+             
+      |
+     [+]
+    /
+ [ ]
+/   \
+-- 0:-6:0 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. An occupied iron gibbet, suspended 
+from a wooden gallows, creaks ominously in the breeze. A runic totem is planted solidly in the 
+ground. A decaying corpse has been impaled here upon a fifteen foot stake. A gilded pike with the 
+decapitated heads of Antoninus, Tabethys, Mizik, Dunn, Aegoth, Arcturus, and Naytorlin has been 
+erected here. A sigil in the shape of a small, rectangular monolith is on the ground. There is a 
+small group of chunks of animal fat here. There is a small group of pieces of fish here.
+You see exits leading north, southwest, and up.
+5737h, 8538m ckdb-   (2 - <script>)
+You are now wearing storm-grey wings cloaked in lightning.
+A phantom wind whips past, the air resonating with primordial, untrammelled power as a faint nimbus 
+of dissipating coruscation forms about you and a word echoes in your mind: Duanatharan.
+5737h, 8538m ckdb-   
+You quickly utter "Duanatharan" and your wings flare with power before swiftly carrying you up to 
+high above the clouds.
+High above the clouds. (indoors)
+--- v4882 ---
+             
+             
+    \ | /
+    -[+]-
+    / | \
+             
+             
+--- 0:0:2 ---
+You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, and 
+down.
+keneanung: WARNING: No exit to flee found, reusing north.
+5737h, 8538m ckdb-   (1 - nw)
+You remove storm-grey wings cloaked in lightning.
+The air about you stills, wind and tempest retreating as one beyond your perception into the eternal
+skies above and leaving behind only the faint scent of ozone and rain-touched petrichor.
+5737h, 8538m ckdb-   
+North of New Thera. (road)
+--- v1299 ---
+  |
+ [ ]
+    \ |
+     [+]
+    / | \
+          \ 
+            \
+- -28:16:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have
+overtaken this location. Dawn breaks across the land, the sky and its sparse clouds lit in fiery 
+hues by the rising sun. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the 
+ground. A small wooden sign is here. Waving about invisible papers in the air, a tall mime hawker 
+silently plies his wares. A tattered poster flutters nailed to a post, its ink still fresh with 
+fury. A set of animal footprints leads through the area. A merchant plies his potions here. A small 
+wooden lottery box stands here. A plain pine polling box rests unassumingly on a wooden podium 
+nearby. A sigil in the shape of a small, rectangular monolith is on the ground. Bedecked with brass 
+bells and covered in trinkets, a travelling cart leans here. Mortus, Ashtani Alchemist is here. He 
+wields an archaic dull buckler in his left hand. A temporary cart has been setup here, with a sign 
+indicating there are CART WARES for sale. 
+You see exits leading north, southeast, south, southwest, and northwest.
+keneanung: WARNING: No exit to flee found, reusing north.
+5737h, 8538m ckdb-   
+You point off to the southeast.
+6051h, 8536m ckdb-   
+You are breathing heavily.
+6051h, 8536m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|SE|P MIRROR HERE=f STAND|STAND|SE|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Along the Prelatorian Highway. (road)
+--- v1359 ---
+\
+  \ 
+    \
+     [+]-[ ]-
+             
+             
+             
+- -26:14:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun.
+You see exits leading east and northwest.
+A wormhole is here, leading to: Between mountain peaks (#9553) in Cyrene Road.
+What do you wish to examine?
+6051h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Shunai Bridge. (road)
+--- v1360 ---
+             
+             
+\           /
+ [ ]-[+]-[ ]-
+          | 
+             
+             
+- -25:14:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun.
+You see exits leading east and west.
+A wormhole is here, leading to: On the Delosian bridge (#1181) in Delos.
+What do you wish to examine?
+6051h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+East of the Shunai Bridge. (road)
+--- v1361 ---
+             
+             
+        /
+-[ ]-[+]- - -
+      |     /
+         [ ]
+             
+- -24:14:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A ladder 
+of long, soft leaves comprises a wispy Weaver's Fern along the ground. A small wooden sign is nailed
+crookedly to a post here.
+You see exits leading northeast, east, south, and west.
+What do you wish to examine?
+6051h, 8532m ckdb-   
+You are panting softly.
+6051h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Skirting the Aureliana Forest. (road)
+--- v1362 ---
+             
+             
+      |
+- - -[+]
+    / | \
+ [ ]     [ ]
+            \
+- -22:14:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A stone 
+figure kneels here, its head bowed low in repentance. A figure swathed in voluminous robes lingers 
+in the background.
+You see exits leading north, southeast, south, southwest, and west.
+A cowled courier briskly moves for the exit, paying you no attention.
+[Tip]: You may need to chase the courier and rough him up a bit before he'll talk.
+What do you wish to examine?
+6176h, 8562m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|SE|P MIRROR HERE=f STAND|STAND|SE|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Highway skirting the Aureliana Forest. (road)
+--- v1363 ---
+  |
+-[ ]
+/ | \
+     [+]
+        \
+         [ ]-
+             
+- -21:13:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun.
+You see exits leading southeast and northwest.
+What do you wish to examine?
+6176h, 8562m ckdb-   
+With the barest of whispers, a cowled courier glides in.
+6176h, 8535m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+There is no exit in that direction.
+What do you wish to examine?
+6176h, 8535m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|SE|P MIRROR HERE=f STAND|STAND|SE|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Passing the Aureliana Forest. (road)
+--- v1364 ---
+\
+ [ ]
+    \
+     [+]-[ ]-
+          |
+             
+             
+- -20:12:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun.
+You see exits leading east and northwest.
+What do you wish to examine?
+6176h, 8535m ckdb-   
+You are panting softly.
+6176h, 8535m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Highway north of the Aureliana. (road)
+--- v1365 ---
+             
+             
+\         | 
+ [ ]-[+]-[ ]
+      |   | \
+             
+             
+- -19:12:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A little 
+girl in a mermaid costume stands here, looking around eagerly.
+You see exits leading east, south, and west.
+What do you wish to examine?
+6176h, 8535m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Nearing Lake Vundamere. (road)
+--- v1366 ---
+             
+             
+      | 
+-[ ]-[+]
+  |   | \
+         [ ]-
+          |
+- -18:12:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A small 
+wooden sign is nailed crookedly to a post here.
+You see exits leading north, southeast, south, and west.
+What do you wish to examine?
+6176h, 8535m ckdb-   
+Narrowing your eyes, you squint off toward the north.
+Ivy-covered archway to Minia. (road)
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have
+overtaken this location. Vellis, the butterfly collector, potters about nearby. A ladder of long, 
+soft leaves comprises a wispy Weaver's Fern along the ground. A small wooden sign is nailed 
+crookedly to a post here. A logosmas stocking has been hung here, awaiting gifts. Ethereal mist 
+traces a pale echo of days past and times forgotten.
+You can see no further.
+6176h, 8535m ckdb-   
+6176h, 8535m ckdb-   
+You are breathing lightly.
+6176h, 8535m ckdb-   
+Your eyes are no longer focused on staring off to the north.
+6176h, 8535m ckdb-   
+You have recovered your wind and are breathing normally once again.
+6176h, 8510m ckdb-   
+  Common room of the Crystal Leaf Inn (1731) in the Central Wilderness.
+  The Crystal Leaf Shoppe (1732) in the Central Wilderness.
+  The Crystal Leaf Amphitheatre (12064) in the Central Wilderness.
+6280h, 8560m ckdb-   
+Highway north of the Aureliana. (road)
+--- v1365 ---
+             
+             
+\         | 
+ [ ]-[+]-[ ]
+      |   | \
+             
+             
+- -19:12:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A little 
+girl in a mermaid costume stands here, looking around eagerly.
+You see exits leading east, south, and west.
+6280h, 8560m ckdb-   (4 - w)
+Passing the Aureliana Forest. (road)
+--- v1364 ---
+\
+ [ ]
+    \
+     [+]-[ ]-
+          |
+             
+             
+- -20:12:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A figure 
+swathed in voluminous robes lingers in the background.
+You see exits leading east and northwest.
+A cowled courier briskly moves for the exit, paying you no attention.
+[Tip]: You may need to chase the courier and rough him up a bit before he'll talk.
+6280h, 8560m ckdb-   (3 - nw)
+Highway skirting the Aureliana Forest. (road)
+--- v1363 ---
+  |
+-[ ]
+/ | \
+     [+]
+        \
+         [ ]-
+             
+- -21:13:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun.
+You see exits leading southeast and northwest.
+6280h, 8560m ckdb-   (2 - nw)
+Skirting the Aureliana Forest. (road)
+--- v1362 ---
+             
+             
+      |
+- - -[+]
+    / | \
+ [ ]     [ ]
+            \
+- -22:14:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A stone 
+figure kneels here, its head bowed low in repentance.
+You see exits leading north, southeast, south, southwest, and west.
+6280h, 8560m ckdb-   (1 - n)
+Common room of the Crystal Leaf Inn. (indoors)
+--- v1731 ---
+          |
+         [ ]
+          | \
+ [S]-[+]-[ ]-
+      |
+             
+             
+- -22:15:-1 -
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have
+overtaken this location. A furry little humgii sits here, a hungry expression in his wide eyes. A 
+beautifully carved chessboard is attached firmly to a heavy stand here.
+You see exits leading east, south, west, and up.
+6280h, 8560m ckdb-   
+You are panting softly.
+6280h, 8560m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|S|P MIRROR HERE=f STAND|STAND|S|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Skirting the Aureliana Forest. (road)
+--- v1362 ---
+             
+             
+      |
+- - -[+]
+    / | \
+ [ ]     [ ]
+            \
+- -22:14:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A stone 
+figure kneels here, its head bowed low in repentance.
+You see exits leading north, southeast, south, southwest, and west.
+What do you wish to examine?
+6280h, 8560m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE=f STAND|STAND|W|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+East of the Shunai Bridge. (road)
+--- v1361 ---
+             
+             
+        /
+-[ ]-[+]- - -
+      |     /
+         [ ]
+             
+- -24:14:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun. A ladder 
+of long, soft leaves comprises a wispy Weaver's Fern along the ground. A small wooden sign is nailed
+crookedly to a post here.You see exits leading northeast, east, south, and west.
+What do you wish to examine?
+6280h, 8527m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE=f STAND|STAND|W|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Shunai Bridge. (road)
+--- v1360 ---
+             
+             
+\           /
+ [ ]-[+]-[ ]-
+          | 
+             
+             
+- -25:14:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun.
+You see exits leading east and west.
+A wormhole is here, leading to: On the Delosian bridge (#1181) in Delos.
+What do you wish to examine?
+6280h, 8527m ckdb-   
+You are panting softly.
+6280h, 8527m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE=f STAND|STAND|W|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Along the Prelatorian Highway. (road)
+--- v1359 ---
+\
+  \ 
+    \
+     [+]-[ ]-
+             
+             
+             
+- -26:14:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Dawn 
+breaks across the land, the sky and its sparse clouds lit in fiery hues by the rising sun.
+You see exits leading east and northwest.
+A wormhole is here, leading to: Between mountain peaks (#9553) in Cyrene Road.
+What do you wish to examine?
+6280h, 8527m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|NW|P MIRROR HERE=f STAND|STAND|NW|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+North of New Thera. (road)
+--- v1299 ---
+  |
+ [ ]
+    \ |
+     [+]
+    / | \
+          \ 
+            \
+- -28:16:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have
+overtaken this location. Dawn breaks across the land, the sky and its sparse clouds lit in fiery 
+hues by the rising sun. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the 
+ground. A small wooden sign is here. Waving about invisible papers in the air, a tall mime hawker 
+silently plies his wares. A tattered poster flutters nailed to a post, its ink still fresh with 
+fury. A set of animal footprints leads through the area. A merchant plies his potions here. A small 
+wooden lottery box stands here. A plain pine polling box rests unassumingly on a wooden podium 
+nearby. A sigil in the shape of a small, rectangular monolith is on the ground. Bedecked with brass 
+bells and covered in trinkets, a travelling cart leans here. Mortus, Ashtani Alchemist is here. He 
+wields an archaic dull buckler in his left hand. Sundered Yjai is here. His features are obscured by
+a protective cloth mask. He wields a lightweight archaic cavalry shield in his left hand. A 
+temporary cart has been setup here, with a sign indicating there are CART WARES for sale. 
+You see exits leading north, southeast, south, southwest, and northwest.
+What do you wish to examine?
+6280h, 8527m ckdb-   
+You are panting softly.
+6280h, 8527m ckdb-   
+6280h, 8562m ckdb-   
+You are breathing lightly.
+6280h, 8539m ckdb-   
+You have recovered your wind and are breathing normally once again.
+6280h, 8539m ckdb-   
+6280h, 8542m ckdb-   
+6280h, 8542m ckdb-   
+keneanung: WARNING: No exit to flee found, reusing southeast.
+You are now wearing storm-grey wings cloaked in lightning.
+A phantom wind whips past, the air resonating with primordial, untrammelled power as a faint nimbus 
+of dissipating coruscation forms about you and a word echoes in your mind: Duanatharan.
+You quickly utter "Duanathar" and your wings flare with power before swiftly carrying you up to on 
+the clouds.
+On the clouds. (indoors)
+--- v3885 ---
+             
+             
+    \ | /
+    -[+]-
+    / | \
+             
+             
+--- 0:0:0 ---
+A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Festooned with 
+trinkets and treasures, an elaborately designed shop cart stands proudly. The corpse of Amranu is 
+here, impaled by a narrow bone. A note on it reads, 'This is the end of those who would trifle with 
+Sprucebruce.' A temporary cart has been setup here, with a sign indicating there are CART WARES for 
+sale. 
+You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, up, 
+down, and in.
+You remove storm-grey wings cloaked in lightning.
+The air about you stills, wind and tempest retreating as one beyond your perception into the eternal
+skies above and leaving behind only the faint scent of ozone and rain-touched petrichor.
+6280h, 8516m ckdb-   
+The tolling of an enormous gong from within the Oniar Estate resounds as the solemn herald of a new 
+challenger!
+6280h, 8516m ckdb-   
+Channel History for: Newbie
+best directed at people on CLASSWHO."
+will happen automatically as long as you have the according cures."
+allows you to transfer your consciousness into a replica of your body. Insanity."
+DIRECTORY thing command, like DIRECTORY SHIRT. works in all citystates and Delos."
+told me to 'wait' and focus on task."
+list of shops where a shirt could be sold, and you could then WALKTO shopname."
+him."
+useful tattoo since it slows down bleeding."
+them off early."
+you with your cities, if you cannot find it."
+I just see the table of contents. How do I go to a specific section?"
+get a particular journal than by the ID?"
+Otherwise you want to sort them into bags, somehow."
+hands."
+in your normal inventory and not your pack."
+first (or whatever) number journal in your pack."
+does that work?"
+any skill AB <skill> <ability name>."
+WALK TO TEMPLE."
+me?"
+down the road."
+where exactly do I go from here?"
+6280h, 8562m ckdb-   
+keneanung: WARNING: No exit to flee found, reusing southeast.
+Skirting the hills along the Highway. (road)
+--- v1681 ---
+            /
+         [ ]
+        /
+ [ ]-[+]
+/
+             
+             
+-- -1:-4:0 --
+Radiant light joins with calescent heat, suffusing the area with a harsh, blinding mien. The first 
+rays of the breaking dawn reach across the heavens, illuminating a magnificent rainbow greeting the 
+rising sun. A symmetrical leather tent is constructed here, providing shelter against the elements.
+You see exits leading northeast and west.
+6280h, 8562m ckdb-   (2 - <script>)
+You are now wearing storm-grey wings cloaked in lightning.
+A phantom wind whips past, the air resonating with primordial, untrammelled power as a faint nimbus 
+of dissipating coruscation forms about you and a word echoes in your mind: Duanatharan.
+6280h, 8562m ckdb-   
+You quickly utter "Duanatharan" and your wings flare with power before swiftly carrying you up to 
+high above the clouds.
+High above the clouds. (indoors)
+--- v4882 ---
+             
+             
+    \ | /
+    -[+]-
+    / | \
+             
+             
+--- 0:0:2 ---
+You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, and 
+down.
+keneanung: WARNING: No exit to flee found, reusing southeast.
+6280h, 8562m ckdb-   (1 - nw)
+You remove storm-grey wings cloaked in lightning.
+The air about you stills, wind and tempest retreating as one beyond your perception into the eternal
+skies above and leaving behind only the faint scent of ozone and rain-touched petrichor.
+6280h, 8562m ckdb-   
+North of New Thera. (road)
+--- v1299 ---
+  |
+ [ ]
+    \ |
+     [+]
+    / | \
+          \ 
+            \
+- -28:16:0 --
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have
+overtaken this location. Dawn breaks across the land, the sky and its sparse clouds lit in fiery 
+hues by the rising sun. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the 
+ground. A small wooden sign is here. Waving about invisible papers in the air, a tall mime hawker 
+silently plies his wares. A tattered poster flutters nailed to a post, its ink still fresh with 
+fury. A set of animal footprints leads through the area. A merchant plies his potions here. A small 
+wooden lottery box stands here. A plain pine polling box rests unassumingly on a wooden podium 
+nearby. A sigil in the shape of a small, rectangular monolith is on the ground. Bedecked with brass 
+bells and covered in trinkets, a travelling cart leans here. Mortus, Ashtani Alchemist is here. He 
+wields an archaic dull buckler in his left hand. Sundered Yjai is here. His features are obscured by
+a protective cloth mask. He wields a lightweight archaic cavalry shield in his left hand. A 
+temporary cart has been setup here, with a sign indicating there are CART WARES for sale. 
+You see exits leading north, southeast, south, southwest, and northwest.
+keneanung: WARNING: No exit to flee found, reusing southeast.
+6280h, 8562m ckdb-   
+You are breathing lightly.
+6280h, 8562m ckdb-   
+You have recovered your wind and are breathing normally once again.
+6280h, 8539m ckdb-   
+Yjai leaves to the south.
+6280h, 8532m ckdb-   
+6280h, 8528m ckdb-   
+6280h, 8508m ckdb-   
+6280h, 8562m ckdb-   
+keneanung: WARNING: No exit to flee found, reusing southeast.
+You are now wearing storm-grey wings cloaked in lightning.
+A phantom wind whips past, the air resonating with primordial, untrammelled power as a faint nimbus 
+of dissipating coruscation forms about you and a word echoes in your mind: Duanatharan.
+You quickly utter "Duanathar" and your wings flare with power before swiftly carrying you up to on 
+the clouds.
+On the clouds. (indoors)
+--- v3885 ---
+             
+             
+    \ | /
+    -[+]-
+    / | \
+             
+             
+--- 0:0:0 ---
+A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Festooned with 
+trinkets and treasures, an elaborately designed shop cart stands proudly. The corpse of Amranu is 
+here, impaled by a narrow bone. A note on it reads, 'This is the end of those who would trifle with 
+Sprucebruce.' A temporary cart has been setup here, with a sign indicating there are CART WARES for 
+sale. 
+You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, up, 
+down, and in.
+You remove storm-grey wings cloaked in lightning.
+The air about you stills, wind and tempest retreating as one beyond your perception into the eternal
+skies above and leaving behind only the faint scent of ozone and rain-touched petrichor.
+6280h, 8532m ckdb-   
+keneanung: WARNING: No exit to flee found, reusing southeast.
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Steep mountainside.
+-- v10583 ---
+             
+             
+             
+ [_]-[+]
+             
+             
+             
+--- 1:0:3 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. The broken fragments of a basalt 
+altar litter the ground around the massive form of a bloodsteel stalagmite.
+You see exits leading west, up, and in.
+What do you wish to examine?
+6280h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE=f STAND|STAND|W|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Treacherous mountain path. (road)
+-- v10580 ---
+             
+             
+             
+     [+]-[x]
+             
+             
+             
+--- 0:0:3 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A fairly large group of chunks of 
+animal fat lies discarded here. A choice selection of whitened bones forms a haphazard pile. An 
+enormous block of black marble lies here, half-buried in the ground.
+You see exits leading east and down.
+What do you wish to examine?
+6280h, 8532m ckdb-   
+You have recovered your wind and are breathing normally once again.
+6280h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Treacherous mountain path. (road)
+-- v10579 ---
+             
+             
+             
+     [+]
+             
+ [^]
+/
+--- 0:0:2 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover.
+You see exits leading up and down.
+What do you wish to examine?
+6280h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Treacherous mountain path. (road)
+-- v10578 ---
+             
+             
+             
+     [+]
+             
+             
+             
+--- 0:0:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover.
+You see exits leading up and down.
+A wormhole is here, leading to: Hall of kings (#14072) in Blackrock.
+What do you wish to examine?
+6280h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Now now, don't be so hasty!
+What do you wish to examine?
+6280h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|D|P MIRROR HERE=f STAND|STAND|D|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Before two towering mountains. (road)
+-- v10577 ---
+             
+             
+      |
+     [+]
+    /
+ [ ]
+/   \
+-- 0:-6:0 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. An occupied iron gibbet, suspended 
+from a wooden gallows, creaks ominously in the breeze. A runic totem is planted solidly in the 
+ground. A decaying corpse has been impaled here upon a fifteen foot stake. A gilded pike with the 
+decapitated heads of Antoninus, Tabethys, Mizik, Dunn, Aegoth, Arcturus, and Naytorlin has been 
+erected here. A sigil in the shape of a small, rectangular monolith is on the ground. There is a 
+small group of chunks of animal fat here. There is a small group of pieces of fish here.
+You see exits leading north, southwest, and up.
+What do you wish to examine?
+6280h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|N|P MIRROR HERE=f STAND|STAND|N|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+The gates of Mhaldor.
+-- v11400 ---
+             
+     [=]
+             
+ [ ]-[+]-[ ]
+      |
+             
+             
+-- 0:-6:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. Some graffiti has been scrawled here.
+It reads, "Through Subjugation shall His word be law." A runic totem is planted solidly in the 
+ground. A baleful apostate looms here, her daemonic companion at one side, and unholy daegger 
+hovering at the other. An enormous slab of volcanic obsidian towers over this area, the regulations 
+of Mhaldor etched upon its face. An occupied iron gibbet, suspended from a wooden gallows, creaks 
+ominously in the breeze. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the 
+ground. There are 2 flail-wielding knights here. An enormous slab of volcanic obsidian towers over 
+this area, the laws of Mhaldor etched upon its face. There are 2 malignant baalhuezen here. Taller 
+than some houses, a cart waits here. The broken fragments of a basalt altar litter the ground around
+the massive form of a bloodsteel stalagmite. A sigil in the shape of a small, rectangular monolith 
+is on the ground. Resting here with a haughty expression is a golden gryphon. A huge statue of the 
+Scimitar of Yen-Sorte stands here, thrusting skywards. Distradhith Pharaus Lichlord is here. His 
+features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He 
+wields Akanthos, an obsidian staff bound in willow in his left hand and a chained buckler of 
+volcanic glass bearing the arms of Sartan in his right.
+You see exits leading east, south, west, and up.
+What do you wish to examine?
+6280h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|U|P MIRROR HERE=f STAND|STAND|U|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Mhaldor Road.
+-- v11089 ---
+    \   /
+ [S]-[@]-[S]
+             
+     [+]
+             
+ [ ]-[^]-[ ]
+      |
+-- 0:-5:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. A runic totem is planted solidly in 
+the ground. There are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy 
+Weaver's Fern along the ground. There are 3 flail-wielding knights here. A wooden vat rests on a 
+five-legged platform in the centre of the floor. A sigil in the shape of a small, rectangular 
+monolith is on the ground. An obsidian eye sigil is here. A bustling marketplace fills the area, its
+merchants haggling with villagers over goods bound for the city.
+You see exits leading up and down.
+What do you wish to examine?
+6280h, 8532m ckdb-   
+keneanung: Priority list changed to:
+	a Baalzadeen
+[System]: All queued commands cleared.+f STAND|STAND|U|P MIRROR HERE=f STAND|STAND|U|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Stygian Crossroads.
+-- v11090 ---
+\           /
+  \  [=]  /
+    \   /
+ [S]-[+]-[S]
+             
+     [=]
+             
+-- 0:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Rain pours down from the 
+sky, the dawn's light filtering dimly through the cloud cover. Some graffiti has been scrawled here.
+It reads, "Through Brutality are the feeble destroyed." A runic totem is planted solidly in the 
+ground. A small mhun miner has been nailed upon a ridged, blood stained cross and left to perish. 
+The cadaverous figure here atop the Idol of Corruption seethes with hatred. A large school of 
+piranha swims here inside a deep, murky pool. A sewer grate looms darkly beneath your feet. There 
+are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along 
+the ground. There are 2 flail-wielding knights here. A look of disgust plastered across his face, 
+Mhaldorus intently surveys his surroundings. A great snowdrift blankets the area in a mantle of 
+wintry white. Lying flat on the ground is a key-shaped sigil. A flesh-wrought amalgamation prowls 
+restlessly, its mismatched limbs moving with eerie precision. Tasting the air with its long tongue, 
+a plated fernbeast claws at the ground in agitation. A gilded pike with the decapitated heads of 
+Talo, Amranu, Naytorlin, Mizik, Miriew, Pharaus, and Erishka has been erected here. A sigil in the 
+shape of a small, rectangular monolith is on the ground. Standing still as a statue, a blood steed 
+has fixed its fiery red eyes on some movement in the distance. The opaque form of a phantom harp 
+seal drifts here. A Baalzadeen demon towers over you, filling you with dread. An elegant bloodstone 
+bench is here. Legendary 'SB' Sprucebruce, Jagganeth of His Legion is riding on a phantom harp seal.
+He wields a Shield of Absorption in his left hand. Slave Sarek, Pestilent Disciple is here. He 
+wields a leaf-bladed ritual knife in his left hand. You may ENTER SUBDIVISION from here.
+You see exits leading northeast, east (closed door), west (closed door), northwest, up, and down.
+What do you wish to examine?
+6280h, 8532m ckdb-   
+You are breathing lightly.
+6280h, 8532m ckdb-   
+You have recovered your wind and are breathing normally once again.
+6280h, 8540m ckdb-   
+Telox Ebonheart has battered Morduck to death in The Collosea en Duir.
+6280h, 8540m ckdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+5789h, 8540m ckdb-   
+6103h, 8562m ckdb-   
+The blazing light of the sun passes briefly behind the triune rings of Achaea, speckling the sky 
+first in obsidian, then silver, then pearly white.
+6103h, 8562m ckdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+5789h, 8533m ckdb-   
+Pharaus arrives from the down.
+6228h, 8562m ckdb-   
+Pharaus leaves to the northeast.
+6228h, 8562m ckdb-   
+6228h, 8562m ckdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+5789h, 8562m ckdb-   
+You seek out all mental presences within your reach:
+You sense Sprucebruce at Stygian Crossroads.                (11090)
+You sense Mystor at Arms of the Maldaathi.                  (12453)
+You sense Ysindrolir at Before a blood-stained crystal.     (12517)
+You sense Pharaus at A gloomy workshop.                     (33671)
+You sense Sarek at Stygian Crossroads.                      (11090)
+6228h, 8396m cekdb-  (3.12) "A gloomy workshop"
+{ "Pharaus" }
+"Before a blood-stained crystal"
+{ "Ysindrolir" }
+"Stygian Crossroads"
+{ "Sprucebruce", "Sarek" }
+"Arms of the Maldaathi"
+{ "Mystor" }
+You are not the member of any party.
+You are not the member of any party.
+You are not the member of any party.
+You are not the member of any party.
+You are not the member of any party.
+6228h, 8396m cekdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+5789h, 8446m cekdb-   
+You have recovered equilibrium.
+5789h, 8446m ckdb-   
+The tolling of an enormous gong from within the Oniar Estate resounds as the solemn herald of a new 
+challenger!
+5789h, 8446m ckdb-   
+Saibel arrives from the down.
+5914h, 8562m ckdb-   
+You have invited Saibel to join a party.
+5914h, 8562m cxkdb-   (2)
+Saibel nods her head at Sarek.
+5914h, 8532m cxkdb-   
+You have recovered balance on all limbs.
+6228h, 8562m ckdb-   
+6228h, 8562m ckdb-   
+afflictions and not die horribly quick."
+6228h, 8558m ckdb-   
+6228h, 8537m ckdb-   
+You seek out all mental presences within your reach:
+You sense Saibel at Stygian Crossroads.                     (11090)
+You sense Sprucebruce at Stygian Crossroads.                (11090)
+You sense Mystor at Arms of the Maldaathi.                  (12453)
+You sense Ysindrolir at Before a blood-stained crystal.     (12517)
+You sense Pharaus at A gloomy workshop.                     (33671)
+You sense Sarek at Stygian Crossroads.                      (11090)
+6228h, 8404m cekdb-  (3.12) "A gloomy workshop"
+{ "Pharaus" }
+"Before a blood-stained crystal"
+{ "Ysindrolir" }
+"Stygian Crossroads"
+{ "Saibel", "Sprucebruce", "Sarek" }
+"Arms of the Maldaathi"
+{ "Mystor" }
+6228h, 8404m cekdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+5737h, 8404m cekdb-   
+5737h, 8404m cekdb-   
+You have recovered equilibrium.
+5862h, 8547m ckdb-   
+The crystalline waters of Lake Narcisse shudder as a chorus of wolves, bears, and ravens erupts in 
+savage harmony, the wilds surging with predatory hunger.
+Siluria, Guardian of Narcisse shouts, "Tread lightly, Ysindrolir and Aroan. The wilds are hungry 
+this time of year."
+6176h, 8534m ckdb-   
+The tolling of an enormous gong from within the Oniar Estate resounds as the solemn herald of a new 
+challenger!
+6176h, 8534m ckdb-   
+6176h, 8534m ckdb-   
+Sarek leaves to the northeast.
+6176h, 8534m ckdb-   
+6176h, 8510m ckdb-   ---
+The tolling of an enormous gong from within the Oniar Estate resounds as the solemn herald of a new 
+challenger!
+6280h, 8562m ckdb-   
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6280h, 8562m ckdb-   
+6280h, 8562m ckdb-   
+You feel sickened and weak by the aura of death emanating from Sprucebruce.         -491 (magical) 
+Your lungs have recovered enough to smoke another mineral or plant.
+5789h, 8532m ckdb-   
+The following vibrations reside here:
+Vibration      Owner           Timer   Room
+-------------------------------------------------------------------------------------
+Reverberation  Tabethys        Muffled On the clouds
+Harmony        Tabethys        Muffled Before the gates of the Baelgrim Fortress
+5789h, 8532m cekdb-  (0.78) 
+You have recovered equilibrium.
+5789h, 8532m ckdb-   
+keneanung: Priority list changed to:
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE=f STAND|STAND|W|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+You open the door to the west.
+Drake Gloom. (indoors)
+-- v13229 ---
+    \
+      \  [=]
+        \   /
+     [+]-[@]-
+             
+         [=]
+             
+-- -1:-4:1 --
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. There are 5 Blackrock 
+clerics here. A runic totem is planted solidly in the ground. A sigil in the shape of a small, 
+rectangular monolith is on the ground. Lying flat on the ground is a key-shaped sigil. There are 2 
+daemonic hyenas here. Its flat surface displaying countless runes, a mirror-like servitor hovers 
+nearby. There are 8 lumps of red clay in a group here. Ruffian, a vile dingo prowls here, baring his
+teeth at anything that moves.  You see a sign indicating there are WARES for sale here.
+You see exits leading east (open door) and down (closed door).
+The door to the east slams shut.
+What do you wish to examine?
+6103h, 8562m ckdb-   
+There is no exit in that direction.
+6103h, 8532m ckdb-   
+keneanung: Priority list changed to:
+	a Baalzadeen
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+You open the door to the east.
+Stygian Crossroads.
+-- v11090 ---
+\           /
+  \  [=]  /
+    \   /
+ [S]-[+]-[S]
+             
+     [=]
+             
+-- 0:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down, 
+daylight edging the dark clouds with streaks of silver. Some graffiti has been scrawled here. It 
+reads, "Through Brutality are the feeble destroyed." A runic totem is planted solidly in the ground.
+A small mhun miner has been nailed upon a ridged, blood stained cross and left to perish. The 
+cadaverous figure here atop the Idol of Corruption seethes with hatred. A large school of piranha 
+swims here inside a deep, murky pool. A sewer grate looms darkly beneath your feet. There are 2 
+baleful apostates here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the 
+ground. There are 2 flail-wielding knights here. A look of disgust plastered across his face, 
+Mhaldorus intently surveys his surroundings. A great snowdrift blankets the area in a mantle of 
+wintry white. Lying flat on the ground is a key-shaped sigil. A flesh-wrought amalgamation prowls 
+restlessly, its mismatched limbs moving with eerie precision. Tasting the air with its long tongue, 
+a plated fernbeast claws at the ground in agitation. A gilded pike with the decapitated heads of 
+Talo, Amranu, Naytorlin, Mizik, Miriew, Pharaus, and Erishka has been erected here. A sigil in the 
+shape of a small, rectangular monolith is on the ground. Standing still as a statue, a blood steed 
+has fixed its fiery red eyes on some movement in the distance. The opaque form of a phantom harp 
+seal drifts here. A Baalzadeen demon towers over you, filling you with dread. An elegant bloodstone 
+bench is here. Saibel Aristata, Commandant is here. She wields a seven-tailed lash with silver 
+lancet tips in her left hand and a sable shield webbed in silver damascene in her right. Legendary 
+'SB' Sprucebruce, Jagganeth of His Legion is riding on a phantom harp seal. He wields a Shield of 
+Absorption in his left hand. You may ENTER SUBDIVISION from here.
+You see exits leading northeast, east (closed door), west (open door), northwest, up, and down.
+The door to the west slams shut.
+What do you wish to examine?
+6103h, 8532m ckdb-   
+keneanung: WARNING: No exit to flee found, reusing west.
+keneanung: Priority list changed to:
+You kick your mount in the haunches.
+Mhaldor Road.
+Mhaldor Road.
+Mhaldor Road.
+Mhaldor Road.
+Mhaldor Road.
+Mhaldor Road.
+-- v11102 ---
+      |
+     [ ]
+      |
+     [+]
+             
+             
+             
+-- 0:-1:4 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down, 
+daylight edging the dark clouds with streaks of silver. A runic totem is planted solidly in the 
+ground. A sigil in the shape of a small, rectangular monolith is on the ground.
+You see exits leading north and down.
+6103h, 8532m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|N|P MIRROR HERE=f STAND|STAND|N|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Before the gates of the Baelgrim Fortress.
+-- v10652 ---
+    / | \
+ [^] [ ] [^]
+      |
+     [+]
+      |
+     [_]
+             
+--- 0:0:4 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down, 
+daylight edging the dark clouds with streaks of silver. Some graffiti has been scrawled here. It 
+reads, "The Fifth Truth: The body may be made stronger through combat." A runic totem is planted 
+solidly in the ground. A sigil in the shape of a small, rectangular monolith is on the ground. There
+are 4 flail-wielding knights here. A large wooden board displays the various bounties the city has 
+placed. A crimson orb circling its brow, a Khaal Theurgist floats here surveying the surroundings.
+You see exits leading north (closed door) and south.
+What do you wish to examine?
+6103h, 8532m ckdb-   
+You feel an aura of rebounding surround you.
+6103h, 8532m ckdb-   
+-+fs EMBED DISSIPATE=fs EMBED DISSIPATE---
+You retrieve your torus crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6103h, 8332m cekdb-  (1.56) 
+-+fs EMBED PALPITATION
+6103h, 8332m cekdb-   
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6103h, 8332m cekdb-   
+You have recovered equilibrium.=fs EMBED PALPITATION
+You retrieve your cylinder crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6228h, 8274m cekdb-  (1.56) 
+Your lungs have recovered enough to smoke another mineral or plant.
+6228h, 8274m cekdb-   
+-+fs EMBED TREMORS
+6228h, 8274m cekdb-   
+A low, thrumming vibration fills the air.
+6228h, 8274m cekdb-   
+You have recovered equilibrium.=fs EMBED TREMORS
+You retrieve your disc and egg crystals and spin them vigorously, causing them to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6228h, 8072m cekdb-  (1.56) 
+-+fs EMBED ADDUCTION
+6228h, 8072m cekdb-   
+6280h, 8147m cekdb-   
+A vibration that hums irregularly fills the air.
+6280h, 8122m cekdb-   
+You have recovered equilibrium.=fs EMBED ADDUCTION
+You retrieve your disc and polyhedron crystals and spin them vigorously, causing them to hover in 
+the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7922m cekdb-  (1.56) 
+-+fs EMBED HARMONY
+6280h, 7922m cekdb-   
+As the tremors vibration embeds itself, a low rumbling can be heard.
+6280h, 7922m cekdb-   
+You have recovered equilibrium.=fs EMBED HARMONY
+That vibration is already embedded in this area.
+6280h, 7922m ckdb-   
+-+fs EMBED CREEPS=fs EMBED CREEPS
+You retrieve your torus crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7722m cekdb-  (1.56) 
+-+fs EMBED OSCILLATE
+6280h, 7722m cekdb-   
+A feeling of oppression overcomes you, as though air were compressing into you.
+6280h, 7722m cekdb-   
+You have recovered equilibrium.=fs EMBED OSCILLATE
+You retrieve your diamond crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7522m cekdb-  (1.56) 
+-+fs EMBED DISORIENTATION
+6280h, 7522m cekdb-   
+You feel an aura of rebounding surround you.
+6280h, 7500m cekdb-   
+The air is suddenly filled with tension.
+6280h, 7500m cekdb-   
+You have recovered equilibrium.=fs EMBED DISORIENTATION---
+You retrieve your spiral crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7300m cekdb-  (1.56) 
+-+fs EMBED ENERGISE
+6280h, 7300m cekdb-   
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6280h, 7300m cekdb-   
+A multi-toned, discordant music is faintly heard.
+6280h, 7300m cekdb-   
+had 3 other afflictions, but I wanted to get that rolling."
+6280h, 7300m cekdb-   
+You have recovered equilibrium.=fs EMBED ENERGISE
+You retrieve your polyhedron crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7271m cekdb-  (1.56) 
+-+fs EMBED FOREST
+6280h, 7271m cekdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 7271m cekdb-   
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+6280h, 8562m cekdb-   
+Your surroundings distort momentarily.
+6280h, 8562m cekdb-   
+You have recovered equilibrium.=fs EMBED FOREST
+You retrieve your diamond and pyramid crystals and spin them vigorously, causing them to hover in 
+the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 8334m cekdb-  (1.56) 
+-+fs EMBED GRAVITY
+6280h, 8334m cekdb-   
+A slightly charged, vibrating circle of energy appears on the ground and then fades from view.
+6280h, 8334m cekdb-   
+You have recovered equilibrium.=fs EMBED GRAVITY
+You retrieve your egg and torus crystals and spin them vigorously, causing them to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 8209m cekdb-  (1.56) 
+-+fs EMBED DISSONANCE
+6280h, 8209m cekdb-   
+A forest of small sharp crystals rises up from the ground.
+6280h, 8209m cekdb-   
+You may drink another health or mana elixir.
+6280h, 8209m cekdb-   
+You have recovered equilibrium.=fs EMBED DISSONANCE
+You retrieve your cylinder, sphere, and spiral crystals and spin them vigorously, causing them to 
+hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 8009m cekdb-  (1.56) 
+-+fs EMBED LULLABY
+6280h, 8009m cekdb-   
+The dust in the air around you suddenly drops to the ground.
+6280h, 7987m cekdb-   
+You have recovered equilibrium.=fs EMBED LULLABY
+You retrieve your pyramid crystal and spin it vigorously, causing it to hover in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7787m cekdb-  (1.56) 
+-+fs EMBED PLAGUE
+6280h, 7787m cekdb-   
+You feel an aura of rebounding surround you.
+6280h, 7785m cekdb-   
+A dissonant hum fills the air.
+6280h, 7785m cekdb-   
+You have recovered equilibrium.=fs EMBED PLAGUE---
+You retrieve your cube, pyramid, and spiral crystals and spin them vigorously, causing them to hover
+in the air.
+With a forceful gesture, you command the crystals to embed themselves into the ground.
+6280h, 7585m cekdb-  (1.56) 
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+You have smoked the last traces of malachite in a polished marble pipe.
+6280h, 7585m cekdb-   
+-+fs TUNE HARMONY HEALING
+6280h, 7585m cekdb-   
+The air vibrates with a gentle, seductive crooning.
+6280h, 7581m cekdb-   
+6280h, 7581m cekdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 7557m cekdb-   
+You have recovered equilibrium.
+[Curing]: OUTRIFT MALACHITE
+You remove 1 malachite, bringing the total in the rift to 927.
+6280h, 7557m ckdb-   
+[Curing]: PUT MALACHITE IN 577156
+You fill your pipe with a pinch of ground malachite.
+6280h, 7557m ckdb-   =fs TUNE HARMONY HEALING
+You tune your harmony vibration to heal afflictions.
+6280h, 7557m cekdb-  (1.95) 
+-+fs VIBES MUFFLE
+6280h, 7557m cekdb-   
+Your skin crawls as a feeling of filth permeates the air.
+6280h, 7728m cekdb-   
+You have recovered equilibrium.=fs VIBES MUFFLE
+You call upon the elements to muffle your crystalline vibrations.
+6280h, 7462m cekdb-  (2.73) 
+You have recovered equilibrium.
+6280h, 7508m ckdb-   
+You feel an aura of rebounding surround you.
+6280h, 7508m ckdb-   
+6280h, 7895m ckdb-   
+6280h, 8396m ckdb-   
+6280h, 8529m ckdb-   
+Occasional drops of rain fall to the ground from a sky grey with pregnant clouds.
+6280h, 8540m ckdb-   
+6280h, 8538m ckdb-   
+Archdeacon Maljer yells, "Bleed for the Lord! Water the world with your blood and sow a crop of 
+pain, for the harvest will be great and terrible."
+6280h, 8538m ckdb-   
+Channel History for: the Clan of Holocaust Inc
+the time."
+doesnt really matter."
+swapping."
+early and you are winning anyhow."
+prio swapping."
+they are now paralyzed."
+remain there for 5 minutes."
+but shit."
+deaf."
+pressure afflictions and not die horribly quick."
+weariness and had 3 other afflictions, but I wanted to get that rolling."
+6280h, 8508m ckdb-   
+Ysindrolir has been slain in the Oniar Estate by Caefir Aroan Shire.
+6280h, 8537m ckdb-   
+6280h, 8509m ckdb-   
+6280h, 8558m ckdb-   
+6280h, 8530m ckdb-   
+6280h, 8538m ckdb-   
+6280h, 8485m ckdb-   
+6280h, 8534m ckdb-   
+keneanung: WARNING: No exit to flee found, reusing south.
+Walking down the garden path.
+-- v51501 ---
+            /
+          /
+        /
+     [+]
+        \
+          \
+            \
+-- -5:0:0 ---
+The sun shines brightly overhead.
+You see exits leading northeast and southeast.
+Chiming akin to a spiteful bell, the wild mirth of Oberion, Lord of the Hunt arises upon the 
+midsummer breeze.
+Oberion, Lord of the Hunt shouts, "Dance upon midsummer's eve, Tabethys and Lyrin! Come nightfall, 
+we ride for worthy prey!"
+6280h, 8562m ckdb-   
+6280h, 8530m ckdb-   
+6280h, 8562m ckdb-   
+Lyrin, riding a Shala-Khulian jaguar, arrives from the southeast.
+A capricious djinn flows in from the southeast.
+The ground quakes underfoot as a hulking stoneback stomps in from the southeast.
+6280h, 8536m ckdb-   
+You nod your head at Lyrin.
+6280h, 8536m ckdb-   
+6280h, 8513m ckdb-   
+Tendril Lyrin, of the Bramble (male Grook).
+-------------------------------------------
+He is 681 years old, having been born on the 9th of Phaestian, 338 years after the fall of the 
+Seleucarian Empire.
+He is ranked 145th in Achaea.
+He is the 12th ranked combatant with a rating of 267.
+He is an extremely credible character.
+He is not known for acts of infamy.
+He is one of The Dauntless.
+He is an Elder in Eleusis.
+He is a Commander of the Verdant Horde(5) in the army of Eleusis.
+He is a member of the Magi class.
+He is considered to be approximately 105% of your might.
+He is a mentor and able to take on proteges.
+His motto: '.'
+See HONOURS DEEDS LYRIN to view his 15 special honours.
+6280h, 8513m cekdb-  (1.56) 
+6280h, 8513m cekdb-   
+You have recovered equilibrium.
+6280h, 8513m ckdb-   
+6280h, 8562m ckdb-   
+The corners of your mouth turn up as you grin mischievously.
+6280h, 8562m ckdb-   
+Walking down the garden path.
+-- v51501 ---
+            /
+          /
+        /
+     [+]
+        \
+          \
+            \
+-- -5:0:0 ---
+The sun shines brightly overhead. A long path of cobbled stone meanders towards the north as it 
+charts a winding route through a well-tended vegetable garden. Rows of cabbages and carrots fill one
+side of the trail, opposed by a series of bushes blooming with all manner of berries in a tumultuous
+cascade of green, red, blue, and black. The aroma of freshly-tilled soil joins fragrant white roses 
+in surrounding the centrepiece of this vibrant expanse, a grand marble fountain sculpted with 
+exacting detail into the form of a rearing seafoam nytrow, long-since absent the flowing crystalline
+waters that might normally accompany such a fearsome creature. Exuding umbral menace, a phantom 
+jaguar is crouched here. There are 2 hulking stonebacks here. A fiery efreeti spins madly here. 
+Whirling currents of air guard the figure of a capricious djinn. Tendril Lyrin, of the Bramble is 
+here, shrouded. He wields a red cedar staff in his left hand and a shimmering shield of platinum in 
+his right.
+You see exits leading northeast and southeast.
+6280h, 8539m ckdb-   
+Lyrin nods his head slowly, looking very wise.
+6280h, 8539m ckdb-   
+6280h, 8539m ckdb-   
+6280h, 8512m ckdb-   
+Lyrin's aura of weapons rebounding disappears.
+Lyrin casts a spell of erosion at you.
+Your chargeshield defence erodes away.
+6280h, 8562m ckdb-   
+Lyrin takes a long drag off his pipe.
+6280h, 8562m ckdb-   
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+6280h, 8496m cekdb-  (1.56) 
+On the edge of hearing, a strange sound begins to emanate from Lyrin.
+6280h, 8496m cekdb-   
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6280h, 8562m cekdb-   
+Your target is now: Lyrin (an adventurer)
+6280h, 8541m cekdb-   
+6280h, 8541m cekdb-   
+Lyrin is now one of your enemies.
+6280h, 8541m cekdb-   
+[System]: All queued commands cleared.+fs PVP
+6280h, 8541m cekdb-   
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Magma -> Lyrin
+Earth: Brokenleftarm -> Lyrin
+You direct your will against the temperance elixir which protects Lyrin and it burns away.
+(||||||||||||||||||--) 6195 91%
+6280h, 8415m cekdb-  (1.79) (|--) (|--)
+[bro 1.00]
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 8415m cekdb-   (|--) (|--)
+Lyrin takes some salve from a vial and rubs it on his arms.
+6280h, 8415m cekdb-   (|--) (|--)
+The air thrums about Lyrin as he weaves Elemental Earth, a flurry of rocks materialising to batter 
+and disorient you.                                                           -415 (physical blunt) 
+You clutch at your throat as an invisible noose snaps close about your neck.
+A lance of pain radiates from your right leg as it snaps beneath the ravages of some arcane force.
+5865h, 8415m cekdb- [😤 ↘ 🥴]  (|--) (|--)
+[Curing]: APPLY MENDING TO LEGS
+You take out some salve and quickly rub it on your legs.
+The bones in your right leg mend.
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+5865h, 8415m cekdb- [🥴]  (|--) (|--)
+[System]: All queued commands cleared.+fs PVP
+5865h, 8415m cekdb- [🥴]  (|--) (|--)
+You may apply another salve to yourself.
+5865h, 8415m cekdb- [🥴]  (|--) (|--)
+A chorus of vibrating tones can be heard.
+A chorus of vibrating tones can be heard.
+5865h, 8413m cekdb- [🥴]  (|--) (|--)
+                                                                                         dissonance
+5865h, 8413m cekdb- [🥴]  (|--) (|--)
+[dis 1.00]                                                                                  lullaby
+5865h, 8413m cekdb- [🥴]  (|--) (|--)
+[dis 1.00]
+Lyrin eats a goldenseal root.
+Lyrin clenches his fists and grits his teeth.
+5865h, 8413m cekdb- [🥴]  (|--) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Bombard -> Lyrin
+Air: Asthma -> Lyrin
+Earth: Paralysis -> Lyrin
+(||||||||||||||||----) 5750 84%
+[clu 1.00]
+5865h, 8310m cekdb- [🥴] (1.87) (|--) (||-) (|--)
+[par 1.00 ast 1.00 clu 1.00]
+You may eat another plant or mineral.
+5865h, 8310m cekdb- [🥴]  (|--) (||-) (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+5865h, 8310m cekdb-   (|--) (||-) (|--)
+[par 1.00 ast 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+5865h, 8310m cekdb-   (|--) (||-) (|--)                                                      creeps
+5865h, 8310m cekdb-   (|--) (||-) (|--)
+[par 1.00 ast 1.00 shy 1.00 clu 1.00]
+                                                                                        palpitation
+5865h, 8310m cekdb-   (|--) (||-) (|--)
+A look of extreme focus crosses the face of Lyrin.
+Lyrin takes a drink from an onyx vial.
+5865h, 8310m cekdb-   (|--) (||-) (|--)
+[par 1.00 ast 1.00 clu 1.00]
+(||||||||||||||||||||) 6803 100%
+[par 1.00 ast 1.00 clu 1.00]
+5865h, 8244m cekdb-   (|--) (||-) (|--)
+                                                                                          oscillate
+5865h, 8244m cekdb-   (|--) (||-) (|--)
+[par 1.00 ast 1.00 clu 1.00]
+Lyrin eats a bloodroot leaf.
+Lyrin touches a tree of life tattoo.
+The air thrums about Lyrin as he weaves Elemental Earth, a flurry of rocks materialising to batter 
+and disorient you.                                                           -415 (physical blunt) 
+A vicious wind rises, slashing air and grit flaying at your body and leaving you sensitive and raw.
+Your hearing is suddenly restored.
+A wave of arcane force slams into you, your bones shuddering and your vision swimming.
+5450h, 8222m cekb- [🥴 ♿]  (|--) (||-) (|--)
+[ast 0.50 clu 0.50]
+                                                                                            tremors
+5450h, 8222m cekb- [🥴 ♿]  (|--) (||-) (|--)
+You may eat another plant or mineral.
+5450h, 8222m cekb- [🥴 ♿]  (|--) (||-) (|--)
+Lyrin takes a drink from an onyx vial.
+5450h, 8222m cekb- [🥴 ♿]  (|--) (||-) (|--)
+[ast 0.50 clu 0.50]
+You are too stunned to be able to do anything.
+5450h, 8222m cekb- [🥴 ♿]  (|--) (||-) (|--)
+You have recovered equilibrium.
+5450h, 8222m ckb- [🥴 ♿]  (|--) (||-) (|--)
+You are no longer stunned.
+5450h, 8222m ckb- [🥴 ♿]  (|--) (||-) (|--)
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Shalestorm (start) -> Lyrin
+(||||||||||||||||||||) 6803 100%
+[ast 0.50 clu 0.50]
+5450h, 8090m cekb- [🥴] (1.87) (|--) (||-) (|--)
+[ast 0.50 clu 0.50]
+[System]: All queued commands cleared.+fs STAFF CAST SCINTILLA AT LYRIN
+5450h, 8090m cekb- [🥴]  (|--) (||-) (|--)
+Your mind feels suddenly vacant as a Shala-Khulian jaguar levels its gaze at you.
+5450h, 8090m cekb- [amn 🥴]  (|--) (||-) (|--)
+[ast 0.50 clu 0.50]
+[ast 0.50 clu 0.50]
+[ast 0.50 clu 0.50]
+Lyrin eats a piece of kelp.
+5450h, 8090m cekb- [amn 🥴]  (|--) (||-) (|--)
+You suddenly perceive the vague outline of an aura of rebounding around Lyrin.
+5450h, 8090m cekb- [amn 🥴]  (|--) (||-) (|--)
+Lyrin's aura of weapons rebounding disappears.
+Lyrin weaves fire and water as he directs his arcane might against you.
+You feel your skin dry and crack, your throat becoming parched and your stomach roiling-577 (fire) .
+The temperance defence which protects you burns away at the will of Lyrin.
+A wave of freezing water materialises as if from nothing, crashing down on you.
+A pervasive numbness begins to spread throughout your extremities.
+4873h, 8090m cekb- [amn 🥴 🥶 🤢 😩]  (|--) (||-) (|--)
+[Curing]: APPLY CALORIC
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+Lyrin takes a long drag off his pipe.
+4873h, 8090m cekb- [🥶 🤢 😩]  (|--) (||-) (|--)
+[Curing]: APPLY CALORIC
+You take out some salve and quickly rub it on your skin.
+The pervasive numbness in your extremities fades.
+4873h, 8090m cekb- [🤢 😩]  (|--) (||-) (|--)
+You may eat another plant or mineral.
+4873h, 8090m cekb- [🤢 😩]  (|--) (||-) (|--)
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+Your stomach becalms itself.
+[Curing]: Scenario serpent ended.
+4873h, 8090m cekb- [😩]  (|--) (||-) (|--)
+You have recovered equilibrium.=fs STAFF CAST SCINTILLA AT LYRIN
+As you point an exquisite Mhaldorian staff of sterling silver at Lyrin, a scintilla of bright, 
+burning light shoots out, striking him with focused elemental power.
+You sense a combustive spark take hold of Lyrin.
+4873h, 7990m cekb- [😩] (1.56) (|--) (||-) (|--)
+[System]: All queued commands cleared.+fs PVP
+4873h, 7990m cekb- [😩]  (|--) (||-) (|--)
+You may apply another salve to yourself.
+4873h, 7990m cekb- [😩]  (|--) (||-) (|--)
+Lyrin clicks his fingers and a bolt of lightning strikes from the air in a fulminous flash to 
+transfix you.
+Your nerve endings become electrified and you begin to tremble.                 -792 (electricity) 
+Breath stutters in your breast, and weakness crawls into every limb.
+A wave of heat rolls over you from the direction of Lyrin, and flames ignite upon your -407 (fire) 
+skin.
+3988h, 8065m cekb- [💥 🧛 sca 😩]  (|--) (||-) (|--)(fulmfocus)
+You feel an aura of rebounding surround you.
+3988h, 8065m cekb- [💥 🧛 sca 😩]  (|--) (||-) (|--)
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+[Curing]: Scenario serpent triggered.
+6042h, 8562m cekb- [💥 🧛 sca 😩]  (|--) (||-) (|--)
+You may eat another plant or mineral.
+6042h, 8562m cekb- [💥 🧛 sca 😩]  (|--) (||-) (|--)
+                                                                                           energise
+6042h, 8562m cekb- [💥 🧛 sca 😩]  (|--) (||-) (|--)
+Lyrin bursts into flame as a fiery efreeti spins into him.
+[bur 1.00]
+6042h, 8562m cekb- [💥 🧛 sca 😩]  (|--) (||-) (|--)
+                                                                                     disorientation
+6042h, 8562m cekb- [💥 🧛 sca 😩]  (|--) (||-) (|--)
+[diz 1.00 bur 1.00]
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your aching, pain-wracked body is soothed and calmed.
+Lyrin takes some salve from a vial and rubs it on his body.
+6042h, 8562m cekb- [💥 sca 😩]  (|--) (||-) (|--)
+[diz 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+You: Dehydrate -> Lyrin
+The skin of Lyrin begins to dry and crack as he grows pale.
+Fire: Scalded > Burning -> Lyrin
+Water: Frostbite -> Lyrin
+(|||||||||||||-------) 4457 65%
+[diz 1.00]
+6042h, 8466m cekb- [💥 sca 😩] (1.79) (|--) (||-) (|--) (||-)
+[nau 1.00 wea 1.00 diz 1.00 bur 1.00]performing burning
+[wea 1.00 fro 1.00 nau 1.00 diz 1.00 bur 1.00]performing burning
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+Lyrin eats a piece of kelp.
+Lyrin takes a drink from an onyx vial.
+Lyrin eats some irid moss.ILLUSION
+6042h, 8466m cekb- [💥 sca 😩]  (|--) (||-) (|--) (||-)
+[fro 1.00 nau 1.00 diz 1.00 bur 1.00]performing burning
+You may not assess someone again so soon after doing so previously.
+6042h, 8466m cekb- [💥 sca 😩]  (|--) (||-) (|--) (||-)
+[fro 1.00 nau 1.00 diz 1.00 bur 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+6042h, 8466m cekb- [💥 sca 😩]  (|--) (||-) (|--) (||-)
+[fro 1.00 nau 1.00 diz 1.00 bur 1.00]performing burning
+[System]: All queued commands cleared.+fs PVP
+6042h, 8466m cekb- [💥 sca 😩]  (|--) (||-) (|--) (||-)
+Huge boulders hammer at Lyrin as they materialise from the very air.
+Shalestorm: Broken right arm -> Lyrin
+6042h, 8466m cekb- [💥 sca 😩]  (|--) (||-) (|--) (||-)
+[nau 1.00 fro 1.00 bro 1.00 diz 1.00 bur 1.00]performing burning                             plague
+6042h, 8466m cekb- [💥 sca 😩]  (|--) (||-) (|--) (||-)
+Your body begins to vibrate in sympathetic resonance with a stridulation vibration.
+6042h, 8466m cekb- [💥 sca str 😩]  (|--) (||-) (|--) (||-)
+A look of extreme focus crosses the face of Lyrin.
+6042h, 8466m cekb- [💥 sca str 😩]  (|--) (||-) (|--) (||-)
+[fro 1.00 bro 1.00 nau 1.00 bur 1.00]performing burning
+[fro 1.00 bro 1.00 nau 1.00 bur 1.00]performing burning
+Lyrin takes some salve from a vial and rubs it on his body.
+6042h, 8466m cekb- [💥 sca str 😩]  (|--) (||-) (|--) (||-)
+[fro 1.00 bro 1.00 nau 1.00]
+You may eat another plant or mineral.
+Lyrin sweeps a red cedar staff over his head and a great wind rises, picking you up in an unnatural 
+grasp and casting you violently about before hurling you back to the ground. -584 (physical blunt) 
+5458h, 8466m cekb- [💫 💥 ♿ sca str 😩]  (|--) (||-) (|--) (||-)
+[fro 1.00 bro 1.00 nau 1.00]
+Your lungs have recovered enough to smoke another mineral or plant.
+You have recovered equilibrium.
+5583h, 8562m ckb- [💫 💥 ♿ sca str 😩]  (|--) (||-) (|--) (||-)
+Lyrin eats a ginseng root.
+5583h, 8562m ckb- [💫 💥 ♿ sca str 😩]  (|--) (||-) (|--) (||-)
+[fro 1.00 bro 1.00]                                                                       dissipate
+5583h, 8562m ckb- [💫 💥 ♿ sca str 😩]  (|--) (||-) (|--) (||-)
+You are no longer stunned.
+5583h, 8562m ckb- [💫 💥 ♿ sca str 😩]  (|--) (||-) (|--) (||-)
+Flames ignite all over the body of Lyrin, fanned to intensity in an instant.
+5583h, 8562m ckb- [💫 💥 ♿ sca str 😩]  (|--) (||-) (|--) (||-)
+[fro 1.00 bro 1.00 bur 1.00]performing burning
+[fro 1.00 bro 1.00 bur 1.00]performing burning
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Lyrin
+Fire: Blistered -> Lyrin
+(|||||||||||||||||---) 5932 87%
+[fro 1.00 bro 1.00 bur 1.00]performing burning
+5583h, 8416m cekb- [💫 💥 sca str 😩] (1.87) (|--) (||-) (|--) (|||)
+[fro 1.00 bro 1.00 bur 1.00]♨ performing burning
+[fro 1.00 bro 1.00 bur 1.00]♨ performing burning
+[fro 1.00 bro 1.00 bur 1.00]♨ performing burning
+[fro 1.00 bro 1.00 bur 1.00]♨ performing burning
+[fro 1.00 bro 1.00 bur 1.00]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+5583h, 8416m cekb- [💫 💥 sca str 😩]  (|--) (||-) (|--) (|||)
+[fro 1.00 bro 1.00 bur 1.00]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+5583h, 8416m cekb- [💫 💥 sca str 😩]  (|--) (||-) (|--) (|||)
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+5583h, 8416m cekb- [💫 💥 sca str 😩]  (||-) (|--) (|||)
+[fro 1.00 bro 1.00 bur 1.00]performing burning
+[fro 1.00 bro 1.00 bur 1.00]performing burning
+[fro 1.00 bro 1.00 bur 1.00]performing burning
+[fro 1.00 bro 1.00 bur 1.00]performing burning
+Lyrin weaves fire and water as he directs his arcane might against you.
+You feel your skin dry and crack, your throat becoming parched and your stomach roiling.
+Fires ignite across your failing body.                                                 -741 (fire) 
+A searing spark ignites within your chest, the insidious heat spreading like wildfire and causing 
+your skin to bubble and blister.
+A flurry of icicles materialise to slice at you in a hail of freezing daggers.         -310 (cold) 
+4532h, 8416m cekb- [bli bur 💫 💥 🤢 sca str 🗣 😩]  (||-) (|--) (|||)
+                                                                                          oscillate
+4532h, 8416m cekb- [bli bur 💫 💥 🤢 sca str 🗣 😩]  (||-) (|--) (|||)
+[Curing]: APPLY MENDING TO BODY
+You take out some salve and quickly rub it on your body.
+The raging fire about your skin goes out.
+4532h, 8416m cekb- [bli 💫 💥 🤢 sca str 🗣 😩]  (||-) (|--) (|||)
+You may eat another plant or mineral.
+4532h, 8416m cekb- [bli 💫 💥 🤢 sca str 🗣 😩]  (||-) (|--) (|||)
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are no longer suffering from the ravages of fulminous energy.
+4532h, 8416m cekb- [bli 💫 🤢 sca str 🗣 😩]  (||-) (|--) (|||)
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+You are no longer dizzy.
+4532h, 8224m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--) (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Emanation Fire -> Lyrin
+(|||||||||||||-------) 4610 67%
+[fro 1.00 bro 1.00 bur 1.00]performing burning
+4532h, 8092m cekb- [bli 🤢 sca str 🗣 😩] (1.87) (||-) (|--)
+[fro 1.00 bro 1.00 bur 1.00]♨ performing burning
+[fro 1.00 bro 1.00 bur 1.00]♨ performing burning
+[fro 1.00 bro 1.00 bur 1.00]♨ performing burning                                         dissonance
+4532h, 8092m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--)
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+You may drink another health or mana elixir.
+4532h, 8092m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--)
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+Lyrin eats a goldenseal root.
+6084h, 8092m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--)
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+6084h, 8092m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--)
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+6084h, 8092m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--)
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+                                                                                            lullaby
+6084h, 8092m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--)
+[System]: All queued commands cleared.+fs PVP
+6084h, 8092m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--)
+Lyrin clenches his fists and grits his teeth.
+Lyrin takes a drink from an onyx vial.
+6084h, 8092m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--)
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+(|||||||||||||||||---) 6040 88%
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+6084h, 8026m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--)
+6084h, 8026m cekb- [bli 🤢 sca str 🗣 😩]  (||-) (|--)
+[bur 1.00 fro 1.00 bro 1.00 shy 1.00 dis 1.00]♨ performing burning
+Your mind feels suddenly vacant as a Shala-Khulian jaguar levels its gaze at you.
+6084h, 8026m cekb- [amn bli 🤢 sca str 🗣 😩]  (||-) (|--)
+You may apply another salve to yourself.
+6084h, 8026m cekb- [amn bli 🤢 sca str 🗣 😩]  (||-) (|--)
+A look of extreme focus crosses the face of Lyrin.
+6084h, 8026m cekb- [amn bli 🤢 sca str 🗣 😩]  (|--) (|--)
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+The air thrums about Lyrin as he weaves Elemental Earth, a flurry of rocks materialising to batter 
+and disorient you.
+Little more than a grunt escapes your throat while the blow batters your body-332 (physical blunt) .
+You clutch at your throat as an invisible noose snaps close about your neck.
+A wave of arcane force slams into you, your bones shuddering and your vision swimming.
+5752h, 8026m cekb- [amn 😤 bli 🥴 🤢 ♿ sca str 🗣 😩]  (|--) (|--)
+You may eat another plant or mineral.
+5752h, 8026m cekb- [amn 😤 bli 🥴 🤢 ♿ sca str 🗣 😩]  (|--) (|--)
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+You are no longer stunned.
+You may eat another bit of irid moss or potash.
+5752h, 8026m cekb- [amn 😤 bli 🥴 🤢 ♿ sca str 🗣 😩]  (|--) (|--)
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+[Curing]: RIFTEAT MAGNESIUM
+Lyrin eats a goldenseal root.
+5752h, 8026m cekb- [😤 bli 🥴 🤢 ♿ sca str 🗣 😩]  (|--) (|--)
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+You have recovered equilibrium.
+5752h, 8026m ckb- [😤 bli 🥴 🤢 ♿ sca str 🗣 😩]  (|--) (|--)
+Huge boulders hammer at Lyrin as they materialise from the very air.
+Shalestorm: Broken left leg -> Lyrin
+You can no longer maintain your shalestorm against Lyrin.
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+Boulders cease materialising to pummel Lyrin.
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Lyrin
+You send a spray of sparks to assault Lyrin.
+(||||||||||||||------) 5024 73%
+[fro 1.00 bro 1.00 bur 1.00 dis 1.00]♨ performing burning
+5752h, 7880m cekb- [😤 bli 🥴 🤢 sca str 🗣 😩] (1.87) (|--) (|--)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]performing burning
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+Lyrin eats some irid moss.ILLUSION
+5752h, 7880m cekb- [😤 bli 🥴 🤢 sca str 🗣 😩]  (|--) (|--)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+Your mind is able to focus once again.
+5752h, 7880m cekb- [😤 bli 🥴 🤢 sca str 🗣 😩]  (|--) (|--)
+You suddenly perceive the vague outline of an aura of rebounding around Lyrin.
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+5752h, 7880m cekb- [😤 bli 🥴 🤢 sca str 🗣 😩]  (|--) (|--)
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Your tongue will finally obey your commands properly.
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+5752h, 7714m cekb- [😤 bli 🥴 🤢 sca str 😩]  (|--) (|--)
+[System]: All queued commands cleared.+fs PVP
+5752h, 7714m cekb- [😤 bli 🥴 🤢 sca str 😩]  (|--) (|--)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+5752h, 7714m cekb- [😤 bli 🥴 🤢 sca str 😩]  (|--) (|--)
+Lyrin's aura of weapons rebounding disappears.
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+Lyrin weaves earth and water and a torrent of thick sticky mud thunders forth to roll over you, 
+knocking you off your feet.
+The protective covering coating your skin sloughs off.
+You lose purchase on a phantom jaguar.                                       -436 (physical blunt) 
+Your ribs give way under the force of a terrible invisible blow.
+Lyrin makes no motion or word, but a roiling nausea rolls through you, a terrible dizziness and 
+rejection as bile fills the back of your throat.
+5316h, 7714m cekb- [🍽 😤 bli 🥴 cra 🤢 pro sca 🧼 str 😩]  (|--) (|--)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+Lyrin takes a long drag off his pipe.
+5316h, 7714m cekb- [🍽 😤 bli 🥴 cra 🤢 pro sca 🧼 str 😩]  (|--) (|--)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+5316h, 7714m cekb- [🍽 😤 bli 🥴 cra 🤢 pro sca 🧼 str 😩]  (|--) (|--)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]performing burning
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]performing burning
+You may eat another plant or mineral.
+5316h, 7714m cekb- [🍽 😤 bli 🥴 cra 🤢 pro sca 🧼 str 😩]  (|--) (|--)
+You have recovered equilibrium.
+[Curing]: STAND
+You stand up.
+5316h, 7714m ckb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (|--) (|--)
+[Curing]: VAULT 676991
+You easily vault onto the back of a phantom jaguar.
+With a growl only you can hear, a phantom jaguar shifts to adjust to your position.
+5316h, 7714m ckb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (|--) (|--)=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Lyrin
+Fire: Scalded > Burning -> Lyrin
+(||||||||||||--------) 4313 63%
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]performing burning
+5316h, 7568m cekb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩] (1.87) (|--) (||-)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+5316h, 7543m cekb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (|--) (||-)
+5316h, 7543m cekb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (|--) (||-)
+You must regain equilibrium first.
+5316h, 7543m cekb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (|--) (||-)
+You are already concentrating on regaining equilibrium.
+5316h, 7543m cekb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (|--) (||-)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+Lyrin bursts into flame as a fiery efreeti spins into him.
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+5316h, 7543m cekb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (||-)
+You may drink another health or mana elixir.
+5316h, 7543m cekb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (||-)
+You must regain equilibrium first.
+5316h, 7543m cekb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (||-)
+You cannot contain the convulsions in your stomach any longer and double over, r-671 (unblockable) 
+etching violently.
+4645h, 7543m cekb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (||-)
+You feel an aura of rebounding surround you.
+4645h, 7543m cekb- [🍽 😤 bli 🥴 cra 🤢 sca 🧼 str 😩]  (||-)
+[Curing]: APPLY HEALTH TO TORSO
+You take some elixir from an oaken vial and rub it into your torso.
+You can breathe easily once again.
+4645h, 7543m cekb- [🍽 😤 bli 🥴 🤢 sca 🧼 str 😩]  (||-)
+You are already concentrating on regaining equilibrium.
+4645h, 7543m cekb- [🍽 😤 bli 🥴 🤢 sca 🧼 str 😩]  (||-)
+Your mind is able to focus once again.
+A single, piercing note emanates from Lyrin, a sound to set teeth on edge and glass to shattering.
+A primal terror comes over you.
+The overloaded vibrations reach a devastating frequency, lashing out at you.
+Hmmmm. Why must everything be so difficult to figure out?
+4645h, 7543m cekb- [🌆 🍽 😤 bli 📦 🥴 fea 🤢 sca 🧼 str 🤪 😩]  (||-)
+You must regain equilibrium first.
+4645h, 7543m cekb- [🌆 🍽 😤 bli 📦 🥴 fea 🤢 sca 🧼 str 🤪 😩]  (||-)
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Food is no longer repulsive to you.
+[Curing]: COMPOSE
+There is nothing to fear but fear itself.
+[Curing]: EAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+[Curing]: OUTR POTASH
+You wail like an old woman.
+[Curing]: EAT POTASH
+What do you want to eat?
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+You give up a round of applause.
+4645h, 7377m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning                          tremors
+4959h, 7452m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+                                                                                             plague
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+4959h, 7452m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+You must regain equilibrium first.
+4959h, 7450m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+You are already concentrating on regaining equilibrium.
+4959h, 7450m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+Lyrin eats a piece of kelp.
+Lyrin takes a drink from an onyx vial.
+Lyrin takes a drink from an onyx vial.
+4959h, 7448m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+You pick your nose absently.
+4959h, 7446m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+(|||||||||||||||||---) 5851 86%
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+4959h, 7380m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+You may not assess someone again so soon after doing so previously.
+4959h, 7380m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+You burp obscenely.
+4959h, 7380m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+You must regain equilibrium first.
+4959h, 7380m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+You are already concentrating on regaining equilibrium.
+4959h, 7380m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+Terror descends upon you and your head swims - you must find shelter!
+You are recovering equilibrium and cannot move yet.
+4959h, 7380m cekb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+You have recovered equilibrium.
+4959h, 7380m ckb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+[bur 1.00 fro 1.00 bro 1.00 dis 1.00 bro 1.00]♨ performing burning
+You flap your arms madly.
+4959h, 7380m ckb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+[System]: All queued commands cleared.+fs PVP=fs PVP
+You have no mercy.
+You burp obscenely.
+You pull down your pants and moon the world.
+You may not assess someone again so soon after doing so previously.
+4959h, 7380m ckb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+Lyrin touches a tree of life tattoo.
+4959h, 7380m ckb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+[bro 0.75 fro 0.75 bro 0.75 bur 1.00 dis 0.75]♨ performing burning                      palpitation
+4959h, 7380m ckb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+                                                                                          dissipate
+4959h, 7380m ckb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+You may eat another plant or mineral.
+4959h, 7380m ckb- [🌆 😤 bli 📦 🥴 🤢 sca 🧼 str 🤪]  (||-)
+[bro 0.75 fro 0.75 bro 0.75 bur 1.00 dis 0.75]♨ performing burning
+[Curing]: EAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: SMOKE REALGAR
+"The voices! The voices! Get them out of my head!!" you moan, holding your head in pain.
+[Curing]: SMOKE REALGAR
+Your mind is whirling with thoughts - you cannot settle down to sleep.
+[Curing]: SMOKE REALGAR
+You take a long drag of realgar off your pipe.
+Your glands cease their oily secretion.
+[Curing]: OUTR SILERIS
+You remove 1 sileris, bringing the total in the rift to 20.
+[Curing]: APPLY SILERIS
+You apply a sileris berry to yourself.
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+4959h, 7380m ckb- [🌆 bli 📦 🥴 🤢 sca str 🤪]  (||-)
+[bro 0.75 fro 0.75 bro 0.75 bur 1.00 dis 0.75]performing burning
+[bro 0.75 fro 0.75 bro 0.75 bur 1.00 dis 0.75]performing burning
+                                                                                           energise
+4959h, 7380m ckb- [🌆 bli 📦 🥴 🤢 sca str 🤪]  (||-)
+Your mind is able to focus once again.
+4959h, 7380m ckb- [🌆 bli 📦 🥴 🤢 sca str 🤪]  (||-)
+[bro 0.75 fro 0.75 bro 0.75 bur 1.00 dis 0.75]performing burning
+[System]: All queued commands cleared.+fs PVP=fs PVP
+You have no mercy.
+You sweep across the floor, leaping and twirling like a true master.---
+You: Firelash -> Lyrin
+Fire: Burning -> Lyrin
+My friend, clearly you know little of the sultry tango, if you think that you can perform it without
+a partner.
+4959h, 7300m cekb- [🌆 bli 📦 🥴 🤢 sca str 🤪] (1.87) (|||)
+[bro 0.75 fro 0.75 bro 0.75 bur 1.00 dis 0.75]♨ performing burning
+[bro 0.75 fro 0.75 bro 0.75 bur 1.00 dis 0.75]♨ performing burning
+[bro 0.75 fro 0.75 bro 0.75 bur 1.00 dis 0.75]♨ performing burning
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Small spaces no longer frighten you.
+4959h, 7134m cekb- [🌆 bli 🥴 🤢 sca str 🤪]  (|||)
+Lyrin makes the slightest flick with a red cedar staff, and a deluge of freezing water descends like
+the hand of some angered titan to smash you with a hammer colder than the oldest grave-1040 (cold) .
+3919h, 7134m cekb- [🌆 bli 🥴 dis 🤢 sca str 🤪 🗣]  (|||)                                oscillate
+3919h, 7134m cekb- [🌆 bli 🥴 dis 🤢 sca str 🤪 🗣]  (|||)
+[Curing]: CONCENTRATE
+You begin intense concentration to restore your equilibrium.
+[Curing]: APPLY CALORIC
+You take out some salve and quickly rub it on your skin.
+A feeling of comfortable warmth spreads over you.
+[Curing]: OUTR POTASH
+You grunt a bit and then let out a loud "OINK!"
+[Curing]: EAT POTASH
+What do you want to eat?
+3919h, 7134m cekb- [🌆 bli 🥴 🤢 sca str 🤪 🗣] (1.56) (|||)
+[Curing]: OUTR POTASH
+You remove 1 potash, bringing the total in the rift to 1961.
+[Curing]: EAT POTASH
+Your tree of life tattoo glows faintly for a moment then fades, leaving you unchanged.
+4044h, 7305m cekb- [🌆 bli 🥴 🤢 sca str 🤪 🗣]  (|||)
+You may utilise the tree tattoo again.
+4044h, 7305m cekb- [🌆 bli 🥴 🤢 sca str 🤪 🗣]  (|||)
+                                                                                     disorientation
+[bro 0.75 fro 0.75 bro 0.75 bur 1.00 dis 0.75]♨ performing burning
+4044h, 7305m cekb- [🌆 bli 🥴 🤢 sca str 🤪 🗣]  (|||)
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]♨ performing burning
+Your lungs have recovered enough to smoke another mineral or plant.
+4044h, 7275m cekb- [🌆 bli 🥴 🤢 sca str 🤪 🗣]  (|||)
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+You aren't such a complete idiot anymore.
+4044h, 7275m cekb- [🌆 bli 🥴 🤢 sca str 🗣]  (|||)
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+You may eat another plant or mineral.
+4546h, 7959m cekb- [🌆 bli 🥴 🤢 sca str 🗣]  (|||)
+[System]: All queued commands cleared.+fs PVP
+4546h, 7959m cekb- [🌆 bli 🥴 🤢 sca str 🗣]  (|||)
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]♨ 
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]♨ 
+[System]: All queued commands cleared.+fs PVP
+4546h, 7959m cekb- [🌆 bli 🥴 🤢 sca str 🗣]  (|||)
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+Your stomach becalms itself.
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+Lyrin eats some irid moss.
+4546h, 7959m cekb- [🌆 bli 🥴 sca str 🗣]  (|||)
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]♨ 
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]♨ 
+Terror descends upon you and your head swims - you must find shelter!
+You are recovering equilibrium and cannot move yet.
+4546h, 7959m cekb- [🌆 bli 🥴 sca str 🗣]  (|||)
+You are already concentrating on regaining equilibrium.
+4546h, 7959m cekb- [🌆 bli 🥴 sca str 🗣]  (|||)
+Your mind feels suddenly vacant as a Shala-Khulian jaguar levels its gaze at you.
+4546h, 7959m cekb- [🌆 amn bli 🥴 sca str 🗣]  (|||)
+You may drink another health or mana elixir.
+You may apply another salve to yourself.
+4546h, 7959m cekb- [🌆 amn bli 🥴 sca str 🗣]  (|||)
+You have recovered equilibrium.=fs PVP
+You are not fallen or kneeling.
+You: Magma -> Lyrin
+Earth: Brokenrightarm -> Lyrin
+(|||||||||||||-------) 4669 68%
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]♨ performing burning
+4546h, 7833m cekb- [🌆 bli 🥴 sca str 🗣] (1.79) (|--) (|||)
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]♨ performing burning
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+5926h, 7833m cekb- [🌆 bli 🥴 sca str 🗣]  (|--) (|||)
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]performing burning
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]performing burning
+Lyrin points a red cedar staff at you, and an intangible wave of something strikes forth to smite 
+you. Your bones convulse within your body, and a terrible sense of wrongness sweeps throughout your 
+mortal shell.                                                                -903 (physical blunt) 
+5023h, 7833m cekb- [🌆 bli cal 🥴 sca str 🗣]  (|--) (|||)
+[Curing]: APPLY RESTORATION TO BODY
+You take out some salve and quickly rub it on your body.
+5023h, 7833m cekb- [🌆 bli cal 🥴 sca str 🗣]  (|--) (|||)
+Your lungs have recovered enough to smoke another mineral or plant.
+5023h, 7833m cekb- [🌆 bli cal 🥴 sca str 🗣]  (|--) (|||)
+Lyrin bursts into flame as a fiery efreeti spins into him.
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]performing burning
+5023h, 7833m cekb- [🌆 bli cal 🥴 sca str 🗣]  (|--) (|||)
+Lyrin takes a drink from an onyx vial.
+5023h, 7833m cekb- [🌆 bli cal 🥴 sca str 🗣]  (|--) (|||)
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]performing burning
+You may eat another plant or mineral.
+5023h, 7833m cekb- [🌆 bli cal 🥴 sca str 🗣]  (|--) (|||)
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]performing burning
+You may not assess someone again so soon after doing so previously.
+5023h, 7833m cekb- [🌆 bli cal 🥴 sca str 🗣]  (|--) (|||)
+[System]: All queued commands cleared.+fs PVP
+5023h, 7833m cekb- [🌆 bli cal 🥴 sca str 🗣]  (|--) (|||)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+5023h, 7833m cekb- [🌆 bli cal sca str 🗣]  (|--) (|||)
+[dis 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 bro 0.75]performing burning
+Your mind is able to focus once again.
+5023h, 7833m cekb- [🌆 bli cal sca str 🗣]  (|--) (|||)
+                                                                                         dissonance
+[System]: All queued commands cleared.+fs PVP
+5023h, 7833m cekb- [🌆 bli cal sca str 🗣]  (|--) (|||)
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+You can handle the idea of open spaces again.
+[Curing]: Scenario serpent ended.
+Lyrin eats a goldenseal root.
+5023h, 7667m cekb- [bli cal sca str 🗣]  (|--) (|||)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+You take out some salve and quickly rub it on your body.
+The salve dissolves and quickly disappears after you apply it.
+5023h, 7667m cekb- [bli cal sca str 🗣]  (|--) (|||)
+Lyrin takes some salve from a vial and rubs it on his body.
+5023h, 7667m cekb- [bli cal sca str 🗣]  (|--) (|||)
+[fro 0.75 bro 0.75 dis 1.00 bro 0.75]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Emanation Fire -> Lyrin
+(||||||||||||--------) 4329 63%
+[fro 0.75 bro 0.75 dis 1.00 bro 0.75]
+5023h, 7535m cekb- [bli cal sca str 🗣] (1.87) (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning                          lullaby
+5023h, 7535m cekb- [bli cal sca str 🗣]  (|--)
+Lyrin clenches his fists and grits his teeth.
+5023h, 7535m cekb- [bli cal sca str 🗣]  (|--)
+You may eat another plant or mineral.
+Lyrin weaves fire and water as he directs his arcane might against you.
+You feel your skin dry and crack, your throat becoming parched and your stomach roiling-741 (fire) .
+A searing spark ignites within your chest, the raging heat spreading and fanned to incandescent 
+flame in a moment of scorching pain.
+A wave of freezing water materialises as if from nothing, crashing down on you.
+A pervasive numbness begins to spread throughout your extremities.
+4282h, 7535m cekb- [bli bur cal 🥶 🤢 sca str 🗣 😩]  (|--)
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+Your stomach becalms itself.
+[Curing]: Scenario serpent triggered.
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+4282h, 7535m cekb- [bli bur cal 🥶 sca str 🗣 😩]  (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+4282h, 7535m cekb- [bli bur cal 🥶 sca str 🗣 😩]  (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+Lyrin eats a goldenseal root.
+4282h, 7535m cekb- [bli bur cal 🥶 sca str 🗣 😩]  (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+4282h, 7535m cekb- [bli bur cal 🥶 sca str 🗣 😩]  (|--)
+You suddenly perceive the vague outline of an aura of rebounding around Lyrin.
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+4282h, 7535m cekb- [bli bur cal 🥶 sca str 🗣 😩]  (|--)
+You cease vibrating in tune with stridulation vibrations.
+4282h, 7535m cekb- [bli bur cal 🥶 sca 🗣 😩]  (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+Your mind is able to focus once again.
+4282h, 7513m cekb- [bli bur cal 🥶 sca 🗣 😩]  (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Your tongue will finally obey your commands properly.
+4282h, 7347m cekb- [bli bur cal 🥶 sca 😩]  (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Lyrin
+You send a spray of sparks to assault Lyrin.
+(||||||||||----------) 3508 51%
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+You may eat another plant or mineral.
+4282h, 7201m cekb- [bli bur cal 🥶 sca 😩] (1.87) (|--) (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+You feel that you have recovered enough to absorb frost elixirs once again.
+4282h, 7201m cekb- [bli bur cal 🥶 sca 😩]  (|--) (|--)
+Lyrin looks about bemusedly.
+4282h, 7201m cekb- [bli bur cal 🥶 sca 😩]  (|--) (|--)
+[bur 1.00 con 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+                                                                                             plague
+[bur 1.00 con 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+4282h, 7201m cekb- [bli bur cal 🥶 sca 😩]  (|--) (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+[Curing]: SIP FROST
+You take a drink from an elegant diamond vial.
+A chill runs over your icy skin.
+A look of extreme focus crosses the face of Lyrin.
+Lyrin's aura of weapons rebounding disappears.
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+Lyrin weaves fire and water as he directs his arcane might against you.
+You feel your skin dry and crack, your throat becoming parched and your stomach roiling-577 (fire) .
+A flurry of icicles materialise to slice at you in a hail of freezing daggers.         -310 (cold) 
+3395h, 7201m cekb- [bli bur cal 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+Lyrin takes a long drag off his pipe.
+3395h, 7201m cekb- [bli bur cal 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+3395h, 7201m cekb- [bli bur cal 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+You feel your ribs twisting and cracking under some great strain.
+3395h, 7201m cekb- [bli bur 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+You cannot contain the convulsions in your stomach any longer and double over, r-671 (unblockable) 
+etching violently.
+You take out some salve and quickly rub it on your body.
+The salve dissolves and quickly disappears after you apply it.
+2724h, 7201m cekb- [bli bur 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+You may drink another health or mana elixir.
+2724h, 7201m cekb- [bli bur 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+[System]: All queued commands cleared.+fs PVP
+2724h, 7201m cekb- [bli bur 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+You may eat another bit of irid moss or potash.
+2724h, 7201m cekb- [bli bur 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+Your horribly blistered skin has recovered somewhat, your movement no longer so limited.
+2724h, 7201m cekb- [bur 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+4541h, 7885m cekb- [bur 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+Lyrin takes a drink from an onyx vial.
+Lyrin eats some irid moss.
+4541h, 7885m cekb- [bur 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+(||||||||||||||||----) 5624 82%
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+4541h, 7819m cekb- [bur 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+You may eat another plant or mineral.
+4541h, 7819m cekb- [bur 🥶 🤢 sca 🗣 😩]  (|--) (|--)
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+Your stomach becalms itself.
+4541h, 7819m cekb- [bur 🥶 sca 🗣 😩]  (|--) (|--)
+Lyrin bursts into flame as a fiery efreeti spins into him.
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+4541h, 7819m cekb- [bur 🥶 sca 🗣 😩]  (|--) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Lyrin
+Fire: Scalded > Burning -> Lyrin
+You may not assess someone again so soon after doing so previously.
+Lyrin weaves fire and earth in a complex pattern and magma boils into existence in a bubbling tide 
+which crashes down upon you in a wash of heat and pain.                                -565 (fire) 
+A lance of pain radiates from your left arm as it snaps beneath the ravages of some arcane force.
+3976h, 7739m cekb- [👈 bur 🥶 sca 🗣 😩] (1.87) (|--) (||-)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning                        dissipate
+3976h, 7739m cekb- [👈 bur 🥶 sca 🗣 😩]  (|--) (||-)
+The terrible burning of your skin fades.
+3976h, 7739m cekb- [👈 bur 🥶 🗣 😩]  (|--) (||-)
+Your mind is able to focus once again.
+4290h, 7814m cekb- [👈 bur 🥶 🗣 😩]  (|--) (||-)
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Your tongue will finally obey your commands properly.
+4290h, 7648m cekb- [👈 bur 🥶 😩]  (|--) (||-)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+4290h, 7648m cekb- [👈 bur 🥶 😩]  (|--) (||-)
+Your torso feels stronger and healthier.
+You may apply another salve to yourself.
+4290h, 7648m cekb- [👈 bur 🥶 😩]  (|--) (||-)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[Curing]: APPLY MENDING TO BODY
+You take out some salve and quickly rub it on your body.
+The raging fire about your skin goes out.
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+4290h, 7648m cekb- [👈 🥶 😩]  (|--) (||-)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+4290h, 7648m cekb- [👈 🥶 😩]  (|--) (||-)
+You take out some salve and quickly rub it on your body.
+The salve dissolves and quickly disappears after you apply it.
+4290h, 7648m cekb- [👈 🥶 😩]  (|--) (||-)
+                                                                                          oscillate
+4290h, 7648m cekb- [👈 🥶 😩]  (|--) (||-)
+You may eat another plant or mineral.
+4290h, 7622m cekb- [👈 🥶 😩]  (|--) (||-)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+4290h, 7622m cekb- [👈 🥶]  (|--) (||-)
+The sileris berry juice hardens into a supple purple shell.
+You may apply another salve to yourself.
+4290h, 7622m cekb- [👈 🥶]  (|--) (||-)
+[Curing]: APPLY MENDING TO ARMS
+You take out some salve and quickly rub it on your arms.
+The bones in your left arm mend.
+[Curing]: Scenario serpent ended.
+4290h, 7622m cekb- [🥶]  (|--) (||-)
+You feel an aura of rebounding surround you.
+4290h, 7622m cekb- [🥶]  (|--) (||-)
+The air thrums about Lyrin as he weaves Elemental Earth, a flurry of rocks materialising to batter 
+and disorient you.                                                           -415 (physical blunt) 
+You clutch at your throat as an invisible noose snaps close about your neck.
+A wave of arcane force slams into you, your bones shuddering and your vision swimming.
+3875h, 7622m cekb- [😤 🥴 🥶 ♿]  (|--) (||-)
+You have recovered equilibrium.
+3875h, 7622m ckb- [😤 🥴 🥶 ♿]  (|--) (||-)
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+3875h, 7622m ckb- [😤 🥴 🥶 ♿]  (|--) (||-)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+Your body begins to vibrate in sympathetic resonance with a stridulation vibration.
+3875h, 7622m ckb- [😤 🥴 🥶 ♿ str]  (|--) (||-)
+You are no longer stunned.
+3875h, 7622m ckb- [😤 🥴 🥶 ♿ str]  (|--) (||-)
+Your mind feels suddenly vacant as a Shala-Khulian jaguar levels its gaze at you.
+3875h, 7622m ckb- [amn 😤 🥴 🥶 ♿ str]  (|--) (||-)
+[Curing]: Scenario serpent triggered.
+3875h, 7622m ckb- [amn 😤 🥴 🥶 ♿ str]  (|--) (||-)
+You may apply another salve to yourself.
+3875h, 7622m ckb- [amn 😤 🥴 🥶 ♿ str]  (|--) (||-)
+[Curing]: APPLY CALORIC
+3875h, 7622m ckb- [😤 🥴 🥶 ♿ str]  (|--) (||-)
+Your mind is able to focus once again.
+3875h, 7622m ckb- [😤 🥴 🥶 ♿ str]  (|--) (||-)
+[Curing]: APPLY CALORIC
+You take out some salve and quickly rub it on your skin.
+The pervasive numbness in your extremities fades.
+3875h, 7622m ckb- [😤 🥴 ♿ str]  (||-)
+You may eat another plant or mineral.
+3875h, 7622m ckb- [😤 🥴 ♿ str]  (||-)
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+You: Firelash -> Lyrin
+Fire: Blistered -> Lyrin
+(|||||||||-----------) 3150 46%
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+3875h, 7476m cekb- [😤 🥴 str] (1.87) (|||)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+                                                                                            tremors
+3875h, 7476m cekb- [😤 🥴 str]  (|||)
+Lyrin takes a drink from an onyx vial.
+4000h, 7647m cekb- [😤 🥴 str]  (|||)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+(||||||||||----------) 3716 54%
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+4000h, 7581m cekb- [😤 🥴 str]  (|||)
+4000h, 7581m cekb- [😤 🥴 str]  (|||)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+4000h, 7581m cekb- [😤 🥴 str]  (|||)
+You may drink another health or mana elixir.
+4000h, 7581m cekb- [😤 🥴 str]  (|||)
+                                                                                           energise
+4000h, 7581m cekb- [😤 🥴 str]  (|||)
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+5511h, 7581m cekb- [😤 🥴 str]  (|||)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+[System]: All queued commands cleared.+fs PVP
+5511h, 7581m cekb- [😤 🥴 str]  (|||)
+You may apply another salve to yourself.
+Lyrin weaves earth and water and a torrent of thick sticky mud thunders forth to roll over you, 
+knocking you off your feet.
+The protective covering coating your skin sloughs off.
+You lose purchase on a phantom jaguar.                                       -436 (physical blunt) 
+Your ribs give way under the force of a terrible invisible blow.
+Lyrin makes no motion or word, but a roiling nausea rolls through you, a terrible dizziness and 
+rejection as bile fills the back of your throat.
+5075h, 7581m cekb- [🍽 😤 🥴 cra pro 🧼 str]  (|||)
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Food is no longer repulsive to you.
+Lyrin takes a drink from an onyx vial.
+5075h, 7415m cekb- [😤 🥴 cra pro 🧼 str]  (|||)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+You may not assess someone again so soon after doing so previously.
+5075h, 7415m cekb- [😤 🥴 cra pro 🧼 str]  (|||)
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+You may eat another plant or mineral.
+5075h, 7415m cekb- [😤 🥴 cra pro 🧼 str]  (|||)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: SMOKE REALGAR
+You take a long drag of realgar off your pipe.
+Your glands cease their oily secretion.
+5075h, 7415m cekb- [🥴 cra pro str]  (|||)
+Lyrin bursts into flame as a fiery efreeti spins into him.
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+5075h, 7415m cekb- [🥴 cra pro str]  (|||)
+You have recovered equilibrium.
+[Curing]: STAND
+You stand up.
+5075h, 7415m ckb- [🥴 cra str]  (|||)
+[Curing]: VAULT 676991
+You easily vault onto the back of a phantom jaguar.
+With a growl only you can hear, a phantom jaguar shifts to adjust to your position.
+5075h, 7415m ckb- [🥴 cra str]  (|||)
+=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Emanation Fire -> Lyrin
+(|||||||||-----------) 3286 48%
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]performing burning
+5075h, 7283m cekb- [🥴 cra str] (1.87) 
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[bur 1.00 fro 0.75 bro 0.75 dis 1.00 bro 0.75]♨ performing burning
+[Curing]: APPLY SILERIS
+You apply a sileris berry to yourself.
+5075h, 7283m cekb- [🥴 cra str]  
+You may eat another bit of irid moss or potash.
+5075h, 7283m cekb- [🥴 cra str]                                                      disorientation
+5075h, 7283m cekb- [🥴 cra str]  
+[bro 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 dis 1.00]♨ performing burning
+                                                                                         dissonance
+5075h, 7283m cekb- [🥴 cra str]  
+[bro 0.75 bur 1.00 fro 0.75 bro 0.75 diz 1.00 dis 1.00]♨ performing burning
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+Lyrin eats a goldenseal root.
+Lyrin touches a tree of life tattoo.
+[bur 1.00 fro 0.52 bro 0.52 dis 0.69 bro 0.52]♨ performing burning
+Lyrin eats some irid moss.ILLUSION
+5075h, 7256m cekb- [🥴 cra str]  
+[bur 1.00 fro 0.52 bro 0.52 dis 0.69 bro 0.52]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+5075h, 7256m cekb- [🥴 cra str]  
+Lyrin points a red cedar staff at you, and an intangible wave of something strikes forth to smite 
+you. Your bones convulse within your body, and a terrible sense of wrongness sweeps throughout your 
+mortal shell.                                                                -903 (physical blunt) 
+4172h, 7256m cekb- [cal 🥴 cra str]  
+[Curing]: APPLY RESTORATION TO BODY
+You take out some salve and quickly rub it on your body.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+4674h, 7940m cekb- [cal 🥴 cra str]  
+[bur 1.00 fro 0.52 bro 0.52 dis 0.69 bro 0.52]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+4674h, 7940m cekb- [cal 🥴 cra str]                                                     palpitation+
+4674h, 7940m cekb- [cal 🥴 cra str]  
+[fro 0.52 bur 1.00 par 1.00 bro 0.52 dis 0.69 bro 0.52]♨ performing burning                  plague
+4674h, 7940m cekb- [cal 🥴 cra str]  
+Your lungs have recovered enough to smoke another mineral or plant.
+You may eat another plant or mineral.
+4674h, 7940m cekb- [cal 🥴 cra str]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+[Curing]: Scenario serpent ended.
+4674h, 7940m cekb- [cal cra str]  
+[fro 0.52 bur 1.00 par 1.00 bro 0.52 dis 0.69 bro 0.52]♨ performing burning
+Your mind is able to focus once again.
+4674h, 7940m cekb- [cal cra str]  
+[fro 0.52 bur 1.00 par 1.00 bro 0.52 dis 0.69 bro 0.52]♨ performing burning
+You take out some salve and quickly rub it on your body.
+The salve dissolves and quickly disappears after you apply it.
+4674h, 7940m cekb- [cal cra str]  
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+4674h, 7940m cekb- [cal cra str]  
+[fro 0.52 bur 1.00 par 1.00 bro 0.52 dis 0.69 bro 0.52]performing burning
+[fro 0.52 bur 1.00 par 1.00 bro 0.52 dis 0.69 bro 0.52]performing burning
+                                                                                            lullaby
+4674h, 7940m cekb- [cal cra str]  
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Lyrin
+You send a spray of sparks to assault Lyrin.
+(|||||||-------------) 2602 38%
+[fro 0.52 bur 1.00 par 1.00 bro 0.52 dis 0.69 bro 0.52]performing burning
+4674h, 7794m cekb- [cal cra str] (1.87) (|--)
+[fro 0.52 bur 1.00 par 1.00 bro 0.52 dis 0.69 bro 0.52]♨ performing burning
+[fro 0.52 bur 1.00 par 1.00 bro 0.52 dis 0.69 bro 0.52]♨ performing burning
+You suddenly perceive the vague outline of an aura of rebounding around Lyrin.
+[fro 0.52 bur 1.00 par 1.00 bro 0.52 dis 0.69 bro 0.52]♨ performing burning
+4674h, 7794m cekb- [cal cra str]  (|--)
+4674h, 7794m cekb- [cal cra str]  (|--)
+Lyrin eats a bloodroot leaf.
+Lyrin clenches his fists and grits his teeth.
+4674h, 7794m cekb- [cal cra str]  (|--)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+You may utilise the tree tattoo again.
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+4674h, 7794m cekb- [cal cra str]  (|--)
+[System]: All queued commands cleared.+fs PVP
+4674h, 7794m cekb- [cal cra str]  (|--)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+Lyrin's aura of weapons rebounding disappears.
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+Lyrin clicks his fingers and a bolt of lightning strikes from the air in a fulminous flash to 
+transfix you.
+Your nerve endings become electrified and you begin to tremble.                 -792 (electricity) 
+A vicious wind rises, slashing air and grit flaying at your body and leaving you sensitive and raw.
+3882h, 7794m cekb- [cal cra 💥 🐶 str]  (|--)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+3882h, 7794m cekb- [cal cra 💥 🐶 str]  (|--)
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+You can breathe easily once again.
+Lyrin takes a long drag off his pipe.
+3882h, 7794m cekb- [cal 💥 🐶 str]  (|--)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning(fulmfocus)
+Your lungs have recovered enough to smoke another mineral or plant.
+3882h, 7794m cekb- [cal 💥 🐶 str]  (|--)
+You may eat another plant or mineral.
+3882h, 7794m cekb- [cal 💥 🐶 str]  (|--)
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are no longer suffering from the ravages of fulminous energy.
+[Curing]: Scenario serpent ended.
+3882h, 7794m cekb- [cal 🐶 str]  (|--)
+You may drink another health or mana elixir.
+3882h, 7794m cekb- [cal 🐶 str]  (|--)
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+5078h, 7794m cekb- [cal 🐶 str]  (|--)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+5078h, 7794m cekb- [cal 🐶 str]  (|--)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]performing burning
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]performing burning
+Lyrin takes a drink from an onyx vial.
+5078h, 7794m cekb- [cal 🐶 str]  (|--)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]performing burning
+                                                                                          dissipate
+5078h, 7794m cekb- [cal 🐶 str]  (|--)
+(|||||||||||---------) 3791 55%
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]performing burning
+5078h, 7728m cekb- [cal 🐶 str]  (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Firelash -> Lyrin
+Fire: Scalded > Burning -> Lyrin
+You may not assess someone again so soon after doing so previously.
+5078h, 7648m cekb- [cal 🐶 str] (1.87) (||-)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+Lyrin eats a goldenseal root.
+5078h, 7648m cekb- [cal 🐶 str]  (||-)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+(||||||||------------) 2820 41%
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+5078h, 7582m cekb- [cal 🐶 str]  (||-)
+You may not assess someone again so soon after doing so previously.
+5078h, 7582m cekb- [cal 🐶 str]  (||-)
+                                                                                          oscillate
+Lyrin clicks his fingers and a bolt of lightning strikes from the air in a fulminous flash to 
+transfix you.
+Your nerve endings become electrified and you begin to tremble.                 -952 (electricity) 
+Breath stutters in your breast, and weakness crawls into every limb.
+4126h, 7582m cekb- [cal 💥 🧛 🐶 str]  (||-)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+You may eat another plant or mineral.
+4126h, 7582m cekb- [cal 💥 🧛 🐶 str]  (||-)(fulmfocus)
+You may not assess someone again so soon after doing so previously.
+4126h, 7558m cekb- [cal 💥 🧛 🐶 str]  (||-)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+The stinging feeling fades.
+[Curing]: Scenario serpent triggered.
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+4126h, 7558m cekb- [cal 💥 🧛 str]  (||-)
+Your ribs' calcification abruptly ceases, leaving only a dull ache behind.
+You may apply another salve to yourself.
+4126h, 7558m cekb- [💥 🧛 str]  (||-)
+[System]: All queued commands cleared.+fs PVP
+4126h, 7558m cekb- [💥 🧛 str]  (||-)
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+4126h, 7558m cekb- [💥 🧛 str]  (||-)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+[System]: All queued commands cleared.+fs PVP
+4126h, 7558m cekb- [💥 🧛 str]  (||-)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+Lyrin bursts into flame as a fiery efreeti spins into him.
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+4440h, 7633m cekb- [💥 🧛 str]  (||-)
+4440h, 7633m cekb- [💥 🧛 str]  (||-)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You bend your will upon Lyrin, and command that he burn.
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ performing burning
+(|||-----------------) 1305 19%
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ 
+4440h, 7467m cekb- [💥 🧛 str] (1.83) (||-)
+Your mind feels suddenly vacant as a Shala-Khulian jaguar levels its gaze at you.
+4440h, 7467m cekb- [amn 💥 🧛 str]  (||-)
+You may eat another plant or mineral.
+4440h, 7467m cekb- [amn 💥 🧛 str]  (||-)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]♨ 
+[Curing]: RIFTEAT AURUM
+Lyrin takes some salve from a vial and rubs it on his body.
+The fires consuming Lyrin diminish somewhat.
+4440h, 7467m cekb- [💥 🧛 str]  (||-)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]
+Lyrin sweeps a red cedar staff over his head and a great wind rises, picking you up in an unnatural 
+grasp and casting you violently about before hurling you back to the ground. -584 (physical blunt) 
+3856h, 7467m cekb- [💫 💥 🧛 ♿ str]  (||-)
+[System]: All queued commands cleared.+fs PVP
+3856h, 7467m cekb- [💫 💥 🧛 ♿ str]  (||-)
+[bro 0.52 fro 0.52 bro 0.52 bur 1.00 dis 0.69]
+Lyrin eats some irid moss.
+[System]: All queued commands cleared.+fs PVP
+3856h, 7467m cekb- [💫 💥 🧛 ♿ str]  (||-)
+You may eat another bit of irid moss or potash.
+3856h, 7467m cekb- [💫 💥 🧛 ♿ str]  (||-)
+You are no longer stunned.
+3856h, 7467m cekb- [💫 💥 🧛 ♿ str]  (||-)
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+4358h, 8151m cekb- [💫 💥 🧛 str]  (||-)
+keneanung: WARNING: No exit to flee found, reusing south.
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+Tapping deep of Elemental Fire, you impose no will or want upon that most voracious of the four, 
+simply giving channel and direction for devastation to that which suffers neither leash nor chain. 
+From your upraised staff springs forth a bar of bright beyond bright, heat beyond heat, and it 
+connects you to Lyrin in a single cataclysmic instant.
+There is no detonation nor explosion. The bar of impossible light simply touches Lyrin and he is 
+gone, consumed in dust and then turned to less than dust by the incalculable energies of Fire to 
+leave only a blurred purple image in your vision. And soon that, too, fades to naught.
+The raging conflagration consuming Lyrin at last sputters and dies.
+You have slain Lyrin.
+Defeated, Lyrin is cast out of the Arena.
+Your combat rating increases by 66.
+You have been awarded 2 Delosian Eagles for your feat within the Oniar Estate.
+**********************************************************
+You have been victorious and leave the Arena in triumph!
+**********************************************************
+Before the gates of the Baelgrim Fortress.
+-- v10652 ---
+    / | \
+ [^] [ ] [^]
+      |
+     [+]
+      |
+     [_]
+             
+--- 0:0:4 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down, 
+daylight edging the dark clouds with streaks of silver. Some graffiti has been scrawled here. It 
+reads, "The Fifth Truth: The body may be made stronger through combat." A runic totem is planted 
+solidly in the ground. A sigil in the shape of a small, rectangular monolith is on the ground. There
+are 4 flail-wielding knights here. A large wooden board displays the various bounties the city has 
+placed. A crimson orb circling its brow, a Khaal Theurgist floats here surveying the surroundings.
+You see exits leading north (closed door) and south.

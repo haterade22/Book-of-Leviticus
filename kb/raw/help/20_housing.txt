@@ -1,0 +1,14 @@
+20 HOUSING
+
+       PREV | OUT-OF-CHARACTER                                  | NEXT
+         19 | MISCELLANEOUS                     HOUSING SUMMARY | 20.1
+
+Housing - Various helpfiles surrounding subdivision and out-of-subdivision housing.
+
+   20.1  Housing Summary    A summary of the housing system.
+   20.2  Subdivisions       The standard places to build your house.
+   20.3  Building a House   How to create a cottage or a castle!
+   20.4  Housing Upgrades   Buff up your house to impress the neighbours.
+   20.5  Housing Relocation Relocate your subdivision house.
+   20.6  Housing Servants   Populate your house.
+   20.7  Clan Housing       Housing owned by clans!

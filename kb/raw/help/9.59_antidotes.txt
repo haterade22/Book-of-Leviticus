@@ -1,0 +1,10 @@
+9.59 Antidotes
+
+       PREV |                                                   | NEXT
+       9.58 | Zeal                                    Avoidance | 9.60
+
+Skill in antidotes reduces the effectiveness of any attack used against you
+which causes poison damage. Examples of such attacks are sumac and a dragon's
+belch.
+
+The antidotes miniskill is available to all adventurers above level ten.

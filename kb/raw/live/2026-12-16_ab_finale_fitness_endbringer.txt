@@ -1,0 +1,60 @@
+Source: the maintainer's client (Leviticus), 2026-12-16 about 20:57 Central: AB FINALE, AB FITNESS (it answered with HELP 9.69) and
+AB ENDBRINGER, saved by him as ab_bard_2026-12-16.txt in his Mudlet profile and relayed by the coordinator. Below the
+blank line: the file, unedited.
+
+Finale (Composition)  ABADMIN ID: 3189        Known: No (4905 lessons required)
+-------------------------------------------------------------------------------
+Syntax:            FINALE <target>
+Cooldown:          2.00 seconds of equilibrium
+Details:
+If a crescendo has built sufficiently about a target(*), you may bring
+your ongoing performance to a grand finale. This ends your current
+performance.
+* Five stacks of crescendo.
+ 
+Finales:
+Paean: gives the reeling affliction for 20 seconds, which causes all
+bladedance attacks to be performed from the back position until it
+fades.
+Bhajan: Strikes the hearer with both stupidity and epilepsy.
+Additionally, if they are suffering from head trauma, they will lose
+focus balance for a significant period of time.
+Nomos: mangles an already level two broken leg. Prioritises the left
+over the right.
+Gusheh: mangles an already level two broken arm. Prioritises the left
+over the right.
+Ode: your foe will be rendered unable to communicate by any means for
+five minutes.
+Ghazal: causes your foe to succumb to a love-wrought madness for thirty
+seconds. While succumbed to said madness, they will be unable to
+perceive the state of themselves (similar to recklessness) and all
+physical damage shall become unblockable.
+Elegy: any blessing of the stars protecting your target will be removed,
+and any starburst tattoos upon their person will be removed.
+Prosodion: transfixes the hearer with the power of the Accentato, making
+earworm incurable for twenty seconds.
+-------------------------------------------------------------------------------
+9.69 Fitness
+       PREV |                                                   | NEXT
+       9.68 | Constitution                                Frost | 9.70
+The benefit of exercise, whether by single combat or simple running, has long
+been known in Achaea and Fitness is the skill with which you will strengthen
+your lungs and increase your endurance. As your fitness increases, you will
+find yourself recovering endurance more quickly.
+The fitness miniskill is available to all adventurers above level ten.
+Endbringer (Sagas)  ABADMIN ID: 3201          Known: No (4110 lessons required)
+-------------------------------------------------------------------------------
+Syntax:            RECITE ENDBRINGER <target>
+Cooldown:          25.00 seconds of voice balance
+Details:
+A tale of tragedy and long held grudges, the Endbringer's Demise is a
+story with only one inevitable and indefatigable conclusion. Reciting
+this solemn recounting to a listener will take all of your focus, and
+yet upon its final word they shall be cast from this life and into those
+Halls that Thoth once did rule.
+* Bypasses all forms of special resurrection such as starburst. The
+target immediately embraces death upon being slain.
+** This is a channeled action which resolves faster the more stacks of
+the crescendo affliction are present on the target when you begin the
+recital.
+-------------------------------------------------------------------------------

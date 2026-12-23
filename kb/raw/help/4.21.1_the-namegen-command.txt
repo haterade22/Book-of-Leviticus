@@ -1,0 +1,11 @@
+4.21.1 The NAMEGEN command
+
+       PREV |                                                   | NEXT
+       4.21 | NAMES                                NAME CHANGES | 4.22
+
+Finding it hard to come up with a suitable name? No problems! NAMEGEN will
+generate a list of 20 names that you can use, either directly, or to get your
+creative juices flowing.
+
+It should be noted that the generated names may not be available, nor suitable.
+If nothing strikes your fancy, simply enter the command again for a fresh list.

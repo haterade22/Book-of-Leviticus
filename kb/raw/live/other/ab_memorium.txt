@@ -1,0 +1,36 @@
+# ab memorium  (2026-12-17T05:48:35Z)
+Abilities in Memorium:
+-------------------------------------------------------------------------------
+Crux                 From which your will shall spring.
+Let                  A crude but necessary step.
+Wrack                A basic application of the craft.
+Expose               Strike when they are vulnerable.
+Sanguinehand         The arcane guides your hand.
+Transpose            Blood calls to blood.
+Jars                 A little goes a long way.
+Blasphemy            With blade and will.
+Heartbeat            Their pulse shall sound their end.
+Ensorcell            Bound in blood and fate besides.
+Quarrel              Blood settles all disputes.
+
+Higher Sorcery
+Accelerate           Ever closer to the end.
+Subversion           Until the well runs dry.
+
+Logographs
+Trace                Blood as ink and air as canvas.
+Serpent              Of deadly fangs and poison.
+Shield               To ward against the wicked.
+Fissure              That which sunders.
+Nest                 Of rot and decay.
+Scales               Balance in all things.
+Epitaph              To go beyond the singular.
+Skein                The unravelling thread of life.
+Leech                To draw out the poison.
+Scarab               Insatiable. Without mercy.
+Sun                  Protector. Destroyer.
+Bear                 The claws that rend and tear.
+Jackal               The jaws which snuff the vital.
+Scorpion             The striking predator of the sands.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

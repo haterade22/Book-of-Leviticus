@@ -1,0 +1,1639 @@
+# Source: the game's news board changes, public API https://api.achaea.com/news/changes/<id>.json (fetched 2026-12-15), the posts of 2021 that came before the first judged post (id below 441).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST changes 29 1609664400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 3rd of January, and the following changes have been implemented:
+
+ - Customisation status updates will always send a message now, even if you are online.
+
+ - It is no longer possible to call Sentinel loyals to your inventory with a platinum whistle.
+
+ - CURESET and other variants of CURINGSET will now bypass aeon, sleep, and other restrictions.
+
+ - The Maya legenddeck card will now show on DEFENCES.
+
+ - It is no longer possible to pike certain non-player heads.
+
+ - Shikudo artefacts will no longer overwrite custom staff descriptions in certain circumstances.
+
+ - Makesh's mayaween vampire fangs will no longer appear as something much more Evil.
+
+ - Beverages commands will no longer give default failure messages when used off-balance.
+
+ - Vodun/Puppetry force now respects the antiforce defence.
+
+ - AERO SOAR from Meropis wilderness will now bring you to the proper clouds.
+
+ - It is no longer possible to fire ship weapons while flying, or from the rigging.
+
+Published by my decree on the 5th of Scarlatan, in the year 848 AF.
+
+=====POST changes 30 1610442000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 12th of January, and the following changes have been implemented:
+
+ - You can now sort message searches in reverse with MESSAGE SEARCHR.
+
+ - A number of supreme collections caches that have been masquerading as talisman caches have been renamed accordingly.
+
+Published by my decree on the 21st of Sarapin, in the year 849 AF.
+
+=====POST changes 31 1611046800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 19th of January, and the following changes have been implemented:
+
+ - Gloves of Extraction can now be worn in any order without conflicting with armour.
+
+ - It is no longer possible to use the Unnamable Horror legenddeck card against multiple people. Subsequent uses will clear effects on your original target.
+
+Published by my decree on the 14th of Lupar, in the year 849 AF.
+
+=====POST changes 32 1611443100 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 23rd of January, and the following changes have been implemented:
+
+ - Unprocessed animal skins will no longer drop from player inventories on logout.
+
+ - The ashstaff talisman can now be sheathed.
+
+ - The denizens of Adryn's Keep have finally come to terms with the death of Ryina, their former cook and co-conspirator in Pazuzu's Vigil!
+
+ - The list of denizens that players can WALK TO has been heavily limited.
+
+Published by my decree on the 23rd of Mayan, in the year 849 AF.
+
+=====POST changes 33 1611592680 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 25th of January, and the following changes have been implemented:
+
+ - CRYPT COLLAPSE <direction> has been added.
+
+ - SARCOPHAGUS CALL has been added to facilitate the above.
+
+Published by my decree on the 15th of Daedalan, in the year 850 AF.
+
+=====POST changes 34 1611648120 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 26th of January, and the following changes have been implemented:
+
+ - You can no longer build traps in crypt's that are not your own.
+
+ - Traps should now all be firing correctly once again.
+
+ - If you lose your ritual knife by some feat of malign genius brought on by your new class change, you can go and draw it out of the sands again to get it back.
+
+ - Pariah's wield restrictions no longer apply when in dragonform/elemental lord.
+
+ - You can no longer seal your crypt with intruders still inside.
+
+ - CRYPT RELOCATE has been added - see the CRYPT abfile for details.
+
+Published by my decree on the 5th of Aeguary, in the year 850 AF.
+
+=====POST changes 35 1611683940 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 26th of January, and the following changes have been implemented:
+
+ - Memorium has a new ability: JARS.
+
+Published by my decree on the 15th of Aeguary, in the year 850 AF.
+
+=====POST changes 36 1611818040 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 28th of January, and the following changes have been implemented:
+
+ - Crypts no longer count towards exploration.
+
+ - Offensive tracing now generates kai/hits deliverance correctly. Fissure is excluded.
+
+ - The damage resist granted by the shield logograph has been altered (upwards). You should feel pretty good at 16 int defensively.
+
+ - You can no longer reshape the inside of your sarcophagus (its cramped in there...). Cases where this has already been done have been fixed.
+
+ - Some guardians will not survive collapsing crypts and decide to join their Pariah out in the real world for an aggressive walk.
+
+ - If you collapse a crypt room with a crush trap in it mid crush trap, the crush trap no longer randomly decides to materialise in some unsuspecting wilderness room and annihilate an unsuspecting intrepid (loudly announcing itself to the entire world in the process)
+
+ - Added JAR CLEANSE <person name|jar ID> to the JARS ability.
+
+Published by my decree on the 2nd of Scarlatan, in the year 850 AF.
+
+=====POST changes 37 1611956400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 29th of January, and the following changes have been implemented:
+
+ - You can now CRYPT TRAP LIST in your crypt to see the status of a room.
+
+ - Arise is slightly faster - the balance on this was set wrong.
+
+ - Crypt guardians are now restricted similar to other loyals of a similar nature in what they can be made to do via the ORDER command.
+
+ - Ritual knives are now valid weapons for the purposes of behead.
+
+Published by my decree on the 15th of Ero, in the year 850 AF.
+
+=====POST changes 38 1612256400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 2nd of February, and the following changes have been implemented:
+
+ - Crypts can now be resealed properly.
+
+Published by my decree on the 24th of Phaestian, in the year 850 AF.
+
+=====POST changes 39 1612261980 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 2nd of February, and the following changes have been implemented:
+
+ - extract has had its bleeding reduced by 50. More changes may be needed, but we will see how this goes in relation to scourge.
+
+ - You can now append EXPOSE/EXPOSED after a targeted pestilence attack. The attack will fail with a message if your target is not exposed.
+
+ - Memorium shield now conveys additional benefit vs the relevant damage types when fighting denizens.
+
+Published by my decree on the 25th of Phaestian, in the year 850 AF.
+
+=====POST changes 40 1612533180 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 5th of February, and the following changes have been implemented:
+
+ - The iron cauldron talisman will no longer raise firewalls in directions that already have a wall.
+
+ - Blood chops will now have wind speeds and work as standard chops do.
+
+ - It is no longer possible to deepsea fish from inside a harbour.
+
+ - Pariahs are no longer able to use the dragon battlerage ability scour.
+
+ - Charnel WAVE now respects balance/eq/prone.
+
+ - Limb damage on THROW has been inconsistent across different syntaxes. This has been standardised to the higher value across syntaxes due to prep concerns for Y852 games, but will be reduced to the lower value across all syntaxes for balance reasons after the championship games end.
+
+Published by my decree on the 25th of Mayan, in the year 850 AF.
+
+=====POST changes 41 1612861200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 9th of February, and the following changes have been implemented:
+
+ - Mycalium will now properly knock players off balance.
+
+Published by my decree on the 16th of Miraman, in the year 851 AF.
+
+=====POST changes 42 1613466000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 16th of February, and the following changes have been implemented:
+
+ - The experience bonus for clockwork quests will now only be given on first completion.
+
+ - The ritual of desolation may now be performed without issue.
+
+Published by my decree on the 9th of Glacian, in the year 851 AF.
+
+=====POST changes 43 1613612700 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 18th of February, and the following changes have been implemented:
+
+ - Artefacts and defences that affect a player's celerity will no longer function during a treasure hunt.
+
+ - The Matic defence can no longer be stored in canopic jars. Current canopic jar defences have been wiped to accommodate this change.
+
+Published by my decree on the 25th of Mayan, in the year 851 AF.
+
+=====POST changes 44 1614070800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 23rd of February, and the following changes have been implemented:
+
+ - Streamers will no longer appear black when LOOKing.
+
+ - Maximum allowable MAP RADIUS increased to 7, from 5.
+
+Published by my decree on the 2nd of Ero, in the year 852 AF.
+
+=====POST changes 45 1614294720 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 25th of February, and the following changes have been implemented:
+
+ - Glockenspiels will now bear the proper mark.
+
+ - Aran'kesh should now properly launch air assaults while flying as intended.
+
+ - IR <ingredient> will no longer remove an ingredient's colour.
+
+ - The ORB upgrade for housing will now prevent Ignition Ashstep. The orb improvement for cities remains unchanged.
+
+ - It is no longer possible to TRAVEL to yourself.
+
+ - The infinite haunting of Patrick de Vermiis has finally come to an end.
+
+ - It is no longer possible to pass Atropa Hatun's test of bravery by refusing to embrace death as a soul.
+
+ - The artefact twitching-eye gem should now trigger from following.
+
+ - Players will now inrift as many riftables as they are able upon death. Herbs, minerals, and commodities in excess of your rift capacity will still be lost.
+
+Published by my decree on the 14th of Lupar, in the year 852 AF.
+
+=====POST changes 46 1614675600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 2nd of March, and the following changes have been implemented:
+
+ - Notes about continental restriction have been added to talisman info and helpfiles for the gravestone talisman.
+
+ - HELP ARTISTRY DESIGN now lists the different mediums that can be used on a canvas type by canvas type basis.
+
+Published by my decree on the 20th of Mayan, in the year 852 AF.
+
+=====POST changes 47 1614987660 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 5th of March, and the following changes have been implemented:
+
+ - UUC members may now see CRAFTWARN.
+
+ - Golems created from the Planes talisman archway can now be told to start or stop wandering around with WANDER ON and WANDER OFF by the owner.
+
+ - HELP ARTISTRY DESIGN now has a note on how the various mediums are made with a reference to the Inkmilling SUPPLIES ability.
+
+ - Fixed a bug that caused certain foray mobs to benefit from a significant and permanent buff to both experience and gold drops. Newer forays were mostly unaffected, but older foray rewards have been adjusted accordingly.
+
+ - Limb damage values on thrown axes has been significantly reduced, per Changes news #40.
+
+Published by my decree on the 6th of Miraman, in the year 853 AF.
+
+=====POST changes 48 1615022040 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 6th of March, and the following changes have been implemented:
+
+ - It is no longer possible to speak while petrified using alternative say commands.
+
+ - It is no longer possible to generate extra kata length by attempting to combo three staff strikes.
+
+ - Devotion Dazzle now respects serverside targetting.
+
+ - It is no longer possible to enter a tent while being summoned by a talon tattoo.
+
+ - Attempting to fly while paralysed will properly unmask the paralysis affliction.
+
+ - Blackwind and astralform dropping was previously dropping aggression against a small subset of denizens that it shouldn't have. This has been resolved across the board.
+
+ - Aggression cooldown is now reset during all stages of totem uprooting, rather than just the initial command.
+
+ - It is no longer possible to cast enchantment spells from scrolls of vellum.
+
+ - The ench/ shortname will no longer hit enchantment scrolls. The scroll/ shortname will function the same, but will only find enchanted scrolls of vellum, not other enchanted items.
+
+Published by my decree on the 16th of Miraman, in the year 853 AF.
+
+=====POST changes 49 1615280400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 9th of March, and the following changes have been implemented:
+
+ - Haag is no longer invincible.
+
+ - Walls will no longer block souls using WALKTO.
+
+ - Longclaw Isle is now considered an outer island.
+
+ - Scattering rotting remains is now an aggressive action.
+
+ - Suicide mice can no longer be butchered for ingredients.
+
+ - Dying will now clear deathcape stacks immediately.
+
+ - Vampiresses in the Underworld now do damage more often and cure blindness less often, this should prevent hunters from being permanently transfixed and unable to die or fight back.
+
+ - The Dragon Quest courier is a little more responsive to a few additional triggers.
+
+ - The residents of Ghezavat are now properly susceptible to pickpocketing.
+
+ - Several issues ironed out with the Brarra side of the Fire Plane.
+
+Published by my decree on the 12th of Valnuary, in the year 853 AF.
+
+=====POST changes 50 1615539600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 12th of March, and the following changes have been implemented:
+
+ - The DATE command no longer predicts the coming of oblivion upon the 25th of Mayan, 999 AF.
+
+ - You must now REGISTER a character to participate in elections and referendums.
+
+ - Treesnakes can now be dropped through selfishness.
+
+ - Ordering an urn mount to go home to a watery room without waterwalk will no longer fail.
+
+ - It is no longer possible to buy tokens from harbours that do not stock tokens.
+
+ - After one particularly daring adventure, it is no longer possible to wavesurge across the open ocean.
+
+ - Attainment Rockfall will now respect serverside targetting.
+
+ - Emptying a venom vial via dart trap will now auto-refill from rift, similar to other methods.
+
+ - Talisman caltrops will now show messages to players on the ground when used from the skies.
+
+ - Talisman caltrops will no longer trigger on players who are not on the ground.
+
+ - Domination entities will no longer fail to take balance or give messages when hitting reflections.
+
+ - Psi projection will now have a different message when swapping places.
+
+ - The ratline talisman will now respect various room and other hinders.
+
+ - The cyclone bottle promo item is now an aggressive action.
+
+ - Once again, and for the last bloody time, smoke bombs are fixed. Next time they break, they're going up in smoke.
+
+ - A long-standing bug with Sentinel weapon specialisations and multiclass has been fixed. Affected players will be offered a chance to change their specialisation the next time they change into the proper class.
+
+ - COMBINATION can now target NOTHING as a valid limb choice.
+
+ - QUEUE REMOVE will now remove items from the correct location in a queue.
+
+ - Attempting to strike as a non-blademaster will no longer be considered an aggressive action.
+
+ - It is no longer possible to sprint or use other, similar abilities during games of freeze tag or bait the frog.
+
+ - Boulder talisman is now an aggressive action, and will unphase users.
+
+ - Aeonics Shift can no longer be used past your maximum age.
+
+Published by my decree on the 9th of Chronos, in the year 853 AF.
+
+=====POST changes 51 1615626000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 13th of March, and the following changes have been implemented:
+
+ - An entirely random mhun is no longer immune to critical hits.
+
+ - Losing a defender will no longer show random mob names instead of your defend target.
+
+ - Serverside curing will no longer attempt to mount a dead mount.
+
+ - It is no longer to embrace your class while in dragon or elemental lord form.
+
+ - Bataoac is now considered part of the northern continent, rather than mainland sapience.
+
+ - Timeloop will now appear on weaponprobe.
+
+ - Various items on COOLDOWNS should no longer be misaligned.
+
+ - The insufflate defence has been renamed from insuflate. Adjust your reflexes accordingly.
+
+ - Apostasy Daeggers will no longer fall to the ground when flying.
+
+ - CONFIG CREDITPROCEEDS will now work for Delos once more.
+
+ - The Camilla legenddeck card should no longer duplicate followers, or make you follow yourself.
+
+ - Serverside curing will no longer attempt to put up zeal defences while off recite balance.
+
+Published by my decree on the 8th of Glacian, in the year 853 AF.
+
+=====POST changes 52 1615793280 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 15th of March, and the following changes have been implemented:
+
+ - The Voyage of Captain Lee now requires your ship to be in the relevant harbour for each stage.
+
+ - The Cursed Voyage now grants additional experience and gold to account for the convoluted travel requirements.
+
+ - Tsol'dasi battle lord health reduced by approximately 5% in the Reckoning of Pryla'ari foray.
+
+ - Reinna health reduced by approximately 5% in the Reckoning of Titania foray.
+
+ - Lacharhad health reduced by approximately 10% in the Reckoning of Telaan foray.
+
+ - Emulation Servitors will no longer persist through class changes or into other forms.
+
+ - Attempting to edit a clan summary then cancelling will no longer delete your clan summary.
+
+ - All oppression hellforge effects should now require the relevant armour to be worn, and should no longer take effect in dragonform.
+
+ - The crystal sword talisman now has the appropriate attack commands, and will no longer suffer the associated penalties for use.
+
+ - Weaving Charge will now be copied by miriads.
+
+ - Angel push will now knock players from the skies, should they be flying.
+
+ - Artefact pets with the ability to travel to other players have had their failure messages standardised.
+
+ - The battlerage_decay artefact power will no longer have inconsistent pricing.
+
+ - AFFLICTION SHOW PARASITE has been updated to include a note about the speed elixir.
+
+ - Martyring yourself will no longer allow the use of a second starburst tattoo.
+
+ - The artefact pryall can now be used to PRY paragons, in addition to PRYALL.
+
+ - Outgoing dragon tells will no longer change for the sender based on the receiver's config settings.
+
+ - Commshop letters will no longer hold absurd amounts of items.
+
+ - Things in your entourage should no longer remain behind while travelling through the void between worlds.
+
+ - Vivify will now fail in an already-vivified room.
+
+ - It is no longer possible to slit your wrists into concoctions pots or alembics.
+
+ - Mind throw will no longer show the user's name to the user.
+
+ - Charnel guardians can no longer be summoned via platinum whistle.
+
+ - Charnel guardians outside of crypts have been removed, with extreme prejudice.
+
+ - Memorium Transpose can no longer afflict players in editor.
+
+ - Memorium Fissure will no longer show a chain length of zero when used mid-chain.
+
+ - Cyclone bottles will now unphase the user.
+
+ - Memorium Accelerate should no longer be able to reset the progress of the voyria venom.
+
+ - It is no longer possible to purchase refills from closed shops.
+
+ - A number of quisalisarmbandbottom pieces are now visible in their owners' TALISMAN PIECES lists.
+
+ - It is no longer possible to force PUT or DROP of valuable elixirs.
+
+ - Pariahs will now unwield weapons when lesserforming.
+
+ - Fixed an issue where certain aggressive actions (particularly those with continent-wide range) would not display failure messages.
+
+ - A number of woodland caches that were masquerading as supreme collections caches have been fixed.
+
+ - Playing the panpipes talisman is now an aggressive action.
+
+ - Rite of cleansing will no longer affect gods.
+
+ - Clarified a juggle failure message.
+
+ - You can no longer CALL FOR AID if you die outside of a foray.
+
+ - Serverside curing will no longer attempt to use the leech logograph while graced.
+
+ - Grove calling will no longer summon crypt guardians. Please reference note above about highly prejudiced removal.
+
+ - Angel Sacrifice should now appear on COOLDOWNS.
+
+ - Comm market purchases will now include the total price in revenue logs.
+
+ - Ship Anticipate will no longer fire if you're not on a ship.
+
+ - Capturing an empty war tank no longer creates a fully completed tank for the capturing city.
+
+ - Charnel guardians will now be wiped on loss of the Pariah class. Once more, see above note about violent destruction of offending denizens.
+
+ - Serverside curing will no longer try to use ASTRALVISION while in elemental lord form.
+
+ - Accursed effects will no longer trigger while in dragonform or elemental lord form.
+
+ - CLOSE <item> INV will now prioritise items in your inventory.
+
+Published by my decree on the 4th of Sarapin, in the year 854 AF.
+
+=====POST changes 53 1615885200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 16th of March, and the following changes have been implemented:
+
+ - The Pachacacha river is back to normal.
+
+Published by my decree on the 5th of Daedalan, in the year 854 AF.
+
+=====POST changes 54 1616449560 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 22nd of March, and the following changes have been implemented:
+
+ - It is no longer possible to pierce the veil from Longclaw Isle
+
+ - The bloodhound statues from the recent bazaar can no longer detect phased adventurers.
+
+ - The Voyage of Sight can no longer be obtained by crew who are still on its cooldown.
+
+ - The peaceful nationstate of Wayward Heights has been established, alongside the newly-composed HELP WAYWARD HEIGHTS.
+
+Published by my decree on the 11th of Lupar, in the year 854 AF.
+
+=====POST changes 55 1616610240 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 24th of March, and the following changes have been implemented:
+
+ - The funereal shroud talisman will now hide affected players from GMCP.
+
+ - Fixed a bug that allowed planting of talisman gravestones in skies.
+
+ - Restrictions on the gravestone talisman have changed. Instead of requiring a death on Sapience to function, regardless of your gravestone's location, you will now resurrect at your gravestone so long as you died on the same plane and continent.
+
+ - You may now bypass gravestone talisman resurrection with EMBRACE DEATH CAVE.
+
+Published by my decree on the 6th of Chronos, in the year 854 AF.
+
+=====POST changes 56 1616942100 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 28th of March, and the following changes have been implemented:
+
+ - WIELD should no longer skip certain items in weapon holders.
+
+ - Runes sketched for free while in the arena will no longer persist outside of the arena.
+
+ - It is no longer possible to customise a housing servant without building permissions for the house.
+
+ - Housing servants will now be loyal to the proper organisation, for clan-owned houses. Incorrectly assigned loyalties have been fixed.
+
+ - Clan-owned housing names will now show on SURVEY.
+
+ - Fixed an issue with Weatherweaving Synchronise against denizens.
+
+ - It is no longer possible to synchronise a weatherweaving attack without the proper channels open.
+
+ - Passive curing and other methods of random curing should no longer cure the ablaze affliction for fire elemental lords.
+
+ - QWC and QW <city> will now respect the chameleon defence.
+
+ - Afflictions delivered via asped weapons will only be hidden from GMCP and serverside curing the appropriate 33% of the time, rather than every affliction.
+
+Published by my decree on the 23rd of Sarapin, in the year 855 AF.
+
+=====POST changes 57 1617094800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 30th of March, and the following changes have been implemented:
+
+ - Psion weaving attacks will no longer stop working if a miriad target enters the editor.
+
+ - Failing to accept an offer to be MENTORed will no longer display the offering player on your SCORE as your mentor.
+
+ - Conjured snowstorms will now show in room descriptions regardless of CONFIG SEEWEATHER, like standard snowstorms do.
+
+ - Devotion bliss should no longer be unusable or act inconsistently under certain circumstances.
+
+ - It is no longer possible to raise a crypt on an outer island.
+
+ - It is no longer possible to raise a crypt on Nishnatoba.
+
+ - It is no longer possible to gather diamond dust from arenas.
+
+ - Pariahs can now wield ship axes.
+
+ - Starburst will no longer fire during reprise deaths.
+
+ - Thano has learned how to slow prep.
+
+ - Battling yourself will no longer count towards RANKINGS BATTLERS.
+
+ - Talon tattoo should now be usable for targets who have fled to Nirvana or the Inferno.
+
+Published by my decree on the 15th of Aeguary, in the year 855 AF.
+
+=====POST changes 58 1617699600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 6th of April, and the following changes have been implemented:
+
+ - Ship axes can no longer be envenomed.
+
+Published by my decree on the 8th of Chronos, in the year 855 AF.
+
+=====POST changes 59 1617872400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 8th of April, and the following changes have been implemented:
+
+ - Newbie tasks now convey some renown when completed.
+
+ - Excess renown now carries over between days. For instance, if you have 1950 renown for a day then the day changes, you'll start the next day with 50 so it isn't wasted. This change only impacts people who have not hit the renown cap for a day - renown past the cap does not carry over.
+
+ - Underrealm shadows should function once more.
+
+ - The portly pigeon talisman now respects veil.
+
+ - Pestilence Enthrall will no longer gather more insects than are available.
+
+ - Mycalium and whispering madness now have different cure messages for onlookers.
+
+ - You can no longer accursed dust while mounted.
+
+ - It is no longer possible to hit your own shield or prismatic barrier. This primarily affects CRUX LET ME, but may affect other skills as well.
+
+ - Garrote now only requires one free hand, despite this making no logical sense. Serpents are now telekinetic.
+
+ - Shipaxes are no longer useful in combat in any way.
+
+ - Commands that bypass aeon should no longer clear amnesia.
+
+ - Pestilence Sting and Burrow now respect reflections.
+
+ - Damnation will now respect excommunication.
+
+ - Pariahs may now wield a sacrificial kris.
+
+Published by my decree on the 6th of Mayan, in the year 855 AF.
+
+=====POST changes 60 1618100820 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 11th of April, and the following changes have been implemented:
+
+ - Thornrend damage has been increased substantially. This is a temporary measure, pending a full rebalance of hunting damage.
+
+ - Players may now THINK for themselves. This will register for appropriately telepathic abilities (including but not limited to monk mindlocks and telepathy helms), and is primarily intended as an RP tool, though there may be other legitimate uses. Please note that this command is in-character and falls under the same restrictions as other such communications, including those outlined in HELP SPAM, HELP LANGUAGE, and HELP INSANITY.
+
+ - HELP TELLS has been updated to include the THINK command.
+
+Published by my decree on the 19th of Daedalan, in the year 856 AF.
+
+=====POST changes 61 1618185840 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 12th of April, and the following changes have been implemented:
+
+ - The MAP command now respects dementia.
+
+ - The NIMBLE trait now increases the damage of EDUCE IRON.
+
+ - Dexterity scaling on garrote now has diminishing returns after 19 dex.
+
+ - Skirmishing Thrust now scales with strength against denizens.
+
+ - Accentato damage now scales with strength against denizens.
+
+Published by my decree on the 17th of Aeguary, in the year 856 AF.
+
+=====POST changes 62 1618255380 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 12th of April, and the following changes have been implemented:
+
+ - The way the talisman crucible interacts with attack deaths has been made more consistent across abilities, in that crucibles should now always fire after all other effects. This change will be most noticeable for area of effect attacks, but affect other, more niche cases as well.
+
+Published by my decree on the 12th of Miraman, in the year 856 AF.
+
+=====POST changes 63 1618909200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 20th of April, and the following changes have been implemented:
+
+ - It is no longer possible to pick up the giant boulder trap to easily complete the Barrow Foray.
+
+ - The sarcophagus in the Barrow Foray can now be opened after Vulkuz is dead, if someone is still trapped inside.
+
+ - Problems with terraflame elementals in the Kkractle Caverns are now resolved.
+
+ - Blu mountain roses sold by Ophilia have been corrected to be "blue" mountain roses. (Per typo report)
+
+ - The ability file for IRONWILL has been updated to properly reflect the ability to use it on others.
+
+Published by my decree on the 18th of Glacian, in the year 856 AF.
+
+=====POST changes 64 1619427600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 26th of April, and the following changes have been implemented:
+
+ - The two separate rooms from the knocker artefact are no longer on the same continent, disallowing easy travel to and from Meropis.
+
+ - Issues with the large-scale quests in Istarion alongside problems with the principal denizens, should tentatively all be resolved.
+
+ - Sublimation Probability was firing on all deaths. This should now be fixed. Probably.
+
+ - Druids may no longer EXPAND or SUBSUME vine networks while on a ship.
+
+ - Vine networks on ships will now be displayed on SURVEY.
+
+ - Furniture stasis upgrades will now preserve murals.
+
+ - IR GEMS will now include raw gems.
+
+ - A number of artefacts that were mistakenly suppressed from view should now appear properly.
+
+ - Death sickness should no longer fire in the arena.
+
+ - It is no longer possible to purchase tun refills from a closed shop.
+
+ - It is no longer possible to TITLE a sealed manuscript.
+
+Published by my decree on the 12th of Scarlatan, in the year 857 AF.
+
+=====POST changes 65 1619514000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 27th of April, and the following changes have been implemented:
+
+ - Balex is no longer susceptible to critical hits, as intended for a denizen of his stature.
+
+ - More (hopefully the last) fixes to various quest progression in Istarion.
+
+Published by my decree on the 11th of Ero, in the year 857 AF.
+
+=====POST changes 66 1619570280 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 28th of April, and the following changes have been implemented:
+
+ - Accepted contracts will now always leave a message, in addition to the in-game notification for targets who are logged into the game.
+
+ - Cancelling a contract will now notify the target of who filed the contract and why it was filed.
+
+ - Nullifying a contract by slaying a champion or an assassin now show the reason that contract was filed.
+
+Published by my decree on the 1st of Valnuary, in the year 857 AF.
+
+=====POST changes 67 1619946000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 2nd of May, and the following changes have been implemented:
+
+ - Lokash's quill will now persist for longer after his death.
+
+ - Cactus plushes can now properly be squeezed!
+
+ - Radak is somewhat more helpful when asking about weapons.
+
+ - HELP SHORTNAME can now be used to pull the HELP SHORTNAMES file.
+
+ - Mhaldorian hellhounds can no longer detect phased players on entry.
+
+ - Lycopods in the Sevet foray should no longer afflict quite so often with loki.
+
+ - The Tsol'dasi Battle Lord in the Pryla'ari Foray should no longer counterattack multiple times on single attacks that persist such as damage over time effects.
+
+ - Aran'kesh's aerial assault should more reliably give attack messages.
+
+ - King Avathar'an will no longer hoard relics after he has been deposed.
+
+ - It is no longer possible to emblazon a signet ring with arms other than the owner's. Offending rings have had their arms removed.
+
+Published by my decree on the 5th of Glacian, in the year 857 AF.
+
+=====POST changes 68 1621328400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 18th of May, and the following changes have been implemented:
+
+ - Atropa Hatun's cheetah pit should be somewhat more forgiving towards less experienced adventurers.
+
+ - Relics now reset when on offline characters.
+
+ - Finreir's quest in Nur now functions properly.
+
+ - The reset times on miscellaneous items required for the Aran'kesh foray have been made more generous.
+
+Published by my decree on the 14th of Daedalan, in the year 859 AF.
+
+=====POST changes 69 1622538000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 1st of June, and the following changes have been implemented:
+
+ - Hashan's hens are now actually hens and not roosters with an identity crisis.
+
+Published by my decree on the 24th of Aeguary, in the year 860 AF.
+
+=====POST changes 70 1622762400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 3rd of June, and the following changes have been implemented:
+
+ - Issues with confirming new and updating older registrations have been fixed. Those who have run into issues in the past 24 hours can simply use the same registration link you received previously. If your link has expired, simply REGISTER again with the correct information and you'll receive a new email with a working link.
+
+Published by my decree on the 11th of Ero, in the year 860 AF.
+
+=====POST changes 71 1623142800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 8th of June, and the following changes have been implemented:
+
+ - Bleeding will no longer persist through death, should you die to bleeding.
+
+ - Strength vs Intelligence scaling on Weaving attacks will now select the more powerful scaling stat properly.
+
+ - Previously, HIDE required that the person doing the hiding ALLY all other people in the room. This has been reversed, and will require all present to ALLY the one doing the hiding instead.
+
+ - CHALLENGE and WALKTO are no longer forceable commands.
+
+ - Warehouse taxes will now be added to city revenue logs, in addition to city trade logs.
+
+ - It is no longer possible to demonstrate katas while mounted.
+
+ - Aggression timer will no longer be applied incorrectly inside the arena.
+
+ - Vodun listen will now respect the Anake's Hood artefact once more.
+
+Published by my decree on the 17th of Chronos, in the year 860 AF.
+
+=====POST changes 72 1623520020 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 12th of June, and the following changes have been implemented:
+
+ - Hashan's novice intro tasks have been completely overhauled.
+
+ - The rotting shield in the Aalen has been restored.
+
+ - Finreir in Nur will now teleport adventurers to the correct location towards the end of his quest.
+
+ - The pangolin on the Captain's Voyage should be more receptive to accepting items when there are other crews undertaking the quest.
+
+ - Revolting ghouls are now more clear about who they are attacking.
+
+ - Health of stationary guard types has been doubled. That is, all guards except for constables and city guardians.
+
+ - Those with sufficient power may now specify HERE instead of a particular guard with the HOLDPOSITION/PURSUE commands, to apply the command to all constables present at once.
+
+ - Constables and Istani will now have a chance to summon and attack the person who pulled their target from the room, instead of the one being summoned. This chance does not apply if the summoner is a citizen of the relevant city.
+
+ - The backend systems for talismans have been rewritten. This should, in theory, result in no visible change to players, but as always if you run into problems please file a BUG with all the relevant details and we'll have it fixed up ASAP.
+
+ - It is no longer possible to convert talisman pieces to gold via Alchemy or Elementalism for any non-bashing sourced talisman piece.
+
+Published by my decree on the 21st of Daedalan, in the year 861 AF.
+
+=====POST changes 73 1623747600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 15th of June, and the following changes have been implemented:
+
+ - The RALLY emote works properly once more.
+
+Published by my decree on the 10th of Scarlatan, in the year 861 AF.
+
+=====POST changes 74 1623970860 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 17th of June, and the following changes have been implemented:
+
+ - Kurz will once again hand over flowers and not an assortment of seemingly random miscellaneous items. Please report any further instances of quest items not being what they are supposed to be.
+
+ - All greater elementals are now susceptible to critical hits. However, their health has been increased to compensate. This should make them a more viable target for hunting.
+
+ - Menedema will now wait a short while longer for responses to her mathematical questions, to make this quest less frustrating for those using screenreaders.
+
+ - Pheidippides will also wait a short while longer for responses to his requests, and move very slightly more slowly.
+
+ - Temporary pages for the Tome of Muses earned via foraying will now properly decay after 15 game months, even before they are placed inside the tomes. This decay time will not be refreshed when the page is placed inside the tome. All current temporary pages have been given double this decay time and will decay after 30 months pass.
+
+Published by my decree on the 22nd of Valnuary, in the year 861 AF.
+
+=====POST changes 75 1624352400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 22nd of June, and the following changes have been implemented:
+
+ - Changes News #74 has been edited to reflect proper tome page behaviour.
+
+ - City guards will no longer summon and attack players upon summoning/beckoning of non-enemies.
+
+ - The gentle zephyrs in the Coterie are now appropriately gentle and will no longer batter people over the head in a gross display of gratuitous violence.
+
+ - It is now possible to return to the top side of Longclaw Isle from the underside once the voyage is complete.
+
+Published by my decree on the 2nd of Mayan, in the year 861 AF.
+
+=====POST changes 76 1624784400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 27th of June, and the following changes have been implemented:
+
+ - Eirenwaar is now in the quest system.
+
+ - Whirling dervishes are now susceptible to critical hits.
+
+ - Kemnast's disembowel attack is now unblockable damage type, not cutting, as intended.
+
+ - Numerous denizens found on the World Tree are now susceptible to critical hits- this includes most, but not all named denizens in the Elemental Planes.
+
+ - The frozen steppes is now welcoming usage of emotes again and will no longer block ALL emotes without feedback given to the player.
+
+ - The splinters obtained while pursuing Orshuu's questline can now be picked up again when dropped if you are eligible.
+
+ - Orshuu's splinters will now persist longer before disappearing.
+
+ - Numerous adjustments made to Underworld denizens, particularly attacks, speed, and frequency of spawn in the open-ended areas.
+
+ - Apparitions in Bolgukova fortress have undergone a significant change pending the return of Prioska should she find herself dislodged from power.
+
+ - Foreau is no longer susceptible to critical hits, consistent with the other deputies inhabiting the fortresses of the Underworld
+
+ - It is no longer possible to avoid quicksand by evading.
+
+ - The ancient astrolabe will now reset much more quickly than before.
+
+Published by my decree on the 22nd of Miraman, in the year 862 AF.
+
+=====POST changes 77 1624957200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 29th of June, and the following changes have been implemented:
+
+ - The Shaman version of Icosse's thrall will no longer repeatedly afflict impatience on those who already have it and instead will properly advance lock afflictions as intended.
+
+ - It should no longer be possible to shield infinitely against Icosse's thrall and nullify all danger in the encounter.
+
+ - It is no longer possible to take Coterie guards above the main area through the clouds, or march Vault guards into Dolodach's room- this is consistent with similar limitations on taking Fire/Water guards into Titan rooms.
+
+ - Soldiers of Osterrych no longer instantly transfix past blindness- they will instead deliver confusion and unblind, transfixing only if their target is not blind.
+
+ - Kemnast and Gerzson forces now all wander at differing speeds to minimise risk of clumping.
+
+ - Prioska no longer wanders around the entire Underworld murdering unsuspecting hunters.
+
+ - Wandering Death Knights no longer instantly kill crippled targets- this ability is reserved for static death knights in their respective fortress.
+
+ - Soldiers of Osterrych no longer repeatedly deliver concussion and will instead prep the head and build towards a mangle.
+
+ - Death Knights and Commanders are now uncommon spawns vs the Colonels, Soldiers, and Liches that are more frequent.
+
+ - Cetan are no longer restricted to the Alcazar area designation and will chase attackers all over the Water Plane with extreme prejudice if you attempt to brazier/adduct/etc kill them.
+
+ - Nora's miscellaneous possessions now reset across New Thera far more frequently to prevent issues.
+
+ - It is now possible to ask the various denizens involved in Orshuu's quest for their splinters back, provided you have completed their quest and are currently on the main finale quest (and as long as they actually have the splinter available).
+
+ - Various improvements have been made to the reset times of Clockwork Isle quest items.
+
+ - Olga is now somewhat more forgiving of people giving her drinks without the requisite quest.
+
+ - Carved tokens from Hthrak can no longer be used in arenas, and also now require you to be at full health, on balance, on equilibrium, not prone, and with no broken limbs.
+
+ - Hessna's quest is now fully functional.
+
+ - Radak's mysteriously missing quest for diplomatic immunity is now fully operational.
+
+ - Powering Khepera's contraption is now functioning properly (quest #566).
+
+ - Lacharhad's darkfire bomb now allows the player more time to flee to prevent exploding their friends, and the ability itself now incurs a longer cooldown period between uses to make this encounter more manageable.
+
+ - Health of ghosts and slimes spawned by Patrick de Vermiis has been reduced by approximately 30% and 10% respectively.
+
+ - Armoured gamling spider (Pryla'ari foray) health reduced by approximately 50%.
+
+ - When fighting the Tsol'dasi Battlelord (Pryla'ari foray), there is now a longer period of time between uses of his parry/counter mechanic.
+
+ - Enhanted faehounds in the Titania foray now adhere to the proper grievous_wounds affliction, previously these were using a former implementation rendering them incurable (sorry about this!).
+
+ - Health, attack speed, and damage of enchanted faehounds reduced.
+
+ - Disarming the snake trap in the Darkenwood Barrow foray will now properly free players who are trapped, as intended.
+
+ - Evading will now trigger the snake trap in the Darkenwood Barrow foray.
+
+ - Ogre brutes in the Fortress foray can now be targetted as brute in addition to the standard 'ogre'.
+
+ - Combination attacks against Aran'kesh and Horald can no longer proc multiple gusts/throws that move the attacking player several times in one balance.
+
+ - Experience and gold gained from slaying greater treemites in the Stone Forest has been increased.
+
+ - Alchemical assistant golems will now properly receive tells in order to activate or deactivate their wandering status (via WANDER ON/WANDER OFF respectively).
+
+ - Jeffrey Hurry's keys will now persist for much longer after he dies, preventing them from instantly resetting before the chests on his ship can be unlocked.
+
+ - Coils of tentacles from the kraken voyage will now decay in stockrooms as intended.
+
+ - Kraken soup is no longer on permanent sale and is available only for the remainder of the month during which the kraken is slain.
+
+ - It is no longer possible to bypass the requirements for the Voyage of Sight by asking the harbourmaster directly about Talim. The requesting captain must now have completed the Cursed, Pangolin's, Indebted, and Surgeon's voyages, and Maya's Sundered Pearl must be in the same associated region as the harbourmaster himself, as intended.
+
+ - Completing the Fog-wreathed Voyage will now award talismans and full gold only to crew who have completed the full set of Talim's voyages (Cursed, Surgeon, Indebted, Pangolin's).  Crew who have not completed these will receive less gold and no talisman pieces.
+
+ - Ageiro is now fully integrated into the quest system. Please report any issues.
+
+ - The book of rituals required by Shanta and occasionally Cheska is now available once again.
+
+Published by my decree on the 20th of Ero, in the year 862 AF.
+
+=====POST changes 78 1625043600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 30th of June, and the following changes have been implemented:
+
+ - Icosse's thrall now has a proper Psion attack set. Pariah soon (tm)!
+
+ - HELP RACES TALISMANS now exists.
+
+ - The archers of Istarion in the Tsol'dasi Battlelord encounter will now properly fire on the foray area and not the entirety of the Istar Jungle.
+
+ - Yuthka can no longer be easily killed by abusing area boundaries to prevent chasing. You will now need to actually weaken her to slay her, as intended.
+
+ - Franz has enjoyed good health for far too long. His days of never getting sick are over.
+
+ - Lolath and Aline should now be more willing to share their respective quests provided the required items are actually available for use.
+
+ - After an inordinate amount of time, Silpat has recovered her lost wooden spoon and now correctly offers her additional quest.
+
+ - Following suit with Lolath and Aline, Kisheth should now also be willing to assist in quests.
+
+ - Denod and Radlar can now be BECKONed to make them follow you. Functionally this means quest 749 can now be completed.
+
+ - Hycanthus will now arrive at the correct location when he travels to Ageiro.
+
+ - The chance for Vulkuz to trap someone in his sarcophagus now scales with group size.
+
+ - Vulkuz now triggers traps somewhat less frequently.
+
+ - Gnral's lost amulet can now be recovered from the appropriate ursu, making quest 805 functional again.
+
+ - Saldesari is once again responsive.
+
+ - Gold from killing Icosse will now go directly into the killer's hands with or without a Prosperian attractor.
+
+ - Aigra should no longer get stuck in 'diving' mode and should emerge after a few seconds as normal.
+
+ - Harbourmasters and dockworkers are now immune to critical hits, making it less trivial (but still possible, by design) to slay one in an effort to disrupt a voyage introduction.
+
+Published by my decree on the 19th of Valnuary, in the year 862 AF.
+
+=====POST changes 79 1625216400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 2nd of July, and the following changes have been implemented:
+
+ - A drowsy fisherman of Luman should now accept help from another villager in fixing his broken fishing pole
+
+ - Completing quest 853 now actually awards experience after a long-standing vendetta with the milling lever has been resolved.
+
+ - Luman Village is now in the quest system. Please report any issues.
+
+ - Soldiers of Osterrych will prep the head a little slower to prevent combinations of denizens resulting in permanent concussions.
+
+ - Death Knight Commanders now deliver a single mending break and cracked ribs instead of multiple mending breaks simultaneously.
+
+ - Aigra will no longer overheal herself beyond maximum health.
+
+ - Moldova fortress is now populated with grotesque experiments in addition to researchers and ghosts- this should ensure there are plenty of things to murder in order to keep Asztrik and Prioska out of power.
+
+ - Cowled researchers now properly contribute to the Underworld political scoring.
+
+ - Health of Icosse (boss, not thrall) reduced by approximately 15% to reduce time spent waiting in this encounter.
+
+ - Takesh now offers a formal quest instead of unofficial tasks.
+
+ - The staring moppet talisman can now properly be used against Reckoning Foray boss corpses.
+
+ - The staring moppet now requires you to be able to move freely, and can no longer be used on any plane other than the Prime.
+
+ - The windup time for Ra'mah's pounce/fixate special attack has been extended from 5 seconds to 8, this should allow for more consistent escapes if you are unlucky and already afflicted.
+
+ - To compensate for the increased wind up time on Ra'mah's special move, it will now stun everyone in the location on top of its damage/bleeding if the mechanic is failed.
+
+ - Ra'mah will now properly hide when he periodically runs away to recover from his wounds.
+
+Published by my decree on the 17th of Phaestian, in the year 862 AF.
+
+=====POST changes 80 1625562000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 6th of July, and the following changes have been implemented:
+
+ - Bitterfork is now in the quest system.
+
+ - Dryad of the Gardens health reduced by approximately 40% in the Reckoning of Titania.
+
+ - Reinna, Houndmaster of Annwyn will now properly summon hounds when first engaged.
+
+ - The cavities referred to throughout the Caverns of Kkractle can now be interacted with as such, not only as 'holes' in the wall.
+
+ - The exorbitant experience and gold bonuses to Aran'kesh, Borgron, and Icosse carried over from a previous Great Hunt have now been reverted to normal parameters.
+
+ - Experience and gold gains for all Reckoning Forays increased to be more commensurate with their enhanced difficulty.
+
+ - Icosse will now leave behind a corpse in the main tower room where the thrall is fought. This allows it to be offered or utilised for the moppet talisman.
+
+ - Tsol'dasi Battlelord will no longer give cracked ribs, and will now strip a defence instead of repeatedly entangling everyone in the location.
+
+ - The minimum group size for the Darkenwood Barrow foray has been increased to 3.
+
+ - The Tsol'dasi battlelord is now less punishing the first time a target hits his parry, but will be far more punitive on the second hit prior to the instant kill on the third.
+
+ - Otryn has returned to Thraasi harbour and his voyage is once again available. The ship used for ferrying him around WILL need to be in the corresponding harbour in order to progress each stage, and crew will need to all be present at each destination point. Please report any issues immediately at risk of wrath!
+
+ - Clockwork harbour's maximum ship capacity has been significantly increased.
+
+ - Defeating Vulkuz or any of the Reckoning memory bosses will now award an honours line to the person who scores the killing blow.
+
+ - Rovalamm now deals cold damage type instead of unblockable damage type.
+
+ - To account for the change in damage type, Rovalamm now attacks approximately 30% faster. This is doubled when at low health (and thus enraged).
+
+ - It is no longer possible to teleport into the location where Sycaerunax concludes the dragon ceremony via most methods.
+
+Published by my decree on the 13th of Sarapin, in the year 863 AF.
+
+=====POST changes 81 1625734800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 8th of July, and the following changes have been implemented:
+
+ - Changed drop rate math for hunting and questing talisman drop rates. Low and moderate tier pieces will be unaffected. High-end pieces will no longer take 1.416 quadrillion mob kills on average to generate a particular piece.
+
+ - Icosse's thrall when in Psion mode no longer dual-classes as a Shaman. Oops.
+
+ - Wailing ghosts are now able to fly.
+
+ - Reinna, Lacharhad, and the Tsol'dasi Battlelord have learned how to use tentacle tattoos.
+
+ - Aigra's final method of overhealing beyond max health should finally be resolved.
+
+ - Aigra will now emerge properly after diving even if her original target has fled to the skies or land.
+
+ - Weakening Fafnir will no longer cause him to remain above maximum health.
+
+ - It is no longer possible to cheese Aigra's stomach mechanic via use of summoning or most forms of magical teleportation.
+
+ - Mysia's harbour capacity has been expanded from 15 to 25 ships at any one time.
+
+ - The Tsol'dasi Battlelord will now more clearly indicate when his fixate ends, and should now leave a few seconds of free time between it ending and him selecting a new target.
+
+Published by my decree on the 11th of Aeguary, in the year 863 AF.
+
+=====POST changes 82 1625907600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 10th of July, and the following changes have been implemented:
+
+ - Genji is now integrated into the quest system (and has a new quest)!
+
+ - Sparrow's Rest is now integrated into the quest system.
+
+ - The Ministers of the Air Plane (don't call me Shirley) will no longer prompt people who have defected away from air to visit Siarde for a Prime Minister appointment.
+
+ - The timer of the Margam foray has been increased by 5 minutes.
+
+ - Greater Elementals now have appropriate damage resistances.
+
+ - TALISMAN TRADE PIECE will no longer fail when trading one piece for another.
+
+ - UseDash and Xterm256 will no longer be hidden for some players on the CONFIG display.
+
+ - Duplicate adventures for jack in the box kills and heartseed kills have been removed.
+
+ - Gloves of extraction and strength gauntlets should no longer conflict when being worn.
+
+ - Worldburn will no longer have a blank line instead of a deathsight for some orders.
+
+ - Icosse will no longer drop gold into her room, in addition to the gold rewarded upon a successful kill.
+
+ - LHG has been removed as a suggestion from AREAS.
+
+ - GLIDE should no longer conflict with other DASH commands while flying and using WALK TO.
+
+ - The (extremely) ongoing affair between a king and his century-long deceased lover has finally come to an end. His wife is still not happy.
+
+ - Fixed a scaling issue that caused some high end mobs to be worth far, far more experience than intended (up to 900% more experience than was expected). This will primarily affect a large number of unique, named denizens, as well as most creatures from the elemental planes, some creatures from the fissure of echoes, and a smattering of foray denizens.
+
+ - Venom vials will now refill from your rift when emptied via Memorium Transpose.
+
+ - Golgotha pacts will no longer randomly disappear.
+
+Published by my decree on the 9th of Scarlatan, in the year 863 AF.
+
+=====POST changes 83 1625994000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 11th of July, and the following changes have been implemented:
+
+ - Another swath of Yggdrasil denizens that were erroneously immune to critical hits are now susceptible to them.
+
+ - Faehounds are no longer able to break shields, though some of their abilities will continue to bypass this defence.
+
+ - Zanzibaar is now integrated into the quest system.
+
+ - Ghost, stink, shroud, hiding, alchemy silver, drunkensailor stance, and shin augment are all now lower priority than prone when LOOKing at someone in a room.
+
+ - UNCONSCIOUSNESS can no longer be randomly cured through passive or active curing methods.
+
+ - Weaponry Shatter will now show limb damage messages.
+
+ - TwoArts Centreslash now only requires one unbroken arm, instead of two.
+
+ - It should no longer be possible to relapse venoms after death, in certain edge cases.
+
+ - Relics should no longer spawn in forays.
+
+ - Reinna should no longer scale quite so aggressively at higher group sizes.
+
+ - Issues with charging house/city/order enemies should be resolved.
+
+ - Evoke Lightning will no longer take sunlight while off balance.
+
+ - The foray moppet will now work for the mirror tower foray.
+
+ - Thrown handaxes no longer do limb damage when hitting reflections.
+
+ - It is now possible to drop saw-scaled vipers through selfishness.
+
+ - Chainmail will no longer appear in jewellery lists.
+
+Published by my decree on the 8th of Ero, in the year 863 AF.
+
+=====POST changes 84 1626166800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 13th of July, and the following changes have been implemented:
+
+ - Charnel Eminence will now destroy the associated tablet properly.
+
+ - It is no longer possible to modify Shikudo kicks to be LIGHT.
+
+ - It is no longer possible to BURROW in a direction with a door.
+
+ - Vodun/Puppetry Tickle will now only knock balance if the target has balance, rather than only stacking on already-present balance knocks.
+
+ - Freshly mastered descriptors will no longer display as 99% mastered on forging lists.
+
+ - QWC will properly reflect city colours for chameleoned individuals.
+
+ - QWC will use the proper HONOURS MXP command for chameleoned individuals.
+
+ - WALKTO will properly respect the Shackle of Garash when dashing, sprinting, and the like.
+
+ - It is no longer possible to burrow in Isolation.
+
+Published by my decree on the 6th of Lupar, in the year 863 AF.
+
+=====POST changes 85 1626726780 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 19th of July, and the following changes have been implemented:
+
+ - Serverside curing will no longer spam Devilmark when under the effects of a Devil tarot.
+
+ - Icosse will now properly award gold to those with attractors in their inventory.
+
+ - You can no longer break the clay bowl quest with an assortment of random bowls from elsewhere.
+
+ - Sea Lion Cove is now integrated into the quest system.
+
+ - Certain artefact cakes have been sent to mandatory behavioural therapy.
+
+ - Use of the Tome of Muses can no longer be forced.
+
+ - It is now possible to CRYPT TRAP DISMANTLE logograph carvings.
+
+ - RACEWHO, CLASSWHO, and CRAFTERWHO are now unsorted, similarly to WHO.
+
+ - Would-be troublemakers will no longer have their prism tattoos mysteriously deactivated after a number of attempts to penetrate anti-prism security measures.
+
+ - Theft protections no longer apply to players over the age of 21, who are still below level 30.
+
+ - Theft protections no longer apply to Infamous players.
+
+ - Theft protections no longer apply to players with any amount of infamy gained from thieving, whether fully Infamous or not.
+
+ - Squint cooldown no longer applies to nonexistent directions.
+
+ - The prism which shall not be pronounced now respects squint cooldown.
+
+ - Squint cooldown now applies to primary squint direction, not secondary, when two directions are given.
+
+Published by my decree on the 11th of Daedalan, in the year 864 AF.
+
+=====POST changes 86 1626982200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 22nd of July, and the following changes have been implemented:
+
+ - Plundering now actually requires swashbucklers.
+
+ - Swashbucklers will actually have a chance to die on failed plunder, rather than messages showing a swashbuckler death without any loss.
+
+ - Plunder in progress will now end if your last swashbuckler dies.
+
+ - Defending ships will gain some crew experience upon slaying plundering swashbucklers.
+
+ - Ship tethers have been entirely rebuilt to not be a terrible rat's nest of rope and spaghetti. If you run into any issues with the new functionality, please file a bug as usual.
+
+ - It is no longer possible to use SMARTORDERS without the proper specialisation.
+
+ - Mindnet will no longer be visible through the entirety of the wilderness, as well as a number of other locations without areas.
+
+ - Attempts to move with pressure will now unmask the affliction for serverside curing.
+
+ - Plundering a crypt library will now actually give a tablet to the plunderer.
+
+ - Notes stored with the blood-soaked record from the Shop of Wonders are now case-sensitive.
+
+Published by my decree on the 7th of Scarlatan, in the year 864 AF.
+
+=====POST changes 87 1627376400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 27th of July, and the following changes have been implemented:
+
+ - Harae is now in the quest system.
+
+ - The scorpion from the diadem of ugrach will no longer remain loyal to the summoner after the diadem is lost.
+
+ - It is no longer possible to group items with incandescent sigils attached.
+
+ - SHOW LESSONS IN <tradeskill> will no longer show much higher lesson numbers than actually invested for later tradeskill slots.
+
+ - Obsidian and wooden armbands will no longer have identity crises.
+
+ - Serverside will now handle the grook bubble defence much more consistently.
+
+ - Serverside curing will no longer spam Zeal blessings blessings while graced.
+
+ - Tekura's wrench head relapses will no longer persist through death.
+
+ - The snake/ shortname will now function properly.
+
+ - RANKINGS COMBAT will no longer randomly display an empty or partial list, on occasion.
+
+ - It is no longer possible to follow someone fired from the talisman catapult.
+
+ - The scroll/ shortname will now function properly.
+
+ - PROOF will now work with item names, as well as IDs.
+
+ - A certain journal has been returned to its owner.
+
+ - City guides will now have access to CITY NOVICE commands, regardless of aideship.
+
+ - Inline strikes will now respect shield, barrier, and other afflictions.
+
+ - Suppressing reverberation will now unphase you.
+
+ - Rivalry removal counter will now tick every hour, instead of every day.
+
+ - Capturing a tank is now visible on LOOK.
+
+Published by my decree on the 17th of Phaestian, in the year 864 AF.
+
+=====POST changes 88 1627685640 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 30th of July, and the following changes have been implemented:
+
+ - Hearts created via daegger eliminate will no longer give zero essence upon consumption.
+
+ - It should no longer be possible to retain the basking defence while no longer prone.
+
+ - Relics will now reset from players within crypts.
+
+ - It is no longer possible to cast flood while phased.
+
+ - Incandescent sigils have returned to the Delosian artefact shop, for the nth, and hopefully last, time.
+
+ - Beds will no longer count towards room size limits on ships.
+
+ - Cowculators will no longer butcher high-steaks cowculations that include modulus zero. We apologize to those who were steered wrong by this bull, but take stock of the situation and set aside your beef, as it seems you're milking this for more than it's worth.
+
+ - $+dyncolour can now be used in furnishing sketches for a capitalised version of the colour in question.
+
+ - Attempts to use badly-capitalised or misspelled $dyncolour tags in furnishing sketches will now fail.
+
+ - Issues with suicide mouse aggression have tentatively been resolved.
+
+Published by my decree on the 2nd of Sarapin, in the year 865 AF.
+
+=====POST changes 89 1627981200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 3rd of August, and the following changes have been implemented:
+
+ - Chopping hookshot tethers will now remove them properly.
+
+ - HELP DISCRIMINATORY LANGUAGE now exists as a reference for HELP LANGUAGE RULES.
+
+ - It is no longer possible to throw anything relating to artistry.
+
+ - Smudging Jera runes will no longer have a delayed impact on player health.
+
+ - It is no longer possible to educate dead mice.
+
+ - Nausea will no longer trigger deliverance.
+
+ - Icosse's thrall should no longer confuse Paladin with Serpent.
+
+ - Dragon thrall in the Mirrortower should not be double mangling anymore.
+
+Published by my decree on the 9th of Miraman, in the year 865 AF.
+
+=====POST changes 90 1628503500 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 9th of August, and the following changes have been implemented:
+
+ - Loss of reputation on contract fail/timeout have been adjusted down somewhat.
+
+ - Special firecrackers will no longer display ASCII art for screenreader users.
+
+ - Ilsefi has no longer mysteriously acquired the custom shout for one of the Tsol'teth leaders.
+
+ - Experience for completing any non-newbie-area quest has been increased across the board by approximately 50%.
+
+ - Discord integration bot is now suitably flavourful.
+
+Published by my decree on the 4th of Chronos, in the year 865 AF.
+
+=====POST changes 91 1628524200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 9th of August, and the following changes have been implemented:
+
+ - Identified and fixed a long-standing bug that increased dragon and elemental lord PvE damage significantly compared to other classes/races, as well as a small number of dragon abilities used against other players.
+
+ - The aforementioned zombies will also now chase and wander around much more slowly.
+
+ - Acidic ghouls now attack more slowly and should no longer error under certain circumstances.
+
+ - Undead rats will no longer deliver four afflictions simultaneously.
+
+ - Odious oozes will trigger their counterattack poison cloud far less often.
+
+ - The volume of afflictions delivered by odious oozes ahs been reduced.
+
+ - The health and damage of undead rats have been reduced by approximately 20%.
+
+ - The Tsol'dasi Battlelord will no longer parry and counter attackers when he is below 1/3 of his health. This should make the 'damage race' aspect more viable for groups without having to stop attacking him as the fight gets to its most dangerous point.
+
+ - The stacking timer between successive spider summonings on the Tsol'dasi Battlelord encounter has been slightly increased.
+
+ - Slightly reduced the area-wide bleeding from Sidhe hounds and Tsol'dasi archers should groups avoid melee with the respective bosses.
+
+ - Reduced the frequency at which Lacharhad will invoke the area-wide attack move when there are no players in melee with her.
+
+ - Dolodach will hurl attackers across the desert significantly less often.
+
+ - The frequency at which Dolodach will use an attack that also heals him has been reduced significantly.
+
+ - Dolodach's health has been increased by approximately 25% but his attacking speed has been reduced by 50%. This should preserve his intended status as a 'tank' type denizen.
+
+ - Vathirr will now heal himself far less frequently.
+
+ - Vathirr's health has been increased by approximately 15%.
+
+ - The afflictions required to trigger Vathirr's instant kill have been altered from prone, entangled, and off balance to also require multiple broken limbs. This should now be far less punishing to deal with.
+
+ - The Voyage of Sight can no longer be completed by multiple ships and will now require the eye to be turned in for completion.
+
+ - Undead rats can now be targetted using the 'undead' keyword.
+
+ - Suraya's needle and thread will no longer prematurely reset while attempting to sew Kosey's 'soul' back on.
+
+ - Phinnis should no longer retain aggression between foray attempts.
+
+ - The Gate of Harae should no longer require an entire forest for repairs.
+
+ - Tlaiad'thir Silwenil huin-s-gun-ri'boora. Na'an'mala lier-sha.
+
+ - Gargantuan gore-spattered zombies will no longer combo stun with double leg breaks and prone.
+
+ - It is no longer possible to use the Ashaxei legenddeck card to or from Longclaw Isle.
+
+Published by my decree on the 10th of Chronos, in the year 865 AF.
+
+=====POST changes 92 1628586000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 10th of August, and the following changes have been implemented:
+
+ - A mage of Moghedu will no longer prompt adventurers to travel into the inaccessible depths of the Lupine Hunting Grounds.
+
+Published by my decree on the 2nd of Glacian, in the year 865 AF.
+
+=====POST changes 93 1628672400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 11th of August, and the following changes have been implemented:
+
+ - Vathirr should no longer afflict with stupidity quite so often.
+
+ - Vathirr's base attacking speed has been reduced and should now attack at the former standard speed when enraged.
+
+ - Patrick de Vermiis should no longer be entranced in a lament that has broken off.
+
+ - Denizens on Tuar should now be more responsive when given items they don't specifically want.
+
+ - Balam Agab has concluded negotiations with the Quisalis Mark and will no longer seek out Ivory Champions to take his contracts.
+
+ - Rotting monstrosities will now attack slightly more slowly.
+
+ - The damage output of gore-spattered zombies has been reduced by approximately 10%.
+
+ - Acidic ghouls should now spawn less commonly over the other undead in the Underworld.
+
+ - Odious oozes are no longer dealing unintended bonus damage.
+
+ - Gargantuan gore-spattered zombies will now attack slightly more slowly.
+
+ - Gobbets of flesh will now properly drop from relevant monsters in the Underworld to progress the appropriate quests.
+
+Published by my decree on the 1st of Mayan, in the year 865 AF.
+
+=====POST changes 94 1629795600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 24th of August, and the following changes have been implemented:
+
+ - Bait buckets can now be upgraded to generate deepsea bait via SHIP REQUISITION UPGRADE, at the standard cost of 250 bound credits.
+
+ - House leaders will now receive their full cap of daily renown, rather than half.
+
+ - Marks will no longer be able to pick up contracts placed on allies of their organisation.
+
+Published by my decree on the 12th of Mayan, in the year 866 AF.
+
+=====POST changes 95 1630918800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 6th of September, and the following changes have been implemented:
+
+ - Content surrounded by quotations in custom emotes will colour to match your SAYS colour configuration.
+
+ - Svof is now a slot-free clan.
+
+ - ROLLDICE now specifies how many faces the rolled dice have.
+
+Published by my decree on the 24th of Mayan, in the year 867 AF.
+
+=====POST changes 96 1632214800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 21st of September, and the following changes have been implemented:
+
+ - Character creation will now prompt whether players want to enable screenreader tools.
+
+Published by my decree on the 9th of Aeguary, in the year 869 AF.
+
+=====POST changes 97 1633310040 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 4th of October, and the following changes have been implemented:
+
+ - Chivalry for Runewardens has been renamed to Discipline.
+
+ - Chivalry for Infernals has been replaced with Malignity.
+
+ - Chivalry for Paladins has been replaced with Valour.
+
+ - The Unnamable weaponmastery variant has been released!
+
+ - The Paladin class has lost Devotion and gained Excision!
+
+ - HELP CLASS ITEM CUSTOMISATION has been updated to reflect new class loyals and remove the now defunct 1 free patron customisation information.
+
+ - The Eschaton has been moved.
+
+Published by my decree on the 13th of Aeguary, in the year 870 AF.
+
+=====POST changes 98 1633424400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 5th of October, and the following changes have been implemented:
+
+ - Unnamables can now draw karma remotely, but the health backlash is increased.
+
+Published by my decree on the 19th of Miraman, in the year 870 AF.
+
+=====POST changes 99 1633525740 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+It is Wednesday, the 6th of October, and the following changes have been implemented:
+
+ - polymegahedral dice are now tradeable using the trade command.
+
+ - The Soothsayer trait now halves the pages consumed from the Eschaton when an Unnamable draws.
+
+ - Warrior loyals can once again train their strength correctly.
+
+Published by my decree on the 23rd of Scarlatan, in the year 870 AF.
+
+=====POST changes 100 1633700340 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 8th of October, and the following changes have been implemented:
+
+ - Eschaton karma calculations have been updated to reflect new karma item values.
+
+ - The city ruler of Ashtan now has the CITY ESCHATON/ESCHATONBRIEF commands. These only reflect input/output since this change went in, not since release.
+
+Published by my decree on the 21st of Valnuary, in the year 870 AF.
+
+=====POST changes 101 1634634000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 19th of October, and the following changes have been implemented:
+
+ - Unused, secreted venoms will no longer affect players negatively after changing classes.
+
+ - The Isle of Prin has been added to the quest system.
+
+Published by my decree on the 5th of Ero, in the year 871 AF.
+
+=====POST changes 102 1634913240 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 22nd of October, and the following changes have been implemented:
+
+ - Display cases, weapon racks, and battle figurine arenas may now be placed in clan-owned houses.
+
+ - Artefact doorbells can now be added to subdivision clan-owned houses by the clan owner.
+
+ - Library designators can now be placed in clan-owned houses by clan leaders.
+
+ - Housing servant reactions may now be modified for clan-owned houses.
+
+ - Traded polymegahedral dice (via the TRADE command) can now be rolled correctly.
+
+ - The salt mines of Ulsyndar have been added to the quest system.
+
+ - Captains may now WITHDRAW the gangplank from harbour, much like raising and lowering.
+
+Published by my decree on the 8th of Phaestian, in the year 871 AF.
+
+=====POST changes 103 1635843600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 2nd of November, and the following changes have been implemented:
+
+ - The DIRECTORY command now includes shop carts in its search. These are noted with a * next to the room on the output.
+
+Published by my decree on the 16th of Valnuary, in the year 872 AF.
+
+=====POST changes 104 1637053200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 16th of November, and the following changes have been implemented:
+
+ - Developing a subdivision plot will no longer send the gold cost to the trade ministry, instead consuming the gold for development of the plot as intended. Additional internal cost of commodity use will be directed to the trade ministry, as previous.
+
+Published by my decree on the 2nd of Phaestian, in the year 873 AF.
+
+=====POST changes 105 1637658000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 23rd of November, and the following changes have been implemented:
+
+ - Ships cats now appropriately age, react (and perish) as intended!
+
+Published by my decree on the 19th of Aeguary, in the year 874 AF.
+
+=====POST changes 106 1638262800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 30th of November, and the following changes have been implemented:
+
+ - A number of helpfiles for various skills now contain the proper skill lists.
+
+ - Ship ammo crates should now pluralise correctly.
+
+ - The 2p line for ignition char has been tweaked slightly.
+
+ - Weave flurry will now prepare the proper weapon.
+
+ - CHANGES will properly display on your CONFIG options when newsignored.
+
+ - Firestream and other edge-case line of sight abilities will no longer ignore closed doors if the door is between the final two rooms in a line of sight.
+
+Published by my decree on the 12th of Chronos, in the year 874 AF.
+

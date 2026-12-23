@@ -1,0 +1,23 @@
+2.2.7 Newbie Warning Messages
+
+       PREV |                                                   | NEXT
+      2.2.6 | Recall                          Renouncing things | 2.2.8
+
+
+With so many new things to take in, it can be easy to go astray during your
+first days in the realms of Achaea.
+To help you a little, we will give you warning messages one time only when you
+do something that may have important long-term implications.
+
+We'll give you a warning:
+
+- when you attack a denizen that is loyal to another adventurer or
+  organisation, because it's likely that that person or
+  organisation will be angry and may well attack or kill you, or
+  make you an enemy.
+
+- when a corpse you are carrying decays for the first
+  time, since so many seem so distressed and confused
+  when it happens.
+
+You may see other warnings as well!

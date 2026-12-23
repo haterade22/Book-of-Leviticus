@@ -1,0 +1,5 @@
+Source: the maintainer's own client (Leviticus, Bard), 2026-12-16 ~17:45 Central, Mhaldor, asked by the PM session through Mudlet's MCP. ARTEFACT TRADEIN without CONFIRM on one sceptre gem (id 196532); nothing was traded. Verbatim.
+
+> artefact 196532 tradein
+You may trade in a scintillating gem of the Ocean and receive 2 Bound Credits for the trade.
+To complete this trade in, enter: ARTEFACT 196532 TRADEIN CONFIRM

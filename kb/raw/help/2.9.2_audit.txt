@@ -1,0 +1,44 @@
+2.9.2 Audit
+
+       PREV |                            Achaea's alias system, | NEXT
+      2.9.1 | Slitting Your Wrist       including targets and v | 2.10
+
+There are a number of skills, afflictions, equipment, and gear that can change many of the statistics and measurements that can affect your abilities. AUDIT allows you to see a snapshot of those numbers and get an estimate of how they are affecting you.
+
+NOTE: Due to rounding errors, your AUDIT numbers may be up to one point off from the actual value, though this is uncommon.
+
+Audit Commands
+===============
+AUDIT HELP                 - Displays the AUDIT syntax and commands.
+AUDIT                      - Lists all AUDIT statistics.
+AUDIT [MOB]                - Shows the general audit records. MOB will assume
+                             opponent is a denizen.
+AUDIT <stat> [MOB]         - Shows specific audit records for the specified
+                             stat. For example - AUDIT ENDURANCE
+
+The [MOB] tag will calculate all stats as if you are targeting a denizen. Leaving it off will calculate stats for either no target, or an adventurer target.
+
+Current Auditable Stats
+========================
+Critical Rate              - Critical rate is a combination of your base
+                             critical rate (based on your level) and your
+                             critical hit bonus.
+Critical Hit Bonus         - Critical hit bonus is based on all modifiers
+                             that can raise or lower your critical rate.
+Celerity
+Endurance                  - Endurance and Willpower will list two numbers,
+Willpower                    how much you regenerate, prefixed by a + symbol,
+                             and how much is being regularly drained,
+                             prefixed by a - symbol.
+Cutting
+Blunt
+Magical
+Fire
+Cold
+Poison
+Asphyxiation
+Electricity
+Psychic
+
+       PREV |                            Achaea's alias system, | NEXT
+      2.9.1 | Slitting Your Wrist       including targets and v | 2.10

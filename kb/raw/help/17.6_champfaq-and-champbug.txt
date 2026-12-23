@@ -1,0 +1,19 @@
+17.6 CHAMPFAQ and CHAMPBUG
+
+       PREV |                                   Festivities and | NEXT
+       17.5 | The Itinerant Bazaar                     Holidays | 17.7
+
+Instituted in the Staff Games of 952 AF, there are two commands that allow you to submit questions about the workings of the Staff Games and submit a bug regarding anything with the Games themselves.
+
+Syntax:
+--------
+
+   CHAMPFAQ ASK <event type|ALL> <question>
+
+   CHAMPFAQ LIST [event type]
+
+   CHAMPFAQ SHOW <question number>
+   CHAMPFAQ WATCH <question number>
+
+
+CHAMPBUG - as with all bugs, please submit as much information as possible and give what you were doing, where and when.

@@ -1,0 +1,27 @@
+# ab pestilence  (2026-12-17T05:51:49Z)
+Abilities in Pestilence:
+-------------------------------------------------------------------------------
+Detect               That which may fall under your sway.
+Enthrall             You are the nightmare that crawls and flies.
+Infect               Your minions carry much.
+Devour               Leave no scraps.
+Sacrifice            The price of power.
+Eclipse              Darkness beneath the writhing clouds.
+Virulence            Interaction heralds doom.
+
+Higher Sorcery
+Sting                Pain that comes on countless wings.
+Burrow               Into the warm and dark.
+Extract              Call them home post haste.
+Infest               Rampant from within.
+Latency              A bleak future awaits.
+Scourge              A black fate indeed.
+
+Plagues
+Pyramides            The body rejects that which sustains.
+Rebbies              An unpleasant transformative disease.
+Flushings            Even the vital will be purged.
+Mycalium             A blight upon this land.
+Sandfever            A single step is a quest indeed.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

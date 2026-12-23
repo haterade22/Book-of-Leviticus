@@ -1,0 +1,272 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Psion",
+     "source": "file name (the opponent's class)",
+     "verdict": "DISAGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 73,
+    "MEDIUM": 0,
+    "UNKNOWN": 55
+   },
+   "inferred": {
+    "class": "Infernal|Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Carve",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_carve_2903.txt:1",
+      "row": 962
+     },
+     {
+      "ability": "Agony",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_agony_2844.txt:1",
+      "row": 1030
+     },
+     {
+      "ability": "Overhand",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_overhand_2063.txt:1",
+      "row": 1644
+     }
+    ],
+    "votes": {
+     "Druid": 4.41,
+     "Infernal": 4.53,
+     "Paladin": 4.53,
+     "Priest": 4.5,
+     "Runewarden": 4.53,
+     "Unnamable": 4.53
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 128,
+   "name": "Ulvin",
+   "on_us": 77
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 73,
+  "MEDIUM": 0,
+  "UNKNOWN": 55,
+  "chat": 1,
+  "generic": 224
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_apostate-vs-psion_win_4SX0tqDC.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Ulvin",
+ "sha1": "a6e520365ae5f7120836af614101fbe71a7fc257",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 15,
+   "rows": [
+    2205,
+    2752,
+    2950,
+    3306,
+    3959,
+    4135
+   ]
+  },
+  {
+   "count": 14,
+   "rows": [
+    1034,
+    1109,
+    1328,
+    2377,
+    2747,
+    3244
+   ]
+  },
+  {
+   "count": 11,
+   "rows": [
+    2389,
+    2578,
+    3126,
+    3472,
+    3635,
+    4316
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    1895,
+    4491,
+    4787,
+    5314,
+    5315,
+    6295
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    3571,
+    7117,
+    7188
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    340
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    939
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    3274
+   ]
+  }
+ ],
+ "lines": [
+  [340, "Ulvin", "UNKNOWN", []],
+  [939, "Ulvin", "UNKNOWN", []],
+  [962, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1030, "Ulvin", "LOW", ["NAME Infernal/Agony", "NAME Sentinel/Impale", "NAME Blademaster/Impale"]],
+  [1034, "Ulvin", "UNKNOWN", []],
+  [1066, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1109, "Ulvin", "UNKNOWN", []],
+  [1145, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1217, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1273, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1328, "Ulvin", "UNKNOWN", []],
+  [1508, "Ulvin", "LOW", ["NAME Priest/Will"]],
+  [1513, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1558, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1644, "Ulvin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [1692, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1735, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1799, "Ulvin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [1895, "Ulvin", "UNKNOWN", []],
+  [1914, "Ulvin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [2200, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2205, "Ulvin", "UNKNOWN", []],
+  [2260, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2325, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2377, "Ulvin", "UNKNOWN", []],
+  [2389, "Ulvin", "UNKNOWN", []],
+  [2426, "Ulvin", "LOW", ["NAME Priest/Will"]],
+  [2488, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2544, "Ulvin", "LOW", ["NAME Druid+Sentinel/Shatter", "NAME Psion/Shatter", "NAME Monk/Shatter"]],
+  [2578, "Ulvin", "UNKNOWN", []],
+  [2598, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2687, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2747, "Ulvin", "UNKNOWN", []],
+  [2752, "Ulvin", "UNKNOWN", []],
+  [2794, "Ulvin", "LOW", ["NAME Priest/Will"]],
+  [2799, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2890, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2950, "Ulvin", "UNKNOWN", []],
+  [3113, "Ulvin", "LOW", ["NAME Priest/Will"]],
+  [3126, "Ulvin", "UNKNOWN", []],
+  [3204, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3244, "Ulvin", "UNKNOWN", []],
+  [3274, "Ulvin", "UNKNOWN", []],
+  [3283, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3306, "Ulvin", "UNKNOWN", []],
+  [3418, "Ulvin", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [3472, "Ulvin", "UNKNOWN", []],
+  [3487, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3536, "Ulvin", "UNKNOWN", []],
+  [3571, "Ulvin", "UNKNOWN", []],
+  [3579, "Ulvin", "UNKNOWN", []],
+  [3635, "Ulvin", "UNKNOWN", []],
+  [3669, "Ulvin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [3679, "Ulvin", "UNKNOWN", []],
+  [3771, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3872, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3939, "Ulvin", "UNKNOWN", []],
+  [3959, "Ulvin", "UNKNOWN", []],
+  [4005, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4082, "Ulvin", "UNKNOWN", []],
+  [4126, "Ulvin", "LOW", ["NAME Priest/Will"]],
+  [4135, "Ulvin", "UNKNOWN", []],
+  [4243, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4290, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4316, "Ulvin", "UNKNOWN", []],
+  [4454, "Ulvin", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [4491, "Ulvin", "UNKNOWN", []],
+  [4525, "Ulvin", "UNKNOWN", []],
+  [4530, "Ulvin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [4578, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4679, "Ulvin", "UNKNOWN", []],
+  [4701, "Ulvin", "UNKNOWN", []],
+  [4728, "Ulvin", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [4787, "Ulvin", "UNKNOWN", []],
+  [4805, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4829, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [4873, "Ulvin", "UNKNOWN", []],
+  [4984, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5037, "Ulvin", "UNKNOWN", []],
+  [5039, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5058, "Ulvin", "UNKNOWN", []],
+  [5314, "Ulvin", "UNKNOWN", []],
+  [5315, "Ulvin", "UNKNOWN", []],
+  [5353, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5369, "Ulvin", "UNKNOWN", []],
+  [5408, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5455, "Ulvin", "UNKNOWN", []],
+  [5493, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5526, "Ulvin", "UNKNOWN", []],
+  [5546, "Ulvin", "UNKNOWN", []],
+  [5580, "Ulvin", "LOW", ["NAME Priest/Will"]],
+  [5583, "Ulvin", "LOW", ["NAME Druid/Lash", "NAME Druid+Sentinel/Yank", "NAME Serpent/Yank"]],
+  [5642, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5692, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5701, "Ulvin", "UNKNOWN", []],
+  [5776, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5873, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [5885, "Ulvin", "UNKNOWN", []],
+  [6021, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6075, "Ulvin", "UNKNOWN", []],
+  [6131, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6182, "Ulvin", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [6229, "Ulvin", "LOW", ["NAME Priest/Will"]],
+  [6231, "Ulvin", "UNKNOWN", []],
+  [6280, "Ulvin", "UNKNOWN", []],
+  [6295, "Ulvin", "UNKNOWN", []],
+  [6331, "Ulvin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [6380, "Ulvin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [6411, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6447, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6464, "Ulvin", "UNKNOWN", []],
+  [6564, "Ulvin", "LOW", ["NAME Priest/Will"]],
+  [6569, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6647, "Ulvin", "UNKNOWN", []],
+  [6730, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6774, "Ulvin", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [6841, "Ulvin", "UNKNOWN", []],
+  [6856, "Ulvin", "LOW", ["NAME Priest/Will"]],
+  [6985, "Ulvin", "LOW", ["NAME Druid+Sylvan/Shake"]],
+  [7000, "Ulvin", "LOW", ["NAME Druid+Sentinel/Shatter", "NAME Psion/Shatter", "NAME Monk/Shatter"]],
+  [7023, "Ulvin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [7066, "Ulvin", "UNKNOWN", []],
+  [7072, "Ulvin", "UNKNOWN", []],
+  [7117, "Ulvin", "UNKNOWN", []],
+  [7156, "Ulvin", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Druid+Sentinel/Wreathe"]],
+  [7188, "Ulvin", "UNKNOWN", []],
+  [7196, "Ulvin", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [7200, "Ulvin", "LOW", ["NAME Blademaster/Neck", "NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]]
+ ]
+}

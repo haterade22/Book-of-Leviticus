@@ -1,0 +1,19 @@
+# classlead show 495  (2026-12-17T05:39:52Z)
+Report #495
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Memorium       Ability     : Epitaph
+-------------------------------------------------------------------------------
+Problem:
+Using epitaph to bash incurs a noticeable damage penalty to compensate for the balance bonus of successive epitaphs, keeping its DPS consistent despite the speed increase. This feels like a remnant of older hunting restrictions, which have been superceded by updates to both hunting and classes to allow them a bit more wiggle room to stack bonuses.
+-------------------------------------------------------------------------------
+Solution #1:
+Tone down or remove the pariah damage malus for a full epitaph chain. This would boost Pariah hunting and also offer more interesting gameplay in desperately trying to maintain or regain the epitaph bonus.
+Solution #2:
+Allow for TRACE SCORPION to reset the epitaph chain, dealing more damage per epitaph in the chain (capped at a sensible level like 10 or 20).
+Solution #3:
+Add an argument or defence for hunting that maintains the full damage bonus, but adds a health cost to trace to emphasize the sacrifice for power aspect.
+-------------------------------------------------------------------------------
+Decision:
+It is intended that the DPS stays the same as you progress to a higher epitaph chain as there are already significant bonuses to lower balance attacks in PvE.
+-------------------------------------------------------------------------------

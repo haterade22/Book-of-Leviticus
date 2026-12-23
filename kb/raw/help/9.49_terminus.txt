@@ -1,0 +1,43 @@
+9.49 Terminus
+
+       PREV |                                                   | NEXT
+       9.48 | Telepathy                                Two Arts | 9.50
+
+The Tsol'teth are perhaps the greatest wielders of arcane forces known to Achaea.
+The skill that made much of this possible was Terminus; the art of discovering
+and utilising the words of power to invoke changes upon the world. No-one has
+ever truly mastered this skill; indeed, the reason for Tsol'teth rarely working
+alone is that diversification is the only way that all of the various branches of
+Terminus could be available to them simultaneously.
+
+Though Terminus supplies many great and terrible powers--the Litany of Obedience
+being a prime example--its true strength comes from its diversity. One day a
+Depthswalker may subjugate the wills of those that stand in opposition; the next
+call down lightning to scourge an opposing army. Knowing is half the battle.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Research            Knowledge is power.
+Purge               The mind is malleable.
+Mastery             Master your chosen field.
+Fulcrum             The centre of your power.
+Truevoice           True voice of the Tsol'teth.
+Diversify           Mediocrity is unacceptable.
+
+Hunting Research:
+Hunting             The acquisition of strength.
+
+Longevity Research:
+Longevity           Who doesn't want to live forever?
+
+Augmentation Research:
+Augmentation        Only the best.
+
+Environmental Research:
+Environmental       The world is your weapon.
+
+Conquest Research:
+Conquest            The might of the warlords.
+
+Dominion Research:
+Dominion            Control, control, control.

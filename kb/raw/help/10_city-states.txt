@@ -1,0 +1,50 @@
+10 CITY-STATES
+
+       PREV |                           THE POLITICAL STRUCTURE | NEXT
+          9 | THE SKILLS OF ACHAEA                    OF CITIES | 10.1
+
+
+ General Information
+10.1     Citystructure        The political structure of city-states.
+10.2     Rulingcouncils       The ruling councils of city-states.
+10.3     Cityleaders          The leaders of city-states.
+10.3.1   Resigning            How to leave city government, or the army.
+
+ Ministries
+10.4     Ministries           General information on Ministries.
+10.4.1   Ambassador           The Ministry of the Ambassador.
+10.4.2   Defence Ministry     The Ministry of Defence.
+10.4.3   Interior             The Ministry of the Interior.
+10.4.4   Treasurer            Treasurer of the City.
+10.4.5   Culture              The Ministry of Cultural Affairs.
+10.4.6   Admiral              The Admiral of the City Fleet.
+
+ City Related Commands
+10.5     Citycommands         Basic city-related commands.
+10.6     Cityranks            Ranks of prestige within a city.
+10.7     Guards               City guards that will act to protect you.
+10.8     Guardians            Unique and powerful city guardians.
+10.8.1   Eidolic Influence    Spirit Guardians and Territory Control
+10.8.2   Doctrines            A political statement.
+10.8.3   Conquest             Conquer the land!
+10.8.4   Liberation           Liberate towns and villages!
+10.8.5   Spirit               Fear and Gratitude, yours to spend.
+
+ Additional Information
+10.9     Sewers               Under the cities of Sapience
+10.10    City List            The Cities of Sapience.
+10.11    City Armies          Enlist in your city's military.
+10.12    Keystones            Marking the main entrance to a city.
+10.13    Improvements         Various buildable city improvements.
+10.14    City Destruction     Raid and destroy opposing cities.
+10.15    Fonts                City fonts and their use.
+10.16    War                  War between cities, all the details.
+10.17    City Salaries        Earn gold by serving your city!
+10.18    City Guides          Shepherds of newbies from Tasks - Houses!
+
+
+
+(Last Updated: 12/5/2026)
+
+       PREV |                           THE POLITICAL STRUCTURE | NEXT
+          9 | THE SKILLS OF ACHAEA                    OF CITIES | 10.1

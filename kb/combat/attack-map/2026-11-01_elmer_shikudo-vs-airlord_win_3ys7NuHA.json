@@ -1,0 +1,293 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Airlord",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 69,
+    "UNKNOWN": 45
+   },
+   "inferred": {
+    "class": "Airlord",
+    "client_call": [
+     {
+      "class": "Airlord",
+      "row": 16
+     }
+    ],
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/001_Airlord_Class_Grab.lua:39",
+      "row": 10
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/001_Airlord_Class_Grab.lua:37",
+      "row": 15
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/001_Airlord_Class_Grab.lua:41",
+      "row": 156
+     }
+    ],
+    "votes": {
+     "Airlord": 138.0,
+     "Alchemist": 0.5,
+     "Depthswalker": 0.25,
+     "Druid": 0.5,
+     "Sentinel": 0.5,
+     "Sylvan": 1.5
+    },
+    "why": "3 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 122,
+   "name": "Astarod",
+   "on_us": 75
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 9,
+   "name": "North",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 8,
+  "MEDIUM": 69,
+  "UNKNOWN": 54,
+  "chat": 27,
+  "generic": 148
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_elmer_shikudo-vs-airlord_win_3ys7NuHA.txt",
+ "logger": "Elmer",
+ "logger_check": null,
+ "main_attacker": "Astarod",
+ "sha1": "e454e767c69e1bdfbcc2925c592ed5a98c2c20ce",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 36,
+   "rows": [
+    51,
+    122,
+    209,
+    403,
+    860,
+    938
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    1307,
+    1674,
+    2269,
+    2288,
+    2372,
+    3645
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    829,
+    3710
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1301,
+    2263
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1346,
+    2386
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1627,
+    3231
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    3940,
+    4032
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    3614
+   ]
+  }
+ ],
+ "lines": [
+  [10, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [15, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [51, "Astarod", "UNKNOWN", []],
+  [90, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [122, "Astarod", "UNKNOWN", []],
+  [156, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [162, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [209, "Astarod", "UNKNOWN", []],
+  [233, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [239, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [302, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [334, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [340, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [403, "Astarod", "UNKNOWN", []],
+  [444, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [519, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [581, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [654, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [829, "Astarod", "UNKNOWN", []],
+  [860, "Astarod", "UNKNOWN", []],
+  [894, "Astarod", "LOW", ["NAME Sylvan/Gale"]],
+  [911, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [938, "Astarod", "UNKNOWN", []],
+  [970, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [981, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1006, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1013, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1057, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1183, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1208, "Astarod", "UNKNOWN", []],
+  [1256, "Astarod", "LOW", ["NAME Apostate/Sight", "NAME Monk/Sight", "NAME Blademaster/Sight"]],
+  [1257, "Astarod", "LOW", ["NAME Druid+Sentinel/View"]],
+  [1301, "North", "UNKNOWN", []],
+  [1307, "North", "UNKNOWN", []],
+  [1326, "Astarod", "LOW", ["NAME Druid+Sentinel/View"]],
+  [1346, "Astarod", "UNKNOWN", []],
+  [1349, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1363, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1388, "Astarod", "UNKNOWN", []],
+  [1434, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1462, "Astarod", "UNKNOWN", []],
+  [1502, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1508, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1548, "Astarod", "UNKNOWN", []],
+  [1588, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1594, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1627, "Astarod", "UNKNOWN", []],
+  [1674, "North", "UNKNOWN", []],
+  [1706, "Astarod", "UNKNOWN", []],
+  [1722, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1728, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1793, "Astarod", "UNKNOWN", []],
+  [1821, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1839, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1873, "Astarod", "UNKNOWN", []],
+  [1921, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1967, "Astarod", "UNKNOWN", []],
+  [2017, "Astarod", "LOW", ["NAME Pariah/Manifest", "NAME Depthswalker/Manifest"]],
+  [2071, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2095, "Astarod", "LOW", ["NAME Sylvan/Gale"]],
+  [2187, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2263, "North", "UNKNOWN", []],
+  [2269, "North", "UNKNOWN", []],
+  [2288, "North", "UNKNOWN", []],
+  [2372, "North", "UNKNOWN", []],
+  [2386, "Astarod", "UNKNOWN", []],
+  [2389, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2395, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2427, "Astarod", "UNKNOWN", []],
+  [2467, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2518, "Astarod", "UNKNOWN", []],
+  [2559, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2565, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2609, "Astarod", "UNKNOWN", []],
+  [2652, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2658, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2694, "Astarod", "UNKNOWN", []],
+  [2760, "Astarod", "UNKNOWN", []],
+  [2819, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2824, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2871, "Astarod", "UNKNOWN", []],
+  [2922, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [2953, "Astarod", "UNKNOWN", []],
+  [3012, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3057, "Astarod", "UNKNOWN", []],
+  [3124, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3158, "Astarod", "UNKNOWN", []],
+  [3231, "Astarod", "UNKNOWN", []],
+  [3305, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3312, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3342, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3356, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3382, "Astarod", "UNKNOWN", []],
+  [3414, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3419, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3445, "Astarod", "UNKNOWN", []],
+  [3516, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3544, "Astarod", "UNKNOWN", []],
+  [3600, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3605, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3614, "Astarod", "UNKNOWN", []],
+  [3645, "North", "UNKNOWN", []],
+  [3710, "Astarod", "UNKNOWN", []],
+  [3725, "Astarod", "LOW", ["NAME Sylvan/Gale"]],
+  [3770, "Astarod", "UNKNOWN", []],
+  [3812, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3861, "Astarod", "UNKNOWN", []],
+  [3886, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3897, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [3940, "Astarod", "UNKNOWN", []],
+  [3963, "Astarod", "UNKNOWN", []],
+  [3996, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [4002, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [4032, "Astarod", "UNKNOWN", []],
+  [4058, "Astarod", "UNKNOWN", []],
+  [4085, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [4129, "Astarod", "UNKNOWN", []],
+  [4165, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [4209, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [4216, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [4241, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [4247, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [4317, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [4352, "Astarod", "UNKNOWN", []],
+  [4358, "Astarod", "LOW", ["NAME Alchemist/Mouth"]],
+  [4410, "Astarod", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [4456, "Astarod", "UNKNOWN", []],
+  [4585, "Astarod", "UNKNOWN", []],
+  [4685, "Astarod", "UNKNOWN", []],
+  [4769, "North", "UNKNOWN", []],
+  [4860, "Astarod", "UNKNOWN", []]
+ ]
+}

@@ -1,0 +1,89 @@
+-- OURS, 2026-12-23, Serpent, ascension wade, from the raw wade record (clock times kept; other rows between them left out).
+-- Added the same day: 22 eruptions, to 16:01:10, with the room's own list before it (I list / I add / I remove = GMCP Char.Items), so an empty room can be seen.
+-- The shrine after ripple 25: its arrival, SHRINE PREVIEW, the sanctify at 15:31:29, and the first eruptions of its boon.
+15:28:31.721 | A gyre of celestial mist spins into existence from both within and without, its cyclonic revolutions dissolving into itself until all that remains is a memory of what was, forced to adhere as a shrine to Artemis.
+15:28:31.721 | SHRINE PREVIEW to see what it offers, SHRINE SANCTIFY to accept its power, or SHRINE REBUKE to reject it.
+15:28:32.171 | Cataclysm:
+15:28:32.171 | --------------------------------------------------------------------------------
+15:28:32.172 | Rarity:             divine
+15:28:32.172 | Category:           Offence
+15:28:32.172 | Can echo:           No
+15:28:32.172 | 
+15:28:32.172 | You will periodically erupt with flame, dealing a burst of fire damage to all denizens in your location.
+15:28:32.172 | 
+15:28:32.172 | --------------------------------------------------------------------------------
+15:31:29.160 | Clasping your palms together, you allow the weight of memory to mantle you in its ethereal embrace, offering a nod at a shrine to Artemis as you relax in the apotheosis of divinely-inspired ascension.
+15:31:29.160 | A primal howl tears itself from your throat as volcanic fire courses through your limbs, the bitter embrace of Blizzard mantles your burgeoning form, and fulminous lightning rends the tempest gathering about your brow. All that Nature harbours of wrath and ruination finds terrible accord within you, its manifold expressions of devastation united in the majesty of the Cataclysm.
+15:32:04.213 I list [{"attrib":"m","icon":"humanoid","id":"287600","name":"a robed dwarf"}]
+15:32:06.388 I remove {"attrib":"mdt","icon":"deadbody","id":"287600","name":"the corpse of a robed dwarf"}
+15:32:06.390 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:32:06.390 | You have scored a CRUSHING CRITICAL hit!
+15:32:06.391 | Damage dealt: 40248 (fire).
+15:32:31.331 I list {}
+15:32:31.524 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:32:36.258 I list {}
+15:32:36.515 I add {"attrib":"m","icon":"humanoid","id":"474280","name":"a robed dwarf"}
+15:32:36.515 I add {"attrib":"m","icon":"humanoid","id":"481763","name":"a robed dwarf"}
+15:32:36.515 I add {"attrib":"m","icon":"humanoid","id":"481769","name":"a robed dwarf"}
+15:32:43.630 I remove {"attrib":"mdt","icon":"deadbody","id":"474280","name":"the corpse of a robed dwarf"}
+15:32:49.720 I remove {"attrib":"mdt","icon":"deadbody","id":"481763","name":"the corpse of a robed dwarf"}
+15:32:56.707 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:32:56.707 | You have scored a CRITICAL hit!
+15:32:56.708 | Damage dealt: 24710 (fire).
+15:47:10.091 I list [{"attrib":"m","icon":"humanoid","id":"276051","name":"a Hriddan warrior"}]
+15:47:10.098 I remove {"attrib":"mdt","icon":"deadbody","id":"276051","name":"the corpse of a Hriddan warrior"}
+15:47:10.098 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:47:10.098 | You have scored a CRUSHING CRITICAL hit!
+15:47:10.098 | Damage dealt: 51888 (fire).
+15:47:35.084 I list {}
+15:47:35.205 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:48:00.396 I list {}
+15:48:00.515 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:48:46.704 I list [{"attrib":"m","icon":"animal","id":"339632","name":"a large phocine flyer"}]
+15:48:49.570 I remove {"attrib":"mdt","icon":"deadbody","id":"339632","name":"the corpse of a large phocine flyer"}
+15:48:50.707 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:49:15.118 I list [{"attrib":"m","icon":"animal","id":"328459","name":"a large phocine flyer"}]
+15:49:15.942 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:49:15.942 | Damage dealt: 16203 (fire).
+15:54:23.409 I list {}
+15:54:27.844 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:54:50.673 I list {}
+15:54:53.043 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:55:42.353 I list {}
+15:55:43.128 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:56:07.153 I list [{"attrib":"m","icon":"animal","id":"488068","name":"a lesser blue treemite"}]
+15:56:07.319 I remove {"attrib":"mdt","icon":"deadbody","id":"488068","name":"the corpse of a lesser blue treemite"}
+15:56:08.189 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:57:01.469 I list [{"attrib":"m","icon":"magical","id":"493439","name":"a tumbaga malagma"},{"attrib":"m","icon":"magical","id":"493390","name":"a golden malagma"}]
+15:57:04.358 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:57:04.358 | You have scored a CRUSHING CRITICAL hit!
+15:57:04.358 | Damage dealt: 51888 (fire).
+15:57:29.467 I list {}
+15:57:29.565 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:57:51.242 I list [{"attrib":"m","icon":"magical","id":"493367","name":"a golden malagma"},{"attrib":"m","icon":"magical","id":"493363","name":"a golden malagma"}]
+15:57:54.652 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:57:54.652 | Damage dealt: 13718 (fire).
+15:58:10.667 I list [{"attrib":"m","icon":"magical","id":"493429","name":"a golden malagma"},{"attrib":"m","icon":"magical","id":"493475","name":"a tumbaga malagma"}]
+15:58:19.709 I remove {"attrib":"mdt","icon":"deadbody","id":"493429","name":"the corpse of a golden malagma"}
+15:58:19.709 I remove {"attrib":"mdt","icon":"deadbody","id":"493475","name":"the corpse of a tumbaga malagma"}
+15:58:19.713 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:58:19.713 | You have scored a WORLD-SHATTERING CRITICAL hit!!!
+15:58:19.713 | Damage dealt: 54180 (fire).
+15:58:19.714 | Damage dealt: 17152 (fire).
+15:58:44.326 I list {}
+15:58:44.768 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:59:07.815 I list {}
+15:59:09.774 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:59:34.638 I list {}
+15:59:35.026 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+15:59:59.375 I list {}
+16:00:00.055 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+16:00:25.301 I list {}
+16:00:25.308 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+16:00:25.309 | Damage dealt: 11635 (fire).
+16:01:09.860 I list [{"attrib":"m","id":"397557","name":"a centaur sage"}]
+16:01:10.428 I remove {"attrib":"mdt","icon":"deadbody","id":"397557","name":"the corpse of a centaur sage"}
+16:01:10.429 | Cataclysmic fire erupts around you with the force of a volcano waxed wroth.
+16:01:10.429 | You have scored a CRUSHING CRITICAL hit!
+16:01:10.429 | Damage dealt: 44612 (fire).
+-- GO! of those ripples: 15:46:44.804, 15:48:25.628, 15:54:02.748, 15:56:39.279, 16:00:45.377.

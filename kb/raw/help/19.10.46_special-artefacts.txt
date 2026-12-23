@@ -1,0 +1,124 @@
+19.10.46 Special Artefacts
+
+       PREV |                                Administrators and | NEXT
+   19.10.45 | Artefact Spark Tanks       Special Administrators | 19.11
+
+These are some of the special auction artefacts in the game. If you own one NOT on this list, please use HELPBUG and include the information to be added to this file. Thanks!
+
+
+Algiz on a stick
+ - A simple FLOURISH of this wand will allow you to sketch an algiz rune on yourself no matter what class you are in and without an ink cost! The rune lasts one hour before fading.
+
+Ankh of Vitality
+ - Grants the vitality defence.
+
+Arrow of Ethian
+ - A reusable meteor arrow that automatically returns to its owner after reaching its target.
+
+Bracelets of the Infinite
+ - Level 4 of the reserves power.
+
+Breathstealer Ring
+ - RUB RING to cause a room-wide lesser silence effect, blocking says and similar commands for 20 seconds. POINT RING at a person to silence an individual target, identical to destabilising a silence vibration. The room-wide effect has a 5-minute cooldown and the targeted effect has a 3-minute cooldown. These cooldowns are independent.
+
+A Campfire Kit
+ - Allows you to build and stoke a campfire without the Woodlore skill. While lit, the campfire increases the regeneration of willpower and endurance of everyone in the room.
+
+Chenubian Wings
+ - Custom wings room with their own command to exits all across the world. Allows up to 8 custom exits on the Prime Plane, excluding outer islands.
+
+<colour> Inkbrush
+ - Acts as though you have an infinite supply of the specific ink.
+
+Crystalline Door Chime
+ - Hung outside a subdivision home, this allows visitors to announce their arrival by ringing a chime audible throughout the house.
+
+Dual Elemental Citizenship
+ - This will allow you to hold two Elemental Lord loyalties.
+
+Enhanced Shop Cart
+ - An expanded, non-decaying shop cart capable of stocking 50 items and being moved around.
+
+Estach's Excellence
+ - Provides an inexhaustible supply of potash or irid moss.
+
+Eurilla's Paw
+ - Manipulating the fingers of the paw activates one of five effects: fire (periodically generates firewalls), healing (passively heals everyone in the room), mirrors (periodically grants reflections to random people in the room), knives (causes passive room-wide bleeding), or curse (periodically stuns or blacks out the owner). Effects last 15 minutes with a cooldown of one Achaean day.
+
+Flying Fortress
+ - A floating out-of-subdivision home whose entrance changes location every Achaean month, completing a circuit of Sapience every Achaean year.
+
+Gavel of Etheric Revelation
+ - Rapidly striking the gavel will force phased serpents out of phase, functioning similarly to an eye sigil.
+
+Gloves of Arrowcatching
+ - Grants the arrowcatching defence. Shamans, Jesters, and Bards have an increased chance of catching arrows.
+
+Holocaust Crown
+ - Allows the wearer to unleash holocaust globes once per minute. Each globe has a random detonation timer of between 4 and 60 seconds.
+
+Innate Morphing Armour
+ - This armour set is the equivalent of three-slotted armour with innate morphing capabilities that do not require use of one of the three slots.
+
+An Intrepid Moppet
+ - Transports the owner and anyone following them to the entrance of their current foray. Works on all forays available at the foray board.
+
+Many Feathered Cloak
+ - Grants the wearer the TRACK and VIEW abilities from Metamorphosis.
+
+Orb of Sllshya's Wrath
+ - THROW ORB to summon a magical snowstorm in the room. Grants all of the same benefits as the Groves ability SNOWSTORM.
+
+Personal Foray Board
+ - With this board, the user can sign for forays anywhere.
+
+Phylactery of Sixth Sense
+ - This phylactery allows the user to invoke the MINDNET defence in any class!
+
+Prismatic Inkbrush
+ - Same as above but for all inks.
+
+Prospero's Almost Bestest Vault
+ - Increases your base rift capacity by 6. Does not stack with other vaults and does not increase liquid capacity.
+
+Protean Pendant
+ - A level 4 critical hit pendant granting an 8% bonus to critical hit chance, exceeding that of the Stygian pendant.
+
+Pyramidian Boots
+ - Wearing these legendary boots will allow you to BOUND in any direction, just like a practitioner of Shindo.
+
+Resilient Translucent Mask
+ - A non-decaying version of the translucent mask with five charges which regenerate every 24 hours.
+
+Resonating Collar
+ - When attached to an artefact pet, allows the owner to command their pet to shout.
+
+Reusable Bomb
+ - Pick a bomb of your choice (concussion, dust, web, smoke, butterfly) and acquire a reusable version! Your bomb will reset to your inventory 1 second after being thrown.
+
+Shard of Yggdrasian Flame
+ - Driving this shard into the corpse of a fallen adventurer will resurrect them. Has a cooldown of half an Achaean day (30 minutes).
+
+Sojourn Table
+ - The user can play Sojourn at any time with this.
+
+Staff of Garash
+ - SMITE EARTH will allow you to raise stonewalls across all exits of a room once every 15 minutes. It also serves as a magi staff and a level 3 Shikudo staff. It does NOT work as a Druidic quarterstaff.
+
+Token of Notoriety
+ - Increases the owner's ally and enemy list capacities by five slots each.
+
+Treacherous Wings
+ - As above but with treacherous planes allowed.
+
+Tsol'aan Root Powder
+ - This allows its user to hold a maximum of three tattoos per body part instead of just two.
+
+Vastarian Flute
+ - PLAY FLUTE and you will cause a GUST to occur in the location, banishing fumes and smoke.
+
+Yggdrasian Vial
+ - Contains an infinite supply of health elixir.
+
+       PREV |                                Administrators and | NEXT
+   19.10.45 | Artefact Spark Tanks       Special Administrators | 19.11

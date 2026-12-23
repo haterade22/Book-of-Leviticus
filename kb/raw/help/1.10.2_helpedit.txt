@@ -1,0 +1,32 @@
+1.10.2 Helpedit
+
+       PREV | Something/Anything you                            | NEXT
+     1.10.1 | have a question about     AN INTRODUCTION TO MUDS | 1.11
+
+As Achaea is under constant development with many frequent changes, there are times where our HELP documentation becomes outdated and in need of revision.
+
+HELPEDIT allows you to submit an edit proposal which the Garden team can review and either approve for immediate implementation or reject with comments to make further revisions.
+
+Please note that this is largely intended for updating helps to reflect changes or other gameplay adjustments, or improving clarity, readability, or accuracy of information. Subjective edits (e.g. anything related to lore, rules, or similar) will be very unlikely to meet our standards for approval.
+
+Commands
+---------
+
+HELPEDIT LIST
+   - List all helpedit proposals you have drafted or submitted.
+
+HELPEDIT EDIT <help>
+   - Start or continue an edit of a helpfile.
+   - This will take you into the editor.
+
+HELPEDIT DIFF <#>
+   - Show a helpedit's changes against the live help file.
+   - Differences should be highlight in colour for ease of reading.
+
+HELPEDIT DELETE <#>
+   - Discard an unsubmitted edit.
+
+HELPEDIT SUBMIT <#>
+   - Submit an edit for Garden review.
+
+Should one of your submissions be approved, 200 renown will be added to your accumulation for the next month, up to the typical cap of 2000!

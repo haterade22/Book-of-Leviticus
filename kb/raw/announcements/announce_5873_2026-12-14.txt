@@ -1,0 +1,99 @@
+# Source: the game's news board announce, post 5873, public API https://api.achaea.com/news/announce/5873.json (fetched 2026-12-15).
+# From: Ictinus, the Architect | To: Everyone | Posted: 2026-12-14 20:44 UTC | Subject: Updates to Gear UI & Broader System
+# Below the blank line: the message field, unedited.
+
+Hi folks!
+
+Later today (post Serenade), Ironbeard will begin his rounds, Merrywick will be opening up, and all the various Logosmas themed events across the cities will become available. Makesh has already opened his wares, and the festive season is upon us!
+
+Before that though, I have an early Logosmas gift for the Gear enjoyers out there! (I was not joking when I said we had a LOT of things planned for December!)
+
+We've made a slew of updates based on feedback across various platforms, specifically targetting the UI, accessbility, obtuse command handling, transformation pain points, and rarities. See below for the breakdown!
+
+Gear UI
+--------
+
+- GEAR LIST no longer shows the verbose name of a piece.
+- GEAR LIST now displays the following columns: numerical ID, Effect, Constraint, Slot, Set and Months left.
+- GEAR LIST now has MXP enabled, mapped to GEAR PROBE.
+- GEAR PROBE also has MXP enabled, allowing you to click to equip or mark something as junk.
+- Effects will be shown in a short form, e.g "fire resist 3%".
+- Rare pieces are now displayed in purple with "(rare)" in front.
+- Remnant pieces are now displayed in gold with "(remnant)" in front.
+- Common pieces remain uncoloured.
+- The months field will show current and maximum, e.g 61/119.
+- The list priorities the following sorting method: tag, alphabetical, untagged, junk.
+- Each of these in turn is sorted by effect with the highest value pieces at the top of the list.
+- RESTORABLE and TRANSFORMABLE are now valid list filters.
+
+Tagging and Junk
+----------------
+
+- GEAR UNTAG <gear...> now allows you to remove tags. Multiple pieces can be done at once like so: GEAR UNTAG 123 456 789.
+- GEAR JUNK <gear...> now allows you to tag pieces as junk. As above, this allows multiple pieces to be tagged at the same time.
+- Outside of junk tagging, applying other tags will still need to be done on a piece by piece basis.
+- GEAR DEDUP <gear|ALL> will apply the junk flag to any untagged, unequipped, and unpreserved gear pieces that another piece "outclasses".
+	* For this purpose, outclass is defined as a piece sharing the same slot, set, and constraint, the same or lower rarity, and the same affixes at the same or lower values.
+	* Multi-effect pieces are skipped from consideration on DEDUP due to complexity and no reasonable way to resolve a comparison.
+	* Please report any oddities with this!
+- GEAR CLEANUP JUNK [CONFIRM] also now exists to mass-scrap items tagged as junk.
+	* The command without confirm will first show what items would be scrapped for review.
+	* Equipped and preserved pieces will always be skipped.
+	* You will also be warned when the ephemera cap would waste some of your value on potential scraps.
+
+Trading
+-------
+
+- The main gear trading system remains as-is for now, though we are discussing improvements there.
+- However, we have added the ability to GEAR GIVE <gear> TO <person> without opening a trade.
+	* The recipient must be in the room.
+	* The piece must not be equipped.
+	* You must not be in the middle of an ongoing trade.
+
+Rarity
+-------
+
+- Rarity now has its own band of values, meaning that when considering two like for like pieces, the higher rarity should always outclass the lower.
+- Common pieces remain as before.
+- Rare piece effects will now always be at the maximum end of the possible range, derived from the base item.
+- Remnants will always go above the maximum effect range.
+- Rarity no longer affects decay time.
+- The likelihood of rolling a remnant item when looting a gear piece has been increased by a significant magnitude (over 10x more common as the initial rarity here was far too extreme).
+
+Transformation
+---------------
+
+- Transforming gear by default continues to reroll the piece within the same slot.
+- It is now possible to GEAR TRANSFORM <gear> INTO <slot> to change the piece into another slot piece from the same set.
+	* This does reroll the affix as well into one from that slot and set.
+	* Trinkets cannot be transformed.
+- Transforming now has a low (1%) chance to upgrade rarity from common to rare, and an extremely low (0.1%) chance to upgrade rare to remnant.
+- Transforming is now limited to once per piece, but no longer uses up restoration charges.
+- A transformation can now be reverted with GEAR REVERT <gear> within 60 seconds of the transformation occurring.
+	* This will fully undo the transformation, including any rarity upgrade.
+	* However, to prevent infinite fishing, this will still mark the piece as having been transformed.
+	* Consider it bad luck protection of a sort.
+
+Restoration
+-----------
+
+- Restoring gear now adds the piece's full maximum duration on top of the remaining.
+	* This can only be used once the piece has decayed below its maximum.
+	* Cost is based on the number of months added.
+	* Pieces have 3 restoration slots as before.
+
+Ephemera
+----------
+
+- Scrapping now gives 33% less ephemera given the increased ease of the process.
+- By design, it's not possible to make an ephemera "profit" by restoring and then scrapping.
+
+I realise this is a large number of changes, many of which are quite technical and fiddly. Gear is quite a complex system and the aim with this update is to improve accessibility on the low end while also making things a lot more fair on the high end for those handling large numbers of pieces but also generating a lot of pieces that would otherwise be downgrades or almost never able to roll remnant.
+
+Please feel free to offer feedback in the relevant Discord channel or via message to me directly, and report any bugs ASAP.
+
+HELP GEAR is updated, but with such a large list, we may have missed something. Remember you can earn renown by submitting helpedits!
+
+Enjoy!
+
+Penned by My hand on the 7th of Glacian, in the year 1021 AF.

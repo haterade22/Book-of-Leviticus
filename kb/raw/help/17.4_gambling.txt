@@ -1,0 +1,24 @@
+17.4 GAMBLING
+
+       PREV |                                                   | NEXT
+       17.3 | Other Games                               BOOKIES | 17.4.1
+
+
+There are many forms of gambling in Achaea which upon attaining level 20 you
+may begin to partake in:
+
+- Draw poker      (HELP POKER)
+- Hold'em poker   (HELP POKER)
+- Roulette        (HELP ROULETTE)
+- Blackjack       (HELP BLACKJACK)
+- Lotteries       (HELP LOTTERIES)
+- General Betting (HELP BOOKIES)
+
+Two informal gambling tools are available in Achaea as well:
+- FLIPCOIN (tosses a coin with the result visible to all in the location)
+- ROLLDICE (if you have a pair of artefact dice)
+
+
+Limits and Restrictions
+-----------------------
+- You must be level 20 or greater to gamble.

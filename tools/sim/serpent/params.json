@@ -1,0 +1,5 @@
+{
+  "_doc": "Every number of the Serpent solo fork simulator (tools/sim/serpent/serpent_sim.py) that is not read from kb/sim/rules.json or from the shipped route module (src_new/.../serpent/004_Serpent_Kill_Routes.lua: EXECUTE_AFTER, DARKSHADE_KILL). tag: MODEL (a choice of the simulation, no game fact). Each key has a row in tools/sim/sources.json (id serpent_sim.<key>).",
+  "horizon": {"value": 60.0, "range": [30.0, 120.0], "tag": "MODEL", "source": "none: a solo fight is scored by a kill within this many seconds"},
+  "seeds": {"value": 200, "tag": "MODEL", "source": "none: seeds per cell"}
+}

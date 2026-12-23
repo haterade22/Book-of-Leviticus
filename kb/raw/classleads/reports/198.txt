@@ -1,0 +1,19 @@
+# classlead show 198  (2026-12-17T05:36:34Z)
+Report #198
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Telepathy      Ability     : Radiance
+-------------------------------------------------------------------------------
+Problem:
+Radiance has become a counter productive crutch in which conflicts frequently devolve into scenarios where opposition can effectively engage but not engage. It's been a known issue for a while, but it really is glaringly non-conducive to an engaging or meaningful pvp which seems to be increasingly a focus. Since the only counter to radiance for most players is to vacate the area, it creates a stalemate situation where an engaged opposition sits entrenched behind closed doors stalling out attempts from other team to gain ground in a conflict. Being able to actively engage in Player Killing from a safe hidey hole is not really bringing anything positive to the state of play.
+-------------------------------------------------------------------------------
+Solution #1:
+Adding in an ability to detect and break mindlocks on yourself only in survival addresses this. As a channeled action where the time length is shorter than radiance (preferably considerably shorter), we alleviate the issue.
+Solution #2:
+Radiance becomes LoS requiring maintaining a line-of-sight on an opponent, which should in most cases address the issue of being able to sit behind closed doors on the other side of the area safely radiancing at will.
+Solution #3:
+Radiance rework. Maybe an area-wide instant kill with no requirements isn't the best thing to have anymore and it should become something else.
+-------------------------------------------------------------------------------
+Decision:
+No plans for further radiance changes at this time, we've put in a good bit of counterplay options to it now and I think it fills a valuable space in the meta
+-------------------------------------------------------------------------------

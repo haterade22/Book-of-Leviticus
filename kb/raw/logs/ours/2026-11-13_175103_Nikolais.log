@@ -1,0 +1,42 @@
+# LEVI fight log | version 4.7.496 | started 2026-11-13 17:51:03 | opponent Nikolais | our class Serpent | attacked by Psion | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+17:51:03.248 | Golden chains of light coalesce in the hands of Nikolais, and he casts them out to bind you to him.
+17:51:03.249 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:51:03.314 | Now prioritising the asthma affliction.
+17:51:03.316 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:51:03.409 +def endure
+17:51:03.409 > curing priority defence endure reset
+17:51:03.409 | You begin focusing on driving off attempts to paralyse you.
+17:51:03.410 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:51:03.466 -aff asthma
+17:51:03.470 | [Curing]: RIFTEAT AURUM
+17:51:03.470 | You eat an aurum flake.
+17:51:03.470 | Your bronchial tubes open up and your asthma is cured.
+17:51:03.470 | [Curing]: No longer prioritising the asthma affliction.
+17:51:03.472 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:51:03.551 | You have set the 'endure' defence to the 0 priority.
+17:51:03.552 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:51:04.786 | You may eat another plant or mineral.
+17:51:04.787 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:51:04.944 -aff paralysis
+17:51:04.944 > endure stop
+17:51:04.949 | [Curing]: RIFTEAT MAGNESIUM
+17:51:04.949 | You eat a magnesium chip.
+17:51:04.949 | Your muscles unlock; you are no longer paralysed.
+17:51:04.949 > parry head
+17:51:04.949 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:51:04.998 -def endure
+17:51:05.000 | You cease focusing on driving off attempts to paralyse you.
+17:51:05.000 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:51:05.093 +def parrying (head)
+17:51:05.095 | You will now attempt to parry attacks to your head.
+17:51:05.095 P H: Full, M: High, E: Full, W: Full cexkdb-
+17:51:06.515 | You may eat another plant or mineral.
+17:51:06.517 P H: Full, M: High, E: Full, W: High cexkdb-
+17:51:06.856 | Health lost: 35 (raw).
+17:51:06.856 | You bleed 35 health.
+17:51:06.857 P H: Full, M: High, E: Full, W: High cexkdb-
+17:51:24.772 -aff lightbind
+17:51:24.776 | The golden chains of light that bind you dissipate.
+17:51:24.778 P H: Full, M: High, E: Full, W: Full cexkdb-
+# stopped: nothing naming Nikolais for 60 s | 39 rows | 60.0 s

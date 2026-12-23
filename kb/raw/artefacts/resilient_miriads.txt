@@ -1,0 +1,9 @@
+# artefact power show resilient_miriads  (2026-11-24T23:23:00Z)
+The resilient_miriads artefact power:
+--------------------------------------------------------------------------------
+Levels:                  None
+Owner only:              No
+Must be worn:            No
+Owned:                   an ephemeral shuttle (422392)
+Price:                   500
+--------------------------------------------------------------------------------

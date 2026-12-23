@@ -1,0 +1,38 @@
+9.79 Gathering
+
+       PREV |                                                   | NEXT
+       9.78 | Forging                                Harvesting | 9.80
+
+With the gathering trade skill, you are able to collect a variety of raw
+materials to be used in the skills of inkmilling and cooking. Advanced
+knowledge in the skill also enables you to refine some of these materials into
+valuable commodities, and to butcher the various creatures of the world.
+
+All materials obtained through gathering are groupable and riftable. Many of
+these materials are plants, similar to those obtained with the harvesting
+ability; in order to find them you should be familiar with the commands PLANTS
+and PLANTS ON/OFF.
+
+Some supplies are required in order to make full use of this skill: vials, a
+butcher's cleaver, and a personal heat source (such as a tinderbox).
+
+To begin your journey as a craftsman, seek out Amarisse at the Delosian
+Crafters Union in Delos. Once there, ASK AMARISSE GAIN <trade skill>.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Clay                Red clay occasionally contains flakes of gold.
+Saltwater           Pure essence of the ocean.
+Fruit               Delicious and juicy edibles.
+Grain               Wheat, rice, corn, maize, barley, oats, rye...
+Vegetables          Healthy food to help you grow big and strong.
+Eggs                Boil 'em, fry 'em, put 'em in a souffle.
+Milk                It does a body good!
+Nuts                Crunchy garnishes for your meals.
+Olives              Versatile fruit grown in fertile soil.
+Sugarcane           Sweet-tasting plant that rots your teeth.
+Lumic               Blue moss growing underground.
+Cacao               Cacao pods that can be refined into chocolate.
+Refining            Turn ordinary items into something extraordinary.
+Dust                Valuable diamond dust gathered underground.
+Butchering          Select the choicest cuts of meat from your prey.

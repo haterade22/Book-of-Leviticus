@@ -1,0 +1,18 @@
+# classlead show 459  (2026-12-17T05:39:28Z)
+Report #459
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       :                Ability     : Strongholds
+-------------------------------------------------------------------------------
+Problem:
+Caravans are being hauled repeatedly to strongholds, which are essentially just commodity forts. Allow strongholds to be attacked using tanks, following a similar mechanic to city raids.
+-------------------------------------------------------------------------------
+Solution #1:
+Players can deploy tanks against an enemy stronghold, which alerts the owner of the stronghold or the army channel of the owner's city. Once sufficient damage has been inflicted, the stronghold is destroyed or disabled. A destroyed stronghold enters a repair state for 4 game months (similar to city repairs after raids), during which it cannot be used. Once the repair period expires, the stronghold is restored with commodities from the commodity reserves of the city that owns it. In case of a rogue, it is automatically restored.
+Solution #2:
+Introduce a dedicated siege mechanic for strongholds, allowing attackers to damage them over multiple assaults. Give strongholds a durability or integrity rating. Successful tank attacks (which are relayed to the army channels of the controlling city) reduce that rating. Once integrity reaches zero, the stronghold becomes incapacitated for 4 game months. Stronghold owners can then undertake repairs to restore integrity or shorten the incapacitation period. This gives both attackers and defenders something to work towards and makes stronghold warfare an ongoing strategic activity rather than a single encounter.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+With the change from 458, strongholds will be in a better spot for caravans. That being said I can see a relatively cheap spirit power or fortification preventing delivery to stronghold in an area you control, but let's start with 458 and re-assess from there.
+-------------------------------------------------------------------------------

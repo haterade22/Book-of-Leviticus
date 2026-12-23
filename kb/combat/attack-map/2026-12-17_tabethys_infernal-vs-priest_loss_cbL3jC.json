@@ -1,0 +1,1287 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 35,
+    "MEDIUM": 14,
+    "UNKNOWN": 23
+   },
+   "inferred": {
+    "class": "Alchemist",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/018_Alchemist_Class_Grab.lua:37",
+      "row": 3859
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/018_Alchemist_Class_Grab.lua:35",
+      "row": 3861
+     },
+     {
+      "ability": "Repress",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/alchemy_repress_3267.txt:1",
+      "row": 3315
+     }
+    ],
+    "votes": {
+     "Alchemist": 38.25,
+     "Dragon": 0.5,
+     "Druid": 1.98,
+     "Pariah": 1.25,
+     "Runewarden": 1.0,
+     "Sentinel": 1.85
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 72,
+   "name": "Ghi",
+   "on_us": 23
+  },
+  {
+   "claims": [
+    {
+     "class": "Priest",
+     "source": "file name (the opponent's class)",
+     "verdict": "CONFLICT"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 0,
+    "UNKNOWN": 55
+   },
+   "inferred": {
+    "class": "Apostate",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 464
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 1875
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 1915
+     }
+    ],
+    "votes": {
+     "Bard": 2.0,
+     "Blademaster": 0.25,
+     "Magi": 0.5,
+     "Occultist": 0.25,
+     "Psion": 0.25,
+     "Serpent": 0.25
+    },
+    "why": "STATED: the game's citizens table, row 2239"
+   },
+   "lines": 63,
+   "name": "Sprucebruce",
+   "on_us": 25
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 8,
+    "UNKNOWN": 39
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Magi",
+      "grade": "STATED",
+      "row": 1876
+     }
+    ],
+    "votes": {
+     "Bard": 0.5,
+     "Blademaster": 0.5,
+     "Druid": 0.83,
+     "Magi": 16.67,
+     "Psion": 0.17,
+     "Sentinel": 0.67
+    },
+    "why": "STATED: the game's citizens table, row 1876"
+   },
+   "lines": 54,
+   "name": "Aegoth",
+   "on_us": 4
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 28,
+    "MEDIUM": 6,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/005_Blademaster_Class_Grab.lua:35",
+      "row": 3907
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/005_Blademaster_Class_Grab.lua:39",
+      "row": 3979
+     },
+     {
+      "ability": "Hamstring",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_hamstring_270.txt:1",
+      "row": 3273
+     }
+    ],
+    "votes": {
+     "Alchemist": 1.75,
+     "Blademaster": 12.0,
+     "Infernal": 1.12,
+     "Paladin": 1.12,
+     "Psion": 1.75,
+     "Runewarden": 7.12
+    },
+    "why": "contested MEDIUM votes"
+   },
+   "lines": 43,
+   "name": "Gaelyn",
+   "on_us": 9
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 15,
+    "MEDIUM": 0,
+    "UNKNOWN": 20
+   },
+   "inferred": {
+    "class": "Dragon",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Dragon",
+      "grade": "STATED",
+      "row": 2625
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.5,
+     "Druid": 0.17,
+     "Magi": 2.5,
+     "Sentinel": 0.75,
+     "Serpent": 0.75,
+     "Sylvan": 2.67
+    },
+    "why": "STATED: the game's citizens table, row 2625"
+   },
+   "lines": 35,
+   "name": "Harkon",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 0,
+    "UNKNOWN": 29
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Ears",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/physiology_ears_31.txt:1",
+      "row": 3324
+     },
+     {
+      "ability": "Chest",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_chest_279.txt:1",
+      "row": 4284
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.25,
+     "Blademaster": 0.75,
+     "Druid": 0.25,
+     "Pariah": 0.5,
+     "Priest": 0.5,
+     "Sentinel": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 34,
+   "name": "Valkya",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 26,
+    "MEDIUM": 3,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Smite",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/attacks/009_Priest_Smite.lua:34",
+      "row": 3892
+     },
+     {
+      "ability": "Condemnation",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/zeal_condemnation_2763.txt:1",
+      "row": 3277
+     },
+     {
+      "ability": "Burn",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/puppetry_burn_639.txt:1",
+      "row": 3278
+     }
+    ],
+    "votes": {
+     "Bard": 1.12,
+     "Druid": 1.31,
+     "Paladin": 1.0,
+     "Priest": 12.78,
+     "Sentinel": 0.56,
+     "Sylvan": 0.75
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 31,
+   "name": "Maylina",
+   "on_us": 22
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 12,
+    "MEDIUM": 3,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "Incoming Attack Tracker",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/tekura_limb_attacks/019_Incoming_Attack_Tracker.lua:43",
+      "row": 3401
+     },
+     {
+      "ability": "Incoming Attack Tracker",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/tekura_limb_attacks/019_Incoming_Attack_Tracker.lua:41",
+      "row": 3405
+     },
+     {
+      "ability": "Hook",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/tekura_hook_844.txt:1",
+      "row": 3489
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.5,
+     "Infernal": 0.46,
+     "Monk": 9.0,
+     "Paladin": 0.46,
+     "Runewarden": 0.46,
+     "Unnamable": 0.46
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 24,
+   "name": "Thelek",
+   "on_us": 7
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 10
+   },
+   "inferred": {
+    "class": "Apostate",
+    "confidence": "HIGH",
+    "decisive": [
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 1873
+     },
+     {
+      "ability": "(citizens table)",
+      "class": "Apostate",
+      "grade": "STATED",
+      "row": 1901
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.75,
+     "Jester": 0.17,
+     "Occultist": 0.25,
+     "Priest": 0.17,
+     "Psion": 0.25,
+     "Serpent": 0.25
+    },
+    "why": "STATED: the game's citizens table, row 1901"
+   },
+   "lines": 14,
+   "name": "Pharaus",
+   "on_us": 3
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Druid|Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Bear",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/memorium_bear_2870.txt:1",
+      "row": 1227
+     }
+    ],
+    "votes": {
+     "Druid": 0.25,
+     "Monk": 0.25,
+     "Pariah": 0.25,
+     "Sentinel": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 8,
+   "name": "Mhaldorians",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Slaves",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Countermand",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/sagas_countermand_3192.txt:1",
+      "row": 1116
+     }
+    ],
+    "votes": {
+     "Bard": 1.0,
+     "Druid": 0.2,
+     "Magi": 0.2,
+     "Priest": 0.2,
+     "Serpent": 0.2,
+     "Sylvan": 0.2
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Tyrannus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Inside",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Anzerloi",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Commandant",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Druid|Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Hyena",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/malignity_hyena_2971.txt:1",
+      "row": 363
+     }
+    ],
+    "votes": {
+     "Druid": 0.33,
+     "Infernal": 0.33,
+     "Sentinel": 0.33
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Crimson",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Infernal|Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Defend",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_defend_546.txt:1",
+      "row": 1184
+     }
+    ],
+    "votes": {
+     "Infernal": 0.25,
+     "Paladin": 0.25,
+     "Runewarden": 0.25,
+     "Unnamable": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Guardians",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Pariah",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Still",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_still_2935.txt:1",
+      "row": 1816
+     }
+    ],
+    "votes": {
+     "Pariah": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Ruvixa",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Viceroys",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Warden",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Druid|Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Pulp",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_pulp_2103.txt:1",
+      "row": 1812
+     }
+    ],
+    "votes": {
+     "Druid": 0.08,
+     "Infernal": 0.08,
+     "Paladin": 0.08,
+     "Runewarden": 0.08,
+     "Sentinel": 0.08,
+     "Unnamable": 0.08
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Neryssa",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 152,
+  "MEDIUM": 34,
+  "UNKNOWN": 218,
+  "chat": 1,
+  "generic": 338
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_infernal-vs-priest_loss_cbL3jC.txt",
+ "logger": "Tabethys",
+ "logger_check": {
+  "file_class": "Infernal",
+  "name": "Tabethys",
+  "table": [
+   {
+    "class": "Apostate",
+    "row": 463
+   },
+   {
+    "class": "Infernal",
+    "row": 1877
+   }
+  ],
+  "verdict": "AGREE"
+ },
+ "main_attacker": "Sprucebruce",
+ "sha1": "24362f6f78a4a483add392a0bb1d84e91f0e74a6",
+ "stated": {
+  "Aegoth": [
+   {
+    "class": "Magi",
+    "row": 1876
+   }
+  ],
+  "Antoninus": [
+   {
+    "class": "Jester",
+    "row": 462
+   }
+  ],
+  "Bloodied": [
+   {
+    "class": "Shaman",
+    "row": 1874
+   },
+   {
+    "class": "Shaman",
+    "row": 1911
+   }
+  ],
+  "Harkon": [
+   {
+    "class": "Dragon",
+    "row": 2625
+   }
+  ],
+  "Pharaus": [
+   {
+    "class": "Apostate",
+    "row": 1873
+   },
+   {
+    "class": "Apostate",
+    "row": 1901
+   }
+  ],
+  "Razeen": [
+   {
+    "class": "Apostate",
+    "row": 465
+   },
+   {
+    "class": "Apostate",
+    "row": 1878
+   }
+  ],
+  "Sprucebruce": [
+   {
+    "class": "Apostate",
+    "row": 464
+   },
+   {
+    "class": "Apostate",
+    "row": 1875
+   },
+   {
+    "class": "Apostate",
+    "row": 1915
+   },
+   {
+    "class": "Apostate",
+    "row": 2239
+   }
+  ],
+  "Tabethys": [
+   {
+    "class": "Apostate",
+    "row": 463
+   },
+   {
+    "class": "Infernal",
+    "row": 1877
+   }
+  ],
+  "Ysindrolir": [
+   {
+    "class": "Magi",
+    "row": 461
+   }
+  ]
+ },
+ "top_unknown": [
+  {
+   "count": 20,
+   "rows": [
+    3297,
+    3939,
+    4000,
+    4137,
+    4194,
+    4251
+   ]
+  },
+  {
+   "count": 15,
+   "rows": [
+    3296,
+    3938,
+    4136,
+    4193,
+    4250,
+    4294
+   ]
+  },
+  {
+   "count": 13,
+   "rows": [
+    3308,
+    3437,
+    3650,
+    3800,
+    3900,
+    4088
+   ]
+  },
+  {
+   "count": 11,
+   "rows": [
+    3367,
+    3368,
+    3500,
+    3609,
+    3610,
+    4493
+   ]
+  },
+  {
+   "count": 11,
+   "rows": [
+    3371,
+    3692,
+    3813,
+    4107,
+    4410,
+    4528
+   ]
+  },
+  {
+   "count": 9,
+   "rows": [
+    3313,
+    3446,
+    3590,
+    3716,
+    4468,
+    4618
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    2145,
+    2756,
+    2761,
+    2786,
+    3430,
+    3636
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    3272,
+    3362,
+    4034,
+    4405,
+    4955,
+    5046
+   ]
+  }
+ ],
+ "lines": [
+  [363, "Crimson", "LOW", ["NAME Infernal/Hyena", "NAME Druid+Sentinel/Hyena"]],
+  [373, "Crimson", "LOW", ["NAME Infernal/Hyena", "NAME Druid+Sentinel/Hyena"]],
+  [439, "Pharaus", "UNKNOWN", []],
+  [793, "Aegoth", "UNKNOWN", []],
+  [974, "Pharaus", "UNKNOWN", []],
+  [1112, "Warden", "UNKNOWN", []],
+  [1113, "Commandant", "UNKNOWN", []],
+  [1116, "Tyrannus", "LOW", ["NAME Bard/Countermand"]],
+  [1135, "Slaves", "UNKNOWN", []],
+  [1138, "Viceroys", "UNKNOWN", []],
+  [1184, "Guardians", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [1209, "Mhaldorians", "UNKNOWN", []],
+  [1226, "Mhaldorians", "UNKNOWN", []],
+  [1227, "Mhaldorians", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [1246, "Slaves", "UNKNOWN", []],
+  [1263, "Mhaldorians", "UNKNOWN", []],
+  [1280, "Tyrannus", "LOW", ["NAME Magi/Channel", "NAME Druid+Sylvan/Channel", "NAME Serpent/Channel"]],
+  [1309, "Aegoth", "LOW", ["NAME Blademaster/Chest"]],
+  [1484, "Warden", "UNKNOWN", []],
+  [1485, "Commandant", "UNKNOWN", []],
+  [1488, "Tyrannus", "LOW", ["NAME Bard/Countermand"]],
+  [1507, "Slaves", "UNKNOWN", []],
+  [1510, "Viceroys", "UNKNOWN", []],
+  [1556, "Guardians", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [1581, "Mhaldorians", "UNKNOWN", []],
+  [1598, "Mhaldorians", "UNKNOWN", []],
+  [1599, "Mhaldorians", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [1618, "Slaves", "UNKNOWN", []],
+  [1635, "Mhaldorians", "UNKNOWN", []],
+  [1652, "Tyrannus", "LOW", ["NAME Magi/Channel", "NAME Druid+Sylvan/Channel", "NAME Serpent/Channel"]],
+  [1672, "Aegoth", "UNKNOWN", []],
+  [1687, "Aegoth", "LOW", ["NAME Psion/Perception", "NAME Sentinel/Returning", "NAME Druid+Sentinel/View"]],
+  [1689, "Aegoth", "LOW", ["NAME Druid+Sentinel/Glare"]],
+  [1812, "Neryssa", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Pulp", "NAME Druid+Sentinel/Snap"]],
+  [1816, "Ruvixa", "LOW", ["NAME Pariah/Still"]],
+  [1818, "Ruvixa", "UNKNOWN", []],
+  [1889, "Aegoth", "UNKNOWN", []],
+  [1923, "Harkon", "UNKNOWN", []],
+  [1948, "Aegoth", "UNKNOWN", []],
+  [2026, "Harkon", "LOW", ["NAME Blademaster/Preparation"]],
+  [2048, "Pharaus", "UNKNOWN", []],
+  [2063, "Harkon", "UNKNOWN", []],
+  [2066, "Inside", "UNKNOWN", []],
+  [2106, "Sprucebruce", "UNKNOWN", []],
+  [2145, "Ghi", "UNKNOWN", []],
+  [2176, "Sprucebruce", "LOW", ["NAME Magi/Creeps"]],
+  [2204, "Harkon", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Priest/Ripples"]],
+  [2338, "Pharaus", "LOW", ["NAME Occultist/Warp", "NAME Serpent/Warp"]],
+  [2341, "Pharaus", "UNKNOWN", []],
+  [2407, "Sprucebruce", "LOW", ["NAME Occultist/Warp", "NAME Serpent/Warp"]],
+  [2431, "Sprucebruce", "UNKNOWN", []],
+  [2483, "Aegoth", "LOW", ["NAME Druid+Sentinel/Jackdaw"]],
+  [2505, "Sprucebruce", "UNKNOWN", []],
+  [2542, "Sprucebruce", "UNKNOWN", []],
+  [2591, "Sprucebruce", "UNKNOWN", []],
+  [2629, "Sprucebruce", "UNKNOWN", []],
+  [2665, "Sprucebruce", "UNKNOWN", []],
+  [2692, "Sprucebruce", "UNKNOWN", []],
+  [2711, "Sprucebruce", "UNKNOWN", []],
+  [2730, "Sprucebruce", "UNKNOWN", []],
+  [2756, "Valkya", "UNKNOWN", []],
+  [2761, "Valkya", "UNKNOWN", []],
+  [2763, "Sprucebruce", "UNKNOWN", []],
+  [2786, "Valkya", "UNKNOWN", []],
+  [2788, "Sprucebruce", "UNKNOWN", []],
+  [2807, "Sprucebruce", "UNKNOWN", []],
+  [2827, "Sprucebruce", "UNKNOWN", []],
+  [2846, "Sprucebruce", "UNKNOWN", []],
+  [2864, "Sprucebruce", "UNKNOWN", []],
+  [2888, "Sprucebruce", "UNKNOWN", []],
+  [2951, "Sprucebruce", "UNKNOWN", []],
+  [2972, "Sprucebruce", "UNKNOWN", []],
+  [2994, "Sprucebruce", "UNKNOWN", []],
+  [3016, "Sprucebruce", "UNKNOWN", []],
+  [3038, "Sprucebruce", "UNKNOWN", []],
+  [3067, "Sprucebruce", "UNKNOWN", []],
+  [3124, "Sprucebruce", "UNKNOWN", []],
+  [3152, "Pharaus", "UNKNOWN", []],
+  [3164, "Inside", "UNKNOWN", []],
+  [3185, "Sprucebruce", "UNKNOWN", []],
+  [3203, "Sprucebruce", "UNKNOWN", []],
+  [3222, "Sprucebruce", "UNKNOWN", []],
+  [3223, "Inside", "UNKNOWN", []],
+  [3270, "Anzerloi", "UNKNOWN", []],
+  [3272, "Gaelyn", "UNKNOWN", []],
+  [3273, "Gaelyn", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [3277, "Maylina", "LOW", ["NAME Priest/Condemnation", "NAME Bard/Recite"]],
+  [3278, "Maylina", "LOW", ["NAME Jester/Burn", "NAME Shaman/Burn", "NAME Priest/Burn"]],
+  [3279, "Maylina", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [3291, "Aegoth", "UNKNOWN", []],
+  [3296, "Valkya", "UNKNOWN", []],
+  [3297, "Pharaus", "UNKNOWN", []],
+  [3303, "Harkon", "UNKNOWN", []],
+  [3308, "Harkon", "UNKNOWN", []],
+  [3313, "Ghi", "UNKNOWN", []],
+  [3314, "Ghi", "UNKNOWN", []],
+  [3315, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [3316, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [3324, "Valkya", "LOW", ["NAME Alchemist/Ears", "NAME Blademaster/Ears", "NAME Blademaster/Knees"]],
+  [3343, "Ghi", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier", "NAME Serpent/Prefarar"]],
+  [3357, "Ghi", "UNKNOWN", []],
+  [3359, "Harkon", "LOW", ["NAME Sentinel/Seize", "NAME Serpent/Seize"]],
+  [3362, "Gaelyn", "UNKNOWN", []],
+  [3363, "Gaelyn", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [3367, "Sprucebruce", "UNKNOWN", []],
+  [3368, "Sprucebruce", "UNKNOWN", []],
+  [3371, "Valkya", "UNKNOWN", []],
+  [3380, "Maylina", "LOW", ["NAME Paladin/Condemn", "NAME Priest/Condemnation", "NAME Bard/Recite"]],
+  [3381, "Maylina", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [3394, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3397, "Valkya", "LOW", ["NAME Priest/Ripples"]],
+  [3401, "Thelek", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [3402, "Thelek", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [3405, "Thelek", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [3406, "Thelek", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [3408, "Thelek", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [3409, "Thelek", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [3430, "Anzerloi", "UNKNOWN", []],
+  [3432, "Gaelyn", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [3434, "Gaelyn", "LOW", ["NAME Blademaster/Chest"]],
+  [3437, "Harkon", "UNKNOWN", []],
+  [3446, "Ghi", "UNKNOWN", []],
+  [3447, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [3448, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [3461, "Maylina", "UNKNOWN", []],
+  [3462, "Maylina", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [3469, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3471, "Thelek", "UNKNOWN", []],
+  [3487, "Thelek", "UNKNOWN", []],
+  [3488, "Aegoth", "UNKNOWN", []],
+  [3489, "Thelek", "LOW", ["NAME Monk/Hook"]],
+  [3490, "Aegoth", "UNKNOWN", []],
+  [3491, "Thelek", "LOW", ["NAME Monk/Hook"]],
+  [3492, "Aegoth", "UNKNOWN", []],
+  [3494, "Gaelyn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [3495, "Gaelyn", "LOW", ["NAME Blademaster/Stomach"]],
+  [3497, "Ghi", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier", "NAME Druid+Sentinel/Shatter"]],
+  [3500, "Sprucebruce", "UNKNOWN", []],
+  [3501, "Sprucebruce", "UNKNOWN", []],
+  [3502, "Thelek", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [3561, "Pharaus", "LOW", ["NAME Jester/Burn", "NAME Shaman/Burn", "NAME Priest/Burn"]],
+  [3563, "Maylina", "LOW", ["NAME Priest/Dazzle"]],
+  [3564, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3577, "Gaelyn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [3578, "Gaelyn", "LOW", ["NAME Blademaster/Stomach"]],
+  [3586, "Pharaus", "UNKNOWN", []],
+  [3590, "Ghi", "UNKNOWN", []],
+  [3591, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [3592, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [3605, "Thelek", "LOW", ["NAME Monk/Hook"]],
+  [3606, "Aegoth", "UNKNOWN", []],
+  [3607, "Thelek", "LOW", ["NAME Monk/Hook"]],
+  [3608, "Aegoth", "UNKNOWN", []],
+  [3609, "Sprucebruce", "UNKNOWN", []],
+  [3610, "Sprucebruce", "UNKNOWN", []],
+  [3615, "Gaelyn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [3616, "Gaelyn", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [3636, "Thelek", "UNKNOWN", []],
+  [3639, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3647, "Thelek", "UNKNOWN", []],
+  [3650, "Harkon", "UNKNOWN", []],
+  [3651, "Harkon", "UNKNOWN", []],
+  [3652, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [3662, "Thelek", "UNKNOWN", []],
+  [3668, "Maylina", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [3677, "Gaelyn", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [3679, "Gaelyn", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [3692, "Thelek", "UNKNOWN", []],
+  [3698, "Sprucebruce", "UNKNOWN", []],
+  [3699, "Sprucebruce", "UNKNOWN", []],
+  [3702, "Pharaus", "UNKNOWN", []],
+  [3711, "Thelek", "LOW", ["NAME Monk/Hook"]],
+  [3712, "Aegoth", "UNKNOWN", []],
+  [3713, "Thelek", "LOW", ["NAME Monk/Hook"]],
+  [3714, "Aegoth", "UNKNOWN", []],
+  [3716, "Ghi", "UNKNOWN", []],
+  [3717, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [3718, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [3724, "Pharaus", "UNKNOWN", []],
+  [3726, "Pharaus", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [3729, "Pharaus", "LOW", ["NAME Blademaster/Nose"]],
+  [3742, "Pharaus", "UNKNOWN", []],
+  [3746, "Thelek", "LOW", ["NAME Blademaster/Chest"]],
+  [3749, "Aegoth", "UNKNOWN", []],
+  [3785, "Thelek", "LOW", ["NAME Runewarden/Defend", "NAME Unnamable/Defend", "NAME Infernal/Defend"]],
+  [3800, "Harkon", "UNKNOWN", []],
+  [3801, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [3813, "Thelek", "UNKNOWN", []],
+  [3830, "Sprucebruce", "UNKNOWN", []],
+  [3832, "Sprucebruce", "UNKNOWN", []],
+  [3844, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3846, "Thelek", "UNKNOWN", []],
+  [3847, "Aegoth", "UNKNOWN", []],
+  [3859, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [3861, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [3863, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [3866, "Ghi", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [3889, "Maylina", "LOW", ["NAME Paladin/Condemn", "NAME Priest/Condemnation", "NAME Bard/Recite"]],
+  [3892, "Maylina", "MEDIUM", ["CAPTURED Priest/Smite"]],
+  [3893, "Maylina", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [3895, "Maylina", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Priest/Mace"]],
+  [3900, "Harkon", "UNKNOWN", []],
+  [3901, "Harkon", "LOW", ["NAME Sentinel/Seize", "NAME Serpent/Seize"]],
+  [3906, "Gaelyn", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [3907, "Gaelyn", "MEDIUM", ["CAPTURED Blademaster/(class signature)"]],
+  [3911, "Sprucebruce", "LOW", ["NAME Unnamable/Frenzy", "NAME Druid+Sentinel/Frenzy", "NAME Dragon/Trample"]],
+  [3917, "Thelek", "UNKNOWN", []],
+  [3938, "Valkya", "UNKNOWN", []],
+  [3939, "Aegoth", "UNKNOWN", []],
+  [3941, "Valkya", "UNKNOWN", []],
+  [3960, "Maylina", "UNKNOWN", []],
+  [3962, "Maylina", "MEDIUM", ["CAPTURED Priest/Smite"]],
+  [3963, "Maylina", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [3965, "Maylina", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Priest/Mace"]],
+  [3969, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [3970, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [3972, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [3975, "Ghi", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [3979, "Gaelyn", "MEDIUM", ["CAPTURED Blademaster/(class signature)"]],
+  [3983, "Gaelyn", "LOW", ["NAME Blademaster/Chest"]],
+  [3999, "Valkya", "UNKNOWN", []],
+  [4000, "Aegoth", "UNKNOWN", []],
+  [4019, "Aegoth", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4034, "Gaelyn", "UNKNOWN", []],
+  [4035, "Gaelyn", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [4039, "Maylina", "LOW", ["NAME Druid+Sentinel/Blaze", "NAME Depthswalker/Reap", "NAME Bard/Recite"]],
+  [4041, "Maylina", "LOW", ["NAME Jester/Burn", "NAME Shaman/Burn", "NAME Priest/Burn"]],
+  [4043, "Maylina", "MEDIUM", ["CAPTURED Priest/Smite"]],
+  [4044, "Maylina", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [4046, "Maylina", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Priest/Mace"]],
+  [4074, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [4075, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [4077, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [4080, "Ghi", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [4088, "Harkon", "UNKNOWN", []],
+  [4089, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [4107, "Ghi", "UNKNOWN", []],
+  [4113, "Ghi", "UNKNOWN", []],
+  [4131, "Gaelyn", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4132, "Gaelyn", "UNKNOWN", []],
+  [4136, "Valkya", "UNKNOWN", []],
+  [4137, "Aegoth", "UNKNOWN", []],
+  [4158, "Maylina", "LOW", ["NAME Paladin/Denounce", "NAME Paladin/Repent", "NAME Priest/Warding"]],
+  [4193, "Valkya", "UNKNOWN", []],
+  [4194, "Aegoth", "UNKNOWN", []],
+  [4214, "Ghi", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [4216, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [4217, "Ghi", "LOW", ["NAME Runewarden/Sketch"]],
+  [4218, "Ghi", "LOW", ["NAME Dragon/Stream"]],
+  [4219, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [4220, "Ghi", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [4228, "Harkon", "UNKNOWN", []],
+  [4229, "Harkon", "UNKNOWN", []],
+  [4239, "Gaelyn", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [4240, "Gaelyn", "MEDIUM", ["CAPTURED Blademaster/(class signature)"]],
+  [4250, "Valkya", "UNKNOWN", []],
+  [4251, "Aegoth", "UNKNOWN", []],
+  [4263, "Maylina", "LOW", ["NAME Druid+Sentinel/Glare", "NAME Priest/Sustenance"]],
+  [4284, "Valkya", "LOW", ["NAME Blademaster/Chest"]],
+  [4294, "Valkya", "UNKNOWN", []],
+  [4295, "Aegoth", "UNKNOWN", []],
+  [4307, "Valkya", "UNKNOWN", []],
+  [4313, "Gaelyn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [4315, "Gaelyn", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [4324, "Valkya", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [4333, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [4334, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [4336, "Ghi", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [4339, "Ghi", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [4348, "Maylina", "LOW", ["NAME Druid+Sentinel/Glare", "NAME Priest/Sustenance"]],
+  [4349, "Valkya", "UNKNOWN", []],
+  [4350, "Aegoth", "UNKNOWN", []],
+  [4368, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [4382, "Valkya", "UNKNOWN", []],
+  [4383, "Aegoth", "UNKNOWN", []],
+  [4388, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [4405, "Gaelyn", "UNKNOWN", []],
+  [4406, "Gaelyn", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [4410, "Ghi", "UNKNOWN", []],
+  [4433, "Maylina", "LOW", ["NAME Paladin/Condemn", "NAME Priest/Condemnation", "NAME Bard/Recite"]],
+  [4436, "Maylina", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [4442, "Valkya", "UNKNOWN", []],
+  [4443, "Aegoth", "UNKNOWN", []],
+  [4466, "Ghi", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [4468, "Ghi", "UNKNOWN", []],
+  [4469, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [4471, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [4493, "Sprucebruce", "UNKNOWN", []],
+  [4494, "Sprucebruce", "UNKNOWN", []],
+  [4504, "Gaelyn", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [4506, "Gaelyn", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [4517, "Harkon", "UNKNOWN", []],
+  [4518, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [4526, "Aegoth", "UNKNOWN", []],
+  [4528, "Ghi", "UNKNOWN", []],
+  [4532, "Ghi", "UNKNOWN", []],
+  [4536, "Maylina", "LOW", ["NAME Priest/Condemnation", "NAME Bard/Recite"]],
+  [4537, "Maylina", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [4550, "Aegoth", "UNKNOWN", []],
+  [4552, "Aegoth", "UNKNOWN", []],
+  [4596, "Valkya", "UNKNOWN", []],
+  [4597, "Aegoth", "UNKNOWN", []],
+  [4599, "Gaelyn", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [4601, "Gaelyn", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [4616, "Ghi", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [4618, "Ghi", "UNKNOWN", []],
+  [4619, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [4621, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [4647, "Maylina", "LOW", ["NAME Priest/Guilt", "NAME Priest/Will"]],
+  [4648, "Maylina", "LOW", ["NAME Priest/Mace", "NAME Priest/Smite"]],
+  [4662, "Harkon", "UNKNOWN", []],
+  [4663, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [4675, "Valkya", "UNKNOWN", []],
+  [4676, "Aegoth", "UNKNOWN", []],
+  [4699, "Gaelyn", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [4701, "Gaelyn", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [4709, "Aegoth", "LOW", ["NAME Bard/Flick", "NAME Magi/Spin"]],
+  [4716, "Ghi", "UNKNOWN", []],
+  [4725, "Valkya", "UNKNOWN", []],
+  [4751, "Sprucebruce", "UNKNOWN", []],
+  [4752, "Sprucebruce", "UNKNOWN", []],
+  [4756, "Sprucebruce", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [4776, "Ghi", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [4778, "Ghi", "UNKNOWN", []],
+  [4779, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [4781, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [4790, "Sprucebruce", "LOW", ["NAME Bard/Footwork"]],
+  [4816, "Valkya", "UNKNOWN", []],
+  [4817, "Aegoth", "UNKNOWN", []],
+  [4819, "Sprucebruce", "LOW", ["NAME Bard/Footwork"]],
+  [4836, "Harkon", "UNKNOWN", []],
+  [4837, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [4850, "Ghi", "UNKNOWN", []],
+  [4882, "Sprucebruce", "UNKNOWN", []],
+  [4883, "Sprucebruce", "UNKNOWN", []],
+  [4891, "Valkya", "UNKNOWN", []],
+  [4892, "Aegoth", "UNKNOWN", []],
+  [4894, "Valkya", "UNKNOWN", []],
+  [4913, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [4940, "Ghi", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [4945, "Ghi", "UNKNOWN", []],
+  [4946, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [4948, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [4955, "Gaelyn", "UNKNOWN", []],
+  [4956, "Gaelyn", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [4965, "Sprucebruce", "UNKNOWN", []],
+  [4976, "Valkya", "LOW", ["NAME Pariah/Still"]],
+  [4983, "Harkon", "UNKNOWN", []],
+  [4984, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [4999, "Sprucebruce", "UNKNOWN", []],
+  [5000, "Sprucebruce", "UNKNOWN", []],
+  [5015, "Ghi", "UNKNOWN", []],
+  [5036, "Valkya", "UNKNOWN", []],
+  [5037, "Aegoth", "UNKNOWN", []],
+  [5046, "Gaelyn", "UNKNOWN", []],
+  [5047, "Sprucebruce", "LOW", ["NAME Bard/Footwork"]],
+  [5075, "Ghi", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [5077, "Ghi", "UNKNOWN", []],
+  [5078, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [5080, "Ghi", "LOW", ["NAME Alchemist/Repress"]],
+  [5086, "Aegoth", "UNKNOWN", []],
+  [5095, "Sprucebruce", "UNKNOWN", []],
+  [5096, "Sprucebruce", "UNKNOWN", []],
+  [5107, "Harkon", "UNKNOWN", []],
+  [5108, "Harkon", "UNKNOWN", []],
+  [5109, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [5120, "Ghi", "UNKNOWN", []],
+  [5149, "Sprucebruce", "LOW", ["NAME Bard/Footwork"]],
+  [5151, "Valkya", "UNKNOWN", []],
+  [5152, "Aegoth", "UNKNOWN", []],
+  [5179, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [5200, "Valkya", "UNKNOWN", []],
+  [5201, "Aegoth", "UNKNOWN", []],
+  [5210, "Sprucebruce", "UNKNOWN", []],
+  [5211, "Sprucebruce", "UNKNOWN", []],
+  [5224, "Ghi", "LOW", ["NAME Runewarden/Bisect", "NAME Runewarden/Sketch"]],
+  [5225, "Ghi", "UNKNOWN", []],
+  [5238, "Sprucebruce", "UNKNOWN", []],
+  [5259, "Harkon", "UNKNOWN", []],
+  [5260, "Harkon", "LOW", ["NAME Sentinel/Seize", "NAME Serpent/Seize"]],
+  [5267, "Gaelyn", "UNKNOWN", []],
+  [5268, "Gaelyn", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [5270, "Valkya", "UNKNOWN", []],
+  [5271, "Aegoth", "UNKNOWN", []],
+  [5292, "Aegoth", "UNKNOWN", []],
+  [5294, "Aegoth", "UNKNOWN", []],
+  [5323, "Valkya", "UNKNOWN", []],
+  [5324, "Aegoth", "UNKNOWN", []],
+  [5329, "Sprucebruce", "UNKNOWN", []],
+  [5330, "Sprucebruce", "UNKNOWN", []],
+  [5387, "Gaelyn", "UNKNOWN", []],
+  [5388, "Gaelyn", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [5395, "Ghi", "LOW", ["NAME Druid+Sentinel/Turtle"]],
+  [5410, "Aegoth", "LOW", ["NAME Bard/Flick", "NAME Magi/Spin"]],
+  [5422, "Valkya", "UNKNOWN", []],
+  [5481, "Sprucebruce", "UNKNOWN", []],
+  [5482, "Sprucebruce", "UNKNOWN", []],
+  [5504, "Harkon", "UNKNOWN", []],
+  [5505, "Harkon", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [5519, "Ghi", "UNKNOWN", []],
+  [5529, "Gaelyn", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [5531, "Gaelyn", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [5553, "Valkya", "UNKNOWN", []],
+  [5554, "Aegoth", "UNKNOWN", []]
+ ]
+}

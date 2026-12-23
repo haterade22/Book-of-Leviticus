@@ -1,0 +1,15 @@
+{
+ "_doc": "Victim classes for the Magi fork run (magi_sim.py --forks). The base is the Bard simulator's table (one home for the class cures: kb/afflictions/class-cures.md, kb/classes/threat-matrix.json own_cures); its lockouts come from tools/sim/bard/params.json. Sprucebruce is dropped (the same victim as Passive). Added: SSC (server-side curing only, the old Magi model), Sentinel and Dragon (rows of class-cures.md). blocked_all: the cure is blocked only while ALL of these are on.",
+ "base": "tools/sim/bard/victims.json",
+ "drop": ["Sprucebruce"],
+ "add": [
+  {"id": "SSC", "row": "-", "cures": [], "note": "no class cure: the Magi simulator's victim before 2026-12-16"},
+  {"id": "Sentinel", "row": "Sentinel", "cures": [
+    {"name": "might", "kind": "one", "blocked_by": ["prone"], "lockout": "lockout_active"},
+    {"name": "fitness", "kind": "asthma", "blocked_by": ["weariness"], "lockout": "lockout_fitness"}],
+   "note": "kb/afflictions/class-cures.md (Druid, Sentinel / Might: 1 aff, blocked by prone; Fitness: asthma only, blocked by weariness)"},
+  {"id": "Dragon", "row": "Dragon", "cures": [
+    {"name": "dragonheal", "kind": "three", "blocked_all": ["weariness", "recklessness"], "lockout": "lockout_active"}],
+   "note": "kb/afflictions/class-cures.md (Dragon / Dragonheal: 3 affs, 1 if prone; blocked by weariness AND recklessness together). The prone case is not modelled"}
+ ]
+}

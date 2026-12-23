@@ -1,0 +1,16 @@
+# classlead show 499  (2026-12-17T05:39:54Z)
+Report #499
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       :                Ability     : Epitomise
+-------------------------------------------------------------------------------
+Problem:
+Epitomise overperforms generally speaking, but it is very apparent in smaller groups down to 1vX. It necessitates a target swap most of the time and is generally unfun to play around when everyone has the auto script from the Discord.
+-------------------------------------------------------------------------------
+Solution #1:
+Scale the dodge rate of epitomise to the number of people attacking you, starting from a decently low base rate.
+Solution #2:
+Perfection for BM remains as is, but epitomise stops functioning while prone. This sets up some sort of counterplay.
+Solution #3:
+Both sol 1 and 2
+-------------------------------------------------------------------------------

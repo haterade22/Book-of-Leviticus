@@ -1,0 +1,141 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 1,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:41",
+      "row": 4
+     }
+    ],
+    "votes": {
+     "Druid": 0.5,
+     "Magi": 2.0,
+     "Sentinel": 0.5
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 4,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Druid|Pariah",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Embrace",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_embrace_2926.txt:1",
+      "row": 121
+     }
+    ],
+    "votes": {
+     "Druid": 0.25,
+     "Pariah": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Boulden",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Kushy",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 3,
+  "MEDIUM": 1,
+  "UNKNOWN": 5,
+  "chat": 0,
+  "generic": 8
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-02_110540_Aegoth.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "ba09dc4691fca920769c0414d9d4840853c230f2",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 2,
+   "rows": [
+    132,
+    228
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    14
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    41
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    60
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [14, "Aegoth", "UNKNOWN", []],
+  [41, "Boulden", "UNKNOWN", []],
+  [60, "Boulden", "UNKNOWN", []],
+  [100, "Aegoth", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Druid/Lash"]],
+  [121, "Boulden", "LOW", ["NAME Pariah/Embrace", "NAME Druid/Embrace"]],
+  [132, "Kushy", "UNKNOWN", []],
+  [145, "Aegoth", "LOW", ["NAME Druid+Sentinel/Howl", "NAME Druid/Lash"]],
+  [228, "Kushy", "UNKNOWN", []]
+ ]
+}

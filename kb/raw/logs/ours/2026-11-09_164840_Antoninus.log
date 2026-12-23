@@ -1,0 +1,151 @@
+# LEVI fight log | version 4.7.478 | started 2026-11-09 16:48:40 | opponent Antoninus | our class Monk | our attack | rounds alias
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 20
+# alias lvfree holds: stand/g body/g gold/mind impatience Antoninus
+16:48:40.429 > queue addclear free lvfree
+16:48:40.469 | Alias "lvfree" will now execute: "stand/g body/g gold/mind impatience Antoninus"
+16:48:40.469 P H: Full, M: Full, E: Full, W: Full cexkdb-
+16:48:40.548 | [System]: Queued free commands cleared.
+16:48:40.548 | [System]: Added LVFREE to your free queue.
+16:48:40.548 | [System]: Running queued free command: LVFREE
+16:48:40.548 | You are not fallen or kneeling.
+16:48:40.549 | Equilibrium used: 1.07s.
+16:48:40.549 +tar impatience
+16:48:40.549 > pt Antoninus: impatience
+16:48:40.549 | You fill the mind of Antoninus with an impatient feeling.
+16:48:40.550 P H: Full, M: High, E: Full, W: High cxkdb-
+16:48:40.590 P H: Full, M: High, E: Full, W: High cxkdb-
+16:48:40.674 -tar anorexia
+16:48:40.674 | Antoninus eats a plumbum flake.
+16:48:40.676 P H: Full, M: High, E: Full, W: High cxkdb-
+16:48:41.510 | You have recovered equilibrium.
+16:48:41.510 P H: Full, M: High, E: Full, W: High cexkdb-
+16:48:42.016 P H: Full, M: High, E: Full, W: High cexkdb-
+16:48:42.085 > setalias lvfree stand/g body/g gold/wield staff489282/combo Antoninus frontkick left kuro left ruku left
+16:48:42.085 > queue addclear free lvfree
+16:48:42.134 | Alias "lvfree" will now execute: "stand/g body/g gold/wield staff489282/combo Antoninus frontkick left kuro left ruku left"
+16:48:42.135 P H: Full, M: High, E: Full, W: High cexkdb-
+16:48:42.212 | [System]: Queued free commands cleared.
+16:48:42.212 | [System]: Added LVFREE to your free queue.
+16:48:42.212 | [System]: Running queued free command: LVFREE
+16:48:42.213 | You are not fallen or kneeling.
+16:48:42.213 | You are already wielding that.
+16:48:42.213 | You lash out with a straight kick at the left shoulder of Antoninus.
+16:48:42.213 -tar shield
+16:48:42.213 +tar prone
+16:48:42.213 > pt Antoninus: prone
+16:48:42.213 | As your blow lands with a crunch, you perceive that you have dealt 9.2% damage to Antoninus's left arm.
+16:48:42.213 +tar prone
+16:48:42.213 > pt Antoninus: prone
+16:48:42.214 | The instep of your foot smashes into the left underarm of Antoninus, throwing him from his feet and sending him spinning to the ground.
+16:48:42.214 | Balance used: 2.1s.
+16:48:42.214 | Falling back into a low crouch, you lash out with a swift strike at the left thigh of Antoninus.
+16:48:42.214 -tar shield
+16:48:42.214 > pt Antoninus: weariness
+16:48:42.214 +tar weariness
+16:48:42.214 | As your blow lands with a crunch, you perceive that you have dealt 9.2% damage to Antoninus's left leg.
+16:48:42.214 | The staff cracks across the left thigh of Antoninus.
+16:48:42.214 | You spin a full rotation, bringing a twisted oaken staff around in a blur of motion to smash into the left arm of Antoninus.
+16:48:42.214 -tar shield
+16:48:42.214 > pt Antoninus: clumsiness
+16:48:42.214 +tar clumsiness
+16:48:42.214 | As your blow lands with a crunch, you perceive that you have dealt 9.2% damage to Antoninus's left arm.
+16:48:42.214 | The staff connects to the left arm with a resounding crack, the limb flopping uselessly.
+16:48:42.214 | You are now maintaining a kata chain of 3 actions.
+16:48:42.214 P H: Full, M: High, E: Full, W: High cekdb-
+16:48:42.256 -tar prone
+16:48:42.256 -tar paralysis
+16:48:42.256 -tar brokenleftleg
+16:48:42.256 -tar damagedleftleg
+16:48:42.256 -tar brokenrightleg
+16:48:42.256 -tar damagedrightleg
+16:48:42.256 -tar prone
+16:48:42.256 -tar paralysis
+16:48:42.256 | Antoninus stands up.
+16:48:42.257 P H: Full, M: High, E: Full, W: High cekdb-
+16:48:42.338 P H: Full, M: High, E: Full, W: High cekdb-
+16:48:42.338 P H: Full, M: High, E: Full, W: High cekdb-
+16:48:42.339 P H: Full, M: High, E: Full, W: High cekdb-
+16:48:42.490 -tar anorexia
+16:48:42.491 | Antoninus eats an aurum flake.
+16:48:42.491 P H: Full, M: High, E: Full, W: High cekdb-
+16:48:42.645 -tar clumsiness
+16:48:42.645 -tar weariness
+16:48:42.646 | Antoninus touches a tree of life tattoo.
+16:48:42.646 P H: Full, M: High, E: Full, W: High cekdb-
+16:48:44.072 | You have recovered balance on your legs.
+16:48:44.072 | You have recovered balance on your right arm.
+16:48:44.072 | You have recovered balance on your left arm.
+16:48:44.073 P H: Full, M: High, E: Full, W: Full cexkdb-
+16:48:44.373 > pt okay
+16:48:44.417 P H: Full, M: High, E: Full, W: Full cexkdb-
+16:48:45.397 P H: Full, M: High, E: Full, W: Full cexkdb-
+16:48:46.084 | You are dismayed as the corpse of a dream horror turns to dust in your hands.
+16:48:46.084 P H: Full, M: Full, E: Full, W: High cexkdb-
+16:48:46.208 > clearqueue free
+16:48:46.208 > unally Rat
+16:48:46.208 > enemy Rat
+16:48:46.208 > st Rat
+16:48:46.208 > settarget Rat
+16:48:46.210 > pt target: Rat
+16:48:46.252 | [System]: Queued free commands cleared.
+16:48:46.253 P H: Full, M: Full, E: Full, W: High cexkdb-
+16:48:46.342 | I don't recognise that name as one of an existing adventurer.
+16:48:46.343 P H: Full, M: Full, E: Full, W: High cexkdb-
+16:48:46.343 | I don't recognise that name as one of an existing adventurer.
+16:48:46.343 P H: Full, M: Full, E: Full, W: High cexkdb-
+16:48:46.344 | Your target is now: Rat (a denizen)
+16:48:46.344 P H: Full, M: Full, E: Full, W: High cexkdb-
+16:48:46.344 | Your target is now: Rat (a denizen)
+16:48:46.344 P H: Full, M: Full, E: Full, W: High cexkdb-
+16:48:46.345 P H: Full, M: Full, E: Full, W: High cexkdb-
+16:48:46.789 > queue addclear free u
+16:48:46.838 | [System]: Queued free commands cleared.
+16:48:46.838 | [System]: Added U to your free queue.
+16:48:46.838 | [System]: Running queued free command: U
+16:48:46.838 | Stygian Crossroads.
+16:48:46.841 | You see exits leading northeast, east (closed door), west (closed door), northwest, up, and down.
+16:48:46.842 P H: Full, M: Full, E: High, W: High cexkdb-
+16:48:47.712 > queue addclear free e
+16:48:47.779 | [System]: Queued free commands cleared.
+16:48:47.779 | [System]: Added E to your free queue.
+16:48:47.779 | [System]: Running queued free command: E
+16:48:47.779 | You open the door to the east.
+16:48:47.779 | Arms of the Maldaathi. (indoors)
+16:48:47.781 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. A runic totem is planted solidly in the ground. An obsidian eye sigil is here. Plodding about with a lumbering stride, a heavy workhorse meanders here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Lying flat on the ground is a key-shaped sigil. A sigil in the shape of a small, rectangular monolith is on the ground. There are 5 Blackrock clerics here.  You see a sign indicating there are WARES for sale here.
+16:48:47.781 | You see exits leading west (open door) and down (closed door).
+16:48:47.781 | The door to the west slams shut.
+16:48:47.781 P H: Full, M: High, E: High, W: Full cexkdb-
+16:48:48.807 P H: Full, M: High, E: High, W: Full cexkdb-
+16:48:57.108 | You are dismayed as the corpse of a dream horror turns to dust in your hands.
+16:48:57.108 P H: Full, M: Full, E: Full, W: Full cexkdb-
+16:48:59.328 P H: Full, M: Full, E: Full, W: High cexkdb-
+16:49:02.154 | You can no longer maintain your deadly kata.
+16:49:02.155 P H: Full, M: High, E: Full, W: High cexkdb-
+16:49:04.148 | You are dismayed as the corpse of a dream horror turns to dust in your hands.
+16:49:04.149 P H: Full, M: High, E: Full, W: Full cexkdb-
+16:49:07.158 | You are dismayed as the corpse of a dream horror turns to dust in your hands.
+16:49:07.160 P H: Full, M: Full, E: Full, W: High cexkdb-
+16:49:10.871 P H: Full, M: High, E: Full, W: High cexkdb-
+16:49:11.295 P H: Full, M: High, E: Full, W: High cexkdb-
+16:49:15.188 | You are dismayed as the corpse of a dream horror turns to dust in your hands.
+16:49:15.188 P H: Full, M: High, E: Full, W: High cexkdb-
+16:49:24.213 | You are dismayed as the corpse of a dream horror turns to dust in your hands.
+16:49:24.214 P H: Full, M: High, E: Full, W: Full cexkdb-
+16:49:34.065 P H: Full, M: High, E: Full, W: High cexkdb-
+16:49:36.260 | You are dismayed as the corpse of a dream horror turns to dust in your hands.
+16:49:36.260 P H: Full, M: High, E: Full, W: Full cexkdb-
+16:49:44.363 | You are dismayed as the corpse of a dream horror turns to dust in your hands.
+16:49:44.364 P H: Full, M: High, E: Full, W: Full cexkdb-
+16:49:57.432 | The door leading west is opened from the other side.
+16:49:57.432 | Sinit arrives from the west.
+16:49:57.432 | The door to the west slams shut.
+16:49:57.433 P H: Full, M: High, E: Full, W: Full cexkdb-
+16:49:59.306 P H: Full, M: Full, E: Full, W: Full cexkdb-
+16:50:00.099 | Sinit inclines her head politely.
+16:50:00.100 P H: Full, M: High, E: Full, W: High cexkdb-
+16:50:10.303 | The door leading west is opened from the other side.
+16:50:10.303 | Valkyri arrives from the west.
+16:50:10.303 | The door to the west slams shut.
+16:50:10.304 P H: Full, M: Full, E: Full, W: Full cexkdb-
+# stopped: nothing naming Antoninus for 60 s | 166 rows | 92.0 s

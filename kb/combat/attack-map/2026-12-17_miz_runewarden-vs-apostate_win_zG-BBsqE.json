@@ -1,0 +1,166 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Apostate",
+     "source": "file name (the opponent's class)",
+     "verdict": "DISAGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 29,
+    "MEDIUM": 0,
+    "UNKNOWN": 18
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Knees",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_knees_264.txt:1",
+      "row": 1686
+     },
+     {
+      "ability": "Nose",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_nose_263.txt:1",
+      "row": 1703
+     }
+    ],
+    "votes": {
+     "Blademaster": 2.0,
+     "Druid": 1.79,
+     "Infernal": 1.12,
+     "Magi": 1.79,
+     "Paladin": 1.12,
+     "Sylvan": 1.79
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 47,
+   "name": "Proficy",
+   "on_us": 23
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 29,
+  "MEDIUM": 0,
+  "UNKNOWN": 18,
+  "chat": 58,
+  "generic": 68
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_miz_runewarden-vs-apostate_win_zG-BBsqE.txt",
+ "logger": "Miz",
+ "logger_check": null,
+ "main_attacker": "Proficy",
+ "sha1": "3dd15ab0c04e9a384b88631dff31ca9f032c68ea",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 8,
+   "rows": [
+    618,
+    757,
+    1290,
+    1747,
+    1836,
+    1903
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    963,
+    1688,
+    1708
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    68,
+    369
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    917,
+    1991
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    6
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1699
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    2006
+   ]
+  }
+ ],
+ "lines": [
+  [2, "Proficy", "LOW", ["NAME Depthswalker/Step"]],
+  [6, "Proficy", "UNKNOWN", []],
+  [68, "Proficy", "UNKNOWN", []],
+  [70, "Proficy", "LOW", ["NAME Apostate/Daegger"]],
+  [180, "Proficy", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [219, "Proficy", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [281, "Proficy", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [369, "Proficy", "UNKNOWN", []],
+  [429, "Proficy", "LOW", ["NAME Apostate/Decay"]],
+  [552, "Proficy", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [603, "Proficy", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [618, "Proficy", "UNKNOWN", []],
+  [626, "Proficy", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [702, "Proficy", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [757, "Proficy", "UNKNOWN", []],
+  [776, "Proficy", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [803, "Proficy", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [855, "Proficy", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [898, "Proficy", "LOW", ["NAME Alchemist/Iron", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [917, "Proficy", "UNKNOWN", []],
+  [963, "Proficy", "UNKNOWN", []],
+  [982, "Proficy", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1073, "Proficy", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1103, "Proficy", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1155, "Proficy", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1168, "Proficy", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1193, "Proficy", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1268, "Proficy", "LOW", ["NAME Serpent/Unphase"]],
+  [1290, "Proficy", "UNKNOWN", []],
+  [1408, "Proficy", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1643, "Proficy", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1686, "Proficy", "LOW", ["NAME Blademaster/Knees"]],
+  [1688, "Proficy", "UNKNOWN", []],
+  [1690, "Proficy", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1699, "Proficy", "UNKNOWN", []],
+  [1701, "Proficy", "LOW", ["NAME Blademaster/Knees"]],
+  [1703, "Proficy", "LOW", ["NAME Blademaster/Nose"]],
+  [1704, "Proficy", "LOW", ["NAME Blademaster/Knees"]],
+  [1708, "Proficy", "UNKNOWN", []],
+  [1747, "Proficy", "UNKNOWN", []],
+  [1753, "Proficy", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1836, "Proficy", "UNKNOWN", []],
+  [1903, "Proficy", "UNKNOWN", []],
+  [1961, "Proficy", "UNKNOWN", []],
+  [1991, "Proficy", "UNKNOWN", []],
+  [2006, "Proficy", "UNKNOWN", []],
+  [2023, "Proficy", "UNKNOWN", []]
+ ]
+}

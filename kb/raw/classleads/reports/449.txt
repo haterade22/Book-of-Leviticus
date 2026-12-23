@@ -1,0 +1,15 @@
+# classlead show 449  (2026-12-17T05:39:21Z)
+Report #449
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Vodun          Ability     : Truefashion
+-------------------------------------------------------------------------------
+Problem:
+Slowfashioning makes the fighting style of shaman (and jester though this only looks to fix shaman) matchups very unfun for both parties, constantly fashioning and spamming hinder to run away and reset until you have the enemy "beat" due to a puppet being fashioned only for them to go sit on guards until your puppet is back to 0 is not exactly exciting for either party.
+-------------------------------------------------------------------------------
+Solution #1:
+extend the gain a fashion from fashioning to when you successfully curse and give an affliction that isnt present. This would only give 1 fashion reguardless of how many afflictions you give (so jinx would still only give 1), Missing due to clumsiness would also not give an affliction and thus no fashion, breach would also not give an affliction and thus no fashion. Assuming truefashion is 50% chance to give a fashion and clumsiness is 25% chance to miss, you have 37.5% chance per balance to gain a fashion. with either swiftcurse or curse/jinx would give roughly 22.5 fashions per minute. which is slower than slowfashioning, but if need be we can also exclude paralysis specifically from being able to give a fashion or balance this in another way.
+Solution #2:
+Paralysis + Clumsiness is way too abusive to the soulrend strategy of getting to manaleech as paralysis pushes shaman balance to minimum 1.5s and clumsiness even with the upgrade that when miss the bal lost is upgraded to swiftcurse just makes it so your slowcurse goes from 1.7s to the 1.5s that is your eat timer effectively swiftlocking yourself into 1 affliction (if you dont miss) per 1.5s exactly matching eat bal, implement some way for shaman to avoid multiple clumsiness in a row, or lower clumsiness hitting it which is what intuition is supposed to be but intuition only kicks in once you already have the fashions.
+Solution #3:
+-------------------------------------------------------------------------------

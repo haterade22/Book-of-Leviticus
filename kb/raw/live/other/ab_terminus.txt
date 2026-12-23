@@ -1,0 +1,29 @@
+# ab terminus  (2026-12-17T12:51:48Z)
+Abilities in Terminus:
+-------------------------------------------------------------------------------
+Research             Knowledge is power.
+Purge                The mind is malleable.
+Mastery              Master your chosen field.
+Fulcrum              The centre of your power.
+Truevoice            True voice of the Tsol'teth.
+Diversify            Mediocrity is unacceptable.
+
+Hunting Research:
+Hunting              The acquisition of strength.
+
+Longevity Research:
+Longevity            Who doesn't want to live forever?
+
+Augmentation Research:
+Augmentation         Only the best.
+
+Environmental Research:
+Environmental        The world is your weapon.
+
+Conquest Research:
+Conquest             The might of the warlords.
+
+Dominion Research:
+Dominion             Control, control, control.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

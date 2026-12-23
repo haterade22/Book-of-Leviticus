@@ -1,0 +1,28 @@
+Source: the maintainer's own client (Leviticus), 2026-12-16 about 14:00 Central, AUDIT HEALTH and AUDIT MANA sent by the PM session through the Mudlet MCP.
+Commands that only ask. Each costs `Equilibrium used: 0.85s.` and `Balance used: 0.9s.` (OURS: eq is the base x ataxia_eqFactor).
+New with Changes 466 "AUDIT and Friends" (2026-12-16, line 2). The rows are verbatim from the PM's paste; nothing is edited.
+
+##### AUDIT HEALTH
+Audit records (Health):
+Category                                 Per 4s                 Actual
+-------------------------------------------------------------------------------
+Berkana Rune:                                                 +1 level
+Artefact:                                                    +3 levels
+Regen Level 3:                                     8% (1 level unused)
+
+Base Regen (8%):                        +287.87          +742 / 10.31s
+Boar Tattoo:                               +178             +445 / 10s
+Net:                                    +465.87
+-------------------------------------------------------------------------------
+
+##### AUDIT MANA
+Audit records (Mana):
+Category                                 Per 4s                 Actual
+-------------------------------------------------------------------------------
+Artefact:                                                    +3 levels
+Regen Level 3:                                          8% of max mana
+
+Base Regen (8%):                        +251.79          +649 / 10.31s
+Moon Tattoo:                                +30              +75 / 10s
+Net:                                    +281.79
+-------------------------------------------------------------------------------

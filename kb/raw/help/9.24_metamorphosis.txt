@@ -1,0 +1,49 @@
+9.24 Metamorphosis
+
+       PREV |                                                   | NEXT
+       9.23 | Memorium                               Necromancy | 9.25
+
+Metamorphosis is the ability to bond with the spirits of various animals,
+ranging from the mundane to the fantastic. To begin the process, MORPH
+<animal>. Once you have successfully metamorphosed, you will find it is a
+strain on you to stay bonded causing a greater endurance drain. UNMORPH (or
+HUMAN) will bring you out of the form at your command.
+
+NOTE:
+The Basilisk and Jaguar morphs are unique to members of the Sentinel class.
+The Hydra and Wyvern morphs are unique to members of the Druid class.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Powers              Lists the powers you possess when morphed into a creature.
+Squirrel            A cute, bushy-tailed woodland creature.
+Wildcat             A small untamed feline. Alert and perceptive.
+Wolf                The wary white wolf.
+Turtle              The aquatic turtle.
+Jackdaw             The black jackdaw.
+Cheetah             A creature quick of eye and fleet of foot.
+Owl                 The wise bird of prey.
+Hyena               A vicious, stealthy creature with a chilling howl.
+Condor              The swift and mighty bird of prey.
+Gopher              A cute, burrowing animal.
+Sloth               A slow, ponderous creature.
+Bear                The mighty grizzly bear.
+Bonding             Increased rapport with the animal spirits.
+Nightingale         A delicate, beautiful bird with an exquisite song.
+Elephant            Largest of the land mammals.
+Transmorph          The ability to morph from form to form.
+Wolverine           Pound for pound, one of the most vicious animals.
+Icewyrm             A mythical creature of awesome, magical power.
+Eagle               The king of all flighted birds.
+Gorilla             An agile yet powerful primate.
+Affinity            Obtaining a greater affinity with an animal spirit.
+Truemorph           Instantaneous metamorphosis.
+
+Druid specific Specialisation: 
+Wyvern              The cousin of dragons themselves.
+Hydra               A fearsome creature steeped in mystery.
+Furor               Tear at your prey's limbs.
+
+Sentinel specific Specialisation: 
+Jaguar              A powerful, quick, and stealthy beast.
+Basilisk            The silent, magical beast of lore.

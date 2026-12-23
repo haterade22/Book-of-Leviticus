@@ -1,0 +1,238 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Serpent",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 13,
+    "MEDIUM": 13,
+    "UNKNOWN": 26
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:45",
+      "row": 615
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:41",
+      "row": 705
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:39",
+      "row": 707
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.75,
+     "Blademaster": 1.0,
+     "Druid": 1.75,
+     "Magi": 0.5,
+     "Priest": 0.5,
+     "Serpent": 26.5
+    },
+    "why": "3 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 52,
+   "name": "Sohl",
+   "on_us": 8
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 11,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Infernal|Unnamable",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Agony",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_agony_2844.txt:1",
+      "row": 189
+     },
+     {
+      "ability": "Deliver",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_deliver_536.txt:1",
+      "row": 205
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.25,
+     "Dragon": 0.25,
+     "Infernal": 1.88,
+     "Paladin": 0.12,
+     "Serpent": 1.0,
+     "Unnamable": 1.88
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 13,
+   "name": "Tharonus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 24,
+  "MEDIUM": 13,
+  "UNKNOWN": 28,
+  "chat": 0,
+  "generic": 49
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-serpent_loss_94Frpqxo.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Sohl",
+ "sha1": "bb02ee75a10828355a838f47df247e6a6a34900c",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 7,
+   "rows": [
+    52,
+    92,
+    107,
+    165,
+    170,
+    187
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    53,
+    93,
+    109,
+    166,
+    171,
+    188
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    495,
+    728,
+    950
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    23
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    38
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    39
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    118
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    120
+   ]
+  }
+ ],
+ "lines": [
+  [23, "Tharonus", "UNKNOWN", []],
+  [33, "Sohl", "LOW", ["NAME Alchemist/Iron", "NAME Druid/Lash"]],
+  [36, "Sohl", "LOW", ["NAME Druid+Sylvan/Concealment"]],
+  [38, "Sohl", "UNKNOWN", []],
+  [39, "Sohl", "UNKNOWN", []],
+  [52, "Sohl", "UNKNOWN", []],
+  [53, "Sohl", "UNKNOWN", []],
+  [92, "Sohl", "UNKNOWN", []],
+  [93, "Sohl", "UNKNOWN", []],
+  [107, "Sohl", "UNKNOWN", []],
+  [109, "Sohl", "UNKNOWN", []],
+  [118, "Sohl", "UNKNOWN", []],
+  [120, "Sohl", "UNKNOWN", []],
+  [122, "Sohl", "LOW", ["NAME Alchemist/Iron", "NAME Druid/Lash"]],
+  [123, "Tharonus", "LOW", ["NAME Serpent/Flay"]],
+  [124, "Sohl", "LOW", ["NAME Druid/Lash", "NAME Druid+Sentinel/Snap"]],
+  [153, "Tharonus", "LOW", ["NAME Serpent/Flay"]],
+  [154, "Sohl", "LOW", ["NAME Druid/Lash", "NAME Druid+Sentinel/Snap"]],
+  [158, "Tharonus", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [164, "Sohl", "LOW", ["NAME Serpent/Hypnotise"]],
+  [165, "Sohl", "UNKNOWN", []],
+  [166, "Sohl", "UNKNOWN", []],
+  [170, "Sohl", "UNKNOWN", []],
+  [171, "Sohl", "UNKNOWN", []],
+  [187, "Sohl", "UNKNOWN", []],
+  [188, "Sohl", "UNKNOWN", []],
+  [189, "Tharonus", "LOW", ["NAME Infernal/Agony", "NAME Unnamable/Scream"]],
+  [190, "Tharonus", "LOW", ["NAME Infernal/Agony", "NAME Unnamable/Scream"]],
+  [196, "Sohl", "UNKNOWN", []],
+  [197, "Sohl", "UNKNOWN", []],
+  [198, "Tharonus", "LOW", ["NAME Infernal/Agony", "NAME Unnamable/Scream"]],
+  [199, "Tharonus", "LOW", ["NAME Infernal/Agony", "NAME Unnamable/Scream"]],
+  [201, "Tharonus", "LOW", ["NAME Infernal/Agony", "NAME Unnamable/Scream"]],
+  [202, "Tharonus", "LOW", ["NAME Infernal/Agony", "NAME Unnamable/Scream"]],
+  [204, "Tharonus", "LOW", ["NAME Infernal/Agony", "NAME Unnamable/Scream"]],
+  [205, "Tharonus", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [207, "Tharonus", "UNKNOWN", []],
+  [211, "Sohl", "UNKNOWN", []],
+  [239, "Sohl", "UNKNOWN", []],
+  [264, "Sohl", "UNKNOWN", []],
+  [265, "Sohl", "LOW", ["NAME Alchemist/Iron", "NAME Druid/Lash"]],
+  [268, "Sohl", "LOW", ["NAME Druid+Sylvan/Concealment"]],
+  [347, "Sohl", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [427, "Sohl", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [466, "Sohl", "LOW", ["NAME Blademaster/Shoulder"]],
+  [495, "Sohl", "UNKNOWN", []],
+  [615, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [704, "Sohl", "LOW", ["NAME Priest/Care"]],
+  [705, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [707, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [727, "Sohl", "UNKNOWN", []],
+  [728, "Sohl", "UNKNOWN", []],
+  [792, "Sohl", "LOW", ["NAME Blademaster/Shoulder"]],
+  [803, "Sohl", "UNKNOWN", []],
+  [847, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [849, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [879, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [881, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [928, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [930, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [950, "Sohl", "UNKNOWN", []],
+  [961, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [963, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [993, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [995, "Sohl", "MEDIUM", ["CAPTURED Serpent/(class signature)"]]
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 22
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 22,
+   "name": "Layta",
+   "on_us": 0
+  },
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 10,
+    "MEDIUM": 1,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 4
+     },
+     {
+      "ability": "Spin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_spin_748.txt:1",
+      "row": 152
+     },
+     {
+      "ability": "Embed",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_embed_746.txt:1",
+      "row": 153
+     }
+    ],
+    "votes": {
+     "Magi": 7.0
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 11,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 7
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 7,
+   "name": "Talo",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Ripples",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/spirituality_ripples_1025.txt:1",
+      "row": 7
+     }
+    ],
+    "votes": {
+     "Depthswalker": 0.17,
+     "Priest": 0.5,
+     "Psion": 0.17,
+     "Serpent": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Mizik",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Antoninus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 12,
+  "MEDIUM": 1,
+  "UNKNOWN": 34,
+  "chat": 0,
+  "generic": 85
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-12_144208_Aegoth.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "976e2b66a5db99db361e857a3a91485f30077967",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 21,
+   "rows": [
+    119,
+    130,
+    149,
+    218,
+    236,
+    249
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    28,
+    37,
+    39,
+    41,
+    43
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    35,
+    46,
+    601
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    17
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    19
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    80
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    192
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    706
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [7, "Mizik", "LOW", ["NAME Priest/Ripples"]],
+  [17, "Mizik", "UNKNOWN", []],
+  [19, "Mizik", "UNKNOWN", []],
+  [21, "Mizik", "LOW", ["NAME Psion/Vanish", "NAME Depthswalker/Vortex", "NAME Serpent/Vortex"]],
+  [28, "Talo", "UNKNOWN", []],
+  [35, "Talo", "UNKNOWN", []],
+  [37, "Talo", "UNKNOWN", []],
+  [39, "Talo", "UNKNOWN", []],
+  [41, "Talo", "UNKNOWN", []],
+  [43, "Talo", "UNKNOWN", []],
+  [46, "Talo", "UNKNOWN", []],
+  [80, "Mizik", "UNKNOWN", []],
+  [119, "Layta", "UNKNOWN", []],
+  [130, "Layta", "UNKNOWN", []],
+  [149, "Layta", "UNKNOWN", []],
+  [152, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [153, "Aegoth", "LOW", ["NAME Magi/Embed"]],
+  [155, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [156, "Aegoth", "LOW", ["NAME Magi/Embed"]],
+  [160, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [161, "Aegoth", "LOW", ["NAME Magi/Embed"]],
+  [172, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [173, "Aegoth", "LOW", ["NAME Magi/Embed"]],
+  [177, "Aegoth", "LOW", ["NAME Magi/Spin"]],
+  [178, "Aegoth", "LOW", ["NAME Magi/Embed"]],
+  [192, "Layta", "UNKNOWN", []],
+  [218, "Layta", "UNKNOWN", []],
+  [236, "Layta", "UNKNOWN", []],
+  [249, "Layta", "UNKNOWN", []],
+  [357, "Layta", "UNKNOWN", []],
+  [374, "Layta", "UNKNOWN", []],
+  [389, "Layta", "UNKNOWN", []],
+  [402, "Layta", "UNKNOWN", []],
+  [416, "Layta", "UNKNOWN", []],
+  [432, "Layta", "UNKNOWN", []],
+  [448, "Layta", "UNKNOWN", []],
+  [459, "Layta", "UNKNOWN", []],
+  [482, "Layta", "UNKNOWN", []],
+  [497, "Layta", "UNKNOWN", []],
+  [511, "Layta", "UNKNOWN", []],
+  [527, "Layta", "UNKNOWN", []],
+  [541, "Layta", "UNKNOWN", []],
+  [573, "Layta", "UNKNOWN", []],
+  [601, "Antoninus", "UNKNOWN", []],
+  [637, "Layta", "UNKNOWN", []],
+  [706, "Antoninus", "UNKNOWN", []]
+ ]
+}

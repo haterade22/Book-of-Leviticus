@@ -1,0 +1,413 @@
+# Source: the game's news board changes, public API https://api.achaea.com/news/changes/<id>.json (fetched 2026-12-15), the posts of 2023 that came before the first judged post (id below 441).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST changes 152 1674349440 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 22nd of January, and the following changes have been implemented:
+
+ - Defence aides can once more place bounties.
+
+ - Various things have been moved out of the main org log and onto the millog.
+
+ - The margamwheel talisman has had its piece requirements decreased from level two pieces to level one pieces.
+
+Published by my decree on the 2nd of Aeguary, in the year 908 AF.
+
+=====POST changes 153 1674550800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 24th of January, and the following changes have been implemented:
+
+ - Readmillog is no longer location gated.
+
+Published by my decree on the 8th of Scarlatan, in the year 908 AF.
+
+=====POST changes 154 1675222200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 1st of February, and the following changes have been implemented:
+
+ - There is now a message in a room description when the area is hosting a battle for influence.
+
+ - Formulation phial damage no longer hits deliverance. Oops.
+
+Published by my decree on the 19th of Mayan, in the year 908 AF.
+
+=====POST changes 155 1675793760 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 7th of February, and the following changes have been implemented:
+
+ - The emote YW has been added.
+
+ - The emote HBD has been added.
+
+ - Letters from a stationary kit upgraded with a sheaf of ornate letters can now be folded into lions.
+
+ - HELP LANGUAGE LIST now makes mention of the Primordial language.
+
+ - The trait info for Expert Diagnoser now mentions that this skill requires and consumes balance.
+
+ - The NIBBLE emote no longer nibbles on ears, and so you may now nibble on food without it sprouting ears. EARNIBBLE exists for those who would wish to nibble exclusively on ears.
+
+ - HELP DRAGON TALISMANS has been added.
+
+ - Decaying mannequins for clothing display have been added to the stock in the Tailors Annex in Delos! These cannot be preserved and can only be used by the person who buys them in the shopfront of a shop they own.
+
+ - Chocolates produced by a satin-wrapped box of chocolates now have unique flavours, tastes, and smells befitting their descriptions!
+
+ - Organisationally designated totems can now only be claimed or tuned within that orgs specific area or that organisation's defendable if it is a city.
+
+ - The platinum whistle will no longer pull mobs that reset that are loyal to you, but that do not reset to you. This should solve the problems of pulling your legions of pets out of your house stables etc.
+
+ - You can now AGREE REQUEST or AGREE TO REQUEST and the command will not fall through to the agree emote in the case where the request has expired or otherwise been interrupted. No more randomly agreeing at nothing!
+
+ - You can now LDECK DRAW JOKER <card> and it will automatically draw the relevant joker for that suit (if you have it).
+
+ - LDECK SEARCH now shows what suit a given card is from.
+
+ - You may no longer prospect while phased.
+
+ - The gold cost on SURVEY REGION has been removed, it now has a balance cost instead.
+
+ - You can now LDECK SEARCH <suit> to see all the cards contained in a given suit.
+
+ - You may no longer shout while graced.
+
+ - Similar to who, PARTYWHO now shows next to someone's name if they're currently in the Embrace Death sequence.
+
+ - You may now filter PROTEGES with ACTIVE or DORMANT. PROTEGES ACTIVE to see all active proteges, for instance.
+
+Published by my decree on the 3rd of Valnuary, in the year 909 AF.
+
+=====POST changes 156 1676365200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 14th of February, and the following changes have been implemented:
+
+ - Carved Khulian statuettes will no longer sing within inventories. These must now be placed down in order to listen to their song.
+
+Published by my decree on the 12th of Sarapin, in the year 910 AF.
+
+=====POST changes 157 1676795220 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 19th of February, and the following changes have been implemented:
+
+ - Shrines now correctly cost willpower to raise outside temples/cities and don't when inside them. It was the other way around previously, oops.
+
+ - There has been a message added for expend torso when using flails (to both attacker and defender, though not to room).
+
+ - Various new subterfuge snakes that did not have the tripple loki on death functionality now do have said functionality.
+
+ - A tenth area conquest condition has been added, because I woke up with vile inspiration.
+
+ - We now have functionality to partner conditions with another, so getting x condition may guarantee you'll have y and z as well. This is only used in one place for now, but if you see more than two conditions on an area for some reason, that is what happened.
+
+Published by my decree on the 6th of Ero, in the year 910 AF.
+
+=====POST changes 158 1678106340 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 6th of March, and the following changes have been implemented:
+
+ - Requisitioning upgrades to ship artefacts will no longer fail on ships in natural harbours, despite being upgradeable off-ship in the same harbour.
+
+ - Ministers will once again be able to edit CHELP scrolls.
+
+ - Some loopholes with area control tank/beacon placement (including flux) have been patched, meaning they'll no longer end up in out of subdivision housing or similar.
+
+ - Everyone in an area when a beacon resolves will now receive one minute of grace.
+
+Published by my decree on the 20th of Lupar, in the year 911 AF.
+
+=====POST changes 159 1679427480 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 21st of March, and the following changes have been implemented:
+
+ - New legions decay after an hour. This isn't retroactive.
+
+Published by my decree on the 11th of Glacian, in the year 912 AF.
+
+=====POST changes 160 1679502960 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 22nd of March, and the following changes have been implemented:
+
+ - Mobs summoned by Undeath Legion are no longer aggressive by default. Death Knight Commanders should get used to ordering them to attack targets, and the AB file has been updated to reflect this.
+
+Published by my decree on the 7th of Mayan, in the year 912 AF.
+
+=====POST changes 161 1679762340 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 25th of March, and the following changes have been implemented:
+
+ - Strange lust problems with undead have been resolved. Thralls should reject occultists and jesters post haste, or perish.
+
+Published by my decree on the 4th of Aeguary, in the year 913 AF.
+
+=====POST changes 162 1680629100 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 4th of April, and the following changes have been implemented:
+
+ - Eidolic beacon requesting is now strictly done on a per phase basis. You can see how many phases must resolve (not occur, resolve) before you may request a new beacon on CITY SPIRIT STATUS.
+
+ - BEACON FORTIFY's cooldown is now also measured in phases. This is one more phase than the current conquest phase timer (which is three, so as of the time of this posting beacon fortify puts you on cooldown for four phases before you may request a new beacon).
+
+ - There is now a note on millog when a beacon is requested.
+
+Published by my decree on the 20th of Mayan, in the year 913 AF.
+
+=====POST changes 163 1683622800 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 9th of May, and the following changes have been implemented:
+
+ - Liberation attempts now have a chance to fire certain conditions similar to conquests. The conditions won't have a chance to occur until the tank is placed.
+
+ - The chance for a condition to occur has been raised slightly.
+
+Published by my decree on the 1st of Chronos, in the year 916 AF.
+
+=====POST changes 164 1684067160 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 14th of May, and the following changes have been implemented:
+
+ - Thralls may now "PRAY TO THE DEMISE" in the Temple of Unlife to get a new set of vials and similar. This carries a very long cooldown (once an rl month), and is intended just to accommodate people who have lost their vials to decay and such.
+
+Published by my decree on the 25th of Daedalan, in the year 917 AF.
+
+=====POST changes 165 1684324200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 17th of May, and the following changes have been implemented:
+
+ - The changes from announce 5518 are now live.
+
+Published by my decree on the 21st of Scarlatan, in the year 917 AF.
+
+=====POST changes 166 1685204340 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 27th of May, and the following changes have been implemented:
+
+ - Roulette bets are now capped at 100000 sovereigns. This is a proactive decision, noone did anything before the speculation begins!
+
+ - Newbies now have an exception to pazuzu and stormfront style movement hinders.
+
+ - Clan housing can now be relocated between subdivions the same way as personal housing (must be done by the clan leader).
+
+Published by my decree on the 15th of Aeguary, in the year 918 AF.
+
+=====POST changes 167 1685437200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 30th of May, and the following changes have been implemented:
+
+ - Salvaging a ship will now require someone with captain permissions for the ship being raised to be on board the ship doing the salvaging.
+
+Published by my decree on the 5th of Ero, in the year 918 AF.
+
+=====POST changes 168 1685643720 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 1st of June, and the following changes have been implemented:
+
+ - Bees will no longer afflict people with random configuration resets.
+
+Published by my decree on the 12th of Lupar, in the year 918 AF.
+
+=====POST changes 169 1686329220 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Friday, the 9th of June, and the following changes have been implemented:
+
+ - When buying groupable objects in bulk from shops, the resulting purchased items will now be automatically grouped.
+
+ - FORGE FOR and CARVE TOTEM will now draw the required commodities from inventory, followed by rift if required.
+
+Published by my decree on the 2nd of Miraman, in the year 919 AF.
+
+=====POST changes 170 1687182900 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 19th of June, and the following changes have been implemented:
+
+ - The path from Cyrene to Moghedu is now its own area: the Cyrene Road.
+
+ - HELP GROOK, HELP HORKVAL, and HELP ULANGI have been updated as a result of recent events.
+
+ - The grook racial trait has seen some changes as a result of recent events.
+
+Published by my decree on the 14th of Sarapin, in the year 920 AF.
+
+=====POST changes 171 1689066000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 11th of July, and the following changes have been implemented:
+
+ - Falcons and other knight loyals should no longer track into private rooms.
+
+ - Inspiration and heresey are no longer randomly stripped on leaving the arena.
+
+Published by my decree on the 12th of Chronos, in the year 921 AF.
+
+=====POST changes 172 1689268440 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 13th of July, and the following changes have been implemented:
+
+ - Some bugs with momentum generation for dual blunt have been resolved.
+
+ - The members of the Knight Guild council may now RECUSE themselves from a guild motion to progress the voting. Note that this is not a decision you can take back - unlike supporting and opposing, you cannot reenter voting once you have recused yourself from the proceedings.
+
+Published by my decree on the 18th of Mayan, in the year 921 AF.
+
+=====POST changes 173 1689985980 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Saturday, the 22nd of July, and the following changes have been implemented:
+
+ - In these times of woe the Gods might need your prayers more than ever. You can now PRAY <text> to silently offer your words of worship to the Divine.
+
+ - You will now have to KNEEL <god> at the shrines on Nur to travel to the Seventh Circle.
+
+Published by my decree on the 17th of Lupar, in the year 922 AF.
+
+=====POST changes 174 1692281880 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 17th of August, and the following changes have been implemented:
+
+ - You can now use the adaptation investment on your own beacon/liberation attempts if desired.
+
+ - Only orgs with territory status or higher may now be liberated, to make it a bit easier to fight back from a reset.
+
+ - The fabled addition to survey which shows conditions active for a given liberation is now live.
+
+Published by my decree on the 5th of Chronos, in the year 924 AF.
+
+=====POST changes 175 1692637680 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 21st of August, and the following changes have been implemented:
+
+ - Chaos rays now delay strips speed like other aeon moves.
+
+ - FT has been added, permitting communication between your assigned faction for the current event. Please only use this for event reasons.
+
+Published by my decree on the 4th of Daedalan, in the year 925 AF.
+
+=====POST changes 176 1693299600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 29th of August, and the following changes have been implemented:
+
+ - SECRETS will no longer "reveal" hidden exits that don't actually exist, making certain areas more accessible.
+
+Published by my decree on the 12th of Phaestian, in the year 925 AF.
+
+=====POST changes 177 1694966400 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Sunday, the 17th of September, and the following changes have been implemented:
+
+ - You can now witness a jousting event in all its glory from comfortable seats in the spectator stands of each respective arena. Please note that chairs are not included.
+
+Published by my decree on the 23rd of Aeguary, in the year 927 AF.
+
+=====POST changes 178 1695607560 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Monday, the 25th of September, and the following changes have been implemented:
+
+ - Autocuring will no longer act when in the filing issue form.
+
+ - Isaz hinder will no longer still function under the peerless grace conquest condition.
+
+ - Psi projection now interacts more sanely with special blockers like sublimation SPATIAL.
+
+ - Phased/blackwinded/astralformed/etc people no longer show up on crafterwho.
+
+ - Avatars can no longer prevail into elemental lord.
+
+ - Strike feet is removed, this functionality is now just a part of strike knees.
+
+ - Attuned Anthius' affect actually works now.
+
+ - Some mind sense oddities where it would replace target names with your name have been resolved.
+
+ - Phased avatars no longer produce the paroxysm shrine power and give themselves away as they attempt to sneak unstealthily by.
+
+ - Beds are now considered private for the purposes of the universal Membrane and similar.
+
+ - Rogue Ourania shrines will no longer turn worldburn back on under Trointeth...
+
+Published by my decree on the 1st of Glacian, in the year 927 AF.
+
+=====POST changes 179 1696323600 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 3rd of October, and the following changes have been implemented:
+
+ - Some oddities with curing set cloning resolved.
+
+ - Fixed an issue where some urn mounts wouldn't disappear correctly once slain in circumstances they should have.
+
+ - Updated the specialise/unspecialise output for bard's to show citoles as an option for people who own one.
+
+Published by my decree on the 25th of Ero, in the year 928 AF.
+
+=====POST changes 180 1697533200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 17th of October, and the following changes have been implemented:
+
+ - Area control conditions will now correctly always be cleared on liberation resolutions.
+
+ - The DELETE syntax has been changed to DELETE CHARACTER, to avoid further mishaps.
+
+ - A singular rajamala slaver on Yggdrasil apparently got into the wheaties, and was about four times as strong as any other slaver. He has been chastised.
+
+ - Patched some problems with how stupidity would interact with autocuring of health based afflictions.
+
+Published by my decree on the 10th of Lupar, in the year 929 AF.
+
+=====POST changes 181 1698138000 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 24th of October, and the following changes have been implemented:
+
+ - Excision hunt no longer works if your target is already in your room at your elevation.
+
+Published by my decree on the 3rd of Aeguary, in the year 930 AF.
+
+=====POST changes 182 1698927060 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Thursday, the 2nd of November, and the following changes have been implemented:
+
+ - Undead thralls will now be formed with a tinderbox and three pipes.
+
+ - PRAY TO THE DEMISE will now give undead thralls up to three pipes and one tinderbox if any are missing - and reset the decay timer on the ones they own.
+
+Published by my decree on the 22nd of Glacian, in the year 930 AF.
+
+=====POST changes 183 1699788480 {"from": "Meov, the Myopic", "subject": "Logosmas Golem Updates", "to": "Everyone"}
+Hey folks,
+
+Just a quick update on the Logosmas golem being worked on by lots of you! We had a bit of a snag upon it advancing to the next stage, which resulted in the golem vanishing for about three hours.
+
+This bug has now been fixed and the golem has returned. We have also advanced it to where it was, in the stage two phase, so no progress was lost.
+
+Thank you all for your patience!
+
+Penned by My hand on the 11th of Phaestian, in the year 931 AF.
+
+=====POST changes 184 1700557200 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Tuesday, the 21st of November, and the following changes have been implemented:
+
+ - Many of the greater elementals on the Mannamot tier of Yggdrasil were just a bit too great. They have been shown the error of their ways.
+
+Published by my decree on the 24th of Scarlatan, in the year 932 AF.
+
+=====POST changes 185 1700690640 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 22nd of November, and the following changes have been implemented:
+
+ - Bombard is now an air and earth spell rather than just earth.
+
+ - Shalestorm now breaks a shield if one is present and does its old affect if one is not.
+
+ - Major fire resonance now gives an ablaze stack if blistered is already present.
+
+ - Fixed an odd plague vibe bug where it was meant to break two limbs but only broke one.
+
+Published by my decree on the 11th of Valnuary, in the year 932 AF.
+
+=====POST changes 186 1702501380 {"from": "The Achaean Coder Team", "subject": "Updates", "to": "Everyone"}
+
+It is Wednesday, the 13th of December, and the following changes have been implemented:
+
+ - You can now properly deposit diamond dust and stag's horn into the city commodity stores if you have the permissions to do so.
+
+ - CONFIG TIMEOUT will now be respected even after a thirty minute mark of inactivity.
+
+Published by my decree on the 12th of Aeguary, in the year 934 AF.
+

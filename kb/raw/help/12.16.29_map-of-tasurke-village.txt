@@ -1,0 +1,70 @@
+12.16.29 Map of Tasurke Village
+
+       PREV |                             Map of the dungeon of | NEXT
+   12.16.28 | Map of the Black Forest            the Beastlords | 12.16.30
+
+______________________________________________________________________
+|/ Exits to:                      |            Key of Symbols       \|
+|  1- Northern Wilderness         |                                  |
+|  2- Aurick Manor                |              |    N-S            |
+|                                 |              /    NE-SW          |
+|                                 |              -    W-E            |
+|  Points of Interest:            |              \    NW-SE          |
+|  L- Lexil, the fisherwoman      |              ^    UP-DOWN        |
+|  C- Commodity Shop              |            : or = IN-OUT         |
+|                                 |                                  |
+|                                 |            # Land room           |
+|  a,b: Same room as              |            % Water room          |
+|       matching letter           |            & Underwater room     |
+|                                 |            $ Shop room           |
+|                                 |            ? Inaccessible        |
+|                                 |            @ Wilderness exit     |
+|\________________________________|_________________________________/|
+                                                                      
+                        #                                             
+                        |                                             
+                      #-#-#-2 #                                       
+                          |   |                                       
+                          | #-#-#                                     
+                          |   ^                                       
+                          #---#                                       
+                          |                                           
+                        #-#                                           
+                        | |                                           
+                        # #         #                                 
+                        : |         |                                 
+                  $     % # C $ #-#-#                                 
+                  |       |/ /  ^   |                                 
+                  $-----#-#-#   #   #                                 
+                  |     |\|/|   ^                                     
+                  $ #-#-#-a-#-#-#                                     
+                   /|   |/|\|   |\                                    
+                  # $   #-#-#   # #               ?                   
+                  |       |        \              :                   
+                  #-#     # a=#=#   #=L         %-#                   
+                          |         ^          /                      
+                          #         #-#   %-%-%                       
+                          |           ^   |/|X|\                      
+                          #     #-#   #   #-#-%-%                     
+                         /        |   ^     | |/                      
+                        /       #=#---# #-#-#-%                       
+                       /        ^     ^ |   | |                       
+                      #         # #   #-# #-#-%                       
+                     /         /  |       |\|/|\                      
+                    /         #^#=#-#   ?=#-%-%-%                     
+                   /              |       |\|\|/                      
+                  #               #       #-#-%                       
+                 /                        | | |                       
+                1                     #=b #-b-%                       
+                                          |/|/|\                      
+                                          #-%-%-%                     
+                                          | |X|/ \                    
+                                      ?-#=#-%-%   %-#                 
+                                        |         ^                   
+                                        ?         &                   
+                                                                    
+
+Map by Soludra Ar'thela
+
+       PREV |                             Map of the dungeon of | NEXT
+   12.16.28 | Map of the Black Forest            the Beastlords | 12.16.30

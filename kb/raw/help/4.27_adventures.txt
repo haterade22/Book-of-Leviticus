@@ -1,0 +1,140 @@
+4.27 Adventures
+
+       PREV |                                                   | NEXT
+       4.26 | Licenses in Achaea                   Kill Message | 4.28
+
+While you have adventures each and every day, Achaea offers more than many have a chance to experience! With the adventures system, Phileo is rewarding people who complete his varied adventure tasks with renown which can be redeemed for a number of different rewards, even bound credits!
+
+Renown
+-------
+- Renown is rewarded for completing quests and adventures, by taking on leadership roles within your organisations, and by being a City Guide!
+- Your current amount can be seen on your SCORE RESOURCES and with the RENOWN command.
+- You can earn up to 2000 renown per day.
+- Your daily earned renown resets at Serenade, but your total will stack up!
+- Renown cannot be transferred or traded, and cannot be dropped.
+
+
+Renown Shop
+------------
+   RENOWN SHOP WARES         - to see available wares (listed in detail below)
+   RENOWN SHOP <number>      - to see a ware
+   RENOWN SHOP BUY <number>  - to buy
+   RENOWN SHOP HISTORY       - to see your last 30 purchases
+   
+ID         Bound Credits                                      Cost
+-------------------------------------------------------------------------------
+1          10 bound credits                                   1000
+2          20 bound credits                                   2000
+30         50 bound credits                                   5000
+31         100 bound credits                                  10000
+-------------------------------------------------------------------------------
+ID         Room Credits                                       Cost
+-------------------------------------------------------------------------------
+20         a room credit                                      100
+21         five room credits                                  500
+24         20 room credits                                    2000
+25         50 room credits                                    5000
+28         100 room credits                                   10000
+-------------------------------------------------------------------------------
+ID         Customisation Credits                              Cost
+-------------------------------------------------------------------------------
+22         a custom credit                                    50
+23         five custom credits                                250
+26         20 custom credits                                  1000
+27         50 custom credits                                  2500
+29         100 custom credits                                 5000
+-------------------------------------------------------------------------------
+ID         Temporary Buffs                                    Cost
+-------------------------------------------------------------------------------
+3          1 hour of double experience                        750
+4          a sip of the elixir of the lucky                   1000
+5          a sip of the elixir of life enhancement            1000
+6          a sip of the elixir of the ogre                    1000
+7          a sip of the elixir of the Pixie                   1000
+9          a sip of the elixir of Epicurus                    1000
+10         a sip of the elixir of the Hunter                  1000
+-------------------------------------------------------------------------------
+ID         Promotional Items or Consumables                   Cost
+-------------------------------------------------------------------------------
+8          a handful of glittering mud                        10000
+11         an amber ampoule                                   1500
+12         a worn whetstone                                   1200
+13         a shimmering crystal clover                        8000
+14         a lucrescent nut                                   2000
+15         a miniature wooden horse                           1200
+16         a ball of seftonium                                1500
+17         a translucent mask                                 4000
+18         a bottle of fairy dust                             1500
+32         1 permanent page of the Tome of Muses              5000
+33         A bloodstained shard of enamel                     5000
+34         a handful of sparkling snow                        10000
+-------------------------------------------------------------------------------
+
+For full item descriptions and how to use them refer to HELP SHOPOFWONDERS1 and HELP SHOPOFWONDERS2, plus ARTSEARCH.
+
+All items from the shop decay in a fairly short time and cannot be preserved in stockrooms and similar.
+
+
+Adventures
+----------
+- Adventures are a variety of activities and challenges that are part of daily playtime in Achaea! Completing these will earn you renown.
+- Adventures automatically complete and reward you with renown as you do the task listed!
+
+Commands are:
+   ADVENTURE LIST [seafaring|conflict|exploration|hunting]
+       List the adventures, as you complete an adventure it will be removed from the list.
+   ADVENTURE THEME
+       Show the current theme for a sweet double renown adventure.
+
+Quests
+------
+- Renown (up to the cap) will be awarded based on completion of quest system quests.
+- Each quest completed will only count once for renown per person, per day.
+- Completing a quest for the first time will award triple the renown.
+- Questing is not considered part of any adventure theme.
+- Questing in excessively low level areas will not reward higher level players, AREAS is a good guide of whether or not an area will be appropriate for you.
+- Quests completed in areas that are suitable for levels 90 and above will reward renown for all.
+
+Adventure Themes
+----------------
+- There are currently four adventure themes: Conflict, Seafaring, Hunting, and Exploration.
+- Adventures are offered in a cyclical system, with the theme changing every four Serenades.
+- While a theme is active, the first completion of an adventure on theme will reward with double renown!
+
+Organisation Leadership
+-----------------------
+- City and House Leaders (the actual leader, not the council) will earn 200 renown per hour while logged in, up to 800 renown per day or until they hit cap.
+- City and House Councils, Order Heads, and High Clan leaders will earn 200 renown per hour while logged in, up to 400 renown per day or until they hit cap.
+- City Ministers and Heads of Newcomers will earn 100 renown per hour while logged in, up to 400 renown per day or until they hit cap.
+- Soldiers AR3+ and Newcomer aides in Houses will earn 100 renown per hour logged in up to 300 renown per day or until they hit cap.
+ 
+Important Note: No matter how many hats you wear in your orgs, only one of these will tick for you, it will always be the most rewarding. These passive renown gains will also not tick up if you are on duty as a City Guide.
+ 
+City Guides
+-----------
+These chosen newbie helpers can earn up to 1200 of their daily renown by being "on duty" at a rate of 300 renown per hour.
+
+See HELP CITY GUIDES for full details!
+
+Commands
+---------
+ADVENTURE LIST [seafaring|conflict|exploration|hunting]
+       List the adventures available to you.
+       As you complete an adventure it will be removed from the list.
+ADVENTURE THEME
+       Show the current theme for a sweet double renown adventure.
+SCORE RESOURCES
+       See how much renown you have earned.
+RENOWN
+       See how much renown you have earned.
+RENOWN SHOP WARES
+       See the available wares.
+RENOWN SHOP <number>
+       See a ware's specifics.
+RENOWN SHOP BUY <number>
+       Buy something from the renown shop!
+RENOWN SHOP HISTORY
+       List your last 30 purchases.
+
+       PREV |                                                   | NEXT
+       4.26 | Licenses in Achaea                   Kill Message | 4.28

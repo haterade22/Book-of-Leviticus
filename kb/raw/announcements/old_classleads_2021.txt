@@ -1,0 +1,830 @@
+# Source: the game's news board classleads, public API https://api.achaea.com/news/classleads/<id>.json (fetched 2026-12-15), the posts of 2021 that came before the first judged post (id below 176).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST classleads 65 1613646780 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+The first batch of classleads are now live. Most of the painful nerfs should be out of the way with these.
+
+Apostasy
+--------
+* CORRUPT now only removes afflictions given from the one using the corrupt. It still scales off of all relevant afflictions present, however.
+
+Domination
+----------
+* PALPATAR's passive healthleech tick has been slowed down. The initial one happens at the same time as previously post COMMAND, subsequent ones are slower.
+
+Groves
+------
+* PANACEA and VIGOUR have had their durations increased.
+
+Metamorphosis
+-------------
+* VERTIGO now contributes towards the requirements for PETRIFY.
+* TRUMPET no longer disrupts: disrupt has been replaced with sensitivity and now correctly only applies this if they're prone rather than on the prone as well.
+
+Oppression
+----------
+* QUASH now does a reduced amount of damage in the case where it strips a target's shield.
+* Subsequent AGONY checks on an ARC now have a diminishing chance to fire. This is on an ARC by ARC basis, it resets each ARC.
+
+Pervasion
+---------
+* TSUNAMI now has a flat balance amount added on to the scaling room amount to bring it more in line with other beckons.
+
+Pranks
+------
+* MICE/MOUSELIST/MICELIST has been added to the SUICIDEMICE ability.
+
+Propagation
+-----------
+* You can now ASSUME VIRIDIAN in watery locations.
+* HEARTSEED has had its instakill timer sped up by one second. This one second is shaved off of the first tick rather than being spread across all stages: this is by design as I don't want this to particularly improve strategies where the heartseed delivery was concealed, so that will be revealed slightly sooner in exchange for a more consistent and potent finisher.
+
+Skirmishing
+-----------
+* The balance of WRENCH has been increased slightly - I did not correctly factor nimble into the equation when initially setting this.
+
+Spirituality
+------------
+* ANGELS now inform their priest when they fade due to passive drain (if said priest is online).
+
+Sublimation
+-----------
+* The shop of wonders ANKH now blocks IDENTITY, the same as CHAMELEON tattoos.
+
+Weaponmastery
+-------------
+* COMBINATION now only triggers KAI DELIVERANCE on the first hit to stop it triggering the instakill aspect twice in one command.
+
+Woodlore
+--------
+* ENRAGED BUTTERFLY no longer transfixes or has a prone component. It will unblind if they are blind, and give dizzy if they are not.
+
+Misc
+----
+* DIZZY has had its success rate raised from 20% to 25%.
+
+Enjoy!
+
+Penned by My hand on the 9th of Sarapin, in the year 852 AF.
+
+=====POST classleads 66 1613920440 {"from": "Makarios, the Meticulous", "subject": "Two quick classleads", "to": "Everyone"}
+Two more classleads: one a post adjustment fix after observing the last batch in action:
+
+Metamorphosis
+-------------
+* PARANOIA is no longer a petrify affliction.
+
+Spirituality
+------------
+* HERESEY has had its duration increased from 3 minutes to 4. The INSPIRED artefact power now doubles this to 8 minutes along with its existing effect.
+
+Enjoy!
+
+Penned by My hand on the 10th of Miraman, in the year 852 AF.
+
+=====POST classleads 67 1615369440 {"from": "Makarios, the Meticulous", "subject": "More updates", "to": "Everyone"}
+Some more combat updates:
+
+Charnel
+-------
+* New ability: STILL.
+
+Memorium
+--------
+* ENSORCELL now wipes your EPITAPH when used.
+
+Metamorphosis
+-------------
+* TRUMPET has had the sensitivity application reverted back to disrupt, but only in the case when TRUMPET is used against an opponent not at the ground elevation. Essentially, this has been fully repurposed to an anti flying/trees tool.
+* The change to VERTIGO has been reverted: paranoia is once again a petrify affliction while vertigo is not.
+
+Skirmishing
+-----------
+* WRENCH has had a marginal balance reduction so that the two leg double wrench is more consistent - some timer variation was causing this to sometimes fail at the old value.
+
+Zeal
+----
+* Reciting UNFLINCHING will now additionally convey the HERESY defence if it is not present. The duration on this is somewhat reduced compared to activating it standalone, though is also increased by the relevant artefact power.
+
+Enjoy!
+
+Penned by My hand on the 12th of Lupar, in the year 853 AF.
+
+=====POST classleads 68 1616238240 {"from": "Makarios, the Meticulous", "subject": "More changes.", "to": "Everyone"}
+Two changes!
+
+Memorium
+--------
+* FISSURE no longer will trigger EXPOSE.
+
+Shindo
+------
+* New abilityPERFECTION. This is a highly experimental addition to their group power: we will see how it works in practice then evaluate where they stand in groups again.
+
+There will likely be some further sentinel adjustments coming in the next few days - they're in discussion presently.
+
+Enjoy!
+
+Penned by My hand on the 2nd of Ero, in the year 854 AF.
+
+=====POST classleads 69 1617235440 {"from": "Makarios, the Meticulous", "subject": "Meta updates", "to": "Everyone"}
+We've been looking at the meta for the last quarter and think its time for a bit of a shake up. I'll be monitoring these changes closely to ensure everything is working as intended in the coming days:
+
+Aeonics
+-------
+* Aeonic TIMEWELLs now also conveys a retardation-style effect once a certain tome of forbidden knowledge is obtained from a quest in the Underrealm. This tome decays and there can only be one at a given time.
+
+Crystalism
+----------
+* Preparing a CATACLYSM vibration in the SHRINE OF ASCENSION during the HEIGHT OF SUMMER will now make it work worldwide. There is a gamewide message when this begins.
+
+Domination
+----------
+* Renegotiations with Golgotha are now possible. If you offer GENEROUS karma, he will now convey you a pact for the PIT ability, though only if you are not Ashtani for obvious historical reasons.
+
+Dragoncraft
+-----------
+* If you  reach level 200, you will now be able to retain your lesserform skills in DRAGONFORM alongside dragoncraft. We expect some minor tweaks will be needed once someone reaches this stage, but nothing too drastic.
+
+Evileye
+--------
+* Losing old PEACE hasn't really worked out well. This ability now gives that once again. We might removed CONFUSION to keep this balanced.
+
+
+
+Groves
+------
+* Forest-sourced LIGHTNING is area wide once again, when targeting a forest enemy.
+
+Necromancy
+----------
+* Originally, SOULCAGE was much more impactful as it did not have a cooldown. Now that only Apostates have access to this, we have made this the case once again.
+
+Puppetry
+--------
+* OBLITERATE can now be unlocked via a new quest. This lasts for 24 hours and may only be performed once per Achaean year as a balancing factor. You should begin your search for said quest in the UNDERWORLD.
+
+Tekura
+------
+* Letting tekura monks add a bit more diversity, they now have access to TRIP BLOCK after completing a quest on JUDGEMENT MOUNTAIN. This is mutually exclusive with EVADE BLOCK now as a balancing factor, however.
+
+Woodlore
+--------
+* Stun is now a passive effect on all axes THROWN at a target, so long as the SENTINEL has learned the RETURNING ability and the target is not ELEUSIAN or ROGUE (i.e. tied to civilisation).
+
+Enjoy!
+
+Penned by My hand on the 4th of Scarlatan, in the year 855 AF.
+
+=====POST classleads 70 1617440580 {"from": "Makarios, the Meticulous", "subject": "Moving on...", "to": "Everyone"}
+Saddly noone really seemed to enthused about the last set of changes. I'm not really sure why myself, but I suppose we will roll them back and return to a less ambitious set of updates:
+
+Dragoncraft
+-----------
+* BITE has had its torso damage scaling slightly increased.
+* DEVOUR will now drive out afflictions of pacification as part of its unstoppable function on secondary and final ticks.
+
+Metamorphosis
+-------------
+* You will no longer attempt to MORPH and thus incur endurance and mana costs when trying to morph into a form you are already in.
+
+Tattoos
+-------
+* TALON used on someone in a bed at the time of initiation now moves that person to the room outside that bed and incurs a 6 second balance knock. The talon is not wiped in this case, and it requires the person was in the bed both at initiation and termination for this result. If you find a way to work around this, please report it.
+* TALON can now pull people out of Nicator's Keep from the room just outside. The champion is excluded from this, however (this is the person who actually owns the staff, not who is holding it).
+
+Misc
+----
+* STUPIDITY SECRETS will no longer be a valid stupidity reaction while paralysed.
+
+Enjoy!
+
+Penned by My hand on the 11th of Valnuary, in the year 855 AF.
+
+=====POST classleads 71 1618844760 {"from": "Makarios, the Meticulous", "subject": "Sentinel adjustments", "to": "Everyone"}
+The goal of these sentinel changes is to move sentinel back towards what it was originally envisioned as, which is a much more hybrid style class and less of a brute force petrify one. Petrify's power has been toned back and some alternatives made more potent. I'll be monitoring these very closely and tweaking as needed:
+
+Skirmishing
+-----------
+* RATTLE will now gain a bonus to its formula when in a window following a SKULLBASH, to offset the DISMEMBER downgrades that occurred as a result of the transfix changes.
+
+Woodlore
+--------
+* BUTTERFLY no longer passively gives stupidity - this has been moved to undeaf, as a more damage focussed tool rather than a PETRIFY one.
+* BUTTERFLY ENRAGE no longer gives dizziness as part of its effect. This is now strictly an unblind tool.
+* RAVEN's tick rate has been adjusted, so it is not ticking every other balance.
+* BADGER retains its old effect but has some additions. The bleeding is now slightly increased against someone with HAEMOPHILIA, and the badger will give asthma instead of bleeding if the target has 200 bleeding or more.
+
+Enjoy! You're welcome to message me if you have concerns/feedback.
+
+Penned by My hand on the 25th of Chronos, in the year 856 AF.
+
+=====POST classleads 72 1618857480 {"from": "Makarios, the Meticulous", "subject": "More updates", "to": "Everyone"}
+Some more general updates:
+
+Shikudo
+-------
+* SPINKICK damage now ignores shield of absorption against a prone target, in line with similar abilities.
+
+Swashbuckling
+-------------
+* STANCES no longer fall on movement/prone.
+
+Tattoos
+-------
+* More talon additions: talons can now pull people out of mines (from directly outside the relevant mine) or from the glade of isolation (from outside the cave, the same as Nirvana and the Inferno).
+
+Misc
+----
+* FIRELASH now functions as a counter to thornwalls. It takes three firelashes to drop a wall within a one minute span: these do not need to be from the same person, though do need to be from the same side of the wall.
+
+Enjoy!
+
+Penned by My hand on the 4th of Glacian, in the year 856 AF.
+
+=====POST classleads 73 1618928100 {"from": "Ictinus, the Architect", "subject": "Update to the Knocker Artefact", "to": "Everyone"}
+One quick update today so far -
+
+Artefacts
+---------
+
+* KNOCKER exits on Sapience have been updated to include: Great Rock, the Aalen Forest, and the Vents of Hthrak. An exit to Squall Cleft has been added to the Meropis knocker location.
+
+Enjoy!
+
+Penned by My hand on the 23rd of Glacian, in the year 856 AF.
+
+=====POST classleads 74 1619284140 {"from": "Makarios, the Meticulous", "subject": "Some more changes", "to": "Everyone"}
+Some more changes:
+
+Domination
+----------
+* PRIMEBONDED entities now persist on burst-style effects. Unprimebonded entities wipe as before.
+
+Enchantment
+-----------
+* GEM OF NEGATION now has a 30 minute per person cooldown.
+
+Sublimation
+-----------
+* PROBABILITY works properly now.
+
+Enjoy!
+
+Penned by My hand on the 22nd of Aeguary, in the year 857 AF.
+
+=====POST classleads 75 1619904180 {"from": "Makarios, the Meticulous", "subject": "A reflection on limbs.", "to": "Everyone"}
+Two changes, one being very significant:
+
+Misc
+----
+* The amount of limb damage dealt is now indicated to the attacker. This does not apply for limb damage dealt at a non local scope as of this time (i.e. LoS limb damage is not indicated).
+* MASOCHISM ticks are now treated as a hostile action where REFLECTIONS are concerned. I.e. a masochism tick will clear your reflections.
+
+Enjoy!
+
+Penned by My hand on the 19th of Chronos, in the year 857 AF.
+
+=====POST classleads 76 1621945020 {"from": "Makarios, the Meticulous", "subject": "Classleads.", "to": "Everyone"}
+The first batch of classleads from the last round are now live. Here are the details:
+
+Aeonics
+-------
+* PARADOX boosted cost reduced by 50 years.
+* DETERIORATE boosted cost reduced by 50 years.
+
+Charnel
+-------
+* STILL's communication threshold has been changed from three seconds to four.
+* AWAKEN's effect now conveys a chance to prematurely detonate bombs when being thrown into the sandstorm's room from adjacent, similar to firewalls.
+
+Devotion
+--------
+* The number of required faithful in a RITE OF PRAYER has been reduced from seven to six.
+
+Domination
+----------
+* Fixed various bugs with mass summoning entities: primarily pathfinders no longer should be summonable in situations they were not before mass summoning went in, and there is no longer a workaround which allows you to remove the eq cost on mass summon when summoning in certain rooms with pathfinder as the last entity in your list. I don't think anyone found this, but it was fairly obscure.
+* You can now prepend/append swift to a single or list of entities to summon. This summons them with a karma cost instead of an equilibrium cost (for each entity). Certain entities cannot be summoned in this way: GOLGOTHA, XENOPHAGE, PIRIDON, and ISTRIA. Entities summoned in this way will not attack passively for ten seconds, though may still be commanded to attack actively.
+
+Emulation
+---------
+* LIFEBOND can no longer be forced.
+
+Groves
+-----
+* GROVE LIGHTNING has had its damage increased. Its not back to where it was before the last nerf, but it is now more on par with other similar abilities.
+* WILDGROWTH now has a chance to fire against elevation changes.
+
+Memorium
+--------
+* WRACK now does more damage for each plague that is present upon a target.
+* You may now CRUX CLEANSE to clean your knife of blood.
+* SANGUINEHAND now fires on WRACKs that the target survives (against players only, naturally).
+
+Metamorphosis
+-------------
+* STAMPEDE now loses the user's entourage upon initiation.
+
+Pranks
+------
+* TIMERS have had their inaccuracy made less extreme.
+
+Psionics
+--------
+* LINK can no longer be forced.
+
+Reclamation
+-----------
+* Network wide SMOTHER now indicates how many fires were put out to the caster.
+
+Spirituality
+------------
+* JUDGEMENT is now two seconds faster against a target afflicted with justice upon its initiation.
+
+Sublimation
+-----------
+* SOLAR and SENSITIVITY bonuses previously did not stack. They still don't stack in the traditional sense, but when both are present the sensitive bonus is increased more than normal (33% to 40%).
+
+Tarot
+-----
+* TOWER no longer doubles up rubble on directions that already have rubble.
+
+Twoarts
+-------
+* MULTISLASH now bypasses the shield of absorption and similar against a prone target.
+
+Weaponmastery
+-------------
+* (Two Handed): torn tendons no longer stacks with traditional room hinders.
+
+Weatherweaving
+--------------
+* FULMINATION can now be summoned at any elevation.
+
+Weaving
+-------
+* MIRIADS will now utilise FLURRY as you would expect.
+* You may now append INDOMITABLE to your rally to raise this defence as a part of your inspiring cry.
+
+Woodlore
+--------
+* ENRAGE now indicates when you may enrage again.
+
+Zeal
+----
+* GUILT will no longer give back the affliction the focus cured.
+
+Misc
+----
+* HUSKMAKER has had its stats adjusted to be in line with a level three artefact spear.
+* HUSKMAKER now actually respects having a spear proficiency, so should no longer make you question where it all went so wrong whenever you try to use it as a weapon.
+* Checks that modify how various abilities function if a necromancer is in the room no longer accept blackwinded necromancers as valid.
+
+Enjoy!
+
+=====POST classleads 77 1621967040 {"from": "Makarios, the Meticulous", "subject": "Classleads.", "to": "Everyone"}
+Just a few more for today:
+
+Charnel
+-------
+* CRUSH TRAP now has a deathsight.
+
+Memorium
+--------
+* WRACK now has a deathsight.
+
+Necromancy
+----------
+* SCREECH now incurs 1.5 seconds more equilibrium when used off balance compared to when on balance and can only impact a person once every fifteen seconds. I might revisit this if this solution does not pan out as the ability is rather problematic, but between that and the undeaf requirement I believe this should make it a little easier to mitigate.
+
+Pestilence
+-----------
+* SCOURGE now has a deathsight.
+
+Enjoy!
+
+Penned by My hand on the 17th of Phaestian, in the year 859 AF.
+
+=====POST classleads 78 1621991400 {"from": "Makarios, the Meticulous", "subject": "En garde.", "to": "Everyone"}
+A few more:
+
+Ignition
+--------
+* COMET is now a line of sight attack rather than adjacent only.
+* Comet now bypasses shield, but does not break it.
+
+Woodlore
+--------
+* You may now ASSEMBLE traps in duels to the death in the arena.
+
+Misc
+----
+* Moving constable guards will now charge active tanks during a sanctioned raid. The first five guards to a lesser extent than ones passed that point. Note: this includes hiring, and is determined on initiation rather than success. Failure to move guards -does- count.
+
+Enjoy!
+
+Penned by My hand on the 23rd of Phaestian, in the year 859 AF.
+
+=====POST classleads 79 1624116540 {"from": "Makarios, the Meticulous", "subject": "More classleads", "to": "Everyone"}
+The next batch of class changes:
+
+Charnel
+-------
+* ETERNITY has had its duration increased to 3 minutes, 4 with the artefact. This one has been live for a while, it just slipped through being announced with the rest.
+* ETERNITY now has an additional use which lets you sense all people standing on sand in the local area - see the abfile for syntax.
+
+Kaido
+-----
+* New ability: BURST.
+* Kai generation from various twoarts and two handed knight attacks has been increased.
+* Kai generation for fashioning has been increased.
+
+Memorium
+--------
+* FISSURE can now be used to start an EPITAPH. It functions as previously if an EPITAPH has already been started. We'll see how this plays out and assess.
+* SERPENT is now unique among logographs in that it has a cooldown on how often it can be heartbeated.
+* HEARTBEATED logographs now respect shield when they fire.
+
+Oppression
+----------
+* New ability: CRIPPLE.
+* PUNISHMENT has had its scaling adjusted. Its the same as previously at two afflictions or lower, but adds more for each affliction after that point.
+
+Weatherweaving
+--------------
+* WATERSPOUT no longer requires flood, but does bonus damage if flood is present. There are different messages in the two different cases.
+
+Enjoy!
+
+Penned by My hand on the 12th of Phaestian, in the year 861 AF.
+
+=====POST classleads 80 1624266060 {"from": "Makarios, the Meticulous", "subject": "More classleads", "to": "Everyone"}
+More classleads to start the week:
+
+Duress
+------
+* SKYSIGHT now also conveys access to the VIEW command while the defence is active.
+
+Pranks
+------
+* You can now perform balloon related actions while selfish. More changes to come here for other cases, but they are much more involved.
+
+Puppetry
+--------
+* Puppets have had their WOOD cost reduced from 2 to 1.
+
+Skirmishing
+-----------
+* TRIP has had its limb damage slightly increased.
+
+Sublimation
+-----------
+* ERRUPTION now shows the ground trembling in the target's room rather than the casters.
+* ERUPTION no longer has arcaic requirements you be in the same area. I'm not sure who thought that was a good idea.
+* RADIATION now shows the caster in the area wide message that is shown to people when radiation begins in a different room or at a different elevation. Naturally, the standard initiation message already has this for the same room/same elevation case so has not been changed.
+
+Weaponry
+--------
+* WEAPONRY is now attained through leveling, the same as survival. All lessons invested in weaponry skills have been refunded.
+
+Misc
+----
+* Some abilities were still working under old range constraints, having the 3 room limitation rather than 5. These have now been corrected: they include sublimation ERUPTION, runelore THURISAZ, tarot STAR and METEOR ARROWS.
+* New curing option: CURING FOCUS WITH/WITHOUTGUILT. Does basically what it says, if you set it to withguilt you'll focus while you have guilt (if you really want to for some reason) but most people will want to set it to withoutguilt and thereby serverside will not focus while you have the guilt affliction, avoiding ping dependent focus toggles clientside.
+
+Enjoy!
+
+Penned by My hand on the 4th of Glacian, in the year 861 AF.
+
+=====POST classleads 81 1625073780 {"from": "Makarios, the Meticulous", "subject": "More classleads", "to": "Everyone"}
+Some more changes for you all:
+
+Groves
+------
+* Slightly sped up the tick rate of PANACEA when in VIRIDIAN.
+
+Sculpting
+---------
+* New ability: MAGNETRISE.
+* TITANS are now immune to being afflicted with paralysis. Tremble.
+
+Telepathy
+---------
+* MIND COMMAND can no longer be performed while paralysed.
+
+Woodlore
+--------
+* LAYing traps has been sped up by 0.2 seconds.
+* ASSEMBLE has been sped up slightly and also yields one more trap in the better case now (once you've learned high enough in the skill - earlier on you still only generate 2 per assemble).
+* All of your traps will no longer be wiped when you die in the arena.
+
+Misc
+----
+* Strongholds now have a cap of 100 troops per room.
+* Stronghold troop capacity has been reduced from 480 to 400.
+* Note these stronghold changes are not retroactive to avoid major disruption, but should self correct pretty rapidly.
+* You can no longer witness shrines in cities or order territory you are enemied to. Functionally these are bounties for being the aggressor, which was never their intent.
+* SKETCH via the tome of muses now incurs a 90 second cooldown.
+
+Enjoy!
+
+Penned by My hand on the 2nd of Lupar, in the year 862 AF.
+
+=====POST classleads 82 1625228160 {"from": "Makarios, the Meticulous", "subject": "You think of one of your eighteen truest loves and...", "to": "Everyone"}
+No doubt the one you've either been looking forward to or dreading, this deserves a post mostly to itself:
+
+Misc
+----
+* EARRINGS OF SINOPE now operate under different rules based on if the initiator and target are in the same local area.
+- Same area is unchanged.
+- Different area now has a longer windup/equilibrium cost, and is prevented by a monolith on either end.
+* People's current class is now visible on HONOURS.
+
+Enjoy!
+
+Penned by My hand on the 20th of Phaestian, in the year 862 AF.
+
+=====POST classleads 83 1625427900 {"from": "Makarios, the Meticulous", "subject": "#NoMoreJesters", "to": "Everyone"}
+Some more classleads for you all:
+
+Pranks
+-----
+* There has been a major rewrite to juggling, so if you see anything odd, please let me know.
+* You may now THROW JUGGLED, or THROW JUGGLED<#> to throw a juggled item. If throwing without a number specified you will throw in the order you started juggling your items, if specifying a number you will specify that position in the list of items you started juggling. Examples:
+- JUGGLE DAGGER123 dagger124 dagger125 to start juggling these three items with very suspect item IDs.
+- THROW JUGGLED AT MAKARIOS will throw dagger123 at makarios
+- THROW JUGGLED AT MAKARIOS will throw dagger124 at makarios
+- THROW JUGGLED AT MAKARIOS will throw dagger125 at makarios
+- JUGGLE DAGGER123 dagger124 dagger125 to start juggling again.
+- THROW JUGGLED2 AT MAKARIOS will throw dagger124 at Makarios, as this was the second item in your list.
+- THROW JUGGLED2 AT MAKARIOS would then throw dagger125 at Makarios, as this is the new second item in your list.
+* Inlining envenoming works with the above (so THROW JUGGLED AT MAKARIOS CURARE for example).
+* In case for some reason this impacts you, quitting now unjuggles your items.
+
+Propagation
+-----------
+* VINEWREATHE has had its equilibrium time reduced and duration increased.
+
+Shadowmancy
+-----------
+* STRIKE now advances the attune timer by 3 seconds rather than 1.
+
+Skirmishing
+-----------
+* You may no longer DRAG people into cities they are enemied to.
+
+Zeal
+----
+* RECITE balance now incurs an extended duration penalty when reciting prayers in a prone state.
+
+Misc
+----
+* WALKTO will now utilise GLIDE when in DRAGONFORM.
+
+Enjoy!
+
+=====POST classleads 84 1626105300 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+More combat updates for you all:
+
+Apostasy
+--------
+* SHADOWSTRIKE has had its equilibrium increased to increase the offensive downtime given its potent hinder. We may also add a cooldown here depending, but we'll monitor how this looks first.
+
+Charnel
+-------
+* ARISE now bypasses the monolith on the target's end under two conditions that must both be true: the target is outdoors and you have their blood upon your knife.
+
+Domination
+----------
+* LYCANTHA's hounds will no longer have moments of crisis: the PRIMEBOND effect should now always work correctly.
+* LYCANTHA's primebond effect now has a third person message when it succeeds in doing something.
+
+Enchantment
+-----------
+* STAR SIGILS now are slightly faster to throw and their glow lasts longer.
+
+Emulation
+---------
+* DESTRUCTION damage has been toned back - this was never balanced around the assumption everyone could go int psion without a drawback, which is now the case.
+* DESTRUCTION now correctly checks all intermediate rooms for walls, not just the initial room.
+
+Striking
+--------
+* DEATHSTRIKE now can be initiated against a shielded/prismaticed target.
+
+Vision
+------
+* SQUINT now has an internal cooldown when trying to squint in multiple directions rapidly. For example, if you SQUINT EAST, you can keep squinting east but there will be a short delay before you can SQUINT NORTH. This also applies to WHO <direction>.
+
+Voicecraft
+----------
+* You can no longer THROW things while off voice balance. You can still throw then sing since I'm fine with most of the use cases here, but the ability to have super fast afflicting through rebounding is no more.
+
+Weaponmastery
+-------------
+* (Dual Blunt): momentum decay is now extended by one second when using purely flails.
+
+Woodlore
+--------
+* Adjusted the THROW bonus accuracy formula sentinel's receive - I don't anticipate any major changes at the lower end, but it should no longer beat maxed out dodge bonuses in all cases at the upper end all of the time. I'll be monitoring this.
+
+Misc
+----
+* Having either the CHARGESHIELD or CIRCULATE defence will cause the confusion eq penalty to be reduced from 50% to 30%.
+* Added FORAGER DISMISS. Note: you may not dismiss foragers out on deployment.
+* The BELL TATTOO defence now warns you when a phased serpent places a whisperstone in your location, though it does not tell you who did it. Unphased does not warn you, as there is already a message for when this occurs.
+* PREVAIL is now more like DRAGONFORM in terms of what it preserves: vibes, chaos entities, etc. If you discover anything that now preserves that clearly shouldn't or find a way to gain access to these preserved lesserform defences/resources/etc, let me know ASAP.
+* The lognote to cities when someone claims a bounty no longer indicates who claimed it.
+* The more specific information concerning bounties is now appended to the military log instead, so designated individuals still can quickly refer to it.
+
+Enjoy!
+
+Penned by My hand on the 14th of Valnuary, in the year 863 AF.
+
+=====POST classleads 85 1626450780 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+A few more classleads for you all:
+
+Elementalism
+------------
+* STONEFIST now conveys a gripping style effect in addition to its rather useless present functionality.
+* You may now RELAX STONEFIST to remove the defence.
+
+Metamorphosis
+-------------
+* Various ways to preserve your group 2 hydra window beyond the balance of the group 1 ability balance have been fixed.
+
+Misc
+----
+* Since you could already do it with gmcp, you can now check abfiles for abilities in skills you don't know. You must be specific in this case (specify both skill and ability) rather than just specifying ability as you may with skills you know.
+* When a leader of a group lands, you will now see their entourage. You no longer need wonder where the other 12 came from.
+* New CONFIG option: ALLOWENEMYFOLLOW. This grants the situationally unwise ability to follow people into enemy territory who are not in fact enemied. You are responsible for your own deaths when turning this config on and there will be no experience refunds when the predictable occurs.
+* If you notice anything odd with movement after these changes, let me know - we had to move some things around.
+
+Enjoy!
+
+Penned by My hand on the 10th of Glacian, in the year 863 AF.
+
+=====POST classleads 86 1627725600 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+A few more changes for you all:
+
+Elementalism
+------------
+* Being journaled and similar now counts as offline for the purposes of FIRELASH targeted at RECLAMATION vines. (I.e. only takes two instead of five).
+* The fade timer on STONEFIST is no more.
+
+Emulation
+---------
+* PAINSHIFT now has a 3p message when it activates.
+* PAINSHIFT now has a look message in room similar to deliverance etc.
+
+Pranks
+-----
+* Obscure issues where you could not multijuggle certain items by specific syntaxes have been resolved.
+* ITCHPOWDER is now a person specific timer rather than a global tick.
+* ITCHPOWDER's first tick now always gives impatience. Subsequent ticks are still rng based, but this should make it more reliable to plan around in executions.
+
+Skirmishing
+-----------
+* THRUST has had its limb damage raised relative to other spear attacks.
+
+Woodlore
+--------
+* There is now a 25% chance when disarming a trap successfully that you won't get commodities back. This is to fix an issue introduced with making you get more traps per commodities which would let you produce more commodities than you used if you were willing to spend your life assembling/disarming on a loop. On average, you should get the same number of commodities back as you would have before the last lot of classlead updates.
+
+Misc
+----
+* You may no longer write in journals/letters/etc while either on a dangerous plane (Underworld, Annwyn, etc) or while being radianced. Not that anyone would do that.
+
+Enjoy!
+
+Penned by My hand on the 13th of Sarapin, in the year 865 AF.
+
+=====POST classleads 87 1629473880 {"from": "Makarios, the Meticulous", "subject": "More changes", "to": "Everyone"}
+Three more changes:
+
+Evileye
+-------
+* The PARALYSIS stare has made a not so triumphant return.
+* SICKEN no longer gives paralysis: it is now manaleech->slickness->damage.
+
+Pestilence
+----------
+* VIRULENCE has been reworked somewhat. This was always intended as the lock threat but its proving too punishing a fork as it stands. It now requires the target be exposed to be used, and always requires and consumes balance/equilibrium (basically its a standalone cast now rather than something you can combo with a plague/trace if you hold your expose in reserve).
+
+Misc
+----
+* LETHARGY has been reworked. It now disables the NIMBLE and QUICK WITTED traits instead of its former flat penalty to balance.
+
+Enjoy!
+
+=====POST classleads 88 1629718860 {"from": "Makarios, the Meticulous", "subject": "More changes", "to": "Everyone"}
+Some more changes:
+
+Domination
+----------
+* The entity balance formula has been adjusted slightly. In practice this means it does not scale quite so aggressively at high int. The impact should be relatively minor, but its step one on establishing a baseline to make further adjustments.
+
+Pestilence
+----------
+* VIRULENCE no longer requires exposure, just balance/eq.
+
+Sublimation
+-----------
+* Rooms under the SPATIAL effect disable monoliths for the purposes of ALCHEMY DISPLACE. Note that any alchemist can make use of this effect while its down, not just ones with access to Sublimation.
+
+Misc
+----
+* New command for practice arena duels: PREPME. This preps all your limbs to be one hit from breaking. We suggest you do not work under the assumption this will happen in a real duel. Note that this does not apply the limb reset timer, just for ease of use.
+
+Enjoy!
+
+Penned by My hand on the 16th of Glacian, in the year 866 AF.
+
+=====POST classleads 89 1631307960 {"from": "Makarios, the Meticulous", "subject": "Targ/Ashtan balancing pass pt 1", "to": "Everyone"}
+We're working on a bit of a balancing pass for Targossas and Ashtan at the moment. You can expect Occultist changes next, they're just a bit more involved as the Occultist issues run far deeper than the priest ones.
+
+Devotion
+--------
+* DAZZLE now gives stupidity instead of DIZZY and CONFUSION. I know this isn't great for Paladins, but we have a small tweak to damnation that we're working on which will mitigate the minor loss here.
+
+Occultism
+---------
+* Adjusted the READAURA output a little bit.
+
+Spirituality
+------------
+* ANGEL PUSH now requires the target have either INQUISITION + ABLAZE or TWO BROKEN LEGS to prone.
+* STUPIDITY has been removed from chasten.
+
+Enjoy!
+
+Penned by My hand on the 7th of Scarlatan, in the year 868 AF.
+
+=====POST classleads 90 1631831340 {"from": "Makarios, the Meticulous", "subject": "Agony change.", "to": "Everyone"}
+Just a quick update to the AGONY ability in Oppression, to better reflect some new standards we're trying to keep to for knights:
+* Healthleech being in place will now cause the affliction healing portion of agony to fire, though with a 10 second cooldown. This does not lock out the bleed requirement and does not stack with the bleed requirement, but should be more achieveable for certain specialisations.
+
+Enjoy!
+
+Penned by My hand on the 2nd of Glacian, in the year 868 AF.
+
+=====POST classleads 91 1633310100 {"from": "Makarios, the Meticulous", "subject": "Some changes", "to": "Everyone"}
+And some changes to go along with the knight updates:
+
+Apostasy
+--------
+* DEMON TASTE no longer consumes equilibrium: it has a cooldown instead.
+
+Psionics
+--------
+* SHATTER has had its damage vs players halved.
+
+Misc
+----
+* SELARNIA now always cures below ablaze.
+* You can now prioritise by affliction stack. For example:
+CURING PRIORITY ABLAZE5 1
+CURING PRIORITY ABLAZE2 10
+CURING PRIORITY ABLAZE1 26
+Would set you to cure ablaze with 5 stacks at priority 1, 2 stacks at priority 10, and ignore ablaze at 1 stack entirely.
+
+Enjoy!
+
+Penned by My hand on the 13th of Aeguary, in the year 870 AF.
+
+=====POST classleads 92 1638314580 {"from": "Makarios, the Meticulous", "subject": "Some changes.", "to": "Everyone"}
+Three more changes:
+
+Emulation
+---------
+* LIFEBOND now includes the caster's name in the defence line.
+
+Necromancy
+----------
+* The boss of all necromancers(sp?) can now ban Infernals from regaining essence as well. I'm sure it was fun while it lasted.
+
+Reclamation
+-----------
+* CONSTRICT has been reworked. See the abfile for details.
+
+Enjoy!
+
+Penned by My hand on the 2nd of Glacian, in the year 874 AF.
+
+=====POST classleads 93 1638806580 {"from": "Makarios, the Meticulous", "subject": "More changes.", "to": "Everyone"}
+Two more changes:
+
+Evileye
+-------
+* The STARE/DEADEYES line has been changed.
+
+Sublimation
+-----------
+* RESIDUAL's phlegmatic effect has been reworked. See the abfile for details.
+
+Enjoy!
+
+Penned by My hand on the 13th of Miraman, in the year 875 AF.
+

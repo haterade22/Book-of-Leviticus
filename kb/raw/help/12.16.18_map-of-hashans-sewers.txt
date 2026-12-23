@@ -1,0 +1,76 @@
+12.16.18 Map of Hashan's Sewers
+
+       PREV | Map of Hashan, Crown of       Map of (New) Thera, | NEXT
+   12.16.17 | the Ithmia                   Nicator's birthplace | 12.16.19
+
+______________________________________________________________________
+|/ Exits to:                      |            Key of Symbols       \|
+|  1- City of Hashan              |                                  |
+|                                 |              |    N-S            |
+|                                 |              /    NE-SW          |
+|                                 |              -    W-E            |
+|                                 |              \    NW-SE          |
+|                                 |              ^    UP-DOWN        |
+|                                 |            : or = IN-OUT         |
+|                                 |                                  |
+|                                 |            # Land room           |
+|                                 |            % Water room          |
+|                                 |            & Underwater room     |
+|                                 |            $ Shop room           |
+|                                 |            ? Inaccessible        |
+|                                 |            @ Wilderness exit     |
+|\________________________________|_________________________________/|
+                                                                      
+                            #                                         
+                            |                                         
+                            #                                         
+                            |                                         
+                            #-#--#--#-#                               
+                            |          \                              
+                  #---#-#-#-#           \                             
+                 /    ^     |            \                            
+          #-#-#-#     1     #           1^#                           
+         /      |           |            / \                          
+    #   #       #           |      #--#-#   \                         
+    |   |       |           |     /          #                        
+    #   #^1     #         1^#-#--#            \                       
+     \ / \      |           |                  \                      
+      #   #-# 1^#---#       #                   #                     
+             \ /     \      |                   |                     
+              #       #-#-#-#                   #-#-#                 
+              |             |                  /    |                 
+              |             #                 #   1^#                 
+              |             |                 |     |                 
+            #-#-#-#         #^1             1^#-#   #                 
+           /  ^    \       /|\               /|                       
+        #-#   1     #-#-#-# # #-#-#-#-#-#-#-# #                       
+                    |       |  \              |                       
+                    #       #   #             |                       
+                   /        |    \            #^1                     
+                  #         #     #           |                       
+                  |         |     |           |                       
+                  #         |     #       #-#-#                       
+                  |         |     |      /    |                       
+                  |         #   1^#-#-#-#     #                       
+                  |         |     |           |                       
+                  #         #     #           #                       
+                  |         |     |           |                       
+                1^#-#-#-#---#-#   #           #                       
+                           ^|  \  |           |                       
+                          1 |   #-#           #-#-#                   
+                            |      \          |   |                   
+                            #       # 1       #   #                   
+                            |        \^      /     \                  
+                            #         #--#--#       #-#               
+                            |                          \              
+                            #                           #             
+                                                         \            
+                                                          #           
+                                                           \          
+                                                            #-#-#    
+
+
+Map by Soludra Ar'thela
+
+       PREV | Map of Hashan, Crown of       Map of (New) Thera, | NEXT
+   12.16.17 | the Ithmia                   Nicator's birthplace | 12.16.19

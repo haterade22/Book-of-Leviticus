@@ -1,0 +1,100 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Knees",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_knees_264.txt:1",
+      "row": 1695
+     }
+    ],
+    "votes": {
+     "Apostate": 0.25,
+     "Blademaster": 0.5,
+     "Infernal": 0.25,
+     "Paladin": 0.25,
+     "Runewarden": 0.25,
+     "Shaman": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 15,
+   "name": "Saibel",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 4,
+  "MEDIUM": 0,
+  "UNKNOWN": 11,
+  "chat": 0,
+  "generic": 76
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-07_164635_Saibel.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "efaaddeb714f77ed4284e512d0d8da5885b48137",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 8,
+   "rows": [
+    1231,
+    1278,
+    1495,
+    1538,
+    1583,
+    1631
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    170
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1696
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1877
+   ]
+  }
+ ],
+ "lines": [
+  [170, "Saibel", "UNKNOWN", []],
+  [1231, "Saibel", "UNKNOWN", []],
+  [1278, "Saibel", "UNKNOWN", []],
+  [1281, "Saibel", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1495, "Saibel", "UNKNOWN", []],
+  [1498, "Saibel", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1538, "Saibel", "UNKNOWN", []],
+  [1583, "Saibel", "UNKNOWN", []],
+  [1631, "Saibel", "UNKNOWN", []],
+  [1684, "Saibel", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [1695, "Saibel", "LOW", ["NAME Blademaster/Knees"]],
+  [1696, "Saibel", "UNKNOWN", []],
+  [1870, "Saibel", "UNKNOWN", []],
+  [1877, "Saibel", "UNKNOWN", []],
+  [1956, "Saibel", "UNKNOWN", []]
+ ]
+}

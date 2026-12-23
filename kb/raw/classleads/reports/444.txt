@@ -1,0 +1,18 @@
+# classlead show 444  (2026-12-17T05:39:18Z)
+Report #444
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Groves         Ability     : Vigour
+-------------------------------------------------------------------------------
+Problem:
+Vigour cannot be renewed while the defence is active. The only way to reset the timer on it is to lose the defence (usually by waiting it out, but dying is always an option) and then re-raise it. This is frustrating because there are occasions when you know it's not lasting much longer and would like to reset the timer during a lull (either PvP or PvE), but can't. Wildgrowth and panacea, the other two similarly-shaped groves defences, both allow re-raising while active. In PvE, an alternative is to wait out the timer. Changing this would be a minor buff because a groves user will spend a bit more of a fight with vigour up and/or have less downtime, but downtime is an annoyance mechanic and it's only small because the balancing assumption has to be that vigour will mostly be up anyway. Allowing resetting the timer raises the skill ceiling a small amount by rewarding predicting when it's worth spending the sunlight and balance to get the benefit of the renewal.
+-------------------------------------------------------------------------------
+Solution #1:
+Change vigour to allow it to be re-raised while active to reset the timer, matching wildgrowth and panacea.
+Solution #2:
+Allow actively dropping vigour to allow re-application. This is more annoying than solution 1 and less uniform with wildgrowth and panacea, and only barely less of a buff: if it's enough of a lull  to eat the 5 s base equilibrium of vigour, you can also eat some equilibrium cost from dropping it.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Solution 1
+-------------------------------------------------------------------------------

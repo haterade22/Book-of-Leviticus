@@ -1,0 +1,18 @@
+# Source: the game's news board changes, post 468, public API https://api.achaea.com/news/changes/468.json (fetched 2026-12-22).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-22 | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Tuesday, the 22nd of December, and the following changes have been implemented:
+
+ - The Moppet cooldown has been changed from a generic cooldown to separate cooldowns for each separate boss.
+
+ - PROBE hints! This new feature will now help identify how to use an Artefact, Talisman, Promo item or similar when you PROBE the item. If you find an item that should have a PROBE hint, please bug with the item in question!
+
+ - There is now a new rarity for boons granted by shrines in the Mnemosyne.
+
+ - The output of BOON CLAIMED now has each boon coloured based on its rarity.
+
+ - ARTSEARCH now works with multiple words.
+
+Published by my decree on the 4th of Ero, in the year 1022 AF.

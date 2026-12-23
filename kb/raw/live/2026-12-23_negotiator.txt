@@ -1,0 +1,11 @@
+-- OURS, 2026-12-23 14:48:51, Serpent, the boon screen after ripple 12: BOON CONTEMPLATE NEGOTIATOR, from the raw wade record.
+boon contemplate Negotiator
+Negotiator:
+--------------------------------------------------------------------------------
+Rarity:             legendary
+Category:           Utility
+Can echo:           No
+
+Every fifth boon you select will grant you Prospero's Fortune, allowing you to choose a second one.
+
+--------------------------------------------------------------------------------

@@ -1,0 +1,16 @@
+# classlead show 484  (2026-12-17T05:39:44Z)
+Report #484
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Pranks         Ability     : Timers
+-------------------------------------------------------------------------------
+Problem:
+Jester operates on very tight windows like most classes where being off by a second can make or break a setup. The problem with bombs is that it already requires an extraordinary amount of work on the jester's end to utilize a bomb in a setup and it's subject to variables that are frankly beyond it's control. There is a secondary RNG roll on timers which silently obfuscates the actual detonation time from the jester which is quite counter intuitive when the act of timing actually tells you a time it will explode, but then it does not. After lots of testing it turned out that regardless of what the timer says, there is roughly a 1s roll after the fact that means the bomb won't always detonate when stated. Bombs are already subject to being put in packs, given back, walked away from, shielded against, backfiring, and randomized. The secondary RNG factor seems unjustified and artificially making Jester more difficult than it needs to be.
+-------------------------------------------------------------------------------
+Solution #1:
+Remove the hidden instability from timed bombs. It requires enough mental gymnastics and working backwards to align timed bombs with a strategy and is unforgiving to suddenly be hit by your own bomb due to a hidden randomization.
+Solution #2:
+Reduce the amount that it's actually manipulating the timing to something less like 0.2s. 1s either way can completely and silently break a setup which leads to confusion and frustration when elaborate setups fail without explanation.
+Solution #3:
+Some variation of solution 2. Maybe an initial bomb is precise and subsequently timed bombs incur a randomization penalty within a window?
+-------------------------------------------------------------------------------

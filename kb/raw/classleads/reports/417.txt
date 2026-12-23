@@ -1,0 +1,19 @@
+# classlead show 417  (2026-12-17T05:39:00Z)
+Report #417
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 2
+Skill       : Runelore       Ability     : Empower
+-------------------------------------------------------------------------------
+Problem:
+Runelore totem empowering lasts a set amount of time that is not a year and cannot be overwritten once done. This makes keeping tabs on when a totem is empowered tedious and just adds to a slew of already unfun upkeep.
+-------------------------------------------------------------------------------
+Solution #1:
+Allow empowered totems to be overwritten with new timing.
+Solution #2:
+Set totem empowering time to an in game year.
+Solution #3:
+Solutions 1 and 2 would be most ideal.
+-------------------------------------------------------------------------------
+Decision:
+I'll have to look at how all this works since its been a while, but solution 3 seems like a good idea
+-------------------------------------------------------------------------------

@@ -1,0 +1,166 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Bard",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 18,
+    "MEDIUM": 25,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": "Bard",
+    "client_call": [
+     {
+      "class": "Bard",
+      "row": 132
+     }
+    ],
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:37",
+      "row": 131
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:35",
+      "row": 134
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:41",
+      "row": 242
+     }
+    ],
+    "votes": {
+     "Bard": 54.88,
+     "Druid": 0.47,
+     "Magi": 0.92,
+     "Monk": 0.38,
+     "Psion": 0.83,
+     "Sentinel": 0.47
+    },
+    "why": "3 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 52,
+   "name": "Salisa",
+   "on_us": 42
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 18,
+  "MEDIUM": 25,
+  "UNKNOWN": 9,
+  "chat": 12,
+  "generic": 27
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-16_sprucebruce_apostate-vs-bard_loss_1cmdikIP.txt",
+ "logger": "Sprucebruce",
+ "logger_check": null,
+ "main_attacker": "Salisa",
+ "sha1": "03431e783fc1253726e1515250a5b8e1fe00c5b6",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    194,
+    541,
+    786
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    355,
+    709
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    418,
+    719
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    94
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    295
+   ]
+  }
+ ],
+ "lines": [
+  [94, "Salisa", "UNKNOWN", []],
+  [97, "Salisa", "LOW", ["NAME Psion/Flurry"]],
+  [131, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [134, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [179, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [181, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [194, "Salisa", "UNKNOWN", []],
+  [200, "Salisa", "LOW", ["NAME Bard/Bhajan"]],
+  [234, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [236, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [242, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [275, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [277, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [295, "Salisa", "UNKNOWN", []],
+  [316, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [318, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [324, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [355, "Salisa", "UNKNOWN", []],
+  [366, "Salisa", "LOW", ["NAME Magi/Breath", "NAME Bard/Refrain"]],
+  [368, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [403, "Salisa", "LOW", ["NAME Bard/Bhajan"]],
+  [409, "Salisa", "LOW", ["NAME Bard/Ghazal"]],
+  [412, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [418, "Salisa", "UNKNOWN", []],
+  [461, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [462, "Salisa", "LOW", ["NAME Bard/Flick", "NAME Druid+Sentinel/Wreathe"]],
+  [503, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [505, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [541, "Salisa", "UNKNOWN", []],
+  [547, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [549, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [555, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [601, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [603, "Salisa", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [644, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [658, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [660, "Salisa", "LOW", ["NAME Bard/Bhajan"]],
+  [687, "Salisa", "LOW", ["NAME Magi/Plague", "NAME Shaman/Plague", "NAME Apostate/Plague"]],
+  [689, "Salisa", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [709, "Salisa", "UNKNOWN", []],
+  [714, "Salisa", "LOW", ["NAME Magi/Breath", "NAME Bard/Refrain"]],
+  [715, "Salisa", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [719, "Salisa", "UNKNOWN", []],
+  [737, "Salisa", "LOW", ["NAME Bard/Ghazal"]],
+  [738, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [763, "Salisa", "LOW", ["NAME Bard/Prosodion"]],
+  [765, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [776, "Salisa", "LOW", ["NAME Psion/Imposition", "NAME Alchemist/Imposition", "NAME Depthswalker/Rift"]],
+  [780, "Salisa", "LOW", ["NAME Bard/Bhajan"]],
+  [786, "Salisa", "UNKNOWN", []],
+  [805, "Salisa", "LOW", ["NAME Pariah/Resolve", "NAME Bard/Slith"]],
+  [855, "Salisa", "LOW", ["NAME Bard/Accord", "NAME Psion/Rally", "NAME Bard/Slith"]]
+ ]
+}

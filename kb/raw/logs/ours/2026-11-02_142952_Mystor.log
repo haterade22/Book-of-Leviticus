@@ -1,0 +1,22 @@
+# LEVI fight log | version 4.7.470 | started 2026-11-02 14:29:52 | opponent Mystor | our class Monk | attacked by Shaman | rounds alias
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 1
+# alias lvfree holds: stand/g body/g gold/wield staff489282/combo Titonus nervestrike livestrike risingkick head
+14:29:52.892 | You take a drink from an obfuscated crystal vial.
+14:29:52.893 | The elixir flows down your throat without effect.
+14:29:52.893 P H: Full, M: High, E: Full, W: High cexkdb-
+14:29:53.082 | Mystor takes a long drag off faes pipe.
+14:29:53.083 P H: Full, M: High, E: Full, W: High cexkdb-
+14:30:01.521 | You suddenly perceive the vague outline of an aura of rebounding around Mystor.
+14:30:01.523 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:30:03.335 | Mystor removes a shackle of Garash.
+14:30:03.335 | Mystor puts on a shackle of Garash.
+14:30:03.335 P H: Full, M: Full, E: Full, W: Full cexkdb-
+14:30:03.435 | Mystor removes a suit of scale mail.
+14:30:03.435 | Mystor puts on a suit of scale mail.
+14:30:03.436 P H: Full, M: Full, E: Full, W: Full cexkdb-
+14:30:07.221 | Mystor ceases to wield a vodun doll of Leviticus in faes left hand.
+14:30:07.222 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:30:09.693 | Mystor puts a vodun doll of Leviticus into a wyvernskin pack.
+14:30:09.694 P H: Full, M: High, E: Full, W: Full cexkdb-
+# stopped: nothing naming Mystor for 60 s | 18 rows | 78.0 s

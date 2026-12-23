@@ -1,0 +1,95 @@
+# Source: the maintainer's Mudlet console, 2026-12-16 09:40-09:43 Central, read with getLines through the Mudlet MCP (lines 15890-15912, 15934-15994, 16093-16099); ELIXSUM, IR and DIRECTORY rows only. The DIRECTORY shop names are shown in parentheses by the mapper's trigger 052; the game's own row has none.
+
+Elixir                         Sips            Vials          
+-------------------------------------------------------------------------------
+nothing                        0               17
+an elixir of frost             2572            14
+an elixir of venom             3329            17
+an elixir of health            8905            45
+an elixir of mana              8480            42
+an elixir of speed             2639            13
+elixir of life enhancement     5               1
+elixir of the lucky            5               1
+elixir of the ogre             5               1
+elixir of the hunter           15              3
+elixir of Epicurus             5               1
+elixir of the pixie            5               1
+an epidermal salve             6080            30
+a salve of mending             2047            11
+a salve of mass                339             2
+a caloric salve                5771            30
+a salve of restoration         4886            24
+blood                          50              1
+an elixir of levitation        2320            12
+an elixir of immunity          2294            13
+-------------------------------------------------------------------------------
+
+Glancing into your rift, you see:
+------------------------------------------------------------------------------
+Herbs
+[ 1347] ash                    [  145] bayberry               [  891] bellwort
+[ 1489] bloodroot              [  211] burdock                [  817] cohosh
+[ 1094] echinacea              [ 1077] elm                    [  118] ginger
+[ 1168] ginseng                [ 3470] goldenseal             [ 4752] lobelia
+[  775] myrrh gum              [  201] pear                   [ 2459] sileris
+[    4] skullcap               [   90] slipper                [  930] valerian
+Minerals
+[ 6556] antimony               [ 7520] argentum               [ 4649] arsenic
+[ 6520] aurum                  [ 9404] azurite                [10000] bisemutum
+[ 6964] calamine               [ 9547] calcite                [ 9908] cinnabar
+[ 6142] cuprum                 [ 9855] dolomite               [ 5753] ferrum
+[ 9443] gypsum                 [ 7701] magnesium              [ 9383] malachite
+[ 5567] plumbum                [ 6110] potash                 [ 9151] quartz
+[ 9112] quicksilver            [ 8067] realgar                [ 8799] stannum
+Elixirs
+[ 4000] frost                  [ 3200] health                 [ 3200] immunity
+[ 4000] levitation             [ 8000] mana                   [ 4000] speed
+[ 3800] venom
+Salves
+[ 1400] caloric                [ 4000] epidermal              [ 4000] mass
+[ 4000] restoration
+Venoms
+[ 3996] aconite                [ 4000] colocasia              [ 3038] curare
+[ 4000] darkshade              [ 3974] delphinium             [ 4000] digitalis
+[ 3600] epseth                 [ 3928] epteth                 [ 3601] euphorbia
+[ 3998] eurypteria             [ 3652] gecko                  [ 3800] kalmia
+[ 4000] larkspur               [ 4000] monkshood              [ 4000] oculus
+[ 4000] oleander               [ 4000] prefarar               [ 4000] selarnia
+[ 3800] slike                  [ 3993] vardrax                [ 3800] vernalius
+[ 2400] voyria                 [ 3400] xentio
+Alchemicals
+[    4] alchemical gold        [ 4986] alchemical mercury     [ 4988] alchemical salt
+[ 2238] alchemical sulphur
+Artistry
+[    9] charcoal
+Inks
+[ 1970] blue ink               [ 3000] gold ink               [ 2790] green ink
+[ 2986] purple ink             [ 2719] red ink                [ 2307] yellow ink
+Reagents
+[  250] buffalo horn           [  513] lumic moss             [    1] red clay
+[   45] wyrm tongue
+Crystals
+[   81] crystal cube           [   78] crystal cylinder       [   98] crystal diamond
+[  182] crystal disc           [  128] crystal egg            [  144] crystal pentagon
+[   82] crystal polyhedron     [   79] crystal pyramid        [   73] crystal sphere
+[  111] crystal spiral         [   79] crystal torus
+Ingredients
+[   45] fat                    [  295] fruit                  [    1] nuts
+Commodities
+[ 5476] carbon                 [  802] cloth                  [ 8913] coal
+[    5] dust                   [    1] gems                   [ 2802] goldore
+[    2] ice                    [ 7535] iron                   [ 7499] ironore
+[ 1899] leather                [ 5012] rawbone                [ 5000] rawgems
+[ 4130] rawobsidian            [ 1114] rope                   [   70] silver bar
+[   74] silverore              [  757] steel                  [  237] stone
+[ 3114] wood
+------------------------------------------------------------------------------
+[Type MORE if you wish to continue reading. (99% shown)]
+
+Price          Item description                 Shop                            
+--------------------------------------------------------------------------------
+90gp           a copper-banded oak tun          (Course of Hardship)
+160gp          a copper-banded oak tun          (Merchant Emporium Mhaldor)
+160gp          a copper-banded oak tun          (Truth's Serum)
+280gp          a copper-banded oak tun          (Redwater Armoury)
+--------------------------------------------------------------------------------

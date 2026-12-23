@@ -1,0 +1,443 @@
+# Source: the game's news board classleads, public API https://api.achaea.com/news/classleads/<id>.json (fetched 2026-12-15), the posts of 2023 that came before the first judged post (id below 176).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST classleads 112 1673239740 {"from": "Makarios, the Meticulous", "subject": "Some updates", "to": "Everyone"}
+Some changes:
+
+Excision
+-------
+* HELLSIGHT is now significantly less costly when used against a target you are CRUSADING against.
+
+Pestilence
+----------
+* SACRIFICE now ticks multiple times (once for every 500 insects over 1000 consumed in the swarm). Each subsequent tick does less damage and no plague, but it should be a much more worthwhile AoE move now. Numbers may prove to be a little conservative, I'll keep an eye on it. It won't tick more than 3 extra times, so don't go and blow your entire insect stash on it.
+
+Striking
+--------
+* All strikes that you wish to be balance free must now be INLINE. Delayed strike is dead.
+
+Enjoy!
+
+Penned by My hand on the 19th of Daedalan, in the year 907 AF.
+
+=====POST classleads 113 1675349280 {"from": "Makarios, the Meticulous", "subject": "Some changes.", "to": "Everyone"}
+Some more changes!
+
+Domination
+----------
+* DOPPLEGANGERS can no longer be called by the platinum whistle artefact for a second after channeling an offensive action.
+
+Occultism
+---------
+* The ENLIGHTEN deathsight situation where you never saw the unravel deathsight has been resolved.
+
+Skirmishing
+-----------
+* TRIP now delivers a venom when it successfully prones someone.
+* WRENCH now delivers a venom along with its current effect.
+* You can now inline venoms on TRIP. TRIP <target> <LEFT.
+* You can now inline venoms on WRENCH. WRENCH [venom.
+
+Zeal
+----
+* New ability: REJECTION. Note that this does make priest's stronger in melee following a protracted ranged battle. This is intentional, but may need adjusting - we'll see.
+
+Enjoy
+
+Penned by My hand on the 5th of Daedalan, in the year 909 AF.
+
+=====POST classleads 114 1675778880 {"from": "Makarios, the Meticulous", "subject": "More changes.", "to": "Everyone"}
+Some more changes!
+
+Anathema
+-------
+* HUNGER and HORROR have had their positions swapped in the skill.
+* HUNGER now requires the target have three or more stacks of HORROR to be used on them.
+
+Oppression
+----------
+* ANGUISH has been made better to reflect its placement in the skill. In addition to its previous functionality, it now also causes you to retain the majority of your defences (and hellforgings) upon starbursting or similar.
+
+Shadowmancy
+-----------
+* STRIKE with the KNEEL modifier is now much faster when the target also has TIMELOOP.
+
+Spirituality
+-----------
+* SMITE limb damage has been reduced.
+* Standalone ANGEL PUSH has been sped up slightly.
+* ANGEL PUSH now only requires INQUISITION be present to prone when comboed with a SMITE, rather than both ABLAZE and INQUISITION.
+* ANGEL PUSH can now be cast with no required conditions when used standalone.
+
+Enjoy!
+
+Penned by My hand on the 24th of Ero, in the year 909 AF.
+
+=====POST classleads 115 1676661660 {"from": "Makarios, the Meticulous", "subject": "Let me be blunt...", "to": "Everyone"}
+Aeonics
+-------
+* The 250 age threshold for loop is now a quarter of your maximum possible age instead. I'll keep an eye on this.
+
+Charnel
+-------
+* (HIGHLY EXPERIMENTAL): new ability: MIRAGE. This one has large meta implications, we'll likely give it to magi in some form in the update too if this works out.
+
+Dual blunt spec
+---------------
+* DOUBLEWHIRL has had its bonus limb and health damage vs prone targets removed.
+* FRACTURE is now a flat balance rather than being impacted by momentum.
+* PULP now has an alternative condition to mangled head, that being five or more skull fractures.
+* DOUBLEWHIRL and WHIRL now give a fracture to the relevant limb when hitting head, torso, or arms.
+* EXPEND has undergone major revisions. See the abfile for details.
+* ASSAULT TORSO has had its damage reduced. It now gives 3 cracked rib fractures.
+* New ability: FUROR.
+* New ability: SIZEUP.
+
+Weaponmastery
+------------
+* (Sword and board): DEDICATION now costs 5% of your willpower when it bypasses paralysis in addition to other setbacks.
+* (Two Handed): BATTLEFURY PRECISION now causes attacks to bypass damage nullification effects such as shields of absorption in addition to previous functionality. Regular hits/battlefury speed boosted hits remain unchanged.
+
+Misc
+----
+* SOULFIRE CRUCIBLES no longer randomly double their damage under certain conditions.
+
+
+Penned by My hand on the 19th of Miraman, in the year 910 AF.
+
+=====POST classleads 116 1676795160 {"from": "Makarios, the Meticulous", "subject": "A few more updates", "to": "Everyone"}
+Devotion
+--------
+* There is now a message to the room when PIETY fades. Equally applies to EXCISION HALLOWED.
+
+Zeal
+----
+* REJECTION can no longer be cast in room on people (oops), and definitely not on dead people (?).
+* New ability: PERSEVERE.
+
+Misc
+----
+* CLUMSINESS is slightly more impactful against weapon's tohit stat now.
+* Elemental lords now dormant certain effects properly, the same as dragons (Crystalism vibes/Domination entities primarily).
+
+Penned by My hand on the 6th of Ero, in the year 910 AF.
+
+=====POST classleads 117 1678106580 {"from": "Makarios, the Meticulous", "subject": "Some more changes", "to": "Everyone"}
+Attainment
+----------
+* (Magi Battlerage): GOLEM SQUEEZE has been rethemed to not need the golem any longer. The syntax has changed, see the abfile for details.
+
+Elementalism
+-----------
+* STAFFCAST now only requires one arm instead of two.
+
+Excision
+--------
+* CRUSADE has had its balance time reduced to three seconds.
+* The costs of CRUSADE and SCOUR have been reduced.
+
+Gathering
+---------
+* Most corpses will now yield less FAT when butchered.
+
+Oppression
+----------
+* All mounts and other loyals are moved to the APOTHEOSIS challenge room upon a duel concluding in the special arena.
+
+Skirmishing
+-----------
+* SCYTHE has been made better. See the abfile for details.
+
+Weaving
+-------
+* Weaving attacks have been reworked a little so you just get a clumsy message now, not them hitting you with the attack then the clumsy message. Applies to first/second/third person.
+
+Misc
+----
+* AUTOCURING now sends a stand immediately if possible when someone withdraws a blade which is impaling you.
+* When you lose a PRISMATIC BARRIER, there is now a 3 second timer before you may reraise one. This applies to all forms of barriers.
+* TANK TENDING now shows up on the city logs like imbuing already did.
+
+Enjoy!
+
+Penned by My hand on the 20th of Lupar, in the year 911 AF.
+
+=====POST classleads 118 1679427720 {"from": "Makarios, the Meticulous", "subject": "Some changes", "to": "Everyone"}
+Evileye
+-------
+* DEADEYES is now learned much earlier in the skill.
+
+Formulation
+-----------
+* MAYOLOGY now will credit the person who has the highest impact on the fight against the alchemist when they die... if they're alive.
+
+Tekura
+------
+* Tekura punches have had their base accuracy increased.
+
+Vodun
+-----
+* SUMMON now only bypasses monoliths on people who consider you an ally if you are within standard ranged distances or line of sight.
+
+Woodlore
+--------
+* ENRAGE balance has been sped up slightly.
+* SNARE has been repurposed. It now conveys a timed affliction (20 seconds at present) which caps celerity at one. I'll monitor this, but I prefer it thematically to another stock room hinder for the class.
+
+Enjoy!
+
+Penned by My hand on the 11th of Glacian, in the year 912 AF.
+
+=====POST classleads 119 1681749000 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+We're pleased to bring you the first batch of classleads from the last round. Here are the details:
+
+Aeonics
+-------
+* HINDSIGHT has had its duration reduced from ten seconds to six seconds.
+
+Alchemy
+-------
+* LEAD now incurs a small equilibrium loss when used without a target (so you can't just add it to every alias now, similar to tentacle).
+* LEAD now incurs a short balance knock to the target when it pulls them down.
+
+Apostasy
+--------
+* SCORCH now removes reclamation vines in one cast if the reclamer is not in the local area. It takes two if this is the case, and three if the target is in room.
+
+Chivalry
+--------
+* DUEL now works cross continent.
+* CALL TO ARMS no longer rallies divinities to your cause, as honourable as it no doubt is.
+* RALLY no longer may be performed while in dragon or elemental lord form.
+
+Domination
+----------
+* COMMAND PYRADIUS now flips madness to recklessness instead of to hallucinations.
+* COMMAND PYRADIUS no longer cures the healthleech when used in that way. The damage is now psychic instead of unblockable.
+
+Excision
+--------
+* FERVOUR is no longer strippable.
+* FLARE has had its cost reduced to 5% wrath.
+* SCOUR has had its cost reduced to 5% wrath.
+* The RETRIBUTION, FERVOUR, and DAWNHAND defences are now considered non-aggressive to raise.
+
+Memorium
+--------
+* TRANSPOSE now resets any active epitaph chain when used.
+* FISSURE now exposes your target when used with an epitaph with a length higher than three.
+* SHIELD has had its formula reworked. The mitigation it offers is slightly higher across the board and more of the bonus is conveyed in the first four int points passed 12 (so you get more benefit going from 12-16, then the subsequent points convey less - but you come out the same or better than previously still).
+
+Pestilence
+----------
+* WEARINESS now only impacts STING and INFEST from the skill.
+
+Psionics
+--------
+* IMPRINT now takes a list argument to see where you have left your imprints lying around.
+
+Shikudo
+-------
+* JINZUKU has been added to the GAITAL form.
+
+Spirituality
+------------
+* JUDGE no longer requires a mace to be wielded, given the new theme of it.
+
+Sublimation
+-----------
+* FLASHSTEP now incurs a short balance cost upon resolving successfully.
+
+Weaponmastery
+------------
+* LUNGE, ENGAGE, and ARC now will factor armour/defences and such more sanely.
+* UNDERCUT will now always break the limb if striking it when above ninety percent damage.
+
+Weatherweaving
+--------------
+* (player targets only): WINDWHIP now does magical cutting damage and has had its damage increased. It bypasses SoA style bonuses natively.
+
+Misc
+----
+* UNBLOCKABLE damage now bypasses resist alls. Particularly relevant for finishers such as disembowel or freeze pound, but there are some other cases as well. This is a fairly major change, so let me know if anything seems odd. In particular this is a fairly nontrivial buff to soulspears, but we'll let that play out to see how it looks.
+
+Enjoy!
+
+Penned by My hand on the 6th of Sarapin, in the year 915 AF.
+
+=====POST classleads 120 1683658680 {"from": "Makarios, the Meticulous", "subject": "More changes", "to": "Everyone"}
+Some more classleads for you all:
+
+Excision
+---------
+* TENDERSKIN damage now has a deathsight.
+* The duration of CONDEMN has been increased.
+* New ability: WITHDRAW.
+* New ability: STOKE.
+
+Memorium
+--------
+* HEARTBEAT FISSURE is no longer stopped by shield for... obvious reasons.
+
+Occultism
+---------
+* Requirements on COMPEL ENTROPY/DISCORD have been updated. See the abfile for specifics.
+
+Oppression
+----------
+* You may now maintain up to two hellforge bonuses on your armour at once.
+
+Pestilence
+----------
+* Added SWARM DISBAND to wipe one of your swarms.
+
+Weaving
+-------
+* DECONSTRUCT is now immune to clumsiness.
+
+Misc
+----
+* Added ENEMY PARTY.
+* There is now a message when the Maya figurine talisman stores critical hit damage.
+
+Enjoy!
+
+Penned by My hand on the 11th of Chronos, in the year 916 AF.
+
+=====POST classleads 121 1687340340 {"from": "Makarios, the Meticulous", "subject": "Some updates", "to": "Everyone"}
+Here are some more updates:
+
+Oppression
+----------
+* AGONY is now an always on effect on a hellforged weapon, you no longer need to give up other investments to use it.
+* AGONY no longer fires if you have no afflictions, wasting the passive cure cooldown.
+
+Psionics
+--------
+* You may now PSI TRANSCEND <psionics skill> to perform a skill only if your transcendence is maxed.
+
+Runelore
+--------
+* WUNJO has had its condition to become attuned from unblind and no insulation to just having the target afflicted with shivering.
+* WUNJO now scales its damage based on the number of cracked ribs the target has rather than frozen and shivering. The potential damage is higher now, though baseline may appear lower.
+
+Sublimation
+-----------
+* Switching alchemist third skill now incurs a balance (in preparation for a spec switch artefact, that will be in an announce post).
+
+Subterfuge
+----------
+* LAPSING CONSCIOUSNESS is now a valid condition for  BIND.
+
+Tarot
+-----
+* LUST has undergone a major internal rework in preparation for serverside curing support. If you notice anything odd, please message me. Your old lusts should all be converted over, so no need to get re-lusted.
+
+Tattoos
+-------
+* WEB now has a miss rate for subsequen casts on the same player, similar to hangedman. Applies everywhere a buckawns would (so bombs thrown in room, but not bombs handed off).
+
+Misc
+----
+* The owner of a soulfire crucible must now be in its room or adjacent for it to fire.
+
+Enjoy!
+
+Penned by My hand on the 8th of Aeguary, in the year 920 AF.
+
+=====POST classleads 122 1695219600 {"from": "Makarios, the Meticulous", "subject": "A few adjustments.", "to": "Everyone"}
+Some adjustments to a few things:
+
+Aeonics
+-------
+* TIMELOOP now auto cures after it fires three times (four times in the case of boosted loop).
+
+Memorium
+--------
+* EPITAPH speed bonus is now capped at 1.7 seconds before mods, rather than 1.65 seconds.
+
+Weaponmastery
+-------------
+* (Two Handed): if you miss with a non speed enhanced strike, the recovery time will be faster. Note this does not apply to rebounding, only due to actual misses.
+
+Misc
+----
+* When you die (burst and similar included), all active ENGAGES upon you are now cleared.
+* When WORLDBURN is activated, the TROINTETH cooldown on all shrines for that order is cleared.
+
+
+Enjoy!
+
+Penned by My hand on the 18th of Ero, in the year 927 AF.
+
+=====POST classleads 123 1700093820 {"from": "Makarios, the Meticulous", "subject": "Some updates", "to": "Everyone"}
+Artifice
+--------
+* The skill is completely rewritten, a full review of the abfiles is advised.
+
+Conjuration
+-----------
+* KNIFE sigils are no more.
+
+Crystalism
+---------
+* Reshuffled some abilities, notably several skills moved from elementalism and old artifice into this skill.
+* Some small adjustments. Dissonance has undergone major changes.
+
+Elementalism
+------------
+* Massive changes to the skills, rereading all abfiles is advised.
+
+Hypnosis
+--------
+* Cleaned up some interactions between hypnotise and mesmerise, where they could often interfere with one another. There is likely still more to do here, but the situation should be somewhat improved.
+
+Pestilence
+----------
+* Added SWARM DISMISS <RESERVES <insect type> to have saner ways to get rid of unwanted insects.
+
+Propagation
+-----------
+* Propagated SKULLCAP has had its arm bonus changed to make thornrends generate some arcane power on a target who you have feedback on, so long as an arcane storm is present in the room.
+* The VIRIDIAN transformation sequence has been sped up somewhat.
+
+Shikudo
+-------
+* New ability: DAWNKICK.
+
+Sublimation
+-----------
+* RESIDUAL SANGUINE now has saner diminishing returns at high stacks like other humours.
+
+Subterfuge
+----------
+* APPRAISE now incurs a short equilibrium if you appraise someone with a bell tattoo.
+* The whitelist of commands for BASK is now more consistent with other similar skills (you can do a fair bit more now while basking).
+
+Tarot
+-----
+* RUINATE JUSTICE has had the bonus freeze threshold reduced from five afflictions to four.
+* DEATH has had shivering added to the list of conditions which can generate a bonus charge.
+
+
+Vision
+------
+* Oddities with the SQUINT cooldowns not being applied correctly have been resolved.
+
+Zeal
+----
+* Reciting UNFLINCHING no longer can be hindered by WEARINESS like other verses are.
+
+Misc
+----
+* Artefacts now reset out of linked containers.
+* Solo kills from a person with deathmask/guise enabled will now be hidden on assists from the obsidian hound carving talismans. This does not apply to multiple person kills.
+* When an invincible pets health reaches zero from being attacked it will stop attacking if its owner is not in the room (until commanded to attack again or attacked again).
+* Multiple item wield syntax (for example, WIWELD SCIMITAR SCIMITAR) now can accept the NOTHING keyword to ensure one of the hands remains empty. For example WIELD RITUALKNIFE NOTHING would make sure your ritual knife was in your left hand and the right remained free.
+* The RAPID_RESONATION artefact power no longer applies to the RETARDATION vibration.
+* The SCHEMATICS artefact power has been changed to the SORCEROUS_INSIGHT artefact power.
+
+
+Penned by My hand on the 20th of Mayan, in the year 931 AF.
+

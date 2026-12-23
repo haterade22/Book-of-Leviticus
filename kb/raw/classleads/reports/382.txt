@@ -1,0 +1,19 @@
+# classlead show 382  (2026-12-17T05:38:37Z)
+Report #382
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 2
+Skill       : Excision       Ability     : Tenderskin
+-------------------------------------------------------------------------------
+Problem:
+There were plans to give 2h a way to interact with Tenderskin and this is to present ideas on what could be done. 2h Paladin, unlike other classes, lacks ways to threaten health damage compared to other 2h Warriors or to accelerate the game plan of 2h, thus making 2h Paladin seem especially weak as a class.
+-------------------------------------------------------------------------------
+Solution #1:
+When the target is afflicted with Tenderskin, hitting someone with a 2h weapon that has bladefire will proc additional fire damage.
+Solution #2:
+(2H Only) Pyre activates Darkshade, making the sunlight allergy work regardless of time or place and presenting a proper curing decision between ginseng affs and tenderskin.
+Solution #3:
+2H uses all bladefire stacks at once and generates extra fire damage, giving three levels of flame in one strike.
+-------------------------------------------------------------------------------
+Decision:
+Solution 1
+-------------------------------------------------------------------------------

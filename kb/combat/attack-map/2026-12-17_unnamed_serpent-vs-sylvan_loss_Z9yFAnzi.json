@@ -1,0 +1,79 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Sylvan",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Sylvan",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Cyclone",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weatherweaving_cyclone_2192.txt:1",
+      "row": 17
+     },
+     {
+      "ability": "Lacerate",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/propagation_lacerate_2202.txt:1",
+      "row": 138
+     },
+     {
+      "ability": "Deluge",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weatherweaving_deluge_2194.txt:1",
+      "row": 190
+     }
+    ],
+    "votes": {
+     "Druid": 0.29,
+     "Magi": 1.04,
+     "Sentinel": 0.38,
+     "Sylvan": 2.29
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 8,
+   "name": "Xarya",
+   "on_us": 7
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 8,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 0,
+  "generic": 14
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_unnamed_serpent-vs-sylvan_loss_Z9yFAnzi.txt",
+ "logger": "Unnamed",
+ "logger_check": null,
+ "main_attacker": "Xarya",
+ "sha1": "8f171226b8ff6f676d835b2bba2792cd9fcc7abf",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+  [17, "Xarya", "LOW", ["NAME Sylvan/Cyclone", "NAME Magi/Spin"]],
+  [63, "Xarya", "LOW", ["NAME Sylvan/Cyclone", "NAME Magi/Spin"]],
+  [100, "Xarya", "LOW", ["NAME Sylvan/Cyclone", "NAME Magi/Spin"]],
+  [138, "Xarya", "LOW", ["NAME Sylvan/Lacerate", "NAME Sentinel/Lacerate"]],
+  [190, "Xarya", "LOW", ["NAME Sylvan/Deluge", "NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [205, "Xarya", "LOW", ["NAME Sylvan/Hailstone"]],
+  [232, "Xarya", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [283, "Xarya", "LOW", ["NAME Sylvan/Bloodroot"]]
+ ]
+}

@@ -1,0 +1,38 @@
+9.18 Formulation
+
+       PREV |                                                   | NEXT
+       9.17 | RIDING                                     Groves | 9.19
+
+Using the mystic research carried out over the centuries in the Cauda Pavonis,
+Alchemists have mastered the art of amalgamating potent compounds that can turn
+the tide of any battle.
+
+A variety of different mixtures are available, from phials of toxic gases
+which can be thrown into groups of enemies, to helpful concoctions that, when
+imbibed, will bolster the creator's offensive and defensive capabilities.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Mask                Craft yourself a protective mask.
+Field               Choose your field of study.
+Amalgamate          Combine minerals to create potent compounds.
+Endorphin           Soothe the body with a potent endorphin.
+Nutritional         A potent nutritional supplement.
+Corrosive           An acid to eat away at various defences.
+Petrifying          Partial petrification comes with many advantages.
+Incendiary          Sear flesh from bone with this lethal compound.
+Alteration          Modify various properties of your compounds.
+Scrutinise          Determine specifics about your compounds.
+Insufflate          This compound will allow you to convert water into oxygen.
+Devitalisation      The air itself turns against your victims.
+Intoxicant          Paralyse the lungs of the unprotected.
+Vaporisation        A compound that reacts violently with water.
+Phosphorous         A compound to create a blinding flash.
+Monoxide            A gas to disorientate your subjects.
+Toxin               Death with a single breath.
+Concussive          A compound that reacts violently when exposed to the air.
+Mayology            The culmination of the Mayan experiment.
+Halophilic          An experimental agent.
+Enhancement         A formula to enhance your physiology.
+Bolster             Force your body beyond its limits.
+Philosopherstone    The pinnacle of Alchemical learning.

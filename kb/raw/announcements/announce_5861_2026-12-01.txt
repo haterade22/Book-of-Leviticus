@@ -1,0 +1,46 @@
+# Source: the game's news board announce, post 5861, public API https://api.achaea.com/news/announce/5861.json (fetched 2026-12-15).
+# From: Makarios, the Meticulous | To: Everyone | Posted: 2026-12-01 11:15 UTC | Subject: Classleads in December.
+# Below the blank line: the message field, unedited.
+
+Its that time again! Classleads are now open and shall run until 0 gmt on the 14th of December, at which point we shall enter the commenting phase. All relevant commands can be found under HELP CLASSLEADS. Below are some general questions about what the purpose of classleads are and what makes for a good report:
+
+Q:
+At a high level, what is the purpose of the classleads cycle?
+
+A: Ultimately the goal of the classleads cycle is to eliminate unfun things and add fun things. This often comes in the form of buffing underperforming abilities or nerfing overperforming mechanics, but not always. We do not aim for perfect balance as a goal in and of itself, only for balance as a mechanism to maintain the fun of the pvp system.
+
+Q: At what level are things balanced - highest level of artifacts, experience, skill, automation?
+
+A: We balance against the assumption of a high level of competence with the class and at least level eighty with all class skills transcended. Artefacts, high player skill and automation will always let people push the limits above these, but we attempt to constrain how far things can be pushed. Particularly if automation permits someone to push a class to a point that was unanticipated, this is often a candidate for nerfs.
+
+Q: What makes a good classlead? What makes a bad one?
+
+A good classlead is well reasoned and has multiple solutions that on average are precision changes. A bad classlead tends to have circular reasoning in the problem statement, heavy handed solutions, or no solutions at all. Of particular note is when you classlead for other people's skills, good classleads treat those skills like you'd treat your own - the golden rule! The infamous 'heavy handedly nerf the other side classleads' are typically an instant dismissal for me, because I don't consider them good faith.
+
+Q: How is it determined that a buff or nerf to a class is justified or needed? E.g. a class/ability is under/overperforming?
+
+A: A lot of abilities in Achaea have some kind of analogue they can be compared to. In these cases determining if something is under/over performing is fairly straight forward. On a broader level, we can look at a number of criteria that may or not apply in a given instance: average ttk, fastest ttk, fastest prep time, mitigating factors (parry and parry bypass), how strong the execution sequence is, chance of highrolls, etc. Generally if a class consistently pushes far above the others or far underperforms, its a good candidate for adjustment.
+
+Q: What makes a class eligible for reworking skills or abilities?
+
+A: Typically this is done either to correct fundamentally unfun mechanics to play with/against that are too foundational to the class to be adjusted through targeted changes, or for classes that have been left behind in terms of capability due to other factors (better curing, improved vitals on average, etc).
+
+Q: Should all classes be competitive at the highest level in all aspects? As in, big groups, small groups, duels, pve? Should being great in one come at the cost of other aspects?
+
+A: We aim for all classes to be competitive in solo and group combat. We do not aim for them to be great in all areas. Ideally a class should be great in at least one area of combat. There isn't a hard and fast rule here since there can be some fairly subjective aspects. Pve balancing is considered separately and has no influence over the relative combat strengths or weaknesses (though combat balance takes priority here in the rare case where the mechanics unavoidably intersect).
+
+Q: Are factional classes meant to be better than non-factionals?
+
+A: Not better, necessarily, but the power budget tends to be slightly higher. We're more likely to have factionals be above average at multiple areas of combat and be more willing to give them paradigm defining utility.
+
+Q: What is the vision for balancing prep versus momentum classes, which are two very different combat paradigms? What should a prep versus momentum fight look like for each side to win?
+
+A: The prep class tends to have the inexorability in this matchup while the momentum class should have the explosiveness and ability to end the fight quickly if things go there way. This gets more complex for hybrids, and hybrids should achieve ttks slower than pure momentum classes on average (unless there are other major mitigating factors justifying why they're that fast).
+
+Q: Should perfect offense always beat perfect defense, or vice-versa?
+
+A: The nature of the Achaean curing model makes this functionally nonviable. Due to the rng component of herb stacks and similar, one can cure perfectly but sometimes... things just won't go your way, and that is by design. I would phrase this as the defender should always feel like they have options, and there shouldn't be a consistent way to rob a target of defensive agency.
+
+I look forward to reading your reports! Even Alyzar's, which will doubtlessly be at least half of the total.
+
+Penned by My hand on the 11th of Chronos, in the year 1020 AF.

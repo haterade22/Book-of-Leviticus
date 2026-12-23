@@ -1,0 +1,65 @@
+4.21 NAMES
+
+       PREV |                                                   | NEXT
+       4.20 | CHARACTER STATISTICS          The NAMEGEN command | 4.21.1
+
+(For giving a name to a loyal animal or other creature, see HELP NAME)
+
+Why We Care About Names
+------------------
+Mostly, we don't. But, some names are either offensive, don't fit in the
+environment, or don't really sound like names. These, we try to keep out of our
+world for the sake of maintaining the fantasy feel of it.
+
+Unacceptable Names
+------------------
+- Overly silly names (Bunnyknickers, Eepeepeep).
+- Offensive or obscene names.
+- Any 'sensitive' names from modern religions (Jesus, Mohammed)
+- Names that don't sound like names due to being unpronounceable or including
+  articles like "the" or "an". (Thegreatone, Xkillerx, Llpptriii,
+  Ahumblecat....though Humblecat itself would be fine, if not really part
+  of the fantasy feel of Achaea)
+- Names that don't fit in a fantasy environment (Microsoft, Nuclear, Bieber)
+- Very famous names from other fantasy worlds (Gandalf, Lestat, Zelda)
+- Very famous names of real-life people, current or historical (Lincoln,
+  Einstein)
+- Names that contain or are a common title or honorific. (Kingbob, Mrpeepers)
+- Portmanteau names.
+NOTE: The admin team reserves the right to request a name change for any name,
+      even if they may technically fit within these rules. If you are prompted
+      to change your name by the game, you should do so.
+
+If You Decide To Change
+-----------------------
+The command is NAMECHANGE <newname>, for example
+
+   NAMECHANGE idranuliar
+
+For a bit more detail, see HELP NAMECHANGE. No, you can't really use
+'Idranuliar' - it's just an example!
+
+What About Houses and Cities?
+-----------------------------
+Houses and cities are generally free from immortal oversight or intervention.
+On the subject of names, their policies may be no more restrictive than these.
+
+Exceptions
+----------
+Some names came from long, long ago, before we had such rules. They will remain
+due to their long history. Please don't harass Dragonknight about his name,
+he's very sensitive.
+
+I'm An Established Player And I HATE <newbie's> Name!
+-----------------------------------------------
+Do NOT prompt new players to read HELP NAMES or to NAMECHANGE. This is the internet; silly names are an expected part of new players. Guides flag unsuitable names, and these then go into an automated system designed to change names and best retain new players.
+
+DO NOT ISSUE A NEW PLAYER ABOUT THEIR NAME.
+DO NOT ISSUE A NEW PLAYER ABOUT THEIR NAME.
+DO NOT ISSUE A NEW PLAYER ABOUT THEIR NAME.
+DO NOT ISSUE A NEW PLAYER ABOUT THEIR NAME.
+
+If a new player's name is clearly beyond the pale and offensive (see HELP LANGUAGE POLICIES) use ISSUE ME <your issue> to report it.
+
+       PREV |                                                   | NEXT
+       4.20 | CHARACTER STATISTICS          The NAMEGEN command | 4.21.1

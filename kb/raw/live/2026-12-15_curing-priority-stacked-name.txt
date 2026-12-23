@@ -1,0 +1,5 @@
+# Live capture 2026-12-15 15:06 (the maintainer's client; our own command). Verbatim.
+# Question answered: how the game names a STACKED affliction on the CURING PRIORITY confirmation line (live check 211).
+> curing priority burning5 4
+You have set the 'burning(5)' affliction to the 4 priority.
+# CURING PRIORITY LIST prints stacks the same way: burning(5), burning(4), burning(3), burning(2), unweavingbody(5), horror(3), pyre(2).

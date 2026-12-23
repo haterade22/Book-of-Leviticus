@@ -1,0 +1,18 @@
+# classlead show 466  (2026-12-17T05:39:32Z)
+Report #466
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved in Principle
+Skill       : Physiology     Ability     : New
+-------------------------------------------------------------------------------
+Problem:
+Formulation alchemist is very telegraphed. You can tell from the third humour whether they're going to try and lock or chol bomb, so you know well in advance what you have to do to defend. If you start prioing sensitivity at 6 choleric, there's nothing the alchemist can do to exploit that other than starting over on phlegmatic, or I guess manually delivering all the lock affs with the slowest double aff attack in the game
+-------------------------------------------------------------------------------
+Solution #1:
+Add an ability to change humours from one type to another, similar to weaving invert. This would use temper balance so switching humours would be a net loss of one stack since it would be used in place of temper
+Solution #2:
+Also give this ability to sublimation alchemist, which suffers from the same problem but to a much lesser degree
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+This is much less cool and I might reject it later, but I'll play around with it some
+-------------------------------------------------------------------------------

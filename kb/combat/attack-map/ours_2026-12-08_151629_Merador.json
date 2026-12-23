@@ -1,0 +1,89 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Mystor",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 1,
+   "name": "Proficy",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 4,
+  "chat": 0,
+  "generic": 11
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-08_151629_Merador.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "32171ff6957368a77536c2192c4769e315bd33a5",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    36
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    37
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    110
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    311
+   ]
+  }
+ ],
+ "lines": [
+  [36, "Mystor", "UNKNOWN", []],
+  [37, "Mystor", "UNKNOWN", []],
+  [110, "Mystor", "UNKNOWN", []],
+  [311, "Proficy", "UNKNOWN", []]
+ ]
+}

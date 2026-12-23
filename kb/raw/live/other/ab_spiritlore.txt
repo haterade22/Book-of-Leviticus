@@ -1,0 +1,30 @@
+# ab spiritlore  (2026-12-17T11:12:44Z)
+Abilities in Spiritlore:
+-------------------------------------------------------------------------------
+Commune              Commune with the spirits.
+Daina                Daina, The Viridian.
+Jhulian              Jhulian, The Nomad.
+Arius                Arius, The Druid.
+Silvanix             Silvanix, The Fool.
+Ri'shen              Ri'shen, The Master.
+Maligus              Maligus, The Cleric.
+Aspar                Aspar, The Iron Handed.
+Aelkesh              Aelkesh, The Faceless.
+Teraile              Teraile, The Swordsman.
+Arcanor              Arcanor, The Sorcerer.
+Syvis                Syvis, The Venomous.
+Marak                Marak, The Eviscerator.
+Anthius              Anthius, The Crusader.
+Garon                Garon, The Knight.
+Designate            Designate the owners of your tribal totems.
+Tarnel               Tarnel, The Walker.
+Kosuira              Kosuira, The Child Sorceress.
+Enkindle             For the most desperate of times.
+Arayan               Arayan, The Healer.
+Tether               Desperate times lead to temporary measures.
+Spiritwalk           Walk free of the confines of mortal flesh.
+Khentimen            If you dare.
+Mastery              Mastery of the spiritual arts.
+Adchachel            Demiurge Adchachel, The Rose of Pain.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

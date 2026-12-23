@@ -1,0 +1,139 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Apostate",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 12,
+    "MEDIUM": 40,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Apostate",
+    "client_call": [
+     {
+      "class": "Apostate",
+      "row": 44
+     }
+    ],
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/004_Apostate_Class_Grab.lua:35",
+      "row": 41
+     },
+     {
+      "ability": "Baalzadeen",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/apostasy_baalzadeen_166.txt:1",
+      "row": 5
+     },
+     {
+      "ability": "Daegger",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/apostasy_daegger_159.txt:1",
+      "row": 50
+     }
+    ],
+    "votes": {
+     "Apostate": 83.5,
+     "Depthswalker": 0.5,
+     "Dragon": 0.25,
+     "Druid": 0.25,
+     "Paladin": 0.75,
+     "Sentinel": 0.25
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 53,
+   "name": "Pharaus",
+   "on_us": 41
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 12,
+  "MEDIUM": 40,
+  "UNKNOWN": 1,
+  "chat": 2,
+  "generic": 50
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_claes_runewarden-vs-apostate_loss_LcJC-rJ5.txt",
+ "logger": "Claes",
+ "logger_check": null,
+ "main_attacker": "Pharaus",
+ "sha1": "30fb085a0cf05e602117af7d3aa51c36f5284dcc",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    615
+   ]
+  }
+ ],
+ "lines": [
+  [5, "Pharaus", "LOW", ["NAME Apostate/Baalzadeen"]],
+  [41, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [47, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [50, "Pharaus", "LOW", ["NAME Apostate/Daegger"]],
+  [51, "Pharaus", "LOW", ["NAME Apostate/Daegger", "NAME Apostate/Hunt", "NAME Paladin/Hunt"]],
+  [88, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [91, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [129, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [131, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [162, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [165, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [253, "Pharaus", "LOW", ["NAME Apostate/Daegger"]],
+  [256, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [259, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [302, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [304, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [307, "Pharaus", "LOW", ["NAME Apostate/Daegger"]],
+  [308, "Pharaus", "LOW", ["NAME Apostate/Daegger", "NAME Apostate/Hunt", "NAME Paladin/Hunt"]],
+  [346, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [349, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [394, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [397, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [444, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [447, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [489, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [493, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [535, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [538, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [593, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [596, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [615, "Pharaus", "UNKNOWN", []],
+  [631, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [634, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [671, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [674, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [743, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [746, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [750, "Pharaus", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [787, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [790, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [855, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [858, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [863, "Pharaus", "LOW", ["NAME Apostate/Daegger"]],
+  [864, "Pharaus", "LOW", ["NAME Apostate/Daegger", "NAME Apostate/Hunt", "NAME Paladin/Hunt"]],
+  [881, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [883, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [900, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [901, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [931, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [933, "Pharaus", "MEDIUM", ["CAPTURED Apostate/(class signature)"]],
+  [960, "Pharaus", "LOW", ["NAME Unnamable/Frenzy", "NAME Druid+Sentinel/Frenzy", "NAME Dragon/Trample"]],
+  [994, "Pharaus", "LOW", ["NAME Unnamable/Frenzy", "NAME Druid+Sentinel/Frenzy", "NAME Dragon/Trample"]],
+  [1050, "Pharaus", "LOW", ["NAME Depthswalker/Step"]]
+ ]
+}

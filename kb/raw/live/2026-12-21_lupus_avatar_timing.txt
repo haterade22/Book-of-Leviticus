@@ -1,0 +1,59 @@
+-- Read from the maintainer's open Mudlet, 2026-12-21, about 10:45 CST: a Season 3 wade as a Runewarden, ripple 39, v4.7.776 loaded,
+-- the Hunter's Avatar held. The buffer of 47,000 rows was counted by a script; chat was not read out. OURS.
+-- The game's lines, verbatim (each names a different denizen in other rows):
+You rake your claws across a dryad handmaiden, tearing deeply into her mortal form.
+You roar mightily and sink your teeth into a mindless thrall, gouging great wounds when you rip them out.
+With a bestial howl you surrender to lycanthropic fury, tearing into everything around you.
+Your lycanthropic fury builds once more, ready to be unleashed.
+The bloodlust quickening your lycanthropic strikes subsides.
+-- DEVOUR sent from our queue on the boon screen after the wave, 2026-12-21 10:43:21:
+I'm sorry, I don't know what "devour" does.
+-- From the FRENZY line to the line "builds once more", and the claws between (seconds after the FRENZY):
+frenzy cooldown 28.4 s, claws at [0.8, 1.9, 3.1, 8.4, 10.1, 10.3]
+frenzy cooldown 29.1 s, claws at [20.5, 21.3, 22.7]
+frenzy cooldown 28.9 s, claws at [3.5, 4.1]
+frenzy cooldown 29.0 s, claws at [4.2, 5.2, 6.2, 7.9, 9.1, 16.3, 17.7, 20.0, 20.0, 20.4, 21.9, 23.1]
+frenzy cooldown 29.2 s, claws at [2.0, 3.2, 4.3, 5.4, 7.5, 7.5, 9.3, 9.3, 10.1, 11.2, 14.4, 15.7, 16.2, 18.1, 19.3, 19.6, 21.2, 27.3]
+frenzy cooldown 28.8 s, claws at []
+frenzy cooldown 28.5 s, claws at []
+frenzy cooldown 29.3 s, claws at []
+frenzy cooldown 27.5 s, claws at []
+frenzy cooldown 27.8 s, claws at []
+frenzy cooldown 28.8 s, claws at [24.2, 27.6]
+frenzy cooldown 29.1 s, claws at [28.2]
+frenzy cooldown 27.6 s, claws at [1.5, 12.6, 12.6, 13.6, 14.7, 16.4, 18.3, 23.5, 23.5]
+frenzy cooldown 29.1 s, claws at [6.0, 12.0, 23.9, 29.1]
+frenzy cooldown 28.9 s, claws at [1.6, 3.8, 4.8, 6.1, 7.9, 8.9, 9.9, 17.6, 21.8, 21.9, 23.9, 23.9, 26.9]
+frenzy cooldown 29.6 s, claws at [2.4, 6.6, 13.7, 13.7, 13.7]
+frenzy cooldown 29.0 s, claws at [5.2, 6.6, 7.5, 9.0, 9.4, 14.2, 15.0, 16.2, 16.9, 17.9, 21.6, 26.3, 27.7]
+frenzy cooldown 28.1 s, claws at [1.5, 2.4, 12.3, 12.9, 14.0, 14.7, 15.9, 17.0, 17.9, 20.0, 20.7, 22.1, 22.3, 25.3, 26.8, 27.0]
+frenzy cooldown 27.9 s, claws at [5.3, 6.1, 8.3, 8.6, 9.8, 10.3, 11.8, 12.7, 15.7, 17.4, 18.3, 20.3, 20.3, 25.5, 26.2, 27.9, 27.9]
+frenzy cooldown 28.1 s, claws at [7.2, 14.1, 15.0, 16.2, 16.6, 24.9, 28.1]
+frenzy cooldown 29.3 s, claws at [8.8, 15.1, 16.0, 18.0, 21.2, 25.2, 25.2, 28.4, 29.2]
+frenzy cooldown 29.1 s, claws at [1.7, 2.1, 4.9, 11.3, 13.0, 15.5, 15.9, 18.0, 18.0, 27.3, 27.3, 28.5, 29.1]
+frenzy cooldown 28.6 s, claws at [1.8, 1.8, 3.2, 6.6, 7.6, 11.3, 11.6, 13.0, 13.6, 14.8, 15.6, 16.5, 18.2, 19.2, 20.2, 21.0, 22.2, 26.3, 28.3]
+frenzy cooldown 28.1 s, claws at [4.0, 4.3, 5.6, 6.9, 8.1, 15.6, 18.5, 18.7, 19.7, 26.7, 27.0, 27.9]
+frenzy cooldown 28.0 s, claws at []
+frenzy cooldown 27.6 s, claws at [0.9, 2.1, 3.4, 5.4, 9.4, 10.8, 11.9, 13.5, 15.7, 16.4, 17.3]
+frenzy cooldown 29.2 s, claws at []
+frenzy cooldown 29.1 s, claws at []
+frenzy cooldown 29.1 s, claws at []
+frenzy cooldown 29.2 s, claws at []
+frenzy cooldown 29.7 s, claws at []
+frenzy cooldown 28.9 s, claws at []
+frenzy cooldown 29.0 s, claws at []
+-- "Balance used" by the number of claws held (a claw within 10 s of the one before adds one, five at most): (claws, seconds), count
+-- Then damage over balance seconds. "class" = every balance with no Avatar line, after the first claw; crits and battlerage are in it.
+FRENZY (stacks,balance):n [((0, 1.8), 23), ((3, 1.3), 1), ((5, 1.3), 10)]
+claw (stacks,balance):n [((0, 0.9), 2), ((0, 1.1), 1), ((0, 1.2), 15), ((1, 0.9), 3), ((1, 1.1), 13), ((2, 0.9), 2), ((2, 1.0), 6), ((2, 1.1), 6), ((3, 0.9), 1), ((3, 1.0), 12), ((4, 0.9), 12), ((5, 0.9), 194), ((5, 1.1), 1)]
+devour (stacks,balance):n [((0, 1.3), 1), ((0, 1.6), 1), ((0, 1.8), 32), ((0, 2.2), 1), ((1, 1.7), 2), ((3, 1.3), 1), ((3, 1.5), 2), ((4, 1.4), 1), ((5, 1.3), 28)]
+class before the Avatar  n  553  dmg/bal    7828  median round    3985/s  rounds under 20000 only:   4023/s (456)  mean balance 1.38
+FRENZY                   n   32  dmg/bal   26586  median round   23480/s  rounds under 20000 only:   7444/s (8)  mean balance 1.64
+claw                     n  268  dmg/bal   17946  median round    8754/s  rounds under 20000 only:   8336/s (200)  mean balance 0.94
+devour                   n   69  dmg/bal   10013  median round    4428/s  rounds under 20000 only:   3835/s (51)  mean balance 1.57
+class                    n  297  dmg/bal   13920  median round    7163/s  rounds under 20000 only:   6160/s (231)  mean balance 1.18
+-- Our own DPS panel at the same time (ataxiaAttackDps.rows(): name, damage a second of balance, uses; the last 20 uses, no crit rounds):
+Runewarden 18027 20
+frenzy 15512 7
+claw 6726 20
+devour 5244 20

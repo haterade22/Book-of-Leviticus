@@ -1,0 +1,14 @@
+# Source: the game's news board changes, post 465, public API https://api.achaea.com/news/changes/465.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-15 09:00 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Tuesday, the 15th of December, and the following changes have been implemented:
+
+ - New characters will automatically be inducted into the VIP clan if they select screenreader mode during the intro.
+
+ - CURING PRIORITY LIST now optionally accepts a curing type to filter the list on. EAT, SMOKE, APPLY, RESTORATION, or MENDING.
+
+ - Classleads can now be commented on via CLASSLEAD <num> COMMENT <text>. Removing an endorsement no longer deletes your comment that was associated with it.
+
+Published by my decree on the 19th of Glacian, in the year 1021 AF.

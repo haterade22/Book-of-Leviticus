@@ -1,0 +1,22 @@
+# ab emulation  (2026-12-17T12:51:46Z)
+Abilities in Emulation:
+-------------------------------------------------------------------------------
+Guidedstrike         Luck is a power all its own.
+Wavesurge            The might of the raging waters.
+Soulmark             Some marks cannot be washed away.
+Upheaval             Tremors and tribulations.
+Companion            Before the fall.
+Destruction          Elemental fury to ravage and rage.
+Imposition           Your word against their will.
+Barter               There is power in such things.
+Discordance          A fluxing of chaotic power.
+Rupture              Bleed them dry.
+Clarity              Mind over all.
+Reprise              It's not over yet.
+Wrath                Unleash your fury.
+Lightbind            Some things must not walk free.
+Lifebond             The martyr's calling.
+Painshift            Your pain, your gain.
+Indomitability       The shadow of the Battlemaster.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

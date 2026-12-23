@@ -1,0 +1,17 @@
+-- Pasted by the maintainer 2026-12-21, Season 3. Verbatim game lines only. "if you rebuke a shrine, you get another set of boon options."
+Raising a hand to your face as though in guard against some onrushing enemy, you abjure the power of a shrine to Miramar and reject that which it offers.
+Billowing plumes of toxic, crimson-streaked black fog bleed into existence from the Impossible, a tortured scream rending and scarring the Mnemosyne itself until all that remains is a memory of what was and is to be, forced to congeal as a shrine to Bal'met.
+SHRINE PREVIEW to see what it offers, SHRINE SANCTIFY to accept its power, or SHRINE REBUKE to reject it.
+-- From the run tracker's author (ANOTHER PLAYER), pasted by the maintainer the same day: an arrival, and the SHRINE PREVIEW of it.
+-- The column padding after "Rarity:" and the others was lost in the chat.
+A gyre of celestial mist spins into existence from both within and without, its cyclonic revolutions dissolving into itself until all that remains is a memory of what was, forced to adhere as a shrine to Apollyon.
+Ultimate Wounding:
+--------------------------------------------------------------------------------
+Rarity: legendary
+Category: Defence
+Can echo: No
+
+When you would take damage, you will instead receive a grievous wound. Your constitution is reduced by 5.
+
+"Yes! Yes! Again! These wounds shall be proud trophies as we bask in your blood."
+--------------------------------------------------------------------------------

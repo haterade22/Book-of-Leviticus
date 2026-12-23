@@ -1,0 +1,32 @@
+# Source: the game's news board changes, post 461, public API https://api.achaea.com/news/changes/461.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-10 19:54 UTC | Subject: General and ship QoL changes
+# Below the blank line: the message field, unedited.
+
+
+It is Thursday, the 10th of December, and the following changes have been implemented:
+
+ - House and city leaders may now give out two favours or disfavours each Achaean month.
+
+ - You can now attach a message to a gold deposit made to another player: DEPOSIT <amount> GOLD TO <person> <message>.
+
+ - BIRTHDAYS no longer includes dormant characters unless ALL is specified, and now accepts a date, such as BIRTHDAYS 5 Sarapin or BIRTHDAYS ALL 3 Ero, to see whose birthday falls on that day.
+
+ - Drinking kawhe now eases your tiredness a little, every once in a while.
+
+ - IH DECAY lists everything in the room that decays, along with how long each item has left.
+
+ - SHIPSCAN BRIEF now also lists nearby seamonsters.
+
+ - FLEETSENSE no longer shows drydocked ships. Use FLEETSENSE ALL to include them.
+
+ - SHIP AMMO STORE with no crate named will now store every ammunition crate you are carrying.
+
+ - A ship's owner being aboard now counts as having a captain or crew chief present, including for docking.
+
+ - When a ship is sunk by another ship, the logs of both ships now record it.
+
+ - Ships now always log when someone assumes command, even with captain notifications turned off.
+
+ - SEASQUINT now reaches much further outside of fog.
+
+Published by my decree on the 10th of Valnuary, in the year 1021 AF.

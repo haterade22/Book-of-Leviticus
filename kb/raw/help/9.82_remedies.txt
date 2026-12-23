@@ -1,0 +1,68 @@
+9.82 Remedies
+
+       PREV |                                                   | NEXT
+       9.81 | Ink Milling                           Shipfitting | 9.83
+
+Remedies is the skill of converting plants or minerals into curative elixirs and
+salves.
+
+Based on what you're making these curatives from, there are two methods for
+formulating them:
+
+BREWING     - For plant-based cures.
+COMPOUNDING - For mineral-based cures.
+ 
+Each AB help file will list both the plant and mineral ingredients for each
+remedy.
+
+Brewing
+-------
+Have the ingredients and a pot in your rift or inventory and:
+
+BREW <# batches> <remedy> IN <pot>
+
+You may brew multiple batches of an elixir or salve at once. Multiply the number
+of each ingredient by the number of batches you want up to fifty batches.
+
+Compounding
+-----------
+Have the ingredients and an alembic in your rift or inventory and:
+
+COMPOUND <# batches> <remedy> IN <alembic>
+
+You may compound multiple batches of an elixir or salve at once. Multiply the
+number of each ingredient by the number of batches you want up to fifty batches.
+
+Batches
+-------
+Each batch contains 40 sips. Those who have reached the Transcendent rank and
+gained the Economy ability will produce 50 sips in each batch.
+
+Pouring Remedies
+----------------
+To transfer remedies from your pot or alembic, simply:
+
+POUR [# of sips] <container|fluid> IN|INTO <container|RIFT>
+
+These are the abilities available in this skill
+-----------------------------------------------
+Brewing             Combine herbs and other ingredients into curative elixirs and salves.
+Compounding         Combine minerals into curative substances.
+Immunity            A brew to help you shrug off deadly poisons.
+Epidermal           A salve to cure certain exterior afflictions.
+Mana                A brew to replenish your mental strength.
+Health              A brew that will heal your wounds.
+Venom               A brew to increase your resistance to poison damage.
+Frost               A mixture to increase your resistance to fire.
+Caloric             A salve to increase your resistance to the cold.
+Levitation          A mixture that allows you to hover.
+Mending             A salve to repair your broken body.
+Mass                A salve that will greatly increase your weight.
+Speed               An elixir to slow your perception of time.
+Gold                Liquid gold.
+Restoration         A necessary salve for healing mutilated body parts.
+Economy             Efficient production.
+
+
+       PREV |                                                   | NEXT
+       9.81 | Ink Milling                           Shipfitting | 9.83

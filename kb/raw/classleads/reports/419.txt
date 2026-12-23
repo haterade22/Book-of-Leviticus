@@ -1,0 +1,19 @@
+# classlead show 419  (2026-12-17T05:39:01Z)
+Report #419
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Charnel        Ability     : New
+-------------------------------------------------------------------------------
+Problem:
+Pariah is unable to prone their opponent. Every other class, save Fire and Air Elementals whose kill paths do not require a lock, can prone or afflict enough instances of sleep to prone someone. I understand this is a fundamental limitation of the class ala the inability to use weapons, but I think some awkward means of prone is warranted to enable behead or, failing that, a deliberate means of invoking true death that doesn't involve behead or a limited use tablet.
+-------------------------------------------------------------------------------
+Solution #1:
+A new ability in Charnel - Overthrow. On a room with sand, the Pariah can begin a channel to prone their target. This channel completes faster with more plague afflictions on the target. This is an awkward prone because it requires sand, requires a channel, and would give a non-locked opponent ample time to escape.
+Solution #2:
+A new ability in Charnel - Bestow. After a channel, sped up by the number of plagues on the target, the Pariah can pass deathsickness from themselves to their opponent. Allows for truekilling the opponent, requires having or setting deathsickness, and basically requires a lock to begin with while offering escape opportunities.
+Solution #3:
+Add another Virulence combination requiring all five plagues that inflicts prone. Pariah's lock requires at least one virulence to begin with, and allowing all five plagues without a lock or escaping seems like improbably bad curing. I do not see this case being abusable.
+-------------------------------------------------------------------------------
+Decision:
+Solution 2
+-------------------------------------------------------------------------------

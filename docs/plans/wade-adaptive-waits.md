@@ -1,0 +1,41 @@
+# Plan: a wade that waits only as long as it must
+
+**The maintainer, 2026-12-21:** "The problem is as you ripple higher, the mobs do more afflictions and damages, so if we can make it
+adaptive, we can save some time. I think the system waits for X but doesnt check for X that often ... it should just do the math", and:
+"we need to glance so we understand what we are walking into ... (5 denizens in the room, we can plan better and execute plan when we
+enter room)". His older rules stand: less downtime, never at the cost of survival; Haemophiliac waits for 95% mana.
+
+## What the wade of 2026-12-21 shows (OURS; Runewarden with the Hunter's Avatar, 59 min of ripple time; estimates)
+
+41% of the time we recovered from our own attack, 31% the room was empty and we were ready, 17% it was empty and we were off balance.
+Health was at 90% or more for about 71% of the time. No death.
+
+| # | Finding | About | State |
+|---|---|---|---|
+| 1 | The pull (hit and run) at 3 denizens: 39 of 68 began at 90% health or more; 96 of 106 "trickle over" had no follower; the funnel waits (33 of 2 s, 15 of 8 s) are longer than a real follower needs (1.1 s) | 300 s per hour, 125 s of it the funnel windows | the 8 s window: built v4.7.796 (`S._funnelEarly`: back in from 2 s on when the sum allows it); pull or fight: open, step 3 |
+| 2 | The 90% health waits: 31 waits, 212 s, no sip in any (`curing siphealth 80`); Last Word blasts were 1,570 on average, 2,007 at most | 212 s | the look at each prompt: v4.7.785; the sip in the wait: built v4.7.796 (`mnemosyne/030`); the bar stays at 90% |
+| 3 | The settle and glance delays (`TICK_DELAY` 0.5 s, `GLANCE_DEFER_POLL` 0.25 s) | 150 s per hour | built on branch feat/faster-sweep (after v4.7.797): an ordinary step whose List the Room.Info claimed settles `FAST_TICK` 0.15 s (`M._arrivalSettle`); the swarm's moves and dementia keep 0.5 s; the glance that waits for balance goes on the vitals that bring it back (`M._glanceDeferOnVitals`). The cost: in 910 empty arrivals of 2026-12-21_094634, 2 NEW denizens came 0.15 to 0.5 s after the room line and are no longer waited for (5 more were followers). Live check 788 |
+| 4 | BUG: the denizen list is stamped with the room we left (`update_stuff/003`: the List came before the Room.Info in 822 of 823 room changes of part 1, 541 of 542 of part 2, at most 0.118 s before), so `S._roomListFresh` waited 2 s (147 rows from 09:46 to 10:59) | | built on branch feat/faster-sweep: the Room.Info claims the List (`ataxia_roomListClaim`), and the hit and run next door counts "the need is already met" as its heal (`S._hitRunNeedMet`). It switches the count rule on; live check 788 |
+| 5 | Blazing: a fire tick of about 1,760 each 5 s in every room, so a wait there costs health | | open: step 3 |
+| 6 | The boon autopick waits `FIGHT_QUIET` (5 s) in the holding room too (`027_Auto_Pick.lua`) | 50 s per hour | built v4.7.793: no wait with `M._denizenCount() == 0`. 8 of 40 screens took 8 to 13 s (OURS); the other screens' time is the advisor's own 4 s fill (`BOON_FILL_IDLE`), the player and the explorer |
+| 7 | Slips on ice | 59 s per hour | no proven fix |
+| 8 | "Vaulted onto a giant spectral owl, but no id is known" 132 times (`013_Mounts.lua`) | noise | built v4.7.793: the id comes from `[Curing]: VAULT <id>` (trigger 831) |
+
+## Steps
+
+1. **v4.7.785, done:** a hold looks at each vitals event; the glance counts the denizens ahead (`M.denizensAhead`).
+2. **The bar from what is ahead:** how much health the next room needs, from the count ahead and what this ripple's denizens did to us.
+   An empty room ahead needs no wait for health. **Sip while we hold: built v4.7.796** (`M._waitSip`; server-side curing does not sip
+   between 80% and 90% health, nor between 75% and 95% mana). The bar itself is not changed.
+3. **Pull or fight:** the count ahead, their measured damage, our health and the affixes decide it before we enter, not 3 at every depth.
+   **The plain funnel window, built (feat/faster-sweep):** 1.5 s (max of 1.2 and the chase judging) at the return bar or over, 2 s otherwise and whenever the wait has its own reason (`S._followShortWhyNot`). **The stand rule, in shadow (feat/faster-sweep):** a decision-log row per crowded visit at wades 20 and over (`would stand` / `would not stand` with the margin, or `stand unknown`), nothing done (`S._standShadow`); the logs decide whether to build it, after about 60 such visits.
+   **Rooms of 1 and 2, a separate record (2026-12-21):** where the room rate or the big hit starts the cycle, `small room: stand` / `small room: step out` / `small room: unknown` (text `SHADOW 1-2`, with the target's health). Do NOT count these rows in the 60 visits: that decision is about 3 and 4 denizens. What they are for: whether stepping out from one or two costs time (two counts of the December logs, OURS, UNCHECKED, gave 6 s and 20 s against two and did not agree on one); the groups compared were not alike, and the logs are older than the shorter waits of v4.7.796 and v4.7.798.
+4. **The delays with no choice in them:** findings 3, 4, 6 and 8. 6 and 8: v4.7.793; 3 and 4: built on branch feat/faster-sweep (`.claude/projects/mnemosyne/07-explorer.md`, "The List comes first, and a faster sweep").
+   **2026-12-22: the record was blind where we wade.** All 34 rows of 3 and 4 denizens of that morning said `stand unknown` (wade 55 to 65 is over 40), and with no number. Since v4.7.818 such a row holds `the sum alone: margin N`.
+   A first measure (OURS, three records of 2026-12-21 and 22; seconds with N hostile denizens in the room, hits as a share of our maximum): with 3 of them 5.9% a second at ripples 17-39, 5.6% at 40-52, 6.5% at 53 and over;
+   the worst tenth of the 5-second windows 36 to 39%. We kill one in about 4 s of attacks (224 kills in 907 s), and a sip gives about 4% a second. So on the average three are bearable at any depth, and the bursts decide.
+   The step out was a tumble of 5.5 s of balance in these records; since v4.7.814 a pull walks. **So decide after the first wade with v4.7.818,** from the margins and from how low we came with them.
+5. **Know each kind of denizen** (a high-level basher, 2026-12-21, `kb/raw/live/2026-12-21_basher_advice.txt`): who chases, who breaks a shield. Kite the
+   ones that chase away from the others and kill them alone. **Measured and built (branch feat/chase-record):** the table, the learner (`ataxiaBasher.chaseRecord`, `S.chases`) and the one gate (a hit and run's funnel wait is 0.5 s when every kind there is known to stay) are in `kb/mechanics/denizen-chase.md`. Open, a choice for the maintainer: a pull or hit and run into a room of kinds that stay, and a pull that picks the chasers first.
+6. **Battlerage without waste** (same source): what stays unused in a wade, measured first.
+7. Later: SQUINT shows several rooms in a line with their denizens (`kb/mechanics/elementals-and-glance.md`); its cost is not known.

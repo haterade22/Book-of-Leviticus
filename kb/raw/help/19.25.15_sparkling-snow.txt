@@ -1,0 +1,17 @@
+19.25.15 Sparkling Snow
+
+       PREV |                                 Coalescent mist & | NEXT
+   19.25.14 | Glittering Mud                  Ancient Whetstone | 19.25.16
+
+A sparkling handful of snow is a consumable item available from the stocking prize pool. It has a functional credit value of 50 credits and can be used upon many resetting items to give them a special, snow-themed description!
+
+The item must be resetting to you, loyal to you, and in your inventory.
+
+Currently viable items are: pendants, earrings, rings, bracelets, boots, cloaks, robes, armour (not morphing), wings, shields, belts, talismans, amulets, goggles, gauntlets, staves, diadems, and capes. If you have a resetting item that can be interacted with by any of these terms, then the snow will alter its description!
+
+PROBE SNOW
+<PENDANT/EARRING/RING/BRACELETS/BOOTS/CLOAK/ROBES/ARMOUR/WINGS/SHIELD/BELT/TALISMAN/AMULET/GOGGLES/GAUNTLET/STAFF/DIADEM/CAPE> to see what they will turn into!
+
+PUSH SNOW <itemID> to change the description (this will consume the snow).
+
+This item can be traded in via the promotional trade-in command and may also be traded to other players.

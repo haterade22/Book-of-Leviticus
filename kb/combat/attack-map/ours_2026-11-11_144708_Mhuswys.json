@@ -1,0 +1,338 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Ripples",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/spirituality_ripples_1025.txt:1",
+      "row": 49
+     }
+    ],
+    "votes": {
+     "Priest": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 9,
+   "name": "Pharaus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Druid|Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Freeze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_freeze_710.txt:1",
+      "row": 71
+     },
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 421
+     }
+    ],
+    "votes": {
+     "Druid": 0.25,
+     "Infernal": 0.08,
+     "Magi": 0.25,
+     "Sentinel": 0.25,
+     "Sylvan": 0.08,
+     "Unnamable": 0.08
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Tabethys",
+   "on_us": 0
+  },
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 3,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:41",
+      "row": 4
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 47
+     }
+    ],
+    "votes": {
+     "Magi": 6.0
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 4,
+   "name": "Mhuswys",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Talo",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Apostate|Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Sight",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/evileye_sight_101.txt:1",
+      "row": 391
+     }
+    ],
+    "votes": {
+     "Apostate": 0.17,
+     "Blademaster": 0.17,
+     "Monk": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Valkyn",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 1,
+   "name": "Archaosa",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Alchemist|Apostate",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Cascade",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/physiology_cascade_3276.txt:1",
+      "row": 318
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.12,
+     "Apostate": 0.12,
+     "Blademaster": 0.12,
+     "Monk": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Layta",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Jester|Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Listen",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/puppetry_listen_649.txt:1",
+      "row": 399
+     }
+    ],
+    "votes": {
+     "Jester": 0.12,
+     "Monk": 0.12,
+     "Serpent": 0.12,
+     "Shaman": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Makaeyla",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 6,
+  "MEDIUM": 3,
+  "UNKNOWN": 16,
+  "chat": 0,
+  "generic": 103
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-11_144708_Mhuswys.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "438c426795057d236812dcf5988dc143becd6eab",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 4,
+   "rows": [
+    68,
+    74,
+    171,
+    336
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    13,
+    41
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    103,
+    132
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    29
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    37
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    50
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    136
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    224
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Mhuswys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [13, "Pharaus", "UNKNOWN", []],
+  [28, "Mhuswys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [29, "Pharaus", "UNKNOWN", []],
+  [37, "Tabethys", "UNKNOWN", []],
+  [41, "Pharaus", "UNKNOWN", []],
+  [47, "Mhuswys", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [49, "Pharaus", "LOW", ["NAME Priest/Ripples"]],
+  [50, "Mhuswys", "UNKNOWN", []],
+  [68, "Pharaus", "UNKNOWN", []],
+  [71, "Tabethys", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze", "NAME Magi/Spin"]],
+  [74, "Talo", "UNKNOWN", []],
+  [103, "Pharaus", "UNKNOWN", []],
+  [132, "Pharaus", "UNKNOWN", []],
+  [136, "Valkyn", "UNKNOWN", []],
+  [171, "Pharaus", "UNKNOWN", []],
+  [224, "Tabethys", "UNKNOWN", []],
+  [235, "Tabethys", "UNKNOWN", []],
+  [318, "Layta", "LOW", ["NAME Alchemist/Cascade", "NAME Apostate/Sight", "NAME Monk/Sight"]],
+  [336, "Talo", "UNKNOWN", []],
+  [391, "Valkyn", "LOW", ["NAME Apostate/Sight", "NAME Monk/Sight", "NAME Blademaster/Sight"]],
+  [397, "Archaosa", "UNKNOWN", []],
+  [399, "Makaeyla", "LOW", ["NAME Jester/Listen", "NAME Serpent/Listen", "NAME Monk/Listen"]],
+  [413, "Pharaus", "UNKNOWN", []],
+  [421, "Tabethys", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Unnamable/Scent"]]
+ ]
+}

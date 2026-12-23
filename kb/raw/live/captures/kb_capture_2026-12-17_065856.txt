@@ -1,0 +1,464 @@
+##### KBCAPTURE 2026-12-17T12:51:42Z | ab tekura
+Abilities in Tekura:
+-------------------------------------------------------------------------------
+Horse                The most basic stance.
+Combo                Combo attacks together.
+Hook                 A curving punch.
+Snapkick             A straight-forward kick.
+Jab                  A straight-forward punch.
+Eagle                Stance of the soaring eagle.
+Sidekick             A powerful thrusting kick.
+Uppercut             An upwards hooking punch.
+Bodyblock            Using your body to block blows.
+Block                Obstructing departure with your body.
+Palmstrike           A strike with your palm to the face.
+Hammerfist           A strike with your fists to the legs.
+Cat                  An agile, defensive stance.
+Roundhouse           A twisting kick.
+Evade                A block that attempts to completely avoid attacks.
+Sweep                Attempting to sweep your opponent off his feet.
+Bear                 A highly specialised stance.
+Slam                 A throw to target the head.
+Moonkick             A powerful, curving kick.
+Spear                A jabbing punch with an outstretched hand.
+Rat                  A well-balanced stance.
+Thrustkick           A kick designed to push your target away.
+Wrench               A throw that targets already damaged limbs.
+Axe                  A slow but powerful kick.
+Guarding             Guarding a body part and counterattacking.
+Scorpion             A devastatingly powerful attack stance.
+Whirlwind            The most powerful kick.
+Bladehand            A swift strike to the side of the neck.
+Pinch                A special and powerful block.
+Backbreaker          The ultimate throw.
+Jumpkick             Attack someone in an adjacent room with a flying kick.
+Dragon               The superior state of mind.
+Path                 Switch to a new school of study.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:42Z | ab shikudo
+Abilities in Shikudo:
+-------------------------------------------------------------------------------
+Path                 Switch to a new school of study.
+Combo                Combine attacks to devastate your foes.
+Tykonos              A highly defensive form.
+Thrust               The most basic of strikes.
+Gripping             Hold fast to your staff against all odds.
+Shatter              Brush aside the shields of your foes.
+Willow               A form which emphasises speed.
+Dart                 A swift strike to snap bones.
+Kata                 The true art of Shikudo.
+Flashheel            A swift kick to damage joints.
+Risingkick           A high kick targeting the head or torso.
+Sweep                A prone opponent is at their most vulnerable.
+Hiraku               Some people simply talk too much.
+Rain                 Countless drops to conquer mountains.
+Hiru                 Rattle their skull with a strike from your staff.
+Ruku                 Numb the ribs or arms with a swift blow from your staff.
+Frontkick            Bring them down to the ground.
+Kuro                 A lower strike to numb the legs.
+Oak                  Unbent, unbroken.
+Livestrike           Rob them of breath with a single blow.
+Nervestrike          Deny them control.
+Gaital               The deceptive form of legend.
+Attrition            The death of a thousand strikes.
+Needle               Rob them of breath.
+Spinkick             A crushing kick backed up by momentum.
+Dawnkick             As inexorable as the rising Sun.
+Maelstrom            A form of death.
+Hyperfocus           A single opportunity is enough.
+Jinzuku              A sharp thrust to the kidneys.
+Crescent             The deadly Kai-enhanced kick.
+Dispatch             Beware an angered Shikudo practitioner.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:43Z | ab kaido
+Abilities in Kaido:
+-------------------------------------------------------------------------------
+Weathering           Increase your ability to weather damage.
+Vitality             Call upon a rush of adrenaline to heal you.
+Sturdiness           Standing firm against attempts to move you.
+Toughness            Increased resistance to physical attacks.
+Deaf                 Blocking out sound by force of will.
+Hearing              Restoring your hearing.
+Clotting             Reduce the level of your bleeding.
+Regeneration         Regain health through strength of mind.
+Sight                Restoring your sight.
+Blind                Blinding yourself to prevent optical damage.
+Resistance           Reduce the damage taken from magical attacks.
+Nightsight           Gain the ability of infravision.
+Fitness              Controlling your breathing.
+Restoration          Healing damaged limbs by force of will.
+Projectiles          Avoiding many projectiles.
+Dodging              Avoiding attacks from the sky.
+Constitution         Maintaining your intestinal equilibrium.
+Splitting            Constant meditation by splitting your consciousness.
+Breathing            Holding your breath.
+Consciousness        The ability to stay conscious at all times.
+Immunity             Immunity from most poisons.
+Boosting             Increasing your rate of regeneration.
+Transmute            Instantly convert mana into health.
+Numbness             Delaying the effects of damage.
+Kaitrance            Entering the mystical Kai Trance.
+Kaichoke             Crush a victim's windpipe remotely.
+Kaicripple           Cripple your target completely.
+Kaiheal              Healing yourself with Kai energy.
+Surge                A blast of focussed power.
+Burst                When the external will not supply.
+Kaiboost             Increase your receptiveness to Kai energy.
+Enfeeble             Unleash a massive blast of kai energy at your opponent.
+Deliverance          Grant your enemies release from this mortal coil.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:44Z | ab telepathy
+Abilities in Telepathy:
+-------------------------------------------------------------------------------
+Sense                Use your telepathic powers to seek out others.
+Lock                 Focus your telepathic power to lock minds with someone.
+Glance               Look through the eyes of your subject.
+Telesense            Detect attempts to mind lock you or others nearby.
+Fear                 Fill your target's mind with an irrational fear.(*)
+Throw                Mentally push a subject in any direction.
+Hallucinate          Project an illusion into the mind of your subject.(*)
+Terror               Strike utter terror into the mind of your subject.
+Confuse              Disrupt and confuse your subject.(*)
+Suffuse              Suffuse the mind of your subject with mental energy.
+Drain                Draw mana from your subject's mind into your own.(*)
+Listen               Listen to all that your subject hears.
+Divine               Determine the health and mana levels of your subject.(*)
+Fullsense            Seek out all minds within your reach.
+Isolate              Cut remote communication off from your subject.
+Disrupt              Destroy your opponent's mental equilibrium.(*)
+Transfer             Transfer a telepathic lock to a fellow telepath.
+Impatience           Inability to concentrate on focused tasks.(*)
+Epilepsy             Throw your victim's nervous system into disarray.(*)
+Pacify               Soothe all violent thoughts from your subject's mind.
+Empathy              Establishing a physical link through your telepathy.
+Stupidity            Induce idiocy in the mind of your opponent.(*)
+Command              Force a subject to do your bidding.
+Mindcloak            Stealth telepathy.
+Paralyse             Exert mental power to paralyse your subject.(*)
+Hypersense           Hypersensitivity to telepathic activity.
+Amnesia              Induce temporary forgetfulness into your subject.(*)
+Barrier              Throw up a telepathic barrier around your subject.
+Scan                 Scan the mind of your subject.
+Deadening            Dull your opponent's mind.(*)
+Travel               Cross great distances to your subject in a single step.
+Mindnet              Cast a mental net about your surroundings.
+Crush                Attack your subject with a crushing psychic attack.(*)
+Daze                 Render your subject extremely vulnerable to hypnosis.
+Strip                Strip the defences from your opponent.(*)
+Sapience             Instantly know your subject's thoughts and actions.
+Clamp                Set a telepathic mind clamp about your subject.
+Blackout             Cause a short-lived, total blackout to your subject.
+Scythe               Cleave their psyche asunder.
+Batter               Devastate your opponent's mind with an overwhelming attack.(*)
+Radiance             Destroy your subject with a single blast of mental energy.
+Mindprints           Take a mindprint of your subject.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:44Z | ab weaving
+Abilities in Weaving:
+-------------------------------------------------------------------------------
+Charge               A simple but deadly rush.
+Secondskin           Armour is an unnecessary inconvenience.
+Cleave               A sundering blow.
+Overhand             Bring them down with a crushing blow.
+Hamstring            They won't be walking that off.
+Entwine              What a tangled web.
+Prepare              Modify your creations.
+Lightsteal           Darkness falls.
+Puncture             A swift and precise jab.
+Sever                A precise and deadly strike.
+Launch               Bring them down to your level.
+Unweave              From dust to dust.
+Deathblow            Precision over power.
+Backhand             His face was bad enough already.
+Invert               A slight change of pace.
+Rally                Let them know your fervour.
+Exsanguinate         They'll never eat again.
+Flurry               Onslaught unending.
+Deconstruct          They are unfit for Creation.
+Miriad               We are legion.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:45Z | ab psionics
+Abilities in Psionics:
+-------------------------------------------------------------------------------
+Expunge              Your mind must never be corrupted.
+Splinter             A spike of psychic force.
+Comprehend           A simple application of your intellect.
+Expand               The mind shall not be constrained.
+Imprint              Communication is key.
+Insertion            A subtle touch of misdirection.
+Ironwill             Your mind against theirs.
+Radiate              Your will is implacable.
+Muddle               A gentle touch to confound and mislead.
+Shatter              The psyche is such a delicate construct.
+Sensitivity          The faintest changes are yours to know.
+Manipulate           Controlling the self is of paramount concern.
+Breakthrough         Pain is a warning.
+Link                 Your mind is far superior.
+Blast                Sometimes a hammer can replace the scalpel.
+Perception           The insidious becomes apparent.
+Contemplation        Perceive the state of another's mental strength.
+Projection           Your will made manifest.
+Vanish               Perception is everything.
+Transcend            Perfect unity of the mind and body.
+Combustion           Just like heating water.
+Pulse                Feel the pulse of your target
+Excise               A single cut at the fundamental level.
+Foresight            The pinnacle of mental might.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:46Z | ab emulation
+Abilities in Emulation:
+-------------------------------------------------------------------------------
+Guidedstrike         Luck is a power all its own.
+Wavesurge            The might of the raging waters.
+Soulmark             Some marks cannot be washed away.
+Upheaval             Tremors and tribulations.
+Companion            Before the fall.
+Destruction          Elemental fury to ravage and rage.
+Imposition           Your word against their will.
+Barter               There is power in such things.
+Discordance          A fluxing of chaotic power.
+Rupture              Bleed them dry.
+Clarity              Mind over all.
+Reprise              It's not over yet.
+Wrath                Unleash your fury.
+Lightbind            Some things must not walk free.
+Lifebond             The martyr's calling.
+Painshift            Your pain, your gain.
+Indomitability       The shadow of the Battlemaster.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:46Z | ab aeonics
+Abilities in Aeonics:
+-------------------------------------------------------------------------------
+Memory               Remember what was.
+Regression           Time bends to accommodate.
+Divine               The timelines do not lie.
+Rewind               The past becomes the present.
+Blur                 Move with supernatural speed.
+Rift                 Distance is no barrier.
+Images               One of many.
+Causality            The future is yours.
+Accelerate           It all adds up.
+Disassociate         Gain now is pain later.
+Doom                 Their days are numbered.
+Dilation             Given time all rules can be broken.
+Aeon                 The curse of the Lord of Time.
+Displacement         A minor adjustment.
+Preempt              There is no escape.
+Shift                A slip sideways through time.
+Backlash             Everything has a price.
+Discard              The mind is your weapon.
+Haste                Be slow and dead.
+Loop                 Over, and over, and over again.
+Degenerate           The ravages of time.
+Paradox              They shall conform.
+Hindsight            Mistakes shall not be replicated.
+Deteriorate          Madness comes to all.
+Distortion           Those that forget the past...
+Timewell             Your might made manifest.
+Rebirth              Death shall never claim you.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:47Z | ab shadowmancy
+Abilities in Shadowmancy:
+-------------------------------------------------------------------------------
+Enshroud             Cloak your location in blackest night.
+Manifest             Forge weapons from the shadows that surround you.
+Cull                 Your foes are wheat before the storm.
+Intone               The shadows are your voice and more.
+Cloak                The cloak of power from ancient lore.
+Ascend               Take to the sky upon a surge of shadows.
+Disperse             Melt away into the darkness.
+Strike               You shall not suffer obstructions.
+Phylactery           A prison for the fallen.
+Atrophy              The strength just slips away.
+Instill              The might of the Overlords directed through your weapon.
+Degeneration         Attack their physical capability.
+Envenom              Coat a weapon in venoms.
+Convey               Good help is hard to find.
+Reap                 Your onslaught shall claim them all.
+Depression           Turn their focus inward.
+Vortex               Bring the fight to you.
+Retribution          There shall be no salvation.
+Sever                A minor mercy.
+Step                 None are beyond your reach.
+Preeminence          The shadows tell you all.
+Madness              Insanity is a torture all its own.
+Consume              They shall sustain you.
+Redeem               Grant respite to a former foe.
+Contemplation        Perceive the state of another's mental strength.
+Attune               Minor alterations can have major repercussions.
+Leach                Their weakness is your strength.
+Veil                 Cloak your movements to the paramount degree.
+Mutilate             Beyond all recognition.
+Extinguish           The shadows are your dominion.
+Assimilate           You will take it all.
+Dictate              Death is but a word away.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:48Z | ab terminus
+Abilities in Terminus:
+-------------------------------------------------------------------------------
+Research             Knowledge is power.
+Purge                The mind is malleable.
+Mastery              Master your chosen field.
+Fulcrum              The centre of your power.
+Truevoice            True voice of the Tsol'teth.
+Diversify            Mediocrity is unacceptable.
+
+Hunting Research:
+Hunting              The acquisition of strength.
+
+Longevity Research:
+Longevity            Who doesn't want to live forever?
+
+Augmentation Research:
+Augmentation         Only the best.
+
+Environmental Research:
+Environmental        The world is your weapon.
+
+Conquest Research:
+Conquest             The might of the warlords.
+
+Dominion Research:
+Dominion             Control, control, control.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:48Z | ab dragoncraft
+Abilities in Dragoncraft:
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:49Z | ab alchemy
+Abilities in Alchemy:
+-------------------------------------------------------------------------------
+Symbology            Draw upon the alchemical energies.
+Metallurgy           Reduction to the six alchemical metals.
+Primes               Isolation of alchemical primes.
+Lead                 Density from the lowest of the metals.
+Seek                 Find another through the ether.
+Robes                The mystic garb of the Alchemist.
+Iron                 Strike with the power of iron.
+Salt                 The first prime will cleanse your body.
+Tin                  Tin will grant you a reflective barrier.
+Copper               Shatter an enemy's defence with copper's energies.
+Extispicy            The future is found in unexpected places.
+Sulphur              The second prime will quicken your healing.
+Displace             Drag another through the ether.
+Silver               The light of silver reveals all.
+Phlogistication      Burn your enemy from the inside out.
+Gold                 The highest of the metals allows you to share your wisdom.
+Etherchannel         Part the ether for expedient travel.
+Repress              Repress the empowerment of the forestal formicaries.
+Calcinate            Burn formicaries to the ground.
+Mercury              The third prime will bolster your mind.
+Astronomy            The power of the cosmos is yours.
+Vitrification        Turn an opponent's skin into glass.
+Decompound           A way to devolve Talisman Pieces into pure gold.
+Revivification       Grant life to the deceased.
+Disrupt              Send ripples through the ether.
+Aurification         Immortalise your enemies in gleaming gold.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:50Z | ab physiology
+Abilities in Physiology:
+-------------------------------------------------------------------------------
+Humourism            Tinker with an enemy's vital fluids.
+Cultivation          A homunculus will serve you faithfully.
+Eyes                 See through the eyes of your homunculus.
+Legs                 Control your homunculus's legs from a distance.
+Wrack                Afflict an opponent by assaulting the humours.
+Arms                 Specialised attacks for your homunculus.
+Evaluate             Discern the vitals of another.
+Ears                 Listen through your homunculus's ears.
+Diffusion            Manipulation of two humours at once.
+Mouth                Speak through the mouth of your homunculus.
+Saturation           Concurrent control over three humours.
+Hands                Your homunculus possesses dextrous fingers.
+Effusion             Mastery of all four humours.
+Torso                Your homunculus will prevent an enemy from escaping.
+Truewrack            Wrack two humours simultaneously.
+Throat               Your homunculus's screeching will startle an enemy.
+Cascade              Failure upon failure.
+Inundate             Attack an already imbalanced humour.
+Corruption           Capitalise on your homunculus's alien physiology.
+Transfusion          Eternal life with a brand new body.
+Reave                Kill another with catastrophic organ failure.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:50Z | ab formulation
+Abilities in Formulation:
+-------------------------------------------------------------------------------
+Mask                 Craft yourself a protective mask.
+Field                Choose your field of study.
+Amalgamate           Combine minerals to create potent compounds.
+Endorphin            Soothe the body with a potent endorphin.
+Nutritional          A potent nutritional supplement.
+Corrosive            An acid to eat away at various defences.
+Petrifying           Partial petrification comes with many advantages.
+Incendiary           Sear flesh from bone with this lethal compound.
+Alteration           Modify various properties of your compounds.
+Scrutinise           Determine specifics about your compounds.
+Insufflate           This compound will allow you to convert water into oxygen.
+Devitalisation       The air itself turns against your victims.
+Intoxicant           Paralyse the lungs of the unprotected.
+Vaporisation         A compound that reacts violently with water.
+Phosphorous          A compound to create a blinding flash.
+Monoxide             A gas to disorientate your subjects.
+Toxin                Death with a single breath.
+Concussive           A compound that reacts violently when exposed to the air.
+Mayology             The culmination of the Mayan experiment.
+Halophilic           An experimental agent.
+Enhancement          A formula to enhance your physiology.
+Bolster              Force your body beyond its limits.
+Philosopherstone     The pinnacle of Alchemical learning.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T12:51:51Z | ab sublimation
+Abilities in Sublimation:
+-------------------------------------------------------------------------------
+Schools              Knowledge is the path to greatness.
+Tap                  Tap the power of the Wellspring.
+Field                Choose your field of study.
+Residual             Waste not even the scraps.
+Overdraw             A pragmatic price.
+Potentiate           Driven beyond.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END

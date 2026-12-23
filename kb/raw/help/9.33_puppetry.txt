@@ -1,0 +1,46 @@
+9.33 Puppetry
+
+       PREV |                                                   | NEXT
+       9.32 | Psionics                              Reclamation | 9.34
+
+Puppetry is a skill that lets you create an empathetic link between a puppet
+and someone else. By making this link stronger through repeated refinements of
+the puppet, you can affect that person from afar.
+
+If someone obtains a puppet of you, then you must either get the puppet back
+and destroy it, or slay the Puppetmaster that created it.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Fashion             Fashion puppets from wood.
+Gripping            Grip your puppets tighter than ever before.
+Confusion           Muddle the thoughts of your victim.
+Dizzy               Cause your enemy to become unsteady on his feet.
+Sleep               Put someone to sleep.
+Illusion            Cause your victim to see an image of your choosing.
+Spy                 See the surroundings of your target.
+Status              Find out what the health and mana of your target is.
+Strip               Strip someone's defences.
+Paralyse            Lock up the muscle system of your victim.
+Break               Break both the arms or both the legs of someone.
+Throttle            Choke the life out of your victim.
+Reckless            Induce a sense of extreme bravado in your opponent.
+Tickle              Tickle the feet of your puppet.
+Burn                Set them ablaze.
+Bleed               Make them bleed.
+Travel              Instantly travel to your target.
+Tonguetie           Sorry, say that again?
+Cripple             Break all the limbs of some unlucky victim.
+Command             Make a victim obey your orders.
+Slow                Make a victim move in slow motion.
+Puncture            Damage your target's internal organs.
+Blackout            Rob your victim of some of his senses.
+Summon              Summon your victim to you.
+Bind                Tie up your hapless opponent.
+Listen              Hear talking through your target's ears.
+Inventory           See the inventory of your target.
+Imbibe              Prick your target to make them sick.
+Mangle              Viciously mangle one of your victim's limbs.
+Concussion          Give your victim a concussion.
+Leech               Leech the experience from your victim.
+Truefashion         Fashion faster than ever before.

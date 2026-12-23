@@ -1,0 +1,167 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Airlord",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 55,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Airlord",
+    "client_call": [
+     {
+      "class": "Airlord",
+      "row": 6
+     }
+    ],
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/001_Airlord_Class_Grab.lua:39",
+      "row": 1
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/001_Airlord_Class_Grab.lua:37",
+      "row": 5
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/001_Airlord_Class_Grab.lua:41",
+      "row": 33
+     }
+    ],
+    "votes": {
+     "Airlord": 110.0,
+     "Sylvan": 4.0
+    },
+    "why": "3 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 67,
+   "name": "Talo",
+   "on_us": 64
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 8,
+  "MEDIUM": 55,
+  "UNKNOWN": 4,
+  "chat": 0,
+  "generic": 64
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_claes_runewarden-vs-airlord_loss_s98kPGv6.txt",
+ "logger": "Claes",
+ "logger_check": null,
+ "main_attacker": "Talo",
+ "sha1": "947669f30881b79d4505e5901cec2c5dcd7953b9",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    290
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    479
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1148
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1523
+   ]
+  }
+ ],
+ "lines": [
+  [1, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [5, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [33, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [37, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [76, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [122, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [153, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [157, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [196, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [274, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [279, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [290, "Talo", "UNKNOWN", []],
+  [318, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [322, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [391, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [470, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [475, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [479, "Talo", "UNKNOWN", []],
+  [519, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [523, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [571, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [617, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [622, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [670, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [711, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [752, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [756, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [807, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [847, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [888, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [892, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [933, "Talo", "LOW", ["NAME Sylvan/Gale"]],
+  [937, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [958, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [992, "Talo", "LOW", ["NAME Sylvan/Gale"]],
+  [995, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1023, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1026, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1051, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1055, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1088, "Talo", "LOW", ["NAME Sylvan/Gale"]],
+  [1092, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1118, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1148, "Talo", "UNKNOWN", []],
+  [1172, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1173, "Talo", "LOW", ["NAME Sylvan/Gale"]],
+  [1189, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1192, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1216, "Talo", "LOW", ["NAME Sylvan/Gale"]],
+  [1220, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1245, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1270, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1274, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1307, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1331, "Talo", "LOW", ["NAME Sylvan/Gale"]],
+  [1335, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1345, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1349, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1370, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1402, "Talo", "LOW", ["NAME Sylvan/Gale"]],
+  [1406, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1427, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1431, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1465, "Talo", "LOW", ["NAME Sylvan/Gale"]],
+  [1469, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1485, "Talo", "MEDIUM", ["CAPTURED Airlord/(class signature)"]],
+  [1523, "Talo", "UNKNOWN", []]
+ ]
+}

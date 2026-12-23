@@ -1,0 +1,18 @@
+# classlead show 432  (2026-12-17T05:39:10Z)
+Report #432
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved in Principle
+Skill       : Bladedance     Ability     : General
+-------------------------------------------------------------------------------
+Problem:
+When a Bard's bladedance attack hits an aura of rebounding, the Bard does not receive any affliction or limb damage. This is inconsistent with how rebounding aura works for anybody else whose attacks rebound, and there is little thematic reason for it. A rapier is just as capable of rebounding as dagger or sword.
+-------------------------------------------------------------------------------
+Solution #1:
+When the Bard's bladedance attack rebounds, afflict the Bard with the affliction that would have been delivered and with the corresponding limb damage.
+Solution #2:
+Same as solution 1, except deliver the smart affliction to the bard rather than the affliction the target would have received. Realistic example: on back position paean highsun head, the target would have received Generosity, and under Solution 1 the bard receives generosity. Under this example, the bard would instead receive paralysis, the first smart aff in back highsun head.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Might actually be nontrivial, we'll see
+-------------------------------------------------------------------------------

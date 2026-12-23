@@ -1,0 +1,17 @@
+# classlead show 446  (2026-12-17T05:39:19Z)
+Report #446
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Weatherweaving Ability     : Overcharge
+-------------------------------------------------------------------------------
+Problem:
+Overcharge and synchronise are indistinguishable in game output for the Sylvan. This is only a problem for low-code users, because you can track your own attacks and know which you used.
+-------------------------------------------------------------------------------
+Solution #1:
+Distinguish overcharge for the Sylvan by adding a line before the individual spell messages. Do not add any third-party messages for overcharge. Do not add any messages for affliction-triggered effects. As noted, this has no balance implications for anyone except low-code users.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Solution 1
+-------------------------------------------------------------------------------

@@ -1,0 +1,10 @@
+2.2.6 Recall
+
+       PREV |                                                   | NEXT
+      2.2.5 | The REJECT command        Newbie Warning Messages | 2.2.7
+
+There is no such thing as 'recall' in Achaea. Newbies can use something
+similar, called PORTALS (HELP PORTALS), to return to a special location during
+their earliest days in Achaea. Various classes have skills that allow rapid
+movement in ways much like most people mean when they refer to the idea of
+recalling.

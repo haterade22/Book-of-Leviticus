@@ -1,0 +1,19 @@
+# classlead show 399  (2026-12-17T05:38:48Z)
+Report #399
+-------------------------------------------------------------------------------
+Submitted by: You            Status      : Rejected
+Skill       : Skirmishing    Ability     : Wrench
+-------------------------------------------------------------------------------
+Problem:
+Skirmishing Impale into Wrench completes before the target can writhe off, even when the target has no damaged limbs and is only paralysed. Impale recovers in 2.40s, and a writhe on sound legs takes about 2.5s. In my logs, all 6 timed wrenches landed 2.12 to 2.25s after the impale, while the fastest of 10 writhe escapes took 2.49s. Once Impale lands, the target has no action that prevents the Wrench. Comparable sequences have a gate at this point. Weaponmastery Impale recovers in 4.00s, so a target on sound legs escapes before Disembowel, and damaged legs are what earn the follow-up. Backbreaker requires prone and scales with torso damage. Enfeeble drops from 50% to 25% if the target is not prone. Here, paralysis alone is enough, and in group combat it is almost always available. Classlead 187 raised this and was answered on damage: Wrench scales to bleed and is weak at zero bleed. My main concern is the timing, but the damage may be worth another look. I took 3650 unblockable (41% of max health, with sensitivity) 1.6s after clotting, with no damaged limbs. A separate 1v1 log shows two wrenches of 34% of max health each, with no bleeding on the prompt before either.
+-------------------------------------------------------------------------------
+Solution #1:
+Raise the balance cost of Skirmishing Impale to 3.50s when the target has no damaged leg, and keep it at 2.40s when a leg is damaged. A Sentinel who has prepared a leg keeps the full sequence as it is now. A target who has not been prepared gets the chance to writhe off before Wrench, which is the same trade-off Weaponmastery has today.
+Solution #2:
+Remove paralysis as a qualifying condition for Skirmishing Impale (PREFERRED across the board!!!), so that it requires prone. This brings it in line with Backbreaker and with the ability's own description, which is of a victim who "has fallen to the ground". Classlead 327 asked for this on every class with Impale. I tend to agree with that, especially after BM rework.
+Solution #3:
+Leave the balance and conditions of Impale alone, and shorten the writhe from a Skirmishing Impale to about 1.75s when the target has no damaged leg. Damaged legs would keep the longer writhe they cause now, so limb preparation is still what secures the Wrench.
+-------------------------------------------------------------------------------
+Decision:
+I agree with your problem statement but we'll be handling this via impale adjustments, so watch those reports
+-------------------------------------------------------------------------------

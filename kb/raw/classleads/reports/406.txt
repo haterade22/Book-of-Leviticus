@@ -1,0 +1,17 @@
+# classlead show 406  (2026-12-17T05:38:53Z)
+Report #406
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 2
+Skill       : Hypnosis       Ability     : Hypnotise
+-------------------------------------------------------------------------------
+Problem:
+With the message for SUGGESTing an affliction to a target being so vague ("You issue the suggestion, concealing it deep within TARGET's mind.") it can be difficult for younger Serpents or less experienced coders to keep track of what affliction is being suggested.
+-------------------------------------------------------------------------------
+Solution #1:
+Rewrite the SUGGEST message to something more specific for the affliction being implanted, such as "You issue the paranoia suggestion, concealing it deep within TARGET's mind." This allows an easier way for a player to keep track of what suggestions have actually been suggested to a target.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Solution 1
+-------------------------------------------------------------------------------

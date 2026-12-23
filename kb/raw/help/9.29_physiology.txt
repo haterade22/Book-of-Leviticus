@@ -1,0 +1,48 @@
+9.29 Physiology
+
+       PREV |                                                   | NEXT
+       9.28 | WEAPONRY                                   Pranks | 9.30
+
+Physiology is the study of the biological processes required for life.
+Alchemists trained in Physiology will find themselves able to utilise this
+knowledge in two primary ways:
+
+First, Alchemists may manipulate the humours, or vital fluids, of others in
+order to cause illnesses of varying degree, eventually gaining the power to
+slay another via spontaneous organ failure. Humourism, as this art is called,
+is based upon the tempering of another's body, aiming to increase his internal
+fluid level. An unrestricted Humourist is a force to be feared, but their
+effects may be countered by the ingestion of the ginger herb and antimony
+mineral.
+
+The second aspect of Physiology is the creation and control of homunculi. From
+within a properly equipped laboratory, the trained Alchemist may take a small
+sample of his own flesh, germinating it into a homunculus. Through the
+physiological and ethereal bond between Alchemist and homunculus, the
+diminutive creature may be controlled by its master, able to perform varied
+tasks from assaulting an opponent to being the eyes, ears, and mouth of its
+owner.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Humourism           Tinker with an enemy's vital fluids.
+Cultivation         A homunculus will serve you faithfully.
+Eyes                See through the eyes of your homunculus.
+Legs                Control your homunculus's legs from a distance.
+Wrack               Afflict an opponent by assaulting the humours.
+Arms                Specialised attacks for your homunculus.
+Evaluate            Discern the vitals of another.
+Ears                Listen through your homunculus's ears.
+Diffusion           Manipulation of two humours at once.
+Mouth               Speak through the mouth of your homunculus.
+Saturation          Concurrent control over three humours.
+Hands               Your homunculus possesses dextrous fingers.
+Effusion            Mastery of all four humours.
+Torso               Your homunculus will prevent an enemy from escaping.
+Truewrack           Wrack two humours simultaneously.
+Throat              Your homunculus's screeching will startle an enemy.
+Cascade             Failure upon failure.
+Inundate            Attack an already imbalanced humour.
+Corruption          Capitalise on your homunculus's alien physiology.
+Transfusion         Eternal life with a brand new body.
+Reave               Kill another with catastrophic organ failure.

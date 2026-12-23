@@ -1,0 +1,142 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Pariah",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 27,
+    "MEDIUM": 14,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Pariah",
+    "client_call": [
+     {
+      "class": "Pariah",
+      "row": 47
+     }
+    ],
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:41",
+      "row": 44
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:43",
+      "row": 74
+     },
+     {
+      "ability": "(demoted: class only)",
+      "grade": "LOW",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:45",
+      "row": 97
+     }
+    ],
+    "votes": {
+     "Apostate": 1.58,
+     "Druid": 1.5,
+     "Pariah": 34.33,
+     "Priest": 1.83,
+     "Sentinel": 1.5,
+     "Serpent": 0.5
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 44,
+   "name": "Talo",
+   "on_us": 23
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 27,
+  "MEDIUM": 14,
+  "UNKNOWN": 3,
+  "chat": 6,
+  "generic": 58
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_claes_runewarden-vs-pariah_loss_WKuEakBZ.txt",
+ "logger": "Claes",
+ "logger_check": null,
+ "main_attacker": "Talo",
+ "sha1": "6a4cf8abc322c77440fb1f4772244c600de5f485",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    462
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    661
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    730
+   ]
+  }
+ ],
+ "lines": [
+  [44, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [74, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [97, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [101, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [131, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [168, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [172, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [230, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [236, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [283, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [289, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [350, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [356, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [391, "Talo", "LOW", ["NAME Priest/Lift"]],
+  [392, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [434, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [440, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [462, "Talo", "UNKNOWN", []],
+  [485, "Talo", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [487, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [493, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [661, "Talo", "UNKNOWN", []],
+  [730, "Talo", "UNKNOWN", []],
+  [735, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [761, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [789, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [815, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [819, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [871, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [877, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [910, "Talo", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [916, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [958, "Talo", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [961, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1001, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [1011, "Talo", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [1072, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [1080, "Talo", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [1139, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1145, "Talo", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [1169, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1176, "Talo", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [1203, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [1211, "Talo", "LOW", ["NAME Druid+Sentinel/Gaze"]]
+ ]
+}

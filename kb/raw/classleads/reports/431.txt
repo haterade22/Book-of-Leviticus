@@ -1,0 +1,17 @@
+# classlead show 431  (2026-12-17T05:39:09Z)
+Report #431
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Terminus       Ability     : Fliennad
+-------------------------------------------------------------------------------
+Problem:
+Fliennad represents a tremendously powerful cooldown that permits an immediate additional boost loop attack, which might follow one or even two boosted loops for tremendous pressure. However, there is no indication to others in the room when this skill is used. Being able to track the usage of this skill would help highlight the use of a long cooldown affliction spike and flag for the victim that this might be a good time to go defensive of escape.
+-------------------------------------------------------------------------------
+Solution #1:
+Make Fliennad use have a 3p line in room.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+3p message for when you grow younger via this ability
+-------------------------------------------------------------------------------

@@ -1,0 +1,9 @@
+4.4.4 Miniskills
+
+       PREV |                                                   | NEXT
+      4.4.3 | Skill ranks                                Traits | 4.4.5
+
+Miniskills are the same as skills in every respect except that they get listed
+separately when you type SKILLS, and they take far fewer lessons to master.
+
+Miniskills are available once an adventurer reaches level 10.

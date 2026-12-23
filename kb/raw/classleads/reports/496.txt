@@ -1,0 +1,19 @@
+# classlead show 496  (2026-12-17T05:39:52Z)
+Report #496
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Skirmishing    Ability     : Ensnare
+-------------------------------------------------------------------------------
+Problem:
+Sentinel transfix and Druid entangle stack in such a manner that makes it literally impossible to escape from being held down. A coordinated duo can hold down a target indefinitely, and there are no other parallels that I can think of which mimic this sort of interaction. Regardless, if there are, those should be dealt with as well. In no world is it healthy for the combat scene to have the ability to lock down a target indefinitely, and with such ease. Provided is a raw log of such an occurrence: https://ada-young.com/pastebin/V2wmM1V8
+-------------------------------------------------------------------------------
+Solution #1:
+Prevent entangle-stacking as a mechanic altogether. There's no real benefit to keeping such a mechanic in the game other than as a sadistic form of abuse.
+Solution #2:
+If double-entangled, have WRITHE clear both at +50% balance cost
+Solution #3:
+Delete Sentinel
+-------------------------------------------------------------------------------
+Decision:
+Ensnare cooldown per classlead 498 should help mitigate ensnare specifically, but I'll note that I believe cc is very important for the meta and have no interest in seeing writhe lockdown disappear into functional irrelevance
+-------------------------------------------------------------------------------

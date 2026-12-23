@@ -1,0 +1,18 @@
+# classlead show 478  (2026-12-17T05:39:40Z)
+Report #478
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : -1
+Skill       : Subterfuge     Ability     : Dispel
+-------------------------------------------------------------------------------
+Problem:
+People spam dispel with every balance and even while paralyzed. While it is a useful ability, it's just stupid spam 90% of the time
+-------------------------------------------------------------------------------
+Solution #1:
+If dispel does not strip any defenses, do not show the ability occurring to anyone but the serpent. Or not at all.
+Solution #2:
+Put an internal cooldown on dispel.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Some form of solution 1, no change to the ability, but we'll make it less spammy for the target/witnesses
+-------------------------------------------------------------------------------

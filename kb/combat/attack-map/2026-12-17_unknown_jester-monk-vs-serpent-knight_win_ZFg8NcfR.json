@@ -1,0 +1,390 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Serpent",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 15,
+    "MEDIUM": 11,
+    "UNKNOWN": 52
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:41",
+      "row": 1819
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:35",
+      "row": 1859
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:37",
+      "row": 1862
+     }
+    ],
+    "votes": {
+     "Blademaster": 1.75,
+     "Dragon": 0.75,
+     "Druid": 1.08,
+     "Pariah": 0.67,
+     "Sentinel": 0.92,
+     "Serpent": 23.0
+    },
+    "why": "3 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 78,
+   "name": "Kalys",
+   "on_us": 8
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 52,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Barrier",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/groves_barrier_456.txt:1",
+      "row": 453
+     },
+     {
+      "ability": "Spin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_spin_748.txt:1",
+      "row": 757
+     },
+     {
+      "ability": "Palmstrike",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/tekura_palmstrike_849.txt:1",
+      "row": 759
+     }
+    ],
+    "votes": {
+     "Druid": 0.37,
+     "Magi": 4.33,
+     "Monk": 15.78,
+     "Priest": 0.83,
+     "Serpent": 1.77,
+     "Sylvan": 1.1
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 63,
+   "name": "Jarpa",
+   "on_us": 2
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 15,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Druid|Sentinel",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Scratch",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_scratch_328.txt:1",
+      "row": 530
+     },
+     {
+      "ability": "Mouth",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/physiology_mouth_33.txt:1",
+      "row": 1183
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.45,
+     "Druid": 2.08,
+     "Infernal": 0.4,
+     "Psion": 0.53,
+     "Sentinel": 2.08,
+     "Unnamable": 0.48
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 21,
+   "name": "Aodfionn",
+   "on_us": 1
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 82,
+  "MEDIUM": 11,
+  "UNKNOWN": 69,
+  "chat": 61,
+  "generic": 133
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_unknown_jester-monk-vs-serpent-knight_win_ZFg8NcfR.txt",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Kalys",
+ "sha1": "9b219a4893519b15ade7b23b3721348094e90b97",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 12,
+   "rows": [
+    301,
+    366,
+    404,
+    639,
+    657,
+    695
+   ]
+  },
+  {
+   "count": 11,
+   "rows": [
+    302,
+    367,
+    640,
+    658,
+    697,
+    783
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    433,
+    493,
+    555,
+    972,
+    1053,
+    1227
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    365,
+    1276,
+    1785
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    973,
+    1054,
+    1291
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    564,
+    671
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    865,
+    1538
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    971,
+    1568
+   ]
+  }
+ ],
+ "lines": [
+  [266, "Kalys", "LOW", ["NAME Serpent/Hypnotise"]],
+  [273, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [283, "Aodfionn", "UNKNOWN", []],
+  [284, "Jarpa", "UNKNOWN", []],
+  [291, "Aodfionn", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [296, "Jarpa", "UNKNOWN", []],
+  [301, "Kalys", "UNKNOWN", []],
+  [302, "Kalys", "UNKNOWN", []],
+  [347, "Aodfionn", "UNKNOWN", []],
+  [348, "Aodfionn", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [365, "Kalys", "UNKNOWN", []],
+  [366, "Kalys", "UNKNOWN", []],
+  [367, "Kalys", "UNKNOWN", []],
+  [388, "Aodfionn", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [402, "Jarpa", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [404, "Kalys", "UNKNOWN", []],
+  [409, "Jarpa", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [416, "Aodfionn", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [418, "Jarpa", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [430, "Aodfionn", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [433, "Kalys", "UNKNOWN", []],
+  [434, "Kalys", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [451, "Jarpa", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [453, "Jarpa", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier", "NAME Bard/Tune"]],
+  [483, "Aodfionn", "LOW", ["NAME Jester/Mickey", "NAME Alchemist/Mouth"]],
+  [493, "Kalys", "UNKNOWN", []],
+  [530, "Aodfionn", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [555, "Kalys", "UNKNOWN", []],
+  [559, "Jarpa", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [560, "Jarpa", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [561, "Jarpa", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [563, "Jarpa", "UNKNOWN", []],
+  [564, "Jarpa", "UNKNOWN", []],
+  [591, "Jarpa", "LOW", ["NAME Serpent/Flay"]],
+  [593, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [615, "Aodfionn", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [617, "Aodfionn", "UNKNOWN", []],
+  [633, "Jarpa", "UNKNOWN", []],
+  [639, "Kalys", "UNKNOWN", []],
+  [640, "Kalys", "UNKNOWN", []],
+  [643, "Aodfionn", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [657, "Kalys", "UNKNOWN", []],
+  [658, "Kalys", "UNKNOWN", []],
+  [662, "Jarpa", "LOW", ["NAME Magi/Breath"]],
+  [671, "Jarpa", "UNKNOWN", []],
+  [679, "Kalys", "UNKNOWN", []],
+  [695, "Kalys", "UNKNOWN", []],
+  [697, "Kalys", "UNKNOWN", []],
+  [698, "Kalys", "LOW", ["NAME Druid+Sentinel/Snap"]],
+  [718, "Jarpa", "LOW", ["NAME Serpent/Flay"]],
+  [719, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [726, "Jarpa", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [747, "Aodfionn", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [757, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [759, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [760, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [782, "Kalys", "UNKNOWN", []],
+  [783, "Kalys", "UNKNOWN", []],
+  [785, "Kalys", "LOW", ["NAME Blademaster/Shoulder"]],
+  [801, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [803, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [804, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [816, "Jarpa", "LOW", ["NAME Alchemist/Disrupt", "NAME Serpent/Disrupt", "NAME Monk/Disrupt"]],
+  [819, "Kalys", "UNKNOWN", []],
+  [820, "Kalys", "UNKNOWN", []],
+  [848, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [850, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [851, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [865, "Kalys", "UNKNOWN", []],
+  [892, "Jarpa", "UNKNOWN", []],
+  [896, "Kalys", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [897, "Kalys", "UNKNOWN", []],
+  [898, "Kalys", "UNKNOWN", []],
+  [918, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [920, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [921, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [934, "Aodfionn", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [937, "Jarpa", "UNKNOWN", []],
+  [939, "Kalys", "UNKNOWN", []],
+  [941, "Kalys", "UNKNOWN", []],
+  [952, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [954, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [955, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [966, "Aodfionn", "UNKNOWN", []],
+  [971, "Kalys", "UNKNOWN", []],
+  [972, "Kalys", "UNKNOWN", []],
+  [973, "Kalys", "UNKNOWN", []],
+  [1022, "Aodfionn", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [1024, "Kalys", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [1049, "Kalys", "UNKNOWN", []],
+  [1053, "Kalys", "UNKNOWN", []],
+  [1054, "Kalys", "UNKNOWN", []],
+  [1060, "Kalys", "UNKNOWN", []],
+  [1075, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [1077, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1078, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1145, "Aodfionn", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [1147, "Jarpa", "LOW", ["NAME Pariah/Scorpion", "NAME Monk/Scorpion"]],
+  [1148, "Jarpa", "UNKNOWN", []],
+  [1161, "Aodfionn", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [1182, "Aodfionn", "UNKNOWN", []],
+  [1183, "Aodfionn", "LOW", ["NAME Alchemist/Mouth", "NAME Unnamable/Scream", "NAME Druid+Sentinel/Shatter"]],
+  [1186, "Aodfionn", "UNKNOWN", []],
+  [1227, "Kalys", "UNKNOWN", []],
+  [1238, "Kalys", "UNKNOWN", []],
+  [1240, "Kalys", "UNKNOWN", []],
+  [1276, "Kalys", "UNKNOWN", []],
+  [1277, "Kalys", "UNKNOWN", []],
+  [1279, "Kalys", "UNKNOWN", []],
+  [1289, "Kalys", "UNKNOWN", []],
+  [1290, "Jarpa", "UNKNOWN", []],
+  [1291, "Kalys", "UNKNOWN", []],
+  [1303, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [1305, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1306, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1329, "Kalys", "UNKNOWN", []],
+  [1339, "Jarpa", "LOW", ["NAME Serpent/Flay"]],
+  [1340, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [1354, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [1356, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1357, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1380, "Jarpa", "UNKNOWN", []],
+  [1459, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [1461, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1462, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1474, "Kalys", "UNKNOWN", []],
+  [1517, "Kalys", "UNKNOWN", []],
+  [1536, "Kalys", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [1538, "Kalys", "UNKNOWN", []],
+  [1544, "Kalys", "UNKNOWN", []],
+  [1545, "Kalys", "UNKNOWN", []],
+  [1551, "Kalys", "UNKNOWN", []],
+  [1554, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [1556, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1557, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1560, "Kalys", "UNKNOWN", []],
+  [1568, "Kalys", "UNKNOWN", []],
+  [1641, "Jarpa", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [1785, "Kalys", "UNKNOWN", []],
+  [1802, "Kalys", "UNKNOWN", []],
+  [1816, "Kalys", "LOW", ["NAME Serpent/Flay"]],
+  [1819, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1822, "Kalys", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [1859, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1862, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1942, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1945, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1986, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [1988, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [1989, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [2004, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2008, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2023, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2026, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2031, "Jarpa", "LOW", ["NAME Magi/Spin", "NAME Monk/Whirlwind"]],
+  [2033, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [2034, "Jarpa", "LOW", ["NAME Monk/Palmstrike"]],
+  [2040, "Kalys", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [2060, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2064, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2066, "Kalys", "LOW", ["NAME Blademaster/Shoulder"]],
+  [2092, "Kalys", "UNKNOWN", []]
+ ]
+}

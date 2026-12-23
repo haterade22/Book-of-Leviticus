@@ -1,0 +1,11 @@
+4.11 The CONFIG command
+
+       PREV | YOUR PERSONAL                                     | NEXT
+       4.10 | DESCRIPTION                            The prompt | 4.11.1
+
+
+The CONFIG command has many options.
+You may view them by entering any of:
+- CONFIG,
+- CONFIG COLOUR, or
+- CONFIG CHANNELS

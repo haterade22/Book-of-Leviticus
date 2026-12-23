@@ -1,0 +1,313 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Alchemist",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 63,
+    "MEDIUM": 52,
+    "UNKNOWN": 16
+   },
+   "inferred": {
+    "class": "Alchemist",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/018_Alchemist_Class_Grab.lua:35",
+      "row": 322
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/018_Alchemist_Class_Grab.lua:37",
+      "row": 502
+     },
+     {
+      "ability": "Wrack",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/memorium_wrack_2856.txt:1",
+      "row": 327
+     }
+    ],
+    "votes": {
+     "Alchemist": 108.75,
+     "Druid": 3.52,
+     "Magi": 7.67,
+     "Monk": 2.1,
+     "Pariah": 4.58,
+     "Sylvan": 2.17
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 131,
+   "name": "Naytorlin",
+   "on_us": 94
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 63,
+  "MEDIUM": 52,
+  "UNKNOWN": 16,
+  "chat": 0,
+  "generic": 148
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-alchemist_loss_y0XCFCZH.txt",
+ "logger": "Tabethys",
+ "logger_check": {
+  "file_class": "Magi",
+  "name": "Tabethys",
+  "table": [
+   {
+    "class": "Magi",
+    "row": 80
+   }
+  ],
+  "verdict": "AGREE"
+ },
+ "main_attacker": "Naytorlin",
+ "sha1": "49e052a103da0a6ca1c5568128e50375d824bb47",
+ "stated": {
+  "Aegoth": [
+   {
+    "class": "Magi",
+    "row": 84
+   }
+  ],
+  "Arador": [
+   {
+    "class": "Infernal",
+    "row": 83
+   }
+  ],
+  "Maldrantus": [
+   {
+    "class": "Depthswalker",
+    "row": 81
+   }
+  ],
+  "Sprucebruce": [
+   {
+    "class": "Apostate",
+    "row": 87
+   }
+  ],
+  "Tabethys": [
+   {
+    "class": "Magi",
+    "row": 80
+   }
+  ],
+  "Tomekeeper": [
+   {
+    "class": "Dragon",
+    "row": 82
+   }
+  ],
+  "Valkyri": [
+   {
+    "class": "Infernal",
+    "row": 86
+   }
+  ]
+ },
+ "top_unknown": [
+  {
+   "count": 5,
+   "rows": [
+    616,
+    855,
+    2027,
+    2351,
+    2660
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    746,
+    2061,
+    2346
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1389,
+    1561
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    431
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    455
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    567
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1031
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1473
+   ]
+  }
+ ],
+ "lines": [
+  [322, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [324, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [327, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [431, "Naytorlin", "UNKNOWN", []],
+  [455, "Naytorlin", "UNKNOWN", []],
+  [470, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [476, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier", "NAME Druid+Sentinel/Shatter"]],
+  [480, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [502, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [503, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [505, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [508, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [563, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [564, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [566, "Naytorlin", "LOW", ["NAME Runewarden/Bisect", "NAME Runewarden/Sketch"]],
+  [567, "Naytorlin", "UNKNOWN", []],
+  [568, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [569, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [616, "Naytorlin", "UNKNOWN", []],
+  [630, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [636, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [637, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [639, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [642, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [670, "Naytorlin", "LOW", ["NAME Druid+Sentinel/Blaze", "NAME Druid+Sentinel/Gaze", "NAME Unnamable/Presence"]],
+  [746, "Naytorlin", "UNKNOWN", []],
+  [762, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [833, "Naytorlin", "LOW", ["NAME Druid+Sentinel/Blaze", "NAME Druid+Sentinel/Gaze", "NAME Unnamable/Presence"]],
+  [855, "Naytorlin", "UNKNOWN", []],
+  [865, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [992, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1031, "Naytorlin", "UNKNOWN", []],
+  [1141, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [1173, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Energy"]],
+  [1200, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier", "NAME Druid+Sentinel/Shatter"]],
+  [1296, "Naytorlin", "LOW", ["NAME Druid+Sentinel/Blaze", "NAME Druid+Sentinel/Gaze", "NAME Unnamable/Presence"]],
+  [1364, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1389, "Naytorlin", "UNKNOWN", []],
+  [1432, "Naytorlin", "LOW", ["NAME Druid+Sentinel/Blaze", "NAME Druid+Sentinel/Gaze", "NAME Unnamable/Presence"]],
+  [1453, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1473, "Naytorlin", "UNKNOWN", []],
+  [1519, "Naytorlin", "UNKNOWN", []],
+  [1561, "Naytorlin", "UNKNOWN", []],
+  [1730, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1731, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1733, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1734, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [1749, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [1752, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1769, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier", "NAME Druid+Sentinel/Shatter"]],
+  [1774, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1775, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1777, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1780, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [1825, "Naytorlin", "LOW", ["NAME Druid+Sentinel/Blaze", "NAME Druid+Sentinel/Gaze", "NAME Unnamable/Presence"]],
+  [1862, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1863, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1865, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1868, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [1904, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1926, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1927, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1929, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [1932, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [1992, "Naytorlin", "LOW", ["NAME Magi/Plague", "NAME Shaman/Plague", "NAME Apostate/Plague"]],
+  [2027, "Naytorlin", "UNKNOWN", []],
+  [2031, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2039, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2040, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2042, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2045, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [2061, "Naytorlin", "UNKNOWN", []],
+  [2063, "Naytorlin", "LOW", ["NAME Druid+Sentinel/Blaze", "NAME Druid+Sentinel/Gaze", "NAME Unnamable/Presence"]],
+  [2133, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2134, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2136, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2139, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [2190, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2191, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2193, "Naytorlin", "LOW", ["NAME Runewarden/Sketch"]],
+  [2195, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [2196, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2197, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [2207, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2223, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [2267, "Naytorlin", "LOW", ["NAME Magi/Dissonance"]],
+  [2269, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2271, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2274, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [2286, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier", "NAME Druid+Sentinel/Shatter"]],
+  [2321, "Naytorlin", "LOW", ["NAME Druid+Sentinel/Blaze", "NAME Druid+Sentinel/Gaze", "NAME Unnamable/Presence"]],
+  [2346, "Naytorlin", "UNKNOWN", []],
+  [2351, "Naytorlin", "UNKNOWN", []],
+  [2371, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2403, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2404, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2406, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2409, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [2469, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2470, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2472, "Naytorlin", "LOW", ["NAME Runewarden/Sketch"]],
+  [2474, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [2475, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2476, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [2519, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [2544, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2550, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2551, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2553, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2556, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [2581, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Energy"]],
+  [2606, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2607, "Naytorlin", "LOW", ["NAME Alchemist/Disrupt", "NAME Serpent/Disrupt", "NAME Monk/Disrupt"]],
+  [2610, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2612, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2616, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [2631, "Naytorlin", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier", "NAME Druid+Sentinel/Shatter"]],
+  [2660, "Naytorlin", "UNKNOWN", []],
+  [2663, "Naytorlin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2684, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2686, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2689, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [2743, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2744, "Naytorlin", "LOW", ["NAME Runewarden/Sketch"]],
+  [2745, "Naytorlin", "LOW", ["NAME Druid+Sentinel/Shatter", "NAME Psion/Shatter", "NAME Monk/Shatter"]],
+  [2746, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2747, "Naytorlin", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [2784, "Naytorlin", "LOW", ["NAME Druid+Sentinel/Blaze", "NAME Apostate/Drain", "NAME Priest/Drain"]],
+  [2795, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2796, "Naytorlin", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [2798, "Naytorlin", "LOW", ["NAME Alchemist/Gold", "NAME Pariah/Manifest", "NAME Depthswalker/Manifest"]]
+ ]
+}

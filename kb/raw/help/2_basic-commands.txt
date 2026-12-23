@@ -1,0 +1,33 @@
+2 Basic Commands
+
+       PREV |                                New Adventurers in | NEXT
+          1 | Introduction                               Achaea | 2.1
+
+2.1    New Players      An overview for new Adventurers.
+   2.2    Newbie stuff     A bit about being a Newbie.
+   2.2.2  Newbieattacks    Attacking as a Newbie.
+   2.2.3  Portals          The PORTALS command.
+   2.2.4  Quitting         Quitting the game, a house, city, or other.
+   2.2.5  Reject           The different things this can do for you!
+   2.2.6  Recall           Recalling.
+   2.2.7  Newbie Warnings  Those helpful, or irritating, things.
+   2.2.8  Renouncing       Grace, Orders.
+   2.3    What Now         A few suggestions for after the Intro Tour!
+   2.3.1  Questions        The ones you all ask a lot.
+   2.3.2  Goals            Goals in Achaea.
+   2.4    Movement         How to move around in Achaea.
+   2.4.1  Landmarks        Moving automatically to well-known landmarks.
+   2.5    Obstacles        Obstacles that may impede your movement.
+   2.6    Inventory        Looking at things you are holding.
+   2.7    Things           How to handle things (get, put, drop, etc).
+   2.7.1  Decay            Bye bye baby.
+   2.8    Looking          Looking at your surroundings.
+   2.8.1  Exits            Seeing how to get outta here!
+   2.9    Basecommands     A list of some basic commands.
+   2.9.1  Slit             A painful way to get blood.
+   2.10   Aliases          About Achaea's internal alias system.
+   2.11   Wholist          Information on how to see who is in the realms.
+   2.12   Reflexes         Also Combinations and Keybindings and Aliases!
+   2.13   Containers       All about packs and containers!
+   2.13.1 Pockets          Pockets!
+   2.14   Identifiers      Convenient ways to interact with items.

@@ -1,0 +1,214 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 13,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Apostate|Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Beckon",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/apostasy_beckon_194.txt:1",
+      "row": 40
+     }
+    ],
+    "votes": {
+     "Apostate": 3.25,
+     "Priest": 3.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 13,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 3,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 4
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 101
+     },
+     {
+      "ability": "Spin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_spin_748.txt:1",
+      "row": 223
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.1,
+     "Blademaster": 0.1,
+     "Druid": 0.17,
+     "Magi": 6.67,
+     "Priest": 0.1,
+     "Sylvan": 0.17
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 8,
+   "name": "Ysindrolir",
+   "on_us": 8
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Blademaster|Dragon",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Chest",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_chest_279.txt:1",
+      "row": 87
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.17,
+     "Dragon": 0.17,
+     "Druid": 0.17,
+     "Magi": 0.17,
+     "Pariah": 0.17,
+     "Sylvan": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Makaeyla",
+   "on_us": 5
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Priest|Sentinel",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Drag",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/skirmishing_drag_2129.txt:1",
+      "row": 162
+     }
+    ],
+    "votes": {
+     "Priest": 0.25,
+     "Sentinel": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Agathon",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 19,
+  "MEDIUM": 3,
+  "UNKNOWN": 6,
+  "chat": 0,
+  "generic": 16
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-11_102750_Ysindrolir.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Ysindrolir",
+ "sha1": "e9b1d6355b688fa2e016240da3e3103c78b0dff0",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    26,
+    123,
+    218
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    77,
+    195
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    442
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Ysindrolir", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [26, "Makaeyla", "UNKNOWN", []],
+  [40, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [42, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [44, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [46, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [48, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [50, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [52, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [54, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [56, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [58, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [60, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [62, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [64, "Antoninus", "LOW", ["NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [77, "Ysindrolir", "UNKNOWN", []],
+  [87, "Makaeyla", "LOW", ["NAME Blademaster/Chest", "NAME Pariah/Heartbeat", "NAME Dragon/Leaping"]],
+  [101, "Ysindrolir", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [123, "Makaeyla", "UNKNOWN", []],
+  [128, "Ysindrolir", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [162, "Agathon", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [195, "Ysindrolir", "UNKNOWN", []],
+  [197, "Ysindrolir", "LOW", ["NAME Shaman/Dizziness", "NAME Shaman/Nausea", "NAME Serpent/Nausea"]],
+  [204, "Makaeyla", "LOW", ["NAME Blademaster/Chest", "NAME Pariah/Heartbeat", "NAME Dragon/Leaping"]],
+  [218, "Makaeyla", "UNKNOWN", []],
+  [223, "Ysindrolir", "LOW", ["NAME Magi/Spin"]],
+  [307, "Ysindrolir", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [442, "Makaeyla", "UNKNOWN", []]
+ ]
+}

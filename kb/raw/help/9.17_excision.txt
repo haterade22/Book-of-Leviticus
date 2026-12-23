@@ -1,0 +1,51 @@
+9.17 Excision
+
+       PREV |                                                   | NEXT
+       9.16 | Evileye                               Formulation | 9.18
+
+The warriors of Light and Fire are the implacable vanguard in the unending
+battle against the malign forces that plague Creation. Ever faithful and
+ever formidable, they give no quarter in the war that must be won.
+ 
+A wielder of Excision's coruscating brilliance, the Paladin is a champion
+standing unbowed in the face of those who might seek to thwart the sacred
+charge imparted upon them. They are the first to charge and the last to
+flee: a light in the darkest hour whose wrath remains an eternal inspiration
+to the righteous and breaker of that which is Profane.
+
+For with steel and flame shall the rot be excised: there will be peace only
+when there is no more need for swords.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Wrath               A sword against the wicked.
+Steadfast           You will stand unmoved.
+Denounce            Let no evil go unchallenged.
+Faith               The armour which does not rust or break.
+Repent              They cannot escape their sins.
+Bladefire           Your sword shall cleave the shadows.
+Insight             Misdirection is no refuge.
+Dawnhand            The Lightbringer guides your hand.
+Sustain             You will give your life for the cause.
+Unbowed             For Creation, you stand.
+Banish              The Anathema will not go unchallenged.
+Crusade             Of singular focus and relentless drive.
+Hunt                The light shines on all.
+Hallowed            They shall not leave this holy place.
+Scour               Cleansed in holy fire.
+Decree              By their mandate.
+Retribution         They will be avenged.
+Stoke               To ever greater heights.
+Pyre                Consign them to the flame.
+Flare               Her radiance finds all.
+Deliverance         Deliver one of the faithful to your side.
+Rush                First to fight, last to fail.
+Purify              Corruption shall be burned away.
+Confront            The vanguard, always.
+Martyr              With the last breath, and after.
+Fervour             Victory is at hand.
+Condemn             You are the judge, and you find them wanting.
+Hellsight           The fate that awaits their deeds.
+Bloodsworn          Bond with another via a blood oath.
+Withdraw            The time to act is now.
+Damnation           Let Creation be healed.

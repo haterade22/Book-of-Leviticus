@@ -1,0 +1,375 @@
+# Source: the game's news board classleads, public API https://api.achaea.com/news/classleads/<id>.json (fetched 2026-12-15), the posts of 2020 that came before the first judged post (id below 176).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST classleads 54 1591538820 {"from": "Makarios, the Meticulous", "subject": "Combat tweaks.", "to": "Everyone"}
+A batch of combat adjustments for you all:
+
+Artifice
+--------
+* DESTABILISE LULLABY has been altered. It now strips metawake and insomnia, but does not prevent the reapplication of metawake: it is intended as a post retardation tool rather than a pre one. We do have further retardation adjustments planned, but I think this is a good first step to making it less oppressive.
+
+Crystalism
+----------
+* FOLD has had its syntax changed. You now FOLD PEARLS INTO CRYSTAL and fold all pearls in your inventory at once.
+
+Dragoncraft
+-----------
+* GLIDE has been added to the skill.
+
+Elementalism
+------------
+* TRANSFIX can now be cast with one free arm.
+
+Sculpting
+---------
+* POWDERISE has been sped up.
+
+Sublimation
+------------
+* RESIDUAL's phlegmatic effect now factors the number of stacks of the other three humours into the calculation. Essentially this means bleeding will boost the effect, and so will having more of other humours stacked.
+
+Weaponmastery
+-------------
+* (Two handed): BRAIN when modified by OVERWHELM no longer requires prone. It has also had its scaling on skull fractures altered slightly.
+
+Misc
+----
+* The firetank talisman WREATHE ability has had its cost decreased by a third.
+* Elemental Lords can now PARRY without a weapon.
+
+Enjoy!
+
+Penned by My hand on the 4th of Lupar, in the year 831 AF.
+
+=====POST classleads 55 1595206320 {"from": "Makarios, the Meticulous", "subject": "Classleads.", "to": "Everyone"}
+Here are the first batch of classleads from the latest round.
+
+Ignition
+--------
+* WILDFIRE no longer scales so aggressively with number of exits.
+* BLISTER has been sped up and its damage reduced. It should come out at around the same DPS.
+
+Occultist
+---------
+* Substantial changes. See announce 5242.
+* When an Occultist kills an individual (they must be classed as occultist), all TRUENAMES they have gathered on that target now fade.
+
+Psionics
+--------
+* PERCEPTION will now list who is being locked by who along with the previous information. In the case where the locker has the silent_telepathy power, their name will be concealed but the fact that there is a lock will still be noted: we will see how this goes.
+* PARTIAL VANISH has had its duration increased to 80 seconds: as a result TOTAL VANISH has been increased to 40 seconds.
+
+Spiritlore
+----------
+* PROJECT from the Aelkesh spirit has had its mana cost reduced, its balance is now 2.5 seconds base and the cooldown has been reduced from 20 seconds to 15.
+
+Terminus
+--------
+* LITANY now requires a two way exit.
+* LITANY now accepts a delay between 4 and 10 seconds before it'll trigger the forcing of the actions.
+* LITANY now has a per target cooldown of 30 seconds. There is no cooldown on the ability itself.
+
+Voicecraft
+----------
+* QASIDA can no longer be triggered by the songbird. If we still need to tone this back, I'll consider removing songbird from being able to fire off of EPIC.
+
+Weaving
+-------
+* The caster will now be informed who newly created MIRIADS focus upon.
+
+Zeal
+----
+* GUILT has been sped up slightly.
+* BURN has been sped up slightly.
+
+Misc
+----
+* You can no longer use WANDS OF REFLECTION if you are prone with a broken leg. Having either of these conditions in exclusion remains as before.
+* The AMA-MAALIER legend card no longer prevents elevation changes.
+* Dormant people are now omitted from bounty listings by default. You can view them by appending ALL to the end of the list command.
+* Drawing LEGEND CARDS will now unphase you before the effect activates.
+* Entourages (both player and otherwise) will no longer belost upon ENTERING sewer grates.
+
+Enjoy!
+
+Penned by My hand on the 20th of Mayan, in the year 834 AF.
+
+=====POST classleads 56 1598142480 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+I've just loaded up the second batch of classleads for the latest round. There are some pretty significant ones here:
+
+Artifice
+--------
+* Any magi can now DESTABILISE any vibration: not just the magi who originally embedded said vibration.
+
+Devotion
+--------
+* INQUISITION now has a clear third party failure message.
+
+Domination
+----------
+* DOPPLEGANGER ranged has had its range increased from 3 rooms to 5 (or in line of sight).
+* The HUMBUG primebond passive no longer hits deliverance.
+
+Elementalism
+------------
+* CATACLYSM ranged has had its range increased from 3 rooms to 5 (or in line of sight).
+
+Emulation
+---------
+* Reduced the damage on the most common case for DESTRUCTION a little.
+
+Ignition
+--------
+* CHAR no longer has the previous primalwill effect: instead it now does less damage when INVOKEd but has a significantly faster balance in that case. This should create more opportunity to capitalise off of the afflictions.
+
+Kaido
+-----
+* CHOKE ranged has had its range increased from 3 rooms to 5 (or in line of sight).
+
+Oppression
+----------
+* OPPRESSION has replaced NECROMANCY for Infernals.
+
+
+Pranks
+------
+* THROWing bombs through either a FIREWALL or THORNWALL will now cause the bomb to detonate in the throwers room rather than the adjacent one.
+
+Psionics
+--------
+* IRONWILL can now be targeted at other players. In the case where you target it at the person you have lifebonded it will be the same delay as when targeting it at yourself: in all other cases the channel is twice as long.
+
+Runelore
+--------
+* You can now SKETCH runes on the ground while mounted.
+
+Spiritlore
+----------
+* JUDGEMENT has had its damage reduced a little, but now has a stun effect.
+
+Striking
+--------
+* Elemental fists can now be used to replace another elemental fist. They cannot be used to refresh the timer of their own type. I.e. ice could replace void, but ice could not be used on someone who already has ice.
+* The curing aspect of FLAMEFIST has been increased quite substantially. In practice this is not an issue in one on one combat for the blademaster, so I am giving it a way to be used as an ally support tool with an opportunity cost.
+
+Sublimation
+-----------
+* SPATIAL now includes the caster's room in the effect when used via OVERDRAWing.
+
+Telepathy
+---------
+* CRUSH ranged has had its range increased from 3 rooms to 5 (or in line of sight).
+
+Vision
+------
+* RECOGNITION is now learned very early in the skill.
+
+Weaving
+-------
+* Weaving damage will now use whichever stat is higher between the Psion's inteligence or strength.
+
+Zeal
+----
+* The previous change to PURGE where spiritburn would be cured for bonus damage has been reverted.
+
+Misc
+----
+* Critical hit carryover from the MAYA FIGURINE talisman has had its window of opportunity increased by 3 seconds.
+* The FASTER_INSCRIBING artefact power now increases the maximum number of tarot cards you can inscribe in a batch by 20.
+* Urn mounts now have the same health as pathfinders, and calling them incurs the balance along with initial creation (though slightly less).
+* The ORB OF CONFINEMENT improvement no longer blocks flight and duanathar 100% of the time: it now functions as a standard room hinder effect where these too actions are concerned. It functions as before in the case where you are attempting to fly in and out of the city proper.
+* Blademasters can now wear SCALEMAIL up from RINGMAIL.
+* The GILDED BIT talisman effect now has a 20 minute cooldown and cannot be activated from a city that is not your own. It can be used from outside city limits as previously in all cases.
+
+Enjoy! Get firewall enchantments!
+
+Penned by My hand on the 9th of Phaestian, in the year 837 AF.
+
+=====POST classleads 57 1598547060 {"from": "Makarios, the Meticulous", "subject": "Oppression tweaks", "to": "Everyone"}
+Based on some feedback, I've just loaded up some changes to Oppression:
+
+* You can now have multiple hellforged weapons, but only one of each type. It is intended that you only use one at a time (so only get one effect per combo): this is just for more trivial switching between weapon types and specialisations. To facilitate this, only one oppression effect can fire per combo where dual wielding specs are concerned.
+* To facilitate this, we needed to rework some things, particularly around inline investing. The only change that you should see is that order matters now where it did not: if your hellforged weapon is in your left hand, the effect you want on it will need to go first. Functionally it follows the same rules as envenoming, where previously it technically did not.
+* APOTHEOSIS has seen some small RP and mechanical additions where the champion is concerned.
+* Calling your weapon will now call all of your hellforged weapons to you.
+
+There are some other adjustments I intend on making, though they require a bit more thought before I go ahead with those.
+
+Penned by My hand on the 21st of Sarapin, in the year 838 AF.
+
+=====POST classleads 58 1599150300 {"from": "Makarios, the Meticulous", "subject": "Patches", "to": "Everyone"}
+Just a small batch of patches/tweaks for you today:
+
+Occultism
+---------
+* ENERVATE now gains its bonus to mana drain from the FROZEN affliction as well as from MANALEECH.
+
+Oppression
+----------
+* CONQUEROR now has a short cooldown on firing against players.
+
+Spirituality
+-------------
+* Current ANGEL POWER is now displayed in gmcp for priests. This will likely require you to have summoned your angel at least once in your history for it to appear, for those being pedantic.
+
+Swashbuckling
+-------------
+* HEARTSFURY has been repurposed. It now boosts the defensive power of tune vs denizens. I'm aware this is a pretty significant nerf, but I don't feel we can reasonably keep it as it is or add more passive pressure to bard with an offensive rework.
+
+Misc
+----
+* The aggression cooldown has been lowered to 8 minutes from 10. We may reevaluate this, but I think this is a reasonable reduction with still leaving class switching as nontrivial mid conflict (which is by design).
+
+Enjoy!
+
+Penned by My hand on the 13th of Lupar, in the year 838 AF.
+
+=====POST classleads 59 1601083200 {"from": "Makarios, the Meticulous", "subject": "A small batch of classleads.", "to": "Everyone"}
+Just a small batch of adjustments for you all today:
+
+Physiology
+----------
+* INUNDATE SANGUINE is now very significantly reduced bleeding below 5 stacks of the humour. Once it reaches above this threshold it applies as previously for all stacks.
+
+Telepathy
+---------
+* SCYTHE no longer requires a mindlock if in the target's room.
+
+Weaponmastery
+-------------
+* (Sword and Board): Ferocity will no longer be generated while DEDICATION is active. Attacks under DEDICATION will still keep ferocity from decaying if some has been generated before its use.
+* (Sword and Board): shield attacks are no longer influenced by the clumsiness affliction: only the sword portion of the combination can now miss in this way.
+* Changing your weaponmastery specialisation now respects the aggression cooldown. This does not apply for newbies or for selecting your specialisation if you do not currently have one set.
+
+Misc
+----
+* You can now utilise DASH and similar skills while massed so long as you are wearing a shackle artefact (or themed equivalent).
+
+Enjoy!
+
+=====POST classleads 60 1601488620 {"from": "Makarios, the Meticulous", "subject": "More combat adjustments.", "to": "Everyone"}
+Some more combat changes for you all (some significant ones here for raiders):
+
+Aeonics
+-------
+* TIMEWELL's channel is now interrupted by paralysis, and there is a warning when a timewell is started in an adjacent location. The aim is to give this more reallistic counterplay, so in addition the age is now added at channel initiation rather than termination.
+
+Dragoncraft
+-----------
+* GUT has had its damage vs denizens increased a little. I'll monitor this some more after this change.
+
+Kaido
+-----
+* The penalty to kai choke has been reduced when the bonus conditions are not met. I felt this had swung the skill too far the other way.
+
+Telepathy
+---------
+* MIND CRUSH vs denizens should now scale with magic-relevant stats/artefacts.
+
+Misc
+----
+* When you RUB urn artefacts, if your mount has been slain it shall now tell you how long until you can summon a new one.
+* Daggers, both standard and artefact versions, have been made faster.
+
+Enjoy!
+
+Penned by My hand on the 12th of Chronos, in the year 840 AF.
+
+=====POST classleads 61 1606581180 {"from": "Makarios, the Meticulous", "subject": "Some combat updates", "to": "Everyone"}
+A small batch of combat changes for you all:
+
+Aeonics
+-------
+* DOOM now credits the target of the attack with the kill when interrupting a BOOSTed attempt. This was never intended as a death avoidance skill and more changes may be needed.
+
+Metamorphosis
+-------------
+* PETRIFY no longer requires the afflictions to be given exclusively by the sentinel. I am moving this to the same model as enlighten and will balance these with similar limitations going forward unless something fundamentally changes with how the classes function.
+
+Striking
+--------
+* AIRFIST is now learned much earlier in the skill.
+
+Telepathy
+---------
+* BARRIER now drops on each stage of radiance. To be specific: if player A is radiancing player B and player C has a mind barrier on player A, each tick of the radiance player A is performing will cause the barrier player C is maintaining to be removed.
+
+Weaponmastery
+-------------
+* (Sword and Board): Sword attacks now respect weaponry targeting if you do not specify a limb in the combination command.
+
+Enjoy!
+
+Penned by My hand on the 25th of Ero, in the year 845 AF.
+
+=====POST classleads 62 1607109840 {"from": "Makarios, the Meticulous", "subject": "Some small but relevant adjustments.", "to": "Everyone"}
+Some small changes here, but they went live alongside with the shrines one which is fairly significant to be aware of:
+
+Elementalism
+------------
+* HELLFUMES no longer makes you hungry at such an extreme rate.
+
+Necromancy
+----------
+* BELCH no longer makes you hungry at such an extreme rate.
+
+Occultism
+---------
+* ELDRITCHMISTS no longer makes you hungry at such an extreme rate.
+
+Misc
+----
+* If a shrine loses CONSECRATION due to WORLDBURN being activated, re-consecrating it in the window afterwards no longer conveys protection from DESECRATION. If said shrine was already DESECRATED before the worldburn is activated, CONSECRATION works as before. I'll keep an eye on this to see if more changes are needed.
+* The level 2 ILLUSIONS artefact power (the one conveyed via the LIGHTSPIRE artefact) now gives a bonus to the illusion detecting aspect of LIFEVISION. This does require you have the lifevision defence.
+
+Enjoy!
+
+Penned by My hand on the 21st of Mayan, in the year 845 AF.
+
+=====POST classleads 63 1609051140 {"from": "Makarios, the Meticulous", "subject": "Its elementary.", "to": "Everyone"}
+Kkractle has a very funny idea of what the festive season entails:
+
+Duress
+------
+* New ability: GUST.
+
+Ignition
+--------
+* New ability: EXTINCTION.
+
+Enjoy!
+
+Penned by My hand on the 10th of Chronos, in the year 847 AF.
+
+=====POST classleads 64 1609341780 {"from": "Makarios, the Meticulous", "subject": "Further updates", "to": "Everyone"}
+Some more changes:
+
+Crystalism
+----------
+* You may now specify a tuning for the HARMONY vibration when you EMBED it. See the abfile for the syntax.
+
+Groves
+------
+* TEND now adds a flat amount of sunlight energy (2000) to the grove rather than 10% of the current amount. This can still go above the cap and has the same cooldown as previously.
+
+Reclamation
+-----------
+* You may now utilise the SMOTHER ability to expand your network while firefighting. See the abfile for details.
+
+Weaponmastery
+-------------
+* (Two handed): The relevant weapon-based raze skills now handle REFLECTIONS correctly.
+
+Zeal
+----
+* The VERSES now omits verses with no restrictions by default to cut down on information: you can opt in to the full list with VERSES ALL.
+
+Misc
+----
+* TSOL'AA now recover faster from SWING UP/DOWN in forests.
+
+Enjoy!
+
+Penned by My hand on the 15th of Sarapin, in the year 848 AF.
+

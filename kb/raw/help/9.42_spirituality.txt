@@ -1,0 +1,57 @@
+9.42 Spirituality
+
+       PREV |                                                   | NEXT
+       9.41 | Spiritlore                               Striking | 9.43
+
+The abilities in Spirituality revolve around two main things: Guardian Angels
+and Spiritual Maces. When you gain the skill of Spirituality, you will also get
+a guardian angel, who will stay with you forever. Generally speaking, your
+angel will only act in a defensive capacity, except when it involves Chaos
+Entities. Angels and Entities have a long-standing hatred of each other.
+
+Spiritual maces, on the other hand, form the core of a Priest's offensive
+ability. By using them in different ways, the Priest gains the ability to cause
+damage, smash limbs, and cause a variety of other effects, including the feared
+Judgement, where a Priest stands in Judgement of an adventurer. Failing the
+judgement means death. This is, of course, an ability that only the most
+powerful of Priests may perform.
+
+Unless there is a help scroll on an ability (which there are for all the
+mace-related abilities), the syntax to use an ability is ANGEL <ability name>.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Summon              Summon your angel to your side.
+Touch               Assess the power of your angel.
+Mace                Summon a spiritual mace to aid you.
+Shine               Cause your guardian angel to radiate light.
+Call                Call your mace to you when you have lost it.
+Aura                Shield yourself with an aura of protection.
+Panic               Ask your angel to cause terror in a chosen victim.
+Fortify             Boost your angel's power with your own health.
+Watch               Have your angel keep watch on your enemies.
+Smash               Deal a crushing blow to one of your opponent's limbs.
+Rest                Causes your angel to conserve her power.
+Drain               Gain health from your angel.
+Heresy              Summon rage at the heretics and hunt them with fervour.
+Seek                Have your angel report on another person.
+Mindread            Your angel reports to you on local conversations.
+Push                Make the unbelievers kneel.
+Beckon              Draws in people from adjacent locations.
+Sear                Order your angel to sear an unlucky adventurer.
+Judgement           Pass a sentence of death upon the evil.
+Strip               Order your angel to strip a defence from a heretic.
+Ripples             Your angel watches for chaos ripples.
+Ward                Cause fear in most chaos entities.
+Chasten             Deal a mind-numbing blow to an enemy.
+Presences           Searches out all in the local area.
+Lift                Raise up your congregation.
+Trace               Have your angel report on someone's movement.
+Sap                 Order your angel to sap the mental strength of an enemy.
+Care                Have your angel care for your physical well-being.
+Refuge              Have your angel transport you to a place of safety.
+Empathy             Have your angel heal you regularly.
+Power               Increase your angel's power through use of mana.
+Contemplate         Perceive the state of another's mental strength.
+Sacrifice           Full restoration of self at great cost to your angel.
+Absolve             Command your angel to tear the soul from your enemy.

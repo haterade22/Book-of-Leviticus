@@ -1,0 +1,36 @@
+# ab shikudo  (2026-12-17T12:51:42Z)
+Abilities in Shikudo:
+-------------------------------------------------------------------------------
+Path                 Switch to a new school of study.
+Combo                Combine attacks to devastate your foes.
+Tykonos              A highly defensive form.
+Thrust               The most basic of strikes.
+Gripping             Hold fast to your staff against all odds.
+Shatter              Brush aside the shields of your foes.
+Willow               A form which emphasises speed.
+Dart                 A swift strike to snap bones.
+Kata                 The true art of Shikudo.
+Flashheel            A swift kick to damage joints.
+Risingkick           A high kick targeting the head or torso.
+Sweep                A prone opponent is at their most vulnerable.
+Hiraku               Some people simply talk too much.
+Rain                 Countless drops to conquer mountains.
+Hiru                 Rattle their skull with a strike from your staff.
+Ruku                 Numb the ribs or arms with a swift blow from your staff.
+Frontkick            Bring them down to the ground.
+Kuro                 A lower strike to numb the legs.
+Oak                  Unbent, unbroken.
+Livestrike           Rob them of breath with a single blow.
+Nervestrike          Deny them control.
+Gaital               The deceptive form of legend.
+Attrition            The death of a thousand strikes.
+Needle               Rob them of breath.
+Spinkick             A crushing kick backed up by momentum.
+Dawnkick             As inexorable as the rising Sun.
+Maelstrom            A form of death.
+Hyperfocus           A single opportunity is enough.
+Jinzuku              A sharp thrust to the kidneys.
+Crescent             The deadly Kai-enhanced kick.
+Dispatch             Beware an angered Shikudo practitioner.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

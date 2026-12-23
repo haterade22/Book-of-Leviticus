@@ -1,0 +1,22 @@
+6.26.2 Tanneries
+
+       PREV |                                                   | NEXT
+     6.26.1 | The Commodities Market                       LOGS | 6.27
+
+When animal skins are acquired by someone with Gathering they can be taken to
+the tannery in El'Jazira to be processed.
+
+When in the tannery, use the TANNERY command.
+
+TANNERY DELIVER <number of skins>
+
+One skin will become one leather with a thirty gold service charge.
+
+Anyone can drop skins off at the tannery.
+
+The tannery has a maximum capacity of 4500, and a single person can only drop
+off 50 skins per month.
+
+Leather will be delivered at the end of the Achaean month.
+
+See HELP GATHERING for details on butchering for skins.

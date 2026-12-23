@@ -1,0 +1,18 @@
+# classlead show 402  (2026-12-17T05:38:50Z)
+Report #402
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 1
+Skill       : Avoidance      Ability     : Epitomise
+-------------------------------------------------------------------------------
+Problem:
+In CLASSLEADS #170, EPITOMISE was changed so that it continues to work through standard hinders such as paralysis, prone, and impale. However, these conditions still prevent the initial activation of EPITOMISE, skewing encounters towards groups that can pivot onto and lock down one target the quickest (ie. hinder and execute before their opponent can EPITOMISE). This is particularly egregious when facing groups that can source transfix/web/impale due to the time taken to writhe (2.5 seconds), writhe counting separately for each affliction, and the easy chainability/stackability of these afflictions.
+-------------------------------------------------------------------------------
+Solution #1:
+Allow EPITOMISE to be activated while paralysed/prone/impaled/etc.
+Solution #2:
+Create an "aura" preventing the chaining of consecutive writhe afflictions by different people, so that you can at least EPITOMISE late.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Agree with solution 1, cast requirements should match fire requirements
+-------------------------------------------------------------------------------

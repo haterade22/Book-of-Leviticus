@@ -1,0 +1,10 @@
+# Source: our wade death log 2026-12-17_094851 (the Mudlet profile, wades/deaths/2026-12-17_094851.txt), lines 3767 and 3818, copied verbatim 2026-12-17 by the PM session. Ripple 46, Torrential.
+09:48:45.325 You are no longer stunned.
+09:48:45.325 09:48:45:325 [5074] [97] |(544977|100%)|[ [ 29? shiv ra1 dissonance burns(5) ]]  
+09:48:45.412 You cannot fly while under water.
+09:48:45.412 09:48:45:413 [5074] [97] |(544977|100%)|[ [ 29? shiv ra1 dissonance burns(5) ]]  
+...
+09:48:47.037 (MNEM): [explore] [swarm] no DIAGNOSE yet: escape mode: an escape is leaving the room.
+09:48:47.098 09:48:47:098 [3104] [100] |(544977|100%)|[ [ 35? shiv SPB burns(4) ]]  
+09:48:47.182 You cannot fly while under water.
+09:48:47.182 09:48:47:182 [3104] [100] |(544977|100%)|[ [ 35? shiv SPB burns(4) ]]  

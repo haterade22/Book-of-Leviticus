@@ -1,0 +1,44 @@
+4.10 YOUR PERSONAL DESCRIPTION
+
+       PREV |                                                   | NEXT
+        4.9 | CHILDREN                       The CONFIG command | 4.11
+
+Command Summary:
+-----------------
+DESCRIBE SELF <description here>
+DESCRIBE SELF +
+DESCRIBE SELF <HAIR/BALD*, EYES, COMPLEXION, HEIGHT, BUILD> <text*>
+LOOK <person> <HAIR, EYES, COMPLEXION, HEIGHT, BUILD>
+NOTE - To clear a described option, simply enter the command again without a modifier, i.e., DESCRIBE SELF HAIR will clear it.
+
+The <description here> is limited to 2034 characters in length.
+
+Do not include clothing, your gender, race, or what you are carrying or
+wielding: those are already shown automatically when someone looks at you.
+
+Otherwise, you may say pretty much whatever you want. Keep in mind that it will
+be placed like this:
+Example is race. <What this person looks like.>.
+
+For instance, let's say that Siranae, a human, had set her description to "She
+is a large, burly, and exceptionally hairy person." Those examining her would
+see: Siranae is a Human. She is a large, burly, and exceptionally hairy person.
+
+Please use good taste when writing your description. Further, please remember
+that adding clothes to your description will look silly, as they may
+contradict with what you are, in reality, wearing.
+
+As a rule, do not tell people what to feel or do when they look at you! Just
+present what they would see. See HELP STYLE for some extended info on writing
+in Achaea in general.
+
+Additional information:
+------------------------
+	BALD does not require a text.
+	BALD will impact some emotes.
+	People can view this by LOOK <person> <HAIR, EYES, COMPLEXION, HEIGHT, BUILD>
+	
+NOTE: The text can only be a maximum of 75 characters. These must remain tasteful and lore friendly!
+
+       PREV |                                                   | NEXT
+        4.9 | CHILDREN                       The CONFIG command | 4.11

@@ -1,0 +1,16 @@
+19.25.14 Glittering Mud
+
+       PREV |                                                   | NEXT
+   19.25.13 | Giftcards                          Sparkling Snow | 19.25.15
+
+The handful of glittering mud is a consumable item that can be applied to many resetting items, giving them a special, Seleucarian-themed description!
+ 
+The item must be resetting to you, loyal to you, and in your inventory.
+ 
+Currently viable items are: rings, bracelets, boots, belts, armour (not morphing), wings, shields, earrings, pendants, cloaks, capes, diadems, talismans, amulets, gauntlets, goggles, staves, and robes. If you have a resetting item that can be interacted with by any of these terms, then the mud will alter its description!
+
+PROBE <mudID> <RING/BRACELET/BOOTS/BELT/ARMOUR/WINGS/SHIELD/EARRING/PENDANT/CLOAK/CAPE/DIADEM/TALISMAN/AMULET/GAUNTLETS/GOGGLES/STAFF/ROBES> to see what they will turn into!
+
+PUSH <mudID> <itemID> to change the description (this will consume the mud)
+ 
+Mud can be traded in via the Promo Tradein command.

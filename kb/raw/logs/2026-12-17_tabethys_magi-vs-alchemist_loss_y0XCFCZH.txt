@@ -1,0 +1,2822 @@
+5576h, 5108m ckdb- [😤 ⏰ tem tem]  (|||) (|||)
+Nothing can be seen here by that name.
+5576h, 5108m cekdb- [😤 ⏰ tem tem] (4.69) (|||) (|||)
+[System]: Prepended GET PEARL|GET GOLD|PUT GOLD IN PACK to your freestand queue.
+5576h, 5108m cekdb- [😤 ⏰ tem tem]  (|||) (|||)
+[stu 0.45 wea 0.31 sen 0.26 clu 0.26 shy 0.22 hea 0.26 diz 0.22 dis 1.00]
+[stu 0.45 wea 0.31 sen 0.26 clu 0.26 shy 0.22 hea 0.26 diz 0.22 dis 1.00]
+[stu 0.45 wea 0.31 sen 0.26 clu 0.26 shy 0.22 hea 0.26 diz 0.22 dis 1.00]
+[System]: All queued commands cleared.+fs PVP
+5576h, 5108m cekdb- [😤 ⏰ tem tem]  (|||) (|||)
+You may eat another plant or mineral.
+5576h, 5108m cekdb- [😤 ⏰ tem tem]  (|||) (|||)
+[stu 0.45 wea 0.31 sen 0.26 clu 0.26 shy 0.22 hea 0.26 diz 0.22 dis 1.00]
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: Scenario serpent ended.
+5576h, 5108m cekdb- [⏰ tem tem]  (|||) (|||)
+You may drink another health or mana elixir.
+5701h, 5262m cekdb- [⏰ tem tem]  (|||) (|||)
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+5701h, 5778m cekdb- [⏰ tem tem]  (|||) (|||)
+Beneath a mossy overhang. (indoors)
+--- v2344 ---
+          | 
+-[ ]-[ ] [ ]-
+\ |   | /
+ [ ] [+]
+             
+             
+             
+-- -2:-3:0 --
+An enormous monolithic rock juts out over the granite path as it enters this dimly lit cavern. 
+Incessant winds whistle through the entrance, lifting up grit and dust in a choking cloud that mixes
+with the dampness inside to create a muddy layer underfoot. Rust-brown stains and strewn fragments 
+of bone litter the rocks all around, an ominous omen about what lies deeper within. Exuding umbral 
+menace, a phantom jaguar is crouched here. A fiery efreeti spins madly here. A massive creature of 
+rock and earth sits immobile as a stone. A small forest of sharpened crystals protrudes from the 
+ground.
+You see exits leading north and northeast.
+5701h, 5778m cekdb- [⏰ tem tem]  (|||) (|||)
+You may eat another plant or mineral.
+5701h, 5778m cekdb- [⏰ tem tem]  (|||) (|||)
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+5701h, 5778m cekdb- [tem tem]  (|||) (|||)
+You may eat another bit of irid moss or potash.
+5701h, 5688m cekdb- [tem tem]  (|||) (||-)
+You may eat another plant or mineral.
+5701h, 5688m cekdb- [tem tem]  (|||) (||-)
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your phlegmatic humour drains some.
+5701h, 5688m cekdb- [tem tem]  (|||) (||-)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+5701h, 5688m ckdb- [tem tem]  (|||) (||-)
+[stu 0.45 wea 0.31 sen 0.26 clu 0.26 shy 0.22 hea 0.26 diz 0.22 dis 1.00]
+You may eat another plant or mineral.
+You may drink another health or mana elixir.
+5701h, 5688m ckdb- [tem tem]  (||-) (||-)
+You may utilise the tree tattoo again.
+5701h, 5688m ckdb- [tem tem]  (||-) (||-)
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your phlegmatic humour drains some.
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+5701h, 6819m ckdb- [tem tem]  (||-) (||-)
+You feel an aura of rebounding surround you.
+5701h, 6819m ckdb- [tem tem]  (||-) (||-)
+5701h, 6819m ckdb- [tem tem]  (||-) (||-)
+Citizen                                                   Rank CT  Class
+-------                                                   ---- --  -----
+Tyndran Tabethys Aristata, Tyrannical Butcher of Ba...      6  On  Magi
+Eradicator Maldrantus                                       2  On  Depthswalker
+Tomekeeper Harkon d'Ivoire, Scourge of His Legion           3  On  Black Dragon
+Sir Arador Aristata, Knight of Mhaldor                      6  On  Infernal
+Holocaust King Aegoth Aristata, the Dread Hand              6  On  Magi
+Eradicator Talo                                             2  On  Water Elemental
+Eradicator Valkyri                                          2  On  Infernal
+Legendary 'SB' Sprucebruce, Jagganeth of His Legion         3  On  Apostate
+5701h, 6819m ckdb- [tem tem]  (||-) (||-)
+Post successful! Link: https://ada-young.com/pastebin/VdREcBvQ
+You may eat another plant or mineral.
+5701h, 6819m ckdb- [tem tem]  (||-) (||-)
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your phlegmatic humour drains back to normal levels.
+5701h, 6819m ckdb- [tem]  (||-) (||-)
+Current event: Rampage
+Player               Location
+----------------------------------------------------------------------
+Tabethys             Beneath a mossy overhang               (2344)
+Maldrantus           Southern Modi River                    (2365)
+Belaziel             Southern Modi River                    (2365)
+Naytorlin            Junction in the arena                  (2348)
+5701h, 6819m cxkdb- [tem]  (2)(||-) (||-)
+[stu 0.45 wea 0.31 sen 0.26 clu 0.26 shy 0.22 hea 0.26 diz 0.22 dis 1.00]
+Events throughout the land:
+   Delos:         Rampage              (started) (bloodbath/11)
+   Aegis:         None
+   Ashtan:        None
+   Hashan:        None
+   Eleusis:       None
+   Cyrene:        None
+   Mhaldor:       Duel
+   Targossas:     None
+   Aster:         None
+   Oniar:         None
+Total Events: 2
+To see a specific event: ES <arena>
+6015h, 6801m cxkdb- [tem]  (||-) (||-)
+You may eat another plant or mineral.
+6015h, 6801m cxkdb- [tem]  (||-) (||-)
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your choleric humour drains back to normal levels.
+6015h, 6801m cxkdb-   (||-) (||-)
+You have recovered balance on all limbs.
+6015h, 6799m ckdb-   (||-) (||-)
+[System]: All queued commands cleared.+f STAND|STAND|NE|P MIRROR HERE=f STAND|STAND|NE|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Granite path through the arena. (road)
+--- v2346 ---
+    \
+     [ ]
+      | 
+-[ ] [+]-[ ]
+  | /     | \
+ [ ]     [ ]
+             
+-- -1:-2:0 --
+The sky darkens with the onset of night.
+You see exits leading north, east, and southwest.
+What do you wish to examine?
+6015h, 6799m ckdb-   (||-) (||-)
+You may drink another health or mana elixir.
+6015h, 6799m ckdb-   (||-) (||-)
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Nearing the Gaian Forest. (road)
+--- v2359 ---
+\
+ [ ]
+  | 
+ [ ]-[+]
+/     | \   /
+     [ ] [ ]
+            \
+-- 0:-2:0 ---
+The sky darkens with the onset of night. A large stone monument stands along the wayside here. A 
+sigil in the shape of a small, rectangular monolith is on the ground.
+You see exits leading southeast, south, and west.
+What do you wish to examine?
+6015h, 6799m ckdb-   (||-) (||-)
+You may eat another plant or mineral.
+6015h, 6799m ckdb-   (||-) (||-)---
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+6140h, 6885m cekdb-  (1.56) (||-) (|--)
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6140h, 6885m cekdb-   (||-) (|--)
+You have recovered equilibrium.
+6140h, 6780m ckdb-   (|--) (|--)
+Your lungs have recovered enough to smoke another mineral or plant.
+6140h, 6780m ckdb-   (|--) (|--)
+A chorus of vibrating tones can be heard.
+6140h, 6780m ckdb-   (|--) (|--)
+You call upon the power of the elements to extend the life of your vibrations.
+6140h, 6580m cekdb-  (2.34) (|--) (|--)
+You have recovered equilibrium.
+6140h, 6580m ckdb-   (|--) (|--)
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+6140h, 7616m ckdb-   (|--) (|--)
+You call upon the elements to muffle your crystalline vibrations.
+6140h, 7348m cekdb-  (2.73) (|--) (|--)
+[System]: All queued commands cleared.+fs VIBES MUFFLE
+6140h, 7348m cekdb-   (|--) (|--)
+You have recovered equilibrium.=fs VIBES MUFFLE
+You call upon the elements to muffle your crystalline vibrations.
+6280h, 7157m cekdb-  (2.73) (|--) (|--)
+You feel an aura of rebounding surround you.
+6280h, 7062m cekdb-   (|--)
+You may drink another health or mana elixir.
+6280h, 7062m cekdb-   (|--)
+You have recovered equilibrium.
+6280h, 7216m ckdb-   
+6280h, 7216m ckdb-   
+The following vibrations reside here:
+Vibration      Owner           Timer
+--------------------------------------------------------------------------
+Dissipate      Tabethys        Muffled
+Palpitation    Tabethys        Muffled
+Tremors        Tabethys        Muffled
+Adduction      Tabethys        Muffled
+Harmony        Tabethys        Muffled
+Creeps         Tabethys        Muffled
+Oscillate      Tabethys        Muffled
+Disorientation Tabethys        Muffled
+Energise       Tabethys        Muffled
+Forest         Tabethys        Muffled
+Gravity        Tabethys        Muffled
+Dissonance     Tabethys        Muffled
+Lullaby        Tabethys        Muffled
+Plague         Tabethys        Muffled
+6280h, 7216m cekdb-  (0.78) 
+You have recovered equilibrium.
+6280h, 7216m ckdb-   
+6280h, 7078m ckdb-   
+The following vibrations reside here:
+Vibration      Owner           Timer
+--------------------------------------------------------------------------
+Dissipate      Tabethys        Muffled
+Palpitation    Tabethys        Muffled
+Tremors        Tabethys        Muffled
+Adduction      Tabethys        Muffled
+Harmony        Tabethys        Muffled
+Creeps         Tabethys        Muffled
+Oscillate      Tabethys        Muffled
+Disorientation Tabethys        Muffled
+Energise       Tabethys        Muffled
+Forest         Tabethys        Muffled
+Gravity        Tabethys        Muffled
+Dissonance     Tabethys        Muffled
+Lullaby        Tabethys        Muffled
+Plague         Tabethys        Muffled
+6280h, 7040m cekdb-  (0.78) 
+You have recovered equilibrium.
+6280h, 7040m ckdb-   
+Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim (female Siren)
+You are level 109 (3rd Stratum of Puissance) and 21.83% of the way to the next level.
+Health:       6280 / 6280     Mana:         7040 / 7735
+Endurance:   27105 /27105     Willpower:   28306 /30375
+Strength: 12  Dexterity: 12  Constitution: 15  Intelligence: 17
+You are a full member in the Magi class.
+6280h, 7040m ckdb-   
+Aegoth, Alyna, Arador, Arcturus, Arda, Argyle, Armali, Avira, Baptiste, Bartholomeus, Belaziel, 
+Blackwillow, Borcan, Caity, Charnelian, Chikoo, Dominius, Drefan, Driden, Dunn, Ehene, Eoka, Eovae, 
+Erinos, Etumaalo, Glutami, Harkon, Ianara, Ildiko, Ildiko, Ilsevar, Jarkis, Jei, Jiriyumashi, 
+Kassie, Khuxis, Killian, Kuriel, Kutcher, Landon, Laytron, Lexa, Lyrielle, Maldrantus, Merador, 
+Mhuswys, Minkai, Mizik, Mornath, Mycen, Naytorlin, Naz, Puxi, Ranara, Romeo, Sadey, Saphyria, 
+Serahfyna, Shalana, Shirszae, Sjeng, Slangen, Sprucebruce, Tabethys, Talo, Tashigawa, Tazra, Tersus,
+Thelek, Thoralyn, Thundarsa, Ticca, Trendric, Tsia, Tyni, Valkyri, Veldrin, Vesperyn, Xylarys, Yjai,
+Zalydd, and Zargoth.
+Plus another 8 whose presence you cannot fully sense (82 total).
+6280h, 7040m ckdb-   
+You create a pool of water in the air in front of you and look through it, sensing Naytorlin at 
+Junction in the arena.  (2348)
+From your knowledge, that room is in Matsuhaman Arena.
+6280h, 7093m cekdb-  (0.78) 
+You have recovered equilibrium.
+6280h, 7093m ckdb-   
+You close your eyes momentarily and extend the range of your vision, seeking out the presence of 
+Belaziel.
+Though too far away to accurately perceive details, you see that Belaziel is in the Modi River.
+6280h, 7134m cekdb-  (0.78) 
+You have recovered equilibrium.
+6280h, 7134m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE=f STAND|STAND|W|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Granite path through the arena. (road)
+--- v2346 ---
+    \
+     [ ]
+      | 
+-[ ] [+]-[ ]
+  | /     | \
+ [ ]     [ ]
+             
+-- -1:-2:0 --
+The sky darkens with the onset of night.
+You see exits leading north, east, and southwest.
+What do you wish to examine?
+6280h, 7134m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|N|P MIRROR HERE=f STAND|STAND|N|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Windy path. (road)
+--- v2347 ---
+  | 
+-[ ]
+    \
+     [+]
+      | 
+-[ ] [ ]-[ ]
+  | /     | \
+-- -1:-1:0 --
+The sky darkens with the onset of night.
+You see exits leading south and northwest.
+What do you wish to examine?
+6280h, 7038m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|NW|P MIRROR HERE=f STAND|STAND|NW|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Junction in the arena. (road)
+--- v2348 ---
+    \   /
+     [ ]
+      | 
+ [ ]-[+]
+/       \
+         [ ]
+          | 
+-- -2:0:0 ---
+The sky darkens with the onset of night. A badly decomposed corpse lies here, impaled by a narrow 
+bone. A bloody note on it reads, 'This is ... .nd o. ..ose who wo... trifle with...' Page Naytorlin,
+Shadow Guard is here. His features are obscured by a mask of lifevision.
+You see exits leading north, southeast, and west.
+What do you wish to examine?
+6280h, 7038m ckdb-   
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your melancholic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+You feel a tightening sensation grow in your lungs.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and phlegmatic 
+humours.
+Your mind is wracked by residual energy.
+6280h, 6342m ckdb- [😤 ⏰ tem]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+6280h, 6858m ckdb- [⏰ tem]  
+[System]: All queued commands cleared.+f STAND|STAND|SE|P MIRROR HERE=f STAND|STAND|SE|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Windy path. (road)
+--- v2347 ---
+  | 
+-[ ]
+    \
+     [+]
+      | 
+-[ ] [ ]-[ ]
+  | /     | \
+-- -1:-1:0 --
+The sky darkens with the onset of night.
+You see exits leading south and northwest.
+What do you wish to examine?
+6280h, 6856m ckdb- [⏰ tem]  
+You may eat another plant or mineral.
+6280h, 6856m ckdb- [⏰ tem]  
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+6280h, 6856m ckdb- [tem]  
+[System]: All queued commands cleared.+f STAND|STAND|S|P MIRROR HERE=f STAND|STAND|S|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Granite path through the arena. (road)
+--- v2346 ---
+    \
+     [ ]
+      | 
+-[ ] [+]-[ ]
+  | /     | \
+ [ ]     [ ]
+             
+-- -1:-2:0 --
+The sky darkens with the onset of night.
+You see exits leading north, east, and southwest.
+What do you wish to examine?
+6280h, 6856m ckdb- [tem]  
+[System]: All queued commands cleared.+f STAND|STAND|N|P MIRROR HERE=f STAND|STAND|N|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Windy path. (road)
+--- v2347 ---
+  | 
+-[ ]
+    \
+     [+]
+      | 
+-[ ] [ ]-[ ]
+  | /     | \
+-- -1:-1:0 --
+The sky darkens with the onset of night.
+You see exits leading south and northwest.
+What do you wish to examine?
+6280h, 6856m ckdb- [tem]  
+You may eat another plant or mineral.
+6280h, 6843m ckdb- [tem]  
+You may drink another health or mana elixir.
+6280h, 6843m ckdb- [tem]  
+[Curing]: EAT ANTIMONY
+You eat an antimony flake.
+Your melancholic humour drains back to normal levels.
+6280h, 6843m ckdb-   
+You may eat another plant or mineral.
+6280h, 6899m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|NW|P MIRROR HERE=f STAND|STAND|NW|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Junction in the arena. (road)
+--- v2348 ---
+    \   /
+     [ ]
+      | 
+ [ ]-[+]
+/       \
+         [ ]
+          | 
+-- -2:0:0 ---
+The sky darkens with the onset of night. A badly decomposed corpse lies here, impaled by a narrow 
+bone. A bloody note on it reads, 'This is ... .nd o. ..ose who wo... trifle with...' Miniature hands
+clasped patiently, a diminutive homunculus stands here, its features bearing an uncanny resemblance 
+to Naytorlin. Page Naytorlin, Shadow Guard is here. His features are obscured by a mask of 
+lifevision.
+You see exits leading north, southeast, and west.
+What do you wish to examine?
+6280h, 6899m ckdb-   ---
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+6280h, 6833m cekdb-  (1.56) 
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6280h, 6833m cekdb-   
+A diminutive homunculus resembling Naytorlin begins to follow Naytorlin obediently.
+6280h, 6831m cekdb-   
+You have recovered equilibrium.
+6280h, 6831m ckdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 6831m ckdb-   
+6280h, 6831m ckdb-   
+A chorus of vibrating tones can be heard.
+6280h, 6734m ckdb-   +
+6280h, 6734m ckdb-   
+[wea 0.31 sen 0.26 hea 0.26 dis 1.00 clu 0.26 par 1.00 shy 0.22 diz 0.22 stu 0.45]
+                                                                                             plague
+6280h, 6734m ckdb-   
+Naytorlin eats a magnesium chip.
+6280h, 6734m ckdb-   
+[shy 0.22 wea 0.31 diz 0.22 clu 0.26 sen 0.26 stu 0.45 hea 0.26 dis 1.00]
+6280h, 6734m ckdb-   
+[shy 0.22 wea 0.31 diz 0.22 clu 0.26 sen 0.26 stu 0.45 hea 0.26 dis 1.00]
+Naytorlin takes a drink from an oaken vial.
+6280h, 6734m ckdb-   
+[shy 0.22 wea 0.31 diz 0.22 clu 0.26 sen 0.26 stu 0.45 hea 0.26 dis 1.00]
+Your target is now: Naytorlin (an adventurer)
+6280h, 6734m ckdb-   
+6280h, 6734m ckdb-   
+Naytorlin is already an enemy.
+6280h, 6734m ckdb-   
+(||||||||||||||||||||) 5980 100%
+[shy 0.22 wea 0.31 diz 0.22 clu 0.26 sen 0.26 stu 0.45 hea 0.26 dis 1.00]
+6280h, 6668m ckdb-   
+[shy 0.22 wea 0.31 diz 0.22 clu 0.26 sen 0.26 stu 0.45 hea 0.26 dis 1.00]
+You are not in a group at present.
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+You cease wielding an exquisite Mhaldorian staff of sterling silver in your right hand.
+You cease wielding a Shield of Absorption in your left hand.
+You start to wield an exquisite Mhaldorian staff of sterling silver in your left hand.
+You start to wield a Shield of Absorption in your right hand.
+You: Staffcast Horripilation -> Naytorlin
+You: Glacial -> Naytorlin
+The reflective barrier surrounding Naytorlin reflects part of your attack back at you. -313 (cold) 
+5967h, 6568m cekdb-  (1.56) 
+[shy 0.22 wea 0.31 diz 0.22 clu 0.26 sen 0.26 stu 0.45 hea 0.26 dis 1.00]
+[shy 0.22 wea 0.31 diz 0.22 clu 0.26 sen 0.26 stu 0.45 hea 0.26 dis 1.00]
+[System]: All queued commands cleared.+fs PVP
+6280h, 6643m cekdb-   
+As your attack falls, Naytorlin's reflective barrier shatters and reflects the attac-166 (magical) 
+k.
+6114h, 6643m cekdb-                                                                     palpitation
+6114h, 6643m cekdb-   
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 0.31 sen 0.26 hea 0.26 dis 1.00 clu 0.26 shy 0.22 stu 0.45 diz 0.22 bur 1.00]
+6114h, 6643m cekdb-   
+Naytorlin takes some salve from a vial and rubs it on his body.
+6114h, 6643m cekdb-   
+[shy 0.22 wea 0.31 clu 0.26 sen 0.26 stu 0.45 hea 0.26 diz 0.22 dis 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You cease wielding a Shield of Absorption in your right hand.
+You cease wielding an exquisite Mhaldorian staff of sterling silver in your left hand.
+You start to wield a Shield of Absorption in your left hand.
+You start to wield an exquisite Mhaldorian staff of sterling silver in your right hand.
+You: Magma -> Naytorlin
+Earth: Brokenleftarm -> Naytorlin
+You direct your will against the temperance elixir which protects Naytorlin and it burns away.
+(|||||||||||||||||---) 5225 87%
+[shy 0.22 wea 0.31 clu 0.26 sen 0.26 stu 0.45 hea 0.26 diz 0.22 dis 1.00]
+6114h, 6517m cekdb-  (1.79) (|--) (|--)
+[wea 0.31 sen 0.26 bro 1.00 dis 1.00 clu 0.26 hea 0.26 stu 0.45 diz 0.22 shy 0.22]
+Naytorlin's aura of weapons rebounding disappears.
+[wea 0.31 sen 0.26 bro 1.00 dis 1.00 clu 0.26 hea 0.26 stu 0.45 diz 0.22 shy 0.22]
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+You feel a tightening sensation grow in your lungs.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and phlegmatic 
+humours.
+6114h, 6517m cekdb- [😤 ⏰ tem]  (|--) (|--)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+Naytorlin takes a long drag off his pipe.
+6114h, 7113m cekdb- [⏰ tem]  (|--) (|--)
+[wea 0.31 sen 0.26 bro 1.00 dis 1.00 clu 0.26 hea 0.26 stu 0.45 diz 0.22 shy 0.22]
+[wea 0.31 sen 0.26 bro 1.00 dis 1.00 clu 0.26 hea 0.26 stu 0.45 diz 0.22 shy 0.22]
+[wea 0.31 sen 0.26 bro 1.00 dis 1.00 clu 0.26 hea 0.26 stu 0.45 diz 0.22 shy 0.22]
+[System]: All queued commands cleared.+fs PVP
+6114h, 7018m cekdb- [⏰ tem]  (|--) (|--)
+Naytorlin takes some salve from a vial and rubs it on his arms.
+6114h, 7016m cekdb- [⏰ tem]  (|--) (|--)
+[stu 0.45 wea 0.31 shy 0.22 sen 0.26 clu 0.26 hea 0.26 diz 0.22 dis 1.00]
+                                                                                            tremors
+6114h, 7016m cekdb- [⏰ tem]  (|--) (|--)                                                   energise
+6114h, 7016m cekdb- [⏰ tem]  (|--) (|--)
+[stu 0.45 wea 0.31 shy 0.22 sen 0.26 clu 0.26 hea 0.26 diz 0.22 dis 1.00]
+Naytorlin takes a drink from an elegant diamond vial.
+6114h, 7016m cekdb- [⏰ tem]  (|--) (|--)
+[stu 0.45 wea 0.31 shy 0.22 sen 0.26 clu 0.26 hea 0.26 diz 0.22 dis 1.00]
+(|||||||||||||||||---) 5118 85%
+[stu 0.45 wea 0.31 shy 0.22 sen 0.26 clu 0.26 hea 0.26 diz 0.22 dis 1.00]
+6114h, 6950m cekdb- [⏰ tem]  (|--) (|--)
+You may eat another plant or mineral.
+6114h, 6950m cekdb- [⏰ tem]  (|--) (|--)
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Naytorlin
+The skin of Naytorlin begins to dry and crack as he grows pale.
+Fire: Scalded > Burning -> Naytorlin
+Water: Frostbite -> Naytorlin
+You may not assess someone again so soon after doing so previously.
+6114h, 6920m cekdb- [tem] (1.79) (|--) (|--) (||-)
+[wea 1.00 sen 0.36 hea 0.36 dis 1.00 shy 0.23 clu 0.36 stu 0.46 nau 1.00 diz 0.23 bur 1.00]
+[wea 1.00 sen 0.36 shy 0.23 dis 1.00 nau 1.00 hea 0.36 clu 0.36 fro 1.00 stu 0.46 diz 0.23 bur 1.00]
+You feel an aura of rebounding surround you.
+6114h, 6920m cekdb- [tem]  (|--) (|--) (||-)
+Naytorlin eats a ferrum flake.
+Naytorlin takes a drink from an elegant diamond vial.
+6114h, 6920m cekdb- [tem]  (|--) (|--) (||-)
+[wea 1.00 sen 0.36 hea 0.36 dis 1.00 shy 0.23 clu 0.36 fro 1.00 stu 0.46 diz 0.23 bur 1.00]
+You may not assess someone again so soon after doing so previously.
+6114h, 6920m cekdb- [tem]  (|--) (|--) (||-)
+[wea 1.00 sen 0.36 hea 0.36 dis 1.00 shy 0.23 clu 0.36 fro 1.00 stu 0.46 diz 0.23 bur 1.00]
+Naytorlin takes some salve from a vial and rubs it on his skin.
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin sketches out a symbol in the air with his finger in the shape of a bisected circle.
+Naytorlin surrounds himself with a translucent achromatic aura.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+A short convulsion sweeps through your body as Naytorlin wracks your sanguine humour.
+A prickly stinging overcomes your body, fading away into numbness.
+6239h, 7074m cekdb- [♿ tem]  (|--) (|--) (||-)
+[wea 0.80 sen 0.29 hea 0.29 dis 0.80 clu 0.29 stu 0.37 shy 0.19 diz 0.19 bur 0.80]
+[wea 0.80 sen 0.29 hea 0.29 dis 0.80 clu 0.29 stu 0.37 shy 0.19 diz 0.19 bur 0.80]
+[System]: All queued commands cleared.+fs PVP
+6239h, 7074m cekdb- [♿ tem]  (|--) (|--) (||-)
+You may eat another plant or mineral.
+6239h, 7074m cekdb- [♿ tem]  (|--) (|--) (||-)
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+6239h, 7074m cekdb- [tem]  (|--) (|--) (||-)
+[wea 0.80 sen 0.29 hea 0.29 dis 0.80 clu 0.29 stu 0.37 shy 0.19 diz 0.19 bur 0.80]   disorientation
+6239h, 7074m cekdb- [tem]  (|--) (|--) (||-)
+[wea 0.80 sen 0.29 hea 0.29 dis 0.80 clu 0.29 shy 0.19 stu 0.37 diz 1.00 bur 0.80]
+Naytorlin eats an aurum flake.
+6239h, 7074m cekdb- [tem]  (|--) (|--) (||-)
+[wea 0.31 sen 0.12 shy 0.19 dis 0.80 clu 0.12 stu 0.37 hea 0.12 diz 1.00 bur 0.80]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+You: Dehydrate -> Naytorlin
+The skin of Naytorlin begins to dry and crack as he grows pale.
+Fire: Blistered -> Naytorlin
+Water: Stuttering -> Naytorlin
+(|||||||||||||||||---) 5124 85%
+[wea 0.31 sen 0.12 shy 0.19 dis 0.80 clu 0.12 stu 0.37 hea 0.12 diz 1.00 bur 0.80]
+6239h, 6978m cekdb- [tem] (1.79) (|--) (||-) (|||)
+[wea 1.00 sen 0.16 hea 0.16 dis 0.86 shy 0.20 clu 0.16 nau 1.00 stu 1.00 diz 1.00 bur 0.86]
+Naytorlin touches a tree of life tattoo.
+6239h, 6978m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.84 sen 0.13 hea 0.13 nau 0.84 shy 0.17 clu 0.13 stu 0.84 dis 0.72 diz 0.84 bur 0.72]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+A look of extreme focus crosses the face of Naytorlin.
+6239h, 6978m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.84 sen 0.13 hea 0.13 nau 0.84 shy 0.11 clu 0.13 dis 0.72 stu 0.38 diz 0.38 bur 0.72]
+                                                                                          oscillate
+[wea 0.84 sen 0.13 hea 0.13 nau 0.84 shy 0.11 clu 0.13 dis 0.72 stu 0.38 diz 0.38 bur 0.72]
+[wea 0.84 sen 0.13 hea 0.13 nau 0.84 shy 0.11 clu 0.13 dis 0.72 stu 0.38 diz 0.38 bur 0.72]
+[System]: All queued commands cleared.+fs PVP
+6239h, 6978m cekdb- [tem]  (|--) (||-) (|||)                                                lullaby
+6239h, 6978m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.84 sen 0.13 hea 0.13 nau 0.84 shy 0.11 clu 0.13 dis 0.72 stu 0.38 diz 0.38 bur 0.72]
+[System]: All queued commands cleared.+fs PVP
+6239h, 6978m cekdb- [tem]  (|--) (||-) (|||)
+Naytorlin clenches his fists and grits his teeth.
+You may drink another health or mana elixir.
+6239h, 6978m cekdb- [tem]  (|--) (||-) (|||)                                                 plague
+6239h, 6880m cekdb- [tem]  (|--) (||-) (|||)
+Naytorlin eats a potash crystal.ILLUSION
+6239h, 6880m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.84 sen 0.13 hea 0.13 nau 0.84 shy 0.11 clu 0.13 dis 0.72 stu 0.38 diz 0.38 bur 0.72]
+You may eat another plant or mineral.
+6239h, 6880m cekdb- [tem]  (|--) (||-) (|||)
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your phlegmatic humour drains some.
+6239h, 6880m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.84 sen 0.13 hea 0.13 nau 0.84 shy 0.11 clu 0.13 dis 0.72 stu 0.38 diz 0.38 bur 0.72]
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 0.84 sen 0.13 hea 0.13 nau 0.84 shy 0.11 clu 0.13 dis 0.72 stu 0.38 diz 0.38 bur 1.00]
+6239h, 6880m cekdb- [tem]  (|--) (||-) (|||)
+Naytorlin takes some salve from a vial and rubs it on his body.
+6239h, 6880m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.84 sen 0.13 shy 0.11 stu 0.38 clu 0.13 dis 0.72 hea 0.13 diz 0.38 nau 0.84]
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+You feel a tightening sensation grow in your lungs.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and phlegmatic 
+humours.
+6239h, 6880m cekdb- [😤 ⏰ tem]  (|--) (||-) (|||)
+Your lungs have recovered enough to smoke another mineral or plant.
+6239h, 6880m cekdb- [😤 ⏰ tem]  (|--) (||-) (|||)
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Your bronchial tubes open up and your asthma is cured.
+Naytorlin eats a ferrum flake.
+6239h, 6880m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[clu 0.13 wea 0.81 stu 0.35 sen 0.13 hea 0.13 shy 0.10 diz 0.35 dis 0.70]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Fulminate -> Naytorlin
+Air: Asthma -> Naytorlin
+(||||||||||||||||----) 4810 80%
+[clu 0.13 wea 0.81 stu 0.35 sen 0.13 hea 0.13 shy 0.10 diz 0.35 dis 0.70]
+6239h, 6734m cekdb- [⏰ tem] (1.87) (|--) (|--) (||-) (|||)
+[wea 0.81 sen 0.13 ful 1.00 shy 0.10 dis 0.70 clu 0.13 hea 0.13 ast 1.00 diz 0.35 stu 0.35]  creeps
+6239h, 6734m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[wea 0.81 sen 0.13 ful 1.00 shy 1.00 dis 0.70 clu 0.13 hea 0.13 ast 1.00 diz 0.35 stu 0.35]
+                                                                                         dissonance
+6239h, 6734m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[wea 0.81 sen 0.13 ful 1.00 shy 1.00 dis 1.00 clu 0.13 hea 0.13 ast 1.00 diz 0.35 stu 0.35]
+[Curing]: Scenario serpent ended.
+6239h, 6734m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+Its eyes blazing a deep blue, a diminutive homunculus resembling Naytorlin turns its gaze towards 
+you and you feel an intruding presence lurking within your mind. Shivers of pain suddenly jolt 
+through your body as your mana is drained away.                                     -553 (psychic) 
+5686h, 6116m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+5686h, 6614m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)                                      dissipate
+5686h, 6614m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[wea 0.81 sen 0.13 ful 1.00 shy 1.00 dis 1.00 clu 0.13 hea 0.13 ast 1.00 diz 0.35 stu 0.35]
+[wea 0.81 sen 0.13 ful 1.00 shy 1.00 dis 1.00 clu 0.13 hea 0.13 ast 1.00 diz 0.35 stu 0.35]
+[System]: All queued commands cleared.+fs PVP
+5686h, 6614m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[wea 0.81 sen 0.13 ful 1.00 shy 1.00 dis 1.00 clu 0.13 hea 0.13 ast 1.00 diz 0.35 stu 0.35]
+[System]: All queued commands cleared.+fs PVP
+5686h, 6614m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+You may eat another plant or mineral.
+5686h, 6614m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[wea 0.81 sen 0.13 ful 1.00 shy 1.00 dis 1.00 clu 0.13 hea 0.13 ast 1.00 diz 0.35 stu 0.35]
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+Naytorlin takes a drink from an oaken vial.
+5686h, 6614m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[wea 0.81 sen 0.13 ful 1.00 shy 1.00 dis 1.00 clu 0.13 hea 0.13 ast 1.00 diz 0.35 stu 0.35]
+[wea 0.81 sen 0.13 ful 1.00 shy 1.00 dis 1.00 clu 0.13 hea 0.13 ast 1.00 diz 0.35 stu 0.35]
+(||||||||||||||||----) 4810 80%
+[wea 0.81 sen 0.13 ful 1.00 shy 1.00 dis 1.00 clu 0.13 hea 0.13 ast 1.00 diz 0.35 stu 0.35]
+5686h, 6548m cekdb- [tem]  (|--) (|--) (||-) (|||)
+Naytorlin eats a plumbum flake.
+5686h, 6548m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[wea 0.81 sen 0.13 ful 0.56 shy 0.56 dis 1.00 clu 0.13 hea 0.13 ast 1.00 diz 0.23 stu 0.35]
+A look of extreme focus crosses the face of Naytorlin.
+5686h, 6548m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[wea 0.78 sen 0.12 ful 0.47 shy 0.17 dis 1.00 clu 0.12 hea 0.12 ast 1.00 diz 0.08 stu 0.12]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Mudslide -> Naytorlin
+The protective coating covering the skin of Naytorlin sloughs off.
+Earth: Paralysis -> Naytorlin
+Water: Anorexia -> Naytorlin
+You may not assess someone again so soon after doing so previously.
+5686h, 6488m cekdb- [tem] (1.79) (|--) (||-) (|||) (|||)
+[wea 0.78 sen 0.12 ful 0.47 ano 1.00 dis 1.00 hea 0.12 stu 0.12 shy 0.17 clu 0.12 par 1.00 ast 1.00 
+diz 0.08 sli 1.00]
+[wea 0.78 sen 0.12 ful 0.47 ano 1.00 dis 1.00 hea 0.12 stu 0.12 shy 0.17 clu 0.12 par 1.00 ast 1.00 
+diz 0.08 sli 1.00]
+[System]: All queued commands cleared.+fs PVP
+5686h, 6488m cekdb- [tem]  (|--) (||-) (|||) (|||)
+[wea 0.78 sen 0.12 ful 0.47 ano 1.00 dis 1.00 hea 0.12 stu 0.12 shy 0.17 clu 0.12 par 1.00 ast 1.00 
+diz 0.08 sli 1.00]
+You may eat another plant or mineral.
+5686h, 6488m cekdb- [tem]  (|--) (||-) (|||) (|||)
+[wea 0.78 sen 0.12 ful 0.47 ano 1.00 dis 1.00 hea 0.12 stu 0.12 shy 0.17 clu 0.12 par 1.00 ast 1.00 
+diz 0.08 sli 1.00]
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your phlegmatic humour drains some.
+5686h, 6488m cekdb- [tem]  (|--) (||-) (|||) (|||)
+You suddenly perceive the vague outline of an aura of rebounding around Naytorlin.
+[wea 0.78 sen 0.12 ful 0.47 ano 1.00 dis 1.00 hea 0.12 stu 0.12 shy 0.17 clu 0.12 par 1.00 ast 1.00 
+diz 0.08 sli 1.00]
+6000h, 6563m cekdb- [tem]  (|--) (||-) (|||) (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Emanation Water -> Naytorlin
+(||||||||||----------) 3216 53%
+[wea 0.78 sen 0.12 ful 0.47 ano 1.00 dis 1.00 hea 0.12 stu 0.12 shy 0.17 clu 0.12 par 1.00 ast 1.00 
+diz 0.08 sli 1.00]
+6000h, 6327m cekdb- [tem] (1.87) (|--) (||-) (|||)
+[wea 0.78 sen 0.12 ful 0.47 ano 1.00 dis 1.00 hea 0.12 stu 0.12 shy 0.17 clu 0.12 par 1.00 ast 1.00 
+diz 0.08 sli 1.00]
+[wea 0.78 sen 0.12 ful 0.47 ano 1.00 dis 1.00 shy 0.17 hea 0.12 sli 1.00 clu 0.12 par 1.00 ast 1.00 
+diz 0.08 stu 1.00]
+Naytorlin's eyes lose their focus suddenly.
+6000h, 6327m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.78 sen 0.12 ful 0.47 ano 1.00 dis 1.00 shy 0.17 hea 0.12 sli 1.00 clu 0.12 par 1.00 ast 1.00 
+diz 0.08 stu 1.00]
+The tendrils of water that bound Naytorlin splash to the ground as the power sustaining them fades.
+6000h, 6327m cekdb- [tem]  (|--) (||-) (|||)
+A look of extreme focus crosses the face of Naytorlin.
+6000h, 6327m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.78 sen 0.12 ful 0.47 hea 0.12 dis 1.00 sli 1.00 shy 0.12 ano 0.54 clu 0.12 par 1.00 ast 1.00 
+diz 0.05 stu 0.54]
+You may eat another plant or mineral.
+6000h, 6327m cekdb- [tem]  (|--) (||-) (|||)
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your phlegmatic humour drains back to normal levels.
+6000h, 6327m cekdb-   (|--) (||-) (|||)
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 0.78 sen 0.12 ful 0.47 shy 0.12 hea 0.12 dis 1.00 stu 0.54 ano 0.54 sli 1.00 clu 0.12 par 1.00 
+ast 1.00 diz 0.05 bur 1.00]
+6000h, 6327m cekdb-   (|--) (||-) (|||)
+[System]: All queued commands cleared.+f STAND|STAND|WIELD 589191 463394|CAST FREEZE AT NAYTORLIN
+6000h, 6327m cekdb-   (|--) (||-) (|||)
+You may drink another health or mana elixir.
+6000h, 6327m cekdb-   (|--) (||-) (|||)
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+6000h, 7532m cekdb-   (|--) (||-) (|||)
+You have recovered equilibrium.=f STAND|STAND|WIELD 589191 463394|CAST FREEZE AT NAYTORLIN
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+You cease wielding an exquisite Mhaldorian staff of sterling silver in your right hand.
+You cease wielding a Shield of Absorption in your left hand.
+You start to wield an exquisite Mhaldorian staff of sterling silver in your left hand.
+You start to wield a Shield of Absorption in your right hand.
+You raise a hand towards Naytorlin and blast him with cold, frigid air.
+Air: Sensitivity -> Naytorlin
+Water: Frostbite -> Naytorlin
+6000h, 7464m cekdb-  (1.71) (||-) (||-) (|--) (|||)
+[wea 0.77 shy 0.11 sen 0.12 ful 0.44 stu 0.15 ano 1.00 dis 1.00 sli 1.00 hea 0.12 shi 1.00 clu 0.12 
+par 1.00 ast 1.00 diz 0.05 bur 1.00]
+[stu 0.15 shi 1.00 hea 0.12 sen 1.00 ful 0.44 shy 0.11 ano 1.00 dis 1.00 wea 0.77 sli 1.00 fro 1.00 
+clu 0.12 par 1.00 ast 1.00 diz 0.05 bur 1.00]
+[System]: All queued commands cleared.+f STAND|STAND|WIELD 589191 463394|CAST FREEZE AT NAYTORLIN
+6000h, 7464m cekdb-   (||-) (||-) (|--) (|||)
+You may eat another plant or mineral.
+6000h, 7464m cekdb-   (||-) (||-) (|--) (|||)
+[stu 0.15 shi 1.00 hea 0.12 sen 1.00 ful 0.44 shy 0.11 ano 1.00 dis 1.00 wea 0.77 sli 1.00 fro 1.00 
+clu 0.12 par 1.00 ast 1.00 diz 0.05 bur 1.00]
+                                                                                          oscillate
+6000h, 7464m cekdb-   (||-) (||-) (|--) (|||)
+You feel an aura of rebounding surround you.
+6000h, 7464m cekdb-   (||-) (||-) (|--) (|||)
+A look of extreme focus crosses the face of Naytorlin.
+Naytorlin eats a calamine crystal.
+Naytorlin takes a drink from an elegant diamond vial.
+Naytorlin eats a potash crystal.
+6000h, 7464m cekdb-   (||-) (||-) (|--) (|||)
+[wea 0.78 stu 0.09 sen 1.00 ful 0.51 hea 0.13 shy 0.06 dis 1.00 sli 1.00 fro 1.00 shi 1.00 clu 0.13 
+par 1.00 ast 1.00 diz 0.03 bur 1.00]
+(||||||||||||||||----) 4798 80%
+[wea 0.78 stu 0.09 sen 1.00 ful 0.51 hea 0.13 shy 0.06 dis 1.00 sli 1.00 fro 1.00 shi 1.00 clu 0.13 
+par 1.00 ast 1.00 diz 0.03 bur 1.00]
+6125h, 7552m cekdb-   (||-) (||-) (|--) (|||)
+A sharp crack emanates from the left arm and left leg of Naytorlin as they violently snap.
+6125h, 7552m cekdb-   (||-) (||-) (|--) (|||)
+                                                                                             plague
+6125h, 7552m cekdb-   (||-) (||-) (|--) (|||)                                              energise
+6125h, 7552m cekdb-   (||-) (||-) (|--) (|||)
+[wea 0.78 stu 0.09 sen 1.00 ful 0.51 hea 0.13 shy 0.06 dis 1.00 sli 1.00 fro 1.00 shi 1.00 clu 0.13 
+par 1.00 ast 1.00 diz 0.03 bur 1.00]
+You have recovered equilibrium.=f STAND|STAND|WIELD 589191 463394|CAST FREEZE AT NAYTORLIN
+You are not fallen or kneeling.
+You are not fallen or kneeling.---
+You raise a hand towards Naytorlin and blast him with cold, frigid air.
+Air: Healthleech -> Naytorlin
+Water: Stuttering -> Naytorlin
+6125h, 7387m cekdb-  (1.71) (|||) (||-) (||-) (|||)
+[stu 0.09 wea 0.78 bur 1.00 sen 1.00 ful 0.51 hea 0.13 shy 0.06 dis 1.00 sli 1.00 fro 1.00 shi 1.00 
+clu 0.13 par 1.00 ast 1.00 diz 0.03 fro 1.00]❄ 
+[stu 1.00 wea 0.78 shy 0.06 sen 1.00 ful 0.51 sli 1.00 hea 1.00 dis 1.00 fro 1.00 shi 1.00 bur 1.00 
+clu 0.13 par 1.00 ast 1.00 diz 0.03 fro 1.00]❄ 
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6125h, 7387m cekdb-   (|||) (||-) (||-) (|||)
+-+fs CAST GLACIATE AT NAYTORLIN
+6125h, 7387m cekdb-   (|||) (||-) (||-) (|||)
+Its eyes blazing a deep blue, a diminutive homunculus resembling Naytorlin turns its gaze towards 
+you and you feel an intruding presence lurking within your mind. Shivers of pain suddenly jolt 
+through your body as your mana is drained away.                                     -553 (psychic) 
+5572h, 6769m cekdb-   (|||) (||-) (||-) (|||)
+Naytorlin eats a magnesium chip.
+Naytorlin takes some salve from a vial and rubs it on his skin.
+5572h, 6769m cekdb-   (|||) (||-) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 stu 1.00 shy 0.06 dis 1.00 shi 1.00 hea 1.00 fro 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 0.03 bur 1.00]
+Your lungs have recovered enough to smoke another mineral or plant.
+5572h, 6769m cekdb-   (|||) (||-) (||-) (||-)                                             dissipate
+5572h, 6769m cekdb-   (|||) (||-) (||-) (||-)
+You have recovered equilibrium.=fs CAST GLACIATE AT NAYTORLIN
+You bend your will to the task of freezing Naytorlin solid, but your magic cannot take hold.
+5572h, 6736m cekdb-  (2.34) (|||) (||-) (||-) (||-)                                         tremors
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)                                           palpitation
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 stu 1.00 shy 0.06 dis 1.00 shi 1.00 hea 1.00 fro 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 0.03 bur 1.00]                                                                 lullaby
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+You may drink another health or mana elixir.
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+Naytorlin clenches his fists and grits his teeth.
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+A look of extreme focus crosses the face of Naytorlin.
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 shi 1.00 shy 0.03 dis 1.00 stu 0.05 hea 1.00 fro 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 0.01 bur 1.00]
+[wea 0.78 sen 1.00 ful 0.51 shi 1.00 shy 0.03 dis 1.00 stu 0.05 hea 1.00 fro 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 0.01 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 0.78 sen 1.00 ful 0.51 shi 1.00 shy 0.03 dis 1.00 stu 0.05 hea 1.00 fro 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 0.01 bur 1.00]
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 shi 1.00 shy 0.03 dis 1.00 stu 0.05 hea 1.00 fro 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 0.01 bur 1.00]
+[wea 0.78 sen 1.00 ful 0.51 shi 1.00 shy 0.03 dis 1.00 stu 0.05 hea 1.00 fro 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 0.01 bur 1.00]
+A dissonant hum rises from the body of Naytorlin.
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 stu 0.05 shy 1.00 dis 1.00 shi 1.00 hea 1.00 fro 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 0.01 bur 1.00]                                                              dissonance
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 stu 0.05 shy 1.00 dis 1.00 shi 1.00 hea 1.00 fro 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 0.01 bur 1.00]
+                                                                                     disorientation
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 hea 1.00 shy 1.00 dis 1.00 fro 1.00 stu 0.05 shi 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 1.00 bur 1.00]
+Naytorlin takes some salve from a vial and rubs it on his skin.
+Naytorlin eats a magnesium chip.
+5572h, 6736m cekdb-   (|||) (||-) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 shy 1.00 dis 1.00 stu 0.05 hea 1.00 shi 0.50 clu 0.13 fro 0.50 ast 1.00 
+diz 1.00 bur 1.00]
+You snap your fingers.
+5572h, 6734m cekdb-   (|||) (|--) (||-) (||-)
+Naytorlin staggers and falls to the ground.
+5572h, 6734m cekdb-   (|||) (|--) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 shy 1.00 dis 1.00 stu 0.05 hea 1.00 shi 0.50 clu 0.13 fro 0.50 ast 1.00 
+diz 1.00 bur 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You cease wielding a Shield of Absorption in your right hand.
+You cease wielding an exquisite Mhaldorian staff of sterling silver in your left hand.
+You start to wield a Shield of Absorption in your left hand.
+You start to wield an exquisite Mhaldorian staff of sterling silver in your right hand.
+You: Emanation Air -> Naytorlin
+(||||||--------------) 1855 31%
+[wea 0.78 sen 1.00 ful 0.51 shy 1.00 dis 1.00 stu 0.05 hea 1.00 shi 0.50 clu 0.13 fro 0.50 ast 1.00 
+diz 1.00 bur 1.00]
+5572h, 6602m cekdb-  (1.87) (|--) (||-) (||-)
+[shi 0.50 sen 1.00 ful 0.51 wea 0.78 shy 1.00 dis 1.00 stu 0.05 fro 0.50 hea 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 1.00 bur 1.00]
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+5572h, 7735m cekdb-   (|--) (||-) (||-)
+[shi 0.50 sen 1.00 ful 0.51 wea 0.78 shy 1.00 dis 1.00 stu 0.05 fro 0.50 hea 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 1.00 bur 1.00]
+[shi 0.50 sen 1.00 ful 0.51 wea 0.78 shy 1.00 dis 1.00 stu 0.05 fro 0.50 hea 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 1.00 bur 1.00]
+[shi 0.50 sen 1.00 ful 0.51 wea 0.78 shy 1.00 dis 1.00 stu 0.05 fro 0.50 hea 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 1.00 bur 1.00]
+[shi 0.50 sen 1.00 ful 0.51 wea 0.78 shy 1.00 dis 1.00 stu 0.05 fro 0.50 hea 1.00 clu 0.13 par 1.00 
+ast 1.00 diz 1.00 bur 1.00]
+Naytorlin eats a magnesium chip.
+Naytorlin takes some salve from a vial and rubs it on his skin.
+Naytorlin takes a drink from an elegant diamond vial.
+5572h, 7735m cekdb-   (|--) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 shy 1.00 dis 1.00 stu 0.05 clu 0.13 hea 1.00 ast 1.00 diz 1.00 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5572h, 7735m cekdb-   (|--) (||-) (||-)
+You may not assess someone again so soon after doing so previously.
+5572h, 7735m cekdb-   (|--) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 shy 1.00 dis 1.00 stu 0.05 clu 0.13 hea 1.00 ast 1.00 diz 1.00 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5572h, 7735m cekdb-   (|--) (||-) (||-)
+A look of extreme focus crosses the face of Naytorlin.
+5572h, 7735m cekdb-   (|--) (||-) (||-)
+[wea 0.78 sen 1.00 ful 0.51 shy 0.51 dis 1.00 hea 1.00 clu 0.13 stu 0.03 ast 1.00 diz 0.51 bur 1.00]
+Naytorlin touches a tree of life tattoo.
+5572h, 7735m cekdb-   (|--) (||-) (||-)
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 dis 0.86 hea 0.86 clu 0.11 stu 0.03 ast 0.86 diz 0.44 bur 0.86]
+Naytorlin stands up.
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 dis 0.86 hea 0.86 clu 0.11 stu 0.03 ast 0.86 diz 0.44 bur 0.86]
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 dis 0.86 hea 0.86 clu 0.11 stu 0.03 ast 0.86 diz 0.44 bur 0.86]
+5572h, 7735m cekdb-   (|--) (||-) (||-)
+Naytorlin takes a drink from an elegant diamond vial.
+Naytorlin applies a quicksilver droplet to himself.
+5572h, 7735m cekdb-   (|--) (||-) (||-)
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 dis 0.86 hea 0.86 clu 0.11 stu 0.03 ast 0.86 diz 0.44 bur 0.86]
+(||||||||||----------) 3172 53%
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 dis 0.86 hea 0.86 clu 0.11 stu 0.03 ast 0.86 diz 0.44 bur 0.86]
+5572h, 7669m cekdb-   (|--) (||-) (||-)
+Naytorlin eats a potash crystal.ILLUSION
+5572h, 7669m cekdb-   (|--) (||-) (||-)
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 dis 0.86 hea 0.86 clu 0.11 stu 0.03 ast 0.86 diz 0.44 bur 0.86]
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 dis 0.86 hea 0.86 clu 0.11 stu 0.03 ast 0.86 diz 0.44 bur 0.86]
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 dis 0.86 hea 0.86 clu 0.11 stu 0.03 ast 0.86 diz 0.44 bur 0.86]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Mudslide -> Naytorlin
+Earth: Paralysis -> Naytorlin
+Water: Anorexia -> Naytorlin
+(||||||||------------) 2436 40%
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 dis 0.86 hea 0.86 clu 0.11 stu 0.03 ast 0.86 diz 0.44 bur 0.86]
+5886h, 7609m cekdb-  (1.79) (||-) (|||) (||-)
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 ano 1.00 dis 0.86 stu 0.03 sli 1.00 hea 0.86 clu 0.11 par 1.00 
+ast 0.86 diz 0.44 bur 0.86]
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 ano 1.00 dis 0.86 stu 0.03 sli 1.00 hea 0.86 clu 0.11 par 1.00 
+ast 0.86 diz 0.44 bur 0.86]
+[System]: All queued commands cleared.+fs PVP
+5886h, 7609m cekdb-   (||-) (|||) (||-)
+You may utilise the tree tattoo again.
+5886h, 7609m cekdb-   (||-) (|||) (||-)
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 ano 1.00 dis 0.86 stu 0.03 sli 1.00 hea 0.86 clu 0.11 par 1.00 
+ast 0.86 diz 0.44 bur 0.86]
+[wea 0.68 sen 0.86 ful 0.44 shy 0.44 ano 1.00 dis 0.86 stu 0.03 sli 1.00 hea 0.86 clu 0.11 par 1.00 
+ast 0.86 diz 0.44 bur 0.86]
+A look of extreme focus crosses the face of Naytorlin.
+Naytorlin eats a magnesium chip.
+Naytorlin takes some salve from a vial and rubs it on his skin.
+Naytorlin takes a drink from an elegant diamond vial.
+5886h, 7609m cekdb-   (||-) (|||) (||-)
+[wea 0.69 sen 0.88 ful 0.45 hea 0.88 dis 0.88 stu 0.02 shy 0.39 clu 0.11 par 1.00 ast 0.88 diz 0.39 
+bur 0.88]
+(||||||||------------) 2516 42%
+[wea 0.69 sen 0.88 ful 0.45 hea 0.88 dis 0.88 stu 0.02 shy 0.39 clu 0.11 par 1.00 ast 0.88 diz 0.39 
+bur 0.88]
+5886h, 7543m cekdb-   (||-) (|||) (||-)
+                                                                                          oscillate
+-+fs CAST HYPOTHERMIA AT NAYTORLIN
+5886h, 7543m cekdb-   (||-) (|||) (||-)
+[System]: All queued commands cleared.+f STAND|STAND|WIELD 589191 463394|CAST FREEZE AT NAYTORLIN
+5886h, 7543m cekdb-   (||-) (|||) (||-)
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 0.69 sen 0.88 ful 0.45 hea 0.88 dis 0.88 stu 0.02 shy 0.39 clu 0.11 par 1.00 ast 0.88 diz 0.39 
+bur 1.00]
+5886h, 7543m cekdb-   (||-) (|||) (||-)
+You have recovered equilibrium.=f STAND|STAND|WIELD 589191 463394|CAST FREEZE AT NAYTORLIN
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+You cease wielding an exquisite Mhaldorian staff of sterling silver in your right hand.
+You cease wielding a Shield of Absorption in your left hand.
+You start to wield an exquisite Mhaldorian staff of sterling silver in your left hand.
+You start to wield a Shield of Absorption in your right hand.
+You raise a hand towards Naytorlin and blast him with cold, frigid air.
+Air: Asthma -> Naytorlin
+5886h, 7477m cekdb-  (1.71) (|--) (||-) (|||) (||-)
+[wea 0.69 sen 0.88 ful 0.45 hea 0.88 dis 0.88 stu 0.02 shy 0.39 clu 0.11 par 1.00 ast 0.88 diz 0.39 
+bur 1.00]
+[wea 0.69 sen 0.88 ful 0.45 hea 0.88 dis 0.88 stu 0.02 shy 0.39 clu 0.11 par 1.00 ast 1.00 diz 0.39 
+bur 1.00]
+Naytorlin looks about bemusedly.
+5886h, 7477m cekdb-   (|--) (||-) (|||) (||-)
+[wea 0.69 sen 0.88 ful 0.45 shy 0.39 dis 0.88 clu 0.11 stu 0.02 hea 0.88 con 1.00 par 1.00 ast 1.00 
+diz 0.39 bur 1.00]
+                                                                                             plague
+5886h, 7477m cekdb-   (|--) (||-) (|||) (||-)
+[wea 0.69 sen 0.88 ful 0.45 shy 0.39 dis 0.88 clu 0.11 stu 0.02 hea 0.88 con 1.00 par 1.00 ast 1.00 
+diz 0.39 bur 1.00]
+[System]: All queued commands cleared.+f STAND|STAND|WIELD 589191 463394|CAST EMANATION AT NAYTORLIN
+WATER
+5886h, 7384m cekdb-   (|--) (||-) (|||) (||-)
+You feel an aura of rebounding surround you.
+5886h, 7384m cekdb-   (|--) (||-) (|||) (||-)
+Naytorlin takes some salve from a vial and rubs it on his skin.
+5886h, 7384m cekdb-   (|--) (||-) (|||) (||-)
+[wea 0.69 sen 0.88 ful 0.45 shy 0.39 dis 0.88 clu 0.11 stu 0.02 hea 0.88 con 1.00 par 1.00 ast 1.00 
+diz 0.39 bur 1.00]
+[wea 0.69 sen 0.88 ful 0.45 shy 0.39 dis 0.88 clu 0.11 stu 0.02 hea 0.88 con 1.00 par 1.00 ast 1.00 
+diz 0.39 bur 1.00]
+You may drink another health or mana elixir.
+5886h, 7384m cekdb-   (|--) (||-) (|||) (||-)
+Naytorlin trembles with fear.
+5886h, 7384m cekdb-   (|--) (||-) (|||) (||-)
+Naytorlin eats a magnesium chip.
+Naytorlin stands up.
+[wea 0.69 sen 0.88 ful 0.45 shy 0.39 dis 0.88 clu 0.11 stu 0.02 hea 0.88 con 1.00 par 1.00 ast 1.00 
+diz 0.39 bur 1.00]
+[wea 0.69 sen 0.88 ful 0.45 shy 0.39 dis 0.88 clu 0.11 stu 0.02 hea 0.88 con 1.00 par 1.00 ast 1.00 
+diz 0.39 bur 1.00]
+5886h, 7384m cekdb-   (|--) (||-) (|||) (||-)
+[wea 0.69 sen 0.88 ful 0.45 hea 0.88 dis 0.88 clu 0.11 shy 0.39 con 1.00 stu 0.02 ast 1.00 diz 0.39 
+bur 1.00]
+Naytorlin leaves to the southeast.
+5886h, 7384m cekdb-   (|--) (||-) (|||) (||-)
+[wea 0.69 sen 0.88 ful 0.45 hea 0.88 dis 0.88 clu 0.11 shy 0.39 con 1.00 stu 0.02 ast 1.00 diz 0.39 
+bur 1.00]
+You have recovered equilibrium.=f STAND|STAND|WIELD 589191 463394|CAST EMANATION AT NAYTORLIN WATER
+You are not fallen or kneeling.
+You are not fallen or kneeling.---
+You cannot see that being here.
+5886h, 7384m ckdb-   (|--) (||-) (|||) (||-)
+[wea 0.69 sen 0.88 ful 0.45 hea 0.88 dis 0.88 clu 0.11 shy 0.39 con 1.00 stu 0.02 ast 1.00 diz 0.39 
+bur 1.00]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+5886h, 7384m ckdb-   (|--) (||-) (|||) (||-)
+[wea 0.69 sen 0.88 ful 0.45 hea 0.88 dis 0.88 clu 0.11 shy 0.39 con 1.00 stu 0.02 ast 1.00 diz 0.39 
+bur 1.00]
+[System]: All queued commands cleared.+fs PVP=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You cease wielding a Shield of Absorption in your right hand.
+You cease wielding an exquisite Mhaldorian staff of sterling silver in your left hand.
+You start to wield a Shield of Absorption in your left hand.
+You start to wield an exquisite Mhaldorian staff of sterling silver in your right hand.
+6011h, 7538m ckdb-   (|--) (||-) (|||) (|--)
+[wea 0.69 sen 0.88 ful 0.45 hea 0.88 dis 0.88 clu 0.11 shy 0.39 con 1.00 stu 0.02 ast 1.00 diz 0.39 
+bur 1.00]
+Your lungs have recovered enough to smoke another mineral or plant.
+6011h, 7536m ckdb-   (|--) (||-) (|||) (|--)
+You create a pool of water in the air in front of you and look through it, sensing Naytorlin at 
+Caliginous cave.  (2342)
+From your knowledge, that room is in Matsuhaman Arena.
+6011h, 7516m cekdb-  (0.78) (|--) (||-) (|||) (|--)
+You have recovered equilibrium.
+6011h, 7516m ckdb-   (|--) (||-) (|||) (|--)
+Sloping path approaching a cavern. (road)
+--- v2349 ---
+        \   /
+         [ ]
+          | 
+     [+]-[ ]
+\   /       \
+ [ ]
+  |
+-- -3:0:0 ---
+The sky darkens with the onset of night.
+You see exits leading east and southwest.
+6011h, 7424m ckdb-   (|--) (||-) (|||) (|--)(3 - sw)
+Twisting cavern. (indoors)
+--- v2340 ---
+             
+ [ ]     [ ]-
+/   \   /
+     [+]
+\     |
+ [ ]-[ ]-[ ]-
+        \ |
+-- -4:-1:0 --
+You see exits leading northeast, south, and northwest.
+6011h, 7424m ckdb-   (|--) (||-) (|||) (|--)(2 - s)
+Mushroom-lined basin. (indoors)
+--- v2341 ---
+    \   /
+     [ ]
+\     |
+ [ ]-[+]-[ ]-
+        \ |
+         [ ]
+             
+-- -4:-2:0 --
+You see exits leading north, east, southeast, and west.
+6011h, 7424m ckdb-   (|--) (||-) (|||) (|--)(1 - e)
+You are breathing lightly.
+6011h, 7424m ckdb-   (|--) (||-) (|||) (|--)
+Caliginous cave. (indoors)
+--- v2342 ---
+\   /
+ [ ]
+  |
+-[ ]-[+]-[ ]
+    \ |   | /
+     [ ] [ ]
+             
+-- -3:-2:0 --
+Miniature hands clasped patiently, a diminutive homunculus stands here, its features bearing an 
+uncanny resemblance to Naytorlin. Page Naytorlin, Shadow Guard is here. His features are obscured by
+a mask of lifevision.
+You see exits leading east, south, and west.
+6011h, 7424m ckdb-   (|--) (||-) (|||) (|--)
+A supple metallic shell of quicksilver has formed around Naytorlin.
+6011h, 7424m ckdb-   (|--) (|--) (|||) (|--)
+You are not in a group at present.
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+You cease wielding an exquisite Mhaldorian staff of sterling silver in your right hand.
+You cease wielding a Shield of Absorption in your left hand.
+You start to wield an exquisite Mhaldorian staff of sterling silver in your left hand.
+You start to wield a Shield of Absorption in your right hand.
+You: Staffcast Horripilation -> Naytorlin
+You: Glacial -> Naytorlin
+The reflective barrier surrounding Naytorlin reflects part of your attack back at you. -340 (cold) 
+5671h, 7324m cekdb-  (1.56) (|--) (|--) (|||) (|--)
+Naytorlin eats a plumbum flake.
+5985h, 7399m cekdb-   (|--) (|--) (|||) (|--)
+You must regain equilibrium first.
+5985h, 7399m cekdb-   (|--) (|--) (|||) (|--)
+You are already concentrating on regaining equilibrium.
+5985h, 7399m cekdb-   (|--) (|--) (|||) (|--)
+You have recovered your wind and are breathing normally once again.
+5985h, 7399m cekdb-   (|--) (|--) (|||) (|--)
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+5985h, 7399m cekdb-   (|--) (|--) (|||) (|--)
+You must regain equilibrium first.
+5985h, 7399m cekdb-   (|--) (||-) (|--)
+You are already concentrating on regaining equilibrium.
+5985h, 7303m cekdb-   (|--) (||-) (|--)
+You must regain equilibrium first.
+5985h, 7303m cekdb-   (|--) (||-) (|--)
+You are already concentrating on regaining equilibrium.
+5985h, 7303m cekdb-   (|--) (||-) (|--)
+You must regain equilibrium first.
+5985h, 7303m cekdb-   (|--) (||-) (|--)
+You are already concentrating on regaining equilibrium.
+5985h, 7303m cekdb-   (|--) (||-) (|--)
+You have recovered equilibrium.
+5985h, 7303m ckdb-   (|--) (||-) (|--)
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+5985h, 7237m cekdb-  (1.56) (|--) (||-) (|--)
+You must regain equilibrium first.
+5985h, 7237m cekdb-   (|--) (||-) (|--)
+You are already concentrating on regaining equilibrium.
+5985h, 7237m cekdb-   (|--) (||-) (|--)
+A sharp pain shoots through your head as a diminutive homunculus resembling Naytorlin points its 
+open palm towards you. Soon you feel your mental energy washed away and pain lingeri-553 (psychic) 
+ng in its wake.
+5432h, 6619m cekdb-   (|--) (||-) (|--)
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+5432h, 6619m cekdb-   (|--) (||-) (|--)
+[System]: All queued commands cleared.+fs PVP
+5432h, 6619m cekdb-   (|--) (||-) (|--)
+You feel an aura of rebounding surround you.
+5432h, 6619m cekdb-   (|--) (||-) (|--)
+Naytorlin takes a drink from an elegant diamond vial.
+5432h, 6619m cekdb-   (|--) (||-) (|--)
+(|||||||||||||||||||-) 5878 98%
+5432h, 6553m cekdb-   (|--) (||-) (|--)
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+5432h, 7696m cekdb-   (|--) (||-)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You cease wielding a Shield of Absorption in your right hand.
+You cease wielding an exquisite Mhaldorian staff of sterling silver in your left hand.
+You start to wield a Shield of Absorption in your left hand.
+You start to wield an exquisite Mhaldorian staff of sterling silver in your right hand.---
+You: Magma -> Naytorlin
+As your attack falls, Naytorlin's reflective barrier shatters and reflects the attack. -227 (fire) 
+Earth: Paralysis -> Naytorlin
+You direct your will against the temperance elixir which protects Naytorlin and it burns away.
+You may not assess someone again so soon after doing so previously.
+5205h, 7636m cekdb-  (1.79) (||-) (||-) (|--)
+[par 1.00]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+5205h, 7636m cekdb-   (||-) (||-) (|--)
+[par 1.00]
+Naytorlin eats a magnesium chip.
+5205h, 7634m cekdb-   (||-) (||-) (|--)
+[System]: All queued commands cleared.+fs PVP
+5205h, 7634m cekdb-   (||-) (||-) (|--)
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+5205h, 7634m cekdb-   (||-) (||-) (|--)
+[System]: All queued commands cleared.+fs PVP
+5205h, 7634m cekdb-   (||-) (||-) (|--)
+A chorus of vibrating tones can be heard.
+5205h, 7634m cekdb-   (||-) (||-) (|--)
+Your lungs have recovered enough to smoke another mineral or plant.
+5205h, 7634m cekdb-   (||-) (||-) (|--)
+Naytorlin leaves to the south.
+5205h, 7634m cekdb-   (||-) (||-) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+5330h, 7735m ckdb-   (||-) (||-) (|--)
+[System]: All queued commands cleared.+fs PVP=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+5330h, 7639m ckdb-   (||-) (||-) (|--)
+[System]: All queued commands cleared.+fs PVP=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+5330h, 7639m ckdb-   (||-) (||-) (|--)
+[System]: All queued commands cleared.+fs PVP=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+5330h, 7639m ckdb-   (||-) (||-) (|--)
+[System]: All queued commands cleared.+f STAND|STAND|S|P MIRROR HERE=f STAND|STAND|S|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Cavern filled with debris. (indoors)
+--- v2343 ---
+  |
+-[ ]-[ ]-[ ]
+    \ |   | /
+     [+] [ ]
+             
+             
+             
+-- -3:-3:0 --
+A pair of skeletal feet stick out from beneath the rubble. Miniature hands clasped patiently, a 
+diminutive homunculus stands here, its features bearing an uncanny resemblance to Naytorlin. Page 
+Naytorlin, Shadow Guard is here. His features are obscured by a mask of lifevision.
+You see exits leading north and northwest.
+What do you wish to examine?
+5330h, 7639m ckdb-   (||-) (||-) (|--)
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+5330h, 7639m ckdb-   (||-) (||-) (|--)
+You may drink another health or mana elixir.
+5330h, 7639m ckdb-   (||-) (||-) (|--)
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+5330h, 7573m cekdb-  (1.56) (||-) (||-) (|--)
+[System]: All queued commands cleared.+fs PVP
+5330h, 7573m cekdb-   (||-) (||-) (|--)
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+5330h, 7573m cekdb-   (||-) (||-) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Fulminate -> Naytorlin
+Air: Asthma -> Naytorlin
+Fire: Scalded > Burning -> Naytorlin
+(||||||||||||||||----) 4966 83%
+5330h, 7327m cekdb-  (1.87) (|--) (||-) (||-) (||-)
+[ful 1.00 ast 1.00 bur 1.00]
+[ful 1.00 ast 1.00 bur 1.00]
+Naytorlin touches a tree of life tattoo.
+5330h, 7327m cekdb-   (|--) (||-) (||-) (||-)
+[ful 0.67 ast 0.67 bur 0.67]
+Naytorlin eats a plumbum flake.
+Naytorlin takes some salve from a vial and rubs it on his body.
+5330h, 7327m cekdb-   (|--) (||-) (||-) (||-)
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+5330h, 7327m cekdb-   (|--) (||-) (|--) (||-)
+[System]: All queued commands cleared.+fs PVP
+5330h, 7327m cekdb-   (|--) (||-) (|--) (||-)
+Its eyes blazing a deep blue, a diminutive homunculus resembling Naytorlin turns its gaze towards 
+you and you feel an intruding presence lurking within your mind. Shivers of pain suddenly jolt 
+through your body as your mana is drained away.                                     -553 (psychic) 
+4777h, 6709m cekdb-   (|--) (||-) (|--) (||-)
+A chorus of vibrating tones can be heard.
+5091h, 6784m cekdb-   (|--) (||-) (|--) (||-)
+Naytorlin struggles against the watery bonds that bind him, but his efforts are futile.
+5091h, 6782m cekdb-   (|--) (||-) (|--) (||-)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Naytorlin
+The skin of Naytorlin begins to dry and crack as he grows pale.
+Fire: Blistered -> Naytorlin
+Water: Stuttering -> Naytorlin
+(|||||||||||||-------) 4110 68%
+5091h, 6686m cekdb-  (1.79) (|--) (||-) (||-) (|||)
+[wea 1.00 nau 1.00 stu 1.00]
+Naytorlin eats a ferrum flake.
+Naytorlin takes some salve from a vial and rubs it on his head.
+Naytorlin takes a drink from an elegant diamond vial.
+5091h, 6686m cekdb-   (|--) (||-) (||-) (|||)
+[wea 1.00]
+You may not assess someone again so soon after doing so previously.
+5091h, 6686m cekdb-   (|--) (||-) (||-) (|||)                                        disorientation
+5091h, 6686m cekdb-   (|--) (||-) (||-) (|||)
+[diz 1.00 wea 1.00]
+[diz 1.00 wea 1.00]
+The tendrils of water that bound Naytorlin splash to the ground as the power sustaining them fades.
+5091h, 6686m cekdb-   (|--) (||-) (||-) (|||)
+You feel an aura of rebounding surround you.
+5091h, 6686m cekdb-   (|--) (||-) (||-) (|||)
+[System]: All queued commands cleared.+fs PVP
+5091h, 6686m cekdb-   (|--) (|--) (||-) (|||)                                             dissipate
+5091h, 6686m cekdb-   (|--) (|--) (||-) (|||)
+                                                                                            tremors
+5091h, 6686m cekdb-   (|--) (|--) (||-) (|||)
+[diz 1.00 wea 1.00]
+[diz 1.00 wea 1.00]
+Naytorlin takes a drink from an elegant diamond vial.
+5091h, 6686m cekdb-   (|--) (|--) (||-) (|||)
+[diz 1.00 wea 1.00]
+(||||||||||||||||||--) 5644 94%
+[diz 1.00 wea 1.00]
+5091h, 6620m cekdb-   (|--) (|--) (||-) (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+You: Bombard -> Naytorlin
+Air: Sensitivity -> Naytorlin
+Earth: Paralysis -> Naytorlin
+You may not assess someone again so soon after doing so previously.
+5091h, 6587m cekdb-  (1.87) (||-) (||-) (||-) (|||)
+[par 1.00 wea 1.00 diz 1.00 clu 1.00]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+5091h, 6587m cekdb-   (||-) (||-) (||-) (|||)
+[par 1.00 wea 1.00 diz 1.00 clu 1.00]
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+Naytorlin eats a magnesium chip.
+5091h, 7603m cekdb-   (||-) (||-) (||-) (|||)
+[wea 1.00 diz 1.00 clu 1.00]
+[System]: All queued commands cleared.+fs PVP
+5091h, 7603m cekdb-   (||-) (||-) (||-) (|||)
+Your lungs have recovered enough to smoke another mineral or plant.
+5091h, 7603m cekdb-   (||-) (||-) (||-) (|||)
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[clu 1.00 wea 1.00 diz 1.00 bur 1.00]
+5091h, 7603m cekdb-   (||-) (||-) (||-) (|||)
+Naytorlin takes some salve from a vial and rubs it on his body.
+5091h, 7603m cekdb-   (||-) (||-) (||-) (|||)
+[wea 1.00 diz 1.00 clu 1.00]
+[wea 1.00 diz 1.00 clu 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Fulminate -> Naytorlin
+Air: Healthleech -> Naytorlin
+(|||||||||||||-------) 4157 69%
+[wea 1.00 diz 1.00 clu 1.00]
+5091h, 7457m cekdb-  (1.87) (|||) (||-) (||-) (|||)
+[wea 1.00 clu 1.00 ful 1.00 diz 1.00 hea 1.00]
+Naytorlin eats a plumbum flake.
+5091h, 7457m cekdb-   (|||) (||-) (||-) (|||)
+[wea 1.00 clu 1.00 ful 0.50 diz 0.50 hea 1.00]
+[wea 1.00 clu 1.00 ful 0.50 diz 0.50 hea 1.00]
+[System]: All queued commands cleared.+fs PVP
+5216h, 7611m cekdb-   (|||) (||-) (||-) (|||)
+[wea 1.00 clu 1.00 ful 0.50 diz 0.50 hea 1.00]
+[System]: All queued commands cleared.+fs PVP
+5216h, 7611m cekdb-   (|||) (||-) (||-) (|||)
+Naytorlin slowly hobbles north.
+5216h, 7611m cekdb-   (|||) (||-) (||-) (|||)
+[wea 1.00 clu 1.00 ful 0.50 diz 0.50 hea 1.00]
+[wea 1.00 clu 1.00 ful 0.50 diz 0.50 hea 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+5216h, 7611m ckdb-   (|||) (||-) (||-) (|||)
+[System]: All queued commands cleared.+f STAND|STAND|N|P MIRROR HERE=f STAND|STAND|N|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Caliginous cave. (indoors)
+--- v2342 ---
+\   /
+ [ ]
+  |
+-[ ]-[+]-[ ]
+    \ |   | /
+     [ ] [ ]
+             
+-- -3:-2:0 --
+Miniature hands clasped patiently, a diminutive homunculus stands here, its features bearing an 
+uncanny resemblance to Naytorlin. Page Naytorlin, Shadow Guard is here. His features are obscured by
+a mask of lifevision.
+You see exits leading east, south, and west.
+What do you wish to examine?
+5216h, 7611m ckdb-   (|||) (||-) (||-) (|||)
+Naytorlin staggers and falls to the ground.
+5216h, 7611m ckdb-   (|||) (||-) (||-) (|||)
+A look of extreme focus crosses the face of Naytorlin.
+5216h, 7512m ckdb-   (|||) (||-) (||-) (|||)
+[wea 1.00 hea 1.00 clu 1.00]
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+5216h, 7446m cekdb-  (1.56) (|||) (||-) (||-) (|||)
+You may drink another health or mana elixir.
+5216h, 7446m cekdb-   (|||) (||-) (||-) (|||)
+[wea 1.00 hea 1.00 clu 1.00]
+Naytorlin stands up.
+[wea 1.00 hea 1.00 clu 1.00]
+[wea 1.00 hea 1.00 clu 1.00]
+5216h, 7446m cekdb-   (|||) (||-) (||-) (|||)
+[System]: All queued commands cleared.+fs PVP
+5216h, 7446m cekdb-   (|||) (||-) (||-) (|||)
+Its eyes blazing a deep blue, a diminutive homunculus resembling Naytorlin turns its gaze towards 
+you and you feel an intruding presence lurking within your mind. Shivers of pain suddenly jolt 
+through your body as your mana is drained away.                                     -553 (psychic) 
+4663h, 6828m cekdb-   (|||) (||-) (||-) (|||)
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+5753h, 6826m cekdb-   (|||) (||-) (||-) (|||)
+Naytorlin eats an aurum flake.
+5753h, 6826m cekdb-   (|||) (||-) (||-) (|||)
+[wea 0.67 hea 0.67 clu 0.67]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Emanation Air -> Naytorlin
+(|||||||||||||-------) 4047 67%
+[wea 0.67 hea 0.67 clu 0.67]
+5753h, 6694m cekdb-  (1.87) (||-) (||-) (|||)
+[wea 0.67 clu 0.67 par 1.00 diz 1.00 hea 0.67]
+[wea 0.67 clu 0.67 par 1.00 diz 1.00 hea 0.67]
+[wea 0.67 clu 0.67 par 1.00 diz 1.00 hea 0.67]
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 0.67 clu 0.67 par 1.00 hea 0.67 diz 1.00 bur 1.00]
+5753h, 6694m cekdb-   (||-) (|--) (|||)
+[wea 0.67 clu 0.67 par 1.00 hea 0.67 diz 1.00 bur 1.00]
+Naytorlin eats a magnesium chip.
+Naytorlin takes some salve from a vial and rubs it on his body.
+A look of extreme focus crosses the face of Naytorlin.
+5753h, 6694m cekdb-   (||-) (|--) (|||)
+[wea 0.67 hea 0.67 clu 0.67]
+[System]: All queued commands cleared.+fs PVP
+5753h, 6694m cekdb-   (||-) (|--) (|||)
+[wea 0.67 hea 0.67 clu 0.67]
+[System]: All queued commands cleared.+fs PVP
+5753h, 6694m cekdb-   (||-) (|--) (|||)
+Naytorlin takes a drink from an elegant diamond vial.
+5753h, 6694m cekdb-   (||-) (|--) (|||)
+[wea 0.67 hea 0.67 clu 0.67]
+(|||||||||||||||||---) 5369 89%
+[wea 0.67 hea 0.67 clu 0.67]
+5753h, 6628m cekdb-   (||-) (|--) (|||)
+Naytorlin slowly hobbles east.
+5753h, 6628m cekdb-   (||-) (|--) (|||)
+A chorus of vibrating tones can be heard.
+6067h, 6703m cekdb-   (||-) (|--) (|||)
+[wea 0.67 hea 0.67 clu 0.67]
+[wea 0.67 hea 0.67 clu 0.67]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+6067h, 6703m ckdb-   (||-) (|--) (|||)
+You feel an aura of rebounding surround you.
+6067h, 6605m ckdb-   (|--) (|--) (|||)
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Within a dank cavern. (indoors)
+--- v2345 ---
+        \
+         [ ]
+          | 
+-[ ]-[+] [ ]-
+\ |   | /
+ [ ] [ ]
+             
+-- -2:-2:0 --
+Miniature hands clasped patiently, a diminutive homunculus stands here, its features bearing an 
+uncanny resemblance to Naytorlin. Page Naytorlin, Shadow Guard is here. His features are obscured by
+a mask of lifevision.
+You see exits leading south and west.
+What do you wish to examine?
+6067h, 6605m ckdb-   (|--) (|--) (|||)
+[wea 0.67 hea 0.67 clu 0.67]
+[wea 0.67 hea 0.67 clu 0.67]
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+6067h, 6539m cekdb-  (1.56) (|--) (|--) (|||)
+[wea 0.67 hea 0.67 clu 0.67]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+Naytorlin takes a drink from an elegant diamond vial.
+6067h, 6539m cekdb-   (|--) (|--) (|||)
+[wea 0.67 hea 0.67 clu 0.67]
+(|||||||||||||||||---) 5307 88%
+[wea 0.67 hea 0.67 clu 0.67]
+6067h, 6473m cekdb-   (|--) (|--) (|||)
+You may drink another health or mana elixir.
+6067h, 6473m cekdb-   (|--) (|--) (|||)
+Naytorlin slowly hobbles south.
+6067h, 6473m cekdb-   (|--) (|--) (|||)
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+6067h, 7493m cekdb-   (|--) (|--) (|||)
+Your lungs have recovered enough to smoke another mineral or plant.
+6067h, 7493m cekdb-   (|--) (|--) (||-)
+You have recovered equilibrium.
+6067h, 7493m ckdb-   (|--) (|--) (||-)
+A chorus of vibrating tones can be heard.
+6067h, 7493m ckdb-   (|--) (|--) (||-)
+[System]: All queued commands cleared.+fs SFC=fs SFC
+You are not in a group at present.
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+You cease wielding an exquisite Mhaldorian staff of sterling silver in your right hand.
+You cease wielding a Shield of Absorption in your left hand.
+You start to wield an exquisite Mhaldorian staff of sterling silver in your left hand.
+You start to wield a Shield of Absorption in your right hand.
+You cannot see that being here.
+6067h, 7493m ckdb-   (|--) (|--) (||-)
+6067h, 7493m ckdb-   (|--) (|--) (||-)
+[System]: All queued commands cleared.+f STAND|STAND|S|P MIRROR HERE=f STAND|STAND|S|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Beneath a mossy overhang. (indoors)
+--- v2344 ---
+          | 
+-[ ]-[ ] [ ]-
+\ |   | /
+ [ ] [+]
+             
+             
+             
+-- -2:-3:0 --
+Miniature hands clasped patiently, a diminutive homunculus stands here, its features bearing an 
+uncanny resemblance to Naytorlin. Page Naytorlin, Shadow Guard is here. His features are obscured by
+a mask of lifevision.
+You see exits leading north and northeast.
+What do you wish to examine?
+6067h, 7493m ckdb-   (|--) (|--) (||-)
+Naytorlin slowly hobbles north.
+6067h, 7493m ckdb-   (|--) (|--) (||-)
+You are not in a group at present.
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Ahh, I am truly sorry, but I do not see anyone by that name here.
+6192h, 7549m ckdb-   (|--) (|--) (||-)
+You may drink another health or mana elixir.
+6192h, 7547m ckdb-   (|--) (|--) (||-)
+[System]: All queued commands cleared.+f STAND|STAND|N|P MIRROR HERE=f STAND|STAND|N|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Within a dank cavern. (indoors)
+--- v2345 ---
+        \
+         [ ]
+          | 
+-[ ]-[+] [ ]-
+\ |   | /
+ [ ] [ ]
+             
+-- -2:-2:0 --
+A small forest of sharpened crystals protrudes from the ground.
+You see exits leading south and west.
+What do you wish to examine?
+6192h, 7547m ckdb-   (|--) (|--) (||-)
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+6192h, 7481m cekdb-  (1.56) (|--) (|--) (||-)
+Belaziel has been slain in The Matsuhama Arena by Eradicator Maldrantus.
+6192h, 7481m cekdb-   (|--) (|--) (||-)
+You have recovered equilibrium.
+6192h, 7481m ckdb-   (|--) (||-)
+A chorus of vibrating tones can be heard.
+6192h, 7383m ckdb-   (|--) (||-)
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE=f STAND|STAND|W|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Caliginous cave. (indoors)
+--- v2342 ---
+\   /
+ [ ]
+  |
+-[ ]-[+]-[ ]
+    \ |   | /
+     [ ] [ ]
+             
+-- -3:-2:0 --
+You see exits leading east, south, and west.
+What do you wish to examine?
+6192h, 7383m ckdb-   (||-)
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+6192h, 7317m cekdb-  (1.56) (||-)
+You feel an aura of rebounding surround you.
+6280h, 7392m cekdb-   (||-)
+You have recovered equilibrium.
+6280h, 7392m ckdb-   (||-)
+You create a pool of water in the air in front of you and look through it, sensing Naytorlin at Bank
+of the Modi River.  (2354)
+From your knowledge, that room is in Matsuhaman Arena.
+6280h, 7372m cekdb-  (0.78) (||-)
+You have recovered equilibrium.
+6280h, 7372m ckdb-   (|--)
+A chorus of vibrating tones can be heard.
+6280h, 7372m ckdb-   (|--)
+Mushroom-lined basin. (indoors)
+--- v2341 ---
+    \   /
+     [ ]
+\     |
+ [ ]-[+]-[ ]-
+        \ |
+         [ ]
+             
+-- -4:-2:0 --
+You see exits leading north, east, southeast, and west.
+6280h, 7276m ckdb-   (|--)(6 - n)
+Twisting cavern. (indoors)
+--- v2340 ---
+             
+ [ ]     [ ]-
+/   \   /
+     [+]
+\     |
+ [ ]-[ ]-[ ]-
+        \ |
+-- -4:-1:0 --
+You see exits leading northeast, south, and northwest.
+6280h, 7430m ckdb-   (|--)(5 - ne)
+Sloping path approaching a cavern. (road)
+--- v2349 ---
+        \   /
+         [ ]
+          | 
+     [+]-[ ]
+\   /       \
+ [ ]
+  |
+-- -3:0:0 ---
+The sky darkens with the onset of night.
+You see exits leading east and southwest.
+6280h, 7430m ckdb-   (|--)(4 - e)
+Junction in the arena. (road)
+--- v2348 ---
+    \   /
+     [ ]
+      | 
+ [ ]-[+]
+/       \
+         [ ]
+          | 
+-- -2:0:0 ---
+The sky darkens with the onset of night. A badly decomposed corpse lies here, impaled by a narrow 
+bone. A bloody note on it reads, 'This is ... .nd o. ..ose who wo... trifle with...'
+You see exits leading north, southeast, and west.
+6280h, 7430m ckdb-   (|--)(3 - n)
+Archway on the arena path. (indoor road)
+--- v2350 ---
+             
+ [ ]     [_]-
+    \   /
+     [+]
+      | 
+ [ ]-[ ]
+/       \
+-- -2:1:0 ---
+An unnatural darkness cloaks the location.
+You see exits leading northeast, south, and northwest.
+6280h, 7430m ckdb-   (|--)(2 - ne)
+Duelling platform. (road)
+--- v2352 ---
+             
+             
+            /
+     [+]-[ ]
+\   /       \
+ [ ]
+  | 
+-- -1:2:0 ---
+The sky darkens with the onset of night.
+You see exits leading east, southwest, and down (closed door).
+6280h, 7430m ckdb-   (|--)(1 - e)
+You are breathing heavily.
+6280h, 7430m ckdb-   (|--)
+Bank of the Modi River. (road)
+--- v2354 ---
+            /
+          / 
+        /
+ [_]-[+]
+/       \
+          \
+            \
+--- 0:2:0 ---
+The sky darkens with the onset of night. A sigil in the shape of a small, rectangular monolith is on
+the ground. Miniature hands clasped patiently, a diminutive homunculus stands here, its features 
+bearing an uncanny resemblance to Naytorlin. Page Naytorlin, Shadow Guard is here. His features are 
+obscured by a mask of lifevision.
+You see exits leading northeast, southeast, and west.
+6280h, 7336m ckdb-   (|--)
+[System]: All queued commands cleared.+fs VF=fs VF---
+You produce an arcane frequency, focusing your crystal vibrations upon this location.
+6280h, 7270m cekdb-  (1.56) (|--)
+[System]: All queued commands cleared.+fs SFC
+6280h, 7270m cekdb-   (|--)
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+6280h, 7270m cekdb-   (|--)
+You are panting softly.
+6280h, 7270m cekdb-   (|--)
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+A short convulsion sweeps through your body as Naytorlin wracks your sanguine humour.
+A prickly stinging overcomes your body, fading away into numbness.
+6280h, 7270m cekdb- [♿ tem]  (|--)
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+6280h, 7270m cekdb- [tem]  (|--)
+Your lungs have recovered enough to smoke another mineral or plant.
+6280h, 7270m cekdb- [tem]  (|--)
+You have recovered equilibrium.=fs SFC
+You are not in a group at present.
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+You: Staffcast Horripilation -> Naytorlin
+You: Glacial -> Naytorlin
+The reflective barrier surrounding Naytorlin reflects part of your attack back at you. -313 (cold) 
+5967h, 7170m cekdb- [tem] (1.56) (|--)
+[wea 0.67 hea 0.67 clu 0.67]
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[clu 0.67 wea 0.67 hea 0.67 bur 1.00]
+5967h, 7170m cekdb- [tem]  (|--)
+[clu 0.67 wea 0.67 hea 0.67 bur 1.00]
+Naytorlin takes some salve from a vial and rubs it on his body.
+5967h, 7170m cekdb- [tem]  
+[wea 0.67 hea 0.67 clu 0.67]
+[System]: All queued commands cleared.+fs PVP
+5967h, 7170m cekdb- [tem]  
+A chorus of vibrating tones can be heard.
+6280h, 7245m cekdb- [tem]                                                                    plague
+6280h, 7245m cekdb- [tem]  
+You may eat another plant or mineral.
+6280h, 7245m cekdb- [tem]  
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your phlegmatic humour drains back to normal levels.
+As your attack falls, Naytorlin's reflective barrier shatters and reflects the attack.   -53 (raw) 
+6227h, 7245m cekdb-                                                                        energise
+6227h, 7245m cekdb-   
+You are breathing lightly.
+6227h, 7245m cekdb-   
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+You feel a tightening sensation grow in your lungs.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and phlegmatic 
+humours.
+6227h, 7245m cekdb- [😤 ⏰ tem]  
+[wea 0.67 hea 0.67 clu 0.67]
+6227h, 7245m cekdb- [😤 ⏰ tem]  
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Your bronchial tubes open up and your asthma is cured.
+Naytorlin takes some salve from a vial and rubs it on his arms.
+6227h, 7245m cekdb- [⏰ tem]  
+[wea 0.67 hea 0.67 clu 0.67]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You cease wielding a Shield of Absorption in your right hand.
+You cease wielding an exquisite Mhaldorian staff of sterling silver in your left hand.
+You start to wield a Shield of Absorption in your left hand.
+You start to wield an exquisite Mhaldorian staff of sterling silver in your right hand.
+You: Magma -> Naytorlin
+Earth: Brokenrightleg -> Naytorlin
+You direct your will against the temperance elixir which protects Naytorlin and it burns away.
+(||||||||||||||||----) 5039 84%
+[wea 0.67 hea 0.67 clu 0.67]
+6227h, 7119m cekdb- [⏰ tem] (1.79) (|--) (|--)
+[wea 0.67 bro 1.00 hea 0.67 clu 0.67]
+[Curing]: Scenario serpent ended.
+6227h, 7119m cekdb- [⏰ tem]  (|--) (|--)                                                  oscillate
+6227h, 7119m cekdb- [⏰ tem]  (|--) (|--)
+[wea 0.67 bro 1.00 hea 0.67 clu 0.67]
+[System]: All queued commands cleared.+fs PVP
+6227h, 7020m cekdb- [⏰ tem]  (|--) (|--)
+[wea 0.67 bro 1.00 hea 0.67 clu 0.67]
+[System]: All queued commands cleared.+fs PVP
+6227h, 7020m cekdb- [⏰ tem]  (|--) (|--)
+[wea 0.67 bro 1.00 hea 0.67 clu 0.67]
+You may eat another plant or mineral.
+6227h, 7020m cekdb- [⏰ tem]  (|--) (|--)
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+6227h, 7020m cekdb- [tem]  (|--) (|--)
+Naytorlin takes some salve from a vial and rubs it on his legs.
+6227h, 7020m cekdb- [tem]  (|--) (|--)
+[wea 0.67 hea 0.67 clu 0.67]
+Its eyes blazing a deep blue, a diminutive homunculus resembling Naytorlin turns its gaze towards 
+you and you feel an intruding presence lurking within your mind. Shivers of pain suddenly jolt 
+through your body as your mana is drained away.                                     -553 (psychic) 
+5674h, 6402m cekdb- [tem]  (|--) (|--)
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+5674h, 7735m cekdb- [tem]  (|--) (|--)
+You suddenly perceive the vague outline of an aura of rebounding around Naytorlin.
+[wea 0.67 hea 0.67 clu 0.67]
+5674h, 7735m cekdb- [tem]  (|--) (|--)
+You have recovered your wind and are breathing normally once again.
+5674h, 7735m cekdb- [tem]  (|--) (|--)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Naytorlin
+The skin of Naytorlin begins to dry and crack as he grows pale.
+Fire: Scalded > Burning -> Naytorlin
+Water: Frostbite -> Naytorlin
+(||||||||||||||------) 4398 73%
+[wea 0.67 hea 0.67 clu 0.67]
+5674h, 7639m cekdb- [tem] (1.79) (|--) (|--) (||-)
+[wea 1.00 clu 1.00 nau 1.00 hea 1.00 bur 1.00]
+[wea 1.00 clu 1.00 fro 1.00 nau 1.00 hea 1.00 bur 1.00]
+Naytorlin eats a ferrum flake.
+Naytorlin takes a drink from an elegant diamond vial.
+5674h, 7639m cekdb- [tem]  (|--) (|--) (||-)
+[wea 1.00 clu 1.00 fro 1.00 hea 1.00 bur 1.00]
+You may not assess someone again so soon after doing so previously.
+5674h, 7639m cekdb- [tem]  (|--) (|--) (||-)
+[wea 1.00 clu 1.00 fro 1.00 hea 1.00 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5674h, 7639m cekdb- [tem]  (|--) (|--) (||-)
+[wea 1.00 clu 1.00 fro 1.00 hea 1.00 bur 1.00]
+Naytorlin's aura of weapons rebounding disappears.
+[wea 1.00 clu 1.00 fro 1.00 hea 1.00 bur 1.00]
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+You feel a tightening sensation grow in your lungs.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and phlegmatic 
+humours.
+5674h, 7639m cekdb- [😤 ⏰ tem]  (|--) (|--) (||-)
+[wea 1.00 clu 1.00 fro 1.00 hea 1.00 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5674h, 7639m cekdb- [😤 ⏰ tem]  (|--) (|--) (||-)
+[Curing]: Scenario serpent triggered.
+Naytorlin takes a long drag off his pipe.
+You may eat another plant or mineral.
+5674h, 7639m cekdb- [😤 ⏰ tem]  (|--) (|--) (||-)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: Scenario serpent ended.
+Naytorlin takes some salve from a vial and rubs it on his skin.
+5674h, 7639m cekdb- [⏰ tem]  (|--) (|--) (||-)
+[clu 1.00 wea 1.00 hea 1.00 bur 1.00]
+[clu 1.00 wea 1.00 hea 1.00 bur 1.00]
+Naytorlin eats an aurum flake.
+5674h, 7639m cekdb- [⏰ tem]  (|--) (|--) (||-)
+[clu 0.67 wea 0.67 hea 0.67 bur 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Naytorlin
+The skin of Naytorlin begins to dry and crack as he grows pale.
+Fire: Blistered -> Naytorlin
+Water: Stuttering -> Naytorlin
+(||||||||||||||||----) 4953 82%
+[clu 0.67 wea 0.67 hea 0.67 bur 1.00]
+5674h, 7543m cekdb- [⏰ tem] (1.79) (|--) (||-) (|||)
+[wea 1.00 clu 1.00 stu 1.00 nau 1.00 hea 1.00 bur 1.00]
+Naytorlin touches a tree of life tattoo.
+5674h, 7543m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[wea 0.83 clu 0.83 bur 0.83 nau 0.83 hea 0.83 stu 0.83]
+[wea 0.83 clu 0.83 bur 0.83 nau 0.83 hea 0.83 stu 0.83]
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 0.83 clu 0.83 stu 0.83 nau 0.83 hea 0.83 bur 1.00]
+5674h, 7543m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[wea 0.83 clu 0.83 stu 0.83 nau 0.83 hea 0.83 bur 1.00]
+[wea 0.83 clu 0.83 stu 0.83 nau 0.83 hea 0.83 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5674h, 7543m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[wea 0.83 clu 0.83 stu 0.83 nau 0.83 hea 0.83 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5674h, 7543m cekdb- [⏰ tem]  (|--) (||-) (|||)
+Naytorlin takes some salve from a vial and rubs it on his body.
+5674h, 7543m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[wea 0.83 clu 0.83 nau 0.83 hea 0.83 stu 0.83]
+You may eat another plant or mineral.
+5674h, 7543m cekdb- [⏰ tem]  (|--) (||-) (|||)
+                                                                                          dissipate
+5674h, 7543m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+5674h, 7543m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.83 clu 0.83 nau 0.83 hea 0.83 stu 0.83]
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+You feel a tightening sensation grow in your lungs.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and phlegmatic 
+humours.
+5799h, 7607m cekdb- [😤 ⏰ tem]  (|--) (||-) (|||)
+[Curing]: Scenario serpent triggered.
+5799h, 7607m cekdb- [😤 ⏰ tem]  (|--) (||-) (|||)
+The harmony vibration soothes your afflictions.
+Your bronchial tubes open up and your asthma is cured.
+5799h, 7607m cekdb- [⏰ tem]  (|--) (||-) (|||)                                          palpitation
+5799h, 7607m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[Curing]: Scenario serpent ended.
+Naytorlin eats a ferrum flake.
+5799h, 7607m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[clu 0.80 wea 0.80 hea 0.80 stu 0.80]
+You feel an aura of rebounding surround you.
+5799h, 7607m cekdb- [⏰ tem]  (|--) (||-) (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+You: Fulminate -> Naytorlin
+Air: Asthma -> Naytorlin
+(|||||||||||||-------) 4127 69%
+[clu 0.80 wea 0.80 hea 0.80 stu 0.80]
+5799h, 7461m cekdb- [⏰ tem] (1.87) (|--) (|--) (||-) (|||)
+[wea 0.80 clu 0.80 ful 1.00 ast 1.00 hea 0.80 stu 0.80]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+[wea 0.80 clu 0.80 ful 1.00 ast 1.00 hea 0.80 stu 0.80]
+You may drink another health or mana elixir.
+5799h, 7461m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[wea 0.80 clu 0.80 ful 1.00 ast 1.00 hea 0.80 stu 0.80]
+[System]: All queued commands cleared.+fs PVP
+5799h, 7461m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[wea 0.80 clu 0.80 ful 1.00 ast 1.00 hea 0.80 stu 0.80]
+You may eat another plant or mineral.
+5799h, 7461m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[System]: All queued commands cleared.+fs PVP
+5799h, 7461m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+5799h, 7461m cekdb- [tem]  (|--) (|--) (||-) (|||)                                           creeps
+5799h, 7461m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[wea 0.80 hea 0.80 clu 0.80 ful 1.00 ast 1.00 shy 1.00 stu 0.80]                         dissonance
+5799h, 7461m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[hea 0.80 wea 0.80 stu 0.80 clu 0.80 ful 1.00 ast 1.00 shy 1.00 dis 1.00]
+                                                                                     disorientation
+5799h, 7461m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[wea 0.80 ful 1.00 shy 1.00 dis 1.00 clu 0.80 hea 0.80 ast 1.00 diz 1.00 stu 0.80]
+Naytorlin takes a drink from an oaken vial.
+5799h, 7461m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[wea 0.80 ful 1.00 shy 1.00 dis 1.00 clu 0.80 hea 0.80 ast 1.00 diz 1.00 stu 0.80]
+(|||||||||||||-------) 4127 69%
+[wea 0.80 ful 1.00 shy 1.00 dis 1.00 clu 0.80 hea 0.80 ast 1.00 diz 1.00 stu 0.80]
+5799h, 7395m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[wea 0.80 ful 1.00 shy 1.00 dis 1.00 clu 0.80 hea 0.80 ast 1.00 diz 1.00 stu 0.80]
+Naytorlin eats an aurum flake.
+5799h, 7395m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[wea 0.57 ful 1.00 shy 1.00 dis 1.00 clu 0.57 stu 0.80 ast 0.70 diz 1.00 hea 0.57]
+Your lungs have recovered enough to smoke another mineral or plant.
+5799h, 7395m cekdb- [tem]  (|--) (|--) (||-) (|||)
+                                                                                             plague
+Naytorlin takes a drink from an oaken vial.
+5799h, 7395m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[wea 0.57 ful 1.00 shy 1.00 dis 1.00 clu 0.57 stu 0.80 ast 0.70 diz 1.00 hea 0.57]
+(|||||||||||||-------) 4127 69%
+[wea 0.57 ful 1.00 shy 1.00 dis 1.00 clu 0.57 stu 0.80 ast 0.70 diz 1.00 hea 0.57]
+5799h, 7329m cekdb- [tem]  (|--) (|--) (||-) (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Mudslide -> Naytorlin
+The protective coating covering the skin of Naytorlin sloughs off.
+Earth: Paralysis -> Naytorlin
+Water: Anorexia -> Naytorlin
+You may not assess someone again so soon after doing so previously.
+5799h, 7269m cekdb- [tem] (1.79) (|--) (||-) (|||) (|||)
+[wea 0.57 ful 1.00 ano 1.00 dis 1.00 shy 1.00 sli 1.00 hea 0.57 clu 0.57 par 1.00 ast 0.70 diz 1.00 
+stu 0.80]
+You may eat another plant or mineral.
+5799h, 7269m cekdb- [tem]  (|--) (||-) (|||) (|||)
+[wea 0.57 ful 1.00 ano 1.00 dis 1.00 shy 1.00 sli 1.00 hea 0.57 clu 0.57 par 1.00 ast 0.70 diz 1.00 
+stu 0.80]
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your phlegmatic humour drains some.
+A look of extreme focus crosses the face of Naytorlin.
+Naytorlin takes a long drag off his pipe.
+[System]: All queued commands cleared.+fs PVP
+5799h, 7269m cekdb- [tem]  (|--) (||-) (|||) (|||)
+Naytorlin takes some salve from a vial and rubs it on his body.
+Naytorlin eats a potash crystal.ILLUSION
+5799h, 7269m cekdb- [tem]  (|--) (||-) (|||) (|||)
+[wea 0.77 ful 1.00 hea 0.77 dis 1.00 clu 0.77 par 1.00 shy 0.64 diz 0.64 stu 0.57]          lullaby
+5799h, 7269m cekdb- [tem]  (|--) (||-) (|||) (|||)
+[wea 0.77 ful 1.00 hea 0.77 dis 1.00 clu 0.77 par 1.00 shy 0.64 diz 0.64 stu 0.57]
+Naytorlin clenches his fists and grits his teeth.
+5799h, 7269m cekdb- [tem]  (|--) (||-) (|||) (|||)
+                                                                                          oscillate
+5799h, 7269m cekdb- [tem]  (|--) (||-) (|||) (|||)
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 0.77 ful 1.00 hea 0.77 dis 1.00 shy 0.64 clu 0.77 par 1.00 stu 0.57 diz 0.64 bur 1.00]
+5799h, 7174m cekdb- [tem]  (|--) (||-) (|||) (|||)
+Naytorlin eats a magnesium chip.
+Naytorlin stands up.
+[wea 0.77 ful 1.00 hea 0.77 dis 1.00 shy 0.64 clu 0.77 par 1.00 stu 0.57 diz 0.64 bur 1.00]
+[wea 0.77 ful 1.00 hea 0.77 dis 1.00 shy 0.64 clu 0.77 par 1.00 stu 0.57 diz 0.64 bur 1.00]
+Naytorlin applies a quicksilver droplet to himself.
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+You feel a tightening sensation grow in your lungs.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and phlegmatic 
+humours.
+5799h, 7174m cekdb- [😤 ⏰ tem]  (|--) (||-) (|||) (|||)
+[wea 0.77 ful 1.00 shy 0.64 dis 1.00 clu 0.77 stu 0.57 hea 0.77 diz 0.64 bur 1.00]
+[Curing]: Scenario serpent triggered.
+5799h, 7174m cekdb- [😤 ⏰ tem]  (|--) (||-) (|||) (|||)
+[wea 0.77 ful 1.00 shy 0.64 dis 1.00 clu 0.77 stu 0.57 hea 0.77 diz 0.64 bur 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Emanation Water -> Naytorlin
+(|||||||||-----------) 2850 47%
+[wea 0.77 ful 1.00 shy 0.64 dis 1.00 clu 0.77 stu 0.57 hea 0.77 diz 0.64 bur 1.00]
+5799h, 7042m cekdb- [😤 ⏰ tem] (1.87) (|--) (||-) (|||)
+[wea 0.77 ful 1.00 shy 0.64 dis 1.00 clu 0.77 stu 0.57 hea 0.77 diz 0.64 bur 1.00]
+[wea 0.77 ful 1.00 shy 0.64 dis 1.00 clu 0.77 hea 0.77 stu 1.00 diz 0.64 bur 1.00]
+Naytorlin's eyes lose their focus suddenly.
+5799h, 7042m cekdb- [😤 ⏰ tem]  (|--) (||-) (|||)
+Its eyes blazing a deep blue, a diminutive homunculus resembling Naytorlin turns its gaze towards 
+you and you feel an intruding presence lurking within your mind. Shivers of pain suddenly jolt 
+through your body as your mana is drained away.                                     -553 (psychic) 
+5246h, 6424m cekdb- [😤 ⏰ tem]  (|--) (||-) (|||)
+[wea 0.77 ful 1.00 shy 0.64 dis 1.00 clu 0.77 hea 0.77 stu 1.00 diz 0.64 bur 1.00]
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+5560h, 6997m cekdb- [😤 ⏰ tem]  (|--) (||-) (|||)
+You may eat another plant or mineral.
+5560h, 6997m cekdb- [😤 ⏰ tem]  (|--) (||-) (|||)
+[wea 0.77 ful 1.00 shy 0.64 dis 1.00 clu 0.77 hea 0.77 stu 1.00 diz 0.64 bur 1.00]
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: Scenario serpent ended.
+Naytorlin takes some salve from a vial and rubs it on his body.
+5560h, 6997m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[hea 0.77 wea 0.77 shy 0.64 clu 0.77 ful 1.00 stu 1.00 diz 0.64 dis 1.00]
+[System]: All queued commands cleared.+fs PVP
+5560h, 6997m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[hea 0.77 wea 0.77 shy 0.64 clu 0.77 ful 1.00 stu 1.00 diz 0.64 dis 1.00]
+[System]: All queued commands cleared.+fs PVP
+5560h, 6997m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[hea 0.77 wea 0.77 shy 0.64 clu 0.77 ful 1.00 stu 1.00 diz 0.64 dis 1.00]
+[hea 0.77 wea 0.77 shy 0.64 clu 0.77 ful 1.00 stu 1.00 diz 0.64 dis 1.00]
+5560h, 6997m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[hea 0.77 wea 0.77 shy 0.64 clu 0.77 ful 1.00 stu 1.00 diz 0.64 dis 1.00]
+Naytorlin takes a drink from an elegant diamond vial.
+5560h, 6997m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[hea 0.77 wea 0.77 shy 0.64 clu 0.77 ful 1.00 stu 1.00 diz 0.64 dis 1.00]
+The tendrils of water that bound Naytorlin splash to the ground as the power sustaining them fades.
+5560h, 6997m cekdb- [⏰ tem]  (|--) (||-) (|||)
+(||||||||||----------) 3149 52%
+[hea 0.77 wea 0.77 shy 0.64 clu 0.77 ful 1.00 stu 1.00 diz 0.64 dis 1.00]
+5560h, 6931m cekdb- [⏰ tem]  (|--) (||-) (|||)
+5560h, 6931m cekdb- [⏰ tem]  (|--) (||-) (|||)
+Naytorlin eats a plumbum flake.
+5560h, 6931m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[hea 0.77 wea 0.77 diz 0.37 clu 0.77 ful 0.55 stu 1.00 shy 0.37 dis 1.00]
+You suddenly perceive the vague outline of an aura of rebounding around Naytorlin.
+[hea 0.77 wea 0.77 diz 0.37 clu 0.77 ful 0.55 stu 1.00 shy 0.37 dis 1.00]
+5560h, 6931m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[hea 0.77 wea 0.77 diz 0.37 clu 0.77 ful 0.55 stu 1.00 shy 0.37 dis 1.00]
+Naytorlin takes a drink from an elegant diamond vial.
+5560h, 6931m cekdb- [⏰ tem]  (|--) (||-) (|||)
+[hea 0.77 wea 0.77 diz 0.37 clu 0.77 ful 0.55 stu 1.00 shy 0.37 dis 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Naytorlin
+The skin of Naytorlin begins to dry and crack as he grows pale.
+You fan the heat of Naytorlin's body into consuming flame.
+Water: Frostbite -> Naytorlin
+You may not assess someone again so soon after doing so previously.
+5560h, 6901m cekdb- [⏰ tem] (1.79) (|--) (||-) (|--) (|||)
+[wea 1.00 ful 0.54 hea 0.71 dis 1.00 shy 0.36 clu 0.71 nau 1.00 stu 1.00 diz 0.36 bur 1.00]
+[wea 1.00 ful 0.54 shy 0.36 dis 1.00 nau 1.00 hea 0.71 clu 0.71 fro 1.00 stu 1.00 diz 0.36 bur 1.00]
+You may not assess someone again so soon after doing so previously.
+5560h, 6901m cekdb- [⏰ tem]  (|--) (||-) (|--) (|||)
+You may eat another plant or mineral.
+5560h, 6901m cekdb- [⏰ tem]  (|--) (||-) (|--) (|||)
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+Naytorlin takes some salve from a vial and rubs it on his skin.
+5560h, 6901m cekdb- [tem]  (|--) (||-) (|--) (|||)
+[wea 1.00 ful 0.54 hea 0.71 dis 1.00 shy 0.36 clu 0.71 nau 1.00 stu 1.00 diz 0.36 bur 1.00]
+Naytorlin's aura of weapons rebounding disappears.
+[wea 1.00 ful 0.54 hea 0.71 dis 1.00 shy 0.36 clu 0.71 nau 1.00 stu 1.00 diz 0.36 bur 1.00]
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+You feel a tightening sensation grow in your lungs.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and phlegmatic 
+humours.
+5560h, 6901m cekdb- [😤 ⏰ tem]  (|--) (||-) (|--) (|||)
+[Curing]: Scenario serpent triggered.
+Naytorlin takes a long drag off his pipe.
+5560h, 6901m cekdb- [😤 ⏰ tem]  (|--) (||-) (|--) (|||)
+[wea 1.00 ful 0.54 hea 0.71 dis 1.00 shy 0.36 clu 0.71 nau 1.00 stu 1.00 diz 0.36 bur 1.00]
+[wea 1.00 ful 0.54 hea 0.71 dis 1.00 shy 0.36 clu 0.71 nau 1.00 stu 1.00 diz 0.36 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5560h, 6901m cekdb- [😤 ⏰ tem]  (|--) (||-) (|--) (|||)
+[wea 1.00 ful 0.54 hea 0.71 dis 1.00 shy 0.36 clu 0.71 nau 1.00 stu 1.00 diz 0.36 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5560h, 6901m cekdb- [😤 ⏰ tem]  (|--) (||-) (|--) (|||)
+[wea 1.00 ful 0.54 hea 0.71 dis 1.00 shy 0.36 clu 0.71 nau 1.00 stu 1.00 diz 0.36 bur 1.00]
+Naytorlin eats a plumbum flake.
+5560h, 6901m cekdb- [😤 ⏰ tem]  (|--) (||-) (|--) (|||)
+[wea 1.00 ful 0.09 hea 0.71 dis 1.00 shy 0.09 clu 0.71 nau 1.00 stu 1.00 diz 0.09 bur 1.00]
+A look of extreme focus crosses the face of Naytorlin.
+[wea 1.00 ful 0.09 hea 0.71 dis 1.00 shy 0.09 clu 0.71 nau 1.00 stu 1.00 diz 0.09 bur 1.00]
+5560h, 6901m cekdb- [😤 ⏰ tem]  (|--) (||-) (|--) (|||)
+[wea 1.00 ful 0.09 shy 0.04 dis 1.00 hea 0.71 clu 0.71 stu 0.09 nau 1.00 diz 0.04 bur 1.00]
+[wea 1.00 ful 0.09 shy 0.04 dis 1.00 hea 0.71 clu 0.71 stu 0.09 nau 1.00 diz 0.04 bur 1.00]
+You may eat another plant or mineral.
+5560h, 6809m cekdb- [😤 ⏰ tem]  (|--) (||-) (|--) (|||)
+                                                                                          dissipate
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Naytorlin
+The skin of Naytorlin begins to dry and crack as he grows pale.
+You fan the heat of Naytorlin's body into consuming flame.
+Water: Stuttering -> Naytorlin
+(||||||||||----------) 3007 50%
+[wea 1.00 ful 0.09 shy 0.04 dis 1.00 hea 0.71 clu 0.71 stu 0.09 nau 1.00 diz 0.04 bur 1.00]
+5560h, 6713m cekdb- [😤 ⏰ tem] (1.79) (|--) (||-) (||-) (|||)
+[wea 1.00 ful 0.09 shy 0.04 dis 1.00 hea 0.71 clu 0.71 stu 0.09 nau 1.00 diz 0.04 bur 1.00]♨ 
+[wea 1.00 ful 0.09 shy 0.04 dis 1.00 hea 0.71 clu 0.71 stu 1.00 nau 1.00 diz 0.04 bur 1.00]♨ 
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: Scenario serpent ended.
+Naytorlin takes some salve from a vial and rubs it on his body.
+The fires consuming Naytorlin diminish somewhat.
+[wea 1.00 ful 0.09 shy 0.04 dis 1.00 hea 0.71 clu 0.71 stu 1.00 nau 1.00 diz 0.04 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5560h, 6713m cekdb- [⏰ tem]  (|--) (||-) (||-) (|||)
+[wea 1.00 ful 0.09 shy 0.04 dis 1.00 hea 0.71 clu 0.71 stu 1.00 nau 1.00 diz 0.04 bur 1.00]
+You may drink another health or mana elixir.
+5560h, 6713m cekdb- [⏰ tem]  (|--) (||-) (||-) (|||)
+You may utilise the tree tattoo again.
+5560h, 6713m cekdb- [⏰ tem]  (|--) (||-) (||-) (|||)
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin sketches out a symbol in the air with his finger in the shape of two parallel line 
+segments connected by diagonals.
+Naytorlin erects a reflective barrier about himself.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+A short convulsion sweeps through your body as Naytorlin wracks your sanguine humour.
+A prickly stinging overcomes your body, fading away into numbness.
+5560h, 6713m cekdb- [⏰ ♿ tem]  (||-) (||-) (|||)
+You feel an aura of rebounding surround you.
+5560h, 6713m cekdb- [⏰ ♿ tem]  (||-) (||-) (|||)
+[Curing]: Scenario serpent triggered.
+Naytorlin eats a ferrum flake.
+Naytorlin eats a potash crystal.ILLUSION
+5560h, 6713m cekdb- [⏰ ♿ tem]  (||-) (||-) (|||)
+[wea 1.00 ful 0.09 hea 0.71 dis 1.00 clu 0.71 shy 0.04 stu 1.00 diz 0.04 bur 1.00]
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 1.00 ful 0.09 hea 0.71 dis 1.00 clu 0.71 shy 0.04 stu 1.00 diz 0.04 bur 1.00]
+5560h, 6713m cekdb- [⏰ ♿ tem]  (||-) (||-) (|||)
+You may eat another plant or mineral.
+5560h, 6711m cekdb- [⏰ ♿ tem]  (||-) (||-) (|||)
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: Scenario serpent ended.
+Naytorlin takes some salve from a vial and rubs it on his body.
+5560h, 6711m cekdb- [⏰ tem]  (||-) (||-) (|||)
+[shy 0.04 wea 1.00 diz 0.04 clu 0.71 ful 0.09 stu 1.00 hea 0.71 dis 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+You: Fulminate -> Naytorlin
+The reflective barrier surrounding Naytorlin reflects part of your attack back a-332 (electricity) t
+you.
+Air: Asthma -> Naytorlin
+(||||||||||----------) 2992 50%
+[shy 0.04 wea 1.00 diz 0.04 clu 0.71 ful 0.09 stu 1.00 hea 0.71 dis 1.00]
+5228h, 6565m cekdb- [⏰ tem] (1.87) (|--) (||-) (||-) (|||)
+[wea 1.00 ful 1.00 hea 0.71 dis 1.00 epi 0.09 clu 0.71 shy 0.04 ast 1.00 diz 0.04 stu 1.00]
+[wea 1.00 ful 1.00 hea 0.71 dis 1.00 epi 0.09 clu 0.71 shy 0.04 ast 1.00 diz 0.04 stu 1.00]
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+The mucous clogging your lungs makes you hack and cough on the smoke.
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+5228h, 7204m cekdb- [⏰ tem]  (|--) (||-) (||-) (|||)
+[wea 1.00 ful 1.00 hea 0.71 dis 1.00 epi 0.09 clu 0.71 shy 0.04 ast 1.00 diz 0.04 stu 1.00]
+[System]: All queued commands cleared.+fs PVP
+5353h, 7358m cekdb- [⏰ tem]  (|--) (||-) (||-) (|||)
+[wea 1.00 ful 1.00 hea 0.71 dis 1.00 epi 0.09 clu 0.71 shy 0.04 ast 1.00 diz 0.04 stu 1.00]
+[System]: All queued commands cleared.+fs PVP
+5353h, 7358m cekdb- [⏰ tem]  (|--) (||-) (||-) (|||)
+                                                                                             plague
+[wea 1.00 ful 1.00 hea 0.71 dis 1.00 epi 0.09 clu 0.71 shy 0.04 ast 1.00 diz 0.04 stu 1.00]
+5353h, 7358m cekdb- [⏰ tem]  (|--) (||-) (||-) (|||)
+Naytorlin eats an aurum flake.
+Naytorlin takes a drink from an elegant diamond vial.
+5353h, 7358m cekdb- [⏰ tem]  (|--) (||-) (||-) (|||)
+[wea 0.70 ful 1.00 shy 0.04 dis 1.00 epi 0.09 clu 0.51 hea 0.51 ast 0.70 diz 0.04 stu 1.00]
+(|||||||||||||||-----) 4756 79%
+[wea 0.70 ful 1.00 shy 0.04 dis 1.00 epi 0.09 clu 0.51 hea 0.51 ast 0.70 diz 0.04 stu 1.00]
+5353h, 7292m cekdb- [⏰ tem]  (|--) (||-) (||-) (|||)
+[wea 0.70 ful 1.00 shy 0.04 dis 1.00 epi 0.09 clu 0.51 hea 0.51 ast 0.70 diz 0.04 stu 1.00]
+Naytorlin takes some salve from a vial and rubs it on his arms.
+5353h, 7292m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[wea 0.70 ful 1.00 shy 0.04 dis 1.00 epi 0.09 clu 0.51 hea 0.51 ast 0.70 diz 0.04 stu 1.00]
+You may eat another plant or mineral.
+5353h, 7292m cekdb- [⏰ tem]  (|--) (|--) (||-) (|||)
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+5353h, 7292m cekdb- [tem]  (|--) (|--) (||-) (|||)                                           creeps
+A dissonant hum rises from the body of Naytorlin.
+5353h, 7292m cekdb- [tem]  (|--) (|--) (||-) (|||)
+[wea 0.70 ful 1.00 shy 1.00 dis 1.00 epi 0.09 clu 0.51 hea 0.51 ast 0.70 diz 0.04 stu 1.00]
+                                                                                         dissonance
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your phlegmatic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+You feel a tightening sensation grow in your lungs.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and phlegmatic 
+humours.
+5353h, 7292m cekdb- [😤 ⏰ tem]  (|--) (|--) (||-) (|||)
+[Curing]: Scenario serpent triggered.
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+You are patient once again.
+5353h, 7292m cekdb- [😤 tem]  (|--) (|--) (||-) (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Mudslide -> Naytorlin
+As your attack falls, Naytorlin's reflective barrier shatters and reflects th-362 (physical blunt) e
+attack.
+Earth: Paralysis -> Naytorlin
+Water: Anorexia -> Naytorlin
+(||||||||||||||------) 4394 73%
+[wea 0.70 ful 1.00 shy 1.00 dis 1.00 epi 0.09 clu 0.51 hea 0.51 ast 0.70 diz 0.04 stu 1.00]
+4991h, 7166m cekdb- [😤 tem] (1.79) (|--) (||-) (|||) (|||)
+[wea 0.70 ful 1.00 shy 1.00 ano 1.00 dis 1.00 hea 0.51 epi 0.09 sli 1.00 clu 0.51 par 1.00 ast 0.70 
+diz 0.04 stu 1.00]
+                                                                                          oscillate
+[wea 0.70 ful 1.00 shy 1.00 ano 1.00 dis 1.00 hea 0.51 epi 0.09 sli 1.00 clu 0.51 par 1.00 ast 0.70 
+diz 0.04 stu 1.00]
+4991h, 7073m cekdb- [😤 tem]  (|--) (||-) (|||) (|||)
+[Curing]: Scenario serpent ended.
+4991h, 7073m cekdb- [😤 tem]  (|--) (||-) (|||) (|||)
+[wea 0.70 ful 1.00 shy 1.00 ano 1.00 dis 1.00 hea 0.51 epi 0.09 sli 1.00 clu 0.51 par 1.00 ast 0.70 
+diz 0.04 stu 1.00]
+Your lungs have recovered enough to smoke another mineral or plant.
+[wea 0.70 ful 1.00 shy 1.00 ano 1.00 dis 1.00 hea 0.51 epi 0.09 sli 1.00 clu 0.51 par 1.00 ast 0.70 
+diz 0.04 stu 1.00]
+[System]: All queued commands cleared.+fs PVP
+4991h, 7073m cekdb- [😤 tem]  (|--) (||-) (|||) (|||)
+A look of extreme focus crosses the face of Naytorlin.
+4991h, 7073m cekdb- [😤 tem]  (|--) (||-) (|||) (|||)
+[wea 0.70 ful 1.00 sli 1.00 ano 0.68 dis 1.00 shy 0.68 epi 0.07 hea 0.51 clu 0.51 par 1.00 ast 0.70 
+diz 0.03 stu 0.68]
+You manage to cough away the mucous filling your lungs.
+[wea 0.70 ful 1.00 sli 1.00 ano 0.68 dis 1.00 shy 0.68 epi 0.07 hea 0.51 clu 0.51 par 1.00 ast 0.70 
+diz 0.03 stu 0.68]
+Naytorlin eats a magnesium chip.
+4991h, 7073m cekdb- [😤 tem]  (|--) (||-) (|||) (|||)
+[wea 0.70 ful 1.00 shy 1.00 dis 1.00 hea 0.51 epi 0.07 par 0.50 clu 0.51 sli 0.50 ast 0.70 diz 0.03 
+stu 1.00]
+You may eat another plant or mineral.
+4991h, 7073m cekdb- [😤 tem]  (|--) (||-) (|||) (|||)
+Its eyes blazing a deep blue, a diminutive homunculus resembling Naytorlin turns its gaze towards 
+you and you feel an intruding presence lurking within your mind. Shivers of pain suddenly jolt 
+through your body as your mana is drained away.                                     -553 (psychic) 
+4438h, 6455m cekdb- [😤 tem]  (|--) (||-) (|||) (|||)
+Naytorlin touches a tree of life tattoo.
+4438h, 6455m cekdb- [😤 tem]  (|--) (||-) (|||) (|||)
+[wea 0.61 ful 0.87 shy 0.87 dis 0.87 epi 0.06 stu 0.87 clu 0.44 sli 0.87 ast 0.61 diz 0.03 hea 0.44]
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+Naytorlin takes some salve from a vial and rubs it on his head.
+4438h, 6455m cekdb- [tem]  (|--) (||-) (|||) (|||)
+[wea 0.70 ful 1.00 hea 0.50 dis 1.00 epi 0.06 clu 0.50 ast 0.70 diz 0.03 shy 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Emanation Water -> Naytorlin
+(|||||||||||---------) 3487 58%
+[wea 0.70 ful 1.00 hea 0.50 dis 1.00 epi 0.06 clu 0.50 ast 0.70 diz 0.03 shy 1.00]
+4438h, 6323m cekdb- [tem] (1.87) (|--) (||-) (|||)
+[wea 0.70 ful 1.00 shy 1.00 dis 1.00 epi 0.06 clu 0.50 hea 0.50 ast 0.70 diz 0.03 shi 1.00]
+[shi 1.00 ful 1.00 shy 1.00 dis 1.00 epi 0.06 hea 0.50 clu 0.50 wea 0.70 ast 0.70 dizdisorientation 
+0.03 stu 1.00]
+4438h, 6323m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.70 ful 1.00 shy 1.00 dis 1.00 epi 0.06 hea 0.50 clu 0.50 shi 1.00 ast 0.70 diz 1.00 stu 1.00]
+Naytorlin's eyes lose their focus suddenly.
+4438h, 6323m cekdb- [tem]  (|--) (||-) (|||)
+                                                                                            lullaby
+4438h, 6323m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.70 ful 1.00 shy 1.00 dis 1.00 epi 0.06 hea 0.50 clu 0.50 shi 1.00 ast 0.70 diz 1.00 stu 1.00]
+Naytorlin clenches his fists and grits his teeth.
+4438h, 6323m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.70 ful 1.00 shy 1.00 dis 1.00 epi 0.06 hea 0.50 clu 0.50 shi 1.00 ast 0.70 diz 1.00 stu 1.00]
+A supple metallic shell of quicksilver has formed around Naytorlin.
+[wea 0.70 ful 1.00 shy 1.00 dis 1.00 epi 0.06 hea 0.50 clu 0.50 shi 1.00 ast 0.70 diz 1.00 stu 1.00]
+4438h, 6323m cekdb- [tem]  (|--) (||-) (|||)
+[System]: All queued commands cleared.+fs PVP
+4438h, 6323m cekdb- [tem]  (|--) (||-) (|||)
+Naytorlin eats a plumbum flake.
+4438h, 6323m cekdb- [tem]  (|--) (||-) (|||)
+[shi 1.00 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 wea 0.57 ast 1.00 diz 0.67 stu 1.00]
+You may drink another health or mana elixir.
+4438h, 6323m cekdb- [tem]  (|--) (||-) (|||)
+[shi 1.00 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 wea 0.57 ast 1.00 diz 0.67 stu 1.00]
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+6003h, 6323m cekdb- [tem]  (|--) (||-) (|||)
+[shi 1.00 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 wea 0.57 ast 1.00 diz 0.67 stu 1.00]
+[shi 1.00 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 wea 0.57 ast 1.00 diz 0.67 stu 1.00]
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[shi 1.00 ful 0.67 shy 0.67 dis 1.00 wea 0.57 epi 0.05 stu 1.00 clu 0.42 hea 0.42 ast 1.00 diz 0.67 
+bur 1.00]
+6280h, 6398m cekdb- [tem]  (|--) (||-) (|||)
+You may eat another plant or mineral.
+6280h, 6398m cekdb- [tem]  (|--) (||-) (|||)
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your phlegmatic humour drains some.
+Naytorlin takes some salve from a vial and rubs it on his skin.
+Naytorlin takes a drink from an elegant diamond vial.
+6280h, 6398m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+(|||||||||||---------) 3319 55%
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+6280h, 6332m cekdb- [tem]  (|--) (||-) (|||)
+You suddenly perceive the vague outline of an aura of rebounding around Naytorlin.
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+6280h, 6332m cekdb- [tem]  (|--) (||-) (|||)
+Naytorlin takes a drink from an oaken vial.
+Naytorlin eats a potash crystal.ILLUSION
+6280h, 6332m cekdb- [tem]  (|--) (||-) (|||)
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+You may not assess someone again so soon after doing so previously.
+6280h, 6332m cekdb- [tem]  (|--) (||-) (|||)
+Naytorlin stands up.
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+6280h, 6332m cekdb- [tem]  (|--) (||-) (|||)
+Naytorlin's aura of weapons rebounding disappears.
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your sanguine humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+You feel a tightening sensation grow in your lungs.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and phlegmatic 
+humours.
+Your blood is wracked by residual energy.
+6280h, 6332m cekdb- [😤 ⏰ tem tem]  (|--) (||-) (|||)
+[Curing]: CLOT 90
+You clot your wounds 5 times.
+[Curing]: Scenario serpent triggered.
+6280h, 6132m cekdb- [😤 ⏰ tem tem]  (|--) (||-) (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Magma -> Naytorlin
+Earth: Crackedribs -> Naytorlin
+You may not assess someone again so soon after doing so previously.
+6280h, 6072m cekdb- [😤 ⏰ tem tem] (1.79) (|--) (|||) (|||)
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+You snap your fingers.
+6280h, 6072m cekdb- [😤 ⏰ tem tem]  (|--) (|||) (|||)
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+                                                                                        palpitation
+6280h, 6072m cekdb- [😤 ⏰ tem tem]  (|--) (|||) (|||)
+Naytorlin takes some salve from a vial and rubs it on his skin.
+6280h, 6072m cekdb- [😤 ⏰ tem tem]  (|--) (|||) (|||)
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+[wea 0.57 ful 0.67 shy 0.67 dis 1.00 epi 0.05 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.67 bur 1.00]
+Naytorlin eats a plumbum flake.
+6280h, 5970m cekdb- [😤 ⏰ tem tem]  (|--) (|||) (|||)
+[wea 0.57 ful 0.34 shy 0.34 dis 1.00 epi 0.03 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.34 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+6280h, 5970m cekdb- [😤 ⏰ tem tem]  (|--) (|||) (|||)
+[wea 0.57 ful 0.34 shy 0.34 dis 1.00 epi 0.03 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.34 bur 1.00]
+You may eat another plant or mineral.
+6280h, 5970m cekdb- [😤 ⏰ tem tem]  (|--) (|||) (|||)
+[System]: All queued commands cleared.+fs PVP
+6280h, 5970m cekdb- [😤 ⏰ tem tem]  (|--) (|||) (|||)
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: Scenario serpent ended.
+6280h, 5970m cekdb- [⏰ tem tem]  (|--) (|||) (|||)
+                                                                                          dissipate
+6280h, 5970m cekdb- [⏰ tem tem]  (|--) (|||) (|||)
+                                                                                           energise
+6280h, 5970m cekdb- [⏰ tem tem]  (|--) (|||) (|||)
+[wea 0.57 ful 0.34 shy 0.34 dis 1.00 epi 0.03 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.34 bur 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+The might of elemental Earth thrumming within your bones, you point an exquisite Mhaldorian staff of
+sterling silver at Naytorlin and an intangible wave of power strikes forth to smite him.
+(|||||---------------) 1532 25%
+[wea 0.57 ful 0.34 shy 0.34 dis 1.00 epi 0.03 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.34 bur 1.00]
+6280h, 5836m cekdb- [⏰ tem tem] (1.87) (|--) (|||)
+[wea 0.57 ful 0.34 shy 0.34 dis 1.00 epi 0.03 hea 0.42 clu 0.42 stu 1.00 ast 1.00 diz 0.34 bur 1.00]
+Naytorlin takes some salve from a vial and rubs it on his body.
+Naytorlin eats a plumbum flake.
+6280h, 5836m cekdb- [⏰ tem tem]  (|--) (|||)
+[wea 0.57 ful 0.02 shy 0.02 dis 1.00 epi 0.02 clu 0.42 hea 0.42 ast 1.00 diz 0.02 stu 1.00]
+[wea 0.57 ful 0.02 shy 0.02 dis 1.00 epi 0.02 clu 0.42 hea 0.42 ast 1.00 diz 0.02 stu 1.00]
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your sanguine humour is tempered.
+Naytorlin sketches out a symbol in the air with his finger in the shape of two parallel line 
+segments connected by diagonals.
+Naytorlin erects a reflective barrier about himself.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+A short convulsion sweeps through your body as Naytorlin wracks your sanguine humour.
+A prickly stinging overcomes your body, fading away into numbness.
+Your blood is wracked by residual energy.
+6280h, 5836m cekdb- [⏰ ♿ tem tem]  (|--) (|||)
+[Curing]: CLOT 60
+You clot your wounds 3 times.
+[Curing]: Scenario serpent triggered.
+A look of extreme focus crosses the face of Naytorlin.
+6280h, 5716m cekdb- [⏰ ♿ tem tem]  (|--) (|||)
+[wea 0.57 ful 0.02 hea 0.42 dis 1.00 epi 0.01 clu 0.42 shy 0.01 ast 1.00 diz 0.01 stu 0.02]
+[System]: All queued commands cleared.+fs PVP
+6280h, 5716m cekdb- [⏰ ♿ tem tem]  (|--) (|||)
+You may eat another plant or mineral.
+6280h, 5716m cekdb- [⏰ ♿ tem tem]  (|--) (|||)
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: Scenario serpent ended.
+6280h, 5716m cekdb- [⏰ tem tem]  (|--) (|||)
+You feel an aura of rebounding surround you.
+6280h, 5716m cekdb- [⏰ tem tem]  (|||)                                                      tremors
+6280h, 5716m cekdb- [⏰ tem tem]  (|||)
+A sharp crack emanates from the right arm and right leg of Naytorlin as they violently snap.
+6280h, 5716m cekdb- [⏰ tem tem]  (|||)
+                                                                                             plague
+6280h, 5716m cekdb- [⏰ tem tem]  (|||)
+[wea 0.57 ful 0.02 hea 0.42 dis 1.00 epi 0.01 clu 0.42 shy 0.01 ast 1.00 diz 0.01 stu 0.02]
+Naytorlin takes a drink from an elegant diamond vial.
+(|||||---------------) 1532 25%
+[wea 0.57 ful 0.02 hea 0.42 dis 1.00 epi 0.01 clu 0.42 shy 0.01 ast 1.00 diz 0.01 stu 0.02]
+6280h, 5650m cekdb- [⏰ tem tem]  (|||)
+[wea 0.57 ful 0.02 hea 0.42 dis 1.00 epi 0.01 clu 0.42 shy 0.01 ast 1.00 diz 0.01 stu 0.02]
+You may drink another health or mana elixir.
+6280h, 5650m cekdb- [⏰ tem tem]  (|||)
+[Curing]: SIP MANA
+You take a drink from an oaken vial.
+Your mind feels stronger and more alert.
+6280h, 6197m cekdb- [⏰ tem tem]  (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.---
+The sky above grows dark as you call upon powerful magics. Raising your hands balefully, you cause 
+lightning bolts, the hammer of the storm, to shoot from your hands and slam into Naytorlin.
+The reflective barrier surrounding Naytorlin reflects part of your attack back a-880 (electricity) t
+you.
+You may not assess someone again so soon after doing so previously.
+5400h, 5397m cekdb- [⏰ tem tem] (4.69) (|||)
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+The mucous clogging your lungs makes you hack and cough on the smoke.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+Naytorlin eats an aurum flake.
+Naytorlin takes a long drag off his pipe.
+5902h, 6015m cekdb- [⏰ tem tem]  (|||)
+[wea 0.55 ful 0.02 hea 0.38 dis 1.00 epi 0.01 clu 0.38 shy 0.01 diz 0.01 stu 0.02]
+You may eat another plant or mineral.
+5902h, 6015m cekdb- [⏰ tem tem]  (|||)
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+Naytorlin takes a drink from an elegant diamond vial.
+5902h, 6015m cekdb- [tem tem]  (|||)
+[wea 0.55 ful 0.02 hea 0.38 dis 1.00 epi 0.01 clu 0.38 shy 0.01 diz 0.01 stu 0.02]
+(||||||--------------) 1971 32%
+[wea 0.55 ful 0.02 hea 0.38 dis 1.00 epi 0.01 clu 0.38 shy 0.01 diz 0.01 stu 0.02]
+5902h, 5949m cekdb- [tem tem]  (|||)
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 0.55 ful 0.02 shy 0.01 dis 1.00 epi 0.01 clu 0.38 stu 0.02 hea 0.38 diz 0.01 bur 1.00]
+5902h, 5949m cekdb- [tem tem]  (|||)
+[wea 0.55 ful 0.02 shy 0.01 dis 1.00 epi 0.01 clu 0.38 stu 0.02 hea 0.38 diz 0.01 bur 1.00]
+                                                                                          oscillate
+5902h, 5855m cekdb- [tem tem]  (|||)
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your choleric humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a tightening sensation grow in your lungs.
+A prickly stinging overcomes your body, fading away into numbness.
+A short convulsion sweeps through your body as Naytorlin wracks your phlegmatic and sanguine 
+humours.
+Your blood and body are wracked by residual energy.                             -704 (unblockable) 
+5198h, 5855m cekdb- [😤 ♿ tem tem tem]  (|||)
+[Curing]: CLOT 90
+You clot your wounds 5 times.
+[Curing]: Scenario serpent triggered.
+5198h, 5655m cekdb- [😤 ♿ tem tem tem]  (|||)
+[wea 0.55 ful 0.02 shy 0.01 dis 1.00 epi 0.01 clu 0.38 stu 0.02 hea 0.38 diz 0.01 bur 1.00]
+[wea 0.55 ful 0.02 shy 0.01 dis 1.00 epi 0.01 clu 0.38 stu 0.02 hea 0.38 diz 0.01 bur 1.00]
+[wea 0.55 ful 0.02 shy 0.01 dis 1.00 epi 0.01 clu 0.38 stu 0.02 hea 0.38 diz 0.01 bur 1.00]
+[System]: All queued commands cleared.+fs PVP
+5323h, 5809m cekdb- [😤 ♿ tem tem tem]  (|||)
+Naytorlin eats a plumbum flake.
+5323h, 5809m cekdb- [😤 ♿ tem tem tem]  (|||)
+[wea 0.53 clu 0.33 bur 1.00 hea 0.33 dis 1.00]
+You may eat another plant or mineral.
+5323h, 5809m cekdb- [😤 ♿ tem tem tem]  (|||)
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: Scenario serpent ended.
+Naytorlin eats a potash crystal.ILLUSION
+5323h, 5809m cekdb- [😤 tem tem tem]  (|||)
+[wea 0.53 clu 0.33 bur 1.00 hea 0.33 dis 1.00]
+A sharp pain shoots through your head as a diminutive homunculus resembling Naytorlin points its 
+open palm towards you. Soon you feel your mental energy washed away and pain lingering in its wake.
+The psychic pain throws your mind into complete disarray.                           -553 (psychic) 
+4770h, 5191m cekdb- [😤 dis tem tem tem]  (|||)
+Naytorlin clutches at his chest, the sound of crackling bone audible over a sharply indrawn breath.
+Your lungs have recovered enough to smoke another mineral or plant.
+4770h, 5191m cekdb- [😤 dis tem tem tem]  (|||)                                              creeps
+4770h, 5191m cekdb- [😤 dis tem tem tem]  (|||)
+[wea 0.53 clu 0.33 hea 0.33 bur 1.00 shy 1.00 dis 1.00]                                  dissonance
+4770h, 5191m cekdb- [😤 dis tem tem tem]  (|||)
+[wea 0.53 clu 0.33 hea 0.33 bur 1.00 shy 1.00 dis 1.00]
+[Curing]: CONCENTRATE
+You begin intense concentration to restore your equilibrium.
+A look of extreme focus crosses the face of Naytorlin.
+[wea 0.53 clu 0.33 hea 0.33 bur 1.00 shy 1.00 dis 1.00]
+4770h, 5191m cekdb- [😤 tem tem tem] (1.56) (|||)
+[wea 0.53 clu 0.33 bur 1.00 hea 0.33 dis 1.00]
+You manage to cough away the mucous filling your lungs.
+4770h, 5191m cekdb- [😤 tem tem tem]  (|||)
+[wea 0.53 clu 0.33 bur 1.00 hea 0.33 dis 1.00]
+Maldrantus, riding a black-crowned nycticorax, arrives from the northeast.
+4770h, 5191m cekdb- [😤 tem tem tem]  (|||)
+Naytorlin eats a plumbum flake.
+4770h, 5191m cekdb- [😤 tem tem tem]  (|||)
+[wea 0.53 clu 0.33 bur 1.00 hea 0.33 dis 1.00]
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+A diminutive homunculus resembling Naytorlin turns its head towards you, its jaws opening wider than
+what seems possible. The homunculus stares intently at you and lets out an ear-piercing shriek that 
+disrupts your thoughts.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your melancholic humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+The protective covering coating your skin sloughs off.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+The idea of eating or drinking is repulsive to you.
+A short convulsion sweeps through your body as Naytorlin wracks your choleric and melancholic 
+humours.
+Your blood, body, and mind are wracked by residual energy.                      -704 (unblockable) 
+4066h, 4495m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|||)
+[Curing]: CLOT 90
+You clot your wounds 5 times.
+[Curing]: Scenario serpent triggered.
+4066h, 4295m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|||)
+You may eat another plant or mineral.
+4066h, 4295m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|||)
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Naytorlin
+The skin of Naytorlin begins to dry and crack as he grows pale.
+As your attack falls, Naytorlin's reflective barrier shatters and reflects the attack. -232 (fire) 
+Water: Frostbite -> Naytorlin
+(|||||||-------------) 2385 39%
+[wea 0.53 clu 0.33 bur 1.00 hea 0.33 dis 1.00]
+3834h, 4199m cekdb- [🍽 😤 🧼 tem tem tem tem] (1.79) (|--) (|||)
+[wea 1.00 bur 1.00 clu 0.57 fro 1.00 nau 1.00 hea 0.57 dis 1.00]
+[wea 1.00 bur 1.00 clu 0.57 fro 1.00 nau 1.00 hea 0.57 dis 1.00]
+You may drink another health or mana elixir.
+3834h, 4199m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)
+Naytorlin takes some salve from a vial and rubs it on his skin.
+3834h, 4199m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)
+[wea 1.00 clu 0.57 bur 1.00 nau 1.00 hea 0.57 dis 1.00]
+You suddenly perceive the vague outline of an aura of rebounding around Maldrantus.
+[wea 1.00 clu 0.57 bur 1.00 nau 1.00 hea 0.57 dis 1.00]
+[wea 1.00 clu 0.57 bur 1.00 nau 1.00 hea 0.57 dis 1.00]
+[wea 1.00 clu 0.57 bur 1.00 nau 1.00 hea 0.57 dis 1.00]
+Maldrantus, riding a black-crowned nycticorax, leaves to the west.
+3834h, 4199m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)
+[wea 1.00 clu 0.57 bur 1.00 nau 1.00 hea 0.57 dis 1.00]
+Naytorlin eats a ferrum flake.
+Naytorlin takes a drink from an elegant diamond vial.
+3834h, 4111m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)
+[wea 1.00 clu 0.57 bur 1.00 hea 0.57 dis 1.00]
+[System]: All queued commands cleared.+fs PVP
+3834h, 4111m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)                                 lullaby
+3834h, 4111m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)
+(|||||||||||---------) 3583 59%
+[wea 1.00 clu 0.57 bur 1.00 hea 0.57 dis 1.00]
+3834h, 4045m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)
+Naytorlin clenches his fists and grits his teeth.
+3834h, 4043m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)
+[wea 1.00 clu 0.57 bur 1.00 hea 0.57 dis 1.00]
+Naytorlin bursts into flame as a fiery efreeti spins into him.
+[wea 1.00 clu 0.57 bur 1.00 hea 0.57 dis 1.00]
+4148h, 4118m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)                               dissipate
+4148h, 4118m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)
+Naytorlin takes some salve from a vial and rubs it on his body.
+4148h, 4118m cekdb- [🍽 😤 🧼 tem tem tem tem]  (|--) (|||)
+[clu 0.57 wea 1.00 hea 0.57 dis 1.00]
+You have recovered equilibrium.=fs PVP
+You have no mercy.
+You are not fallen or kneeling.
+You: Dehydrate -> Naytorlin
+The skin of Naytorlin begins to dry and crack as he grows pale.
+You fan the heat of Naytorlin's body into consuming flame.
+Water: Stuttering -> Naytorlin
+(||||||||------------) 2516 42%
+[clu 0.57 wea 1.00 hea 0.57 dis 1.00]
+4148h, 4022m cekdb- [🍽 😤 🧼 tem tem tem tem] (1.79) (||-) (|||)
+[wea 1.00 clu 0.57 bur 1.00 nau 1.00 hea 0.57 dis 1.00]
+[wea 1.00 bur 1.00 clu 0.57 nau 1.00 stu 1.00 hea 0.57 dis 1.00]
+You may eat another bit of irid moss or potash.
+Your mind is able to focus once again.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your choleric humour is tempered.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You shuffle your feet noisily, suddenly bored.
+A prickly stinging overcomes your body, fading away into numbness.
+A short convulsion sweeps through your body as Naytorlin wracks your melancholic and sanguine 
+humours.
+Your blood, body, and mind are wracked by residual energy.                      -704 (unblockable) 
+3444h, 3326m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[Curing]: CLOT 90
+You clot your wounds 5 times.
+A look of extreme focus crosses the face of Naytorlin.
+3444h, 3126m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 1.00 clu 0.57 bur 1.00 nau 1.00 hea 0.57 dis 1.00]
+[wea 1.00 clu 0.57 bur 1.00 nau 1.00 hea 0.57 dis 1.00]
+3444h, 3126m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 1.00 hea 0.57 clu 0.57 nau 1.00 bur 1.00 diz 1.00 dis 1.00]
+You may utilise the tree tattoo again.
+3444h, 3126m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+Naytorlin eats an aurum flake.
+3444h, 3126m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.52 hea 0.31 clu 0.31 nau 1.00 bur 1.00 diz 1.00 dis 1.00]
+[wea 0.52 hea 0.31 clu 0.31 nau 1.00 bur 1.00 diz 1.00 dis 1.00]
+[wea 0.52 hea 0.31 clu 0.31 nau 1.00 bur 1.00 diz 1.00 dis 1.00]
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE
+3444h, 3126m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+Naytorlin takes some salve from a vial and rubs it on his body.
+3444h, 3126m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.52 clu 0.31 hea 0.31 nau 1.00 diz 1.00 dis 1.00]
+3444h, 3126m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+You have recovered equilibrium.
+3444h, 3126m ckdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+Naytorlin takes a drink from an oaken vial.
+3444h, 3126m ckdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.52 clu 0.31 hea 0.31 nau 1.00 diz 1.00 dis 1.00]
+(||||||||------------) 2610 43%
+[wea 0.52 clu 0.31 hea 0.31 nau 1.00 diz 1.00 dis 1.00]
+3444h, 3060m ckdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+Naytorlin touches a tree of life tattoo.
+3444h, 3060m ckdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.40 clu 0.24 nau 0.76 hea 0.24 diz 0.76 dis 0.76]
+[System]: All queued commands cleared.+f STAND|STAND|W|P MIRROR HERE
+3444h, 3060m ckdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.40 clu 0.24 nau 0.76 hea 0.24 diz 0.76 dis 0.76]
+Naytorlin eats a potash crystal.
+3444h, 3060m ckdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.40 clu 0.24 nau 0.76 hea 0.24 diz 0.76 dis 0.76]
+[wea 0.40 clu 0.24 nau 0.76 hea 0.24 diz 0.76 dis 0.76]
+[System]: All queued commands cleared.+eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|
+TOUCH SHIELD=eb!wu!t TOUCH NOSE|CURING PRIORITY PARALYSIS 25|TOUCH SHIELD|TOUCH SHIELD
+You have no nose.
+You touch the tattoo and a nearly invisible magical shield forms around you.
+You must regain equilibrium first.
+3444h, 3060m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem] (3.12) (||-) (|||)
+You are already concentrating on regaining equilibrium.
+3444h, 3060m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+Naytorlin eats a ferrum flake.
+3444h, 3060m cekdb- [🍽 😤 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.36 clu 0.22 hea 0.22 diz 0.68 dis 0.68]
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin sketches out a symbol in the air with his finger in the shape of two overlapping hexagons.
+Naytorlin sends myriad russet streams towards you, shattering your shield.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+A short convulsion sweeps through your body as Naytorlin wracks your sanguine humour.
+You sense a subtle change deep within.
+Your blood, body, and mind are wracked by residual energy.                      -468 (unblockable) 
+2976h, 2596m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.36 clu 0.22 hea 0.22 diz 0.68 dis 0.68]
+You feel an aura of rebounding surround you.
+You suddenly perceive the vague outline of an aura of rebounding around Naytorlin.
+[wea 0.36 clu 0.22 hea 0.22 diz 0.68 dis 0.68]
+2976h, 2596m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+Naytorlin takes some salve from a vial and rubs it on his legs.
+2976h, 2596m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.36 clu 0.22 hea 0.22 diz 0.68 dis 0.68]
+You must regain equilibrium first.
+2976h, 2596m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+You are already concentrating on regaining equilibrium.
+2976h, 2495m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)                         energise
+2976h, 2495m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)                        oscillate
+2976h, 2495m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+You must regain equilibrium first.
+2976h, 2495m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+You are already concentrating on regaining equilibrium.
+2976h, 2495m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+You must regain equilibrium first.
+2976h, 2495m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+You are already concentrating on regaining equilibrium.
+2976h, 2495m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+Naytorlin takes a drink from an elegant diamond vial.
+[wea 0.36 clu 0.22 hea 0.22 diz 0.68 dis 0.68]
+2976h, 2495m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.36 clu 0.22 hea 0.22 diz 0.68 dis 0.68]
+(||||||||||||||------) 4227 70%
+[wea 0.36 clu 0.22 hea 0.22 diz 0.68 dis 0.68]
+2976h, 2429m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+Naytorlin eats an aurum flake.
+[wea 0.36 clu 0.22 hea 0.22 diz 0.68 dis 0.68]
+2976h, 2429m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[wea 0.04 clu 0.04 hea 0.04 diz 0.55 dis 0.55]
+Its eyes blazing a deep blue, a diminutive homunculus resembling Naytorlin turns its gaze towards 
+you and you feel an intruding presence lurking within your mind. Shivers of pain suddenly jolt 
+through your body as your mana is drained away.
+The psychic pain throws your mind into complete disarray.                           -553 (psychic) 
+2423h, 1811m cekdb- [🍽 😤 dis 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+[Curing]: CONCENTRATE
+You begin intense concentration to restore your equilibrium.
+2423h, 1811m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem] (1.56) (||-) (|||)
+2423h, 1811m cekdb- [🍽 😤 🩸 ⏰ ♿ 🧼 tem tem tem tem]  (||-) (|||)
+Naytorlin's aura of weapons rebounding disappears.
+[wea 0.04 clu 0.04 hea 0.04 diz 0.55 dis 0.55]
+A diminutive homunculus resembling Naytorlin stares menacingly at you, its eyes flashing brightly.
+Naytorlin glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your melancholic humour is tempered.
+With the hint of a smile at his lips, Naytorlin stares intently at you. A tingling manifests across 
+your body, soon growing into excrutiating pain as an aureate light emanates from your body. Still 
+holding you in his sight, Naytorlin furrows his brow in exertion, and in but a moment, your heart 
+ceases beating as your flesh transmutates into gleaming gold.
+You have been slain by Naytorlin.
+You store 10 magnesium, bringing the total in the rift to 80.
+You store 19 ferrum, bringing the total in the rift to 1480.
+You store 20 aurum, bringing the total in the rift to 4610.
+You store 12 plumbum, bringing the total in the rift to 1898.
+You store 1 quicksilver, bringing the total in the rift to 157.
+You store 1 antimony, bringing the total in the rift to 2017.
+keneanung: WARNING: No exit to flee found, reusing west.
+Blood-soaked clearing.
+-- v38922 ---
+      |
+     [ ]
+        \   /
+     [+] [ ]
+\   /   \ | \
+ [ ]     [ ]-
+    \
+-- 2:-2:0 ---
+The sky darkens with the onset of night. Coiling green tendrils ensnare a scattered pile of pale, 
+humanoid bones. A sigil in the shape of a small, rectangular monolith is on the ground.
+You see exits leading southeast and southwest.

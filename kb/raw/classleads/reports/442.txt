@@ -1,0 +1,16 @@
+# classlead show 442  (2026-12-17T05:39:16Z)
+Report #442
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Weaponmastery  Ability     : Slaughter
+-------------------------------------------------------------------------------
+Problem:
+Slaughter allows a venom to be used, but in the play pattern of 2h, lacks any real function since you can always track your opponent's parry to avoid it. This could be expanded on.
+-------------------------------------------------------------------------------
+Solution #1:
+Slaughter relapses fractures when they have reached above three fractures in a particular limb.
+Solution #2:
+Speed up Slaughter's base balance cost. It is currently slower than all limb attacks with Speed focus.
+Solution #3:
+Slaughter does more damage based on fractures present
+-------------------------------------------------------------------------------

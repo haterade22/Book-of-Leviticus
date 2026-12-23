@@ -1,0 +1,885 @@
+# LEVI fight log | version 4.7.733 | started 2026-12-17 16:16:53 | opponent Antoninus | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 35
+16:16:53.212 > queue addclear freestand dispel Antoninus
+16:16:53.212 > purge
+16:16:53.212 > remove bow
+16:16:53.212 > wield bow
+16:16:53.212 > pinshot Antoninus foot
+16:16:53.212 > wield shield whip
+16:16:53.212 > flay Antoninus rebounding curare
+16:16:53.212 > order adder kill Antoninus
+16:16:53.259 | [System]: Queued freestand commands cleared.
+16:16:53.259 L any 47 n 8
+16:16:53.260 | [System]: Added DISPEL ANTONINUS to your freestand queue.
+16:16:53.260 L not first 48 busy 3 | queue addclear freestand dispel Antoninus
+16:16:53.260 | [System]: Running queued freestand command: DISPEL ANTONINUS
+16:16:53.260 | You point a finger at Antoninus to dispel all his illusions.
+16:16:53.261 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:53.353 | You purge every drop of venom from your bloodstream.
+16:16:53.354 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:53.354 | You remove an elegantly appointed ranger's bow.
+16:16:53.355 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:53.355 | You start to wield an elegantly appointed ranger's bow in your hands.
+16:16:53.356 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:53.356 | Drawing back on your bowstring, you take careful aim at Antoninus and let fly an arrow.
+16:16:53.357 | Your arrow slams into the foot of Antoninus.
+16:16:53.357 | Balance used: 2.8s.
+16:16:53.357 | A death adder lunges for the throat of Antoninus, fangs sinking into his fang barrier defence.
+16:16:53.357 P H: Full, M: Full, E: High, W: High cekdb-
+16:16:53.357 | You must regain balance first.
+16:16:53.357 | wield shield whip was added to your balance queue.
+16:16:53.358 P H: Full, M: Full, E: High, W: High cekdb-
+16:16:53.358 | You must regain balance first.
+16:16:53.358 | flay Antoninus rebounding curare was added to your balance queue.
+16:16:53.359 P H: Full, M: Full, E: High, W: High cekdb-
+16:16:53.359 | You must regain balance first.
+16:16:53.359 | order adder kill Antoninus was added to your balance queue.
+16:16:53.359 P H: Full, M: Full, E: High, W: High cekdb-
+16:16:55.945 | You have recovered balance on all limbs.
+16:16:55.945 | [System]: Running queued balance command: WIELD SHIELD WHIP
+16:16:55.947 | You cease to wield an elegantly appointed ranger's bow.
+16:16:55.947 | You start to wield a Shield of Absorption in your left hand.
+16:16:55.947 | You start to wield Elentari's Scourge in your right hand.
+16:16:55.948 | [System]: Running queued balance command: FLAY ANTONINUS REBOUNDING CURARE
+16:16:55.948 | You secrete curare and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+16:16:55.948 -tar rebounding
+16:16:55.948 -tar shield
+16:16:55.948 -tar fangbarrier
+16:16:55.948 -tar sileris
+16:16:55.948 | You flay away Antoninus's aura of rebounding defence.
+16:16:55.948 -tar fangbarrier
+16:16:55.948 -tar sileris
+16:16:55.948 | The protective coating covering the skin of Antoninus is ripped away with their protections.
+16:16:55.948 -tar rebounding
+16:16:55.948 -tar shield
+16:16:55.948 +tar paralysis
+16:16:55.948 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+16:16:55.948 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:16:55.949 | Balance used: 1.7s.
+16:16:55.949 | [System]: Running queued balance command: ORDER ADDER KILL ANTONINUS
+16:16:55.949 | You must regain balance first.
+16:16:55.949 | order adder kill Antoninus was added to your balance queue.
+16:16:55.950 P H: Full, M: Full, E: High, W: Full cekdb-
+16:16:56.030 -tar anorexia
+16:16:56.030 -tar paralysis
+16:16:56.030 | Antoninus eats a magnesium chip.
+16:16:56.031 P H: Full, M: Full, E: High, W: Full cekdb-
+16:16:56.184 -tar slickness
+16:16:56.184 | Antoninus applies a quicksilver droplet to himself.
+16:16:56.185 P H: Full, M: Full, E: High, W: Full cekdb-
+16:16:56.424 -tar asthma
+16:16:56.424 -tar asthma
+16:16:56.424 | Antoninus takes a long drag off his pipe.
+16:16:56.425 P H: Full, M: Full, E: High, W: Full cekdb-
+16:16:57.715 | You have recovered balance on all limbs.
+16:16:57.716 | [System]: Running queued balance command: ORDER ADDER KILL ANTONINUS
+16:16:57.716 | You order a death adder to kill Antoninus.
+16:16:57.716 | A death adder obeys your command.
+16:16:57.716 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:57.902 > queue addclear freestand purge
+16:16:57.902 > order adder kill Antoninus
+16:16:57.902 > g body
+16:16:57.902 > g gold
+16:16:57.902 > stand
+16:16:57.902 > wield shield dirk
+16:16:57.902 > hypnotise Antoninus
+16:16:57.902 > dstab Antoninus darkshade curare
+16:16:57.946 | [System]: Queued freestand commands cleared.
+16:16:57.946 L any 44 n 8
+16:16:57.946 | [System]: Added PURGE to your freestand queue.
+16:16:57.946 L own 44 busy 1 burst 0 mud 42 | queue addclear freestand purge
+16:16:57.946 | [System]: Running queued freestand command: PURGE
+16:16:57.946 | You purge every drop of venom from your bloodstream.
+16:16:57.947 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:58.024 | A death adder is already hostile towards Antoninus.
+16:16:58.026 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:58.027 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:58.027 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:58.028 | You are not fallen or kneeling.
+16:16:58.028 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:58.028 | You are already wielding a Shield of Absorption.
+16:16:58.028 | You cease wielding Elentari's Scourge in your right hand.
+16:16:58.028 | You start to wield Thoth's fang in your right hand.
+16:16:58.029 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:58.030 +tar hypnotising
+16:16:58.030 -tar hypnoseal
+16:16:58.030 | You prepare yourself to hypnotise your victim, Antoninus.
+16:16:58.031 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:58.031 | You secrete darkshade and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:16:58.031 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:16:58.031 | You quickly prick Antoninus with your dirk.
+16:16:58.031 +tar paralysis
+16:16:58.032 +tar darkshade
+16:16:58.032 +tar paralysis
+16:16:58.032 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:16:58.032 | Striking like a snake, you prick Antoninus a second time with your dirk.
+16:16:58.032 | Balance used: 1.8s.
+16:16:58.033 P H: Full, M: Full, E: High, W: Full cekdb-
+16:16:58.116 -tar anorexia
+16:16:58.116 -tar paralysis
+16:16:58.117 | Antoninus eats a magnesium chip.
+16:16:58.118 P H: Full, M: Full, E: High, W: Full cekdb-
+16:16:58.319 -tar darkshade
+16:16:58.320 | Antoninus touches a tree of life tattoo.
+16:16:58.321 P H: Full, M: Full, E: High, W: Full cekdb-
+16:16:59.714 | You have recovered balance on all limbs.
+16:16:59.715 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:59.722 > queue addclear freestand purge
+16:16:59.722 > order adder kill Antoninus
+16:16:59.722 > g body
+16:16:59.722 > g gold
+16:16:59.722 > stand
+16:16:59.723 > wield shield dirk
+16:16:59.723 > dstab Antoninus darkshade curare
+16:16:59.766 | [System]: Queued freestand commands cleared.
+16:16:59.766 L any 44 n 7
+16:16:59.767 | [System]: Added PURGE to your freestand queue.
+16:16:59.767 L own 45 busy 2 burst 0 mud 43 | queue addclear freestand purge
+16:16:59.767 | [System]: Running queued freestand command: PURGE
+16:16:59.767 | You purge every drop of venom from your bloodstream.
+16:16:59.768 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:59.858 | A death adder is already hostile towards Antoninus.
+16:16:59.859 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:59.860 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:59.861 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:59.861 | You are not fallen or kneeling.
+16:16:59.862 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:59.862 | You are already wielding a Shield of Absorption.
+16:16:59.862 | You are already wielding Thoth's fang.
+16:16:59.863 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:16:59.863 | You secrete darkshade and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:16:59.863 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:16:59.863 | You quickly prick Antoninus with your dirk.
+16:16:59.863 +tar paralysis
+16:16:59.863 +tar darkshade
+16:16:59.863 +tar paralysis
+16:16:59.863 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:16:59.863 | Striking like a snake, you prick Antoninus a second time with your dirk.
+16:16:59.863 | Balance used: 1.8s.
+16:16:59.864 P H: Full, M: Full, E: High, W: Full cekdb-
+16:16:59.950 -tar anorexia
+16:16:59.950 -tar paralysis
+16:16:59.951 | Antoninus eats a magnesium chip.
+16:16:59.952 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:00.582 +tar hypnotised
+16:17:00.582 -tar hypnoseal
+16:17:00.582 | You fix Antoninus with an entrancing stare, and smile in satisfaction as you realise that his mind is yours.
+16:17:00.584 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:01.501 -tar anorexia
+16:17:01.501 | Antoninus eats a ferrum flake.
+16:17:01.502 | You have recovered balance on all limbs.
+16:17:01.503 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:01.613 > queue addclear freestand purge
+16:17:01.614 > order adder kill Antoninus
+16:17:01.614 > g body
+16:17:01.614 > g gold
+16:17:01.614 > stand
+16:17:01.614 > wield shield dirk
+16:17:01.614 > dstab Antoninus darkshade curare
+16:17:01.614 > suggest Antoninus hypochondria
+16:17:01.657 | [System]: Queued freestand commands cleared.
+16:17:01.657 L any 44 n 8
+16:17:01.657 | [System]: Added PURGE to your freestand queue.
+16:17:01.657 L own 44 busy 2 burst 0 mud 42 | queue addclear freestand purge
+16:17:01.658 | [System]: Running queued freestand command: PURGE
+16:17:01.658 | You purge every drop of venom from your bloodstream.
+16:17:01.659 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:01.738 | A death adder is already hostile towards Antoninus.
+16:17:01.738 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:01.739 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:01.740 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:01.740 | You are not fallen or kneeling.
+16:17:01.740 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:01.740 | You are already wielding a Shield of Absorption.
+16:17:01.742 | You are already wielding Thoth's fang.
+16:17:01.742 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:01.742 | You secrete darkshade and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:01.742 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:01.743 | You quickly prick Antoninus with your dirk.
+16:17:01.743 +tar paralysis
+16:17:01.743 +tar darkshade
+16:17:01.743 +tar paralysis
+16:17:01.743 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:17:01.743 | Striking like a snake, you prick Antoninus a second time with your dirk.
+16:17:01.743 | Balance used: 1.8s.
+16:17:01.744 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:01.744 | You issue the suggestion, concealing it deep within Antoninus's mind.
+16:17:01.744 | Equilibrium used: 2.10s.
+16:17:01.744 P H: Full, M: Full, E: High, W: High ckdb-
+16:17:03.152 -tar anorexia
+16:17:03.152 -tar paralysis
+16:17:03.152 | Antoninus eats a magnesium chip.
+16:17:03.153 P H: Full, M: Full, E: High, W: High ckdb-
+16:17:03.350 | You have recovered balance on all limbs.
+16:17:03.351 P H: Full, M: Full, E: High, W: High cxkdb-
+16:17:03.353 > queue addclear freestand purge
+16:17:03.353 > wield shield dirk
+16:17:03.354 > dstab Antoninus curare xentio
+16:17:03.354 > seal Antoninus 3
+16:17:03.401 | [System]: Queued freestand commands cleared.
+16:17:03.401 L any 48 n 4
+16:17:03.401 | [System]: Added PURGE to your freestand queue.
+16:17:03.401 L own 48 busy 2 burst 0 mud 46 | queue addclear freestand purge
+16:17:03.402 P H: Full, M: Full, E: High, W: High cxkdb-
+16:17:03.486 | You must regain equilibrium first.
+16:17:03.486 | wield shield dirk was added to your equilibrium queue.
+16:17:03.488 P H: Full, M: Full, E: High, W: High cxkdb-
+16:17:03.488 | You must regain equilibrium first.
+16:17:03.488 | dstab Antoninus curare xentio was added to your equilibrium queue.
+16:17:03.489 P H: Full, M: Full, E: High, W: High cxkdb-
+16:17:03.489 | You must regain equilibrium first.
+16:17:03.489 | seal Antoninus 3 was added to your equilibrium queue.
+16:17:03.489 P H: Full, M: Full, E: High, W: High cxkdb-
+16:17:03.665 | You have recovered equilibrium.
+16:17:03.665 | [System]: Running queued equilibrium command: PURGE
+16:17:03.666 | You purge every drop of venom from your bloodstream.
+16:17:03.666 | [System]: Running queued equilibrium command: WIELD SHIELD DIRK
+16:17:03.666 | You are already wielding a Shield of Absorption.
+16:17:03.666 | You are already wielding Thoth's fang.
+16:17:03.666 | [System]: Running queued equilibrium command: DSTAB ANTONINUS CURARE XENTIO
+16:17:03.666 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:03.666 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:03.666 | You quickly prick Antoninus with your dirk.
+16:17:03.667 +tar paralysis
+16:17:03.667 +tar clumsiness
+16:17:03.667 | Striking like a snake, you prick Antoninus a second time with your dirk.
+16:17:03.667 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:17:03.667 | Balance used: 1.8s.
+16:17:03.667 | [System]: Running queued equilibrium command: SEAL ANTONINUS 3
+16:17:03.667 +tar hypnoseal
+16:17:03.667 | You draw Antoninus out of his hypnotic daze, your suggestions indelibly printed on his mind.
+16:17:03.667 | Equilibrium used: 1.70s.
+16:17:03.668 P H: Full, M: Full, E: High, W: High ckdb-
+16:17:04.643 -tar anorexia
+16:17:04.643 -tar paralysis
+16:17:04.643 | Antoninus eats a magnesium chip.
+16:17:04.644 P H: Full, M: Full, E: High, W: High ckdb-
+16:17:04.890 +tar rebounding
+16:17:04.890 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+16:17:04.890 P H: Full, M: Full, E: High, W: High ckdb-
+16:17:05.381 | You have recovered equilibrium.
+16:17:05.382 | You have recovered balance on all limbs.
+16:17:05.383 P H: Full, M: Full, E: High, W: High cexkdb-
+16:17:05.482 > queue addclear freestand purge
+16:17:05.483 > order adder kill Antoninus
+16:17:05.483 > g body
+16:17:05.483 > g gold
+16:17:05.483 > stand
+16:17:05.483 > wield shield whip
+16:17:05.483 > flay Antoninus rebounding curare
+16:17:05.483 > snap Antoninus
+16:17:05.525 | [System]: Queued freestand commands cleared.
+16:17:05.525 L any 43 n 8
+16:17:05.526 | [System]: Added PURGE to your freestand queue.
+16:17:05.526 L own 44 busy 2 burst 0 mud 42 | queue addclear freestand purge
+16:17:05.526 | [System]: Running queued freestand command: PURGE
+16:17:05.526 | You purge every drop of venom from your bloodstream.
+16:17:05.527 P H: Full, M: Full, E: High, W: High cexkdb-
+16:17:05.619 | A death adder is already hostile towards Antoninus.
+16:17:05.620 P H: Full, M: Full, E: High, W: High cexkdb-
+16:17:05.621 P H: Full, M: Full, E: High, W: High cexkdb-
+16:17:05.622 P H: Full, M: Full, E: High, W: High cexkdb-
+16:17:05.622 | You are not fallen or kneeling.
+16:17:05.622 P H: Full, M: Full, E: High, W: High cexkdb-
+16:17:05.623 | You are already wielding a Shield of Absorption.
+16:17:05.623 | You cease wielding Thoth's fang in your right hand.
+16:17:05.623 | You start to wield Elentari's Scourge in your right hand.
+16:17:05.623 P H: Full, M: Full, E: High, W: High cexkdb-
+16:17:05.624 | You secrete curare and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+16:17:05.624 -tar rebounding
+16:17:05.624 -tar shield
+16:17:05.624 -tar fangbarrier
+16:17:05.624 -tar sileris
+16:17:05.624 | You flay away Antoninus's aura of rebounding defence.
+16:17:05.624 -tar rebounding
+16:17:05.624 -tar shield
+16:17:05.624 +tar paralysis
+16:17:05.624 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+16:17:05.625 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:17:05.625 | Balance used: 1.7s.
+16:17:05.626 P H: Full, M: Full, E: High, W: High cekdb-
+16:17:05.626 | Equilibrium used: 1.27s.
+16:17:05.626 -tar hypnotising
+16:17:05.626 -tar hypnotised
+16:17:05.626 +tar snapped
+16:17:05.626 -tar hypnoseal
+16:17:05.627 | You snap your fingers in front of Antoninus.
+16:17:05.627 P H: Full, M: Full, E: High, W: High ckdb-
+16:17:05.710 -tar asthma
+16:17:05.711 -tar asthma
+16:17:05.711 | Antoninus takes a long drag off his pipe.
+16:17:05.711 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:05.789 +tar fratricide
+16:17:05.790 | A death adder sinks its fangs into the neck of Antoninus, injecting a potent dose of toxin.
+16:17:05.790 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:06.181 +tar fangbarrier
+16:17:06.182 +tar sileris
+16:17:06.182 | A supple metallic shell of quicksilver has formed around Antoninus.
+16:17:06.182 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:06.276 -tar anorexia
+16:17:06.276 -tar paralysis
+16:17:06.276 | Antoninus eats a magnesium chip.
+16:17:06.277 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:06.785 | You have recovered equilibrium.
+16:17:06.787 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:07.194 | You have recovered balance on all limbs.
+16:17:07.194 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:07.220 > queue addclear freestand purge
+16:17:07.220 > order adder kill Antoninus
+16:17:07.220 > g body
+16:17:07.220 > g gold
+16:17:07.220 > stand
+16:17:07.220 > wield shield dirk
+16:17:07.220 > dstab Antoninus curare kalmia
+16:17:07.271 | [System]: Queued freestand commands cleared.
+16:17:07.271 L any 51 n 7
+16:17:07.272 | [System]: Added PURGE to your freestand queue.
+16:17:07.272 L own 52 busy 2 burst 0 mud 50 | queue addclear freestand purge
+16:17:07.272 | [System]: Running queued freestand command: PURGE
+16:17:07.272 | You purge every drop of venom from your bloodstream.
+16:17:07.272 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:07.355 | A death adder is already hostile towards Antoninus.
+16:17:07.356 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:07.356 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:07.356 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:07.356 | You are not fallen or kneeling.
+16:17:07.358 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:07.358 | You are already wielding a Shield of Absorption.
+16:17:07.358 | You cease wielding Elentari's Scourge in your right hand.
+16:17:07.358 | You start to wield Thoth's fang in your right hand.
+16:17:07.358 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:07.359 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:07.359 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:07.359 | You quickly prick Antoninus with your dirk.
+16:17:07.359 +tar paralysis
+16:17:07.359 +tar asthma
+16:17:07.359 | Striking like a snake, you prick Antoninus a second time with your dirk.
+16:17:07.359 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:17:07.359 | Balance used: 1.8s.
+16:17:07.360 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:07.696 +tar darkshade
+16:17:07.697 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:08.053 -tar anorexia
+16:17:08.053 -tar paralysis
+16:17:08.053 | Antoninus eats a magnesium chip.
+16:17:08.054 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:08.626 -tar snapped
+16:17:08.629 +tar hypochondria
+16:17:08.778 | You detect the subtle changes in expression as your hypochondria suggestion triggers in the mind of Antoninus.
+16:17:08.778 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:08.907 | You have recovered balance on all limbs.
+16:17:08.907 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:08.938 > queue addclear freestand purge
+16:17:08.938 > order adder kill Antoninus
+16:17:08.938 > g body
+16:17:08.938 > g gold
+16:17:08.938 > stand
+16:17:08.938 > wield shield dirk
+16:17:08.938 > hypnotise Antoninus
+16:17:08.938 > dstab Antoninus curare vernalius
+16:17:08.989 | [System]: Queued freestand commands cleared.
+16:17:08.989 L any 51 n 8
+16:17:08.989 | [System]: Added PURGE to your freestand queue.
+16:17:08.989 L own 51 busy 2 burst 0 mud 49 | queue addclear freestand purge
+16:17:08.989 | [System]: Running queued freestand command: PURGE
+16:17:08.989 | You purge every drop of venom from your bloodstream.
+16:17:08.990 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:09.072 | A death adder is already hostile towards Antoninus.
+16:17:09.073 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:09.073 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:09.073 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:09.073 | You are not fallen or kneeling.
+16:17:09.075 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:09.075 | You are already wielding a Shield of Absorption.
+16:17:09.075 | You are already wielding Thoth's fang.
+16:17:09.075 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:09.075 | The mind of Antoninus is too alert to the subtleties of hypnosis for you to secure a trance against them as of this time.
+16:17:09.075 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:09.076 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:09.076 | You secrete vernalius and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:09.076 | You quickly prick Antoninus with your dirk.
+16:17:09.076 +tar paralysis
+16:17:09.076 +tar weariness
+16:17:09.076 | Striking like a snake, you prick Antoninus a second time with your dirk.
+16:17:09.076 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:17:09.076 | Balance used: 1.8s.
+16:17:09.076 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:09.586 -tar anorexia
+16:17:09.586 -tar paralysis
+16:17:09.587 | Antoninus eats a magnesium chip.
+16:17:09.588 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:10.777 | You have recovered balance on all limbs.
+16:17:10.777 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:10.910 > queue addclear freestand purge
+16:17:10.911 > order adder kill Antoninus
+16:17:10.911 > g body
+16:17:10.911 > g gold
+16:17:10.911 > stand
+16:17:10.911 > wield shield dirk
+16:17:10.911 > hypnotise Antoninus
+16:17:10.911 > dstab Antoninus gecko curare
+16:17:10.979 | [System]: Queued freestand commands cleared.
+16:17:10.979 L any 69 n 8
+16:17:10.979 | [System]: Added PURGE to your freestand queue.
+16:17:10.979 L own 69 busy 2 burst 0 mud 67 | queue addclear freestand purge
+16:17:10.980 | [System]: Running queued freestand command: PURGE
+16:17:10.980 | You purge every drop of venom from your bloodstream.
+16:17:10.980 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:11.065 | A death adder is already hostile towards Antoninus.
+16:17:11.066 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:11.066 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:11.067 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:11.067 | You are not fallen or kneeling.
+16:17:11.067 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:11.067 | You are already wielding a Shield of Absorption.
+16:17:11.068 | You are already wielding Thoth's fang.
+16:17:11.068 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:11.068 | The mind of Antoninus is too alert to the subtleties of hypnosis for you to secure a trance against them as of this time.
+16:17:11.068 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:11.069 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:11.069 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:11.069 | You quickly prick Antoninus with your dirk.
+16:17:11.069 +tar paralysis
+16:17:11.069 +tar slickness
+16:17:11.069 +tar paralysis
+16:17:11.069 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:17:11.069 | Striking like a snake, you prick Antoninus a second time with your dirk.
+16:17:11.069 +tar slickness
+16:17:11.069 -tar fangbarrier
+16:17:11.069 -tar sileris
+16:17:11.069 -tar fangbarrier
+16:17:11.069 -tar sileris
+16:17:11.069 | The protective coating covering the skin of Antoninus sloughs off.
+16:17:11.070 | Balance used: 1.8s.
+16:17:11.070 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:11.186 -tar anorexia
+16:17:11.187 | Antoninus eats a magnesium chip.
+16:17:11.187 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:12.364 -tar paralysis
+16:17:12.364 | Antoninus touches a tree of life tattoo.
+16:17:12.365 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:12.488 -tar asthma
+16:17:12.489 -tar asthma
+16:17:12.489 | Antoninus takes a long drag off his pipe.
+16:17:12.489 -tar slickness
+16:17:12.489 | Antoninus applies a quicksilver droplet to himself.
+16:17:12.490 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:12.797 | You have recovered balance on all limbs.
+16:17:12.797 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:12.901 | Antoninus eats an argentum flake.
+16:17:12.901 -tar anorexia
+16:17:12.901 -tar anorexia
+16:17:12.902 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:12.919 > queue addclear freestand purge
+16:17:12.919 > order adder kill Antoninus
+16:17:12.919 > g body
+16:17:12.919 > g gold
+16:17:12.919 > stand
+16:17:12.919 > wield shield dirk
+16:17:12.919 > impulse Antoninus confusion kalmia
+16:17:12.963 | [System]: Queued freestand commands cleared.
+16:17:12.963 L any 44 n 7
+16:17:12.963 | [System]: Added PURGE to your freestand queue.
+16:17:12.963 L own 44 busy 1 burst 0 mud 43 | queue addclear freestand purge
+16:17:12.963 | [System]: Running queued freestand command: PURGE
+16:17:12.963 | You purge every drop of venom from your bloodstream.
+16:17:12.964 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:13.055 | A death adder is already hostile towards Antoninus.
+16:17:13.055 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:13.056 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:13.056 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:13.057 | You are not fallen or kneeling.
+16:17:13.057 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:13.057 | You are already wielding a Shield of Absorption.
+16:17:13.057 | You are already wielding Thoth's fang.
+16:17:13.058 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:13.058 +tar confusion
+16:17:13.058 | You craft the impulse of confusion in the mind of Antoninus.
+16:17:13.058 +tar confusion
+16:17:13.058 | Antoninus looks about bemusedly.
+16:17:13.058 | Equilibrium used: 1.44s.
+16:17:13.058 | You feel the power of the venom kalmia flowing through your veins.
+16:17:13.058 +tar asthma
+16:17:13.058 | You sink your fangs into Antoninus, injecting just the proper amount of kalmia.
+16:17:13.058 +tar slickness
+16:17:13.058 | You sense the weakness in Antoninus as your kalmia takes hold.
+16:17:13.058 | Balance used: 1.7s.
+16:17:13.058 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:13.133 | A look of extreme focus crosses the face of Antoninus.
+16:17:13.134 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:13.754 +tar darkshade
+16:17:13.755 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:14.189 +tar rebounding
+16:17:14.189 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+16:17:14.190 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:14.293 | You have recovered equilibrium.
+16:17:14.293 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:14.396 +tar fratricide
+16:17:14.397 | A death adder sinks its fangs into the neck of Antoninus, injecting a potent dose of toxin.
+16:17:14.397 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:14.477 -tar anorexia
+16:17:14.477 -tar slickness
+16:17:14.478 | Antoninus eats a magnesium chip.
+16:17:14.478 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:14.617 | You have recovered balance on all limbs.
+16:17:14.618 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:14.631 > queue addclear freestand purge
+16:17:14.631 > order adder kill Antoninus
+16:17:14.631 > g body
+16:17:14.631 > g gold
+16:17:14.631 > stand
+16:17:14.631 > wield shield whip
+16:17:14.631 > hypnotise Antoninus
+16:17:14.631 > flay Antoninus rebounding curare
+16:17:14.694 | [System]: Queued freestand commands cleared.
+16:17:14.694 L any 63 n 8
+16:17:14.694 | [System]: Added PURGE to your freestand queue.
+16:17:14.694 L own 63 busy 2 burst 0 mud 62 | queue addclear freestand purge
+16:17:14.695 | [System]: Running queued freestand command: PURGE
+16:17:14.695 | You purge every drop of venom from your bloodstream.
+16:17:14.696 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:14.776 | A death adder is already hostile towards Antoninus.
+16:17:14.777 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:14.777 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:14.778 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:14.778 | You are not fallen or kneeling.
+16:17:14.778 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:14.778 | You are already wielding a Shield of Absorption.
+16:17:14.778 | You cease wielding Thoth's fang in your right hand.
+16:17:14.778 | You start to wield Elentari's Scourge in your right hand.
+16:17:14.778 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:14.780 | The mind of Antoninus is too alert to the subtleties of hypnosis for you to secure a trance against them as of this time.
+16:17:14.780 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:14.780 | You secrete curare and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+16:17:14.780 -tar rebounding
+16:17:14.780 -tar shield
+16:17:14.780 -tar fangbarrier
+16:17:14.780 -tar sileris
+16:17:14.780 | You flay away Antoninus's aura of rebounding defence.
+16:17:14.780 -tar rebounding
+16:17:14.780 -tar shield
+16:17:14.781 +tar paralysis
+16:17:14.781 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+16:17:14.781 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:17:14.781 | Balance used: 1.7s.
+16:17:14.781 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:15.896 +tar nausea
+16:17:15.896 | Antoninus doubles over, vomiting violently.
+16:17:15.897 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:15.897 +tar confusion
+16:17:15.897 | You sense the remnants of your confusion impulse clawing at the psyche of Antoninus.
+16:17:15.897 +tar confusion
+16:17:15.897 | Antoninus looks about bemusedly.
+16:17:15.898 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:16.021 -tar anorexia
+16:17:16.021 -tar paralysis
+16:17:16.022 | Antoninus eats a magnesium chip.
+16:17:16.022 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:16.194 | A look of extreme focus crosses the face of Antoninus.
+16:17:16.195 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:16.291 | You have recovered balance on all limbs.
+16:17:16.291 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:16.404 > queue addclear freestand purge
+16:17:16.404 > order adder kill Antoninus
+16:17:16.404 > g body
+16:17:16.404 > g gold
+16:17:16.404 > stand
+16:17:16.404 > wield shield dirk
+16:17:16.404 > impulse Antoninus masochism monkshood
+16:17:16.448 | [System]: Queued freestand commands cleared.
+16:17:16.448 L any 44 n 7
+16:17:16.448 | [System]: Added PURGE to your freestand queue.
+16:17:16.448 L own 44 busy 1 burst 0 mud 43 | queue addclear freestand purge
+16:17:16.449 | [System]: Running queued freestand command: PURGE
+16:17:16.449 | You purge every drop of venom from your bloodstream.
+16:17:16.450 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:16.529 | A death adder is already hostile towards Antoninus.
+16:17:16.530 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:16.531 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:16.531 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:16.531 | You are not fallen or kneeling.
+16:17:16.532 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:16.532 | You are already wielding a Shield of Absorption.
+16:17:16.532 | You cease wielding Elentari's Scourge in your right hand.
+16:17:16.532 | You start to wield Thoth's fang in your right hand.
+16:17:16.533 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:16.533 +tar masochism
+16:17:16.533 | You craft the impulse of masochism in the mind of Antoninus.
+16:17:16.533 | Equilibrium used: 1.44s.
+16:17:16.533 | You feel the power of the venom monkshood flowing through your veins.
+16:17:16.533 +tar disloyalty
+16:17:16.533 | You sink your fangs into Antoninus, injecting just the proper amount of monkshood.
+16:17:16.533 +tar impatience
+16:17:16.533 | You sense the weakness in Antoninus as your monkshood takes hold.
+16:17:16.534 +tar impatience
+16:17:16.534 | Antoninus shuffles his feet in boredom.
+16:17:16.534 | Balance used: 1.7s.
+16:17:16.534 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:17.755 | You have recovered equilibrium.
+16:17:17.757 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:17.850 | Antoninus eats an argentum flake.
+16:17:17.850 -tar anorexia
+16:17:17.850 -tar anorexia
+16:17:17.851 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:18.060 | You have recovered balance on all limbs.
+16:17:18.061 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:18.191 > queue addclear freestand purge
+16:17:18.191 > order adder kill Antoninus
+16:17:18.191 > g body
+16:17:18.191 > g gold
+16:17:18.191 > stand
+16:17:18.191 > wield shield dirk
+16:17:18.191 > impulse Antoninus stupidity curare
+16:17:18.236 | [System]: Queued freestand commands cleared.
+16:17:18.236 L any 45 n 7
+16:17:18.236 | [System]: Added PURGE to your freestand queue.
+16:17:18.236 L own 45 busy 1 burst 0 mud 45 | queue addclear freestand purge
+16:17:18.236 | [System]: Running queued freestand command: PURGE
+16:17:18.236 | You purge every drop of venom from your bloodstream.
+16:17:18.237 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:18.316 | A death adder is already hostile towards Antoninus.
+16:17:18.316 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:18.317 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:18.317 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:18.318 | You are not fallen or kneeling.
+16:17:18.318 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:18.318 | You are already wielding a Shield of Absorption.
+16:17:18.318 | You are already wielding Thoth's fang.
+16:17:18.319 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:18.319 +tar stupidity
+16:17:18.319 | You craft the impulse of stupidity in the mind of Antoninus.
+16:17:18.319 | A glazed look descends over the features of Antoninus.
+16:17:18.319 | Equilibrium used: 1.44s.
+16:17:18.319 | You feel the power of the venom curare flowing through your veins.
+16:17:18.319 +tar paralysis
+16:17:18.319 | You sink your fangs into Antoninus, injecting just the proper amount of curare.
+16:17:18.319 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:17:18.319 | Balance used: 1.7s.
+16:17:18.319 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:18.892 +tar masochism
+16:17:18.892 | You sense the remnants of your masochism impulse clawing at the psyche of Antoninus.
+16:17:18.893 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:19.582 +tar stupidity
+16:17:19.582 | Antoninus falls to his knees in worship.
+16:17:19.583 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:19.668 -tar anorexia
+16:17:19.668 -tar paralysis
+16:17:19.668 | Antoninus eats a magnesium chip.
+16:17:19.669 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:19.670 +tar stupidity
+16:17:19.670 | Antoninus hugs himself compassionately.
+16:17:19.670 P H: Full, M: Full, E: High, W: Full ckdb-
+16:17:19.671 | You have recovered equilibrium.
+16:17:19.671 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:19.761 +tar darkshade
+16:17:19.762 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:19.972 | You have recovered balance on all limbs.
+16:17:19.972 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:19.995 > queue addclear freestand purge
+16:17:19.995 > order adder kill Antoninus
+16:17:19.996 > g body
+16:17:19.996 > g gold
+16:17:19.996 > stand
+16:17:19.996 > wield shield dirk
+16:17:19.996 > hypnotise Antoninus
+16:17:19.996 > dstab Antoninus gecko slike
+16:17:20.085 | [System]: Queued freestand commands cleared.
+16:17:20.085 L any 90 n 8
+16:17:20.086 | [System]: Added PURGE to your freestand queue.
+16:17:20.086 L own 91 busy 2 burst 0 mud 89 | queue addclear freestand purge
+16:17:20.086 | [System]: Running queued freestand command: PURGE
+16:17:20.086 | You purge every drop of venom from your bloodstream.
+16:17:20.087 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:20.169 | A death adder is already hostile towards Antoninus.
+16:17:20.169 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:20.170 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:20.171 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:20.171 | You are not fallen or kneeling.
+16:17:20.172 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:20.172 | You are already wielding a Shield of Absorption.
+16:17:20.172 | You are already wielding Thoth's fang.
+16:17:20.172 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:20.172 +tar hypnotising
+16:17:20.173 -tar hypnoseal
+16:17:20.173 | You prepare yourself to hypnotise your victim, Antoninus.
+16:17:20.173 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:20.173 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:20.173 | You secrete slike and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:20.173 | You quickly prick Antoninus with your dirk.
+16:17:20.174 +tar slickness
+16:17:20.174 +tar anorexia
+16:17:20.174 | Striking like a snake, you prick Antoninus a second time with your dirk.
+16:17:20.174 | Balance used: 1.8s.
+16:17:20.174 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:20.898 +tar stupidity
+16:17:20.898 | You sense the remnants of your stupidity impulse clawing at the psyche of Antoninus.
+16:17:20.898 | A glazed look descends over the features of Antoninus.
+16:17:20.899 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:21.411 +tar masochism
+16:17:21.411 | Antoninus drives a clenched fist into his gut.
+16:17:21.412 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:21.915 | You have recovered balance on all limbs.
+16:17:21.916 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:22.041 > queue addclear freestand purge
+16:17:22.041 > order adder kill Antoninus
+16:17:22.041 > g body
+16:17:22.041 > g gold
+16:17:22.041 > stand
+16:17:22.041 > wield shield dirk
+16:17:22.041 > dstab Antoninus curare voyria
+16:17:22.061 -tar hypochondria
+16:17:22.061 | Antoninus lets out a great keening, casting the impurities from his form.
+16:17:22.061 L any 20 n 7
+16:17:22.063 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:22.135 | [System]: Queued freestand commands cleared.
+16:17:22.135 | [System]: Added PURGE to your freestand queue.
+16:17:22.135 L own 94 busy 15 burst 0 mud 8 | queue addclear freestand purge
+16:17:22.136 | [System]: Running queued freestand command: PURGE
+16:17:22.136 | You purge every drop of venom from your bloodstream.
+16:17:22.136 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:22.137 | A death adder is already hostile towards Antoninus.
+16:17:22.137 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:22.138 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:22.138 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:22.138 | You are not fallen or kneeling.
+16:17:22.139 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:22.139 | You are already wielding a Shield of Absorption.
+16:17:22.139 | You are already wielding Thoth's fang.
+16:17:22.140 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:22.140 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:22.140 | You secrete voyria and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+16:17:22.140 | You quickly prick Antoninus with your dirk.
+16:17:22.141 +tar paralysis
+16:17:22.142 +tar voyria
+16:17:22.142 | Striking like a snake, you prick Antoninus a second time with your dirk.
+16:17:22.142 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+16:17:22.142 | Balance used: 1.8s.
+16:17:22.143 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:22.229 | Antoninus eats an argentum flake.
+16:17:22.229 -tar anorexia
+16:17:22.230 -tar anorexia
+16:17:22.231 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:22.231 | Antoninus blinks.
+16:17:22.232 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:22.323 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:22.430 -tar anorexia
+16:17:22.430 -tar voyria
+16:17:22.431 | Antoninus takes a drink from a quartz crystal vial.
+16:17:22.431 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:22.522 +tar fratricide
+16:17:22.522 | A death adder sinks its fangs into the neck of Antoninus, injecting a potent dose of toxin.
+16:17:22.523 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:22.745 +tar hypnotised
+16:17:22.746 -tar hypnoseal
+16:17:22.746 | You fix Antoninus with an entrancing stare, and smile in satisfaction as you realise that his mind is yours.
+16:17:22.747 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:23.357 > cwq all
+16:17:23.412 | The following citizens are online:
+16:17:23.412 L any 55 n 1
+16:17:23.412 | Antoninus, Gavai, Morasla, Razeen, Ronoa, and Tsurrok.
+16:17:23.413 P H: Full, M: Full, E: High, W: Full cekdb-
+16:17:23.781 -tar anorexia
+16:17:23.782 | Antoninus eats a magnesium chip.
+16:17:23.783 | You have recovered balance on all limbs.
+16:17:23.783 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:24.436 > cq all
+16:17:24.481 | [System]: All queued commands cleared.
+16:17:24.481 L any 45 n 1
+16:17:24.482 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:25.431 -tar anorexia
+16:17:25.432 -tar paralysis
+16:17:25.432 -tar slickness
+16:17:25.432 | Antoninus eats a magnesium chip.
+16:17:25.433 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:25.654 -tar slickness
+16:17:25.654 | Antoninus applies a quicksilver droplet to himself.
+16:17:25.655 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:25.756 +tar darkshade
+16:17:25.757 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:25.839 | Antoninus blinks.
+16:17:25.840 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:26.419 | Antoninus touches a tree of life tattoo.
+16:17:26.420 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:27.038 -tar anorexia
+16:17:27.040 | Antoninus eats a plumbum flake.
+16:17:27.041 | A look of extreme focus crosses the face of Antoninus.
+16:17:27.042 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:27.247 -tar anorexia
+16:17:27.247 | Antoninus takes a drink from a quartz crystal vial.
+16:17:27.248 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:27.982 > say okay
+16:17:28.036 L any 54 n 1
+16:17:28.036 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:28.910 -tar anorexia
+16:17:28.912 | Antoninus eats an aurum flake.
+16:17:28.912 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:30.446 -tar anorexia
+16:17:30.447 | Antoninus eats an aurum flake.
+16:17:30.447 -tar asthma
+16:17:30.448 -tar asthma
+16:17:30.448 | Antoninus takes a long drag off his pipe.
+16:17:30.448 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:30.534 +tar fratricide
+16:17:30.535 | A death adder sinks its fangs into the neck of Antoninus, injecting a potent dose of toxin.
+16:17:30.535 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:31.236 | Antoninus nods his head in agreement.
+16:17:31.236 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:31.885 +tar darkshade
+16:17:31.886 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:32.074 -tar anorexia
+16:17:32.074 | Antoninus eats a ferrum flake.
+16:17:32.075 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:32.158 +tar shield
+16:17:32.159 > cq eqbal
+16:17:32.159 +tar shield
+16:17:32.159 | A nearly invisible magical shield forms around Antoninus.
+16:17:32.159 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:32.202 | [System]: Queued eb commands cleared.
+16:17:32.202 L any 43 n 1
+16:17:32.202 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:32.283 -tar asthma
+16:17:32.283 -tar asthma
+16:17:32.283 | Antoninus takes a long drag off his pipe.
+16:17:32.284 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:33.707 -tar anorexia
+16:17:33.707 | Antoninus eats a ferrum flake.
+16:17:33.708 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:35.019 > order snake passive
+16:17:35.193 | You order a death adder to assume a passive stance.
+16:17:35.193 L any 174 n 1
+16:17:35.193 | With seeming reluctance, a death adder obeys your command.
+16:17:35.194 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:35.197 > order snake passive
+16:17:35.237 | Antoninus eats an argentum flake.
+16:17:35.237 L any 40 n 1
+16:17:35.237 -tar anorexia
+16:17:35.237 -tar anorexia
+16:17:35.238 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:35.320 | You order a death adder to assume a passive stance.
+16:17:35.320 | With seeming reluctance, a death adder obeys your command.
+16:17:35.321 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:35.348 > order snake passive
+16:17:35.403 | You order a death adder to assume a passive stance.
+16:17:35.403 L any 55 n 1
+16:17:35.404 | With seeming reluctance, a death adder obeys your command.
+16:17:35.404 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:35.639 +tar fangbarrier
+16:17:35.639 +tar sileris
+16:17:35.639 | A supple metallic shell of quicksilver has formed around Antoninus.
+16:17:35.640 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:40.815 +tar rebounding
+16:17:40.815 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+16:17:40.816 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:42.720 -tar hypnotising
+16:17:42.720 -tar hypnotised
+16:17:42.720 -tar snapped
+16:17:42.720 -tar hypnoseal
+16:17:42.721 | You feel your control over Antoninus's mind fade.
+16:17:42.721 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:17:50.825 > say that works
+16:17:50.877 L any 52 n 1
+16:17:50.878 P H: Full, M: Full, E: High, W: Full cexkdb-
+16:18:34.146 | Poised at the very peak of the firmament, the fiery sun casts its radiant gaze across the land.
+16:18:34.147 P H: Full, M: Full, E: Full, W: Full cexkdb-
+# stopped: nothing naming Antoninus for 60 s | 916 rows | 110.0 s

@@ -1,0 +1,27 @@
+# The maintainer's wade of 2026-12-16 (Bard, 12:28:23-13:17:01 Central), the raw wade record 2026-12-16_122823_Bard
+# (tools/wade_raw.py; the record stays on this machine). Game lines verbatim, with the record's time and row number. Only
+# hunger, food and pass-out lines are copied: the record also names other players. "| " rows are the STAT box.
+# The first of each hunger line is given; the counts are tools/food_use.py's.
+12:29:04 row 385    | Hunger  : weak from hunger                   Sobriety : completely sober    |
+12:29:21 row 731    What do you want to eat?
+12:35:45 row 18357  Food is no longer repulsive to you.
+12:49:58 row 48781  Your stomach notifies you that it is beginning to feel hungry. Perhaps you should find yourself some food.
+12:50:35 row 50614  Your need for sustenance is becoming serious. You must find food soon or you will begin to suffer harm.
+13:04:51 row 83640  Your legs begin to tremble with weakness and you feel light-headed and dizzy. The thought of food looms foremost in your mind.
+13:05:02 row 84488  Your mental equilibrium is disturbed by overpowering thoughts of food.
+13:08:34 row 93305  You double over in pain as your stomach virtually collapses.
+13:09:07 row 94872  Your legs collapse from under you and consciousness leaves you as you pass out.
+13:09:07 row 94874  You are unconscious and thus incapable of action.
+13:09:14 row 94955  You regain consciousness with a start.
+13:10:24 row 98082  What do you want to eat?
+13:14:31 row 101980 | Hunger  : starving to death                  Sobriety : completely sober    |
+13:14:41 row 102148 Try as you might, you cannot eat that.
+13:14:49 row 102656    loaf349130          a small loaf of waybread
+13:14:58 row 102776 You quickly devour a small loaf of waybread.
+13:14:58 row 102784 You quickly devour a small loaf of waybread.
+13:14:58 row 102788 You consume a small loaf of waybread leisurely, enjoying every bite.
+13:14:59 row 102792 You eat a small loaf of waybread with gusto.
+13:14:59 row 102796 What do you want to eat?
+# Counts in the record: 14 hunger lines of the five kinds above, 6 pass-outs, 4 food eaten (the four loaves), no STAT after them.
+# Row 98082 answers "eat steak"; row 102148 answers "eat corpse" (no Obligate Carnivore on this wade); row 102796 answers the
+# fifth "eat loaf" after four were eaten: the inventory held no more.

@@ -1,0 +1,36 @@
+# ab twoarts  (2026-12-17T11:12:48Z)
+Abilities in Twoarts:
+-------------------------------------------------------------------------------
+Preparation          A scabbard is as important as one's blade.
+Bladename            Every sword is unique.
+Drawslash            A single, measured slash.
+Gripping             Clench your blade with an unshakable grip.
+Doya                 Strike true with the slow might of the Earth stance.
+Raze                 Cleave through defensive auras.
+Armslash             Cut across the arms.
+Engage               Lash out at a cowardly foe.
+Discernment          Quickly assess an opponent's wounds.
+Legslash             Slash across the legs.
+Thyr                 The whirling Wind stance neglects power for speed.
+Impale               Drive your blade straight through your target.
+Centreslash          Carve up or down across the head and chest.
+Balanceslash         Drive your enemy back with a balanced slash.
+Infusefire           Wreathe your blade in crackling flame.
+Pommelstrike         Deliver a stunning blow with the hilt of your sword.
+Mir                  The adaptive Water stance favours defence.
+Predict              Know yourself, know your foe.
+Bladesuicide         If death must come, be it by your own blade.
+Retaliationstrike    Unleash a fierce strike against your attacker.
+Infuselightning      Command lightning into your sword.
+Bladetwist           Torment an impaled foe.
+Arash                Aggressive and powerful, the Fire stance is one of attack.
+Infuseice            Suffuse your blade with ice.
+Multislash           Spill blood with a succession of slashes.
+Compassslash         Send their blood to the points of the compass.
+Infusevoid           Wield the Void and your sword as one.
+Infuseearth          The unyielding earth shall empower your blade.
+Impaleslash          Let their blood flow freely.
+Sanya                The total focus of the Void stance amplifies inner power.
+Brokenstar           Draw the broken star across your foe.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

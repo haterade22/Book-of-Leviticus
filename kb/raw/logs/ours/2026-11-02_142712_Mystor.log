@@ -1,0 +1,121 @@
+# LEVI fight log | version 4.7.470 | started 2026-11-02 14:27:12 | opponent Mystor | our class Monk | attacked by Shaman | rounds alias
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 3
+# alias lvfree holds: stand/g body/g gold/wield staff489282/combo Titonus nervestrike livestrike risingkick head
+14:27:12.478 | You are:
+14:27:12.478 | blind.
+14:27:12.478 | deaf.
+14:27:12.479 | paralysed.
+14:27:12.479 | afflicted with clumsiness.
+14:27:12.479 | impatient.
+14:27:12.479 | Equilibrium used: 0.85s.
+14:27:12.480 P H: Full, M: Full, E: Full, W: Full cxkdb-
+14:27:12.615 > endure stop
+14:27:12.615 -aff paralysis
+14:27:12.615 | [Curing]: RIFTEAT MAGNESIUM
+14:27:12.615 | You eat a magnesium chip.
+14:27:12.616 | Your muscles unlock; you are no longer paralysed.
+14:27:12.617 P H: Full, M: Full, E: Full, W: Full cxkdb-
+14:27:12.664 | You must regain equilibrium first.
+14:27:12.664 | endure stop was added to your equilibrium queue.
+14:27:12.665 P H: Full, M: Full, E: Full, W: Full cxkdb-
+14:27:12.945 -aff impatience
+14:27:12.946 | [Curing]: TOUCH TREE
+14:27:12.946 | You touch the tree of life tattoo.
+14:27:12.946 | You are patient once again.
+14:27:12.947 P H: Full, M: High, E: Full, W: High cxkdb-
+14:27:13.390 | You have recovered equilibrium.
+14:27:13.390 | [System]: Running queued equilibrium command: ENDURE STOP
+14:27:13.390 | You are not currently enduring attempts to paralyse you.
+14:27:13.391 P H: Full, M: High, E: Full, W: High cexkdb-
+14:27:13.916 | You suddenly perceive the vague outline of an aura of rebounding around Mystor.
+14:27:13.917 P H: Full, M: High, E: Full, W: High cexkdb-
+14:27:14.195 | You may eat another plant or mineral.
+14:27:14.196 P H: Full, M: High, E: Full, W: High cexkdb-
+14:27:14.480 -aff clumsiness
+14:27:14.481 | [Curing]: RIFTEAT AURUM
+14:27:14.481 | You eat an aurum flake.
+14:27:14.482 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+14:27:14.483 P H: Full, M: High, E: Full, W: High cexkdb-
+14:27:15.907 | You may eat another plant or mineral.
+14:27:15.909 P H: Full, M: High, E: Full, W: High cexkdb-
+14:27:19.778 | 
+14:27:19.778 | Mystor's aura of weapons rebounding disappears.
+14:27:19.778 | You have the following defences:
+14:27:19.778 | You are blind.
+14:27:19.779 | You are extremely heavy and difficult to move.
+14:27:19.779 | You are deaf.
+14:27:19.779 | The endurance of the great ox flows through you.
+14:27:19.779 | Mentally bolstered by the power of the megalith.
+14:27:19.779 | Illuminated by the light of the moon.
+14:27:19.779 | Your wounds are being staunched by the moss tattoo.
+14:27:19.779 | The vitality of the boar is energising you.
+14:27:19.779 | Your vision is heightened to see in the dark.
+14:27:19.779 | You are enchanted against magic damage.
+14:27:19.779 | You are walking on a small cushion of air.
+14:27:19.779 | You are tempered against fire damage.
+14:27:19.779 | You are enchanted against cold damage.
+14:27:19.779 | You are surrounded by a cloak of protection.
+14:27:19.779 | You are enchanted against electric damage.
+14:27:19.779 | You are feeling extremely energetic.
+14:27:19.779 | You are coated in an insulating unguent.
+14:27:19.779 | You possess the sight of the third eye.
+14:27:19.779 | You are enchanted against fire damage.
+14:27:19.779 | Your resistance to damage by poison has been increased.
+14:27:19.779 | You have insomnia, and cannot easily go to sleep.
+14:27:19.780 | Your senses are magically heightened.
+14:27:19.780 | Your mind has been attuned to the realm of Death.
+14:27:19.780 | You have enhanced your vision to be able to see traces of lifeforce.
+14:27:19.780 | You are attempting to avoid physical attacks.
+14:27:19.780 | Your body is weathering the storm of life a little better.
+14:27:19.780 | You are resisting magical damage.
+14:27:19.780 | You are regenerating lost health through the power of Kaido.
+14:27:19.780 | Your skin is toughened.
+14:27:19.780 | Your regeneration is boosted.
+14:27:19.780 | You are using your superior constitution to prevent nausea.
+14:27:19.780 | You are utilising the trance to store Kai energy.
+14:27:19.780 | You will call upon your fortitude in need.
+14:27:19.780 | Your hands are gripping your wielded items tightly.
+14:27:19.780 | You are feeling quite selfish.
+14:27:19.780 | You are enacting the Live Oak form.
+14:27:19.780 | You are protected from the fangs of serpents.
+14:27:19.780 | You will attempt to parry attacks to your left leg.
+14:27:19.780 | You are benefitting from a 15% bonus to experience gain.
+14:27:19.780 | You are benefitting from a 13% bonus to critical hits.
+14:27:19.782 | You have a critical hit bonus lasting 1 hour and 48 minutes.
+14:27:19.782 | You have a critical hit penalty lasting 8 hours and 16 minutes.
+14:27:19.782 > show str
+14:27:19.782 > show dex
+14:27:19.782 > show int
+14:27:19.782 > show con
+14:27:19.782 | You are protected by 40 defences.
+14:27:19.782 | Currently, we have invested our glorious wealth to obtain the following boons:
+14:27:19.782 | Draconic fury
+14:27:19.785 | Equilibrium used: 0.42s.
+14:27:19.785 >  
+14:27:19.850 | [Curing]: SIP SPEED
+14:27:19.852 | You take a drink from an obfuscated crystal vial.
+14:27:19.852 | Mystor takes a long drag off faes pipe.
+14:27:19.852 | Your strength is 16.
+14:27:19.853 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:27:19.937 | Your dexterity is 15.
+14:27:19.938 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:27:19.939 | Your intelligence is 15.
+14:27:19.940 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:27:19.940 | Your constitution is 16.
+14:27:19.942 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:27:19.943 P H: Full, M: Full, E: Full, W: High cxkdb-
+14:27:20.074 | You have recovered equilibrium.
+14:27:20.075 P H: Full, M: Full, E: Full, W: High cexkdb-
+14:27:22.840 +def speed
+14:27:22.842 | Tiny tremours spread through your body as the world seems to slow down.
+14:27:22.843 P H: Full, M: Full, E: Full, W: Full cexkdb-
+14:27:26.782 | Mystor ceases to wield a vodun doll of Leviticus in faes left hand.
+14:27:26.783 P H: Full, M: High, E: Full, W: High cexkdb-
+14:27:26.882 | You may utilise the tree tattoo again.
+14:27:26.883 P H: Full, M: High, E: Full, W: High cexkdb-
+14:27:28.352 | You suddenly perceive the vague outline of an aura of rebounding around Mystor.
+14:27:28.353 P H: Full, M: Full, E: Full, W: Full cexkdb-
+14:27:29.386 | Mystor puts a vodun doll of Leviticus into a wyvernskin pack.
+14:27:29.389 P H: Full, M: High, E: Full, W: High cexkdb-
+# stopped: nothing naming Mystor for 60 s | 119 rows | 78.0 s

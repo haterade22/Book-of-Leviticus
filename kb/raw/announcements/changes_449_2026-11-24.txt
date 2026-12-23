@@ -1,0 +1,30 @@
+# Source: the game's news board changes, post 449, public API https://api.achaea.com/news/changes/449.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-11-24 20:11 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Tuesday, the 24th of November, and the following changes have been implemented:
+
+ - Upon death you will now see what afflictions you had. A new config to disable this has been added as well.
+
+ - Several new colour highlights have been added alongside configurations in CONFIG COLOUR.
+
+ - Ambassador aides may now help city novices via CITY GUIDE TASK[S]
+
+ - Task 224 will complete via AB ATTAINMENT rather than HELP BATTLERAGE.
+
+ - Duality (DWC), Doublewhirl (DWB), and Combination (SNB) are now all learned at the cusp of "Skilled" (was partway into Gifted), allowing novices to actually use these core abilities.
+
+ - QUESTS now gives the same output as QUEST LOG and the same is true for LESSONS and SHOW LESSONS.
+
+ - The AB file for "Anathema Connection" is now much clearer about needing to find the Eschaton and how to do so (without spoilers).
+
+ - Lessons will now be learned faster and lessons can be learned in larger batches. By default, batches of 50 are allowed, while myrrh allows for 10 more. The owlish plume talisman will now partially stack with myrrh, allowing for 15 more lessons per batch in total.
+
+ - CANOPICJARS will now show all defences stored in your canopic jar by class (warning: this can get a bit verbose), and DEFENCE SHOW <defence> will now list whether a defence is able to be stored in a canopic jar.
+
+ - The Owlish Plume talisman will now allow a player to teach others continuously via having them TRAIN <skill> WITH <tutor>
+
+ - Denizen tutors can now teach up to mythical and attempting to learn more than you possibly can will not consume lessons.
+
+Published by my decree on the 2nd of Miraman, in the year 1020 AF.

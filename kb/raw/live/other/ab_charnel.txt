@@ -1,0 +1,48 @@
+# ab charnel  (2026-12-17T05:51:49Z)
+Abilities in Charnel:
+-------------------------------------------------------------------------------
+Crypt                Your black domain.
+Sarcophagus          The heart of your power.
+Guide                You need but show them the way.
+Plunder              By will and by force.
+
+Accursed Rituals
+Tablets              The words are scribed on unyielding stone.
+Accursed             At too high a price.
+
+Accursed Workings
+Eternity             May it cover the land.
+Cryptbound           Wake in darkness.
+Reconstitute         Your bonds are of your own devising.
+Resolve              Pain is an old adversary.
+Cryptcall            It ever beckons you back.
+Still                The silence of the grave.
+Arise                That which lies beneath the endless sands.
+Awaken               The desert's wrath.
+Wave                 A deluge of a drier kind.
+Congregation         For they will attend your feast.
+Mirage               Trust not your eyes or flesh.
+Dust                 To dust.
+Embrace              The bane of life.
+
+Reshaping
+Reshape              In your own image.
+Passage              The simplest of reshapings.
+Interment            The beginning of the end.
+Library              The repository of your knowledge.
+Manifest             A chamber for rituals and more.
+Reliquary            Where treasures are laid to rest.
+Pit                  To claim the unwary.
+Tomb                 Your hallowed hall.
+
+Traps
+Trapdoor             A step into the abyss.
+Carve                They dare walk on hallowed stone.
+Spikes               Your domain has teeth.
+Crush                No mercy for trespass.
+
+Guardians
+Golem                To protect what is yours.
+Scarabs              The chittering guardians of the accursed.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

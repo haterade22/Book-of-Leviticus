@@ -1,0 +1,43 @@
+2.14 Item Shortnames
+
+       PREV |                                                   | NEXT
+       2.13 | Packs and Containers                COMMUNICATION | 3
+
+Sometimes, there's not an easy way to specify which item you're trying to manipulate, and managing item IDs can be a hassle, especially in high-pressure situations such as combat, or high-volume situations like shopping. To help combat this, and to lower the scripting burden, we've added some shortnames, or item identifiers, so that certain items can be more easily managed. Shortnames can be used in most instances where you would otherwise use an item's name or id, including probing, attacking, checking inventories, and the like.
+
+Shortnames are as follows:
+
+   corpse/<person>
+      - Person's corpse.
+
+   head/<person>
+      - Person's decapitated head.
+
+   doll/<person>
+   puppet/<person>
+      - A vodun doll or jester puppet of Person.
+
+   ench/<enchant>
+      - An item with a particular enchantment.
+
+   scroll/<enchant>
+      - Scrolls with a particular enchantment.
+
+   stencil/<tattoo>
+      - A stencil of a particular tattoo.
+
+   urn/<person>
+      - An urn mount that belongs to Person.
+
+   snake/<person>
+      - A serpent's snake that belongs to Person.
+
+   falcon/<person>
+      - A knight's falcon that belongs to Person.
+
+For example, one could "point ench/firelash" to point a firelash ring, or "get corpse/Santar" to pick up Santar's corpse.
+
+NB: When using these identifiers in aliases, forwardslashes are used to denote multicommand aliases, so you will want to use two slashes instead of one. E.g. "setalias drophead drop head//mezghar".
+
+       PREV |                                                   | NEXT
+       2.13 | Packs and Containers                COMMUNICATION | 3

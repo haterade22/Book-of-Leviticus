@@ -1,0 +1,11 @@
+13.6 SAFE ROOMS
+
+       PREV |                                                   | NEXT
+       13.5 | ARMOUR AND SHIELDS             HEALING AND CURING | 13.7
+
+
+Occasionally, you will find rooms in Achaea where violence is prohibited. You
+simply will not be able to execute offensive abilities, and, if you find you
+are, it is most likely a bug.
+
+These are referred to as safe rooms.

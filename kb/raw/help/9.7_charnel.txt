@@ -1,0 +1,70 @@
+9.7 Charnel
+
+       PREV |                                                   | NEXT
+        9.6 | Bladedance                            Composition | 9.8
+
+Be it within the inscrutable confines of the Conclave or the implacable depths
+of the Underrealm, the halls of crystal harmonies or the workshops of artifice,
+all sorcerers know a singular truth that need not be put to word: some workings
+are best left unworked. To take up the study of Charnel is no gift or glory: it
+is a singular rejection of this truth.
+ 
+No price too high, no hubris too great. No doom too distant. Such is the burden
+of the Pariah and such is their eternal fate once they step onto the path of
+damnation. Dwelling in their black sanctums beneath the desert sands, these
+reborn sorcerers dabble in the very substance of mortality, and pay the price
+not with mana or madness but with their eternal souls and the wounds carved
+therein.
+ 
+Woe to he who reads the tablet of interment, and woe to he who does not flee:
+for life entombed in ensorcelled stone is their Accursed reward and an eternity
+to weep.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Crypt               Your black domain.
+Sarcophagus         The heart of your power.
+Guide               You need but show them the way.
+Plunder             By will and by force.
+
+Accursed Rituals
+Tablets             The words are scribed on unyielding stone.
+Accursed            At too high a price.
+Desolation          and devastation.
+Preservation        Sleep now, oh sleep.
+Eminence            Power everlasting.
+
+Accursed Workings
+Eternity            May it cover the land.
+Cryptbound          Wake in darkness.
+Reconstitute        Your bonds are of your own devising.
+Resolve             Pain is an old adversary.
+Cryptcall           It ever beckons you back.
+Still               The silence of the grave.
+Arise               That which lies beneath the endless sands.
+Awaken              The desert's wrath.
+Wave                A deluge of a drier kind.
+Congregation        For they will attend your feast.
+Mirage              Trust not your eyes or flesh.
+Dust                to dust.
+Embrace             The bane of life.
+
+Reshaping
+Reshape             In your own image.
+Passage             The simplest of reshapings.
+Interment           The beginning of the end.
+Library             The repository of your knowledge.
+Manifest            A chamber for rituals and more.
+Reliquary           Where treasures are laid to rest.
+Pit                 To claim the unwary.
+Tomb                Your hallowed hall.
+
+Traps
+Trapdoor            A step into the abyss.
+Carve               They dare walk on hallowed stone.
+Spikes              Your domain has teeth.
+Crush               No mercy for trespass.
+
+Guardians
+Golem               To protect what is yours.
+Scarabs             The chittering guardians of the accursed.

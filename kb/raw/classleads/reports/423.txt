@@ -1,0 +1,18 @@
+# classlead show 423  (2026-12-17T05:39:04Z)
+Report #423
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 1
+Skill       : Chivalry       Ability     : Warparty
+-------------------------------------------------------------------------------
+Problem:
+There are few relationships more widely portrayed across fantasy settings than the noble tales of a squire and their knight, but aside from wisdom and lineage there's not a whole lot to help mark the relationship between squire and liege mechanically. I have two solutions to this that I think fit in with the broader mechanical themes that Chivalry seems to have as a skill.
+-------------------------------------------------------------------------------
+Solution #1:
+Grant the Nicator legenddeck card bonus to characters that are following a knight in a group without needing to expend the card, but without any bonuses for the knight themselves.
+Solution #2:
+Grant the Nicator legenddeck card bonus to wards as listed in their LINEAGE without needing to utilise the card itself, perhaps with a bonus to the knight as well to help incentivize taking wards bashing more frequently.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Squires/pages gaining an xp bonus when lead by a knight seems fine and appropriate
+-------------------------------------------------------------------------------

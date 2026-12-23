@@ -1,0 +1,25 @@
+23.17 The Compass and Bearings at Sea
+
+       PREV | Sinking - What to do                              | NEXT
+      23.16 | Before and After                      Ship Cabins | 23.18
+
+
+(See also: HELP SHIPS, HELP SAILING)
+
+The compass for sea navigation has sixteen points. Winds may come from any of
+those points, and ships may navigate towards any of those as well. The points
+are also called bearings, or could be said as in 'bearing north-northeast'
+for example.
+
+
+        N            The 16 compass points in order clockwise from North:
+   nnw  ^  nne
+  NW    |    NE      North, North-northeast, Northeast, East-northeast
+ wnw    |    ene     East,  East-southeast,  Southeast, South-southeast
+ W   ---+---   E     South, South-southwest, Southwest, West-southwest
+ wsw    |    ese     West,  West-northwest,  Northwest, North-northwest
+  SW    |    SE
+   ssw  v  sse
+        S
+
+(See also: HELP SHIPS)

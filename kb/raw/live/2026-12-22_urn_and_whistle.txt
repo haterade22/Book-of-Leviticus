@@ -1,0 +1,33 @@
+# OURS, 2026-12-22, Leviticus (Runewarden). Selected rows, each row unedited. "ADD" is GMCP Char.Items.Add.
+#
+# 1. The loss: the raw record of the wade (2026-12-22_090406_Runewarden.log), about 09:27:31 to 09:27:34, ripple 55 (the state row of 09:26:32).
+[Curing]: VAULT 370833
+You easily vault onto the back of a giant spectral owl.
+With a smooth motion, a giant spectral owl turns his head to stare at you, black eyes unblinking.
+#   (LEVI sent `fly`)
+A tentacle shoots up from the ground, wraps itself around you, and drags you back to earth.
+#   (the owl is in no room list from 09:27:37 to the end of the wade at 10:32)
+#
+# 2. The boon in that wade: offered 09:38:14, claimed 09:42:25; its echo was offered 10:06:26.
+Cavalry:                      When you are mounted, you deal 10% more damage.
+(ECHO) Cavalry:               When you are mounted, you deal 20% more damage.
+#
+# 3. After the wade, in Mhaldor, 14:40, asked through Mudlet: `whistle mount 370833`. No owl came within 8 s.
+You put your fingers in your mouth and let out a high-pitched whistle, then hope for the best.
+Equilibrium used: 3.40s.
+#
+# 4. `mounts`
+Your loyal mounts are:
+A giant spectral owl370833 is at a place beyond your perception.
+Equilibrium used: 3.40s.
+#
+# 5. The same place, 14:44:14: `rub urn`. The number is the clock of the capture in seconds.
+254.30 ADD room 370833 a giant spectral owl mx
+254.30 As you rub one hand over a petite ceramic urn, the air in front of you warps and changes as a giant spectral owl coalesces.
+254.30 Balance used: 2.0s.
+#   (LEVI's trigger 737 sent `curing mount urn/Leviticus`)
+254.35 You set your mount for serverside curing to be a giant spectral owl.
+256.29 You have recovered balance on all limbs.
+256.29 [Curing]: VAULT 370833
+256.29 You easily vault onto the back of a giant spectral owl.
+256.29 With a smooth motion, a giant spectral owl turns his head to stare at you, black eyes unblinking.

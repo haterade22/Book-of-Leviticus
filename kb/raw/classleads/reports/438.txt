@@ -1,0 +1,17 @@
+# classlead show 438  (2026-12-17T05:39:14Z)
+Report #438
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Swashbuckling  Ability     : Balancing
+-------------------------------------------------------------------------------
+Problem:
+Balancing in Swashbuckling and Pranks give a 50% chance to botch all prep with limited/no counter for Monk and Blademaster.
+-------------------------------------------------------------------------------
+Solution #1:
+Hamstring and Kai Surge now negate Balancing.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Swashbucklings gone, dude. But yes, we'll look at this (fine with kai surge, mixed feelings on hamstring, we'll discuss)
+-------------------------------------------------------------------------------

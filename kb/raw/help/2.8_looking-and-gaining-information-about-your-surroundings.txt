@@ -1,0 +1,20 @@
+2.8 Looking and gaining information about your surroundings
+
+       PREV | Things in Achaea and      Seeing where you can go | NEXT
+        2.7 | how to handle them        - exits from the curren | 2.8.1
+
+In order to see a description of the room you are in along with what is in the
+room, whether adventurer, denizen, or item, simply type LOOK or just L.
+
+If you want to see what is in an adjacent room, type GLANCE <direction that the
+room is in>.
+
+If you see an item or mobile in a room that you wish to look at, you may
+EXAMINE and PROBE it. (see also HELP OBJECTS).
+
+If you notice an item worn by another adventurer that you want to see in more
+detail, you can ask them to SHOWOFF <item> or you can LOOK <adventurer> <item>.
+
+If you want to see just the description of the room you are in, simply type
+ROOMLOOK. This will show you only the description and not any items, mobiles,
+or players in the room.

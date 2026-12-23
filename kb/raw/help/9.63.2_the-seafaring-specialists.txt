@@ -1,0 +1,23 @@
+9.63.2 The Seafaring Specialists
+
+       PREV | The Marque of                                     | NEXT
+     9.63.1 | Unquestioned Seaworthin                  Survival | 9.64
+
+(See HELP SEAFARING, HELP MARQUE)
+
+
+Five specialists are able to help you increase your rank in each of the
+Seafaring specialisations - one specialist for each of the specialisations.
+Their names are well known due to their remarkable reputations. Their locations
+are not always so well known.
+
+Deckhand - Rorthgar, the mariner
+Weapons  - Hawkins, the shipwright
+Helm     - Ambo, the Sailor
+Watch    - Natalie, the ferrywoman
+Command  - Aitroyo, the harbourmaster
+
+Seek out the proper specialist when you wish to gain one or more ranks in a
+Seafaring specialisation.
+
+(See HELP SEAFARING, HELP MARQUE)

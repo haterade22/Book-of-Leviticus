@@ -1,0 +1,15 @@
+{
+  "_doc": "The Shaman simulator's victims: each row is a victim of tools/sim/apostate/victims.json (its class cures, eat clock and offense on us, reused unchanged: 'from'), with the class blocker that OUR getLockingAffliction gives for that class (src_new/scripts/_groups.yaml:322-337: [the affliction for type 'name', the curse word otherwise]). An unknown target gets the default ['paralysis', 'paralyse'] there.",
+  "victims": [
+    {"id": "Runewarden", "from": "Runewarden", "lock": ["weariness", "weariness"]},
+    {"id": "Monk", "from": "Monk", "lock": ["weariness", "weariness"]},
+    {"id": "Blademaster", "from": "Blademaster", "lock": ["weariness", "weariness"]},
+    {"id": "Serpent", "from": "Serpent", "lock": ["weariness", "weariness"]},
+    {"id": "Magi", "from": "Magi", "lock": ["haemophilia", "haemophilia"]},
+    {"id": "Apostate", "from": "Apostate", "lock": ["voyria", "plague"]},
+    {"id": "Psion", "from": "Psion", "lock": ["confusion", "confusion"]},
+    {"id": "Depthswalker", "from": "Depthswalker", "lock": ["recklessness", "reckless"]},
+    {"id": "Alchemist", "from": "Alchemist", "lock": ["stupidity", "stupid"]},
+    {"id": "Jester", "from": "Jester", "lock": ["paralysis", "paralyse"]}
+  ]
+}

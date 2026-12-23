@@ -1,0 +1,46 @@
+Ability: Spellbinding (Record #3307)
+Associated skill: Artificing
+Skillpoints required: 60000
+Blurb: Bind spell to page.
+Syntax: SPELLBIND
+Abfile:
+While some magi prefer to cast freely in the moment, others find that
+planning out their spells in advance allows them to make the most of
+their elemental mastery.
+The art of binding spells to page is one of intricate study and
+forethought. To complete one's spellbook is a great feat, the
+penultimate feat of preparation for a magi.
+To begin this process, a magi must select a book and infuse it with
+power, allowing it to become a conduit. From then on, the magi may
+empower the book by pulling energy from elemental cores.
+Once the magi has adequately imbued a book with elemental energies, they
+may take their favoured colour of ink and a quill to a workshop and
+begin to write their spellbook.
+It begins with simplicity in an origin spell, but from there the task
+quickly expounds. The process is long, taxing, and greatly benefits from
+planning ahead. Each line delivered from quill will accompany a release
+of energy to ink, forcing localized resonance.
+One may find a short loop of bound spells all they need to deliver
+death, while others may create an intricate sequence of resonances,
+resonance drops, complex illusions, overloaded vibrations, timed
+meteorites, and more.
+Most of known elementalism can be included in a spellbook, though all
+additional spell parameters will have to be provided at the time of
+writing spells. Those which cannot be scribed simply are documented
+below.
+- STORMHAMMER will scribe as is, but when cast from a book, strikes out
+at additional enemies randomly beyond the first.
+ - METEORITE requires both element and timing to be specified.
+ - STAFF casts may be included
+- OVERLOAD may be specified with a vibration and affliction to overload
+with.
+ - EMANATION must specify element
+ - ERODE can be specified with MAINTAIN if desired
+Useable on: self
+Pre checks: balance and equilibrium
+Ability range: none
+Aggression type: non-aggressive
+Requires arms: 0
+Requires legs: 0
+Useable entangled: No
+Useable paralysed: No

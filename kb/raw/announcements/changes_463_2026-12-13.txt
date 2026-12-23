@@ -1,0 +1,116 @@
+# Source: the game's news board changes, post 463, public API https://api.achaea.com/news/changes/463.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-13 06:30 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Sunday, the 13th of December, and the following changes have been implemented:
+
+ - The staring moppet talisman will now display in COOLDOWNS after use.
+
+ - Corrected an issue with certain Yggdrasil rats dropping exorbitant amounts of gold.
+
+ - Quest 624 should no longer appear in journals.
+
+ - Elemental Lords now inflict appropriate damage types with battlerage attacks (no change for Earth Lord).
+
+ - Drunk bar patrons will no longer inexplicably cause multiple afflictions with no attack message.
+
+ - Spirit maintenance messages have been adjusted slightly to (hopefully) be more clear about exactly what is happening.
+
+ - Denizens should be able to block movement properly again.
+
+ - Many, many typos have been fixed.
+
+ - Shikudo combos now ignore shields while the Hammer and Anvil boon is active.
+
+ - Macaws can correctly be foozled as parrots. Rejoice.
+
+ - Bloodworm damage no longer triggers Deliverance.
+
+ - Ruinate Justice now converts at most 4 afflictions.
+
+ - Skirmishing Scythe now skips stripping mass if the player is wearing a shackle.
+
+ - Defense strips from the Mnemosyne should now re-apply mass if you are wearing a shackle.
+
+ - DOUBLESTAB now prefers envenoming your wielded weapon
+
+ - Some Metamorphosis attacks should now properly fill vials with venom from the rift when running out.
+
+ - Bladedance attacks will now properly do limb damage to their user upon hitting rebounding.
+
+ - Detaching a suppression sigil should now fully remove its effect.
+
+ - Attacking denizens in the Mnemosyne can no longer change standing with their associated faction.
+
+ - Denizens return to previous expected behavior after an invasion.
+
+ - The Ethian Saga now properly panics only mounts, plus other non-boss denizens when enhanced by boon, and should no longer panic guards and other denizens.
+
+ - Spiritwalkers no longer drown.
+
+ - In digsites, digging through no longer re-blocks the exit from the other side.
+
+ - Rivers are now much more truthful: they no longer lie that they pushed you away when you were held in place somehow.
+
+ - Unnamables can now keep their tentacles defense up via serverside, similar to Occultists.
+
+ - CURING STATUS now shows the settings for "focus with guilt" and "focus with fulminated" settings.
+
+ - Interacting with ship auras and libraries are now blocked while phased.
+
+ - OWHO no longer counts as movement.
+
+ - FARSEE now works with the Sphinx investment.
+
+ - The Erato card now makes the target stop following after pulling them into the trees.
+
+ - News articles' TO field will now respect multiple words. The clan of Excidium's strangle hold on news consumption is finally at an end.
+
+ - GLANCE HARBOUR no longer changes your CONFIG MAPSHOW setting.
+
+ - Whistling away your mount dismounts you first. Platinum whistles now display customization properly.
+
+ - Oryxes now respect parry instead of using a cheat to bypass it.
+
+ - Unnamables can now see Karma in their custom prompt.
+
+ - CREDIT HISTORY names class and clan slot purchases instead of calling them tradeskill licences.
+
+ - RUNEBLADESLIST now includes weapons in worn weapon holders.
+
+ - Humble heroes can see their own HONOURS DEEDS.
+
+ - Mermen no longer deal unblockable damage in the Mnemosyne.
+
+ - Errant mud elementals no longer invisibly attack.
+
+ - Interacting with many corpses of mixed variety will no longer generalize them.
+
+ - Tzantza should now show the correct person dying.
+
+ - Bears are now properly aggressive in the Mnemosyne.
+
+ - Dwarves are now properly aggressive in the Mnemosyne.
+
+ - Being mounted no longer hides avatar description.
+
+ - TELLSOFF only starts its cooldown when the toggle succeeds.
+
+ - Servitors are now correctly aggressive when in the Mnemosyne.
+
+ - Grove screen now wears off when you move your Grove.
+
+ - Randomised Mnemosyne environments no longer pick Shadowscape.
+
+ - Shin Augment cooldown now shows on COOLDOWNS.
+
+ - HYDRA SNAP will now use your target implicitly, similar the other hydra attacks.
+
+ - Death Knights are slightly less overtuned when hitting knees in particular.
+
+ - Hybrid Tsol warriors and Tsol'teth berserkers are no longer natively crit resistant in the Mnemosyne.
+
+ - Phaestean Fortitude is now correctly spelled.
+
+Published by my decree on the 19th of Phaestian, in the year 1021 AF.

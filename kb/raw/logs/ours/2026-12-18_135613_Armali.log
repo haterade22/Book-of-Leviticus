@@ -1,0 +1,3073 @@
+# LEVI fight log | version 4.7.753 | started 2026-12-18 13:56:13 | opponent Armali | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, !tar a block took back a landing, L/S our client's lag and stall, C <channel> (the next row is a message), R a round not sent, # note
+# chat rows removed: 267
+13:56:13.749 > queue addclear freestand dispel Armali
+13:56:13.749 > purge
+13:56:13.749 > order adder kill Armali
+13:56:13.749 > g body
+13:56:13.749 > wield shield whip
+13:56:13.749 > flay Armali rebounding curare
+13:56:13.796 | [System]: Queued freestand commands cleared.
+13:56:13.796 L any 47 n 6
+13:56:13.796 | [System]: Added DISPEL ARMALI to your freestand queue.
+13:56:13.796 L own 47 busy 2 burst 0 mud 44 | queue addclear freestand dispel Armali
+13:56:13.797 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:56:13.887 | You are too stunned to be able to do anything.
+13:56:13.887 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:56:13.888 | You are too stunned to be able to do anything.
+13:56:13.888 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:56:13.888 | You are too stunned to be able to do anything.
+13:56:13.889 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:56:13.889 | You are too stunned to be able to do anything.
+13:56:13.889 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:56:13.889 | You are too stunned to be able to do anything.
+13:56:13.890 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:56:15.455 > l
+13:56:15.532 | You are too stunned to be able to do anything.
+13:56:15.532 L any 77 n 1
+13:56:15.532 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.000 | Saibel takes a drink from an elegant diamond vial.
+13:56:16.001 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.091 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.182 -tar anorexia
+13:56:16.183 | Armali takes a drink from a moonstone vial.
+13:56:16.183 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.276 | Armali slips and falls on the ice.
+13:56:16.277 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.636 | A look of relief crosses Saibel's face as she touches a crystal tattoo.
+13:56:16.637 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.694 > queue addclear freestand purge
+13:56:16.694 > order adder kill Armali
+13:56:16.694 > g body
+13:56:16.694 > wield shield whip
+13:56:16.694 > flay Armali rebounding curare
+13:56:16.694 > hypnotise Armali
+13:56:16.792 | [System]: Queued freestand commands cleared.
+13:56:16.792 L any 98 n 6
+13:56:16.792 | [System]: Added PURGE to your freestand queue.
+13:56:16.792 L own 98 busy 0 burst 0 mud 98 | queue addclear freestand purge
+13:56:16.794 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.794 | You are no longer stunned.
+13:56:16.795 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.882 | [System]: Running queued freestand command: PURGE
+13:56:16.882 | You purge every drop of venom from your bloodstream.
+13:56:16.883 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.883 | You order a death adder to kill Armali.
+13:56:16.883 | A death adder obeys your command.
+13:56:16.884 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.884 | You pick up a headless corpse.
+13:56:16.884 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.884 | You are already wielding a Shield of Absorption.
+13:56:16.885 | You cease wielding Thoth's fang in your right hand.
+13:56:16.885 | You start to wield Elentari's Scourge in your right hand.
+13:56:16.885 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:16.885 | You secrete curare and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+13:56:16.886 -tar rebounding
+13:56:16.886 -tar shield
+13:56:16.886 | You try to flay a non-existent aura of rebounding from Armali.
+13:56:16.886 > pt Armali: Rebounding Down
+13:56:16.886 > pt Armali: Shield Down
+13:56:16.886 -tar rebounding
+13:56:16.886 -tar shield
+13:56:16.886 +tar paralysis
+13:56:16.886 > pt Armali: paralysis
+13:56:16.886 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+13:56:16.886 | Horror overcomes Armali's face as her body stiffens into paralysis.
+13:56:16.886 | Balance used: 1.7s.
+13:56:16.887 P H: Full, M: High, E: High, W: High cekdb-
+13:56:16.887 | You must regain balance first.
+13:56:16.887 | hypnotise Armali was added to your balance queue.
+13:56:16.888 P H: Full, M: High, E: High, W: High cekdb-
+13:56:16.960 L any 74 n 3
+13:56:16.961 P H: Full, M: High, E: High, W: High cekdb-
+13:56:17.039 P H: Full, M: High, E: High, W: High cekdb-
+13:56:17.040 P H: Full, M: High, E: High, W: High cekdb-
+13:56:17.182 | Pharaus slips and falls on the ice.
+13:56:17.182 P H: Full, M: High, E: High, W: High cekdb-
+13:56:18.220 | Pharaus is dragged to the east by a vortex of shadows.
+13:56:18.220 | You must regain balance first.
+13:56:18.220 | The creeping shadows are unable to draw you from your location.
+13:56:18.221 P H: Full, M: Full, E: High, W: Full cekdb-
+13:56:18.507 | You have recovered balance on all limbs.
+13:56:18.508 | [System]: Running queued balance command: HYPNOTISE ARMALI
+13:56:18.508 +tar hypnotising
+13:56:18.508 -tar hypnoseal
+13:56:18.508 | You prepare yourself to hypnotise your victim, Armali.
+13:56:18.509 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:56:18.653 > queue addclear freestand purge
+13:56:18.653 > wield shield dirk
+13:56:18.653 > dstab Armali aconite xentio
+13:56:18.702 | [System]: Queued freestand commands cleared.
+13:56:18.702 L any 49 n 3
+13:56:18.702 | [System]: Added PURGE to your freestand queue.
+13:56:18.702 L own 49 busy 2 burst 0 mud 48 | queue addclear freestand purge
+13:56:18.702 | [System]: Running queued freestand command: PURGE
+13:56:18.704 | You purge every drop of venom from your bloodstream.
+13:56:18.704 P H: Full, M: High, E: High, W: High cexkdb-
+13:56:18.789 | You are already wielding a Shield of Absorption.
+13:56:18.790 | You cease wielding Elentari's Scourge in your right hand.
+13:56:18.790 | You start to wield Thoth's fang in your right hand.
+13:56:18.790 P H: Full, M: High, E: High, W: High cexkdb-
+13:56:18.791 | You secrete aconite and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:56:18.791 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:56:18.791 | You quickly prick Armali with your dirk.
+13:56:18.791 +tar stupidity
+13:56:18.791 +tar clumsiness
+13:56:18.791 > pt Armali: stupidity clumsiness
+13:56:18.791 | Striking like a snake, you prick Armali a second time with your dirk.
+13:56:18.792 | Balance used: 1.8s.
+13:56:18.792 P H: Full, M: High, E: High, W: High cekdb-
+13:56:18.792 +tar rebounding
+13:56:18.792 | You suddenly perceive the vague outline of an aura of rebounding around Armali.
+13:56:18.792 P H: Full, M: High, E: High, W: High cekdb-
+13:56:18.847 L any 56 n 1
+13:56:18.848 P H: Full, M: High, E: High, W: High cekdb-
+13:56:20.079 P H: Full, M: High, E: Full, W: High cekdb-
+13:56:20.080 P H: Full, M: High, E: Full, W: High cekdb-
+13:56:20.303 | Pharaus arrives from the east.
+13:56:20.303 P H: Full, M: High, E: Full, W: High cekdb-
+13:56:20.414 | You have recovered balance on all limbs.
+13:56:20.414 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:20.528 > queue addclear freestand purge
+13:56:20.528 > wield shield whip
+13:56:20.528 > flay Armali rebounding vernalius
+13:56:20.600 | [System]: Queued freestand commands cleared.
+13:56:20.600 L any 72 n 3
+13:56:20.600 | [System]: Added PURGE to your freestand queue.
+13:56:20.600 L own 72 busy 2 burst 0 mud 72 | queue addclear freestand purge
+13:56:20.601 | [System]: Running queued freestand command: PURGE
+13:56:20.601 | You purge every drop of venom from your bloodstream.
+13:56:20.601 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:20.679 | You are already wielding a Shield of Absorption.
+13:56:20.679 | You cease wielding Thoth's fang in your right hand.
+13:56:20.679 | You start to wield Elentari's Scourge in your right hand.
+13:56:20.680 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:20.680 | You secrete vernalius and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+13:56:20.680 -tar rebounding
+13:56:20.680 -tar shield
+13:56:20.680 -tar fangbarrier
+13:56:20.680 -tar sileris
+13:56:20.680 | You flay away Armali's aura of rebounding defence.
+13:56:20.681 > pt Armali: Rebounding Down
+13:56:20.681 > pt Armali: Shield Down
+13:56:20.681 -tar rebounding
+13:56:20.681 -tar shield
+13:56:20.681 +tar weariness
+13:56:20.681 > pt Armali: weariness
+13:56:20.681 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+13:56:20.681 | Balance used: 1.7s.
+13:56:20.682 P H: Full, M: High, E: High, W: High cekdb-
+13:56:20.725 | You suddenly perceive the vague outline of an aura of rebounding around Pharaus.
+13:56:20.725 L any 44 n 3
+13:56:20.725 P H: Full, M: High, E: High, W: High cekdb-
+13:56:20.808 P H: Full, M: High, E: High, W: High cekdb-
+13:56:20.808 | Pharaus leaves to the west.
+13:56:20.808 P H: Full, M: High, E: High, W: High cekdb-
+13:56:20.810 P H: Full, M: High, E: High, W: High cekdb-
+13:56:20.811 P H: Full, M: High, E: High, W: High cekdb-
+13:56:21.085 +tar hypnotised
+13:56:21.085 -tar hypnoseal
+13:56:21.086 | You fix Armali with an entrancing stare, and smile in satisfaction as you realise that her mind is yours.
+13:56:21.086 P H: Full, M: High, E: High, W: High cekdb-
+13:56:21.458 | You must regain balance first.
+13:56:21.458 | The creeping shadows are unable to draw you from your location.
+13:56:21.459 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:21.645 | Saibel ceases to wield an infernal dirk chased in silver damascene in her left hand.
+13:56:21.645 | Saibel starts to wield a seven-tailed lash with silver lancet tips in her left hand.
+13:56:21.645 | Saibel snaps her wrist in a practiced motion, bringing a seven-tailed lash with silver lancet tips back around to strike at Armali a second time.
+13:56:21.645 | A malison death adder slithers into the room and curls affectionately around Saibel's leg.
+13:56:21.646 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:21.785 +tar asthma
+13:56:21.786 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:22.007 +tar fratricide
+13:56:22.008 | A death adder sinks its fangs into the neck of Armali, injecting a potent dose of toxin.
+13:56:22.008 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:22.100 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:22.191 +tar fratricide
+13:56:22.192 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:22.286 | You have recovered balance on all limbs.
+13:56:22.287 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:22.312 > queue addclear freestand purge
+13:56:22.312 > wield shield dirk
+13:56:22.312 > impulse Armali masochism monkshood
+13:56:22.373 | [System]: Queued freestand commands cleared.
+13:56:22.373 L any 61 n 3
+13:56:22.373 | [System]: Added PURGE to your freestand queue.
+13:56:22.373 L own 61 busy 2 burst 0 mud 60 | queue addclear freestand purge
+13:56:22.373 | [System]: Running queued freestand command: PURGE
+13:56:22.374 | You purge every drop of venom from your bloodstream.
+13:56:22.374 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:22.454 | You are already wielding a Shield of Absorption.
+13:56:22.454 | You cease wielding Elentari's Scourge in your right hand.
+13:56:22.454 | You start to wield Thoth's fang in your right hand.
+13:56:22.455 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:22.455 +tar masochism
+13:56:22.455 | You craft the impulse of masochism in the mind of Armali.
+13:56:22.455 | Equilibrium used: 1.44s.
+13:56:22.456 | You feel the power of the venom monkshood flowing through your veins.
+13:56:22.456 +tar disloyalty
+13:56:22.456 | You sink your fangs into Armali, injecting just the proper amount of monkshood.
+13:56:22.456 +tar impatience
+13:56:22.456 | You sense the weakness in Armali as your monkshood takes hold.
+13:56:22.456 +tar impatience
+13:56:22.456 | Armali shuffles her feet in boredom.
+13:56:22.457 | Balance used: 1.7s.
+13:56:22.457 P H: Full, M: High, E: High, W: Full ckdb-
+13:56:23.354 | A malison death adder begins to follow Armali.
+13:56:23.354 | Saibel ceases to wield a seven-tailed lash with silver lancet tips in her left hand.
+13:56:23.354 | Saibel starts to wield an infernal dirk chased in silver damascene in her left hand.
+13:56:23.354 | Saibel quickly pricks Armali with her dirk.
+13:56:23.354 | Saibel follows up the first attack with another, her dirk piercing the flesh of Armali.
+13:56:23.355 P H: Full, M: High, E: Full, W: High ckdb-
+13:56:23.571 +tar anorexia
+13:56:23.571 +tar slickness
+13:56:23.572 P H: Full, M: High, E: Full, W: High ckdb-
+13:56:23.798 | You have recovered equilibrium.
+13:56:23.798 P H: Full, M: High, E: Full, W: High cekdb-
+13:56:24.091 | You have recovered balance on all limbs.
+13:56:24.091 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:24.095 > queue addclear freestand purge
+13:56:24.095 > impulse Armali vertigo voyria
+13:56:24.139 | [System]: Queued freestand commands cleared.
+13:56:24.139 L any 44 n 2
+13:56:24.139 | [System]: Added PURGE to your freestand queue.
+13:56:24.139 L own 44 busy 2 burst 0 mud 42 | queue addclear freestand purge
+13:56:24.139 | [System]: Running queued freestand command: PURGE
+13:56:24.140 | You purge every drop of venom from your bloodstream.
+13:56:24.140 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:24.230 +tar vertigo
+13:56:24.231 | You craft the impulse of vertigo in the mind of Armali.
+13:56:24.231 | Equilibrium used: 1.44s.
+13:56:24.231 | You feel the power of the venom voyria flowing through your veins.
+13:56:24.231 +tar voyria
+13:56:24.231 | You sink your fangs into Armali, injecting just the proper amount of voyria.
+13:56:24.231 +tar confusion disrupted
+13:56:24.232 | You sense the weakness in Armali as your voyria takes hold.
+13:56:24.232 +tar confusion
+13:56:24.232 | Armali looks about bemusedly.
+13:56:24.232 | Balance used: 1.7s.
+13:56:24.232 P H: Full, M: High, E: High, W: High ckdb-
+13:56:24.865 P H: Full, M: High, E: High, W: High ckdb-
+13:56:24.963 | You must regain balance first.
+13:56:24.964 | The creeping shadows are unable to draw you from your location.
+13:56:24.964 P H: Full, M: High, E: High, W: High ckdb-
+13:56:25.049 P H: Full, M: High, E: High, W: High ckdb-
+13:56:25.138 +tar masochism
+13:56:25.138 | You sense the remnants of your masochism impulse clawing at the psyche of Armali.
+13:56:25.139 P H: Full, M: High, E: High, W: High ckdb-
+13:56:25.140 | Saibel sinks her fangs into Armali's body.
+13:56:25.140 +tar confusion
+13:56:25.140 | Armali looks about bemusedly.
+13:56:25.141 P H: Full, M: High, E: High, W: High ckdb-
+13:56:25.141 | Ysindrolir arrives from the west.
+13:56:25.142 P H: Full, M: High, E: High, W: High ckdb-
+13:56:25.246 +tar voyria
+13:56:25.246 +tar vertigo
+13:56:25.248 P H: Full, M: High, E: High, W: High ckdb-
+13:56:25.473 | An arrow shot by Antoninus flies towards Armali.
+13:56:25.473 | The arrow strikes Armali, gouging a deep and bloody wound.
+13:56:25.473 P H: Full, M: High, E: High, W: Full ckdb-
+13:56:25.559 | You have recovered equilibrium.
+13:56:25.560 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:25.651 +tar fratricide
+13:56:25.652 | A malison death adder sinks its fangs into the neck of Armali, injecting a potent dose of toxin.
+13:56:25.652 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:25.801 | You have recovered balance on all limbs.
+13:56:25.801 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:25.896 > queue addclear freestand purge
+13:56:25.896 > dstab Armali voyria darkshade
+13:56:25.896 > suggest Armali hypochondria
+13:56:25.968 | [System]: Queued freestand commands cleared.
+13:56:25.968 L any 72 n 3
+13:56:25.968 | [System]: Added PURGE to your freestand queue.
+13:56:25.968 L own 72 busy 1 burst 0 mud 71 | queue addclear freestand purge
+13:56:25.968 | [System]: Running queued freestand command: PURGE
+13:56:25.968 | You purge every drop of venom from your bloodstream.
+13:56:25.969 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:25.969 | Ysindrolir's aura of weapons rebounding disappears.
+13:56:25.969 | Ysindrolir stares at Armali, giving her the evil eye.
+13:56:25.970 | Horror overcomes Armali's face as her body stiffens into paralysis.
+13:56:25.970 | Ysindrolir stares at Armali, giving her the evil eye.
+13:56:25.970 +tar impatience
+13:56:25.970 | Armali shuffles her feet in boredom.
+13:56:25.971 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:26.058 | You secrete voyria and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:56:26.058 | You secrete darkshade and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:56:26.058 | You quickly prick Armali with your dirk.
+13:56:26.058 +tar voyria
+13:56:26.059 +tar darkshade
+13:56:26.059 > pt Armali: voyria darkshade
+13:56:26.059 | Striking like a snake, you prick Armali a second time with your dirk.
+13:56:26.059 | Balance used: 1.8s.
+13:56:26.059 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:26.060 | You issue the suggestion, concealing it deep within Armali's mind.
+13:56:26.060 | Equilibrium used: 2.10s.
+13:56:26.060 P H: Full, M: High, E: High, W: High ckdb-
+13:56:26.061 +tar paralysis
+13:56:26.061 +tar impatience
+13:56:26.062 P H: Full, M: High, E: High, W: High ckdb-
+13:56:26.109 L any 50 n 1
+13:56:26.110 P H: Full, M: High, E: High, W: High ckdb-
+13:56:26.197 | Ysindrolir takes a long drag off his pipe.
+13:56:26.197 P H: Full, M: High, E: High, W: High ckdb-
+13:56:26.197 +tar stupidity
+13:56:26.199 | Armali sweeps across the floor, leaping and twirling like a true master.
+13:56:26.199 P H: Full, M: High, E: High, W: High ckdb-
+13:56:26.749 | Saibel quickly pricks Armali with her dirk.
+13:56:26.749 | Saibel follows up the first attack with another, her dirk piercing the flesh of Armali.
+13:56:26.750 P H: Full, M: High, E: High, W: High ckdb-
+13:56:26.908 +tar selarnia
+13:56:26.908 +tar recklessness
+13:56:26.909 P H: Full, M: High, E: Full, W: High ckdb-
+13:56:27.077 +tar vertigo
+13:56:27.078 | You sense the remnants of your vertigo impulse clawing at the psyche of Armali.
+13:56:27.079 P H: Full, M: High, E: Full, W: High ckdb-
+13:56:27.393 +tar masochism
+13:56:27.393 | Armali drives a clenched fist into her gut.
+13:56:27.394 P H: Full, M: High, E: Full, W: High ckdb-
+13:56:27.783 | You have recovered balance on all limbs.
+13:56:27.784 P H: Full, M: Full, E: Full, W: High cxkdb-
+13:56:27.887 | An arrow shot by Antoninus flies towards Armali.
+13:56:27.887 | The arrow strikes Armali, gouging a deep and bloody wound.
+13:56:27.888 P H: Full, M: Full, E: Full, W: High cxkdb-
+13:56:27.956 > queue addclear freestand purge
+13:56:27.956 > dstab Armali voyria curare
+13:56:27.956 > suggest Armali disrupt
+13:56:27.982 | Ysindrolir stares at Armali, giving her the evil eye.
+13:56:27.982 L any 26 n 3
+13:56:27.982 | Ysindrolir stares at Armali, giving her the evil eye.
+13:56:27.982 P H: Full, M: Full, E: Full, W: High cxkdb-
+13:56:28.222 | [System]: Queued freestand commands cleared.
+13:56:28.222 | [System]: Added PURGE to your freestand queue.
+13:56:28.222 L own 266 busy 4 burst 0 mud 24 | queue addclear freestand purge
+13:56:28.223 P H: Full, M: Full, E: Full, W: High cxkdb-
+13:56:28.224 | You have recovered equilibrium.
+13:56:28.224 | [System]: Running queued freestand command: PURGE
+13:56:28.224 | You purge every drop of venom from your bloodstream.
+13:56:28.225 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:56:28.303 | You secrete voyria and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:56:28.303 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:56:28.303 | You quickly prick Armali with your dirk.
+13:56:28.303 +tar voyria
+13:56:28.303 +tar paralysis
+13:56:28.303 > pt Armali: voyria paralysis
+13:56:28.304 | Horror overcomes Armali's face as her body stiffens into paralysis.
+13:56:28.304 | Striking like a snake, you prick Armali a second time with your dirk.
+13:56:28.304 | Balance used: 1.8s.
+13:56:28.304 P H: Full, M: Full, E: High, W: High cekdb-
+13:56:28.304 | You issue the suggestion, concealing it deep within Armali's mind.
+13:56:28.305 | Equilibrium used: 2.10s.
+13:56:28.305 P H: Full, M: High, E: High, W: High ckdb-
+13:56:28.306 +tar asthma
+13:56:28.306 +tar weariness
+13:56:28.307 P H: Full, M: High, E: High, W: High ckdb-
+13:56:28.309 P H: Full, M: High, E: High, W: High ckdb-
+13:56:28.406 L any 103 n 1
+13:56:28.406 P H: Full, M: High, E: High, W: High ckdb-
+13:56:28.406 | Minkai descends from above.
+13:56:28.407 P H: Full, M: High, E: High, W: High ckdb-
+13:56:28.694 | Saibel sinks her fangs into Armali's body.
+13:56:28.694 | Armali stiffens and drops dead as the venom proves too much for her system.
+13:56:28.694 > cq all
+13:56:28.694 | Armali has been slain by Saibel.
+13:56:28.695 | You have gained 477 experience.
+13:56:28.695 > cq all
+13:56:28.695 | A starburst tattoo flares and bathes Armali in red light.
+13:56:28.695 | The corpse of a ravenous fesix falls from Armali's person.
+13:56:28.696 P H: Full, M: High, E: High, W: High ckdb-
+13:56:28.737 | [System]: All queued commands cleared.
+13:56:28.737 L any 43 n 2
+13:56:28.737 P H: Full, M: High, E: High, W: High ckdb-
+13:56:28.829 | [System]: All queued commands cleared.
+13:56:28.831 P H: Full, M: High, E: High, W: High ckdb-
+13:56:28.833 P H: Full, M: High, E: High, W: High ckdb-
+13:56:28.924 | Armali is dragged to the east by a vortex of shadows.
+13:56:28.924 | Minkai is dragged to the east by a vortex of shadows.
+13:56:28.925 | You must regain balance first.
+13:56:28.925 | The creeping shadows are unable to draw you from your location.
+13:56:28.925 P H: Full, M: High, E: High, W: High ckdb-
+13:56:29.989 | You have recovered balance on all limbs.
+13:56:29.989 P H: Full, M: High, E: High, W: Full cxkdb-
+13:56:30.273 | You have recovered equilibrium.
+13:56:30.273 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:30.459 | Ysindrolir leaves to the east.
+13:56:30.460 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:31.272 > clearqueue all
+13:56:31.272 > touch brazier Armali
+13:56:31.292 L any 20 n 2
+13:56:31.293 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:31.384 | Ysindrolir arrives from the east.
+13:56:31.385 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:31.385 | [System]: All queued commands cleared.
+13:56:31.385 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:31.386 | You wave your hand over the brazier tattoo and summon Armali to you.
+13:56:31.386 | Equilibrium used: 3.40s.
+13:56:31.387 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:31.800 -tar paralysis
+13:56:31.800 > cq all
+13:56:31.800 | Armali leaves to the east.
+13:56:31.801 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:31.846 | [System]: All queued commands cleared.
+13:56:31.846 L any 46 n 1
+13:56:31.847 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:32.049 | Dunn arrives from the east.
+13:56:32.050 | Dunn ceases to wield Gattan'lier's hunger in his left hand.
+13:56:32.050 | Dunn starts to wield a black iron shield with jade inlay in his left hand.
+13:56:32.050 | Dunn reaches past Ysindrolir, plunging Gattan'lier's hunger into his shadow.
+13:56:32.050 | Dunn lashes out with a swift, reaping blow at Ysindrolir.
+13:56:32.050 | Horror overcomes Ysindrolir's face as his body stiffens into paralysis.
+13:56:32.050 | As the weapon strikes Ysindrolir, the contact area begins to rot before your eyes.
+13:56:32.051 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:32.201 | Ysindrolir eats a magnesium chip.
+13:56:32.201 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:32.392 | Ysindrolir touches a tree of life tattoo.
+13:56:32.393 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:32.635 | Ysindrolir slips and falls on the ice.
+13:56:32.636 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:32.727 | Ysindrolir slips and falls on the ice.
+13:56:32.727 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:32.728 | Ysindrolir leaves to the west.
+13:56:32.728 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:33.253 | Saibel touches a brazier tattoo and Armali appears suddenly in your location, looking disoriented.
+13:56:33.254 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:33.832 +tar fratricide
+13:56:33.832 | A malison death adder sinks its fangs into the neck of Armali, injecting a potent dose of toxin.
+13:56:33.834 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:33.917 | Armali eats an argentum flake.
+13:56:33.917 -tar anorexia
+13:56:33.917 -tar anorexia
+13:56:33.918 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:34.008 +tar fratricide
+13:56:34.009 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:34.501 | With a deafening roar a towering wall of water sweeps in from the east, carrying all along in its path.
+13:56:34.501 | Dunn is picked up and carried away to the east by the raging tsunami.
+13:56:34.501 | You must regain equilibrium first.
+13:56:34.502 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:34.756 | You have recovered equilibrium.
+13:56:34.756 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:56:35.711 | Armali glowers at Saibel with a look of repressed disgust before making a slight gesture toward her.
+13:56:35.711 -tar paralysis
+13:56:35.711 -tar vertigo
+13:56:35.711 > pt Armali: Flying!
+13:56:35.711 > queue addclear free touch tentacle Armali
+13:56:35.711 > pt Armali: Flying!
+13:56:35.711 > queue addclear free touch tentacle Armali
+13:56:35.711 | Armali is quickly carried up into the skies.
+13:56:35.712 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:35.761 L any 50 n 4
+13:56:35.761 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:35.852 | [System]: Queued free commands cleared.
+13:56:35.853 | [System]: Added TOUCH TENTACLE ARMALI to your free queue.
+13:56:35.853 L not twice 142 busy 3 | queue addclear free touch tentacle Armali
+13:56:35.853 | [System]: Running queued free command: TOUCH TENTACLE ARMALI
+13:56:35.853 | You touch the tentacle tattoo and suddenly the ground splits open as a nightmarish tentacle shoots skywards, dragging Armali back to earth.
+13:56:35.853 | Equilibrium used: 2.38s.
+13:56:35.854 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:35.855 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:35.855 | [System]: Queued free commands cleared.
+13:56:35.856 | [System]: Added TOUCH TENTACLE ARMALI to your free queue.
+13:56:35.856 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:35.856 | Saibel eats an antimony flake.
+13:56:35.857 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:36.008 -tar anorexia
+13:56:36.009 | Armali takes a drink from a moonstone vial.
+13:56:36.009 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:36.503 | Saibel quickly pricks Armali with her dirk.
+13:56:36.503 +tar paralysis
+13:56:36.503 | Horror overcomes Armali's face as her body stiffens into paralysis.
+13:56:36.503 | Saibel follows up the first attack with another, her dirk piercing the flesh of Armali.
+13:56:36.505 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:36.584 -tar anorexia
+13:56:36.584 -tar paralysis
+13:56:36.585 | Armali eats a magnesium chip.
+13:56:36.585 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:36.663 +tar asthma
+13:56:36.665 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:36.778 | Armali touches a tree of life tattoo.
+13:56:36.779 P H: Full, M: High, E: Full, W: High cxkdb-
+13:56:37.731 > clearqueue all
+13:56:37.731 > unally Dunn
+13:56:37.731 > enemy Dunn
+13:56:37.731 > st Dunn
+13:56:37.731 > settarget Dunn
+13:56:37.732 > pt target: Dunn
+13:56:37.767 | Armali glowers at Saibel with a look of repressed disgust before making a slight gesture toward her.
+13:56:37.767 L any 36 n 6
+13:56:37.767 | Armali slips and falls on the ice.
+13:56:37.768 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:37.858 | [System]: All queued commands cleared.
+13:56:37.859 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:37.859 | Dunn is not currently an ally.
+13:56:37.860 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:37.860 | Dunn is already an enemy.
+13:56:37.860 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:37.861 | Your target is now: Dunn (an adventurer)
+13:56:37.861 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:37.861 | Your target is now: Dunn (an adventurer)
+13:56:37.862 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:37.863 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:37.863 | You must regain equilibrium first.
+13:56:37.863 | The creeping shadows are unable to draw you from your location.
+13:56:37.864 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:37.940 | You suddenly perceive the vague outline of an aura of rebounding around Armali.
+13:56:37.941 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:38.078 | Saibel eats an antimony flake.
+13:56:38.079 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:56:38.158 | You have recovered equilibrium.
+13:56:38.158 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:56:38.251 | Saibel quickly pricks Armali with her dirk.
+13:56:38.251 | The attack rebounds back onto Saibel!
+13:56:38.251 | Horror overcomes Saibel's face as her body stiffens into paralysis.
+13:56:38.251 | Saibel follows up the first attack with another, her dirk piercing the flesh of Armali.
+13:56:38.251 | The attack rebounds back onto Saibel!
+13:56:38.252 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:56:38.351 | A death adder sinks its fangs into the neck of Armali, injecting a potent dose of toxin.
+13:56:38.351 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:56:38.443 | Armali eats an argentum flake.
+13:56:38.443 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:56:38.532 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:56:38.623 | Armali slips and falls on the ice.
+13:56:38.625 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:56:39.415 | Armali's aura of weapons rebounding disappears.
+13:56:39.415 | Armali glowers at Saibel with a look of repressed disgust before making a slight gesture toward her.
+13:56:39.415 | Armali slips and falls on the ice.
+13:56:39.415 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:39.619 | Saibel eats a magnesium chip.
+13:56:39.619 | Armali takes a long drag off her pipe.
+13:56:39.619 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:39.856 | Saibel touches a tree of life tattoo.
+13:56:39.857 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:39.947 | A bomb, thrown by Mizik, comes lobbing in from the east and rolls harmlessly to a halt.
+13:56:39.949 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:40.072 > unally Armali
+13:56:40.072 > enemy Armali
+13:56:40.072 > st Armali
+13:56:40.072 > settarget Armali
+13:56:40.073 > pt target: Armali
+13:56:40.093 | Saibel quickly pricks Armali with her dirk.
+13:56:40.093 L any 21 n 5
+13:56:40.093 +tar paralysis
+13:56:40.093 | Horror overcomes Armali's face as her body stiffens into paralysis.
+13:56:40.094 | Saibel follows up the first attack with another, her dirk piercing the flesh of Armali.
+13:56:40.094 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:40.179 | Armali is not currently an ally.
+13:56:40.180 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:40.180 | Armali is already an enemy.
+13:56:40.181 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:40.181 | Your target is now: Armali (an adventurer)
+13:56:40.182 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:40.182 | Your target is now: Armali (an adventurer)
+13:56:40.182 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:40.183 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:40.271 -tar anorexia
+13:56:40.272 -tar paralysis
+13:56:40.272 | Armali eats a magnesium chip.
+13:56:40.273 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:40.273 +tar asthma
+13:56:40.275 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:40.428 | Armali slips and falls on the ice.
+13:56:40.428 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:41.180 | Saibel eats an antimony flake.
+13:56:41.180 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:41.347 | Armali glowers at Saibel with a look of repressed disgust before making a slight gesture toward her.
+13:56:41.347 -tar paralysis
+13:56:41.348 > cq all
+13:56:41.348 | Armali leaps majestically to the southwest.
+13:56:41.348 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:41.394 | [System]: All queued commands cleared.
+13:56:41.394 L any 46 n 1
+13:56:41.395 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:41.507 | You are dragged to the east by a vortex of shadows.
+13:56:41.507 | Foothills of the mountains. (road)
+13:56:41.508 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This area is unnaturally flooded with water. The stars glimmer down, broken only upon occasion by thin wisps of clouds. An unnatural darkness cloaks the location. Lord Arcanum, Belaziel Shin, the Shadowmancer is here, hidden. His features are obscured by a porcelain-white mask of a shadow-eyed fox beneath the raised hood of Robes of the Magi. He is surrounded by one reflection of himself. Dunn Lichlord, Avatar of Ruin is here, hidden. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a grotesque jade scythe splattered with gore in his right. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash. The shapeless whorl of the Elemental Lady Minkai flows ever onwards.
+13:56:41.508 | You see exits leading east and west.
+13:56:41.509 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:42.089 > l
+13:56:42.161 | A look of true love crosses Belaziel's face.
+13:56:42.161 L any 72 n 1
+13:56:42.161 | A look of purest love crosses Belaziel's face, and Belaziel is summoned away.
+13:56:42.161 | Belaziel appears, a look of love in his eyes.
+13:56:42.162 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:42.254 | Foothills of the mountains. (road)
+13:56:42.254 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This area is unnaturally flooded with water. The stars glimmer down, broken only upon occasion by thin wisps of clouds. The Northern Vashnars stand solemn guard to the east while these gently curving foothills sprawl across other directions. Despite the inhospitable conditions, a small selection of hardy, cactus-like plants have adapted to life in this rocky landscape, existing as small specks of green amongst the grey that dominates the surrounding land. Stretching from the mountains into the west, a path has been beaten into the earth by the boots of countless travellers. The relentless wind carries the rumbling crash of the Western Sea's surf from the distant shore, hinting at the ocean's great power. A vicious death adder is here, hood flared in warning. An unnatural darkness cloaks the location. Lord Arcanum, Belaziel Shin, the Shadowmancer is here, hidden. His features are obscured by a porcelain-white mask of a shadow-eyed fox beneath the raised hood of Robes of the Magi. He is surrounded by one reflection of himself. Dunn Lichlord, Avatar of Ruin is here, hidden. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a grotesque jade scythe splattered with gore in his right. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash. The shapeless whorl of the Elemental Lady Minkai flows ever onwards.
+13:56:42.255 | You see exits leading east and west.
+13:56:42.255 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:42.629 | Minkai leaves to the west.
+13:56:42.629 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:43.308 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:43.389 +aff impatience
+13:56:43.389 > curing prioaff impatience
+13:56:43.391 | Mizik starts to wield a wedged shield of meteoric starmetal in his left hand.
+13:56:43.391 | You shuffle your feet noisily, suddenly bored.
+13:56:43.392 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:43.435 | Now prioritising the impatience affliction.
+13:56:43.435 L any 46 n 1
+13:56:43.435 L own 46 busy 5 burst 0 mud 44 | curing prioaff impatience
+13:56:43.435 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:43.514 -aff impatience
+13:56:43.515 | [Curing]: RIFTEAT PLUMBUM
+13:56:43.515 | You eat a plumbum flake.
+13:56:43.515 | You are patient once again.
+13:56:43.515 | [Curing]: No longer prioritising the impatience affliction.
+13:56:43.515 P H: Full, M: High, E: Full, W: High cexkdb-
+13:56:43.653 -tar asthma
+13:56:43.653 -tar weariness
+13:56:43.939 > evade e
+13:56:44.016 | You slip away to the east and successfully evade your pursuers.
+13:56:44.016 L any 77 n 1
+13:56:44.017 | Foot of the Northern Vashnar Mountains. (road)
+13:56:44.017 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. An icewall is here, blocking passage to the northeast. An icewall is here, blocking passage to the south.
+13:56:44.017 | You see exits leading northeast, south, west, and up.
+13:56:44.017 | Balance used: 2.8s.
+13:56:44.018 P H: Full, M: High, E: High, W: High cekdb-
+13:56:45.435 | You may eat another plant or mineral.
+13:56:45.436 P H: Full, M: High, E: High, W: High cekdb-
+13:56:45.547 > unally Mizik
+13:56:45.547 > enemy Mizik
+13:56:45.547 > st Mizik
+13:56:45.547 > settarget Mizik
+13:56:45.547 > pt target: Mizik
+13:56:45.602 | Mizik is not currently an ally.
+13:56:45.602 L any 55 n 5
+13:56:45.602 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:45.687 | Mizik is already an enemy.
+13:56:45.688 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:45.688 | Your target is now: Mizik (an adventurer)
+13:56:45.689 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:45.689 | Your target is now: Mizik (an adventurer)
+13:56:45.689 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:45.691 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:46.043 > l
+13:56:46.092 | Foot of the Northern Vashnar Mountains. (road)
+13:56:46.092 L any 49 n 1
+13:56:46.092 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. Almost at sea-level now, you can faintly hear the waves, crashing against the rocks as you can now actually see the ocean stretching to the west, although still a bit far from your location. The seagulls are clearly visible now as they wheel and dive, obviously in search for food. You take a deep breath before continuing along the road to the west. An icewall is here, blocking passage to the northeast. An icewall is here, blocking passage to the south.
+13:56:46.093 | You see exits leading northeast, south, west, and up.
+13:56:46.093 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:46.252 | You feel a tug at your earring as its mate is summoned.
+13:56:46.252 | Antoninus appears, a look of love in his eyes.
+13:56:46.252 | A blood steed flaps in from the ether with a snort.
+13:56:46.252 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:46.501 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:46.806 | You have recovered balance on all limbs.
+13:56:46.806 P H: Full, M: High, E: High, W: Full cexkdb-
+13:56:47.868 > queue addclear free w
+13:56:47.922 | [System]: Queued free commands cleared.
+13:56:47.922 L any 54 n 1
+13:56:47.922 | [System]: Added W to your free queue.
+13:56:47.922 L own 54 busy 4 burst 0 mud 50 | queue addclear free w
+13:56:47.922 | [System]: Running queued free command: W
+13:56:47.922 | Foothills of the mountains. (road)
+13:56:47.922 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This area is unnaturally flooded with water. The stars glimmer down, broken only upon occasion by thin wisps of clouds. A vicious death adder is here, hood flared in warning. A sigil in the shape of a small, rectangular monolith is on the ground. The surroundings are distorted, as if viewed through water. An unnatural darkness cloaks the location. Lord Arcanum, Belaziel Shin, the Shadowmancer is here, hidden. His features are obscured by a porcelain-white mask of a shadow-eyed fox beneath the raised hood of Robes of the Magi. Dunn Lichlord, Avatar of Ruin is here, hidden. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a grotesque jade scythe splattered with gore in his right. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash. He wields a portentous blade of black iron in his left hand and a wedged shield of meteoric starmetal in his right. The shapeless whorl of the Elemental Lady Minkai flows ever onwards.
+13:56:47.923 | You see exits leading east and west.
+13:56:47.923 P H: Full, M: High, E: High, W: High cexkdb-
+13:56:48.259 | Minkai leaves to the west.
+13:56:48.260 P H: Full, M: High, E: High, W: High cexkdb-
+13:56:48.435 > queue addclear freestand dispel Mizik
+13:56:48.435 > purge
+13:56:48.435 > remove bow
+13:56:48.435 > wield bow
+13:56:48.435 > pinshot Mizik foot
+13:56:48.435 > wield shield whip
+13:56:48.435 > flay Mizik rebounding curare
+13:56:48.435 > order adder kill Mizik
+13:56:48.492 | [System]: Queued freestand commands cleared.
+13:56:48.492 L any 57 n 8
+13:56:48.492 | [System]: Added DISPEL MIZIK to your freestand queue.
+13:56:48.492 L own 57 busy 2 burst 0 mud 56 | queue addclear freestand dispel Mizik
+13:56:48.492 | [System]: Running queued freestand command: DISPEL MIZIK
+13:56:48.492 | You point a finger at Mizik to dispel all his illusions.
+13:56:48.493 P H: Full, M: High, E: High, W: High cexkdb-
+13:56:48.579 | You purge every drop of venom from your bloodstream.
+13:56:48.579 P H: Full, M: High, E: High, W: High cexkdb-
+13:56:48.580 | You aren't wearing an elegantly appointed ranger's bow.
+13:56:48.580 P H: Full, M: High, E: High, W: High cexkdb-
+13:56:48.580 | You cease wielding a Shield of Absorption in your left hand.
+13:56:48.580 | You cease wielding Thoth's fang in your right hand.
+13:56:48.580 | You start to wield an elegantly appointed ranger's bow in your hands.
+13:56:48.582 P H: Full, M: High, E: High, W: High cexkdb-
+13:56:48.582 | Drawing back on your bowstring, you take careful aim at Mizik and let fly an arrow.
+13:56:48.582 | Your arrow slams into the foot of Mizik.
+13:56:48.583 | Balance used: 2.8s.
+13:56:48.583 | A death adder lunges for the throat of Mizik, fangs sinking into his fang barrier defence.
+13:56:48.583 P H: Full, M: High, E: High, W: High cekdb-
+13:56:48.583 | You must regain balance first.
+13:56:48.584 | wield shield whip was added to your balance queue.
+13:56:48.584 P H: Full, M: High, E: High, W: High cekdb-
+13:56:48.584 | You must regain balance first.
+13:56:48.584 | flay Mizik rebounding curare was added to your balance queue.
+13:56:48.585 P H: Full, M: High, E: High, W: High cekdb-
+13:56:48.585 | You must regain balance first.
+13:56:48.585 | order adder kill Mizik was added to your balance queue.
+13:56:48.585 P H: Full, M: High, E: High, W: High cekdb-
+13:56:48.774 P H: Full, M: High, E: High, W: High cekdb-
+13:56:49.480 P H: Full, M: High, E: High, W: High cekdb-
+13:56:49.575 | Mizik draws forth a card depicting Patches, the waterlogged, displaying it for you to see.
+13:56:49.576 | You suddenly feel weighted down, a burden not quite a physical thing imposed upon your person.
+13:56:49.576 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:50.598 P H: Full, M: High, E: High, W: Full cekdb-
+13:56:50.734 +aff paralysis
+13:56:50.734 > endure
+13:56:50.734 +aff clumsiness
+13:56:50.735 | Dunn's aura of weapons rebounding disappears.
+13:56:50.735 | Dunn reaches past you, plunging Gattan'lier's hunger into your shadow.
+13:56:50.735 | A sudden sense of foreboding comes over you.
+13:56:50.735 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:56:50.735 | Health lost: 1173 (psychic).
+13:56:50.735 | A prickly stinging overcomes your body, fading away into numbness.
+13:56:50.735 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+13:56:50.735 | You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+13:56:50.736 P H: Healthy, M: High, E: High, W: Full cekdb-
+13:56:50.781 | You must regain balance first.
+13:56:50.781 L any 47 n 1
+13:56:50.782 | endure was added to your balance queue.
+13:56:50.782 P H: Healthy, M: High, E: High, W: Full cekdb-
+13:56:50.862 > endure stop
+13:56:50.862 -aff paralysis
+13:56:50.863 | Dunn takes a long drag off his pipe.
+13:56:50.863 | [Curing]: RIFTEAT MAGNESIUM
+13:56:50.863 | You eat a magnesium chip.
+13:56:50.863 | Your muscles unlock; you are no longer paralysed.
+13:56:50.863 P H: Healthy, M: High, E: High, W: Full cekdb-
+13:56:50.947 | You must regain balance first.
+13:56:50.947 L any 85 n 1
+13:56:50.947 | endure stop was added to your balance queue.
+13:56:50.948 P H: Healthy, M: High, E: High, W: Full cekdb-
+13:56:51.033 -aff clumsiness
+13:56:51.033 | [Curing]: TOUCH TREE
+13:56:51.033 | You touch the tree of life tattoo.
+13:56:51.033 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+13:56:51.035 P H: Healthy, M: High, E: Full, W: Full cekdb-
+13:56:51.128 P H: Healthy, M: High, E: Full, W: Full cekdb-
+13:56:51.255 | You have recovered balance on all limbs.
+13:56:51.255 | [System]: Running queued balance command: WIELD SHIELD WHIP
+13:56:51.256 | You cease to wield an elegantly appointed ranger's bow.
+13:56:51.256 | You start to wield a Shield of Absorption in your left hand.
+13:56:51.256 | You start to wield Elentari's Scourge in your right hand.
+13:56:51.256 | [System]: Running queued balance command: FLAY MIZIK REBOUNDING CURARE
+13:56:51.256 | You secrete curare and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+13:56:51.256 -tar rebounding
+13:56:51.256 -tar shield
+13:56:51.256 | You try to flay a non-existent aura of rebounding from Mizik.
+13:56:51.256 -tar fangbarrier
+13:56:51.256 -tar sileris
+13:56:51.256 | The protective coating covering the skin of Mizik is ripped away with their protections.
+13:56:51.256 > pt Mizik: Rebounding Down
+13:56:51.256 > pt Mizik: Shield Down
+13:56:51.256 -tar rebounding
+13:56:51.257 -tar shield
+13:56:51.257 +tar paralysis
+13:56:51.257 > pt Mizik: paralysis
+13:56:51.257 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+13:56:51.257 | Horror overcomes Mizik's face as his body stiffens into paralysis.
+13:56:51.257 | Balance used: 1.7s.
+13:56:51.257 | [System]: Running queued balance command: ORDER ADDER KILL MIZIK
+13:56:51.257 | You must regain balance first.
+13:56:51.257 | order adder kill Mizik was added to your balance queue.
+13:56:51.258 | [System]: Running queued balance command: ENDURE
+13:56:51.258 | You must regain balance first.
+13:56:51.258 | endure was added to your balance queue.
+13:56:51.258 | [System]: Running queued balance command: ENDURE STOP
+13:56:51.258 | You must regain balance first.
+13:56:51.258 | endure stop was added to your balance queue.
+13:56:51.259 P H: Healthy, M: High, E: High, W: Full cekdb-
+13:56:51.311 L any 55 n 3
+13:56:51.312 P H: Healthy, M: High, E: High, W: Full cekdb-
+13:56:51.393 P H: Healthy, M: High, E: High, W: Full cekdb-
+13:56:51.394 P H: Healthy, M: High, E: High, W: Full cekdb-
+13:56:51.485 +aff impatience
+13:56:51.486 -tar anorexia
+13:56:51.486 -tar paralysis
+13:56:51.486 | Mizik eats a magnesium chip.
+13:56:51.486 -tar slickness
+13:56:51.486 | Mizik applies a quicksilver droplet to himself.
+13:56:51.486 | You shuffle your feet noisily, suddenly bored.
+13:56:51.487 P H: Healthy, M: High, E: High, W: High cekdb-
+13:56:52.334 | You may eat another plant or mineral.
+13:56:52.335 P H: Healthy, M: High, E: High, W: High cekdb-
+13:56:52.417 -aff impatience
+13:56:52.418 | [Curing]: RIFTEAT PLUMBUM
+13:56:52.418 | You eat a plumbum flake.
+13:56:52.419 | You are patient once again.
+13:56:52.419 P H: Healthy, M: High, E: High, W: High cekdb-
+13:56:52.540 P H: Healthy, M: High, E: High, W: High cekdb-
+13:56:52.635 +aff impatience
+13:56:52.636 | You shuffle your feet noisily, suddenly bored.
+13:56:52.637 P H: Healthy, M: High, E: High, W: High cekdb-
+13:56:52.809 +aff paralysis
+13:56:52.809 > endure
+13:56:52.809 +aff clumsiness
+13:56:52.810 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:56:52.810 | Health lost: 1173 (psychic).
+13:56:52.810 | A prickly stinging overcomes your body, fading away into numbness.
+13:56:52.810 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+13:56:52.810 | You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+13:56:52.811 P H: Wounded, M: High, E: High, W: High cekdb-
+13:56:52.860 | You must regain balance first.
+13:56:52.860 L any 51 n 1
+13:56:52.860 | endure was added to your balance queue.
+13:56:52.861 P H: Wounded, M: High, E: High, W: High cekdb-
+13:56:52.961 > cq all
+13:56:52.986 > curing priority defence endure reset
+13:56:52.986 +def endure
+13:56:52.986 -def endure
+13:56:52.986 > curing priority defence endure reset
+13:56:52.986 +def endure
+13:56:52.988 | [Curing]: SIP HEALTH
+13:56:52.988 L any 27 n 3
+13:56:52.988 | You take a drink from a stone vial.
+13:56:52.988 | The elixir heals and soothes you.
+13:56:52.989 | You have recovered balance on all limbs.
+13:56:52.989 | [System]: Running queued balance command: ORDER ADDER KILL MIZIK
+13:56:52.989 | You order a death adder to kill Mizik.
+13:56:52.989 | A death adder obeys your command.
+13:56:52.989 | [System]: Running queued balance command: ENDURE
+13:56:52.990 | You begin focusing on driving off attempts to paralyse you.
+13:56:52.990 | [System]: Running queued balance command: ENDURE STOP
+13:56:52.990 | You cease focusing on driving off attempts to paralyse you.
+13:56:52.990 | [System]: Running queued balance command: ENDURE
+13:56:52.990 | You begin focusing on driving off attempts to paralyse you.
+13:56:52.990 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:56:53.032 | [System]: All queued commands cleared.
+13:56:53.033 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:56:53.121 | You have set the 'endure' defence to the 0 priority.
+13:56:53.121 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:56:53.121 | You have set the 'endure' defence to the 0 priority.
+13:56:53.122 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:56:53.897 > evade e
+13:56:53.940 +aff asthma
+13:56:53.940 > shrugging
+13:56:53.940 | Mizik ceases to wield a portentous blade of black iron in his left hand.
+13:56:53.940 L any 43 n 2
+13:56:53.942 | Mizik starts to wield Thoth's fang in his left hand.
+13:56:53.942 | Mizik viciously jabs Thoth's fang into you.
+13:56:53.942 | Health lost: 480 (physical cutting).
+13:56:53.942 | You feel a tightening sensation grow in your lungs.
+13:56:53.942 | You may eat another plant or mineral.
+13:56:53.943 P H: Healthy, M: High, E: High, W: Full cexkdb-
+13:56:53.979 > endure stop
+13:56:53.979 -aff paralysis
+13:56:53.980 | Belaziel takes a drink from a moonstone vial.
+13:56:53.980 | [Curing]: RIFTEAT MAGNESIUM
+13:56:53.980 | You eat a magnesium chip.
+13:56:53.980 | Your muscles unlock; you are no longer paralysed.
+13:56:53.981 P H: Healthy, M: High, E: High, W: Full cexkdb-
+13:56:53.981 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:56:53.981 P H: Healthy, M: High, E: High, W: Full cexkdb-
+13:56:54.022 -aff asthma
+13:56:54.022 | Focusing inward, you purge your body of afflictions.
+13:56:54.022 L any 43 n 1
+13:56:54.023 | Your bronchial tubes open up and your asthma is cured.
+13:56:54.023 | Equilibrium used: 1.36s.
+13:56:54.023 P H: Healthy, M: High, E: High, W: Full cxkdb-
+13:56:54.060 > evade e
+13:56:54.101 | You must regain equilibrium first.
+13:56:54.101 L any 40 n 1
+13:56:54.101 | endure stop was added to your equilibrium queue.
+13:56:54.103 P H: Healthy, M: High, E: High, W: Full cxkdb-
+13:56:54.187 | You must regain equilibrium first.
+13:56:54.187 | evade e was added to your equilibrium queue.
+13:56:54.188 P H: Healthy, M: High, E: High, W: Full cxkdb-
+13:56:54.222 > evade e
+13:56:54.327 | You must regain equilibrium first.
+13:56:54.327 L any 105 n 1
+13:56:54.328 | evade e was added to your equilibrium queue.
+13:56:54.328 P H: Healthy, M: High, E: High, W: Full cxkdb-
+13:56:54.383 > evade e
+13:56:54.461 L any 78 n 1
+13:56:54.462 P H: Healthy, M: High, E: High, W: Full cxkdb-
+13:56:54.544 | You must regain equilibrium first.
+13:56:54.545 | evade e was added to your equilibrium queue.
+13:56:54.545 P H: Healthy, M: High, E: High, W: Full cxkdb-
+13:56:54.560 > evade e
+13:56:54.602 | You must regain equilibrium first.
+13:56:54.602 L any 42 n 1
+13:56:54.602 | evade e was added to your equilibrium queue.
+13:56:54.603 P H: Healthy, M: High, E: High, W: Full cxkdb-
+13:56:54.720 > evade e
+13:56:54.779 | You must regain equilibrium first.
+13:56:54.779 L any 59 n 1
+13:56:54.779 | evade e was added to your equilibrium queue.
+13:56:54.780 P H: Healthy, M: High, E: High, W: Full cxkdb-
+13:56:54.871 +aff slickness
+13:56:54.871 -def fangbarrier
+13:56:54.871 +aff depression
+13:56:54.872 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:56:54.872 | Health lost: 1173 (psychic).
+13:56:54.872 | The protective covering coating your skin sloughs off.
+13:56:54.872 | You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+13:56:54.872 | As the weapon strikes you, it burns with a sickly yellow light.
+13:56:54.872 | Everything seems so pointless.
+13:56:54.873 P H: Wounded, M: High, E: High, W: Full cxkdb-
+13:56:54.882 > evade e
+13:56:54.943 -aff slickness
+13:56:54.944 | [Curing]: SMOKE REALGAR
+13:56:54.944 L any 62 n 1
+13:56:54.944 | You take a long drag of realgar off your pipe.
+13:56:54.944 | Your glands cease their oily secretion.
+13:56:54.944 | [Curing]: OUTR QUICKSILVER
+13:56:54.944 | You remove 1 quicksilver, bringing the total in the rift to 9091.
+13:56:54.945 | [Curing]: APPLY QUICKSILVER
+13:56:54.945 | You apply a quicksilver droplet to yourself.
+13:56:54.945 | [Curing]: RIFTEAT POTASH
+13:56:54.945 | You eat a potash crystal.
+13:56:54.945 | You feel your health and mana replenished.
+13:56:54.946 P H: Healthy, M: Full, E: High, W: Full cxkdb-
+13:56:54.946 | You must regain equilibrium first.
+13:56:54.946 P H: Healthy, M: Full, E: High, W: Full cxkdb-
+13:56:55.025 +tar fratricide
+13:56:55.026 | A death adder sinks its fangs into the neck of Mizik, injecting a potent dose of toxin.
+13:56:55.026 P H: Healthy, M: Full, E: High, W: Full cxkdb-
+13:56:55.056 > evade e
+13:56:55.098 L any 42 n 1
+13:56:55.099 P H: Healthy, M: Full, E: Full, W: Full cxkdb-
+13:56:55.181 | You must regain equilibrium first.
+13:56:55.182 P H: Healthy, M: Full, E: Full, W: Full cxkdb-
+13:56:55.182 | Mizik eats an argentum flake.
+13:56:55.182 -tar anorexia
+13:56:55.182 -tar anorexia
+13:56:55.183 P H: Healthy, M: Full, E: Full, W: Full cxkdb-
+13:56:55.184 P H: Healthy, M: Full, E: Full, W: Full cxkdb-
+13:56:55.222 > evade e
+13:56:55.330 | You must regain equilibrium first.
+13:56:55.330 L any 108 n 1
+13:56:55.331 P H: Healthy, M: Full, E: Full, W: Full cxkdb-
+13:56:55.331 -def endure
+13:56:55.332 | You have recovered equilibrium.
+13:56:55.332 | [System]: Running queued equilibrium command: ENDURE STOP
+13:56:55.332 | You cease focusing on driving off attempts to paralyse you.
+13:56:55.332 | [System]: Running queued equilibrium command: EVADE E
+13:56:55.332 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:56:55.332 | [System]: Running queued equilibrium command: EVADE E
+13:56:55.332 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:56:55.332 | [System]: Running queued equilibrium command: EVADE E
+13:56:55.332 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:56:55.332 | [System]: Running queued equilibrium command: EVADE E
+13:56:55.333 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:56:55.333 | [System]: Running queued equilibrium command: EVADE E
+13:56:55.333 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:56:55.333 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+13:56:55.395 > evade e
+13:56:55.436 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:56:55.436 L any 41 n 1
+13:56:55.437 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+13:56:55.529 +aff asthma
+13:56:55.530 | Mizik viciously jabs Thoth's fang into you.
+13:56:55.531 | Health lost: 480 (physical cutting).
+13:56:55.531 | You feel a tightening sensation grow in your lungs.
+13:56:55.531 | You may eat another plant or mineral.
+13:56:55.531 P H: Wounded, M: Full, E: Full, W: Full cexkdb-
+13:56:55.563 > evade e
+13:56:55.605 L any 42 n 1
+13:56:55.606 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:55.698 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:56:55.699 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:55.726 > evade e
+13:56:55.767 -aff depression
+13:56:55.768 | [Curing]: RIFTEAT PLUMBUM
+13:56:55.768 L any 42 n 1
+13:56:55.768 | You eat a plumbum flake.
+13:56:55.768 | Maybe things aren't so bad after all.
+13:56:55.769 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:55.856 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:56:55.857 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:55.899 > evade e
+13:56:55.953 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:56:55.953 L any 54 n 1
+13:56:55.954 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:56.043 | You feel a tug at your earring as its mate is summoned.
+13:56:56.044 | Antoninus appears, a look of love in his eyes.
+13:56:56.044 | A blood steed flaps in from the east with a snort.
+13:56:56.044 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:56.394 > l
+13:56:56.445 | Your lungs have recovered enough to smoke another mineral or plant.
+13:56:56.445 L any 51 n 1
+13:56:56.445 | Foothills of the mountains. (road)
+13:56:56.446 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This area is unnaturally flooded with water. The stars glimmer down, broken only upon occasion by thin wisps of clouds. The Northern Vashnars stand solemn guard to the east while these gently curving foothills sprawl across other directions. Despite the inhospitable conditions, a small selection of hardy, cactus-like plants have adapted to life in this rocky landscape, existing as small specks of green amongst the grey that dominates the surrounding land. Stretching from the mountains into the west, a path has been beaten into the earth by the boots of countless travellers. The relentless wind carries the rumbling crash of the Western Sea's surf from the distant shore, hinting at the ocean's great power. A vicious death adder is here, hood flared in warning. A sigil in the shape of a small, rectangular monolith is on the ground. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. The surroundings are distorted, as if viewed through water. An unnatural darkness cloaks the location. Lord Arcanum, Belaziel Shin, the Shadowmancer is here, hidden. His features are obscured by a porcelain-white mask of a shadow-eyed fox beneath the raised hood of Robes of the Magi. Dunn Lichlord, Avatar of Ruin is here, hidden. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a grotesque jade scythe splattered with gore in his right. Sir Antoninus Nithilar is here. He wields an elegantly appointed ranger's bow in both hands. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash. He wields Thoth's fang in his left hand and a wedged shield of meteoric starmetal in his right.
+13:56:56.446 | You see exits leading east and west.
+13:56:56.447 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:56.974 +aff timeloop
+13:56:56.974 > curing prioaff timeloop
+13:56:56.974 > cq all
+13:56:56.974 > shield
+13:56:56.974 +aff weariness
+13:56:56.974 > curing prioaff timeloop
+13:56:56.974 > cq all
+13:56:56.974 > shield
+13:56:56.974 +aff paralysis
+13:56:56.974 > endure
+13:56:56.974 > curing prioaff timeloop
+13:56:56.974 > cq all
+13:56:56.974 > shield
+13:56:56.975 | A grey distortion coalesces about the blade of a grotesque jade scythe splattered with gore, held by Dunn.
+13:56:56.975 | Dunn grows older before your eyes.
+13:56:56.975 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:56:56.975 | Health lost: 1173 (psychic).
+13:56:56.975 | The world seems to grow distorted around you, as if through a thick fog.
+13:56:56.975 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+13:56:56.977 | Your limbs grow heavy and you groan feebly.
+13:56:56.977 | A prickly stinging overcomes your body, fading away into numbness.
+13:56:56.977 | Antoninus ceases to wield an elegantly appointed ranger's bow.
+13:56:56.977 | Antoninus begins to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with his free hand.
+13:56:56.978 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.024 | Now prioritising the timeloop affliction.
+13:56:57.024 L any 50 n 10
+13:56:57.024 L not twice 50 busy 4 | curing prioaff timeloop
+13:56:57.025 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.110 | [System]: All queued commands cleared.
+13:56:57.110 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.111 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.112 | Now prioritising the timeloop affliction.
+13:56:57.112 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.112 | [System]: All queued commands cleared.
+13:56:57.113 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.114 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.114 +def endure
+13:56:57.114 | You begin focusing on driving off attempts to paralyse you.
+13:56:57.114 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.114 | Now prioritising the timeloop affliction.
+13:56:57.115 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.115 | [System]: All queued commands cleared.
+13:56:57.115 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.116 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.283 | Mizik is surrounded in a nimbus of power as he flows flawlessly into the stance of the dragon.
+13:56:57.283 | You shuffle your feet noisily, suddenly bored.
+13:56:57.283 | You may eat another plant or mineral.
+13:56:57.284 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.364 -aff timeloop
+13:56:57.365 | [Curing]: RIFTEAT CUPRUM
+13:56:57.365 | You eat a cuprum flake.
+13:56:57.365 | You break out of the feedback loop.
+13:56:57.365 | [Curing]: No longer prioritising the timeloop affliction.
+13:56:57.366 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.456 | You may drink another health or mana elixir.
+13:56:57.457 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:56:57.552 | [Curing]: SIP HEALTH
+13:56:57.552 | You take a drink from a stone vial.
+13:56:57.553 | The elixir heals and soothes you.
+13:56:57.554 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:56:57.706 > leap w
+13:56:57.754 | You are paralysed and unable to do that.
+13:56:57.754 L any 48 n 1
+13:56:57.754 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+13:56:58.377 | Antoninus's aura of weapons rebounding disappears.
+13:56:58.377 | Mizik viciously jabs Thoth's fang into you.
+13:56:58.377 | Health lost: 480 (physical cutting).
+13:56:58.377 | Your limbs grow heavy and you groan feebly.
+13:56:58.378 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+13:56:58.470 +aff stupidity
+13:56:58.471 | Your body trembles with weakness.
+13:56:58.471 | Hmmmm. Why must everything be so difficult to figure out?
+13:56:58.471 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+13:56:58.549 | Antoninus takes a long drag off his pipe.
+13:56:58.550 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+13:56:58.799 > leap e
+13:56:58.843 | You are paralysed and unable to do that.
+13:56:58.843 L any 44 n 1
+13:56:58.844 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+13:56:58.928 | You may eat another plant or mineral.
+13:56:58.928 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+13:56:58.947 > leap e
+13:56:58.988 | You are paralysed and unable to do that.
+13:56:58.988 L any 41 n 1
+13:56:58.988 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+13:56:59.066 +aff slickness
+13:56:59.068 > curing priority slickness 1
+13:56:59.068 > curing priority paralysis 1
+13:56:59.068 +aff depression
+13:56:59.069 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:56:59.069 | Health lost: 1173 (psychic).
+13:56:59.069 | You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+13:56:59.069 | As the weapon strikes you, it burns with a sickly yellow light.
+13:56:59.070 | Everything seems so pointless.
+13:56:59.070 > curing prioaff asthma
+13:56:59.070 > pt LOCKING ME (2/3): asthma, slickness, impatience, paralysis, weariness
+13:56:59.070 P H: Wounded, M: Full, E: Full, W: Full cexkdb-
+13:56:59.111 > leap e
+13:56:59.113 > endure stop
+13:56:59.114 -aff paralysis
+13:56:59.114 | [Curing]: OUTR MAGNESIUM
+13:56:59.114 L any 46 n 6
+13:56:59.114 | You remove 1 magnesium, bringing the total in the rift to 7535.
+13:56:59.114 | [Curing]: EAT MAGNESIUM
+13:56:59.115 | You eat a magnesium chip.
+13:56:59.115 | Your muscles unlock; you are no longer paralysed.
+13:56:59.115 P H: Wounded, M: Full, E: Full, W: Full cexkdb-
+13:56:59.157 | You have set the 'slickness' affliction to the 1 priority.
+13:56:59.157 L own 89 busy 6 burst 2 mud 44 | curing priority slickness 1
+13:56:59.158 P H: Wounded, M: Full, E: Full, W: Full cexkdb-
+13:56:59.159 | You have set the 'paralysis' affliction to the 1 priority.
+13:56:59.159 L own 91 busy 8 burst 3 mud 44 | curing priority paralysis 1
+13:56:59.159 P H: Wounded, M: Full, E: Full, W: Full cexkdb-
+13:56:59.160 | Now prioritising the asthma affliction.
+13:56:59.160 L own 90 busy 7 burst 4 mud 44 | curing prioaff asthma
+13:56:59.160 P H: Wounded, M: Full, E: Full, W: Full cexkdb-
+13:56:59.162 P H: Wounded, M: Full, E: Full, W: Full cexkdb-
+13:56:59.259 > leap e
+13:56:59.290 | As you leave the location, you find yourself back where you started.
+13:56:59.290 L any 31 n 1
+13:56:59.290 | Balance used: 1.0s.
+13:56:59.291 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:56:59.376 | You must regain balance first.
+13:56:59.378 | endure stop was added to your balance queue.
+13:56:59.378 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:56:59.379 | You suddenly perceive the vague outline of an aura of rebounding around Dunn.
+13:56:59.379 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:56:59.380 | You must regain balance first.
+13:56:59.380 | leap e was added to your balance queue.
+13:56:59.381 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:56:59.537 | Belaziel leaves to the west.
+13:56:59.538 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:56:59.719 P H: Wounded, M: High, E: High, W: High cekdb-
+13:56:59.732 > l
+13:56:59.785 | Foothills of the mountains. (road)
+13:56:59.785 L any 53 n 1
+13:56:59.785 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This area is unnaturally flooded with water. The stars glimmer down, broken only upon occasion by thin wisps of clouds. The Northern Vashnars stand solemn guard to the east while these gently curving foothills sprawl across other directions. Despite the inhospitable conditions, a small selection of hardy, cactus-like plants have adapted to life in this rocky landscape, existing as small specks of green amongst the grey that dominates the surrounding land. Stretching from the mountains into the west, a path has been beaten into the earth by the boots of countless travellers. The relentless wind carries the rumbling crash of the Western Sea's surf from the distant shore, hinting at the ocean's great power. A vicious death adder is here, hood flared in warning. A sigil in the shape of a small, rectangular monolith is on the ground. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. The surroundings are distorted, as if viewed through water. An unnatural darkness cloaks the location. Dunn Lichlord, Avatar of Ruin is here, hidden. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a grotesque jade scythe splattered with gore in his right. Sir Antoninus Nithilar is here. He is juggling a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash. He wields Thoth's fang in his left hand and a wedged shield of meteoric starmetal in his right.
+13:56:59.786 | You see exits leading east and west.
+13:56:59.788 P H: Wounded, M: High, E: High, W: High cekdb-
+13:56:59.977 > epitomise
+13:56:59.977 | Lightning-quick, Mizik jabs you with Thoth's fang.
+13:56:59.978 | Your shield completely absorbs the damage.
+13:56:59.978 | You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+13:56:59.978 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.021 +def epitomise
+13:57:00.022 | You stand tall, an image of perfection with every flawless move and counter, every evasion and avoidance of an onslaught that catches naught more than the wind of your passage.
+13:57:00.022 L any 45 n 1
+13:57:00.023 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.176 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:00.176 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:00.177 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.263 +tar asthma
+13:57:00.264 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.264 -tar anorexia
+13:57:00.264 | Mizik eats an aurum flake.
+13:57:00.266 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.357 -def endure
+13:57:00.359 | You have recovered balance on all limbs.
+13:57:00.359 | [System]: Running queued balance command: ENDURE STOP
+13:57:00.359 | You cease focusing on driving off attempts to paralyse you.
+13:57:00.359 | [System]: Running queued balance command: LEAP E
+13:57:00.360 | You bunch your powerful muscles and launch yourself in a majestic leap eastwards.
+13:57:00.360 | There's water ahead of you. You'll have to SWIM EAST to make it through.
+13:57:00.360 | Balance used: 1.0s.
+13:57:00.361 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.478 +tar impatience
+13:57:00.478 +tar itching
+13:57:00.479 | Mizik suddenly starts scratching at an itch like mad.
+13:57:00.479 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.560 +tar impatience
+13:57:00.561 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.637 | Mizik touches a tree of life tattoo.
+13:57:00.639 > curing prioaff asthma
+13:57:00.639 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.682 | Now prioritising the asthma affliction.
+13:57:00.682 L any 43 n 1
+13:57:00.682 L own 43 busy 1 burst 0 mud 42 | curing prioaff asthma
+13:57:00.683 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.763 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:00.763 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:00.763 | You may eat another plant or mineral.
+13:57:00.764 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.828 > tumble e
+13:57:00.843 +tar asthma
+13:57:00.843 L any 15 n 1
+13:57:00.844 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.921 -aff clumsiness
+13:57:00.922 | [Curing]: OUTR AURUM
+13:57:00.922 | You pull down your pants and moon the world.
+13:57:00.922 | [Curing]: EAT AURUM
+13:57:00.922 | What do you want to eat?
+13:57:00.922 | [Curing]: OUTR AURUM
+13:57:00.922 | Tears fill your eyes and begin to slowly run down your face.
+13:57:00.922 | [Curing]: EAT AURUM
+13:57:00.922 | What do you want to eat?
+13:57:00.923 | [Curing]: OUTR AURUM
+13:57:00.923 | You remove 1 aurum, bringing the total in the rift to 6337.
+13:57:00.923 | [Curing]: EAT AURUM
+13:57:00.923 | You eat an aurum flake.
+13:57:00.923 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+13:57:00.923 | You may eat another bit of irid moss or potash.
+13:57:00.924 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:00.924 | You must regain balance first.
+13:57:00.924 | tumble e was added to your balance queue.
+13:57:00.925 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:01.044 | [Curing]: OUTR POTASH
+13:57:01.044 | You remove 1 potash, bringing the total in the rift to 5895.
+13:57:01.044 | [Curing]: EAT POTASH
+13:57:01.044 | You eat a potash crystal.
+13:57:01.044 | You feel your health and mana replenished.
+13:57:01.045 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:57:01.145 +aff timeloop
+13:57:01.145 > cq all
+13:57:01.145 > shield
+13:57:01.145 +aff nausea
+13:57:01.145 > cq all
+13:57:01.146 > shield
+13:57:01.146 +aff hypochondria
+13:57:01.146 > curing priority impatience 4
+13:57:01.146 > curing priority hypochondria 1
+13:57:01.146 > cq all
+13:57:01.146 > shield
+13:57:01.147 | Dunn's aura of weapons rebounding disappears.
+13:57:01.147 | Dunn reaches past you, plunging Gattan'lier's hunger into your shadow.
+13:57:01.147 | A sudden sense of foreboding comes over you.
+13:57:01.147 | A grey distortion coalesces about the blade of a grotesque jade scythe splattered with gore, held by Dunn.
+13:57:01.147 | Dunn grows older before your eyes.
+13:57:01.147 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:01.147 | Health lost: 1173 (psychic).
+13:57:01.148 | The world seems to grow distorted around you, as if through a thick fog.
+13:57:01.148 | As the weapon strikes you, it burns with a sickly yellow light.
+13:57:01.148 | A sense of extreme nausea washes over you.
+13:57:01.148 | A terrible sense of unease comes over you.
+13:57:01.149 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.190 | [System]: All queued commands cleared.
+13:57:01.190 L any 45 n 8
+13:57:01.191 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.275 > tumble e
+13:57:01.284 L any 9 n 1
+13:57:01.285 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.286 | [System]: All queued commands cleared.
+13:57:01.286 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.287 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.287 | You have set the 'impatience' affliction to the 4 priority.
+13:57:01.287 L own 141 busy 9 burst 4 mud 8 | curing priority impatience 4
+13:57:01.287 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.287 | You have set the 'hypochondria' affliction to the 1 priority.
+13:57:01.287 L own 141 busy 9 burst 5 mud 8 | curing priority hypochondria 1
+13:57:01.289 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.289 | [System]: All queued commands cleared.
+13:57:01.290 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.290 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.291 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:01.291 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:01.292 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.293 | Dunn takes a long drag off his pipe.
+13:57:01.293 +tar slickness
+13:57:01.294 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.295 | You have recovered balance on all limbs.
+13:57:01.295 P H: Wounded, M: Full, E: High, W: High cexkdb-
+13:57:01.382 > curing priority slickness 25
+13:57:01.382 > curing priority paralysis 25
+13:57:01.384 | You begin to tumble agilely to the east.
+13:57:01.384 | Balance used: 5.5s.
+13:57:01.384 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.427 | You have set the 'slickness' affliction to the 25 priority.
+13:57:01.427 L any 45 n 2
+13:57:01.427 L own 45 busy 3 burst 9 mud 43 | curing priority slickness 25
+13:57:01.428 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.437 > tumble e
+13:57:01.465 | You have set the 'paralysis' affliction to the 25 priority.
+13:57:01.465 L any 28 n 1
+13:57:01.465 L own 83 busy 5 burst 10 mud 27 | curing priority paralysis 25
+13:57:01.466 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.548 | You get down on one knee and serenade the world.
+13:57:01.549 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.552 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:01.611 > tumble e
+13:57:01.653 | You must regain balance first.
+13:57:01.653 L any 42 n 1
+13:57:01.653 | tumble e was added to your balance queue.
+13:57:01.654 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:57:01.692 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:57:01.785 > tumble e
+13:57:01.806 -tar anorexia
+13:57:01.807 | Mizik eats an aurum flake.
+13:57:01.807 L any 22 n 1
+13:57:01.807 -tar asthma
+13:57:01.807 -tar asthma
+13:57:01.807 | Mizik takes a long drag off his pipe.
+13:57:01.807 -tar slickness
+13:57:01.807 | Mizik applies a quicksilver droplet to himself.
+13:57:01.808 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:57:01.894 | You stumble and poke yourself in the eye.
+13:57:01.894 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:57:01.989 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:57:01.990 | You may drink another health or mana elixir.
+13:57:01.990 P H: Wounded, M: Full, E: High, W: Full cekdb-
+13:57:01.990 | [Curing]: SIP HEALTH
+13:57:01.991 | You take a drink from a stone vial.
+13:57:01.991 | The elixir heals and soothes you.
+13:57:01.991 P H: Healthy, M: Full, E: High, W: Full cekdb-
+13:57:02.082 | Antoninus begins to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with his free hand.
+13:57:02.083 P H: Healthy, M: Full, E: High, W: Full cekdb-
+13:57:02.084 | Pharaus arrives from the west.
+13:57:02.086 P H: Healthy, M: Full, E: High, W: Full cekdb-
+13:57:02.260 | You may eat another plant or mineral.
+13:57:02.261 > curing prioaff asthma
+13:57:02.261 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:02.346 | Now prioritising the asthma affliction.
+13:57:02.346 L not busy 85 busy 23 | curing prioaff asthma
+13:57:02.347 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:02.437 > cq all
+13:57:02.437 > shield
+13:57:02.437 -aff weariness
+13:57:02.438 | [Curing]: OUTR AURUM
+13:57:02.439 | You remove 1 aurum, bringing the total in the rift to 6336.
+13:57:02.439 | [Curing]: EAT AURUM
+13:57:02.439 | Tears fill your eyes and begin to slowly run down your face.
+13:57:02.439 | [Curing]: EAT AURUM
+13:57:02.439 | Tears fill your eyes and begin to slowly run down your face.
+13:57:02.439 | [Curing]: EAT AURUM
+13:57:02.440 | You eat an aurum flake.
+13:57:02.440 | Your limbs strengthen and you feel stronger.
+13:57:02.441 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:02.499 | [System]: All queued commands cleared.
+13:57:02.499 L any 62 n 2
+13:57:02.500 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:02.593 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:02.996 +tar fratricide
+13:57:02.996 | A death adder sinks its fangs into the neck of Mizik, injecting a potent dose of toxin.
+13:57:02.997 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:03.083 | Minkai arrives from the west.
+13:57:03.084 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:03.285 +aff anorexia
+13:57:03.286 > cq all
+13:57:03.286 > shield
+13:57:03.286 +aff masochism
+13:57:03.286 > cq all
+13:57:03.286 > shield
+13:57:03.287 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:03.287 | Health lost: 1173 (psychic).
+13:57:03.287 | The idea of eating or drinking is repulsive to you.
+13:57:03.287 | Nothing will ever be right again - there can be no salvation.
+13:57:03.288 > pt HARDLOCKED: asthma, slickness, anorexia, impatience
+13:57:03.288 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.358 -tar asthma
+13:57:03.358 -tar asthma
+13:57:03.358 | Mizik takes a long drag off his pipe.
+13:57:03.358 L any 72 n 5
+13:57:03.358 | Health lost: 12 (raw).
+13:57:03.358 | You bleed 12 health.
+13:57:03.360 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.449 | [System]: All queued commands cleared.
+13:57:03.450 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.452 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.452 | [System]: All queued commands cleared.
+13:57:03.453 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.454 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.454 | You drop to one knee.
+13:57:03.456 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.543 > shrugging
+13:57:03.543 | Your body has recovered enough to shrug afflictions once again.
+13:57:03.544 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.544 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:03.545 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:03.546 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.589 -tar anorexia
+13:57:03.590 | Mizik eats a plumbum flake.
+13:57:03.590 L any 47 n 1
+13:57:03.591 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.592 +tar asthma
+13:57:03.593 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:03.668 > cq all
+13:57:03.668 > shield
+13:57:03.668 -aff anorexia
+13:57:03.669 | Focusing inward, you purge your body of afflictions.
+13:57:03.669 | Food is no longer repulsive to you.
+13:57:03.669 | Equilibrium used: 1.36s.
+13:57:03.670 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:03.671 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:03.671 | Pharaus looks suddenly nauseous as Minkai waves a hand in his direction.
+13:57:03.671 | A sudden deluge of water soaks Pharaus, the slightest ripple disturbing the amorphous tranquillity of Minkai.
+13:57:03.672 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:03.733 | [System]: All queued commands cleared.
+13:57:03.733 L any 65 n 2
+13:57:03.733 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:03.822 | Pharaus eats an aurum flake.
+13:57:03.822 | Pharaus touches a tree of life tattoo.
+13:57:03.823 > curing prioaff asthma
+13:57:03.823 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:03.824 | You may eat another plant or mineral.
+13:57:03.824 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:03.869 | Now prioritising the asthma affliction.
+13:57:03.869 L any 46 n 1
+13:57:03.869 L own 46 busy 2 burst 0 mud 45 | curing prioaff asthma
+13:57:03.870 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:03.962 > curing priority slickness 3
+13:57:03.963 > curing priority paralysis 3
+13:57:03.963 > curing prioaff timeloop
+13:57:03.963 > cq all
+13:57:03.963 > shield
+13:57:03.963 -aff asthma
+13:57:03.963 > curing prioaff timeloop
+13:57:03.963 > cq all
+13:57:03.963 > shield
+13:57:03.963 -aff slickness
+13:57:03.964 | [Curing]: OUTR AURUM
+13:57:03.964 | You remove 1 aurum, bringing the total in the rift to 6335.
+13:57:03.964 | [Curing]: EAT AURUM
+13:57:03.964 | You eat an aurum flake.
+13:57:03.964 | Your bronchial tubes open up and your asthma is cured.
+13:57:03.964 | [Curing]: No longer prioritising the asthma affliction.
+13:57:03.964 | [Curing]: SMOKE REALGAR
+13:57:03.964 | You take a long drag of realgar off your pipe.
+13:57:03.964 | Your glands cease their oily secretion.
+13:57:03.966 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.010 | You have set the 'slickness' affliction to the 3 priority.
+13:57:04.010 L any 48 n 8
+13:57:04.010 L own 48 busy 5 burst 1 mud 46 | curing priority slickness 3
+13:57:04.010 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.102 | You have set the 'paralysis' affliction to the 3 priority.
+13:57:04.102 L own 139 busy 6 burst 2 mud 46 | curing priority paralysis 3
+13:57:04.103 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.103 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:04.103 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:04.104 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.104 | Now prioritising the timeloop affliction.
+13:57:04.104 L not twice 141 busy 8 | curing prioaff timeloop
+13:57:04.104 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.106 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.106 | [System]: All queued commands cleared.
+13:57:04.107 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.108 +tar asthma
+13:57:04.108 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.109 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.109 | Now prioritising the timeloop affliction.
+13:57:04.110 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.111 | [System]: All queued commands cleared.
+13:57:04.111 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.112 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.182 | Pharaus's aura of weapons rebounding disappears.
+13:57:04.182 | Pharaus attempts to transfix Mizik, but succeeds only in curing his blindness.
+13:57:04.182 +tar asthma
+13:57:04.183 | Mizik clutches at his throat as he gasps for breath.
+13:57:04.183 | The air between Pharaus and Mizik ripples with a haze of heat.
+13:57:04.183 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.273 +aff lethargy
+13:57:04.273 > curing prioaff timeloop
+13:57:04.273 > cq all
+13:57:04.273 > shield
+13:57:04.274 | You feel your energy robbed from you as lethargy overtakes you.
+13:57:04.274 | Your will to keep fighting drains away.
+13:57:04.274 | Health lost: 408 (psychic).
+13:57:04.276 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.319 +tar asthma
+13:57:04.319 L any 46 n 3
+13:57:04.320 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.398 | Pharaus takes a long drag off his pipe.
+13:57:04.399 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.399 | Now prioritising the timeloop affliction.
+13:57:04.399 L own 126 busy 8 burst 0 mud 43 | curing prioaff timeloop
+13:57:04.400 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.400 | [System]: All queued commands cleared.
+13:57:04.401 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.402 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.532 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.614 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:04.614 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:04.614 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.707 +tar slickness
+13:57:04.708 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:04.944 +def fangbarrier
+13:57:04.945 | The quicksilver hardens into a supple metallic shell.
+13:57:04.946 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:05.033 | You have recovered equilibrium.
+13:57:05.034 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:05.034 | You may utilise the tree tattoo again.
+13:57:05.036 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:05.129 -tar anorexia
+13:57:05.129 +tar blindness
+13:57:05.130 | Mizik eats an arsenic pellet.
+13:57:05.130 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:05.219 > curing prioaff hypochondria
+13:57:05.219 -aff timeloop
+13:57:05.220 | [Curing]: TOUCH TREE
+13:57:05.220 | You touch the tree of life tattoo.
+13:57:05.220 | You break out of the feedback loop.
+13:57:05.220 | [Curing]: No longer prioritising the timeloop affliction.
+13:57:05.221 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:05.264 | Now prioritising the hypochondria affliction.
+13:57:05.264 L any 45 n 1
+13:57:05.264 L own 45 busy 3 burst 0 mud 44 | curing prioaff hypochondria
+13:57:05.264 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:05.354 +aff asthma
+13:57:05.354 > curing prioaff hypochondria
+13:57:05.354 +aff clumsiness
+13:57:05.354 > curing prioaff hypochondria
+13:57:05.356 | Dunn reaches past you, plunging Gattan'lier's hunger into your shadow.
+13:57:05.356 | A sudden sense of foreboding comes over you.
+13:57:05.356 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:05.356 | Health lost: 1173 (psychic).
+13:57:05.356 | You feel a tightening sensation grow in your lungs.
+13:57:05.356 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+13:57:05.356 | You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+13:57:05.358 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:05.398 -def cloak
+13:57:05.403 | You tumble out of the room.
+13:57:05.403 L any 49 n 2
+13:57:05.403 | Foot of the Northern Vashnar Mountains. (road)
+13:57:05.403 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. An icewall is here, blocking passage to the northeast. An icewall is here, blocking passage to the south.
+13:57:05.403 | You see exits leading northeast, south, west, and up.
+13:57:05.404 P H: Wounded, M: High, E: High, W: High ekdb-
+13:57:05.482 | Now prioritising the hypochondria affliction.
+13:57:05.482 L not twice 128 busy 12 | curing prioaff hypochondria
+13:57:05.483 P H: Wounded, M: High, E: High, W: High ekdb-
+13:57:05.484 | Now prioritising the hypochondria affliction.
+13:57:05.484 P H: Wounded, M: High, E: High, W: High ekdb-
+13:57:05.484 | Your lungs have recovered enough to smoke another mineral or plant.
+13:57:05.486 | You may eat another plant or mineral.
+13:57:05.486 P H: Wounded, M: High, E: High, W: High ekdb-
+13:57:05.561 > curing priority hypochondria 5
+13:57:05.561 -aff hypochondria
+13:57:05.562 | [Curing]: OUTR ARGENTUM
+13:57:05.562 | You wail like an old woman.
+13:57:05.562 | [Curing]: EAT ARGENTUM
+13:57:05.562 | What do you want to eat?
+13:57:05.563 | [Curing]: OUTR ARGENTUM
+13:57:05.563 | You remove 1 argentum, bringing the total in the rift to 7385.
+13:57:05.563 | [Curing]: EAT ARGENTUM
+13:57:05.563 | You eat an argentum flake.
+13:57:05.563 | My, you feel healthier than you have in years.
+13:57:05.563 | [Curing]: No longer prioritising the hypochondria affliction.
+13:57:05.564 P H: Wounded, M: High, E: High, W: High ekdb-
+13:57:05.650 | You have set the 'hypochondria' affliction to the 5 priority.
+13:57:05.650 L any 89 n 1
+13:57:05.650 L own 89 busy 4 burst 0 mud 88 | curing priority hypochondria 5
+13:57:05.651 P H: Wounded, M: High, E: High, W: Full ekdb-
+13:57:05.736 | Mizik arrives from the west.
+13:57:05.738 P H: Wounded, M: High, E: High, W: Full ekdb-
+13:57:05.776 > touch shield
+13:57:05.821 | Mizik blinks slowly, and begins to tremble.
+13:57:05.821 L any 45 n 1
+13:57:05.822 P H: Wounded, M: High, E: High, W: Full ekdb-
+13:57:05.908 | You burp obscenely.
+13:57:05.909 P H: Wounded, M: High, E: High, W: Full ekdb-
+13:57:06.470 | You may drink another health or mana elixir.
+13:57:06.471 P H: Wounded, M: High, E: High, W: Full ekdb-
+13:57:06.560 | [Curing]: SIP HEALTH
+13:57:06.561 | You take a drink from a stone vial.
+13:57:06.561 | The elixir heals and soothes you.
+13:57:06.562 P H: Wounded, M: High, E: High, W: Full ekdb-
+13:57:06.726 -tar anorexia
+13:57:06.727 | Mizik eats an aurum flake.
+13:57:06.727 -tar asthma
+13:57:06.727 -tar asthma
+13:57:06.727 | Mizik takes a long drag off his pipe.
+13:57:06.729 P H: Wounded, M: High, E: High, W: Full ekdb-
+13:57:06.810 | You have recovered balance on all limbs.
+13:57:06.811 P H: Wounded, M: High, E: High, W: Full exkdb-
+13:57:06.911 +def cloak
+13:57:06.912 | [Curing]: TOUCH CLOAK
+13:57:06.912 | You caress the tattoo and immediately you feel a cloak of protection surround you.
+13:57:06.913 | Equilibrium used: 0.85s.
+13:57:06.913 | You may eat another bit of irid moss or potash.
+13:57:06.914 P H: Wounded, M: High, E: High, W: Full cxkdb-
+13:57:07.003 | You may eat another plant or mineral.
+13:57:07.004 P H: Wounded, M: High, E: High, W: Full cxkdb-
+13:57:07.106 -aff depression
+13:57:07.106 | [Curing]: OUTR PLUMBUM
+13:57:07.106 | You remove 1 plumbum, bringing the total in the rift to 5220.
+13:57:07.107 | [Curing]: EAT PLUMBUM
+13:57:07.107 | You eat a plumbum flake.
+13:57:07.107 | Maybe things aren't so bad after all.
+13:57:07.108 P H: Wounded, M: High, E: Full, W: Full cxkdb-
+13:57:07.649 | You have recovered equilibrium.
+13:57:07.650 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+13:57:07.687 > unally Mizkk
+13:57:07.687 > enemy Mizkk
+13:57:07.687 > st Mizkk
+13:57:07.687 > settarget Mizkk
+13:57:07.688 > pt target: Mizkk
+13:57:07.731 | A nearly invisible magical shield forms around Mizik.
+13:57:07.731 L any 44 n 5
+13:57:07.732 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+13:57:07.824 | I don't recognise that name as one of an existing adventurer.
+13:57:07.825 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+13:57:07.826 | You sweep across the floor, leaping and twirling like a true master.
+13:57:07.826 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+13:57:07.827 | Your target is now: Mizkk (a denizen)
+13:57:07.828 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+13:57:07.828 | Your target is now: Mizkk (a denizen)
+13:57:07.830 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+13:57:07.831 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+13:57:08.282 | With the heel of your palm, you smack yourself upside the head.
+13:57:08.282 | Your shield completely absorbs the damage.
+13:57:08.283 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:08.332 > l
+13:57:08.370 -def epitomise
+13:57:08.371 | You are no longer epitomising martial perfection.
+13:57:08.371 L any 39 n 1
+13:57:08.372 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:08.464 | You waggle your eyebrows comically.
+13:57:08.465 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:08.556 | Mizik eats an argentum flake.
+13:57:08.557 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:08.560 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:08.561 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:08.563 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:08.650 | You may eat another plant or mineral.
+13:57:08.651 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:08.728 -aff impatience
+13:57:08.728 -aff stupidity
+13:57:08.729 | [Curing]: OUTR PLUMBUM
+13:57:08.729 | You remove 1 plumbum, bringing the total in the rift to 5219.
+13:57:08.729 | [Curing]: EAT PLUMBUM
+13:57:08.729 | You eat a plumbum flake.
+13:57:08.729 | You are patient once again.
+13:57:08.730 | [Curing]: FOCUS MIND
+13:57:08.730 | Tears fill your eyes and begin to slowly run down your face.
+13:57:08.730 | [Curing]: FOCUS MIND
+13:57:08.730 | You focus your mind intently on curing your mental maladies.
+13:57:08.730 | You aren't such a complete idiot anymore.
+13:57:08.731 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:10.294 | You may eat another plant or mineral.
+13:57:10.294 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:10.455 -aff clumsiness
+13:57:10.456 | [Curing]: RIFTEAT AURUM
+13:57:10.456 | You eat an aurum flake.
+13:57:10.456 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+13:57:10.456 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:10.611 > unally Mizik
+13:57:10.611 > enemy Mizik
+13:57:10.611 > st Mizik
+13:57:10.611 > settarget Mizik
+13:57:10.611 > pt target: Mizik
+13:57:10.666 | Mizik is not currently an ally.
+13:57:10.666 L any 55 n 5
+13:57:10.666 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:10.756 | Mizik is already an enemy.
+13:57:10.757 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:10.758 | Your target is now: Mizik (an adventurer)
+13:57:10.758 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:10.758 | Your target is now: Mizik (an adventurer)
+13:57:10.759 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:10.760 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:10.903 | You may drink another health or mana elixir.
+13:57:10.904 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:10.991 | You feel a tug at your earring as its mate is summoned.
+13:57:10.991 | Antoninus appears, a look of love in his eyes.
+13:57:10.991 | A blood steed flaps in from the west with a snort.
+13:57:10.992 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:11.020 > l
+13:57:11.068 | Foot of the Northern Vashnar Mountains. (road)
+13:57:11.068 L any 48 n 1
+13:57:11.068 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. Almost at sea-level now, you can faintly hear the waves, crashing against the rocks as you can now actually see the ocean stretching to the west, although still a bit far from your location. The seagulls are clearly visible now as they wheel and dive, obviously in search for food. You take a deep breath before continuing along the road to the west. An icewall is here, blocking passage to the northeast. An icewall is here, blocking passage to the south. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. Sir Antoninus Nithilar is here. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash. He wields Thoth's fang in his left hand and a wedged shield of meteoric starmetal in his right.
+13:57:11.069 | You see exits leading northeast, south, west, and up.
+13:57:11.069 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:11.146 | Your mind is able to focus once again.
+13:57:11.147 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:11.244 -aff masochism
+13:57:11.246 | [Curing]: FOCUS MIND
+13:57:11.246 | You focus your mind intently on curing your mental maladies.
+13:57:11.246 | You no longer enjoy pain.
+13:57:11.246 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:11.521 | Dunn leaps in from the west.
+13:57:11.522 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:11.803 -aff asthma
+13:57:11.803 -aff lethargy
+13:57:11.803 -aff nausea
+13:57:11.804 +tar fangbarrier
+13:57:11.804 +tar sileris
+13:57:11.804 | A supple metallic shell of quicksilver has formed around Mizik.
+13:57:11.804 | Antoninus presses a tarot to your forehead and a sensation of warmth ripples through your body.
+13:57:11.804 | Your bronchial tubes open up and your asthma is cured.
+13:57:11.804 | The lethargy evaporates, leaving you full of energy.
+13:57:11.804 | Your stomach becalms itself.
+13:57:11.806 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:11.896 +tar rebounding
+13:57:11.897 | You suddenly perceive the vague outline of an aura of rebounding around Mizik.
+13:57:11.898 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:12.036 | You may eat another plant or mineral.
+13:57:12.037 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:12.117 | Mizik eases himself out of the Dragon stance.
+13:57:12.117 | Mizik sinks back into the menacing stance of the Scorpion.
+13:57:12.118 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:12.141 > queue addclear freestand dispel Mizik
+13:57:12.141 > purge
+13:57:12.141 > remove bow
+13:57:12.141 > wield bow
+13:57:12.141 > pinshot Mizik foot
+13:57:12.141 > wield shield whip
+13:57:12.141 > flay Mizik rebounding curare
+13:57:12.187 | [System]: Queued freestand commands cleared.
+13:57:12.187 L any 46 n 7
+13:57:12.187 | [System]: Added DISPEL MIZIK to your freestand queue.
+13:57:12.187 L own 46 busy 2 burst 0 mud 44 | queue addclear freestand dispel Mizik
+13:57:12.188 | [System]: Running queued freestand command: DISPEL MIZIK
+13:57:12.188 | You point a finger at Mizik to dispel all his illusions.
+13:57:12.188 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:12.273 | You purge every drop of venom from your bloodstream.
+13:57:12.273 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:12.273 | You aren't wearing an elegantly appointed ranger's bow.
+13:57:12.274 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:12.274 | You cease wielding a Shield of Absorption in your left hand.
+13:57:12.274 | You cease wielding Elentari's Scourge in your right hand.
+13:57:12.274 | You start to wield an elegantly appointed ranger's bow in your hands.
+13:57:12.276 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:12.276 +tar shield
+13:57:12.276 > cq eqbal
+13:57:12.276 +tar shield
+13:57:12.276 +tar shield
+13:57:12.276 !tar shield
+13:57:12.276 +tar shield
+13:57:12.276 | A dizzying beam of energy strikes you as your attack rebounds off of Mizik's shield.
+13:57:12.276 | Equilibrium used: 1.70s.
+13:57:12.277 P H: Healthy, M: High, E: Full, W: High cxkdb-
+13:57:12.277 | You must regain equilibrium first.
+13:57:12.277 | wield shield whip was added to your equilibrium queue.
+13:57:12.278 P H: Healthy, M: High, E: Full, W: High cxkdb-
+13:57:12.278 | You must regain equilibrium first.
+13:57:12.278 | flay Mizik rebounding curare was added to your equilibrium queue.
+13:57:12.278 P H: Healthy, M: High, E: Full, W: High cxkdb-
+13:57:12.362 | [System]: Queued eb commands cleared.
+13:57:12.362 L any 86 n 1
+13:57:12.363 P H: Healthy, M: High, E: Full, W: High cxkdb-
+13:57:12.520 +aff stupidity
+13:57:12.520 | Your body trembles with weakness.
+13:57:12.521 | Hmmmm. Why must everything be so difficult to figure out?
+13:57:12.521 P H: Healthy, M: High, E: Full, W: High cxkdb-
+13:57:12.607 -aff stupidity
+13:57:12.607 | [Curing]: OUTR PLUMBUM
+13:57:12.608 | You remove 1 plumbum, bringing the total in the rift to 5218.
+13:57:12.608 | [Curing]: EAT PLUMBUM
+13:57:12.608 | You eat a plumbum flake.
+13:57:12.608 | You aren't such a complete idiot anymore.
+13:57:12.609 P H: Healthy, M: High, E: Full, W: High cxkdb-
+13:57:12.703 +aff slickness
+13:57:12.704 -def fangbarrier
+13:57:12.704 +aff depression
+13:57:12.704 | Dunn starts to wield a black iron shield with jade inlay in his left hand.
+13:57:12.704 | Dunn's aura of weapons rebounding disappears.
+13:57:12.704 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:12.704 | Health lost: 1173 (psychic).
+13:57:12.704 | The protective covering coating your skin sloughs off.
+13:57:12.704 | You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+13:57:12.704 | As the weapon strikes you, it burns with a sickly yellow light.
+13:57:12.706 | Everything seems so pointless.
+13:57:12.706 P H: Wounded, M: High, E: Full, W: High cxkdb-
+13:57:12.787 -aff slickness
+13:57:12.788 | Dunn takes a long drag off his pipe.
+13:57:12.789 | [Curing]: SMOKE REALGAR
+13:57:12.789 | You take a long drag of realgar off your pipe.
+13:57:12.789 | Your glands cease their oily secretion.
+13:57:12.789 | [Curing]: OUTR QUICKSILVER
+13:57:12.789 | You remove 1 quicksilver, bringing the total in the rift to 9090.
+13:57:12.789 | [Curing]: APPLY QUICKSILVER
+13:57:12.789 | You apply a quicksilver droplet to yourself.
+13:57:12.790 | [Curing]: SIP HEALTH
+13:57:12.790 | You take a drink from a stone vial.
+13:57:12.790 | The elixir heals and soothes you.
+13:57:12.790 P H: Healthy, M: High, E: Full, W: High cxkdb-
+13:57:13.532 | Your body has recovered enough to shrug afflictions once again.
+13:57:13.532 P H: Healthy, M: High, E: Full, W: High cxkdb-
+13:57:13.723 | Your mind is able to focus once again.
+13:57:13.724 P H: Healthy, M: High, E: Full, W: High cxkdb-
+13:57:13.828 | You have recovered equilibrium.
+13:57:13.828 | [System]: Running queued equilibrium command: WIELD SHIELD WHIP
+13:57:13.828 | You cease to wield an elegantly appointed ranger's bow.
+13:57:13.828 | You start to wield a Shield of Absorption in your left hand.
+13:57:13.828 | You start to wield Elentari's Scourge in your right hand.
+13:57:13.828 | [System]: Running queued equilibrium command: FLAY MIZIK REBOUNDING CURARE
+13:57:13.829 | You secrete curare and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+13:57:13.829 -tar rebounding
+13:57:13.829 -tar shield
+13:57:13.829 -tar fangbarrier
+13:57:13.829 -tar sileris
+13:57:13.829 | You flay away Mizik's aura of rebounding defence.
+13:57:13.829 -tar fangbarrier
+13:57:13.829 -tar sileris
+13:57:13.829 | The protective coating covering the skin of Mizik is ripped away with their protections.
+13:57:13.829 | Balance used: 1.7s.
+13:57:13.830 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:13.928 -tar slickness
+13:57:13.928 | Mizik applies a quicksilver droplet to himself.
+13:57:13.928 -tar asthma
+13:57:13.928 -tar asthma
+13:57:13.928 | Mizik takes a long drag off his pipe.
+13:57:13.929 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:14.009 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:14.158 | You may eat another plant or mineral.
+13:57:14.159 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:14.258 | Your lungs have recovered enough to smoke another mineral or plant.
+13:57:14.259 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:14.351 -aff depression
+13:57:14.352 | [Curing]: RIFTEAT PLUMBUM
+13:57:14.352 | You eat a plumbum flake.
+13:57:14.352 | Maybe things aren't so bad after all.
+13:57:14.352 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:14.786 +aff asthma
+13:57:14.786 +aff shadowmadness
+13:57:14.787 | Dunn reaches past you, plunging Gattan'lier's hunger into your shadow.
+13:57:14.787 | A sudden sense of foreboding comes over you.
+13:57:14.787 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:14.788 | Health lost: 1173 (psychic).
+13:57:14.788 | You feel a tightening sensation grow in your lungs.
+13:57:14.788 | As the weapon strikes you, you feel your sanity slipping away.
+13:57:14.788 | Your sanity begins to escape you.
+13:57:14.788 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:14.874 > el
+13:57:14.917 L any 43 n 1
+13:57:14.918 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:15.030 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:15.264 | Antoninus presses a tarot to your forehead and a sensation of warmth ripples through your body.
+13:57:15.264 | The Fool has no effect on you.
+13:57:15.265 P H: Healthy, M: High, E: Full, W: High cekdb-
+13:57:15.353 P H: Healthy, M: High, E: Full, W: High cekdb-
+13:57:15.452 | You have recovered balance on all limbs.
+13:57:15.452 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:15.922 | Minkai Shin rips the vital fluids from Pharaus in a visceral display of Sllshya's dominion.
+13:57:15.922 | Kill breakdown for Pharaus (1): Minkai.
+13:57:15.923 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:15.923 | You may eat another plant or mineral.
+13:57:15.924 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:16.003 -tar brokenleftleg
+13:57:16.003 -tar brokenrightleg
+13:57:16.003 -tar brokenleftarm
+13:57:16.003 -tar brokenrightarm
+13:57:16.003 | Mizik crackles with blue energy that wreathes itself about his limbs.
+13:57:16.004 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:16.097 -aff shadowmadness
+13:57:16.097 | [Curing]: RIFTEAT PLUMBUM
+13:57:16.098 | You eat a plumbum flake.
+13:57:16.098 | Your sanity reestablishes itself.
+13:57:16.098 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:16.270 > evade ne
+13:57:16.356 | You slip away to the northeast and successfully evade your pursuers.
+13:57:16.356 L any 86 n 1
+13:57:16.356 | A dilapidated courtyard.
+13:57:16.356 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. An icewall is here, blocking passage to the southwest.
+13:57:16.356 | You see exits leading north, east, and southwest.
+13:57:16.357 | Balance used: 2.8s.
+13:57:16.357 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:17.106 | You may drink another health or mana elixir.
+13:57:17.106 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:17.560 | You may eat another plant or mineral.
+13:57:17.561 P H: Healthy, M: High, E: Full, W: High cekdb-
+13:57:17.640 -aff asthma
+13:57:17.641 | [Curing]: RIFTEAT AURUM
+13:57:17.641 | You eat an aurum flake.
+13:57:17.641 | Your bronchial tubes open up and your asthma is cured.
+13:57:17.641 P H: Healthy, M: High, E: Full, W: High cekdb-
+13:57:18.212 | A large wall of ice is completely annihilated by a concussive blast.
+13:57:18.213 P H: Healthy, M: High, E: Full, W: High cekdb-
+13:57:18.633 > queue addclear free sw
+13:57:18.677 | [System]: Queued free commands cleared.
+13:57:18.677 L any 44 n 1
+13:57:18.677 | [System]: Added SW to your free queue.
+13:57:18.677 L own 44 busy 2 burst 0 mud 43 | queue addclear free sw
+13:57:18.678 P H: Healthy, M: High, E: Full, W: High cekdb-
+13:57:19.011 | You have recovered balance on all limbs.
+13:57:19.011 | [System]: Running queued free command: SW
+13:57:19.011 | Foot of the Northern Vashnar Mountains. (road)
+13:57:19.011 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. Dunn Lichlord, Avatar of Ruin is here, hidden. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a grotesque jade scythe splattered with gore in his right. Sir Antoninus Nithilar is here. He is juggling a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash.
+13:57:19.012 | You see exits leading northeast, south, west, and up.
+13:57:19.012 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:19.062 > queue addclear freestand purge
+13:57:19.062 > wield shield dirk
+13:57:19.062 > dstab Mizik curare voyria
+13:57:19.105 | You may eat another plant or mineral.
+13:57:19.105 L any 43 n 3
+13:57:19.106 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:19.199 | [System]: Queued freestand commands cleared.
+13:57:19.200 | [System]: Added PURGE to your freestand queue.
+13:57:19.200 L own 138 busy 6 burst 0 mud 42 | queue addclear freestand purge
+13:57:19.200 | [System]: Running queued freestand command: PURGE
+13:57:19.200 | You purge every drop of venom from your bloodstream.
+13:57:19.201 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:19.202 | You are already wielding a Shield of Absorption.
+13:57:19.202 | You cease wielding Elentari's Scourge in your right hand.
+13:57:19.202 | You start to wield Thoth's fang in your right hand.
+13:57:19.202 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:19.203 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:57:19.203 | You secrete voyria and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:57:19.203 | You quickly prick Mizik with your dirk.
+13:57:19.203 +tar paralysis
+13:57:19.203 +tar voyria
+13:57:19.203 > pt Mizik: paralysis voyria
+13:57:19.203 | Striking like a snake, you prick Mizik a second time with your dirk.
+13:57:19.203 | Horror overcomes Mizik's face as his body stiffens into paralysis.
+13:57:19.203 | Balance used: 1.8s.
+13:57:19.203 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:19.245 -tar anorexia
+13:57:19.245 -tar paralysis
+13:57:19.245 | Mizik eats a magnesium chip.
+13:57:19.245 L any 42 n 1
+13:57:19.246 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:19.246 | You may utilise the tree tattoo again.
+13:57:19.248 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:19.341 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:19.525 | You suddenly feel lighter, a burden of some kind having been lifted from your shoulders.
+13:57:19.525 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:57:19.661 | Antoninus's aura of weapons rebounding disappears.
+13:57:19.661 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:57:19.745 | Antoninus takes a long drag off his pipe.
+13:57:19.746 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:57:20.742 +aff paralysis
+13:57:20.742 > endure
+13:57:20.743 +aff justice
+13:57:20.743 | Dunn reaches past you, plunging Gattan'lier's hunger into your shadow.
+13:57:20.744 | A sudden sense of foreboding comes over you.
+13:57:20.744 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:20.744 | Health lost: 1173 (psychic).
+13:57:20.744 | A prickly stinging overcomes your body, fading away into numbness.
+13:57:20.744 | As the weapon strikes you, the blade flashes an incandescent white.
+13:57:20.744 | A set of scales appears over your head and one side quickly descends, as you feel an aura of justice surround you.
+13:57:20.745 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:20.787 | You must regain balance first.
+13:57:20.787 L any 45 n 1
+13:57:20.787 | endure was added to your balance queue.
+13:57:20.788 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:20.869 > endure stop
+13:57:20.869 -aff paralysis
+13:57:20.870 | [Curing]: RIFTEAT MAGNESIUM
+13:57:20.870 | You eat a magnesium chip.
+13:57:20.870 | Your muscles unlock; you are no longer paralysed.
+13:57:20.871 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:20.921 | You must regain balance first.
+13:57:20.921 L any 52 n 1
+13:57:20.921 | endure stop was added to your balance queue.
+13:57:20.922 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:21.008 +def endure
+13:57:21.008 -def endure
+13:57:21.010 | You have recovered balance on all limbs.
+13:57:21.010 | [System]: Running queued balance command: ENDURE
+13:57:21.011 | You begin focusing on driving off attempts to paralyse you.
+13:57:21.011 | [System]: Running queued balance command: ENDURE STOP
+13:57:21.011 | You cease focusing on driving off attempts to paralyse you.
+13:57:21.011 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.103 -aff justice
+13:57:21.104 | [Curing]: TOUCH TREE
+13:57:21.104 | You touch the tree of life tattoo.
+13:57:21.104 | The curse of justice leaves you.
+13:57:21.105 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.252 | You suddenly perceive the vague outline of an aura of rebounding around Dunn.
+13:57:21.253 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.508 > unally Dunn
+13:57:21.508 > enemy Dunn
+13:57:21.508 > st Dunn
+13:57:21.508 > settarget Dunn
+13:57:21.508 > pt target: Dunn
+13:57:21.564 | Dunn is not currently an ally.
+13:57:21.564 L any 56 n 5
+13:57:21.565 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.649 | Dunn is already an enemy.
+13:57:21.649 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.650 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:21.650 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:21.650 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.651 | Your target is now: Dunn (an adventurer)
+13:57:21.651 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.651 | Your target is now: Dunn (an adventurer)
+13:57:21.651 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.653 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.654 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.743 > pt Mizik used EPITOMISE - weapon attacks miss for 9 seconds!
+13:57:21.743 | Mizik moves with the grace of the wind, his stance the epitome of perfection beneath the flurry of blows.
+13:57:21.744 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.792 | Mizik eats an aurum flake.
+13:57:21.792 L any 49 n 1
+13:57:21.792 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:21.883 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:22.128 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:22.128 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:22.129 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:22.167 > queue addclear freestand dispel Dunn
+13:57:22.167 > purge
+13:57:22.167 > wield shield whip
+13:57:22.167 > flay Dunn rebounding curare
+13:57:22.211 | Mizik takes a long drag off his pipe.
+13:57:22.211 L any 44 n 4
+13:57:22.212 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:22.297 | [System]: Queued freestand commands cleared.
+13:57:22.297 | [System]: Added DISPEL DUNN to your freestand queue.
+13:57:22.297 L own 130 busy 4 burst 0 mud 42 | queue addclear freestand dispel Dunn
+13:57:22.298 | [System]: Running queued freestand command: DISPEL DUNN
+13:57:22.298 | You point a finger at Dunn to dispel all his illusions.
+13:57:22.298 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:22.299 | You purge every drop of venom from your bloodstream.
+13:57:22.299 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:22.299 | You are already wielding a Shield of Absorption.
+13:57:22.299 | You cease wielding Thoth's fang in your right hand.
+13:57:22.300 | You start to wield Elentari's Scourge in your right hand.
+13:57:22.300 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:57:22.300 | You secrete curare and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+13:57:22.300 -tar rebounding
+13:57:22.300 -tar shield
+13:57:22.300 -tar fangbarrier
+13:57:22.300 -tar sileris
+13:57:22.300 | You flay away Dunn's aura of rebounding defence.
+13:57:22.300 -tar fangbarrier
+13:57:22.300 -tar sileris
+13:57:22.300 | The protective coating covering the skin of Dunn is ripped away with their protections.
+13:57:22.301 > pt Dunn: Rebounding Down
+13:57:22.301 > pt Dunn: Shield Down
+13:57:22.301 -tar rebounding
+13:57:22.301 -tar shield
+13:57:22.301 +tar paralysis
+13:57:22.301 > pt Dunn: paralysis
+13:57:22.301 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+13:57:22.301 | Horror overcomes Dunn's face as his body stiffens into paralysis.
+13:57:22.301 | Balance used: 1.7s.
+13:57:22.301 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.345 L any 44 n 3
+13:57:22.345 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.346 | You may eat another plant or mineral.
+13:57:22.346 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.424 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.425 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.426 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.426 -tar anorexia
+13:57:22.426 -tar paralysis
+13:57:22.426 | Dunn eats a magnesium chip.
+13:57:22.426 -tar asthma
+13:57:22.426 -tar asthma
+13:57:22.426 | Dunn takes a long drag off his pipe.
+13:57:22.427 -tar slickness
+13:57:22.427 | Dunn applies a quicksilver droplet to himself.
+13:57:22.427 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.518 | You suddenly perceive the vague outline of an aura of rebounding around Mizik.
+13:57:22.519 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.610 | Mizik suddenly starts scratching at an itch like mad.
+13:57:22.610 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.611 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.611 | Mizik takes some salve from a vial and rubs it on his body.
+13:57:22.613 | Mizik touches a tree of life tattoo.
+13:57:22.613 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.704 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:22.704 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:22.705 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.799 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.800 +def fangbarrier
+13:57:22.800 | The quicksilver hardens into a supple metallic shell.
+13:57:22.800 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:22.888 +aff asthma
+13:57:22.888 +aff shadowmadness
+13:57:22.889 | Dunn reaches past you, plunging Gattan'lier's hunger into your shadow.
+13:57:22.889 | A sudden sense of foreboding comes over you.
+13:57:22.890 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:22.890 | Health lost: 1173 (psychic).
+13:57:22.890 | You feel a tightening sensation grow in your lungs.
+13:57:22.890 | As the weapon strikes you, you feel your sanity slipping away.
+13:57:22.890 | Your sanity begins to escape you.
+13:57:22.891 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:22.988 -aff shadowmadness
+13:57:22.988 | [Curing]: RIFTEAT PLUMBUM
+13:57:22.989 | You eat a plumbum flake.
+13:57:22.989 | Your sanity reestablishes itself.
+13:57:22.989 | [Curing]: SIP HEALTH
+13:57:22.989 | You take a drink from a stone vial.
+13:57:22.989 | The elixir heals and soothes you.
+13:57:22.989 | [Curing]: RIFTEAT POTASH
+13:57:22.989 | You eat a potash crystal.
+13:57:22.989 | You feel your health and mana replenished.
+13:57:22.990 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:57:23.193 | Antoninus begins to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with his free hand.
+13:57:23.194 P H: Healthy, M: Full, E: Full, W: High cekdb-
+13:57:23.774 | Mizik takes some salve from a vial and rubs it on his body.
+13:57:23.774 | Mizik takes a drink from a cedarwood vial.
+13:57:23.774 | Mizik eats a plumbum flake.
+13:57:23.775 P H: Healthy, M: Full, E: Full, W: High cekdb-
+13:57:23.914 | A supple metallic shell of quicksilver has formed around Mizik.
+13:57:23.915 | You have recovered balance on all limbs.
+13:57:23.915 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:24.083 > queue addclear freestand purge
+13:57:24.083 > wield shield dirk
+13:57:24.083 > dstab Dunn curare xentio
+13:57:24.125 | [System]: Queued freestand commands cleared.
+13:57:24.125 L any 42 n 3
+13:57:24.125 | [System]: Added PURGE to your freestand queue.
+13:57:24.125 L own 42 busy 0 burst 0 mud 41 | queue addclear freestand purge
+13:57:24.126 | [System]: Running queued freestand command: PURGE
+13:57:24.126 | You purge every drop of venom from your bloodstream.
+13:57:24.126 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:24.215 | You are already wielding a Shield of Absorption.
+13:57:24.215 | You cease wielding Elentari's Scourge in your right hand.
+13:57:24.215 | You start to wield Thoth's fang in your right hand.
+13:57:24.215 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:24.215 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:57:24.215 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:57:24.215 | You quickly prick Dunn with your dirk.
+13:57:24.217 +tar paralysis
+13:57:24.217 +tar clumsiness
+13:57:24.217 > pt Dunn: paralysis clumsiness
+13:57:24.217 | Striking like a snake, you prick Dunn a second time with your dirk.
+13:57:24.217 | Horror overcomes Dunn's face as his body stiffens into paralysis.
+13:57:24.217 | Balance used: 1.8s.
+13:57:24.217 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:57:24.218 -tar anorexia
+13:57:24.218 -tar paralysis
+13:57:24.218 | Dunn eats a magnesium chip.
+13:57:24.218 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:57:24.219 | Mizik's aura of weapons rebounding disappears.
+13:57:24.219 | Mizik lets fly at you with a snap kick.
+13:57:24.220 | As Mizik's blow crunches into you, you perceive that he has dealt 18.3% damage to your right leg.
+13:57:24.221 | He connects to the right leg!
+13:57:24.221 | Health lost: 872 (physical blunt).
+13:57:24.221 | Mizik balls up one fist and hammerfists you.
+13:57:24.221 | As Mizik's blow crunches into you, you perceive that he has dealt 14.8% damage to your right leg.
+13:57:24.221 | He connects to the right leg!
+13:57:24.221 | Health lost: 592 (physical blunt).
+13:57:24.221 | Mizik balls up one fist and hammerfists you.
+13:57:24.221 | As Mizik's blow crunches into you, you perceive that he has dealt 14.8% damage to your right leg.
+13:57:24.221 | He connects to the right leg!
+13:57:24.221 | Health lost: 592 (physical blunt).
+13:57:24.221 > parry right leg
+13:57:24.222 P H: Wounded, M: Full, E: High, W: High cekdb-
+13:57:24.271 L any 54 n 2
+13:57:24.271 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:24.356 | You must regain balance first.
+13:57:24.356 | parry right leg was added to your balance queue.
+13:57:24.357 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:24.358 | Mizik takes a long drag off his pipe.
+13:57:24.358 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:24.601 | You may eat another plant or mineral.
+13:57:24.601 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:24.720 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:24.720 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:24.721 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:24.801 -aff asthma
+13:57:24.802 | [Curing]: RIFTEAT AURUM
+13:57:24.802 | You eat an aurum flake.
+13:57:24.802 | Your bronchial tubes open up and your asthma is cured.
+13:57:24.803 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:24.805 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:24.914 +aff shadowmadness
+13:57:24.915 +tar clumsiness
+13:57:24.915 | Dunn barely clips you with a grotesque jade scythe splattered with gore as he fumbles his attack.
+13:57:24.915 | As the weapon strikes you, you feel your sanity slipping away.
+13:57:24.915 | Your sanity begins to escape you.
+13:57:24.916 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:25.224 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:25.224 | The protective coating covering the skin of Mizik sloughs off.
+13:57:25.224 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:25.225 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:25.320 | Mizik eats an aurum flake.
+13:57:25.321 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:25.693 -tar anorexia
+13:57:25.693 | Dunn eats an aurum flake.
+13:57:25.694 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:25.784 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:25.784 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:25.785 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:25.875 +def parrying (right leg)
+13:57:25.877 | You have recovered balance on all limbs.
+13:57:25.877 | [System]: Running queued balance command: PARRY RIGHT LEG
+13:57:25.877 | You will now attempt to parry attacks to your right leg.
+13:57:25.878 P H: Wounded, M: High, E: High, W: High cexkdb-
+13:57:25.880 P H: Wounded, M: High, E: High, W: High cexkdb-
+13:57:26.061 > queue addclear freestand purge
+13:57:26.061 > dstab Dunn curare xentio
+13:57:26.104 | [System]: Queued freestand commands cleared.
+13:57:26.104 L any 43 n 2
+13:57:26.104 | [System]: Added PURGE to your freestand queue.
+13:57:26.104 L own 43 busy 2 burst 0 mud 42 | queue addclear freestand purge
+13:57:26.105 | [System]: Running queued freestand command: PURGE
+13:57:26.105 | You purge every drop of venom from your bloodstream.
+13:57:26.105 P H: Wounded, M: High, E: High, W: High cexkdb-
+13:57:26.187 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:57:26.187 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:57:26.187 | You quickly prick Dunn with your dirk.
+13:57:26.187 +tar paralysis
+13:57:26.188 +tar clumsiness
+13:57:26.188 > pt Dunn: paralysis clumsiness
+13:57:26.188 | Striking like a snake, you prick Dunn a second time with your dirk.
+13:57:26.188 | Horror overcomes Dunn's face as his body stiffens into paralysis.
+13:57:26.188 | Balance used: 1.8s.
+13:57:26.189 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:26.234 L any 46 n 1
+13:57:26.235 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:26.329 | Mizik lets fly at you with a snap kick.
+13:57:26.329 | You parry the attack with a deft manoeuvre.
+13:57:26.329 | Mizik balls up one fist and hammerfists you.
+13:57:26.329 | You parry the attack with a deft manoeuvre.
+13:57:26.329 | Mizik balls up one fist and hammerfists you.
+13:57:26.329 | You parry the attack with a deft manoeuvre.
+13:57:26.329 | You may eat another plant or mineral.
+13:57:26.330 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:26.468 -aff shadowmadness
+13:57:26.468 | [Curing]: RIFTEAT PLUMBUM
+13:57:26.469 | You eat a plumbum flake.
+13:57:26.469 | Your sanity reestablishes itself.
+13:57:26.469 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:27.069 | Mizik eats an aurum flake.
+13:57:27.069 | Mizik takes a long drag off his pipe.
+13:57:27.069 | Mizik applies a quicksilver droplet to himself.
+13:57:27.070 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:27.361 > unally Mizik
+13:57:27.361 > enemy Mizik
+13:57:27.361 > st Mizik
+13:57:27.361 > settarget Mizik
+13:57:27.362 > pt target: Mizik
+13:57:27.494 | Dunn eats a magnesium chip.
+13:57:27.494 L any 133 n 5
+13:57:27.494 | You may drink another health or mana elixir.
+13:57:27.494 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:27.494 +aff asthma
+13:57:27.495 +aff shadowmadness
+13:57:27.495 | Dunn carefully wipes all the venoms off of a grotesque jade scythe splattered with gore.
+13:57:27.495 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:27.495 | Health lost: 1173 (psychic).
+13:57:27.495 | You feel a tightening sensation grow in your lungs.
+13:57:27.495 | As the weapon strikes you, you feel your sanity slipping away.
+13:57:27.495 | Your sanity begins to escape you.
+13:57:27.497 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:27.580 | Mizik is not currently an ally.
+13:57:27.581 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:27.581 | Mizik is already an enemy.
+13:57:27.582 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:27.582 | Your target is now: Mizik (an adventurer)
+13:57:27.583 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:27.583 | Your target is now: Mizik (an adventurer)
+13:57:27.583 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:27.585 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:27.696 | [Curing]: SIP HEALTH
+13:57:27.696 | You take a drink from a stone vial.
+13:57:27.696 | The elixir heals and soothes you.
+13:57:27.698 P H: Healthy, M: Full, E: Full, W: High cekdb-
+13:57:27.892 | You have recovered balance on all limbs.
+13:57:27.892 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:57:27.902 > queue addclear freestand dispel Mizik
+13:57:27.903 > purge
+13:57:27.903 > remove bow
+13:57:27.903 > wield bow
+13:57:27.903 > pinshot Mizik foot
+13:57:27.903 > wield shield whip
+13:57:27.903 > flay Mizik rebounding curare
+13:57:27.948 | [System]: Queued freestand commands cleared.
+13:57:27.948 L any 46 n 7
+13:57:27.948 | [System]: Added DISPEL MIZIK to your freestand queue.
+13:57:27.948 L own 46 busy 3 burst 0 mud 44 | queue addclear freestand dispel Mizik
+13:57:27.949 | [System]: Running queued freestand command: DISPEL MIZIK
+13:57:27.949 | You point a finger at Mizik to dispel all his illusions.
+13:57:27.949 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:28.035 | You purge every drop of venom from your bloodstream.
+13:57:28.036 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:28.036 | You aren't wearing an elegantly appointed ranger's bow.
+13:57:28.037 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:28.037 | You cease wielding a Shield of Absorption in your left hand.
+13:57:28.037 | You cease wielding Thoth's fang in your right hand.
+13:57:28.037 | You start to wield an elegantly appointed ranger's bow in your hands.
+13:57:28.037 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:57:28.037 | Drawing back on your bowstring, you take careful aim at Mizik and let fly an arrow.
+13:57:28.038 | Your arrow slams into the foot of Mizik.
+13:57:28.038 | Balance used: 2.8s.
+13:57:28.038 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:28.038 | You must regain balance first.
+13:57:28.038 | wield shield whip was added to your balance queue.
+13:57:28.039 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:28.039 | You must regain balance first.
+13:57:28.039 | flay Mizik rebounding curare was added to your balance queue.
+13:57:28.040 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:28.127 | You may eat another plant or mineral.
+13:57:28.128 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:28.223 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:57:28.223 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:28.314 | Antoninus begins to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with his free hand.
+13:57:28.315 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:28.315 -aff shadowmadness
+13:57:28.315 | [Curing]: RIFTEAT PLUMBUM
+13:57:28.316 | You eat a plumbum flake.
+13:57:28.316 | Your sanity reestablishes itself.
+13:57:28.316 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:28.685 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:28.954 | You may eat another bit of irid moss or potash.
+13:57:28.955 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:29.069 | Dunn eats an aurum flake.
+13:57:29.070 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:29.160 | Glimmering, silver scales shimmer around Keneanung as she enters from the south.
+13:57:29.161 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:29.239 | The pop and crackle of lightning follows Keneanung as she leaves to the west.
+13:57:29.240 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:29.486 | Mizik puts on a ring of flying.
+13:57:29.486 | Mizik stumbles clumsily as he attempts to leave.
+13:57:29.487 P H: Healthy, M: High, E: High, W: High cekdb-
+13:57:29.568 +aff slickness
+13:57:29.568 > shrugging
+13:57:29.569 -def fangbarrier
+13:57:29.569 +aff shadowmadness
+13:57:29.570 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:29.570 | Health lost: 1173 (psychic).
+13:57:29.570 | The protective covering coating your skin sloughs off.
+13:57:29.570 | You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+13:57:29.570 | As the weapon strikes you, you feel your sanity slipping away.
+13:57:29.570 | Your sanity begins to escape you.
+13:57:29.571 > curing prioaff asthma
+13:57:29.571 > pt LOCKING ME (2/3): asthma, slickness
+13:57:29.571 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:29.629 -aff asthma
+13:57:29.630 | Focusing inward, you purge your body of afflictions.
+13:57:29.630 L any 62 n 3
+13:57:29.630 | Your bronchial tubes open up and your asthma is cured.
+13:57:29.630 | Equilibrium used: 1.36s.
+13:57:29.630 P H: Wounded, M: Full, E: High, W: High ckdb-
+13:57:29.712 | Now prioritising the asthma affliction.
+13:57:29.712 L own 141 busy 3 burst 1 mud 61 | curing prioaff asthma
+13:57:29.713 P H: Wounded, M: Full, E: High, W: High ckdb-
+13:57:29.714 P H: Wounded, M: Full, E: High, W: High ckdb-
+13:57:29.715 -aff slickness
+13:57:29.715 | [Curing]: SMOKE REALGAR
+13:57:29.716 | You take a long drag of realgar off your pipe.
+13:57:29.716 | Your glands cease their oily secretion.
+13:57:29.716 | [Curing]: OUTR QUICKSILVER
+13:57:29.716 | You remove 1 quicksilver, bringing the total in the rift to 9089.
+13:57:29.716 | [Curing]: APPLY QUICKSILVER
+13:57:29.717 | You apply a quicksilver droplet to yourself.
+13:57:29.717 P H: Wounded, M: Full, E: High, W: High ckdb-
+13:57:29.805 | You may eat another plant or mineral.
+13:57:29.806 P H: Wounded, M: Full, E: High, W: High ckdb-
+13:57:29.900 -aff shadowmadness
+13:57:29.900 | [Curing]: RIFTEAT PLUMBUM
+13:57:29.901 | You eat a plumbum flake.
+13:57:29.901 | Your sanity reestablishes itself.
+13:57:29.901 P H: Wounded, M: Full, E: High, W: High ckdb-
+13:57:29.992 | Antoninus's aura of weapons rebounding disappears.
+13:57:29.993 | Mizik moves with preternatural grace, confounding Antoninus with his perfect footwork.
+13:57:29.993 P H: Wounded, M: Full, E: High, W: High ckdb-
+13:57:30.087 | Antoninus takes a long drag off his pipe.
+13:57:30.088 P H: Wounded, M: Full, E: High, W: High ckdb-
+13:57:30.334 | Mizik no longer moves with such sublime alacrity.
+13:57:30.335 P H: Wounded, M: Full, E: High, W: High ckdb-
+13:57:30.546 +aff hallucinations
+13:57:30.547 | An all-encompassing terror suddenly comes over you.
+13:57:30.548 P H: Wounded, M: Full, E: High, W: High ckdb-
+13:57:30.672 -aff hallucinations
+13:57:30.673 | [Curing]: FOCUS MIND
+13:57:30.673 | You focus your mind intently on curing your mental maladies.
+13:57:30.673 | Your hallucinations cease to plague you.
+13:57:30.674 P H: Wounded, M: High, E: High, W: High ckdb-
+13:57:30.674 | You have recovered balance on all limbs.
+13:57:30.675 | [System]: Running queued balance command: WIELD SHIELD WHIP
+13:57:30.675 | You must regain equilibrium first.
+13:57:30.675 | wield shield whip was added to your equilibrium queue.
+13:57:30.675 | [System]: Running queued balance command: FLAY MIZIK REBOUNDING CURARE
+13:57:30.675 | You must regain equilibrium first.
+13:57:30.675 | flay Mizik rebounding curare was added to your equilibrium queue.
+13:57:30.676 P H: Wounded, M: High, E: High, W: High cxkdb-
+13:57:30.682 > queue addclear freestand purge
+13:57:30.682 > wield shield whip
+13:57:30.682 > flay Mizik rebounding curare
+13:57:30.725 | [System]: Queued freestand commands cleared.
+13:57:30.725 L any 43 n 3
+13:57:30.725 | [System]: Added PURGE to your freestand queue.
+13:57:30.725 L own 43 busy 1 burst 0 mud 43 | queue addclear freestand purge
+13:57:30.725 P H: Wounded, M: High, E: High, W: High cxkdb-
+13:57:30.815 | You must regain equilibrium first.
+13:57:30.816 | wield shield whip was added to your equilibrium queue.
+13:57:30.816 P H: Wounded, M: High, E: High, W: High cxkdb-
+13:57:30.817 | You must regain equilibrium first.
+13:57:30.817 | flay Mizik rebounding curare was added to your equilibrium queue.
+13:57:30.817 P H: Wounded, M: High, E: High, W: High cxkdb-
+13:57:30.909 | You suddenly perceive the vague outline of an aura of rebounding around Dunn.
+13:57:30.910 P H: Wounded, M: High, E: High, W: High cxkdb-
+13:57:31.004 | You have recovered equilibrium.
+13:57:31.004 | [System]: Running queued equilibrium command: WIELD SHIELD WHIP
+13:57:31.004 | You cease to wield an elegantly appointed ranger's bow.
+13:57:31.005 | You start to wield a Shield of Absorption in your left hand.
+13:57:31.005 | You start to wield Elentari's Scourge in your right hand.
+13:57:31.005 | [System]: Running queued equilibrium command: FLAY MIZIK REBOUNDING CURARE
+13:57:31.005 | You secrete curare and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+13:57:31.005 -tar rebounding
+13:57:31.005 -tar shield
+13:57:31.005 | You try to flay a non-existent aura of rebounding from Mizik.
+13:57:31.005 > pt Mizik: Rebounding Down
+13:57:31.005 > pt Mizik: Shield Down
+13:57:31.005 -tar rebounding
+13:57:31.005 -tar shield
+13:57:31.006 +tar paralysis
+13:57:31.006 > pt Mizik: paralysis
+13:57:31.006 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+13:57:31.006 | Horror overcomes Mizik's face as his body stiffens into paralysis.
+13:57:31.006 | Balance used: 1.7s.
+13:57:31.006 | [System]: Running queued equilibrium command: PURGE
+13:57:31.006 | You purge every drop of venom from your bloodstream.
+13:57:31.006 | [System]: Running queued equilibrium command: WIELD SHIELD WHIP
+13:57:31.006 | You must regain balance first.
+13:57:31.007 | wield shield whip was added to your balance queue.
+13:57:31.007 | [System]: Running queued equilibrium command: FLAY MIZIK REBOUNDING CURARE
+13:57:31.007 | You must regain balance first.
+13:57:31.007 | flay Mizik rebounding curare was added to your balance queue.
+13:57:31.007 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:31.073 L any 68 n 3
+13:57:31.073 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:31.159 -tar anorexia
+13:57:31.159 -tar paralysis
+13:57:31.159 | Mizik eats a magnesium chip.
+13:57:31.160 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:31.162 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:31.162 | Mizik lets fly at you with a snap kick.
+13:57:31.162 > pt Focused: Dunn, Mizik on me, 48% health.
+13:57:31.162 | As Mizik's blow crunches into you, you perceive that he has dealt 18.3% damage to your left leg.
+13:57:31.163 | He connects to the left leg!
+13:57:31.163 | Health lost: 872 (physical blunt).
+13:57:31.163 | Mizik balls up one fist and hammerfists you.
+13:57:31.163 | As Mizik's blow crunches into you, you perceive that he has dealt 14.8% damage to your left leg.
+13:57:31.163 | He connects to the left leg!
+13:57:31.163 | Health lost: 592 (physical blunt).
+13:57:31.163 | Mizik balls up one fist and hammerfists you.
+13:57:31.164 | As Mizik's blow crunches into you, you perceive that he has dealt 14.8% damage to your left leg.
+13:57:31.164 | He connects to the left leg!
+13:57:31.164 | Health lost: 592 (physical blunt).
+13:57:31.164 > parry left leg
+13:57:31.165 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:31.165 | Your lungs have recovered enough to smoke another mineral or plant.
+13:57:31.165 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:31.208 L any 46 n 2
+13:57:31.209 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:31.300 | You must regain balance first.
+13:57:31.300 | parry left leg was added to your balance queue.
+13:57:31.301 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:31.301 | [Curing]: RIFTEAT POTASH
+13:57:31.301 | You eat a potash crystal.
+13:57:31.301 | You feel your health and mana replenished.
+13:57:31.302 P H: Wounded, M: Full, E: Full, W: High cekdb-
+13:57:31.396 P H: Wounded, M: Full, E: Full, W: High cekdb-
+13:57:31.474 | You may eat another plant or mineral.
+13:57:31.474 P H: Wounded, M: Full, E: Full, W: High cekdb-
+13:57:31.615 P H: Wounded, M: Full, E: Full, W: High cekdb-
+13:57:31.691 +aff asthma
+13:57:31.692 +aff shadowmadness
+13:57:31.692 | Dunn's aura of weapons rebounding disappears.
+13:57:31.693 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:31.693 | Health lost: 1173 (psychic).
+13:57:31.693 | You feel a tightening sensation grow in your lungs.
+13:57:31.693 | As the weapon strikes you, you feel your sanity slipping away.
+13:57:31.693 | Your sanity begins to escape you.
+13:57:31.694 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:31.825 -aff asthma
+13:57:31.825 | Dunn takes a long drag off his pipe.
+13:57:31.825 | [Curing]: RIFTEAT AURUM
+13:57:31.825 | You eat an aurum flake.
+13:57:31.825 | Your bronchial tubes open up and your asthma is cured.
+13:57:31.826 | [Curing]: No longer prioritising the asthma affliction.
+13:57:31.826 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:31.870 > cq all
+13:57:31.911 L any 41 n 1
+13:57:31.911 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:32.003 | [System]: All queued commands cleared.
+13:57:32.003 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:32.004 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:32.004 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:32.004 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:32.005 +tar asthma
+13:57:32.006 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:32.095 | You may drink another health or mana elixir.
+13:57:32.097 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:32.204 | [Curing]: SIP HEALTH
+13:57:32.204 | You take a drink from a stone vial.
+13:57:32.204 | The elixir heals and soothes you.
+13:57:32.204 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:32.438 | A supple metallic shell of quicksilver has formed around Dunn.
+13:57:32.439 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:32.529 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:32.529 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:32.530 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:32.531 +tar slickness
+13:57:32.532 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:32.610 | You have recovered balance on all limbs.
+13:57:32.610 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:57:32.688 -tar anorexia
+13:57:32.688 | Mizik eats an aurum flake.
+13:57:32.689 -tar asthma
+13:57:32.689 -tar asthma
+13:57:32.689 | Mizik takes a long drag off his pipe.
+13:57:32.689 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:57:32.691 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:57:32.839 +tar rebounding
+13:57:32.839 | You suddenly perceive the vague outline of an aura of rebounding around Mizik.
+13:57:32.840 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:57:33.002 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:33.002 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:33.003 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:57:33.093 +tar asthma
+13:57:33.094 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:57:33.094 | Your mind is able to focus once again.
+13:57:33.095 P H: Wounded, M: High, E: Full, W: High cexkdb-
+13:57:33.253 > evade ne
+13:57:33.311 | You slip away to the northeast and successfully evade your pursuers.
+13:57:33.311 L any 58 n 1
+13:57:33.311 | A dilapidated courtyard.
+13:57:33.311 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds.
+13:57:33.312 | You see exits leading north, east, and southwest.
+13:57:33.312 | Balance used: 2.8s.
+13:57:33.312 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:33.447 | You may eat another plant or mineral.
+13:57:33.447 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:33.620 -aff shadowmadness
+13:57:33.621 | [Curing]: RIFTEAT PLUMBUM
+13:57:33.621 | You eat a plumbum flake.
+13:57:33.621 | Your sanity reestablishes itself.
+13:57:33.622 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:33.745 +aff asthma
+13:57:33.745 +aff clumsiness
+13:57:33.747 | Dunn arrives from the southwest.
+13:57:33.747 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:33.748 | Health lost: 1173 (psychic).
+13:57:33.748 | You feel a tightening sensation grow in your lungs.
+13:57:33.748 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+13:57:33.748 | You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+13:57:33.749 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:34.083 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:34.711 -tar asthma
+13:57:34.711 -tar weariness
+13:57:34.954 +tar slickness
+13:57:34.955 > parry left leg
+13:57:34.956 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:34.999 | You may utilise the tree tattoo again.
+13:57:34.999 L any 44 n 1
+13:57:35.000 | You must regain balance first.
+13:57:35.000 | parry left leg was added to your balance queue.
+13:57:35.000 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:35.128 | You may eat another plant or mineral.
+13:57:35.129 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:35.214 -aff asthma
+13:57:35.215 | [Curing]: RIFTEAT AURUM
+13:57:35.215 | You eat an aurum flake.
+13:57:35.215 | Your bronchial tubes open up and your asthma is cured.
+13:57:35.215 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:35.353 +aff prone
+13:57:35.353 > smoke malachite
+13:57:35.356 | Mizik comes flying in with a jumpkick from the southwest.
+13:57:35.356 | He slams into you, knocking you off your feet and stunning you!
+13:57:35.356 | Health lost: 1322 (physical blunt).
+13:57:35.356 | Mizik balls up one fist and hammerfists you.
+13:57:35.356 | As Mizik's blow crunches into you, you perceive that he has dealt 14.8% damage to your right leg.
+13:57:35.356 | He connects to the right leg!
+13:57:35.356 | Health lost: 570 (physical blunt).
+13:57:35.357 | Mizik balls up one fist and hammerfists you.
+13:57:35.357 > curing prioaff damagedrightleg
+13:57:35.357 | As Mizik's blow crunches into you, you perceive that he has dealt 14.8% damage to your right leg.
+13:57:35.357 | He connects to the right leg!
+13:57:35.357 | Health lost: 570 (physical blunt).
+13:57:35.358 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:35.453 | You are too stunned to be able to do anything.
+13:57:35.453 L any 100 n 2
+13:57:35.453 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:35.539 | Now prioritising the damagedrightleg affliction.
+13:57:35.539 L own 182 busy 2 burst 1 mud 98 | curing prioaff damagedrightleg
+13:57:35.541 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:35.745 -tar asthma
+13:57:35.747 -tar asthma
+13:57:35.747 | Mizik takes a long drag off his pipe.
+13:57:35.747 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:35.848 +aff slickness
+13:57:35.848 +aff depression
+13:57:35.849 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:35.849 | Health lost: 1173 (psychic).
+13:57:35.850 | You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+13:57:35.850 | As the weapon strikes you, it burns with a sickly yellow light.
+13:57:35.850 | Everything seems so pointless.
+13:57:35.850 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:35.930 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:36.084 | You have recovered balance on all limbs.
+13:57:36.084 | [Curing]: STAND
+13:57:36.084 | You are too stunned to be able to do anything.
+13:57:36.085 P H: Dying, M: High, E: Full, W: High cexkdb-
+13:57:36.086 | [System]: Running queued balance command: PARRY LEFT LEG
+13:57:36.086 | You are too stunned to be able to do anything.
+13:57:36.087 P H: Dying, M: High, E: Full, W: High cexkdb-
+13:57:36.231 > fly
+13:57:36.318 | You are too stunned to be able to do anything.
+13:57:36.318 L any 87 n 1
+13:57:36.319 P H: Dying, M: High, E: Full, W: High cexkdb-
+13:57:36.319 | You are no longer stunned.
+13:57:36.320 P H: Dying, M: High, E: Full, W: High cexkdb-
+13:57:36.538 -aff prone
+13:57:36.538 -aff slickness
+13:57:36.538 -aff depression
+13:57:36.539 | [Curing]: STAND
+13:57:36.539 | You stand up.
+13:57:36.540 | [Curing]: SMOKE REALGAR
+13:57:36.540 | You take a long drag of realgar off your pipe.
+13:57:36.540 | Your glands cease their oily secretion.
+13:57:36.540 | [Curing]: TOUCH TREE
+13:57:36.540 | You touch the tree of life tattoo.
+13:57:36.540 | Maybe things aren't so bad after all.
+13:57:36.541 P H: Dying, M: High, E: Full, W: High cexkdb-
+13:57:36.632 > fly
+13:57:36.639 | You may drink another health or mana elixir.
+13:57:36.639 L any 7 n 1
+13:57:36.640 P H: Dying, M: High, E: Full, W: High cexkdb-
+13:57:36.725 | The ring of shining metal carries you up into the skies.
+13:57:36.725 | Flying above A dilapidated courtyard.
+13:57:36.725 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds.
+13:57:36.725 | You see exits leading north, east, and southwest.
+13:57:36.725 | Balance used: 2.0s.
+13:57:36.726 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:36.727 | [Curing]: SIP HEALTH
+13:57:36.727 | You take a drink from a stone vial.
+13:57:36.727 | The elixir heals and soothes you.
+13:57:36.727 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:36.795 > fly
+13:57:36.818 | You may eat another plant or mineral.
+13:57:36.818 L any 23 n 1
+13:57:36.818 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:36.909 | You must regain balance first.
+13:57:36.909 | fly was added to your balance queue.
+13:57:36.910 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:36.987 -aff clumsiness
+13:57:36.988 | [Curing]: RIFTEAT AURUM
+13:57:36.988 | You eat an aurum flake.
+13:57:36.989 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+13:57:36.989 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:37.086 | Antoninus wanders into view directly below.
+13:57:37.087 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:37.177 | You may eat another bit of irid moss or potash.
+13:57:37.178 P H: Dying, M: High, E: Full, W: High cekdb-
+13:57:37.306 | [Curing]: RIFTEAT POTASH
+13:57:37.306 | You eat a potash crystal.
+13:57:37.306 | You feel your health and mana replenished.
+13:57:37.307 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:37.839 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:37.987 | The piercing sound sends a spike of agony into your brain, threatening to rob you of conscious thought.
+13:57:37.987 | Health lost: 547 (psychic).
+13:57:37.987 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:38.076 | Your lungs have recovered enough to smoke another mineral or plant.
+13:57:38.077 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:38.169 | A tentacle shoots up from the ground, wraps itself around you, and drags you back to earth.
+13:57:38.169 | Balance used: 1.8s.
+13:57:38.170 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:38.340 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:38.439 | You may eat another plant or mineral.
+13:57:38.439 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:38.530 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:57:38.530 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:38.608 +aff dementia
+13:57:38.609 | An all-encompassing terror suddenly comes over you.
+13:57:38.610 | You look about yourself, frenzied and wild-eyed.
+13:57:38.610 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:38.702 -aff dementia
+13:57:38.703 | [Curing]: FOCUS MIND
+13:57:38.703 | You focus your mind intently on curing your mental maladies.
+13:57:38.703 | Sanity returns to you and you are no longer demented.
+13:57:38.703 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:38.970 -tar paralysis
+13:57:38.970 -tar vertigo
+13:57:38.970 > pt Mizik: Flying!
+13:57:38.970 > queue addclear free touch tentacle Mizik
+13:57:38.970 > pt Mizik: Flying!
+13:57:38.970 R repeat round not sent (the same round waits in the game's queue: sent 0.00 s ago off balance, no queue line ran since): queue addclear free touch tentacle Mizik
+13:57:38.971 | Mizik is quickly carried up into the skies.
+13:57:38.971 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:39.021 L any 51 n 3
+13:57:39.022 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:39.109 | [System]: Queued free commands cleared.
+13:57:39.109 | [System]: Added TOUCH TENTACLE MIZIK to your free queue.
+13:57:39.109 L own 139 busy 6 burst 1 mud 49 | queue addclear free touch tentacle Mizik
+13:57:39.110 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:39.111 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:39.330 | Antoninus's aura of weapons rebounding disappears.
+13:57:39.331 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:39.467 | Antoninus takes a long drag off his pipe.
+13:57:39.468 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:39.560 | Your body has recovered enough to shrug afflictions once again.
+13:57:39.560 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:39.699 +def fangbarrier
+13:57:39.700 | The quicksilver hardens into a supple metallic shell.
+13:57:39.700 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:39.793 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:39.899 | You have recovered balance on all limbs.
+13:57:39.900 | [System]: Running queued free command: FLY
+13:57:39.900 | The ring of shining metal carries you up into the skies.
+13:57:39.900 | Flying above A dilapidated courtyard.
+13:57:39.900 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash.
+13:57:39.900 | You see exits leading north, east, and southwest.
+13:57:39.901 | Balance used: 2.0s.
+13:57:39.901 | [System]: Running queued free command: TOUCH TENTACLE MIZIK
+13:57:39.901 | You must regain balance first.
+13:57:39.901 | touch tentacle Mizik was added to your balance queue.
+13:57:39.901 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:40.361 > evade sw
+13:57:40.445 | You must regain balance first.
+13:57:40.445 L any 84 n 1
+13:57:40.445 | evade sw was added to your balance queue.
+13:57:40.446 P H: Maimed, M: Full, E: Full, W: High cekdb-
+13:57:40.539 +tar impatience
+13:57:40.539 +tar itching
+13:57:40.540 | Mizik suddenly starts scratching at an itch like mad.
+13:57:40.540 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:40.634 -tar anorexia
+13:57:40.635 | Mizik eats a plumbum flake.
+13:57:40.635 -tar slickness
+13:57:40.635 -tar bloodfire
+13:57:40.635 -tar slickness
+13:57:40.635 -tar bloodfire
+13:57:40.635 -tar slickness
+13:57:40.635 | Mizik takes some salve from a vial and rubs it on his body.
+13:57:40.636 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:41.031 | Your mind is able to focus once again.
+13:57:41.032 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:41.144 | You may drink another health or mana elixir.
+13:57:41.144 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:41.232 | [Curing]: SIP HEALTH
+13:57:41.232 | You take a drink from a stone vial.
+13:57:41.232 | The elixir heals and soothes you.
+13:57:41.233 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:41.233 | You see Mizik wheel and dive earthwards, alighting easily on the ground far below.
+13:57:41.233 | Mizik wanders into view directly below.
+13:57:41.234 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:41.442 > say *mhaldorian Duanatharan.
+13:57:41.460 | A tentacle shoots up from the ground, wraps itself around you, and drags you back to earth.
+13:57:41.460 L any 18 n 1
+13:57:41.460 | Balance used: 1.8s.
+13:57:41.461 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:41.546 | You must regain balance first.
+13:57:41.547 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:41.640 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:42.141 > l
+13:57:42.198 | A dilapidated courtyard.
+13:57:42.198 L any 57 n 1
+13:57:42.199 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. Roughly cut stones stand in a lopsided circle in this courtyard, forming a makeshift seating arrangement. Marking where a campfire has burnt out, a pile of charcoal sits in the centre of the rocks. Tufts of dry grass poke through the otherwise beaten earth at odd intervals. Narrow pools of water have collected in grooves in the dirt caused by the passage of carts through the area. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. Dunn Lichlord, Avatar of Ruin is here, hidden. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a grotesque jade scythe splattered with gore in his right. Sir Antoninus Nithilar is here. He is juggling a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash.
+13:57:42.199 | You see exits leading north, east, and southwest.
+13:57:42.200 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:42.293 | Mizik balls up one fist and hammerfists you.
+13:57:42.293 | You parry the attack with a deft manoeuvre.
+13:57:42.293 | Mizik balls up one fist and hammerfists you.
+13:57:42.293 | You parry the attack with a deft manoeuvre.
+13:57:42.294 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:42.697 +tar rebounding
+13:57:42.698 | You suddenly perceive the vague outline of an aura of rebounding around Mizik.
+13:57:42.699 P H: Wounded, M: High, E: Full, W: High cekdb-
+13:57:43.222 | You have recovered balance on all limbs.
+13:57:43.223 | [System]: Running queued balance command: TOUCH TENTACLE MIZIK
+13:57:43.223 | No such being flies in skies above or lurks in the murk of the trees.
+13:57:43.223 | Equilibrium used: 1.53s.
+13:57:43.223 | [System]: Running queued balance command: EVADE SW
+13:57:43.224 | You must regain equilibrium first.
+13:57:43.224 | evade sw was added to your equilibrium queue.
+13:57:43.224 | You must regain equilibrium first.
+13:57:43.224 | You may eat another bit of irid moss or potash.
+13:57:43.225 P H: Wounded, M: High, E: Full, W: High cxkdb-
+13:57:43.315 | [Curing]: RIFTEAT POTASH
+13:57:43.315 | You eat a potash crystal.
+13:57:43.315 | You feel your health and mana replenished.
+13:57:43.317 P H: Wounded, M: Full, E: Full, W: High cxkdb-
+13:57:43.654 > evade e
+13:57:43.698 | You must regain equilibrium first.
+13:57:43.698 L any 44 n 1
+13:57:43.698 | evade e was added to your equilibrium queue.
+13:57:43.699 P H: Wounded, M: Full, E: Full, W: High cxkdb-
+13:57:43.867 +aff clumsiness
+13:57:43.867 +aff timeloop
+13:57:43.867 > curing prioaff timeloop
+13:57:43.868 > cq all
+13:57:43.868 > shield
+13:57:43.869 | Dunn lays into you with a savage blow from a grotesque jade scythe splattered with gore.
+13:57:43.869 | Health lost: 1814 (psychic).
+13:57:43.869 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+13:57:43.869 | You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+13:57:43.869 | The world seems to grow distorted around you, as if through a thick fog.
+13:57:43.869 P H: Maimed, M: Full, E: Full, W: High cxkdb-
+13:57:43.927 -aff timeloop
+13:57:43.928 | [Curing]: RIFTEAT CUPRUM
+13:57:43.928 L any 61 n 3
+13:57:43.928 | You eat a cuprum flake.
+13:57:43.928 | You break out of the feedback loop.
+13:57:43.929 P H: Maimed, M: Full, E: Full, W: High cxkdb-
+13:57:44.008 | Now prioritising the timeloop affliction.
+13:57:44.009 L own 141 busy 4 burst 0 mud 59 | curing prioaff timeloop
+13:57:44.009 P H: Maimed, M: Full, E: Full, W: High cxkdb-
+13:57:44.010 | [System]: All queued commands cleared.
+13:57:44.010 P H: Maimed, M: Full, E: Full, W: High cxkdb-
+13:57:44.011 P H: Maimed, M: Full, E: Full, W: High cxkdb-
+13:57:44.116 > evade e
+13:57:44.158 | You must regain equilibrium first.
+13:57:44.158 L any 42 n 1
+13:57:44.159 | evade e was added to your equilibrium queue.
+13:57:44.159 P H: Maimed, M: Full, E: Full, W: High cxkdb-
+13:57:44.372 > evade e
+13:57:44.586 | You must regain equilibrium first.
+13:57:44.586 L any 214 n 1
+13:57:44.586 | evade e was added to your equilibrium queue.
+13:57:44.586 P H: Maimed, M: Full, E: Full, W: High cxkdb-
+13:57:44.589 > evade e
+13:57:44.635 | You must regain equilibrium first.
+13:57:44.635 L any 46 n 1
+13:57:44.635 | evade e was added to your equilibrium queue.
+13:57:44.635 P H: Maimed, M: High, E: Full, W: High cxkdb-
+13:57:44.769 | You have recovered equilibrium.
+13:57:44.770 | [System]: Running queued equilibrium command: EVADE E
+13:57:44.770 | You slip away to the east and successfully evade your pursuers.
+13:57:44.770 | The slave pen.
+13:57:44.770 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down beneath the darkness of night, the clouds blotting out the heavens and stars. Bound in heavy chains, a young human slave stands miserably here. An orc slave stands here, numerous whip marks across his back. A powerful young ogre slave is here, gazing skyward.
+13:57:44.770 | You see a single exit leading west.
+13:57:44.770 | Balance used: 2.8s.
+13:57:44.771 | [System]: Running queued equilibrium command: EVADE E
+13:57:44.771 | You must regain balance first.
+13:57:44.771 | evade e was added to your balance queue.
+13:57:44.771 | [System]: Running queued equilibrium command: EVADE E
+13:57:44.771 | You must regain balance first.
+13:57:44.771 | evade e was added to your balance queue.
+13:57:44.772 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:44.776 > evade e
+13:57:44.819 | You must regain balance first.
+13:57:44.819 L any 43 n 1
+13:57:44.819 | evade e was added to your balance queue.
+13:57:44.820 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:44.949 > evade e
+13:57:44.990 | You must regain balance first.
+13:57:44.990 L any 41 n 1
+13:57:44.991 | evade e was added to your balance queue.
+13:57:44.992 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:45.130 > evade e
+13:57:45.172 | You must regain balance first.
+13:57:45.172 L any 42 n 1
+13:57:45.172 | evade e was added to your balance queue.
+13:57:45.173 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:45.257 +tar asthma
+13:57:45.258 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:45.416 | You may eat another plant or mineral.
+13:57:45.417 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:45.630 -aff clumsiness
+13:57:45.631 | [Curing]: RIFTEAT AURUM
+13:57:45.631 | You eat an aurum flake.
+13:57:45.631 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+13:57:45.633 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:45.725 +tar impatience
+13:57:45.726 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:45.727 | You may drink another health or mana elixir.
+13:57:45.727 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:45.728 +tar asthma
+13:57:45.729 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:45.817 | [Curing]: SIP HEALTH
+13:57:45.817 | You take a drink from a stone vial.
+13:57:45.817 | The elixir heals and soothes you.
+13:57:45.818 P H: Wounded, M: High, E: High, W: High cekdb-
+13:57:45.913 +aff prone
+13:57:45.913 > smoke malachite
+13:57:45.913 +aff brokenrightleg
+13:57:45.914 +aff damagedrightleg
+13:57:45.914 -aff brokenrightleg
+13:57:45.916 | Mizik comes flying in with a jumpkick from the west.
+13:57:45.916 | He slams into you, knocking you off your feet and stunning you!
+13:57:45.917 | Health lost: 1322 (physical blunt).
+13:57:45.917 | Mizik balls up one fist and hammerfists you.
+13:57:45.917 | As Mizik's blow crunches into you, you perceive that he has dealt 14.8% damage to your right leg.
+13:57:45.917 | He connects to the right leg!
+13:57:45.917 | Health lost: 570 (physical blunt).
+13:57:45.917 | Mizik balls up one fist and hammerfists you.
+13:57:45.917 | As Mizik's blow crunches into you, you perceive that he has dealt 14.8% damage to your right leg.
+13:57:45.917 | He connects to the right leg!
+13:57:45.918 | Your right leg is greatly damaged from the beating.
+13:57:45.918 | Your shield completely absorbs the damage.
+13:57:45.918 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:45.977 | You are too stunned to be able to do anything.
+13:57:45.977 L any 64 n 1
+13:57:45.978 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:46.602 | You may heal another affliction.
+13:57:46.603 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:46.696 | The sense of foreboding abruptly vanishes.
+13:57:46.696 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:46.774 +aff asthma
+13:57:46.775 +aff clumsiness
+13:57:46.775 | Dunn arrives from the west.
+13:57:46.776 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:46.776 | Health lost: 1173 (psychic).
+13:57:46.776 | You feel a tightening sensation grow in your lungs.
+13:57:46.776 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+13:57:46.776 | You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+13:57:46.776 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:46.855 | You are no longer stunned.
+13:57:46.856 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:46.948 -tar anorexia
+13:57:46.948 | Mizik eats an aurum flake.
+13:57:46.949 | [Curing]: APPLY RESTORATION TO LEGS
+13:57:46.949 | You take out some salve and quickly rub it on your legs.
+13:57:46.950 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:47.003 > stand
+13:57:47.003 > evade w
+13:57:47.039 | You may eat another plant or mineral.
+13:57:47.039 L any 36 n 2
+13:57:47.039 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:47.121 | You must regain balance first.
+13:57:47.121 | stand was added to your balance queue.
+13:57:47.122 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:47.122 | You must regain balance first.
+13:57:47.122 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:47.216 -aff clumsiness
+13:57:47.216 | [Curing]: RIFTEAT AURUM
+13:57:47.216 | You eat an aurum flake.
+13:57:47.216 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+13:57:47.217 P H: Maimed, M: High, E: High, W: High cekdb-
+13:57:47.233 > stand
+13:57:47.233 > evade w
+13:57:47.274 | You must regain balance first.
+13:57:47.274 L any 41 n 2
+13:57:47.275 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:47.356 | You must regain balance first.
+13:57:47.357 P H: Maimed, M: High, E: Full, W: High cekdb-
+13:57:47.454 > stand
+13:57:47.454 > evade w
+13:57:47.459 | You have recovered balance on all limbs.
+13:57:47.459 L any 5 n 2
+13:57:47.459 | [System]: Running queued balance command: EVADE E
+13:57:47.459 | You must be standing first.
+13:57:47.459 | [System]: Running queued balance command: EVADE E
+13:57:47.459 | You must be standing first.
+13:57:47.459 | [System]: Running queued balance command: EVADE E
+13:57:47.459 | You must be standing first.
+13:57:47.460 | [System]: Running queued balance command: EVADE E
+13:57:47.460 | You must be standing first.
+13:57:47.460 | [System]: Running queued balance command: EVADE E
+13:57:47.460 | You must be standing first.
+13:57:47.460 | [System]: Running queued balance command: STAND
+13:57:47.460 | Both of your legs must be free and unhindered to do that.
+13:57:47.461 P H: Maimed, M: High, E: Full, W: High cexkdb-
+13:57:47.544 | Both of your legs must be free and unhindered to do that.
+13:57:47.545 P H: Maimed, M: High, E: Full, W: High cexkdb-
+13:57:47.545 | You must be standing first.
+13:57:47.546 P H: Maimed, M: High, E: Full, W: High cexkdb-
+13:57:47.638 | Antoninus arrives from the west.
+13:57:47.638 | A blood steed flaps in from the west with a snort.
+13:57:47.638 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+13:57:47.676 > stand
+13:57:47.676 > evade w
+13:57:47.771 | Both of your legs must be free and unhindered to do that.
+13:57:47.771 L any 95 n 2
+13:57:47.772 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+13:57:47.856 | You must be standing first.
+13:57:47.857 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+13:57:47.979 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:57:47.980 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+13:57:48.227 > l
+13:57:48.298 | The slave pen.
+13:57:48.298 L any 71 n 1
+13:57:48.298 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down beneath the darkness of night, the clouds blotting out the heavens and stars. Completely cleared of any foliage, this area is dominated by the presence of large cages of wrought iron. Tens of slaves are uncomfortably contained by the bars, in constant motion as they attempt to find some comfortable position in their overcrowded lodgings. Standing off to the side, separate cages housing the more vicious wares are wrapped in thick chains and bolted to the ground. Attached to every cage is a long list detailing the inventory contained therein. Bound in heavy chains, a young human slave stands miserably here. An orc slave stands here, numerous whip marks across his back. A powerful young ogre slave is here, gazing skyward. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. Dunn Lichlord, Avatar of Ruin is here, hidden. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a black iron shield with jade inlay in his left hand and a grotesque jade scythe splattered with gore in his right. Sir Antoninus Nithilar is here. He is juggling a Deisian stiletto. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash.
+13:57:48.299 | You see a single exit leading west.
+13:57:48.299 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+13:57:48.637 | You may eat another plant or mineral.
+13:57:48.637 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+13:57:48.728 | Antoninus's aura of weapons rebounding disappears.
+13:57:48.729 P H: Maimed, M: Full, E: Full, W: High cexkdb-
+13:57:48.822 -aff asthma
+13:57:48.822 +aff slickness
+13:57:48.822 -def fangbarrier
+13:57:48.822 +aff depression
+13:57:48.824 | Antoninus takes a long drag off his pipe.
+13:57:48.824 | [Curing]: RIFTEAT AURUM
+13:57:48.824 | You eat an aurum flake.
+13:57:48.825 | Your bronchial tubes open up and your asthma is cured.
+13:57:48.825 | Dunn delivers a lightning-fast strike to you with a grotesque jade scythe splattered with gore.
+13:57:48.825 | Health lost: 1173 (psychic).
+13:57:48.825 | The protective covering coating your skin sloughs off.
+13:57:48.825 | You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+13:57:48.825 | As the weapon strikes you, it burns with a sickly yellow light.
+13:57:48.825 | Everything seems so pointless.
+13:57:48.826 P H: Dying, M: High, E: Full, W: High cexkdb-
+13:57:48.953 -aff slickness
+13:57:48.954 | [Curing]: SMOKE REALGAR
+13:57:48.954 | You take a long drag of realgar off your pipe.
+13:57:48.955 | Your glands cease their oily secretion.
+13:57:48.955 | You suddenly perceive the vague outline of an aura of rebounding around Dunn.
+13:57:48.955 P H: Dying, M: High, E: Full, W: High cexkdb-
+13:57:49.201 > say *mhaldorian Duanatharan.
+13:57:49.245 | You may eat another bit of irid moss or potash.
+13:57:49.245 L any 44 n 1
+13:57:49.245 P H: Dying, M: High, E: Full, W: High cexkdb-
+13:57:49.334 | You must be standing first.
+13:57:49.335 P H: Dying, M: High, E: Full, W: High cexkdb-
+13:57:49.335 | [Curing]: RIFTEAT POTASH
+13:57:49.335 | You eat a potash crystal.
+13:57:49.335 | You feel your health and mana replenished.
+13:57:49.336 P H: Dying, M: Full, E: Full, W: High cexkdb-
+13:57:49.619 | You may once more epitomise martial perfection.
+13:57:49.620 P H: Dying, M: Full, E: Full, W: High cexkdb-
+13:57:49.683 -def insulation
+13:57:49.683 -def coldresist
+13:57:49.683 -def electricresist
+13:57:49.683 -def fireresist
+13:57:49.683 -def temperance
+13:57:49.683 -def groundwatch
+13:57:49.683 -def insomnia
+13:57:49.684 -aff insomnia
+13:57:49.684 -def kola
+13:57:49.684 -def levitating
+13:57:49.684 -def magicresist
+13:57:49.684 -def nightsight
+13:57:49.684 -def thirdeye
+13:57:49.684 -def poisonresist
+13:57:49.684 -def lifevision
+13:57:49.684 -def mindseye
+13:57:49.684 -def lipreading
+13:57:49.684 -def scales
+13:57:49.684 -def ghost
+13:57:49.684 -def deathsight
+13:57:49.684 -def weaving
+13:57:49.684 -def cloak
+13:57:49.684 -aff blindness
+13:57:49.684 -def blindness
+13:57:49.684 -aff deafness
+13:57:49.684 -def deafness
+13:57:49.685 -aff prone
+13:57:49.685 -aff brokenrightleg
+13:57:49.685 -aff damagedrightleg
+13:57:49.685 +aff brokenrightleg
+13:57:49.685 -aff depression
+13:57:49.686 | 
+13:57:49.686 | Mizik is surrounded in a nimbus of power as he flows flawlessly into the stance of the bear.
+13:57:49.686 | Mizik moves in towards you in a grabbing posture.
+13:57:49.686 | Mizik lifts you triumphantly into the air, then yanks you down into his raised knee with back breaking force.
+13:57:49.686 | Health lost: 1904 (physical blunt).
+13:57:49.686 | You were afflicted with blindness, damagedrightleg, deafness, and depression when you died.
+13:57:49.686 | With a sickening crunch, a bolt of pure agony erupts from your back. Your head lolls to one side and you lose all the feeling in your legs. As you crumple to the ground you realise that the throw did, indeed, snap your spine like a dry twig.
+13:57:49.687 | You have been slain by Mizik.
+13:57:49.687 | You have lost 1750 experience.
+13:57:49.687 | You store 1 ferrum, bringing the total in the rift to 5608.
+13:57:49.687 | A phantom grizzly bear falls out of your inventory.
+13:57:49.687 | A gold ink falls out of your inventory.
+13:57:49.687 | A headless corpse falls out of your inventory.
+13:57:49.706 > curing off
+13:57:49.707 > parry left leg
+13:57:49.707 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:49.755 > curing off
+13:57:49.756 | Curing disabled.
+13:57:49.756 L any 50 n 3
+13:57:49.756 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:49.798 | You are dead and cannot do that.
+13:57:49.798 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:49.877 | Curing disabled.
+13:57:49.878 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:50.206 | You may drink another health or mana elixir.
+13:57:50.207 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:50.301 | You may eat another plant or mineral.
+13:57:50.302 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:50.417 | Your lungs have recovered enough to smoke another mineral or plant.
+13:57:50.418 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:50.544 | Antoninus cocks back his arm and throws a Deisian stiletto at Mizik.
+13:57:50.545 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:57:50.545 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:50.625 -tar anorexia
+13:57:50.626 | Mizik eats an aurum flake.
+13:57:50.626 | You may utilise the tree tattoo again.
+13:57:50.626 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:50.627 +tar asthma
+13:57:50.628 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:50.795 > l
+13:57:50.836 | Titonus lifts one hand to touch an earring of Sinope.
+13:57:50.836 L any 41 n 1
+13:57:50.836 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:50.841 | The slave pen.
+13:57:50.842 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down beneath the darkness of night, the clouds blotting out the heavens and stars. Completely cleared of any foliage, this area is dominated by the presence of large cages of wrought iron. Tens of slaves are uncomfortably contained by the bars, in constant motion as they attempt to find some comfortable position in their overcrowded lodgings. Standing off to the side, separate cages housing the more vicious wares are wrapped in thick chains and bolted to the ground. Attached to every cage is a long list detailing the inventory contained therein. Bound in heavy chains, a young human slave stands miserably here. An orc slave stands here, numerous whip marks across his back. A powerful young ogre slave is here, gazing skyward. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. The twisted remains of Leviticus lie here. The nebulous form of a phantom grizzly bear lumbers here. A small gold ink lies discarded here. A headless corpse, devoid of identity, lies here. There are 2 daemonic hyenas here. Mister Pemberton, an armoured badger is here. Ruffian, a vile dingo prowls here, baring his teeth at anything that moves. Proficy Ikari, Collector of Tithes is riding on Ruffian, an Infernal dingo. His features are obscured by a protective cloth mask beneath the raised hood of a grimly taloned cloak of copper-tinged samite. He wields a blackened cavalry shield with ivory accents in his left hand and Alu, a ragged broadsword daubed in carbon in his right. Khaqith Titonus Lichlord, Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right. Rhottu, Iniquitant of Chains is here. Sir Antoninus Nithilar is here. Mizik Corten, High Sohtanate of the Inner Planes is here. His features are obscured by a mask of smeared ash. Vesk, an Acolyte of Cruelty is here. He wields a leaf-bladed ritual knife in his left hand.
+13:57:50.842 | You see a single exit leading west.
+13:57:50.883 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:50.969 | The topical remedy dissolves into your skin with no effect.
+13:57:50.969 | You may apply another salve to yourself.
+13:57:50.970 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:51.049 | Vesk sweeps a leaf-bladed ritual knife in a circle above his head, the point coming to rest aimed at Mizik. A fine crimson spray patters about the two of them, though nothing else seems to have changed.
+13:57:51.049 | Vesk kneels upon the ground, placing his hands palm down. A keening sound rises at the edge of perception, a lamentation for the damned.
+13:57:51.049 | Sand swirls into existence, scattering outward. Soon the ground is covered, and the once vital labours beneath the eternal.
+13:57:51.050 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:51.200 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:51.214 > queue addclear free w
+13:57:51.283 | [System]: Queued free commands cleared.
+13:57:51.283 L any 69 n 1
+13:57:51.283 | [System]: Added W to your free queue.
+13:57:51.283 L own 69 busy 5 burst 0 mud 65 | queue addclear free w
+13:57:51.283 | [System]: Running queued free command: W
+13:57:51.283 | A dilapidated courtyard.
+13:57:51.283 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down beneath the darkness of night, the clouds blotting out the heavens and stars.
+13:57:51.284 | You see exits leading north, east, and southwest.
+13:57:51.284 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:51.636 +tar weariness
+13:57:51.636 +tar paranoia
+13:57:51.636 +tar paralysis
+13:57:51.638 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:51.721 +tar impatience
+13:57:51.722 P H: Dead, M: Full, E: Full, W: High ex-
+13:57:52.682 -tar impatience
+13:57:52.682 -tar confusion
+13:57:52.682 -tar epilepsy
+13:57:52.682 -tar stupidity
+13:57:52.682 -tar masochism
+13:57:52.682 -tar dizziness
+13:57:52.974 P H: Dead, M: Full, E: Full, W: High ex-
+# result L | name Leviticus | oppclass Alchemist
+# stopped: we died | 3335 rows | 100.0 s

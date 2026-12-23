@@ -1,0 +1,749 @@
+##SET slowcuring
+Your affliction curing priorities for the priority set slowcuring:
+1:  lethargy, bound, voyria, calcifiedtorso, latched, unweavingspirit, icebound
+2:  mangledrightleg, asthma, daeggerimpale, wristfractures
+3:  brokenleftarm, disloyalty, transfixation, crackedribs, grievouswounds, flushings
+4:  damagedleftarm, deadening, mindravaged, pyramides
+5:  brokenrightarm, dazed, disrupted, torntendons, kkractlebrand, tension, frostbite
+6:  mildtrauma, whisperingmadness, skullfractures, crescendo
+7:  concussion, pyre
+8:  hellsight, selarnia, internalbleeding, fulminated, earworm
+9:  scalded, sandfever
+10: aeon, timeloop, fratricide
+11: hypothermia, horror, pressure
+12: manaleech, webbed, retribution, diminished
+13: itching, paralysis, fear
+14: temperedphlegmatic
+15: temperedmelancholic, tonguetied
+16: recklessness
+17: slashedthroat, sleeping, temperedcholeric
+18: pacified, frozen
+19: brokenrightleg, nausea, impaled
+20: stuttering, mycalium
+21: paranoia, burning, prone
+22: damagedhead, dementia
+23: agoraphobia, heartseed
+24: damagedrightleg, healthleech, stridulating
+25: brokenleftleg, damagedrightarm, damagedleftleg, mangledhead, serioustrauma, mangledrightarm, mangledleftarm, 
+mangledleftleg, entangled, lovers, confusion, epilepsy, justice, laceratedthroat, peace, shyness, dizziness, slickness, 
+weariness, scytherus, haemophilia, clumsiness, hallucinations, anorexia, masochism, impatience, stupidity, generosity, 
+addiction, loneliness, claustrophobia, vertigo, hypersomnia, shivering, sensitivity, hypochondria, darkshade, 
+dissonance, temperedsanguine, spiritburn, tenderskin, guilt, indifference, shadowmadness, parasite, depression, 
+crushedthroat, calcifiedskull, unweavingbody, unweavingmind, rebbies, exhaustion
+26: blindness, deafness
+Affs with priority 26 are ignored.
+##SET waterlord
+Your affliction curing priorities for the priority set waterlord:
+1:  aeon, peace, scytherus, anorexia, hypochondria, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, 
+prone, disrupted, latched, icebound
+2:  entangled, hellsight, slickness, daeggerimpale, impaled, heartseed, spiritburn, tenderskin, guilt, crushedthroat, 
+calcifiedskull, calcifiedtorso
+3:  brokenrightleg, brokenleftleg, lovers, pacified, asthma, weariness, clumsiness, healthleech, stupidity, manaleech, 
+sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, temperedphlegmatic, 
+skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  paralysis, damagedrightleg, damagedleftleg, epilepsy, nausea, recklessness, addiction, deadening, lethargy, 
+hypothermia, timeloop, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium, pyre
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, masochism, vertigo, hypersomnia, 
+shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedhead, mildtrauma, mangledrightarm, mangledleftarm, hallucinations, impatience, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied
+8:  damagedrightarm, damagedleftarm, serioustrauma, mangledrightleg, mangledleftleg, burning, internalbleeding, 
+pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, darkshade, sandfever
+10: selarnia, fratricide
+11: haemophilia, stuttering
+12: parasite, diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: confusion, indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26: blindness, deafness
+Affs with priority 26 are ignored.
+##SET general
+Your affliction curing priorities for the priority set general:
+1:  paralysis, mangledhead, serioustrauma, peace, anorexia, bound, voyria, timeloop, latched, unweavingspirit, icebound
+2:  mangledrightleg, mangledleftleg, confusion, impatience, daeggerimpale, heartseed, spiritburn, tenderskin, guilt, 
+wristfractures, crushedthroat, calcifiedskull, calcifiedtorso, unweavingbody, unweavingmind
+3:  damagedhead, mildtrauma, damagedrightleg, damagedleftleg, lovers, pacified, asthma, nausea, weariness, haemophilia, 
+clumsiness, hallucinations, healthleech, recklessness, stupidity, sensitivity, lethargy, disloyalty, darkshade, 
+transfixation, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, temperedphlegmatic, crackedribs, 
+retribution, shadowmadness, parasite, depression, grievouswounds
+4:  brokenrightleg, brokenleftleg, epilepsy, scytherus, addiction, deadening, hypochondria, hypothermia, mindravaged, 
+mycalium
+5:  itching, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, masochism, vertigo, hypersomnia, 
+shivering, frozen, disrupted, torntendons, scalded, kkractlebrand, tension, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, generosity, agoraphobia, loneliness, 
+claustrophobia, whisperingmadness, skullfractures, flushings, rebbies, crescendo
+7:  concussion, dementia, paranoia, horror, tonguetied, pyre
+8:  hellsight, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, slickness, sandfever
+10: aeon, selarnia, fratricide
+11: stuttering, pressure
+12: manaleech, webbed, diminished
+13: fear
+14:
+15:
+16:
+17: sleeping
+18:
+19: impaled
+20: indifference
+21: prone
+22:
+23:
+24: stridulating
+25: entangled, exhaustion
+26: blindness, deafness
+Affs with priority 26 are ignored.
+##SET depthswalker
+Your affliction curing priorities for the priority set depthswalker:
+1:  paralysis, slickness, spiritburn, tenderskin, guilt, timeloop, calcifiedskull, calcifiedtorso, latched, icebound
+2:  aeon, anorexia, shivering, frozen, sleeping, voyria, heartseed, prone
+3:  mangledrightleg, mangledleftleg, asthma, scytherus, stupidity, crushedthroat, grievouswounds
+4:  damagedrightleg, damagedleftleg, impatience, unweavingbody, unweavingmind, unweavingspirit, mindravaged, sandfever
+5:  brokenrightleg, brokenleftleg, hypochondria, timeflux, hypothermia, kkractlebrand, pressure, flushings, mycalium, 
+frostbite
+6:  mangledrightarm, mangledleftarm, skullfractures, horror, tension, pyramides, crescendo
+7:  damagedrightarm, damagedleftarm, hellsight, torntendons, tonguetied, rebbies, pyre
+8:  brokenrightarm, brokenleftarm, internalbleeding, fulminated, earworm
+9:  dizziness, weariness, haemophilia, darkshade
+10: mildtrauma, serioustrauma, lethargy, fratricide
+11: damagedhead, mangledhead, peace, shadowmadness
+12: clumsiness, healthleech, sensitivity, retribution, parasite, depression, diminished
+13: concussion, entangled, bound, daeggerimpale, impaled, transfixation, webbed
+14: nausea, addiction, disrupted
+15: itching, lovers, epilepsy, pacified
+16: hallucinations, recklessness, agoraphobia, claustrophobia, hypersomnia, scalded
+17: manaleech, paranoia, whisperingmadness, wristfractures, crackedribs
+18: justice, generosity, vertigo, temperedmelancholic, temperedcholeric, temperedsanguine, temperedphlegmatic
+19: shyness, deadening, disloyalty, dissonance
+20: confusion, dementia, loneliness, degenerate
+21: slashedthroat, laceratedthroat, selarnia, stuttering, burning, deteriorate
+22: fear, dazed, masochism
+23: blackout
+24: stridulating
+25: indifference, exhaustion
+26: blindness, deafness
+Affs with priority 26 are ignored.
+##SET sentinel
+Your affliction curing priorities for the priority set sentinel:
+1:  paralysis, aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, 
+prone, disrupted, latched, icebound
+2:  entangled, hellsight, asthma, haemophilia, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, 
+tenderskin, guilt, crushedthroat, calcifiedskull, calcifiedtorso
+3:  brokenrightleg, brokenleftleg, damagedleftleg, lovers, confusion, pacified, slickness, clumsiness, healthleech, 
+stupidity, manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, 
+temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, 
+lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, masochism, vertigo, hypersomnia, 
+shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+10: selarnia, fratricide
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26:
+Affs with priority 26 are ignored.
+##SET occultist
+Your affliction curing priorities for the priority set occultist:
+1:  paralysis, aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, 
+prone, disrupted, latched, icebound
+2:  entangled, hellsight, slickness, asthma, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, 
+tenderskin, guilt, crushedthroat, calcifiedskull, calcifiedtorso
+3:  brokenrightleg, brokenleftleg, damagedleftleg, lovers, confusion, pacified, clumsiness, healthleech, stupidity, 
+manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, 
+temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, 
+lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, haemophilia, masochism, vertigo, 
+hypersomnia, shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+10: selarnia, fratricide
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26:
+Affs with priority 26 are ignored.
+##SET alchemist
+Your affliction curing priorities for the priority set alchemist:
+1:  paralysis, aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, 
+prone, disrupted, latched, icebound
+2:  entangled, hellsight, slickness, asthma, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, 
+tenderskin, guilt, crushedthroat, calcifiedskull, calcifiedtorso
+3:  brokenrightleg, brokenleftleg, damagedleftleg, lovers, confusion, pacified, clumsiness, healthleech, stupidity, 
+manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, 
+temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, 
+lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, haemophilia, masochism, vertigo, 
+hypersomnia, shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+10: selarnia, fratricide
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26:
+Affs with priority 26 are ignored.
+##SET apostate
+Your affliction curing priorities for the priority set apostate:
+1:  paralysis, aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, 
+prone, disrupted, latched, icebound
+2:  entangled, hellsight, slickness, asthma, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, 
+tenderskin, guilt, crushedthroat, calcifiedskull, calcifiedtorso
+3:  brokenrightleg, brokenleftleg, damagedleftleg, lovers, confusion, pacified, clumsiness, healthleech, stupidity, 
+manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, 
+temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, 
+lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, haemophilia, masochism, vertigo, 
+hypersomnia, shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+10: selarnia, fratricide
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26:
+Affs with priority 26 are ignored.
+##SET bashing
+Your affliction curing priorities for the priority set bashing:
+1:  paralysis, aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, 
+prone, disrupted, latched, icebound
+2:  entangled, hellsight, slickness, asthma, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, 
+tenderskin, guilt, crushedthroat, calcifiedskull, calcifiedtorso
+3:  brokenrightleg, brokenleftleg, damagedleftleg, lovers, confusion, pacified, clumsiness, healthleech, stupidity, 
+manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, 
+temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, 
+lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, haemophilia, masochism, vertigo, 
+hypersomnia, shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+10: selarnia, fratricide
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26: blindness
+Affs with priority 26 are ignored.
+##SET knights
+Your affliction curing priorities for the priority set knights:
+1:  aeon, peace, slickness, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, 
+prone, disrupted, latched, icebound
+2:  entangled, hellsight, daeggerimpale, impaled, heartseed, spiritburn, tenderskin, guilt, crushedthroat, 
+calcifiedskull, calcifiedtorso
+3:  paralysis, brokenrightleg, brokenleftleg, lovers, confusion, pacified, nausea, weariness, clumsiness, healthleech, 
+stupidity, manaleech, sensitivity, hypochondria, disloyalty, dissonance, temperedmelancholic, temperedcholeric, 
+temperedsanguine, temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, timeloop, 
+grievouswounds
+4:  epilepsy, haemophilia, recklessness, impatience, addiction, deadening, lethargy, darkshade, hypothermia, parasite, 
+unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium, pyre
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, masochism, vertigo, hypersomnia, 
+shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedhead, mildtrauma, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, loneliness, 
+claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedrightleg, damagedleftleg, mangledhead, concussion, asthma, dementia, paranoia, horror, depression, tonguetied
+8:  damagedrightarm, damagedleftarm, serioustrauma, mangledrightleg, mangledleftleg, burning, internalbleeding, 
+pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, sandfever
+10: selarnia
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: fratricide, exhaustion
+26: blindness, deafness
+Affs with priority 26 are ignored.
+##SET paladin
+Your affliction curing priorities for the priority set paladin:
+1:  paralysis, brokenrightleg, brokenleftleg, aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, 
+transfixation, voyria, webbed, prone, disrupted, latched, icebound
+2:  entangled, hellsight, slickness, asthma, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, 
+tenderskin, crushedthroat, calcifiedskull, calcifiedtorso
+3:  damagedleftleg, lovers, confusion, pacified, clumsiness, healthleech, stupidity, manaleech, sensitivity, disloyalty,
+dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, temperedphlegmatic, guilt, skullfractures, 
+wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, 
+lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, haemophilia, masochism, vertigo, 
+hypersomnia, shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+10: selarnia, fratricide
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26:
+Affs with priority 26 are ignored.
+##SET serpent
+Your affliction curing priorities for the priority set serpent:
+1:  hypochondria, latched, icebound
+2:  aeon, peace, hypothermia, calcifiedskull, calcifiedtorso, unweavingbody(4), unweavingbody
+3:  paralysis, pacified, slickness, scytherus, sleeping, heartseed, guilt, grievouswounds
+4:  anorexia, impatience, unweavingspirit, mindravaged, sandfever, pyre
+5:  itching, fear, dazed, prone, disrupted, timeloop, crushedthroat, kkractlebrand, flushings, mycalium, frostbite
+6:  entangled, bound, daeggerimpale, impaled, transfixation, webbed, retribution, shadowmadness, depression, pyramides, 
+crescendo
+7:  brokenrightleg, brokenleftleg, asthma, weariness, clumsiness, sensitivity, voyria, parasite, tonguetied, rebbies
+8:  damagedrightleg, damagedleftleg, mangledrightleg, mangledleftleg, confusion, epilepsy, nausea, recklessness, 
+masochism, stupidity, internalbleeding, skullfractures, unweavingmind, fulminated, earworm
+9:  mangledhead, dizziness, hallucinations, healthleech, addiction, vertigo, hypersomnia, darkshade, crackedribs
+10: brokenrightarm, brokenleftarm, dementia, paranoia, torntendons, horror
+11: damagedleftarm, haemophilia, lethargy, whisperingmadness, spiritburn, tenderskin, wristfractures
+12: damagedhead, concussion, hellsight, shyness, diminished
+13: damagedrightarm, manaleech
+14: mangledrightarm, mangledleftarm, lovers, deadening, dissonance, temperedmelancholic, temperedcholeric, 
+temperedsanguine, temperedphlegmatic
+15: shivering, frozen, disloyalty
+16: justice, generosity, agoraphobia, loneliness, claustrophobia, scalded, tension
+17: mildtrauma, serioustrauma, pressure
+18:
+19: slashedthroat, laceratedthroat, stuttering, burning
+20: selarnia, indifference
+21:
+22:
+23:
+24: stridulating
+25: fratricide, exhaustion
+26: blindness, deafness
+Affs with priority 26 are ignored.
+##SET pariah
+Your affliction curing priorities for the priority set pariah:
+1:  paralysis, aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, 
+prone, disrupted, latched, icebound
+2:  entangled, hellsight, slickness, asthma, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, 
+tenderskin, guilt, crushedthroat, calcifiedskull, calcifiedtorso
+3:  brokenrightleg, brokenleftleg, damagedleftleg, lovers, confusion, pacified, clumsiness, healthleech, stupidity, 
+manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, 
+temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, 
+lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, haemophilia, masochism, vertigo, 
+hypersomnia, shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+10: selarnia, fratricide
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26:
+Affs with priority 26 are ignored.
+##SET druid
+Your affliction curing priorities for the priority set druid:
+1:  aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, prone, 
+disrupted, latched, icebound
+2:  entangled, hellsight, asthma, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, tenderskin, 
+guilt, crushedthroat, calcifiedskull, calcifiedtorso
+3:  paralysis, brokenrightleg, brokenleftleg, damagedleftleg, lovers, confusion, pacified, slickness, clumsiness, 
+healthleech, stupidity, manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, 
+temperedsanguine, temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, 
+grievouswounds
+4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, 
+lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, haemophilia, masochism, vertigo, 
+hypersomnia, shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+10: selarnia, fratricide
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26:
+Affs with priority 26 are ignored.
+##SET shikudo
+Your affliction curing priorities for the priority set shikudo:
+1:  aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, prone, 
+disrupted, latched, icebound
+2:  entangled, hellsight, daeggerimpale, impaled, heartseed, spiritburn, tenderskin, guilt, crushedthroat, 
+calcifiedskull, calcifiedtorso
+3:  paralysis, brokenrightleg, brokenleftleg, damagedhead, mangledhead, serioustrauma, lovers, pacified, slickness, 
+weariness, clumsiness, healthleech, stupidity, manaleech, frozen, sensitivity, disloyalty, dissonance, 
+temperedmelancholic, temperedcholeric, temperedsanguine, temperedphlegmatic, skullfractures, wristfractures, 
+crackedribs, torntendons, retribution, grievouswounds
+4:  epilepsy, nausea, recklessness, impatience, addiction, deadening, shivering, lethargy, hypothermia, timeloop, 
+unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium, pyre
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, masochism, vertigo, hypersomnia, 
+hypochondria, scalded, kkractlebrand, pressure, frostbite
+6:  mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, loneliness, claustrophobia, shadowmadness,
+tension, flushings, rebbies, crescendo
+7:  concussion, asthma, dementia, paranoia, horror, depression, tonguetied
+8:  mangledrightleg, mangledleftleg, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, darkshade, sandfever
+10: selarnia, fratricide
+11: haemophilia, stuttering
+12: parasite, diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: confusion, indifference
+21:
+22:
+23:
+24: stridulating
+25: mildtrauma, damagedrightarm, damagedleftarm, damagedrightleg, damagedleftleg, exhaustion
+26: blindness, deafness
+Affs with priority 26 are ignored.
+##SET runewarden
+Your affliction curing priorities for the priority set runewarden:
+1:  aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, prone, 
+disrupted, latched, icebound
+2:  entangled, hellsight, slickness, daeggerimpale, impaled, heartseed, spiritburn, tenderskin, guilt, crushedthroat, 
+calcifiedskull, calcifiedtorso
+3:  brokenrightleg, brokenleftleg, mildtrauma, serioustrauma, lovers, pacified, weariness, clumsiness, healthleech, 
+stupidity, manaleech, frozen, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, 
+temperedsanguine, temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, 
+grievouswounds
+4:  paralysis, damagedrightleg, damagedleftleg, epilepsy, nausea, recklessness, addiction, deadening, shivering, 
+lethargy, hypothermia, timeloop, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium, pyre
+5:  itching, fear, brokenrightarm, brokenleftarm, damagedhead, dazed, justice, shyness, dizziness, masochism, vertigo, 
+hypersomnia, hypochondria, scalded, kkractlebrand, pressure, frostbite
+6:  mangledrightarm, mangledleftarm, hallucinations, impatience, generosity, agoraphobia, loneliness, claustrophobia, 
+shadowmadness, tension, flushings, rebbies, crescendo
+7:  mangledhead, concussion, asthma, dementia, paranoia, horror, depression, tonguetied
+8:  damagedrightarm, damagedleftarm, mangledrightleg, mangledleftleg, burning, internalbleeding, pyramides, fulminated, 
+earworm
+9:  slashedthroat, laceratedthroat, darkshade, sandfever, fratricide
+10: selarnia
+11: haemophilia, stuttering
+12: parasite, diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: confusion, indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26: blindness, deafness
+Affs with priority 26 are ignored.
+##SET priest
+Your affliction curing priorities for the priority set priest:
+1:  paralysis, aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, 
+prone, disrupted, latched, icebound
+2:  entangled, hellsight, slickness, asthma, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, 
+tenderskin, guilt, crushedthroat, calcifiedskull, calcifiedtorso
+3:  brokenrightleg, brokenleftleg, damagedleftleg, lovers, confusion, pacified, clumsiness, healthleech, stupidity, 
+manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, 
+temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, 
+lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, haemophilia, masochism, vertigo, 
+hypersomnia, shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+10: selarnia, fratricide
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26:
+Affs with priority 26 are ignored.
+##SET unnamable
+Your affliction curing priorities for the priority set unnamable:
+1:  paralysis, aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, 
+prone, disrupted, latched, icebound
+2:  entangled, hellsight, slickness, asthma, recklessness, impatience, daeggerimpale, impaled, heartseed, spiritburn, 
+tenderskin, guilt, crushedthroat, calcifiedskull, calcifiedtorso
+3:  brokenrightleg, brokenleftleg, damagedleftleg, lovers, confusion, pacified, clumsiness, healthleech, stupidity, 
+manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, 
+temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  damagedrightleg, mangledrightleg, mangledleftleg, epilepsy, nausea, weariness, addiction, deadening, hypochondria, 
+lethargy, darkshade, hypothermia, unweavingbody, unweavingmind, unweavingspirit, mindravaged, mycalium
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, haemophilia, masochism, vertigo, 
+hypersomnia, shivering, frozen, scalded, kkractlebrand, pressure, frostbite
+6:  damagedrightarm, damagedleftarm, mangledrightarm, mangledleftarm, hallucinations, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  damagedhead, mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied, pyre
+8:  mildtrauma, serioustrauma, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, parasite, timeloop, sandfever
+10: selarnia, fratricide
+11: stuttering
+12: diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26:
+Affs with priority 26 are ignored.
+##SET blademaster
+Your affliction curing priorities for the priority set blademaster:
+1:  latched, icebound
+2:  aeon, entangled, peace, bound, daeggerimpale, impaled, sleeping, transfixation, voyria, webbed, heartseed, prone, 
+disrupted, hypothermia, calcifiedskull, calcifiedtorso, unweavingbody(4), unweavingbody(5), unweavingbody(3), 
+unweavingmind(5), unweavingmind(4), unweavingmind(3)
+3:  paralysis, pacified, slickness, scytherus, grievouswounds
+4:  anorexia, impatience, timeloop, unweavingspirit, mindravaged, sandfever
+5:  itching, fear, dazed, hypochondria, crushedthroat, kkractlebrand, flushings, mycalium, frostbite
+6:  retribution, shadowmadness, depression, pyramides, crescendo
+7:  brokenrightleg, brokenleftleg, asthma, weariness, clumsiness, sensitivity, parasite, tonguetied, rebbies
+8:  damagedrightleg, damagedleftleg, mangledhead, mangledrightleg, mangledleftleg, confusion, epilepsy, nausea, 
+recklessness, masochism, stupidity, internalbleeding, guilt, skullfractures, pyre, fulminated, earworm
+9:  dizziness, hallucinations, healthleech, addiction, vertigo, hypersomnia, burning(3), burning(5), burning(4), 
+burning(2), burning, darkshade, crackedribs, horror(3), horror(5), horror(4), horror(2), pyre(2), pyre(3)
+10: brokenrightarm, brokenleftarm, dementia, paranoia, torntendons, horror
+11: haemophilia, lethargy, whisperingmadness, spiritburn, tenderskin, wristfractures
+12: concussion, hellsight, shyness, diminished
+13: manaleech
+14: mangledrightarm, mangledleftarm, lovers, deadening, dissonance, temperedmelancholic, temperedcholeric, 
+temperedsanguine, temperedphlegmatic
+15: shivering, frozen, disloyalty
+16: justice, generosity, agoraphobia, loneliness, claustrophobia, scalded, tension
+17: serioustrauma
+18:
+19: slashedthroat, laceratedthroat, stuttering
+20: selarnia
+21:
+22:
+23:
+24: stridulating
+25: indifference, pressure, unweavingbody(2), unweavingbody, unweavingmind(2), unweavingmind, fratricide, exhaustion
+26: blindness, deafness, damagedhead, mildtrauma, damagedrightarm, damagedleftarm, insomnia
+Affs with priority 26 are ignored.
+##SET bash
+Your affliction curing priorities for the priority set bash:
+1:  latched, icebound
+2:  aeon, entangled, peace, scytherus, bound, daeggerimpale, impaled, sleeping, transfixation, voyria, webbed, 
+heartseed, prone, disrupted, hypothermia, calcifiedskull, calcifiedtorso, unweavingbody(5), unweavingbody(4), 
+unweavingbody(3), unweavingmind(3), unweavingmind(5), unweavingmind(4)
+3:  paralysis, pacified, slickness, anorexia, grievouswounds
+4:  brokenrightarm, brokenleftarm, brokenrightleg, brokenleftleg, impatience, burning(5), timeloop, unweavingspirit, 
+mindravaged, sandfever
+5:  itching, fear, damagedrightarm, damagedleftarm, damagedrightleg, damagedleftleg, mangledrightarm, mangledleftarm, 
+mangledrightleg, mangledleftleg, dazed, crushedthroat, kkractlebrand, flushings, mycalium, pyre(3), frostbite
+6:  clumsiness, healthleech, recklessness, burning(4), sensitivity, hypochondria, depression, pyramides, crescendo
+7:  asthma, weariness, parasite, tonguetied, rebbies
+8:  damagedhead, mangledhead, epilepsy, nausea, internalbleeding, guilt, fulminated, earworm
+9:  dizziness, burning(3), burning(2), burning, darkshade, horror(3), horror(5), horror(4), horror(2), pyre(2), pyre
+10:
+11: haemophilia, spiritburn
+12: confusion, diminished
+13:
+14: dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, temperedphlegmatic
+15: shivering, frozen, disloyalty
+16:
+17:
+18:
+19: slashedthroat, laceratedthroat, stuttering
+20: mildtrauma, serioustrauma, concussion, selarnia, skullfractures, wristfractures, crackedribs, torntendons, scalded
+21:
+22:
+23:
+24: stridulating
+25: lovers, justice, hellsight, shyness, hallucinations, dementia, masochism, stupidity, generosity, addiction, 
+deadening, manaleech, paranoia, agoraphobia, loneliness, claustrophobia, vertigo, hypersomnia, lethargy, 
+whisperingmadness, tenderskin, horror, indifference, retribution, shadowmadness, tension, pressure, unweavingbody(2), 
+unweavingbody, unweavingmind(2), unweavingmind, fratricide, exhaustion
+26: blindness, deafness, insomnia
+Affs with priority 26 are ignored.
+##SET infernal
+Your affliction curing priorities for the priority set infernal:
+1:  aeon, peace, scytherus, anorexia, bound, whisperingmadness, sleeping, transfixation, voyria, webbed, prone, 
+disrupted, latched, icebound
+2:  entangled, hellsight, daeggerimpale, impaled, heartseed, spiritburn, tenderskin, guilt, crushedthroat, 
+calcifiedskull, calcifiedtorso
+3:  paralysis, brokenrightleg, brokenleftleg, lovers, pacified, slickness, asthma, weariness, clumsiness, healthleech, 
+stupidity, manaleech, sensitivity, disloyalty, dissonance, temperedmelancholic, temperedcholeric, temperedsanguine, 
+temperedphlegmatic, skullfractures, wristfractures, crackedribs, torntendons, retribution, grievouswounds
+4:  epilepsy, nausea, recklessness, addiction, deadening, lethargy, hypothermia, timeloop, unweavingbody, unweavingmind,
+unweavingspirit, mindravaged, mycalium, pyre
+5:  itching, fear, brokenrightarm, brokenleftarm, dazed, justice, shyness, dizziness, masochism, vertigo, hypersomnia, 
+shivering, frozen, hypochondria, scalded, kkractlebrand, pressure, frostbite
+6:  damagedhead, mildtrauma, mangledrightarm, mangledleftarm, hallucinations, impatience, generosity, agoraphobia, 
+loneliness, claustrophobia, shadowmadness, tension, flushings, rebbies, crescendo
+7:  mangledhead, concussion, dementia, paranoia, horror, depression, tonguetied
+8:  serioustrauma, mangledrightleg, mangledleftleg, burning, internalbleeding, pyramides, fulminated, earworm
+9:  slashedthroat, laceratedthroat, darkshade, sandfever
+10: selarnia, fratricide
+11: haemophilia, stuttering
+12: parasite, diminished
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20: confusion, indifference
+21:
+22:
+23:
+24: stridulating
+25: exhaustion
+26: blindness, deafness, damagedrightarm, damagedleftarm, damagedrightleg, damagedleftleg
+Affs with priority 26 are ignored.

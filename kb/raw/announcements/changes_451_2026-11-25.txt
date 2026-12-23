@@ -1,0 +1,16 @@
+# Source: the game's news board changes, post 451, public API https://api.achaea.com/news/changes/451.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-11-25 01:08 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Wednesday, the 25th of November, and the following changes have been implemented:
+
+ - Strongholds with irregular troop distribution or more troops than should be possible have been corrected to comply with the rules as they should.
+
+ - After successfully assaulting a stronghold, troops will now return to your legions and the stronghold will have a grace period of 10 minutes before anyone else can assault it.
+
+ - Mine and stronghold assault/defence messages now include the losses your troops sustained.
+
+ - Dormant players' soldiers have lost the will to protect strongholds.
+
+Published by my decree on the 7th of Miraman, in the year 1020 AF.

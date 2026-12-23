@@ -1,0 +1,1149 @@
+You move over to block the east exit.
+7201h, 8005m, 34690e, 32559w cexkdb -    0 0 0-0 0-0
+(Party): You say, "East blocked."
+7201h, 8005m, 34690e, 32559w cexkdb -    0 0 0-0 0-0
+Ethereal bonds flash forth to bind Salisa as her gaze falls upon a nairat rune.
+Salisa's eyes close suddenly as she falls asleep.
+Salisa's limbs lock up as her eyes meet an inguz rune on a totem.
+Armali's eyes uncloud as a wunjo rune heals her blindness.
+Ethereal bonds flash forth to bind Armali as her gaze falls upon a nairat rune.
+Armali's eyes close suddenly as she falls asleep.
+Armali's limbs lock up as her eyes meet an inguz rune on a totem.
+Armali and Salisa arrive, following Crixos from the east.
+Crixos's eyes uncloud as a wunjo rune heals his blindness.
+Ethereal bonds flash forth to bind Crixos as his gaze falls upon a nairat rune.
+Crixos's eyes close suddenly as he falls asleep.
+Crixos's limbs lock up as his eyes meet an inguz rune on a totem.
+[here - Salisa, Armali, and Crixos (3)]
+7201h, 8005m, 34690e, 32559w cexkdb -    0 0 0-0 0-0
+
+ --- got aff sleep ---
+ --- got aff prone ---
+ --- got aff paralyse ---
+You raise your hands dramatically and summon an icewall to the east.
+Equilibrium used: 2.97s.
+7201h, 7939m, 34690e, 32539w cxkdb -    0 0 0-0 0-0(-66m, 0.8%) 
+(Party): You say, "Paralysis on Crixos."
+7201h, 7939m, 34690e, 32539w cxkdb -    0 0 0-0 0-0
+(Party): You say, "Icewall east."
+7201h, 7939m, 34690e, 32539w cxkdb -    0 0 0-0 0-0
+
+A small cry escapes the lips of the sleeping Salisa.
+7201h, 7939m, 34690e, 32539w cxkdb -    0 0 0-0 0-0
+Salisa opens her eyes and yawns mightily.
+7201h, 7939m, 34700e, 32539w cxkdb -    0 0 0-0 0-0
+
+Salisa eats a bloodroot leaf.
+Salisa clenches her fists and grits her teeth.
+7201h, 7939m, 34700e, 32539w cxkdb -    0 0 0-0 0-0 (0 malachite left)
+You feel an aura of rebounding surround you.
+7201h, 7929m, 34700e, 32539w cxkdb -    0 0 0-0 0-0
+A razor-beaked falcon rips out a chunk of your flesh with its beak.
+Health lost: 131 (physical blunt).
+7070h, 7929m, 34700e, 32563w cxkdb -    0 0 0-0 0-0(-131h, 1.8%) 
+
+[Curing]: CLOT 5
+Desitru ceases to prop up a tall totem pole.
+Desitru's aura of weapons rebounding disappears.
+Desitru ceases to wield a runic totem.
+Desitru begins to wield a Scimitar of Eagles in his left hand.
+Desitru begins to wield a Scimitar of Eagles in his right hand.
+Desitru razes Crixos's aura of rebounding with a Scimitar of Eagles.
+Desitru swings a Scimitar of Eagles at Crixos with all his might.
+Crixos wakes up with a gasp of pain.
+ --- lost aff sleep ---
+Desitru moves in to engage Crixos.
+7070h, 7889m, 34700e, 32554w cxkdb -    0 0 0-0 0-0
+(Party): Desitru says, "Weariness on Crixos."
+7070h, 7889m, 34700e, 32554w cxkdb -    0 0 0-0 0-0
+
+ --- got aff vernalius ---
+Desitru takes a long drag off his pipe.
+[Crixos ATE BLOODROOT]
+ --- lost aff paralyse ---
+Crixos clenches his fists and grits his teeth.
+Crixos takes a long drag off his pipe.
+7070h, 7889m, 34700e, 32554w cxkdb -    0 0 0-0 0-0
+You have recovered equilibrium.
+With astonishing quickness, a diminutive homunculus resembling Armali moves to block your egress.
+Balance used: 1.0s. (2.954s)
+Salisa has writhed free of her entanglement by ropes.
+7070h, 7889m, 34650e, 32554w cekdb -    0 0 0-0 0-0
+Salisa stands up.
+7070h, 7889m, 34650e, 32554w cekdb -    0 0 0-0 0-0
+AFF| PARALYSIS
+
+With a deadly grace Salisa begins to circle you, rapier poised and ready to strike.
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+You have been afflicted with paralysis.
+The staccato song of an oceanic rapier wreathed in an azurite storm punctuates a flurry of blows as 
+Salisa's blade pursues you relentlessly.
+The anti-weapon field surrounding you shatters under the flurry of strikes.
+7070h, 7889m, 34650e, 32554w cekdb [par]-    0 0 0-0 0-0
+Lethe, a great white bat wounds Salisa with a glancing cut.
+[Lethe] Lethe is back - auto fetch and whistle on. (0.117s)
+7070h, 7889m, 34650e, 32554w cekdb [par]-    0 0 0-0 0-0
+AFF| PARALYSIS
+
+Salisa eats a kola nut.
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+[Curing]: No longer prioritising the paralysis affliction.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+Now prioritising the paralysis affliction. (0 malachite left)
+7070h, 7889m, 34650e, 32554w cekdb -    0 0 0-0 0-0
+
+Belaziel leaps in from the east.
+[here - Belaziel (1)]
+7070h, 7889m, 34650e, 32554w cekdb -    0 0 0-0 0-0
+You remove 1 magnesium, bringing the total in the rift to 2338.
+7070h, 7889m, 34650e, 32554w cekdb -    0 0 0-0 0-0
+Armali opens her eyes and stretches languidly, a smile on her face.
+Armali clenches her fists and grits her teeth.
+7070h, 7889m, 34650e, 32554w cekdb -    0 0 0-0 0-0
+
+You have recovered balance on all limbs.
+You bunch your powerful muscles and launch yourself in a majestic leap eastwards.(svof): Added 
+'order loyals follow me' to the dofree queue.
+Mountain path.
+The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms 
+the area with a thick, palpable vapour. Vines have overtaken this location. The morning sun 
+struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. A sigil in 
+the shape of a small, rectangular monolith is on the ground. A scruffy cliff gerbil snuffles 
+inconspicuously here. An icewall is here, blocking passage to the west.
+You see exits leading east and west.
+Balance used: 1.0s.
+(Party): Desitru says, "Paralysis and weariness on Crixos."
+7070h, 7889m, 34598e, 32554w cekdb -    0 0 0-0 0-0
+
+ --- got aff paralyse ---
+Your lungs have recovered enough to smoke another mineral or plant. (1.525s)
+7070h, 7889m, 34598e, 32554w cekdb -    0 0 0-0 0-0
+You may eat another plant or mineral.
+7070h, 7889m, 34598e, 32554w cekdb -    0 0 0-0 0-0
+A razor-beaked falcon swoops down from the skies to land beside you.
+7070h, 7889m, 34598e, 32554w cekdb -    0 0 0-0 0-0
+You have recovered balance on all limbs. (?s)
+7070h, 7889m, 34598e, 32554w cexkdb -    0 0 0-0 0-0(block e)
+You have no loyal companions here.
+7070h, 7889m, 34638e, 32554w cexkdb -    0 0 0-0 0-0
+(block e)
+You move over to block the east exit.
+7070h, 7889m, 34628e, 32554w cexkdb -    0 0 0-0 0-0
+(Party): You say, "East blocked."
+7070h, 7889m, 34628e, 32554w cexkdb -    0 0 0-0 0-0
+You pick up a monolith sigil.
+There is no exit in that direction.
+7070h, 7889m, 34628e, 32578w cexkdb -    0 0 0-0 0-0
+Steep mountain path.
+The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms 
+the area with a thick, palpable vapour. Vines have overtaken this location. The morning sun 
+struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. A large 
+cart rests here, stacked high with assorted containers secured with thick rope. A lightwall stands 
+here, shining with such intensity that you fear should your vision stray too close you might lose 
+all sight.
+You see exits leading northeast and west.
+7070h, 7889m, 34626e, 32578w cexkdb -    0 0 0-0 0-0
+(Party): Desitru says, "Paralysis and weariness on Crixos."
+7070h, 7871m, 34626e, 32576w cexkdb -    0 0 0-0 0-0(-18m, 0.2%) 
+(mapper): Please use the mconfig alias to set options!
+(mapper): Please use the mconfig alias to set options!
+(mapper): Please use the mconfig alias to set options!
+(mapper): Please use the mconfig alias to set options!
+
+47 to marketplace
+Remaining path: w, s, e, down, n, down, down, se, e, e, n, nw, n, n, nw, n, n, nw, nw, ne, e, nw, 
+nw, nw, n, w, n, ne, n, ne, ne, ne, n, ne, n, ne, w, nw, w, n, nw, n, ne, n, nw, nw
+Balance used: 4.0s.
+You begin heaving against the caravan, pushing it off its course to the west.
+7070h, 7859m, 34626e, 32574w cekdb -    0 0 0-0 0-0(-2m, 0.0%) 
+A razor-beaked falcon swoops down from the skies to land beside you.
+7070h, 7859m, 34626e, 32574w cekdb -    0 0 0-0 0-0
+A razor-beaked falcon flaps its powerful wings and departs.
+7070h, 7859m, 34626e, 32574w cekdb -    0 0 0-0 0-0
+(Party): You say, "Pushing."
+7314h, 7859m, 34626e, 32580w cekdb -    0 0 0-0 0-0(+244h, 3.3%) 
+
+ -- 3 SECS TIL REBOUND! --
+(Party): You say, "Pushing."
+7314h, 8045m, 34626e, 32580w cekdb -    0 0 0-0 0-0(+186m, 2.3%) 
+(Party): You say, "Pushing."
+7314h, 8045m, 34666e, 32580w cekdb -    0 0 0-0 0-0
+(Party): You say, "Pushing."
+7314h, 8045m, 34666e, 32580w cekdb -    0 0 0-0 0-0
+(Party): You say, "Pushing."
+7314h, 8045m, 34666e, 32580w cekdb -    0 0 0-0 0-0
+(Party): You say, "Pushing."
+7314h, 8045m, 34666e, 32580w cekdb -    0 0 0-0 0-0
+(Party): You say, "Pushing."
+7314h, 8045m, 34666e, 32580w cekdb -    0 0 0-0 0-0
+You have recovered balance on all limbs. (3.986s) (0 malachite left)
+7314h, 8045m, 34666e, 32604w cexkdb -    0 0 0-0 0-0
+
+You feel an aura of rebounding surround you.
+7314h, 8035m, 34666e, 32604w cexkdb -    0 0 0-0 0-0(-10m, 0.1%) 
+
+Mountain path.
+The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms 
+the area with a thick, palpable vapour. Vines have overtaken this location. The morning sun 
+struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. A scruffy 
+cliff gerbil snuffles inconspicuously here. An icewall is here, blocking passage to the west. A 
+large cart rests here, stacked high with assorted containers secured with thick rope.
+ --------------------------------------------------------------------------- 
+|     CART HERE: MOUNTAIN PATH (2021) | CART HERE: MOUNTAIN PATH (2021)     |
+ --------------------------------------------------------------------------- 
+You see exits leading east and west.
+You push the caravan west.
+7314h, 8035m, 34664e, 32604w cexkdb -    0 0 0-0 0-0(block e)
+Your aura of weapons rebounding disappears.
+You move over to block the east exit.
+7314h, 8035m, 34654e, 32604w cexkdb -    0 0 0-0 0-0
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+You have smoked the last traces of malachite in a polished marble pipe.
+[Curing]: OUTRIFT MALACHITE
+You remove 1 malachite, bringing the total in the rift to 1996.
+[Curing]: PUT MALACHITE IN 601348
+You fill your pipe with a pinch of ground malachite. (0 malachite left)
+7314h, 8035m, 34654e, 32604w cexkdb -    0 0 0-0 0-0
+(Party): You say, "East blocked."
+7314h, 8035m, 34654e, 32604w cexkdb -    0 0 0-0 0-0
+(mapper): Please use the mconfig alias to set options!
+(mapper): Please use the mconfig alias to set options!
+(mapper): Please use the mconfig alias to set options!
+(mapper): Please use the mconfig alias to set options!
+
+46 to marketplace
+Remaining path: s, e, down, n, down, down, se, e, e, n, nw, n, n, nw, n, n, nw, nw, ne, e, nw, nw, 
+nw, n, w, n, ne, n, ne, ne, ne, n, ne, n, ne, w, nw, w, n, nw, n, ne, n, nw, nw
+Balance used: 4.0s.
+You begin heaving against the caravan, pushing it off its course to the west.
+7314h, 8035m, 34694e, 32604w cekdb -    0 0 0-0 0-0
+The icewall to the west suddenly melts as a lash of fire strikes the opposite side of it.
+7314h, 8035m, 34694e, 32604w cekdb -    0 0 0-0 0-0
+You resist the attempt to drag you from your feet.
+7314h, 8035m, 34694e, 32604w cekdb -    0 0 0-0 0-0
+
+Your lungs have recovered enough to smoke another mineral or plant. (1.583s)
+7314h, 8035m, 34694e, 32604w cekdb -    0 0 0-0 0-0
+(Party): Desitru says, "Bailed."
+7314h, 8035m, 34694e, 32628w cekdb -    0 0 0-0 0-0
+Armali leaps in from the west.
+[here - Armali (1)]
+7314h, 8025m, 34694e, 32628w cekdb -    0 0 0-0 0-0
+Armali takes a long drag off her pipe.
+7314h, 8025m, 34694e, 32628w cekdb -    0 0 0-0 0-0
+You have recovered balance on all limbs. (3.951s)
+7314h, 8025m, 34694e, 32628w cexkdb -    0 0 0-0 0-0
+Salisa arrives, following Crixos from the west.
+[here - Salisa and Crixos (2)]
+7314h, 8025m, 34700e, 32628w cexkdb -    0 0 0-0 0-0
+AFF| CLUMSINESS
+With a deadly grace Salisa begins to circle you, rapier poised and ready to strike.
+The nomos of Salisa wails discordantly as it finds nothing surrounding you to destroy.
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade 
+slicing at your left arm.
+As Salisa carves into you, you perceive that she has dealt 21.0% damage to your left arm.
+The song of an oceanic rapier wreathed in an azurite storm rings out as the point slashes through 
+your flesh to cut into the tendons beneath.
+You have been afflicted with clumsiness.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Health lost: 967 (physical cutting).
+Salisa continues to circle you, her deadly dance carrying her poised and ready around to your flank.
+
+     [42%|0%][0%|0%][0%][[0%]]  +21% LA6347h, 8025m, 34700e, 32628w cexkdb [cl]-    0 0 0-0 
+0-0(-967h, 13.2%) 
+AFF| TEMPEREDSANGUINE (1)
+AFF| PARALYSIS
+A diminutive homunculus resembling Armali stares menacingly at you, its eyes flashing brightly.
+Armali glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You have been afflicted with temperedsanguine.
+You feel a sudden wave of malaise as your sanguine humour is tempered.
+Armali glowers at you with a look of repressed disgust before making a slight gesture toward you.
+A short convulsion sweeps through your body as Armali wracks your sanguine humour.
+You have been afflicted with paralysis.
+A prickly stinging overcomes your body, fading away into numbness.
+Your blood is wracked by residual energy. (0.055s)
+6347h, 8025m, 34700e, 32628w cexkdb [sanH(1) cl par bld(78)]-    0 0 0-0 0-0
+AFF| PARALYSIS
+[Curing]: RIFTEAT MAGNESIUM
+You lose your grip on the caravan.
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+[Curing]: No longer prioritising the paralysis affliction.
+[Curing]: CLOT 78
+You clot your wounds 4 times.
+6347h, 7865m, 34700e, 32592w cexkdb [sanH(1) cl]-    0 0 0-0 0-0(-160m, 2.0%) 
+You remove 1 magnesium, bringing the total in the rift to 2336.
+6347h, 7865m, 34700e, 32592w cexkdb [sanH(1) cl]-    0 0 0-0 0-0
+A razor-beaked falcon swoops down from the skies to land beside you. (0.33s)
+6347h, 7865m, 34700e, 32616w cexkdb [sanH(1) cl]-    0 0 0-0 0-0
+AFF| CLUMSINESS
+
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+You have cured the clumsiness affliction.
+6347h, 7865m, 34700e, 32616w cexkdb [sanH(1)]-    0 0 0-0 0-0
+AFF| ASTHMA
+Crixos slashes into you with a Scimitar of Eagles!
+Health lost: 512 (physical cutting).
+You drive out the invasive attempt to afflict you with paralysis.
+Crixos swings a Scimitar of Eagles at you with all his might.
+Health lost: 512 (physical cutting).
+You have been afflicted with asthma.
+You feel a tightening sensation grow in your lungs.
+Crixos moves in to engage you.
+5323h, 7865m, 34700e, 32616w cexkdb [sanH(1) ast bld(64)]-    0 0 0-0 0-0(-1024h, 14.0%) 
+[Curing]: CLOT 64
+You clot your wounds 4 times.
+[Curing]: SIP HEALTH
+You take a drink from an elegant diamond vial.
+The elixir heals and soothes you.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+7314h, 8045m, 34700e, 32580w cexkdb [sanH(1) ast]-    0 0 0-0 0-0(+1991h, 27.2%, +180m, 2.2%) 
+(svof): Won't keep riding up anymore.
+You are not currently riding anything.
+There is no door to the east.
+Crixos backs away and eases off.
+You slip away to the east and successfully evade your pursuers.
+Steep mountain path.
+The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms 
+the area with a thick, palpable vapour. Vines have overtaken this location. The morning sun 
+struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. A lightwall
+stands here, shining with such intensity that you fear should your vision stray too close you might 
+lose all sight.
+You see exits leading northeast and west.
+Balance used: 2.8s.
+7314h, 8045m, 34690e, 32586w cekdb [sanH(1) ast]-    0 0 0-0 0-0
+(svof): Won't keep riding up anymore.
+(svof): Won't keep riding up anymore.
+A razor-beaked falcon wings into the room with an angry cry.
+7314h, 8045m, 34690e, 32586w cekdb [sanH(1) ast]-    0 0 0-0 0-0
+Whom do you wish to tell to?
+[Lethe] Lethe is gone (dead?) - auto fetch and whistle off until she's back.
+Whom do you wish to tell to?
+7314h, 8045m, 34690e, 32586w cekdb [sanH(1) ast]-    0 0 0-0 0-0
+[System]: Prepended ORDER LOYALS FOLLOW ME to your eb queue.
+7314h, 8045m, 34690e, 32586w cekdb [sanH(1) ast]-    0 0 0-0 0-0
+(svof): Won't keep riding up anymore.
+You may eat another plant or mineral. (1.207s)
+7314h, 8045m, 34690e, 32586w cekdb [sanH(1) ast]-    0 0 0-0 0-0
+AFF| ASTHMA
+
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+You have cured the asthma affliction.
+7314h, 8045m, 34690e, 32586w cekdb [sanH(1)]-    0 0 0-0 0-0
+(Party): Desitru says, "I had them totemed."
+7314h, 8045m, 34690e, 32586w cekdb [sanH(1)]-    0 0 0-0 0-0
+You remove 1 aurum, bringing the total in the rift to 2452.
+7314h, 8045m, 34690e, 32586w cekdb [sanH(1)]-    0 0 0-0 0-0
+The singing song of an oceanic rapier wreathed in an azurite storm precedes the emergence of Salisa.
+With a step, sweep, and flourishing stab Salisa buries an oceanic rapier wreathed in an azurite 
+storm into you, your cowardly flight no escape from the dance of blades.
+Health lost: 1404 (physical cutting).
+Health lost: 967 (physical cutting).
+[here - Salisa (1)]
+4943h, 8045m, 34690e, 32586w cekdb [sanH(1) bld(90)]-    0 0 0-0 0-0(-2371h, 32.4%) 
+
+Health lost: 90 (raw).
+You bleed 90 health.
+4853h, 8045m, 34690e, 32586w cekdb [sanH(1) bld(79)]-    0 0 0-0 0-0(-90h, 1.2%) 
+You are too stunned to be able to do anything.
+4853h, 8045m, 34690e, 32586w cekdb [sanH(1) bld(79) stun]-    0 0 0-0 0-0
+You may once more shift your defensive posture. (0 malachite left)
+4853h, 8045m, 34690e, 32586w cekdb [sanH(1) bld(79) stun]-    0 0 0-0 0-0
+You feel an aura of rebounding surround you.
+4853h, 8045m, 34690e, 32586w cekdb [sanH(1) bld(79) stun]-    0 0 0-0 0-0
+You may eat another plant or mineral.
+4853h, 8045m, 34690e, 32586w cekdb [sanH(1) bld(79) stun]-    0 0 0-0 0-0
+A razor-beaked falcon rips out a chunk of your flesh with its beak.
+Health lost: 116 (physical blunt).
+4737h, 8045m, 34690e, 32586w cekdb [sanH(1) bld(83) stun]-    0 0 0-0 0-0(-116h, 1.6%) 
+You are no longer stunned. (1.335s)
+4737h, 8045m, 34690e, 32586w cekdb [sanH(1) bld(83)]-    0 0 0-0 0-0
+                                                            (3.462s)AFF| TEMPEREDSANGUINE (1)
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your sanguine humour drains back to normal levels.
+[Curing]: CLOT 63
+You clot your wounds 4 times.
+4737h, 7845m, 34700e, 32541w cekdb -    0 0 0-0 0-0(-160m, 2.0%) 
+Crixos arrives from the west.
+ --- lost aff prone ---
+ Crixos is NOT prone 
+[here - Crixos (1)]
+4737h, 7827m, 34700e, 32539w cekdb -    0 0 0-0 0-0
+Crixos slashes into you with a Scimitar of Eagles!
+The attack rebounds back onto Crixos!
+Horror overcomes Crixos's face as his body stiffens into paralysis.
+4737h, 7827m, 34700e, 32539w cekdb -    0 0 0-0 0-0
+[Crixos ATE BLOODROOT]
+ --- lost aff paralyse ---
+
+You have recovered balance on all limbs.
+You begin to speak Ashtani (with perfect fluency).
+You say in Ashtani, "Duanathar."
+You quickly utter "Duanathar" and your wings flare with power before swiftly carrying you up to on 
+the clouds.
+On the clouds. (indoors)
+
+keneanung: WARNING: No exit to flee found, reusing west.
+
+Jaskier, appears strumming his lute to a tune of your greatness.
+Eager to record your recent hunt in lavish detail and song, Jaskier frantically works his quill.
+
+Jaskier says to you with a melodic voice, "Quite the slaughter you had at the Vashnar Mountains! You
+earned -0.01 experience per minute. You also killed 0 vile monsters per minute."
+A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Festooned with 
+trinkets and treasures, an elaborately designed shop cart stands proudly. A logosmas stocking has 
+been hung here, awaiting gifts. A phantom spider lurks in the shadows, the outline of its hulking 
+frame scarcely discernible. A statue of sparkling gold stands here, exhibiting Agathon's final 
+moments. A gorgeous grey kelpie reclines, passive in its silken bridle. A statue of sparkling gold 
+stands here, exhibiting Ronoa's final moments. A temporary cart has been setup here, with a sign 
+indicating there are CART WARES for sale. 
+You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, up, 
+down, and in.
+You begin to speak Achaean (with perfect fluency). (2.806s)
+4737h, 7827m, 34700e, 32539w cexkdb -    0 0 0-0 0-0(block e)
+You begin to speak Ashtani (with perfect fluency).
+You must wait a short while to use a say-like command again.
+You begin to speak Achaean (with perfect fluency).
+4737h, 7827m, 34700e, 32539w cexkdb -    0 0 0-0 0-0
+Your aura of weapons rebounding disappears.
+You move over to block the east exit.
+4737h, 7817m, 34690e, 32539w cexkdb -    0 0 0-0 0-0(-10m, 0.1%) 
+You begin to speak Ashtani (with perfect fluency).
+You must wait a short while to use a say-like command again.
+You begin to speak Achaean (with perfect fluency).
+4737h, 7817m, 34690e, 32539w cexkdb -    0 0 0-0 0-0
+(Party): You say, "East blocked."
+4737h, 7815m, 34690e, 32537w cexkdb -    0 0 0-0 0-0(-2m, 0.0%) 
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe. (0 malachite left)
+4737h, 7815m, 34690e, 32561w cexkdb -    0 0 0-0 0-0
+You may drink another health or mana elixir. (4.372s)
+4737h, 7815m, 34690e, 32561w cexkdb -    0 0 0-0 0-0
+You may eat another plant or mineral.
+4737h, 7815m, 34690e, 32561w cexkdb -    0 0 0-0 0-0
+[Curing]: SIP HEALTH
+You take a drink from an elegant diamond vial.
+The elixir heals and soothes you.
+6299h, 7815m, 34690e, 32561w cexkdb -    0 0 0-0 0-0(+1562h, 21.4%) 
+A razor-beaked falcon swoops down from the skies to land beside you.
+6299h, 7815m, 34690e, 32561w cexkdb -    0 0 0-0 0-0
+Crixos flies up from the ground, carried by a pair of atavian wings that flare with power.
+[here - Crixos (1)]
+6299h, 7815m, 34690e, 32561w cexkdb -    0 0 0-0 0-0
+AFF| PARALYSIS
+Crixos's aura of weapons rebounding disappears.
+Crixos moves over to block the down exit.
+Crixos whips a Scimitar of Eagles through the air in front of you, to no effect.
+Crixos slashes into you with a Scimitar of Eagles!
+Health lost: 512 (physical cutting).
+You have been afflicted with paralysis.
+A prickly stinging overcomes your body, fading away into numbness.
+Crixos moves in to engage you. (0.007s)
+5787h, 7815m, 34690e, 32561w cexkdb [par]-    0 0 0-0 0-0(-512h, 7.0%) 
+AFF| PARALYSIS
+
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+[Curing]: CLOT 32
+You clot your wounds 2 times.
+Crixos takes a long drag off his pipe.
+On the clouds. (indoors)
+A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Festooned with 
+trinkets and treasures, an elaborately designed shop cart stands proudly. A logosmas stocking has 
+been hung here, awaiting gifts. A phantom spider lurks in the shadows, the outline of its hulking 
+frame scarcely discernible. A statue of sparkling gold stands here, exhibiting Agathon's final 
+moments. A gorgeous grey kelpie reclines, passive in its silken bridle. A statue of sparkling gold 
+stands here, exhibiting Ronoa's final moments. A razor-beaked falcon looms overhead, seeking prey. 
+Imperial Sommelier Crixos is here. He wields a Scimitar of Eagles in each hand. A temporary cart has
+been setup here, with a sign indicating there are CART WARES for sale. 
+You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, up, 
+down, and in.
+5787h, 7735m, 34690e, 32543w cexkdb -    0 0 0-0 0-0(-80m, 1.0%) 
+You remove 1 magnesium, bringing the total in the rift to 2334.
+5787h, 7735m, 34690e, 32543w cexkdb -    0 0 0-0 0-0
+Your lungs have recovered enough to smoke another mineral or plant. (1.485s)
+5787h, 7735m, 34690e, 32543w cexkdb -    0 0 0-0 0-0
+You may eat another bit of irid moss or potash.
+5787h, 7735m, 34690e, 32543w cexkdb -    0 0 0-0 0-0
+A razor-beaked falcon dives at you, raking your face with its talons.
+Health lost: 148 (physical blunt).
+5639h, 7735m, 34690e, 32543w cexkdb -    0 0 0-0 0-0(-148h, 2.0%) 
+
+[Curing]: CLOT 5
+You may eat another plant or mineral.
+5639h, 7695m, 34690e, 32534w cexkdb -    0 0 0-0 0-0
+AFF| PARALYSIS
+AFF| ASTHMA
+Crixos slashes into you with a Scimitar of Eagles!
+The sweep of your foe cleaves your body only to meet muscle and sinew flexing in defiance against 
+the deeper cuts.
+Health lost: 409 (physical cutting).
+You have been afflicted with paralysis.
+A prickly stinging overcomes your body, fading away into numbness.
+Crixos swings a Scimitar of Eagles at you with all his might.
+Health lost: 512 (physical cutting).
+You have been afflicted with asthma.
+You feel a tightening sensation grow in your lungs. (0.078s)
+4718h, 7695m, 34700e, 32534w cexkdb [par ast bld(64)]-    0 0 0-0 0-0(-921h, 12.6%) 
+AFF| PARALYSIS
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+[Curing]: CLOT 64
+You clot your wounds 4 times.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+5303h, 8045m, 34700e, 32498w cexkdb [ast]-    0 0 0-0 0-0(+585h, 8.0%, +350m, 4.4%) 
+
+[+] : Reset all of Crixos's limbs
+You remove 1 magnesium, bringing the total in the rift to 2332.
+5303h, 8045m, 34700e, 32498w cexkdb [ast]-    0 0 0-0 0-0
+Your target is now: Crixos (an adventurer)
+5303h, 8045m, 34700e, 32498w cexkdb [ast]-    0 0 0-0 0-0
+(Party): You say, "TARGET Crixos."
+5303h, 8045m, 34700e, 32498w cexkdb [ast]-    0 0 0-0 0-0
+You prepare yourself to hypnotise your victim, Crixos.
+Your attempt is speeded by the mental imprint you have stored.
+5303h, 8045m, 34700e, 32498w cexkdb [ast]-    0 0 0-0 0-0
+You have hypnotic imprints of the following people:
+--------------------------------------------------------------------------------
+Dunn
+Belaziel
+Atalkez
+Crixos
+5303h, 8045m, 34700e, 32498w cexkdb [ast]-    0 0 0-0 0-0
+
+ --- got aff hypnotising ---
+
+Swapped Mode to lock:
+paralyse xentio darkshade kalmia gecko hypersomnia hypochondria 
+You drop a menacing boomslang snake.
+You order a menacing boomslang snake to kill Crixos.
+A menacing boomslang snake obeys your command.
+Your order is obeyed.
+A menacing boomslang snake begins to follow Crixos.
+You point a finger at Crixos to dispel all his illusions.
+You cease to wield a corroding bow of ancient bog wood.
+You start to wield a wedged shield of meteoric starmetal in your left hand.
+You start to wield Thoth's fang in your right hand.
+
+ --- got aff falcon ---
+You quickly prick Crixos with your dirk.
+Striking like a snake, you prick Crixos a second time with your dirk.
+Horror overcomes Crixos's face as his body stiffens into paralysis.
+Balance used: 1.8s.
+A menacing boomslang snake slithers into the room and curls affectionately around your leg.
+Equilibrium used: 1.70s.
+5303h, 7976m, 34690e, 32512w ckdb [ast]-    0 0 0-0 0-0(-69m, 0.9%) 
+
+ --- got aff paralyse ---
+ --- got aff darkshade ----- Name: Crixos, Class: Runewarden, Level: 147 --
+
+[Crixos ATE BLOODROOT]
+ --- lost aff paralyse ---
+(Party): You say, "Paralysis and darkshade on Crixos."
+5303h, 7976m, 34690e, 32512w ckdb [ast]-    0 0 0-0 0-0
+You are already attempting to avoid the brunt of physical attacks.
+5303h, 7976m, 34690e, 32512w ckdb [ast]-    0 0 0-0 0-0
+
+Crixos touches a tree of life tattoo.
+ ------TREE TOUCHED------
+ ------TREE TOUCHED------
+
+ --- lost aff darkshade ---5303h, 7966m, 34690e, 32512w ckdb [ast]-    0 0 0-0 0-0(-10m, 0.1%) 
+You may eat another plant or mineral. (1.691s)
+5303h, 7966m, 34690e, 32512w ckdb [ast]-    0 0 0-0 0-0
+AFF| ASTHMA
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+You have cured the asthma affliction.
+5303h, 7966m, 34690e, 32512w ckdb -    0 0 0-0 0-0
+A razor-beaked falcon dives at you, raking your face with its talons.
+Health lost: 111 (physical blunt).
+5192h, 7966m, 34690e, 32512w ckdb -    0 0 0-0 0-0(-111h, 1.5%) 
+You may drink another health or mana elixir. (4.423s)
+5192h, 7966m, 34690e, 32512w ckdb -    0 0 0-0 0-0
+You remove 1 aurum, bringing the total in the rift to 2450.
+5192h, 7966m, 34690e, 32512w ckdb -    0 0 0-0 0-0
+
+[Curing]: CLOT 4
+[Curing]: SIP HEALTH
+You take a drink from an elegant diamond vial.
+The elixir heals and soothes you.
+6875h, 7926m, 34690e, 32503w ckdb -    0 0 0-0 0-0(+1683h, 23.0%, -40m, 0.5%) 
+AFF| PARALYSIS
+AFF| ASTHMA
+Lightning-quick, Crixos jabs you with a Scimitar of Eagles.
+Health lost: 481 (physical cutting).
+You have been afflicted with paralysis.
+A prickly stinging overcomes your body, fading away into numbness.
+Crixos swings a Scimitar of Eagles at you with all his might.
+Your shield completely absorbs the damage.
+You have been afflicted with asthma.
+You feel a tightening sensation grow in your lungs.
+6394h, 7926m, 34690e, 32503w ckdb [par ast]-    0 0 0-0 0-0(-481h, 6.6%) 
+[Curing]: CLOT 32
+You clot your wounds 2 times.
+6394h, 7846m, 34690e, 32485w ckdb [par ast]-    0 0 0-0 0-0(-80m, 1.0%) 
+
+Salisa appears, a look of love in her eyes.
+Armali appears, a look of love in her eyes.
+[here - Salisa and Armali (2)]
+6394h, 7846m, 34690e, 32485w ckdb [par ast]-    0 0 0-0 0-0
+You have recovered equilibrium. (1.527s)
+6394h, 7846m, 34690e, 32485w cekdb [par ast]-    0 0 0-0 0-0
+You have recovered balance on all limbs. (1.646s)
+6394h, 7846m, 34690e, 32485w cexkdb [par ast]-    0 0 0-0 0-0
+AFF| CLUMSINESS
+With a deadly grace Salisa begins to circle you, rapier poised and ready to strike.
+The nomos of Salisa wails discordantly as it finds nothing surrounding you to destroy.
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade 
+slicing at your left arm.
+As Salisa carves into you, you perceive that she has dealt 21.0% damage to your left arm.
+The song of an oceanic rapier wreathed in an azurite storm rings out as the point slashes through 
+your flesh to cut into the tendons beneath.
+You have been afflicted with clumsiness.
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Your shield completely absorbs the damage.
+Salisa continues to circle you, her deadly dance carrying her poised and ready around to your flank.
+You may eat another plant or mineral.
+
+     [63%|0%][0%|0%][0%][[0%]]  +21% LA6759h, 7846m, 34690e, 32491w cexkdb [par ast cl]-    0 0 0-0 
+0-0
+                                                             (1.399s)AFF| PARALYSIS
+
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+You stab your dirk quickly at Crixos but miss by a hair.
+Striking like a snake, you prick Crixos a second time with your dirk.
+Balance used: 1.8s. (1.525s)
+6759h, 7846m, 34680e, 32491w cekdb [ast cl]-    0 0 0-0 0-0
+
+ --- got aff darkshade ---AFF| ASTHMA
+Focusing inward, you purge your body of afflictions.
+Your bronchial tubes open up and your asthma is cured.
+You have cured the asthma affliction.
+Equilibrium used: 1.36s.
+6759h, 7846m, 34680e, 32491w ckdb [cl]-    0 0 0-0 0-0
+You remove 1 magnesium, bringing the total in the rift to 2330.
+6759h, 7846m, 34680e, 32491w ckdb [cl]-    0 0 0-0 0-0
+Desitru flies up from the ground, carried by dread wings of fathomless woe that flare with power.
+[here - Desitru (1)]
+6759h, 7846m, 34680e, 32491w ckdb [cl]-    0 0 0-0 0-0
+AFF| TEMPEREDSANGUINE (1)
+AFF| PARALYSIS
+Armali's aura of weapons rebounding disappears.
+A diminutive homunculus resembling Armali stares menacingly at you, its eyes flashing brightly.
+Armali glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You have been afflicted with temperedsanguine.
+You feel a sudden wave of malaise as your sanguine humour is tempered.
+Armali glowers at you with a look of repressed disgust before making a slight gesture toward you.
+A short convulsion sweeps through your body as Armali wracks your sanguine humour.
+You have been afflicted with paralysis.
+A prickly stinging overcomes your body, fading away into numbness.
+Your blood is wracked by residual energy.
+6759h, 7846m, 34680e, 32491w ckdb [sanH(1) bld(60) par cl]-    0 0 0-0 0-0
+There is no need to predict that affliction - you know you have it already.
+6759h, 7846m, 34680e, 32491w ckdb [sanH(1) bld(60) par cl]-    0 0 0-0 0-0
+(Party): You say, "Darkshade on Crixos."
+6759h, 7846m, 34680e, 32491w ckdb [sanH(1) bld(60) par cl]-    0 0 0-0 0-0
+Armali takes a long drag off her pipe.
+Armali takes a drink from a moonstone vial.
+[Curing]: CLOT 60
+You clot your wounds 3 times.
+[Crixos ATE GINSENG]
+
+ --- lost aff darkshade ---6759h, 7726m, 34680e, 32464w ckdb [sanH(1) par cl]-    0 0 0-0 0-0(-120m,
+1.5%) 
+AFF| WEARINESS
+AFF| DEAFNESS
+Crixos slashes into you with a Scimitar of Eagles!
+Health lost: 481 (physical cutting).
+You have been afflicted with weariness.
+Your limbs grow heavy and you groan feebly.
+Crixos slashes into you with a Scimitar of Eagles!
+Health lost: 481 (physical cutting).
+Your hearing is suddenly restored.
+The inguz rune flashes bright upon a Scimitar of Eagles in the hand of Crixos.
+5797h, 7726m, 34700e, 32464w ckb [sanH(1) wea cl par bld(64)]-    0 0 0-0 0-0(-962h, 13.2%) 
+[Curing]: CLOT 64
+You clot your wounds 4 times.
+6406h, 7885m, 34700e, 32428w ckb [sanH(1) wea cl par]-    0 0 0-0 0-0(+609h, 8.3%, +159m, 2.0%) 
+(svof): Crixos's aura coming up in two (2) seconds.
+
+ -- 3 SECS TIL REBOUND! --
+
+You fix Crixos with an entrancing stare, and smile in satisfaction as you realise that his mind is 
+yours.
+6406h, 7885m, 34700e, 32428w ckb [sanH(1) wea cl par]-    0 0 0-0 0-0
+(svof): Won't keep riding up anymore.
+A menacing boomslang snake lunges for the throat of Crixos, fangs sinking into his fang barrier 
+defence. [sileris 1/5]
+6406h, 7885m, 34700e, 32428w ckb [sanH(1) wea cl par]-    0 0 0-0 0-0
+Now prioritising the paralysis affliction.
+6406h, 7885m, 34700e, 32428w ckb [sanH(1) wea cl par]-    0 0 0-0 0-0
+(svof): Won't keep riding up anymore.
+Now prioritising the paralysis affliction.
+6406h, 7885m, 34700e, 32428w ckb [sanH(1) wea cl par]-    0 0 0-0 0-0
+(svof): Won't keep riding up anymore.
+Now prioritising the paralysis affliction.
+6406h, 7885m, 34700e, 32452w ckb [sanH(1) wea cl par]-    0 0 0-0 0-0
+
+You have recovered equilibrium.
+(svof): Won't keep riding up anymore. (1.334s)
+6406h, 7885m, 34700e, 32452w cekb [sanH(1) wea cl par]-    0 0 0-0 0-0
+A razor-beaked falcon dives at you, raking your face with its talons.
+Health lost: 98 (physical cutting).
+6308h, 7885m, 34700e, 32452w cekb [sanH(1) wea cl par]-    0 0 0-0 0-0(-98h, 1.3%) 
+Now prioritising the paralysis affliction.
+6308h, 7885m, 34700e, 32452w cekb [sanH(1) wea cl par]-    0 0 0-0 0-0
+[Curing]: CLOT 11
+
+You may eat another plant or mineral.
+6308h, 7845m, 34700e, 32443w cekb [sanH(1) wea cl par]-    0 0 0-0 0-0
+(svof): Crixos's aura coming up in one (1) second.
+(svof): Won't keep riding up anymore.
+Now prioritising the paralysis affliction.
+6308h, 7845m, 34700e, 32443w cekb [sanH(1) wea cl par]-    0 0 0-0 0-0 (0 malachite left)
+
+You feel an aura of rebounding surround you.
+ (1.613s)[Curing]: RIFTEAT MAGNESIUM
+AFF| PARALYSIS
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+[Curing]: No longer prioritising the paralysis affliction. (1.616s)
+6308h, 7845m, 34700e, 32443w cekb [sanH(1) wea cl]-    0 0 0-0 0-0
+AFF| TEMPEREDSANGUINE (1)
+AFF| TEMPEREDSANGUINE (2)
+AFF| IMPATIENCE
+AFF| ASTHMA
+
+A diminutive homunculus resembling Armali stares menacingly at you, its eyes flashing brightly.
+Armali glowers at you with a look of repressed disgust before making a slight gesture toward you.
+You feel a sudden wave of malaise as your sanguine humour is tempered.
+Armali glowers at you with a look of repressed disgust before making a slight gesture toward you.
+A short convulsion sweeps through your body as Armali wracks your melancholic humour.
+You have been afflicted with impatience.
+You shuffle your feet noisily, suddenly bored.
+Your blood is wracked by residual energy.
+Salisa's refrain leaves you gasping for breath.
+You have been afflicted with asthma.
+Salisa weaves an oceanic rapier wreathed in an azurite storm through the air in a dazzling display, 
+and in the moment of your distraction she is no longer where she was.
+Salisa circles back to your front, rapier languidly swaying with the hypnotic grace of her dance.
+You have recovered balance on all limbs.
+You are not currently riding anything.
+There is no door to the northwest.
+Crixos backs away and eases off.
+You slip away to the northwest and successfully evade your pursuers.
+Churned mud.
+Crackling ozone heralds warp-touched mirage, their coming the advent of change. A wall of celadon-
+tinged fog deluges the surroundings in the sickly scent of stale water. A large muddy ditch floods 
+the road with dirty water.
+You see exits leading northeast and south.
+Balance used: 2.8s.
+(svof): Won't keep riding up anymore.
+
+keneanung: WARNING: No exit to flee found, reusing west.
+6308h, 7845m, 34687e, 32443w cekb [sanH(2) wea cl ast bld(60) impat]-    0 0 0-0 0-0
+You remove 1 magnesium, bringing the total in the rift to 2328.
+6308h, 7845m, 34687e, 32443w cekb [sanH(2) wea cl ast bld(60) impat]-    0 0 0-0 0-0
+Whom do you wish to tell to?
+Whom do you wish to tell to?
+6308h, 7845m, 34687e, 32443w cekb [sanH(2) wea cl ast bld(60) impat]-    0 0 0-0 0-0
+You summon your snake to your inventory.
+Equilibrium used: 1.70s.
+6308h, 7779m, 34687e, 32433w ckb [sanH(2) wea cl ast bld(60) impat]-    0 0 0-0 0-0(-66m, 0.8%) 
+[System]: Prepended ORDER LOYALS FOLLOW ME to your eb queue.
+6308h, 7779m, 34687e, 32433w ckb [sanH(2) wea cl ast bld(60) impat]-    0 0 0-0 0-0
+Health lost: 40 (raw).
+You bleed 40 health.
+6268h, 7739m, 34687e, 32424w ckb [sanH(2) wea cl ast impat]-    0 0 0-0 0-0(-40h, 0.5%) 
+(svof): Won't keep riding up anymore.
+[Curing]: CLOT 26
+You clot your wounds 2 times.
+6268h, 7659m, 34687e, 32406w ckb [sanH(2) wea cl ast impat]-    0 0 0-0 0-0(-80m, 1.0%) 
+(svof): Won't keep riding up anymore.
+You may eat another bit of irid moss or potash.
+6268h, 7659m, 34687e, 32406w ckb [sanH(2) wea cl ast impat]-    0 0 0-0 0-0
+(Party): Desitru says, "Paralysis and weariness on Crixos."
+6268h, 7659m, 34687e, 32406w ckb [sanH(2) wea cl ast impat]-    0 0 0-0 0-0
+(Party): Desitru says, "Crixos used epitomise, swap!"
+6268h, 7659m, 34687e, 32406w ckb [sanH(2) wea cl ast impat]-    0 0 0-0 0-0
+
+ --- got aff paralyse ---
+ --- got aff vernalius ---
+You may drink another health or mana elixir. (4.378s)
+6268h, 7659m, 34687e, 32406w ckb [sanH(2) wea cl ast impat]-    0 0 0-0 0-0
+You may eat another plant or mineral. (3.428s)
+6268h, 7649m, 34687e, 32406w ckb [sanH(2) wea cl ast impat]-    0 0 0-0 0-0(-10m, 0.1%) 
+AFF| CLUMSINESS
+
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+You have cured the clumsiness affliction.
+You may utilise the tree tattoo again. (14.008s)
+6268h, 7649m, 34687e, 32406w ckb [sanH(2) wea ast impat]-    0 0 0-0 0-0
+A razor-beaked falcon wings into the room with an angry cry.
+6268h, 7649m, 34687e, 32406w ckb [sanH(2) wea ast impat]-    0 0 0-0 0-0
+You remove 1 aurum, bringing the total in the rift to 2448.
+6268h, 7649m, 34687e, 32406w ckb [sanH(2) wea ast impat]-    0 0 0-0 0-0
+                                                          (2.931s)AFF| WEARINESS
+
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Your limbs strengthen and you feel stronger.
+You have cured the weariness affliction.
+6268h, 7649m, 34687e, 32406w ckb [sanH(2) ast impat]-    0 0 0-0 0-0
+You have recovered equilibrium. (1.633s)
+6268h, 7649m, 34687e, 32406w cekb [sanH(2) ast impat]-    0 0 0-0 0-0
+A razor-beaked falcon flaps its powerful wings and departs.
+6268h, 7649m, 34687e, 32406w cekb [sanH(2) ast impat]-    0 0 0-0 0-0
+A razor-beaked falcon swoops down from the skies to land beside you.
+A razor-beaked falcon flaps its powerful wings and departs.
+6268h, 7649m, 34687e, 32406w cekb [sanH(2) ast impat]-    0 0 0-0 0-0
+
+You have recovered balance on all limbs.
+The approach to Ashtan. (road)
+Crackling ozone heralds warp-touched mirage, their coming the advent of change. A wall of celadon-
+tinged fog deluges the surroundings in the sickly scent of stale water. Standing silent sentinel, a 
+polished obsidian monolith looms here. Ethereal mist traces a pale echo of days past and times 
+forgotten.
+You see exits leading north and southwest. (4.548s)
+6268h, 7649m, 34698e, 32406w cexkb [sanH(2) ast impat]-    0 0 0-0 0-0
+There is no exit in that direction.
+6268h, 7649m, 34698e, 32406w cexkb [sanH(2) ast impat]-    0 0 0-0 0-0
+You may eat another plant or mineral.
+6268h, 7649m, 34698e, 32406w cexkb [sanH(2) ast impat]-    0 0 0-0 0-0
+There is no exit in that direction. (3.318s)
+6268h, 7649m, 34698e, 32406w cexkb [sanH(2) ast impat]-    0 0 0-0 0-0
+AFF| ASTHMA
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+You have cured the asthma affliction.
+6268h, 7649m, 34698e, 32406w cexkb [sanH(2) impat]-    0 0 0-0 0-0
+You remove 1 aurum, bringing the total in the rift to 2446.
+6268h, 7649m, 34698e, 32406w cexkb [sanH(2) impat]-    0 0 0-0 0-0
+You may eat another plant or mineral. (4.835s)
+6268h, 7649m, 34698e, 32430w cexkb [sanH(2) impat]-    0 0 0-0 0-0
+AFF| IMPATIENCE
+[Curing]: RIFTEAT PLUMBUM
+You eat a plumbum flake.
+You are patient once again.
+You have cured the impatience affliction.
+6268h, 7649m, 34698e, 32430w cexkb [sanH(2)]-    0 0 0-0 0-0(outr 1 plumbum)
+You remove 1 plumbum, bringing the total in the rift to 1797.
+6268h, 7649m, 34698e, 32430w cexkb [sanH(2)]-    0 0 0-0 0-0
+You remove 1 plumbum, bringing the total in the rift to 1796.
+6268h, 7649m, 34698e, 32430w cexkb [sanH(2)]-    0 0 0-0 0-0
+You may eat another plant or mineral. (6.439s)
+6268h, 7619m, 34698e, 32426w cexkb [sanH(2)]-    0 0 0-0 0-0(-30m, 0.4%) 
+AFF| TEMPEREDSANGUINE (2)
+AFF| TEMPEREDSANGUINE (1)
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your sanguine humour drains some.
+6268h, 7619m, 34698e, 32426w cexkb [sanH(1)]-    0 0 0-0 0-0
+Your body has recovered enough to shrug afflictions once again. (9.322s)
+6268h, 7619m, 34700e, 32450w cexkb [sanH(1)]-    0 0 0-0 0-0
+You may eat another plant or mineral. (1.581s)
+6633h, 7619m, 34700e, 32456w cexkb [sanH(1)]-    0 0 0-0 0-0(+365h, 5.0%) 
+AFF| TEMPEREDSANGUINE (1)
+
+[Curing]: RIFTEAT ANTIMONY
+You eat an antimony flake.
+Your sanguine humour drains back to normal levels.
+6633h, 7619m, 34700e, 32456w cexkb -    0 0 0-0 0-0
+(Party): Desitru says, "Truelock instant."
+6633h, 7619m, 34700e, 32456w cexkb -    0 0 0-0 0-0
+You may eat another plant or mineral.
+7242h, 8045m, 34700e, 32456w cexkb -    0 0 0-0 0-0(+609h, 8.3%, +426m, 5.3%) 
+[Curing]: RIFTEAT CALAMINE
+You eat a calamine crystal.
+7242h, 8045m, 34700e, 32456w cexkb -    0 0 0-0 0-0
+(Party): Desitru says, "Fuck me."
+7242h, 8045m, 34700e, 32456w cexkb -    0 0 0-0 0-0
+Desitru falls to Imperial Sommelier Crixos, his body seared to a crisp by electric energy.
+Kill breakdown for Desitru (3): Armali, Salisa, and Crixos.
+7242h, 8045m, 34700e, 32456w cexkb -    0 0 0-0 0-0
+You may eat another plant or mineral.
+7242h, 8035m, 34700e, 32456w cexkb -    0 0 0-0 0-0(-10m, 0.1%) 
+A razor-beaked falcon wings into the room with an angry cry.
+7242h, 8035m, 34700e, 32480w cexkb -    0 0 0-0 0-0
+AFF| DEAFNESS
+You have been afflicted with deafness.
+The aural world fades to silence.
+7242h, 8035m, 34700e, 32480w cexkdb -    0 0 0-0 0-0
+You shout, "Not sure I like the alliance."
+7242h, 8035m, 34700e, 32480w cexkdb -    0 0 0-0 0-0
+The following members of your party are in the realms:
+Forsaken Desitru                                            (Runewarden) (Dragon)
+Delightful Director Aliapoe Azyrith, Cultural Menace (Embracing Death)(Serpent)
+Mizik Corten, High Sohtanate of the Inner Planes            (Pariah) (Dragon)
+Aletheia Azyrith, Appropriately Fast Greeter                (Occultist) (Dragon)
+1 occultist, 1 pariah, 1 runewarden, and 1 serpent present, of those 3 are dragons.
+7242h, 8035m, 34700e, 32480w cexkdb -    0 0 0-0 0-0
+[southwest - Valkya and Kalys (2)]
+7242h, 8035m, 34700e, 32480w cexkdb -    0 0 0-0 0-0
+A razor-beaked falcon dives at you, raking your face with its talons.
+Health lost: 137 (physical blunt).
+7105h, 8035m, 34700e, 32480w cexkdb -    0 0 0-0 0-0(-137h, 1.9%) 
+[Curing]: CLOT 5
+
+You may utilise the tree tattoo again.
+Someone approaches through the fog. (13.969s)
+7105h, 7995m, 34700e, 32495w cexkdb -    0 0 0-0 0-0
+AFF| PARALYSIS
+
+Kalys flays away your aura of rebounding defence.
+The protective coating covering your skin is ripped away along with your protections.
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+You have been afflicted with paralysis.
+A prickly stinging overcomes your body, fading away into numbness. (0.13s)
+7105h, 7995m, 34700e, 32495w cexkdb [par]-    0 0 0-0 0-0
+AFF| PARALYSIS
+
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+[Curing]: OUTR QUICKSILVER
+You remove 1 quicksilver, bringing the total in the rift to 2168.
+[Curing]: APPLY QUICKSILVER
+You apply a quicksilver droplet to yourself. (0 malachite left)
+7105h, 7995m, 34700e, 32495w cexkdb -    0 0 0-0 0-0
+You remove 1 magnesium, bringing the total in the rift to 2326.
+7105h, 7995m, 34700e, 32495w cexkdb -    0 0 0-0 0-0
+[System]: Prepended FARSEE ALIAPOE to your eb queue.
+[System]: Running queued eb command: FARSEE ALIAPOE
+You cannot see that being here.
+7105h, 7985m, 34700e, 32495w cexkdb -    0 0 0-0 0-0(-10m, 0.1%) 
+
+[+] : Reset all of Kalys's limbs
+Your target is now: Kalys (an adventurer)
+7105h, 7985m, 34700e, 32495w cexkdb -    0 0 0-0 0-0
+(Party): You say, "TARGET Kalys."
+7105h, 7985m, 34700e, 32495w cexkdb -    0 0 0-0 0-0
+You prepare yourself to hypnotise your victim, Kalys.
+7105h, 7985m, 34700e, 32495w cexkdb -    0 0 0-0 0-0
+You have hypnotic imprints of the following people:
+--------------------------------------------------------------------------------
+Dunn
+Belaziel
+Atalkez
+Crixos
+7105h, 7985m, 34700e, 32495w cexkdb -    0 0 0-0 0-0
+
+ --- got aff hypnotising ---
+Your lungs have recovered enough to smoke another mineral or plant.
+You direct your insidious technique against Kalys, taking an imprint of his mental state for use at 
+a later time.
+Equilibrium used: 1.70s.
+You have hypnotic imprints of the following people:
+--------------------------------------------------------------------------------
+Kalys
+Dunn
+Belaziel
+Atalkez
+Crixos (1.493s)
+7105h, 7959m, 34700e, 32485w cxkdb -    0 0 0-0 0-0(-26m, 0.3%) 
+AFF| ADDICTION
+
+Kalys moves over to block the north exit.
+Kalys quickly pricks you with his dirk.
+You have been afflicted with addiction.
+You feel a terrible hunger grow within you.
+Striking like a snake, Kalys follows the first attack with another.
+You have been afflicted with paralysis.
+AFF| PARALYSIS
+A prickly stinging overcomes your body, fading away into numbness.
+You may eat another plant or mineral.
+7105h, 7959m, 34700e, 32485w cxkdb [par add]-    0 0 0-0 0-0
+
+[Curing]: EAT MAGNESIUM
+ (0.051s)You eat a magnesium chip.
+AFF| PARALYSIS
+Your addiction can never be sated.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+7105h, 7959m, 34700e, 32485w cxkdb [add]-    0 0 0-0 0-0
+You remove 1 magnesium, bringing the total in the rift to 2325. (0.252s)
+7105h, 7959m, 34700e, 32485w cxkdb [add]-    0 0 0-0 0-0
+AFF| ADDICTION
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Your terrible addiction seems to wane.
+You have cured the addiction affliction.
+7105h, 7959m, 34700e, 32485w cxkdb -    0 0 0-0 0-0
+(svof): Won't keep riding up anymore.
+Valkya starts to wield a Shield of Absorption in her left hand.
+Valkya's aura of weapons rebounding disappears.
+Valkya points an imperious finger at you.
+You drive out the invasive attempt to afflict you with paralysis.
+(svof): Auto-set Valkya's class to Shaman.
+7314h, 7959m, 34700e, 32491w cxkdb -    0 0 0-0 0-0(+209h, 2.9%) 
+(svof): Won't keep riding up anymore.
+Valkya takes a long drag off her pipe.
+7314h, 7959m, 34700e, 32491w cxkdb -    0 0 0-0 0-0
+-- Name: Kalys, Class: Serpent, Level: 130 --(svof): Won't use Restore to cure.
+7314h, 7959m, 34700e, 32491w cxkdb -    0 0 0-0 0-0(svof): Will keep sileris up.
+
+  SERP MODE ON, TREE OFF
+(svof): Won't keep riding up anymore.
+You are already attempting to avoid the brunt of physical attacks.
+7314h, 7959m, 34700e, 32491w cxkdb -    0 0 0-0 0-0
+(svof): Won't keep riding up anymore.
+(svof): Won't keep riding up anymore.
+(svof): Won't keep riding up anymore.
+
+You have recovered equilibrium.
+You are not currently riding anything.
+There is no door to the north.
+You slip away to the north and successfully evade your pursuers.
+Before the gate of Ashtan. (road)
+Crackling ozone heralds warp-touched mirage, their coming the advent of change. A wall of celadon-
+tinged fog deluges the surroundings in the sickly scent of stale water. A symmetrical leather tent 
+is constructed here, providing shelter against the elements. A runic totem is planted solidly in the
+ground. The soul of Desitru roams the land, bodiless.
+You see exits leading south and northwest.
+Balance used: 2.8s.
+You may eat another plant or mineral. (1.659s) (1.499s)
+7314h, 7959m, 34690e, 32491w cekdb -    0 0 0-0 0-0
+(svof): Won't keep riding up anymore.
+Whom do you wish to tell to?
+Whom do you wish to tell to?
+7314h, 7959m, 34690e, 32491w cekdb -    0 0 0-0 0-0
+[System]: Prepended ORDER LOYALS FOLLOW ME to your eb queue.
+7314h, 7959m, 34690e, 32491w cekdb -    0 0 0-0 0-0
+
+You feel your control over Crixos's mind fade.
+ --- lost aff hypnotising ---
+(svof): Won't keep riding up anymore.
+7314h, 7959m, 34690e, 32491w cekdb -    0 0 0-0 0-0
+
+A razor-beaked falcon wings into the room with an angry cry.
+7314h, 8045m, 34690e, 32515w cekdb -    0 0 0-0 0-0(+86m, 1.1%) 
+
+Your attempt at hypnosis has failed.
+7314h, 8027m, 34690e, 32513w cekdb -    0 0 0-0 0-0(-18m, 0.2%) 
+A razor-beaked falcon dives at you, raking your face with its talons.
+Health lost: 107 (physical cutting).
+7207h, 8015m, 34690e, 32511w cekdb -    0 0 0-0 0-0(-107h, 1.5%, -12m, 0.1%) 
+[Curing]: CLOT 13
+You have recovered balance on all limbs. (2.746s) (0 malachite left)
+7207h, 7975m, 34690e, 32502w cexkdb -    0 0 0-0 0-0
+You feel an aura of rebounding surround you.
+7207h, 7975m, 34700e, 32526w cexkdb -    0 0 0-0 0-0
+The falcon rips your aura of rebounding apart with its talons.
+7207h, 7975m, 34700e, 32526w cexkdb -    0 0 0-0 0-0
+
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe. (0 malachite left)
+7207h, 7975m, 34700e, 32526w cexkdb -    0 0 0-0 0-0
+
+The quicksilver hardens into a supple metallic shell.
+7207h, 7975m, 34700e, 32526w cexkdb -    0 0 0-0 0-0
+Your lungs have recovered enough to smoke another mineral or plant. (1.41s)
+7207h, 7975m, 34700e, 32526w cexkdb -    0 0 0-0 0-0
+(Party): Desitru says, "Have to pray I guess."
+7314h, 8045m, 34700e, 32556w cexkdb -    0 0 0-0 0-0(+107h, 1.5%, +70m, 0.9%) 
+A razor-beaked falcon dives at you, raking your face with its talons.
+Health lost: 133 (physical blunt).
+7181h, 8045m, 34700e, 32556w cexkdb -    0 0 0-0 0-0(-133h, 1.8%) 
+[Curing]: CLOT 5
+You shout, "HEY MAN, TARGSHANRENE, RELAX."
+7181h, 8005m, 34700e, 32547w cexkdb -    0 0 0-0 0-0
+
+You may utilise the tree tattoo again. (14.023s) (0 malachite left)
+7181h, 7995m, 34700e, 32547w cexkdb -    0 0 0-0 0-0(-10m, 0.1%) 
+You feel an aura of rebounding surround you.
+7181h, 7995m, 34700e, 32571w cexkdb -    0 0 0-0 0-0
+You are enduring the rigours of battle.
+You are attempting to avoid physical attacks.
+You have a small critical bonus lasting another 8 hours and 7 minutes.
+You are surrounded by a vibrant white aura for another 8 hours and 10 minutes.
+
+7181h, 7995m, 34700e, 32571w cxkdb -    0 0 0-0 0-0
+7181h, 7995m, 34700e, 32571w cxkdb -    0 0 0-0 0-0
+7181h, 7995m, 34700e, 32571w cxkdb -    0 0 0-0 0-0
+(svof): Your current defences (34):
+[ ] softfocus              [ ] metawake               [ ] mass
+[X] magicresist            [X] fireresist             [X] electricresist
+[X] coldresist             [m] skywatch               [ ] waterbubble
+[X] thirdeye               [m] treewatch              [m] groundwatch
+[m] alertness              [ ] curseward              [ ] bell
+[X] cloak                  [ ] telesense              [m] hypersight
+[X] nightsight             [ ] block                  [ ] breath
+[ ] vigilance              [X] metabolise             [ ] satiation
+[ ] clinging               [ ] selfishness            [X] insomnia
+[X] kola                   [X] rebounding             [X] blind
+[X] deaf                   [ ] myrrh                  [X] deathsight
+[X] mindseye               [ ] lyre                   [X] speed
+[X] frost                  [X] venom                  [X] levitation
+[X] caloric                [X] sileris                [ ] meditate
+[ ] shield                 [ ] riding                 [X] lifevision
+(svof): Subterfuge defences:
+[ ] phase                  [ ] hiding                 [X] scales
+[ ] pacing                 [ ] bask                   [ ] listen
+[ ] eavesdrop              [ ] lipread                [ ] weaving
+[ ] cloaking               [ ] ghost                  [ ] secondsight
+(svof): Additional defences:
+[X] boar tattoo            [X] megalith tattoo        [X] moss tattoo            
+[X] starburst              [X] xp bonus (43)          [X] crit bonus (10)        
+
+7181h, 7995m, 34700e, 32571w cxkdb -    0 0 0-0 0-0
+7181h, 7995m, 34700e, 32571w cxkdb -    0 0 0-0 0-0
+7181h, 7995m, 34700e, 32571w cxkdb -    0 0 0-0 0-0
+You have recovered equilibrium. (0.334s)
+7181h, 7995m, 34700e, 32571w cexkdb -    0 0 0-0 0-0
+The tolling of an enormous gong from within the Oniar Estate resounds as the solemn herald of a new 
+challenger!
+7181h, 7995m, 34700e, 32571w cexkdb -    0 0 0-0 0-0
+A razor-beaked falcon rips out a chunk of your flesh with its beak.
+Health lost: 110 (physical cutting).
+7071h, 7995m, 34700e, 32571w cexkdb -    0 0 0-0 0-0(-110h, 1.5%) 
+Seeing his situation to be hopeless, Desitru embraces the cold clutches of death.
+7071h, 7995m, 34700e, 32571w cexkdb -    0 0 0-0 0-0
+
+[Curing]: CLOT 13
+(svof): Deffing up in combat defence mode.
+(hide)
+You conceal yourself using all the guile you possess.
+Balance used: 3.7s.
+7071h, 7955m, 34680e, 32562w cekdb -    0 0 0-0 0-0
+(svof): Ready for combat! (combat defences mode, took 0.1s)
+7071h, 7955m, 34680e, 32562w cekdb -    0 0 0-0 0-0
+A razor-beaked falcon dives at you, raking your face with its talons.
+Health lost: 91 (physical cutting).
+6980h, 7925m, 34700e, 32582w cekdb -    0 0 0-0 0-0(-91h, 1.2%, -30m, 0.4%) 
+[Curing]: CLOT 10
+You have recovered balance on all limbs. (3.695s)
+7314h, 7885m, 34700e, 32579w cexkdb -    0 0 0-0 0-0(+334h, 4.6%) 
+(Party): You say, "I got jumped by 3 cities."
+ 

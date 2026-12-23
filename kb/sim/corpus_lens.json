@@ -1,0 +1,29 @@
+{
+ "about": [
+  "The lens of the fight corpus (layer 3, docs/plans/fight-corpus.md): what counts as USEFUL, as data, not code.",
+  "tools/fight_corpus.py reads it, filters the annotations (layer 2) through it and derives every table of",
+  "kb/sim/corpus.json from what passes. Change a value, bump `version`, run `python -B tools/fight_corpus.py`:",
+  "every table is derived again from kb/raw/logs, nothing is imported again. `--lens <file>` runs another lens",
+  "without writing (to try one). corpus.json records the version and the hash of the lens it was made with."
+ ],
+ "version": 2,
+ "useful": {
+  "categories": ["attack-self", "attack-other", "hypnosis", "cure-self", "cure-other", "aff-gain", "aff-loss",
+                 "defence", "block", "balance", "refused", "health", "venom", "pet", "kill", "death",
+                 "command-other", "tracker", "intent"],
+  "views": ["lines", "gmcp", "sent", "tracker", "echo"],
+  "grades": ["OURS", "ANOTHER PLAYER"],
+  "skip_copies": true
+ },
+ "fights": {"opponent_min_attacks": 3},
+ "timing": {"max_resolution": 0.01, "bundled": 0.3, "disengaged": 10.0},
+ "gives": {"min_attacks": 3, "top": 8},
+ "react": {"parts": ["opponent OURS", "logger OURS", "logger ANOTHER PLAYER"], "pool": ["opponent OURS"],
+           "min_s": 0.02, "min_n": 3},
+ "kills": {"back_s": 10.0, "last_attacks": 5},
+ "intent": {"window_s": 3.0,
+            "types": ["cure:eat", "cure:smoke", "cure:salve", "cure:sip", "cure:focus", "cure:tree", "cure:classcure",
+                      "action", "escape", "route", "tree"]},
+ "impact": {"thin_n": 5},
+ "learn": {"unknown_top": 100, "cadence_vs_base_pct": 15, "min_gaps": 10}
+}

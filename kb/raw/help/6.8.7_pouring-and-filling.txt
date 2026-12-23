@@ -1,0 +1,19 @@
+6.8.7 Pouring and Filling
+
+       PREV |                                   Resolutions and | NEXT
+      6.8.6 | Trade                                   Mementoes | 6.8.8
+
+You can POUR a container into another container or your rift, or you can POUR
+something OUT, or you can POUR something ON something else.
+
+Syntax:
+   POUR|EMPTY [# of sips] <container|fluid> IN|INTO <container|RIFT>
+   POUR|EMPTY [# of sips] <container|fluid> OUT
+   POUR|EMPTY <container|fluid> ON|ONTO <target>
+
+You can also FILL a container or your rift from a tun, or you can FILL a container
+from your rift.
+
+Syntax:
+   FILL <container>|RIFT WITH <tun>
+   FILL <container> WITH <fluid> FROM RIFT

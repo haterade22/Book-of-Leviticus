@@ -1,0 +1,17 @@
+# classlead show 356  (2026-12-17T05:38:20Z)
+Report #356
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Tarot          Ability     : Justice
+-------------------------------------------------------------------------------
+Problem:
+Ruinate justice (tyranny) is a fun ability. The issue with it is that you sacrifice both affliction momentum and a softlock threat in order to use it, which leads to it not being very useable in any offensive form.
+-------------------------------------------------------------------------------
+Solution #1:
+Substitute nausea in place of asthma in the tyranny conversion list. This removes half of the issue wherein the use of thes kill eliminates a locking aff.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Fine with this, still has never really seen competitive play
+-------------------------------------------------------------------------------

@@ -1,0 +1,70 @@
+9.9 Crystalism
+
+       PREV |                                                   | NEXT
+        9.8 | Composition                                Curses | 9.10
+
+Crystalism is a powerful skill which involves using magical crystals to create
+vibrations. These vibrations may be single-use or, more commonly, persistent
+and room-based.
+
+In order to set up a vibration, you must first obtain crystals from the Master
+Crystal of your House using the REFINE ability. Look at the ab help scroll for
+the particular ability to determine which crystals you need.
+
+Then, simply SPIN <crystal>. A magi may only have one of each type of crystal
+spinning at once in a room. Once the requisite crystals are spinning, you must
+EMBED <vibration>.
+
+Some vibrations will affect only you, some will affect only your enemies, and
+some will affect everyone in the room. It is up to you to learn these details,
+and it is the mark of a Master to be fully aware of them.
+
+In order to see how many facets a Master Crystal has left simply enter the
+command of HOUSE CRYSTALS. Or, if you'd like to see your personal facets
+then you may TOUCH CRYSTAL.
+
+Some rogue magi do not have access to a Master Crystal. In this instance,
+they must avail themselves of the services of a lovely lady in the crystal
+caverns of Tasur'ke. ASK <person> WARES would be a good start.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Refine              Refine a piece of crystal out of the Master.
+Fold                Fold pearls into a master crystal.
+Embed               Embed crystalline vibrations.
+Touch               Determine how many facets you may refine.
+Spin                Set crystals to spinning.
+Dampen              Attempt to dampen a vibration, destroying it.
+Vibes               See what vibrations are in a room.
+Dissipate           Attack the mana of your enemies.
+Palpitation         Cause small heart attacks in your enemies.
+Heat                Fill a room with soothing warmth.
+Alarm               Be alerted to movements of your enemies.
+Tremors             Cause ground-shaking quakes.
+Reverberation       Protect your vibrations against some attacks.
+Sonicportal         Open a portal to someone.
+Adduction           Suck those around you into your room.
+Crystalhome         Transport yourself back to the Master Crystal.
+Harmony             A soothing, healing vibration.
+Creeps              Cause fear in your enemies.
+Silence             A sound-negating vibration.
+Ring                Extend the life of a crystalline vibration.
+Revelation          Reveal those around you who may be concealed.
+Muffle              Muffle your crystalline vibrations.
+Grounding           Root yourself to the ground.
+Oscillate           Discordant music to cause amnesia.
+Worldvibes          The ability to see your vibes worldwide.
+Focus               Draw your vibrations back to you.
+Disorientation      Disorient your enemies with dizziness.
+Energise            Suck health from your enemies and use it.
+Stridulation        Destroy the equilibrium of your enemies.
+Gravity             Increase the power of gravity in the room.
+Forest              Cause a forest of sharp crystal to arise.
+Dissonance          Cause your enemies to become dissonant.
+Detune              By your design, or none at all.
+Plague              Afflict your enemies with debilitating effects.
+Lullaby             Put your enemies to sleep.
+Retardation         Slow time in your location.
+Cataclysm           Unleash the fury of a team of magi.
+Destabilise         The power to destabilise crystalline vibrations is formidable indeed.
+Overload            Lash out with a destabilising vibration.

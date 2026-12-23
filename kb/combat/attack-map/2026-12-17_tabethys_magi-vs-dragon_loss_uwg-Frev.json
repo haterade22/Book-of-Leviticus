@@ -1,0 +1,275 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Dragon",
+     "source": "file name (the opponent's class)",
+     "verdict": "DISAGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 55,
+    "MEDIUM": 0,
+    "UNKNOWN": 20
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Efreeti",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_efreeti_736.txt:1",
+      "row": 586
+     },
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 593
+     }
+    ],
+    "votes": {
+     "Druid": 1.82,
+     "Infernal": 1.93,
+     "Magi": 9.75,
+     "Paladin": 1.43,
+     "Pariah": 1.43,
+     "Sylvan": 6.18
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 75,
+   "name": "Antoninus",
+   "on_us": 44
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Disorientation",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_disorientation_768.txt:1",
+      "row": 1701
+     }
+    ],
+    "votes": {
+     "Magi": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Huge",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Apostate|Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Energy",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/groves_energy_412.txt:1",
+      "row": 99
+     }
+    ],
+    "votes": {
+     "Apostate": 0.33,
+     "Druid": 0.33,
+     "Magi": 0.2,
+     "Priest": 0.33,
+     "Sylvan": 0.33
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Pharaus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 59,
+  "MEDIUM": 0,
+  "UNKNOWN": 26,
+  "chat": 0,
+  "generic": 93
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-dragon_loss_uwg-Frev.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Antoninus",
+ "sha1": "e721f4ffe4b1a13ec4c7ef53e9e2b3e21ab0c6b8",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 6,
+   "rows": [
+    570,
+    713,
+    844,
+    1382,
+    1537,
+    1861
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    815,
+    1111,
+    1278,
+    1397,
+    1567
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    399,
+    788,
+    1083
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    774,
+    1014,
+    1405
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    215,
+    2133
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    66
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    249
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    397
+   ]
+  }
+ ],
+ "lines": [
+  [66, "Antoninus", "UNKNOWN", []],
+  [99, "Pharaus", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [152, "Pharaus", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Magi/Holocaust", "NAME Apostate/Sear"]],
+  [158, "Pharaus", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Magi/Holocaust", "NAME Apostate/Sear"]],
+  [162, "Antoninus", "LOW", ["NAME Infernal/Relentless"]],
+  [215, "Antoninus", "UNKNOWN", []],
+  [228, "Antoninus", "LOW", ["NAME Blademaster/Nose", "NAME Druid+Sentinel/Sniff"]],
+  [249, "Antoninus", "UNKNOWN", []],
+  [397, "Pharaus", "UNKNOWN", []],
+  [399, "Antoninus", "UNKNOWN", []],
+  [552, "Antoninus", "LOW", ["NAME Dragon/Flex"]],
+  [570, "Antoninus", "UNKNOWN", []],
+  [586, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [593, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [613, "Antoninus", "UNKNOWN", []],
+  [621, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [624, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [665, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [668, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [713, "Antoninus", "UNKNOWN", []],
+  [723, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [726, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [740, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [774, "Antoninus", "UNKNOWN", []],
+  [788, "Antoninus", "UNKNOWN", []],
+  [802, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [805, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [815, "Huge", "UNKNOWN", []],
+  [844, "Antoninus", "UNKNOWN", []],
+  [855, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [858, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [957, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [960, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [973, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1014, "Antoninus", "UNKNOWN", []],
+  [1083, "Antoninus", "UNKNOWN", []],
+  [1105, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1108, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1111, "Huge", "UNKNOWN", []],
+  [1172, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1183, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1186, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1253, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1256, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1278, "Huge", "UNKNOWN", []],
+  [1303, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1339, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1342, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1382, "Antoninus", "UNKNOWN", []],
+  [1397, "Huge", "UNKNOWN", []],
+  [1405, "Antoninus", "UNKNOWN", []],
+  [1469, "Antoninus", "UNKNOWN", []],
+  [1473, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1476, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1527, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1537, "Antoninus", "UNKNOWN", []],
+  [1556, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1559, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1567, "Huge", "UNKNOWN", []],
+  [1645, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1648, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1679, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1701, "Huge", "LOW", ["NAME Magi/Disorientation"]],
+  [1725, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1728, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1792, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1795, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1818, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1861, "Antoninus", "UNKNOWN", []],
+  [1867, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1870, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1911, "Antoninus", "UNKNOWN", []],
+  [1958, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1963, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1985, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2013, "Antoninus", "LOW", ["NAME Dragon/Swipe"]],
+  [2014, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2019, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2058, "Antoninus", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2063, "Antoninus", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [2093, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2124, "Antoninus", "UNKNOWN", []],
+  [2133, "Antoninus", "UNKNOWN", []],
+  [2143, "Antoninus", "LOW", ["NAME Bard/Encircle", "NAME Druid+Sentinel/Gaze", "WIKI Alchemist/Impose"]],
+  [2151, "Antoninus", "LOW", ["NAME Blademaster/Chest", "NAME Apostate/Sear", "NAME Priest/Sear"]]
+ ]
+}

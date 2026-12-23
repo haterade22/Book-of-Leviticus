@@ -1,0 +1,15 @@
+9.65.1 Tattoo Body Parts
+
+       PREV |                                                   | NEXT
+       9.65 | Tattoos                                    Vision | 9.66
+
+The body parts where you can place tattoos are:
+- head
+- left arm
+- left leg
+- right arm
+- right leg
+- torso
+- back (requires tattoos skill)
+
+(See HELP TATTOOS and HELP PERMANENT TATTOOS)

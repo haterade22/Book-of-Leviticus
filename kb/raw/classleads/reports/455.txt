@@ -1,0 +1,19 @@
+# classlead show 455  (2026-12-17T05:39:25Z)
+Report #455
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Memorium       Ability     : Let
+-------------------------------------------------------------------------------
+Problem:
+The flavour line for CRUX LET when used on someone else references the bronze of the knife, even if your ritual knife is customized to be a material other than bronze.
+-------------------------------------------------------------------------------
+Solution #1:
+Rewrite the flavour for Crux Let to not reference the material of the ritual knife. Easy!
+Solution #2:
+Declare that Pariah knives can only be customized if they use bronze as a material. I don't like this idea, but it's a possible solution.
+Solution #3:
+Delete one or more of the following: Jesters, Serpents, Illusions, Ships, Universe Tarot, Urn Mounts, Pariah, Formicaries, Announce Posts, and/or Knights.
+-------------------------------------------------------------------------------
+Decision:
+Sure, solution 1
+-------------------------------------------------------------------------------

@@ -1,0 +1,39 @@
+1.10 The Achaean Help System
+
+       PREV |                            Something/Anything you | NEXT
+        1.9 | CUSTOMER SERVICE            have a question about | 1.10.1
+
+Stuck? Not sure how to proceed? Not sure who to ask?
+
+
+Getting Help in Achaea
+----------------------
+
+  1. HELP <topic>           - to see any information about a given topic.
+     HOW DO I <topic>?
+     WHERE IS <topic>?
+     WHERE CAN I FIND <topic>?
+     WHAT IS [A|AN] <topic>?
+  2. CT <question>          - ask your city, if you are a citizen.
+  3. HNT <question>         - ask your house, if you are a member.
+  4. TELL ROMEO  <question> - ask Romeo, one of our official Guides
+     TELL JULIET <question> - ask Juliet, one of our official Guides
+  5. NEWBIE <question>      - ask on the NEWBIE channel.
+  6. SHOUT <question>       - ask the realms (if you can shout!)
+
+
+Getting Help on the Web
+-----------------------
+  http://www.achaea.com/game/helpview (in your browser)
+  This is our web-based help system.
+
+  You can also find a huge amount of encyclopedic information about Achaea
+  at our adventurer-written official Archives of Achaean Lore Wiki. The
+  Lore Archives are located at http://wiki.achaea.com.
+
+Help Editing
+-------------
+Achaea has its own system for submitting revisions for help files that are incorrect or outdated. See HELP HELPEDIT for details!
+
+       PREV |                            Something/Anything you | NEXT
+        1.9 | CUSTOMER SERVICE            have a question about | 1.10.1

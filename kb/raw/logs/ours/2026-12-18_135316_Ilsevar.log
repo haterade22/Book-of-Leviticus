@@ -1,0 +1,1745 @@
+# LEVI fight log | version 4.7.753 | started 2026-12-18 13:53:16 | opponent Ilsevar | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, !tar a block took back a landing, L/S our client's lag and stall, C <channel> (the next row is a message), R a round not sent, # note
+# chat rows removed: 269
+13:53:16.391 > queue addclear freestand dispel Ilsevar
+13:53:16.391 > purge
+13:53:16.391 > order adder kill Ilsevar
+13:53:16.391 > dstab Ilsevar curare kalmia
+13:53:16.457 | Belaziel eats a gypsum crystal.
+13:53:16.457 L any 66 n 4
+13:53:16.458 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:16.458 | Ilsevar is not currently an ally.
+13:53:16.459 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:16.543 | Ilsevar is already an enemy.
+13:53:16.544 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:16.544 | Your target is now: Ilsevar (an adventurer)
+13:53:16.545 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:16.545 | Your target is now: Ilsevar (an adventurer)
+13:53:16.545 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:16.548 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:16.549 | [System]: Queued freestand commands cleared.
+13:53:16.549 | [System]: Added DISPEL ILSEVAR to your freestand queue.
+13:53:16.549 L own 158 busy 10 burst 0 mud 68 | queue addclear freestand dispel Ilsevar
+13:53:16.549 | [System]: Running queued freestand command: DISPEL ILSEVAR
+13:53:16.549 | You point a finger at Ilsevar to dispel all his illusions.
+13:53:16.550 P H: Full, M: High, E: High, W: Full cexkdb-
+13:53:16.550 | You purge every drop of venom from your bloodstream.
+13:53:16.551 P H: Full, M: High, E: High, W: Full cexkdb-
+13:53:16.551 | Belaziel takes some salve from a vial and rubs it on his body.
+13:53:16.551 | Belaziel takes a drink from an oaken vial.
+13:53:16.552 | Belaziel eats some irid moss.
+13:53:16.552 | You order a death adder to kill Ilsevar.
+13:53:16.552 | A death adder obeys your command.
+13:53:16.553 P H: Full, M: High, E: High, W: Full cexkdb-
+13:53:16.553 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:16.553 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:16.553 | You quickly prick Ilsevar with your dirk.
+13:53:16.554 +tar paralysis
+13:53:16.554 +tar asthma
+13:53:16.554 > pt Ilsevar: paralysis asthma
+13:53:16.554 | Striking like a snake, you prick Ilsevar a second time with your dirk.
+13:53:16.554 | Horror overcomes Ilsevar's face as his body stiffens into paralysis.
+13:53:16.554 | Balance used: 1.8s.
+13:53:16.554 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:16.607 L any 53 n 1
+13:53:16.608 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:16.699 -tar anorexia
+13:53:16.700 | Ilsevar eats an aurum flake.
+13:53:16.701 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:16.791 | Vesk traces a writhing logograph in the air before Ilsevar, the blood upon his knife bursting into arcane flame as it hangs in the wake of the blade's passage.
+13:53:16.791 +tar paralysis
+13:53:16.792 | As the logograph becomes fully formed it lashes out at Ilsevar, ethereal fangs plunging into his throat.
+13:53:16.792 | Horror overcomes Ilsevar's face as his body stiffens into paralysis.
+13:53:16.793 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:16.794 | Ysindrolir stares at Ilsevar, giving him the evil eye.
+13:53:16.794 +tar impatience
+13:53:16.795 | Ilsevar shuffles his feet in boredom.
+13:53:16.795 | Ysindrolir stares at Ilsevar, giving him the evil eye.
+13:53:16.795 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:16.887 +tar impatience
+13:53:16.887 +tar recklessness
+13:53:16.888 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:16.888 -tar anorexia
+13:53:16.888 | Ilsevar takes a drink from an oaken vial.
+13:53:16.889 | Ilsevar eats some irid moss.
+13:53:16.889 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:16.966 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:17.065 | Tabethys stares at Ilsevar, giving him the evil eye.
+13:53:17.065 | Tabethys stares at Ilsevar, giving him the evil eye.
+13:53:17.067 P H: Full, M: High, E: High, W: High cekdb-
+13:53:17.151 +tar stupidity
+13:53:17.153 P H: Full, M: High, E: High, W: High cekdb-
+13:53:17.307 | Ilsevar yelps in pain as Ruffian, an Infernal dingo bashes him.
+13:53:17.308 P H: Full, M: High, E: High, W: High cekdb-
+13:53:17.400 | As Belaziel moves to escape Ilsevar, Ilsevar intercepts him and yanks him back.
+13:53:17.401 P H: Full, M: High, E: High, W: High cekdb-
+13:53:17.702 | The blade of Proficy is a blur as he moves forward, slicing into Ilsevar.
+13:53:17.702 +tar slickness
+13:53:17.703 -tar fangbarrier
+13:53:17.703 -tar sileris
+13:53:17.703 -tar fangbarrier
+13:53:17.703 -tar sileris
+13:53:17.703 | The protective coating covering the skin of Ilsevar sloughs off.
+13:53:17.703 | Proficy swings his shield around, smashing the temple of Ilsevar with a backhanded blow.
+13:53:17.704 P H: Full, M: High, E: High, W: High cekdb-
+13:53:17.884 | Keneanung exhales loudly.
+13:53:17.884 | Keneanung draws herself up to her full height, staring imperiously down at Antoninus.
+13:53:17.884 | Keneanung crushes Antoninus between her massive jaws, jerking him back and forth like a rag doll.
+13:53:17.884 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.217 | You have recovered balance on all limbs.
+13:53:18.218 | In a single motion, Tsurrok draws Black Daemons from its scabbard and looses a vicious rising slash at Belaziel's torso.
+13:53:18.219 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:18.223 > queue addclear freestand purge
+13:53:18.223 > dstab Ilsevar kalmia slike
+13:53:18.266 L any 43 n 2
+13:53:18.267 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:18.349 -tar anorexia
+13:53:18.349 | Ilsevar eats an aurum flake.
+13:53:18.350 -tar asthma
+13:53:18.350 -tar asthma
+13:53:18.350 | Ilsevar takes a long drag off his pipe.
+13:53:18.351 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:18.352 | [System]: Queued freestand commands cleared.
+13:53:18.352 | [System]: Added PURGE to your freestand queue.
+13:53:18.352 L own 129 busy 8 burst 0 mud 42 | queue addclear freestand purge
+13:53:18.352 | [System]: Running queued freestand command: PURGE
+13:53:18.352 | You purge every drop of venom from your bloodstream.
+13:53:18.354 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:18.355 | Antoninus convulses under the influence of some invisible force.
+13:53:18.355 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:18.356 | You secrete slike and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:18.356 | You quickly prick Ilsevar with your dirk.
+13:53:18.356 +tar asthma
+13:53:18.357 +tar anorexia
+13:53:18.357 > pt Ilsevar: asthma anorexia
+13:53:18.357 | Striking like a snake, you prick Ilsevar a second time with your dirk.
+13:53:18.357 | Balance used: 1.8s.
+13:53:18.357 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.399 | Saibel quickly pricks Ilsevar with her dirk.
+13:53:18.399 L any 42 n 1
+13:53:18.400 | Saibel follows up the first attack with another, her dirk piercing the flesh of Ilsevar.
+13:53:18.400 | A malison death adder slithers into the room and curls affectionately around Saibel's leg.
+13:53:18.401 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.403 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.403 | Sinit draws back her blade and impales Ilsevar to the hilt.
+13:53:18.404 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.490 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.491 -tar slickness
+13:53:18.491 -tar bloodfire
+13:53:18.491 -tar slickness
+13:53:18.491 -tar bloodfire
+13:53:18.491 -tar slickness
+13:53:18.491 | Ilsevar takes some salve from a vial and rubs it on his body.
+13:53:18.492 | Antoninus eats a goldenseal root.
+13:53:18.492 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.495 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.495 +tar weariness
+13:53:18.495 +tar paranoia
+13:53:18.495 +tar asthma
+13:53:18.498 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.581 | You suddenly perceive the vague outline of an aura of rebounding around Ysindrolir.
+13:53:18.582 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.585 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.661 +tar weariness
+13:53:18.661 +tar asthma
+13:53:18.663 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.752 | Ysindrolir's aura of weapons rebounding disappears.
+13:53:18.752 | Ysindrolir stares at Ilsevar, giving him the evil eye.
+13:53:18.754 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.848 | Ilsevar looks pale and gaunt as his body shudders on the end of the weapon.
+13:53:18.849 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.851 +tar manaleech
+13:53:18.852 P H: Full, M: High, E: High, W: High cekdb-
+13:53:18.853 | Ysindrolir takes a long drag off his pipe.
+13:53:18.854 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.142 | Tabethys stares at Ilsevar, giving him the evil eye.
+13:53:19.142 | Tabethys stares at Ilsevar, giving him the evil eye.
+13:53:19.142 +tar manaleech slickness
+13:53:19.142 | Ilsevar doubles over, eyes bulging.
+13:53:19.143 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.233 | Vesk traces a logograph shaped like a skein in the air before Ilsevar, the blood upon his knife bursting into arcane flame as it hangs in the wake of the blade's passage.
+13:53:19.233 | As Vesk completes the logograph before Ilsevar, he brings his knife slashing down, severing it in twain.
+13:53:19.234 | Vesk raises his right hand, and snaps his fingers.
+13:53:19.234 | A great black cloud of buzzing humming darkness rises up, descending upon Ilsevar all at once in a wave of stinging death.
+13:53:19.234 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.235 | Antoninus cocks back his arm and throws a Deisian stiletto at Ilsevar.
+13:53:19.235 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:53:19.235 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.327 +tar anorexia
+13:53:19.329 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.330 +tar slickness
+13:53:19.331 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.418 | As Belaziel moves to escape Ilsevar, Ilsevar intercepts him and yanks him back.
+13:53:19.419 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.419 | A daemonic hyena snarls as she hurls herself at Ilsevar, raking her claws across his face.
+13:53:19.420 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.501 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.501 | Titonus slashes into Ilsevar with an ancient scimitar.
+13:53:19.501 | Lightning-quick, Titonus jabs Ilsevar with a blackened Maldaathi war-scimitar.
+13:53:19.502 | Horror overcomes Ilsevar's face as his body stiffens into paralysis.
+13:53:19.502 | Titonus moves in to engage Ilsevar.
+13:53:19.503 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.503 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:53:19.504 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.636 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.717 | Antoninus's aura of weapons rebounding disappears.
+13:53:19.717 | Antoninus cocks back his arm and throws a Deisian stiletto at Ilsevar.
+13:53:19.717 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:53:19.718 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.812 | You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+13:53:19.812 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+13:53:19.813 | Proficy's aura of weapons rebounding disappears.
+13:53:19.813 | The blade of Proficy is a blur as he moves forward, slicing into Ilsevar.
+13:53:19.813 | Ilsevar swoons for a moment then rises again, flushed but strong.
+13:53:19.814 | Proficy swings his shield around, smashing the temple of Ilsevar with a backhanded blow.
+13:53:19.814 +tar confusion
+13:53:19.814 | Ilsevar looks about bemusedly.
+13:53:19.814 | Proficy moves in to engage Ilsevar.
+13:53:19.815 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.817 +tar voyria
+13:53:19.818 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.819 | Proficy takes a long drag off his pipe.
+13:53:19.819 | Antoninus takes a long drag off his pipe.
+13:53:19.820 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.902 +tar fratricide
+13:53:19.903 | A death adder sinks its fangs into the neck of Ilsevar, injecting a potent dose of toxin.
+13:53:19.905 P H: Full, M: High, E: High, W: High cekdb-
+13:53:19.981 | In a single motion, Tsurrok draws Black Daemons from its scabbard and looses a vicious rising slash at Belaziel's torso.
+13:53:19.982 P H: Full, M: High, E: High, W: High cekdb-
+13:53:20.075 +tar fratricide
+13:53:20.077 P H: Full, M: High, E: High, W: High cekdb-
+13:53:20.077 | You have recovered balance on all limbs.
+13:53:20.078 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:20.167 | Rhottu unleashes a vicious slash towards Ilsevar before resheathing her blade, Silent Cobra.
+13:53:20.167 | The blade bites deeply into his flesh.
+13:53:20.168 | Lashing out with a clenched fist, Rhottu aims a precise strike at Ilsevar's sternum.
+13:53:20.169 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:20.169 | A malison death adder begins to follow Ilsevar.
+13:53:20.170 | Saibel sinks her fangs into Ilsevar's body.
+13:53:20.170 +tar impatience
+13:53:20.170 | Ilsevar shuffles his feet in boredom.
+13:53:20.171 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:20.179 > queue addclear freestand purge
+13:53:20.179 > impulse Ilsevar vertigo voyria
+13:53:20.259 | Antoninus cocks back his arm and throws a Deisian stiletto at Ilsevar.
+13:53:20.259 L any 80 n 2
+13:53:20.259 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:53:20.260 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:20.261 | [System]: Queued freestand commands cleared.
+13:53:20.261 | [System]: Added PURGE to your freestand queue.
+13:53:20.261 L own 82 busy 2 burst 0 mud 80 | queue addclear freestand purge
+13:53:20.261 | [System]: Running queued freestand command: PURGE
+13:53:20.261 | You purge every drop of venom from your bloodstream.
+13:53:20.262 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:20.342 +tar vertigo
+13:53:20.342 | You craft the impulse of vertigo in the mind of Ilsevar.
+13:53:20.343 | Equilibrium used: 1.44s.
+13:53:20.344 | You feel the power of the venom voyria flowing through your veins.
+13:53:20.344 +tar voyria
+13:53:20.344 | You sink your fangs into Ilsevar, injecting just the proper amount of voyria.
+13:53:20.344 +tar confusion disrupted
+13:53:20.345 | You sense the weakness in Ilsevar as your voyria takes hold.
+13:53:20.345 +tar confusion
+13:53:20.345 | Ilsevar looks about bemusedly.
+13:53:20.345 | Balance used: 1.7s.
+13:53:20.347 P H: Full, M: High, E: High, W: High ckdb-
+13:53:20.348 +tar recklessness
+13:53:20.350 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:20.352 +tar disloyalty
+13:53:20.352 +tar masochism
+13:53:20.353 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:20.465 | Ysindrolir stares at Ilsevar, giving him the evil eye.
+13:53:20.466 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:20.562 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:20.563 +tar anorexia
+13:53:20.564 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:20.664 | Antoninus begins to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with his free hand.
+13:53:20.665 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:20.804 +tar asthma
+13:53:20.804 +tar paralysis
+13:53:20.805 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:20.887 | Belaziel eats a gypsum crystal.
+13:53:20.888 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.038 -tar impaled
+13:53:21.038 -tar impaled
+13:53:21.038 | With a look of agony on his face, Ilsevar manages to writhe himself free of the weapon which impaled him.
+13:53:21.039 | With a sibilant 'shhhiiiinnngggt!', Sinit smoothly sheathes Baleful Destiny.
+13:53:21.039 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.040 | Belaziel takes some salve from a vial and rubs it on his body.
+13:53:21.040 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.130 | Tabethys's aura of weapons rebounding disappears.
+13:53:21.131 | Tabethys whips a phantom ankheg into a fury, bucking and racing dangerously in a circle, trampling the ground in a frenzy.
+13:53:21.131 | A phantom ankheg breaks the left leg of Ilsevar.
+13:53:21.131 | A phantom ankheg crushes the right leg of Ilsevar.
+13:53:21.131 | A phantom ankheg pulverises the left arm of Ilsevar.
+13:53:21.131 | A phantom ankheg smashes the right arm of Ilsevar.
+13:53:21.132 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.246 | Tabethys takes a long drag off her pipe.
+13:53:21.248 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.249 +tar weariness
+13:53:21.249 +tar paranoia
+13:53:21.250 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.336 | Vesk traces a logograph shaped like a sunburst in the air before Ilsevar, the blood upon his knife bursting into arcane flame as it hangs in the wake of the blade's passage.
+13:53:21.336 +tar epilepsy
+13:53:21.336 | As the logograph becomes fully formed it burns with a terrible crimson light, and Ilsevar recoils back from its arcane brilliance.
+13:53:21.336 | Vesk raises his right hand, and snaps his fingers.
+13:53:21.337 | A great black cloud of buzzing humming darkness rises up, descending upon Ilsevar all at once in a wave of stinging death.
+13:53:21.337 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.339 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.340 | As Belaziel moves to escape Ilsevar, Ilsevar intercepts him and yanks him back.
+13:53:21.340 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.341 | Ilsevar yelps in pain as Ruffian, an Infernal dingo bashes him.
+13:53:21.341 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.342 | Keneanung draws herself up to her full height, staring imperiously down at Antoninus.
+13:53:21.342 | Keneanung crushes Antoninus between her massive jaws, jerking him back and forth like a rag doll.
+13:53:21.343 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.430 | Antoninus empties out a quartz crystal vial into his mouth.
+13:53:21.431 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.520 | Titonus swings an ancient scimitar at Ilsevar with all his might.
+13:53:21.520 | Titonus slashes into Ilsevar with a blackened Maldaathi war-scimitar.
+13:53:21.520 | Horror overcomes Ilsevar's face as his body stiffens into paralysis.
+13:53:21.521 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:21.642 | With a sibilant 'shhhiiiinnngggt!', Proficy smoothly sheathes Batibat, a barbed longsword clad with ivory.
+13:53:21.642 | Alu, a ragged broadsword daubed in carbon rings out brightly as Proficy rapidly draws it from a serpentine thigh scabbard.
+13:53:21.643 | You have recovered equilibrium.
+13:53:21.643 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:21.829 | The blade of Proficy is a blur as he moves forward, slicing into Ilsevar.
+13:53:21.829 | Ilsevar sags like a puppet with its strings cut, his eyes twitching madly as he stares about in all directions.
+13:53:21.829 | Proficy swings his shield around, smashing the temple of Ilsevar with a backhanded blow.
+13:53:21.830 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:21.921 | Saibel quickly pricks Ilsevar with her dirk.
+13:53:21.922 | Saibel follows up the first attack with another, her dirk piercing the flesh of Ilsevar.
+13:53:21.922 | Tsurrok unleashes a burst of energy at Belaziel, rupturing his flesh.
+13:53:21.922 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:22.014 | Proficy draws a blackened cavalry shield with ivory accents back, then lunges forward with a savage strike to the ribs of Ilsevar.
+13:53:22.015 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:22.015 | You have recovered balance on all limbs.
+13:53:22.017 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:22.101 > queue addclear freestand purge
+13:53:22.101 > dstab Ilsevar voyria darkshade
+13:53:22.108 +tar stupidity
+13:53:22.109 L any 8 n 2
+13:53:22.109 | Belaziel takes a drink from an oaken vial.
+13:53:22.110 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:22.113 +tar selarnia
+13:53:22.114 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:22.199 | Antoninus cocks back his arm and throws a Deisian stiletto at Ilsevar.
+13:53:22.199 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:53:22.200 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:22.293 | [System]: Queued freestand commands cleared.
+13:53:22.293 | [System]: Added PURGE to your freestand queue.
+13:53:22.293 L own 192 busy 12 burst 0 mud 5 | queue addclear freestand purge
+13:53:22.293 | [System]: Running queued freestand command: PURGE
+13:53:22.293 | You purge every drop of venom from your bloodstream.
+13:53:22.293 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:22.294 | Ilsevar clenches his fists and grits his teeth.
+13:53:22.294 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:22.296 +tar stupidity
+13:53:22.297 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:22.297 | You secrete voyria and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:22.297 | You secrete darkshade and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:22.297 | You quickly prick Ilsevar with your dirk.
+13:53:22.297 +tar voyria
+13:53:22.297 +tar darkshade
+13:53:22.297 > pt Ilsevar: voyria darkshade
+13:53:22.297 | Striking like a snake, you prick Ilsevar a second time with your dirk.
+13:53:22.297 | Balance used: 1.8s.
+13:53:22.298 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:22.301 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:22.302 +tar asthma
+13:53:22.302 +tar paralysis
+13:53:22.304 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:22.304 | Antoninus convulses under the influence of some invisible force.
+13:53:22.304 +tar vertigo
+13:53:22.304 | You sense the remnants of your vertigo impulse clawing at the psyche of Ilsevar.
+13:53:22.305 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:22.346 | A daemonic hyena lets loose a wooping cackle as she lunges at Ilsevar, sinking her fangs into his flesh.
+13:53:22.346 L any 49 n 1
+13:53:22.347 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:22.433 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:22.524 | Ilsevar drops to one knee.
+13:53:22.524 | Antoninus eats a goldenseal root.
+13:53:22.526 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:22.526 | Rhottu unleashes a vicious slash towards Ilsevar before resheathing her blade, Silent Cobra.
+13:53:22.527 | The blade bites deeply into his flesh.
+13:53:22.527 | Lashing out with a clenched fist, Rhottu aims a precise strike at Ilsevar's sternum.
+13:53:22.527 | As the fluid force of the powerful blow radiates through her chest, Ilsevar staggers backwards, swaying unsteadily, before collapsing to the ground, dead.
+13:53:22.528 > cq all
+13:53:22.528 | Ilsevar has been slain by Rhottu.
+13:53:22.529 | You have gained 220 experience.
+13:53:22.530 P H: Full, M: High, E: High, W: High cekdb-
+13:53:22.584 | Sinit picks up the corpse of Ilsevar.
+13:53:22.584 L any 56 n 1
+13:53:22.585 P H: Full, M: High, E: High, W: High cekdb-
+13:53:22.665 | [System]: All queued commands cleared.
+13:53:22.666 P H: Full, M: High, E: High, W: High cekdb-
+13:53:22.666 | Tsurrok takes a drink from a jade vial.
+13:53:22.667 P H: Full, M: High, E: High, W: High cekdb-
+13:53:22.757 +tar weariness
+13:53:22.757 +tar paranoia
+13:53:22.757 +tar asthma
+13:53:22.759 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.468 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.561 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.661 > unally Belaziel
+13:53:23.661 > enemy Belaziel
+13:53:23.661 > st Belaziel
+13:53:23.661 > settarget Belaziel
+13:53:23.661 > pt target: Belaziel
+13:53:23.664 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.720 L any 59 n 5
+13:53:23.720 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.809 | Belaziel is not currently an ally.
+13:53:23.810 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.810 | Belaziel is already an enemy.
+13:53:23.810 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.811 | Your target is now: Belaziel (an adventurer)
+13:53:23.811 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.811 | Your target is now: Belaziel (an adventurer)
+13:53:23.811 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.813 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.903 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.905 | Titonus whips an ancient scimitar through the air in front of Belaziel, to no effect.
+13:53:23.905 | Titonus swings a blackened Maldaathi war-scimitar at Belaziel with all his might.
+13:53:23.905 +tar paralysis
+13:53:23.906 | Horror overcomes Belaziel's face as his body stiffens into paralysis.
+13:53:23.906 | Titonus moves in to engage Belaziel.
+13:53:23.906 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.993 -tar anorexia
+13:53:23.995 -tar paralysis
+13:53:23.995 | Belaziel eats a bloodroot leaf.
+13:53:23.995 P H: Full, M: High, E: High, W: High cekdb-
+13:53:23.997 | You have recovered balance on all limbs.
+13:53:23.997 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:24.067 > queue addclear freestand dispel Belaziel
+13:53:24.067 > purge
+13:53:24.067 > order adder kill Belaziel
+13:53:24.067 > dstab Belaziel vardrax euphorbia
+13:53:24.094 | The blade of Proficy is a blur as he moves forward, slicing into Belaziel.
+13:53:24.094 L any 27 n 4
+13:53:24.094 | Alu, a ragged broadsword daubed in carbon trembles in the hand of Proficy as it strikes Belaziel, a sanguine mist engulfing its wielder.
+13:53:24.095 | Belaziel sags like a puppet with its strings cut, his eyes twitching madly as he stares about in all directions.
+13:53:24.095 | Proficy drives the edge of a blackened cavalry shield with ivory accents into the throat of Belaziel.
+13:53:24.095 | Proficy moves in to engage Belaziel.
+13:53:24.096 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:24.181 | [System]: Queued freestand commands cleared.
+13:53:24.181 | [System]: Added DISPEL BELAZIEL to your freestand queue.
+13:53:24.181 L own 114 busy 5 burst 0 mud 26 | queue addclear freestand dispel Belaziel
+13:53:24.181 | [System]: Running queued freestand command: DISPEL BELAZIEL
+13:53:24.181 | You point a finger at Belaziel to dispel all his illusions.
+13:53:24.182 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:24.182 | You purge every drop of venom from your bloodstream.
+13:53:24.182 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:24.183 | Belaziel touches a tree of life tattoo.
+13:53:24.183 | Belaziel eats some irid moss.
+13:53:24.183 | You order a death adder to kill Belaziel.
+13:53:24.183 | A death adder obeys your command.
+13:53:24.184 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:24.184 | Saibel ceases to wield an infernal dirk chased in silver damascene in her left hand.
+13:53:24.184 | Saibel starts to wield a seven-tailed lash with silver lancet tips in her left hand.
+13:53:24.184 P H: Full, M: High, E: High, W: High cexkdb-
+13:53:24.185 | You secrete vardrax and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:24.185 | You secrete euphorbia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:24.185 | You quickly prick Belaziel with your dirk.
+13:53:24.185 +tar addiction
+13:53:24.185 +tar nausea
+13:53:24.185 > pt Belaziel: addiction nausea
+13:53:24.185 | Striking like a snake, you prick Belaziel a second time with your dirk.
+13:53:24.185 | Balance used: 1.8s.
+13:53:24.185 P H: Full, M: High, E: High, W: High cekdb-
+13:53:24.255 | You suddenly perceive the vague outline of an aura of rebounding around Titonus.
+13:53:24.255 L any 70 n 1
+13:53:24.257 P H: Full, M: High, E: High, W: High cekdb-
+13:53:24.258 +tar weariness
+13:53:24.258 +tar paranoia
+13:53:24.258 +tar asthma
+13:53:24.260 P H: Full, M: High, E: High, W: High cekdb-
+13:53:24.263 P H: Full, M: High, E: High, W: High cekdb-
+13:53:24.336 | Antoninus stops his juggling, nimbly catching the whirling items in his hands.
+13:53:24.336 | Antoninus begins to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with his free hand.
+13:53:24.337 P H: Full, M: High, E: High, W: High cekdb-
+13:53:24.492 | Tsurrok unleashes a burst of energy at Belaziel, rupturing his flesh.
+13:53:24.494 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:24.750 > pt Belaziel used EPITOMISE - weapon attacks miss for 9 seconds!
+13:53:24.751 | Belaziel moves with the grace of the wind, his stance the epitome of perfection beneath the flurry of blows.
+13:53:24.752 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:24.794 | Belaziel eats a gypsum crystal.
+13:53:24.794 L any 44 n 1
+13:53:24.795 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:24.885 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:24.886 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:24.887 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:24.889 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:24.975 | Tabethys steps down off of a phantom ankheg.
+13:53:24.976 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:24.977 -tar slickness
+13:53:24.977 -tar bloodfire
+13:53:24.977 -tar slickness
+13:53:24.977 -tar bloodfire
+13:53:24.977 -tar slickness
+13:53:24.978 | Belaziel takes some salve from a vial and rubs it on his body.
+13:53:24.978 | Tabethys easily vaults onto the back of a phantom ankheg.
+13:53:24.978 | Keneanung inhales and begins holding her breath.
+13:53:24.979 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:24.979 +tar paralysis
+13:53:24.980 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:25.333 | Keneanung exhales loudly.
+13:53:25.333 | Keneanung draws herself up to her full height, staring imperiously down at Antoninus.
+13:53:25.333 | Keneanung crushes Antoninus between her massive jaws, jerking him back and forth like a rag doll.
+13:53:25.334 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:25.424 | As Sinit draws Baleful Destiny from its scabbard, she drives the pommel into Belaziel's chin.
+13:53:25.425 +tar hamstring
+13:53:25.425 | Ducking behind him, Sinit strikes at Belaziel's hamstring with a rigid, practised grip.
+13:53:25.425 | Sinit moves in to engage Belaziel.
+13:53:25.426 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:25.426 | Belaziel yelps in pain as Ruffian, an Infernal dingo bashes him.
+13:53:25.426 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:25.560 -tar anorexia
+13:53:25.561 | Belaziel eats an aurum flake.
+13:53:25.561 | Antoninus eats a potash crystal.
+13:53:25.562 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:25.755 | Antoninus tosses a tarot card at Belaziel and as it reaches him, a huge mass of rope bursts out of it, entrapping and hindering him.
+13:53:25.756 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:25.871 | Titonus's aura of weapons rebounding disappears.
+13:53:25.871 | Belaziel moves with preternatural grace, confounding Titonus with his perfect footwork.
+13:53:25.871 | You have recovered balance on all limbs.
+13:53:25.872 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:25.893 > queue addclear freestand purge
+13:53:25.893 > dstab Belaziel gecko xentio
+13:53:25.938 | [System]: Queued freestand commands cleared.
+13:53:25.938 L any 45 n 2
+13:53:25.938 | [System]: Added PURGE to your freestand queue.
+13:53:25.938 L own 45 busy 1 burst 0 mud 44 | queue addclear freestand purge
+13:53:25.938 | [System]: Running queued freestand command: PURGE
+13:53:25.939 | You purge every drop of venom from your bloodstream.
+13:53:25.940 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:26.018 | Even as you begin your attack Belaziel is in motion, confounding your attempt with preternatural grace.
+13:53:26.018 | Balance used: 2.0s.
+13:53:26.019 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:26.022 P H: Full, M: Full, E: High, W: Full cekdb-
+13:53:26.354 | Antoninus convulses under the influence of some invisible force.
+13:53:26.355 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:26.356 | A malison death adder lunges for the throat of Belaziel, fangs sinking into his fang barrier defence.
+13:53:26.357 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:26.435 | The blade of Proficy is a blur as he moves forward, slicing into Belaziel.
+13:53:26.435 | Belaziel sags like a puppet with its strings cut, his eyes twitching madly as he stares about in all directions.
+13:53:26.435 | Belaziel moves with preternatural grace, confounding Proficy with his perfect footwork.
+13:53:26.437 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:26.438 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:26.527 | A look of extreme focus crosses the face of Belaziel.
+13:53:26.528 -tar anorexia
+13:53:26.528 | Belaziel takes a drink from an oaken vial.
+13:53:26.528 | Antoninus eats a plumbum flake.
+13:53:26.529 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:26.530 | Pharaus arrives from the southeast.
+13:53:26.530 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:26.531 +tar weariness
+13:53:26.532 +tar paranoia
+13:53:26.532 +tar asthma
+13:53:26.532 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:26.828 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:26.993 | As Sinit draws Baleful Destiny from its scabbard, she drives the pommel into Belaziel's chin.
+13:53:26.993 | Lashing out with a clenched fist, Sinit aims a precise strike at Belaziel's sternum.
+13:53:26.993 | In a single motion, Tsurrok draws Black Daemons from its scabbard and looses a vicious rising slash at Belaziel's torso.
+13:53:26.995 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.084 | Pharaus's aura of weapons rebounding disappears.
+13:53:27.085 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.166 | A malison death adder begins to follow Belaziel.
+13:53:27.166 | Belaziel moves with preternatural grace, confounding Saibel with his perfect footwork.
+13:53:27.167 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.260 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.354 | Pharaus takes a long drag off his pipe.
+13:53:27.354 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.355 | You suddenly perceive the vague outline of an aura of rebounding around Ysindrolir.
+13:53:27.356 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.357 | Tabethys stares at Belaziel, giving him the evil eye.
+13:53:27.357 | Belaziel moves with preternatural grace, confounding Tabethys with his perfect footwork.
+13:53:27.357 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.469 +tar asthma
+13:53:27.471 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.555 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.825 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.909 | A death adder lunges for the throat of Belaziel, fangs sinking into his fang barrier defence.
+13:53:27.910 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.910 | Belaziel has writhed free of his entanglement by ropes.
+13:53:27.911 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:27.911 | Belaziel moves with preternatural grace, confounding Titonus with his perfect footwork.
+13:53:27.912 | You have recovered balance on all limbs.
+13:53:27.912 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:28.012 > queue addclear freestand purge
+13:53:28.012 > dstab Belaziel gecko xentio
+13:53:28.096 -tar anorexia
+13:53:28.097 | Belaziel eats an aurum flake.
+13:53:28.097 L any 85 n 2
+13:53:28.097 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:28.097 | [System]: Queued freestand commands cleared.
+13:53:28.099 | [System]: Added PURGE to your freestand queue.
+13:53:28.099 L own 87 busy 4 burst 0 mud 84 | queue addclear freestand purge
+13:53:28.099 | [System]: Running queued freestand command: PURGE
+13:53:28.099 | You purge every drop of venom from your bloodstream.
+13:53:28.100 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:28.100 | Sinit whips Baleful Destiny through the air in front of Belaziel, to no effect.
+13:53:28.100 +tar hamstring
+13:53:28.101 | Ducking behind him, Sinit strikes at Belaziel's hamstring with a rigid, practised grip.
+13:53:28.101 | Sinit moves in to engage Belaziel.
+13:53:28.101 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:28.190 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:28.190 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:28.190 | You quickly prick Belaziel with your dirk.
+13:53:28.191 +tar slickness
+13:53:28.191 +tar clumsiness
+13:53:28.191 > pt Belaziel: slickness clumsiness
+13:53:28.191 | Striking like a snake, you prick Belaziel a second time with your dirk.
+13:53:28.192 +tar slickness
+13:53:28.192 -tar fangbarrier
+13:53:28.192 -tar sileris
+13:53:28.192 -tar fangbarrier
+13:53:28.192 -tar sileris
+13:53:28.192 | The protective coating covering the skin of Belaziel sloughs off.
+13:53:28.193 | Balance used: 1.8s.
+13:53:28.193 P H: Full, M: High, E: High, W: High cekdb-
+13:53:28.241 L any 50 n 1
+13:53:28.242 P H: Full, M: High, E: High, W: High cekdb-
+13:53:28.330 | You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+13:53:28.330 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:53:28.331 P H: Full, M: High, E: High, W: High cekdb-
+13:53:28.498 | Antoninus's aura of weapons rebounding disappears.
+13:53:28.498 | Antoninus tosses the hanged man tarot at Belaziel, but he dodges nimbly out of the way.
+13:53:28.499 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:28.655 | Antoninus takes a long drag off his pipe.
+13:53:28.656 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:28.737 | Belaziel moves with preternatural grace, confounding Rhottu with his perfect footwork.
+13:53:28.737 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:28.830 | Keneanung draws herself up to her full height, staring imperiously down at Antoninus.
+13:53:28.830 | Keneanung crushes Antoninus between her massive jaws, jerking him back and forth like a rag doll.
+13:53:28.831 | Belaziel moves with preternatural grace, confounding Tsurrok with his perfect footwork.
+13:53:28.831 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:28.832 | Antoninus takes a drink from a quartz crystal vial.
+13:53:28.833 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:28.925 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:29.042 | Saibel ceases to wield a seven-tailed lash with silver lancet tips in her left hand.
+13:53:29.042 | Saibel starts to wield an infernal dirk chased in silver damascene in her left hand.
+13:53:29.042 | Belaziel moves with preternatural grace, confounding Saibel with his perfect footwork.
+13:53:29.043 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:29.163 | Proficy's aura of weapons rebounding disappears.
+13:53:29.163 | Belaziel moves with preternatural grace, confounding Proficy with his perfect footwork.
+13:53:29.163 | Belaziel moves with preternatural grace, confounding Proficy with his perfect footwork.
+13:53:29.163 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:29.249 | Proficy takes a long drag off his pipe.
+13:53:29.250 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:29.359 | Antoninus convulses under the influence of some invisible force.
+13:53:29.359 | Belaziel moves with preternatural grace, confounding Tabethys with his perfect footwork.
+13:53:29.361 | Belaziel moves with preternatural grace, confounding Tabethys with his perfect footwork.
+13:53:29.362 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:29.453 | Ruffian, an Infernal dingo wounds Belaziel with a glancing cut.
+13:53:29.453 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:29.455 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:29.455 | Antoninus eats a plumbum flake.
+13:53:29.456 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:29.598 -tar anorexia
+13:53:29.598 | Belaziel eats an aurum flake.
+13:53:29.599 -tar asthma
+13:53:29.599 -tar asthma
+13:53:29.599 | Belaziel takes a long drag off his pipe.
+13:53:29.599 -tar slickness
+13:53:29.599 | Belaziel applies a quicksilver droplet to himself.
+13:53:29.600 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:29.770 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+13:53:29.771 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:29.880 | Belaziel moves with preternatural grace, confounding Titonus with his perfect footwork.
+13:53:29.880 | As Sinit draws Baleful Destiny from its scabbard, she drives the pommel into Belaziel's chin.
+13:53:29.880 | Lashing out with a clenched fist, Sinit aims a precise strike at Belaziel's sternum.
+13:53:29.880 | You have recovered balance on all limbs.
+13:53:29.881 P H: Full, M: High, E: High, W: Full cexkdb-
+13:53:29.964 P H: Full, M: High, E: High, W: Full cexkdb-
+13:53:29.983 > queue addclear freestand purge
+13:53:29.983 > impulse Belaziel confusion kalmia
+13:53:30.094 | [System]: Queued freestand commands cleared.
+13:53:30.094 L any 111 n 2
+13:53:30.095 | [System]: Added PURGE to your freestand queue.
+13:53:30.095 L own 112 busy 1 burst 0 mud 111 | queue addclear freestand purge
+13:53:30.095 | [System]: Running queued freestand command: PURGE
+13:53:30.095 | You purge every drop of venom from your bloodstream.
+13:53:30.096 P H: Full, M: High, E: High, W: Full cexkdb-
+13:53:30.179 +tar confusion
+13:53:30.179 | You craft the impulse of confusion in the mind of Belaziel.
+13:53:30.180 +tar confusion
+13:53:30.180 | Belaziel looks about bemusedly.
+13:53:30.180 | Equilibrium used: 1.44s.
+13:53:30.181 | Even as you begin your attack Belaziel is in motion, confounding your attempt with preternatural grace.
+13:53:30.181 | Balance used: 2.0s.
+13:53:30.181 P H: Full, M: High, E: High, W: Full ckdb-
+13:53:30.274 | A look of extreme focus crosses the face of Belaziel.
+13:53:30.274 | Belaziel eats some irid moss.
+13:53:30.275 P H: Full, M: High, E: Full, W: Full ckdb-
+13:53:30.727 | Belaziel moves with preternatural grace, confounding Tsurrok with his perfect footwork.
+13:53:30.727 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:30.959 -tar anorexia
+13:53:30.959 | Belaziel takes a drink from an oaken vial.
+13:53:30.960 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:31.050 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:31.050 | Saibel quickly pricks Belaziel with her dirk.
+13:53:31.050 | Horror overcomes Belaziel's face as his body stiffens into paralysis.
+13:53:31.050 | Saibel follows up the first attack with another, her dirk piercing the flesh of Belaziel.
+13:53:31.051 | As Sinit draws Baleful Destiny from its scabbard, she drives the pommel into Belaziel's chin.
+13:53:31.051 | Lashing out with a clenched fist, Sinit aims a precise strike at Belaziel's sternum.
+13:53:31.051 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:31.174 -tar anorexia
+13:53:31.174 -tar paralysis
+13:53:31.174 | Belaziel eats a bloodroot leaf.
+13:53:31.174 | Titonus takes a drink from a quartz vial.
+13:53:31.175 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:31.270 +tar asthma
+13:53:31.271 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:31.271 | Antoninus cocks back his arm and throws a Deisian stiletto at Belaziel.
+13:53:31.272 | Gritting his teeth, Belaziel drives off the attempt to afflict him with asthma.
+13:53:31.272 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:53:31.273 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:31.274 | Belaziel moves with preternatural grace, confounding Proficy with his perfect footwork.
+13:53:31.274 | Proficy moves in to engage Belaziel.
+13:53:31.276 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:31.360 | Tabethys's aura of weapons rebounding disappears.
+13:53:31.361 | Belaziel moves with preternatural grace, confounding Tabethys with his perfect footwork.
+13:53:31.361 | Tabethys stares at Belaziel, giving him the evil eye.
+13:53:31.361 +tar paralysis
+13:53:31.361 | Horror overcomes Belaziel's face as his body stiffens into paralysis.
+13:53:31.362 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:31.467 +tar paralysis
+13:53:31.468 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:31.468 | Belaziel moves with preternatural grace, confounding Rhottu with his perfect footwork.
+13:53:31.470 P H: Full, M: High, E: Full, W: High ckdb-
+13:53:31.470 | You have recovered equilibrium.
+13:53:31.471 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:31.554 | Tabethys takes a long drag off her pipe.
+13:53:31.556 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:31.793 | Antoninus cocks back his arm and throws a Deisian stiletto at Belaziel.
+13:53:31.793 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:53:31.794 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:31.874 +tar slickness
+13:53:31.875 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:31.968 | Belaziel moves with preternatural grace, confounding Titonus with his perfect footwork.
+13:53:31.969 P H: Full, M: High, E: Full, W: High cekdb-
+13:53:32.084 | You have recovered balance on all limbs.
+13:53:32.085 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:32.148 > queue addclear freestand purge
+13:53:32.148 > impulse Belaziel masochism monkshood
+13:53:32.288 | [System]: Queued freestand commands cleared.
+13:53:32.288 L any 140 n 2
+13:53:32.288 | [System]: Added PURGE to your freestand queue.
+13:53:32.288 L own 140 busy 2 burst 0 mud 138 | queue addclear freestand purge
+13:53:32.289 | [System]: Running queued freestand command: PURGE
+13:53:32.289 | You purge every drop of venom from your bloodstream.
+13:53:32.290 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:32.370 +tar masochism
+13:53:32.370 | You craft the impulse of masochism in the mind of Belaziel.
+13:53:32.371 | Equilibrium used: 1.44s.
+13:53:32.371 | Even as you begin your attack Belaziel is in motion, confounding your attempt with preternatural grace.
+13:53:32.371 | Balance used: 2.0s.
+13:53:32.372 P H: Full, M: Full, E: Full, W: High ckdb-
+13:53:32.373 | Antoninus cocks back his arm and throws a Deisian stiletto at Belaziel.
+13:53:32.373 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:53:32.373 | With masterful technique, Sinit draws Baleful Destiny from its scabbard and unleashes three precise strikes towards Belaziel.
+13:53:32.373 | The blade slices effortlessly through his flesh.
+13:53:32.373 | The blade slices effortlessly through his flesh.
+13:53:32.373 | The blade slices effortlessly through his flesh.
+13:53:32.373 | Keneanung draws herself up to her full height, staring imperiously down at Antoninus.
+13:53:32.373 | Keneanung crushes Antoninus between her massive jaws, jerking him back and forth like a rag doll.
+13:53:32.374 P H: Full, M: Full, E: Full, W: High ckdb-
+13:53:32.374 | Antoninus convulses under the influence of some invisible force.
+13:53:32.374 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:32.377 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:32.462 +tar anorexia
+13:53:32.462 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:32.465 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:32.553 | Antoninus eats a plumbum flake.
+13:53:32.553 | Antoninus eats a potash crystal.
+13:53:32.553 | Keneanung takes a drink from a black glass vial.
+13:53:32.553 | Keneanung eats a potash crystal.
+13:53:32.553 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:32.739 | A look of extreme focus crosses the face of Belaziel.
+13:53:32.739 | Belaziel moves with preternatural grace, confounding Tsurrok with his perfect footwork.
+13:53:32.740 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:32.844 | Belaziel moves with preternatural grace, confounding Saibel with his perfect footwork.
+13:53:32.845 | Antoninus begins to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with his free hand.
+13:53:32.845 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:32.950 -tar anorexia
+13:53:32.951 | Belaziel eats a bloodroot leaf.
+13:53:32.951 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.036 | Ysindrolir's aura of weapons rebounding disappears.
+13:53:33.036 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.037 | Belaziel moves with preternatural grace, confounding Pharaus with his perfect footwork.
+13:53:33.037 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.128 | Ysindrolir takes a long drag off his pipe.
+13:53:33.128 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.282 | Belaziel no longer moves with such sublime alacrity.
+13:53:33.282 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.376 | The blade of Proficy is a blur as he moves forward, slicing into Belaziel.
+13:53:33.376 +tar paralysis
+13:53:33.376 | Lunging to the side, Proficy brings his shield around to smash into the spine of Belaziel.
+13:53:33.377 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.400 > unally Belaziel
+13:53:33.400 > enemy Belaziel
+13:53:33.400 > st Belaziel
+13:53:33.400 > settarget Belaziel
+13:53:33.400 > pt target: Belaziel
+13:53:33.444 | Ruffian, an Infernal dingo wounds Belaziel with a glancing cut.
+13:53:33.444 L any 44 n 5
+13:53:33.445 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.445 | Tabethys stares at Belaziel, giving him the evil eye.
+13:53:33.445 +tar impatience
+13:53:33.446 | Belaziel shuffles his feet in boredom.
+13:53:33.446 | Tabethys stares at Belaziel, giving him the evil eye.
+13:53:33.446 | Horror overcomes Belaziel's face as his body stiffens into paralysis.
+13:53:33.446 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.447 | With the heel of his palm, Belaziel smacks himself upside the head.
+13:53:33.447 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.528 +tar impatience
+13:53:33.528 +tar paralysis
+13:53:33.530 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.530 | Belaziel is not currently an ally.
+13:53:33.530 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.531 | Belaziel is already an enemy.
+13:53:33.531 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.531 | Your target is now: Belaziel (an adventurer)
+13:53:33.532 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.532 | Your target is now: Belaziel (an adventurer)
+13:53:33.533 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.534 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.535 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.537 +tar nodeaf
+13:53:33.537 +tar paralysis
+13:53:33.537 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.619 | Belaziel eats a gypsum crystal.
+13:53:33.620 P H: Full, M: Full, E: Full, W: Full ckdb-
+13:53:33.621 | You have recovered equilibrium.
+13:53:33.622 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:33.903 | Titonus wreathes his hand in black lightning, unleashing a savage backhand to the face of Belaziel.
+13:53:33.904 > cq all
+13:53:33.904 | Belaziel has been slain by Titonus.
+13:53:33.904 | You have gained 147 experience.
+13:53:33.904 > cq all
+13:53:33.906 | A starburst tattoo flares and bathes Belaziel in red light.
+13:53:33.906 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:33.906 | Titonus whips an ancient scimitar in a controlled arc toward Belaziel.
+13:53:33.906 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:33.907 -tar paralysis
+13:53:33.907 > cq all
+13:53:33.907 | Belaziel glances west and vanishes.
+13:53:33.907 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:33.952 L any 47 n 3
+13:53:33.952 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.010 > unally Ilsevar
+13:53:34.010 > enemy Ilsevar
+13:53:34.010 > st Ilsevar
+13:53:34.010 > settarget Ilsevar
+13:53:34.010 > pt target: Ilsevar
+13:53:34.036 | [System]: All queued commands cleared.
+13:53:34.036 L any 26 n 5
+13:53:34.036 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.036 | [System]: All queued commands cleared.
+13:53:34.037 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.037 | [System]: All queued commands cleared.
+13:53:34.038 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.040 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.128 | Ilsevar is not currently an ally.
+13:53:34.129 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.129 | Ilsevar is already an enemy.
+13:53:34.130 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.131 | Your target is now: Ilsevar (an adventurer)
+13:53:34.132 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.132 | Your target is now: Ilsevar (an adventurer)
+13:53:34.133 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.136 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.136 | Titonus takes a long drag off his pipe.
+13:53:34.137 P H: Full, M: Full, E: Full, W: Full cekdb-
+13:53:34.138 | You have recovered balance on all limbs.
+13:53:34.139 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:34.178 > queue addclear freestand dispel Ilsevar
+13:53:34.178 > purge
+13:53:34.178 > order adder kill Ilsevar
+13:53:34.178 > dstab Ilsevar vardrax euphorbia
+13:53:34.219 L any 41 n 4
+13:53:34.220 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:34.313 | [System]: Queued freestand commands cleared.
+13:53:34.314 | [System]: Added DISPEL ILSEVAR to your freestand queue.
+13:53:34.314 L own 136 busy 5 burst 0 mud 39 | queue addclear freestand dispel Ilsevar
+13:53:34.314 | [System]: Running queued freestand command: DISPEL ILSEVAR
+13:53:34.314 | Ahh, I am truly sorry, but I do not see anyone by that name here.
+13:53:34.315 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:34.315 | You purge every drop of venom from your bloodstream.
+13:53:34.315 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:34.316 | You order a death adder to kill Ilsevar.
+13:53:34.316 | A death adder does not see who you want killed.
+13:53:34.316 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:34.316 | You cannot see that being here.
+13:53:34.316 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:34.407 | A malison death adder sinks its fangs into the neck of Keneanung, injecting a potent dose of toxin.
+13:53:34.407 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:34.500 | Keneanung eats an argentum flake.
+13:53:34.500 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:34.501 | Rhottu unleashes a vicious slash towards Keneanung before resheathing her blade, Silent Cobra.
+13:53:34.501 | The blade bites deeply into her flesh.
+13:53:34.501 | Lashing out with a clenched fist, Rhottu aims a precise strike at Keneanung's sternum.
+13:53:34.501 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:35.257 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:35.341 P H: Full, M: High, E: Full, W: High cexkdb-
+13:53:35.454 > unally Keneanung
+13:53:35.454 > enemy Keneanung
+13:53:35.454 > st Keneanung
+13:53:35.454 > settarget Keneanung
+13:53:35.454 > pt target: Keneanung
+13:53:35.457 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.499 | Keneanung is not currently an ally.
+13:53:35.499 L any 45 n 5
+13:53:35.500 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.590 | Keneanung is now one of your enemies.
+13:53:35.590 > parry head
+13:53:35.590 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.591 | Your target is now: Keneanung (an adventurer)
+13:53:35.591 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.592 | Your target is now: Keneanung (an adventurer)
+13:53:35.592 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.594 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.596 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.654 +def parrying (head)
+13:53:35.655 | You will now attempt to parry attacks to your head.
+13:53:35.655 L any 65 n 1
+13:53:35.656 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.746 | Saibel sinks her fangs into Keneanung's body.
+13:53:35.747 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.840 | You suddenly perceive the vague outline of an aura of rebounding around Pharaus.
+13:53:35.841 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.843 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.845 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:35.932 | Keneanung draws herself up to her full height, staring imperiously down at Antoninus.
+13:53:35.932 | Keneanung crushes Antoninus between her massive jaws, jerking him back and forth like a rag doll.
+13:53:35.933 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:36.012 +tar fratricide
+13:53:36.012 | A death adder sinks its fangs into the neck of Keneanung, injecting a potent dose of toxin.
+13:53:36.013 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:36.014 | Sinit whips Baleful Destiny through the air in front of Keneanung, to no effect.
+13:53:36.014 +tar hamstring
+13:53:36.014 | Ducking behind her, Sinit strikes at Keneanung's hamstring with a rigid, practised grip.
+13:53:36.014 | Sinit moves in to engage Keneanung.
+13:53:36.015 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:36.105 | Antoninus takes a drink from a quartz crystal vial.
+13:53:36.105 -tar fratricide
+13:53:36.105 | Keneanung touches a tree of life tattoo.
+13:53:36.106 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:36.107 +tar fratricide
+13:53:36.108 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:36.164 > unally Keneanung
+13:53:36.164 > enemy Keneanung
+13:53:36.164 > st Keneanung
+13:53:36.164 > settarget Keneanung
+13:53:36.164 > pt target: Keneanung
+13:53:36.318 | Keneanung is not currently an ally.
+13:53:36.318 L any 154 n 5
+13:53:36.319 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:36.398 | Keneanung is already an enemy.
+13:53:36.400 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:36.400 | Your target is now: Keneanung (an adventurer)
+13:53:36.401 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:36.401 | Antoninus convulses under the influence of some invisible force.
+13:53:36.401 | Your target is now: Keneanung (an adventurer)
+13:53:36.401 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:36.402 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:36.495 | Antoninus eats a plumbum flake.
+13:53:36.496 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:36.763 | Pharaus's aura of weapons rebounding disappears.
+13:53:36.764 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:36.787 > queue addclear freestand dispel Keneanung
+13:53:36.787 > purge
+13:53:36.787 > order adder kill Keneanung
+13:53:36.787 > dstab Keneanung vardrax euphorbia
+13:53:36.845 | [System]: Queued freestand commands cleared.
+13:53:36.845 L any 58 n 4
+13:53:36.845 | [System]: Added DISPEL KENEANUNG to your freestand queue.
+13:53:36.845 L own 58 busy 4 burst 0 mud 56 | queue addclear freestand dispel Keneanung
+13:53:36.845 | [System]: Running queued freestand command: DISPEL KENEANUNG
+13:53:36.845 | You point a finger at Keneanung to dispel all her illusions.
+13:53:36.846 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:53:36.926 | You purge every drop of venom from your bloodstream.
+13:53:36.926 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:53:36.926 | A death adder is already hostile towards Keneanung.
+13:53:36.928 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:53:36.928 | You secrete vardrax and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:36.928 | You secrete euphorbia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:36.928 | You quickly prick Keneanung with your dirk.
+13:53:36.929 +tar addiction
+13:53:36.929 +tar nausea
+13:53:36.929 > pt Keneanung: addiction nausea
+13:53:36.929 | Striking like a snake, you prick Keneanung a second time with your dirk.
+13:53:36.930 | Balance used: 1.8s.
+13:53:36.930 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:36.931 | Pharaus takes a long drag off his pipe.
+13:53:36.931 -tar anorexia
+13:53:36.931 | Keneanung eats a ferrum flake.
+13:53:36.932 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.006 | Antoninus stops his juggling, nimbly catching the whirling items in his hands.
+13:53:37.007 L any 78 n 1
+13:53:37.007 | Antoninus begins to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with his free hand.
+13:53:37.008 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.009 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.096 -tar anorexia
+13:53:37.097 | Keneanung takes a drink from an onyx vial.
+13:53:37.097 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.177 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:53:37.177 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.272 | Rhottu unleashes a vicious slash towards Keneanung before resheathing her blade, Silent Cobra.
+13:53:37.272 | The blade bites deeply into her flesh.
+13:53:37.272 | Lashing out with a clenched fist, Rhottu aims a precise strike at Keneanung's sternum.
+13:53:37.273 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.363 | A malison death adder begins to follow Keneanung.
+13:53:37.363 | Saibel quickly pricks Keneanung with her dirk.
+13:53:37.363 | Saibel follows up the first attack with another, her dirk piercing the flesh of Keneanung.
+13:53:37.364 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.496 | A look of extreme focus crosses the face of Keneanung.
+13:53:37.496 -tar asthma
+13:53:37.496 -tar asthma
+13:53:37.496 | A great gurgling sound is heard as Keneanung takes a long drag from an enamel bubble pipe. A series of shining bubbles erupt from the bowl of her pipe.
+13:53:37.496 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.578 +tar anorexia
+13:53:37.578 +tar slickness
+13:53:37.579 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.581 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.722 | You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+13:53:37.722 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.810 | Tabethys stares at Keneanung, giving her the evil eye.
+13:53:37.810 | Tabethys stares at Keneanung, giving her the evil eye.
+13:53:37.810 +tar impatience
+13:53:37.810 | Keneanung shuffles her feet in boredom.
+13:53:37.811 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.813 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.813 | Sinit whips Baleful Destiny through the air in front of Keneanung, to no effect.
+13:53:37.813 +tar hamstring
+13:53:37.813 | Ducking behind her, Sinit strikes at Keneanung's hamstring with a rigid, practised grip.
+13:53:37.813 | Sinit moves in to engage Keneanung.
+13:53:37.815 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.815 +tar asthma
+13:53:37.816 +tar impatience
+13:53:37.816 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:37.903 -aff deafness
+13:53:37.903 -def deafness
+13:53:37.904 | Titonus swings his weapon in a wide arc.
+13:53:37.904 | Saibel moves with the blow, suffering less from the lethal stroke.
+13:53:37.905 | You cry out in pain as you are clipped by the blade.
+13:53:37.905 | Health lost: 1445 (physical cutting).
+13:53:37.905 | Your hearing is suddenly restored.
+13:53:37.905 P H: Healthy, M: High, E: High, W: Full cekb-
+13:53:38.007 P H: Healthy, M: High, E: High, W: Full cekb-
+13:53:38.087 +tar nodeaf
+13:53:38.088 P H: Healthy, M: High, E: High, W: Full cekb-
+13:53:38.089 | Saibel eats a calamine crystal.
+13:53:38.089 | Proficy eats a calamine crystal.
+13:53:38.089 | Rhottu eats an aurum flake.
+13:53:38.090 | Rhottu takes a drink from a stygian vial.
+13:53:38.090 | Tabethys eats a calamine crystal.
+13:53:38.090 | Antoninus eats a calamine crystal.
+13:53:38.090 | Vesk eats an aurum flake.
+13:53:38.090 | Vesk takes a drink from an oaken vial.
+13:53:38.090 | Pharaus eats a calamine crystal.
+13:53:38.090 | [Curing]: RIFTEAT CALAMINE
+13:53:38.090 | You eat a calamine crystal.
+13:53:38.090 | [Curing]: CLOT 141
+13:53:38.090 | You clot your wounds 8 times.
+13:53:38.090 | Tsurrok eats a calamine crystal.
+13:53:38.091 | Tsurrok takes a drink from an elegant diamond vial.
+13:53:38.091 | Ysindrolir eats a calamine crystal.
+13:53:38.091 P H: Healthy, M: High, E: High, W: High cekb-
+13:53:38.397 P H: Healthy, M: High, E: Full, W: High cekb-
+13:53:38.494 P H: Healthy, M: High, E: Full, W: High cekb-
+13:53:38.494 -tar anorexia
+13:53:38.495 | Keneanung eats a plumbum flake.
+13:53:38.495 P H: Healthy, M: High, E: Full, W: High cekb-
+13:53:38.580 | Antoninus's aura of weapons rebounding disappears.
+13:53:38.581 | Antoninus cocks back his arm and throws a Deisian stiletto at Keneanung.
+13:53:38.581 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:53:38.582 P H: Healthy, M: High, E: Full, W: High cekb-
+13:53:38.583 +tar weariness
+13:53:38.583 P H: Healthy, M: High, E: Full, W: High cekb-
+13:53:38.673 | You have recovered balance on all limbs.
+13:53:38.673 P H: Healthy, M: High, E: Full, W: High cexkb-
+13:53:38.675 | Proficy's aura of weapons rebounding disappears.
+13:53:38.675 | The blade of Proficy is a blur as he moves forward, slicing into Keneanung.
+13:53:38.675 | Keneanung sags like a puppet with its strings cut, her eyes twitching madly as she stares about in all directions.
+13:53:38.675 +tar paralysis
+13:53:38.675 | Lunging to the side, Proficy brings his shield around to smash into the spine of Keneanung.
+13:53:38.675 | Proficy moves in to engage Keneanung.
+13:53:38.676 P H: Healthy, M: High, E: Full, W: High cexkb-
+13:53:38.676 | Proficy takes a long drag off his pipe.
+13:53:38.676 | Antoninus takes a long drag off his pipe.
+13:53:38.676 | Antoninus eats a potash crystal.
+13:53:38.676 | Keneanung eats a potash crystal.
+13:53:38.678 P H: Healthy, M: High, E: Full, W: High cexkb-
+13:53:38.723 > queue addclear freestand purge
+13:53:38.723 > impulse Keneanung masochism monkshood
+13:53:38.767 +tar weariness
+13:53:38.767 +tar paranoia
+13:53:38.767 L any 44 n 2
+13:53:38.768 P H: Healthy, M: High, E: Full, W: High cexkb-
+13:53:38.860 | [System]: Queued freestand commands cleared.
+13:53:38.860 | [System]: Added PURGE to your freestand queue.
+13:53:38.860 L own 137 busy 5 burst 0 mud 41 | queue addclear freestand purge
+13:53:38.861 | [System]: Running queued freestand command: PURGE
+13:53:38.861 | You purge every drop of venom from your bloodstream.
+13:53:38.861 P H: Healthy, M: High, E: Full, W: High cexkb-
+13:53:38.861 +tar masochism
+13:53:38.863 | You craft the impulse of masochism in the mind of Keneanung.
+13:53:38.863 | Equilibrium used: 1.44s.
+13:53:38.863 | You feel the power of the venom monkshood flowing through your veins.
+13:53:38.863 +tar disloyalty
+13:53:38.863 | You sink your fangs into Keneanung, injecting just the proper amount of monkshood.
+13:53:38.863 +tar impatience
+13:53:38.863 | You sense the weakness in Keneanung as your monkshood takes hold.
+13:53:38.863 +tar impatience
+13:53:38.863 | Keneanung shuffles her feet in boredom.
+13:53:38.864 | Balance used: 1.7s.
+13:53:38.864 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:39.026 | Antoninus cocks back his arm and throws a Deisian stiletto at Keneanung.
+13:53:39.026 | Horror overcomes Keneanung's face as her body stiffens into paralysis.
+13:53:39.026 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:53:39.027 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:39.111 +tar paralysis
+13:53:39.113 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:39.191 | Saibel quickly pricks Keneanung with her dirk.
+13:53:39.191 | Saibel follows up the first attack with another, her dirk piercing the flesh of Keneanung.
+13:53:39.191 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:39.284 -tar slickness
+13:53:39.284 -tar bloodfire
+13:53:39.284 -tar slickness
+13:53:39.284 -tar bloodfire
+13:53:39.284 -tar slickness
+13:53:39.284 | Keneanung takes some salve from a vial and rubs it on her body.
+13:53:39.285 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:39.285 | Vesk sweeps a leaf-bladed ritual knife in a circle above his head, the point coming to rest aimed at Keneanung. A fine crimson spray patters about the two of them, though nothing else seems to have changed.
+13:53:39.285 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:39.378 +tar voyria
+13:53:39.378 +tar anorexia
+13:53:39.379 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:39.636 | Tabethys stares at Keneanung, giving her the evil eye.
+13:53:39.636 +tar confusion
+13:53:39.636 | Keneanung looks about bemusedly.
+13:53:39.636 | Tabethys stares at Keneanung, giving her the evil eye.
+13:53:39.636 | Antoninus cocks back his arm and throws a Deisian stiletto at Keneanung.
+13:53:39.637 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+13:53:39.637 | With masterful technique, Sinit draws Baleful Destiny from its scabbard and unleashes three precise strikes towards Keneanung.
+13:53:39.637 | The blade slices effortlessly through her flesh.
+13:53:39.637 | The blade slices effortlessly through her flesh.
+13:53:39.637 | The blade slices effortlessly through her flesh.
+13:53:39.637 | You may eat another plant or mineral.
+13:53:39.639 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:39.716 +tar slickness
+13:53:39.718 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:39.794 +tar confusion
+13:53:39.794 +tar recklessness
+13:53:39.796 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:39.890 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:40.010 -tar anorexia
+13:53:40.010 | Keneanung eats a magnesium chip.
+13:53:40.011 P H: Healthy, M: High, E: High, W: High ckb-
+13:53:40.092 | You have recovered equilibrium.
+13:53:40.094 P H: Healthy, M: High, E: High, W: High cekb-
+13:53:40.094 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+13:53:40.096 P H: Healthy, M: High, E: High, W: High cekb-
+13:53:40.183 | Rhottu unleashes a vicious slash towards Keneanung before resheathing her blade, Silent Cobra.
+13:53:40.183 | The blade bites deeply into her flesh.
+13:53:40.183 | Lashing out with a clenched fist, Rhottu aims a precise strike at Keneanung's sternum.
+13:53:40.183 P H: Healthy, M: High, E: High, W: High cekb-
+13:53:40.284 -tar slickness
+13:53:40.284 -tar bloodfire
+13:53:40.284 -tar slickness
+13:53:40.284 | Keneanung takes some salve from a vial and rubs it on her skin.
+13:53:40.286 P H: Healthy, M: High, E: High, W: High cekb-
+13:53:40.377 | You have recovered balance on all limbs.
+13:53:40.377 P H: Healthy, M: High, E: High, W: High cexkb-
+13:53:40.463 > queue addclear freestand purge
+13:53:40.463 > impulse Keneanung stupidity scytherus
+13:53:40.484 | The bubbles spewn from an enamel bubble pipe burst. *POP*  *POP*   *POP*
+13:53:40.484 L any 21 n 2
+13:53:40.485 P H: Healthy, M: High, E: High, W: High cexkb-
+13:53:40.568 +aff deafness
+13:53:40.569 +def deafness
+13:53:40.569 | The aural world fades to silence.
+13:53:40.570 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:40.571 | [System]: Queued freestand commands cleared.
+13:53:40.571 | [System]: Added PURGE to your freestand queue.
+13:53:40.571 L own 108 busy 6 burst 0 mud 19 | queue addclear freestand purge
+13:53:40.571 | [System]: Running queued freestand command: PURGE
+13:53:40.571 | You purge every drop of venom from your bloodstream.
+13:53:40.572 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:40.572 +tar stupidity
+13:53:40.573 | You craft the impulse of stupidity in the mind of Keneanung.
+13:53:40.573 | A glazed look descends over the features of Keneanung.
+13:53:40.573 | Equilibrium used: 1.44s.
+13:53:40.573 | You feel the power of the venom scytherus flowing through your veins.
+13:53:40.573 +tar scytherus
+13:53:40.574 | You sink your fangs into Keneanung, injecting just the proper amount of scytherus.
+13:53:40.574 | Balance used: 1.7s.
+13:53:40.574 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:40.673 | A daemonic hyena lets loose a wooping cackle as she lunges at Keneanung, sinking her fangs into her flesh.
+13:53:40.674 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:40.923 | Saibel quickly pricks Keneanung with her dirk.
+13:53:40.923 | Saibel follows up the first attack with another, her dirk piercing the flesh of Keneanung.
+13:53:40.924 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.003 | With a little laugh, Antoninus fashions a piece of wood into the rough semblance of a humanoid.
+13:53:41.005 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.005 | The blade of Proficy is a blur as he moves forward, slicing into Keneanung.
+13:53:41.005 | Lunging to the side, Proficy brings his shield around to smash into the spine of Keneanung.
+13:53:41.006 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.098 +tar slickness
+13:53:41.098 +tar paralysis
+13:53:41.099 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.102 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.192 +tar slickness
+13:53:41.192 +tar anorexia
+13:53:41.194 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.604 | You suddenly perceive the vague outline of an aura of rebounding around Ysindrolir.
+13:53:41.606 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.697 | Keneanung yelps in pain as Ruffian, an Infernal dingo bashes her.
+13:53:41.698 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.790 | Tabethys's aura of weapons rebounding disappears.
+13:53:41.790 | Tabethys stares at Keneanung, giving her the evil eye.
+13:53:41.790 +tar dementia
+13:53:41.790 +tar dementia
+13:53:41.792 | Keneanung stares about herself frenziedly, wild-eyed.
+13:53:41.792 | Tabethys stares at Keneanung, giving her the evil eye.
+13:53:41.793 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.793 | Tabethys takes a long drag off her pipe.
+13:53:41.795 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.796 +tar dementia
+13:53:41.796 +tar stupidity
+13:53:41.798 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:41.881 | You have recovered equilibrium.
+13:53:41.882 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:41.974 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:42.067 | Vesk traces a writhing logograph in the air before Keneanung, the blood upon his knife bursting into arcane flame as it hangs in the wake of the blade's passage.
+13:53:42.067 +tar paralysis
+13:53:42.067 | As the logograph becomes fully formed it lashes out at Keneanung, ethereal fangs plunging into her throat.
+13:53:42.067 | Horror overcomes Keneanung's face as her body stiffens into paralysis.
+13:53:42.068 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:42.259 | Lightning-quick, Titonus jabs Keneanung with an ancient scimitar.
+13:53:42.259 | Lightning-quick, Titonus jabs Keneanung with a blackened Maldaathi war-scimitar.
+13:53:42.259 | Horror overcomes Keneanung's face as her body stiffens into paralysis.
+13:53:42.261 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:42.262 | You have recovered balance on all limbs.
+13:53:42.263 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:42.347 +tar stupidity
+13:53:42.347 | Keneanung breaks down and sobs uncontrollably.
+13:53:42.348 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:53:42.432 > queue addclear freestand purge
+13:53:42.432 > bite Keneanung scytherus
+13:53:42.476 | [System]: Queued freestand commands cleared.
+13:53:42.476 L any 44 n 2
+13:53:42.477 | [System]: Added PURGE to your freestand queue.
+13:53:42.477 L own 45 busy 2 burst 0 mud 43 | queue addclear freestand purge
+13:53:42.477 | [System]: Running queued freestand command: PURGE
+13:53:42.477 | You purge every drop of venom from your bloodstream.
+13:53:42.478 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:53:42.561 | You feel the power of the venom scytherus flowing through your veins.
+13:53:42.561 +tar scytherus
+13:53:42.563 | You sink your fangs into Keneanung, injecting just the proper amount of scytherus.
+13:53:42.563 | Balance used: 1.7s.
+13:53:42.563 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:42.563 | Tsurrok takes a drink from a jade vial.
+13:53:42.565 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:42.656 | You suddenly perceive the vague outline of an aura of rebounding around Titonus.
+13:53:42.656 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:53:42.734 +tar fratricide
+13:53:42.734 | A malison death adder sinks its fangs into the neck of Keneanung, injecting a potent dose of toxin.
+13:53:42.736 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:53:42.737 | Saibel sinks her fangs into Keneanung's body.
+13:53:42.737 | Antoninus starts to wield a puppet roughly resembling Keneanung in his left hand.
+13:53:42.738 | Antoninus ceases to wield a puppet roughly resembling Keneanung in his left hand.
+13:53:42.738 | Antoninus starts to wield a puppet roughly resembling Keneanung in his left hand.
+13:53:42.738 | Wrapping his fingers around his puppet, Antoninus's face twists in fury and he tightens his grip, shaking the doll violently.
+13:53:42.738 | Keneanung stumbles, grasping her throat and coughing desperately in an attempt to breathe. Her eyes roll back in her head, and her face grows flushed, though nothing visible impedes the air around her.
+13:53:42.739 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:53:42.828 +tar scytherus
+13:53:42.828 +tar masochism
+13:53:42.828 +tar fratricide
+13:53:42.829 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:53:42.923 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:42.924 +tar asthma
+13:53:42.924 +tar paralysis
+13:53:42.926 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.013 | Horror overcomes Keneanung's face as her body stiffens into paralysis.
+13:53:43.014 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.014 | Rhottu unleashes a vicious slash towards Keneanung before resheathing her blade, Silent Cobra.
+13:53:43.014 | The blade bites deeply into her flesh.
+13:53:43.014 | Lashing out with a clenched fist, Rhottu aims a precise strike at Keneanung's sternum.
+13:53:43.014 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.334 | The blade of Proficy is a blur as he moves forward, slicing into Keneanung.
+13:53:43.334 | The final blow proves too much for Keneanung, who falls to the floor a broken, bloody mess.
+13:53:43.335 > cq all
+13:53:43.335 | Keneanung has been slain by Proficy.
+13:53:43.335 | You have gained 211 experience.
+13:53:43.335 > cq all
+13:53:43.335 | A starburst tattoo flares and bathes Keneanung in red light.
+13:53:43.337 | Proficy swings his shield around, smashing the temple of Keneanung with a backhanded blow.
+13:53:43.337 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.338 | Keneanung draws herself up to her full height, staring imperiously down at Antoninus.
+13:53:43.338 | Keneanung crushes Antoninus between her massive jaws, jerking him back and forth like a rag doll.
+13:53:43.338 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.338 | With masterful technique, Sinit draws Baleful Destiny from its scabbard and unleashes three precise strikes towards Keneanung.
+13:53:43.338 | The blade slices through the air, clear of her flesh.
+13:53:43.338 | The blade slices effortlessly through her flesh.
+13:53:43.338 | The blade slices through the air, clear of her flesh.
+13:53:43.339 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.339 | Antoninus takes a drink from a quartz crystal vial.
+13:53:43.339 | A look of extreme focus crosses the face of Keneanung.
+13:53:43.339 -tar slickness
+13:53:43.339 -tar bloodfire
+13:53:43.339 -tar slickness
+13:53:43.339 | Keneanung takes some salve from a vial and rubs it on her skin.
+13:53:43.339 -tar anorexia
+13:53:43.339 | Keneanung takes a drink from an onyx vial.
+13:53:43.339 | A coruscating stream of sanguine light emanates from a Mayan ring, surrounding Keneanung with a scintillating aura.
+13:53:43.339 -tar anorexia
+13:53:43.341 -tar deafness
+13:53:43.341 | Keneanung eats a calamine crystal.
+13:53:43.341 | A swirling stream of heliotrope light emanates from a Mayan ring, surrounding Keneanung with a shimmering aura.
+13:53:43.341 | Keneanung clenches her fists and grits her teeth.
+13:53:43.341 | A frigid stream of cerulean light emanates from a Mayan ring, surrounding Keneanung with a frosty aura.
+13:53:43.341 | A crackling stream of argentine light emanates from a Mayan ring, surrounding Keneanung with a flickering aura.
+13:53:43.341 -tar anorexia
+13:53:43.341 | Keneanung takes a drink from an obfuscated crystal vial.
+13:53:43.341 | Keneanung eats a quartz grain.
+13:53:43.341 -tar anorexia
+13:53:43.341 | Keneanung takes a drink from an onyx vial.
+13:53:43.341 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.393 | The blade of Proficy is a blur as he moves forward, slicing into Keneanung.
+13:53:43.393 L any 58 n 2
+13:53:43.393 | The eyes of Keneanung roll back in her head and blood begins to run from her ears.
+13:53:43.394 | Proficy swings his shield around, smashing the temple of Keneanung with a backhanded blow.
+13:53:43.394 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.394 | Antoninus convulses under the influence of some invisible force.
+13:53:43.396 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.474 | [System]: All queued commands cleared.
+13:53:43.476 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.476 | [System]: All queued commands cleared.
+13:53:43.477 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.567 | Antoninus eats a plumbum flake.
+13:53:43.567 -tar anorexia
+13:53:43.567 | Keneanung takes a drink from an onyx vial.
+13:53:43.568 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.568 | Proficy draws a blackened cavalry shield with ivory accents back, then lunges forward with a savage strike to the ribs of Keneanung.
+13:53:43.570 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.571 +tar weariness
+13:53:43.571 +tar paranoia
+13:53:43.571 +tar asthma
+13:53:43.573 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:43.690 | Tabethys whips a phantom ankheg into a fury, bucking and racing dangerously in a circle, trampling the ground in a frenzy.
+13:53:43.690 P H: Healthy, M: High, E: High, W: High cekdb-
+13:53:44.129 | You have recovered balance on all limbs.
+13:53:44.130 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:44.205 > queue addclear freestand purge
+13:53:44.205 > impulse Keneanung masochism monkshood
+13:53:44.211 +tar fratricide
+13:53:44.212 | A death adder sinks its fangs into the neck of Keneanung, injecting a potent dose of toxin.
+13:53:44.212 L any 7 n 2
+13:53:44.213 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:44.436 | A malison death adder begins to follow Keneanung.
+13:53:44.436 | Saibel sinks her fangs into Keneanung's body.
+13:53:44.436 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:44.521 | Vesk traces a logograph shaped like a skein in the air before Keneanung, the blood upon his knife bursting into arcane flame as it hangs in the wake of the blade's passage.
+13:53:44.521 | As Vesk completes the logograph before Keneanung, he brings his knife slashing down, severing it in twain.
+13:53:44.521 | Vesk raises his right hand, and snaps his fingers.
+13:53:44.521 | A great black cloud of buzzing humming darkness rises up, descending upon Keneanung all at once in a wave of stinging death.
+13:53:44.523 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:44.523 | [System]: Queued freestand commands cleared.
+13:53:44.523 | [System]: Added PURGE to your freestand queue.
+13:53:44.523 L own 318 busy 7 burst 0 mud 6 | queue addclear freestand purge
+13:53:44.523 | [System]: Running queued freestand command: PURGE
+13:53:44.523 | You purge every drop of venom from your bloodstream.
+13:53:44.524 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:44.524 +tar masochism
+13:53:44.526 | You craft the impulse of masochism in the mind of Keneanung.
+13:53:44.526 | Equilibrium used: 1.44s.
+13:53:44.526 | You feel the power of the venom monkshood flowing through your veins.
+13:53:44.526 +tar disloyalty
+13:53:44.526 | You sink your fangs into Keneanung, injecting just the proper amount of monkshood.
+13:53:44.526 | Balance used: 1.7s.
+13:53:44.528 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:44.614 -tar asthma
+13:53:44.614 -tar asthma
+13:53:44.614 | Keneanung takes a long drag off an enamel bubble pipe.
+13:53:44.615 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:44.616 +tar disloyalty
+13:53:44.616 +tar masochism
+13:53:44.617 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:44.694 | Keneanung eats a potash crystal.
+13:53:44.694 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:44.909 -tar anorexia
+13:53:44.909 | Keneanung eats a plumbum flake.
+13:53:44.910 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:45.003 | Titonus's aura of weapons rebounding disappears.
+13:53:45.003 | Titonus wreathes his hand in black lightning, unleashing a savage backhand to the face of Keneanung.
+13:53:45.003 | Titonus whips an ancient scimitar in a controlled arc toward Keneanung.
+13:53:45.003 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:45.095 | Titonus takes a long drag off his pipe.
+13:53:45.095 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:45.458 | You suddenly perceive the vague outline of an aura of rebounding around Pharaus.
+13:53:45.458 P H: Healthy, M: High, E: High, W: High ckdb-
+13:53:45.547 | Antoninus ceases to wield a puppet roughly resembling Keneanung in his left hand.
+13:53:45.547 | Antoninus starts to wield a puppet roughly resembling Keneanung in his left hand.
+13:53:45.547 | Wrapping his fingers around his puppet, Antoninus's face twists in fury and he tightens his grip, shaking the doll violently.
+13:53:45.547 | Keneanung stumbles, grasping her throat and coughing desperately in an attempt to breathe. Her eyes roll back in her head, and her face grows flushed, though nothing visible impedes the air around her.
+13:53:45.548 P H: Healthy, M: Full, E: High, W: High ckdb-
+13:53:45.640 | The blade of Proficy is a blur as he moves forward, slicing into Keneanung.
+13:53:45.640 | Keneanung sags like a puppet with its strings cut, her eyes twitching madly as she stares about in all directions.
+13:53:45.642 | Proficy drives the edge of a blackened cavalry shield with ivory accents into the throat of Keneanung.
+13:53:45.642 | Proficy moves in to engage Keneanung.
+13:53:45.642 P H: Healthy, M: Full, E: High, W: High ckdb-
+13:53:45.733 | Rhottu unleashes a vicious slash towards Keneanung before resheathing her blade, Silent Cobra.
+13:53:45.733 | The blade bites deeply into her flesh.
+13:53:45.733 | Lashing out with a clenched fist, Rhottu aims a precise strike at Keneanung's sternum.
+13:53:45.733 | As the fluid force of the powerful blow radiates through her chest, Keneanung staggers backwards, swaying unsteadily, before collapsing to the ground, dead.
+13:53:45.733 > cq all
+13:53:45.733 | Keneanung has been slain by Rhottu.
+13:53:45.735 | You have gained 73 experience.
+13:53:45.735 P H: Healthy, M: Full, E: High, W: High ckdb-
+13:53:45.788 +tar weariness
+13:53:45.789 +tar paranoia
+13:53:45.789 +tar asthma
+13:53:45.789 L any 56 n 1
+13:53:45.789 P H: Healthy, M: Full, E: High, W: High ckdb-
+13:53:45.847 +tar deafness
+13:53:45.871 | [System]: All queued commands cleared.
+13:53:45.871 P H: Healthy, M: Full, E: High, W: High ckdb-
+13:53:45.873 | You have recovered equilibrium.
+13:53:45.873 P H: Healthy, M: Full, E: High, W: High cekdb-
+13:53:46.150 | You have recovered balance on all limbs.
+13:53:46.151 P H: Healthy, M: Full, E: High, W: High cexkdb-
+13:53:46.209 > queue addclear freestand purge
+13:53:46.209 > impulse Keneanung masochism monkshood
+13:53:46.281 | [System]: Queued freestand commands cleared.
+13:53:46.281 L any 72 n 2
+13:53:46.283 | [System]: Added PURGE to your freestand queue.
+13:53:46.283 L own 74 busy 4 burst 0 mud 71 | queue addclear freestand purge
+13:53:46.283 | [System]: Running queued freestand command: PURGE
+13:53:46.283 | You purge every drop of venom from your bloodstream.
+13:53:46.285 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:53:46.364 | You detect nothing here by that name.
+13:53:46.365 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:53:46.829 | Sinit picks up the corpse of Keneanung.
+13:53:46.831 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+13:53:47.151 | You suddenly perceive the vague outline of an aura of rebounding around Proficy.
+13:53:47.153 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:53:47.153 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:53:47.529 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:53:47.697 | Proficy's aura of weapons rebounding disappears.
+13:53:47.698 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:53:47.789 | Proficy takes a long drag off his pipe.
+13:53:47.789 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:53:48.377 | Antoninus ceases to wield a puppet roughly resembling Keneanung in his left hand.
+13:53:48.377 | Antoninus starts to wield a puppet roughly resembling Keneanung in his left hand.
+13:53:48.377 | Antoninus's aura of weapons rebounding disappears.
+13:53:48.378 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:53:48.378 | Antoninus takes a long drag off his pipe.
+13:53:48.378 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:53:49.018 | You follow Proficy west to Winding path to mountains.
+13:53:49.019 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:49.382 > whohere
+13:53:49.427 L any 45 n 1
+13:53:49.427 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:49.969 > l
+13:53:50.022 | Winding path to mountains. (road)
+13:53:50.022 L any 53 n 1
+13:53:50.023 | The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. Within the northern extremity of the Vashnar mountain range, this path winds carefully around the base of the mountains. Little more than a thin ledge around the edge of the rolling foothills, the slopes of the track are not too steep, and are covered with patches of vegetation. Resting on the ground is a cube-shaped silver sigil. A large cart rests here, stacked high with assorted containers secured with thick rope. A vicious death adder is here, hood flared in warning. There are 2 daemonic hyenas here. Mister Pemberton, an armoured badger is here. Ruffian, a vile dingo prowls here, baring his teeth at anything that moves. Hands of rotting flesh and white bone push up from the ground. Proficy Ikari, Collector of Tithes is riding on Ruffian, an Infernal dingo. His features are obscured by a protective cloth mask beneath the raised hood of a grimly taloned cloak of copper-tinged samite. He wields a blackened cavalry shield with ivory accents in his left hand and Alu, a ragged broadsword daubed in carbon in his right. Khaqith Titonus Lichlord, Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right. Rhottu, Iniquitant of Chains is here. Warden Sinit d'Ivoire is here. Tsurrok, Adherent of the Truths is here, shrouded.
+13:53:50.023 | You see exits leading east and west.
+13:53:50.023 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:50.100 | A ghostly apparition glides into view from the east.
+13:53:50.101 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:50.535 P H: Healthy, M: High, E: Full, W: High cexkdb-
+13:53:51.291 > queue addclear free w
+13:53:51.346 | [System]: Queued free commands cleared.
+13:53:51.346 L any 55 n 1
+13:53:51.346 | [System]: Added W to your free queue.
+13:53:51.346 L own 55 busy 6 burst 0 mud 51 | queue addclear free w
+13:53:51.346 | [System]: Running queued free command: W
+13:53:51.346 | Path approaching mountains. (road)
+13:53:51.347 | The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. You spot an elusive glitterlight butterfly out of the corner of your eye. An icewall is here, blocking passage to the north. Lord Arcanum, Belaziel Shin, the Shadowmancer is here, hidden. His features are obscured by a porcelain-white mask of a shadow-eyed fox beneath the raised hood of Robes of the Magi.
+13:53:51.347 | You see exits leading north, east, and southwest.
+13:53:51.347 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:52.369 | A death adder lunges for the throat of Belaziel, fangs sinking into his fang barrier defence.
+13:53:52.370 P H: Healthy, M: High, E: High, W: High cexkdb-
+13:53:52.745 -tar asthma
+13:53:52.745 -tar weariness
+13:53:52.941 | Belaziel lifts one hand to touch an earring of Sinope.
+13:53:52.942 P H: Healthy, M: High, E: High, W: Full cexkdb-
+13:53:53.884 > unally Belaziel
+13:53:53.884 > enemy Belaziel
+13:53:53.884 > st Belaziel
+13:53:53.884 > settarget Belaziel
+13:53:53.884 > pt target: Belaziel
+13:53:53.947 | Belaziel is not currently an ally.
+13:53:53.947 L any 63 n 5
+13:53:53.948 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:54.027 | Belaziel is already an enemy.
+13:53:54.028 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:54.028 | Your target is now: Belaziel (an adventurer)
+13:53:54.030 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:54.030 | Your target is now: Belaziel (an adventurer)
+13:53:54.030 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:54.032 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:53:54.510 > queue addclear freestand dispel Belaziel
+13:53:54.511 > purge
+13:53:54.511 > order adder kill Belaziel
+13:53:54.511 > dstab Belaziel vardrax euphorbia
+13:53:54.561 | [System]: Queued freestand commands cleared.
+13:53:54.561 L any 50 n 4
+13:53:54.561 | [System]: Added DISPEL BELAZIEL to your freestand queue.
+13:53:54.561 L own 50 busy 2 burst 0 mud 50 | queue addclear freestand dispel Belaziel
+13:53:54.562 | [System]: Running queued freestand command: DISPEL BELAZIEL
+13:53:54.562 | You point a finger at Belaziel to dispel all his illusions.
+13:53:54.563 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:53:54.646 | You purge every drop of venom from your bloodstream.
+13:53:54.647 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:53:54.647 | A death adder is already hostile towards Belaziel.
+13:53:54.647 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:53:54.648 +aff nausea
+13:53:54.648 +aff addiction
+13:53:54.649 | You secrete vardrax and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:54.649 | You secrete euphorbia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:53:54.649 | You quickly prick Belaziel with your dirk.
+13:53:54.649 !tar rebounding
+13:53:54.649 +tar rebounding
+13:53:54.650 +tar rebounding
+13:53:54.650 | The attack rebounds back onto you!
+13:53:54.650 | A sense of extreme nausea washes over you.
+13:53:54.650 | Striking like a snake, you prick Belaziel a second time with your dirk.
+13:53:54.650 !tar rebounding
+13:53:54.650 +tar rebounding
+13:53:54.651 | The attack rebounds back onto you!
+13:53:54.651 | You feel a terrible hunger grow within you.
+13:53:54.651 | Balance used: 1.8s.
+13:53:54.651 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:54.761 -aff addiction
+13:53:54.761 | [Curing]: OUTR FERRUM
+13:53:54.761 | You remove 1 ferrum, bringing the total in the rift to 5607.
+13:53:54.762 | [Curing]: EAT FERRUM
+13:53:54.762 | You eat a ferrum flake.
+13:53:54.762 | Your terrible addiction seems to wane.
+13:53:54.762 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:54.900 -aff nausea
+13:53:54.900 | [Curing]: TOUCH TREE
+13:53:54.902 | You touch the tree of life tattoo.
+13:53:54.902 | Your stomach becalms itself.
+13:53:54.902 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:54.994 P H: Full, M: High, E: High, W: Full cekdb-
+13:53:55.646 | A look of true love crosses Belaziel's face.
+13:53:55.647 | A look of purest love crosses Belaziel's face, and Belaziel is summoned away.
+13:53:55.647 P H: Full, M: Full, E: Full, W: High cekdb-
+13:53:55.750 P H: Full, M: Full, E: Full, W: High cekdb-
+13:53:56.237 P H: Full, M: Full, E: Full, W: High cekdb-
+13:53:56.324 | You may eat another plant or mineral.
+13:53:56.324 P H: Full, M: Full, E: Full, W: High cekdb-
+13:53:56.444 | You have recovered balance on all limbs.
+13:53:56.445 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:53:57.358 > l
+13:53:57.423 | Path approaching mountains. (road)
+13:53:57.423 L any 65 n 1
+13:53:57.424 | The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. This steep and winding path cuts along the edge of the lower slopes of the mountains at the northern edge of the Vashnar range. Though the height is not great, the drop over the edge of the mountain path would be sufficient enough to dash one's brains out. From time to time, the footfalls of passers-by kick small stones off the dusty path, sending them skittering over the edge. You spot an elusive glitterlight butterfly out of the corner of your eye. An icewall is here, blocking passage to the north. A vicious death adder is here, hood flared in warning.
+13:53:57.424 | You see exits leading north, east, and southwest.
+13:53:57.425 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:58.987 | Rhottu, Sinit, and Titonus arrive, following Proficy, riding Ruffian, an Infernal dingo, from the east.
+13:53:58.987 | A caravan rumbles into view.
+13:53:58.989 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:53:59.044 > scry for Belaziel
+13:53:59.232 | You dip your fingers into the cool water of the bowl, willing it to reveal the location of Belaziel.
+13:53:59.232 L any 188 n 1
+13:53:59.233 | An image of Hashan appears reflected within the bowl, shifting with the rippling water to display Within the Porta Aquila gatehouse.
+13:53:59.233 | Equilibrium used: 1.87s.
+13:53:59.234 P H: Full, M: Full, E: Full, W: Full cxkdb-
+13:54:00.333 | A ghostly apparition glides into view from the east.
+13:54:00.334 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:00.359 > l
+13:54:00.409 | Path approaching mountains. (road)
+13:54:00.409 L any 50 n 1
+13:54:00.411 | The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. This steep and winding path cuts along the edge of the lower slopes of the mountains at the northern edge of the Vashnar range. Though the height is not great, the drop over the edge of the mountain path would be sufficient enough to dash one's brains out. From time to time, the footfalls of passers-by kick small stones off the dusty path, sending them skittering over the edge. You spot an elusive glitterlight butterfly out of the corner of your eye. An icewall is here, blocking passage to the north. A vicious death adder is here, hood flared in warning. A large cart rests here, stacked high with assorted containers secured with thick rope. There are 2 daemonic hyenas here. Mister Pemberton, an armoured badger is here. Ruffian, a vile dingo prowls here, baring his teeth at anything that moves. Commandant Saibel Aristata is here, hidden. She wields an infernal dirk chased in silver damascene in her left hand and a sable shield webbed in silver damascene in her right. Proficy Ikari, Collector of Tithes is riding on Ruffian, an Infernal dingo. His features are obscured by a protective cloth mask beneath the raised hood of a grimly taloned cloak of copper-tinged samite. He wields a blackened cavalry shield with ivory accents in his left hand and Alu, a ragged broadsword daubed in carbon in his right. Khaqith Titonus Lichlord, Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right. Rhottu, Iniquitant of Chains is here. Warden Sinit d'Ivoire is here.
+13:54:00.411 | You see exits leading north, east, and southwest.
+13:54:00.412 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:00.515 | Vesk arrives from the east.
+13:54:00.516 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:01.069 | You have recovered equilibrium.
+13:54:01.071 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:54:01.364 > leap e
+13:54:01.381 | Proficy begins heaving against the caravan, pushing it off its course to the southwest.
+13:54:01.381 L any 17 n 1
+13:54:01.382 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:54:01.480 | You bunch your powerful muscles and launch yourself in a majestic leap eastwards.
+13:54:01.481 | Winding path to mountains. (road)
+13:54:01.481 | The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. Resting on the ground is a cube-shaped silver sigil. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. Hands of rotting flesh and white bone push up from the ground. Sir Antoninus Nithilar is riding on a blood steed. Distradhith Pharaus Lichlord is here, shrouded. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields Akanthos, an obsidian staff bound in willow in his left hand and a chained buckler of volcanic glass bearing the arms of Sartan in his right. Tsurrok, Adherent of the Truths is here, shrouded.
+13:54:01.482 | You see exits leading east and west.
+13:54:01.482 | Balance used: 1.0s.
+13:54:01.482 P H: Full, M: High, E: High, W: Full cekdb-
+13:54:01.964 | Pharaus leaves to the west.
+13:54:01.964 P H: Full, M: High, E: High, W: Full cekdb-
+13:54:02.332 | You have recovered balance on all limbs.
+13:54:02.333 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:02.489 > queue addclear free e
+13:54:02.560 | [System]: Queued free commands cleared.
+13:54:02.560 L any 71 n 1
+13:54:02.561 | [System]: Added E to your free queue.
+13:54:02.561 L own 72 busy 11 burst 0 mud 62 | queue addclear free e
+13:54:02.561 | [System]: Running queued free command: E
+13:54:02.562 | Winding path amid the foothills. (road)
+13:54:02.562 | The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This area is unnaturally flooded with water. The stars glimmer down, broken only upon occasion by thin wisps of clouds. The broken fragments of a basalt altar litter the ground around the massive form of a bloodsteel stalagmite. A sigil in the shape of a small, rectangular monolith is on the ground. A malison death adder rests here, watching with unsettling intelligence. The soul of Keneanung roams the land, bodiless.
+13:54:02.563 | You see exits leading southeast and west.
+13:54:02.565 P H: Full, M: High, E: High, W: High cexkdb-
+13:54:03.236 > queue addclear free w
+13:54:03.337 | [System]: Queued free commands cleared.
+13:54:03.337 L any 101 n 1
+13:54:03.338 | [System]: Added W to your free queue.
+13:54:03.338 L own 102 busy 5 burst 0 mud 98 | queue addclear free w
+13:54:03.338 | [System]: Running queued free command: W
+13:54:03.338 | Winding path to mountains. (road)
+13:54:03.338 | The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. Resting on the ground is a cube-shaped silver sigil. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. Hands of rotting flesh and white bone push up from the ground. Sir Antoninus Nithilar is riding on a blood steed. Tsurrok, Adherent of the Truths is here, shrouded.
+13:54:03.339 | You see exits leading east and west.
+13:54:03.339 P H: Full, M: Full, E: High, W: High cexkdb-
+13:54:04.531 > fullsense
+13:54:04.600 | You seek out all mental presences within your reach:
+13:54:04.600 L any 69 n 1
+13:54:04.603 | You sense Saibel at Path approaching mountains.
+13:54:04.604 | You sense Proficy at Path approaching mountains.
+13:54:04.604 | You sense Titonus at Path approaching mountains.
+13:54:04.604 | You sense Rhottu at Path approaching mountains.
+13:54:04.607 | You sense Antoninus at Winding path to mountains.
+13:54:04.607 | You sense Sinit at Path approaching mountains.
+13:54:04.607 | You sense Vesk at Path approaching mountains.
+13:54:04.607 | You sense Tsurrok at Winding path to mountains.
+13:54:04.608 | You sense Ysindrolir at Path approaching mountains.
+13:54:04.608 | Equilibrium used: 3.40s.
+13:54:04.609 P H: Full, M: High, E: High, W: High cxkdb-
+13:54:04.714 | A look of true love crosses Antoninus's face.
+13:54:04.714 | A look of purest love crosses Antoninus's face, and Antoninus is summoned away.
+13:54:04.715 P H: Full, M: High, E: High, W: High cxkdb-
+13:54:06.706 > clearqueue all
+13:54:06.706 > queue add free travel to antoninus with earring495017
+13:54:06.760 | [System]: All queued commands cleared.
+13:54:06.760 L any 54 n 2
+13:54:06.760 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:06.861 | [System]: Added TRAVEL TO ANTONINUS WITH EARRING495017 to your free queue.
+13:54:06.861 L own 155 busy 5 burst 1 mud 52 | queue add free travel to antoninus with earring495017
+13:54:06.862 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:07.448 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:07.929 | You have recovered equilibrium.
+13:54:07.929 | [System]: Running queued free command: TRAVEL TO ANTONINUS WITH EARRING495017
+13:54:07.930 | You place your hand over an earring of Sinope, and it begins to warm beneath your palm.
+13:54:07.930 | Equilibrium used: 2.12s.
+13:54:07.931 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:08.592 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:08.916 | You may utilise the tree tattoo again.
+13:54:08.916 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:09.136 > follow Antoninus
+13:54:09.193 | You must regain equilibrium first.
+13:54:09.193 L any 56 n 1
+13:54:09.193 | follow Antoninus was added to your equilibrium queue.
+13:54:09.194 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:09.456 | You think of your true love, Antoninus, and travel to him.
+13:54:09.456 | Path between the rocks. (road)
+13:54:09.457 | The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. A large cart rests here, stacked high with assorted containers secured with thick rope. There are 2 daemonic hyenas here. Mister Pemberton, an armoured badger is here. Ruffian, a vile dingo prowls here, baring his teeth at anything that moves. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. Commandant Saibel Aristata is here, hidden. She wields an infernal dirk chased in silver damascene in her left hand and a sable shield webbed in silver damascene in her right. Proficy Ikari, Collector of Tithes is riding on Ruffian, an Infernal dingo. His features are obscured by a protective cloth mask beneath the raised hood of a grimly taloned cloak of copper-tinged samite. He wields a blackened cavalry shield with ivory accents in his left hand and Alu, a ragged broadsword daubed in carbon in his right. Khaqith Titonus Lichlord, Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right. Rhottu, Iniquitant of Chains is here. Sir Antoninus Nithilar is riding on a blood steed. Warden Sinit d'Ivoire is here. Vesk, an Acolyte of Cruelty is here. He wields a leaf-bladed ritual knife in his left hand. Tsurrok, Adherent of the Truths is here, shrouded. Tempestweaver Ysindrolir, Eradicator of Weakness is here, shrouded. His face is partially concealed beneath the raised hood of a royal purple wanderer's cloak. He wields a deep sea fishing pole in both hands.
+13:54:09.457 | You see exits leading northeast and up.
+13:54:09.458 P H: Full, M: High, E: Full, W: High cxkdb-
+13:54:10.007 | You have recovered equilibrium.
+13:54:10.007 | [System]: Running queued equilibrium command: FOLLOW ANTONINUS
+13:54:10.007 | You join the group of Antoninus and fall into line behind Proficy.
+13:54:10.007 | Balance used: 0.5s.
+13:54:10.009 P H: Full, M: High, E: Full, W: High cekdb-
+13:54:10.319 | You have recovered balance on all limbs.
+13:54:10.319 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:12.229 | The caravan rumbles off to the up.
+13:54:12.229 | You follow Proficy through the ether to Path over mountains.
+13:54:12.229 | A caravan rumbles into view.
+13:54:12.230 P H: Full, M: High, E: High, W: High cexkdb-
+13:54:13.181 > pt I am
+13:54:13.250 L any 69 n 1
+13:54:13.250 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:14.491 | Proficy begins heaving against the caravan, pushing it off its course to the up.
+13:54:14.492 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:54:17.182 > follow Proficy
+13:54:17.228 | You are already following Proficy.
+13:54:17.228 L any 46 n 1
+13:54:17.229 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:18.551 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:18.706 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:18.898 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:19.233 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:19.324 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:19.326 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:19.431 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:19.554 | The caravan rumbles off to the up.
+13:54:19.554 | You follow Proficy north to Ascending the Northern Vashnar Mountains.
+13:54:19.554 | A caravan rumbles into view.
+13:54:19.555 P H: Full, M: High, E: High, W: High cexkdb-
+13:54:20.678 | Proficy begins heaving against the caravan, pushing it off its course to the up.
+13:54:20.679 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:20.985 > unally Mizik
+13:54:20.985 > enemy Mizik
+13:54:20.985 > st Mizik
+13:54:20.985 > settarget Mizik
+13:54:20.986 > pt target: Mizik
+13:54:21.044 | Mizik is not currently an ally.
+13:54:21.044 L any 59 n 5
+13:54:21.045 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:21.122 | Mizik is already an enemy.
+13:54:21.123 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:21.124 | Your target is now: Mizik (an adventurer)
+13:54:21.124 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:21.125 | Your target is now: Mizik (an adventurer)
+13:54:21.125 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:21.126 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:21.695 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:23.251 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:54:23.929 | Ysindrolir takes a drink from a stygian vial.
+13:54:23.929 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:24.408 > ally party
+13:54:24.453 | Antoninus, Pharaus, Proficy, Rhottu, Saibel, Tabethys, and Vesk are now allies.
+13:54:24.453 L any 45 n 1
+13:54:24.454 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:24.544 P H: Full, M: High, E: Full, W: High cexkdb-
+13:54:25.572 -tar paralysis
+13:54:25.572 > cq all
+13:54:25.572 | A ghostly apparition vanishes from sight to the down.
+13:54:25.573 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:54:25.621 | [System]: All queued commands cleared.
+13:54:25.621 L any 49 n 1
+13:54:25.622 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:54:25.778 | The caravan rumbles off to the up.
+13:54:25.778 | You follow Proficy through the ether to Crossing a peak in the mountains.
+13:54:25.778 | A caravan rumbles into view.
+13:54:25.779 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:26.782 | Proficy begins heaving against the caravan, pushing it off its course to the west.
+13:54:26.783 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:54:30.113 | A ghostly apparition glides into view from the down.
+13:54:30.114 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:54:31.272 -tar paralysis
+13:54:31.272 > cq all
+13:54:31.272 | A ghostly apparition vanishes from sight to the west.
+13:54:31.273 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:54:31.325 | [System]: All queued commands cleared.
+13:54:31.325 L any 53 n 1
+13:54:31.326 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:54:31.859 | The caravan rumbles off to the west.
+13:54:31.859 | You follow Proficy north to A path through the mountains.
+13:54:31.859 | A caravan rumbles into view.
+13:54:31.860 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:32.380 | Proficy begins heaving against the caravan, pushing it off its course to the down.
+13:54:32.381 P H: Full, M: High, E: High, W: High cexkdb-
+13:54:32.773 -tar paralysis
+13:54:32.773 > cq all
+13:54:32.773 | A ghostly apparition vanishes from sight to the down.
+13:54:32.774 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:32.829 | [System]: All queued commands cleared.
+13:54:32.829 L any 56 n 1
+13:54:32.830 P H: Full, M: High, E: High, W: Full cexkdb-
+13:54:33.860 > l
+13:54:33.920 | A path through the mountains. (road)
+13:54:33.920 L any 60 n 1
+13:54:33.921 | The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The stars glimmer down, broken only upon occasion by thin wisps of clouds. Segments of the Bastion of the North can be seen in the distance from here, the highest of the two local peaks. Rolling hills and mountains continue in all directions, until, in the west, they reach the ocean. Most are covered in greenery, though a few are completely barren of all greens for some unknown reason. A large cart rests here, stacked high with assorted containers secured with thick rope. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. A vicious death adder is here, hood flared in warning. There are 2 daemonic hyenas here. Mister Pemberton, an armoured badger is here. Ruffian, a vile dingo prowls here, baring his teeth at anything that moves. Proficy Ikari, Collector of Tithes is riding on Ruffian, an Infernal dingo. His features are obscured by a protective cloth mask beneath the raised hood of a grimly taloned cloak of copper-tinged samite. He wields a blackened cavalry shield with ivory accents in his left hand and Alu, a ragged broadsword daubed in carbon in his right. Khaqith Titonus Lichlord, Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right. Rhottu, Iniquitant of Chains is here. Sir Antoninus Nithilar is riding on a blood steed. Warden Sinit d'Ivoire is here. Vesk, an Acolyte of Cruelty is here. He wields a leaf-bladed ritual knife in his left hand. Tsurrok, Adherent of the Truths is here, shrouded. Tempestweaver Ysindrolir, Eradicator of Weakness is here, shrouded. His face is partially concealed beneath the raised hood of a royal purple wanderer's cloak. He wields a deep sea fishing pole in both hands.
+13:54:33.922 | You see exits leading east and down.
+13:54:33.922 P H: Full, M: High, E: High, W: Full cexkdb-
+# result ? | name Leviticus | oppclass Monk
+# stopped: nothing naming Ilsevar for 60 s | 2008 rows | 78.0 s
+# kept 2026-12-18 13:54:39

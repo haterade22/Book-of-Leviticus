@@ -1,0 +1,17 @@
+# Source: the game's news board announce, post 5871, public API https://api.achaea.com/news/announce/5871.json (fetched 2026-12-15).
+# From: Herald Edra, the Mycorizael Swarm | To: Everyone | Posted: 2026-12-11 15:53 UTC | Subject: Mnemosyne Rankings Reset - December 19th, 2026
+# Below the blank line: the message field, unedited.
+
+We will be intiating a reset of the Mnemosyne rankings shortly after Serenade on December 19th GMT(*) alongside the release of our new Mnemosyne content. Yes, this means the Mnemosyne update is coming next week!
+
+The players behind the Top 3 runs will receive an honours line commemorating their achievement, and the rankings board for Season 2 will be preserved in its final state.
+
+Any run in progress when the reset occurs will be ended at its current floor.
+
+To be absolutely clear: any run still active or stilled when the reset hits shortly after Serenade on December 19th GMT(*) will be terminated at whatever floor it's currently on.
+
+Make your final runs count before the new season begins! See you in the depths!
+
+(*)That is the evening of Friday, December 18th for those in North America.
+
+Penned by My hand on the 5th of Lupar, in the year 1021 AF.

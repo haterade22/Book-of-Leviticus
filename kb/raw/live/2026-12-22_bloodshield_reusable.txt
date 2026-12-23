@@ -1,0 +1,97 @@
+# Source: our raw wade records of 2026-12-21 and 2026-12-22 (Leviticus, Runewarden, ripples 40 to 60; v4.7.812), all 13 raises of the
+# Blood Maiden cloak's bloodshield in them. Extracted by a script; the lines after < and > are the game's lines before and after "The crimson
+# shield surrounding you winks out of existence."
+# THE TEST (between fights, `activate bloodshield` sent through the Mudlet MCP): 09:52:18, 09:53:35, 09:54:25, 09:55:28, 09:56:59, 09:57:45,
+# 09:58:03. Each rose at once. Seconds since the raise before: 101, 77, 50, 63, 91, 46, 18. Our kills in those gaps: 8, 3, 2, 7, 5, 0, 2.
+# "A cloak of the Blood Maiden seems to grow hot against your skin." came ONCE in that time, at 09:43:51: the 5th kill after 4.5 minutes with
+# none (3 such lines in the 728 kills of the two wades). No refusal in these two wades (an empty cloak's line: 2026-12-15_tenderised_flesh_salve_death.txt:559).
+# Cost, each raise: "Equilibrium used: 0.71s." (0.68 on 2026-12-21). Off balance: "You must regain balance first." / "activate bloodshield was
+# added to your balance queue.", and it rose when the balance came back (09:50:34 -> 09:50:37).
+# 09:55:28 to 09:56:38: it stayed up for 69 s, through the way down and five rooms.
+# A 14th raise came after this extract: 10:07:39 (0.66 s of equilibrium), taken at 10:08:07 by a denizen's attack.
+# "our hits before": our "Damage dealt" lines while it was up. No raise ended on one of them.
+## 2026-12-21_094634_Runewarden.log 1
+09:55:50.379 gone 09:55:50.456 0.1s our hits before 0  health lost 0
+     < 09:55:50.379 A crimson shield springs into existence around you, encasing your entire body.
+     < 09:55:50.379 Equilibrium used: 0.68s.
+     > 09:55:50.457 An Arcadian archer rages, seeing his attack fall on your reflection.
+     > 09:55:50.457 An Arcadian archer rapidly nocks and looses an arrow, striking true into your flesh.
+     > 09:55:50.457 Health lost: 1325 (physical cutting).
+## 2026-12-22_090406_Runewarden.log 12
+09:05:29.622 gone 09:05:30.512 0.9s our hits before 0  health lost 1
+     < 09:05:30.281 You have recovered equilibrium.
+     < 09:05:30.399 [Curing]: CLOT 1620
+     < 09:05:30.399 You clot your wounds 81 times.
+     > 09:05:30.512 A buckawn royal guard rages, seeing his attack fall on your reflection.
+     > 09:05:30.691 Shadowed hallway. (indoors)
+     > 09:05:30.692 The shadows hold this room in a tight grip, and not even the tallow candles hanging from the walls seem to be able to ba
+09:50:37.230 gone 09:50:43.616 6.4s our hits before 4 first hit 0.09s before the end health lost 0
+     < 09:50:43.530 Your gear enhances your strike with additional physical cutting damage.
+     < 09:50:43.530 You have scored a CRUSHING CRITICAL hit!
+     < 09:50:43.530 Damage dealt: 919 (physical cutting).
+     < 09:50:43.531 You must regain equilibrium first.
+     > 09:50:43.616 A buckawn royal guard rages, seeing his attack fall on your reflection.
+09:52:18.399 gone 09:52:21.585 3.2s our hits before 0  health lost 0
+     < 09:52:21.529 You are not fallen or kneeling.
+     < 09:52:21.529 Grand hallway. (indoors)
+     < 09:52:21.529 A rune that looks like a nail has been sketched into the ground here. Shining pike held straight, the royal guard stands
+     < 09:52:21.529 You see exits leading east and northwest.
+     > 09:52:21.585 A buckawn royal guard rages, seeing his attack fall on your reflection.
+     > 09:52:21.678 Your target is now: 374606 (a denizen)
+     > 09:52:21.680 [System]: All queued commands cleared.
+09:53:35.622 gone 09:53:52.188 16.6s our hits before 0  health lost 0
+     > 09:53:52.188 A buckawn royal guard rages, seeing his attack fall on your reflection.
+     > 09:53:52.188 A buckawn swordsman, with his sword at the ready, carefully takes aim and slices into you with a quick strike.
+     > 09:53:52.189 Health lost: 936 (physical cutting).
+09:54:25.914 gone 09:54:26.922 1.0s our hits before 2 first hit 0.08s before the end health lost 0
+     < 09:54:26.843 You must regain balance first.
+     < 09:54:26.843 falcon rake 355579 was added to your balance queue.
+     < 09:54:26.844 You must regain balance first.
+     < 09:54:26.844 frenzy was added to your balance queue.
+     > 09:54:26.922 A buckawn swordsman rages, seeing his attack fall on your reflection.
+09:55:28.988 gone 09:56:38.086 69.1s our hits before 16 first hit 5.93s before the end health lost 0
+     < 09:56:38.085 A dryad handmaiden points at you and snaps her fingers. Abruptly vines erupt from the earth, flailing and tearing at you
+     > 09:56:38.086 Your left leg breaks with a loud crack.
+     > 09:56:38.087 Nocking an arrow to her bowstring, a dryad handmaiden draws and pulls in a series of smooth motions to send a flurry of 
+     > 09:56:38.087 Your shield completely absorbs the damage.
+09:56:59.490 gone 09:57:08.823 9.3s our hits before 30 first hit 2.09s before the end health lost 0
+     < 09:57:08.357 Your gear enhances your strike with additional physical cutting damage.
+     < 09:57:08.357 Damage dealt: 334 (physical cutting).
+     < 09:57:08.822 Nocking an arrow to her bowstring, a dryad handmaiden draws and pulls in a series of smooth motions to send a flurry of 
+     > 09:57:08.823 You are confused as to the effects of the venom.
+     > 09:57:08.823 A dryad handmaiden blinks her eyes as she forgets what she was doing.
+     > 09:57:08.823 Nocking an arrow to her bowstring, a dryad handmaiden draws and pulls in a series of smooth motions to send a flurry of 
+09:57:45.446 gone 09:57:49.303 3.9s our hits before 0  health lost 0
+     < 09:57:49.245 You are startled at the sudden appearance of a dryad handmaiden as she steps out of a nearby tree trunk.
+     < 09:57:49.302 A dryad handmaiden points at you and snaps her fingers. Abruptly vines erupt from the earth, flailing and tearing at you
+     > 09:57:49.303 Your right arm breaks with a loud crack.
+     > 09:57:49.404 Your target is now: 12724 (a denizen)
+09:58:03.246 gone 09:58:39.543 36.3s our hits before 10 first hit 2.42s before the end health lost 0
+     < 09:58:39.540 You must regain balance first.
+     < 09:58:39.541 claw 96656 was added to your balance queue.
+     < 09:58:39.543 Nocking an arrow to her bowstring, a dryad handmaiden draws and pulls in a series of smooth motions to send a flurry of 
+     > 09:58:39.543 Your immunity shields you from sensitivity.
+     > 09:58:39.544 You are confused as to the effects of the venom.
+     > 09:58:39.544 Nocking an arrow to her bowstring, a dryad handmaiden draws and pulls in a series of smooth motions to send a flurry of 
+09:59:02.516 gone 09:59:04.880 2.4s our hits before 3 first hit 1.48s before the end health lost 0
+     < 09:59:04.873 You must regain balance first.
+     < 09:59:04.875 put gold in tophat was added to your balance queue.
+     < 09:59:04.878 Your target is now: 295062 (a denizen)
+     > 09:59:04.881 An elite Quisalis assassin rages, seeing his attack fall on your reflection.
+     > 09:59:04.938 [System]: All queued commands cleared.
+     > 09:59:04.939 [System]: Added STAND to your freestand queue.
+09:59:09.409 gone 09:59:13.220 3.8s our hits before 2 first hit 1.03s before the end health lost 0
+     < 09:59:12.190 Damage dealt: 110 (physical cutting).
+     < 09:59:12.190 Balance used: 1.2s.
+     < 09:59:12.190 [Rage]: +2.2. Total: 26.4 Now Available: Etch
+     < 09:59:13.220 With a whispered prayer to the Ladies of Nature, a dryad handmaiden gestures in your direction as vines erupt from the e
+     > 09:59:13.222 [Curing]: WRITHE
+     > 09:59:13.222 You begin to struggle free of your entanglement.
+     > 09:59:13.222 Balance used: 0.8s.
+10:00:08.188 gone 10:00:14.462 6.3s our hits before 0  health lost 0
+     < 10:00:14.460 You must regain balance first.
+     < 10:00:14.460 frenzy was added to your balance queue.
+     < 10:00:14.462 A dryad handmaiden points at you and snaps her fingers. Abruptly vines erupt from the earth, flailing and tearing at you
+     > 10:00:14.462 Your right arm breaks with a loud crack.
+     > 10:00:14.463 An elite Quisalis assassin slips behind you and garrotes you with his whip.
+     > 10:00:14.463 Health lost: 5268 (asphyxiation).

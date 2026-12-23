@@ -1,0 +1,25 @@
+# ab weaving  (2026-12-17T12:51:44Z)
+Abilities in Weaving:
+-------------------------------------------------------------------------------
+Charge               A simple but deadly rush.
+Secondskin           Armour is an unnecessary inconvenience.
+Cleave               A sundering blow.
+Overhand             Bring them down with a crushing blow.
+Hamstring            They won't be walking that off.
+Entwine              What a tangled web.
+Prepare              Modify your creations.
+Lightsteal           Darkness falls.
+Puncture             A swift and precise jab.
+Sever                A precise and deadly strike.
+Launch               Bring them down to your level.
+Unweave              From dust to dust.
+Deathblow            Precision over power.
+Backhand             His face was bad enough already.
+Invert               A slight change of pace.
+Rally                Let them know your fervour.
+Exsanguinate         They'll never eat again.
+Flurry               Onslaught unending.
+Deconstruct          They are unfit for Creation.
+Miriad               We are legion.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

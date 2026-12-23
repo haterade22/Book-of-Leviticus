@@ -1,0 +1,33 @@
+14.13 Memory Shop
+
+       PREV |                                                   | NEXT
+      14.12 | The Trials of Mnemosyne                  POLICIES | 15
+
+Rewards for the Trials of Mnemosyne
+--------
+
+Upon conclusion of a Trial, you will be awarded with a number of shimmering threads commensurate with the amount of ripples you successfully completed. This currency can be spent on a variety of unique rewards including mounts, pets, cosmetic styles for your speaking and shouting voices, forging descriptors, trinkets, talisman caches, and other miscellany.
+
+MEMORYSHOP or MEMSHOP LIST
+	- View wares available
+
+MEMORYSHOP SHOW <item ID>
+	- Inspect a specific reward
+
+MEMORYSHOP BUY <item ID>
+	- Buy an item
+
+MEMORYSHOP BALANCE
+	- Examine your amount of shimmering threads
+
+MEMORYSHOP CONFIGURE
+	- Toggle on or off or otherwise adjust any customisation options you have obtained from the shop.
+
+In addition to this, completing ripples awards renown and honours are available for those who complete certain ripple thresholds, as well as a unique honour that may be only held by one adventure alone: whosoever holds the record for the deepest ripple waded, and subsequently claims first upon the official rankings.
+
+RANKINGS MNEMOSYNE [PLAYER]
+	- View the rankings for Mnemosyne Trials.
+	- Specifying an adventurer will show you the boons they had on their best recorded run in addition to which denizens brought their run to an end.
+
+       PREV |                                                   | NEXT
+      14.12 | The Trials of Mnemosyne                  POLICIES | 15

@@ -1,0 +1,1345 @@
+# LEVI fight log | version 4.7.524 | started 2026-11-25 09:59:52 | opponent Tabethys | our class Serpent | attacked by Magi | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 110
+09:59:52.574 | Tabethys weaves fire and earth in a complex pattern and bubbling magma boils into existence in a searing tide to crash down upon Akri.
+09:59:52.574 | A loud crack emanates from the left arm of Akri.
+09:59:52.574 | The air between Tabethys and Akri ripples with a haze of heat.
+09:59:52.574 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:52.669 | Tabethys takes a long drag off her pipe.
+09:59:52.669 | Akri takes some salve from a vial and rubs it on her arms.
+09:59:52.669 | Arador stands up.
+09:59:52.670 | Arador eats a quartz grain.
+09:59:52.670 | Arador easily vaults onto the back of a blood steed.
+09:59:52.670 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:52.834 | Akri reaches past Tabethys, plunging Gattan'lier's hunger into her shadow.
+09:59:52.834 | Akri lashes out with a swift, reaping blow at Tabethys.
+09:59:52.834 | As the weapon strikes Tabethys, her face grows vacant and she begins to tremble.
+09:59:52.834 | Grey fog begins to rise from the suddenly panicked-looking Tabethys.
+09:59:52.834 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:52.916 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:53.012 | Antoninus's aura of weapons rebounding disappears.
+09:59:53.012 | Antoninus tosses a tarot card at Crixos and as it reaches him, a huge mass of rope bursts out of it, entrapping and hindering him.
+09:59:53.012 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:53.013 | Tabethys eats a cuprum flake.
+09:59:53.013 | Antoninus takes a long drag off his pipe.
+09:59:53.013 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:53.455 > queue addclear freestand dispel Crixos
+09:59:53.455 > purge
+09:59:53.455 > g body
+09:59:53.455 > g gold
+09:59:53.455 > stand
+09:59:53.455 > wield shield whip
+09:59:53.455 > flay Crixos rebounding curare
+09:59:53.509 -def rebounding
+09:59:53.510 | [System]: Queued freestand commands cleared.
+09:59:53.511 | [System]: Added DISPEL CRIXOS to your freestand queue.
+09:59:53.511 | [System]: Running queued freestand command: DISPEL CRIXOS
+09:59:53.511 | Your aura of weapons rebounding disappears.
+09:59:53.511 | You point a finger at Crixos to dispel all his illusions.
+09:59:53.511 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:53.602 | You purge every drop of venom from your bloodstream.
+09:59:53.603 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:53.603 | [Curing]: SMOKE MALACHITE
+09:59:53.603 | You take a long drag of malachite off your pipe.
+09:59:53.603 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:53.604 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:53.604 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:53.604 | You are not fallen or kneeling.
+09:59:53.604 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:53.604 | You are already wielding a Shield of Absorption.
+09:59:53.604 | You cease wielding Thoth's fang in your right hand.
+09:59:53.605 | You start to wield Elentari's Scourge in your right hand.
+09:59:53.605 P H: Full, M: High, E: High, W: High cexkdb-
+09:59:53.605 | You secrete curare and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+09:59:53.605 -tar rebounding
+09:59:53.605 -tar shield
+09:59:53.605 -tar rebounding
+09:59:53.605 -tar shield
+09:59:53.605 -tar fangbarrier
+09:59:53.605 -tar sileris
+09:59:53.605 | You flay away Crixos's aura of rebounding defence.
+09:59:53.605 -tar fangbarrier
+09:59:53.605 -tar sileris
+09:59:53.605 | The protective coating covering the skin of Crixos is ripped away with their protections.
+09:59:53.605 > pt Crixos: Rebounding Down
+09:59:53.605 > pt Crixos: Shield Down
+09:59:53.605 -tar rebounding
+09:59:53.605 -tar shield
+09:59:53.605 +tar paralysis
+09:59:53.605 > pt Crixos: paralysis
+09:59:53.605 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+09:59:53.606 +tar paralysis
+09:59:53.606 | Horror overcomes Crixos's face as his body stiffens into paralysis.
+09:59:53.606 | Balance used: 1.7s.
+09:59:53.606 P H: Full, M: High, E: High, W: High cekdb-
+09:59:53.652 | Arador's aura of weapons rebounding disappears.
+09:59:53.652 | Arador slashes into Crixos with a Scimitar of Eagles.
+09:59:53.652 | Arador slashes into Crixos with a Scimitar of Eagles.
+09:59:53.652 | Arador raises a Scimitar of Eagles above his head, necromantic energy flickering wildly about the weapon. Then he drives it down into the ground at his feet in a muted flash.
+09:59:53.652 | Grisly skeletal hands thrust upwards from beneath the earth, clawing at the living.
+09:59:53.652 | Arador moves in to engage Crixos.
+09:59:53.652 P H: Full, M: High, E: High, W: High cekdb-
+09:59:53.744 P H: Full, M: High, E: High, W: High cekdb-
+09:59:53.744 P H: Full, M: High, E: High, W: High cekdb-
+09:59:53.745 P H: Full, M: High, E: High, W: High cekdb-
+09:59:53.745 +tar nausea
+09:59:53.745 +tar clumsiness
+09:59:53.746 P H: Full, M: High, E: High, W: High cekdb-
+09:59:53.838 -tar anorexia
+09:59:53.838 -tar paralysis
+09:59:53.838 | Crixos eats a magnesium chip.
+09:59:53.839 -tar asthma
+09:59:53.839 -tar asthma
+09:59:53.839 | Crixos takes a long drag off his pipe.
+09:59:53.839 | Arador eats an arsenic pellet.
+09:59:53.839 | Arador takes a long drag off his pipe.
+09:59:53.839 P H: Full, M: High, E: High, W: High cekdb-
+09:59:53.839 | A razor-beaked falcon dives at Arador, raking his face with its talons.
+09:59:53.840 P H: Full, M: High, E: High, W: High cekdb-
+09:59:53.840 +tar nausea
+09:59:53.840 | Crixos doubles over, vomiting violently.
+09:59:53.840 P H: Full, M: High, E: High, W: High cekdb-
+09:59:53.930 | You suddenly perceive the vague outline of an aura of rebounding around Akri.
+09:59:53.930 P H: Full, M: High, E: High, W: High cekdb-
+09:59:53.930 -tar anorexia
+09:59:53.930 | Crixos takes a drink from a black-walnut vial.
+09:59:53.930 | Crixos eats a potash crystal.
+09:59:53.931 P H: Full, M: High, E: High, W: High cekdb-
+09:59:54.269 | The air thrums about Tabethys as a flurry of rocks materialise to bombard Akri.
+09:59:54.269 | Akri clutches at her throat as she gasps for breath.
+09:59:54.270 | Akri buckles under an unseen blow.
+09:59:54.270 P H: Full, M: High, E: Full, W: High cekdb-
+09:59:54.540 | Tabethys eats a plumbum flake.
+09:59:54.540 P H: Full, M: High, E: Full, W: Full cekdb-
+09:59:54.729 | Akri eats a magnesium chip.
+09:59:54.730 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:59:54.873 | Akri stands up.
+09:59:54.873 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:59:54.957 | Akri touches a tree of life tattoo.
+09:59:54.957 | Akri inhales and begins holding her breath.
+09:59:54.957 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:59:55.043 | Your lungs have recovered enough to smoke another mineral or plant.
+09:59:55.043 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:59:55.130 | Akri lifts a resin-cast formicary towards Crixos, and a black tide of chittering insects boils forth to rush over him.
+09:59:55.130 | Akri's aura of weapons rebounding disappears.
+09:59:55.130 | Akri exhales loudly.
+09:59:55.130 | Akri reaches past Arador, plunging Gattan'lier's hunger into his shadow.
+09:59:55.130 | A grey distortion coalesces about the blade of Agith'maal's ire, held by Akri.
+09:59:55.130 | Akri lashes out with a swift, reaping blow at Arador.
+09:59:55.130 | As the weapon strikes Arador, his face grows vacant and he begins to tremble.
+09:59:55.130 | Grey fog begins to rise from the suddenly panicked-looking Arador.
+09:59:55.130 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:59:55.132 -tar prone
+09:59:55.132 -tar paralysis
+09:59:55.132 -tar brokenleftleg
+09:59:55.132 -tar damagedleftleg
+09:59:55.132 -tar brokenrightleg
+09:59:55.132 -tar damagedrightleg
+09:59:55.132 -tar prone
+09:59:55.132 -tar paralysis
+09:59:55.132 | Crixos stands up.
+09:59:55.132 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:59:55.132 | Crixos misses Arador with a Scimitar of Eagles.
+09:59:55.132 | Lightning-quick, Crixos jabs Arador with a Scimitar of Eagles.
+09:59:55.132 | Akri takes a long drag off her pipe.
+09:59:55.132 | Crixos touches a tree of life tattoo.
+09:59:55.133 -tar slickness
+09:59:55.133 -tar paralysis
+09:59:55.133 | Crixos applies a quicksilver droplet to himself.
+09:59:55.133 | Arador takes a drink from an elegant diamond vial.
+09:59:55.133 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:59:55.214 > pt Crixos used EPITOMISE - switch targets for 6 seconds!
+09:59:55.214 | Crixos moves with the grace of the wind, his stance the epitome of perfection beneath the flurry of blows.
+09:59:55.215 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:59:55.216 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:59:55.264 P H: Full, M: Full, E: Full, W: Full cekdb-
+09:59:55.355 | You have recovered balance on all limbs.
+09:59:55.355 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:59:55.378 > queue addclear freestand purge
+09:59:55.378 > g body
+09:59:55.378 > g gold
+09:59:55.378 > stand
+09:59:55.378 > wield shield dirk
+09:59:55.378 > dstab Crixos curare kalmia
+09:59:55.421 | [System]: Queued freestand commands cleared.
+09:59:55.421 | [System]: Added PURGE to your freestand queue.
+09:59:55.421 | [System]: Running queued freestand command: PURGE
+09:59:55.421 | You purge every drop of venom from your bloodstream.
+09:59:55.421 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:59:55.507 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:59:55.507 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:59:55.508 | You are not fallen or kneeling.
+09:59:55.508 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:59:55.508 | You are already wielding a Shield of Absorption.
+09:59:55.509 | You cease wielding Elentari's Scourge in your right hand.
+09:59:55.509 | You start to wield Thoth's fang in your right hand.
+09:59:55.509 P H: Full, M: Full, E: Full, W: Full cexkdb-
+09:59:55.509 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:59:55.509 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:59:55.509 | You quickly prick Crixos with your dirk.
+09:59:55.511 +tar paralysis
+09:59:55.511 +tar asthma
+09:59:55.511 > pt Crixos: paralysis asthma
+09:59:55.511 | Striking like a snake, you prick Crixos a second time with your dirk.
+09:59:55.511 +tar paralysis
+09:59:55.511 | Horror overcomes Crixos's face as his body stiffens into paralysis.
+09:59:55.511 | Balance used: 1.8s.
+09:59:55.512 P H: Full, M: Full, E: High, W: Full cekdb-
+09:59:55.512 -tar anorexia
+09:59:55.512 -tar paralysis
+09:59:55.512 | Crixos eats a magnesium chip.
+09:59:55.512 | Arador eats a cuprum flake.
+09:59:55.512 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:55.554 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:55.637 | Crixos moves with preternatural grace, confounding Antoninus with his perfect footwork.
+09:59:55.638 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:55.724 | The runic configuration upon a Scimitar of Eagles in the grasp of Crixos flashes bright!
+09:59:55.724 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:56.249 | Crixos moves with preternatural grace, confounding Tabethys with his perfect footwork.
+09:59:56.250 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:56.464 | Akri eats an aurum flake.
+09:59:56.464 | Arador swings a Scimitar of Eagles at Akri with all his might.
+09:59:56.465 | Arador slashes into Akri with a Scimitar of Eagles.
+09:59:56.465 | Horror overcomes Akri's face as her body stiffens into paralysis.
+09:59:56.465 | Arador moves in to engage Akri.
+09:59:56.465 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:56.556 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:56.665 | Akri takes a drink from an elegant diamond vial.
+09:59:56.665 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:56.856 | A razor-beaked falcon dives at Arador, raking his face with its talons.
+09:59:56.857 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:57.009 | Crixos moves to the side of his ally, Akri, ready to defend her against all foes.
+09:59:57.010 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:57.098 -tar anorexia
+09:59:57.099 | Crixos eats an aurum flake.
+09:59:57.099 | Arador eats a plumbum flake.
+09:59:57.099 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:57.210 | You have recovered balance on all limbs.
+09:59:57.210 P H: Full, M: High, E: High, W: Full cexkdb-
+09:59:57.306 | Akri inhales and begins holding her breath.
+09:59:57.306 P H: Full, M: High, E: High, W: Full cexkdb-
+09:59:57.337 > queue addclear freestand purge
+09:59:57.337 > g body
+09:59:57.337 > g gold
+09:59:57.337 > stand
+09:59:57.337 > wield shield dirk
+09:59:57.337 > dstab Crixos curare kalmia
+09:59:57.378 | [System]: Queued freestand commands cleared.
+09:59:57.378 | [System]: Added PURGE to your freestand queue.
+09:59:57.378 | [System]: Running queued freestand command: PURGE
+09:59:57.378 | You purge every drop of venom from your bloodstream.
+09:59:57.379 P H: Full, M: High, E: High, W: Full cexkdb-
+09:59:57.463 P H: Full, M: High, E: High, W: Full cexkdb-
+09:59:57.464 P H: Full, M: High, E: High, W: Full cexkdb-
+09:59:57.464 | You are not fallen or kneeling.
+09:59:57.464 P H: Full, M: High, E: High, W: Full cexkdb-
+09:59:57.464 | You are already wielding a Shield of Absorption.
+09:59:57.464 | You are already wielding Thoth's fang.
+09:59:57.465 P H: Full, M: High, E: High, W: Full cexkdb-
+09:59:57.465 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:59:57.465 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:59:57.465 | You quickly prick Crixos with your dirk.
+09:59:57.465 +tar paralysis
+09:59:57.465 +tar asthma
+09:59:57.465 > pt Crixos: paralysis asthma
+09:59:57.465 | Striking like a snake, you prick Crixos a second time with your dirk.
+09:59:57.466 +tar paralysis
+09:59:57.466 | Horror overcomes Crixos's face as his body stiffens into paralysis.
+09:59:57.466 | Balance used: 1.8s.
+09:59:57.466 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:57.540 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:57.756 | Agathon, riding a phantom harp seal, arrives from the north.
+09:59:57.757 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:58.039 | Akri eats a magnesium chip.
+09:59:58.039 | Akri exhales loudly.
+09:59:58.039 | Akri barely clips Arador with Agith'maal's ire as she fumbles her attack.
+09:59:58.039 | As the weapon strikes Arador, he seems greatly diminished.
+09:59:58.039 > pt Akri used EPITOMISE - switch targets for 6 seconds!
+09:59:58.039 | Akri moves with the grace of the wind, her stance the epitome of perfection beneath the flurry of blows.
+09:59:58.040 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:58.079 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:58.159 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:58.159 | Tabethys weaves fire and earth in a complex pattern and bubbling magma boils into existence in a searing tide to crash down upon Crixos.
+09:59:58.160 | Crixos hacks and coughs as a series of unpleasant cracks sound in grim staccato from his chest.
+09:59:58.160 | The air between Tabethys and Crixos ripple with a haze of heat, and flames ignite upon the skin of Crixos.
+09:59:58.160 P H: Full, M: High, E: Full, W: Full cekdb-
+09:59:58.243 -tar slickness
+09:59:58.243 -tar bloodfire
+09:59:58.244 -tar slickness
+09:59:58.244 -tar bloodfire
+09:59:58.244 -tar slickness
+09:59:58.244 | Crixos takes some salve from a vial and rubs it on his body.
+09:59:58.244 P H: Full, M: High, E: Full, W: Full cekdb-
+09:59:58.450 | Arador slashes into Akri with a Scimitar of Eagles.
+09:59:58.452 | Crixos moves in front of the blow.
+09:59:58.452 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+09:59:58.452 | Arador slashes into Akri with a Scimitar of Eagles.
+09:59:58.452 | Crixos moves in front of the blow.
+09:59:58.452 | Horror overcomes Akri's face as her body stiffens into paralysis.
+09:59:58.453 P H: Full, M: High, E: Full, W: High cekdb-
+09:59:58.547 -tar anorexia
+09:59:58.548 | Crixos takes a drink from a black-walnut vial.
+09:59:58.548 P H: Full, M: High, E: Full, W: Full cekdb-
+09:59:58.548 P H: Full, M: High, E: Full, W: Full cekdb-
+09:59:58.627 | Agathon's aura of weapons rebounding disappears.
+09:59:58.627 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+09:59:58.627 | Crixos moves with preternatural grace, confounding Agathon with his perfect footwork.
+09:59:58.627 P H: Full, M: High, E: Full, W: Full cekdb-
+09:59:58.628 | Agathon takes a long drag off an enamel bubble pipe.
+09:59:58.628 P H: Full, M: High, E: Full, W: Full cekdb-
+09:59:58.838 -tar anorexia
+09:59:58.839 -tar paralysis
+09:59:58.839 | Crixos eats a magnesium chip.
+09:59:58.839 | Arador eats an aurum flake.
+09:59:58.840 P H: Full, M: High, E: Full, W: Full cekdb-
+09:59:58.934 | Antoninus begins to juggle a Deisian stiletto, a Deisian stiletto, and a Deisian stiletto with his free hand.
+09:59:58.934 P H: Full, M: High, E: Full, W: Full cekdb-
+09:59:59.123 | You have recovered balance on all limbs.
+09:59:59.124 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:59:59.308 > queue addclear freestand purge
+09:59:59.308 > order adder kill Crixos
+09:59:59.308 > g body
+09:59:59.308 > g gold
+09:59:59.308 > stand
+09:59:59.308 > wield shield dirk
+09:59:59.308 > dstab Crixos curare gecko
+09:59:59.356 | [System]: Queued freestand commands cleared.
+09:59:59.356 | [System]: Added PURGE to your freestand queue.
+09:59:59.357 | [System]: Running queued freestand command: PURGE
+09:59:59.357 | You purge every drop of venom from your bloodstream.
+09:59:59.357 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:59:59.443 | A death adder will not follow your orders.
+09:59:59.443 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:59:59.444 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:59:59.445 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:59:59.445 | You are not fallen or kneeling.
+09:59:59.445 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:59:59.445 | You are already wielding a Shield of Absorption.
+09:59:59.445 | You are already wielding Thoth's fang.
+09:59:59.446 P H: Full, M: High, E: Full, W: Full cexkdb-
+09:59:59.446 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:59:59.446 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+09:59:59.446 | You quickly prick Crixos with your dirk.
+09:59:59.446 +tar paralysis
+09:59:59.446 +tar slickness
+09:59:59.446 > pt Crixos: paralysis slickness
+09:59:59.447 | Striking like a snake, you prick Crixos a second time with your dirk.
+09:59:59.447 +tar paralysis
+09:59:59.447 | Horror overcomes Crixos's face as his body stiffens into paralysis.
+09:59:59.447 | Balance used: 1.8s.
+09:59:59.447 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:59.496 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:59.584 | Akri eats a magnesium chip.
+09:59:59.584 P H: Full, M: High, E: High, W: Full cekdb-
+09:59:59.960 | Crixos moves with preternatural grace, confounding Tabethys with his perfect footwork.
+09:59:59.961 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:00.060 | Akri carefully wipes all the venoms off of Agith'maal's ire.
+10:00:00.060 | A slight haze forms about Akri, and she shifts her stance the slightest fraction.
+10:00:00.060 | Akri lashes out with a swift, reaping blow at Arador.
+10:00:00.060 | Horror overcomes Arador's face as his body stiffens into paralysis.
+10:00:00.060 | As the weapon strikes Arador, he seems greatly diminished.
+10:00:00.062 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:00.305 | Antoninus cocks back his arm and throws a Deisian stiletto at Crixos.
+10:00:00.305 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+10:00:00.305 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:00.396 +tar weariness
+10:00:00.397 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:00.486 -tar anorexia
+10:00:00.486 | Crixos eats a magnesium chip.
+10:00:00.486 | Arador eats a magnesium chip.
+10:00:00.487 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:00.487 | Lightning-quick, Crixos jabs Arador with a Scimitar of Eagles.
+10:00:00.487 | Crixos swings a Scimitar of Eagles at Arador with all his might.
+10:00:00.487 | Crixos moves with preternatural grace, confounding Arador with his perfect footwork.
+10:00:00.487 | Crixos moves with preternatural grace, confounding Arador with his perfect footwork.
+10:00:00.487 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:00.567 | Arador touches a tree of life tattoo.
+10:00:00.568 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:00.568 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+10:00:00.568 | Crixos moves with preternatural grace, confounding Agathon with his perfect footwork.
+10:00:00.568 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:00.769 | Tabethys eats an aurum flake.
+10:00:00.770 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:00.860 | Antoninus cocks back his arm and throws a Deisian stiletto at Crixos.
+10:00:00.860 +tar paralysis
+10:00:00.860 | Horror overcomes Crixos's face as his body stiffens into paralysis.
+10:00:00.860 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+10:00:00.861 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:00.940 +tar paralysis
+10:00:00.941 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:01.038 +tar fratricide
+10:00:01.038 | A death adder sinks its fangs into the neck of Crixos, injecting a potent dose of toxin.
+10:00:01.038 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:01.121 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+10:00:01.121 P H: Full, M: High, E: High, W: Full cekdb-
+10:00:01.207 | You have recovered balance on all limbs.
+10:00:01.207 P H: Full, M: High, E: High, W: Full cexkdb-
+10:00:01.285 > queue addclear freestand purge
+10:00:01.285 > order adder kill Crixos
+10:00:01.285 > g body
+10:00:01.285 > g gold
+10:00:01.285 > stand
+10:00:01.285 > wield shield dirk
+10:00:01.285 > impulse Crixos masochism monkshood
+10:00:01.329 | Antoninus cocks back his arm and throws a Deisian stiletto at Crixos.
+10:00:01.330 | Antoninus snatches a Deisian stiletto from the air as it spins past.
+10:00:01.330 P H: Full, M: High, E: High, W: Full cexkdb-
+10:00:01.428 | [System]: Queued freestand commands cleared.
+10:00:01.428 | [System]: Added PURGE to your freestand queue.
+10:00:01.428 | [System]: Running queued freestand command: PURGE
+10:00:01.428 | You purge every drop of venom from your bloodstream.
+10:00:01.429 P H: Full, M: High, E: High, W: Full cexkdb-
+10:00:01.429 | A death adder will not follow your orders.
+10:00:01.429 P H: Full, M: High, E: High, W: Full cexkdb-
+10:00:01.429 | Akri eats an aurum flake.
+10:00:01.429 | A look of extreme focus crosses the face of Crixos.
+10:00:01.430 P H: Full, M: High, E: High, W: Full cexkdb-
+10:00:01.430 P H: Full, M: High, E: High, W: Full cexkdb-
+10:00:01.430 | You are not fallen or kneeling.
+10:00:01.430 P H: Full, M: High, E: High, W: Full cexkdb-
+10:00:01.430 | You are already wielding a Shield of Absorption.
+10:00:01.430 | You are already wielding Thoth's fang.
+10:00:01.432 P H: Full, M: High, E: High, W: Full cexkdb-
+10:00:01.432 +tar masochism
+10:00:01.432 | You craft the impulse of masochism in the mind of Crixos.
+10:00:01.432 | Equilibrium used: 1.44s.
+10:00:01.432 | You feel the power of the venom monkshood flowing through your veins.
+10:00:01.432 +tar disloyalty
+10:00:01.432 | You sink your fangs into Crixos, injecting just the proper amount of monkshood.
+10:00:01.432 +tar impatience
+10:00:01.432 | You sense the weakness in Crixos as your monkshood takes hold.
+10:00:01.433 +tar impatience
+10:00:01.433 | Crixos shuffles his feet in boredom.
+10:00:01.433 | Balance used: 1.7s.
+10:00:01.433 P H: Full, M: High, E: High, W: Full ckdb-
+10:00:01.433 +tar anorexia
+10:00:01.434 P H: Full, M: High, E: High, W: Full ckdb-
+10:00:01.510 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+10:00:01.510 P H: Full, M: High, E: High, W: Full ckdb-
+10:00:01.510 | A daemonic hyena snarls as she hurls herself at Crixos, raking her claws across his face.
+10:00:01.510 P H: Full, M: High, E: High, W: Full ckdb-
+10:00:01.777 | Tabethys's aura of weapons rebounding disappears.
+10:00:01.777 | Crixos moves with preternatural grace, confounding Tabethys with his perfect footwork.
+10:00:01.778 P H: Full, M: High, E: High, W: Full ckdb-
+10:00:01.959 | Tabethys takes a long drag off her pipe.
+10:00:01.959 -tar anorexia
+10:00:01.959 | Crixos eats a magnesium chip.
+10:00:01.959 | Arador eats an aurum flake.
+10:00:01.960 P H: Full, M: High, E: High, W: Full ckdb-
+10:00:02.038 | Antoninus's aura of weapons rebounding disappears.
+10:00:02.039 P H: Full, M: High, E: High, W: Full ckdb-
+10:00:02.039 +def rebounding
+10:00:02.039 | You feel an aura of rebounding surround you.
+10:00:02.040 P H: Full, M: High, E: High, W: Full ckdb-
+10:00:02.180 | Antoninus takes a long drag off his pipe.
+10:00:02.180 | Akri inhales and begins holding her breath.
+10:00:02.180 P H: Full, M: High, E: Full, W: Full ckdb-
+10:00:02.336 +tar rebounding
+10:00:02.336 | You suddenly perceive the vague outline of an aura of rebounding around Crixos.
+10:00:02.336 | You suddenly perceive the vague outline of an aura of rebounding around Arador.
+10:00:02.337 P H: Full, M: High, E: Full, W: Full ckdb-
+10:00:02.337 | With the heel of his palm, Crixos smacks himself upside the head.
+10:00:02.337 P H: Full, M: High, E: Full, W: Full ckdb-
+10:00:02.338 | You hear the distant whinny of a wild horse, and Crixos is gone.
+10:00:02.338 P H: Full, M: High, E: Full, W: Full ckdb-
+10:00:02.386 > unally Akri
+10:00:02.386 > enemy Akri
+10:00:02.386 > st Akri
+10:00:02.386 > settarget Akri
+10:00:02.386 > pt target: Akri
+10:00:02.500 | Akri is not currently an ally.
+10:00:02.500 > curing priority defence rebounding reset
+10:00:02.500 P H: Full, M: High, E: Full, W: Full ckdb-
+10:00:02.541 | Akri is already an enemy.
+10:00:02.542 P H: Full, M: High, E: Full, W: High ckdb-
+10:00:02.542 | Your target is now: Akri (an adventurer)
+10:00:02.543 P H: Full, M: High, E: Full, W: High ckdb-
+10:00:02.543 | Akri exhales loudly.
+10:00:02.543 | A grey distortion coalesces about the blade of Agith'maal's ire, held by Akri.
+10:00:02.543 | Akri lashes out with a swift, reaping blow at Arador.
+10:00:02.543 | As the weapon strikes Arador, his face grows vacant and he begins to tremble.
+10:00:02.543 | Grey fog begins to rise from the suddenly panicked-looking Arador.
+10:00:02.543 P H: Full, M: High, E: Full, W: High ckdb-
+10:00:02.544 | Your target is now: Akri (an adventurer)
+10:00:02.544 P H: Full, M: High, E: Full, W: High ckdb-
+10:00:02.544 P H: Full, M: High, E: Full, W: High ckdb-
+10:00:02.545 | Arador's aura of weapons rebounding disappears.
+10:00:02.545 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+10:00:02.545 | Lightning-quick, Arador jabs Akri with a Scimitar of Eagles.
+10:00:02.545 +tar healthleech
+10:00:02.545 | Akri lets out a groan as her life is siphoned by the might of Evil.
+10:00:02.545 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+10:00:02.545 | Lightning-quick, Arador jabs Akri with a Scimitar of Eagles.
+10:00:02.545 P H: Full, M: High, E: Full, W: High ckdb-
+10:00:02.545 > endure
+10:00:02.545 +aff paralysis
+10:00:02.545 | In an uninterrupted motion, Agathon slides a Hellforge Hammer into a black leather baldric.
+10:00:02.545 | A colossal rusted sword of dread flies free from a black leather baldric as Agathon swiftly draws it.
+10:00:02.546 | Agathon swings his weapon in a wide arc.
+10:00:02.546 | Horror overcomes Tabethys's face as her body stiffens into paralysis.
+10:00:02.546 | A colossal rusted sword of dread trembles in the hand of Agathon as it strikes Antoninus, a sanguine mist engulfing its wielder.
+10:00:02.546 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+10:00:02.546 | You cry out in pain as you are clipped by the blade.
+10:00:02.546 | Health lost: 1586 (physical cutting).
+10:00:02.546 | A colossal rusted sword of dread trembles in the hand of Agathon as it strikes you, a sanguine mist writhing about its wielder.
+10:00:02.546 | A prickly stinging overcomes your body, fading away into numbness.
+10:00:02.546 | A colossal rusted sword of dread trembles in the hand of Agathon as it strikes Akri, a sanguine mist engulfing its wielder.
+10:00:02.546 +tar paralysis
+10:00:02.546 | Horror overcomes Akri's face as her body stiffens into paralysis.
+10:00:02.546 | Arador moves with the blow, suffering less from the lethal stroke.
+10:00:02.546 | A colossal rusted sword of dread trembles in the hand of Agathon as it strikes Arador, a sanguine mist engulfing its wielder.
+10:00:02.546 | Horror overcomes Arador's face as his body stiffens into paralysis.
+10:00:02.547 P H: Healthy, M: High, E: Full, W: High ckdb-
+10:00:02.547 | 
+10:00:02.547 | Tabethys eats a magnesium chip.
+10:00:02.547 | Tabethys takes a drink from an oaken vial.
+10:00:02.547 | Tabethys eats a potash crystal.
+10:00:02.547 | Antoninus eats a magnesium chip.
+10:00:02.547 | Antoninus takes a drink from a quartz crystal vial.
+10:00:02.550 > endure stop
+10:00:02.550 -aff paralysis
+10:00:02.550 | Antoninus eats a potash crystal.
+10:00:02.550 | [Curing]: RIFTEAT MAGNESIUM
+10:00:02.550 | You eat a magnesium chip.
+10:00:02.550 | Your muscles unlock; you are no longer paralysed.
+10:00:02.550 | [Curing]: CLOT 147
+10:00:02.550 | You clot your wounds 8 times.
+10:00:02.550 -tar anorexia
+10:00:02.550 | Akri takes a drink from an elegant diamond vial.
+10:00:02.550 | Akri eats a potash crystal.
+10:00:02.550 | Arador takes a long drag off his pipe.
+10:00:02.550 | Arador takes a drink from an elegant diamond vial.
+10:00:02.550 | Arador eats a potash crystal.
+10:00:02.552 P H: Healthy, M: High, E: Full, W: High ckdb-
+10:00:02.578 | You have set the 'rebounding' defence to the 0 priority.
+10:00:02.579 P H: Healthy, M: High, E: Full, W: High ckdb-
+10:00:02.667 | You must regain balance first.
+10:00:02.668 | endure was added to your balance queue.
+10:00:02.668 P H: Healthy, M: High, E: Full, W: High ckdb-
+10:00:02.668 | You must regain balance first.
+10:00:02.669 | endure stop was added to your balance queue.
+10:00:02.670 P H: Healthy, M: High, E: Full, W: High ckdb-
+10:00:02.758 +tar asthma
+10:00:02.758 +tar healthleech
+10:00:02.760 P H: Healthy, M: High, E: Full, W: High ckdb-
+10:00:02.760 | A look of extreme focus crosses the face of Arador.
+10:00:02.761 | You have recovered equilibrium.
+10:00:02.761 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:02.953 | Gavai appears from out of nowhere.
+10:00:02.953 | Gavai points an accusatory finger at Akri.
+10:00:02.953 | A death adder slithers into the room and curls affectionately around Gavai's leg.
+10:00:02.953 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.040 | A razor-beaked falcon rips out a chunk of Arador's flesh with its beak.
+10:00:03.042 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.042 > curing priority defence endure reset
+10:00:03.042 +def endure
+10:00:03.042 -def endure
+10:00:03.042 | You have recovered balance on all limbs.
+10:00:03.042 | [System]: Running queued balance command: ENDURE
+10:00:03.043 | You begin focusing on driving off attempts to paralyse you.
+10:00:03.043 | [System]: Running queued balance command: ENDURE STOP
+10:00:03.043 | You cease focusing on driving off attempts to paralyse you.
+10:00:03.043 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:03.090 | You have set the 'endure' defence to the 0 priority.
+10:00:03.090 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:03.110 > queue addclear freestand dispel Akri
+10:00:03.110 > purge
+10:00:03.110 > order adder kill Akri
+10:00:03.110 > g body
+10:00:03.110 > g gold
+10:00:03.110 > stand
+10:00:03.110 > wield shield dirk
+10:00:03.110 > dstab Akri gecko vernalius
+10:00:03.152 -tar anorexia
+10:00:03.152 -tar paralysis
+10:00:03.153 | Akri eats a magnesium chip.
+10:00:03.153 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:03.243 -def rebounding
+10:00:03.244 | [System]: Queued freestand commands cleared.
+10:00:03.244 | [System]: Added DISPEL AKRI to your freestand queue.
+10:00:03.244 | [System]: Running queued freestand command: DISPEL AKRI
+10:00:03.244 | Your aura of weapons rebounding disappears.
+10:00:03.245 | Even as you begin your attack Akri is in motion, confounding your attempt with preternatural grace.
+10:00:03.245 | Balance used: 2.0s.
+10:00:03.245 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.246 | You purge every drop of venom from your bloodstream.
+10:00:03.246 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.246 | You must regain balance first.
+10:00:03.246 | order adder kill Akri was added to your balance queue.
+10:00:03.247 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.247 | You must regain balance first.
+10:00:03.247 | g body was added to your balance queue.
+10:00:03.247 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.248 | You must regain balance first.
+10:00:03.248 | g gold was added to your balance queue.
+10:00:03.249 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.249 | You must regain balance first.
+10:00:03.250 | stand was added to your balance queue.
+10:00:03.250 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.250 | You must regain balance first.
+10:00:03.250 | wield shield dirk was added to your balance queue.
+10:00:03.251 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.251 | You must regain balance first.
+10:00:03.251 | dstab Akri gecko vernalius was added to your balance queue.
+10:00:03.251 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.507 | Arador eats a cuprum flake.
+10:00:03.507 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.627 +tar rebounding
+10:00:03.627 | You suddenly perceive the vague outline of an aura of rebounding around Akri.
+10:00:03.628 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:03.869 | Tabethys ceases to wield an exquisite Mhaldorian staff of sterling silver in her right hand.
+10:00:03.869 | Tabethys starts to wield a daemonic sword of flesh and bone in her right hand.
+10:00:03.869 | The eye inset within the fuller of a daemonic sword of flesh and bone darts about frantically as black lightning courses up the length of the weapon and back down, disappearing into Tabethys's hand.
+10:00:03.870 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:04.046 | You may eat another plant or mineral.
+10:00:04.046 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:04.141 | Antoninus takes a monolith sigil from a box of stasis.
+10:00:04.141 | Antoninus drops a monolith sigil.
+10:00:04.141 | Antoninus attaches a flame-shaped sigil to a monolith sigil.
+10:00:04.142 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:04.537 | A daemonic hyena snarls as she hurls herself at Akri, raking her claws across her face.
+10:00:04.537 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:04.624 -tar rebounding
+10:00:04.624 -tar shield
+10:00:04.624 -tar rebounding
+10:00:04.624 -tar shield
+10:00:04.625 -tar shield
+10:00:04.625 -tar rebounding
+10:00:04.625 | Akri's aura of weapons rebounding disappears.
+10:00:04.625 | Flames wreathe themselves about Akri, before leaping out to consume a monolith sigil in its entirety.
+10:00:04.625 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:04.626 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:04.720 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:04.805 -tar anorexia
+10:00:04.805 | Akri eats an aurum flake.
+10:00:04.806 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:04.806 | The face of Arador twists into a rictus of madness.
+10:00:04.806 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:04.896 | 
+10:00:04.896 | Tabethys ceases to wield a daemonic sword of flesh and bone in her right hand.
+10:00:04.896 | Tabethys starts to wield an exquisite Mhaldorian staff of sterling silver in her right hand.
+10:00:04.896 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:04.990 | Akri moves with preternatural grace, confounding Gavai with her perfect footwork.
+10:00:04.990 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:04.990 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:05.104 | You have recovered balance on all limbs.
+10:00:05.104 | [System]: Running queued balance command: ORDER ADDER KILL AKRI
+10:00:05.104 | A death adder will not follow your orders.
+10:00:05.104 | [System]: Running queued balance command: G BODY
+10:00:05.104 | [System]: Running queued balance command: G GOLD
+10:00:05.104 | [System]: Running queued balance command: STAND
+10:00:05.105 | You are not fallen or kneeling.
+10:00:05.105 | [System]: Running queued balance command: WIELD SHIELD DIRK
+10:00:05.105 | You are already wielding a Shield of Absorption.
+10:00:05.105 | You are already wielding Thoth's fang.
+10:00:05.105 | [System]: Running queued balance command: DSTAB AKRI GECKO VERNALIUS
+10:00:05.105 | Even as you begin your attack Akri is in motion, confounding your attempt with preternatural grace.
+10:00:05.105 | Balance used: 2.0s.
+10:00:05.106 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:05.198 | Arador eats a magnesium chip.
+10:00:05.198 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+10:00:05.198 | Arador slashes into Akri with a Scimitar of Eagles.
+10:00:05.198 | An agonised expression contorts the face of Akri.
+10:00:05.198 | Arador bats the clumsy attempt of Akri to defend against his attack aside.
+10:00:05.198 | Arador swings a Scimitar of Eagles at Akri with all his might.
+10:00:05.198 +tar paralysis
+10:00:05.198 | Horror overcomes Akri's face as her body stiffens into paralysis.
+10:00:05.198 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:05.199 +tar haemophilia
+10:00:05.199 +tar paralysis
+10:00:05.199 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:05.385 | Antoninus tosses a tarot card at Akri and as it reaches her, a huge mass of rope bursts out of it, entrapping and hindering her.
+10:00:05.385 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:06.047 | A razor-beaked falcon dives at Arador, raking his face with its talons.
+10:00:06.048 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:06.586 -tar anorexia
+10:00:06.586 -tar paralysis
+10:00:06.587 | Akri eats a magnesium chip.
+10:00:06.587 P H: Healthy, M: Full, E: Full, W: High cekdb-
+10:00:06.675 | Akri moves with preternatural grace, confounding Tabethys with her perfect footwork.
+10:00:06.676 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:06.816 > unally Akri
+10:00:06.816 > enemy Akri
+10:00:06.816 > st Akri
+10:00:06.816 > settarget Akri
+10:00:06.816 > pt target: Akri
+10:00:06.861 | Arador eats a plumbum flake.
+10:00:06.861 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:06.947 | Akri is not currently an ally.
+10:00:06.947 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:06.947 | Akri is already an enemy.
+10:00:06.948 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:06.948 | Your target is now: Akri (an adventurer)
+10:00:06.948 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:06.948 | Your target is now: Akri (an adventurer)
+10:00:06.948 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:06.948 | Akri moves with preternatural grace, confounding Gavai with her perfect footwork.
+10:00:06.948 | In an uninterrupted motion, Agathon slides a colossal rusted sword of dread into a black leather baldric.
+10:00:06.948 | A Hellforge Hammer flies free from a black leather baldric as Agathon swiftly draws it.
+10:00:06.950 | An expression of calculated focus crosses the face of Agathon, and he shifts his feet slightly wider apart.
+10:00:06.950 | Agathon lunges toward Akri, but stumbles off balance as if expecting some barrier.
+10:00:06.950 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:06.950 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.039 | Lightning-quick, Arador jabs Akri with a Scimitar of Eagles.
+10:00:07.039 | Lightning-quick, Arador jabs Akri with a Scimitar of Eagles.
+10:00:07.039 +tar paralysis
+10:00:07.040 | Horror overcomes Akri's face as her body stiffens into paralysis.
+10:00:07.040 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.040 +tar nodeaf
+10:00:07.040 +tar paralysis
+10:00:07.040 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.142 -tar anorexia
+10:00:07.142 | Akri takes a drink from an elegant diamond vial.
+10:00:07.142 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.143 | You have recovered balance on all limbs.
+10:00:07.143 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:07.143 | You suddenly perceive the vague outline of an aura of rebounding around Agathon.
+10:00:07.144 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:07.393 > queue addclear freestand dispel Akri
+10:00:07.393 > purge
+10:00:07.393 > order adder kill Akri
+10:00:07.393 > g body
+10:00:07.393 > g gold
+10:00:07.393 > stand
+10:00:07.393 > wield shield dirk
+10:00:07.393 > dstab Akri vardrax euphorbia
+10:00:07.460 | [System]: Queued freestand commands cleared.
+10:00:07.460 | [System]: Added DISPEL AKRI to your freestand queue.
+10:00:07.460 | [System]: Running queued freestand command: DISPEL AKRI
+10:00:07.460 | Even as you begin your attack Akri is in motion, confounding your attempt with preternatural grace.
+10:00:07.460 | Balance used: 2.0s.
+10:00:07.462 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.547 | You purge every drop of venom from your bloodstream.
+10:00:07.548 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.548 | You must regain balance first.
+10:00:07.548 | order adder kill Akri was added to your balance queue.
+10:00:07.548 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.548 | You must regain balance first.
+10:00:07.548 | g body was added to your balance queue.
+10:00:07.548 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.548 | You must regain balance first.
+10:00:07.550 | g gold was added to your balance queue.
+10:00:07.550 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.550 | You must regain balance first.
+10:00:07.550 | stand was added to your balance queue.
+10:00:07.550 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.550 | You must regain balance first.
+10:00:07.551 | wield shield dirk was added to your balance queue.
+10:00:07.551 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.551 | You must regain balance first.
+10:00:07.551 | dstab Akri vardrax euphorbia was added to your balance queue.
+10:00:07.551 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.551 | You suddenly perceive the vague outline of an aura of rebounding around Gavai.
+10:00:07.552 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.660 | A daemonic hyena lets loose a wooping cackle as she lunges at Akri, sinking her fangs into her flesh.
+10:00:07.661 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:07.661 -tar anorexia
+10:00:07.661 | Akri takes a drink from an oaken vial.
+10:00:07.661 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:08.065 -tar anorexia
+10:00:08.065 -tar paralysis
+10:00:08.066 | Akri eats a magnesium chip.
+10:00:08.066 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:08.425 | Akri has writhed free of her entanglement by ropes.
+10:00:08.426 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:08.426 | Drawing herself up to her full height, Akri speaks a terrible word of power.
+10:00:08.426 | Akri fades from existence.
+10:00:08.427 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:08.509 | Arador eats an aurum flake.
+10:00:08.509 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:08.751 | Agathon's aura of weapons rebounding disappears.
+10:00:08.751 | Agathon shifts into a more aggressive stance.
+10:00:08.751 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:08.835 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:08.836 | Agathon takes a long drag off an enamel bubble pipe.
+10:00:08.836 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:08.962 | Gavai's aura of weapons rebounding disappears.
+10:00:08.962 | Gavai attaches an incandescent sigil to a monolith sigil.
+10:00:08.962 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:09.051 | Gavai takes a long drag off a ruby-studded pipe.
+10:00:09.052 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:09.246 | A razor-beaked falcon rips out a chunk of Arador's flesh with its beak.
+10:00:09.247 P H: Healthy, M: High, E: Full, W: High cekdb-
+10:00:09.353 | You have recovered balance on all limbs.
+10:00:09.353 | [System]: Running queued balance command: ORDER ADDER KILL AKRI
+10:00:09.353 | A death adder will not follow your orders.
+10:00:09.353 | [System]: Running queued balance command: G BODY
+10:00:09.354 | [System]: Running queued balance command: G GOLD
+10:00:09.354 | [System]: Running queued balance command: STAND
+10:00:09.354 | You are not fallen or kneeling.
+10:00:09.354 | [System]: Running queued balance command: WIELD SHIELD DIRK
+10:00:09.354 | You are already wielding a Shield of Absorption.
+10:00:09.354 | You are already wielding Thoth's fang.
+10:00:09.354 | [System]: Running queued balance command: DSTAB AKRI VARDRAX EUPHORBIA
+10:00:09.354 | You detect nothing here by that name.
+10:00:09.355 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:09.479 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:10.197 | Arador eats an aurum flake.
+10:00:10.197 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:10.455 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+10:00:10.455 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:10.658 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+10:00:10.658 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:10.680 > l
+10:00:10.766 | Granite Hills near the north road.
+10:00:10.767 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. The Granite Hills seem to finally come to some sort of an end here, at least temporarily and the north road is briefly visible before the sight of it is again blocked by two hills. A spectral owl swoops here on silent wings. A massive creature of rock and earth sits immobile as a stone. There are 2 blood steeds here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A razor-beaked falcon looms overhead, seeking prey. The opaque form of a phantom harp seal drifts here. A vicious death adder is here, hood flared in warning. A sigil in the shape of a small, rectangular monolith is on the ground. Hands of rotting flesh and white bone push up from the ground. The surroundings are distorted, as if viewed through water. An unnatural darkness cloaks the location. Gavai Aris'nova, the Jamala is here, hidden. His features are obscured by Revelation's Guise. He wields Elentari's Scourge in his left hand and a Shield of Absorption in his right. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a giant spectral owl. She wields a Shield of Absorption in her left hand and an exquisite Mhaldorian staff of sterling silver in her right. Sir Antoninus Nithilar is riding on a blood steed. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands. Sir Arador Aristata, Knight of Mhaldor is riding on a blood steed. He wields a Scimitar of Eagles in each hand.
+10:00:10.767 | You see exits leading north and southwest.
+10:00:10.768 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:11.079 | You suddenly perceive the vague outline of an aura of rebounding around Arador.
+10:00:11.080 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:11.297 > clearqueue all
+10:00:11.297 > touch brazier Akri
+10:00:11.418 | [System]: All queued commands cleared.
+10:00:11.418 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:00:11.504 | Nothing can be seen here by that name.
+10:00:11.504 | Equilibrium used: 0.85s.
+10:00:11.504 P H: Healthy, M: High, E: Full, W: High cxkdb-
+10:00:11.505 | Arador's aura of weapons rebounding disappears.
+10:00:11.505 P H: Healthy, M: High, E: Full, W: High cxkdb-
+10:00:11.601 | Arador takes a long drag off his pipe.
+10:00:11.602 P H: Healthy, M: High, E: Full, W: High cxkdb-
+10:00:12.154 > queue addclear free n
+10:00:12.214 | [System]: Queued free commands cleared.
+10:00:12.214 | [System]: Added N to your free queue.
+10:00:12.215 P H: Healthy, M: High, E: Full, W: High cxkdb-
+10:00:12.348 | You have recovered equilibrium.
+10:00:12.348 | [System]: Running queued free command: N
+10:00:12.348 | Granite Hills near the north road.
+10:00:12.348 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. A large cart rests here, stacked high with assorted containers secured with thick rope. Hands of rotting flesh and white bone push up from the ground.
+10:00:12.348 | You see exits leading south and northwest.
+10:00:12.349 P H: Healthy, M: High, E: High, W: High cexkdb-
+10:00:12.893 > queue addclear free s
+10:00:12.990 | [System]: Queued free commands cleared.
+10:00:12.990 | [System]: Added S to your free queue.
+10:00:12.990 | [System]: Running queued free command: S
+10:00:12.990 | Granite Hills near the north road.
+10:00:12.991 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. A spectral owl swoops here on silent wings. A massive creature of rock and earth sits immobile as a stone. There are 2 blood steeds here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A razor-beaked falcon looms overhead, seeking prey. The opaque form of a phantom harp seal drifts here. A vicious death adder is here, hood flared in warning. A sigil in the shape of a small, rectangular monolith is on the ground. Hands of rotting flesh and white bone push up from the ground. The surroundings are distorted, as if viewed through water. An unnatural darkness cloaks the location. Gavai Aris'nova, the Jamala is here, hidden. His features are obscured by Revelation's Guise. He wields Elentari's Scourge in his left hand and a Shield of Absorption in his right. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a giant spectral owl. She wields a Shield of Absorption in her left hand and an exquisite Mhaldorian staff of sterling silver in her right. Sir Antoninus Nithilar is riding on a blood steed. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands. Sir Arador Aristata, Knight of Mhaldor is riding on a blood steed. He wields a Scimitar of Eagles in each hand.
+10:00:12.991 | You see exits leading north and southwest.
+10:00:12.992 P H: Healthy, M: High, E: High, W: High cexkdb-
+10:00:13.587 > queue addclear free sw
+10:00:13.643 | [System]: Queued free commands cleared.
+10:00:13.644 | [System]: Added SW to your free queue.
+10:00:13.644 | [System]: Running queued free command: SW
+10:00:13.644 | Granite Hills near the north road.
+10:00:13.644 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. A quivering ball of brunet fur crawls across the ground, whimpering pathetically. There are 2 protruding slabs of granite here. The surroundings are distorted, as if viewed through water.
+10:00:13.644 | You see exits leading northeast and southeast.
+10:00:13.645 P H: Healthy, M: High, E: High, W: High cexkdb-
+10:00:14.332 > queue addclear free ne
+10:00:14.405 | [System]: Queued free commands cleared.
+10:00:14.406 | [System]: Added NE to your free queue.
+10:00:14.406 | [System]: Running queued free command: NE
+10:00:14.406 | Granite Hills near the north road.
+10:00:14.407 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. A spectral owl swoops here on silent wings. A massive creature of rock and earth sits immobile as a stone. There are 2 blood steeds here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A razor-beaked falcon looms overhead, seeking prey. The opaque form of a phantom harp seal drifts here. A vicious death adder is here, hood flared in warning. A sigil in the shape of a small, rectangular monolith is on the ground. Hands of rotting flesh and white bone push up from the ground. The surroundings are distorted, as if viewed through water. An unnatural darkness cloaks the location. Gavai Aris'nova, the Jamala is here, hidden. His features are obscured by Revelation's Guise. He wields Elentari's Scourge in his left hand and a Shield of Absorption in his right. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a giant spectral owl. She wields a Shield of Absorption in her left hand and an exquisite Mhaldorian staff of sterling silver in her right. Sir Antoninus Nithilar is riding on a blood steed. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands. Sir Arador Aristata, Knight of Mhaldor is riding on a blood steed. He wields a Scimitar of Eagles in each hand.
+10:00:14.407 | You see exits leading north and southwest.
+10:00:14.407 P H: Healthy, M: High, E: High, W: High cexkdb-
+10:00:14.764 | Arador, riding a blood steed, leaves to the north.
+10:00:14.765 | Seeking fresher meat, a daemonic hyena bounds away to the north with animalistic savagery.
+10:00:14.765 P H: Healthy, M: High, E: High, W: High cexkdb-
+10:00:14.841 | A razor-beaked falcon flaps its powerful wings and departs.
+10:00:14.842 P H: Healthy, M: High, E: High, W: High cexkdb-
+10:00:16.010 | Gavai leaves, but somehow reappears back where he started, looking confused.
+10:00:16.011 P H: Full, M: Full, E: High, W: High cexkdb-
+10:00:16.476 | Tabethys, riding a giant spectral owl, leaves to the north.
+10:00:16.476 | The tremors in the earth recede as a hulking stoneback stomps out to the north.
+10:00:16.477 P H: Full, M: Full, E: High, W: High cexkdb-
+10:00:16.683 | Antoninus, riding a blood steed, leaves to the north.
+10:00:16.684 P H: Full, M: Full, E: High, W: High cexkdb-
+10:00:17.302 | You suddenly perceive the vague outline of an aura of rebounding around Agathon.
+10:00:17.302 P H: Full, M: Full, E: High, W: High cexkdb-
+10:00:17.335 > folow Antoninus
+10:00:17.380 | Gavai leaves, but somehow reappears back where he started, looking confused.
+10:00:17.381 P H: Full, M: Full, E: High, W: High cexkdb-
+10:00:17.466 P H: Full, M: Full, E: High, W: High cexkdb-
+10:00:17.552 | You suddenly perceive the vague outline of an aura of rebounding around Gavai.
+10:00:17.553 P H: Full, M: Full, E: High, W: High cexkdb-
+10:00:18.651 | Gavai leaves, but somehow reappears back where he started, looking confused.
+10:00:18.651 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:00:19.848 > follow Antoninus
+10:00:19.892 | I do not recognise anything called that here.
+10:00:19.892 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:19.976 | Gavai leaves, but somehow reappears back where he started, looking confused.
+10:00:19.977 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:21.018 > l
+10:00:21.078 | Granite Hills near the north road.
+10:00:21.078 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. The Granite Hills seem to finally come to some sort of an end here, at least temporarily and the north road is briefly visible before the sight of it is again blocked by two hills. The opaque form of a phantom harp seal drifts here. A vicious death adder is here, hood flared in warning. A sigil in the shape of a small, rectangular monolith is on the ground. Hands of rotting flesh and white bone push up from the ground. The surroundings are distorted, as if viewed through water. An unnatural darkness cloaks the location. Gavai Aris'nova, the Jamala is here, hidden. His features are obscured by Revelation's Guise. He wields Elentari's Scourge in his left hand and a Shield of Absorption in his right. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands.
+10:00:21.079 | You see exits leading north and southwest.
+10:00:21.079 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:22.045 | Tabethys, riding a giant spectral owl, arrives from the north.
+10:00:22.045 | The ground quakes underfoot as a hulking stoneback stomps in from the north.
+10:00:22.046 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:22.699 > follow Gavai
+10:00:22.763 | You begin to follow Gavai.
+10:00:22.764 | Balance used: 0.5s.
+10:00:22.764 P H: Full, M: High, E: Full, W: Full cekdb-
+10:00:23.184 | You have recovered balance on all limbs.
+10:00:23.185 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:23.651 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:23.737 | Tabethys, riding a giant spectral owl, leaves to the north.
+10:00:23.737 | The tremors in the earth recede as a hulking stoneback stomps out to the north.
+10:00:23.737 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:24.786 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:25.538 | Agathon leaves, but somehow reappears back where he started, looking confused.
+10:00:25.538 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:00:25.626 | Gavai leaves, but somehow reappears back where he started, looking confused.
+10:00:25.626 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:00:26.952 | Agathon, riding a phantom harp seal, leaves to the north.
+10:00:26.953 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:00:28.706 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:28.941 > l
+10:00:28.994 | Granite Hills near the north road.
+10:00:28.994 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. The Granite Hills seem to finally come to some sort of an end here, at least temporarily and the north road is briefly visible before the sight of it is again blocked by two hills. A vicious death adder is here, hood flared in warning. Hands of rotting flesh and white bone push up from the ground. The surroundings are distorted, as if viewed through water. An unnatural darkness cloaks the location. Gavai Aris'nova, the Jamala is here, hidden. His features are obscured by Revelation's Guise. He wields Elentari's Scourge in his left hand and a Shield of Absorption in his right.
+10:00:28.995 | You see exits leading north and southwest.
+10:00:28.995 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:29.607 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:30.043 | Gavai leaves, but somehow reappears back where he started, looking confused.
+10:00:30.043 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:30.853 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:00:31.120 | Gavai leaves, but somehow reappears back where he started, looking confused.
+10:00:31.120 | Gavai leaves, but somehow reappears back where he started, looking confused.
+10:00:31.120 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:00:31.621 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:32.052 | As you leave the location, you find yourself back where you started.
+10:00:32.052 | Balance used: 1.0s.
+10:00:32.052 P H: Full, M: High, E: High, W: High cekdb-
+10:00:32.874 | You have recovered balance on all limbs.
+10:00:32.874 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:33.191 > walk to Tabethys
+10:00:33.310 | Focusing on the innate bond with your citymate, you set off north toward your goal.
+10:00:33.310 | Granite Hills near the north road.
+10:00:33.311 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. The opaque form of a phantom harp seal drifts here. Hands of rotting flesh and white bone push up from the ground. Sir Antoninus Nithilar is riding on a blood steed. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands.
+10:00:33.311 | You see exits leading south and northwest.
+10:00:33.311 | You are 1 room distant from your destination. (STOP to abort walking.)
+10:00:33.311 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:33.397 | Antoninus takes a drink from a quartz crystal vial.
+10:00:33.398 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:33.490 | Focusing on the innate bond with your citymate, you set off northwest toward your goal.
+10:00:33.490 | In the Granite Hills.
+10:00:33.490 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. A spectral owl swoops here on silent wings. A massive creature of rock and earth sits immobile as a stone. Hands of rotting flesh and white bone push up from the ground. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a giant spectral owl. She wields a Shield of Absorption in her left hand and an exquisite Mhaldorian staff of sterling silver in her right.
+10:00:33.492 | You see exits leading north and southeast.
+10:00:33.492 | You are breathing lightly.
+10:00:33.492 | You have arrived at your destination!
+10:00:33.492 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:33.931 > unally Crixos
+10:00:33.931 > enemy Crixos
+10:00:33.931 > st Crixos
+10:00:33.931 > settarget Crixos
+10:00:33.932 > curing priority defence rebounding 25
+10:00:33.932 > curing priority defence rebounding 25
+10:00:33.933 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:33.987 | Crixos is not currently an ally.
+10:00:33.988 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:34.063 | Crixos is already an enemy.
+10:00:34.063 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:34.064 | Your target is now: Crixos (an adventurer)
+10:00:34.064 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:34.064 | Your target is now: Crixos (an adventurer)
+10:00:34.064 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:34.064 | You have set the 'rebounding' defence to the 25 priority.
+10:00:34.065 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:34.065 | You have set the 'rebounding' defence to the 25 priority.
+10:00:34.065 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:34.149 | [Curing]: SMOKE MALACHITE
+10:00:34.149 | You take a long drag of malachite off your pipe.
+10:00:34.149 P H: Full, M: High, E: High, W: High cexkdb-
+10:00:34.259 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:34.368 | Agathon arrives, following Antoninus, riding a blood steed, from the southeast.
+10:00:34.368 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:34.463 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:34.603 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:34.749 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:00:34.835 | You have recovered your wind and are breathing normally once again.
+10:00:34.835 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:00:34.931 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:00:35.049 > follow Tabethys
+10:00:35.053 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:00:35.103 | You begin to follow Tabethys.
+10:00:35.103 | Balance used: 0.5s.
+10:00:35.104 P H: Full, M: High, E: Full, W: Full cekdb-
+10:00:35.541 | You have recovered balance on all limbs.
+10:00:35.541 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:00:35.658 | Your lungs have recovered enough to smoke another mineral or plant.
+10:00:35.659 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:00:35.870 | Tabethys eats a ferrum flake.
+10:00:35.871 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:00:37.782 | Gavai arrives from the southeast.
+10:00:37.782 | Slithering in, a death adder arrives from the southeast.
+10:00:37.783 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:38.093 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:38.673 > unenemy all
+10:00:38.723 | In a moment of forgiveness, you declare that you have no enemies.
+10:00:38.723 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:39.379 > l
+10:00:39.432 | In the Granite Hills.
+10:00:39.433 | You see exits leading north and southeast.
+10:00:39.433 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:41.047 > unally Crixos
+10:00:41.047 > enemy Crixos
+10:00:41.047 > st Crixos
+10:00:41.047 > settarget Crixos
+10:00:41.047 > pt target: Crixos
+10:00:41.097 | Crixos is not currently an ally.
+10:00:41.098 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:41.191 | Crixos is now one of your enemies.
+10:00:41.191 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:41.191 | Your target is now: Crixos (an adventurer)
+10:00:41.192 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:41.192 | Your target is now: Crixos (an adventurer)
+10:00:41.193 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:41.193 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:41.194 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:41.762 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:42.612 +def rebounding
+10:00:42.613 | You feel an aura of rebounding surround you.
+10:00:42.613 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:45.798 | Agathon leaves, following Antoninus, riding a blood steed, to the southeast.
+10:00:45.799 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:00:45.910 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:00:48.092 > pt ima pinshot that hoe
+10:00:48.231 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:49.921 | Gavai leaves to the southeast.
+10:00:49.923 | A death adder vanishes to the southeast.
+10:00:49.923 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:50.554 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:52.768 | Gavai arrives from the southeast.
+10:00:52.769 | Slithering in, a death adder arrives from the southeast.
+10:00:52.769 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:54.320 | Agathon arrives, following Antoninus, riding a blood steed, from the southeast.
+10:00:54.320 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:54.469 | Agathon leaves, following Antoninus, riding a blood steed, to the north.
+10:00:54.470 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:54.849 | Gavai leaves to the north.
+10:00:54.849 | A death adder vanishes to the north.
+10:00:54.850 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:00:55.611 | Tabethys ceases to wield an exquisite Mhaldorian staff of sterling silver in her right hand.
+10:00:55.611 | Tabethys ceases to wield a Shield of Absorption in her left hand.
+10:00:55.611 | Tabethys starts to wield an exquisite Mhaldorian staff of sterling silver in her left hand.
+10:00:55.611 | Tabethys starts to wield a Shield of Absorption in her right hand.
+10:00:55.613 | Tabethys's aura of weapons rebounding disappears.
+10:00:55.613 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:00:55.792 | Tabethys takes a long drag off her pipe.
+10:00:55.792 P H: Full, M: High, E: Full, W: High cexkdb-
+10:00:57.786 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:01:02.566 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:04.287 | You suddenly perceive the vague outline of an aura of rebounding around Tabethys.
+10:01:04.287 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:04.805 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:07.609 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:01:09.923 | You follow Tabethys north to In the Granite Hills.
+10:01:09.924 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:10.015 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:10.106 | You follow Tabethys east to Rounding a hill.
+10:01:10.107 | You are breathing lightly.
+10:01:10.107 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:10.198 | You follow Tabethys northeast to Rounding a hill.
+10:01:10.198 | You are panting softly.
+10:01:10.198 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:10.728 | A razor-beaked falcon rips out a chunk of Arador's flesh with its beak.
+10:01:10.729 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:10.837 | You are breathing lightly.
+10:01:10.837 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:11.013 | Gavai leaves to the north.
+10:01:11.013 | A death adder vanishes to the north.
+10:01:11.013 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:01:12.860 | You have recovered your wind and are breathing normally once again.
+10:01:12.861 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:13.280 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:13.918 | A razor-beaked falcon rips out a chunk of Arador's flesh with its beak.
+10:01:13.919 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:14.093 | Agathon leaves, following Antoninus, riding a blood steed, to the north.
+10:01:14.093 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:15.271 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:01:16.996 | A razor-beaked falcon rips out a chunk of Arador's flesh with its beak.
+10:01:16.996 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:01:20.136 | A razor-beaked falcon rips out a chunk of Arador's flesh with its beak.
+10:01:20.137 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:01:20.720 | Arador begins heaving against the caravan, pushing it off its course to the southwest.
+10:01:20.720 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:22.638 | You follow Tabethys north to Pathway between steep hills.
+10:01:22.639 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:23.074 | You follow Tabethys northeast to Windswept hill.
+10:01:23.074 P H: Full, M: High, E: High, W: Full cexkdb-
+10:01:24.036 | You follow Tabethys north to Between a pair of looming hills.
+10:01:24.036 P H: Full, M: High, E: High, W: Full cexkdb-
+10:01:24.827 | You follow Tabethys south to Windswept hill.
+10:01:24.827 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:25.217 | You follow Tabethys southwest to Pathway between steep hills.
+10:01:25.217 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:26.019 | You follow Tabethys south to Rounding a hill.
+10:01:26.019 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:26.021 | You follow Tabethys southwest to Rounding a hill.
+10:01:26.021 | You are breathing lightly.
+10:01:26.022 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:26.109 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:26.204 | The falcon dives at Arador, ripping apart his aura of rebounding with its talons.
+10:01:26.204 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:26.205 | Arador takes a long drag off his pipe.
+10:01:26.205 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:27.063 | You have recovered your wind and are breathing normally once again.
+10:01:27.064 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:29.364 | A razor-beaked falcon rips out a chunk of Arador's flesh with its beak.
+10:01:29.365 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:32.523 | A razor-beaked falcon dives at Arador, raking his face with its talons.
+10:01:32.523 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:01:34.708 | You suddenly perceive the vague outline of an aura of rebounding around Arador.
+10:01:34.709 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:34.949 | Arador begins heaving against the caravan, pushing it off its course to the northeast.
+10:01:34.949 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:35.622 | A razor-beaked falcon rips out a chunk of Arador's flesh with its beak.
+10:01:35.624 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:01:38.118 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:01:38.643 | The falcon dives at Arador, ripping apart his aura of rebounding with its talons.
+10:01:38.644 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:01:38.731 | Arador takes a long drag off his pipe.
+10:01:38.731 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:01:41.878 | A razor-beaked falcon rips out a chunk of Arador's flesh with its beak.
+10:01:41.881 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:42.364 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:42.477 | Total darkness falls upon your location, the might of Akri banishing all illumination from the land.
+10:01:42.478 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:43.406 | Calling out a battle cry in the name of the All, Battle Captain Miingruan cuts down Neryssa with unbridled determination.
+10:01:43.407 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:01:43.789 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:01:44.851 | A razor-beaked falcon rips out a chunk of Arador's flesh with its beak.
+10:01:44.852 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:45.119 | Agathon arrives, following Antoninus, riding a blood steed, from the northeast.
+10:01:45.120 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:46.370 > l
+10:01:46.465 | Rounding a hill.
+10:01:46.466 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. A path has been beaten around a low hill, its grasses dried and browned from the weight of many feet trampling over it. The hill is marked by small shrubs, bushes and the occasional tree or two. A large cart rests here, stacked high with assorted containers secured with thick rope. There are 2 blood steeds here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A razor-beaked falcon looms overhead, seeking prey. A spectral owl swoops here on silent wings. A massive creature of rock and earth sits immobile as a stone. The opaque form of a phantom harp seal drifts here. An unnatural darkness cloaks the location. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a giant spectral owl. She wields an exquisite Mhaldorian staff of sterling silver in her left hand and a Shield of Absorption in her right. Sir Antoninus Nithilar is riding on a blood steed. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands. Sir Arador Aristata, Knight of Mhaldor is riding on a blood steed. He wields a Scimitar of Eagles in each hand.
+10:01:46.466 | You see exits leading northeast and west.
+10:01:46.467 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:47.185 | You suddenly perceive the vague outline of an aura of rebounding around Arador.
+10:01:47.186 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:01:48.074 | A razor-beaked falcon dives at Arador, raking his face with its talons.
+10:01:48.075 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:01:49.010 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:50.203 | Arador begins heaving against the caravan, pushing it off its course to the northeast.
+10:01:50.204 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:51.113 | A razor-beaked falcon dives at Arador, raking his face with its talons.
+10:01:51.114 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:54.055 | You follow Tabethys northeast to Rounding a hill.
+10:01:54.055 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:54.180 | You follow Tabethys north to Pathway between steep hills.
+10:01:54.181 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:54.726 > ps
+10:01:54.774 P H: Full, M: High, E: Full, W: High cexkdb-
+10:01:55.208 | You follow Tabethys south to Rounding a hill.
+10:01:55.210 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:55.324 | Arador, riding a blood steed, arrives from the southwest.
+10:01:55.324 | Crimson fog billows about the monstrous figure of a daemonic hyena padding in from the southwest.
+10:01:55.324 | A caravan rumbles into view.
+10:01:55.326 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:55.422 | Gavai arrives from the north.
+10:01:55.422 | Slithering in, a death adder arrives from the north.
+10:01:55.423 P H: Full, M: High, E: High, W: Full cexkdb-
+10:01:55.566 P H: Full, M: High, E: High, W: Full cexkdb-
+10:01:55.777 | You follow Tabethys southwest to Rounding a hill.
+10:01:55.778 P H: Full, M: High, E: High, W: Full cexkdb-
+10:01:56.054 | Gavai arrives from the northeast.
+10:01:56.054 | Slithering in, a death adder arrives from the northeast.
+10:01:56.055 P H: Full, M: High, E: High, W: Full cexkdb-
+10:01:56.144 P H: Full, M: High, E: High, W: Full cexkdb-
+10:01:57.840 | Tabethys has left the group.
+10:01:57.841 P H: Full, M: High, E: High, W: High cexkdb-
+10:01:58.011 | Tabethys has left the group.
+10:01:58.011 | You follow Antoninus northeast to Rounding a hill.
+10:01:58.011 P H: Full, M: Full, E: High, W: High cexkdb-
+10:01:59.319 | Gavai arrives from the southwest.
+10:01:59.319 | Slithering in, a death adder arrives from the southwest.
+10:01:59.320 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:01:59.832 > l
+10:01:59.889 | Rounding a hill.
+10:01:59.889 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. A path has been beaten around a low hill, its grasses dried and browned from the weight of many feet trampling over it. The hill is marked by small shrubs, bushes and the occasional tree or two. A large cart rests here, stacked high with assorted containers secured with thick rope. There are 2 blood steeds here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A razor-beaked falcon looms overhead, seeking prey. The opaque form of a phantom harp seal drifts here. A vicious death adder is here, hood flared in warning. An unnatural darkness cloaks the location. Gavai Aris'nova, the Jamala is here, hidden. His features are obscured by Revelation's Guise. He wields Elentari's Scourge in his left hand and a Shield of Absorption in his right. Sir Antoninus Nithilar is riding on a blood steed. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands. Sir Arador Aristata, Knight of Mhaldor is riding on a blood steed. He wields a Scimitar of Eagles in each hand.
+10:01:59.889 | You see exits leading north, east, and southwest.
+10:01:59.890 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:00.229 | The caravan rumbles off to the north.
+10:02:00.229 | Arador, riding a blood steed, leaves to the north.
+10:02:00.229 | Seeking fresher meat, a daemonic hyena bounds away to the north with animalistic savagery.
+10:02:00.230 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:00.348 | A razor-beaked falcon dives at Gavai, raking his face with its talons.
+10:02:00.348 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:00.607 | A razor-beaked falcon flaps its powerful wings and departs.
+10:02:00.608 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:01.194 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:01.308 | Gavai leaves to the north.
+10:02:01.308 | A death adder vanishes to the north.
+10:02:01.309 P H: Full, M: High, E: Full, W: High cexkdb-
+10:02:03.197 | You follow Antoninus southwest to Rounding a hill.
+10:02:03.197 P H: Full, M: High, E: High, W: High cexkdb-
+10:02:04.006 | Antoninus clenches his fists and begins to fume.
+10:02:04.006 P H: Full, M: High, E: High, W: Full cexkdb-
+10:02:04.882 | Antoninus makes a beckoning motion.
+10:02:04.884 P H: Full, M: High, E: High, W: Full cexkdb-
+10:02:06.470 > l
+10:02:06.522 | Rounding a hill.
+10:02:06.524 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. A path has been beaten around a low hill, its grasses dried and browned from the weight of many feet trampling over it. The hill is marked by small shrubs, bushes and the occasional tree or two. A spectral owl swoops here on silent wings. A massive creature of rock and earth sits immobile as a stone. The opaque form of a phantom harp seal drifts here. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. An unnatural darkness cloaks the location. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a giant spectral owl. She wields an exquisite Mhaldorian staff of sterling silver in her left hand and a Shield of Absorption in her right. Sir Antoninus Nithilar is riding on a blood steed. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands.
+10:02:06.524 | You see exits leading northeast and west.
+10:02:06.524 P H: Full, M: High, E: High, W: High cexkdb-
+10:02:08.493 > follow Antoninus
+10:02:08.542 | You are already following Antoninus.
+10:02:08.543 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:12.035 > nod
+10:02:12.144 | You nod your head emphatically.
+10:02:12.145 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:13.704 | Antoninus takes a drink from a quartz crystal vial.
+10:02:13.705 P H: Full, M: High, E: Full, W: High cexkdb-
+10:02:14.256 | Antoninus draws Camilla Prietta from within his deck, holding it on high for all to see.
+10:02:14.257 P H: Full, M: High, E: Full, W: High cexkdb-
+10:02:16.501 | Antoninus lifts one hand to touch an earring of Sinope.
+10:02:16.502 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:18.028 | A look of true love crosses Antoninus's face.
+10:02:18.028 | You follow Antoninus up to Pathway between steep hills.
+10:02:18.029 P H: Full, M: High, E: High, W: High cexkdb-
+10:02:21.028 | You suddenly perceive the vague outline of an aura of rebounding around Gavai.
+10:02:21.028 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:23.391 | You follow Antoninus northeast to Windswept hill.
+10:02:23.392 P H: Full, M: High, E: High, W: Full cexkdb-
+10:02:25.772 | Gavai arrives from the southwest.
+10:02:25.772 | Slithering in, a death adder arrives from the southwest.
+10:02:25.772 P H: Full, M: Full, E: High, W: Full cexkdb-
+10:02:29.653 | Gavai leaves to the southwest.
+10:02:29.653 | A death adder vanishes to the southwest.
+10:02:29.654 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:31.135 P H: Full, M: High, E: Full, W: High cexkdb-
+10:02:31.445 | You follow Antoninus north to Between a pair of looming hills.
+10:02:31.446 P H: Full, M: High, E: High, W: High cexkdb-
+10:02:31.709 | You follow Antoninus west to Between a pair of looming hills.
+10:02:31.710 | You are breathing lightly.
+10:02:31.710 P H: Full, M: High, E: High, W: Full cexkdb-
+10:02:33.226 | You have recovered your wind and are breathing normally once again.
+10:02:33.226 P H: Full, M: High, E: High, W: Full cexkdb-
+10:02:37.263 > l
+10:02:37.322 | Between a pair of looming hills.
+10:02:37.323 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. Two large hills loom on either side of you, their tops crowned by mighty oaks, looking down at you like stalwart guardians of this place. The grass here is exceptionally tall and vibrantly green. Sunflowers rise amidst the grass on tall stalks, their bright yellow petals lighting their smiling faces. A spectral owl swoops here on silent wings. A massive creature of rock and earth sits immobile as a stone. The opaque form of a phantom harp seal drifts here. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. An unnatural darkness cloaks the location. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a giant spectral owl. She wields an exquisite Mhaldorian staff of sterling silver in her left hand and a Shield of Absorption in her right. Sir Antoninus Nithilar is riding on a blood steed. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands.
+10:02:37.323 | You see exits leading east and northwest.
+10:02:37.323 P H: Full, M: High, E: Full, W: High cexkdb-
+10:02:39.102 | You follow Antoninus northwest to Through the rolling hills.
+10:02:39.103 | Antoninus's aura of weapons rebounding disappears.
+10:02:39.103 | Antoninus moves over to block the northeast exit.
+10:02:39.103 | A nearly invisible magical shield forms around Antoninus.
+10:02:39.103 P H: Full, M: High, E: High, W: High cexkdb-
+10:02:39.192 P H: Full, M: High, E: High, W: High cexkdb-
+10:02:39.288 | Antoninus takes a long drag off his pipe.
+10:02:39.289 P H: Full, M: Full, E: High, W: High cexkdb-
+10:02:40.616 | Agathon's aura of weapons rebounding disappears.
+10:02:40.617 P H: Full, M: Full, E: High, W: Full cexkdb-
+10:02:40.704 | A great gurgling sound is heard as Agathon takes a long drag from an enamel bubble pipe. A series of shining bubbles erupt from the bowl of his pipe.
+10:02:40.704 P H: Full, M: Full, E: High, W: Full cexkdb-
+10:02:41.070 | Agathon raises a Hellforge Hammer above his head, necromantic energy flickering wildly about the weapon. Then he drives it down into the ground at his feet in a muted flash.
+10:02:41.070 | Grisly skeletal hands thrust upwards from beneath the earth, clawing at the living.
+10:02:41.070 P H: Full, M: Full, E: High, W: Full cexkdb-
+10:02:42.474 > block ne
+10:02:42.530 -def rebounding
+10:02:42.530 +def blocking
+10:02:42.531 | Your aura of weapons rebounding disappears.
+10:02:42.531 > pt Blocking Northeast
+10:02:42.531 | You move over to block the northeast exit.
+10:02:42.531 P H: Full, M: High, E: High, W: High cexkdb-
+10:02:42.638 P H: Full, M: High, E: High, W: High cexkdb-
+10:02:42.638 | [Curing]: SMOKE MALACHITE
+10:02:42.638 | You take a long drag of malachite off your pipe.
+10:02:42.639 P H: Full, M: High, E: High, W: High cexkdb-
+10:02:43.689 | The bubbles spewn from an enamel bubble pipe burst. *POP*  *POP*   *POP*
+10:02:43.689 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:43.704 > l
+10:02:43.780 | Through the rolling hills.
+10:02:43.781 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. The hills, low and rolling, seem to huddle closer together here. The grass covered mounds of earth play host to small flowers, which flood the air with a sweet aroma. Bees occasionally buzz along, in a never-ending search for pollen. The entry to a mine looms here, its great arched doorway worked in grey stone. A small wooden sign is here. A spectral owl swoops here on silent wings. A massive creature of rock and earth sits immobile as a stone. The opaque form of a phantom harp seal drifts here. Standing still as a statue, a blood steed has fixed its fiery red eyes on some movement in the distance. Hands of rotting flesh and white bone push up from the ground. An unnatural darkness cloaks the location. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is riding on a giant spectral owl. She wields an exquisite Mhaldorian staff of sterling silver in her left hand and a Shield of Absorption in her right. Sir Antoninus Nithilar is riding on a blood steed. Khovroth Agathon is riding on a phantom harp seal. His features are obscured by a mask of lifevision. He wields a Hellforge Hammer in both hands.
+10:02:43.781 | You see exits leading northeast, southeast, and northwest.
+10:02:43.782 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:44.118 | Your lungs have recovered enough to smoke another mineral or plant.
+10:02:44.119 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:44.469 | A nearly invisible magical shield forms around Antoninus.
+10:02:44.470 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:45.259 > glance ne
+10:02:45.327 | Equilibrium used: 0.42s.
+10:02:45.327 | Glancing to the northeast, you see:
+10:02:45.327 | Between a pair of looming hills.
+10:02:45.327 | The rumble of burdened caravan wheels carries across the area. Crackling ozone heralds warp-touched mirage, their coming the advent of change. Vines have overtaken this location. Dawn rises upon a cloudless sky, the dim, reddish rays of the sun shining down upon the land. An unnatural darkness cloaks the location.
+10:02:45.327 | You see exits leading northeast, southwest, and up.
+10:02:45.328 P H: Full, M: High, E: Full, W: Full cxkdb-
+10:02:45.738 | You have recovered equilibrium.
+10:02:45.739 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:45.937 | Agathon moves over to block the northeast exit.
+10:02:45.937 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:46.213 | A nearly invisible magical shield forms around Agathon.
+10:02:46.213 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:02:46.983 P H: Full, M: High, E: Full, W: High cexkdb-
+10:02:47.794 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+10:02:47.795 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:47.945 > unblock
+10:02:47.990 -def blocking
+10:02:47.990 | You stop blocking.
+10:02:47.991 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:49.195 | You suddenly perceive the vague outline of an aura of rebounding around Agathon.
+10:02:49.196 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:51.173 +def rebounding
+10:02:51.173 | You feel an aura of rebounding surround you.
+10:02:51.174 P H: Full, M: High, E: Full, W: High cexkdb-
+10:02:51.737 | Arador, riding a blood steed, appears, a look of love in his eyes.
+10:02:51.737 | Crimson fog billows about the monstrous figure of a daemonic hyena padding in from the ether.
+10:02:51.737 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:56.929 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:02:59.526 | Arador, riding a blood steed, leaves to the southeast.
+10:02:59.526 | Seeking fresher meat, a daemonic hyena bounds away to the southeast with animalistic savagery.
+10:02:59.527 P H: Full, M: High, E: Full, W: High cexkdb-
+10:03:01.162 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:03:01.258 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:03:01.259 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:03:01.260 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:03:01.260 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:03:08.663 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:03:12.037 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:03:13.183 | You follow Antoninus northwest to Pathway between steep hills.
+10:03:13.183 | You follow Antoninus northwest to Granite Hills near the Urubamba's source.
+10:03:13.183 | You are breathing lightly.
+10:03:13.183 | A nearly invisible magical shield forms around Antoninus.
+10:03:13.183 P H: Full, M: High, E: High, W: Full cexkdb-
+10:03:13.451 | You have recovered your wind and are breathing normally once again.
+10:03:13.451 P H: Full, M: High, E: High, W: Full cexkdb-
+10:03:13.712 P H: Full, M: High, E: High, W: Full cexkdb-
+10:03:16.764 | A nearly invisible magical shield forms around Antoninus.
+10:03:16.765 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:03:19.154 | Antoninus takes a drink from a quartz crystal vial.
+10:03:19.155 P H: Full, M: High, E: Full, W: High cexkdb-
+10:03:19.694 P H: Full, M: High, E: Full, W: High cexkdb-
+10:03:19.945 | Agathon raises a Hellforge Hammer above his head, necromantic energy flickering wildly about the weapon. Then he drives it down into the ground at his feet in a muted flash.
+10:03:19.945 | Grisly skeletal hands thrust upwards from beneath the earth, clawing at the living.
+10:03:19.945 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:03:22.681 | A nearly invisible magical shield forms around Antoninus.
+10:03:22.681 P H: Full, M: High, E: Full, W: High cexkdb-
+10:03:24.690 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:03:26.520 | You follow Antoninus north to Granite Hills near the Urubamba's source.
+10:03:26.520 P H: Full, M: Full, E: High, W: Full cexkdb-
+10:03:29.771 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:03:32.633 | You follow Antoninus north to Through the rolling hills.
+10:03:32.633 P H: Full, M: High, E: High, W: Full cexkdb-
+10:03:32.803 | A nearly invisible magical shield forms around Antoninus.
+10:03:32.803 P H: Full, M: High, E: High, W: Full cexkdb-
+10:03:34.390 | Agathon raises a Hellforge Hammer above his head, necromantic energy flickering wildly about the weapon. Then he drives it down into the ground at his feet in a muted flash.
+10:03:34.390 | Grisly skeletal hands thrust upwards from beneath the earth, clawing at the living.
+10:03:34.390 P H: Full, M: High, E: High, W: Full cexkdb-
+10:03:34.924 P H: Full, M: High, E: High, W: Full cexkdb-
+10:03:37.143 | Antoninus's aura of weapons rebounding disappears.
+10:03:37.143 | Antoninus raises his hands dramatically and summons an icewall to the northwest.
+10:03:37.144 P H: Full, M: High, E: Full, W: High cexkdb-
+10:03:37.232 | Antoninus takes a long drag off his pipe.
+10:03:37.233 P H: Full, M: High, E: Full, W: High cexkdb-
+10:03:38.906 | Arador, riding a blood steed, arrives from the south.
+10:03:38.906 | Crimson fog billows about the monstrous figure of a daemonic hyena padding in from the south.
+10:03:38.906 | A caravan rumbles into view.
+10:03:38.906 | Workers step out of the stronghold, eager to begin unloading the delivery.
+10:03:38.907 P H: Full, M: High, E: Full, W: High cexkdb-
+10:03:39.725 P H: Full, M: High, E: Full, W: High cexkdb-
+10:03:39.915 | Gavai arrives from the south.
+10:03:39.915 | Slithering in, a death adder arrives from the south.
+10:03:39.916 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:03:40.138 | Antoninus raises his hands dramatically and summons an icewall to the southwest.
+10:03:40.139 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:03:42.837 | Gavai's aura of weapons rebounding disappears.
+10:03:42.837 | Gavai raises his hands dramatically and summons an icewall to the northeast.
+10:03:42.837 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:03:43.003 | Gavai takes a long drag off a ruby-studded pipe.
+10:03:43.004 P H: Full, M: High, E: Full, W: Full cexkdb-
+10:03:43.922 | Antoninus cheers wildly!
+10:03:43.922 P H: Full, M: High, E: Full, W: High cexkdb-
+# stopped: nothing naming Tabethys for 60 s | 1451 rows | 232.1 s

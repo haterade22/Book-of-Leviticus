@@ -1,0 +1,19 @@
+# classlead show 493  (2026-12-17T05:39:50Z)
+Report #493
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Vodun          Ability     : Fashion
+-------------------------------------------------------------------------------
+Problem:
+If you make a doll you arent wielding it, if you have another of that dolls owner in your inventory wield {name} will wield that one first, why have two dolls you may ask, arena doesnt allow you to use dolls from outside of arena.
+-------------------------------------------------------------------------------
+Solution #1:
+Making a doll should automatically wield it (if you have an open hand)
+Solution #2:
+wield {name} should wield the newest doll.
+Solution #3:
+arena should temporarily remove dolls that arent able to be used in the arena from your inventory and give them back after the arena ends.
+-------------------------------------------------------------------------------
+Decision:
+Solution 1
+-------------------------------------------------------------------------------

@@ -1,0 +1,139 @@
+6280h, 8562m -   
+Ysindrolir takes some salve from a vial and rubs it on his skin.
+[Curing]: RIFTEAT ARSENIC
+You eat an arsenic pellet.
+Your eyes dim as you lose your sight.
+[Curing]: ACTIVATE MAGIC RESISTANCE
+A swirling stream of heliotrope light emanates from a prismatic ring, surrounding you with a 
+shimmering aura.
+[Curing]: TELESENSE ON
+You attune your mind to local telepathic interference.
+[Curing]: ENDURE
+You begin focusing on driving off attempts to paralyse you.
+[Curing]: INSOMNIA
+You clench your fists, grit your teeth, and banish all possibility of sleep.
+[Curing]: TOUCH CLOAK
+You caress the tattoo and immediately you feel a cloak of protection surround you.
+[Curing]: OUTR SILERIS
+You remove 1 sileris, bringing the total in the rift to 20.
+[Curing]: APPLY SILERIS
+You apply a sileris berry to yourself.
+[Curing]: APPLY CALORIC
+You take out some salve and quickly rub it on your skin.
+A feeling of comfortable warmth spreads over you.
+[Curing]: RIFTEAT QUARTZ
+You eat a quartz grain.
+An instant feeling of excitement and edginess overcomes you.
+[Curing]: NIGHTSIGHT
+Your vision sharpens with light as you gain night sight.
+[Curing]: THIRDEYE
+You now possess the gift of the third eye.
+[Curing]: SIP VENOM
+You take a drink from a stygian vial.
+You feel a momentary dizziness as your resistance to damage by poison increases.
+[Curing]: ACTIVATE COLD RESISTANCE
+A frigid stream of cerulean light emanates from a prismatic ring, surrounding you with a frosty 
+aura.
+[Curing]: TREEWATCH ON
+You begin to keep a watchful eye on the treeline.
+[Curing]: ACTIVATE FIRE RESISTANCE
+A coruscating stream of sanguine light emanates from a prismatic ring, surrounding you with a 
+scintillating aura.
+[Curing]: GROUNDWATCH ON
+You begin to keep a watchful eye on the ground below.
+[Curing]: SIP LEVITATION
+You take a drink from a stygian vial.
+Your body begins to feel lighter and you feel that you are floating slightly.
+[Curing]: ACTIVATE ELECTRIC RESISTANCE
+A crackling stream of argentine light emanates from a prismatic ring, surrounding you with a 
+flickering aura.
+[Curing]: SKYWATCH ON
+You are now watching the skies.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+[Curing]: SIP FROST
+You take a drink from an elegant diamond vial.
+A chill runs over your icy skin.
+6280h, 8476m cekb-  (0.78) 
+[System]: All queued commands cleared.+fs DUA
+6280h, 8476m cekb-   
+You have recovered equilibrium.
+[Curing]: VAULT 676991
+You easily vault onto the back of a phantom jaguar.
+With a growl only you can hear, a phantom jaguar shifts to adjust to your position.
+6280h, 8476m ckb-   =fs DUA
+You are now wearing storm-grey wings cloaked in lightning.
+A phantom wind whips past, the air resonating with primordial, untrammelled power as a faint nimbus 
+of dissipating coruscation forms about you and a word echoes in your mind: Duanatharan.
+You open your mouth to speak, but the sound dies as soon as it leaves your mouth.
+You remove storm-grey wings cloaked in lightning.
+The air about you stills, wind and tempest retreating as one beyond your perception into the eternal
+skies above and leaving behind only the faint scent of ozone and rain-touched petrichor.
+6280h, 8476m ckb-   
+[Curing]: DEATHSIGHT
+You shut your eyes and concentrate on the Soulrealms. A moment later, you feel inextricably linked 
+with the realm of Death.
+[Curing]: TOUCH MINDSEYE
+Touching the mindseye tattoo, your senses are suddenly heightened.
+6280h, 8443m cekb-  (2.34) 
+You may apply another salve to yourself.
+6280h, 8443m cekb-   
+You remove 3 magnesium, bringing the total in the rift to 1302.
+You remove 5 ferrum, bringing the total in the rift to 1148.
+You remove 5 aurum, bringing the total in the rift to 3840.
+You remove 3 plumbum, bringing the total in the rift to 1669.
+6280h, 8443m cekb-   
+You remove 3 magnesium, bringing the total in the rift to 1299.
+You remove 5 ferrum, bringing the total in the rift to 1143.
+You remove 5 aurum, bringing the total in the rift to 3835.
+You remove 3 plumbum, bringing the total in the rift to 1666.
+6280h, 8443m cekb-   
+You glance up and see that a large spear is rapidly descending in your general direction!
+6280h, 8443m cekb-   
+The spear slams into you with overwhelming force, practically impaling you on i-4257 (unblockable) 
+t.
+2023h, 8443m cekb-   
+Post successful! Link: https://ada-young.com/pastebin/idqy2V9N
+You glance up and see that a large spear is rapidly descending in your general direction!
+2023h, 8443m cekb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+You may eat another plant or mineral.
+2023h, 8443m cekb-   
+[Curing]: RIFTEAT CALAMINE
+You eat a calamine crystal.
+2023h, 8443m cekb-   
+You feel a slight tug on your being as you sense that someone has tried to penetrate your cloak of 
+protection.
+2023h, 8443m cekb-   
+2023h, 8443m cekb-   
+You may drink another health or mana elixir.
+2023h, 8443m cekb-   
+[System]: All queued commands cleared.+fs DUA
+2023h, 8443m cekb-   
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+3087h, 8443m cekb-   
+You have recovered equilibrium.=fs DUA
+You are now wearing storm-grey wings cloaked in lightning.
+A phantom wind whips past, the air resonating with primordial, untrammelled power as a faint nimbus 
+of dissipating coruscation forms about you and a word echoes in your mind: Duanatharan.
+You open your mouth to speak, but the sound dies as soon as it leaves your mouth.
+You remove storm-grey wings cloaked in lightning.
+The air about you stills, wind and tempest retreating as one beyond your perception into the eternal
+skies above and leaving behind only the faint scent of ozone and rain-touched petrichor.
+3087h, 8443m ckb-   
+You may eat another plant or mineral.
+3087h, 8443m ckb-   
+The spear slams into you with overwhelming force, practically impaling you on i-3087 (unblockable) 
+t.
+You were afflicted with blindness when you died.
+You have been slain by Austere.
+As you gasp your final breath a black mass of insects expands from a slender formicary and descends 
+upon you. Within moments nothing remains of your body, the remnants of your flesh and bones feeding 
+the swarm.
+You have lost 13125 experience.
+You store 6 magnesium, bringing the total in the rift to 1305.
+You store 10 ferrum, bringing the total in the rift to 1153.
+You store 10 aurum, bringing the total in the rift to 3845.
+You store 6 plumbum, bringing the total in the rift to 1672.

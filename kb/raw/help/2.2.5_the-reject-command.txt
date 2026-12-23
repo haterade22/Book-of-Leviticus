@@ -1,0 +1,20 @@
+2.2.5 The REJECT command
+
+       PREV | Quitting in Achaea -                              | NEXT
+      2.2.4 | game, class, house, or                     Recall | 2.2.6
+
+
+The REJECT command takes three forms
+------------------------------------
+REJECT <person>  - can help when you find yourself overly fond of someone
+REJECT <totem>   - this turns down a DESIGNATE (offer of ownership)
+                   (see HELP TOTEMS)
+
+Former uses for REJECT, now changed
+-----------------------------------
+REJECT GRACE     - now you must RENOUNCE GRACE.
+REJECT MENTOR    - see HELP MENTORS
+REJECT PATRON    - now you must RENOUNCE PATRON.
+
+
+(See also: HELP RENOUNCE)

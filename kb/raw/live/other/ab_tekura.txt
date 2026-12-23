@@ -1,0 +1,38 @@
+# ab tekura  (2026-12-17T12:51:42Z)
+Abilities in Tekura:
+-------------------------------------------------------------------------------
+Horse                The most basic stance.
+Combo                Combo attacks together.
+Hook                 A curving punch.
+Snapkick             A straight-forward kick.
+Jab                  A straight-forward punch.
+Eagle                Stance of the soaring eagle.
+Sidekick             A powerful thrusting kick.
+Uppercut             An upwards hooking punch.
+Bodyblock            Using your body to block blows.
+Block                Obstructing departure with your body.
+Palmstrike           A strike with your palm to the face.
+Hammerfist           A strike with your fists to the legs.
+Cat                  An agile, defensive stance.
+Roundhouse           A twisting kick.
+Evade                A block that attempts to completely avoid attacks.
+Sweep                Attempting to sweep your opponent off his feet.
+Bear                 A highly specialised stance.
+Slam                 A throw to target the head.
+Moonkick             A powerful, curving kick.
+Spear                A jabbing punch with an outstretched hand.
+Rat                  A well-balanced stance.
+Thrustkick           A kick designed to push your target away.
+Wrench               A throw that targets already damaged limbs.
+Axe                  A slow but powerful kick.
+Guarding             Guarding a body part and counterattacking.
+Scorpion             A devastatingly powerful attack stance.
+Whirlwind            The most powerful kick.
+Bladehand            A swift strike to the side of the neck.
+Pinch                A special and powerful block.
+Backbreaker          The ultimate throw.
+Jumpkick             Attack someone in an adjacent room with a flying kick.
+Dragon               The superior state of mind.
+Path                 Switch to a new school of study.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

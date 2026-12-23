@@ -1,0 +1,74 @@
+Pasted by the maintainer 2026-12-14 ~09:10, profile running v4.7.664 (MCP ataxiaVersion). Other players' chat lines removed (private).
+The maintainer: "why did I have to MANUALLY move it through a laval room?"
+Map screenshot (wade map, 4x4): bottom-left area: green "?" (unvisited), red "~?" (lava, unvisited), olive "?" (unvisited), red "~" lava rooms. The unvisited rooms are reachable only through lava rooms.
+
+09:09:35 (mapper): Speedwalking unpaused.
+(LEVI): Bashing module engaged. Manual movement required.
+[Armour]: Basher enabled -- swapping to 'serppve'   (twice; "Already swapping. Please wait.")
+... (the maintainer walks by hand: cedar trees -> wildflowers -> cedar copse -> wildflowers)
+09:09:42 Glancing to the south, you see:
+Echoes of tall oaks.
+Molten lava bubbles and churns. The sun shines brightly overhead.
+You see exits leading north and west.
+09:09:44 (he walks south into it)
+You splash into boiling lava!
+(MNEM): [explore] [swarm] ESCAPE MODE -- attacks held until we are out (LAVA).
+(MNEM): [explore] BOILING LAVA (5890/tick, unblockable) -- leaving by n immediately.
+Health lost: 4646 (unblockable).
+09:09:45 Echoes of tall oaks. ... You see exits leading east and west.
+09:09:47 (MNEM): [explore] ON -- sweeping the 4x4, clearing to the boon screen (patrols for the boss on boss ripples). (mnem explore off to stop)
+09:09:48 Glancing to the west, you see:
+Echoes of tall oaks.
+Molten lava bubbles and churns. The sun shines brightly overhead.
+You see exits leading north and east.
+(MNEM): [explore] glance w: LAVA -- entering and passing through by n.
+(MNEM): [explore] room clear -> moving w.
+(MNEM): [explore] [swarm] ESCAPE MODE -- attacks held until we are out (DYING FAST (65%) -- retreating to recover).
+(MNEM): [explore] [swarm] DYING FAST (65%) -- retreating to recover -> e.
+(MNEM): [explore] [swarm] DYING FAST -- 65% and ~3.2s to live at this rate; leaving.
+Echoes of tall oaks.
+Molten lava bubbles and churns. The sun shines brightly overhead.
+You see exits leading north and east.
+You splash into boiling lava!
+(MNEM): [explore] [swarm] reset held -- standing in lava, not flushing the queue (lava).
+(MNEM): [explore] LAVA as glanced -- passing through by the planned door.
+Health lost: 4646 (unblockable).
+(MNEM): [explore] [swarm] escape move fired from the free queue.
+You bunch your powerful muscles and launch yourself in a majestic leap eastwards.
+Echoes of tall oaks. ... You see exits leading east and west.
+(MNEM): [explore] [swarm] the room is clear -- healing here to 85% and cured before moving on (65% now).
+09:09:52 Echoes of tall oaks. (look)
+09:09:54 Glancing to the west, you see: Echoes of tall oaks. Molten lava bubbles and churns. ... exits north and east.
+09:09:55 Echoes of tall oaks.
+Molten lava bubbles and churns. The sun shines brightly overhead.
+You see exits leading north and east.
+You splash into boiling lava!
+(MNEM): [explore] [swarm] ESCAPE MODE -- attacks held until we are out (LAVA).
+(MNEM): [explore] [swarm] reset held -- standing in lava, not flushing the queue (lava).
+(MNEM): [explore] BOILING LAVA (5890/tick, unblockable) -- leaving by e immediately.
+Health lost: 4646 (unblockable).
+09:09:56 (MNEM): [explore] [swarm] DYING FAST -- 51% and ~4.4s to live at this rate -- NOT leaving: we already left one room -- what is in this one we kill.
+Echoes of tall oaks. (road)
+The sun shines brightly overhead.
+You see exits leading east and south.
+Echoes of a copse of ancient cedar trees.
+Molten lava bubbles and churns. The sun shines brightly overhead. The shining armour of knighthood adorns the figure of this fairy warrior, viridian tabard revealing allegiance to a Faerie Queen.
+You see exits leading northeast and west.
+You splash into boiling lava!
+(MNEM): [explore] [swarm] ESCAPE MODE -- attacks held until we are out (LAVA).
+Health lost: 4646 (unblockable).
+A fairy Knight of Sidhe flies close to you and hacks into you with his halberd thrice, causing blood to gush from the wounds.
+Health lost: 1373 (physical cutting).   [prompt 852 health]
+Now now, don't be so hasty!
+(MNEM): [explore] [swarm] LETHAL HIT -- one attack here took 6019 (2s ago) and we have 2701; leaving although we already left one room.
+(MNEM): [explore] [swarm] LOW HP (20%) -- retreating to recover -> w.
+... LAST STAND: 20% and no way out ... (survived; killed the knight)
+09:10:11 (MNEM): [explore] [swarm] fully recovered (89%, aff-free) -- landing and resuming.
+(MNEM): [explore] grid swept -- patrolling for a boss / straggler until the boon screen.
+(MNEM): [explore] every remaining exit was refused --
+    69234 south: leads into lava (destination 69222 is a known lava room)
+    69410 east: leads into lava (destination 69535 is a known lava room)
+(MNEM): [explore] off (nowhere left to patrol).
+Fiery curls dance and weave in the motion of an alluring dryad as she emerges from the east.
+
+Note: max health 13277 at the time; one lava tick 4646 (35%). Two lava rooms walked into in a row (09:09:55 and 09:09:56) cost 9292 health in 1 s.

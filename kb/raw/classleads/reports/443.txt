@@ -1,0 +1,17 @@
+# classlead show 443  (2026-12-17T05:39:17Z)
+Report #443
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 2
+Skill       :                Ability     : Autocuring
+-------------------------------------------------------------------------------
+Problem:
+Some server-side curing commands (at the very least, CURING ASSUME) are currently blocked by stun. This means that server-side curing is deficient compared to client-side curing, where you can twiddle settings and change assumptions regardless of the state of your character. Second, server-side curing is effectively an OOC mechanic, interacting with which should not depend on the state of your character. Further, it means that, even if you want to use server-side curing, you have to do some client-side coding to handle this case and deal with retries, which gets very annoying very quickly.
+-------------------------------------------------------------------------------
+Solution #1:
+Curing commands should ignore stun.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Not sure why this would be the case, curing commands should already be exempt from stun. Will investigate
+-------------------------------------------------------------------------------

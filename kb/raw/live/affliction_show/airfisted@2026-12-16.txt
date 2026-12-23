@@ -1,0 +1,14 @@
+# affliction show airfisted  (2026-12-16, about 19:00-20:30 Central, through Mudlet's MCP; PARTIAL CAPTURE: the record's last line (CadmusCurse) was not captured, nor any wrapped continuation line that is not shown)
+Affliction:         Airfisted
+Diagnose:           being plagued by a blustering gale.
+Afflicted msg:      none
+Cured msg:          none
+Expire msg:         Clarity of form returns as the wind plaguing your mind dies down.
+Cure(s):            Time
+Description:        A windy gale prevents parrying.
+NoRandomCure:       Yes
+WhisperingMadness:  No
+Enlighten:          No
+Tzantza:            No
+Accentato:          No
+Default time:       15 seconds

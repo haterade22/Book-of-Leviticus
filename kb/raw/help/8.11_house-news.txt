@@ -1,0 +1,17 @@
+8.11 HOUSE NEWS
+
+       PREV |                             House tells and House | NEXT
+       8.10 | House Newcomers                          channels | 8.12
+
+Each House has its own news section (see HELP NEWS) which is used as much or
+as little as the House chooses. Generally, what is discussed on it are
+matters relating to House matters. One thing to remember when writing
+articles on it is that there may be spies in your House who are there
+specifically to ferret out any House secrets. Therefore, it is wise to
+exercise caution when putting any sensitive information into articles on
+your House news.
+
+Houses also have a newsboard for Newcomers, to post less-sensitive
+information relevant to those still new to the House.
+
+See also: HELP 8.

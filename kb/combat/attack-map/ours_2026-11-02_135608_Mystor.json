@@ -1,0 +1,62 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Shaman",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "UNSUPPORTED"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Mystor",
+   "on_us": 2
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 2,
+  "chat": 0,
+  "generic": 2
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-02_135608_Mystor.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Mystor",
+ "sha1": "0aa438d0171d2bf69c005136cfc4f9f2b0daf68f",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    36
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    41
+   ]
+  }
+ ],
+ "lines": [
+  [36, "Mystor", "UNKNOWN", []],
+  [41, "Mystor", "UNKNOWN", []]
+ ]
+}

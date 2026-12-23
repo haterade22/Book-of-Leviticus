@@ -1,0 +1,12 @@
+# Source: the game's news board changes, post 467, public API https://api.achaea.com/news/changes/467.json (fetched 2026-12-18).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-18 17:49 UTC | Subject: Some Pre-Updates for Mnemosyne Season 3
+# Below the blank line: the message field, unedited.
+
+
+It is Friday, the 18th of December, and the following changes have been implemented:
+
+ - Several boons that modified your maximum health, mana, willpower or endurance have been rephrased to better clarify the bonus granted.
+
+ - The contendersglass talisman now shows the exact resistance of the denizen in question as well as several common denizen behaviours.
+
+Published by my decree on the 24th of Daedalan, in the year 1022 AF.

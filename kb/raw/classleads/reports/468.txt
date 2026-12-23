@@ -1,0 +1,18 @@
+# classlead show 468  (2026-12-17T05:39:34Z)
+Report #468
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Vision         Ability     : Disbelieve
+-------------------------------------------------------------------------------
+Problem:
+So many people hate illusions and find them unfun (classlead 426, which also has 368 comments in its discord thread). What if they're right?
+-------------------------------------------------------------------------------
+Solution #1:
+New ability with no eq/bal cost that gives 100% illusion detection for around 4 seconds at the cost of not being able to see through any illusions for 15 seconds afterwards. Gives you a window where you can be sure of what you're seeing, but at a cost. Would be visible to the whole room when you activate it, so a smart opponent can exploit the subsequent vulnerability window
+Solution #2:
+Double illusion eq cost when prone or on aggression timer. Quadruple when both prone and on aggression
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+We're going to look at illusion cast eq costs for people who do not have native illusion capabilities. I am aware this is not at all what you are asking for here, but it is my opinion that illusions remain important to the game for the human element they introduce. There are definitely negatives that come along with that, but as of this time it is my view that the net positive is higher overall
+-------------------------------------------------------------------------------

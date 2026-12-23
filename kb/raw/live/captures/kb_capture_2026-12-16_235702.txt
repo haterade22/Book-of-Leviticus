@@ -1,0 +1,357 @@
+##### KBCAPTURE 2026-12-17T05:51:44Z | ab elementalism
+Abilities in Elementalism:
+-------------------------------------------------------------------------------
+General Abilities:
+Channel              Open conduits to the Elemental Realms.
+Light                Light up your surroundings.
+Fortification        Protect your open channels from attack.
+Scry                 Locate another adventurer.
+Resonance            The Elemental Planes are at your fingertips.
+Erode                Destroy the defences of your opponent.
+Binding              The magic of channel binding.
+Pebble               Hurl a pebble to break one of your foe's limbs.
+Deepfreeze           Cast a spell of extreme cold at your enemies.
+Illusion             Cast an illusion of your choosing.
+Simultaneity         Parallel channeling.
+Stormhammer          Call down the wrath of the storm upon multiple enemies.
+Destroy              A sliver of the Primal Fire.
+Holocaust            Create a delayed explosion of immense power.
+Magmasphere          A delayed eruption of magmatic fury.
+
+Higher Order Spells
+Hypothermia          The freezing touch of Sllshya.
+Shalestorm           A downpour of stone.
+Firestorm            The very world shall burn at your command.
+Glaciate             A doom of Maklak's make.
+Conflagrate          Summon forth a terrible conflagration.
+Emanation            The elements unleashed.
+Purity               Life's water will ever run clear.
+Convergence          Unbounded arcane might.
+
+Resonant Spells
+Gust                 Blow someone in a direction with a gust of wind.
+Firelash             Attack with elemental fire.
+Freeze               Chill another adventurer.
+Geyser               Knock someone out of the trees or the sky.
+Dehydrate            Make them vulnerable to the consuming flame.
+Fulminate            Fry your enemies with awesome bolts of lightning.
+Bombard              A trivial application of Air and Earth.
+Mudslide             A sludge to send them sprawling.
+Meteorite            To sunder that which wards.
+Magma                Rock to boil and bubble.
+Transfix             Mesmerise your target into inaction.
+
+Spells of Warding and Protection
+Reflection           Create a distracting illusion of yourself.
+Stonefist            Coat your fists with rock to keep better grip on your staff.
+Stoneskin            Create a protective but supple layer of stone around you.
+Chargeshield         Create a magical shield to resist electric damage.
+Bloodboil            Boil off that which afflicts you.
+Diamondskin          Give your skin diamond-like hardening.
+
+Terrain Manipulation
+Firewall             Create a wall of elemental fire.
+Fog                  Conjure up obscuring fog.
+Hellfumes            Create choking fumes in your surroundings.
+Flood                Drown a location in water.
+Quake                Open cracks in the ground to drain away water.
+Icewall              Conjure up an obstructing icewall.
+Hailstorm            Call down a hailstorm to pummel everyone else in the room.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+[Type MORE if you wish to continue reading. (99% shown)]
+[File continued via MORE]
+
+##### END
+##### KBCAPTURE 2026-12-17T05:51:45Z | ab crystalism
+Abilities in Crystalism:
+-------------------------------------------------------------------------------
+Refine               Refine a piece of crystal out of the Master.
+Fold                 Fold pearls into a master crystal.
+Embed                Embed crystalline vibrations.
+Touch                Determine how many facets you may refine.
+Spin                 Set crystals to spinning.
+Dampen               Attempt to dampen a vibration, destroying it.
+Vibes                See what vibrations are in a room.
+Dissipate            Attack the mana of your enemies.
+Palpitation          Cause small heart attacks in your enemies.
+Heat                 Fill a room with soothing warmth.
+Alarm                Be alerted to movements of your enemies.
+Tremors              Cause ground-shaking quakes.
+Reverberation        Protect your vibrations against some attacks.
+Sonicportal          Open a portal to someone.
+Adduction            Suck those around you into your room.
+Crystalhome          Transport yourself back to the Master Crystal.
+Harmony              A soothing, healing vibration.
+Creeps               Cause fear in your enemies.
+Silence              A sound-negating vibration.
+Ring                 Extend the life of a crystalline vibration.
+Revelation           Reveal those around you who may be concealed.
+Muffle               Muffle your crystalline vibrations.
+Grounding            Root yourself to the ground.
+Oscillate            Discordant music to cause amnesia.
+Worldvibes           The ability to see your vibes worldwide.
+Focus                Draw your vibrations back to you.
+Disorientation       Disorient your enemies with dizziness.
+Energise             Suck health from your enemies and use it.
+Stridulation         Destroy the equilibrium of your enemies.
+Gravity              Increase the power of gravity in the room.
+Forest               Cause a forest of sharp crystal to arise.
+Dissonance           Cause your enemies to become dissonant.
+Detune               By your design, or none at all.
+Plague               Afflict your enemies with debilitating effects.
+Lullaby              Put your enemies to sleep.
+Retardation          Slow time in your location.
+Cataclysm            Unleash the fury of a team of magi.
+Destabilise          The power to destabilise crystalline vibrations is formidable indeed.
+Overload             Lash out with a destabilising vibration.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T05:51:46Z | ab artificing
+Abilities in Artificing:
+-------------------------------------------------------------------------------
+Workshop             Where it all begins.
+Unweave              A way to unweave Talisman Pieces and gain gold.
+
+Foci Creation
+Staff                The greatest of Elemental foci.
+Scintilla            A crystal to channel fire.
+Horripilation        A crystal to channel frost.
+Lightning            A crystal to focus electricity.
+Glacial              There is cold, then there is Cold.
+Shock                Your foci will be positively electrifying.
+Immolation           They will char under your power.
+Rapidity             From force to finesse.
+
+Elemental Treaties
+Treaties             Thus is agreement made.
+Elementals           From word to will.
+Waterweird           A minor servant of Sllshya.
+Djinn                A subordinate agent of Whiirh.
+Sandling             A diminutive denizen of Garash.
+Efreeti              A lesser flame of Kkractle.
+Stoneback            A hulking guardian of Earth.
+Breath               A subtle superior of air.
+Mistfiend            A dread minion of Sllshya.
+Ashbeast             A harbinger of Fire.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T05:51:47Z | ab evileye
+Abilities in Evileye:
+-------------------------------------------------------------------------------
+Fear                 Instill great fear in your target.
+Deaf                 Dampen an opponent's hearing.
+Impatience           Inability to concentrate on focused tasks.
+Clumsy               Your victim will fumble about.
+Vertigo              A devastating fear of heights.
+Bleed                Curse your opponent with uncontrollable bleeding.
+Amnesia              Make your victim forget what he meant to do.
+Agoraphobia          Fear of open spaces.
+Deadeyes             Inflict multiple ailments simultaneously.
+Breach               Cut through an opponent's curseward.
+Dizzy                Causes problems when trying to move.
+Paralysis            Your victim's body shall betray them.
+Claustrophobia       Fear of being under cover.
+Paranoia             They are out to get you, believe me.
+Blind                Curse an opponent with blindness.
+Masochism            The love of your own pain.
+Asthma               Creates difficulty when breathing.
+Reckless             A dangerous disregard for personal well-being.
+Epilepsy             Disrupt the nervous system of your victim.
+Confusion            Befuddle the minds of your enemies.
+Peace                Fill your enemy's mind with thoughts of peace.
+Dementia             Distorts the victim's perceptions of the world.
+Sight                Restoring your sight.
+Sicken               Bring down disease upon them.
+Plague               Curse someone with the voyria affliction.
+Addiction            Creates a terrible addiction.
+Cowardice            Rob the courage from a victim.
+Stupid               Make a victim dumb as a rock.
+Manaleech            A terrible curse of the mind.
+Sensitivity          Cause your victim to become extremely sensitive to pain.
+Vomiting             Upset the stomach of your enemy.
+Sleep                Put an enemy to sleep, or remove his sleep defences.
+Anorexia             A terrible condition, preventing one from eating.
+Weariness            Weaken the body of your opponent.
+Truestare            Cast the evileye through magical shields.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T05:51:47Z | ab necromancy
+Abilities in Necromancy:
+-------------------------------------------------------------------------------
+General Abilities:
+Deathsight           Attune yourself to the Underworld.
+Chill                Send the cold of the grave to plague an opponent.
+Sense                Seek out the life force of another being.
+Decay                Causing your opponent's flesh to decay.
+Night                Create darkness in the room.
+Shroud               Perform many actions in secret.
+Screech              The shriek of the banshee.
+Taint                Attack those with pure souls.
+Feed                 Derive sustenance from another being.
+Leech                Leech away the mental energy of your target.
+Lifevision           Allows you to see many hidden beings.
+Shrivel              Cause your opponent's limbs to shrivel up.
+Cannibalism          Rip out and consume the heart of your victims.
+Essence              Sense about how much life essence you have.
+Sapience             Draw upon your essence to increase your mana.
+Vigour               Draw upon your essence to increase your health.
+Putrefaction         Cause your flesh to decay and melt.
+Drain                Drain your life essence into another Necromancer.
+Belch                Spew forth a noxious gas.
+Deathaura            Surround yourself in a miasma of evil.
+Disfigure            Curse someone with the visage of a rotting corpse.
+Soulstorm            Mark their souls with profane essence.
+Gravehands           Summon the hands of the grave to hinder your opponents.
+Leprosy              Spread disease to all around you.
+Exterminate          Destroy all plant life in a location.
+Vengeance            Revenge with your dying breath.
+Soulspear            Meld soul-matter from the dead into a physical weapon.
+Transverse           Cross vast distances in a single step.
+Blackwind            Assume the form of the deadly blackwind.
+Desecration          Banish the holy rites of the Bloodsworn Gods.
+Vivisect             Rip your victim's chest open and torture him to death.
+Soulcage             Harness your life essence to escape death itself.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T05:51:48Z | ab apostasy
+Abilities in Apostasy:
+-------------------------------------------------------------------------------
+Daegger              Call to your side a living, daemonic daegger to aid you.
+Hunt                 Command your daegger to hunt your enemy.
+Envenom              Envenom your daegger to poison your victims.
+Pentagrams           Sketch an infernal pentagram, in blood.
+Baalzadeen           Summon your beloved Baalzadeen to do your bidding.
+Taste                Taste the flesh of your Baalzadeen.
+Rest                 Order your Baalzadeen to rest.
+Armour               Request that your Baalzadeen grant you protection.
+Horror               Instill great fear into your victim with your demon's aid.
+Fiend                Summon a daemon fiend to attack an enemy.
+Scorch               Order your Baalzadeen to melt icewalls.
+Presences            Locate those in your local area with your Baalzadeen.
+Mask                 Summon dark powers to mask your demonic servitor.
+Sap                  Drain away the mana of a victim with your loving demon.
+Trace                Command your Baalzadeen to trace the movements of someone.
+Fortify              Fortify the health of your Baalzadeen with yours.
+Apathy               Become numb to the crushing pain of existence.
+Shadowstrike         Use your daegger to strike at the shadow of a victim.
+Beckon               Your Baalzadeen is an attractive force indeed.
+Daemonite            Summon forth a small daemonite to annoy your enemies.
+Strip                Command your demon to strip the defences from someone.
+Sear                 Order your Baalzadeen to sear the flesh of an enemy.
+Puncture             Pierce another's flesh with your daegger.
+Eliminate            Use your daegger to tear the beating heart from a victim.
+Bloodworms           Summon forth a horde of these foul lesser daemons.
+Blast                Order your Baalzadeen to blast your enemies from the room.
+Mindread             Command your demon to listen to incoming tells.
+Nightmare            A daemonite born of the rape of the Goddess of Dreams.
+Fury                 Cause those around you to go into an enhancing fury.
+Stain                Stain the soul of someone with your Baalzadeen.
+Bloodpact            An unholy pact with the Inferno.
+Syphon               Order your Baalzadeen to draw afflictions away from you.
+Contemplation        Perceive the state of another's mental strength.
+Refuge               Seek refuge in the Inferno.
+Corrupt              Lay low the heretics with demonic corruption.
+Catharsis            Perhaps their death is the greatest mercy there is.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T05:51:49Z | ab pestilence
+Abilities in Pestilence:
+-------------------------------------------------------------------------------
+Detect               That which may fall under your sway.
+Enthrall             You are the nightmare that crawls and flies.
+Infect               Your minions carry much.
+Devour               Leave no scraps.
+Sacrifice            The price of power.
+Eclipse              Darkness beneath the writhing clouds.
+Virulence            Interaction heralds doom.
+
+Higher Sorcery
+Sting                Pain that comes on countless wings.
+Burrow               Into the warm and dark.
+Extract              Call them home post haste.
+Infest               Rampant from within.
+Latency              A bleak future awaits.
+Scourge              A black fate indeed.
+
+Plagues
+Pyramides            The body rejects that which sustains.
+Rebbies              An unpleasant transformative disease.
+Flushings            Even the vital will be purged.
+Mycalium             A blight upon this land.
+Sandfever            A single step is a quest indeed.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T05:51:49Z | ab charnel
+Abilities in Charnel:
+-------------------------------------------------------------------------------
+Crypt                Your black domain.
+Sarcophagus          The heart of your power.
+Guide                You need but show them the way.
+Plunder              By will and by force.
+
+Accursed Rituals
+Tablets              The words are scribed on unyielding stone.
+Accursed             At too high a price.
+
+Accursed Workings
+Eternity             May it cover the land.
+Cryptbound           Wake in darkness.
+Reconstitute         Your bonds are of your own devising.
+Resolve              Pain is an old adversary.
+Cryptcall            It ever beckons you back.
+Still                The silence of the grave.
+Arise                That which lies beneath the endless sands.
+Awaken               The desert's wrath.
+Wave                 A deluge of a drier kind.
+Congregation         For they will attend your feast.
+Mirage               Trust not your eyes or flesh.
+Dust                 To dust.
+Embrace              The bane of life.
+
+Reshaping
+Reshape              In your own image.
+Passage              The simplest of reshapings.
+Interment            The beginning of the end.
+Library              The repository of your knowledge.
+Manifest             A chamber for rituals and more.
+Reliquary            Where treasures are laid to rest.
+Pit                  To claim the unwary.
+Tomb                 Your hallowed hall.
+
+Traps
+Trapdoor             A step into the abyss.
+Carve                They dare walk on hallowed stone.
+Spikes               Your domain has teeth.
+Crush                No mercy for trespass.
+
+Guardians
+Golem                To protect what is yours.
+Scarabs              The chittering guardians of the accursed.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T05:51:50Z | swarms
+ID         Size             Infested with   Status                             
+-------------------------------------------------------------------------------
+rebbies    large            rebbies         Neutral
+mycalium   large            mycalium        Neutral
+pyramides  large            pyramides       Neutral
+flushings  large            flushings       Neutral
+sandfever  large            sandfever       Neutral
+-------------------------------------------------------------------------------
+
+##### END

@@ -1,0 +1,26 @@
+10.9 Sewers
+
+       PREV |                                                   | NEXT
+       10.8 | CITY GUARDIANS              City List of Sapience | 10.10
+
+Most cities in Sapience have sewers. These are dangerous places full of rats
+and opponents of much greater power - which should be a strong warning to
+younger adventurers in Sapience!
+
+City governments are pleased to accept the assistance of brave adventurers who
+attempt to cleanse the sewers of their dangerous denizens.
+
+
+Getting In
+----------
+To enter sewers, your Survival skill must be high enough to give you the
+ability 'Sewers.' You'll know you have enough skill to enter when you type
+'ENTER GRATE' and it works!
+
+Sewer entries appear as so: "A sewer grate looms darkly beneath your feet."
+
+
+Getting Out
+-----------
+There is nothing special about leaving a sewer. Mostly the way to get out
+is to go 'up.'

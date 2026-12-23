@@ -1,0 +1,684 @@
+# Source: the game's news board classleads, public API https://api.achaea.com/news/classleads/<id>.json (fetched 2026-12-15), the posts of 2017 that came before the first judged post (id below 176).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST classleads 1 1492333740 {"from": "Makarios, the Meticulous", "subject": "Classleads 2017 q2: batch 1", "to": "Everyone"}
+We're pleased to bring you the first batch of classleads from the q2 2017 round. We'll be moving to this board from now on for classlead changes, to keep everything in the same place to reduce the need to scour the announce board for that one elusive change that happened months ago. Here are all the details:
+
+Curses
+------
+* Having the SWIFTCURSE defence active will no longer negatively impact the damage of regular curse against denizens.
+* The TZANTZA calculation now only starts reducing the time when the target has more than one tzantza affliction - this means for practical purposes the requirements have increased by one affliction.
+
+Devotion
+--------
+* DAMNATION no longer bypasses the shield defence.
+
+Domination
+----------
+* The GOLGOTHA'S GRACE defence will no longer be active when in dragonform.
+
+Dragoncraft
+-----------
+* Added STUPIDITY and RECKLESSNESS as afflictions useable via DRAGONCURSE.
+
+Gathering
+---------
+* The chance for EGGS and MILK is now equal.
+
+Metamorphosis
+-------------
+* Many of the hydra abilities that did not generate kai now do and also hit deliverance.
+
+Pranks
+------
+* You may no longer set the TIMERS on bombs while prone.
+
+Reclamation
+-----------
+* EMBRACE now requires your room be reclaimed by you - being adjacent to a reclaimed room is no longer sufficient.
+
+Runelore
+--------
+* Significantly reduced the willpower cost of EMPOWERing runic items.
+
+Shadowmancy
+-----------
+* MANIFESTED CLOAKS may now be made nondecay through the customisation system.
+* STRIKE now requires you to append KNEEL or PRONE to the command to gain the proning functionality. If you strike without the prone modifier against an unshielded opponent, they will not be proned and the balance lost you'll suffer will be reduced.
+* The PARASITE affliction now extends the SPEED defence raising time by 2 seconds.
+
+Shindo
+------
+* There is now a line on the look output showing whether someone has the AUGMENT defence active.
+
+Survival
+--------
+* CLOTs willpower cost has been reduced.
+
+Tarot
+-----
+* AGORAPHOBIA and CLAUSTROPHOBIA have been added to the list of afflictions deliverable with MOON tarot. Note that this only applies to the list of afflictions specifiable, they are not in the pool of afflictions that may be given randomly.
+
+Tekura
+------
+* BEAR STANCE now only functions against targets at the same elevation as you.
+
+Terminus
+--------
+* Serverside curing should now correctly respect various balances when attempting to put up terminus defences.
+* Significantly reduced the cooldown on using LAIAD.
+
+Twoarts
+-------
+* INFUSE ICE damage vs frozen targets has been reduced.
+* There is now a message to the blademaster when an ice-infused sword attack strikes a frozen opponent.
+* All sword attacks should now only require one arm to be unbroken to perform.
+* DISCERN may no longer be used when paralysed.
+
+Misc
+----
+* The class balance and class resource prompt settings will now show Terminus balance status and amount of Aeonics age respectively when in the Depthswalker class.
+* You may no longer manually fill vials from your rift if prone or if you have two broken arms. The automatic refill that occurs when you use up the last sip/application in a vial will still occur.
+* The AMNESIA ticks from the CONCUSSION affliction are now masked if the concussion is masked (so will not show up on affliction messages or gmcp). If the concussion is unmasked (i.e. from DIAGNOSEing or PREDICTing), the amnesia ticks will also be unmasked.
+* Loyal (alive) mobiles such as minipets, mounts, and artefact pets will no longer fall out of your inventory upon death/quitting/etc.
+* SOULFIRE CRUCIBLES will now go out on starbursts caused by themselves firing as well as starbursts caused by external sources.
+
+Enjoy!
+
+Penned by My hand on the 15th of Mayan, in the year 739 AF.
+
+=====POST classleads 2 1492715340 {"from": "Makarios, the Meticulous", "subject": "Classleads 2017 q2: batch 2", "to": "Everyone"}
+We're pleased to bring you the second batch of classleads from the 2017 q2 round. There are some fairly major ones in this batch, so we'll be closely monitoring these going forward. Here are the details:
+
+Apostasy
+--------
+* The DAEMONITE entity now knocks off balance for longer when it attacks.
+
+Artifice
+--------
+* DESTABILISE HEAT will now do twice as much damage against a target who is already ablaze.
+* There is now a line on LOOK/QUICKLOOK for when an inferno is in a location.
+
+Curses
+------
+* Curses that miss due to CLUMSINESS will now still generate JINX charges.
+* The chance for curses to miss due to CLUMSINESS has been reduced to be in line with EVILEYE.
+* INFLAME is now entirely percentile based rather than being a flat multiplier of target's current bleeding.
+
+Formulation
+-----------
+* VAPOURISATION will now melt a random icewall if one is present when thrown at the ground. Note that this will only take place if one of its other effects do not - melting frozen ground and removing flood will always take priority.
+
+Pranks
+------
+* The clouds produced by SMOKEBOMBS now function correctly.
+
+Skirmishing
+-----------
+* WRENCH now does more damage based on the target's bleeding. This only takes affect once the target is bleeding 100 or more.
+
+Weaponmastery
+-------------
+* (Sword and Board): FEROCITY is no longer a static decay value - it is now based on the balance time of the attack used that generated it. This should fix issues where balance times were longer than the ferocity decay timer.
+
+Misc
+----
+* Consecutive arrows in a small window will now do progressively less damage. This is highly experimental.
+* There is now a five second cooldown on CLUMSINESS firing. This is also experimental. This required us to move clumsiness handling onto a new system, so if you notice anything strange (such as certain attacks not being influenced by the cooldown), please bug it or message me.
+* All forms of targeted corpse-based resurrection now share a 2 minute cooldown. This is on the target, not on the person doing the resurrecting.
+
+Enjoy!
+
+Penned by My hand on the 21st of Miraman, in the year 740 AF.
+
+=====POST classleads 3 1494884820 {"from": "Makarios, the Meticulous", "subject": "Classleads q2 2017: batch 3", "to": "Everyone"}
+We're pleased to bring you the third batch of classleads from the q2 2017 round. Here are all the details:
+
+Curses
+------
+* INFLAME has had its damage formula adjusted after the previous change - it was scaling too aggressively.
+
+Dragoncraft
+-----------
+* DRAGONHEAL will now cure half as many afflictions if the dragon is prone.
+
+Pranks
+------
+* The periodic tick of ITCHPOWDER now more consistently takes place.
+* You can no longer deliver timed bombs to pets by means of THROW TO.
+
+
+Seafaring
+---------
+* SHIP WEAPON STATUS has been reformatted.
+* SHIP EQUIPMENT has been added. This will display ship equipment and artefacts present on the ship, and which room they are located in.
+* The victim of a PLUNDER will now see a log of this plundering on the ship's SHIPLOG. This will only state the plundering happened, not what or how much was lost.
+
+Shadowmancy
+-----------
+* REAP and CULL damage now scale off of strength against denizens.
+
+Tarot
+-----
+* You will now see the location that someone TOUCHes upon a UNIVERSE map.
+
+Twoarts
+-------
+* POMMELSTRIKE no longer extends VOIDFIST duration.
+
+Weaponmastery
+-------------
+* (Two handed): Made some minor adjustments to the damage formula - this should mostly only affect people at the very low end of health.
+
+We'll be closely monitoring these in the coming days, and making further changes as necessary.
+
+Enjoy!
+
+Penned by My hand on the 24th of Miraman, in the year 742 AF.
+
+=====POST classleads 4 1495976820 {"from": "Makarios, the Meticulous", "subject": "Some Shikudo adjustments", "to": "Everyone"}
+We've been monitoring Shikudo since its release, and I've just loaded up the following changes to give it a bit more power in its affliction route, as this was proving a little underwhelming given form constraints:
+
+- NERVESTRIKE will now additionally stun for a short time when performed in a kata chain of six or more actions.
+- RUKO will now give both of its afflictions when performed in a kata chain of six or more actions.
+- HIRAKU now additionally gives STUTTERING.
+- LIVESTRIKE performed against a stunned opponent now has a (fairly low) chance of delivering blackout.
+
+I'll be closely monitoring these over the next week and making more adjustments as appropriate.
+
+Penned by My hand on the 2nd of Scarlatan, in the year 743 AF.
+
+=====POST classleads 5 1497282420 {"from": "Makarios, the Meticulous", "subject": "Classleads and Shikudo updates", "to": "Everyone"}
+We've just loaded up some Shikudo changes and quality of life classleads. Here are the details:
+
+Shikudo
+-------
+* NEEDLE health damage reduced.
+* Slightly reduced the flat component of the health damage given by RISINGKICK.
+* NEEDLE sped up.
+* KURO now does the same amount of limb damage as FLASHHEEL. To be specific: KURO is the attack that has had its limb damage changed.
+* You can no longer ADOPT <form> when off balance - this was never intended.
+* LIVESTRIKE added to the MAELSTROM form.
+* New staff attack JINZUKU added to the MAELSTROM form.
+
+Tattoos
+-------
+* You can now RELAX BOAR, MOON, MOSS, MEGALITH, and OX tattoos to disable them.
+
+Traits
+------
+* MASTER CRAFTER now also applies to COOKING and JEWELLERY.
+
+Misc
+----
+* Rift capacity has been increased for INGREDIENTS.
+
+Penned by My hand on the 13th of Valnuary, in the year 744 AF.
+
+=====POST classleads 6 1499722200 {"from": "Makarios, the Meticulous", "subject": "Combat adjustments", "to": "Everyone"}
+I've just loaded up some combat adjustments. Here are the details:
+
+Formulation
+-----------
+* You may now ADMINISTER NUTRITIONAL to other adventurers.
+* Highly VOLATILE PETRIFYING compounds now convey a version of the IRONFORM defence that expires after five minutes. Low volatility versions of the compound continue to convey a version of the defence that lasts indefinitely.
+
+Spiritlore
+----------
+* ARAYAN now has a 1 minute cooldown. I am considering further adjustments here, but the chain resurrection is the problem this change aims to solve.
+
+Twoarts
+-------
+* A STRIKING STRIKE must come somewhat soon after a Two Arts slash. It can no longer come right before you would regain balance.
+
+Voicecraft
+----------
+* MAQAM will now give DIZZINESS if the target already has clumsiness when you SING it at them.
+
+Misc
+----
+* The DECAY font power has had its cost reduced.
+* New font power: SENSE. Shows the locations of everyone in the city and their association to the city (citizen, enemy, neutral). Bypasses most forms of hiding, but does not bypass incorporeal status (blackwind, astralform, phase, and spiritwalk). This -does- bypass VEILED status.
+
+Enjoy!
+
+Penned by My hand on the 15th of Chronos, in the year 746 AF.
+
+=====POST classleads 7 1501828140 {"from": "Makarios, the Meticulous", "subject": "Combat adjustments", "to": "Everyone"}
+We've just loaded up a small number of combat relevant changes. Here are the details:
+
+Dragoncraft
+-----------
+* DEVOUR will no longer be prevented by PARALYSIS, being PRONE, or ENTANGLEMENTS if the -full- channel time would be under six seconds. Arm, leg, and balance checks remain in all cases as previously.
+
+Formulation
+-----------
+* Fixed an issue with MAYOLOGY where successive kills could push you over the original maximum mayology duration.
+
+Guards
+------
+* Moving rooms will now clear guard summoning.
+* The bug permitting the stacking of guard summon timers to summon multiple guards at once has been fixed.
+* Summoning guards now clears on initiating astralform, blackwind, phase, and spiritwalk.
+
+Misc
+----
+* You may no longer use atlatls in the arena.
+
+Enjoy!
+
+Penned by My hand on the 25th of Phaestian, in the year 748 AF.
+
+=====POST classleads 8 1506157980 {"from": "Makarios, the Meticulous", "subject": "Small changes", "to": "Everyone"}
+I've just loaded up some minor combat adjustments. Here are the details:
+
+Alchemy
+-------
+* LEAD will now also be able to pull people down out of trees.
+
+Conjuration
+-----------
+* KNIFE sigils now have a significantly reduced chance to cut fortified channels.
+* Whenever a KNIFE sigil cuts a channel or channel fortification, there is now a chance that that knife sigil will be destroyed.
+
+Misc
+----
+* The CLUMSINESS internal cooldown has been reduced from 5 seconds to 4.5.
+
+Enjoy!
+
+Penned by My hand on the 25th of Phaestian, in the year 752 AF.
+
+=====POST classleads 9 1507130160 {"from": "Makarios, the Meticulous", "subject": "Classleads 2017 q4: batch 1", "to": "Everyone"}
+With only a few more decisions to make on the classleads for the final quarter of 2017, we've just loaded up the first batch of finalised reports. Here are the details:
+
+Aeonics
+-------
+* BOOSTED DILATION now ticks faster.
+* Reduced the balance knock from hitting DISTORTION when trying to move to be in line with other room hinders.
+
+Elementalism
+------------
+* DIAMONDSKIN has had its defence vs denizens slightly increased - player mitigation regains unchanged.
+* Magi's PVE damage has been increased.
+
+Formulation
+-----------
+* MAYOLOGY now has a 5 minute cooldown between uses. We may increase or decrease this depending after some monitoring of the situation.
+* MAYOLOGY now periodically damages the user every five seconds with a message to the room indicating that the enhanced state is present.
+
+Groves
+------
+* Increased WILDGROWTH to the same hinder chance as other room hinders.
+
+Harmonics
+---------
+* Positive harmonics will now benefit those people that have you lusted as well as your standard allies.
+* PERCUSSIA now stuns everyone in the room except the bard, rather than just the bard's personal enemies.
+
+Metamorphosis
+-------------
+* DRUID PVE damage has been increased.
+
+Puppetry
+--------
+* FASHION now only requires one unbroken arm.
+
+Shikudo
+-------
+* HIRU no longer gives blackout if prone, it rather has a chance to give confusion.
+* KURO has had its guaranteed lethargy kata requirement raised from 6 to 11.
+* RUKU has had its limb damage changed to be equivalent to FRONTKICK.
+
+Skirmishing
+-----------
+* SKULLBASH will no longer run into the prone burst damage cooldown when used in a solo setting.
+
+Spirituality
+------------
+* ANGEL AURA now has a shorter equilibrium when used on someone other than yourself.
+
+Striking
+--------
+* AIRFIST is now 100% PARRY bypass as it is already with GUARDING.
+* AIRFIST shin cost raised from 15 to 20.
+
+Terminus
+--------
+* BOORETH word balance significantly increased.
+* BOORETH given hatred affliction duration down from 15 seconds to 10.
+
+Vodun
+-----
+* FASHION now only requires one unbroken arm.
+
+Misc
+----
+* Removed the ability to have multiple gems of transmutation (this includes a level 1 and a level 2, multiple level 1s, multiple level 2s, or any variation there of). People who have these should contact me for either a free upgrade to a level 2 from level 1 or a 75% trade in of their additional gem. If you've purchased an additional gem in the last six months, we'll offer a 100% tradein on said gem.
+* The cooldown on CLUMSINESS has been removed.
+* LUCRESCENT NUTS now last for 2 hours instead of 1.
+
+Enjoy!
+
+Penned by My hand on the 20th of Lupar, in the year 753 AF.
+
+=====POST classleads 10 1507737240 {"from": "Makarios, the Meticulous", "subject": "Classleads 2017 q4: batch 2", "to": "Everyone"}
+We've just loaded up the second batch of classleads for the q4 2017 round. Here are the details:
+
+Curses
+------
+* Along with BLOODLET changes, INFLAME has had its formula adjusted upwards slightly (more damage per point of bleeding).
+
+Dragoncraft
+-----------
+* The GARE exits to Hashan and Cyrene now lead to defendable to be in line with the exits for other cities.
+
+Kaido
+-----
+* TRANSMUTE has had the 1000 health cap removed - the cap is now however much health you are missing. This change is to lower scripting burden and not intended to impact mechanical viability in any way, so the cap is still 1000 if being FORCED to TRANSMUTE.
+
+Occultism
+---------
+* TENTACLES now prevents flight. This is experimental and I may revert it if it turns out to still be too potent.
+
+Pranks
+------
+* BOP now scales with strength when targeted at denizens.
+* When you STRAP a bomb to a mouse, the command will skip over mice that already have a bomb attached if you do not specify a numeric ID.
+
+Shikudo
+-------
+* FRONTKICK now shows which side is being attacked in the various messages.
+
+Spiritlore
+----------
+* BLOODLET is now a flat bleeding amount to be more in line with the mechanics of CURSES INFLAME.
+
+Twoarts
+-------
+* DISCERN now has messages for every 100 bleeding threshold up to 1000. This includes all classes with access to DISCERN.
+
+Vodun
+-----
+* MANGLE when used on a damaged limb by a SHAMAN will now raise the limb to mangled rather than doing nothing.
+
+Weaponmastery
+-------------
+* SLAUGHTER, DOUBLEWHIRL, WHIRL, and COMBINATION attacks now all scale with strength when targeted at denizens.
+
+Misc
+----
+* The STOP command can now be used while in aeon without resetting the sluggish timer.
+
+Enjoy!
+
+Penned by My hand on the 7th of Aeguary, in the year 754 AF.
+
+=====POST classleads 11 1507913040 {"from": "Makarios, the Meticulous", "subject": "Classleads 2017 q4: batch 3", "to": "Everyone"}
+We've just loaded up the third batch of classleads for this quarter. Here are the details:
+
+Dragoncraft
+-----------
+* Expanding on previous changes, when DEVOUR enters its specialed channeled state (where it becomes much harder to stop), broken limbs and being off equilibrium will no longer interrupt it.
+
+Necromancy
+----------
+* There is now a short delay between a SOULSPEAR hitting and GRAVEHANDS manifesting in the target's room.
+* There is no longer any ESSENCE lost in the transfer via DRAIN, if said DRAIN is carried out either in the MHALDOR ISLE or MHALDOR CITY areas. This required some fairly major changes to how DRAIN functions, so bug any inconsistencies with old behaviour.
+
+Physiology
+----------
+* EVALUATE without the partial specifier now has an internal cooldown of 1 second rather than an equilibrium cost.
+* REAVE has been sped up at all three stages (most significantly at the all 4 tempers stage).
+* SULPHUR based homunculi will now afflict with disrupt if their attack drains someone to under 75% of maximum mana.
+
+Seafaring
+---------
+* WAR GALLIES rate of leakage is no longer set far higher than other ships. This might require further adjustments.
+
+Traits
+-----
+* EXPERT DIAGNOSER now requires and consumes balance( around 2 seconds). I have enabled free trait switching for the next 24 hours so you can fix your traits if desired.
+
+Weaponry
+--------
+* You can now THROW items while gripping is up.
+
+Misc
+----
+* All the various forms of FEAR now cancel tumble before the valid movement checks. So for instance if you rush about in fear but are paralysed/have broken legs/etc, the tumble will now be interrupted whereas previously it would not be.
+* TRAMPLE via the ARACHNIDEYE talisman now only breaks two limbs all of the time if the target is prone. Otherwise it will always break one and have a chance to break 2.
+
+Enjoy!
+
+Penned by My hand on the 6th of Scarlatan, in the year 754 AF.
+
+=====POST classleads 12 1510172940 {"from": "Makarios, the Meticulous", "subject": "Classleads 2017 q4: batch 4", "to": "Everyone"}
+We're pleased to bring you the next batch of classleads from the current cycle. Here are all of the details:
+
+Aeonics
+-------
+* You may now CHRONO ASSERT to cleanse the LOOP effect from a scythe imbued with it. This requires but does not consume balance.
+
+Artifice
+--------
+* DESTABILISE DISSONANCE now breaks prismatic barriers in addition to shields.
+* SCORCH can now only be performed off balance following a STAFFSTRIKE, similar to PUMMEL.
+* SMASH can now only be performed off balance following a STAFFSTRIKE, similar to PUMMEL.
+
+Curses
+------
+* Reverted a previous change to JINX, reallowing the ability to stash jinx charges subject to charge-specific timers.
+
+Dragoncraft
+-----------
+* BREATHGUST performed on someone in the sky or trees will now knock that person back to the ground instead of failing to do anything.
+
+Metamorphosis
+-------------
+* MAUL now does more damage against denizens, and scales with strength.
+* SCRATCH now does more damage against denizens, and scales with strength.
+
+Necromancy
+----------
+* BELCH now respects the necromancer's personal enemies.
+
+Occultism
+---------
+* ELDRITCHMISTS now respects the occultist's personal enemies.
+
+Pranks
+------
+* SLIPPERINESS now provides a small amount of damage mitigation vs adventurers, though it is less than the one it grants against denizen sourced damage.
+
+Telepathy
+---------
+* MIND CRUSH can now be used against denizens. Naturally, this is in room only. It is also hindered by paralysis and other such limitors, because the Sidhe court will not be so simply overcome.
+
+Twoarts
+-------
+*All STANCES excluding ARASH now convey some form of damage mitigation, although much inferior to that offered by MIR.
+
+Weaponmastery
+-------------
+* (Two handed): DISCIPLINE has been added to the skill.
+* (Two handed): OVERWHELM added to the skill.
+* (Two handed): BRAIN has had its damage formula changed. It has had its damaged increased against target's with damaged/mangled head statuses.
+* (Dual cutting): RAZESLASH now only requires one arm be entirely free.
+
+Weaponry
+--------
+* PARRY no longer requires you have a parrying weapon wielded to gain the defence, only at the time of actually parrying an attack.
+
+Misc
+----
+* ASSESS with health inspector now has a 1 second cooldown, but can now be performed off balance/equilibrium.
+* Army leaders can now claim up to THREE bounties. Army members of the FOURTH rank or higher can now claim up to TWO bounties. Everyone else can still claim up to a maximum of ONE bounty.
+
+Enjoy!
+
+Penned by My hand on the 8th of Ero, in the year 756 AF.
+
+=====POST classleads 13 1510572060 {"from": "Makarios, the Meticulous", "subject": "Classleads 2017 q4: batch 5", "to": "Everyone"}
+I'm pleased to bring you the next batch of classleads for this quarter. Here are the details:
+
+Pranks
+------
+* BADJOKE now also drops denizen shields.
+* The first tick on a person for ITCHING will now not occur for at least 2 seconds.
+* The clouds made by SMOKEBOMBS will now always work regardless of how the smokebomb was detonated.
+
+Riding
+------
+* If auto dismounting when tumbling due to BREAKFALL, your mount will now follow you when this occurs. This means the mount will follow you on tumble completion if you possess the ARTEFACT LEADROPE.
+
+Runelore
+--------
+* It is now possible to EMPOWER CLOTH ARMOUR.
+
+Shikudo
+-------
+* FRONTKICK now respects BALANCING.
+* The deathsight for CRESCENT now fires correctly.
+* CRESCENT against a prone target will now put you immediately into TYKONOS FORM following the attack. This occurs whether it succeeds or not.
+
+Survival
+--------
+* You can now SUPPRESS REVERBERATION <direction> to suppress a reverberation vibration from adjacent. This carries the same limitations as suppressing in room (no magi present unless said room is disrupted by a cube sigil previously), and carries a slightly longer channel.
+
+Misc
+----
+* You can now use syntax similar to GET [SLITH] in order to specifically get the corpse of Slith if possible. This should work for all commands that refer to corpses.
+* The issue where you could only throw CUBE SIGILS adjacent by ID has been resolved. You'll now only throw at ground if specifying AT GROUND or by not specifying a target as in THROW CUBE.
+* The NORTHEAST exit for ATAVIAN WINGS has been moved.
+* Charging organisational enemies with crimes is now logged to said organisations logs automatically.
+
+Enjoy!
+
+Penned by My hand on the 18th of Chronos, in the year 756 AF.
+
+=====POST classleads 14 1512463560 {"from": "Makarios, the Meticulous", "subject": "Classleads 2017 q4: batch 5", "to": "Everyone"}
+We've just loaded up the next batch of classleads for the q4 round. Here are the details:
+
+Groves
+------
+* You can now refresh the timer on PANACEA while its already up.
+
+Jewellery
+--------
+* CRAFT now pulls commodities from your rift.
+
+Physiology
+----------
+* GERMINATE NUCLEUS is no longer a channeled action.
+
+Pranks
+-----
+* You are now notified when a bomb carried by a SUICIDE MOUSE explodes.
+
+Shikudo
+-------
+* LIVESTRIKE now delivers its stun at a kata of 9 actions or longer, rather than at 6.
+
+Skirmishing
+-----------
+* TRIP has had its damage (limb and health) formulas changed. It now does half as much as a standard spear attack.
+* TRIP now incurs a short balance cost if used against someone already prone.
+
+Tailoring
+---------
+* SEW now pulls the necessary commodities from your rift.
+
+Tarot
+-----
+* The AEON affliction duration given by the AEON tarot has had its duration increased from 17 seconds to 20.
+
+Twoarts
+-------
+* RETALIATIONSTRIKE will now have a higher chance of firing when in the THYR stance.
+
+Weaponmastery
+-------------
+* (Dual blunt): Levels of MOMENTUM without specific messages have had them added.
+
+Woodlore
+--------
+* The LEMMING no longer gives CONFUSION on its passive tick. Instead it gives VERTIGO. The aim here is to reduce PETRIFY pressure a little while also mitigating the major weakness sentinel suffers against those who can fly. We will monitor and make further adjustments as necessary.
+
+Misc
+----
+* BALDRICS can now hold up to two weapons.
+* LETHARGY and ADDICTION have been swapped in the HYPOCHONDRIA delivery progression. This means LETHARGY is now the third affliction given while ADDICTION is the second.
+* The periodic HYPOCHONDRIA ticks have had a slight reduction in frequency.
+
+Enjoy!
+
+Penned by My hand on the 17th of Valnuary, in the year 758 AF.
+
+=====POST classleads 15 1513771740 {"from": "Makarios, the Meticulous", "subject": "Elemental tweaks", "to": "Everyone"}
+Just some minor tweaks based on feedback:
+
+Duress
+------
+* STRANGLE has been slightly slowed down.
+
+Ignition
+--------
+* The flat damage component of FLAMEWHIP has been reduced.
+
+Sculpting
+---------
+* Slightly reduced the flat damage component of POWDERISE health damage.
+
+Our current elemental lords/ladies should feel free to message me if you notice anything off (seems too fast/slow/eexcessive/weak).
+
+Penned by My hand on the 5th of Chronos, in the year 759 AF.
+
+=====POST classleads 16 1514461800 {"from": "Makarios, the Meticulous", "subject": "Various skill adjustments", "to": "Everyone"}
+We've just loaded up a batch of adjustments. Here are all the details:
+
+Duress
+------
+* The TAILWIND ability is now showing up in ablistings correctly.
+
+Elementalism
+------------
+* HOLOCAUST now has a chance to set people that it hits onfire.
+* MAGMASPHERE has been added to the skill. We are pondering a water one too, air will remain strictly the province of sylvans.
+
+Groves
+------
+* GROVE RESURRECT has had its cooldown reduced to 7 minutes, down from 30.
+* The GROVE RESURRECT cooldown now persists through logging off.
+
+Ignition
+--------
+* Added TORCH to the skill.
+
+Physiology
+----------
+* INUNDATE SANGUINE now bases its bleeding off of maximum mana rather than health when the target has been CORRUPTED via HOMUNCULUS.
+
+Shadowmancy
+-----------
+* You may now change the ATTUNEMENT of a target's shadow by simply attempting to ATTUNE the new type. This only works if you were the last person to attune the shadow: you cannot change the attunement of a shadow someone else instigated. Essentially, if you can't UNATTUNE it, you can't change the attunement in this manner.
+
+Spiritlore
+----------
+* ARAYAN has had its cooldown increased to 7 minutes, up from 1.
+
+Weaponmastery
+-----------
+* MOMENTUM and FEROCITY are now sent via gmcp.
+
+Misc
+----
+* LEGION LIST now outputs your squads in numeric order, sorted by their ID.
+* Cities may now request to purchase a furnishing workshop via PATRON REQUEST.
+* The CURSEWARD defence now drops on aggressive actions.
+
+Enjoy!
+
+Penned by My hand on the 22nd of Scarlatan, in the year 760 AF.
+

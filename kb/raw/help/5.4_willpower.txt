@@ -1,0 +1,8 @@
+5.4 WILLPOWER
+
+       PREV |                                                   | NEXT
+        5.3 | ENDURANCE                         DEATH AND DYING | 5.5
+
+Willpower represents long-term mental fatigue. It will decrease when you use
+most mental abilities and increase naturally at a rate determined by your race
+and the level of your miniskill called Philosophy.

@@ -1,0 +1,291 @@
+Xarya eats a bloodroot leaf.
+Processed Cures(paralysis) H:5369(95%) M:4796(82%)(E99 W54)[0,0,0,0,44,0](in progress) - Xarya [weari] HSeed H:5369(95%) M:4796(82%)(E99 
+W54)[0,0,0,0,44,0](in progress) - Xarya [weari] HSeed
+Xarya touches a tree of life tattoo.
+Processed Cures(weariness) H:5369(95%) M:4796(82%)(E99 W54)[0,0,0,0,44,0](in progress) - Xarya  HSeed H:5369(95%) M:4796(82%)(E99 
+W54)[0,0,0,0,44,0](in progress) - Xarya  HSeed
+
+[TREE]: tree down on Xarya for 14 seconds...
+You may eat another plant or mineral.
+ H:5369(95%) M:4796(82%)(E99 W54)[0,0,0,0,44,0](in progress) - Xarya  HSeed
+ ------------------------------------------------------------------------- 
+|     HYPNOTIZED - BEGIN SUGGESTING! | HYPNOTIZED - BEGIN SUGGESTING!     |
+ ------------------------------------------------------------------------- 
+ H:5369(95%) M:4796(82%)(E99 W54)[0,0,0,0,44,0](hypnotised) - Xarya  HSeed
+Your body locks in paralysis as a burst of arcane power floods your system, directed by Xarya.
+Electricity courses through you, ravaging your nerves and making your thoughts feel scrambled.
+With casual indifference, Xarya summons forth a terrible cyclone of wind, which picks you up like a leaf and whips you uncontrollably into a spin.
+You feel something invading your lungs, making it difficult to breathe.
+
+[CURED] PARALYSIS
+
+[CURED] DIZZINESS
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+You focus your mind intently on curing your mental maladies.
+You are no longer dizzy.
+You have cured the dizziness affliction.
+ H:5207(92%) M:4546(78%)(E99 W54)[0,0,0,0,44,0][ast](hypnotised) - Xarya  HSeed
+You remove 1 magnesium, bringing the total in the rift to 404.
+ H:5207(92%) M:4546(78%)(E99 W54)[0,0,0,0,44,0][ast](hypnotised) - Xarya  HSeed
+ H:5207(92%) M:4546(78%)(E99 W54)[0,0,0,0,44,0][ast](hypnotised) - Xarya  HSeed
+You have recovered balance on all limbs. 1.702s
+ H:5207(92%) M:4546(78%)(E99 W54)[0,0,0,0,44,0][ast](hypnotised) - Xarya  HSeed
+A striped candy cane pipe is full and will hold no more items.
+[ REDWOOD ] Adder : Hostile : Xarya
+[ REDWOOD ] Adder : Following : Xarya
+A sigil of that type present here prevents you from dropping another.
+Horror overcomes Xarya's face as her body stiffens into paralysis.
+Processed Affliction(Paralysis)
+[ REDWOOD ] Dstab : Xarya ( paralysis / weariness )
+ ----------------------------------------------------------- 
+|     HYPOCHONDRIA IMPLANTED! | HYPOCHONDRIA IMPLANTED!     |
+ ----------------------------------------------------------- 
+Processed Affliction(Weariness) H:5207(92%) M:4496(77%)(E99 W54)[0,0,0,0,44,0][ast](hypnotised) - Xarya [para] HSeed H:5207(92%) M:4496(77%)(E99 
+W54)[0,0,0,0,44,0][ast](hypnotised) - Xarya [weari, para] HSeed
+ Mana 4496
+ H:5207(92%) M:4496(77%)(E99 W54)[0,0,0,0,44,0][ast](hypnotised) - Xarya [weari, para] HSeed
+Xarya eats a bloodroot leaf.
+Processed Cures(paralysis)
+You remove 1 malachite, bringing the total in the rift to 246.
+ H:5207(92%) M:4496(77%)(E99 W54)[0,0,0,0,44,0][ast](hypnotised) - Xarya [weari] HSeed
+You have recovered equilibrium. 0.839s
+ H:5207(92%) M:4496(77%)(E99 W54)[0,0,0,0,44,0][ast](hypnotised) - Xarya [weari] HSeed
+You may eat another plant or mineral.
+ H:5207(92%) M:4496(77%)(E99 W54)[0,0,0,0,44,0][ast](hypnotised) - Xarya [weari] HSeed
+
+[CURED] ASTHMA
+You eat an aurum flake.
+You have cured the asthma affliction.
+ H:5207(92%) M:4433(76%)(E99 W54)[0,0,0,0,44,0](hypnotised) - Xarya [weari] HSeed
+Your body locks in paralysis as a burst of arcane power floods your system, directed by Xarya.
+With casual indifference, Xarya summons forth a terrible cyclone of wind, which picks you up like a leaf and whips you uncontrollably into a spin.
+Xarya eats an aurum flake.
+Processed Cures(weariness)
+You have recovered balance on all limbs. 1.927s
+ H:5207(92%) M:4433(76%)(E99 W54)[0,0,0,0,44,0][par diz](hypnotised) - Xarya  HSeed
+
+[TREE]: tree down on Xarya for 10 seconds...
+You may eat another plant or mineral.
+ H:5207(92%) M:4433(76%)(E99 W54)[0,0,0,0,44,0][par diz](hypnotised) - Xarya  HSeed
+
+[CURED] PARALYSIS
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+[ REDWOOD ] Adder : Hostile : Xarya
+[ REDWOOD ] Adder : Following : Xarya
+A sigil of that type present here prevents you from dropping another.
+Horror overcomes Xarya's face as her body stiffens into paralysis.
+Processed Affliction(Paralysis)
+[ REDWOOD ] Dstab : Xarya ( paralysis / weariness )
+ --------------------------------------------------------- 
+|     HYPERSOMNIA IMPLANTED! | HYPERSOMNIA IMPLANTED!     |
+ --------------------------------------------------------- 
+You must regain equilibrium first.
+Processed Affliction(Weariness) H:5207(92%) M:4383(75%)(E99 W54)[0,0,0,0,44,0][diz](hypnotised) - Xarya [para] HSeed H:5207(92%) M:4383(75%)(E99 
+W54)[0,0,0,0,44,0][diz](hypnotised) - Xarya [weari, para] HSeed
+ Mana 4383
+ H:5207(92%) M:4383(75%)(E99 W54)[0,0,0,0,44,0][diz](hypnotised) - Xarya [weari, para] HSeed
+You remove 1 magnesium, bringing the total in the rift to 403.
+ H:5207(92%) M:4383(75%)(E99 W54)[0,0,0,0,44,0][diz](hypnotised) - Xarya [weari, para] HSeed
+ H:5207(92%) M:4383(75%)(E99 W54)[0,0,0,0,44,0][diz](hypnotised) - Xarya [weari, para] HSeed
+[ REDWOOD ] Adder : Bit & Stripped : Xarya
+Xarya eats a bloodroot leaf.
+Xarya applies a sileris berry to herself.
+Processed Cures(paralysis)
+ H:5207(92%) M:4368(75%)(E99 W54)[0,0,0,0,44,0][diz](hypnotised) - Xarya [weari] HSeed
+Your body locks in paralysis as a burst of arcane power floods your system, directed by Xarya.
+Xarya summons forth a terrible cyclone of wind, picking you up and whipping you violently against all available surfaces until your head spins and
+your body aches.
+You have recovered equilibrium. 0.825s
+ H:4385(77%) M:4368(75%)(E99 W54)[0,0,0,0,44,0][par diz imp](hypnotised) - Xarya [weari] HSeed
+Your mind is able to focus once again.
+ H:4385(77%) M:4368(75%)(E99 W54)[0,0,0,0,44,0][par diz imp](hypnotised) - Xarya [weari] HSeed
+You may eat another plant or mineral.
+ H:4385(77%) M:4368(75%)(E99 W54)[0,0,0,0,44,0][par diz imp](hypnotised) - Xarya [weari] HSeed
+
+[CURED] PARALYSIS
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+You have cured the paralysis affliction.
+ H:4385(77%) M:4368(75%)(E99 W54)[0,0,0,0,44,0][diz imp](hypnotised) - Xarya [weari] HSeed
+You have recovered balance on all limbs. 1.867s
+[ REDWOOD ] Adder : Hostile : Xarya
+[ REDWOOD ] Adder : Following : Xarya
+A sigil of that type present here prevents you from dropping another.
+Horror overcomes Xarya's face as her body stiffens into paralysis.
+Processed Affliction(Paralysis)
+[ REDWOOD ] Dstab : Xarya ( paralysis / asthma )
+ ----------------------------------------------------- 
+|     DISRUPTED IMPLANTED! | DISRUPTED IMPLANTED!     |
+ ----------------------------------------------------- 
+You must regain equilibrium first.
+Processed Affliction(Asthma) H:4385(77%) M:4318(74%)(E99 W54)[0,0,0,0,44,0][diz imp](hypnotised) - Xarya [weari, para] HSeed H:4385(77%) 
+M:4318(74%)(E99 W54)[0,0,0,0,44,0][diz imp](hypnotised) - Xarya [ast, weari, para] HSeed
+ Mana 4318
+ H:4385(77%) M:4318(74%)(E99 W54)[0,0,0,0,44,0][diz imp](hypnotised) - Xarya [ast, weari, para] HSeed
+You remove 1 magnesium, bringing the total in the rift to 402.
+ H:4666(82%) M:4318(74%)(E99 W54)[0,0,0,0,44,0][diz imp](hypnotised) - Xarya [ast, weari, para] HSeed
+ H:4666(82%) M:4318(74%)(E99 W54)[0,0,0,0,44,0][diz imp](hypnotised) - Xarya [ast, weari, para] HSeed
+Xarya eats a bloodroot leaf.
+Processed Cures(paralysis) H:4666(82%) M:4318(74%)(E99 W54)[0,0,0,0,44,0][diz imp](hypnotised) - Xarya [ast, weari] HSeed H:4666(82%) M:4318(74%)(E99 
+W54)[0,0,0,0,44,0][diz imp](hypnotised) - Xarya [ast, weari] HSeed
+You have recovered equilibrium. 0.654s
+Your body locks in paralysis as a burst of arcane power floods your system, directed by Xarya.
+Electricity courses through you, ravaging your nerves and making your thoughts feel scrambled.
+Xarya thrusts one hand in your direction and a vicious wind is summoned forth, viciously lacerating you.
+You feel something invading your lungs, making it difficult to breathe.
+You suddenly perceive the vague outline of an aura of rebounding around Xarya.
+ H:4504(79%) M:4254(73%)(E99 W54)[0,0,0,0,44,0][imp par ast diz hlch](hypnotised) - Xarya [ast, weari, Reb] HSeed
+You may eat another plant or mineral.
+ H:4504(79%) M:4254(73%)(E99 W54)[0,0,0,0,44,0][imp par ast diz hlch](hypnotised) - Xarya [ast, weari, Reb] HSeed
+
+[CURED] DIZZINESS
+You remove 1 plumbum, bringing the total in the rift to 349.
+You eat a plumbum flake.
+You are no longer dizzy.
+You have cured the dizziness affliction.
+ H:4504(79%) M:4254(73%)(E99 W54)[0,0,0,0,44,0][imp par ast hlch](hypnotised) - Xarya [ast, weari, Reb] HSeed
+ H:4504(79%) M:4254(73%)(E99 W54)[0,0,0,0,44,0][imp par ast hlch](hypnotised) - Xarya [ast, weari, Reb] HSeed
+You have recovered balance on all limbs. 1.703s
+ H:4504(79%) M:4254(73%)(E99 W54)[0,0,0,0,44,0][imp par ast hlch](hypnotised) - Xarya [ast, weari, Reb] HSeed
+Xarya eats an aurum flake.
+Processed Cures(asthma weariness) H:4504(79%) M:4254(73%)(E99 W54)[0,0,0,0,44,0][imp par ast hlch](hypnotised) - Xarya [ast[50], weari[50], Reb] HSeed 
+H:4504(79%) M:4254(73%)(E99 W54)[0,0,0,0,44,0][imp par ast hlch](hypnotised) - Xarya [ast[50], weari[50], Reb] HSeed
+ H:4504(79%) M:4254(73%)(E99 W54)[0,0,0,0,44,0][imp par ast hlch](hypnotised) - Xarya [ast[50], weari[50], Reb] HSeed
+Xarya's aura of weapons rebounding disappears.                                                                       (shrugging)
+The thorny vines of the Viridian Xarya lash out and rip into your flesh.
+The thorns inject a strange substance into you, and you begin to secrete an oily, sap-like substance.
+The protective covering coating your skin sloughs off.
+The idea of eating or drinking is repulsive to you.
+[AFF] ANOREXIA | The idea of eating or drinking is repulsive to you.
+ H:2992(53%) M:4254(73%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sli imp par ast ano hlch](hypnotised) - Xarya [ast[50], weari[50]] HSeed
+Xarya takes a long drag off her pipe.
+ H:2992(53%) M:4074(70%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sli imp par ast ano hlch](hypnotised) - Xarya [weari[50]] HSeed(shrugging)
+
+[CURED] HEALTHLEECH
+Focusing inward, you purge your body of afflictions.
+Your aching, pain-wracked body is soothed and calmed.
+You have cured the healthleech affliction.
+ H:2992(53%) M:4074(70%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sli imp par ast ano](hypnotised) - Xarya [weari[50]] HSeed
+
+[TREE]: tree down on Xarya for 5 seconds...
+ H:2992(53%) M:4074(70%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sli imp par ast ano](hypnotised) - Xarya [weari[50]] HSeed
+You may not shrug again so soon.
+ H:2992(53%) M:4074(70%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sli imp par ast ano](hypnotised) - Xarya [weari[50]] HSeed
+ H:2992(53%) M:4074(70%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sli imp par ast ano](hypnotised) - Xarya [weari[50]] HSeed
+You may eat another plant or mineral.
+ H:2992(53%) M:4074(70%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sli imp par ast ano](hypnotised) - Xarya [weari[50]] HSeed
+Xarya eats an aurum flake.
+Processed Cures(weariness) H:2992(53%) M:4059(69%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sli imp par ast ano](hypnotised) - Xarya  HSeed H:2992(53%) 
+M:4059(69%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sli imp par ast ano](hypnotised) - Xarya  HSeed
+You have recovered equilibrium.
+TRUELOCK SUSPECTED, DIAGNOSE OR GO MANUAL
+ 1.331s
+ H:2992(53%) M:4059(69%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sli imp par ast ano](hypnotised) - Xarya  HSeed
+
+TRUELOCK SUSPECTED, DIAGNOSE OR GO MANUAL
+Xarya clicks her fingers, a spout of water coalescing and crashing over you in a freezing deluge.
+You have no idea where anything is in relation to you, and your head feels muddled.
+Your ears are abruptly filled with the shockingly loud clap of nearby thunder, summoned forth by Xarya.
+ H:2726(48%) M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: con sli imp par ast ano](hypnotised) - Xarya  HSeed
+ H:2726(48%) M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: con sli imp par ast ano](hypnotised) - Xarya  HSeed
+[ REDWOOD ] Adder : Bit : Xarya
+Processed Affliction(Fratricide)
+Xarya eats a lobelia seed.
+Processed Cures(fratricide) H:2726(48%) M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: con sli imp par ast ano](hypnotised) - Xarya  HSeed H:2726(48%) 
+M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: con sli imp par ast ano](hypnotised) - Xarya  HSeed
+
+TRUELOCK SUSPECTED, DIAGNOSE OR GO MANUAL
+
+TRUELOCK SUSPECTED, DIAGNOSE OR GO MANUAL
+More a physical blow than a simple sound, the shocking thunderclap summoned forth by Xarya leaves you reeling.
+Xarya negligently waves her hand in your direction, conjuring forth a hailstone which strikes you sharply in the side of the head.
+Your reflexes desert you in a haze of confusion.
+I cannot fathom the meaning of "head".
+ H:2408(42%) M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: clu sen con imp par ast ano sli](hypnotised) - Xarya  HSeed
+ H:2408(42%) M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: clu sen con imp par ast ano sli](hypnotised) - Xarya  HSeed
+You may utilise the tree tattoo again.
+TRUELOCK SUSPECTED, DIAGNOSE OR GO MANUAL
+ H:2408(42%) M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: clu sen con imp par ast ano sli](hypnotised) - Xarya  HSeed
+You bleed 14 health.
+ --------------------------------------------------------- 
+|     YOU ARE BLEEDING - 14! | YOU ARE BLEEDING - 14!     |
+ --------------------------------------------------------- 
+
+[AFF] BLEEDING | You bleed 14 health.
+
+TRUELOCK SUSPECTED, DIAGNOSE OR GO MANUAL
+ H:2394(42%) M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya  HSeed
+ H:2394(42%) M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya  HSeed
+
+[TREE]: Xarya can now use tree!!!
+You are not currently riding anything.
+TRUELOCK SUSPECTED, DIAGNOSE OR GO MANUAL
+Your thoughts feel less jangled.
+ H:2394(42%) M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya  HSeed
+ H:2394(42%) M:3993(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya  HSeed
+A supple purple shell of sileris berry juice has formed around Xarya.
+ H:2394(42%) M:3978(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya  HSeed
+The sky above grows dark as Xarya calls upon powerful magics. Raising her hands balefully, she causes lightning bolts, the hammer of the storm, to
+shoot from her hands and slam into you.
+ H:310(5%) M:3978(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya  HSeed
+Xarya takes a drink from an elegant diamond vial.
+Xarya eats some irid moss.
+ H:310(5%) M:3978(68%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya  HSeed
+You are not currently riding anything.
+TRUELOCK SUSPECTED, DIAGNOSE OR GO MANUAL
+ H:422(7%) M:3915(67%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya  HSeed
+You are not currently riding anything.
+TRUELOCK SUSPECTED, DIAGNOSE OR GO MANUAL
+ H:703(12%) M:3915(67%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya  HSeed
+You suddenly perceive the vague outline of an aura of rebounding around Xarya.
+ H:703(12%) M:3915(67%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya [Reb] HSeed(shrugging)
+Your body has recovered enough to shrug afflictions once again.
+ H:703(12%) M:3915(67%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast con par](hypnotised) - Xarya [Reb] HSeed(shrugging)
+
+[CURED] CONFUSION
+Focusing inward, you purge your body of afflictions.
+The confusion lifts from your mind and it is clear once again.
+You have cured the confusion affliction.
+ H:703(12%) M:3915(67%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast par](hypnotised) - Xarya [Reb] HSeed
+You may not shrug again so soon.
+ H:703(12%) M:3915(67%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast par](hypnotised) - Xarya [Reb] HSeed
+ H:703(12%) M:3915(67%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast par](hypnotised) - Xarya [Reb] HSeed
+You must regain equilibrium first.
+ H:703(12%) M:3915(67%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast par](hypnotised) - Xarya [Reb] HSeed
+You bleed 6 health.
+ ------------------------------------------------------- 
+|     YOU ARE BLEEDING - 6! | YOU ARE BLEEDING - 6!     |
+ ------------------------------------------------------- 
+
+TRUELOCK SUSPECTED, DIAGNOSE OR GO MANUAL
+ H:697(12%) M:3915(67%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast par](hypnotised) - Xarya [Reb] HSeed
+ H:697(12%) M:3915(67%)(E99 W54)[0,0,0,0,44,0][PTLOCK: sen ano clu imp sli ast par](hypnotised) - Xarya [Reb] HSeed
+
+[CURED] IMPATIENCE
+
+[CURED] PARALYSIS
+
+[CURED] ASTHMA
+
+[CURED] SLICKNESS
+
+[CURED] ANOREXIA
+
+[CURED] SENSITIVITY
+
+[CURED] CLUMSINESS
+
+You have recovered equilibrium. 1.374s
+Xarya closes her hand over a bloodroot leaf, forming a fist.
+The vines that serve as the arms of Xarya flail madly for a moment as they develop purple flowers with serrated leaves.
+Xarya's aura of weapons rebounding disappears.
+The thorny vines of the Viridian Xarya lash out and rip into your flesh.
+Like a whirling swarm of giant wasps, the vines rend more and more of your flesh apart. With each cut, fresh pain floods your tortured mind until
+finally, the vines reach your lungs and heart. You violently cough up blood and as your heart is decimated by the annihilating vines, the world around 
+you fades to black.
+You have been slain by Xarya.
+ 

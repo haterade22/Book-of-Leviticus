@@ -1,0 +1,72 @@
+19.10.12 Elemental Lord Artefacts
+
+       PREV |                                                   | NEXT
+   19.10.11 | Class Artefacts                  Artefact Tradein | 19.10.13
+
+(see also: HELP ARTEFACTS, HELP ARTEFACT TRANSFERS, HELP ARTEFACT TRADEINS)
+
+Artefacts are special items that can be purchased only with Bound Credits. Unless otherwise stated, artefacts can be purchased in Merentesh's series of shops in Delos. They will reset into your inventory frequently, which means they cannot be loaned out, or stolen(!), for very long. Some only work for the owner. They never decay. They cannot be changed to reset to anyone else's inventory, so do not buy artefacts of any kind if you intend to sell them.
+
+Note About Stacking
+-------------------
+Artefact effects (for similar artefacts) don't combine or stack. If you have, say, a Collar of Ceylon and a Collar of Agatheis, then only one will boost damage of a magical nature. If you have a Logosian Ring and a Mayan Ring, then only one will increase the value of sipping a health elixir. In general, the best item rules, but there may be exceptions. So don't count on having two artefacts and somehow stacking their effects.
+
+
+A core of elemental acuity:                                   300 Credits
+Artefact power: coalescent_ruler
+ - Increases the speed at which you COALESCE to your home plane by 30%
+
+An encapsulated cyclone:                                      500 Credits
+Artefact power: tempestuous_will
+ - Increases TORNADO and TAILWIND duration by 30%, EFFERVESCENCE by 40%
+
+A smouldering ember:                                          600 Credits
+Artefact power: incandescent_might
+ - Increases damage dealt by IGNITION abilities by 8%.
+
+A blister of Brurran magma:                                   500 Credits
+Artefact power: flashpoint_capacity
+ - Increases FLASHPOINT capacity to 4.
+
+A Brarran blister:                                            1000 Credits
+Artefact power: flashpoint_capacity
+ - Increases FLASHPOINT capacity to 5.
+
+An ever-burning torch:                                        350 Credits
+Artefact power: crucible_duration
+ - Adds 3 minutes to the duration of CRUCIBLE.
+
+An edict of the Alcazar:                                      300 Credits
+Artefact power: tsunami_range
+ - Increases the range of TSUNAMI by 1 room.
+
+An edict of Vasinateira:                                      600 Credits
+Artefact power: tsunami_range
+ - Increases the range of TSUNAMI by 2 rooms.
+
+A gore-soaked braid of the Maw:                               400 Credits
+Artefact power: encroaching_tides
+ - Duration of RISE is increased by 40%. Duration of HYDRA and FLOOD is increased by 10%.
+
+A tooth of Parililos:                                         400 Credits
+Artefact power: fluvial_fury
+ - Increases the damage dealt by PERVASION abilities by 5%.
+
+A gaze of the Cacharann:                                      400 Credits
+Artefact power: primordial_fury
+ - The duration of TITAN is increased by 5 seconds and its cooldown is reduced by 30%.
+
+A morsel of bonemeal:                                         600 Credits
+Artefact power: unyielding_stone
+ - Increases limb damage dealt by POWDERISE by 10%.
+
+A cracked wheel:                                              350 Credits
+Artefact power: unending_avalanche
+ - Increases the time rubble from ROCKSLIDE will persist by 50%.
+
+A matrix of primal energy:                                    1000 Credits
+Artefact power: faster_prevail
+ - Reduces the time taken to PREVAIL into your elemental form by 30%.
+
+       PREV |                                                   | NEXT
+   19.10.11 | Class Artefacts                  Artefact Tradein | 19.10.13

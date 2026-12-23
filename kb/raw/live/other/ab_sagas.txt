@@ -1,0 +1,33 @@
+# ab sagas  (2026-12-17T09:29:28Z)
+Abilities in Sagas:
+-------------------------------------------------------------------------------
+Scene                Ambience is everything.
+
+Storytelling
+Recite               Once upon a time...
+Gossip               You'll never believe what I heard...
+Countermand          No, this is how it went.
+Prologue             Delay the conclusion.
+Troubadour           Where ever the story takes you.
+
+Grand Tales
+Ethian               Flee the falling star.
+Reckoning            Arcanum undone.
+Snowstears           The freezing waters came.
+Jadeicon             When dream turns to nightmare.
+Haidar               Of great escape and glory.
+Divinechild          To take the power for One's own.
+Eternalnight         And no sun did shine.
+Vertani              Empire's wrath unleashed.
+Magisterion          And so the dead did stir and...
+Redsea               The oceans ran as blood.
+Genesis              All things controlled
+Accord               Betrayal most foul.
+Descent              Of renegades and sorrow.
+Haskor               The Hero made divine.
+Endbringer           The day when Death did die.
+Imperator            From beyond the flow of time.
+Deathsheart          To give everything and more.
+Worldreaver          Annihilation.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

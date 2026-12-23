@@ -1,0 +1,12 @@
+# Source: the game's news board changes, post 445, public API https://api.achaea.com/news/changes/445.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-11-16 14:47 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Monday, the 16th of November, and the following changes have been implemented:
+
+ - Earworm 3p is now viewable by those with the bladedance skill, not the... bladefire skill. I genuinely don't know how I made that typo.
+
+ - Moldova fortress is now host to some ethereal swordsmen.
+
+Published by my decree on the 5th of Lupar, in the year 1019 AF.

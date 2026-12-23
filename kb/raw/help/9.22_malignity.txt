@@ -1,0 +1,61 @@
+9.22 Malignity
+
+       PREV |                                                   | NEXT
+       9.21 | Kaido                                    Memorium | 9.23
+
+Malignity is a skill that may be thought of as having three distinct parts.
+ 
+The first part involves the summoning of one of the Lord's Hyenas to serve
+your will, a beast that shall aid you in your subjugation of the weak. To
+summon your hyena, visit the summoning chamber within the Mhaldor cathedral
+and HYENA REQUEST.
+ 
+The second part of Malignity is archery. By gaining the abilities to assess
+wind direction and speed and use different kinds of bows (longbows,
+crossbows, darkbows) you may attack from afar, or shoot at a cowardly
+opponent who has fled from you.
+ 
+The third and final part of Malignity involves an assortment of aggressive
+abilities ranging from howling a Battlecry, to Engaging your unlucky
+opponent, to boosting your prowess with Fury.
+ 
+In addition you may use HYENA SANCTUARY <hyena#> to send the hyena of
+another Infernal to safety.
+   - The hyena's master must not be logged in.
+   - You must be of the same house or city as the hyena's master.
+   - You must be of a higher rank than the master in said organisation.
+   - You must have uninterrupted concentration for a short period.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Hyena               A vicious agent of the Inferno.
+Weathering          Increase your ability to weather damage.
+Seek                Order your hyena to seek its prey.
+Glance              See as the beast sees.
+Block               Obstructing departure with your body.
+Fitness             Controlling your breathing.
+Follow              To find the prey.
+Gripping            Grip your wielded items in a deathlock.
+Barge               Barging your opponents.
+Battlecry           Stun a target with the power of your voice.
+Bowmanship          Use of the valued projectile weapon.
+Quivers             Take full advantage of your quiver.
+Wind                Further increase your accuracy through wind compensation.
+Aiming              Increase your accuracy in shooting.
+Sturdiness          Standing firm against attempts to move you.
+Resistance          Reduce the damage taken from magical attacks.
+Crossbows           A powerful projectile weapon.
+Clotting            Reduce the level of your bleeding.
+Rage                Throw off pacifying afflictions.
+Retrieve            Take it for the Lord.
+Startle             The beasts of burden need a brutal hand.
+Maul                Savage them without mercy.
+Track               Evil gives no quarter.
+Defend              Attempt to protect someone else with swordwork.
+Scent               Sniff out the heathens.
+Darkbows            Using the infamous darkbows of Hashan.
+Feast               Take of the Lord into your beast.
+Engage              Damage a cowardly opponent.
+Deliver             An exercise in logistics.
+Swiftmount          Mount or vault your steeds at increased speed.
+Fury                Temporarily raise your strength.

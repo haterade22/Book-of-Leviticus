@@ -1,0 +1,17 @@
+# classlead show 71  (2026-12-17T05:35:09Z)
+Report #71
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Finalised                Archived                 Original status: Approved
+Skill       : TwoArts        Ability     : Hamstring
+-------------------------------------------------------------------------------
+Problem:
+Hamstring much like pinshot is ideally visioned as an offensive ability. Unlike serpent's evade which terminates pinshot on evade, the blademaster can hamstring their opponent and then bound two rooms away, thus eliminating any chance to catch up to a retreating blademaster and making engaging with one pointless as momentum.
+-------------------------------------------------------------------------------
+Solution #1:
+Similar to how serpent functions, make hamstring removed on blademaster evade/bounding away
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+While this is a blademaster change (and we aren't accepting blademaster changes this round), its already a thing that is resolved in the update, so... spoilers
+-------------------------------------------------------------------------------

@@ -1,0 +1,10 @@
+4.11.2 Page Length and Scrolling
+
+       PREV |                               CONFIG NEWSIGNORE - | NEXT
+     4.11.1 | The prompt                ignoring certain news s | 4.11.3
+
+To configure the number of lines you'll see between chances to type MORE, use
+CONFIG PAGELENGTH <value>.
+
+Type CONFIG PAGELENGTH to see what your current setting is, and information
+about how the command works.

@@ -1,0 +1,21 @@
+{
+ "actors": [],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 0,
+  "generic": 0
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-19_mystor_shaman-vs-serpent_loss_3f12b882.txt",
+ "logger": "Mystor",
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "d42312c374f788fb02303bcd99a26d41ee4edc05",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+ ]
+}

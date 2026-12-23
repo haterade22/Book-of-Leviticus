@@ -1,0 +1,55 @@
+9.46 Tarot
+
+       PREV |                                                   | NEXT
+       9.45 | Subterfuge                                 Tekura | 9.47
+
+Tarot is the occult skill of inscribing magical cards with various
+inks in order to create a powerful image. Each of the major arcana of
+the Tarot deck is represented here. To use the skill, you must first
+find some blank tarot cards. Then, you may INSCRIBE <blank card> WITH
+<image>. You must have the ability in order to use it. Inscribing
+takes intense concentration, so you must cease most activities while
+doing this.
+
+Once you have a card, you FLING <card type> at <target>/ground. Some cards
+require you to fling the card at a target, some at the ground.
+
+Tarot cards are usually stored in a deck. You can use IND/OUTD <card>
+to put cards in and take cards out of your deck. For example: OUTD MAGICIAN
+will find a deck with that type and take one out (if you have one). See
+AB TAROT CARDPACKS for the full syntax. To see a listing of all the
+cards in all your decks, you may use DECKLIST (or DL for short) or
+CARDLIST <deck#> for all the cards in just one deck.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Inscribing          The ability to inscribe images upon blank Tarot cards.
+Sun                 Create a portable light source.
+Cardpacks           Use the handy cardpacks for easier storage.
+Emperor             Create the compulsion in others to follow you.
+Magician            Replenish your mana with the might of the Magician.
+Priestess           Heal yourself with the benevolence of the Priestess.
+Fool                Shrug off afflictions with blind courage.
+Chariot             Create an infernal chariot to ride.
+Hermit              Teleport to an uninhabited location.
+Empress             Summon your friends to you.
+Lovers              Create a strong love for you in your target.
+Hangedman           Hinder your opponent with a mass of ropes.
+Tower               Cause a crumbling tower to appear in your location.
+Wheel               Spin the wheel and take your chances.
+Creator             Create an illusion in an adjacent room.
+Justice             Bring justice to the unjust.
+Star                Strike down a foe with a flaming meteor.
+Aeon                Curse your foe with the mark of Chronos.
+Lust                Cause an opponent to hopelessly lust after you.
+Universe            Transport yourself around the land.
+Devil               Call a Devil to serve you, though no more than once.
+Moon                Bestow the maladies of the moon upon your enemy.
+Death               Call down Death itself to claim the soul of your enemy.
+
+Occultist specific Specialisation: 
+Heretic             Raised from Ruin.
+Ruinate             Two sides of the same coin.
+
+Jester specific Specialisation: 
+Hierophant          Compel your victim to do your bidding.

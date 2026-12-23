@@ -1,0 +1,80 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Knees",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_knees_264.txt:1",
+      "row": 664
+     }
+    ],
+    "votes": {
+     "Apostate": 0.25,
+     "Blademaster": 0.5,
+     "Infernal": 0.12,
+     "Paladin": 0.12,
+     "Runewarden": 0.12,
+     "Shaman": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Antoninus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 3,
+  "MEDIUM": 0,
+  "UNKNOWN": 3,
+  "chat": 0,
+  "generic": 42
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_161653_Antoninus.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "1bfa6b2cf663b177f6507e8925aaa7f11c77e5fa",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    616
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    671
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    732
+   ]
+  }
+ ],
+ "lines": [
+  [568, "Antoninus", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [616, "Antoninus", "UNKNOWN", []],
+  [664, "Antoninus", "LOW", ["NAME Blademaster/Knees"]],
+  [671, "Antoninus", "UNKNOWN", []],
+  [720, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [732, "Antoninus", "UNKNOWN", []]
+ ]
+}

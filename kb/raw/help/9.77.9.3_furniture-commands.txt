@@ -1,0 +1,34 @@
+9.77.9.3 Furniture Commands
+
+       PREV |                                                   | NEXT
+   9.77.9.2 | Furnishing Design               Furniture Placing | 9.77.9.4
+
+(See HELP FURNISHING)
+
+Commands for interacting with furniture
+---------------------------------------
+SIT ON <furniture item>   - if it's the sort of thing you can sit on!
+SIT <furniture item>
+LIE ON <furniture item>   - if it's the sort of thing you can lie on!
+SAY TO SEATED <text>      - directs your words to everybody sitting on the
+                            same piece of furniture as you. Others in the
+                            room will not hear this, but eavesdroppers and
+                            other listeners will.
+
+LOOK IN <furniture container>
+PUT <item> IN <furniture container>
+
+OPEN <furniture container>
+CLOSE <furniture container>
+
+GET <item> FROM <furniture item>
+PUT <item> ON <furniture item>
+
+LOOK AT <furniture item>
+LOOK <furniture item>
+
+EXAMINE <furniture item>
+PROBE <furniture item>
+
+
+(See HELP FURNISHING)

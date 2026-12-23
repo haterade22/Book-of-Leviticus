@@ -1,0 +1,10 @@
+# Captured from the maintainer's Mudlet window, 2026-12-15, Runewarden, Sword and Shield, in a wade, v4.7.681. The bisect of the basher was refused 8 times from
+# 08:13:49 to 08:13:56; then the maintainer typed SKETCH HUGALAZ ON LONGSWORD. Prompt rows are cut to their time; other rows between are left out.
+
+08:13:49:139
+Valafar, a crimson-tinged hellforged longsword does not have the hugalaz rune sketched upon it.
+08:14:07:460
+Valafar, a crimson-tinged hellforged longsword does not have the hugalaz rune sketched upon it.
+Balance used: 2.9s.
+You begin sketching a hugalaz rune on Valafar, a crimson-tinged hellforged longsword.
+With a flourish, you finish sketching a hugalaz rune.

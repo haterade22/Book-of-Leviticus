@@ -1,0 +1,15 @@
+1.7 ANSI COLOUR SUPPORT
+
+       PREV | ETIQUETTE FOR DEALING                             | NEXT
+        1.6 | WITH NEW PLAYERS.                        Glossary | 1.8
+
+ANSI (American National Standards Institute) colour is a standard used to
+transmit codes which indicate colours. With it on, you will see some things in
+Achaea displayed in colour. Type ANSI ON to turn it on, and ANSI OFF to turn
+it off again. If you see strange characters when it is on, it means that
+whatever client you are using is not Ansi-compliant. In these cases, just turn
+it off again with ANSI OFF.
+
+You can further configure what colours you will see various types of
+communication in by typing CONFIG COLOUR and following the instructions from
+there.

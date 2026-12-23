@@ -1,0 +1,138 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Shaman",
+     "source": "file name (the opponent's class)",
+     "verdict": "DISAGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 29
+   },
+   "inferred": {
+    "class": "Magi",
+    "client_call": [
+     {
+      "class": "Shaman",
+      "row": 229
+     }
+    ],
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 1327
+     }
+    ],
+    "votes": {
+     "Druid": 0.17,
+     "Magi": 0.5,
+     "Sentinel": 0.17,
+     "Shaman": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 31,
+   "name": "Amranu",
+   "on_us": 28
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 2,
+  "MEDIUM": 0,
+  "UNKNOWN": 29,
+  "chat": 2,
+  "generic": 63
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_sprucebruce_infernal-vs-shaman_loss_LiMU2Pzb.txt",
+ "logger": "Sprucebruce",
+ "logger_check": null,
+ "main_attacker": "Amranu",
+ "sha1": "0fc69e7d7492891bd5b0f7b9a18e90183a2c6177",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 17,
+   "rows": [
+    228,
+    336,
+    450,
+    546,
+    661,
+    716
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    261,
+    404,
+    505,
+    602,
+    1029,
+    1111
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    342,
+    1149
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    42
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    227
+   ]
+  }
+ ],
+ "lines": [
+  [42, "Amranu", "UNKNOWN", []],
+  [227, "Amranu", "UNKNOWN", []],
+  [228, "Amranu", "UNKNOWN", []],
+  [261, "Amranu", "UNKNOWN", []],
+  [336, "Amranu", "UNKNOWN", []],
+  [342, "Amranu", "UNKNOWN", []],
+  [404, "Amranu", "UNKNOWN", []],
+  [450, "Amranu", "UNKNOWN", []],
+  [505, "Amranu", "UNKNOWN", []],
+  [546, "Amranu", "UNKNOWN", []],
+  [602, "Amranu", "UNKNOWN", []],
+  [661, "Amranu", "UNKNOWN", []],
+  [716, "Amranu", "UNKNOWN", []],
+  [754, "Amranu", "UNKNOWN", []],
+  [768, "Amranu", "UNKNOWN", []],
+  [813, "Amranu", "UNKNOWN", []],
+  [945, "Amranu", "UNKNOWN", []],
+  [970, "Amranu", "UNKNOWN", []],
+  [998, "Amranu", "UNKNOWN", []],
+  [1029, "Amranu", "UNKNOWN", []],
+  [1060, "Amranu", "UNKNOWN", []],
+  [1078, "Amranu", "UNKNOWN", []],
+  [1111, "Amranu", "UNKNOWN", []],
+  [1143, "Amranu", "UNKNOWN", []],
+  [1149, "Amranu", "UNKNOWN", []],
+  [1163, "Amranu", "UNKNOWN", []],
+  [1211, "Amranu", "UNKNOWN", []],
+  [1228, "Amranu", "UNKNOWN", []],
+  [1279, "Amranu", "UNKNOWN", []],
+  [1327, "Amranu", "LOW", ["NAME Magi/Breath"]],
+  [1328, "Amranu", "LOW", ["NAME Druid+Sentinel/Glare", "NAME Shaman/Tzantza"]]
+ ]
+}

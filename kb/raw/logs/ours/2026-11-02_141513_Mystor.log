@@ -1,0 +1,19 @@
+# LEVI fight log | version 4.7.470 | started 2026-11-02 14:15:13 | opponent Mystor | our class Monk | attacked by Shaman | rounds alias
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 5
+# alias lvfree holds: stand/g body/g gold/wield staff489282/combo Titonus nervestrike livestrike risingkick head
+14:15:13.806 | You take a drink from an obfuscated crystal vial.
+14:15:13.806 P H: Full, M: Full, E: Full, W: Full cexkdb-
+14:15:16.855 +def speed
+14:15:16.856 | Tiny tremours spread through your body as the world seems to slow down.
+14:15:16.857 P H: Full, M: High, E: Full, W: High cexkdb-
+14:15:18.112 > drop lily
+14:15:18.112 > drop lily
+14:15:18.112 > drop lily
+14:15:18.113 | You suddenly perceive the vague outline of an aura of rebounding around Mystor.
+14:15:18.114 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:15:18.159 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:15:18.246 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:15:18.246 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:15:48.896 P H: Full, M: Full, E: Full, W: Full cexkdb-
+# stopped: nothing naming Mystor for 60 s | 19 rows | 66.0 s

@@ -1,0 +1,51 @@
+18.5.1 Minerals
+
+       PREV |                                                   | NEXT
+       18.5 | Plants and Herbs                          DRAGONS | 18.6
+
+(See HELP HEALING LIST, HELP HEALING YOURSELF, HELP CURES, and HELP CURE LIST.)
+
+Minerals abound in Achaea. Learning their properties should be a high
+priority for all adventurers.
+
+By the proper use of alchemical minerals you may:
+- remove or heal numerous afflictions.
+- erect defences that prevent certain afflictions.
+- create salves and elixirs, using the Remedies skill (HELP REMEDIES).
+
+Store minerals in the rift (HELP RIFT).
+
+Minerals may be eaten or smoked, in addition to their use as ingredients for practitioners of the skill of Remedies.
+
+The minerals listed below are those that can be extracted and created via the Transmutation skill and can be either used in and of themselves, or combined with other elements into elixirs and salves for beneficial effects. For a list of the rarer minerals found via mining, please refer to HELP RARE MINERALS.
+
+Short name  Description
+----------  ---------------------
+Antimony     an antimony flake
+Argentum     an argentum flake
+Arsenic      an arsenic pellet
+Aurum        an aurum flake
+Azurite      an azurite mote
+Bisemutum    a bisemutum chip
+Calamine     a calamine crystal
+Calcite      a calcite mote
+Cinnabar     a pinch of ground cinnabar
+Cuprum       a cuprum flake
+Dolomite     a dolomite grain
+Ferrum       a ferrum flake
+Gypsum       a gypsum crystal
+Magnesium    a magnesium chip
+Malachite    a pinch of ground malachite
+Plumbum      a plumbum flake
+Potash       a potash crystal
+Quartz       a quartz grain
+Quicksilver  a quicksilver droplet
+Realgar      a pinch of realgar
+Stannum      a stannum flake
+
+
+
+(See HELP HEALING LIST, HELP HEALING YOURSELF, HELP CURES, and HELP CURE LIST.)
+
+       PREV |                                                   | NEXT
+       18.5 | Plants and Herbs                          DRAGONS | 18.6

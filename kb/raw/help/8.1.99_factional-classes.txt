@@ -1,0 +1,51 @@
+8.1.99 FACTIONAL CLASSES
+
+       PREV |                                                   | NEXT
+     8.1.98 | CHANGING CLASS                     Excommuncation | 8.1.99.1
+
+(See also: HELP CLASS LIST, HELP CLASS RANKS, HELP CHANGING CLASS)
+
+This file is intended to give general information about classes that are considered factional.
+
+What is a factional class?
+-----------------------------------
+A factional class is one bound to citizenship in a particular city-state. There are role-play implications for each of the factions, so use this list loosely to investigate, but remember that there are nuances to every place where mechanics meet role play. In almost all instances, a factional class is not allowed in another city-state. The banned list for each city-state does not include classes that are already disallowed per game mechanics, but a roleplay ban instead.
+
+
+Ashtan:
+------------
+Factionals: Occultist, Unnameable
+Banned: None
+
+
+Eleusis:
+-----------
+Factionals: Druid, Sentinel, Sylvan
+Banned: Alchemist, Pariah
+
+
+Hashan:
+------------
+Factional: Sublimation Alchemist
+Banned: None
+
+
+Cyrene:
+------------
+Factional: Woe Bard
+Banned: None
+
+
+Mhaldor:
+-------------
+Factionals: Apostate, Infernal
+Banned: None
+
+
+Targossas:
+----------------
+Factionals: Priest, Paladin
+Banned: Pariah
+
+       PREV |                                                   | NEXT
+     8.1.98 | CHANGING CLASS                     Excommuncation | 8.1.99.1

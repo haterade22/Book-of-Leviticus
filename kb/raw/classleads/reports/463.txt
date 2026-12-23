@@ -1,0 +1,17 @@
+# classlead show 463  (2026-12-17T05:39:30Z)
+Report #463
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 1
+Skill       : Discipline     Ability     : Engage
+-------------------------------------------------------------------------------
+Problem:
+Engage Currently, landing/diving from flight to ground bypasses engage. This is an oversight.
+-------------------------------------------------------------------------------
+Solution #1:
+Engage now hits flying opponents attempting to land/dive.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Definitely a longstanding oversight
+-------------------------------------------------------------------------------

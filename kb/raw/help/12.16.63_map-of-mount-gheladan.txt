@@ -1,0 +1,73 @@
+12.16.63 Map of Mount Gheladan
+
+       PREV |                                                   | NEXT
+   12.16.62 | Map of Erymanthus                        Rainbows | 12.16.64
+
+______________________________________________________________________
+|/ Exits to:                      |            Key of Symbols       \|
+|  1- The Savannah                |                                  |
+|                                 |              |    N-S            |
+|                                 |              /    NE-SW          |
+|  Points of Interest:            |              -    W-E            |
+|  B- Bee Queen  H- Hornet Queen  |              \    NW-SE          |
+|  E- Ealeo      R- Raktai        |              ^    UP-DOWN        |
+|  L- Lasuna, the dragon          |            : or = IN-OUT         |
+|                                 |                                  |
+|                                 |            # Land room           |
+|                                 |            % Water room          |
+|                                 |            & Underwater room     |
+|                                 |            $ Shop room           |
+|                                 |            ? Inaccessible        |
+|                                 |            @ Wilderness exit     |
+|\________________________________|_________________________________/|
+                                                                      
+                                       #                              
+                                       |                              
+                                   #-#-#-#-#                          
+                                   | | |   |                          
+                                   # # #   #-#-B                      
+                                       |   |                          
+                                       #   #                          
+                                      /                               
+                                     #                                
+                                     |                                
+                                     #                                
+                                      \                               
+                                       #                              
+                                       |                              
+                         #-#-#-#       #                              
+                        /    |         |                              
+                       #=#-#=#-#     #-#-#-#                          
+                         | | |       :     |                          
+                         #-#=# R-#   #^#   #-#                        
+                           | |   |     |   |  \                       
+                         #-#=#-#-#   #^#   #   #                      
+                         |           ^    /    |                      
+                         |         #^#   #     #                      
+                         |        /      |     |                      
+                         #-#-# #-#   #-#-#-#-#-#                      
+                              \^       |   |                          
+                               #       #   #                          
+                              /        |   |                          
+                             #         # #-#-#                        
+                             ^             |                          
+                     E   $   #   $         H                          
+                      \  |   |   |                                    
+                     #=#-#-#-#-#-#-#=#                                
+                     |   |   |   |  \                                 
+                     #   #   #   #   #-#                              
+                             ^       | |                              
+                             #       #-#                              
+                             ^                                        
+                             #                                        
+                             ^                                        
+                             #-#                                      
+                               ^                                      
+                               #^#                                    
+                                  \                                   
+                                   #---L---1                          
+
+Map by Soludra Ar'thela
+
+       PREV |                                                   | NEXT
+   12.16.62 | Map of Erymanthus                        Rainbows | 12.16.64

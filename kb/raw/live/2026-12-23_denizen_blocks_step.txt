@@ -1,0 +1,50 @@
+-- OURS, 2026-12-23, Serpent, ascension wade, from the raw wade record (clock times kept; prompts, GMCP and unrelated rows left out).
+-- 1. A pull's step out (stand/ne), off balance after the bite, refused by a denizen; the jump came only 3.6 s later.
+14:50:14.787 > setalias lvmove stand/ne
+14:50:14.789 > queue addclearfull freestand stand
+14:50:14.789 > bite 482320
+14:50:14.789 > queue addclear free lvmove
+14:50:14.885 | Alias "lvmove" will now execute: "stand/ne"
+14:50:15.003 | [System]: All queued commands cleared.
+14:50:15.004 | [System]: Added STAND to your freestand queue.
+14:50:15.010 | You must regain balance first.
+14:50:15.010 | bite 482320 was added to your balance queue.
+14:50:15.011 | [System]: Queued free commands cleared.
+14:50:15.012 | [System]: Added LVMOVE to your free queue.
+14:50:15.468 | You have recovered balance on all limbs.
+14:50:15.469 | [System]: Running queued free command: STAND
+14:50:15.470 | You are not fallen or kneeling.
+14:50:15.471 | [System]: Running queued free command: BITE 482320
+14:50:15.474 | Balance used: 2.8s.
+14:50:15.475 | [System]: Running queued free command: LVMOVE
+14:50:15.475 | You must regain balance first.
+14:50:15.475 | stand was added to your balance queue.
+14:50:15.475 | A Fomori of Unsidhe stops you from moving that way.
+14:50:15.597 | You must regain balance first.
+14:50:18.254 V bal=1
+14:50:18.256 | You have recovered balance on all limbs.
+14:50:18.257 | [System]: Running queued balance command: STAND
+14:50:18.257 | You are not fallen or kneeling.
+14:50:18.259 | [System]: Running queued balance command: PUT GOLD IN TOPHAT
+14:50:18.798 > setalias lvmove stand/leap ne
+14:50:18.798 > queue addclear free lvmove
+14:50:18.906 | [System]: All queued commands cleared.
+14:50:19.023 | Alias "lvmove" will now execute: "stand/leap ne"
+14:50:19.029 V bal=0
+14:50:19.030 | [System]: Queued free commands cleared.
+14:50:19.031 | [System]: Added LVMOVE to your free queue.
+14:50:19.032 | [System]: Running queued free command: LVMOVE
+14:50:19.032 | You are not fallen or kneeling.
+14:50:19.033 | You bunch your powerful muscles and launch yourself in a majestic leap northeastwards.
+14:50:19.033 | You see exits leading southeast and southwest.
+14:50:19.033 | Balance used: 1.0s.
+14:50:19.656 | You see exits leading southeast and southwest.
+14:50:19.763 | You must regain balance first.
+14:50:19.895 V bal=1
+14:50:19.896 | You have recovered balance on all limbs.
+14:50:19.898 | [System]: Running queued balance command: DIAGNOSE
+-- 2. CONSIDER of a kind with the line (pasted by the maintainer, 2026-12-23).
+A lesser red treemite almost glows with nearly god-like power.
+It can fly.
+It will block those who attempt to flee.
+He has 100% health remaining.

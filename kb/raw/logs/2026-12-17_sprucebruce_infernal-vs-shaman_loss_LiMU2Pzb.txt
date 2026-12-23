@@ -1,0 +1,1335 @@
+[ Amranu ] M: 0 H:5468 (85%) M:5057 (86%) Fully Healed 
+[Hyena Slay Amranu]
+[Fractured - Rebounding Down]
+[BUNGA 8.17] REBOUND DOWN -> KILL PATH NOW
+[BUNGA 8.17] opening #1: torso / right arm | M:0 | Cost:0
+[BUNGA 8.17] PROGRESS PVP => stand/order hyena attack Amranu/sizeup Amranu/unwield left/unwield right/wield left 118841/wield right 165602/hellforge 
+invest torment/doublewhirl Amranu torso right arm/engage Amranu/assess Amranu
+[BUNGA 8.17] SINGLE PVP REQUEUED -> REBOUND DOWN
+   @ @@@@ @@@@
+   @ @  @ @  @
+   @ @  @ @  @
+   @ @  @ @  @
+   @ @@@@ @@@@
+
+head       : 0.0% 
+torso      : 0.0% 
+left arm   : 0.0% 
+right arm  : 0.0% 
+left leg   : 0.0% 
+right leg  : 0.0% 
+Amranu takes a long drag off his pipe.
+ 
+[ Amranu ] M: 0 H:5468 (85%) M:4907 (83%) Fully Healed 
+You have recovered equilibrium.
+You have recovered balance on all limbs.
+[Whirled Morningstar - torso - Amranu][Fractured - Torso] TT: 12.6%
+[Whirled Morningstar - right arm - Amranu] RA: 12.6%[Tormented - healthleach - Amranu]
+[BUNGA 8.17] NBLA DOWN -> TT / LA expend | M:2 | Cost:1
+@@@@ @@@@
+@  @    @
+@@@@ @@@@
+@  @ @   
+@@@@ @@@@
+
+head       : 0.0% 
+torso      : 12.6% 
+left arm   : 0.0% 
+right arm  : 12.6% 
+left leg   : 0.0% 
+right leg  : 0.0% 
+Afflictions: Healthleech✓
+Amranu takes some elixir from an oaken vial and rubs it into his torso.
+Amranu eats an aurum flake.
+Afflictions: None
+ 
+[ Amranu ] M: 2 H:5468 (85%) M:4757 (81%) Fully Healed 
+A daemonic hyena snarls as she hurls herself at Amranu, raking her claws across his face.
+You have recovered equilibrium.
+ 
+[ Amranu ] M: 2 H:5468 (85%) M:4757 (81%) Fully Healed 
+Amranu eats a calamine crystal.
+ 
+[ Amranu ] M: 2 H:5468 (85%) M:4757 (81%) Fully Healed 
+ 
+[ Amranu ] M: 2 H:5468 (85%) M:4757 (81%) Fully Healed 
+You have recovered balance on all limbs.
+[Whirled Morningstar - torso - Amranu][Fractured - Torso] TT: 25.2%
+[Whirled Morningstar - left arm - Amranu] LA: 12.6%[Exploited Amranu][EXPENDED - Gave - Numbedleftarm - Parry Down]
+[BUNGA 8.17] NRA 0.0s -> RA expend / head | M:2 | Cost:1
+@@@@ @@@@
+@    @   
+@@@@ @@@@
+   @ @  @
+@@@@ @@@@
+
+[BUNGA 8.17] prep SMART FLAIL: head 0.0 + left leg 0.0 | score 38.6 | M:2 | Cost:0
+head       : 0.0% 
+torso      : 25.2% 
+left arm   : 12.6% 
+right arm  : 12.6% 
+left leg   : 0.0% 
+right leg  : 0.0% 
+Afflictions: Clumsiness✓ Weariness✓ | Paranoia✓
+Amranu touches a tree of life tattoo.
+Amranu eats a potash crystal.
+Afflictions: Clumsiness67% Weariness67% | Paranoia67%
+ 
+[ Amranu ] M: 2 H:5468 (85%) M:4557 (77%) Fully Healed  ( -200m 3% )
+Amranu eats an aurum flake.
+Afflictions: Clumsiness17% Weariness17% | Paranoia67%
+You have recovered equilibrium.
+ 
+[ Amranu ] M: 2 H:5468 (85%) M:4557 (77%) Fully Healed 
+A daemonic hyena lets loose a wooping cackle as she lunges at Amranu, sinking her fangs into his flesh.
+The gripping defence of Amranu is torn to tatters beneath her jaws.
+ 
+[ Amranu ] M: 2 H:5468 (85%) M:4557 (77%) Fully Healed 
+
+[DEF]: Rebounding
+ 
+[ Amranu ] M: 2 H:5468 (85%) M:4557 (77%) Fully Healed 
+
+[DEF]: Rebounding
+You have recovered balance on all limbs. | Rib Fractures: 1  -Lowered Sipping/Sensitivity
+[Whirled Flail - head - Amranu] HH: 19.3%
+[Whirled Flail - left leg - Amranu] LL: 19.3%[Tormented - healthleach - Amranu]
+[BUNGA 8.17] prep SMART FLAIL: right leg 0.0 + head 19.3 | score 38.6 | M:4 | Cost:0
+Dropped Paralysis Prio
+@@@@ @@@@
+   @ @   
+@@@@ @@@@
+@    @  @
+@@@@ @@@@
+
+head       : 19.3% 
+torso      : 25.2% 
+left arm   : 12.6% 
+right arm  : 12.6% 
+left leg   : 19.3% 
+right leg  : 0.0% 
+Afflictions: Clumsiness17% Healthleech✓ Weariness17% | Paranoia67%
+(Smoked - Defense - Rebounding)
+Amranu takes a drink from an oaken vial.
+ 
+[ Amranu ] M: 4 H:5786 (90%) M:4407 (75%) Fully Healed  ( +318h 4% )
+ 
+[ Amranu ] M: 4 H:5786 (90%) M:4407 (75%) Fully Healed 
+Amranu eats an aurum flake.
+Afflictions: Clumsiness8% Healthleech17% Weariness8% | Paranoia67%
+ 
+[ Amranu ] M: 4 H:5786 (90%) M:4407 (75%) Fully Healed 
+
+Restored Paralysis Prio
+You have recovered equilibrium.
+ 
+[ Amranu ] M: 4 H:5786 (90%) M:4407 (75%) Fully Healed 
+Amranu eats an aurum flake.
+Afflictions: None
+You suddenly perceive the vague outline of an aura of rebounding around Amranu.
+[BUNGA 8.17] HARD DEFENCE -> FRACTURE | Rebound:true Shield:false | M:4 | Cost:0
+ 
+[ Amranu ] M: 4 H:5786 (90%) M:4407 (75%) Fully Healed 
+
+[BUNGA 8.17] HARD DEFENCE -> FRACTURE | Rebound:true Shield:false | M:4 | Cost:0
+[BUNGA 8.17] PVP ALIAS => stand/order hyena attack Amranu/sizeup Amranu/unwield left/unwield right/wield left 118841/wield right 165602/fracture 
+Amranu/engage Amranu/assess 
+Amranu
+[BUNGA 8.17] PVP rebuilt + FORCED alias + freestand requeued
+ 
+---------------------------------------------------
+      AMRANU SHIELDED!
+---------------------------------------------------
+         
+[BUNGA 8.17] HARD DEFENCE -> FRACTURE | Rebound:true Shield:true | M:4 | Cost:0
+ 
+[ Amranu ] M: 4 H:5786 (90%) M:4407 (75%) Fully Healed 
+You take a drink from a stygian vial.
+Your mind feels stronger and more alert.
+You have recovered balance on all limbs. | Rib Fractures: 1  -Lowered Sipping/Sensitivity
+[Fractured - Rebounding Down]
+[BUNGA 8.17] REBOUND DOWN -> KILL PATH NOW
+[BUNGA 8.17] HARD DEFENCE -> FRACTURE | Rebound:false Shield:true | M:4 | Cost:0
+[BUNGA 8.17] GUARANTEED PROGRESS FALLBACK -> REBOUND DOWN / FINAL FRACTURE BLOCK
+[BUNGA 8.17] PROGRESS PVP => stand/parry head/discipline/order hyena attack Amranu/sizeup Amranu/unwield left/unwield right/wield left 118841/wield 
+right 165602/fracture Amranu/engage Amranu/assess Amranu
+[BUNGA 8.17] SINGLE PVP REQUEUED -> REBOUND DOWN
+A dizzying beam of energy strikes you as your attack rebounds off of Amranu's shield.
+@  @ @@@@
+@  @ @  @
+@@@@ @@@@
+   @ @  @
+   @ @@@@
+
+head       : 19.3% 
+torso      : 25.2% 
+left arm   : 12.6% 
+right arm  : 12.6% 
+left leg   : 19.3% 
+right leg  : 0.0% 
+ 
+[ Amranu ] M: 4 H:5786 (90%) M:5355 (91%) Fully Healed  ( +948m 16% )
+Amranu takes a long drag off his pipe.
+ 
+[ Amranu ] M: 4 H:5913 (92%) M:5355 (91%) Fully Healed 
+Amranu eats an aurum flake.
+Amranu eats a potash crystal.ILLUSION
+ 
+[ Amranu ] M: 4 H:5913 (92%) M:5355 (91%) Fully Healed 
+You have recovered equilibrium.
+You have recovered balance on all limbs. | Rib Fractures: 1  -Lowered Sipping/Sensitivity
+[Shield Down]
+[BUNGA 8.17] prep SMART FLAIL: right leg 0.0 + head 19.3 | score 38.6 | M:4 | Cost:0
+@@@@ @  @
+@    @  @
+@@@@ @@@@
+@  @    @
+@@@@    @
+
+head       : 19.3% 
+torso      : 25.2% 
+left arm   : 12.6% 
+right arm  : 12.6% 
+left leg   : 19.3% 
+right leg  : 0.0% 
+Amranu takes a drink from an oaken vial.
+ 
+[ Amranu ] M: 4 H:5913 (92%) M:5205 (89%) Fully Healed 
+With a quick prayer, Amranu expertly fashions some rope and cloth into the rough semblance of a humanoid.
+You have recovered equilibrium.
+You have recovered balance on all limbs.
+[BUNGA 8.17] M6 DOUBLE EXPEND: FLAIL TT asthma relapse setup + FLAIL TT asthma relapse setup | score 281.0 | M:6 | Cost:2 | Rib Fractures: 1  -Lowered
+ Sipping/Sensitivity
+[Whirled Flail - right leg - Amranu] RL: 19.3%
+[Whirled Flail - head - Amranu] HH: 38.6%[Tormented - healthleach - Amranu]
+Dropped Paralysis Prio
+@@@@ @  @
+@    @  @
+@@@@ @@@@
+@  @    @
+@@@@    @
+
+head       : 38.6% 
+torso      : 25.2% 
+left arm   : 12.6% 
+right arm  : 12.6% 
+left leg   : 19.3% 
+right leg  : 19.3% 
+ 
+[ Amranu ] M: 6 H:5913 (92%) M:5055 (86%) Fully Healed 
+Afflictions: Healthleech✓
+Amranu eats an aurum flake.
+Afflictions: None
+ 
+[ Amranu ] M: 6 H:5913 (92%) M:5055 (86%) Fully Healed 
+Through the fray of battle, you pick up the pained breaths of Amranu.
+Amranu starts to wield a vodun doll roughly resembling Sprucebruce in his right hand.
+Amranu's knuckles grow momentarily white as he strengthens his grip.
+Amranu points an imperious finger at you.
+[Legacy]: Curing against Shaman (Amranu).
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (raw).
+A dull ache builds behind your eyes.
+The lips of Amranu turn up in a sinister smile as he gestures deliberately in your direction.
+You may drink another health or mana elixir. Mana (4.396)
+ 
+[ Amranu ] M: 6 H:5786 (90%) M:4939 (84%)[PAR(5)] 
+ 
+[ Amranu ] M: 6 H:5786 (90%) M:4939 (84%)[PAR(5)] 
+[OUTR]: 1 Magnesium (540)
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+You clot your wounds 2 times.
+[OUTR]: 1 Magnesium (539)
+ 
+[ Amranu ] M: 6 H:5786 (90%) M:4819 (82%) Fully Healed 
+
+Restored Paralysis Prio
+You have recovered equilibrium.
+Amranu eats a calamine crystal.
+ 
+[ Amranu ] M: 6 H:5786 (90%) M:4769 (81%) Fully Healed 
+[BUNGA 8.17] NBLA HARD REFRESH 3.0s <= 3.0s -> TT / LA expend | M:6 | Cost:1
+
+[DEF]: Rebounding
+ 
+[ Amranu ] M: 6 H:5786 (90%) M:4769 (81%) Fully Healed 
+A daemonic hyena lets loose a wooping cackle as she lunges at Amranu, sinking her fangs into his flesh.
+Amranu gestures imperiously at you.
+[AFF]: Clumsiness
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+[AFF]: Haemophilia
+You sense a subtle change deep within.
+The insidious power saps at your physical and mental reserves.
+Health lost: 254 (unblockable).
+A dull ache builds behind your eyes.
+You may eat another plant or mineral. Eat (1.427)
+ 
+[ Amranu ] M: 6 H:5532 (86%) M:4536 (77%)[clum(14) haem(8)]  ( -254h 3% -233m 3% )
+[OUTR]: 1 Ferrum (449)
+You eat a ferrum flake.
+Your blood regains its ability to clot.
+[AFF]: Haemophilia
+You touch the tree of life tattoo.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[AFF]: Clumsiness
+You clot your wounds 4 times.
+You take a drink from a stygian vial.
+Your mind feels stronger and more alert.
+ 
+[ Amranu ] M: 6 H:5532 (86%) M:5375 (91%) Fully Healed  ( +839m 14% )
+Amranu takes a drink from an oaken vial.
+ 
+[ Amranu ] M: 6 H:5532 (86%) M:5375 (91%) Fully Healed 
+[BUNGA 8.17] NBLA HARD REFRESH 2.0s <= 3.0s -> TT / LA expend | M:6 | Cost:1
+[OUTR]: 1 Ferrum (448)
+ 
+[ Amranu ] M: 6 H:5532 (86%) M:5375 (91%) Fully Healed 
+
+[DEF]: Rebounding
+You have recovered balance on all limbs. | Rib Fractures: 1  -Lowered Sipping/Sensitivity
+[Whirled Morningstar - torso - Amranu][Fractured - Torso] TT: 37.8%
+[Whirled Morningstar - left arm - Amranu] LA: 25.2%
+[Agony Proc][Exploited Amranu][EXPENDED - Gave - Numbedleftarm - Parry Down]
+[BUNGA 8.17] M6 DOUBLE EXPEND: FLAIL TT asthma relapse setup + FLAIL TT asthma relapse setup | score 281.0 | M:6 | Cost:2
+@@@@ @@@@
+@    @  @
+@@@@ @@@@
+   @ @  @
+@@@@ @@@@
+
+head       : 38.6% 
+torso      : 37.8% 
+left arm   : 25.2% 
+right arm  : 12.6% 
+left leg   : 19.3% 
+right leg  : 19.3% 
+Afflictions: Clumsiness✓ Weariness✓ | Paranoia✓
+[BUNGA 8.17] M6 DOUBLE EXPEND: MS RA weariness/tattoo-down 100% -> WRIST + lethargy + MS RA weariness/tattoo-down 100% -> WRIST + lethargy | score 
+399.0 | M:6 | Cost:2
+A look of extreme focus crosses the face of Amranu.
+Amranu eats a potash crystal.
+(Smoked - Defense - Rebounding)
+You have smoked the last traces of malachite in an adder-shaped pipe of carved obsidian.
+Afflictions: Clumsiness✓ Weariness✓
+ 
+[ Amranu ] M: 6 H:6168 (96%) M:5225 (89%) Fully Healed  ( +636h 9% )
+Horror overcomes you as you realise that the curse of paralysis has manifested upon you once again.
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+Amranu eats an aurum flake.
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:5225 (89%)[PAR(5)]  ( +193h 3% )
+Afflictions: Clumsiness50% Weariness50%
+[BUNGA 8.17] M6 DOUBLE EXPEND: FLAIL TT asthma relapse setup + FLAIL TT asthma relapse setup | score 281.0 | M:6 | Cost:2
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:5225 (89%)[PAR(5)] 
+You may eat another plant or mineral. Eat (1.609)
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:5225 (89%) Fully Healed 
+Amranu points an imperious finger at you.
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (raw).
+A dull ache builds behind your eyes.
+As Amranu gestures toward you, lines of sharp pain slash across your skin.
+[AFF]: Haemophilia
+[OUTR]: 1 Magnesium (538)
+You have recovered equilibrium.
+ 
+[ Amranu ] M: 6 H:6234 (98%) M:5109 (87%)[PAR(5) haem(8)] 
+Amranu eats an aurum flake.
+Afflictions: None
+You suddenly perceive the vague outline of an aura of rebounding around Amranu.
+[BUNGA 8.17] HARD DEFENCE -> FRACTURE | Rebound:true Shield:false | M:6 | Cost:0
+ 
+[ Amranu ] M: 6 H:6234 (98%) M:5109 (87%)[PAR(5) haem(8)] 
+ 
+[ Amranu ] M: 6 H:6234 (98%) M:5109 (87%)[PAR(5) haem(8)] 
+
+[BUNGA 8.17] HARD DEFENCE -> FRACTURE | Rebound:true Shield:false | M:6 | Cost:0
+[BUNGA 8.17] PVP ALIAS => stand/order hyena attack Amranu/sizeup Amranu/unwield left/unwield right/wield left 118841/wield right 165602/fracture 
+Amranu/engage Amranu/assess 
+Amranu
+[BUNGA 8.17] PVP rebuilt + FORCED alias + freestand requeued
+[Hyena - Rebounding DOWN!]
+[BUNGA 8.17] REBOUND DOWN -> KILL PATH NOW
+[BUNGA 8.17] M6 DOUBLE EXPEND: FLAIL TT asthma relapse setup + FLAIL TT asthma relapse setup | score 281.0 | M:6 | Cost:2
+[BUNGA 8.17] PROGRESS PVP => stand/order hyena attack Amranu/sizeup Amranu/unwield left/unwield right/wield left 655719/wield right 143499/hellforge 
+invest torture/doublewhirl Amranu torso expend torso expend/engage Amranu/assess Amranu
+[BUNGA 8.17] SINGLE PVP REQUEUED -> REBOUND DOWN
+Amranu touches a tree of life tattoo.
+Amranu takes a long drag off his pipe.
+You have recovered balance on all limbs.
+ 
+[ Amranu ] M: 6 H:6234 (98%) M:5109 (87%)[PAR(5) haem(8)] 
+ 
+[ Amranu ] M: 6 H:6234 (98%) M:5109 (87%)[PAR(5) haem(8)] 
+Through the fray of battle, you pick up the pained breaths of Amranu.
+ 
+[ Amranu ] M: 6 H:6234 (98%) M:5109 (87%)[PAR(5) haem(8)] 
+You may eat another plant or mineral. Eat (1.6)
+ 
+[ Amranu ] M: 6 H:6234 (98%) M:5109 (87%)[PAR(5) haem(8)] 
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+[OUTR]: 1 Malachite (187)
+[BUNGA 8.17] prep SMART FLAIL: left leg 19.3 + right leg 19.3 | score 38.6 | M:4 | Cost:0 | Rib Fractures: 1  -Lowered Sipping/Sensitivity
+[Invested Torture]
+[Whirled Flail - torso - Amranu][Fractured - Torso] TT: 57.1%[EXPENDED - Gave - Asthma]
+[Whirled Flail - torso - Amranu][Fractured - Torso] TT: 76.4%
+A Braincrusher flail carves into the torso of Amranu, cleaving to the bone.[Tortured - Haemophilia - Amranu][Fractured - Torso]
+Dropped Paralysis Prio
+@@@@ @@@@
+@    @  @
+@@@@ @  @
+   @ @  @
+@@@@ @@@@
+
+head       : 38.6% 
+torso      : 76.4% 
+left arm   : 25.2% 
+right arm  : 12.6% 
+left leg   : 19.3% 
+right leg  : 19.3% 
+Afflictions: Asthma✓ | Haemophilia✓
+Amranu gestures imperiously at you.
+[AFF]: Clumsiness
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+[AFF]: Impatience
+You shuffle your feet noisily, suddenly bored.
+The insidious power saps at your physical and mental reserves.
+Health lost: 254 (raw).
+A dull ache builds behind your eyes.
+[OUTR]: 1 Magnesium (537)
+ 
+[ Amranu ] M: 4 H:5980 (94%) M:4676 (79%)[IMP(9) clum(14) haem(8)]  ( -254h 3% -433m 7% ) (120B)
+Amranu eats an aurum flake.
+Amranu takes a long drag off his pipe.
+Afflictions: Haemophilia✓
+ 
+[ Amranu ] M: 4 H:5980 (94%) M:4676 (79%)[IMP(9) clum(14) haem(8)] 
+You may drink another health or mana elixir. Mana (4.472)
+Health lost: 120 (raw).
+You bleed 120 health.
+ ----------------------------------------------------------- 
+|     YOU ARE BLEEDING - 120! | YOU ARE BLEEDING - 120!     |
+ ----------------------------------------------------------- 
+ 
+[ Amranu ] M: 4 H:5987 (94%) M:4676 (79%)[IMP(9) clum(14) haem(8)] 
+ 
+[ Amranu ] M: 4 H:5987 (94%) M:4676 (79%)[IMP(9) clum(14) haem(8)] 
+Amranu takes a drink from an oaken vial.
+You may eat another plant or mineral. Eat (1.37)
+ 
+[ Amranu ] M: 4 H:5987 (94%) M:4676 (79%)[IMP(9) clum(14) haem(8)] 
+You eat a ferrum flake.
+Your blood regains its ability to clot.
+[AFF]: Haemophilia
+You clot your wounds 6 times.
+You take a drink from a stygian vial.
+Your mind feels stronger and more alert.
+ 
+[ Amranu ] M: 4 H:5987 (94%) M:4827 (82%)[IMP(9) clum(14)]  ( +151m 2% )
+ 
+[ Amranu ] M: 4 H:5987 (94%) M:4827 (82%)[IMP(9) clum(14)] 
+You have recovered equilibrium.
+
+Restored Paralysis Prio
+[OUTR]: 1 Ferrum (447)
+ 
+[ Amranu ] M: 4 H:5987 (94%) M:4827 (82%)[IMP(9) clum(14)] 
+Amranu points an imperious finger at you.
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (unblockable).
+A dull ache builds behind your eyes.
+You feel a horrifying ripping sensation as Amranu makes a hooking motion in your direction.
+A daemonic hyena lets loose a wooping cackle as she lunges at Amranu, sinking her fangs into his flesh.
+The speed defence of Amranu is torn to tatters beneath her jaws.
+ 
+[ Amranu ] M: 4 H:5860 (92%) M:4711 (80%)[IMP(9) clum(14) PAR(5)] 
+ 
+[ Amranu ] M: 4 H:5860 (92%) M:4711 (80%)[IMP(9) clum(14) PAR(5)] 
+Amranu takes a drink from an onyx vial.
+You clot your wounds 2 times.
+ 
+[ Amranu ] M: 4 H:5860 (92%) M:4591 (78%)[IMP(9) clum(14) PAR(5)] 
+Amranu eats an aurum flake.
+
+Afflictions: Asthma✓ | Haemophilia✓
+ 
+[ Amranu ] M: 4 H:5860 (92%) M:4591 (78%)[IMP(9) clum(14) PAR(5)] 
+You have recovered balance on all limbs.
+ 
+[ Amranu ] M: 4 H:5860 (92%) M:4591 (78%)[IMP(9) clum(14) PAR(5)] 
+You may eat another plant or mineral. Eat (1.577)
+ 
+[ Amranu ] M: 4 H:5860 (92%) M:4591 (78%)[IMP(9) clum(14) PAR(5)] 
+Amranu eats a potash crystal.ILLUSION
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis | Rib Fractures: 4  -Lowered Sipping/Sensitivity
+[Whirled Flail - left leg - Amranu]
+You lash out at Amranu with a Braincrusher flail, but miss.
+[Whirled Flail - right leg - Amranu] RL: 38.6%[Tormented - healthleach - Amranu]
+[BUNGA 8.17] prep SMART FLAIL: left leg 19.3 + head 38.6 | score 38.6 | M:5 | Cost:0
+Your movements grow faster and faster.
+Dropped Paralysis Prio
+@@@@ @@@@
+@       @
+@@@@    @
+@  @    @
+@@@@    @
+
+head       : 38.6% 
+torso      : 76.4% 
+left arm   : 25.2% 
+right arm  : 12.6% 
+left leg   : 19.3% 
+right leg  : 38.6% 
+Afflictions: Asthma✓ Healthleech✓ | Haemophilia✓
+[OUTR]: 1 Magnesium (536)
+A surge of power runs from your weapon into your arm, driving out weakness.
+You are patient once again.
+[AFF]: Impatience
+Amranu gestures imperiously at you.
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+[AFF]: Weariness
+Your limbs grow heavy and you groan feebly.
+The insidious power saps at your physical and mental reserves.
+Health lost: 254 (raw).
+A dull ache builds behind your eyes.
+You clot your wounds 4 times.
+ 
+[ Amranu ] M: 5 H:5606 (88%) M:3968 (67%)[clum(14) wear(18) PAR(5)]  ( -254h 3% -623m 10% )
+ 
+[ Amranu ] M: 5 H:5606 (88%) M:3968 (67%)[clum(14) wear(18) PAR(5)] 
+Amranu eats a ferrum flake.
+Afflictions: Asthma✓ Healthleech✓
+Through the fray of battle, you pick up the pained breaths of Amranu.
+ 
+[ Amranu ] M: 5 H:5606 (88%) M:3968 (67%)[clum(14) wear(18) PAR(5)] 
+ 
+[ Amranu ] M: 5 H:5606 (88%) M:3968 (67%)[clum(14) wear(18) PAR(5)] 
+You may eat another plant or mineral. Eat (1.449)
+
+Restored Paralysis Prio
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[AFF]: Clumsiness
+ 
+[ Amranu ] M: 5 H:5606 (88%) M:3968 (67%)[wear(18) PAR(5)] 
+You have recovered equilibrium.
+ 
+[ Amranu ] M: 5 H:5606 (88%) M:3968 (67%)[wear(18) PAR(5)] 
+[OUTR]: 1 Aurum (435)
+A daemonic hyena snarls as she hurls herself at Amranu, raking her claws across his face.
+ 
+[ Amranu ] M: 5 H:5606 (88%) M:3918 (67%)[wear(18) PAR(5)] 
+Amranu eats an aurum flake.
+Afflictions: Asthma50% Healthleech50%
+
+[DEF]: Rebounding
+ 
+[ Amranu ] M: 5 H:5606 (88%) M:3918 (67%)[wear(18) PAR(5)] 
+Amranu points an imperious finger at you.
+Your limbs grow heavy and you groan feebly.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (physical cutting).
+A dull ache builds behind your eyes.
+You feel a horrifying ripping sensation as Amranu makes a hooking motion in your direction.
+Amranu takes a drink from an oaken vial.
+You clot your wounds 2 times.
+ 
+[ Amranu ] M: 5 H:5479 (86%) M:3682 (62%)[wear(18) PAR(5)]  ( -236m 4% )
+ 
+[ Amranu ] M: 5 H:5479 (86%) M:3682 (62%)[wear(18) PAR(5)] 
+You may drink another health or mana elixir. Mana (4.396)
+You take a drink from a stygian vial.
+Your mind feels stronger and more alert.
+ 
+[ Amranu ] M: 5 H:5479 (86%) M:4581 (78%)[wear(18) PAR(5)]  ( +899m 15% )
+You have recovered balance on all limbs.
+ 
+[ Amranu ] M: 5 H:5479 (86%) M:4581 (78%)[wear(18) PAR(5)] 
+You may eat another plant or mineral. Eat (1.424)
+ 
+[ Amranu ] M: 5 H:5479 (86%) M:4581 (78%)[wear(18) PAR(5)] 
+Carefully getting your bearings, you set off down toward your goal.
+ 
+[ Amranu ] M: 5 H:5479 (86%) M:4581 (78%)[wear(18) PAR(5)] 
+
+[DEF]: Rebounding
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+[BUNGA 8.17] M6 DOUBLE EXPEND: FLAIL TT asthma relapse setup + FLAIL TT asthma relapse setup | score 291.0 | M:7 | Cost:2 | Rib Fractures: 4  -Lowered
+ Sipping/Sensitivity
+[Whirled Flail - left leg - Amranu] LL: 38.6%
+[Whirled Flail - head - Amranu] HH: 57.9%[Tormented - healthleach - Amranu]
+Dropped Paralysis Prio
+@@@@ @@@@
+@       @
+@@@@ @@@@
+   @ @   
+@@@@ @@@@
+
+head       : 57.9% 
+torso      : 76.4% 
+left arm   : 25.2% 
+right arm  : 12.6% 
+left leg   : 38.6% 
+right leg  : 38.6% 
+Afflictions: Asthma50% Healthleech✓
+(Smoked - Defense - Rebounding)
+[OUTR]: 1 Magnesium (535)
+ 
+[ Amranu ] M: 7 H:5479 (86%) M:4431 (75%)[wear(18)] 
+Amranu eats an aurum flake.
+Afflictions: Asthma25% Healthleech25%
+[BUNGA 8.17] M6 DOUBLE EXPEND: FLAIL TT asthma relapse setup + FLAIL TT asthma relapse setup | score 286.0 | M:7 | Cost:2
+Amranu gestures imperiously at you.
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+[AFF]: Haemophilia
+You sense a subtle change deep within.
+The insidious power saps at your physical and mental reserves.
+Health lost: 254 (raw).
+A dull ache builds behind your eyes.
+ 
+[ Amranu ] M: 7 H:5543 (87%) M:4198 (71%)[wear(18) PAR(5) haem(8)]  ( -233m 3% )
+ 
+[ Amranu ] M: 7 H:5543 (87%) M:4198 (71%)[wear(18) PAR(5) haem(8)] 
+You may eat another plant or mineral. Eat (1.484)
+You eat a ferrum flake.
+Your blood regains its ability to clot.
+[AFF]: Haemophilia
+You clot your wounds 4 times.
+ 
+[ Amranu ] M: 7 H:5543 (87%) M:3958 (67%)[wear(18) PAR(5)]  ( -240m 4% )
+You have recovered equilibrium.
+ 
+[ Amranu ] M: 7 H:5543 (87%) M:3958 (67%)[wear(18) PAR(5)] 
+ 
+[ Amranu ] M: 7 H:5543 (87%) M:3958 (67%)[wear(18) PAR(5)] 
+
+Restored Paralysis Prio
+A daemonic hyena lets loose a wooping cackle as she lunges at Amranu, sinking her fangs into his flesh.
+[OUTR]: 1 Ferrum (446)
+ 
+[ Amranu ] M: 7 H:5543 (87%) M:3958 (67%)[wear(18) PAR(5)] 
+
+[BUNGA 8.17] NBLA HARD REFRESH 2.0s <= 3.0s -> TT / LA expend | M:7 | Cost:1
+You cease walking your path.
+Amranu eats a calamine crystal.
+ 
+[ Amranu ] M: 7 H:5543 (87%) M:3958 (67%)[wear(18) PAR(5)] 
+ 
+[ Amranu ] M: 7 H:5543 (87%) M:3958 (67%)[wear(18) PAR(5)] 
+You suddenly perceive the vague outline of an aura of rebounding around Amranu.
+[BUNGA 8.17] HARD DEFENCE -> FRACTURE | Rebound:true Shield:false | M:7 | Cost:0
+
+[BUNGA 8.17] HARD DEFENCE -> FRACTURE | Rebound:true Shield:false | M:7 | Cost:0
+[BUNGA 8.17] PVP ALIAS => stand/order hyena attack Amranu/sizeup Amranu/unwield left/unwield right/wield left 118841/wield right 165602/fracture 
+Amranu/engage Amranu/assess 
+Amranu
+[BUNGA 8.17] PVP rebuilt + FORCED alias + freestand requeued
+Amranu eats a potash crystal.
+ 
+[ Amranu ] M: 7 H:5543 (87%) M:3958 (67%)[wear(18) PAR(5)] 
+ 
+[ Amranu ] M: 7 H:5543 (87%) M:3958 (67%)[wear(18) PAR(5)] 
+Through the fray of battle, you pick up the pained breaths of Amranu.
+You have recovered balance on all limbs.
+Amranu's aura of weapons rebounding disappears.
+[BUNGA 8.17] REBOUND DOWN -> KILL PATH NOW
+[BUNGA 8.17] NBLA HARD REFRESH 1.0s <= 3.0s -> TT / LA expend | M:7 | Cost:1
+[BUNGA 8.17] PROGRESS PVP => stand/order hyena attack Amranu/sizeup Amranu/unwield left/unwield right/wield left 118841/wield right 165602/hellforge 
+invest exploit/doublewhirl Amranu torso left arm expend/engage Amranu/assess Amranu
+[BUNGA 8.17] SINGLE PVP REQUEUED -> REBOUND DOWN
+Amranu points an imperious finger at you.
+[AFF]: Asthma
+You feel a tightening sensation grow in your lungs.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (unblockable).
+A dull ache builds behind your eyes.
+You feel a horrifying ripping sensation as Amranu makes a hooking motion in your direction.
+You may eat another plant or mineral. Eat (1.586)
+ 
+[ Amranu ] M: 7 H:5416 (85%) M:3842 (65%)[AST(12) wear(18) PAR(5)] 
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+You clot your wounds 2 times. | Rib Fractures: 4  -Lowered Sipping/Sensitivity
+You lurch forward at Amranu, swinging Matsuhama's morningstar in a wildly innacurate blow.
+[BUNGA 8.17] FRACTURE MISSED -> Amranu BOTH DOWN -> ATTACKING
+[BUNGA 8.17] NBLA HARD REFRESH 1.0s <= 3.0s -> TT / LA expend | M:6 | Cost:1
+[BUNGA 8.17] PROGRESS PVP => stand/order hyena attack Amranu/sizeup Amranu/unwield left/unwield right/wield left 118841/wield right 165602/hellforge 
+invest exploit/doublewhirl Amranu torso left arm expend/engage Amranu/assess Amranu
+[BUNGA 8.17] SINGLE PVP REQUEUED -> FRACTURE MISS - BOTH DOWN
+Your momentum decreases.
+@@@@ @@@@
+@       @
+@@@@    @
+   @    @
+@@@@    @
+
+head       : 57.9% 
+torso      : 76.4% 
+left arm   : 25.2% 
+right arm  : 12.6% 
+left leg   : 38.6% 
+right leg  : 38.6% 
+ 
+[ Amranu ] M: 6 H:5416 (85%) M:3572 (61%)[AST(12) wear(18)]  ( -270m 4% )
+[OUTR]: 1 Magnesium (534)
+You may utilise the tree tattoo again. Tree (13.983)
+You may drink another health or mana elixir. Mana (4.432)
+ 
+[ Amranu ] M: 6 H:5416 (85%) M:3522 (60%)[AST(12) wear(18)] 
+Amranu takes a drink from an oaken vial.
+You touch the tree of life tattoo.
+Your limbs strengthen and you feel stronger.
+[AFF]: Weariness
+You take a drink from a stygian vial.
+Your mind feels stronger and more alert.
+ 
+[ Amranu ] M: 6 H:5416 (85%) M:4450 (76%)[AST(12)]  ( +928m 15% )
+[BUNGA 8.17] NBLA HARD REFRESH 0.0s <= 3.0s -> TT / LA expend | M:6 | Cost:1
+ 
+[ Amranu ] M: 6 H:5416 (85%) M:4450 (76%)[AST(12)] 
+You may eat another plant or mineral. Eat (1.541)
+ 
+[ Amranu ] M: 6 H:5416 (85%) M:4450 (76%)[AST(12)] 
+A daemonic hyena lets loose a wooping cackle as she lunges at Amranu, sinking her fangs into his flesh.
+Amranu points an imperious finger at you.
+[BUNGA 8.17] NBLA DOWN -> TT / LA expend | M:6 | Cost:1
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (magical).
+A dull ache builds behind your eyes.
+You feel a horrifying ripping sensation as Amranu makes a hooking motion in your direction.
+You have recovered equilibrium.
+You have recovered balance on all limbs. | Rib Fractures: 4  -Lowered Sipping/Sensitivity
+[Whirled Morningstar - torso - Amranu][Fractured - Torso] TT: 89%
+[Whirled Morningstar - left arm - Amranu] LA: 37.8%
+[Agony Proc][Exploited Amranu][EXPENDED - Gave - Numbedleftarm - Parry Down]
+[BUNGA 8.17] M6 DOUBLE EXPEND: FLAIL TT asthma relapse setup + FLAIL TT asthma relapse setup | score 286.0 | M:6 | Cost:2
+@  @ @  @
+@  @ @  @
+@@@@ @@@@
+   @    @
+   @    @
+
+head       : 57.9% 
+torso      : 89.0% 
+left arm   : 37.8% 
+right arm  : 12.6% 
+left leg   : 38.6% 
+right leg  : 38.6% 
+ 
+[ Amranu ] M: 6 H:5925 (93%) M:4184 (71%)[AST(12)]  ( +509h 8% -266m 4% )
+Afflictions: Asthma25% Clumsiness✓ Healthleech25% Weariness✓ | Paranoia✓
+[BUNGA 8.17] M6 DOUBLE EXPEND: MS RA weariness/tattoo-down 100% -> WRIST + lethargy + MS RA weariness/tattoo-down 100% -> WRIST + lethargy | score 
+399.0 | M:6 | Cost:2
+A look of extreme focus crosses the face of Amranu.
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[AFF]: Asthma
+You clot your wounds 2 times.
+Afflictions: Asthma25% Clumsiness✓ Healthleech25% Weariness✓
+ 
+[ Amranu ] M: 6 H:6052 (95%) M:4064 (69%) Fully Healed 
+[OUTR]: 1 Aurum (434)
+Amranu points an imperious finger at you.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (physical cutting).
+A dull ache builds behind your eyes.
+You feel a horrifying ripping sensation as Amranu makes a hooking motion in your direction.
+You clot your wounds 2 times.
+ 
+[ Amranu ] M: 6 H:5925 (93%) M:3828 (65%) Fully Healed  ( -236m 4% )
+ 
+[ Amranu ] M: 6 H:5925 (93%) M:3828 (65%) Fully Healed 
+You may eat another plant or mineral. Eat (1.375)
+ 
+[ Amranu ] M: 6 H:5925 (93%) M:3828 (65%) Fully Healed 
+You have recovered equilibrium.
+Amranu points an imperious finger at you.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (magical).
+A dull ache builds behind your eyes.
+You feel a horrifying ripping sensation as Amranu makes a hooking motion in your direction.
+ 
+[ Amranu ] M: 6 H:5798 (91%) M:3712 (63%) Fully Healed 
+You clot your wounds 2 times.
+ 
+[ Amranu ] M: 6 H:5798 (91%) M:3592 (61%) Fully Healed 
+ 
+[ Amranu ] M: 6 H:5798 (91%) M:3592 (61%) Fully Healed 
+Amranu touches a tree of life tattoo.
+Afflictions: Asthma17% Clumsiness58% Healthleech17% Weariness58%
+[BUNGA 8.17] M6 DOUBLE EXPEND: MS RA weariness/tattoo-down 58% -> WRIST + lethargy + MS RA weariness/tattoo-down 58% -> WRIST + lethargy | score 369.8 
+| M:6 | Cost:2
+ 
+[ Amranu ] M: 6 H:5798 (91%) M:3592 (61%) Fully Healed 
+You have recovered balance on all limbs.
+[BUNGA 8.17] prep SMART FLAIL: left leg 38.6 + right leg 38.6 | score 38.6 | M:4 | Cost:0 | Rib Fractures: 5  -Lowered Sipping/Sensitivity
+[Invested Torture]
+[Whirled Morningstar - right arm - Amranu] RA: 25.2%[Tortured - Haemophilia - Amranu][EXPENDED - Gave - Numbedrightarm - Rebounding Down][Fractured -
+ Wrist]
+[Whirled Morningstar - right arm - Amranu] RA: 37.8%[EXPENDED - Gave - Numbedrightarm - Rebounding Down][Fractured - Wrist]
+@  @ @@@@
+@  @ @   
+@@@@ @@@@
+   @ @  @
+   @ @@@@
+
+head       : 57.9% 
+torso      : 89.0% 
+left arm   : 37.8% 
+right arm  : 37.8% 
+left leg   : 38.6% 
+right leg  : 38.6% 
+Afflictions: Asthma17% Clumsiness58% Healthleech17% Weariness✓ | Haemophilia✓
+Amranu eats a ferrum flake.
+[OUTR]: 1 Potash (609)
+You eat a potash crystal.
+You feel your health and mana replenished.
+Afflictions: Asthma17% Clumsiness58% Healthleech17% Weariness✓
+ 
+[ Amranu ] M: 4 H:6306 (99%) M:3909 (66%) Fully Healed  ( +508h 7% +317m 5% )
+[OUTR]: 1 Potash (608)
+Amranu points an imperious finger at you.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (magical).
+A dull ache builds behind your eyes.
+You feel a horrifying ripping sensation as Amranu makes a hooking motion in your direction.
+Dilek flies up from the ground, carried by a pair of eagle's wings that flare with power.
+ 
+[ Amranu ] M: 4 H:6179 (97%) M:3793 (64%) Fully Healed 
+ 
+[ Amranu ] M: 4 H:6179 (97%) M:3793 (64%) Fully Healed 
+You clot your wounds 2 times.
+Dilek removes a pair of eagle's wings.
+ 
+[ Amranu ] M: 4 H:6179 (97%) M:3673 (62%) Fully Healed 
+Amranu whispers something to a Vodun doll of Sprucebruce.
+You take out some salve and quickly rub it on your torso.
+You may drink another health or mana elixir. Mana (4.478)
+ 
+[ Amranu ] M: 4 H:6179 (97%) M:3673 (62%) Fully Healed 
+
+[DEF]: Rebounding
+Amranu takes a drink from an oaken vial.
+You take a drink from a stygian vial.
+Your mind feels stronger and more alert.
+You have recovered equilibrium.
+ 
+[ Amranu ] M: 4 H:6179 (97%) M:4563 (78%) Fully Healed  ( +890m 15% )
+ 
+[ Amranu ] M: 4 H:6179 (97%) M:4563 (78%) Fully Healed 
+Amranu eats a ferrum flake.
+Amranu eats a potash crystal.ILLUSION
+ 
+[ Amranu ] M: 4 H:6179 (97%) M:4513 (77%) Fully Healed 
+
+[DEF]: Rebounding
+You have recovered balance on all limbs.
+[BUNGA 8.17] M6 DOUBLE EXPEND: MS RA weariness/tattoo-down 100% -> WRIST + lethargy + MS RA weariness/tattoo-down 100% -> WRIST + lethargy | score 
+399.0 | M:6 | Cost:2 | Wrist Fractures: 2  -Lethargy | Rib Fractures: 5  -Lowered Sipping/Sensitivity
+[Whirled Flail - left leg - Amranu] LL: 57.9%
+[Whirled Flail - right leg - Amranu] RL: 57.9%[Tormented - healthleach - Amranu]
+Dropped Paralysis Prio
+@@@@ @@@@
+   @    @
+@@@@ @@@@
+   @ @   
+@@@@ @@@@
+
+head       : 57.9% 
+torso      : 89.0% 
+left arm   : 37.8% 
+right arm  : 37.8% 
+left leg   : 57.9% 
+right leg  : 57.9% 
+Afflictions: Asthma17% Clumsiness58% Healthleech✓ Weariness✓
+(Smoked - Defense - Rebounding)
+ 
+[ Amranu ] M: 6 H:6179 (97%) M:4363 (74%) Fully Healed 
+As all four of your limbs break, pain overwhelms you and you wonder what you've done to deserve such a fate.
+[AFF]: Brokenleftarm
+[AFF]: Brokenleftleg
+[AFF]: Brokenrightarm
+[AFF]: Brokenrightleg
+You lose purchase on a phantom harp seal.
+[AFF]: Prone
+
+Restored Paralysis Prio
+You have recovered equilibrium.
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:4363 (74%)[rl1(6) PR(2) ra1(9) la1(5) ll1(6)]  ( +182h 2% )
+A daemonic hyena snarls as she hurls herself at Amranu, raking her claws across his face.
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:4363 (74%)[rl1(6) PR(2) ra1(9) la1(5) ll1(6)] 
+A surge of power runs from your weapon into your arm, driving out weakness.
+The bones in your left leg mend.
+[AFF]: Brokenleftleg[Fractured - Wrist]
+Afflictions: Asthma17% Clumsiness58% Healthleech✓ Weariness✓ | Lethargy✓
+Amranu eats a ferrum flake.
+Afflictions: Asthma17% Clumsiness58% Healthleech✓ Weariness✓
+Your right leg is suddenly mangled nearly beyond repair, and pain erupts up and down the length of it.
+[AFF]: Damagedrightleg
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:4363 (74%)[RL2(10) PR(2) ra1(9) la1(5)] 
+You have recovered balance on all limbs.
+The topical remedy dissolves into your skin with no effect.
+You may apply another salve to yourself. Torso (3.96)
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:4363 (74%)[RL2(10) PR(2) ra1(9) la1(5)] 
+Dilek departs to the southeast, leaving a blaze of heated air in his wake.
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:4363 (74%)[RL2(10) PR(2) ra1(9) la1(5)] 
+You take out some salve and quickly rub it on your arms.
+The bones in your left arm mend.
+[AFF]: Brokenleftarm
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:4363 (74%)[RL2(10) PR(2) ra1(9)] 
+You may drink another health or mana elixir. Mana (4.468)
+You may eat another bit of irid moss or potash.
+Amranu takes a drink from an oaken vial.
+You take a drink from a stygian vial.
+Your mind feels stronger and more alert.
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:5489 (93%)[RL2(10) PR(2) ra1(9)]  ( +1126m 19% )
+You may apply another salve to yourself. Arms (0.877)
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:5489 (93%)[RL2(10) PR(2) ra1(9)] 
+You take out some salve and quickly rub it on your arms.
+The bones in your right arm mend.
+[AFF]: Brokenrightarm
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:5489 (93%)[RL2(10) PR(2)] 
+A daemonic hyena lets loose a wooping cackle as she lunges at Amranu, sinking her fangs into his flesh.
+Your left leg is suddenly mangled nearly beyond repair, and pain erupts up and down the length of it.
+[AFF]: Damagedleftleg
+[AFF]: Brokenleftleg
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:5439 (93%)[RL2(10) PR(2) LL2(10)] 
+You may apply another salve to yourself. Arms (0.791)
+You take out some salve and quickly rub it on your legs.
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:5439 (93%)[RL2(10) PR(2) LL2(10)] 
+ 
+[ Amranu ] M: 6 H:6361 (100%) M:5439 (93%)[RL2(10) PR(2) LL2(10)] 
+Amranu eats a potash crystal.
+Your momentum decreases.
+ 
+[ Amranu ] M: 5 H:6361 (100%) M:5439 (93%)[RL2(10) PR(2) LL2(10)] 
+You have earned 100 renown for being an active position holder in your organizations.
+With the completion of your adventure, you feel your renown grow to new heights! (You gain 100 Renown.)
+ 
+[ Amranu ] M: 5 H:6361 (100%) M:5439 (93%)[RL2(10) PR(2) LL2(10)] 
+ 
+[ Amranu ] M: 5 H:6361 (100%) M:5439 (93%)[RL2(10) PR(2) LL2(10)] 
+Amranu points an imperious finger at you.
+[BUNGA 8.17] NBLA HARD REFRESH 3.0s <= 3.0s -> TT / LA expend | M:5 | Cost:1
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (magical).
+A dull ache builds behind your eyes.
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+You clot your wounds 2 times.
+ 
+[ Amranu ] M: 5 H:6234 (98%) M:5203 (88%)[RL2(10) PR(2) LL2(10)]  ( -236m 4% )
+ 
+[ Amranu ] M: 5 H:6234 (98%) M:5203 (88%)[RL2(10) PR(2) LL2(10)] 
+[OUTR]: 1 Magnesium (533)[Fractured - Wrist]
+Afflictions: Asthma17% Clumsiness58% Healthleech✓ Weariness✓ | Lethargy✓
+[BUNGA 8.17] NBLA HARD REFRESH 2.0s <= 3.0s -> TT / LA expend | M:5 | Cost:1
+Amranu eats a ferrum flake.
+Afflictions: Asthma17% Clumsiness58% Healthleech✓ Weariness✓
+A daemonic hyena snarls as she hurls herself at Amranu, raking her claws across his face.
+ 
+[ Amranu ] M: 5 H:6234 (98%) M:5203 (88%)[RL2(10) PR(2) LL2(10)] 
+ 
+[ Amranu ] M: 5 H:6234 (98%) M:5203 (88%)[RL2(10) PR(2) LL2(10)] 
+Amranu points an imperious finger at you.
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (physical blunt).
+A dull ache builds behind your eyes.
+You clot your wounds 2 times.
+ 
+[ Amranu ] M: 5 H:6107 (96%) M:4967 (84%)[PAR(5) RL2(10) PR(2) LL2(10)]  ( -236m 4% )
+You may drink another health or mana elixir. Mana (4.408)
+ 
+[ Amranu ] M: 5 H:6107 (96%) M:4967 (84%)[PAR(5) RL2(10) PR(2) LL2(10)] 
+ 
+[ Amranu ] M: 5 H:6107 (96%) M:4967 (84%)[PAR(5) RL2(10) PR(2) LL2(10)] 
+Amranu takes a drink from an oaken vial.
+[BUNGA 8.17] NBLA HARD REFRESH 1.0s <= 3.0s -> TT / LA expend | M:5 | Cost:1
+
+[DEF]: Rebounding
+ 
+[ Amranu ] M: 5 H:6107 (96%) M:4967 (84%)[PAR(5) RL2(10) PR(2) LL2(10)] 
+You may eat another plant or mineral. Eat (1.598)
+You may utilise the tree tattoo again. Tree (14.039)
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+ 
+[ Amranu ] M: 5 H:6107 (96%) M:4967 (84%)[RL2(10) PR(2) LL2(10)] 
+[OUTR]: 1 Magnesium (532)
+Amranu points an imperious finger at you.
+[AFF]: Weariness
+Your limbs grow heavy and you groan feebly.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (magical).
+A dull ache builds behind your eyes.
+The lips of Amranu turn up in a sinister smile as he gestures deliberately in your direction.
+ 
+[ Amranu ] M: 5 H:5980 (94%) M:4851 (82%)[wear(18) RL2(10) PR(2) LL2(10)] 
+You clot your wounds 2 times.
+Your left leg feels stronger and healthier.
+[AFF]: Damagedleftleg
+You may apply another salve to yourself. Legs (3.942)
+You take out some salve and quickly rub it on your legs.
+The bones in your left leg mend.
+[AFF]: Brokenleftleg
+You touch the tree of life tattoo.
+Your limbs strengthen and you feel stronger.
+[AFF]: Weariness
+ 
+[ Amranu ] M: 5 H:5980 (94%) M:4731 (80%)[RL2(10) PR(2)] 
+You may eat another plant or mineral. Eat (1.487)
+You may apply another salve to yourself. Legs (0.954)
+You take out some salve and quickly rub it on your legs.
+ 
+[ Amranu ] M: 5 H:5980 (94%) M:4681 (80%)[RL2(10) PR(2)] 
+ 
+[ Amranu ] M: 5 H:5980 (94%) M:4681 (80%)[RL2(10) PR(2)] 
+
+[BUNGA 8.17] NBLA DOWN -> TT / LA expend | M:5 | Cost:1
+Your momentum decreases.
+Amranu gestures imperiously at you.
+[AFF]: Impatience
+You shuffle your feet noisily, suddenly bored.
+[AFF]: Anorexia
+The idea of eating or drinking is repulsive to you.
+The insidious power saps at your physical and mental reserves.
+Health lost: 254 (physical blunt).
+A dull ache builds behind your eyes.
+ 
+[ Amranu ] M: 4 H:5726 (90%) M:4448 (76%)[IMP(9) ANO(4) RL2(10) PR(2)]  ( -254h 3% -233m 3% )
+ 
+[ Amranu ] M: 4 H:5726 (90%) M:4448 (76%)[IMP(9) ANO(4) RL2(10) PR(2)] 
+A daemonic hyena lets loose a wooping cackle as she lunges at Amranu, sinking her fangs into his flesh.
+You clot your wounds 4 times.
+ 
+[ Amranu ] M: 4 H:5726 (90%) M:4208 (71%)[IMP(9) ANO(4) RL2(10) PR(2)]  ( -240m 4% )
+ 
+[ Amranu ] M: 4 H:5726 (90%) M:4208 (71%)[IMP(9) ANO(4) RL2(10) PR(2)] 
+Horror overcomes you as you realise that the curse of weariness has manifested upon you once again.
+[AFF]: Weariness
+Your limbs grow heavy and you groan feebly.[Fractured - Wrist]
+Afflictions: Asthma17% Clumsiness58% Healthleech✓ Weariness✓ | Lethargy✓
+Amranu touches a tree of life tattoo.
+Amranu eats a ferrum flake.
+Amranu takes a long drag off his pipe.
+Amranu eats a potash crystal.ILLUSION
+Afflictions: Clumsiness42% Healthleech63% Weariness63%
+ 
+[ Amranu ] M: 4 H:6044 (95%) M:4208 (71%)[IMP(9) wear(18) RL2(10) ANO(4) PR(2)]  ( +318h 4% )
+
+[DEF]: Fangbarrier
+Amranu points an imperious finger at you.
+[AFF]: Asthma
+You feel a tightening sensation grow in your lungs.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (raw).
+A dull ache builds behind your eyes.
+You feel a sharp pain in your torso, followed by a warm sensation in your veins.
+[AFF]: Slickness
+The protective covering coating your skin sloughs off.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+The doll of you (made by Amranu) no longer exists.
+Amranu takes a drink from an oaken vial.
+You clot your wounds 2 times.
+ 
+[ Amranu ] M: 4 H:5917 (93%) M:3972 (67%)[IMP(9) AST(12) wear(18) SLCK(16) RL2(10) ANO(4) PR(2)]  ( -236m 4% )
+ 
+[ Amranu ] M: 4 H:5917 (93%) M:3972 (67%)[IMP(9) AST(12) wear(18) SLCK(16) RL2(10) ANO(4) PR(2)] 
+A daemonic hyena lets loose a wooping cackle as she lunges at Amranu, sinking her fangs into his flesh.
+Amranu points an imperious finger at you.
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (raw).
+A dull ache builds behind your eyes.
+ 
+[ Amranu ] M: 4 H:5790 (91%) M:3856 (65%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) RL2(10) ANO(4) PR(2)] 
+Your right leg feels stronger and healthier.
+[AFF]: Damagedrightleg
+You may apply another salve to yourself. Legs (4.031)
+ 
+[ Amranu ] M: 4 H:5790 (91%) M:3856 (65%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) rl1(6) ANO(4) PR(2)] 
+You are:
+blind.
+deaf.
+afflicted by a crippled right leg.
+impatient.
+anorexic.
+wearied in body.
+afflicted by horrible asthma.
+extremely oily.
+paralysed.
+bleeding for 40 health.
+sprawled on the ground.
+ 
+[ Amranu ] M: 4 H:5790 (91%) M:3856 (65%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) rl1(6) ANO(4) PR(2)] 
+You clot your wounds 2 times.
+ 
+[ Amranu ] M: 4 H:5790 (91%) M:3686 (63%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) rl1(6) ANO(4) PR(2)]  ( -170m 2% )
+You have recovered equilibrium.
+ 
+[ Amranu ] M: 4 H:5790 (91%) M:3686 (63%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) rl1(6) ANO(4) PR(2)] 
+Amranu gestures imperiously at you.
+[AFF]: Haemophilia
+You sense a subtle change deep within.
+The insidious power saps at your physical and mental reserves.
+Health lost: 254 (physical blunt).
+A dull ache builds behind your eyes.
+ 
+[ Amranu ] M: 4 H:5536 (87%) M:3453 (59%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)]  ( -254h 3% -233m 3% )
+ 
+[ Amranu ] M: 4 H:5536 (87%) M:3453 (59%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] [Fractured - Wrist]
+Your momentum decreases.
+Afflictions: Clumsiness42% Healthleech63% Weariness63% | Lethargy✓
+Amranu eats a ferrum flake.
+ 
+[ Amranu ] M: 3 H:5536 (87%) M:3453 (59%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+Afflictions: Clumsiness42% Healthleech63% Weariness63%
+ 
+[ Amranu ] M: 3 H:5536 (87%) M:3453 (59%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+A surge of power runs from your weapon into your arm, driving out weakness.
+Mercifully, the voyria venom has been cleansed from your body.
+[AFF]: Voyria
+A daemonic hyena lets loose a wooping cackle as she lunges at Amranu, sinking her fangs into his flesh.
+The kola defence of Amranu is torn to tatters beneath her jaws.
+Amranu eats a kola nut.ILLUSION
+ 
+[ Amranu ] M: 3 H:5663 (89%) M:3453 (59%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+Harran flies up from the ground, carried by a pair of eagle's wings that flare with power.
+ 
+[ Amranu ] M: 3 H:5663 (89%) M:3453 (59%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+ 
+[ Amranu ] M: 3 H:5663 (89%) M:3453 (59%)[IMP(9) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+Amranu takes a drink from an oaken vial.
+Amranu points an imperious finger at you.
+[AFF]: Stupidity
+Hmmmm. Why must everything be so difficult to figure out?
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (raw).
+A dull ache builds behind your eyes.
+As Amranu gestures toward you, lines of sharp pain slash across your skin.
+Amranu eats a potash crystal.
+ 
+[ Amranu ] M: 3 H:5536 (87%) M:3337 (57%)[IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+You say, "Nice."
+ 
+[ Amranu ] M: 3 H:5536 (87%) M:3337 (57%)[IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+Health lost: 379 (raw).
+You bleed 379 health.
+ ----------------------------------------------------------- 
+|     YOU ARE BLEEDING - 379! | YOU ARE BLEEDING - 379!     |
+ ----------------------------------------------------------- 
+ 
+[ Amranu ] M: 3 H:5157 (81%) M:3337 (57%)[IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)]  ( -379h 5% ) (379B)
+Amranu gestures imperiously at you.
+[AFF]: Dizziness
+Your mind swims as dizziness overtakes you.
+[AFF]: Epilepsy
+Your nerves feel suddenly jangled.
+The insidious power saps at your physical and mental reserves.
+Health lost: 254 (physical cutting).
+A dull ache builds behind your eyes.
+ 
+[ Amranu ] M: 3 H:4903 (77%) M:3104 (53%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)]  ( -254h 3% -
+233m 3% ) (459B)
+ 
+[ Amranu ] M: 3 H:4903 (77%) M:3104 (53%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+There is no need to predict that affliction - you know you have it already.
+There is no need to predict that affliction - you know you have it already.
+ 
+[ Amranu ] M: 3 H:4903 (77%) M:3054 (52%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+There is no need to predict that affliction - you know you have it already.
+ 
+[ Amranu ] M: 3 H:4903 (77%) M:3054 (52%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] [Fractured -
+ Wrist]
+Amranu eats a ferrum flake.
+ 
+[ Amranu ] M: 3 H:4903 (77%) M:3054 (52%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+A daemonic hyena snarls as she hurls herself at Amranu, raking her claws across his face.
+ 
+[ Amranu ] M: 3 H:4903 (77%) M:3054 (52%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+You suddenly perceive the vague outline of an aura of rebounding around Amranu.
+[BUNGA 8.17] HARD DEFENCE -> FRACTURE | Rebound:true Shield:false | M:3 | Cost:0
+ 
+[ Amranu ] M: 3 H:4903 (77%) M:3054 (52%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+
+[BUNGA 8.17] HARD DEFENCE -> FRACTURE | Rebound:true Shield:false | M:3 | Cost:0
+[BUNGA 8.17] PVP ALIAS => stand/order hyena attack Amranu/sizeup Amranu/unwield left/unwield right/wield left 118841/wield right 165602/fracture 
+Amranu/engage Amranu/assess 
+Amranu
+[BUNGA 8.17] PVP rebuilt + FORCED alias + freestand requeued
+ 
+[ Amranu ] M: 3 H:4903 (77%) M:3054 (52%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+Your momentum decreases.
+
+[DEF]: Deafness
+Amranu's aura of weapons rebounding disappears.
+[BUNGA 8.17] REBOUND DOWN -> KILL PATH NOW
+[BUNGA 8.17] NBLA DOWN -> TT / LA expend | M:2 | Cost:1
+[BUNGA 8.17] PROGRESS PVP => stand/order hyena attack Amranu/sizeup Amranu/unwield left/unwield right/wield left 118841/wield right 165602/hellforge 
+invest exploit/doublewhirl Amranu torso left arm expend/engage Amranu/assess Amranu
+[BUNGA 8.17] SINGLE PVP REQUEUED -> REBOUND DOWN
+Amranu points an imperious finger at you.
+Your hearing is suddenly restored.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (magical).
+A dull ache builds behind your eyes.
+ 
+[ Amranu ] M: 2 H:4776 (75%) M:2938 (50%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+Amranu takes a long drag off his pipe.
+ 
+[ Amranu ] M: 2 H:4776 (75%) M:2938 (50%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+ 
+[ Amranu ] M: 2 H:4776 (75%) M:2938 (50%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)] 
+There is no need to predict that affliction - you know you have it already.
+Amranu takes a drink from an oaken vial.
+ 
+[ Amranu ] M: 2 H:5094 (80%) M:2938 (50%)[dizz(21) epi(21) IMP(9) STUP(21) AST(12) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) rl1(6)]  ( +318h 4% ) 
+(499B)
+Amranu gestures imperiously at you.
+[AFF]: Sensitivity
+A prickly, stinging sensation spreads through your body.
+[AFF]: Dementia
+You look about yourself, frenzied and wild-eyed.
+The insidious power saps at your physical and mental reserves.
+Health lost: 254 (asphyxiation).
+A dull ache builds behind your eyes.
+ 
+[ Amranu ] M: 2 H:4840 (76%) M:2705 (46%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) 
+rl1(6)]  ( -254h 3% -233m 3% ) (579B)
+ 
+[ Amranu ] M: 2 H:4840 (76%) M:2705 (46%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) 
+rl1(6)] 
+You burp obscenely.
+You hug yourself compassionately.
+A daemonic hyena snarls as she hurls herself at Amranu, raking her claws across his face.
+ 
+[ Amranu ] M: 2 H:4840 (76%) M:2705 (46%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) 
+rl1(6)] 
+There is no need to predict that affliction - you know you have it already.
+ 
+[ Amranu ] M: 2 H:4840 (76%) M:2705 (46%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) 
+rl1(6)] 
+There is no need to predict that affliction - you know you have it already.
+ 
+[ Amranu ] M: 2 H:4840 (76%) M:2705 (46%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) 
+rl1(6)] 
+You say, "Thats rude."
+ 
+[ Amranu ] M: 2 H:4840 (76%) M:2705 (46%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) 
+rl1(6)] 
+You may utilise the tree tattoo again. Tree (14.095)
+ 
+[ Amranu ] M: 2 H:4840 (76%) M:2705 (46%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) 
+rl1(6)] [Fractured - Wrist]
+ 
+[ Amranu ] M: 2 H:4840 (76%) M:2705 (46%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) 
+rl1(6)] 
+Afflictions: Clumsiness42% Healthleech63% Weariness63% | Lethargy✓
+Amranu eats a ferrum flake.
+Amranu eats a potash crystal.ILLUSION
+Afflictions: Clumsiness42% Healthleech63% Weariness63%
+Health lost: 579 (raw).
+You bleed 579 health.
+ ----------------------------------------------------------- 
+|     YOU ARE BLEEDING - 579! | YOU ARE BLEEDING - 579!     |
+ ----------------------------------------------------------- 
+ 
+[ Amranu ] M: 2 H:4261 (66%) M:2705 (46%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) haem(8) ANO(4) PR(2) 
+rl1(6)]  ( -579h 9% ) (579B)
+Amranu points an imperious finger at you.
+[AFF]: Addiction
+You feel a terrible hunger grow within you.
+The insidious power saps at your physical and mental reserves.
+Health lost: 127 (magical).
+A dull ache builds behind your eyes.
+ 
+[ Amranu ] M: 2 H:4134 (64%) M:2539 (43%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) ADD(17) haem(8) ANO(4) 
+PR(2) rl1(6)]  ( -166m 2% ) (619B)
+ 
+[ Amranu ] M: 2 H:4134 (64%) M:2539 (43%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) ADD(17) haem(8) ANO(4) 
+PR(2) rl1(6)] 
+Frosty scales scatter around Harran as he leaves to the southwest.
+ 
+[ Amranu ] M: 2 H:4134 (64%) M:2539 (43%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) ADD(17) haem(8) ANO(4) 
+PR(2) rl1(6)] 
+There is no need to predict that affliction - you know you have it already.
+Your momentum decreases.
+ 
+[ Amranu ] M: 1 H:4134 (64%) M:2539 (43%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) ADD(17) haem(8) ANO(4) 
+PR(2) rl1(6)] 
+Amranu touches a tree of life tattoo.
+ 
+[ Amranu ] M: 1 H:4134 (64%) M:2539 (43%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) ADD(17) haem(8) ANO(4) 
+PR(2) rl1(6)] 
+Afflictions: Clumsiness21% Healthleech23% Weariness23%
+A daemonic hyena snarls as she hurls herself at Amranu, raking her claws across his face.
+ 
+[ Amranu ] M: 1 H:4134 (64%) M:2539 (43%)[dem(21) dizz(21) epi(21) IMP(9) STUP(21) AST(12) SENS(18) wear(18) PAR(5) SLCK(16) ADD(17) haem(8) ANO(4) 
+PR(2) rl1(6)] 
+
+[DEF]: Electricresist
+[DEF]: Fireresist
+[DEF]: Cloak
+[DEF]: Kola
+[DEF]: Insomnia
+[DEF]: Levitating
+[DEF]: Resistance
+[DEF]: Weathering
+[DEF]: Coldresist
+[DEF]: Magicresist
+[DEF]: Deathsight
+[DEF]: Gripping
+[DEF]: Mindseye
+[DEF]: Rebounding
+[DEF]: Blindness
+[DEF]: Starburst
+
+Amranu's eyes flutter and close as he begins to rock back and forth, chanting ominously under his breath.
+With an outward gesture, Amranu opens his eyes and glares fiercely at you. Face contorting to a grimace, he raises an imperious finger and points it
+directly at your forehead, uttering one final word: "Tzantza."
+You feel an immense amount of pressure building upon your cranium as the skin encasing it hardens and tightens, squeezing all rational thought from
+your weakened mind. You give a guttural choke and stagger as your tongue becomes a leathery obstacle, snaking down your throat like a dessicated 
+tentacle. A final explosion of pain wracks your body, as with a dull "crack", your skull splinters, its shards embedding themselves within your brain.
+You drop back and ease the engagement.
+You have been slain by Amranu.
+ 

@@ -1,0 +1,87 @@
+9.83 Shipfitting
+
+       PREV |                                                   | NEXT
+       9.82 | Remedies                               Toxicology | 9.84
+
+See also HELP SHIP EQUIPMENT and HELP SHIP TYPES
+
+While the construction of ships is the province of a shipwright, it is the Shipfitting expert who transforms a generic, bog-standard craft into a truly inspiring vessel worthy of the most fearsome pirate captains or magnanimous mariners.
+
+The skill of Shipfitting concerns itself with all manner of ship-related improvements, whether it be the creation and manipulation of various naval equipment and weapons, girding the vessel against the horrors of the deep, or even decorating the hull and sails in a colourful shades. Transcendent shipfitters can even deconstruct entire ships!
+
+To become a professional shipfitter, you must be trained by one of the ship commissioners found around the world.
+
+You must be above level 10 to access the shipfitting tradeskill.
+
+GAINING THE SHIPFITTING SKILL
+   - Make sure you have a tradeskill slot empty
+   - TRADESKILLS will show your tradeskill slots
+   - SCORE LICENSES will show how many slots you have in full.
+   - Visit Amarisse, Secretary of the Crafting Council
+   - ASK AMARISSE GAIN SHIPFITTING.
+
+Shipfitters will need to visit Maelstrom and purchase a toolbox before they
+can begin work.
+
+A shipfitter will also need SHIPFIT permissions before they can make changes
+aboard a vessel.
+
+Ship Commodities
+-----------------
+1 Shipcloth - 50 cloth
+1 Shipiron  - 50 iron + 10 steel
+1 Shipwood  - 50 wood + 10 iron
+1 Shiplines - 50 rope + 10 iron
+1 Pitch     - 50 wood + 10 animal fat
+
+Ship Equipment - Costs and Keywords
+------------------------------------
+
+Bait Tank              - baittank
+   40 shipiron + 5 pitch
+Beacon of Iocolas      - beacon
+   20 shipiron + 50 goldbar + 50 stone
+Captain's Trunk        - trunk
+    5 shipwood + 5 shipiron
+Cartographers Desk     - standard_desk
+    5 shipwood + 5 shipiron
+*Cartographers Desk (L) - large_desk
+    15 shipwood and 15 shipiron
+Diving Bell            - bell
+    20 shipwood + 10 shiplines + 10 pitch
+Leadline               - leadline
+    10 leather + 40 rope
+Ship's Axe             - shipaxe
+    15 wood + 15 iron
+Mariner's Sextant      - sextant
+    15 shipiron
+Salvage crane          - salvagecrane
+    15 shipwood + 15 shipiron + 10 shiplines
+*Multipurpose crane     - dredgecrane
+    20 shipwood + 25 shipiron + 15 shiplines
+Emergency Buoy         - buoy
+    3 shipcloth + 3 shiplines
+Wooden float           - float
+    3 shipwood + 3 shiplines
+Loudhailer             - loudhailer
+    10 wood + 5 cloth
+
+* These are both possible to have made alone, or can be upgraded from the
+  version above for the difference in ship commodities.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Preparation         Prepare commodities for maritime use.
+Equipment           Construction of ship equipment.
+Weapons             Construction of ship weapons.
+Relocation          Movement of equipment and weapons.
+Dismantle           Break down ship weapons and equipment.
+Flair               Aesthetic ship customisation.
+Restoration         Restore a ship to its original state.
+Scrimshaw           Turn their loss into your gain.
+Girding             Disguise your ship from seamonsters.
+Deconstruction      Dismantle an entire ship.
+
+
+       PREV |                                                   | NEXT
+       9.82 | Remedies                               Toxicology | 9.84

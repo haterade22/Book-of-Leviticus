@@ -1,0 +1,129 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Runewarden",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 6,
+    "MEDIUM": 1,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/011_Knight_DWC_Class_Grab.lua:43",
+      "row": 28
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 34
+     },
+     {
+      "ability": "Sketch",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/runelore_sketch_1133.txt:1",
+      "row": 385
+     }
+    ],
+    "votes": {
+     "Apostate": 0.25,
+     "Bard": 0.25,
+     "Druid": 0.17,
+     "Magi": 0.67,
+     "Runewarden": 2.85,
+     "Shaman": 0.25
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 16,
+   "name": "Sjeng",
+   "on_us": 9
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 6,
+  "MEDIUM": 1,
+  "UNKNOWN": 9,
+  "chat": 1,
+  "generic": 38
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_claes_runewarden-vs-runewarden_win_J7Xnr_Jg.txt",
+ "logger": "Claes",
+ "logger_check": null,
+ "main_attacker": "Sjeng",
+ "sha1": "11b36410eee8d2502625355cca321335410a17cd",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    67,
+    71,
+    137
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    141,
+    187
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    25
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    186
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    303
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    423
+   ]
+  }
+ ],
+ "lines": [
+  [25, "Sjeng", "UNKNOWN", []],
+  [28, "Sjeng", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [29, "Sjeng", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [34, "Sjeng", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [67, "Sjeng", "UNKNOWN", []],
+  [71, "Sjeng", "UNKNOWN", []],
+  [137, "Sjeng", "UNKNOWN", []],
+  [141, "Sjeng", "UNKNOWN", []],
+  [186, "Sjeng", "UNKNOWN", []],
+  [187, "Sjeng", "UNKNOWN", []],
+  [219, "Sjeng", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [303, "Sjeng", "UNKNOWN", []],
+  [385, "Sjeng", "LOW", ["NAME Runewarden/Sketch"]],
+  [400, "Sjeng", "LOW", ["NAME Runewarden/Dagaz", "NAME Bard/Flourish", "NAME Runewarden/Sketch"]],
+  [401, "Sjeng", "LOW", ["NAME Magi/Breath"]],
+  [423, "Sjeng", "UNKNOWN", []]
+ ]
+}

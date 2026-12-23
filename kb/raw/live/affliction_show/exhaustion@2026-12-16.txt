@@ -1,0 +1,14 @@
+# affliction show exhaustion  (2026-12-16, about 19:00-20:30 Central, through Mudlet's MCP; PARTIAL CAPTURE: the record's last line (CadmusCurse) was not captured, nor any wrapped continuation line that is not shown)
+Affliction:         Exhaustion
+Diagnose:           suffering from $(type$) stacks of exhaustion.
+Afflicted msg:      A bone-deep exhaustion settles over you.
+Cured msg:          Your shoulders grow lighter as the exhaustion weighing upon you lifts entirely.
+Cure(s):            Time
+Description:        Exhaustion decreases your critical strike chance, stacking up to ten times and fading entirely after
+a duration. It cannot be cured by curatives, but can be mitigated via random and passive cures.
+NoRandomCure:       No
+WhisperingMadness:  No
+Enlighten:          No
+Tzantza:            No
+Accentato:          No
+Default time:       30 seconds

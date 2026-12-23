@@ -1,0 +1,16 @@
+# classlead show 405  (2026-12-17T05:38:52Z)
+Report #405
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       :                Ability     : Hippo
+-------------------------------------------------------------------------------
+Problem:
+The hippo legenddeck card in its current form is overtuned. It's only feasibly countered by having other people blocking or walls, the former of which isn't possible without being in a group, and the latter of which is not always feasible to maintain or establish before the hippo card is used. These issues also extend to world games, such as egghunts, with potentially sever consequences.
+-------------------------------------------------------------------------------
+Solution #1:
+Hippo card now strips mass on the target for 5 seconds, and it can't be re-applied through salve or re-wearing a shackle. This will still allow plays to be made involving moving people around, but it would give the target a chance to respond because the user is off balancing from drawing it, or would require coordinating with the user's teammates. It would be still be very powerful but would add a layer of team coordination and allow for a chance for counterplay.
+Solution #2:
+Hippo card now causes the user and an adjacent target to swap places after a hard channel of 3 seconds with a message visible in both rooms. This would be blocked by walls. This would likely be the strongest of all the solutions so could implement additonal things that stop it such as blocking. But the delay would allow time to try to counter it.
+Solution #3:
+Hippo card function remains the same but now has a hard channel of 3 seconds before it activates, with a room wide message of who the target is. This would give people a chance to try to counter, escape, or hinder the user.
+-------------------------------------------------------------------------------

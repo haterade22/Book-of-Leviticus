@@ -1,0 +1,108 @@
+-- The maintainer's Runewarden wade, 2026-12-21, one ripple with Blazing, Dreambound and Famine, v4.7.776 loaded. OURS.
+-- The hunger, food and STAT rows of the raw wade record (10:49:27 to 10:55:25), verbatim and complete for these patterns; `>` is a
+-- command that went out, `|` a line of the game. Eats without a `> eat` row were typed by the maintainer (an alias or a trigger).
+10:49:27.878 > probe horn
+10:49:28.085 > probe horn
+10:49:28.085 | | Hunger  : reasonably full                    Sobriety : completely sober    |
+10:49:29.022 > probe horn
+10:49:34.987 | Hunger gnaws at your gut.
+10:49:35.101 | | Hunger  : not hungry                         Sobriety : completely sober    |
+10:49:35.147 | | Hunger  : not hungry                         Sobriety : completely sober    |
+10:49:37.589 | Hunger gnaws at your gut.
+10:49:41.668 | Hunger gnaws at your gut.
+10:49:52.400 | Hunger gnaws at your gut.
+10:49:59.595 | Hunger gnaws at your gut.
+10:50:03.686 | Hunger gnaws at your gut.
+10:50:19.152 | | Hunger  : feeling a bit peckish              Sobriety : completely sober    |
+10:50:35.557 | Hunger gnaws at your gut.
+10:50:35.667 | | Hunger  : feeling a bit peckish              Sobriety : completely sober    |
+10:50:38.776 | Hunger gnaws at your gut.
+10:50:41.706 | Hunger gnaws at your gut.
+10:50:45.751 | Hunger gnaws at your gut.
+10:50:45.751 | Your stomach notifies you that it is beginning to feel hungry. Perhaps you should find yourself some food.
+10:50:52.693 > probe horn
+10:51:00.209 | Hunger gnaws at your gut.
+10:51:00.209 | Your need for sustenance is becoming serious. You must find food soon or you will begin to suffer harm.
+10:51:19.251 | | Hunger  : weak from hunger                   Sobriety : completely sober    |
+10:51:19.956 > eat 324840
+10:51:20.015 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:51:24.041 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:51:26.539 | Hunger gnaws at your gut.
+10:51:28.517 | Hunger gnaws at your gut.
+10:51:30.646 | Hunger gnaws at your gut.
+10:51:30.731 | | Hunger  : weak from hunger                   Sobriety : completely sober    |
+10:51:31.274 > eat 327513
+10:51:31.348 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:51:32.729 | Hunger gnaws at your gut.
+10:51:35.420 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:51:45.329 | Hunger gnaws at your gut.
+10:51:45.532 > eat 340518
+10:51:45.596 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:51:47.051 | Hunger gnaws at your gut.
+10:51:47.053 | Hunger gnaws at your gut.
+10:51:49.145 | Hunger gnaws at your gut.
+10:51:49.506 | Hunger gnaws at your gut.
+10:51:49.659 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:51:49.933 | Hunger gnaws at your gut.
+10:51:51.604 | Hunger gnaws at your gut.
+10:51:57.709 | Hunger gnaws at your gut.
+10:51:59.717 | Hunger gnaws at your gut.
+10:52:13.498 | Hunger gnaws at your gut.
+10:52:13.580 | | Hunger  : feeling a bit peckish              Sobriety : completely sober    |
+10:52:13.628 | | Hunger  : feeling a bit peckish              Sobriety : completely sober    |
+10:52:15.614 | Hunger gnaws at your gut.
+10:52:17.797 > eat 340967
+10:52:17.922 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:52:21.960 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:52:25.776 | Hunger gnaws at your gut.
+10:52:47.517 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:52:50.992 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:52:51.520 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:52:54.290 | | Hunger  : utterly satiated                   Sobriety : completely sober    |
+10:52:54.921 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:52:56.801 | Hunger gnaws at your gut.
+10:52:56.879 | | Hunger  : utterly satiated                   Sobriety : completely sober    |
+10:52:58.785 | Hunger gnaws at your gut.
+10:53:21.638 | Hunger gnaws at your gut.
+10:53:25.387 | Hunger gnaws at your gut.
+10:53:25.389 | Hunger gnaws at your gut.
+10:53:34.826 | Hunger gnaws at your gut.
+10:53:34.903 > probe horn
+10:53:34.903 | | Hunger  : not hungry                         Sobriety : completely sober    |
+10:53:41.076 > probe horn
+10:53:41.077 | | Hunger  : not hungry                         Sobriety : completely sober    |
+10:53:47.138 > probe horn
+10:53:47.138 | | Hunger  : not hungry                         Sobriety : completely sober    |
+10:53:53.237 | | Hunger  : not hungry                         Sobriety : completely sober    |
+10:53:54.598 | Hunger gnaws at your gut.
+10:53:57.254 | Hunger gnaws at your gut.
+10:54:24.021 | Hunger gnaws at your gut.
+10:54:24.129 | | Hunger  : feeling a bit peckish              Sobriety : completely sober    |
+10:54:26.260 > eat 344871
+10:54:26.316 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:54:30.394 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:54:41.375 | Hunger gnaws at your gut.
+10:54:41.377 | Hunger gnaws at your gut.
+10:54:44.957 | Hunger gnaws at your gut.
+10:54:44.958 | Hunger gnaws at your gut.
+10:54:44.960 | Hunger gnaws at your gut.
+10:54:47.045 | Hunger gnaws at your gut.
+10:54:47.589 > eat 345083
+10:54:47.645 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:54:51.694 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:54:53.064 | Hunger gnaws at your gut.
+10:54:58.142 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:54:59.375 | Hunger gnaws at your gut.
+10:55:01.601 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:55:02.085 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:55:03.834 > eat 349372
+10:55:03.899 | You take up the roasted python and place the majority of its length in your mouth, biting off the first half.
+10:55:04.492 | | Hunger  : utterly satiated                   Sobriety : completely sober    |
+10:55:05.628 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:55:07.938 | You expertly rip apart the rest of the roasted python and stuff the rest into your mouth, savouring the spices and devouring all that is left.
+10:55:12.884 > probe horn
+10:55:12.962 > probe horn
+10:55:14.690 > probe horn
+10:55:20.765 | | Hunger  : utterly satiated                   Sobriety : completely sober    |
+10:55:24.237 | Hunger gnaws at your gut.
+10:55:24.308 | | Hunger  : utterly satiated                   Sobriety : completely sober    |

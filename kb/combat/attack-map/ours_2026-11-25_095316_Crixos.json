@@ -1,0 +1,411 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 30,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Eagle",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_eagle_387.txt:1",
+      "row": 156
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 159
+     },
+     {
+      "ability": "Clumsy",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/curses_clumsy_1343.txt:1",
+      "row": 365
+     }
+    ],
+    "votes": {
+     "Druid": 2.08,
+     "Infernal": 1.05,
+     "Monk": 2.08,
+     "Paladin": 3.13,
+     "Runewarden": 1.05,
+     "Sentinel": 2.08
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 31,
+   "name": "Arador",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 18,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Footwork",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_footwork_3164.txt:1",
+      "row": 291
+     }
+    ],
+    "votes": {
+     "Bard": 2.0,
+     "Druid": 0.9,
+     "Monk": 1.06,
+     "Paladin": 1.1,
+     "Psion": 0.58,
+     "Sentinel": 0.9
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 24,
+   "name": "Crixos",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 12,
+    "MEDIUM": 0,
+    "UNKNOWN": 7
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Footwork",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_footwork_3164.txt:1",
+      "row": 525
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.25,
+     "Bard": 2.0,
+     "Blademaster": 0.5,
+     "Depthswalker": 1.0,
+     "Druid": 1.0,
+     "Serpent": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 19,
+   "name": "Akri",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 12
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Spin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_spin_748.txt:1",
+      "row": 77
+     }
+    ],
+    "votes": {
+     "Bard": 0.5,
+     "Druid": 0.5,
+     "Infernal": 0.08,
+     "Jester": 0.5,
+     "Magi": 1.5,
+     "Monk": 0.08
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 19,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 12,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 41
+     },
+     {
+      "ability": "Deliver",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_deliver_536.txt:1",
+      "row": 192
+     },
+     {
+      "ability": "Hellforge",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_hellforge_2829.txt:1",
+      "row": 242
+     }
+    ],
+    "votes": {
+     "Druid": 0.83,
+     "Infernal": 1.4,
+     "Monk": 0.33,
+     "Paladin": 0.9,
+     "Runewarden": 0.9,
+     "Unnamable": 0.9
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 17,
+   "name": "Agathon",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Icewall",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_icewall_729.txt:1",
+      "row": 1363
+     }
+    ],
+    "votes": {
+     "Magi": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Gavai",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 81,
+  "MEDIUM": 0,
+  "UNKNOWN": 34,
+  "chat": 0,
+  "generic": 153
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-25_095316_Crixos.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Akri",
+ "sha1": "17f8c5c012a3b205d9d1a361670d971820b71f18",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    70,
+    143,
+    171
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    362,
+    605,
+    1055
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    553,
+    1042,
+    1433
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    112,
+    1039
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1338,
+    1427
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    115
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    164
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    221
+   ]
+  }
+ ],
+ "lines": [
+  [41, "Agathon", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [70, "Antoninus", "UNKNOWN", []],
+  [77, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [89, "Agathon", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [112, "Crixos", "UNKNOWN", []],
+  [115, "Crixos", "UNKNOWN", []],
+  [128, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [130, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [133, "Crixos", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [143, "Antoninus", "UNKNOWN", []],
+  [144, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [156, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [157, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [159, "Arador", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [164, "Antoninus", "UNKNOWN", []],
+  [171, "Antoninus", "UNKNOWN", []],
+  [172, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [192, "Agathon", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [193, "Agathon", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [221, "Akri", "UNKNOWN", []],
+  [223, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [224, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [227, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [228, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [242, "Agathon", "LOW", ["NAME Infernal/Hellforge"]],
+  [245, "Agathon", "UNKNOWN", []],
+  [291, "Crixos", "LOW", ["NAME Bard/Footwork"]],
+  [292, "Crixos", "LOW", ["NAME Bard/Footwork"]],
+  [302, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [303, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [350, "Akri", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [356, "Akri", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [362, "Gavai", "UNKNOWN", []],
+  [363, "Crixos", "LOW", ["NAME Bard/Footwork"]],
+  [364, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [365, "Arador", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [366, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [370, "Agathon", "UNKNOWN", []],
+  [373, "Agathon", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Infernal/Hellforge"]],
+  [377, "Crixos", "UNKNOWN", []],
+  [412, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [413, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [441, "Akri", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [447, "Arador", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [448, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [449, "Arador", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [450, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [458, "Crixos", "LOW", ["NAME Bard/Footwork"]],
+  [464, "Crixos", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Fracture", "WIKI Serpent/Lethargy"]],
+  [468, "Agathon", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [498, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [499, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [512, "Akri", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [515, "Arador", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [516, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [517, "Akri", "UNKNOWN", []],
+  [518, "Arador", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [519, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [522, "Agathon", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [525, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [551, "Crixos", "LOW", ["NAME Shaman/Sensitivity", "NAME Apostate/Sensitivity", "NAME Psion/Sensitivity"]],
+  [553, "Crixos", "UNKNOWN", []],
+  [555, "Agathon", "UNKNOWN", []],
+  [556, "Agathon", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Devastate", "NAME Infernal/Hellforge"]],
+  [558, "Crixos", "UNKNOWN", []],
+  [563, "Arador", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [564, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [566, "Arador", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [567, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [605, "Gavai", "UNKNOWN", []],
+  [606, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [611, "Akri", "UNKNOWN", []],
+  [786, "Antoninus", "UNKNOWN", []],
+  [796, "Crixos", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Fracture", "WIKI Serpent/Lethargy"]],
+  [802, "Arador", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [803, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [804, "Arador", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [805, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [852, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [854, "Agathon", "LOW", ["NAME Infernal/Hellforge", "NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [886, "Antoninus", "UNKNOWN", []],
+  [888, "Antoninus", "LOW", ["NAME Serpent/Appraise", "NAME Runewarden/Glance", "NAME Unnamable/Glance"]],
+  [890, "Akri", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [901, "Arador", "LOW", ["NAME Runewarden/Battlecry", "NAME Unnamable/Battlecry", "NAME Infernal/Battlecry"]],
+  [904, "Akri", "LOW", ["NAME Alchemist/Ears", "NAME Blademaster/Ears", "NAME Blademaster/Knees"]],
+  [905, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [956, "Akri", "LOW", ["NAME Bard/Footwork"]],
+  [962, "Crixos", "LOW", ["NAME Shaman/Sensitivity", "NAME Apostate/Sensitivity", "NAME Psion/Sensitivity"]],
+  [969, "Agathon", "LOW", ["NAME Infernal/Hellforge", "NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [992, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [1039, "Crixos", "UNKNOWN", []],
+  [1042, "Akri", "UNKNOWN", []],
+  [1052, "Akri", "UNKNOWN", []],
+  [1055, "Gavai", "UNKNOWN", []],
+  [1056, "Akri", "LOW", ["NAME Serpent/Flay"]],
+  [1063, "Agathon", "LOW", ["NAME Druid/Lash"]],
+  [1064, "Crixos", "LOW", ["NAME Apostate/Sight", "NAME Monk/Sight", "NAME Blademaster/Sight"]],
+  [1085, "Arador", "LOW", ["NAME Runewarden/Battlecry", "NAME Unnamable/Battlecry", "NAME Infernal/Battlecry"]],
+  [1086, "Akri", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1087, "Arador", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [1157, "Akri", "UNKNOWN", []],
+  [1158, "Akri", "UNKNOWN", []],
+  [1160, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [1207, "Antoninus", "UNKNOWN", []],
+  [1209, "Antoninus", "UNKNOWN", []],
+  [1211, "Antoninus", "UNKNOWN", []],
+  [1297, "Antoninus", "UNKNOWN", []],
+  [1321, "Arador", "UNKNOWN", []],
+  [1338, "Agathon", "UNKNOWN", []],
+  [1363, "Gavai", "LOW", ["NAME Magi/Icewall"]],
+  [1367, "Antoninus", "UNKNOWN", []],
+  [1371, "Gavai", "LOW", ["NAME Magi/Icewall"]],
+  [1374, "Antoninus", "LOW", ["NAME Druid/Lash"]],
+  [1427, "Antoninus", "UNKNOWN", []],
+  [1433, "Agathon", "UNKNOWN", []]
+ ]
+}

@@ -1,0 +1,45 @@
+9.56 Weaving
+
+       PREV |                                                   | NEXT
+       9.55 | Weatherweaving                           Woodlore | 9.57
+
+The Aldar were famed for their ability to create great works of artistic genius.
+
+Alas, all that remains of that legacy are the remnants of the craft that were
+put to use during the War of Humanity. The art of Weaving is twofold: first
+and foremost, it is the practice of forging weapons from the substance of
+Creation, calling to your hand a blade or mace and dismissing it as soon as
+its work is done.
+ 
+Second, it is the means by which a practitioner may begin the return to Creation
+of a foe, unweaving their mortal shell and consigning them to a grim fate.
+ 
+Though it is a deadly fighting style in its own right, its true potential was
+only brought to light when Illarris devised the means by which to weave a copy
+of her own person, a feat thought impossible until the War. Indeed, only the
+greatest Aldar could grant these copies sentience (though never sapience), but
+even the lowest duplicates were capable of mimicking their creator, turning a
+single Weaver into an army in his or her own right.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Charge              A simple but deadly rush.
+Secondskin          Armour is an unnecessary inconvenience.
+Cleave              A sundering blow.
+Overhand            Bring them down with a crushing blow.
+Hamstring           They won't be walking that off.
+Entwine             What a tangled web.
+Prepare             Modify your creations.
+Lightsteal          Darkness falls.
+Puncture            A swift and precise jab.
+Sever               A precise and deadly strike.
+Launch              Bring them down to your level.
+Unweave             From dust to dust.
+Deathblow           Precision over power.
+Backhand            His face was bad enough already.
+Invert              A slight change of pace.
+Rally               Let them know your fervour.
+Exsanguinate        They'll never eat again.
+Flurry              Onslaught unending.
+Deconstruct         They are unfit for Creation.
+Miriad              We are legion.

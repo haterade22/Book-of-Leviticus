@@ -1,0 +1,13 @@
+Mnemosyne Season 3: the Reaper boon's BOON SHOW panel, pasted by the maintainer 2026-12-19. Game text as pasted.
+(Reaper was a deleted boon before Season 3: mnemosyne/010 M.BOON_DELETED until v4.7.769.)
+
+Reaper:
+--------------------------------------------------------------------------------
+Rarity:             legendary
+Category:           Offence
+Can echo:           No
+
+Each kill on a denizen has a 20% chance to permanently increases your damage dealt by 1%.
+
+"Power is sown in discipline and reaped only by those who can endure the cutting."
+--------------------------------------------------------------------------------

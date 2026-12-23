@@ -1,0 +1,43 @@
+# ab hypnosis  (2026-12-17T11:12:43Z)
+Abilities in Hypnosis:
+-------------------------------------------------------------------------------
+
+Hypnotic techniques
+Hypnotise            Their minds are yours.
+Seal                 Poised to strike.
+Analyse              Discover the implanted suggestions in someone.
+Impulse              Some pressure here, some manipulation there.
+Cleanse              Clean yourself or another of suggestions.
+Mesmerise            Much subtler, near-undetectable hypnosis.
+Imprint              Store the mental state of your subject.
+
+Trivial suggestions
+Amnesia              Causes the victim to forget to do his next action.
+Paranoia             They are out to get you, believe me.
+Loneliness           Fear of being left on your own.
+Claustrophobia       Fear of enclosed spaces.
+Stuttering           Anxious difficulty with speech.
+Hallucinations       Vivid hallucinations to plague your foe.
+Dementia             Hugely distorts victim's perception of the world.
+Deadening            Weakening of the mind.
+Epilepsy             Throw your victim's nervous system into disarray.
+Agoraphobia          Fear of open spaces.
+Masochism            The love of your own pain.
+Recklessness         Ignorance of health and disregard for well-being.
+Vertigo              Fear of heights.
+Confusion            Causes the mind to become confounded.
+Stupidity            Abject, stumbling idiocy.
+
+Complex suggestions
+Clumsiness           Inability to use weaponry effectively.
+Addiction            A terrible addiction.
+Pacifism             Loss of desire to cause anyone harm.
+Hypersomnia          A condition that prevents insomnia.
+Nausea               A distinctly miserable feeling.
+Anorexia             Loss of desire to eat.
+Disrupt              Destroy your opponent's mental equilibrium.
+Generosity           Indiscriminate, overwhelming generosity.
+Action               The ability to suggest an action of your choice.
+Hypochondria         The conviction that one is constantly afflicted.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

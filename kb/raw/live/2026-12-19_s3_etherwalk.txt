@@ -1,0 +1,12 @@
+Mnemosyne Season 3: the Etherwalk boon's BOON SHOW panel, pasted by the maintainer 2026-12-19. Game text as pasted.
+
+Etherwalk:
+--------------------------------------------------------------------------------
+Rarity:             legendary
+Category:           Defence
+Can echo:           No
+
+You can now ETHERWALK <direction> to step through the ether into an adjacent room for a significant balance cost, bypassing barricades and room hinder. This will lose all pursuing denizens.
+
+"You surpass all My expectations, Hermes. Thank you. Because of You, my destiny is freedom at last."
+--------------------------------------------------------------------------------

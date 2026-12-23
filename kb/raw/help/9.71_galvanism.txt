@@ -1,0 +1,10 @@
+9.71 Galvanism
+
+       PREV |                                                   | NEXT
+       9.70 | Frost                                  Philosophy | 9.72
+
+Galvanism is one of the basic defensive skills. It represents the body's
+resistance to damage by electricity. It might, for example, reduce the damage
+you'd take from a Druid's lightning strike.
+
+The galvanism miniskill is available to all adventurers above level ten.

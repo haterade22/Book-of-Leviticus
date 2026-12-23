@@ -1,0 +1,207 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 4,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 4
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 124
+     },
+     {
+      "ability": "Flick",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_flick_3211.txt:1",
+      "row": 375
+     }
+    ],
+    "votes": {
+     "Bard": 0.25,
+     "Druid": 0.17,
+     "Magi": 8.42,
+     "Sentinel": 0.17
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 9,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Desitru",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 495
+     }
+    ],
+    "votes": {
+     "Magi": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Titonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Jester|Shaman",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Fashion",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/puppetry_fashion_625.txt:1",
+      "row": 493
+     }
+    ],
+    "votes": {
+     "Jester": 0.25,
+     "Shaman": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Antoninus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 4,
+  "MEDIUM": 4,
+  "UNKNOWN": 8,
+  "chat": 0,
+  "generic": 40
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-23_134020_Aegoth.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "680885e34aa5ef88ab982bcfa9e8173851916f11",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 2,
+   "rows": [
+    35,
+    230
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    33
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    265
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    267
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    377
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    405
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    419
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [33, "Desitru", "UNKNOWN", []],
+  [35, "Desitru", "UNKNOWN", []],
+  [124, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [230, "Desitru", "UNKNOWN", []],
+  [265, "Aegoth", "UNKNOWN", []],
+  [267, "Aegoth", "UNKNOWN", []],
+  [375, "Aegoth", "LOW", ["NAME Bard/Flick", "NAME Magi/Spin"]],
+  [377, "Desitru", "UNKNOWN", []],
+  [405, "Aegoth", "UNKNOWN", []],
+  [419, "Titonus", "UNKNOWN", []],
+  [493, "Antoninus", "LOW", ["NAME Jester/Fashion", "NAME Shaman/Fashion"]],
+  [495, "Titonus", "LOW", ["NAME Magi/Breath"]],
+  [551, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [680, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [779, "Aegoth", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze", "NAME Magi/Spin"]]
+ ]
+}

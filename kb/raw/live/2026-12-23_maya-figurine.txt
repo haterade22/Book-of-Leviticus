@@ -1,0 +1,16 @@
+OURS: rows of our raw wade records (time, | = the game's line), counted over 8 records of 2026-12-21 to 2026-12-23. The figurine is carried.
+
+== 2026-12-21_094634_Runewarden.log
+09:47:38.278 | A figurine of the suffering Maya grows warm to the touch.
+09:47:39.753 | The coalescence of power suffusing you empowers your blow.
+10:02:59.885 | The coalescence of power suffusing you flickers and dies.
+
+== counts in the 8 records
+633 | A figurine of the suffering Maya grows warm to the touch.
+528 | The coalescence of power suffusing you empowers your blow.
+102 | The coalescence of power suffusing you flickers and dies.
+
+== measured
+warm to empowers: middle 2.64 s, longest 12.4 s
+warm to flickers: 12.1 to 13.0 s
+damage of the blow that is empowered: middle 31,500, mean 42,977, most 197,400; these blows are 17.3% of all damage shown

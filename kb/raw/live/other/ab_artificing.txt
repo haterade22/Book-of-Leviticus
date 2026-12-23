@@ -1,0 +1,29 @@
+# ab artificing  (2026-12-17T05:51:46Z)
+Abilities in Artificing:
+-------------------------------------------------------------------------------
+Workshop             Where it all begins.
+Unweave              A way to unweave Talisman Pieces and gain gold.
+
+Foci Creation
+Staff                The greatest of Elemental foci.
+Scintilla            A crystal to channel fire.
+Horripilation        A crystal to channel frost.
+Lightning            A crystal to focus electricity.
+Glacial              There is cold, then there is Cold.
+Shock                Your foci will be positively electrifying.
+Immolation           They will char under your power.
+Rapidity             From force to finesse.
+
+Elemental Treaties
+Treaties             Thus is agreement made.
+Elementals           From word to will.
+Waterweird           A minor servant of Sllshya.
+Djinn                A subordinate agent of Whiirh.
+Sandling             A diminutive denizen of Garash.
+Efreeti              A lesser flame of Kkractle.
+Stoneback            A hulking guardian of Earth.
+Breath               A subtle superior of air.
+Mistfiend            A dread minion of Sllshya.
+Ashbeast             A harbinger of Fire.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

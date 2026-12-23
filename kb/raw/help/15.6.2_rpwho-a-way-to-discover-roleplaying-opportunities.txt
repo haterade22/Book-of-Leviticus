@@ -1,0 +1,19 @@
+15.6.2 RPWHO - A way to discover roleplaying opportunities.
+
+       PREV |                                                   | NEXT
+     15.6.1 | Insanity                      Looking for groups! | 15.6.3
+
+(See also: HELP ROLEPLAYING)
+
+Looking to roleplay but having a hard time finding someone to do it with?
+
+This little system is a simple way of flagging yourself as actively looking for roleplaying with someone and finding others similarly flagged.
+
+Commands:
+
+RPWHO ON  - Declare yourself as actively looking for roleplay. Any time you log in
+            you'll need to turn this on again if you wish to have it on.
+RPWHO     - See who has the RPWHO flag on.
+RPWHO OFF - Unflag yourself.
+
+That's it! Of course, just because you or anyone else doesn't have the RPWHO flag on doesn't mean you or they aren't roleplaying or interested in doing so, but this is a way to tell the world that you are actively, right now, seeking out some roleplaying.

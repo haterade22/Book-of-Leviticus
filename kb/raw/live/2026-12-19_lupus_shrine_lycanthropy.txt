@@ -1,0 +1,37 @@
+-- Pasted by the maintainer 2026-12-19 11:47 CST, Season 3 wade (Bard). Verbatim game lines only (chat lines left out).
+A gyre of celestial mist spins into existence from both within and without, its cyclonic revolutions dissolving into itself until all that remains is a memory of what was, forced to adhere as a shrine to Lupus.
+SHRINE PREVIEW to see what it offers, SHRINE SANCTIFY to accept its power, or SHRINE REBUKE to reject it.
+Before you stands a large shrine, depicting a pack of wolves howling in triumph after their recent hunt.
+Claws of Lycanthropy:
+--------------------------------------------------------------------------------
+Rarity:             legendary
+Category:           Offence
+Can echo:           No
+
+You can now CLAW denizens for a significant amount of cutting damage. Each use speeds up your other lycanthropy abilities for 10 seconds, stacking up to five times.
+
+The blessing of Lycanthropy: a Gift to those seeking return to what Was within the heart of Nature's endless rhythm.
+--------------------------------------------------------------------------------
+Fury of Lycanthropy:
+--------------------------------------------------------------------------------
+Rarity:             legendary
+Category:           Offence
+Can echo:           No
+
+You can now FRENZY to strike out at all denizens in your location with lycanthropic fury, dealing multiple instances of cutting damage. You can only frenzy every 30 seconds.
+
+Against the Wildfather's roar all the hearts of Creation beat as one with the rhythms of Nature: the Predator, and His Prey.
+--------------------------------------------------------------------------------
+Fangs of Lycanthropy:
+--------------------------------------------------------------------------------
+Rarity:             legendary
+Category:           Offence
+Can echo:           No
+
+You can now DEVOUR denizens to deal a large amount of cutting damage. If this reduces a denizens health below 10%, you will slay them outright and restore 10% of your health, willpower, and endurance.
+
+The White Wolf.
+--------------------------------------------------------------------------------
+-- 11:48 the maintainer: SHRINE SANCTIFY
+Clasping your palms together, you allow the weight of memory to mantle you in its ethereal embrace, offering a nod at a shrine to Lupus as you relax in the apotheosis of divinely-inspired ascension.
+Motes of primeval puissance lurk out of the mists, prowling ever nearer and ranging to either flank before pouncing forward to flood your your meagre mortal flesh with the essence of Bestial Divine. You cannot help but double over beneath the sudden wrenching distension of your ribcage, a strangled cry of pain degenerating into a guttural snarl as your jaw thrusts forward amidst a succession of wet cracks. Fragile teeth spill from your mouth, great curving fangs erupting in their stead whilst coarse fur bristles through your ruptured skin, giving way at shoulder and nape to the immaculate white fur of the Wildfather. Claws of blackest night gouge the earth below as you rear to your newfound enormity, nostrils flaring and tufted ears swivelling as the ambit of your golden gaze takes in the entirety of your venery. Back peel your lips, and from the depths of your prodigious chest issues the first howl of the Hunter's Avatar.

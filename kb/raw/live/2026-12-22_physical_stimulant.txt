@@ -1,0 +1,12 @@
+# OURS, the raw wade record 2026-12-22_154314 (Runewarden, ripple 66). Selected rows, unedited; left out: the vitals and GMCP rows.
+
+15:51:32.979 | Elixir Addict:                Your health and mana elixirs are 20% more effective but you gain no health or mana from moss or potash.
+15:51:32.979 | Aurum Scales:                 Gain 25% resistance to psychic damage.
+15:52:30.268 | With every required boon now in hand, the mist of the Mnemosyne parts and bestows upon you another: Physical Stimulant.
+
+15:53:48.624 > sip health
+15:53:48.624 > ql
+15:53:48.674 | You take a drink from a stone vial.
+15:53:48.674 | The health elixir drives afflictions from your body.
+15:53:48.675 | The elixir heals and soothes you.
+15:53:48.767 | Soaked trail.

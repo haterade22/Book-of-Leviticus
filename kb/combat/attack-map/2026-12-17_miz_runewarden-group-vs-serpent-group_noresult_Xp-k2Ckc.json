@@ -1,0 +1,428 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 14,
+    "MEDIUM": 1,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/011_Knight_DWC_Class_Grab.lua:43",
+      "row": 449
+     },
+     {
+      "ability": "Wunjo",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/runelore_wunjo_1140.txt:1",
+      "row": 13
+     },
+     {
+      "ability": "Inguz",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/runelore_inguz_1139.txt:1",
+      "row": 16
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.2,
+     "Druid": 1.21,
+     "Monk": 1.21,
+     "Paladin": 1.41,
+     "Runewarden": 3.2,
+     "Sentinel": 1.21
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 21,
+   "name": "Crixos",
+   "on_us": 13
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 9,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Alchemist",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/018_Alchemist_Class_Grab.lua:37",
+      "row": 261
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/018_Alchemist_Class_Grab.lua:35",
+      "row": 262
+     },
+     {
+      "ability": "Wrack",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/memorium_wrack_2856.txt:1",
+      "row": 266
+     }
+    ],
+    "votes": {
+     "Alchemist": 18.75,
+     "Pariah": 0.75,
+     "Runewarden": 1.0
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 20,
+   "name": "Armali",
+   "on_us": 13
+  },
+  {
+   "claims": [
+    {
+     "class": "Serpent",
+     "source": "file name (the opponent's class)",
+     "verdict": "CONFLICT"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 3,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:37",
+      "row": 77
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:41",
+      "row": 255
+     },
+     {
+      "ability": "Flourish",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_flourish_3151.txt:1",
+      "row": 247
+     }
+    ],
+    "votes": {
+     "Bard": 6.62,
+     "Depthswalker": 0.38,
+     "Druid": 0.64,
+     "Magi": 0.25,
+     "Runewarden": 0.64,
+     "Sentinel": 0.5
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 19,
+   "name": "Salisa",
+   "on_us": 14
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 8,
+   "name": "Balance",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Eagle",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_eagle_387.txt:1",
+      "row": 49
+     },
+     {
+      "ability": "Energy",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/groves_energy_412.txt:1",
+      "row": 889
+     },
+     {
+      "ability": "Embrace",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_embrace_2926.txt:1",
+      "row": 1131
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.16,
+     "Druid": 0.81,
+     "Monk": 0.44,
+     "Paladin": 0.54,
+     "Pariah": 0.25,
+     "Sentinel": 0.44
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 8,
+   "name": "Desitru",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 3,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:43",
+      "row": 921
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:35",
+      "row": 979
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:37",
+      "row": 982
+     }
+    ],
+    "votes": {
+     "Druid": 0.17,
+     "Pariah": 0.17,
+     "Sentinel": 0.17,
+     "Serpent": 6.0
+    },
+    "why": "3 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 5,
+   "name": "Kalys",
+   "on_us": 3
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 1,
+   "name": "Valkya",
+   "on_us": 1
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 35,
+  "MEDIUM": 16,
+  "UNKNOWN": 31,
+  "chat": 65,
+  "generic": 24
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_miz_runewarden-group-vs-serpent-group_noresult_Xp-k2Ckc.txt",
+ "logger": "Miz",
+ "logger_check": null,
+ "main_attacker": "Salisa",
+ "sha1": "5a983ef8134ff90ee8c1369a50f5f8c6c10b92cf",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 6,
+   "rows": [
+    118,
+    323,
+    551,
+    765,
+    1035,
+    1138
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    76,
+    245,
+    616
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    6,
+    10
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    37,
+    105
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    69,
+    639
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    314,
+    758
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    12
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    15
+   ]
+  }
+ ],
+ "lines": [
+  [6, "Salisa", "UNKNOWN", []],
+  [7, "Salisa", "LOW", ["NAME Runewarden/Inguz"]],
+  [8, "Armali", "LOW", ["NAME Runewarden/Wunjo"]],
+  [10, "Armali", "UNKNOWN", []],
+  [11, "Armali", "LOW", ["NAME Runewarden/Inguz"]],
+  [12, "Armali", "UNKNOWN", []],
+  [13, "Crixos", "LOW", ["NAME Runewarden/Wunjo"]],
+  [15, "Crixos", "UNKNOWN", []],
+  [16, "Crixos", "LOW", ["NAME Runewarden/Inguz"]],
+  [33, "Salisa", "UNKNOWN", []],
+  [37, "Salisa", "UNKNOWN", []],
+  [46, "Desitru", "UNKNOWN", []],
+  [49, "Desitru", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [50, "Desitru", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [51, "Desitru", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [52, "Desitru", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [55, "Desitru", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [64, "Crixos", "UNKNOWN", []],
+  [68, "Armali", "UNKNOWN", []],
+  [69, "Balance", "UNKNOWN", []],
+  [70, "Salisa", "UNKNOWN", []],
+  [76, "Salisa", "UNKNOWN", []],
+  [77, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [104, "Armali", "UNKNOWN", []],
+  [105, "Armali", "UNKNOWN", []],
+  [118, "Balance", "UNKNOWN", []],
+  [234, "Armali", "UNKNOWN", []],
+  [245, "Salisa", "UNKNOWN", []],
+  [247, "Salisa", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step", "NAME Druid+Sentinel/Wreathe"]],
+  [249, "Salisa", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [255, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [261, "Armali", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [262, "Armali", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [265, "Armali", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [266, "Armali", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [293, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [296, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [300, "Crixos", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [314, "Crixos", "UNKNOWN", []],
+  [323, "Balance", "UNKNOWN", []],
+  [350, "Salisa", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step", "NAME Druid+Sentinel/Wreathe"]],
+  [382, "Crixos", "UNKNOWN", []],
+  [385, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [448, "Crixos", "UNKNOWN", []],
+  [449, "Crixos", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [450, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [454, "Crixos", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [492, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [498, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [551, "Balance", "UNKNOWN", []],
+  [594, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [598, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [616, "Salisa", "UNKNOWN", []],
+  [618, "Salisa", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step", "NAME Druid+Sentinel/Wreathe"]],
+  [620, "Salisa", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [626, "Salisa", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [639, "Balance", "UNKNOWN", []],
+  [656, "Armali", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [657, "Armali", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [660, "Armali", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [661, "Armali", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [680, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [684, "Crixos", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [742, "Armali", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [743, "Armali", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [745, "Armali", "MEDIUM", ["CAPTURED Alchemist/(class signature)"]],
+  [746, "Armali", "LOW", ["NAME Pariah/Wrack", "NAME Alchemist/Wrack"]],
+  [750, "Salisa", "LOW", ["NAME Magi/Breath", "NAME Bard/Refrain"]],
+  [752, "Salisa", "LOW", ["NAME Priest/Dazzle", "NAME Serpent/Distraction", "NAME Druid+Sentinel/Wreathe"]],
+  [754, "Salisa", "UNKNOWN", []],
+  [758, "Crixos", "UNKNOWN", []],
+  [765, "Balance", "UNKNOWN", []],
+  [889, "Desitru", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [921, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [923, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [978, "Kalys", "UNKNOWN", []],
+  [979, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [982, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [1007, "Valkya", "UNKNOWN", []],
+  [1035, "Balance", "UNKNOWN", []],
+  [1131, "Desitru", "LOW", ["NAME Pariah/Embrace", "NAME Druid/Embrace"]],
+  [1138, "Balance", "UNKNOWN", []]
+ ]
+}

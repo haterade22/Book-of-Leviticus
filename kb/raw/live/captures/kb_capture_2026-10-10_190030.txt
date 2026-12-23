@@ -1,0 +1,228 @@
+##### KBCAPTURE 2026-10-10T23:52:23Z | affliction show damagedrightarm
+Affliction:         A damaged right arm
+Diagnose:           has a partially damaged right arm.
+Afflicted msg:      Your right arm is greatly damaged from the beating.
+Cured msg:          Your right arm feels stronger and healthier.
+Cure(s):            Apply Restoration To Arms
+Description:        Having a damaged right arm prevents you from using that arm in most situations.
+NoRandomCure:       Yes
+WhisperingMadness:  No
+Enlighten:          No
+Tzantza:            No
+Accentato:          No
+CadmusCurse:        No
+##### END
+##### KBCAPTURE 2026-10-10T23:59:34Z | affliction list
+All afflictions
+------------------------------------------------
+Accentato
+Addiction
+Aeon
+Agoraphobia
+Airfisted
+Amnesia
+Anorexia
+Asphyxiating
+Asthma
+Betrayal
+Blackout
+Blindness
+Blistered
+Bloodfire
+Bound
+Breathless
+Brokenleftarm
+Brokenleftleg
+Brokenrightarm
+Brokenrightleg
+Bruisedribs
+Burning
+Calcifiedskull
+Calcifiedtorso
+Claustrophobia
+Clumsiness
+Coldfate
+Concussion
+Condemned
+Conflagration
+Confusion
+Constricted
+Convergence
+Corruption
+Crackedribs
+Cremated
+Crescendo
+Crushedthroat
+Daeggerimpale
+Damagedhead
+Damagedleftarm
+Damagedleftleg
+Damagedrightarm
+Damagedrightleg
+Darkshade
+Dazed
+Dazzled
+Deadening
+Deafness
+Deathsickness
+Deepsleep
+Degenerate
+Dehydrated
+Dementia
+Demonstain
+Depression
+Deteriorate
+Diminished
+[Type MORE if you wish to continue reading. (29% shown)]
+[File continued via MORE]
+Disloyalty
+Disrupted
+Dissonance
+Dizziness
+Earworm
+Empoweredloshre
+Empoweredmannaz
+Enlightenment
+Enmesh
+Ensorcelled
+Entangled
+Epilepsy
+Fear
+Flamefisted
+Flushings
+Fratricide
+Frostbite
+Frozen
+Fulminated
+Generosity
+Grievouswounds
+Guilt
+Haemophilia
+Hallucinations
+Hamstrung
+Hatred
+Healthleech
+Heartseed
+Hecatecurse
+Hellsight
+Hindered
+Homunculusmercury
+Horror
+Hypersomnia
+Hypochondria
+Hypothermia
+Icebound
+Icefisted
+Impaled
+Impatience
+Indifference
+Inquisition
+Insomnia
+Internalbleeding
+Isolation
+Itching
+Justice
+Kaisurge
+Kkractlebrand
+Laceratedthroat
+Lapsingconsciousness
+Latched
+Lethargy
+Lightbind
+Loneliness
+Lovers
+Lovestruck
+Manaleech
+Mangledhead
+Mangledleftarm
+[Type MORE if you wish to continue reading. (58% shown)]
+[File continued via MORE]
+Mangledleftleg
+Mangledrightarm
+Mangledrightleg
+Masochism
+Mildtrauma
+Mindclamp
+Mindravaged
+Muddled
+Mycalium
+Nausea
+Numbedleftarm
+Numbedrightarm
+Pacified
+Palpatarfeed
+Paralysis
+Paranoia
+Parasite
+Peace
+Penitence
+Petrified
+Phlogisticated
+Pinshot
+Pressure
+Prone
+Pyramides
+Pyre
+Rebbies
+Recklessness
+Reeling
+Retribution
+Revealed
+Sandfever
+Scalded
+Scrambledbrains
+Scytherus
+Selarnia
+Sensitivity
+Serioustrauma
+Shadowmadness
+Shivering
+Shyness
+Silenced
+Silver
+Skullfractures
+Slashedthroat
+Sleeping
+Slickness
+Slimeobscure
+Snared
+Solarburn
+Speechless
+Spiritburn
+Stridulating
+Stupidity
+Stuttering
+Succumbed
+Temperedcholeric
+Temperedmelancholic
+Temperedphlegmatic
+Temperedsanguine
+[Type MORE if you wish to continue reading. (87% shown)]
+[File continued via MORE]
+Tenderskin
+Tension
+Timeflux
+Timeloop
+Tonguetied
+Torntendons
+Transfixation
+Trueblind
+Unconsciousness
+Unweavingbody
+Unweavingmind
+Unweavingspirit
+Vertigo
+Vinewreathed
+Vitiated
+Vitrified
+Voidfisted
+Voyria
+Waterbonds
+Weakenedmind
+Weariness
+Webbed
+Whisperingmadness
+Woeconstrained
+Wristfractures
+
+##### END

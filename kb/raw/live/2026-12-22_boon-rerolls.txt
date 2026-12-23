@@ -1,0 +1,78 @@
+OURS: selected rows of our raw wade records (time, | = the game's line, > = our command). Rows between them left out.
+
+== 2026-12-22_090406_Runewarden.log
+10:03:59.627 | A fresh eddy of possibility coalesces - you have gained a boon reroll.
+10:03:59.637 | As the Mnemosyne stretches ever on into the tides of Memory, you see flickers of power that may aid you in the trials to come:
+10:03:59.637 | Scout's Honour:               Activating hypersight while in a ripple hub will reveal all denizens in the current ripple to you.
+10:03:59.637 | Antimagic Shell:              Gain 10% magical resistance.
+10:03:59.637 | Kinslayer:                    Your human heritage grants 10% more damage against other human races.
+10:03:59.639 | Inflammable:                  You are immune to burning, but suffer permanent shivering.
+10:03:59.639 | Restoration:                  Restore your resources instead.
+10:03:59.681 | BOON CLAIM <boon name> to pick one of the options.
+10:03:59.681 | BOON REROLL to discard these options and see new ones (1 remaining).
+10:03:59.865 | You wade 61 ripples deep into the tides of memory:
+10:03:59.866 | Remaining lives:              1
+10:03:59.866 | Rerolls:                      1
+10:03:59.866 | Stilled time remaining:       48 hours
+10:03:59.866 | Wave progress:                0%
+10:03:59.866 | Objective:                    defeat 1 waves of enemies (0/1)
+10:03:59.867 | Reward:                       a fulgent eddy
+10:03:59.867 | Divinity:                     40%
+10:03:59.867 | Denizen levels increased by:  480
+10:03:59.867 | Denizen speed increased by:   12
+10:04:03.950 | Rarity:             common
+10:04:03.950 | Category:           Utility
+10:04:03.950 | Can echo:           No
+10:06:12.109 > boon claim Creville's Legacy
+10:06:12.217 | A fulgent eddy falls still.
+10:06:12.234 | Claim another boon.
+10:06:26.606 > boon reroll
+10:06:26.696 | The echoes of power shimmer and reform.
+10:06:26.697 | As the Mnemosyne stretches ever on into the tides of Memory, you see flickers of power that may aid you in the trials to come:
+10:06:26.697 | Icosse's Favour:              Begin each ripple with 8 reflections.
+10:06:26.697 | Arcane Will:                  Gain 25% magical resistance, but lose 10% physical resistance.
+10:06:26.697 | Deliquesce:                   Commencing a new ripple will phase you out of reality for 20 seconds.
+10:06:26.698 | Savant:                       Focusing your mind has no cooldown but costs 10% of your maximum mana.
+10:06:26.698 | Restoration:                  Restore your resources instead.
+10:06:26.725 | BOON CLAIM <boon name> to pick one of the options.
+10:06:26.799 | You wade 61 ripples deep into the tides of memory:
+10:06:26.799 | Remaining lives:              1
+10:06:26.800 | Rerolls:                      0
+10:06:26.800 | Stilled time remaining:       48 hours
+10:06:26.800 | Wave progress:                0%
+10:06:26.800 | Objective:                    defeat 1 waves of enemies (0/1)
+10:06:26.800 | Reward:                       a fulgent eddy
+10:06:26.800 | Divinity:                     40%
+10:06:26.800 | Denizen levels increased by:  480
+10:06:26.800 | Denizen speed increased by:   12
+10:06:45.938 > boon claim Icosse's Favour
+10:06:46.115 | A fulgent eddy falls still.
+
+== 2026-12-22_154314_Runewarden.log
+15:43:41.076 > boon reroll
+15:43:41.512 | You have no boon rerolls remaining.
+
+== 2026-12-22_154314_Runewarden.log
+15:53:17.249 | With a stroke of luck, you gain a free boon reroll!
+15:53:17.249 | A fresh eddy of possibility coalesces - you have gained a boon reroll.
+
+== 2026-12-23_114415_Runewarden.log
+11:57:00.923 | As the Mnemosyne stretches ever on into the tides of Memory, you see flickers of power that may aid you in the trials to come:
+11:57:00.926 | Child of Chaos:               The Wayward Heir lends your attacks a 10% chance to deliver a random battlerage affliction to your target.
+11:57:00.928 | Hoarder:                      All scaling gear effects are magnified by 15%.
+11:57:00.928 | Argent Scales:                Gain 25% resistance to electric damage.
+11:57:00.929 | Sharp Mind:                   Critical strikes restore 5% of your mana.
+11:57:00.929 | Heroic Strength:              The Patron of Heroes increases your strength by 1.
+11:57:00.930 | Restoration:                  Restore your resources instead.
+11:57:01.140 | BOON CLAIM <boon name> to pick one of the options.
+11:57:01.140 | BOON REROLL to discard these options and see new ones (3 remaining).
+11:57:01.456 | You wade 21 ripples deep into the tides of memory:
+11:57:01.458 | Remaining lives:              3
+11:57:01.458 | Rerolls:                      3
+11:57:01.458 | Stilled time remaining:       48 hours
+11:57:01.459 | Wave progress:                0%
+11:57:01.459 | Objective:                    defeat 1 waves of enemies (0/1)
+11:57:01.459 | Reward:                       a fulgent eddy
+11:57:01.459 | Divinity:                     80%
+11:57:01.459 | Denizen levels increased by:  160
+11:57:01.459 | Denizen speed increased by:   4

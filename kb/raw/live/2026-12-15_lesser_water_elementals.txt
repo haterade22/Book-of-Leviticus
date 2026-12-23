@@ -1,0 +1,1014 @@
+# Source: our raw wade record (tools/wade_raw.py) of 2026-12-15, Runewarden, ripple 36 ("Denizen levels increased by: 280", speed 7), v4.7.686.
+# An excerpt: the rows of the kinds S, L, V, C, '>' and '#' are left out; every other row of the 19 seconds stands as it was recorded.
+# Row: <time> <kind> <text>; kinds in misc_scripts/026_Fight_Log.lua.
+10:06:11.028 | Frost limns the air and a deluge of rain blankets the area with the arrival of water elementals to battle.
+10:06:11.029 | GO!
+10:06:11.034 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:06:11.102 | You wade 36 ripples deep into the tides of memory:
+10:06:11.103 | --------------------------------------------------------------------------------
+10:06:11.103 | Remaining lives:              3
+10:06:11.103 | Rerolls:                      3
+10:06:11.103 | Stilled time remaining:       48 hours
+10:06:11.103 | Wave progress:                0%
+10:06:11.103 | Objective:                    defeat 1 waves of enemies (0/1)
+10:06:11.104 | Reward:                       a fulgent eddy
+10:06:11.104 | Denizen levels increased by:  280
+10:06:11.104 | Denizen speed increased by:   7
+10:06:11.104 | Ongoing effects:
+10:06:11.104 | --------------------------------------------------------------------------------
+10:06:11.104 | Deluge:                  All rooms are underwater.
+10:06:11.104 | Tundral:                 All locations shall labour beneath undying frost.
+10:06:11.105 | Blazing:                 All rooms are on fire.
+10:06:11.105 | --------------------------------------------------------------------------------
+10:06:11.118 | --------------------------------------------------------------------------------
+10:06:11.118 | 
+10:06:11.123 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:06:11.192 I list [{"attrib":"mx","icon":"beast","id":"504271","name":"a phantom ankheg"},{"attrib":"m","icon":"animal","id":"175675","name":"a razor-beaked falcon"}]
+10:06:11.193 R {"area":"","details":{},"environment":"Nothing","exits":{"d":68131},"name":"Wading the Mnemosyne","num":67405}
+10:06:11.194 | Wading the Mnemosyne.
+10:06:11.196 | Crystalline waters eddy in soft ripples from the epicentre of all and nothing, their gentle currents flowing outward and onward and upward in a cadence rhythmic, hypnotic, and enchanting all. The lapping waves make neither fanfare nor flourish in their interminable cascade, each collapse of spray a new memory born in the tides of remembrance one moment and lost to time's annals in the next. Etheric webs unfurl beneath the shallows, a starlit path made illusory by the river's implacable swirl such that sparks of errant celestis discharge their timeless luminosity into the space between to paint a canvas of recollection both startlingly real and maddeningly untrue. A phantom ankheg fades in and out of sight. A razor-beaked falcon looms overhead, seeking prey.
+10:06:11.196 | You see a single exit leading down.
+10:06:11.201 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:06:11.202 | You are already wearing this item.
+10:06:11.206 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:06:11.207 | You're already raged with fury!
+10:06:11.212 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:06:11.761 | Alias "lvmove" will now execute: "stand/d"
+10:06:11.766 P H: Full, M: Full, E: Full, W: Full cexkdb-
+10:06:11.842 I list [{"attrib":"m","icon":"magical","id":"337411","name":"a lesser water elemental"}]
+10:06:11.842 I add {"attrib":"mx","icon":"beast","id":"504271","name":"a phantom ankheg"}
+10:06:11.844 R {"area":"","details":["underwater","indoors"],"environment":"Deep Ocean","exits":{"s":68116},"name":"Wine-dark deeps (indoors)","num":68131}
+10:06:11.847 | [System]: Queued free commands cleared.
+10:06:11.847 | [System]: Added LVMOVE to your free queue.
+10:06:11.848 | [System]: Running queued free command: LVMOVE
+10:06:11.848 | You are not fallen or kneeling.
+10:06:11.848 | Wine-dark deeps. (indoors)
+10:06:11.848 | The ground is slick with ice. The area is ablaze! A watery figure undulates nearby, its currents swirling in mesmerising patterns.
+10:06:11.848 | You see a single exit leading south.
+10:06:11.848 | Newfound life and vitality overwhelms your senses.
+10:06:11.855 P H: Full, M: Full, E: High, W: Full cexkdb-
+10:06:11.855 +aff epilepsy
+10:06:11.855 +aff confusion
+10:06:11.855 +aff amnesia
+10:06:11.857 | A powerful surge of water erupts from a lesser water elemental, brutally battering your head and torso.
+10:06:11.858 | Health lost: 892 (physical blunt).
+10:06:11.863 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+10:06:11.944 -aff amnesia
+10:06:11.944 -aff confusion
+10:06:11.947 T {"hpperc":"100%","id":"337411","short_desc":"a lesser water elemental"}
+10:06:11.949 | [Curing]: FOCUS MIND
+10:06:11.949 | [Curing]: RIFTEAT STANNUM
+10:06:11.949 | You eat a stannum flake.
+10:06:11.949 | The confusion lifts from your mind and it is clear once again.
+10:06:11.949 | Your target is now: 337411 (a denizen)
+10:06:11.952 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+10:06:12.035 | [System]: All queued commands cleared.
+10:06:12.035 | [System]: Added STAND to your freestand queue.
+10:06:12.037 | [System]: Running queued freestand command: STAND
+10:06:12.037 | You are not fallen or kneeling.
+10:06:12.041 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+10:06:12.042 | Your falcon is too far away for you to command like that.
+10:06:12.047 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+10:06:12.087 +aff burning (1)
+10:06:12.090 T {"hpperc":"99%","id":"337411"}
+10:06:12.094 T {"hpperc":"98%","id":"337411"}
+10:06:12.098 T {"hpperc":"96%","id":"337411"}
+10:06:12.103 | The roaring inferno engulfs you as you fight to find a way out.
+10:06:12.104 | Health lost: 555 (fire).
+10:06:12.105 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:12.112 | Damage dealt: 1007 (physical cutting).
+10:06:12.113 | Your vicious attack cleaves to a nearby enemy.
+10:06:12.113 | The edges of a lesser water elemental blur and waver as it struggles to retain a cohesive form.
+10:06:12.114 | Your gear enhances your strike with additional poison damage.
+10:06:12.115 | You have scored a PLANE-RAZING CRITICAL hit!
+10:06:12.115 | Damage dealt: 1792 (poison).
+10:06:12.116 | You brutally smash your shield into a lesser water elemental.
+10:06:12.116 | You have scored a CRUSHING CRITICAL hit!
+10:06:12.116 | A lesser water elemental's form begins to atrophy as your attack kindles ethereal mist to consign it to only memory.
+10:06:12.117 | Damage dealt: 2971 (physical blunt).
+10:06:12.117 | Your vicious attack cleaves to a nearby enemy.
+10:06:12.117 | Your gear enhances your strike with additional poison damage.
+10:06:12.124 | Damage dealt: 17 (poison).
+10:06:12.124 | Balance used: 1.5s.
+10:06:12.125 | [Rage]: +3.6. Total: 3.6
+10:06:12.129 P H: Healthy, M: Full, E: High, W: Full, 3R cekdb-
+10:06:12.130 | You have no friends.
+10:06:12.134 P H: Healthy, M: Full, E: High, W: Full, 3R cekdb-
+10:06:12.134 -aff epilepsy
+10:06:12.136 -aff burning (1)
+10:06:12.137 | [Curing]: FOCUS MIND
+10:06:12.137 | You focus your mind intently on curing your mental maladies.
+10:06:12.137 | Your nerves suddenly calm down.
+10:06:12.137 | [Curing]: APPLY MENDING TO BODY
+10:06:12.137 | You take out some salve and quickly rub it on your body.
+10:06:12.137 | The raging fire about your skin goes out.
+10:06:12.141 P H: Healthy, M: High, E: High, W: High, 3R cekdb-
+10:06:12.172 | You must regain balance first.
+10:06:12.172 | falcon recall was added to your balance queue.
+10:06:12.177 P H: Healthy, M: High, E: High, W: High, 3R cekdb-
+10:06:12.218 | [System]: All queued commands cleared.
+10:06:12.219 | [System]: Added STAND to your freestand queue.
+10:06:12.224 P H: Healthy, M: High, E: Full, W: High, 3R cekdb-
+10:06:12.309 | You must regain balance first.
+10:06:12.309 | falcon rake 337411 was added to your balance queue.
+10:06:12.315 P H: Healthy, M: High, E: Full, W: High, 3R cekdb-
+10:06:12.316 | You must regain balance first.
+10:06:12.316 | combination 337411 slice smash was added to your balance queue.
+10:06:12.320 P H: Healthy, M: High, E: Full, W: High, 3R cekdb-
+10:06:12.928 | You are dismayed as the corpse of a monstrosity of flesh turns to dust in your hands.
+10:06:12.928 | You are dismayed as the corpse of a chimeric specimen turns to dust in your hands.
+10:06:12.928 | You may apply another salve to yourself.
+10:06:12.932 P H: Healthy, M: High, E: Full, W: High, 3R cekdb-
+10:06:13.014 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:13.020 | Damage dealt: 306 (psychic).
+10:06:13.021 | A lesser water elemental quickly reforms, leaving no visible trace of the preceding strike.
+10:06:13.021 | Your gear enhances your strike with additional poison damage.
+10:06:13.021 | You have scored a CRITICAL hit!
+10:06:13.021 | Damage dealt: 18 (poison).
+10:06:13.025 P H: Healthy, M: High, E: Full, W: High, 3R cekdb-
+10:06:13.098 | [System]: All queued commands cleared.
+10:06:13.099 | [System]: Added STAND to your freestand queue.
+10:06:13.103 P H: Healthy, M: High, E: Full, W: High, 3R cekdb-
+10:06:13.105 | You must regain balance first.
+10:06:13.106 | falcon rake 337411 was added to your balance queue.
+10:06:13.110 P H: Healthy, M: High, E: Full, W: High, 3R cekdb-
+10:06:13.111 | You must regain balance first.
+10:06:13.111 | combination 337411 slice smash was added to your balance queue.
+10:06:13.115 P H: Healthy, M: High, E: Full, W: High, 3R cekdb-
+10:06:13.467 T {"hpperc":"93%","id":"337411"}
+10:06:13.475 T {"hpperc":"92%","id":"337411"}
+10:06:13.490 | You have recovered balance on all limbs.
+10:06:13.490 | [System]: Running queued balance command: STAND
+10:06:13.491 | You are not fallen or kneeling.
+10:06:13.491 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:13.491 | Your falcon is too far away for you to command like that.
+10:06:13.491 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:13.492 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:13.492 | You have scored a CRUSHING CRITICAL hit!
+10:06:13.492 | Damage dealt: 4230 (physical cutting).
+10:06:13.492 | Your vicious attack cleaves to a nearby enemy.
+10:06:13.492 | The edges of a lesser water elemental blur and waver as it struggles to retain a cohesive form.
+10:06:13.492 | Your gear enhances your strike with additional poison damage.
+10:06:13.499 | Damage dealt: 28 (poison).
+10:06:13.499 | You brutally smash your shield into a lesser water elemental.
+10:06:13.506 | Damage dealt: 742 (physical blunt).
+10:06:13.506 | Your vicious attack cleaves to a nearby enemy.
+10:06:13.506 | Your gear enhances your strike with additional poison damage.
+10:06:13.512 | Damage dealt: 17 (poison).
+10:06:13.512 | Balance used: 1.5s.
+10:06:13.513 | [Rage]: +3.4. Total: 7.1
+10:06:13.513 | You may eat another plant or mineral.
+10:06:13.518 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:13.560 | [System]: All queued commands cleared.
+10:06:13.560 | [System]: Added STAND to your freestand queue.
+10:06:13.566 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:13.654 | You must regain balance first.
+10:06:13.655 | falcon rake 337411 was added to your balance queue.
+10:06:13.659 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:13.659 | You must regain balance first.
+10:06:13.659 | combination 337411 slice smash was added to your balance queue.
+10:06:13.663 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:13.663 +aff epilepsy
+10:06:13.663 +aff confusion
+10:06:13.663 +aff amnesia
+10:06:13.664 | A powerful surge of water erupts from a lesser water elemental, brutally battering your head and torso.
+10:06:13.664 | Health lost: 962 (physical blunt).
+10:06:13.669 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:13.712 -aff amnesia
+10:06:13.713 -aff confusion
+10:06:13.714 | [Curing]: RIFTEAT PLUMBUM
+10:06:13.714 | [Curing]: RIFTEAT STANNUM
+10:06:13.714 | You eat a stannum flake.
+10:06:13.715 | The confusion lifts from your mind and it is clear once again.
+10:06:13.720 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:13.793 | You have no friends.
+10:06:13.798 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:13.852 -aff epilepsy
+10:06:13.853 | [Curing]: TOUCH TREE
+10:06:13.853 | You touch the tree of life tattoo.
+10:06:13.854 | Your nerves suddenly calm down.
+10:06:13.854 | [System]: All queued commands cleared.
+10:06:13.855 | [System]: Added STAND to your freestand queue.
+10:06:13.860 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:13.934 | You must regain balance first.
+10:06:13.934 | falcon rake 337411 was added to your balance queue.
+10:06:13.939 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:13.940 | You must regain balance first.
+10:06:13.940 | combination 337411 slice smash was added to your balance queue.
+10:06:13.945 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:14.035 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:14.041 | Damage dealt: 306 (psychic).
+10:06:14.042 | The edges of a lesser water elemental blur and waver as it struggles to retain a cohesive form.
+10:06:14.042 | Your gear enhances your strike with additional poison damage.
+10:06:14.042 | You have scored a CRITICAL hit!
+10:06:14.043 | Damage dealt: 18 (poison).
+10:06:14.047 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:14.390 | Health lost: 39 (raw).
+10:06:14.391 | You bleed 39 health.
+10:06:14.395 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:14.438 | Your mind is able to focus once again.
+10:06:14.444 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:14.522 | [System]: All queued commands cleared.
+10:06:14.522 | [System]: Added STAND to your freestand queue.
+10:06:14.526 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:14.528 | You must regain balance first.
+10:06:14.528 | falcon rake 337411 was added to your balance queue.
+10:06:14.536 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:14.537 | You must regain balance first.
+10:06:14.537 | combination 337411 slice smash was added to your balance queue.
+10:06:14.544 P H: Healthy, M: High, E: High, W: High, 7R cekdb-
+10:06:15.018 T {"hpperc":"91%","id":"337411"}
+10:06:15.032 T {"hpperc":"87%","id":"337411"}
+10:06:15.059 | You have recovered balance on all limbs.
+10:06:15.060 | [System]: Running queued balance command: STAND
+10:06:15.060 | You are not fallen or kneeling.
+10:06:15.060 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:15.060 | Your falcon is too far away for you to command like that.
+10:06:15.061 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:15.061 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:15.067 | Damage dealt: 1007 (physical cutting).
+10:06:15.068 | Your vicious attack cleaves to a nearby enemy.
+10:06:15.068 | Your gear enhances your strike with additional poison damage.
+10:06:15.074 | Damage dealt: 27 (poison).
+10:06:15.075 | You brutally smash your shield into a lesser water elemental.
+10:06:15.075 | You have scored an OBLITERATING CRITICAL hit!
+10:06:15.075 | Damage dealt: 5943 (physical blunt).
+10:06:15.076 | Your vicious attack cleaves to a nearby enemy.
+10:06:15.076 | A lesser water elemental quickly reforms, leaving no visible trace of the preceding strike.
+10:06:15.076 | Your gear enhances your strike with additional poison damage.
+10:06:15.082 | Damage dealt: 17 (poison).
+10:06:15.082 | Balance used: 1.5s.
+10:06:15.082 | [Rage]: +3.5. Total: 10.7
+10:06:15.090 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:15.112 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:15.118 | Damage dealt: 321 (psychic).
+10:06:15.119 | Your gear enhances your strike with additional poison damage.
+10:06:15.124 | Damage dealt: 9 (poison).
+10:06:15.129 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:15.188 | [System]: All queued commands cleared.
+10:06:15.188 | [System]: Added STAND to your freestand queue.
+10:06:15.193 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:15.194 | You must regain balance first.
+10:06:15.194 | falcon rake 337411 was added to your balance queue.
+10:06:15.198 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:15.198 | You must regain balance first.
+10:06:15.198 | combination 337411 slice smash was added to your balance queue.
+10:06:15.202 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:15.283 | You may eat another plant or mineral.
+10:06:15.287 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:15.669 +aff epilepsy
+10:06:15.669 +aff confusion
+10:06:15.669 +aff amnesia
+10:06:15.671 | A powerful surge of water erupts from a lesser water elemental, brutally battering your head and torso.
+10:06:15.672 | Health lost: 901 (physical blunt).
+10:06:15.677 P H: Wounded, M: High, E: High, W: High, 10R cekdb-
+10:06:15.719 -aff amnesia
+10:06:15.720 | [System]: All queued commands cleared.
+10:06:15.720 | [System]: Added STAND to your freestand queue.
+10:06:15.725 P H: Wounded, M: High, E: High, W: High, 10R cekdb-
+10:06:15.808 | You must regain balance first.
+10:06:15.808 | falcon rake 337411 was added to your balance queue.
+10:06:15.813 P H: Wounded, M: High, E: High, W: High, 10R cekdb-
+10:06:15.814 | You must regain balance first.
+10:06:15.815 | combination 337411 slice smash was added to your balance queue.
+10:06:15.820 P H: Wounded, M: High, E: High, W: High, 10R cekdb-
+10:06:15.940 -aff confusion
+10:06:15.941 | [Curing]: FOCUS MIND
+10:06:15.941 | You focus your mind intently on curing your mental maladies.
+10:06:15.941 | The confusion lifts from your mind and it is clear once again.
+10:06:15.942 | [Curing]: SIP HEALTH
+10:06:15.942 | You take a drink from a stone vial.
+10:06:15.942 | The elixir heals and soothes you.
+10:06:15.945 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:16.032 T {"hpperc":"86%","id":"337411"}
+10:06:16.032 -aff epilepsy
+10:06:16.034 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:16.040 | Damage dealt: 306 (psychic).
+10:06:16.041 | Your gear enhances your strike with additional poison damage.
+10:06:16.041 | You have scored a WORLD-SHATTERING CRITICAL hit!!!
+10:06:16.041 | Damage dealt: 288 (poison).
+10:06:16.041 | [Curing]: RIFTEAT PLUMBUM
+10:06:16.041 | You eat a plumbum flake.
+10:06:16.041 | Your nerves suddenly calm down.
+10:06:16.045 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:16.089 | [System]: All queued commands cleared.
+10:06:16.089 | [System]: Added STAND to your freestand queue.
+10:06:16.093 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:16.180 | You must regain balance first.
+10:06:16.180 | falcon rake 337411 was added to your balance queue.
+10:06:16.184 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:16.184 | You must regain balance first.
+10:06:16.185 | combination 337411 slice smash was added to your balance queue.
+10:06:16.188 P H: Healthy, M: High, E: High, W: High, 10R cekdb-
+10:06:16.445 T {"hpperc":"81%","id":"337411"}
+10:06:16.448 T {"hpperc":"80%","id":"337411"}
+10:06:16.465 | You have recovered balance on all limbs.
+10:06:16.465 | [System]: Running queued balance command: STAND
+10:06:16.465 | You are not fallen or kneeling.
+10:06:16.466 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:16.466 | Your falcon is too far away for you to command like that.
+10:06:16.466 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:16.466 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:16.467 | You have scored an OBLITERATING CRITICAL hit!
+10:06:16.467 | Damage dealt: 8460 (physical cutting).
+10:06:16.467 | Your vicious attack cleaves to a nearby enemy.
+10:06:16.467 | Your gear enhances your strike with additional poison damage.
+10:06:16.467 | You have scored an ANNIHILATINGLY POWERFUL CRITICAL hit!
+10:06:16.467 | Damage dealt: 448 (poison).
+10:06:16.468 | You brutally smash your shield into a lesser water elemental.
+10:06:16.473 | Damage dealt: 708 (physical blunt).
+10:06:16.475 | Your vicious attack cleaves to a nearby enemy.
+10:06:16.475 | Your gear enhances your strike with additional poison damage.
+10:06:16.475 | You have scored a CRUSHING CRITICAL hit!
+10:06:16.476 | Damage dealt: 68 (poison).
+10:06:16.476 | Balance used: 1.5s.
+10:06:16.476 | [Rage]: +3.7. Total: 14.4 Now Available: Collide
+10:06:16.480 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:16.525 | [System]: All queued commands cleared.
+10:06:16.526 | [System]: Added STAND to your freestand queue.
+10:06:16.529 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:16.614 | You must regain balance first.
+10:06:16.614 | falcon rake 337411 was added to your balance queue.
+10:06:16.618 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:16.620 | You must regain balance first.
+10:06:16.620 | combination 337411 slice smash was added to your balance queue.
+10:06:16.625 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.044 | The roaring inferno engulfs you as you fight to find a way out.
+10:06:17.045 | Health lost: 555 (fire).
+10:06:17.048 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.092 | [System]: All queued commands cleared.
+10:06:17.092 | [System]: Added STAND to your freestand queue.
+10:06:17.097 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.186 | You must regain balance first.
+10:06:17.187 | falcon rake 337411 was added to your balance queue.
+10:06:17.190 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.192 | You must regain balance first.
+10:06:17.192 | combination 337411 slice smash was added to your balance queue.
+10:06:17.196 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.605 | You may eat another plant or mineral.
+10:06:17.611 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.652 +aff epilepsy
+10:06:17.652 +aff confusion
+10:06:17.652 +aff amnesia
+10:06:17.655 | A powerful surge of water erupts from a lesser water elemental, brutally battering your head and torso.
+10:06:17.656 | Health lost: 873 (physical blunt).
+10:06:17.659 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.704 | [System]: All queued commands cleared.
+10:06:17.704 | [System]: Added STAND to your freestand queue.
+10:06:17.709 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.709 -aff amnesia
+10:06:17.710 | You must regain balance first.
+10:06:17.710 | combination 337411 slice smash was added to your balance queue.
+10:06:17.714 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.793 | You have no friends.
+10:06:17.797 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.886 -aff epilepsy
+10:06:17.887 | [Curing]: RIFTEAT PLUMBUM
+10:06:17.887 | You eat a plumbum flake.
+10:06:17.887 | Your nerves suddenly calm down.
+10:06:17.891 P H: Healthy, M: High, E: High, W: High, 14R cekdb-
+10:06:17.982 T {"hpperc":"79%","id":"337411"}
+10:06:17.985 T {"hpperc":"78%","id":"337411"}
+10:06:17.988 T {"hpperc":"74%","id":"337411"}
+10:06:17.991 T {"hpperc":"73%","id":"337411"}
+10:06:18.000 | You have recovered balance on all limbs.
+10:06:18.002 | [System]: Running queued balance command: STAND
+10:06:18.002 | You are not fallen or kneeling.
+10:06:18.002 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:18.002 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:18.008 | Damage dealt: 1007 (physical cutting).
+10:06:18.009 | Your vicious attack cleaves to a nearby enemy.
+10:06:18.009 | Your gear enhances your strike with additional poison damage.
+10:06:18.009 | You have scored a PLANE-RAZING CRITICAL hit!
+10:06:18.010 | Damage dealt: 1792 (poison).
+10:06:18.010 | You brutally smash your shield into a lesser water elemental.
+10:06:18.010 | You have scored an OBLITERATING CRITICAL hit!
+10:06:18.010 | A lesser water elemental's form begins to atrophy as your attack kindles ethereal mist to consign it to only memory.
+10:06:18.010 | Damage dealt: 5943 (physical blunt).
+10:06:18.010 | Your vicious attack cleaves to a nearby enemy.
+10:06:18.010 | Your gear enhances your strike with additional poison damage.
+10:06:18.011 | You have scored an ANNIHILATINGLY POWERFUL CRITICAL hit!
+10:06:18.011 | Damage dealt: 272 (poison).
+10:06:18.011 | Balance used: 1.5s.
+10:06:18.011 | [Rage]: +3.7. Total: 18.2 Now Available: Fragment
+10:06:18.016 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:18.068 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:18.073 | Damage dealt: 616 (psychic).
+10:06:18.073 | A lesser water elemental quickly reforms, leaving no visible trace of the preceding strike.
+10:06:18.073 | Your gear enhances your strike with additional poison damage.
+10:06:18.074 | You have scored an OBLITERATING CRITICAL hit!
+10:06:18.074 | Damage dealt: 216 (poison).
+10:06:18.078 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:18.147 | [System]: All queued commands cleared.
+10:06:18.147 | [System]: Added STAND to your freestand queue.
+10:06:18.152 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:18.153 | You must regain balance first.
+10:06:18.153 | falcon rake 337411 was added to your balance queue.
+10:06:18.158 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:18.159 | You must regain balance first.
+10:06:18.160 | combination 337411 slice smash was added to your balance queue.
+10:06:18.164 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:18.243 | Your mind is able to focus once again.
+10:06:18.247 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:18.395 -aff confusion
+10:06:18.398 | [Curing]: FOCUS MIND
+10:06:18.399 | You focus your mind intently on curing your mental maladies.
+10:06:18.399 | The confusion lifts from your mind and it is clear once again.
+10:06:18.402 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:18.447 | [System]: All queued commands cleared.
+10:06:18.447 | [System]: Added STAND to your freestand queue.
+10:06:18.452 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:18.539 | You must regain balance first.
+10:06:18.539 | falcon rake 337411 was added to your balance queue.
+10:06:18.544 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:18.545 | You must regain balance first.
+10:06:18.545 | combination 337411 slice smash was added to your balance queue.
+10:06:18.549 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:19.067 T {"hpperc":"72%","id":"337411"}
+10:06:19.072 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:19.078 | Damage dealt: 616 (psychic).
+10:06:19.079 | Your gear enhances your strike with additional poison damage.
+10:06:19.079 | You have scored an ANNIHILATINGLY POWERFUL CRITICAL hit!
+10:06:19.079 | Damage dealt: 432 (poison).
+10:06:19.083 P H: Healthy, M: High, E: High, W: High, 18R cekdb-
+10:06:19.146 | [System]: All queued commands cleared.
+10:06:19.146 | [System]: Added STAND to your freestand queue.
+10:06:19.149 P H: Healthy, M: Full, E: High, W: High, 18R cekdb-
+10:06:19.225 | You must regain balance first.
+10:06:19.226 | falcon rake 337411 was added to your balance queue.
+10:06:19.230 P H: Healthy, M: Full, E: High, W: High, 18R cekdb-
+10:06:19.231 | You must regain balance first.
+10:06:19.232 | combination 337411 slice smash was added to your balance queue.
+10:06:19.236 P H: Healthy, M: Full, E: High, W: High, 18R cekdb-
+10:06:19.319 | You may eat another plant or mineral.
+10:06:19.324 P H: Healthy, M: Full, E: High, W: High, 18R cekdb-
+10:06:19.527 T {"hpperc":"66%","id":"337411"}
+10:06:19.533 T {"hpperc":"65%","id":"337411"}
+10:06:19.545 | You have recovered balance on all limbs.
+10:06:19.546 | [System]: Running queued balance command: STAND
+10:06:19.546 | You are not fallen or kneeling.
+10:06:19.546 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:19.546 | Your falcon is too far away for you to command like that.
+10:06:19.546 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:19.547 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:19.547 | You have scored an OBLITERATING CRITICAL hit!
+10:06:19.547 | Damage dealt: 8460 (physical cutting).
+10:06:19.547 | Your vicious attack cleaves to a nearby enemy.
+10:06:19.547 | Your gear enhances your strike with additional poison damage.
+10:06:19.548 | You have scored an ANNIHILATINGLY POWERFUL CRITICAL hit!
+10:06:19.548 | Damage dealt: 448 (poison).
+10:06:19.548 | You brutally smash your shield into a lesser water elemental.
+10:06:19.554 | Damage dealt: 708 (physical blunt).
+10:06:19.554 | Your vicious attack cleaves to a nearby enemy.
+10:06:19.554 | Your gear enhances your strike with additional poison damage.
+10:06:19.555 | You have scored a CRUSHING CRITICAL hit!
+10:06:19.555 | Damage dealt: 68 (poison).
+10:06:19.555 | Balance used: 1.5s.
+10:06:19.555 | [Rage]: +3.7. Total: 21.9
+10:06:19.560 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:19.601 | [System]: All queued commands cleared.
+10:06:19.601 | [System]: Added STAND to your freestand queue.
+10:06:19.606 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:19.692 | You must regain balance first.
+10:06:19.692 | falcon rake 337411 was added to your balance queue.
+10:06:19.695 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:19.695 | You must regain balance first.
+10:06:19.695 | combination 337411 slice smash was added to your balance queue.
+10:06:19.701 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:19.701 +aff asthma
+10:06:19.702 | A lesser water elemental lunges forward, enveloping you in its watery form and forcing water into your lungs.
+10:06:19.702 | Health lost: 1455 (asphyxiation).
+10:06:19.707 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:19.781 -aff asthma
+10:06:19.783 | [Curing]: RIFTEAT AURUM
+10:06:19.783 | You eat an aurum flake.
+10:06:19.783 | Your bronchial tubes open up and your asthma is cured.
+10:06:19.788 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:19.927 | Health lost: 16 (raw).
+10:06:19.928 | You bleed 16 health.
+10:06:19.932 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:20.037 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:20.043 | Damage dealt: 616 (psychic).
+10:06:20.043 | Your gear enhances your strike with additional poison damage.
+10:06:20.044 | You have scored a CRUSHING CRITICAL hit!
+10:06:20.044 | Damage dealt: 108 (poison).
+10:06:20.048 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:20.111 | [System]: All queued commands cleared.
+10:06:20.111 | [System]: Added STAND to your freestand queue.
+10:06:20.116 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:20.117 | You must regain balance first.
+10:06:20.117 | falcon rake 337411 was added to your balance queue.
+10:06:20.122 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:20.122 | You must regain balance first.
+10:06:20.122 | combination 337411 slice smash was added to your balance queue.
+10:06:20.126 P H: Healthy, M: Full, E: High, W: High, 21R cekdb-
+10:06:20.232 | You may drink another health or mana elixir.
+10:06:20.237 P H: Healthy, M: Full, E: Full, W: High, 21R cekdb-
+10:06:20.282 | [System]: All queued commands cleared.
+10:06:20.282 | [System]: Added STAND to your freestand queue.
+10:06:20.286 P H: Healthy, M: Full, E: Full, W: High, 21R cekdb-
+10:06:20.374 | You must regain balance first.
+10:06:20.375 | falcon rake 337411 was added to your balance queue.
+10:06:20.379 P H: Healthy, M: Full, E: Full, W: High, 21R cekdb-
+10:06:20.380 | You must regain balance first.
+10:06:20.381 | combination 337411 slice smash was added to your balance queue.
+10:06:20.386 P H: Healthy, M: Full, E: Full, W: High, 21R cekdb-
+10:06:20.845 | Your mind is able to focus once again.
+10:06:20.850 P H: Healthy, M: Full, E: Full, W: High, 21R cekdb-
+10:06:20.898 | [System]: All queued commands cleared.
+10:06:20.898 | [System]: Added STAND to your freestand queue.
+10:06:20.902 P H: Healthy, M: Full, E: Full, W: High, 21R cekdb-
+10:06:20.976 | You must regain balance first.
+10:06:20.977 | falcon rake 337411 was added to your balance queue.
+10:06:20.981 P H: Healthy, M: Full, E: Full, W: High, 21R cekdb-
+10:06:20.981 | You must regain balance first.
+10:06:20.981 | combination 337411 slice smash was added to your balance queue.
+10:06:20.983 P H: Healthy, M: Full, E: Full, W: High, 21R cekdb-
+10:06:21.086 T {"hpperc":"64%","id":"337411"}
+10:06:21.092 T {"hpperc":"60%","id":"337411"}
+10:06:21.102 | You have recovered balance on all limbs.
+10:06:21.104 | [System]: Running queued balance command: STAND
+10:06:21.104 | You are not fallen or kneeling.
+10:06:21.104 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:21.104 | Your falcon is too far away for you to command like that.
+10:06:21.104 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:21.104 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:21.111 | Damage dealt: 1007 (physical cutting).
+10:06:21.111 | Your vicious attack cleaves to a nearby enemy.
+10:06:21.111 | Your gear enhances your strike with additional poison damage.
+10:06:21.111 | You have scored a CRUSHING CRITICAL hit!
+10:06:21.111 | Damage dealt: 112 (poison).
+10:06:21.111 | You brutally smash your shield into a lesser water elemental.
+10:06:21.111 | You have scored an OBLITERATING CRITICAL hit!
+10:06:21.113 | Damage dealt: 5943 (physical blunt).
+10:06:21.113 | Your vicious attack cleaves to a nearby enemy.
+10:06:21.113 | Your gear enhances your strike with additional poison damage.
+10:06:21.113 | You have scored an ANNIHILATINGLY POWERFUL CRITICAL hit!
+10:06:21.113 | Damage dealt: 272 (poison).
+10:06:21.113 | Balance used: 1.5s.
+10:06:21.113 | [Rage]: +3.7. Total: 25.7 Now Available: Etch
+10:06:21.116 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:21.119 T {"hpperc":"59%","id":"337411"}
+10:06:21.123 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:21.129 | Damage dealt: 646 (psychic).
+10:06:21.130 | Your gear enhances your strike with additional poison damage.
+10:06:21.130 | You have scored an ANNIHILATINGLY POWERFUL CRITICAL hit!
+10:06:21.130 | Damage dealt: 432 (poison).
+10:06:21.135 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:21.203 | You may eat another plant or mineral.
+10:06:21.207 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:21.294 | [System]: All queued commands cleared.
+10:06:21.295 | [System]: Added STAND to your freestand queue.
+10:06:21.300 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:21.379 | You must regain balance first.
+10:06:21.379 | falcon rake 337411 was added to your balance queue.
+10:06:21.384 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:21.385 | You must regain balance first.
+10:06:21.385 | combination 337411 slice smash was added to your balance queue.
+10:06:21.389 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:21.820 +aff asthma
+10:06:21.822 | A lesser water elemental lunges forward, enveloping you in its watery form and forcing water into your lungs.
+10:06:21.823 | Health lost: 1398 (asphyxiation).
+10:06:21.828 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:21.873 -aff asthma
+10:06:21.874 | [Curing]: RIFTEAT AURUM
+10:06:21.874 | You eat an aurum flake.
+10:06:21.874 | Your bronchial tubes open up and your asthma is cured.
+10:06:21.874 | [System]: All queued commands cleared.
+10:06:21.874 | [System]: Added STAND to your freestand queue.
+10:06:21.878 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:21.955 | You must regain balance first.
+10:06:21.956 | falcon rake 337411 was added to your balance queue.
+10:06:21.960 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:21.961 | You must regain balance first.
+10:06:21.961 | combination 337411 slice smash was added to your balance queue.
+10:06:21.965 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:22.092 +aff burning (1)
+10:06:22.092 -aff burning (1)
+10:06:22.094 | The roaring inferno engulfs you as you fight to find a way out.
+10:06:22.094 | Health lost: 555 (fire).
+10:06:22.094 | [Curing]: APPLY MENDING TO BODY
+10:06:22.095 | You take out some salve and quickly rub it on your body.
+10:06:22.095 | The raging fire about your skin goes out.
+10:06:22.095 | [Curing]: SIP HEALTH
+10:06:22.095 | You take a drink from a stone vial.
+10:06:22.095 | The elixir heals and soothes you.
+10:06:22.099 P H: Healthy, M: Full, E: High, W: High, 25R cekdb-
+10:06:22.491 T {"hpperc":"53%","id":"337411"}
+10:06:22.497 T {"hpperc":"49%","id":"337411"}
+10:06:22.511 | You have recovered balance on all limbs.
+10:06:22.511 | [System]: Running queued balance command: STAND
+10:06:22.512 | You are not fallen or kneeling.
+10:06:22.512 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:22.512 | Your falcon is too far away for you to command like that.
+10:06:22.512 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:22.513 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:22.513 | You have scored an OBLITERATING CRITICAL hit!
+10:06:22.513 | A lesser water elemental's form begins to atrophy as your attack kindles ethereal mist to consign it to only memory.
+10:06:22.513 | Damage dealt: 8460 (physical cutting).
+10:06:22.513 | Your vicious attack cleaves to a nearby enemy.
+10:06:22.513 | The edges of a lesser water elemental blur and waver as it struggles to retain a cohesive form.
+10:06:22.513 | Your gear enhances your strike with additional poison damage.
+10:06:22.513 | You have scored an OBLITERATING CRITICAL hit!
+10:06:22.514 | Damage dealt: 224 (poison).
+10:06:22.514 | You brutally smash your shield into a lesser water elemental.
+10:06:22.514 | You have scored an OBLITERATING CRITICAL hit!
+10:06:22.514 | Damage dealt: 5943 (physical blunt).
+10:06:22.514 | Your vicious attack cleaves to a nearby enemy.
+10:06:22.514 | The edges of a lesser water elemental blur and waver as it struggles to retain a cohesive form.
+10:06:22.514 | Your gear enhances your strike with additional poison damage.
+10:06:22.521 | Damage dealt: 17 (poison).
+10:06:22.522 | Balance used: 1.5s.
+10:06:22.522 | [Rage]: +3.4. Total: 29.1
+10:06:22.526 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:22.573 | [System]: All queued commands cleared.
+10:06:22.574 | [System]: Added STAND to your freestand queue.
+10:06:22.578 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:22.667 | You must regain balance first.
+10:06:22.668 | falcon rake 337411 was added to your balance queue.
+10:06:22.672 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:22.673 | You must regain balance first.
+10:06:22.673 | combination 337411 slice smash was added to your balance queue.
+10:06:22.676 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:22.677 | You must regain balance first.
+10:06:22.677 | falcon recall was added to your balance queue.
+10:06:22.681 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:23.119 T {"hpperc":"48%","id":"337411"}
+10:06:23.123 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:23.131 | Damage dealt: 880 (psychic).
+10:06:23.131 | The edges of a lesser water elemental blur and waver as it struggles to retain a cohesive form.
+10:06:23.131 | Your gear enhances your strike with additional poison damage.
+10:06:23.131 | You have scored a CRUSHING CRITICAL hit!
+10:06:23.131 | Damage dealt: 148 (poison).
+10:06:23.133 | You may apply another salve to yourself.
+10:06:23.137 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:23.180 | [System]: All queued commands cleared.
+10:06:23.180 | [System]: Added STAND to your freestand queue.
+10:06:23.184 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:23.272 | You must regain balance first.
+10:06:23.272 | falcon rake 337411 was added to your balance queue.
+10:06:23.276 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:23.277 | You must regain balance first.
+10:06:23.277 | combination 337411 slice smash was added to your balance queue.
+10:06:23.281 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:23.407 | You may eat another plant or mineral.
+10:06:23.411 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:23.975 +aff epilepsy
+10:06:23.975 +aff confusion
+10:06:23.975 +aff amnesia
+10:06:23.977 | A powerful surge of water erupts from a lesser water elemental, brutally battering your head and torso.
+10:06:23.978 | Health lost: 906 (physical blunt).
+10:06:23.982 P H: Healthy, M: Full, E: High, W: High, 29R cekdb-
+10:06:23.982 -aff amnesia
+10:06:23.982 -aff confusion
+10:06:23.985 T {"hpperc":"47%","id":"337411"}
+10:06:23.992 T {"hpperc":"43%","id":"337411"}
+10:06:23.995 | [Curing]: FOCUS MIND
+10:06:23.997 | [Curing]: RIFTEAT STANNUM
+10:06:23.997 | You eat a stannum flake.
+10:06:23.997 | The confusion lifts from your mind and it is clear once again.
+10:06:24.003 | You have recovered balance on all limbs.
+10:06:24.003 | [System]: Running queued balance command: STAND
+10:06:24.003 | You are not fallen or kneeling.
+10:06:24.003 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:24.005 | Your falcon is too far away for you to command like that.
+10:06:24.005 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:24.005 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:24.011 | Damage dealt: 1007 (physical cutting).
+10:06:24.011 | Your vicious attack cleaves to a nearby enemy.
+10:06:24.011 | Your gear enhances your strike with additional poison damage.
+10:06:24.017 | Damage dealt: 27 (poison).
+10:06:24.018 | You brutally smash your shield into a lesser water elemental.
+10:06:24.018 | You have scored an OBLITERATING CRITICAL hit!
+10:06:24.018 | Damage dealt: 5943 (physical blunt).
+10:06:24.018 | Your vicious attack cleaves to a nearby enemy.
+10:06:24.018 | A lesser water elemental quickly reforms, leaving no visible trace of the preceding strike.
+10:06:24.019 | Your gear enhances your strike with additional poison damage.
+10:06:24.024 | Damage dealt: 17 (poison).
+10:06:24.024 | Balance used: 1.5s.
+10:06:24.024 | [Rage]: +3.5. Total: 32.7
+10:06:24.028 P H: Healthy, M: Full, E: High, W: High, 32R cekdb-
+10:06:24.096 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:24.101 | Damage dealt: 880 (psychic).
+10:06:24.102 | Your gear enhances your strike with additional poison damage.
+10:06:24.108 | Damage dealt: 37 (poison).
+10:06:24.108 | You have no friends.
+10:06:24.112 P H: Healthy, M: Full, E: High, W: High, 32R cekdb-
+10:06:24.171 | [System]: All queued commands cleared.
+10:06:24.171 | [System]: Added STAND to your freestand queue.
+10:06:24.174 P H: Healthy, M: Full, E: High, W: High, 32R cekdb-
+10:06:24.174 | You must regain balance first.
+10:06:24.174 | falcon rake 337411 was added to your balance queue.
+10:06:24.178 P H: Healthy, M: Full, E: High, W: High, 32R cekdb-
+10:06:24.178 | You must regain balance first.
+10:06:24.179 | combination 337411 slice smash was added to your balance queue.
+10:06:24.182 P H: Healthy, M: Full, E: High, W: High, 32R cekdb-
+10:06:24.182 -aff epilepsy
+10:06:24.182 | [Curing]: FOCUS MIND
+10:06:24.182 | You focus your mind intently on curing your mental maladies.
+10:06:24.182 | Your nerves suddenly calm down.
+10:06:24.186 P H: Healthy, M: High, E: High, W: High, 32R cekdb-
+10:06:25.078 T {"hpperc":"42%","id":"337411"}
+10:06:25.084 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:25.089 | Damage dealt: 880 (psychic).
+10:06:25.089 | Your gear enhances your strike with additional poison damage.
+10:06:25.091 | You have scored a CRUSHING CRITICAL hit!
+10:06:25.091 | Damage dealt: 148 (poison).
+10:06:25.095 P H: Healthy, M: High, E: Full, W: High, 32R cekdb-
+10:06:25.139 | [System]: All queued commands cleared.
+10:06:25.140 | [System]: Added STAND to your freestand queue.
+10:06:25.144 P H: Healthy, M: High, E: Full, W: High, 32R cekdb-
+10:06:25.226 | You must regain balance first.
+10:06:25.227 | falcon rake 337411 was added to your balance queue.
+10:06:25.230 P H: Healthy, M: High, E: Full, W: High, 32R cekdb-
+10:06:25.231 | You must regain balance first.
+10:06:25.231 | combination 337411 slice smash was added to your balance queue.
+10:06:25.236 P H: Healthy, M: High, E: Full, W: High, 32R cekdb-
+10:06:25.402 | Health lost: 25 (raw).
+10:06:25.403 | You bleed 25 health.
+10:06:25.407 P H: Healthy, M: High, E: Full, W: High, 32R cekdb-
+10:06:25.453 T {"hpperc":"41%","id":"337411"}
+10:06:25.459 T {"hpperc":"39%","id":"337411"}
+10:06:25.470 | You have recovered balance on all limbs.
+10:06:25.471 | [System]: Running queued balance command: STAND
+10:06:25.471 | You are not fallen or kneeling.
+10:06:25.472 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:25.472 | Your falcon is too far away for you to command like that.
+10:06:25.472 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:25.472 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:25.478 | Damage dealt: 1057 (physical cutting).
+10:06:25.478 | Your vicious attack cleaves to a nearby enemy.
+10:06:25.478 | Your gear enhances your strike with additional poison damage.
+10:06:25.484 | Damage dealt: 27 (poison).
+10:06:25.485 | You brutally smash your shield into a lesser water elemental.
+10:06:25.485 | You have scored a CRUSHING CRITICAL hit!
+10:06:25.486 | Damage dealt: 2971 (physical blunt).
+10:06:25.486 | Your vicious attack cleaves to a nearby enemy.
+10:06:25.486 | Your gear enhances your strike with additional poison damage.
+10:06:25.492 | Damage dealt: 17 (poison).
+10:06:25.492 | Balance used: 1.5s.
+10:06:25.492 | [Rage]: +3.1. Total: 35.8 Now Available: Safeguard
+10:06:25.492 | You may eat another plant or mineral.
+10:06:25.496 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:25.562 | [System]: All queued commands cleared.
+10:06:25.562 | [System]: Added STAND to your freestand queue.
+10:06:25.566 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:25.643 | You must regain balance first.
+10:06:25.643 | falcon rake 337411 was added to your balance queue.
+10:06:25.648 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:25.649 | You must regain balance first.
+10:06:25.651 | combination 337411 slice smash was added to your balance queue.
+10:06:25.655 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:25.914 +aff asthma
+10:06:25.917 | A lesser water elemental lunges forward, enveloping you in its watery form and forcing water into your lungs.
+10:06:25.918 | Health lost: 1685 (asphyxiation).
+10:06:25.922 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:25.964 -aff asthma
+10:06:25.966 | [Curing]: RIFTEAT AURUM
+10:06:25.966 | You eat an aurum flake.
+10:06:25.967 | Your bronchial tubes open up and your asthma is cured.
+10:06:25.971 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:26.046 | [System]: All queued commands cleared.
+10:06:26.047 | [System]: Added STAND to your freestand queue.
+10:06:26.051 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:26.052 | You must regain balance first.
+10:06:26.052 | falcon rake 337411 was added to your balance queue.
+10:06:26.057 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:26.057 | You must regain balance first.
+10:06:26.058 | combination 337411 slice smash was added to your balance queue.
+10:06:26.061 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:26.141 T {"hpperc":"38%","id":"337411"}
+10:06:26.145 | You can use Bulwark again.
+10:06:26.145 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:26.151 | Damage dealt: 880 (psychic).
+10:06:26.152 | Your gear enhances your strike with additional poison damage.
+10:06:26.157 | Damage dealt: 36 (poison).
+10:06:26.161 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:26.537 | You may drink another health or mana elixir.
+10:06:26.537 | Your mind is able to focus once again.
+10:06:26.541 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:26.585 | [Curing]: SIP HEALTH
+10:06:26.585 | You take a drink from a stone vial.
+10:06:26.585 | The elixir heals and soothes you.
+10:06:26.589 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:26.668 | [System]: All queued commands cleared.
+10:06:26.668 | [System]: Added STAND to your freestand queue.
+10:06:26.672 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:26.673 | You must regain balance first.
+10:06:26.674 | falcon rake 337411 was added to your balance queue.
+10:06:26.679 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:26.680 | You must regain balance first.
+10:06:26.680 | combination 337411 slice smash was added to your balance queue.
+10:06:26.684 P H: Healthy, M: High, E: High, W: High, 35R cekdb-
+10:06:26.967 T {"hpperc":"37%","id":"337411"}
+10:06:26.980 | You have recovered balance on all limbs.
+10:06:26.980 | [System]: Running queued balance command: STAND
+10:06:26.980 | You are not fallen or kneeling.
+10:06:26.981 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:26.981 | Your falcon is too far away for you to command like that.
+10:06:26.981 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:26.981 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:26.987 | Damage dealt: 1007 (physical cutting).
+10:06:26.987 | Your vicious attack cleaves to a nearby enemy.
+10:06:26.988 | Your gear enhances your strike with additional poison damage.
+10:06:26.988 | You have scored a CRUSHING CRITICAL hit!
+10:06:26.988 | Damage dealt: 112 (poison).
+10:06:26.988 | You brutally smash your shield into a lesser water elemental.
+10:06:26.995 | Damage dealt: 708 (physical blunt).
+10:06:26.996 | Your vicious attack cleaves to a nearby enemy.
+10:06:26.996 | Your gear enhances your strike with additional poison damage.
+10:06:27.002 | Damage dealt: 17 (poison).
+10:06:27.002 | Balance used: 1.5s.
+10:06:27.002 | [Rage]: +3.5. Total: 39.3 Now Available: Onslaught
+10:06:27.007 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.038 | You are dismayed as the corpse of a burning mutant turns to dust in your hands.
+10:06:27.045 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.131 | The roaring inferno engulfs you as you fight to find a way out.
+10:06:27.133 | Health lost: 555 (fire).
+10:06:27.137 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.138 | [System]: All queued commands cleared.
+10:06:27.139 | [System]: Added STAND to your freestand queue.
+10:06:27.143 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.144 | You must regain balance first.
+10:06:27.144 | falcon rake 337411 was added to your balance queue.
+10:06:27.148 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.150 | You must regain balance first.
+10:06:27.150 | combination 337411 slice smash was added to your balance queue.
+10:06:27.155 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.535 | You may eat another plant or mineral.
+10:06:27.541 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.595 | [System]: All queued commands cleared.
+10:06:27.595 | [System]: Added STAND to your freestand queue.
+10:06:27.600 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.679 | You must regain balance first.
+10:06:27.679 | falcon rake 337411 was added to your balance queue.
+10:06:27.684 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.686 | You must regain balance first.
+10:06:27.686 | combination 337411 slice smash was added to your balance queue.
+10:06:27.690 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.882 | You may utilise the tree tattoo again.
+10:06:27.887 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.887 +aff asthma
+10:06:27.888 | A lesser water elemental lunges forward, enveloping you in its watery form and forcing water into your lungs.
+10:06:27.889 | Health lost: 1430 (asphyxiation).
+10:06:27.894 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:27.937 -aff asthma
+10:06:27.938 | [Curing]: RIFTEAT AURUM
+10:06:27.938 | You eat an aurum flake.
+10:06:27.939 | Your bronchial tubes open up and your asthma is cured.
+10:06:27.944 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:28.023 | [System]: All queued commands cleared.
+10:06:28.023 | [System]: Added STAND to your freestand queue.
+10:06:28.027 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:28.029 | You must regain balance first.
+10:06:28.030 | falcon rake 337411 was added to your balance queue.
+10:06:28.034 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:28.035 | You must regain balance first.
+10:06:28.035 | combination 337411 slice smash was added to your balance queue.
+10:06:28.039 P H: Healthy, M: High, E: High, W: High, 39R cekdb-
+10:06:28.471 T {"hpperc":"36%","id":"337411"}
+10:06:28.475 T {"hpperc":"35%","id":"337411"}
+10:06:28.479 T {"hpperc":"33%","id":"337411"}
+10:06:28.493 | You have recovered balance on all limbs.
+10:06:28.494 | [System]: Running queued balance command: STAND
+10:06:28.494 | You are not fallen or kneeling.
+10:06:28.494 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:28.494 | Your falcon is too far away for you to command like that.
+10:06:28.494 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:28.495 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:28.501 | Damage dealt: 1057 (physical cutting).
+10:06:28.501 | Your vicious attack cleaves to a nearby enemy.
+10:06:28.502 | Your gear enhances your strike with additional poison damage.
+10:06:28.502 | You have scored a PLANE-RAZING CRITICAL hit!
+10:06:28.502 | Damage dealt: 1792 (poison).
+10:06:28.502 | You brutally smash your shield into a lesser water elemental.
+10:06:28.502 | You have scored a CRUSHING CRITICAL hit!
+10:06:28.502 | A lesser water elemental's form begins to atrophy as your attack kindles ethereal mist to consign it to only memory.
+10:06:28.502 | Damage dealt: 2971 (physical blunt).
+10:06:28.502 | Your vicious attack cleaves to a nearby enemy.
+10:06:28.504 | The edges of a lesser water elemental blur and waver as it struggles to retain a cohesive form.
+10:06:28.504 | Your gear enhances your strike with additional poison damage.
+10:06:28.504 | You have scored a CRUSHING CRITICAL hit!
+10:06:28.504 | Damage dealt: 68 (poison).
+10:06:28.504 | Balance used: 1.5s.
+10:06:28.504 | [Rage]: +3.6. Total: 43.0
+10:06:28.507 P H: Healthy, M: High, E: High, W: High, 43R cekdb-
+10:06:28.554 | [System]: All queued commands cleared.
+10:06:28.554 | [System]: Added STAND to your freestand queue.
+10:06:28.559 P H: Healthy, M: High, E: High, W: High, 43R cekdb-
+10:06:28.640 | You must regain balance first.
+10:06:28.640 | falcon rake 337411 was added to your balance queue.
+10:06:28.644 P H: Healthy, M: High, E: High, W: High, 43R cekdb-
+10:06:28.645 | You must regain balance first.
+10:06:28.645 | combination 337411 slice smash was added to your balance queue.
+10:06:28.648 P H: Healthy, M: High, E: High, W: High, 43R cekdb-
+10:06:29.107 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:29.113 | Damage dealt: 374 (psychic).
+10:06:29.115 | Your gear enhances your strike with additional poison damage.
+10:06:29.120 | Damage dealt: 11 (poison).
+10:06:29.125 P H: Healthy, M: High, E: High, W: High, 43R cekdb-
+10:06:29.169 | [System]: All queued commands cleared.
+10:06:29.169 | [System]: Added STAND to your freestand queue.
+10:06:29.172 P H: Healthy, M: High, E: High, W: High, 43R cekdb-
+10:06:29.258 | You must regain balance first.
+10:06:29.258 | falcon rake 337411 was added to your balance queue.
+10:06:29.263 P H: Healthy, M: High, E: High, W: High, 43R cekdb-
+10:06:29.263 | You must regain balance first.
+10:06:29.264 | combination 337411 slice smash was added to your balance queue.
+10:06:29.267 P H: Healthy, M: High, E: High, W: High, 43R cekdb-
+10:06:29.351 | You may eat another plant or mineral.
+10:06:29.355 P H: Healthy, M: High, E: High, W: High, 43R cekdb-
+10:06:29.887 +aff shivering
+10:06:29.889 | A lesser water elemental rears up and crashes down on itself like a roiling tide, sending a wave of freezing spray in all directions.
+10:06:29.889 | Health lost: 3920 (cold).
+10:06:29.894 P H: Wounded, M: Full, E: High, W: High, 43R cekdb-
+10:06:29.938 -aff shivering
+10:06:29.940 | [Curing]: APPLY CALORIC
+10:06:29.941 | You take out some salve and quickly rub it on your skin.
+10:06:29.941 | Your body warms up and you stop shivering.
+10:06:29.941 | [Curing]: RIFTEAT POTASH
+10:06:29.941 | You eat a potash crystal.
+10:06:29.941 | You feel your health and mana replenished.
+10:06:29.946 P H: Wounded, M: Full, E: High, W: High, 43R cekdb-
+10:06:29.950 T {"hpperc":"32%","id":"337411"}
+10:06:29.956 T {"hpperc":"29%","id":"337411"}
+10:06:29.968 | You have recovered balance on all limbs.
+10:06:29.969 | [System]: Running queued balance command: STAND
+10:06:29.969 | You are not fallen or kneeling.
+10:06:29.970 | [System]: Running queued balance command: FALCON RAKE 337411
+10:06:29.970 | Your falcon is too far away for you to command like that.
+10:06:29.970 | [System]: Running queued balance command: COMBINATION 337411 SLICE SMASH
+10:06:29.970 | You slice into a lesser water elemental with Valafar, a crimson-tinged hellforged longsword.
+10:06:29.976 | Damage dealt: 1236 (physical cutting).
+10:06:29.976 | Your vicious attack cleaves to a nearby enemy.
+10:06:29.976 | Your gear enhances your strike with additional poison damage.
+10:06:29.977 | You have scored an OBLITERATING CRITICAL hit!
+10:06:29.977 | Damage dealt: 256 (poison).
+10:06:29.978 | You brutally smash your shield into a lesser water elemental.
+10:06:29.978 | You have scored a CRUSHING CRITICAL hit!
+10:06:29.978 | Damage dealt: 3655 (physical blunt).
+10:06:29.979 | Your vicious attack cleaves to a nearby enemy.
+10:06:29.979 | Your gear enhances your strike with additional poison damage.
+10:06:29.985 | Damage dealt: 18 (poison).
+10:06:29.985 | Balance used: 1.5s.
+10:06:29.985 | [Rage]: +3.5. Total: 46.6
+10:06:29.990 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:30.025 | [System]: All queued commands cleared.
+10:06:30.025 | [System]: Added STAND to your freestand queue.
+10:06:30.031 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:30.032 | You must regain balance first.
+10:06:30.032 | falcon rake 337411 was added to your balance queue.
+10:06:30.037 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:30.038 | You must regain balance first.
+10:06:30.038 | combination 337411 slice smash was added to your balance queue.
+10:06:30.042 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:30.117 | You are dismayed as the corpse of a chimeric specimen turns to dust in your hands.
+10:06:30.122 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:30.131 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:30.137 | Damage dealt: 374 (psychic).
+10:06:30.137 | Your gear enhances your strike with additional poison damage.
+10:06:30.143 | Damage dealt: 11 (poison).
+10:06:30.144 | [System]: All queued commands cleared.
+10:06:30.148 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:30.149 | Alias "lvmove" will now execute: "stand/tumble s"
+10:06:30.154 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:30.155 | [System]: Queued free commands cleared.
+10:06:30.155 | [System]: Added LVMOVE to your free queue.
+10:06:30.161 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:30.830 | You may apply another salve to yourself.
+10:06:30.837 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:30.915 | [Curing]: APPLY CALORIC
+10:06:30.916 | You take out some salve and quickly rub it on your skin.
+10:06:30.916 | A feeling of comfortable warmth spreads over you.
+10:06:30.922 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:30.923 | Health lost: 16 (raw).
+10:06:30.924 | You bleed 16 health.
+10:06:30.934 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:31.101 | You may drink another health or mana elixir.
+10:06:31.109 P H: Wounded, M: Full, E: High, W: High, 46R cekdb-
+10:06:31.126 | Time wreaks ruin upon a lesser water elemental, deteriorating before your eyes.
+10:06:31.133 | Damage dealt: 374 (psychic).
+10:06:31.134 | Your gear enhances your strike with additional poison damage.
+10:06:31.139 | Damage dealt: 11 (poison).
+10:06:31.150 P H: Healthy, M: Full, E: High, W: High, 46R cekdb-
+10:06:31.180 | [Curing]: SIP HEALTH
+10:06:31.180 | You take a drink from a stone vial.
+10:06:31.181 | The elixir heals and soothes you.
+10:06:31.191 P H: Healthy, M: Full, E: High, W: High, 46R cekdb-
+10:06:31.464 | You have recovered balance on all limbs.
+10:06:31.464 | [System]: Running queued free command: LVMOVE
+10:06:31.465 | You are not fallen or kneeling.
+10:06:31.465 | You roll from the back of a phantom ankheg, landing in a practiced crouch.
+10:06:31.465 | You lose purchase on a phantom ankheg.
+10:06:31.465 | You begin to tumble agilely to the south.
+10:06:31.466 | Balance used: 6.2s.
+10:06:31.475 P H: Healthy, M: Full, E: High, W: High, 46R cekdb-
+10:06:31.537 I list {}
+10:06:31.537 I add {"attrib":"mx","icon":"beast","id":"504271","name":"a phantom ankheg"}
+10:06:31.539 R {"area":"","details":["underwater","indoors"],"environment":"Deep Ocean","exits":{"n":68131,"se":68192},"name":"Surging flows (indoors)","num":68116}
+10:06:31.543 | You tumble out of the room.
+10:06:31.543 | Surging flows. (indoors)
+10:06:31.543 | The ground is slick with ice. The area is ablaze!
+10:06:31.543 | You see exits leading north and southeast.
+10:06:31.545 | Your inelegant departure sends your pursuers reeling in confusion.
+10:06:31.551 P H: Healthy, M: Full, E: High, W: High, 46R ekdb-

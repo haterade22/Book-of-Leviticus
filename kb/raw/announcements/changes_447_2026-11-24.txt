@@ -1,0 +1,24 @@
+# Source: the game's news board changes, post 447, public API https://api.achaea.com/news/changes/447.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-11-24 01:41 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Tuesday, the 24th of November, and the following changes have been implemented:
+
+ - Vivisected corpses will no longer appear with a rogue new line at the end of their appearance.
+
+ - Gravehands will now proc at the 'summoner out of room' rate when the summoner is not visible, such as using blackwind, etc.
+
+ - Some ABADMIN proposal syntax and visual bugs have been improved/fixed. Additionally, ACC members may now approve other players' abadmin proposals, with some small credit rewards for approving.
+
+ - Sidhe and Unsidhe denizens in Annwyn will now respawn 33% more often.
+
+ - Annwyn (all areas) XP bonus has been increased from 150% to 200%.
+
+ - New issues created by players will now be able to be viewed after being closed, so long as they are not filed against other players. Additionally, the ability for players and admin to comment on issues has been added.
+
+ - Canopic can no longer be clasped in the Mnemosyne.
+
+ - IMPORTANT: Multiple defences have been removed as storable in the canopic jar. Some of these defences appear to be clear bug abuse, and while we are not taking action as of this time, do know that we will treat further discovery of abuse seriously. If you have a timed defence that is no longer timed after being stored in a jar, or are able to apply defences from other classes or defences that should otherwise not be possible, it is in your best interest to clear them from your canopic jar in all classes it might be in, and report them as a bug.
+
+Published by my decree on the 9th of Aeguary, in the year 1020 AF.

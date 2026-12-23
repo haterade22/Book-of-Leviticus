@@ -1,0 +1,51 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 456
+     }
+    ],
+    "votes": {
+     "Magi": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Titonus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 1,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 0,
+  "generic": 35
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-02_131934_Titonus.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "f63316f0a8f20e2a56c8c1f4932809f3e563f18a",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+  [456, "Titonus", "LOW", ["NAME Magi/Breath"]]
+ ]
+}

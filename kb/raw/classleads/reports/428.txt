@@ -1,0 +1,19 @@
+# classlead show 428  (2026-12-17T05:39:07Z)
+Report #428
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 1
+Skill       : Weaponmastery  Ability     : Club
+-------------------------------------------------------------------------------
+Problem:
+A target can still writhe off from an impale + club combination on a damaged leg due to serverside processing delays, even on the fastest weapons (L3 longsword, buckler/SOA). Once a SNB lands an impale club on a target with a damaged leg, they should always regain balance before the writhe can complete.
+-------------------------------------------------------------------------------
+Solution #1:
+Extend the duration of club by 0.2 seconds or so. This way the writhe start is delayed enough that the SNB can always have balance back in time to disembowel before the writhe completes. Because club requires a damaged leg, this will not affect groups impale usage.
+Solution #2:
+Lower the balance of Combination Impale+Club, since this can only be used on a target with a damaged leg anyway. Balance of combination Impale + [something else] should remain unchanged.
+Solution #3:
+Extend the writhe duration for SNB impale. This is by far the worst solution.
+-------------------------------------------------------------------------------
+Decision:
+Yeah, should not be happening. Probably either solution 1 or 2 (I'm leaning 2 just because I don't want to just keep making the stun longer, stun isn't a great mechanic in general)
+-------------------------------------------------------------------------------

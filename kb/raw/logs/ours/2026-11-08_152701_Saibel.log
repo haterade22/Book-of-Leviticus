@@ -1,0 +1,321 @@
+# LEVI fight log | version 4.7.478 | started 2026-11-08 15:27:01 | opponent Saibel | our class Serpent | attacked by Depthswalker | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 3
+15:27:01.176 | Saibel reaches past you, plunging Gattan'lier's hunger into your shadow.
+15:27:01.177 | A sudden sense of foreboding comes over you.
+15:27:01.181 | Saibel delivers a lightning-fast strike to you with Agith'maal's ire.
+15:27:01.181 | Health lost: 1062 (psychic).
+15:27:01.181 | A prickly stinging overcomes your body, fading away into numbness.
+15:27:01.181 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+15:27:01.181 | You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+15:27:01.182 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:01.233 +def endure
+15:27:01.233 > curing priority defence endure reset
+15:27:01.233 | You begin focusing on driving off attempts to paralyse you.
+15:27:01.233 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:01.291 | You will now cure using the depthswalker set.
+15:27:01.291 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:01.293 | All your defence priorities have been reset to defaults.
+15:27:01.293 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:01.293 | You have set the 'nightsight' defence to the 25 priority.
+15:27:01.293 | You have set the 'ghost' defence to the 25 priority.
+15:27:01.293 | You have set the 'groundwatch' defence to the 25 priority.
+15:27:01.293 | You have set the 'lipreading' defence to the 25 priority.
+15:27:01.293 | You have set the 'venom' defence to the 25 priority.
+15:27:01.293 | You have set the 'levitation' defence to the 25 priority.
+15:27:01.295 | You have set the 'coldresist' defence to the 25 priority.
+15:27:01.298 | You have set the 'frost' defence to the 25 priority.
+15:27:01.299 | You have set the 'blindness' defence to the 25 priority.
+15:27:01.300 | You have set the 'selfishness' defence to the 25 priority.
+15:27:01.300 | You have set the 'speed' defence to the 25 priority.
+15:27:01.300 | You have set the 'mosstattoo' defence to the 25 priority.
+15:27:01.300 | You have set the 'cloak' defence to the 25 priority.
+15:27:01.301 | You have set the 'electricresist' defence to the 25 priority.
+15:27:01.301 | You have set the 'weaving' defence to the 25 priority.
+15:27:01.303 | You have set the 'mindseye' defence to the 25 priority.
+15:27:01.303 | You have set the 'kola' defence to the 25 priority.
+15:27:01.308 | You have set the 'deathsight' defence to the 25 priority.
+15:27:01.308 | You have set the 'scales' defence to the 25 priority.
+15:27:01.308 | You have set the 'caloric' defence to the 25 priority.
+15:27:01.308 | You have set the 'lifevision' defence to the 25 priority.
+15:27:01.308 | You have set the 'mass' defence to the 25 priority.
+15:27:01.308 | You have set the 'thirdeye' defence to the 25 priority.
+15:27:01.310 | You have set the 'fireresist' defence to the 25 priority.
+15:27:01.310 | You have set the 'moontattoo' defence to the 25 priority.
+15:27:01.310 | You have set the 'deafness' defence to the 25 priority.
+15:27:01.310 | You have set the 'fangbarrier' defence to the 25 priority.
+15:27:01.310 | You have set the 'boartattoo' defence to the 25 priority.
+15:27:01.310 | You have set the 'magicresist' defence to the 25 priority.
+15:27:01.311 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:01.380 | You have set the 'endure' defence to the 0 priority.
+15:27:01.381 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:01.381 -aff paralysis
+15:27:01.381 > endure stop
+15:27:01.384 | Saibel takes a long drag off her pipe.
+15:27:01.384 | [Curing]: RIFTEAT MAGNESIUM
+15:27:01.384 | You eat a magnesium chip.
+15:27:01.384 | Your muscles unlock; you are no longer paralysed.
+15:27:01.386 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:01.461 -def endure
+15:27:01.463 | You cease focusing on driving off attempts to paralyse you.
+15:27:01.465 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:01.558 -aff clumsiness
+15:27:01.559 | [Curing]: TOUCH TREE
+15:27:01.559 | You touch the tree of life tattoo.
+15:27:01.562 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+15:27:01.562 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:02.917 | You may eat another plant or mineral.
+15:27:02.918 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+15:27:03.135 +aff paralysis
+15:27:03.135 > endure
+15:27:03.135 +aff clumsiness
+15:27:03.136 | Saibel delivers a lightning-fast strike to you with Agith'maal's ire.
+15:27:03.136 | Health lost: 1062 (psychic).
+15:27:03.137 | A prickly stinging overcomes your body, fading away into numbness.
+15:27:03.138 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+15:27:03.138 | You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+15:27:03.138 P H: Wounded, M: High, E: Full, W: Full cexkdb-
+15:27:03.188 -aff paralysis
+15:27:03.188 > endure stop
+15:27:03.188 | [Curing]: RIFTEAT MAGNESIUM
+15:27:03.189 | You eat a magnesium chip.
+15:27:03.192 | Your muscles unlock; you are no longer paralysed.
+15:27:03.192 | [Curing]: SIP HEALTH
+15:27:03.192 | You take a drink from a stone vial.
+15:27:03.192 | The elixir heals and soothes you.
+15:27:03.193 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+15:27:03.258 +def endure
+15:27:03.258 > curing priority defence endure reset
+15:27:03.258 | You begin focusing on driving off attempts to paralyse you.
+15:27:03.259 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+15:27:03.307 -def endure
+15:27:03.308 | You cease focusing on driving off attempts to paralyse you.
+15:27:03.309 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+15:27:03.404 | You have set the 'endure' defence to the 0 priority.
+15:27:03.404 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+15:27:04.740 | You may eat another plant or mineral.
+15:27:04.741 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:27:04.741 -aff clumsiness
+15:27:04.743 | [Curing]: RIFTEAT AURUM
+15:27:04.743 | You eat an aurum flake.
+15:27:04.743 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+15:27:04.743 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:27:05.274 +aff paralysis
+15:27:05.274 > endure
+15:27:05.274 +aff clumsiness
+15:27:05.276 | Saibel delivers a lightning-fast strike to you with Agith'maal's ire.
+15:27:05.277 | Health lost: 1062 (psychic).
+15:27:05.277 | A prickly stinging overcomes your body, fading away into numbness.
+15:27:05.277 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+15:27:05.278 | You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+15:27:05.278 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:05.322 +def endure
+15:27:05.323 > curing priority defence endure reset
+15:27:05.326 | You begin focusing on driving off attempts to paralyse you.
+15:27:05.328 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:05.385 | You have set the 'endure' defence to the 0 priority.
+15:27:05.386 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:06.301 | You may eat another plant or mineral.
+15:27:06.302 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:06.460 -aff paralysis
+15:27:06.460 > endure stop
+15:27:06.461 | [Curing]: RIFTEAT MAGNESIUM
+15:27:06.462 | You eat a magnesium chip.
+15:27:06.465 | Your muscles unlock; you are no longer paralysed.
+15:27:06.467 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+15:27:06.518 -def endure
+15:27:06.520 | You cease focusing on driving off attempts to paralyse you.
+15:27:06.522 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+15:27:07.403 +aff paralysis
+15:27:07.404 > endure
+15:27:07.404 +aff weariness
+15:27:07.405 | Saibel delivers a lightning-fast strike to you with Agith'maal's ire.
+15:27:07.405 | Health lost: 1062 (psychic).
+15:27:07.412 | A prickly stinging overcomes your body, fading away into numbness.
+15:27:07.412 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+15:27:07.412 | Your limbs grow heavy and you groan feebly.
+15:27:07.412 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+15:27:07.488 +def endure
+15:27:07.488 > curing priority defence endure reset
+15:27:07.489 | You begin focusing on driving off attempts to paralyse you.
+15:27:07.489 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+15:27:07.564 | You have set the 'endure' defence to the 0 priority.
+15:27:07.564 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+15:27:07.688 | You may drink another health or mana elixir.
+15:27:07.688 P H: Healthy, M: Full, E: Full, W: Full cexkdb-
+15:27:07.815 | [Curing]: SIP HEALTH
+15:27:07.816 | You take a drink from a stone vial.
+15:27:07.816 | The elixir heals and soothes you.
+15:27:07.816 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:27:08.051 | You may eat another plant or mineral.
+15:27:08.051 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:27:08.200 -aff paralysis
+15:27:08.200 > endure stop
+15:27:08.200 | [Curing]: RIFTEAT MAGNESIUM
+15:27:08.200 | You eat a magnesium chip.
+15:27:08.201 | Your muscles unlock; you are no longer paralysed.
+15:27:08.201 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:27:08.256 -def endure
+15:27:08.257 | You cease focusing on driving off attempts to paralyse you.
+15:27:08.258 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:27:08.400 +aff dizziness
+15:27:08.401 | Your body trembles with weakness.
+15:27:08.401 | Your mind swims as dizziness overtakes you.
+15:27:08.401 P H: Full, M: Full, E: Full, W: Full cexkdb-
+15:27:08.569 -aff dizziness
+15:27:08.570 | [Curing]: FOCUS MIND
+15:27:08.573 | You focus your mind intently on curing your mental maladies.
+15:27:08.573 | You are no longer dizzy.
+15:27:08.573 P H: Full, M: High, E: Full, W: High cexkdb-
+15:27:09.423 +aff paralysis
+15:27:09.423 > endure
+15:27:09.423 | Saibel delivers a lightning-fast strike to you with Agith'maal's ire.
+15:27:09.424 | Health lost: 1062 (psychic).
+15:27:09.424 | A prickly stinging overcomes your body, fading away into numbness.
+15:27:09.424 | Your body is wracked by the degenerative power.
+15:27:09.424 | Health lost: 1362 (psychic).
+15:27:09.424 P H: Wounded, M: High, E: Full, W: High cexkdb-
+15:27:09.560 +def endure
+15:27:09.560 > curing priority defence endure reset
+15:27:09.562 | You begin focusing on driving off attempts to paralyse you.
+15:27:09.563 P H: Wounded, M: High, E: Full, W: High cexkdb-
+15:27:09.563 | [Curing]: RIFTEAT POTASH
+15:27:09.568 | You eat a potash crystal.
+15:27:09.568 | You feel your health and mana replenished.
+15:27:09.568 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:09.624 | You have set the 'endure' defence to the 0 priority.
+15:27:09.624 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:09.792 | You may eat another plant or mineral.
+15:27:09.793 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:09.886 | You suddenly perceive the vague outline of an aura of rebounding around Saibel.
+15:27:09.891 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:09.976 -aff paralysis
+15:27:09.976 > endure stop
+15:27:09.978 | [Curing]: RIFTEAT MAGNESIUM
+15:27:09.983 | You eat a magnesium chip.
+15:27:09.983 | Your muscles unlock; you are no longer paralysed.
+15:27:09.984 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:10.034 -def endure
+15:27:10.034 | You cease focusing on driving off attempts to paralyse you.
+15:27:10.035 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:11.081 | Your mind is able to focus once again.
+15:27:11.081 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:11.442 | You may eat another plant or mineral.
+15:27:11.443 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:11.534 -aff weariness
+15:27:11.539 | [Curing]: RIFTEAT AURUM
+15:27:11.539 | You eat an aurum flake.
+15:27:11.539 | Your limbs strengthen and you feel stronger.
+15:27:11.540 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:11.638 +aff paralysis
+15:27:11.638 > endure
+15:27:11.639 +aff weariness
+15:27:11.639 | Saibel's aura of weapons rebounding disappears.
+15:27:11.640 | Saibel delivers a lightning-fast strike to you with Agith'maal's ire.
+15:27:11.640 | Health lost: 1062 (psychic).
+15:27:11.640 | A prickly stinging overcomes your body, fading away into numbness.
+15:27:11.640 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+15:27:11.640 | Your limbs grow heavy and you groan feebly.
+15:27:11.640 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+15:27:11.724 +def endure
+15:27:11.724 > curing priority defence endure reset
+15:27:11.725 | You begin focusing on driving off attempts to paralyse you.
+15:27:11.726 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+15:27:11.776 | Saibel takes a long drag off her pipe.
+15:27:11.778 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+15:27:11.870 | You have set the 'endure' defence to the 0 priority.
+15:27:11.870 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+15:27:12.170 | You may drink another health or mana elixir.
+15:27:12.171 P H: Wounded, M: Full, E: Full, W: High cexkdb-
+15:27:12.304 | [Curing]: SIP HEALTH
+15:27:12.305 | You take a drink from a stone vial.
+15:27:12.305 | The elixir heals and soothes you.
+15:27:12.305 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:12.841 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:13.040 | You may eat another plant or mineral.
+15:27:13.041 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:13.122 -aff paralysis
+15:27:13.123 > endure stop
+15:27:13.124 | [Curing]: RIFTEAT MAGNESIUM
+15:27:13.124 | You eat a magnesium chip.
+15:27:13.124 | Your muscles unlock; you are no longer paralysed.
+15:27:13.125 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:13.171 -def endure
+15:27:13.174 | You cease focusing on driving off attempts to paralyse you.
+15:27:13.174 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:13.686 +aff paralysis
+15:27:13.686 > endure
+15:27:13.690 | Saibel delivers a lightning-fast strike to you with Agith'maal's ire.
+15:27:13.690 | Health lost: 1062 (psychic).
+15:27:13.691 | As the weapon strikes you, unnatural green flame ignites upon the blade.
+15:27:13.691 | A prickly stinging overcomes your body, fading away into numbness.
+15:27:13.692 P H: Wounded, M: High, E: Full, W: High cexkdb-
+15:27:13.695 | Saibel takes a drink from an oaken vial.
+15:27:13.695 P H: Wounded, M: High, E: Full, W: High cexkdb-
+15:27:13.743 +def endure
+15:27:13.743 > curing priority defence endure reset
+15:27:13.748 | You begin focusing on driving off attempts to paralyse you.
+15:27:13.748 P H: Wounded, M: High, E: Full, W: High cexkdb-
+15:27:13.798 | You have set the 'endure' defence to the 0 priority.
+15:27:13.800 P H: Wounded, M: High, E: Full, W: High cexkdb-
+15:27:14.611 | You may eat another plant or mineral.
+15:27:14.612 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:14.697 -aff paralysis
+15:27:14.697 > endure stop
+15:27:14.704 | [Curing]: RIFTEAT MAGNESIUM
+15:27:14.704 | You eat a magnesium chip.
+15:27:14.704 | Your muscles unlock; you are no longer paralysed.
+15:27:14.705 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:14.762 -def endure
+15:27:14.763 | You cease focusing on driving off attempts to paralyse you.
+15:27:14.764 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:15.575 | You may eat another bit of irid moss or potash.
+15:27:15.576 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:15.660 | You may utilise the tree tattoo again.
+15:27:15.660 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:15.660 -aff weariness
+15:27:15.661 | [Curing]: TOUCH TREE
+15:27:15.661 | You touch the tree of life tattoo.
+15:27:15.663 | Your limbs strengthen and you feel stronger.
+15:27:15.664 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:16.247 | You may eat another plant or mineral.
+15:27:16.249 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:16.260 > say clu, weariness stuck
+15:27:16.340 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:16.432 -aff clumsiness
+15:27:16.434 | [Curing]: RIFTEAT AURUM
+15:27:16.438 | You eat an aurum flake.
+15:27:16.438 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+15:27:16.439 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:16.439 +aff clumsiness
+15:27:16.439 | Your body trembles with weakness.
+15:27:16.439 | You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+15:27:16.440 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:16.676 | You may drink another health or mana elixir.
+15:27:16.677 P H: Healthy, M: Full, E: Full, W: High cexkdb-
+15:27:17.947 | You may eat another plant or mineral.
+15:27:17.948 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:18.194 -aff clumsiness
+15:27:18.195 | [Curing]: RIFTEAT AURUM
+15:27:18.195 | You eat an aurum flake.
+15:27:18.196 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+15:27:18.196 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:19.675 | You may eat another plant or mineral.
+15:27:19.675 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:20.206 | You suddenly perceive the vague outline of an aura of rebounding around Saibel.
+15:27:20.207 P H: Healthy, M: High, E: Full, W: High cexkdb-
+15:27:23.782 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+15:27:24.040 | Saibel departs into the fog and is gone.
+15:27:24.041 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+15:27:24.458 | The sense of foreboding abruptly vanishes.
+15:27:24.459 P H: Healthy, M: High, E: Full, W: Full cexkdb-
+15:27:29.574 | You may utilise the tree tattoo again.
+15:27:29.575 P H: Full, M: High, E: Full, W: High cexkdb-
+15:27:43.690 > curingset switch normal
+15:27:43.898 | You will now cure using the normal set.
+15:27:43.900 P H: Full, M: High, E: Full, W: Full cexkdb-
+15:28:05.611 | Someone approaches through the fog.
+15:28:05.615 P H: Full, M: High, E: Full, W: High cexkdb-
+15:28:05.917 | Morasla departs into the fog and is gone.
+15:28:05.917 P H: Full, M: High, E: Full, W: High cexkdb-
+# stopped: nothing naming Saibel for 60 s | 320 rows | 84.1 s

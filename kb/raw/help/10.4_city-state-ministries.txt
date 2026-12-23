@@ -1,0 +1,22 @@
+10.4 CITY-STATE MINISTRIES
+
+       PREV |                               THE MINISTRY OF THE | NEXT
+       10.3 | CITY LEADERS                           AMBASSADOR | 10.4.1
+
+While the ruling council, and particularly city leader hold the reins of control in a city, it is in the Ministries where the day-to-day control of the operations of a city lie. There are five Ministries: Ambassador, Defence, Interior, Treasurer, and Culture.
+
+Each Minister may appoint as many aides as he or she likes. The commands associated with this ability are:
+
+AIDE <person> TO <office>     : Add an aide to a Ministry.
+UNAIDE <person> FROM <office> : Remove an aide from a Ministry.
+AIDES <office>                : See the aides for a Ministry.
+
+City Ministers will earn 100 renown per hour while logged in up to 400 renown per day or until they hit cap (see HELP RENOWN.)
+
+A help scroll exists on each of the individual ministries. These are:
+
+10.4.1  Ambassador
+10.4.2  Defence Ministry
+10.4.3  Interior Ministry
+10.4.4  Treasurer
+10.4.5  Culture Ministry

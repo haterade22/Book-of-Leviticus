@@ -1,0 +1,16 @@
+# classlead show 460  (2026-12-17T05:39:28Z)
+Report #460
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Vodun          Ability     : Intuition
+-------------------------------------------------------------------------------
+Problem:
+One of the most tragic, and common issues Shaman runs into is clumsiness. Failing on a curse/swiftcurse/curse+invoke all result in a 1s bal penalty while still failing to give a curse or trigger the invocation. While failed curses and curse + invokes still give the jinx charge, this puts a shaman pretty significantely behind. Especially early on in a fight.
+-------------------------------------------------------------------------------
+Solution #1:
+Lower the starting benefits of Intuition to 1, and maxing out the benefit at 40 fashions.
+Solution #2:
+Change Intuition to give max benefit as long as you're holding a doll of the target with any fashion count.
+Solution #3:
+Change how Intuition works to be similar to hindsight as long as you're wielding a doll. If you proc clumsiness within a window, the next proc will still hit.
+-------------------------------------------------------------------------------

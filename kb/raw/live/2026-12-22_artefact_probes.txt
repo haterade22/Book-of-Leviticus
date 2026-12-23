@@ -1,0 +1,885 @@
+# Captured live 2026-12-22 21:22 to 21:35 (local time): PROBE of the 78 item ids of docs/my-artefacts.md, then ARTEFACT POWER LIST OWNED. Prompt rows are left out; "##" rows are ours.
+
+##PROBE 385702
+A platinum circlet with a sapphire set in the centre, the Diadem is of impeccable workmanship. Engraved on it are the
+words, 'Scito te ipsum.'
+It weighs 4 ounce(s).
+It possesses the artefact power of faster_eq(2).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH AN ALDAR DIADEM for more information.
+
+##PROBE 582367
+What do you wish to examine?
+
+##PROBE 239371
+The Stygian pendant has a hexagonal shape to it. Carved from what surely must be one of the world's largest black
+pearls, it is etched, in gold, with the form of a boar.
+It weighs 8 ounce(s).
+It possesses the artefact power of criticals(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is a talisman. See TALISMAN INFO STYGIANPENDANT for more information.
+It is an artefact. See ARTSEARCH A STYGIAN PENDANT for more information.
+
+##PROBE 286876
+The Logosian Gauntlets are made of mithril, with each finger joint perfectly coupled to the next. A simple rune
+depicting the Creator of All is inscribed into the back of each one, and you feel a little stronger just touching them.
+It weighs about 1 pounds and 4 ounce(s).
+It possesses the artefact power of strength(3).
+It bears the distinctive mark of Leviticus.
+It has been reinforced to allow a falcon to perch upon it.
+It will reset to you.
+It is an artefact. See ARTSEARCH A PAIR OF LOGOSIAN GAUNTLETS for more information.
+
+##PROBE 472383
+These boots are made from leather and are a bright green colour. The toes of the boots turn up at the end and they look
+as if they would come up to your ankles if you squeezed them on. They feel very light and would certainly let you move
+more quickly than normal boots.
+It weighs 10 ounce(s).
+It possesses the artefact power of dexterity(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+Pixie's Boots has the following venoms or magical effects on it:
+Walk on water
+It is an artefact. See ARTSEARCH PIXIE'S BOOTS for more information.
+
+##PROBE 300800
+This intricate girdle is made of concentric rings of riveted platinum. A mailed fist has been embossed on each
+individual disc. Adorned with a massive buckle of pure gold, this girdle radiates an aura of great power.
+It weighs 3 ounce(s).
+It possesses the artefact power of constitution(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A GIRDLE OF AEGIS for more information.
+
+##PROBE 473632
+Meant to be worn crosswise across the chest, this scarlet sash adds a dashing blast of colour to any outfit.
+It weighs 1 ounce(s).
+It possesses the artefact power of intelligence(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SASH OF WISDOM for more information.
+
+##PROBE 270681
+Although this appears to be a simple band of platinum, as you look more closely at it, translucent scenes seem to appear
+within the ring itself. You see the hearty Black Boar of the Logos pawing at the ground and puffing its chest in a
+display of power and health.
+It weighs 1 ounce(s).
+It possesses the artefact power of health_sip(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A LOGOSIAN RING for more information.
+
+##PROBE 73932
+Fashioned from a single, smooth band of polished onyx, the exterior of this ring is punctuated by small pinpricks of
+light that glitter like stars. Close examination of the ring of Lunastra reveals deep, everlasting emptiness, the image
+of the night sky captured within the surface of this small piece of jewellery. The occasional trail of light illuminates
+the darkness of the stone, flashing brilliantly.
+It weighs 1 ounce(s).
+It possesses the artefact power of mana_sip(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A RING OF LUNASTRA for more information.
+
+##PROBE 281763
+Roughly translated to common, and losing all of the depth of the phrase, Suremekh'neina means of poisonous spirit, a
+fitting moniker for this luxurious mantle. The fabric that crafts the shoulder-attire is thin and black, with a strange
+sheen that seems to gift the accessory an odd weight that mere mass cannot explain. Serving as a clasp, a snake's skull
+bites down upon the demi-cloak with the unpriseable clench of a rigour that should have long since passed.
+It weighs about 7 pounds.
+It possesses the artefact powers of health_regen(3) and mana_regen(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is a talisman. See TALISMAN INFO SUREMEKH'NEINA for more information.
+
+##PROBE 42655
+This seamlessly braided ring is comprised of several strands of burnished mithril woven together. No sign of mortal
+workmanship mars the band as it twines infinitely around itself. The sheen of the metal is such that it almost glows,
+and the thickness of the ring lends it a sense of otherworldly stability.
+It weighs 1 ounce(s).
+It possesses the artefact power of endurance_regen(2).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A BAND OF TENACITY for more information.
+
+##PROBE 45985
+Countless fine strands of the purest platinum twine together to form this astonishing circlet. It seems to glow softly,
+either through some Divine magic or simply due to the burnished sheen of the precious metals. Etched within are the
+words "Will cannot be quenched against its will". In the center, the precious filaments rise in the center, where a
+motif of a closed eye takes pride of place.
+It weighs 3 ounce(s).
+It possesses the artefact power of willpower_regen(2).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is a talisman. See TALISMAN INFO BLACKCIRCLET for more information.
+It is an artefact. See ARTSEARCH A CIRCLET OF DETERMINATION for more information.
+
+##PROBE 299421
+These bracelets are about six inches in diameter and crafted from an unknown but metallic substance. Each of them bears
+a small receptacle into which has been placed a single diamond. In the depths of the diamond you can make out an image
+of a small glowing figure. Perhaps it is from this being that these artefacts gain the power to enhance the health and
+magical reserves of their wearer.
+It weighs 1 ounce(s).
+It possesses the artefact power of reserves(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A PAIR OF LOGOSIAN BRACELETS for more information.
+
+##PROBE 608088
+The fabric of this sash is a single, wide strip of lustrous material formed in a broad loop. No traces of seams,
+threads, or wrinkles mar its immaculate formation. Designed to be wrapped around the body from the shoulder to the
+opposite hip, the loop of the sash is covered in whorls of shimmering crimson and gold that twist in constant movement
+along its length.
+It weighs 8 ounce(s).
+It possesses the artefact power of reduced_endurance.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SASH OF ETERNAL BATTLE for more information.
+
+##PROBE 290626
+This set of brass knuckles has been constructed with spikes, to greatly increase the damage a punch or a maul will do.
+It weighs 4 ounce(s).
+It possesses the artefact power of hand_to_hand(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH SPIKED KNUCKLES for more information.
+
+##PROBE 264902
+Rippling with the wave-like pattern of flowing water and gleaming with a polished sheen, the flawless steel of this
+armband is brighter than silver and stronger than stone. A single calligraphic image has been stamped proudly into the
+centre of the band; simple, yet rich with meaning - the raised Fist.
+It weighs 4 ounce(s).
+It possesses the artefact power of tekura_accuracy(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A STEEL ARMBAND OF THE FIST for more information.
+
+##PROBE 405405
+Unrivalled by others of its ilk, this mithril insignia offers the bearer a near mystical level of flexibility with a
+knight's weaponry. Graven to resemble a coat of arms, each quarter of the blazon hosts the distinct charges, the
+scimitar and battleaxe, a broadsword crossed over a shield, the flail overlaying the morningstar, and the bastard sword
+and warhammer. Char from the forge picks out the imagery, the weaponry stark against the shimmering metal.
+It weighs 2 ounce(s).
+It possesses the artefact power of weaponmastery_spec(3).
+It bears the distinctive mark of Leviticus.
+This item is ready to allow a weaponmastery specialisation switch.
+It will reset to you.
+It is an artefact. See ARTSEARCH A PEERLESS INSIGNIA OF FINESSE for more information.
+
+##PROBE 151113
+Wrought of dark steel, these bracers possess a blackened, foreboding sheen. Churning flames etch across the ebon
+surface, the relentless inferno stained red by glistening, crimson enamel. A thick band of silver wraps about the base
+of each bracer, inlaid with small, glittering rubies.
+It weighs about 15 pounds.
+It possesses the artefact power of fire_mastery.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH BRACERS OF FLAME for more information.
+
+##PROBE 417868
+These bracers are broad and silver in colour, with alternating shiny and matt sections in a checkered pattern. A smoky
+sort of mist, not unlike that from heavy breathing on a cold day, trails off below them.
+It weighs about 1 pounds and 0 ounce(s).
+It possesses the artefact power of frost_mastery.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH BRACERS OF FROST for more information.
+
+##PROBE 178446
+This exquisitely crafted platinum and adamantium collar is one of the legendary Collars of Agatheis. It is a potent
+magical artefact that is said to greatly increase the efficacy of magical attacks. As you examine the band of enchanted
+metals, you notice a glimmer of elemental fire dance within the depths of a diamond that decorates its surface.
+It weighs 4 ounce(s).
+It possesses the artefact power of magic_damage(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A COLLAR OF AGATHEIS for more information.
+
+##PROBE 630835
+This intricately carved sapphire depicts a gaunt, gruesome skull. Imperfections in the gemstone darken the hollow eye
+sockets, crackling with a midnight blue hue across the smooth surface in chaotic twists and curls. Suspended upon a
+delicate silver chain, the skull rests at the base of the throat when worn.
+It weighs about 5 pounds.
+It possesses the artefact power of swiftcurse(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SAPPHIRE SKULL PENDANT for more information.
+
+##PROBE 370963
+Soft hissing suffuses the air about this miniature charm, its sibilant tones at once soothing and discordant. Connected
+by a translucent chain fashioned from some unknown metal, the bauble takes the shape of a perfect sphere, its exterior
+chillingly cold to the touch. Not a single dent or scratch mars the item's smooth surface, which catches the light in
+curious fashion, reflecting and refracting its rays into a beguiling, mesmerising spectrum of sparkling colours.
+It weighs about 3 pounds and 0 ounce(s).
+It possesses the artefact power of insidious_gaze.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SHINY CHARM for more information.
+
+##PROBE 329803
+A soft cloth lines the interior of these cold, cylindrical vambraces, allowing them to be slid onto the forearms. Claw-
+like rends have been ripped from the blood-red metal intermittantly, though they do nothing to harm the structural
+integrity of the item. The scarlet colouration gives way at the edges to a silver sheen, granting the impression of
+blood dripping slowly down the apparel.
+It weighs 0 ounce(s).
+It possesses the artefact power of battlerage_decay.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH VAMBRACES OF THE BERSERKER for more information.
+
+##PROBE 83971
+This brooch has an amorphous, but pleasing shape, as if a cottony cloud was being deformed by the wind. Its delicate
+silver body contains a single, perfect sapphire in the centre.
+It weighs 10 ounce(s).
+It possesses the artefact power of stability.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is a talisman. See TALISMAN INFO TEMPESTBROOCH for more information.
+It is an artefact. See ARTSEARCH A BROOCH OF THE TEMPEST for more information.
+
+##PROBE 447372
+Fashioned from clear, sparkling glass, this ring is set with myriad gemstones that form a diamond, symbolising Agatheis,
+the fallen Elemental Lord. The diamond is divided into four smaller, identical shapes, each paved with dozens of tiny
+black diamonds. Tiny sapphire, emerald, ruby, and topaz gemstones are centred within each grouping, a collection that
+ensures a dazzling spectrum of coloured light within and around the artefact.
+It weighs 2 ounce(s).
+It possesses the artefact power of elemental_resistances.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is a talisman. See TALISMAN INFO SUNLESSHOPE for more information.
+It is an artefact. See ARTSEARCH A PRISMATIC RING for more information.
+
+##PROBE 351860
+This silver amulet hangs on a finely-wrought platinum chain. At first glance, it appears to simply be a finely-etched
+silver ball, but upon closer examination you see that it is, in fact, densely woven layer upon layer of some sort of
+inhumanly fine silver thread.
+It weighs 10 ounce(s).
+It possesses the artefact power of anti_web.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is a talisman. See TALISMAN INFO BUCKAWNS for more information.
+It is an artefact. See ARTSEARCH A BUCKAWN'S AMULET for more information.
+
+##PROBE 244278
+What do you wish to examine?
+
+##PROBE 578658
+What do you wish to examine?
+
+##PROBE 395139
+Affixed to a silver chain woven through with thick black cord, this talisman is formed from a dark but cloudy stone. One
+side of the circular token bears a relief carving of an open eye, and a particularly dense swirl of lighter mineral
+crosses through its iris. On the reverse, deeply etched script spells out an indecipherable charm.
+It weighs 10 ounce(s).
+It possesses the artefact power of conceal_illusions.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A TALISMAN OF OBFUSCATION for more information.
+
+##PROBE 417212
+This simple silver ring is completely unprepossessing, aside from the word "Magus" etched in gold on the inside of the
+band.
+It weighs 1 ounce(s).
+It possesses the artefact power of magic_defence.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A RING OF THE MAGUS for more information.
+
+##PROBE 234800
+A crystalline wand approximately a foot in length. It has no edges and tapers to a dull point at one end.
+It weighs 4 ounce(s).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A WAND OF REFLECTION for more information.
+
+##PROBE 440733
+A refulgent pink light surrounds the delicate lotus blossom, shining with a soothing tranquillity. So clean and clear
+are its cerise petals that their bright colour appears almost artificial, yet a powerful, refreshing scent confirms
+their natural origin. The petals themselves are amazingly thin and fine, splayed in perfect synchronicity to reveal the
+glowing yellow heart, fully in bloom.
+It weighs 4 ounce(s).
+It possesses the artefact power of monk_switch.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A PINK LOTUS BLOSSOM for more information.
+
+##PROBE 422142
+Rich, strikingly red leather encircles the wrists and forearms of the wearer, supple yet thick, and laced along the
+outside of the arm. Upon the inside is tooled a strange motif, which seems to swirl with its own silvery-blue life: that
+of a man consumed in flames, all contained within the outline of a phoenix. Circumscribing the symbol is a repetition of
+finely inked words, their formative alphabet far removed from the common tongue.
+It weighs 12 ounce(s).
+It possesses the artefact power of shin_drain.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH BRACERS OF THE PHOENIX for more information.
+
+##PROBE 456282
+Wrapping around the top of the arm, a cuff embodies the ethereal feathers of the lightning eagle of the Vasnari
+Mountains. Like bolts of electricity, the ornament flashes with blue iridescence, each vane and barb of the winged
+avian's plume so detailed it creates the impression of softness. The adjustable band consists of a continuous feather,
+no other embellishment contained therein.
+It weighs 8 ounce(s).
+It possesses the artefact power of enhanced_shin.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH AN ETHEREAL LIGHTNING EAGLE FEATHER CUFF for more information.
+
+##PROBE 442098
+Dangling from a necklace with alternating square and round beads, a gem of haematite with four facets encompasses
+symbols of each of the elements. Flames lick one flat side of the crystal, rising up to represent roaring fire with its
+raging intensity. Flowing water decorates another side, whirls of current flowing from top to bottom of the shining
+stone. Earth, expressed as a towering, jagged mountain, stands firm on another face. Lastly, one plane contains a
+feather floating gently on a zephyr of air.
+It weighs 7 ounce(s).
+It possesses the artefact power of rapid_resonation.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A GEM OF HAEMATITE WITH ELEMENTAL FACETS for more information.
+
+##PROBE 442748
+Droplets of crystal-clear water sparkle within the links of the fine steel chainmail from which this gauntlet is
+crafted, the rivulets running across its surface enveloping it in a shimmering film. A brine-stained leather strap at
+the wrist of the glove enables the wearer to firmly affix it to their arm, the exterior inscribed with Aldar runes that
+glow with a dim, albeit no less potent lambency.
+It weighs about 1 pounds and 12 ounce(s).
+It possesses the artefact power of surging_waves.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A WATERLOGGED GAUNTLET for more information.
+
+##PROBE 421738
+Though the stone itself is nothing more than a rough, granite slab of grey, it is made unique by the runic markings
+covering the surface in red ink for easy legibility. Each of the known runes is represented somewhere on the rock, the
+inscriptions bright and gleaming, with an intricate interweaving connecting them all to the centre, where the algiz rune
+prominently stands.
+It weighs about 7 pounds.
+It possesses the artefact power of swift_runes.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A ROUGH RUNESTONE for more information.
+
+##PROBE 421746
+Dark, well-oiled leather has been sewn into this flexible yet tough gauntlet. Runes in multicoloured inks etched across
+every surface give off a faint, constant glow.
+It weighs about 1 pounds and 4 ounce(s).
+It possesses the artefact power of totems.
+It bears the distinctive mark of Leviticus.
+It has been reinforced to allow a falcon to perch upon it.
+It will reset to you.
+It is an artefact. See ARTSEARCH A RUNIC GAUNTLET for more information.
+
+##PROBE 75993
+Depicting a rose in the full throes of its bloom, this floral replica is a masterful display of craftsmanship. The
+petiole is both slender and strong, stretching along a nigh-imperceptible curve of crimson coloured glass, its curvature
+replete with the presence of miniature thorns that glisten and sparkle whenever light passes through. While the stem is
+remarkably detailed, it is the bud itself that truly draws the eye; half a dozen diaphanous petals are set in a circular
+arrangement around the flower's scarlet heart, which even in its imitation state seems to cascade a sweet smell of
+pollen from out of the gossamer glass.
+It weighs 8 ounce(s).
+It possesses the artefact power of pure_song.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A GLASS ROSE for more information.
+
+##PROBE 563418
+Swirling arcs of glittering stars stand proud within the enveloping onyx of this shining insignia. Their prominence
+yields upon the facing, retreating to enshroud and surround a radiant harp picked out in argent above a crescent moon,
+the nine-pointed celestial spheres seeming almost to move upon the midnight gemstone of their housing. The warp and weft
+of a silvery braid traces a path around the borders and beneath the gleaming sigil, its pale light complemented by the
+distant tones of a mysterious melody on the very edge of hearing.
+It weighs 1 ounce(s).
+It possesses the artefact power of symphonic_master.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A MOON-AND-STAR INSIGNIA for more information.
+
+##PROBE 396580
+This small silver tuning fork is elegantly constructed and seems like the perfect device with which to create a more
+lasting aural resonance.
+It weighs 3 ounce(s).
+It possesses the artefact power of tuning.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SILVER TUNING FORK for more information.
+
+##PROBE 170775
+Composed of shining silver, the crown is a simple, but elegant, affair. Etched into the front is an ever-open eye.
+It weighs 2 ounce(s).
+It possesses the artefact power of faster_mindlock.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH AN INTELLECT CROWN for more information.
+
+##PROBE 202898
+This simple headpiece encircles the head in a solid and slender single piece of warm bronze, just half a finger wide,
+resting comfortably at the temples. At the centre of the brow is engraved the stylised image of a bear, while faintly
+glowing Aldar runes shift over the surface of the metal.
+It weighs 12 ounce(s).
+It possesses the artefact power of mindprint_capacity(1).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH AN URSINE BAND OF MIND DISTENSION for more information.
+
+##PROBE 91910
+Identical in structure to an average padlock, this curious device is fashioned from some foreign, unfamiliar metal.
+Shimmering with a mesmerising translucence, miniature flashes of lightning spiral across a violet web upon the lock's
+surface, eerily reminiscent of synapses firing along a network of nerves. While both base and bolt are thick, sturdy,
+and solid, the piece carries virtually no weight, and neither keyhole nor other mundane method of opening is visible.
+It possesses the artefact power of silent_telepathy.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SYNAPTIC LOCK for more information.
+
+##PROBE 419287
+Picked clean of flesh and bleached white under the remorseless heat of the sun, the dry bones of the long dead comprise
+the structure of this amphora. Death itself rises from the depths of the gruesome vessel, taking the form of an odious
+stench that poisons the air with its unmistakeable pungence. Streaks of grey decorate the fell assemblage, forming no
+distinct pattern as the paint spills across its osseous canvas. Arranged to resemble the very shoulders they once
+supported, hollowed scapulae act as the container's handles, an eyeless skull presiding over the top in chilling
+silence.
+It weighs about 3 pounds and 0 ounce(s).
+It possesses the artefact power of desert_sorcerer.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A FUNEREAL AMPHORA for more information.
+
+##PROBE 485994
+Formed from smoothed, ebon-lustre olivine, the air of this antiquated staff bares its ancient legacy plainly with a web-
+work of ornate inscriptions coiling about its form, quicksilver gilding surging about the tiny channels. A flickering
+matrix of unstable light weaves and warps about its crown, occasionally shifting into shattered, chromatic fragments,
+each one whirling unpredictably as it attempts to reform, the meaning of their greater whole lost amidst the luminescent
+chaos.
+It weighs 0 ounce(s).
+It possesses the artefact power of illusion(2).
+It bears the distinctive mark of Leviticus.
+A Shar'ilian lightspire has 100 charges remaining for the casting of superior illusions.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SHAR'ILIAN LIGHTSPIRE for more information.
+
+##PROBE 332303
+Preserved using a combination of vinegar and foul, clandestine magics, this disembodied hand suffuses an overpowering
+acidic scent into its surroundings. Its physiology is distinctly human, yet what skin remains undamaged is warped and
+stretched over the writhing mass of tendons and phalanges that rest uselessly beneath. Tinged a nauseating mixture of
+brown and yellow, the pallid flesh clashes with the long, ivory nails drooping like jagged stalactites from the end of
+each bony finger.
+It weighs about 4 pounds and 0 ounce(s).
+It possesses the artefact power of grasping_death.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A PRESERVED HAND for more information.
+
+##PROBE 616281
+This small book has no title, and is bound in leather. The pages are covered in meticulous notes, strange sigils and
+diagrams interlinking seemingly at random to form dizzyingly complex designs.
+It weighs 0 ounce(s).
+It possesses the artefact power of sorcerous_insight.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SORCERER'S NOTEBOOK for more information.
+
+##PROBE 637029
+Sparkling emerald radiance defines the boundaries of this gleaming fist-sized gemstone, each facet glittering with
+thousands of reflectant rays in subtle shifts and changes to the illumination emanating from its uttermost depths. Thin
+encrustations of hardened quartzite creep up from beneath the shimmering base, a darkened backdrop from which its inner
+radiance shines all the brighter. Smaller crystals protrude from the sides of the jewel, joining its viridian light with
+their deep indigo and royal purple hues.
+It weighs 8 ounce(s).
+It possesses the artefact power of primordial_fury.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A GAZE OF THE CACHARANN for more information.
+
+##PROBE 637043
+Pummelled and beaten into a fine powder, the off-white, vaguely creamy coloured mass contained within this roughshod
+pouch is unmistakably that of ground bone. Dried but not bleached, the dusty grains erratically clump together into
+nondescript masses as they wick even the slightest hint of moisture away from the surrounding air. A few tiny pieces of
+tusk-like shards mar the otherwise impeccable consistency of the fine particles, interspersed with minute clods of baked
+earth.
+It weighs 6 ounce(s).
+It possesses the artefact power of unyielding_stone.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A MORSEL OF BONEMEAL for more information.
+
+##PROBE 637022
+Close to the size of an average buckler, the considerable heft of a stone sculptor's wheel bears a curious litany of
+cracks and chips upon its earth-brushed surface. Faint flecks of burnished umber and golden flakes preside beneath a
+dusty coating, highlighting the deep assembly of fissures that creep throughout its form in a veritable curtain of
+weightwrought disrepair. From top to bottom, the fractures sprawl unabated in their intensity and prevalence, lending an
+alarming fragility to what would otherwise be a solid piece of sturdy stone.
+It weighs about 2 pounds and 8 ounce(s).
+It possesses the artefact power of unending_avalanche.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A CRACKED WHEEL for more information.
+
+##PROBE 264718
+Small enough to fit in the palm of one's hand, this cube is crafted of solid gold. Four of its six sides are etched with
+a stylised depiction of one of the common Jesters' props: a balloon, a blackjack, a small lozenge, and a packet of
+powder.
+It weighs about 1 pounds and 8 ounce(s).
+It possesses the artefact power of jester_props.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A GOLDEN CUBE for more information.
+
+##PROBE 451118
+Emanating the sulphurous smell of incendiary devices, these gloves are covered in scorch marks. Each flexible glove is
+made of soft leather that hugs the hand like a second skin, allowing for the dexterity required when working with
+explosives. Faint flecks of gold throughout the leather indicate that the material comes from no common creature.
+Crimson strips of rough wyrmskin are sewn upon the back for additional protection.
+It weighs 14 ounce(s).
+It possesses the artefact power of bomb_duplication.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH GLOVES OF SERENDIPITY for more information.
+
+##PROBE 396923
+Torn from the extenerated body of a weasel, this gruesome panoply of entrails still glistens with blood and reeks with
+the unmistakeable pungence of decay. Intestines and stomach lining are meticulously entwined with the remains of vital
+organs and countless other viscera into a repulsive plait that seems to writhe and shift of its own accord in spite of
+its evidently lifeless state. A knot on either end of the braid holds the structure firmly in place, defying the
+inevitable decomposition of its putrefying contents.
+It weighs about 2 pounds and 0 ounce(s).
+It possesses the artefact power of falcon_self_sufficient.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A BRAIDED LENGTH OF WEASEL OFFAL for more information.
+
+##PROBE 539566
+Shot through with thin veins of amber and citrine, perfectly pristine platinum handle and frame of this small mirror are
+exquisite and blemish free. The argent lens takes an oval shape, a confusingly intricate series of Aldar runes and
+glyphs inscribed into the outer edge of its reflective surface. A curious iridescence envelops the looking-glass, the
+shimmering nimbus hinting at the untapped power contained within.
+It weighs 0 ounce(s).
+It possesses the artefact power of weaving_mastery(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A PLATINUM HAND MIRROR for more information.
+
+##PROBE 422392
+The translucent image of this shuttle flickers to the touch, its heft that of fragile, blown glass shaped into a tool of
+the loom. Forged from strangely ethereal metal, the frame yaws wide across the middle, opening wide an empty space for a
+weft yarn in its heart while simple bobbins occupy either end in perfectly mirrored synchronisation. A faint mist coils
+about the device in slow-eddying motion, akin to threads waiting for a weaver's talent.
+It weighs 1 ounce(s).
+It possesses the artefact power of resilient_miriads.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH AN EPHEMERAL SHUTTLE for more information.
+
+##PROBE 299122
+What do you wish to examine?
+
+##PROBE 236878
+The dense, inflexible exoskeleton of a Horkval composes the three segments of these masterfully crafted greaves. The
+lowest sections cover practically the entire shin excepting a portion just below the knee. Dull points protrude from the
+kneecap section, remnants of once-sharp formations sanded down. The highest segments cover only the lowest part of the
+thigh, yet provides improved agility to the wearer. Dried tendons woven through tiny holes drilled into the shell
+connect the pieces together. The weave is taut enough to keep the greaves in the natural position of bent legs, and even
+have a trace of bounce to them when worn. Though rudimentary in concept, this armour is made for a true soldier, as the
+thick shell is nearly impenetrable.
+It weighs about 10 pounds.
+It possesses the artefact power of leap.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH CHITIN GREAVES for more information.
+
+##PROBE 536688
+This ring of a silverish metal draws in available light and magnifies it slightly in reflection. Etched into the simple
+band is the word, "Arcadia."
+It weighs 1 ounce(s).
+It possesses the artefact power of flying.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is a talisman. See TALISMAN INFO FLYINGRING for more information.
+It is an artefact. See ARTSEARCH A RING OF FLYING for more information.
+
+##PROBE 582366
+Elegant patterns of aureate thread mesh together along the borders of this floating carpet in a mosaic of roses and
+thorns. Stretching inward across the azure woollens, the gleaming threads spiral about a four-square arrangement of
+moons and stars, picked out in shining gold upon the surface. Four tassels hang from each corner, rising and falling at
+the whim of an unseen breeze.
+It weighs about 12 pounds.
+It possesses the artefact power of entourage_flight.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A FLYING CARPET for more information.
+
+##PROBE 338075
+Finely wrought mithril comprises these gleaming spurs, which are skilfully etched with a scrolling pattern of
+calligraphic runes. A lambent aura highlights the runes, which shift and roll inexplicable, as though moved by turbulent
+winds. Designed to attach to the rider's boot, the spurs are fitted with free-spinning rowels that have been blunted to
+avoid causing unnecessary harm to the mount.
+It weighs about 1 pounds and 4 ounce(s).
+It possesses the artefact power of quickmount.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SET OF MITHRIL SPURS for more information.
+
+##PROBE 455735
+A miniature spire adorns the top of this massive golden coffer, with deep carvings running down the sides of the safe in
+flowing designs. Fiery rubies sparkle from settings within the engravings, adding colour to the opulent vault. A door
+dominates the front of the repository, made of the same lustrous gold and bearing a wheel-shaped, spinning handle almost
+as large as the face of the vessel itself. Etched into the centre of the wheel is the symbol of Prospero, a gleaming
+circlet.
+It weighs about 1000 pounds.
+It possesses the artefact power of rift_expand(2).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH PROSPERO'S GREATER VAULT for more information.
+
+##PROBE 477008
+This small stick is marked with signs of chopping and sawing. The stick seems to be vibrating with an intensity that
+would put the wings of a hummingbird to shame. Some odd runes seemed to be etched into the wood of the stick. Try as you
+might, you are unable to decipher them.
+It weighs 10 ounce(s).
+It possesses the artefact power of wormholes(1).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A VIBRATING STICK for more information.
+
+##PROBE 440716
+Carven of bleached white willow, this strange mask is a simple oval in shape, and is almost entirely featureless. No
+apertures allow for vision or drawn breath, and upon one cheek, its symmetry disguising even a basic sense of
+appropriate orientation, a tiny hourglass symbol is carved into the ghost-pale grain. Highlighting the miniature
+rendition in a painful contrast, its elegant lines stand stark, inked to enhancement with black ink.
+It weighs about 1 pounds and 0 ounce(s).
+It possesses the artefact power of lifevision.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A MASK OF LIFEVISION for more information.
+
+##PROBE 503549
+Made of plain silver cloth, this hood seems to be of no value. The fabric is still of good quality and is sewn carefully
+so that it may be placed over the head and pulled up to hide one's face in its cowl. A single line of glowing golden
+thread is stitched around the edges of the hood, the only indication of the immense power contained within the garment.
+It weighs 10 ounce(s).
+It possesses the artefact power of sphinx.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A HOOD OF THE SPHINX for more information.
+
+##PROBE 506719
+Made entirely from shining fish scales, this tunic is mostly silver coloured. However, in some places, scales of gold,
+green, and blue create patches of multi-coloured shimmer. Each scale has been painstakingly pierced with a small hole
+through which shimmering silver thread has been woven to hold the garment together. A soft white aura radiates from the
+tunic, an indication of the magic contained within the scales.
+It weighs about 1 pounds and 0 ounce(s).
+It possesses the artefact power of breathe_underwater.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A GLITTERING FISHSCALE TUNIC for more information.
+
+##PROBE 580744
+A strip of high quality brown leather holds the toolkit together, boasting at least a dozen slots and compartments for
+storage. Within, a number of curious-looking instruments glisten and shimmer as light passes over their surfaces. While
+each implement is evidently crafted from the same lustrous metal, no two share the same appearance. Hanging loosely from
+the piece is a thin length of ribbon, easily allowing the apparatus to be folded and bound tightly in place for later
+use.
+It weighs about 3 pounds and 0 ounce(s).
+It possesses the artefact power of trapmaster.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A MINIATURE TOOLKIT for more information.
+
+##PROBE 212547
+Separated from a staff, this top stone is of an opalescent, swirling azure, denying a sapphire's heritage whilst
+retaining the glorious colouration. Perfectly spheric and utterly smooth, the depths of the beautiful formation draw the
+eye with strands of a pale hue, the meditative whirls shift and churn in a considered, languid dance.
+It weighs 2 ounce(s).
+It possesses the artefact power of class_switch_reduction(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A STONE OF THE LESSER LOREWARDEN for more information.
+
+##PROBE 572302
+Crafted from a stiff-spined flight feather taken from the leading edge of a raven's wing, this quill pen is constructed
+with remarkable care. The soft tufts near the nib end of the shaft have been removed. The remaining silky feather barbs
+are jet-black and glisten with a soft, oily sheen. The strong central shaft of the quill has been lightly coated in
+platinum, lending it strength and beauty. The nib is fashioned from iridium embedded in gold, a costly and elegant
+flourish.
+It weighs 3 ounce(s).
+It possesses the artefact power of faster_inscribe.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A QUILL OF INSCRIBING for more information.
+
+##PROBE 616781
+Perpetually lit, this delicate lantern can fit within the palm of a shaman's hand. Uncountable swatches of coal silk are
+stitched together with gold and fit about a frame of slender bones. Haphazardly attached, no weft nor warp matches its
+neighbours and upon each piece an application of paint both bleaches the black and colours the fabric, crafting
+primitive designs through which the sourceless light from within plays.
+It weighs 13 ounce(s).
+It possesses the artefact power of faster_commune.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A PAINTED LANTERN for more information.
+
+##PROBE 72918
+Glazed without colour to both protect and make a feature of the natural beauty of the red clay used in its making, this
+faucet shines with a glorious ruddy hue. Lovingly shaped, the turning handle is a crosspiece of a barley sheaf over a
+hops stalk, detailed tooling making the pair instantly recognisable. Embellishing the spigot in lavish design, a relief
+features two maids, one upon either side, the twain caught in profile as they laughingly pour a great jug whose mouth
+serves as both a decorative delight, and the function proper.
+It weighs 12 ounce(s).
+It possesses the artefact power of fluid_expansion(3).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A PHAESTEAN FAUCET for more information.
+
+##PROBE 279190
+Heavy leather binds this hand-sized book, its rich, russet hue scuffed and lightly battered in thanks to a life spent in
+accompaniment to the prospector. Brass bands reinforce the spine's stitching, further securing the intricately written
+vellum pages within. Scorched bold and black upon the front cover is an elemental symbol; the glyph loosely resembles
+the letter G, with ruggedly peaked embellishments reminiscent of eons-old mountain vistas.
+It weighs 13 ounce(s).
+It possesses the artefact power of mine_capacity(2).
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A PROSPECTOR'S ALMANAC for more information.
+
+##PROBE 560673
+Carved of midnight ebony the gleaming planes of this palm sized coffer are not marred by seams or hinges. The sole
+embellishment on the lustrous surface is an inlaid metallic coin that stands in place of a lock, pulsing with a soft
+glow as it shifts between argent and aureate. By some strange magnetism, this bijou pulls nearby gold sovereigns toward
+its holder.
+It weighs about 2 pounds and 3 ounce(s).
+It possesses the artefact power of gold_attractor.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH PROSPERIAN ATTRACTOR for more information.
+
+##PROBE 422098
+Expertly fashioned from jarbo leather, myriad pouches and pockets run the length of this bandolier, bleached to a sickly
+white hue from exposure to the desert sun. Flecks of red intermingle with grains of fine sand, forming misshappen
+patterns along the front side. A neat strap at the back allows it to pass easily over the head and run shoulder to
+waist, allowing the wearer both easy and practical access to the materials of their foul craft.
+It weighs 14 ounce(s).
+It possesses the artefact power of jars_capacity.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SAND-WORN BANDOLIER for more information.
+
+##PROBE 421731
+
+##PROBE 408500
+Reputed to be one of the legendary quills of the Glubbian artist Janio, a master of interpretive subaqueous artwork,
+this stick is comprised of hard red wax, sharpened to a point and encased in a protective tube of rare mithril.
+It weighs 4 ounce(s).
+It possesses the artefact power of water_sketch.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A WAX STICK ENCASED IN MITHRIL for more information.
+Flowing script encircles the outer rim of this silver bowl, the elegant symbols glowing with a low, blue light. Flowing
+symbols cover the exterior, and the sloped interior is polished to a perfect, mirror-like surface. Sloshing about within
+the container is pure, crystalline water.
+It weighs about 12 pounds.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A SCRYING BOWL for more information.
+
+##PROBE 11333
+A thick, steel shaft forms the handle of this sturdy shovel, the metal etched to simulate the grain of wood. At the tip
+is a broad, rounded blade coated in what appears to be liquid diamonds. Prismatic light radiates from the tool with a
+bright lustre that is at odds with its rather mundane purpose.
+It weighs about 13 pounds.
+It bears the distinctive mark of Leviticus.
+It will reset to you.
+It is an artefact. See ARTSEARCH A DIAMOND-TIPPED SHOVEL for more information.
+
+##PROBE 220921
+Thick leather binds the contents of this grimoire, the cover decorated with stylised diamonds of sapphire, ruby, topaz,
+and emerald. The tome is filled with pages edged in shimmering silver, and a thick lock of dark iron holds the artefact
+closed.
+It weighs about 4 pounds and 0 ounce(s).
+It bears the distinctive mark of Leviticus.
+The grimoire is unlocked and ready for reading.
+It will reset to you.
+It is a talisman. See TALISMAN INFO BLACKGRIMOIRE for more information.
+It is an artefact. See ARTSEARCH A GRIMOIRE OF HASTY ADAPTATION for more information.
+
+##ARTEFACT POWER LIST OWNED
+Item ID       Item Name                         Power                  Level
+-------------------------------------------------------------------------------
+115405        Ironbeard's armband               celerity                 -
+151113        Bracers of Flame                  fire_mastery             -
+170775        an Intellect Crown                faster_mindlock          -
+178446        a Collar of Agatheis              magic_damage             3
+202898        an Ursine Band of Mind Distension mindprint_capacity       1
+212547        a stone of the lesser lorewarden  class_switch_reduction   3
+222872        an Anklet of Dashing              dash                     -
+236878        chitin greaves                    leap                     -
+239371        a Stygian pendant                 criticals                3
+264718        a golden cube                     jester_props             -
+264902        a steel armband of the Fist       tekura_accuracy          3
+270681        a Logosian ring                   health_sip               3
+279190        a prospector's almanac            mine_capacity            2
+280403        a halfling's hood                 anti_spying              -
+281763        Suremekh'neina                    health_regen             3
+281763        Suremekh'neina                    mana_regen               3
+286876        a pair of Logosian Gauntlets      strength                 3
+290626        spiked knuckles                   hand_to_hand             3
+299421        a pair of Logosian Bracelets      reserves                 3
+300800        a Girdle of Aegis                 constitution             3
+329803        vambraces of the Berserker        battlerage_decay         -
+332303        a preserved hand                  grasping_death           -
+338075        a set of mithril spurs            quickmount               -
+351860        a buckawn's amulet                anti_web                 -
+370963        a shiny charm                     insidious_gaze           -
+385702        an Aldar Diadem                   faster_eq                2
+395139        a talisman of obfuscation         conceal_illusions        -
+396580        a silver tuning fork              tuning                   -
+396923        a braided length of weasel offal  falcon_self_sufficient   -
+405405        a peerless insignia of finesse    weaponmastery_spec       3
+417212        a ring of the Magus               magic_defence            -
+417868        Bracers of Frost                  frost_mastery            -
+419287        a funereal amphora                desert_sorcerer          -
+421731        a wax stick encased in mithril    water_sketch             -
+421738        a rough runestone                 swift_runes              -
+421746        a Runic Gauntlet                  totems                   -
+422098        a sand-worn bandolier             jars_capacity            -
+422142        Bracers of the Phoenix            shin_drain               -
+422392        an ephemeral shuttle              resilient_miriads        -
+42655         a Band of Tenacity                endurance_regen          2
+440716        an oval mask                      lifevision               -
+440733        a pink lotus blossom              monk_switch              -
+442098        a gem of haematite with elemental rapid_resonation         -
+442748        a waterlogged gauntlet            surging_waves            -
+447372        a prismatic ring                  elemental_resistances    -
+451118        Gloves of Serendipity             bomb_duplication         -
+455735        Prospero's Greater Vault          rift_expand              2
+456282        an ethereal lightning eagle feath enhanced_shin            -
+45985         a Circlet of Determination        willpower_regen          2
+472383        Pixie's Boots                     dexterity                3
+473632        a Sash of Wisdom                  intelligence             3
+477008        a vibrating stick                 wormholes                1
+485994        a Shar'ilian lightspire           illusion                 2
+503099        Ironbeard's armband               celerity                 -
+503549        a Hood of the Sphinx              sphinx                   -
+506719        a glittering fishscale tunic      breathe_underwater       -
+536688        a ring of flying                  flying                   -
+539566        a platinum hand mirror            weaving_mastery          3
+560673        a Prosperian attractor            gold_attractor           -
+563418        a moon-and-star insignia          symphonic_master         -
+572302        a quill of inscribing             faster_inscribe          -
+580744        a miniature toolkit               trapmaster               -
+582366        a flying carpet                   entourage_flight         -
+608088        a Sash of Eternal Battle          reduced_endurance        -
+616281        a sorcerer's notebook             sorcerous_insight        -
+616781        a painted lantern                 faster_commune           -
+630835        a sapphire skull pendant          swiftcurse               3
+637022        a cracked wheel                   unending_avalanche       -
+637029        a gaze of the Cacharann           primordial_fury          -
+637043        a morsel of bonemeal              unyielding_stone         -
+72918         a Phaestean Faucet                fluid_expansion          3
+73932         a ring of Lunastra                mana_sip                 3
+75993         a glass rose                      pure_song                -
+83971         a Brooch of the Tempest           stability                -
+91910         a synaptic lock                   silent_telepathy         -
+-             Racial bonus                      health_sip               1
+-------------------------------------------------------------------------------
+
+(LEVI): Equilibrium: base x0.85 (an Aldar Diadem -15%); in Rain x0.72.

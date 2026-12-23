@@ -1,0 +1,15 @@
+# classlead show 409  (2026-12-17T05:38:55Z)
+Report #409
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Weaponmastery  Ability     : Furor
+-------------------------------------------------------------------------------
+Problem:
+Furor is not properly reimbursing its momentum cost as designed. Years ago, it was bugged and would give a full reimbursement when the doublewhirl included a flail arm expend, as the affliction would land before the doublewhirl, meaning it counted both expends as landing on a paralyzed target. This was a bug, and it was fixed, but the change went too far. Now if the first hit delivers paralysis or prone, the second hit is not reimbursed as it is supposed to.
+-------------------------------------------------------------------------------
+Solution #1:
+Calculate momentum cost and reimbursement for FUROR after each hit. This means that if the first hit delivers a flail arm expend (paralysis), a morningstar torso expend (paralysis) or a morningstar leg expend (prone), the second hit with a flail expend would have its momentum cost reimbursed, meaning a net 1 momentum cost doublewhirl double expend, rather than 2-cost.
+Solution #2:
+Modify the furor calculation so that rather than reimburse momentum on a paralyzed or prone target, each hit calculates whether it can expend for free instead (as the AB states). This is a net buff, so Solution 1 (just a bugfix) is likely preferred.
+Solution #3:
+-------------------------------------------------------------------------------

@@ -1,0 +1,86 @@
+9.76 Conjuration
+
+       PREV |                                                   | NEXT
+       9.75 | Augmentation                             Crafting | 9.77
+
+Conjuration is the skill of creating magical items.
+
+Creating a magical object involves three things:
+1) The presence of two Ourobori.
+2) Some commodities.
+3) Performing a sequence of ritualistic actions.
+
+Each ability help scroll for enchantment will show you the syntax for creating
+and using that item, what commodities are required, and what actions you need
+to perform.
+
+Once you have obtained the necessary commodities, put them in one of the
+ourobori (ouroboros is the singular).
+
+To begin the conjuration process:
+
+BEGIN CREATION OF <item>
+
+After this, you simply have to perform the relevant actions in the proper
+order. Once you've done this, type END RITUAL. If you've performed
+everything properly, you will succeed. If not, you will fail, destroying your
+commodities in the process.
+
+In the AB scroll, you will see an "actions" field. These are the actions you
+must perform for each item.
+
+The actions are as follow:
+
+1)  RING BELL
+2)  CHANT <phrase> (different phrase for different products)
+3)  BANG DRUM
+4)  SPIN AROUND THRICE
+5)  LIGHT CANDLE
+6)  CLAP HANDS
+7)  BURN THE POLYGON
+8)  POINT SWORD
+9)  BURN INCENSE
+10) PLAY HORN
+11) STRUM LUTE
+12) FLIPCOIN
+13) ROLL DICE
+14) WAVE ARMS
+15) CRUSH KOLA
+16) WAVE FEATHER
+17) SQUARE THE CIRCLE
+
+Key:
+
+10x12,9,3x7 = do #12 (flipcoin) 10 times, do #9 (burn incense) once, and then
+do #7 (burn the polygon) 3 times.
+
+Public Ourobori
+---------------
+Public ourobori are available in the crystal caverns of Tasur'ke. There is a
+monetary cost involved for using them. Be sure to have your gold out and ready.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Worrystone          An unpredictable magical item.
+Fist                The fist sigil.
+Flame               The flame sigil.
+Brooch              Create a brooch of Thoth.
+Key                 The key sigil.
+Eye                 A sigil dealing with souls and other dimensions.
+Comprehension       Understand all mortal languages for a time.
+Mushroom            The mushroom sigil.
+Whirlwind           The roaring whirlwind of Vastar.
+Concealment         The obfuscating orb of concealment.
+Bauble              A magically scented bauble to attract falcons.
+Monolith            The monolith sigil.
+Dreamcatcher        Increase regeneration while sleeping.
+Star                Bane of the surreptitious.
+Negation            The powerful gem of negation.
+Cube                The vibration-dampening cube sigil.
+Pestilence          Create a ring of pestilence.
+Stasis              Items in the bag of stasis decay more slowly.
+Orb                 The chaos-destroying orb sigil.
+
+
+       PREV |                                                   | NEXT
+       9.75 | Augmentation                             Crafting | 9.77

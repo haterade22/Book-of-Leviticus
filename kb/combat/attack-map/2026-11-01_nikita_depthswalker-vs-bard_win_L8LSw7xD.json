@@ -1,0 +1,166 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Bard",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 20,
+    "MEDIUM": 14,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:41",
+      "row": 47
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:37",
+      "row": 125
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/007_Bard_Class_Grab.lua:35",
+      "row": 128
+     }
+    ],
+    "votes": {
+     "Bard": 30.75,
+     "Druid": 0.74,
+     "Infernal": 0.51,
+     "Magi": 1.45,
+     "Monk": 0.64,
+     "Priest": 0.56
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 43,
+   "name": "Anzerloi",
+   "on_us": 28
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 20,
+  "MEDIUM": 14,
+  "UNKNOWN": 9,
+  "chat": 1,
+  "generic": 54
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_nikita_depthswalker-vs-bard_win_L8LSw7xD.txt",
+ "logger": "Nikita",
+ "logger_check": null,
+ "main_attacker": "Anzerloi",
+ "sha1": "c2e8ad9a620bca2122b9c9a02d31b014ab8f40f2",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 2,
+   "rows": [
+    187,
+    496
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    37
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    41
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    65
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    123
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    185
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    979
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1055
+   ]
+  }
+ ],
+ "lines": [
+  [34, "Anzerloi", "LOW", ["NAME Monk/Hook", "NAME Druid/Lash"]],
+  [37, "Anzerloi", "UNKNOWN", []],
+  [41, "Anzerloi", "UNKNOWN", []],
+  [45, "Anzerloi", "LOW", ["NAME Priest/Dazzle", "NAME Serpent/Distraction"]],
+  [47, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [49, "Anzerloi", "LOW", ["NAME Magi/Breath"]],
+  [51, "Anzerloi", "LOW", ["NAME Bard/Symphony"]],
+  [53, "Anzerloi", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Assault", "NAME Apostate/Drain", "NAME Priest/Drain"]],
+  [65, "Anzerloi", "UNKNOWN", []],
+  [72, "Anzerloi", "LOW", ["NAME Bard/Performance", "NAME Magi/Silence"]],
+  [76, "Anzerloi", "LOW", ["NAME Priest/Dazzle", "NAME Serpent/Distraction"]],
+  [78, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [80, "Anzerloi", "LOW", ["NAME Magi/Breath"]],
+  [82, "Anzerloi", "LOW", ["NAME Bard/Symphony"]],
+  [123, "Anzerloi", "UNKNOWN", []],
+  [125, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [128, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [130, "Anzerloi", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [138, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [176, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [179, "Anzerloi", "LOW", ["NAME Bard/Flick"]],
+  [185, "Anzerloi", "UNKNOWN", []],
+  [187, "Anzerloi", "UNKNOWN", []],
+  [222, "Anzerloi", "LOW", ["NAME Depthswalker/Divine", "NAME Monk/Divine", "NAME Apostate/Essence"]],
+  [247, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [250, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [252, "Anzerloi", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [290, "Anzerloi", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [343, "Anzerloi", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [381, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [384, "Anzerloi", "LOW", ["NAME Bard/Flick"]],
+  [390, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [432, "Anzerloi", "LOW", ["NAME Bard/Prosodion"]],
+  [434, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [436, "Anzerloi", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [442, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [482, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [485, "Anzerloi", "MEDIUM", ["CAPTURED Bard/(class signature)"]],
+  [487, "Anzerloi", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [496, "Anzerloi", "UNKNOWN", []],
+  [979, "Anzerloi", "UNKNOWN", []],
+  [1038, "Anzerloi", "LOW", ["NAME Alchemist/Mouth", "NAME Blademaster/Nose", "NAME Infernal/Torment"]],
+  [1055, "Anzerloi", "UNKNOWN", []]
+ ]
+}

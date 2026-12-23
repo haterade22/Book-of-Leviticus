@@ -1,0 +1,86 @@
+9.57 Woodlore
+
+       PREV |                                                   | NEXT
+       9.56 | Weaving                                      Zeal | 9.58
+
+Woodlore is a skill composed of four types of abilities:
+   Setting traps
+   Summoning animal guardians
+   Survival abilities
+
+
+TRAPS
+-----
+ - Each trap is constructed of commodities. When laying a trap, you must have
+   the required commodities (listed in the AB HELP files) in your inventory.
+
+ - Traps get laid in directions. The general syntax is LAY <trap> <direction>.
+
+ - Traps are set off _only_ by those on your enemies list. They will be set
+   off when someone either enters or leaves the room by the direction you
+   specified.
+
+ - Some traps will stop movement when sprung. For instance, if you are leaving
+   a room with a snare trap in it set to the direction you are leaving, you
+   will set off the snare before you leave the room, and it will prevent you
+   from moving.
+
+
+ANIMAL GUARDIANS
+----------------
+ - The animals you summon may be ordered about with the commands in
+   HELP DENIZENS.
+
+ - If you leave Achaea and do not come back quickly, they will disappear back
+   into the forest.
+
+ - You may call your summoned animals to you with CALL ANIMALS.
+
+ - You may CALL ANIMALS PASSIVE to call them back to you in passive form, if
+   they are aggressive.
+
+ - You may DISMISS <animal> to return a summoned animal to the wild.
+
+
+SURVIVAL ABILITIES
+------------------
+ - These abilities assist you in surviving out on your own.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Hide                Conceal yourself in the shadows.
+Swinging            Swing up into the trees like a monkey on kola.
+Traps               The ability to search for traps in your location.
+Dart                A trap that shoots out a poisoned dart at its victim.
+Fox                 Summon a lithe vixen to attack your enemies.
+Barkskin            Make your skin tough like bark.
+Snare               Trap your enemies like the stupid beasts they are.
+Lemming             Summon a suspiciously helpful lemming to your aid.
+Naturalism          Discover who exterminated a room last.
+Firstaid            Use your knowledge of healing to reduce bleeding.
+Disarm              Attempt to disarm a trap.
+Mask                Hide your animal companions from plain sight.
+Noose               A trap to strangle your enemies.
+Raven               Call a raven to aid you in combat.
+Catapult            A trap that will throw your enemies out of the room.
+Campfire            Build a campfire to soothe the body and soul.
+Badger              Call for the aid of a very grumpy badger.
+Clothesline         A trap that will rip open the jugular of a victim.
+Alarm               Put an alarm on a trap.
+Nativity            Your connection with nature is formidable indeed.
+Dustbomb            Numb the senses of this trap's victims.
+Butterfly           Summon a butterfly to assist you in combat.
+Horseshoe           A trap that stuns its victims with a blow to the head.
+Fleetness           Navigate the forests with expert skill.
+Thornspray          Attack your enemies with a flurry of flying thorns.
+Conceal             Conceal the nature of a trap's effect.
+Evasion             Elude the intruding eyes below.
+Grapple             Spring one of your own traps to haul yourself out of danger.
+Enrage              Drive one of your companions into a rage.
+Bushwhack           Ambush your prey with your animal companions.
+Wolf                Call the mighty grey wolf to your side.
+Darts               A trap to quickly overload an enemy with poisons.
+
+
+       PREV |                                                   | NEXT
+       9.56 | Weaving                                      Zeal | 9.58

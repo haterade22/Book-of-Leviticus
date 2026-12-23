@@ -1,0 +1,21 @@
+# OURS, a raw wade record, 2026-12-22 (2026-12-22_154314_Runewarden), the Hunter's Avatar held. Blackout was up from the slam to the end.
+# ">" is what we sent, "|" is the game. Prompts and other lines left out. FRENZY ran at 16:42:43.928 and its own line did not come.
+16:42:43.928 | [System]: Running queued equilibrium command: FRENZY
+16:42:43.928 | Damage dealt: 3391 (physical cutting).
+16:42:43.930 | Balance used: 1.8s.
+16:42:44.073 | You cannot summon your lycanthropic fury again so soon.
+16:42:44.077 | You cannot summon your lycanthropic fury again so soon.
+16:42:44.390 > frenzy
+16:42:44.603 | You cannot summon your lycanthropic fury again so soon.
+16:42:44.736 > frenzy
+16:42:44.980 | You cannot summon your lycanthropic fury again so soon.
+16:42:45.228 > frenzy
+16:42:45.392 | You cannot summon your lycanthropic fury again so soon.
+16:42:45.468 > frenzy
+16:42:45.566 > frenzy
+16:42:45.613 | You cannot summon your lycanthropic fury again so soon.
+16:42:45.698 | You cannot summon your lycanthropic fury again so soon.
+16:42:46.225 > frenzy
+16:42:46.399 | You cannot summon your lycanthropic fury again so soon.
+# The refusal comes also while the balance is out: the game does not put a refused FRENZY in the balance queue, as it does with CLAW.
+# Refusals under blackout, all records of 2026-12-21 and 12-22: 7 in 2.6 s (09:15:44), 14 in 11.2 s (16:05:47), 8 in 2.3 s (above).

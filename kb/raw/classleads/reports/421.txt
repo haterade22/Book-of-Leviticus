@@ -1,0 +1,19 @@
+# classlead show 421  (2026-12-17T05:39:02Z)
+Report #421
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Elementalism   Ability     : Holocaust
+-------------------------------------------------------------------------------
+Problem:
+Holocaust globes are a product of a bygone era where magi had the luxury of a populace that had no idea what tentacle tattoos were, or the ability to auto-target the offending mage with impunity on mere entry into a room. There is also the fact of the current era that many other classes are able to do as much, if not more, damage comparable to holocaust globes at less of a danger and cost (arc/radiate/thornspray, etc), leaving an honest, innocent, and righteous pyromaniac unable to give the gift that everyone really wants deep in their hearts: arson. This classlead attempts to alleviate that shortcoming, and modernize the beloved and absolutely-not-reviled holocaust globe to today's standards, and to assure that it can never be eclipsed by lesser means of AoE.
+-------------------------------------------------------------------------------
+Solution #1:
+Allow holocaust globes to persist upon the death of the mage. Any true practitioner of the holocaustic arts maintains enough spite and hate toward their foes to will their demise even as a soul. Death should never stop a mage from taking everyone else down with them.
+Solution #2:
+Modify the timer on holocaust globes to allow for instant detonation. A simple and effective way to bring magi back into the fight as the supreme source of peril on any battlefield.
+Solution #3:
+Allow stacks of holocaust globes to "spill over" into adjacent rooms if, and only if, they detonate simultaneously. For instance, a group of 2 gloibes would spill over into the next room if they go off at the same time. A group of 3 would spill over two rooms adjacent, and so forth. The spillover damage would be reduced somewhat by how far from the source it is unleashed.
+-------------------------------------------------------------------------------
+Decision:
+Absolutely not
+-------------------------------------------------------------------------------

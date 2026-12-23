@@ -1,0 +1,20 @@
+7.20 Cosmetics and Perfumes
+
+       PREV |                               Things having to do | NEXT
+       7.19 | Heraldry Reference        with light and lighting | 7.21
+
+
+(see HELP CLOTHING)
+
+Both cosmetics and perfumes are worn, though with varying results.
+
+Cosmetics include rouge, mascara, lipstick, and eye shadow. Cosmetics come in a
+variety of shades to suit each situation and mood.
+
+Acquire a hand mirror and cosmetic and then WEAR <cosmetic> to put it on.
+Cosmetics will eventually wear off and require re-application.
+
+Perfume is quite similar, providing scent when worn. Simply WEAR <perfume>. The
+scent will be apparent to all, and slowly wear off over time.
+
+(see HELP CLOTHING)

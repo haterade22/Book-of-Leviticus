@@ -1,0 +1,10 @@
+3.9 READ
+
+       PREV |                                                   | NEXT
+        3.8 | Emotions                                    SIGNS | 3.10
+
+If you find a book, a journal, or something else that perhaps could be read,
+you can try doing READ <whatever>. If it has writing in it, and if you can
+read whatever language it is written in, you will be able to read it.
+
+(See also: HELP BOOKIES)

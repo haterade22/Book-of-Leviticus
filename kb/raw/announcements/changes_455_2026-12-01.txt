@@ -1,0 +1,26 @@
+# Source: the game's news board changes, post 455, public API https://api.achaea.com/news/changes/455.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-01 04:52 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Tuesday, the 1st of December, and the following changes have been implemented:
+
+ - WOE SIEGE now scales with intelligence and collar (magic_damage artefact).
+
+ - Damage messages in the tutorial now show the correct damage type.
+
+ - Novicehood is extended to adventurers up to level 30.
+
+ - The pygmy trial has a new tip after SIP HEALTH that points to CURING ON and HELP CURING.
+
+ - Conquest lines no longer appear inside housing.
+
+ - Novices who walk into an area during an active conquest are given grace.
+
+ - While graced, you can no longer attune beacons, raise beacons, CARAVAN PUSH or CARAVAN PILLAGE
+
+ - GOLD now works the same as SHOW GOLD
+
+ - The "Equilibrium used" time is now coloured with your balance highlight colour.
+
+Published by my decree on the 4th of Chronos, in the year 1020 AF.

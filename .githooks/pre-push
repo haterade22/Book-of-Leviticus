@@ -1,0 +1,191 @@
+#!/bin/sh
+# .githooks/pre-push -- refuse the release pushes that have gone wrong before.
+#
+# Active after:  git config core.hooksPath .githooks   (once, in the main checkout; worktrees share it)
+# Bypass, when you mean it:  git push --no-verify
+#
+# A v* tag is a release: CI builds the package from the tag and the updater installs "Latest".
+# This hook runs for every `git push`, from any folder and any client, so it does not depend on an
+# AI client's own hooks. It reads only local refs and runs no test; checks 5 and 6 start a Python tool only when the push touches
+# what they judge (about a second each).
+#
+# REFUSED:
+#   1. More than one v* tag in one push.            (`git push --tags` re-pointed "Latest", v4.7.208)
+#   2. A v* tag that is not "v" + version.txt at the tagged commit.   (v4.7.313 tagged the commit before the bump)
+#   3. A v* tag whose commit is not on origin/main. (v4.7.448 was released from an unmerged branch)
+#   4. A non-fast-forward update of main.
+# WARNING only:
+#   The open work of the task ledger (messages without a verdict, overdue tasks): tools/task_ledger.py status.
+#   A v* tag lower than the highest local v* tag (it would become "Latest" with an older version).
+#   Not a refusal: the documented recovery deletes a tag and pushes it again while newer tags exist.
+# REFUSED on a branch push (any refs/heads/*), against the remote's old commit (or merge-base with origin/main for a new branch),
+# only for what the push ADDS (debate A FINAL 2026-12-16, section 4; an inherited gap is reported, never refused):
+#   5. A live-check row without a proof entry, when the push touches docs/live-checks.md or docs/live-checks-proof.json
+#      (tools/live_proof.py missing).
+#   6. An added doc line under docs/, kb/ (not kb/raw/) or .claude/ that cites a missing file or a private place (tools/check_doc_paths.py).
+#   7. A secret in an added line (key, token, password, personal email, user-home path): tools/check_secrets.py, every branch push.
+#   Both tools are this hook's own tree's (`<.githooks>/../tools`), run by C:/Python314/python.exe (else python3, python; LEVI_PYTHON
+#   overrides). A tool that is missing, or that stops without a REFUSED line, leaves the push alone with "NOT checked".
+# PASSES untouched: tag deletes, dmap-v* tags.
+# What it cannot read it does not judge: it prints "pre-push: NOT checked: <what>" and lets the push go.
+#
+# Tests: tools/test_githooks.py (a scratch clone with a must-refuse and a must-allow table).
+
+zero() { case "$1" in *[!0]*) return 1 ;; *) return 0 ;; esac; }
+
+say() { echo "pre-push: $*" >&2; }
+
+refused=0
+v_tags=""
+v_count=0
+
+TOOLS=$(cd "$(dirname "$0")/../tools" 2>/dev/null && pwd)
+PY=${LEVI_PYTHON:-}
+if [ -z "$PY" ]; then
+  for p in /c/Python314/python.exe C:/Python314/python.exe python3 python; do
+    if command -v "$p" >/dev/null 2>&1 && "$p" -c "import sys; sys.exit(sys.version_info < (3, 8))" </dev/null >/dev/null 2>&1; then PY=$p; break; fi
+  done
+fi
+
+# run_check <what> <tool> <args...>: REFUSED when the tool exits 1 with a REFUSED line; NOT checked when it cannot run.
+run_check() {
+  what=$1; tool=$2; shift 2
+  if [ -z "$PY" ] || [ -z "$TOOLS" ] || [ ! -f "$TOOLS/$tool" ]; then
+    say "NOT checked: $what (no Python or no tools/$tool beside this hook)"
+    return 0
+  fi
+  out=$("$PY" -B "$TOOLS/$tool" "$@" </dev/null 2>&1)
+  status=$?
+  if [ "$status" -eq 1 ] && printf '%s\n' "$out" | grep -q '^REFUSED:'; then
+    printf '%s\n' "$out" | sed 's/^/pre-push: /' >&2
+    say "REFUSED: $what (fix it, or push with --no-verify when you mean it)"
+    refused=1
+  elif [ "$status" -ne 0 ]; then
+    say "NOT checked: $what (tools/$tool stopped with exit $status)"
+    printf '%s\n' "$out" | tail -n 3 | sed 's/^/pre-push:   /' >&2
+  else
+    printf '%s\n' "$out" | grep -E '^(inherited|NOT)' | sed 's/^/pre-push: /' >&2
+  fi
+}
+
+# 5 and 6: what a branch push adds. $3 = main: the base is the remote's old main. Any other branch: merge-base(origin/main, the
+# pushed commit), so the lines that a merge of main brought in are main's, not the branch's (review of 73dd5a25).
+check_branch() {
+  local_sha=$1; remote_sha=$2
+  base=""
+  if [ "$3" = main ] && ! zero "$remote_sha" && git cat-file -e "$remote_sha^{commit}" 2>/dev/null; then
+    base=$remote_sha
+  else
+    base=$(git merge-base refs/remotes/origin/main "$local_sha" 2>/dev/null)
+  fi
+  if [ -z "$base" ]; then
+    say "NOT checked: live-check proof entries and doc paths (no base: fetch origin)"
+    return 0
+  fi
+  changed=$(git diff --name-only "$base" "$local_sha" 2>/dev/null)
+  run_check "a secret in the lines this push adds" check_secrets.py --base "$base" --head "$local_sha"
+  if printf '%s\n' "$changed" | grep -qE '^docs/live-checks(\.md|-proof\.json)$'; then
+    run_check "a live-check row without a proof entry" live_proof.py missing --base "$base" --head "$local_sha"
+  fi
+  if printf '%s\n' "$changed" | grep -qE '^(docs/|kb/|\.claude/)'; then
+    run_check "a doc line that cites a missing or private file" check_doc_paths.py --base "$base" --head "$local_sha"
+  fi
+}
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ -n "$local_ref" ] || continue
+
+  # A delete (local side is all zeros) is never judged: the recovery for a bad tag is a delete.
+  if zero "$local_sha"; then
+    continue
+  fi
+
+  case "$remote_ref" in
+    refs/tags/v[0-9]*)
+      tag=${remote_ref#refs/tags/}
+      v_count=$((v_count + 1))
+      v_tags="$v_tags $tag"
+
+      commit=$(git rev-parse --verify --quiet "$local_sha^{commit}" 2>/dev/null)
+      if [ -z "$commit" ]; then
+        say "NOT checked: $tag (cannot read the tagged commit)"
+        continue
+      fi
+
+      # 2. The tag is the version of the tree it tags.
+      if version=$(git show "$commit:version.txt" 2>/dev/null) && [ -n "$version" ]; then
+        version=$(printf '%s' "$version" | tr -d '[:space:]')
+        if [ "v$version" != "$tag" ]; then
+          say "REFUSED: tag $tag is on a commit whose version.txt says $version."
+          say "         Tag the commit that bumped the version, or delete this local tag (git tag -d $tag)."
+          refused=1
+        fi
+      else
+        say "NOT checked: $tag against version.txt (no version.txt at that commit)"
+      fi
+
+      # 3. The tagged commit is on main, as origin last showed it to this clone.
+      if git rev-parse --verify --quiet refs/remotes/origin/main >/dev/null 2>&1; then
+        if ! git merge-base --is-ancestor "$commit" refs/remotes/origin/main 2>/dev/null; then
+          say "REFUSED: the commit of $tag is not on origin/main."
+          say "         Push the commit to main first and wait for its Build & Validate run."
+          say "         If main moved, run: git fetch origin   and try again."
+          refused=1
+        fi
+      else
+        say "NOT checked: $tag against origin/main (this clone has no origin/main ref)"
+      fi
+
+      # Warning: a lower version than the highest tag this clone knows.
+      top=$(git tag -l 'v[0-9]*' --sort=-v:refname 2>/dev/null | head -n 1)
+      if [ -n "$top" ] && [ "$top" != "$tag" ]; then
+        newest=$(printf '%s\n%s\n' "$top" "$tag" | sort -V 2>/dev/null | tail -n 1)
+        if [ "$newest" = "$top" ]; then
+          say "WARNING: $tag is below the highest local tag $top. A release of $tag becomes \"Latest\" with an older version."
+        fi
+      fi
+      ;;
+
+    refs/heads/main)
+      # 4. main only moves forward.
+      if zero "$remote_sha"; then
+        check_branch "$local_sha" "$remote_sha" main
+        continue   # main does not exist on the remote yet
+      fi
+      if ! git cat-file -e "$remote_sha^{commit}" 2>/dev/null; then
+        say "NOT checked: main fast-forward (this clone does not have the remote's commit; git itself refuses a non-forced rewrite)"
+        continue
+      fi
+      if ! git merge-base --is-ancestor "$remote_sha" "$local_sha" 2>/dev/null; then
+        say "REFUSED: this push would rewrite main (it is not a fast-forward)."
+        say "         Run: git fetch origin && git rebase origin/main   then push again."
+        refused=1
+        continue
+      fi
+      check_branch "$local_sha" "$remote_sha" main
+      ;;
+
+    refs/heads/*)
+      check_branch "$local_sha" "$remote_sha"
+      ;;
+  esac
+done
+
+# 1. One release tag for each push.
+if [ "$v_count" -gt 1 ]; then
+  say "REFUSED: this push carries $v_count version tags:$v_tags"
+  say "         Push ONE tag by name (git push origin vX.Y.Z). Never git push --tags."
+  refused=1
+fi
+
+# WARNING only, never a refusal: the open work of the task ledger, so a model without Claude Code hooks sees it too
+# (tools/task_ledger.py status reads the local ledger; no ledger, no Python or no tool: silence).
+if [ -n "$PY" ] && [ -n "$TOOLS" ] && [ -f "$TOOLS/task_ledger.py" ]; then
+  ledger_line=$("$PY" -B "$TOOLS/task_ledger.py" status </dev/null 2>/dev/null | grep -m 1 '^task ledger:')
+  case "$ledger_line" in
+    "task ledger: 0 messages without a verdict, 0 overdue tasks, 0 back from parking"*) ;;
+    "task ledger:"*) say "WARNING: $ledger_line" ;;
+  esac
+fi
+
+exit "$refused"

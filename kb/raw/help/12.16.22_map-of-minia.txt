@@ -1,0 +1,73 @@
+12.16.22 Map of Minia
+
+       PREV |                                                   | NEXT
+   12.16.21 | Map of Tomacula                      Map of Delos | 12.16.23
+
+______________________________________________________________________
+|/ Exits to:                      |            Key of Symbols       \|
+|  1- To the Central Wilderness   |                                  |
+|                                 |              |    N-S            |
+|                                 |              /    NE-SW          |
+|  Points of Interest:            |              -    W-E            |
+|  Q- Pixie Queen  I- Imp Lord    |              \    NW-SE          |
+|  K- Kobold King  B- Pygmy Chief |              ^    UP-DOWN        |
+|  V- Vellis       A- Auma        |            : or = IN-OUT         |
+|  P- Pepu         S- Asheara     |                                  |
+|                                 |            # Land room           |
+|                                 |            % Water room          |
+|                                 |            & Underwater room     |
+|                                 |            $ Shop room           |
+|                                 |            ? Inaccessible        |
+|                                 |            @ Wilderness exit     |
+|\________________________________|_________________________________/|
+                                                                      
+               #                                                      
+              /|\                                                     
+       #-#-# #-#-#       #       B     #-#                            
+        \|X|  \|/         \      |     |X|                            
+         #-#-# #           #     #-#   #-#                            
+             |/             \    |    /                               
+             #               #   #   #-#                              
+             |                \  |  /                                 
+           %-# #     Q     #   #-#-#^#                                
+             | ^    /      |\    |                                    
+           #-#-#   #       #-#-#-P   S   #                            
+             |     |       |/     \  |  /|                            
+             #   #-#-#     #       #-#-#-#                            
+              \  |X|/               \   \|                            
+               #-#-#                 #   #                            
+                /                     \                               
+             #-#                       #                              
+             |                         |                              
+             A                         #                              
+            /                           \                             
+           V-$                           #-#-#                        
+           |\                           /     \                       
+           1 #-------------------------#       #                      
+             ^                                 :                      
+             #^#                               #-#                    
+              / \                              | |                    
+             #   #                             #-#^#-# #              
+            /     \                            | |  \| |\             
+           #   K   \                           #-#   #^#-#^#-#        
+           |   |    #                               /| |/|   |        
+           #---#-#  |                              #-# #-#   I        
+           |   | |\ |                                  |\|   |        
+           #   | | \|                                  #-#^#-#        
+            \  | |  #-#-#                              |/             
+             \ #-# /    |                              #              
+              \|X|/     |                                             
+               #-#      #                                             
+              /         |                                             
+             #        #-#-#                                           
+            / \        \|/                                            
+           #   #        #                                             
+           |   |                                                      
+           #   #                                                      
+               |                                                      
+               #                                                      
+
+Map by Soludra Ar'thela
+
+       PREV |                                                   | NEXT
+   12.16.21 | Map of Tomacula                      Map of Delos | 12.16.23

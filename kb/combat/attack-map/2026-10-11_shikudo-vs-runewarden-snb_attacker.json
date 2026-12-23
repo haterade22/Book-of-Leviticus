@@ -1,0 +1,197 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Runewarden",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 29,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/014_Runewarden_Class_Grab.lua:41",
+      "row": 93
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:35",
+      "row": 98
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:45",
+      "row": 467
+     }
+    ],
+    "votes": {
+     "Druid": 0.43,
+     "Infernal": 0.63,
+     "Paladin": 0.63,
+     "Pariah": 0.43,
+     "Runewarden": 58.63,
+     "Unnamable": 0.63
+    },
+    "why": "5 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 42,
+   "name": "Claes",
+   "on_us": 39
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 26
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 26,
+   "name": "Balance",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 8,
+  "MEDIUM": 29,
+  "UNKNOWN": 31,
+  "chat": 0,
+  "generic": 98
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-10-11_shikudo-vs-runewarden-snb_attacker.txt",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Claes",
+ "sha1": "9143c37e5b292569128501f47b862482df47a117",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 26,
+   "rows": [
+    24,
+    74,
+    164,
+    262,
+    368,
+    435
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    444,
+    1575
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    400
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1466
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    2730
+   ]
+  }
+ ],
+ "lines": [
+  [24, "Balance", "UNKNOWN", []],
+  [74, "Balance", "UNKNOWN", []],
+  [93, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [98, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [102, "Claes", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [164, "Balance", "UNKNOWN", []],
+  [191, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [195, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [262, "Balance", "UNKNOWN", []],
+  [301, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [368, "Balance", "UNKNOWN", []],
+  [400, "Claes", "UNKNOWN", []],
+  [401, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [435, "Balance", "UNKNOWN", []],
+  [444, "Claes", "UNKNOWN", []],
+  [463, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [467, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [539, "Balance", "UNKNOWN", []],
+  [570, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [616, "Balance", "UNKNOWN", []],
+  [641, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [687, "Balance", "UNKNOWN", []],
+  [710, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [767, "Balance", "UNKNOWN", []],
+  [840, "Balance", "UNKNOWN", []],
+  [901, "Balance", "UNKNOWN", []],
+  [950, "Balance", "UNKNOWN", []],
+  [1116, "Balance", "UNKNOWN", []],
+  [1192, "Balance", "UNKNOWN", []],
+  [1424, "Balance", "UNKNOWN", []],
+  [1466, "Claes", "UNKNOWN", []],
+  [1467, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1534, "Claes", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1542, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1575, "Claes", "UNKNOWN", []],
+  [1622, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1657, "Balance", "UNKNOWN", []],
+  [1686, "Claes", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1694, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1744, "Balance", "UNKNOWN", []],
+  [1774, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1778, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1822, "Balance", "UNKNOWN", []],
+  [1857, "Claes", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1865, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1933, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2000, "Claes", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2008, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2041, "Balance", "UNKNOWN", []],
+  [2089, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2129, "Balance", "UNKNOWN", []],
+  [2164, "Claes", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2172, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2175, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2220, "Balance", "UNKNOWN", []],
+  [2275, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2279, "Claes", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2314, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2346, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2361, "Balance", "UNKNOWN", []],
+  [2385, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2418, "Claes", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2425, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2431, "Claes", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [2470, "Balance", "UNKNOWN", []],
+  [2567, "Balance", "UNKNOWN", []],
+  [2657, "Balance", "UNKNOWN", []],
+  [2730, "Claes", "UNKNOWN", []]
+ ]
+}

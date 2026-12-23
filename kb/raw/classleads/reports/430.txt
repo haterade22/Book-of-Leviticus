@@ -1,0 +1,19 @@
+# classlead show 430  (2026-12-17T05:39:08Z)
+Report #430
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Oppression     Ability     : Agony
+-------------------------------------------------------------------------------
+Problem:
+Agony recently changed the way it heals an Infernal. Rather than healing an affliction when striking a target who already had healthleech stuck before the attack, it heals when healthleech tics (still respecting the 12s cooldown). The problem with this effect is that it only lands if the Infernal was the one to deliver healthleech. A target showing up to a fight with healthleech pre-stuck will never grant an agony cure to the Infernal, as the source of their damage tic was not the Infernal.
+-------------------------------------------------------------------------------
+Solution #1:
+A healthleech tic heals any Infernal in the room. This respects the 12 second cooldown on the healthleeched target.
+Solution #2:
+A healthleech tic only on non-Mhaldorians (or Mhaldorians enemied to the Infernal, so you can still use Agony in Mhaldorian duels) heals every Infernal in the room. This respects the 12 second cooldown on the healthleeched target.
+Solution #3:
+A healthleech tic heals any Infernal in the room who has struck the target in the last 12 seconds. This respects the 12 second cooldown on the healthleeched target.
+-------------------------------------------------------------------------------
+Decision:
+I'm dubious that this extremely rare/dubiously benefitial scenario occurring is justification to buff this (see classlead 461 for my thoughts in general around these heals). As a general commentary on the problem statement here, turning up to a fight with healthleech on you intentionally to turn off active heals is just not a very good idea
+-------------------------------------------------------------------------------

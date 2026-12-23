@@ -1,0 +1,29 @@
+# ab weaponmastery  (2026-12-17T11:12:46Z)
+Abilities in Weaponmastery:
+-------------------------------------------------------------------------------
+General Abilities:
+Swordplay            Increased mastery of the shortsword.
+Specialise           Gain proficiency in one of the schools of weaponry.
+Envenom              Coat a weapon in venoms.
+Arc                  Swing your blade in a controlled arc.
+
+Sword and Shield Specialisation:
+Rend                 Rend the flesh of your foes.
+Raze                 Remove the defences that would keep your weapons from your foe.
+Smash                Deliver a crushing blow with your shield.
+Combination          Link your blade and shield attacks into devastating combinations.
+Drive                Deny them of breath with a precise strike to the throat.
+Slice                Speed is the mark of a true master.
+Impale               Pin them to the ground with your blade.
+Concuss              Rattle their brain with a mighty blow.
+Trip                 Send them sprawling.
+Anticipate           You see every blow that's coming.
+Club                 A brutal display of power.
+Cleave               Rend your opponent's body in two.
+Dedication           Your dedication to victory can overcome all barriers.
+Ferocity             Channel the ferocity of battle.
+Strike               Unleash your ferocity against your foe.
+Guardbreak           Exploit holes in their guard.
+Disembowel           Tear the entrails from a target.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

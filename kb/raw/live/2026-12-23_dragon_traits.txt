@@ -1,0 +1,147 @@
+# Captured live 2026-12-23 09:36 to 09:38 (local time), in Dragonform: TRAIT LIST and TRAIT INFO of the nine Major traits that only a Dragon can take. Prompt rows are left out.
+
+##TRAIT INFO ENDURING FURY
+Enduring Fury
+----------------------------------------------------------------------
+About:
+Your breath is so potent that when summoning forth a storm, it shall persist for longer than normal. However, this comes
+at the price of slightly reduced potency, meaning the period damage people suffer from your storm shall be slightly
+reduced.
+
+Major Trait: Yes
+Race Requirement: Dragon
+----------------------------------------------------------------------
+
+##TRAIT INFO BOMBARDER
+Bombarder
+----------------------------------------------------------------------
+About:
+When raining death down upon your enemies with your breath weapon, your terrible might shall scythe past your prey's
+magical shields as if they were not there.
+
+Major Trait: Yes
+Race Requirement: Dragon
+----------------------------------------------------------------------
+You are breathing heavily.
+
+##TRAIT INFO MIGHTY LUNGS
+Mighty Lungs
+----------------------------------------------------------------------
+About:
+Your lungs are so powerful that you may summon your breath weapon while off balance. Unfortunately, the chance for your
+breath weapon to gain its secondary effect is reduced when taking this trait.
+
+Major Trait: Yes
+Race Requirement: Dragon
+----------------------------------------------------------------------
+
+##TRAIT INFO RELENTLESS HUNTER
+Relentless Hunter
+----------------------------------------------------------------------
+About:
+When you becalm a cowardly attempt to flee from you to the skies, your prey shall be knocked off balance in addition to
+its normal effect.
+
+Major Trait: Yes
+Race Requirement: Dragon
+----------------------------------------------------------------------
+
+##TRAIT INFO MAJESTERIAL VOICE
+Majesterial Voice
+----------------------------------------------------------------------
+About:
+The majesty of your voice is so great that your roar can slice past even the power of the silence vibrations to reach
+your foe. Note, however, to imbue your voice in this way is so taxing that while you possess this trait, your roar shall
+suffer a permanent reduction in its damage.
+
+Major Trait: Yes
+Race Requirement: Dragon
+----------------------------------------------------------------------
+
+##TRAIT INFO STEELY COILS
+Steely coils
+----------------------------------------------------------------------
+About:
+Your muscles are so powerful that you may flex your way out of entanglements faster. However, with this strength comes
+reduced flexibility, meaning you will no longer be able to flex while off of equilibrium.
+
+Major Trait: Yes
+Race Requirement: Dragon
+----------------------------------------------------------------------
+
+##TRAIT INFO RAMPAGER
+Rampager
+----------------------------------------------------------------------
+About:
+Rampage over a fallen foe, causing any that you trample to always have all of their limbs broken. Note however that
+rampaging dragons do not take their time to finish the job, so this will cause your tramples to do reduced damage.
+
+Major Trait: Yes
+Race Requirement: Dragon
+----------------------------------------------------------------------
+You have recovered your wind and are breathing normally once again.
+
+##TRAIT INFO SILENT PREDATOR
+Silent Predator
+----------------------------------------------------------------------
+About:
+The ultimate predator is able to track so silently that not even those with the skywatch defence shall see your arrival.
+For such a mastery of the track ability however, dragons forsake practice in the view ability entirely.
+
+Major Trait: Yes
+Race Requirement: Dragon
+----------------------------------------------------------------------
+
+##TRAIT INFO UNWAVERING STARE
+Unwavering Stare
+----------------------------------------------------------------------
+About:
+Your gaze is so unwavering, so implacable, that you recover from the veilglance ability almost twice as fast as the less
+gifted of your race.
+
+Major Trait: Yes
+Race Requirement: Dragon
+----------------------------------------------------------------------
+
+##TRAIT LIST
+You may learn the following traits:
+----------------------------------------------------------------------
+Master angler        - Sounds fishy to me.
+Master enchanter     - You know all the steps.
+Master gatherer      - Always the freshest ingredients.
+Master harvester     - Herbologist extraordinaire.
+Master extractor     - Extraction specialist.
+Life of the party    - You lush.
+Seasoned drinker     - Liver, what liver?
+Eclectic             - Quality is of the utmost importance.
+Easy rider           - The wind is always at your back.
+Blissful ignorance   - Huh? What did you want?
+Wild walker          - Watch your ste...
+Improved metabolism  - You going to eat that?
+Master crafter       - Mass-production is the future.
+Unsocial             - A filthy habit.
+Humble               - It was nothing, really.
+Spice merchant       - Faster in, faster out.
+Barter               - Yeah, we go waaay back.
+Pack rat             - Encumbered? What does that mean?
+Silver tongued       - Did you do something with your hair?
+Marketeer            - Let me show you what I've got.
+Beloved              - Be right there!
+Super diver          - Are those gills?
+Airborne             - Riding the currents like a bird.
+Harpooner            - Thar she blows!
+Admiral              - Aye aye, Sir.
+Salty                - You old sea-dog, you!
+Death's boon         - Cling to life with an iron grip.
+Knife thrower        - You'll put someone's eye out.
+Meticulous Care      - Make it last forever.
+Island Trader        - Any port in a storm.
+Traveller            - Be there in a jiffy!
+Braggart             - You're so full of...
+Bottom of the Barrel - I'm not as think as you drunk I am.
+Messy Eater          - Manners are for Logosians.
+
+Head and Neck        - He didn't need it anyway.
+
+----------------------------------------------------------------------
+See TRAIT INFO <TRAIT> for more information.

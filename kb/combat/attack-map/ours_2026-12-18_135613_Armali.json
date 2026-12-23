@@ -1,0 +1,511 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 28,
+    "MEDIUM": 15,
+    "UNKNOWN": 7
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "Incoming Attack Tracker",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/tekura_limb_attacks/019_Incoming_Attack_Tracker.lua:45",
+      "row": 2091
+     },
+     {
+      "ability": "Incoming Attack Tracker",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/tekura_limb_attacks/019_Incoming_Attack_Tracker.lua:41",
+      "row": 2095
+     },
+     {
+      "ability": "Scorpion",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/memorium_scorpion_2872.txt:1",
+      "row": 1672
+     }
+    ],
+    "votes": {
+     "Bard": 2.12,
+     "Druid": 2.35,
+     "Monk": 31.35,
+     "Priest": 1.12,
+     "Sentinel": 1.14,
+     "Sylvan": 1.47
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 50,
+   "name": "Mizik",
+   "on_us": 32
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 16,
+    "MEDIUM": 0,
+    "UNKNOWN": 20
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Spin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_spin_748.txt:1",
+      "row": 1137
+     }
+    ],
+    "votes": {
+     "Magi": 8.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 36,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 5,
+    "MEDIUM": 25,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Depthswalker",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/009_Depthswalker_Class_Grab.lua:35",
+      "row": 712
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/009_Depthswalker_Class_Grab.lua:37",
+      "row": 714
+     },
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 417
+     }
+    ],
+    "votes": {
+     "Depthswalker": 50.25,
+     "Druid": 0.25,
+     "Monk": 0.75,
+     "Sentinel": 0.75,
+     "Unnamable": 0.5
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 36,
+   "name": "Dunn",
+   "on_us": 29
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Alchemist",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Repress",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/alchemy_repress_3267.txt:1",
+      "row": 448
+     }
+    ],
+    "votes": {
+     "Alchemist": 2.0,
+     "Blademaster": 0.25,
+     "Depthswalker": 0.25,
+     "Dragon": 0.25,
+     "Infernal": 0.12,
+     "Serpent": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 13,
+   "name": "Armali",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 12
+   },
+   "inferred": {
+    "class": "Alchemist|Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 177
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.17,
+     "Druid": 0.17,
+     "Sentinel": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 13,
+   "name": "Saibel",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Ysindrolir",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Depthswalker|Serpent",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Vortex",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shadowmancy_vortex_2389.txt:1",
+      "row": 385
+     }
+    ],
+    "votes": {
+     "Depthswalker": 0.25,
+     "Serpent": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Minkai",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Transfix",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_transfix_737@2026-12-16.txt:1",
+      "row": 1430
+     }
+    ],
+    "votes": {
+     "Depthswalker": 0.25,
+     "Magi": 0.5,
+     "Serpent": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Pharaus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 60,
+  "MEDIUM": 40,
+  "UNKNOWN": 56,
+  "chat": 0,
+  "generic": 146
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-18_135613_Armali.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Mizik",
+ "sha1": "0cba93b89425b033edfe1bcc8db173c8ab490638",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 16,
+   "rows": [
+    1136,
+    1166,
+    1240,
+    1352,
+    1412,
+    1455
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    502,
+    555,
+    633,
+    1627,
+    1942,
+    2205
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    219,
+    316,
+    475,
+    518,
+    547
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    220,
+    317,
+    478,
+    521,
+    551
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    288,
+    290,
+    336,
+    338
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    1010,
+    1290,
+    2053,
+    2254
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    213,
+    292
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    258,
+    369
+   ]
+  }
+ ],
+ "lines": [
+  [87, "Pharaus", "LOW", ["NAME Depthswalker/Vortex", "NAME Serpent/Vortex"]],
+  [177, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Alchemist/Silver", "NAME Druid+Sentinel/Snap"]],
+  [213, "Armali", "UNKNOWN", []],
+  [219, "Saibel", "UNKNOWN", []],
+  [220, "Saibel", "UNKNOWN", []],
+  [258, "Saibel", "UNKNOWN", []],
+  [288, "Ysindrolir", "UNKNOWN", []],
+  [290, "Ysindrolir", "UNKNOWN", []],
+  [292, "Armali", "UNKNOWN", []],
+  [314, "Armali", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [316, "Saibel", "UNKNOWN", []],
+  [317, "Saibel", "UNKNOWN", []],
+  [326, "Armali", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [336, "Ysindrolir", "UNKNOWN", []],
+  [338, "Ysindrolir", "UNKNOWN", []],
+  [367, "Minkai", "UNKNOWN", []],
+  [369, "Saibel", "UNKNOWN", []],
+  [370, "Armali", "UNKNOWN", []],
+  [384, "Armali", "LOW", ["NAME Depthswalker/Vortex", "NAME Serpent/Vortex"]],
+  [385, "Minkai", "LOW", ["NAME Depthswalker/Vortex", "NAME Serpent/Vortex"]],
+  [416, "Dunn", "LOW", ["NAME Unnamable/Hunger"]],
+  [417, "Dunn", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [443, "Dunn", "UNKNOWN", []],
+  [448, "Armali", "LOW", ["NAME Alchemist/Repress"]],
+  [455, "Armali", "UNKNOWN", []],
+  [475, "Saibel", "UNKNOWN", []],
+  [478, "Saibel", "UNKNOWN", []],
+  [494, "Armali", "LOW", ["NAME Alchemist/Repress"]],
+  [502, "Dunn", "UNKNOWN", []],
+  [518, "Saibel", "UNKNOWN", []],
+  [521, "Saibel", "UNKNOWN", []],
+  [532, "Armali", "LOW", ["NAME Alchemist/Repress"]],
+  [547, "Saibel", "UNKNOWN", []],
+  [551, "Saibel", "UNKNOWN", []],
+  [555, "Armali", "UNKNOWN", []],
+  [572, "Armali", "LOW", ["NAME Alchemist/Repress"]],
+  [575, "Armali", "UNKNOWN", []],
+  [633, "Mizik", "UNKNOWN", []],
+  [704, "Mizik", "LOW", ["NAME Priest/Care"]],
+  [712, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [714, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [799, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [842, "Mizik", "LOW", ["NAME Bard/Thoth"]],
+  [894, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [954, "Mizik", "LOW", ["NAME Bard/Thoth"]],
+  [1002, "Dunn", "UNKNOWN", []],
+  [1003, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1010, "Antoninus", "UNKNOWN", []],
+  [1032, "Mizik", "LOW", ["NAME Druid+Sylvan/Flow"]],
+  [1053, "Mizik", "LOW", ["NAME Bard/Thoth"]],
+  [1077, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1128, "Mizik", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Bard/Thoth"]],
+  [1136, "Antoninus", "UNKNOWN", []],
+  [1137, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [1155, "Mizik", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [1166, "Antoninus", "UNKNOWN", []],
+  [1167, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [1211, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1214, "Dunn", "UNKNOWN", []],
+  [1215, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1240, "Antoninus", "UNKNOWN", []],
+  [1241, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [1290, "Antoninus", "UNKNOWN", []],
+  [1328, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1352, "Antoninus", "UNKNOWN", []],
+  [1353, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [1412, "Antoninus", "UNKNOWN", []],
+  [1413, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [1430, "Pharaus", "LOW", ["NAME Magi/Transfix"]],
+  [1433, "Mizik", "LOW", ["NAME Priest/Ripples"]],
+  [1455, "Antoninus", "UNKNOWN", []],
+  [1456, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [1486, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1488, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1627, "Mizik", "UNKNOWN", []],
+  [1653, "Dunn", "UNKNOWN", []],
+  [1671, "Mizik", "UNKNOWN", []],
+  [1672, "Mizik", "LOW", ["NAME Pariah/Scorpion", "NAME Monk/Scorpion"]],
+  [1730, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1789, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1791, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1816, "Mizik", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Druid+Sentinel/Wreathe"]],
+  [1897, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1899, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [1942, "Dunn", "UNKNOWN", []],
+  [1944, "Antoninus", "UNKNOWN", []],
+  [1945, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [1954, "Mizik", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [1960, "Antoninus", "UNKNOWN", []],
+  [1961, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2019, "Mizik", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [2025, "Antoninus", "UNKNOWN", []],
+  [2026, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2034, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2036, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2053, "Antoninus", "UNKNOWN", []],
+  [2091, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2092, "Mizik", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2095, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2096, "Mizik", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2099, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2100, "Mizik", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2114, "Antoninus", "UNKNOWN", []],
+  [2115, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2125, "Dunn", "LOW", ["NAME Sentinel/Scythe", "NAME Monk/Scythe"]],
+  [2129, "Antoninus", "UNKNOWN", []],
+  [2131, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2138, "Antoninus", "UNKNOWN", []],
+  [2139, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2168, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2170, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2172, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2196, "Dunn", "LOW", ["NAME Sentinel/Scythe", "NAME Monk/Scythe"]],
+  [2197, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2205, "Mizik", "UNKNOWN", []],
+  [2254, "Antoninus", "UNKNOWN", []],
+  [2277, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2313, "Mizik", "LOW", ["NAME Bard/Footwork"]],
+  [2317, "Mizik", "UNKNOWN", []],
+  [2386, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2388, "Mizik", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2391, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2392, "Mizik", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2395, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2396, "Mizik", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2419, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2437, "Antoninus", "UNKNOWN", []],
+  [2438, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2450, "Antoninus", "UNKNOWN", []],
+  [2451, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2467, "Antoninus", "UNKNOWN", []],
+  [2468, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2492, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2518, "Mizik", "LOW", ["NAME Monk/Jumpkick"]],
+  [2521, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2522, "Mizik", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2525, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2527, "Mizik", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2543, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2638, "Mizik", "UNKNOWN", []],
+  [2675, "Mizik", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [2711, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2713, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2743, "Dunn", "LOW", ["NAME Sentinel/Scythe", "NAME Monk/Scythe"]],
+  [2829, "Mizik", "LOW", ["NAME Monk/Jumpkick"]],
+  [2832, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2833, "Mizik", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2836, "Mizik", "MEDIUM", ["CAPTURED Monk/Incoming Attack Tracker"]],
+  [2837, "Mizik", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2852, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2938, "Dunn", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [2995, "Mizik", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]],
+  [2996, "Mizik", "UNKNOWN", []],
+  [2997, "Mizik", "LOW", ["NAME Priest/Lift", "NAME Druid+Sentinel/Yank", "NAME Serpent/Yank"]],
+  [3024, "Antoninus", "UNKNOWN", []],
+  [3025, "Antoninus", "LOW", ["NAME Magi/Spin"]]
+ ]
+}

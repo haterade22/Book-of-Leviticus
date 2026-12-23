@@ -1,0 +1,946 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 40,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Crescent",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_crescent_2512.txt:1",
+      "row": 1050
+     },
+     {
+      "ability": "Dart",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_dart_2492.txt:1",
+      "row": 3118
+     }
+    ],
+    "votes": {
+     "Blademaster": 3.5,
+     "Infernal": 1.25,
+     "Magi": 1.25,
+     "Monk": 5.92,
+     "Paladin": 1.25,
+     "Psion": 3.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 51,
+   "name": "Makaeyla",
+   "on_us": 0
+  },
+  {
+   "claims": [
+    {
+     "class": "Pariah",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 26,
+    "MEDIUM": 7,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Pariah",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:41",
+      "row": 4
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:43",
+      "row": 285
+     },
+     {
+      "ability": "Passage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_passage_2919.txt:1",
+      "row": 184
+     }
+    ],
+    "votes": {
+     "Apostate": 1.0,
+     "Bard": 1.25,
+     "Magi": 1.75,
+     "Pariah": 21.0,
+     "Priest": 1.0,
+     "Serpent": 0.5
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 37,
+   "name": "Harkon",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 14,
+    "MEDIUM": 2,
+    "UNKNOWN": 18
+   },
+   "inferred": {
+    "class": "Sentinel",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:47",
+      "row": 1977
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:49",
+      "row": 1981
+     },
+     {
+      "ability": "Gouge",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/skirmishing_gouge_2127.txt:1",
+      "row": 407
+     }
+    ],
+    "votes": {
+     "Blademaster": 3.82,
+     "Infernal": 0.32,
+     "Paladin": 0.32,
+     "Runewarden": 0.82,
+     "Sentinel": 4.82,
+     "Unnamable": 0.32
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 34,
+   "name": "Grounde",
+   "on_us": 4
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 17,
+    "MEDIUM": 10,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 783
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 879
+     },
+     {
+      "ability": "Stridulation",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_stridulation_770.txt:1",
+      "row": 759
+     }
+    ],
+    "votes": {
+     "Bard": 0.5,
+     "Blademaster": 0.75,
+     "Magi": 22.67,
+     "Priest": 2.17,
+     "Psion": 0.25,
+     "Sylvan": 2.17
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 31,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 17,
+    "MEDIUM": 0,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Stridulation",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_stridulation_770.txt:1",
+      "row": 136
+     },
+     {
+      "ability": "Efreeti",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_efreeti_736.txt:1",
+      "row": 396
+     },
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 2493
+     }
+    ],
+    "votes": {
+     "Bard": 0.5,
+     "Infernal": 1.31,
+     "Magi": 2.12,
+     "Paladin": 0.93,
+     "Runewarden": 0.93,
+     "Unnamable": 0.93
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 25,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 4,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Sentinel",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:43",
+      "row": 2024
+     },
+     {
+      "ability": "Impale",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/skirmishing_impale_2128.txt:1",
+      "row": 385
+     },
+     {
+      "ability": "Drag",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/skirmishing_drag_2129.txt:1",
+      "row": 673
+     }
+    ],
+    "votes": {
+     "Bard": 0.25,
+     "Blademaster": 0.17,
+     "Paladin": 0.17,
+     "Priest": 1.5,
+     "Sentinel": 8.67,
+     "Serpent": 0.25
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 22,
+   "name": "Ada",
+   "on_us": 4
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 18,
+    "MEDIUM": 1,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Psion",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/019_Psion_Class_Grab.lua:37",
+      "row": 1425
+     },
+     {
+      "ability": "Sever",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/groves_sever_411.txt:1",
+      "row": 475
+     },
+     {
+      "ability": "Mace",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/spirituality_mace_1006.txt:1",
+      "row": 1216
+     }
+    ],
+    "votes": {
+     "Druid": 1.26,
+     "Infernal": 0.96,
+     "Paladin": 0.96,
+     "Psion": 2.21,
+     "Runewarden": 0.96,
+     "Unnamable": 0.96
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 22,
+   "name": "Ryssa",
+   "on_us": 8
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 11,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 13
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 370
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:51",
+      "row": 448
+     }
+    ],
+    "votes": {
+     "Druid": 0.25,
+     "Infernal": 0.5,
+     "Magi": 22.0,
+     "Sentinel": 0.25
+    },
+    "why": "3 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 18,
+   "name": "Haeron",
+   "on_us": 7
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 9,
+    "MEDIUM": 5,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Pariah",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:41",
+      "row": 18
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/020_Pariah_Class_Grab.lua:43",
+      "row": 655
+     },
+     {
+      "ability": "Passage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_passage_2919.txt:1",
+      "row": 387
+     }
+    ],
+    "votes": {
+     "Apostate": 0.46,
+     "Bard": 0.75,
+     "Infernal": 0.5,
+     "Magi": 1.25,
+     "Pariah": 10.46,
+     "Priest": 0.46
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 17,
+   "name": "Talo",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 9,
+    "MEDIUM": 0,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": "Infernal",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 3653
+     },
+     {
+      "ability": "Clumsy",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/curses_clumsy_1343.txt:1",
+      "row": 3924
+     },
+     {
+      "ability": "Relentless",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_relentless_2830.txt:1",
+      "row": 4510
+     }
+    ],
+    "votes": {
+     "Druid": 0.83,
+     "Infernal": 0.87,
+     "Magi": 0.83,
+     "Paladin": 0.37,
+     "Runewarden": 0.37,
+     "Unnamable": 0.37
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 17,
+   "name": "Titonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Leaping",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/dragoncraft_leaping_1541.txt:1",
+      "row": 39
+     },
+     {
+      "ability": "Blind",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/curses_blind_1352.txt:1",
+      "row": 259
+     }
+    ],
+    "votes": {
+     "Apostate": 0.32,
+     "Blademaster": 0.4,
+     "Dragon": 0.33,
+     "Druid": 0.07,
+     "Infernal": 0.33,
+     "Shaman": 0.32
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Kushy",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 277
+     },
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 575
+     }
+    ],
+    "votes": {
+     "Apostate": 0.25,
+     "Druid": 0.33,
+     "Magi": 0.58,
+     "Priest": 0.25,
+     "Shaman": 0.25,
+     "Sylvan": 0.33
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Murray",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Bisect",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/runelore_bisect_3107.txt:1",
+      "row": 4490
+     }
+    ],
+    "votes": {
+     "Druid": 0.42,
+     "Infernal": 0.17,
+     "Pariah": 0.25,
+     "Runewarden": 0.5,
+     "Sylvan": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Agathon",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 170,
+  "MEDIUM": 40,
+  "UNKNOWN": 79,
+  "chat": 0,
+  "generic": 435
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-02_104923_Harkon.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Ryssa",
+ "sha1": "a5f9552b22c288b18b4ff8839ac0f644b8bf8100",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 11,
+   "rows": [
+    989,
+    1147,
+    2454,
+    2896,
+    3326,
+    3475
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    196,
+    670,
+    2513,
+    2586,
+    2660,
+    2710
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    428,
+    432,
+    433,
+    570,
+    1080,
+    1084
+   ]
+  },
+  {
+   "count": 7,
+   "rows": [
+    1106,
+    1325,
+    1597,
+    1818,
+    2531,
+    2800
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    167,
+    293,
+    3176
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1044,
+    1138,
+    3334
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1838,
+    3215,
+    4339
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    3649,
+    3734,
+    4079
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Harkon", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [13, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [18, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [28, "Ryssa", "LOW", ["NAME Druid/Lash", "NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [30, "Harkon", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [39, "Kushy", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping", "NAME Infernal/Ravage"]],
+  [95, "Kushy", "UNKNOWN", []],
+  [133, "Talo", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [134, "Makaeyla", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [136, "Antoninus", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [137, "Harkon", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [142, "Agathon", "LOW", ["NAME Pariah/Embrace", "NAME Druid/Embrace"]],
+  [167, "Grounde", "UNKNOWN", []],
+  [168, "Grounde", "LOW", ["NAME Blademaster/Temple"]],
+  [170, "Ada", "UNKNOWN", []],
+  [175, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [177, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [184, "Harkon", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [190, "Ryssa", "LOW", ["NAME Druid/Lash", "NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [196, "Ada", "UNKNOWN", []],
+  [197, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [199, "Talo", "LOW", ["NAME Alchemist/Mouth", "NAME Monk/Willow"]],
+  [259, "Kushy", "LOW", ["NAME Shaman/Blind", "NAME Apostate/Blind", "NAME Monk/Blind"]],
+  [261, "Kushy", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping", "NAME Infernal/Ravage"]],
+  [265, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [277, "Murray", "LOW", ["NAME Magi/Breath", "NAME Priest/Lift"]],
+  [279, "Ada", "LOW", ["NAME Bard/Flourish", "NAME Serpent/Mesmerise"]],
+  [283, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [285, "Harkon", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [293, "Grounde", "UNKNOWN", []],
+  [294, "Grounde", "LOW", ["NAME Blademaster/Temple"]],
+  [323, "Ryssa", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Druid/Lash", "NAME Magi/Lightning"]],
+  [370, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [385, "Ada", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [387, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [396, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [398, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [400, "Harkon", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [407, "Grounde", "LOW", ["NAME Sentinel/Gouge"]],
+  [428, "Talo", "UNKNOWN", []],
+  [429, "Makaeyla", "UNKNOWN", []],
+  [432, "Antoninus", "UNKNOWN", []],
+  [433, "Harkon", "UNKNOWN", []],
+  [448, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [475, "Ryssa", "LOW", ["NAME Druid+Sylvan/Sever", "NAME Depthswalker/Sever", "NAME Psion/Sever"]],
+  [476, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [514, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [516, "Harkon", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [520, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [544, "Antoninus", "UNKNOWN", []],
+  [545, "Antoninus", "UNKNOWN", []],
+  [547, "Antoninus", "UNKNOWN", []],
+  [566, "Murray", "UNKNOWN", []],
+  [570, "Antoninus", "UNKNOWN", []],
+  [575, "Murray", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [631, "Grounde", "UNKNOWN", []],
+  [632, "Grounde", "LOW", ["NAME Blademaster/Temple"]],
+  [633, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [635, "Harkon", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [650, "Kushy", "UNKNOWN", []],
+  [655, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [659, "Ryssa", "LOW", ["NAME Druid+Sentinel/Glare"]],
+  [663, "Antoninus", "UNKNOWN", []],
+  [670, "Ada", "UNKNOWN", []],
+  [673, "Ada", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [703, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [705, "Harkon", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [754, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [759, "Aegoth", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [760, "Talo", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [761, "Makaeyla", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [763, "Antoninus", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [764, "Harkon", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [781, "Grounde", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [783, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [785, "Ada", "LOW", ["NAME Priest/Ripples"]],
+  [791, "Ryssa", "LOW", ["NAME Druid/Lash", "NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [804, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [806, "Harkon", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scarab", "NAME Apostate/Trace"]],
+  [811, "Kushy", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [822, "Talo", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [833, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [837, "Murray", "LOW", ["NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [879, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [904, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [906, "Harkon", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [949, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [965, "Ryssa", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [989, "Grounde", "UNKNOWN", []],
+  [1015, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [1017, "Harkon", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping", "NAME Druid+Sentinel/Snap"]],
+  [1022, "Haeron", "LOW", ["NAME Infernal/Torment"]],
+  [1043, "Grounde", "UNKNOWN", []],
+  [1044, "Grounde", "UNKNOWN", []],
+  [1045, "Grounde", "LOW", ["NAME Blademaster/Temple"]],
+  [1050, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [1053, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1075, "Ryssa", "LOW", ["NAME Druid/Lash", "NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1080, "Aegoth", "UNKNOWN", []],
+  [1084, "Talo", "UNKNOWN", []],
+  [1085, "Makaeyla", "UNKNOWN", []],
+  [1092, "Harkon", "UNKNOWN", []],
+  [1105, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1106, "Makaeyla", "UNKNOWN", []],
+  [1138, "Grounde", "UNKNOWN", []],
+  [1139, "Grounde", "LOW", ["NAME Blademaster/Temple"]],
+  [1147, "Grounde", "UNKNOWN", []],
+  [1164, "Talo", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1203, "Murray", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1211, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [1214, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1216, "Ryssa", "LOW", ["NAME Priest/Mace", "NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [1233, "Aegoth", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [1235, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1239, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1241, "Aegoth", "LOW", ["NAME Blademaster/Knees"]],
+  [1248, "Aegoth", "UNKNOWN", []],
+  [1256, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1267, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1272, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1277, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1279, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1283, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1289, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1290, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1305, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1324, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1325, "Makaeyla", "UNKNOWN", []],
+  [1328, "Aegoth", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [1329, "Talo", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [1330, "Makaeyla", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [1332, "Harkon", "LOW", ["NAME Magi/Stridulation", "NAME Bard/Tune"]],
+  [1373, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1378, "Aegoth", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1393, "Aegoth", "UNKNOWN", []],
+  [1394, "Aegoth", "UNKNOWN", []],
+  [1396, "Makaeyla", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [1425, "Ryssa", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [1491, "Harkon", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [1507, "Ryssa", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1520, "Grounde", "LOW", ["NAME Infernal/Agony", "NAME Sentinel/Impale", "NAME Blademaster/Impale"]],
+  [1595, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1597, "Makaeyla", "UNKNOWN", []],
+  [1629, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [1631, "Harkon", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1674, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1706, "Ryssa", "LOW", ["NAME Priest/Mace"]],
+  [1708, "Ryssa", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1748, "Grounde", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [1801, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [1803, "Harkon", "MEDIUM", ["CAPTURED Pariah/(class signature)"]],
+  [1817, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1818, "Makaeyla", "UNKNOWN", []],
+  [1826, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1838, "Grounde", "UNKNOWN", []],
+  [1862, "Ada", "UNKNOWN", []],
+  [1866, "Ada", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [1881, "Ryssa", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1976, "Grounde", "UNKNOWN", []],
+  [1977, "Grounde", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [1978, "Grounde", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1981, "Grounde", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2024, "Ada", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2029, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [2031, "Harkon", "LOW", ["NAME Pariah/Passage", "NAME Apostate/Trace", "NAME Pariah/Trace"]],
+  [2048, "Makaeyla", "UNKNOWN", []],
+  [2069, "Talo", "UNKNOWN", []],
+  [2077, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2086, "Ryssa", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2132, "Harkon", "LOW", ["CAPTURED Pariah/(demoted: class only)"]],
+  [2134, "Harkon", "LOW", ["NAME Pariah/Passage", "NAME Pariah/Scales", "NAME Serpent/Scales"]],
+  [2159, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2162, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [2179, "Ryssa", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2385, "Talo", "LOW", ["NAME Magi/Destroy", "NAME Infernal/Ravage"]],
+  [2454, "Grounde", "UNKNOWN", []],
+  [2479, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [2482, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [2488, "Harkon", "LOW", ["NAME Bard/Footwork"]],
+  [2493, "Antoninus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Monk/Path"]],
+  [2513, "Ada", "UNKNOWN", []],
+  [2530, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2531, "Makaeyla", "UNKNOWN", []],
+  [2586, "Ada", "UNKNOWN", []],
+  [2611, "Makaeyla", "UNKNOWN", []],
+  [2660, "Ada", "UNKNOWN", []],
+  [2680, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2681, "Grounde", "UNKNOWN", []],
+  [2682, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2684, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2695, "Ryssa", "UNKNOWN", []],
+  [2696, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [2702, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [2705, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [2710, "Ada", "UNKNOWN", []],
+  [2762, "Ada", "UNKNOWN", []],
+  [2771, "Ryssa", "LOW", ["NAME Druid/Lash", "NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2772, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [2774, "Antoninus", "UNKNOWN", []],
+  [2778, "Antoninus", "UNKNOWN", []],
+  [2799, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2800, "Makaeyla", "UNKNOWN", []],
+  [2816, "Ada", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2847, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [2850, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [2857, "Ada", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2896, "Ada", "UNKNOWN", []],
+  [2906, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2980, "Ada", "UNKNOWN", []],
+  [2985, "Ada", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [2998, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [3001, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [3022, "Makaeyla", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3032, "Grounde", "LOW", ["NAME Shaman/Blind", "NAME Apostate/Blind", "NAME Monk/Blind"]],
+  [3040, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3066, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3070, "Ada", "LOW", ["NAME Priest/Ripples"]],
+  [3116, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [3118, "Makaeyla", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [3145, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3176, "Grounde", "UNKNOWN", []],
+  [3177, "Grounde", "LOW", ["NAME Blademaster/Temple"]],
+  [3195, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3215, "Grounde", "UNKNOWN", []],
+  [3217, "Ada", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [3290, "Ryssa", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [3307, "Haeron", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3326, "Grounde", "UNKNOWN", []],
+  [3334, "Grounde", "UNKNOWN", []],
+  [3335, "Grounde", "LOW", ["NAME Blademaster/Temple"]],
+  [3340, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [3343, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [3360, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3361, "Grounde", "UNKNOWN", []],
+  [3364, "Antoninus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3475, "Grounde", "UNKNOWN", []],
+  [3484, "Murray", "UNKNOWN", []],
+  [3649, "Titonus", "UNKNOWN", []],
+  [3650, "Titonus", "UNKNOWN", []],
+  [3653, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [3667, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [3670, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [3687, "Haeron", "UNKNOWN", []],
+  [3734, "Titonus", "UNKNOWN", []],
+  [3741, "Titonus", "UNKNOWN", []],
+  [3749, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [3750, "Makaeyla", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [3754, "Harkon", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3769, "Haeron", "UNKNOWN", []],
+  [3776, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3777, "Ryssa", "LOW", ["NAME Blademaster/Chest"]],
+  [3790, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [3791, "Makaeyla", "UNKNOWN", []],
+  [3796, "Titonus", "UNKNOWN", []],
+  [3798, "Titonus", "UNKNOWN", []],
+  [3824, "Ryssa", "UNKNOWN", []],
+  [3831, "Haeron", "UNKNOWN", []],
+  [3836, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [3893, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3896, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [3924, "Titonus", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [3925, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [3927, "Titonus", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [3928, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [3936, "Haeron", "LOW", ["NAME Druid+Sentinel/Gaze"]],
+  [3940, "Antoninus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Monk/Path"]],
+  [3942, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [4005, "Titonus", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [4044, "Harkon", "UNKNOWN", []],
+  [4073, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [4076, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [4079, "Titonus", "UNKNOWN", []],
+  [4080, "Titonus", "UNKNOWN", []],
+  [4083, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [4095, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [4105, "Titonus", "LOW", ["NAME Druid/Lash"]],
+  [4163, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [4166, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [4192, "Haeron", "UNKNOWN", []],
+  [4207, "Haeron", "UNKNOWN", []],
+  [4315, "Ryssa", "UNKNOWN", []],
+  [4339, "Harkon", "UNKNOWN", []],
+  [4490, "Agathon", "LOW", ["NAME Runewarden/Bisect"]],
+  [4505, "Agathon", "LOW", ["NAME Druid+Sylvan/Guardian", "NAME Infernal/Relentless"]],
+  [4510, "Titonus", "LOW", ["NAME Infernal/Relentless"]],
+  [4525, "Antoninus", "LOW", ["NAME Magi/Destroy", "NAME Infernal/Ravage"]],
+  [4527, "Antoninus", "LOW", ["NAME Magi/Destroy", "NAME Druid+Sylvan/Guardian", "NAME Infernal/Ravage"]],
+  [4528, "Talo", "LOW", ["NAME Magi/Destroy", "NAME Infernal/Ravage"]],
+  [4529, "Grounde", "LOW", ["NAME Runewarden/Bisect"]]
+ ]
+}

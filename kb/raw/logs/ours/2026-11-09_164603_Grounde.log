@@ -1,0 +1,994 @@
+# LEVI fight log | version 4.7.478 | started 2026-11-09 16:46:03 | opponent Grounde | our class Monk | our attack | rounds alias
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 131
+# alias lvfree holds: stand/g body/g gold/wield staff489282/combo Grounde risingkick torso livestrike ruku torso
+16:46:03.350 > queue addclear free lvfree
+16:46:03.448 | Alias "lvfree" will now execute: "stand/g body/g gold/wield staff489282/combo Grounde risingkick torso livestrike ruku torso"
+16:46:03.449 P H: Full, M: High, E: High, W: Full cexkdb-
+16:46:03.537 | [System]: Queued free commands cleared.
+16:46:03.538 | [System]: Added LVFREE to your free queue.
+16:46:03.538 | [System]: Running queued free command: LVFREE
+16:46:03.538 | You are not fallen or kneeling.
+16:46:03.538 | You are already wielding that.
+16:46:03.539 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:03.539 P H: Full, M: High, E: High, W: Full cexkdb-
+16:46:03.607 > queue addclear free lvfree
+16:46:03.706 | [System]: Queued free commands cleared.
+16:46:03.706 | [System]: Added LVFREE to your free queue.
+16:46:03.706 | [System]: Running queued free command: LVFREE
+16:46:03.706 | You are not fallen or kneeling.
+16:46:03.706 | You are already wielding that.
+16:46:03.707 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:03.707 P H: Full, M: High, E: High, W: Full cexkdb-
+16:46:03.833 > queue addclear free lvfree
+16:46:03.894 | [System]: Queued free commands cleared.
+16:46:03.895 | [System]: Added LVFREE to your free queue.
+16:46:03.895 | [System]: Running queued free command: LVFREE
+16:46:03.895 | You are not fallen or kneeling.
+16:46:03.895 | You are already wielding that.
+16:46:03.895 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:03.897 P H: Full, M: High, E: High, W: Full cexkdb-
+16:46:04.082 | Saibel ceases to wield Gattan'lier's hunger in her right hand.
+16:46:04.082 | Saibel starts to wield a sable shield webbed in silver damascene in her right hand.
+16:46:04.082 | Saibel reaches past Grounde, plunging Gattan'lier's hunger into his shadow.
+16:46:04.082 | Saibel lashes out with a swift, reaping blow at Grounde.
+16:46:04.083 +tar paralysis
+16:46:04.083 +tar paralysis
+16:46:04.083 | Horror overcomes Grounde's face as his body stiffens into paralysis.
+16:46:04.083 +tar parasite
+16:46:04.084 | As the weapon strikes Grounde, he seems greatly diminished.
+16:46:04.085 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:04.085 | Sprucebruce's aura of weapons rebounding disappears.
+16:46:04.085 | Sprucebruce draws himself up to his full height, staring imperiously down at Grounde.
+16:46:04.085 | Sprucebruce rips into Grounde with his massive, deadly claws.
+16:46:04.085 +tar paralysis
+16:46:04.086 +tar paralysis
+16:46:04.086 | Horror overcomes Grounde's face as his body stiffens into paralysis.
+16:46:04.086 | Drawing an enormous breath, Sprucebruce exhales, expelling a gale of wind with such force that Grounde is knocked over.
+16:46:04.087 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:04.163 -tar anorexia
+16:46:04.163 -tar slickness
+16:46:04.164 | Grounde eats a magnesium chip.
+16:46:04.164 -tar prone
+16:46:04.164 -tar paralysis
+16:46:04.164 -tar brokenleftleg
+16:46:04.164 -tar damagedleftleg
+16:46:04.164 -tar brokenrightleg
+16:46:04.164 -tar damagedrightleg
+16:46:04.164 -tar prone
+16:46:04.164 -tar paralysis
+16:46:04.164 | Grounde stands up.
+16:46:04.164 -tar anorexia
+16:46:04.164 | Grounde takes a drink from an elegant diamond vial.
+16:46:04.164 | Grounde eats a potash crystal.
+16:46:04.165 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:04.166 | Pharaus whips an ebon war staff bound in blood-red leather at the side of Grounde's neck.
+16:46:04.166 | Horror overcomes the face of Grounde as his body locks in paralysis.
+16:46:04.166 | Bleeding off the momentum of his previous strike, Pharaus comes around with a vicious thrust of an ebon war staff bound in blood-red leather at the solar plexus of Grounde.
+16:46:04.166 | The breath of Grounde leaves him in an explosive gasp as the end of the staff smashes home.
+16:46:04.166 | Grounde reels back, stunned!
+16:46:04.166 | Pharaus lashes out with a rising kick at the torso of Grounde.
+16:46:04.166 | The foot of Pharaus drives into the solar plexus of Grounde.
+16:46:04.167 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:04.244 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:04.462 > queue addclear free lvfree
+16:46:04.504 | [System]: Queued free commands cleared.
+16:46:04.504 | [System]: Added LVFREE to your free queue.
+16:46:04.505 | [System]: Running queued free command: LVFREE
+16:46:04.505 | You are not fallen or kneeling.
+16:46:04.505 | You are already wielding that.
+16:46:04.506 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:04.506 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:04.657 > queue addclear free lvfree
+16:46:04.695 | [System]: Queued free commands cleared.
+16:46:04.695 | [System]: Added LVFREE to your free queue.
+16:46:04.695 | [System]: Running queued free command: LVFREE
+16:46:04.695 | You are not fallen or kneeling.
+16:46:04.696 | You are already wielding that.
+16:46:04.696 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:04.696 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:04.776 | Antoninus ceases to wield Matsuhama's morningstar in his left hand.
+16:46:04.776 | Antoninus starts to wield a Braincrusher flail in his left hand.
+16:46:04.776 | Antoninus ceases to wield Matsuhama's morningstar in his right hand.
+16:46:04.776 | Antoninus starts to wield a Braincrusher flail in his right hand.
+16:46:04.776 | Antoninus skilfully whirls a Braincrusher flail toward the head of Grounde.
+16:46:04.776 | Antoninus skilfully whirls a Braincrusher flail toward the head of Grounde.
+16:46:04.776 | The runes upon the weapon of Antoninus flash as they discharge energy into Grounde.
+16:46:04.778 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:04.841 > queue addclear free lvfree
+16:46:04.863 | Antoninus moves in to engage Grounde.
+16:46:04.863 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:04.865 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:04.942 | [System]: Queued free commands cleared.
+16:46:04.942 | [System]: Added LVFREE to your free queue.
+16:46:04.946 | [System]: Running queued free command: LVFREE
+16:46:04.947 | You are not fallen or kneeling.
+16:46:04.949 | You are already wielding that.
+16:46:04.949 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:04.950 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.020 | Xylarys shrugs helplessly.
+16:46:05.021 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.037 > queue addclear free lvfree
+16:46:05.084 | [System]: Queued free commands cleared.
+16:46:05.084 | [System]: Added LVFREE to your free queue.
+16:46:05.084 | [System]: Running queued free command: LVFREE
+16:46:05.084 | You are not fallen or kneeling.
+16:46:05.085 | You are already wielding that.
+16:46:05.085 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:05.085 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.173 | Harkon rips into Grounde with his massive, deadly claws.
+16:46:05.173 +tar paralysis
+16:46:05.173 +tar paralysis
+16:46:05.173 | Horror overcomes Grounde's face as his body stiffens into paralysis.
+16:46:05.173 | Drawing an enormous breath, Harkon exhales, expelling a gale of wind with such force that Grounde is knocked over.
+16:46:05.174 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.237 > queue addclear free lvfree
+16:46:05.250 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.331 | [System]: Queued free commands cleared.
+16:46:05.331 | [System]: Added LVFREE to your free queue.
+16:46:05.331 | [System]: Running queued free command: LVFREE
+16:46:05.331 | You are not fallen or kneeling.
+16:46:05.332 | You are already wielding that.
+16:46:05.332 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:05.333 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.447 > queue addclear free lvfree
+16:46:05.491 | [System]: Queued free commands cleared.
+16:46:05.491 | [System]: Added LVFREE to your free queue.
+16:46:05.491 | [System]: Running queued free command: LVFREE
+16:46:05.491 | You are not fallen or kneeling.
+16:46:05.492 | You are already wielding that.
+16:46:05.492 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:05.493 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.604 | Grounde convulses under the influence of some invisible force.
+16:46:05.604 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.646 > queue addclear free lvfree
+16:46:05.686 | [System]: Queued free commands cleared.
+16:46:05.687 | [System]: Added LVFREE to your free queue.
+16:46:05.687 | [System]: Running queued free command: LVFREE
+16:46:05.687 | You are not fallen or kneeling.
+16:46:05.687 | You are already wielding that.
+16:46:05.687 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:05.688 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.850 > queue addclear free lvfree
+16:46:05.850 -tar anorexia
+16:46:05.850 -tar slickness
+16:46:05.850 | Grounde eats a magnesium chip.
+16:46:05.850 -tar prone
+16:46:05.850 -tar paralysis
+16:46:05.850 -tar brokenleftleg
+16:46:05.850 -tar damagedleftleg
+16:46:05.850 -tar brokenrightleg
+16:46:05.850 -tar damagedrightleg
+16:46:05.850 -tar prone
+16:46:05.850 -tar paralysis
+16:46:05.852 | Grounde stands up.
+16:46:05.852 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.888 | [System]: Queued free commands cleared.
+16:46:05.888 | [System]: Added LVFREE to your free queue.
+16:46:05.888 | [System]: Running queued free command: LVFREE
+16:46:05.889 | You are not fallen or kneeling.
+16:46:05.889 | You are already wielding that.
+16:46:05.889 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:05.890 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:05.968 | Xylarys's aura of weapons rebounding disappears.
+16:46:05.968 P H: Full, M: High, E: High, W: Full cexkdb-5-
+16:46:06.048 > queue addclear free lvfree
+16:46:06.068 | Xylarys takes a long drag off an enamel bubble pipe.
+16:46:06.068 | Saibel lashes out with a swift, reaping blow at Grounde.
+16:46:06.068 +tar healthleech
+16:46:06.068 | As the weapon strikes Grounde, he seems greatly diminished.
+16:46:06.069 P H: Full, M: High, E: High, W: High cexkdb-10-
+16:46:06.156 | [System]: Queued free commands cleared.
+16:46:06.156 | [System]: Added LVFREE to your free queue.
+16:46:06.156 | [System]: Running queued free command: LVFREE
+16:46:06.156 | You are not fallen or kneeling.
+16:46:06.156 | You are already wielding that.
+16:46:06.156 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:06.156 P H: Full, M: High, E: High, W: High cexkdb-10-
+16:46:06.236 | Pharaus whips an ebon war staff bound in blood-red leather at the side of Grounde's neck.
+16:46:06.236 | Horror overcomes the face of Grounde as his body locks in paralysis.
+16:46:06.236 | Grounde swoons for a moment then rises again, flushed but strong.
+16:46:06.236 | Dropping back into a low crouch, Pharaus whips an ebon war staff bound in blood-red leather in a swift strike at the right thigh of Grounde.
+16:46:06.237 | The staff cracks across the right thigh of Grounde.
+16:46:06.237 | Pharaus lashes out with a rising kick at the torso of Grounde.
+16:46:06.237 | The foot of Pharaus drives into the solar plexus of Grounde.
+16:46:06.237 P H: Full, M: High, E: High, W: High cexkdb-10-
+16:46:06.244 > queue addclear free lvfree
+16:46:06.280 P H: Full, M: High, E: High, W: High cexkdb-10-
+16:46:06.282 P H: Full, M: High, E: High, W: High cexkdb-10-
+16:46:06.357 | [System]: Queued free commands cleared.
+16:46:06.357 | [System]: Added LVFREE to your free queue.
+16:46:06.357 | [System]: Running queued free command: LVFREE
+16:46:06.358 | You are not fallen or kneeling.
+16:46:06.358 | You are already wielding that.
+16:46:06.358 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:06.359 P H: Full, M: High, E: High, W: High cexkdb-10-
+16:46:06.433 > queue addclear free lvfree
+16:46:06.480 | [System]: Queued free commands cleared.
+16:46:06.481 | [System]: Added LVFREE to your free queue.
+16:46:06.481 | [System]: Running queued free command: LVFREE
+16:46:06.481 | You are not fallen or kneeling.
+16:46:06.481 | You are already wielding that.
+16:46:06.481 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:06.482 P H: Full, M: High, E: High, W: High cexkdb-10-
+16:46:06.621 > queue addclear free lvfree
+16:46:06.690 | [System]: Queued free commands cleared.
+16:46:06.690 | [System]: Added LVFREE to your free queue.
+16:46:06.690 | [System]: Running queued free command: LVFREE
+16:46:06.690 | You are not fallen or kneeling.
+16:46:06.691 | You are already wielding that.
+16:46:06.691 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:06.692 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:06.823 > queue addclear free lvfree
+16:46:06.904 | Sprucebruce draws himself up to his full height, staring imperiously down at Grounde.
+16:46:06.904 | Sprucebruce's nostrils flare wildly with a great rush of air as his sinuous body contracts and his mouth opens wide to emit a rippling, unbroken roar at Grounde.
+16:46:06.905 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:06.983 | [System]: Queued free commands cleared.
+16:46:06.984 | [System]: Added LVFREE to your free queue.
+16:46:06.984 | [System]: Running queued free command: LVFREE
+16:46:06.984 | You are not fallen or kneeling.
+16:46:06.984 | You are already wielding that.
+16:46:06.984 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:06.985 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:07.008 > queue addclear free lvfree
+16:46:07.046 -tar disrupted
+16:46:07.046 | Grounde's eyes lose their focus suddenly.
+16:46:07.047 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:07.126 | [System]: Queued free commands cleared.
+16:46:07.127 | [System]: Added LVFREE to your free queue.
+16:46:07.127 | [System]: Running queued free command: LVFREE
+16:46:07.127 | You are not fallen or kneeling.
+16:46:07.127 | You are already wielding that.
+16:46:07.127 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:07.127 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:07.127 | Trendric's aura of weapons rebounding disappears.
+16:46:07.128 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:07.201 | Trendric takes a long drag off his pipe.
+16:46:07.202 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:07.210 > queue addclear free lvfree
+16:46:07.248 | Valkyri ceases to wield a Braincrusher flail in her right hand.
+16:46:07.248 | Valkyri ceases to wield a Braincrusher flail in her left hand.
+16:46:07.248 | Valkyri starts to wield a Braincrusher flail in her left hand.
+16:46:07.248 | Valkyri starts to wield a Braincrusher flail in her right hand.
+16:46:07.248 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:07.248 | Valkyri lurches off balance as she misses Grounde with a wild swing of a Braincrusher flail.
+16:46:07.250 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:07.327 | [System]: Queued free commands cleared.
+16:46:07.327 | [System]: Added LVFREE to your free queue.
+16:46:07.327 | [System]: Running queued free command: LVFREE
+16:46:07.328 | You are not fallen or kneeling.
+16:46:07.328 | You are already wielding that.
+16:46:07.328 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:07.328 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:07.405 > queue addclear free lvfree
+16:46:07.448 -tar anorexia
+16:46:07.448 -tar slickness
+16:46:07.448 | Grounde eats a magnesium chip.
+16:46:07.449 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:07.531 | [System]: Queued free commands cleared.
+16:46:07.531 | [System]: Added LVFREE to your free queue.
+16:46:07.531 | [System]: Running queued free command: LVFREE
+16:46:07.531 | You are not fallen or kneeling.
+16:46:07.532 | You are already wielding that.
+16:46:07.532 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:07.533 P H: Full, M: High, E: High, W: Full cexkdb-10-
+16:46:07.606 > queue addclear free lvfree
+16:46:07.648 | [System]: Queued free commands cleared.
+16:46:07.648 | [System]: Added LVFREE to your free queue.
+16:46:07.648 | [System]: Running queued free command: LVFREE
+16:46:07.648 | You are not fallen or kneeling.
+16:46:07.648 | You are already wielding that.
+16:46:07.648 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:07.649 P H: Full, M: Full, E: High, W: Full cexkdb-10-
+16:46:07.808 > queue addclear free lvfree
+16:46:08.000 > queue addclear free lvfree
+16:46:08.035 | A great weight seems to have been lifted from Harkon.
+16:46:08.036 P H: Full, M: Full, E: High, W: Full cexkdb-10-
+16:46:08.120 | [System]: Queued free commands cleared.
+16:46:08.120 | [System]: Added LVFREE to your free queue.
+16:46:08.120 | [System]: Running queued free command: LVFREE
+16:46:08.120 | You are not fallen or kneeling.
+16:46:08.121 | You are already wielding that.
+16:46:08.121 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:08.121 P H: Full, M: Full, E: High, W: Full cexkdb-10-
+16:46:08.121 | [System]: Queued free commands cleared.
+16:46:08.121 | [System]: Added LVFREE to your free queue.
+16:46:08.122 | [System]: Running queued free command: LVFREE
+16:46:08.122 | You are not fallen or kneeling.
+16:46:08.122 | You are already wielding that.
+16:46:08.122 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:08.123 P H: Full, M: Full, E: High, W: Full cexkdb-10-
+16:46:08.123 | Harkon rips into Grounde with his massive, deadly claws.
+16:46:08.123 +tar paralysis
+16:46:08.123 +tar paralysis
+16:46:08.123 | Horror overcomes Grounde's face as his body stiffens into paralysis.
+16:46:08.123 | Drawing an enormous breath, Harkon exhales, expelling a gale of wind with such force that Grounde is knocked over.
+16:46:08.124 P H: Full, M: Full, E: High, W: Full cexkdb-10-
+16:46:08.124 P H: Full, M: Full, E: High, W: Full cexkdb-10-
+16:46:08.195 > queue addclear free lvfree
+16:46:08.196 | Harkon takes some salve from a vial and rubs it on his skin.
+16:46:08.196 P H: Full, M: Full, E: High, W: Full cexkdb-10-
+16:46:08.266 | A grey distortion coalesces about the blade of Agith'maal's ire, held by Saibel.
+16:46:08.266 | Saibel grows older before your eyes.
+16:46:08.266 | Saibel lashes out with a swift, reaping blow at Grounde.
+16:46:08.268 > cq all
+16:46:08.268 | Grounde has been slain by Saibel.
+16:46:08.268 > cq all
+16:46:08.268 | A starburst tattoo flares and bathes Grounde in red light.
+16:46:08.268 | The corpse of a ghost bat falls from Grounde's person.
+16:46:08.268 | The corpse of a sturdy knight falls from Grounde's person.
+16:46:08.268 | The corpse of a sturdy knight falls from Grounde's person.
+16:46:08.268 | The corpse of a sturdy knight falls from Grounde's person.
+16:46:08.268 | The corpse of a proud knight errant falls from Grounde's person.
+16:46:08.268 | The corpse of a dishevelled young squire falls from Grounde's person.
+16:46:08.269 | The corpse of a sturdy knight falls from Grounde's person.
+16:46:08.269 | The corpse of a dishevelled young squire falls from Grounde's person.
+16:46:08.269 | The corpse of a dishevelled young squire falls from Grounde's person.
+16:46:08.269 | The corpse of a dishevelled young squire falls from Grounde's person.
+16:46:08.269 | The corpse of a sturdy knight falls from Grounde's person.
+16:46:08.269 | The corpse of a proud knight errant falls from Grounde's person.
+16:46:08.269 | The corpse of a proud knight errant falls from Grounde's person.
+16:46:08.269 | The corpse of a dishevelled young squire falls from Grounde's person.
+16:46:08.269 | The corpse of a dishevelled young squire falls from Grounde's person.
+16:46:08.269 | The corpse of a proud knight errant falls from Grounde's person.
+16:46:08.269 | The corpse of Commander Farista Errikale falls from Grounde's person.
+16:46:08.269 | The corpse of a sturdy knight falls from Grounde's person.
+16:46:08.269 | The corpse of Commander Malrian Kyra falls from Grounde's person.
+16:46:08.269 | The corpse of a sturdy knight falls from Grounde's person.
+16:46:08.269 | The corpse of a proud knight errant falls from Grounde's person.
+16:46:08.269 | The corpse of a proud knight errant falls from Grounde's person.
+16:46:08.269 | The corpse of a battered Ashtani lieutenant falls from Grounde's person.
+16:46:08.269 | The corpse of a reedy green buom falls from Grounde's person.
+16:46:08.269 | The corpse of a mud urchin falls from Grounde's person.
+16:46:08.270 | The corpse of an aggressive dulosi minorus falls from Grounde's person.
+16:46:08.270 | The corpse of a putrid green crab falls from Grounde's person.
+16:46:08.270 | The corpse of a mud urchin falls from Grounde's person.
+16:46:08.270 | The corpse of a mud urchin falls from Grounde's person.
+16:46:08.270 | The corpse of an aggressive dulosi minorus falls from Grounde's person.
+16:46:08.270 | The corpse of a crocodile falls from Grounde's person.
+16:46:08.270 | The corpse of a vicious dulosi majorus falls from Grounde's person.
+16:46:08.270 | The corpse of an aggressive dulosi minorus falls from Grounde's person.
+16:46:08.270 | The corpse of an aggressive dulosi minorus falls from Grounde's person.
+16:46:08.270 | The corpse of a transparent cahno falls from Grounde's person.
+16:46:08.270 | The corpse of a vicious dulosi majorus falls from Grounde's person.
+16:46:08.270 | The corpse of a transparent cahno falls from Grounde's person.
+16:46:08.270 | The corpse of a monitor lizard falls from Grounde's person.
+16:46:08.270 | The corpse of a House Feranki mage falls from Grounde's person.
+16:46:08.270 | The corpse of a House Feranki mage falls from Grounde's person.
+16:46:08.270 | The corpse of a carnivorous lycopod falls from Grounde's person.
+16:46:08.271 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.271 +tar timeloop
+16:46:08.271 -tar haemophilia
+16:46:08.271 -tar paralysis
+16:46:08.271 | Grey fog begins to rise from the suddenly panicked-looking Grounde.
+16:46:08.271 +tar parasite
+16:46:08.271 > pt Grounde: unknown parasite
+16:46:08.271 | As the weapon strikes Grounde, he seems greatly diminished.
+16:46:08.271 +tar timeloop
+16:46:08.271 +tar healthleech
+16:46:08.271 | A grey miasma flares around Grounde.
+16:46:08.272 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.272 | Pharaus whips an ebon war staff bound in blood-red leather at the side of Grounde's neck.
+16:46:08.272 | Horror overcomes the face of Grounde as his body locks in paralysis.
+16:46:08.272 | Pharaus spins a full rotation, bringing an ebon war staff bound in blood-red leather around in a blur to crash into the torso of Grounde.
+16:46:08.272 | Grounde staggers as the staff cracks across his ribs, sweat breaking out upon his forehead.
+16:46:08.272 | Pharaus lashes out with a rising kick at the torso of Grounde.
+16:46:08.272 | The foot of Pharaus drives into the solar plexus of Grounde.
+16:46:08.273 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.312 | [System]: Queued free commands cleared.
+16:46:08.312 | [System]: Added LVFREE to your free queue.
+16:46:08.312 | [System]: Running queued free command: LVFREE
+16:46:08.312 | You are not fallen or kneeling.
+16:46:08.312 | You are already wielding that.
+16:46:08.312 | You are not in a Shikudo form - you cannot perform a combination.
+16:46:08.313 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.399 | [System]: All queued commands cleared.
+16:46:08.400 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.400 | [System]: All queued commands cleared.
+16:46:08.400 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.401 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.401 -tar asthma
+16:46:08.401 -tar asthma
+16:46:08.401 | Grounde takes a long drag off his pipe.
+16:46:08.401 | A swirling stream of heliotrope light emanates from a prismatic ring, surrounding Grounde with a shimmering aura.
+16:46:08.401 | A frigid stream of cerulean light emanates from a prismatic ring, surrounding Grounde with a frosty aura.
+16:46:08.401 | A crackling stream of argentine light emanates from a prismatic ring, surrounding Grounde with a flickering aura.
+16:46:08.401 | Grounde eats a quartz grain.
+16:46:08.401 -tar slickness
+16:46:08.401 -tar bloodfire
+16:46:08.401 -tar slickness
+16:46:08.402 | Grounde takes some salve from a vial and rubs it on his skin.
+16:46:08.402 | A coruscating stream of sanguine light emanates from a prismatic ring, surrounding Grounde with a scintillating aura.
+16:46:08.402 -tar anorexia
+16:46:08.402 | Grounde takes a drink from a rosewood vial.
+16:46:08.402 -tar anorexia
+16:46:08.402 | Grounde takes a drink from a rosewood vial.
+16:46:08.402 -tar anorexia
+16:46:08.402 | Grounde takes a drink from a rosewood vial.
+16:46:08.402 | Grounde clenches his fists and grits his teeth.
+16:46:08.403 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.480 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.481 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.554 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.633 | Grounde convulses under the influence of some invisible force.
+16:46:08.634 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.729 -tar anorexia
+16:46:08.729 | Grounde takes a drink from an elegant diamond vial.
+16:46:08.730 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.730 | Grounde removes a suit of steel chain mail.
+16:46:08.731 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.818 | Grounde puts on a suit of steel chain mail.
+16:46:08.818 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.895 | Valkyri lurches off balance as she misses Grounde with a wild swing of a Braincrusher flail.
+16:46:08.896 P H: Full, M: Full, E: High, W: Full cexkdb-15-
+16:46:08.973 -tar anorexia
+16:46:08.973 -tar slickness
+16:46:08.973 | Grounde eats a magnesium chip.
+16:46:08.973 | Grounde is surrounded by a shining corona of blinding light and the shimmering image of the Jaguar momentarily overlaps him.
+16:46:08.973 | An ebony raven descends to circle above the head of Grounde.
+16:46:08.973 | An ebony raven dives down upon Antoninus, pecking at his face and eyes.
+16:46:08.973 | Grounde lays open the flesh of Antoninus with an expert lateral slice with a Stormspear.
+16:46:08.973 | Grounde turns with the motion of his swing, coming back around to slam the haft of a Stormspear into the temple of Antoninus.
+16:46:08.974 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.052 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.053 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.144 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.144 | Antoninus eats a plumbum flake.
+16:46:09.144 -tar healthleech
+16:46:09.144 | Grounde touches a tree of life tattoo.
+16:46:09.144 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.222 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.222 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.223 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.223 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.303 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.304 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.392 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.475 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.476 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.477 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.477 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.478 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.552 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.552 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.552 | Xylarys crushes Sprucebruce between his massive jaws, jerking him back and forth like a rag doll.
+16:46:09.552 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.630 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.631 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.706 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.706 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.706 | Drawing an enormous breath, Xylarys exhales, expelling a gale of wind with such force that Sprucebruce is knocked over.
+16:46:09.707 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.708 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.783 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.783 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+16:46:09.784 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.784 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:09.953 | The amorphous form of Trendric begins to ripple as he raises his hands skyward, intent locked upon Sprucebruce.
+16:46:09.953 | Water thunders down upon Sprucebruce, leaving him shivering beneath its chill.
+16:46:09.953 | Trendric conjures a blade of ice and sends it to slash at Sprucebruce.
+16:46:09.954 P H: Full, M: Full, E: High, W: Full cexkdb-27-
+16:46:10.210 | Sprucebruce takes a drink from an elegant diamond vial.
+16:46:10.210 P H: Full, M: High, E: High, W: High cexkdb-27-
+16:46:10.210 | You are dismayed as the corpse of a Tsol'teth berserker turns to dust in your hands.
+16:46:10.212 P H: Full, M: High, E: High, W: High cexkdb-27-
+16:46:10.322 | Sprucebruce stands up.
+16:46:10.323 P H: Full, M: High, E: High, W: High cexkdb-27-
+16:46:10.323 | Sprucebruce draws himself up to his full height, staring imperiously down at Grounde.
+16:46:10.323 | Sprucebruce's nostrils flare wildly with a great rush of air as his sinuous body contracts and his mouth opens wide to emit a rippling, unbroken roar at Grounde.
+16:46:10.323 | Saibel lashes out with a swift, reaping blow at Grounde.
+16:46:10.323 +tar paralysis
+16:46:10.323 +tar paralysis
+16:46:10.323 | Horror overcomes Grounde's face as his body stiffens into paralysis.
+16:46:10.323 +tar healthleech
+16:46:10.323 > pt Grounde: unknown healthleech
+16:46:10.323 | As the weapon strikes Grounde, he seems greatly diminished.
+16:46:10.323 +tar timeloop
+16:46:10.324 +tar parasite healthleech manaleech
+16:46:10.324 | A grey miasma flares around Grounde.
+16:46:10.324 P H: Full, M: High, E: High, W: High cexkdb-32-
+16:46:10.366 P H: Full, M: High, E: High, W: High cexkdb-32-
+16:46:10.507 -tar asthma
+16:46:10.507 -tar asthma
+16:46:10.507 | Grounde takes a long drag off his pipe.
+16:46:10.507 | Grounde eats a potash crystal.
+16:46:10.508 P H: Full, M: High, E: High, W: High cexkdb-32-
+16:46:10.629 | Valkyri skilfully whirls a Braincrusher flail toward the torso of Grounde.
+16:46:10.629 +tar healthleech
+16:46:10.629 +tar confusion
+16:46:10.629 | Grounde stares about himself vacantly.
+16:46:10.629 | Valkyri skilfully whirls a Braincrusher flail toward the torso of Grounde.
+16:46:10.629 P H: Full, M: High, E: High, W: High cexkdb-32-
+16:46:10.758 -tar anorexia
+16:46:10.758 -tar slickness
+16:46:10.758 | Grounde eats a magnesium chip.
+16:46:10.759 P H: Full, M: High, E: High, W: Full cexkdb-32-
+16:46:10.956 | Antoninus eats a calamine crystal.
+16:46:10.956 P H: Full, M: High, E: High, W: Full cexkdb-32-
+16:46:11.273 | Harkon rips into Grounde with his massive, deadly claws.
+16:46:11.274 +tar paralysis
+16:46:11.274 +tar paralysis
+16:46:11.274 | Horror overcomes Grounde's face as his body stiffens into paralysis.
+16:46:11.274 | Drawing an enormous breath, Harkon exhales, expelling a gale of wind with such force that Grounde is knocked over.
+16:46:11.274 P H: Full, M: Full, E: High, W: Full cexkdb-32-
+16:46:11.430 P H: Full, M: Full, E: High, W: Full cexkdb-32-
+16:46:11.599 | Grounde convulses under the influence of some invisible force.
+16:46:11.600 P H: Full, M: Full, E: High, W: Full cexkdb-32-
+16:46:12.151 | Sprucebruce doubles over and hacks up water as Trendric impassively observes.
+16:46:12.151 | A layer of sweat abruptly breaks out upon the skin of Sprucebruce.
+16:46:12.151 -tar fangbarrier
+16:46:12.151 -tar sileris
+16:46:12.151 | The protective coating covering the skin of Sprucebruce sloughs off.
+16:46:12.151 | Sprucebruce slips on a thin layer of fluid, his feet flying out from under him.
+16:46:12.151 P H: Full, M: Full, E: High, W: Full cexkdb-32-
+16:46:12.257 | Xylarys draws himself up to his full height, staring imperiously down at Sprucebruce.
+16:46:12.258 P H: Full, M: Full, E: High, W: Full cexkdb-32-
+16:46:12.333 +tar stupidity
+16:46:12.333 | Grounde wails like an old woman.
+16:46:12.333 -tar anorexia
+16:46:12.334 -tar slickness
+16:46:12.334 | Grounde eats a magnesium chip.
+16:46:12.334 -tar prone
+16:46:12.334 -tar paralysis
+16:46:12.334 -tar brokenleftleg
+16:46:12.334 -tar damagedleftleg
+16:46:12.334 -tar brokenrightleg
+16:46:12.334 -tar damagedrightleg
+16:46:12.334 -tar prone
+16:46:12.334 -tar paralysis
+16:46:12.334 | Grounde stands up.
+16:46:12.334 | Sprucebruce eats an aurum flake.
+16:46:12.334 | Sprucebruce takes a long drag off his pipe.
+16:46:12.334 | Grounde attempts to do a standing backflip, but merely stumbles over his own feet.
+16:46:12.334 | An ebony raven descends to circle above the head of Grounde.
+16:46:12.334 | An ebony raven dives down upon Sprucebruce, pecking at his face and eyes.
+16:46:12.334 | Grounde draws a Stormspear in an expert lateral slice across the right leg of Sprucebruce.
+16:46:12.335 | Grounde turns with the motion of his swing, coming back around to slam the haft of a Stormspear into the temple of Sprucebruce.
+16:46:12.335 P H: Full, M: Full, E: High, W: Full cexkdb-44-
+16:46:12.475 | Sprucebruce takes some salve from a vial and rubs it on his body.
+16:46:12.476 P H: Full, M: Full, E: High, W: Full cexkdb-44-
+16:46:12.825 P H: Full, M: Full, E: High, W: Full cexkdb-44-
+16:46:13.006 | Xylarys's nostrils flare wildly with a great rush of air as his sinuous body contracts and his mouth opens wide to emit a rippling, unbroken roar at Sprucebruce.
+16:46:13.007 P H: Full, M: Full, E: High, W: Full cexkdb-44-
+16:46:13.290 -tar anorexia
+16:46:13.290 | Grounde takes a drink from an elegant diamond vial.
+16:46:13.292 P H: Full, M: Full, E: High, W: Full cexkdb-44-
+16:46:13.752 | Sprucebruce stands up.
+16:46:13.753 P H: Full, M: Full, E: High, W: Full cexkdb-44-
+16:46:13.753 | Sprucebruce draws himself up to his full height, staring imperiously down at Grounde.
+16:46:13.753 | Sprucebruce's nostrils flare wildly with a great rush of air as his sinuous body contracts and his mouth opens wide to emit a rippling, unbroken roar at Grounde.
+16:46:13.753 P H: Full, M: Full, E: High, W: Full cexkdb-44-
+16:46:13.753 | Sprucebruce applies a quicksilver droplet to himself.
+16:46:13.754 P H: Full, M: Full, E: High, W: Full cexkdb-44-
+16:46:13.828 > pt Sprucebruce used EPITOMISE - switch targets for 6 seconds!
+16:46:13.829 | Sprucebruce moves with the grace of the wind, his stance the epitome of perfection beneath the flurry of blows.
+16:46:13.829 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:13.872 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:13.956 | A layer of sweat abruptly breaks out upon the skin of Sprucebruce.
+16:46:13.956 | Sprucebruce slips on a thin layer of fluid, his feet flying out from under him.
+16:46:13.956 | Sprucebruce doubles over and hacks up water as Trendric impassively observes.
+16:46:13.956 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:14.098 | Grounde eats a cuprum flake.
+16:46:14.098 -tar anorexia
+16:46:14.098 | Sprucebruce eats an aurum flake.
+16:46:14.098 | Sprucebruce takes a long drag off his pipe.
+16:46:14.099 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:14.225 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:14.558 | You suddenly perceive the vague outline of an aura of rebounding around Xylarys.
+16:46:14.559 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:14.679 | Sprucebruce takes a drink from an elegant diamond vial.
+16:46:14.679 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:14.769 | Sprucebruce convulses under the influence of some invisible force.
+16:46:14.769 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:14.799 > say wierd
+16:46:14.860 | Sprucebruce touches a tree of life tattoo.
+16:46:14.860 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:15.329 > cq all
+16:46:15.329 | Grounde has been slain by Saibel.
+16:46:15.329 | Grounde throws his arms wide and the miasma boils around him as he gives a final cry of defiance, the miasma about you surging violently in response.
+16:46:15.329 | Health lost: 2377 (psychic).
+16:46:15.330 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:15.371 | Antoninus picks up the corpse of Grounde.
+16:46:15.372 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:15.455 | [System]: All queued commands cleared.
+16:46:15.455 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:15.455 | Antoninus takes a drink from a quartz crystal vial.
+16:46:15.455 | Antoninus eats a potash crystal.
+16:46:15.455 | Xylarys takes a drink from an elegant diamond vial.
+16:46:15.455 | Trendric takes a drink from a smoke-tinged black vial.
+16:46:15.455 | Harkon takes a drink from an oaken vial.
+16:46:15.456 | Saibel takes a drink from an elegant diamond vial.
+16:46:15.456 | Valkyri takes a drink from a carved bone vial.
+16:46:15.456 | Valkyri takes a drink from a carved bone vial, a miniature carved dragon biting at her lips.
+16:46:15.456 | Pharaus takes a drink from an elegant diamond vial.
+16:46:15.456 | Pharaus eats a potash crystal.
+16:46:15.456 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:15.723 | You suddenly perceive the vague outline of an aura of rebounding around Trendric.
+16:46:15.724 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:15.826 | Sprucebruce eats an aurum flake.
+16:46:15.826 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:15.925 | Harkon rips into Trendric with his massive, deadly claws.
+16:46:15.925 | Horror overcomes Trendric's face as his body stiffens into paralysis.
+16:46:15.925 | Drawing an enormous breath, Harkon exhales, expelling a gale of wind with such force that Trendric is knocked over.
+16:46:15.926 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:16.002 -tar slickness
+16:46:16.002 | Trendric eats a bloodroot leaf.
+16:46:16.002 | Trendric stands up.
+16:46:16.003 | Trendric eats some irid moss.
+16:46:16.004 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:16.086 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:16.290 | Trendric's aura of weapons rebounding disappears.
+16:46:16.290 | The amorphous form of Trendric begins to ripple as he raises his hands skyward, intent locked upon Sprucebruce.
+16:46:16.290 | Water thunders down upon Sprucebruce, leaving him shivering beneath its chill.
+16:46:16.290 | Trendric conjures a blade of ice and sends it to slash at Sprucebruce.
+16:46:16.291 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:16.380 | Trendric takes a long drag off his pipe.
+16:46:16.380 | Sprucebruce takes some salve from a vial and rubs it on his skin.
+16:46:16.381 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:16.529 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:17.023 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:17.123 | Sprucebruce stands up.
+16:46:17.125 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:17.553 | Sprucebruce eats a calamine crystal.
+16:46:17.553 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:17.733 | Sprucebruce moves with preternatural grace, confounding Pharaus with his perfect footwork.
+16:46:17.733 P H: Full, M: Full, E: High, W: High cexkdb-34-
+16:46:18.540 | A layer of sweat abruptly breaks out upon the skin of Sprucebruce.
+16:46:18.540 | Sprucebruce slips on a thin layer of fluid, his feet flying out from under him.
+16:46:18.540 | Sprucebruce doubles over and hacks up water as Trendric impassively observes.
+16:46:18.540 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:18.627 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:18.627 | Sprucebruce stands up.
+16:46:18.628 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:19.127 | Sprucebruce eats an aurum flake.
+16:46:19.128 | Sprucebruce takes a long drag off his pipe.
+16:46:19.128 | Sprucebruce takes a drink from an elegant diamond vial.
+16:46:19.128 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:19.261 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:19.363 > l
+16:46:19.414 | On the clouds. (indoors)
+16:46:19.417 | You are high above the Sapience mainland with a view that is nothing short of outstanding. Below you are scattered clouds, and further below you see a falcon wheeling and banking in pursuit of its meal. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Festooned with trinkets and treasures, an elaborately designed shop cart stands proudly. A gilded pike with the decapitated heads of Maldrantus, Grulk, Averine, Veyris, and Dominius has been erected here. A sigil in the shape of a small, rectangular monolith is on the ground. A time-ravaged dragon snarls here, its ragged wings flared. An oversized, translucent bat lies unmoving, its wings tattered and bloody. There are 7 corpses of a sturdy knight here. There are 6 corpses of a proud knight errant here. There are 6 corpses of a dishevelled young squire here. His bones smashed to splinters, the skeletal remains of Commander Farista Errikale lie here gathering dust. The skeletal remains of Commander Malrian Kyra lie in a pile upon the ground, the bones smashed into numerous pieces. The skeletal remains of an Ashtani lieutenant lie here, his hand still clutching his rusty longsword. Uprooted, the corpse of a once-verdant buom is here. There are 3 corpses of a mud urchin here. There are 4 corpses of an aggressive dulosi minorus here. A putrid green crab lies here, his shell split open. The limp remains of a vicious crocodile lie here, lifeless. There are 2 corpses of a vicious dulosi majorus here. There are 2 corpses of a transparent cahno here. A great steaming carcass lies nearby, covered in a shroud of blue blood. On closer inspection you notice that although man-sized, the carcass is in fact that of a monitor lizard. There are 2 corpses of a House Feranki mage here. Lying hacked apart, the remains of a small, lycopod sapling lie here. Sir Antoninus Nithilar is here. He wields a Braincrusher flail in each hand. The soul of Grounde roams the land, bodiless. The Black Dragon Xylarys' imposing form looms. Papi Morduck Gloamwood, The Huntress' Shadow is here, hidden. He wields a scythe of shadows in his left hand and Gattan'lier's hunger in his right. The shapeless whorl of the Elemental Lord Trendric flows ever onwards. His features are obscured by a tenebrous dire wolf mask. He wields a petrified, magma-infused amaranth shield in his left hand and an amaranth cedar staff in his right. The Golden Dragon Sprucebruce's imposing form looms. The Black Dragon Harkon's imposing form looms. Commandant Saibel Aristata is here, hidden. Her features are obscured by a red wyvern mask. She wields Agith'maal's ire in her left hand and a sable shield webbed in silver damascene in her right. Eradicator Valkyri is here. She wields a Braincrusher flail in each hand. Na'vroth Pharaus Lichlord is here, shrouded. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields an ebon war staff bound in blood-red leather in both hands. A temporary cart has been setup here, with a sign indicating there are CART WARES for sale. 
+16:46:19.418 | You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, up, down, and in.
+16:46:19.419 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:19.699 | Sprucebruce moves with preternatural grace, confounding Pharaus with his perfect footwork.
+16:46:19.699 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:19.882 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:20.174 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:20.348 | A layer of sweat abruptly breaks out upon the skin of Sprucebruce.
+16:46:20.348 | Sprucebruce slips on a thin layer of fluid, his feet flying out from under him.
+16:46:20.348 | Sprucebruce doubles over and hacks up water as Trendric impassively observes.
+16:46:20.348 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:20.443 | Sprucebruce stands up.
+16:46:20.444 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:20.899 | Sprucebruce eats an aurum flake.
+16:46:20.899 | Sprucebruce takes a long drag off his pipe.
+16:46:20.899 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:21.751 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:21.943 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:22.028 | Sprucebruce no longer moves with such sublime alacrity.
+16:46:22.029 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:22.167 | You are dismayed as the corpse of a Tsol'teth scientist turns to dust in your hands.
+16:46:22.168 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:22.738 | Trendric picks up the corpse of a ghost bat.
+16:46:22.739 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.788 | Trendric picks up the corpse of a sturdy knight.
+16:46:22.788 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.789 | Trendric picks up the corpse of a sturdy knight.
+16:46:22.789 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.789 | Trendric picks up the corpse of a sturdy knight.
+16:46:22.789 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.790 | Trendric picks up the corpse of a proud knight errant.
+16:46:22.790 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.790 | Trendric picks up the corpse of a dishevelled young squire.
+16:46:22.790 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.791 | Trendric picks up the corpse of a sturdy knight.
+16:46:22.791 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.791 | Trendric picks up the corpse of a dishevelled young squire.
+16:46:22.791 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.792 | Trendric picks up the corpse of a dishevelled young squire.
+16:46:22.792 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.792 | Trendric picks up the corpse of a dishevelled young squire.
+16:46:22.792 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.793 | Trendric picks up the corpse of a sturdy knight.
+16:46:22.793 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.793 | Trendric picks up the corpse of a proud knight errant.
+16:46:22.793 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:22.793 | Trendric picks up the corpse of a proud knight errant.
+16:46:22.793 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.793 | Trendric picks up the corpse of a dishevelled young squire.
+16:46:22.794 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.794 | Trendric picks up the corpse of a dishevelled young squire.
+16:46:22.794 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.794 | Trendric picks up the corpse of a proud knight errant.
+16:46:22.795 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.795 | Trendric picks up the corpse of Commander Farista Errikale.
+16:46:22.795 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.795 | Trendric picks up the corpse of a sturdy knight.
+16:46:22.796 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.812 > say oh
+16:46:22.835 | Trendric picks up the corpse of Commander Malrian Kyra.
+16:46:22.836 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.836 | Trendric picks up the corpse of a sturdy knight.
+16:46:22.836 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.836 | Trendric picks up the corpse of a proud knight errant.
+16:46:22.837 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.837 | Trendric picks up the corpse of a proud knight errant.
+16:46:22.837 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.837 | Trendric picks up the corpse of a battered Ashtani lieutenant.
+16:46:22.838 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.838 | Trendric picks up the corpse of a reedy green buom.
+16:46:22.838 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.838 | Trendric picks up the corpse of a mud urchin.
+16:46:22.838 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.838 | Trendric picks up the corpse of an aggressive dulosi minorus.
+16:46:22.839 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.839 | Trendric picks up the corpse of a putrid green crab.
+16:46:22.839 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.839 | Trendric picks up the corpse of a mud urchin.
+16:46:22.839 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.839 | Trendric picks up the corpse of a mud urchin.
+16:46:22.840 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.840 | Trendric picks up the corpse of an aggressive dulosi minorus.
+16:46:22.840 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.840 | Trendric picks up the corpse of a crocodile.
+16:46:22.840 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.840 | Trendric picks up the corpse of a vicious dulosi majorus.
+16:46:22.842 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.842 | Trendric picks up the corpse of an aggressive dulosi minorus.
+16:46:22.842 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.842 | Trendric picks up the corpse of an aggressive dulosi minorus.
+16:46:22.842 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.843 | Trendric picks up the corpse of a transparent cahno.
+16:46:22.843 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.910 | Trendric picks up the corpse of a vicious dulosi majorus.
+16:46:22.911 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.912 | Trendric picks up the corpse of a transparent cahno.
+16:46:22.912 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.913 | Trendric picks up the corpse of a monitor lizard.
+16:46:22.913 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.913 | Trendric picks up the corpse of a House Feranki mage.
+16:46:22.915 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.915 | Trendric picks up the corpse of a House Feranki mage.
+16:46:22.915 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.915 | Trendric picks up the corpse of a carnivorous lycopod.
+16:46:22.915 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:22.916 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:23.702 | A supple metallic shell of quicksilver has formed around Sprucebruce.
+16:46:23.702 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:23.781 | Sprucebruce takes a drink from an elegant diamond vial.
+16:46:23.783 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:24.883 | You suddenly perceive the vague outline of an aura of rebounding around Trendric.
+16:46:24.883 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:25.523 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:25.896 | Antoninus clenches his fists and begins to fume.
+16:46:25.897 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:26.578 > l
+16:46:26.628 | On the clouds. (indoors)
+16:46:26.629 | You are high above the Sapience mainland with a view that is nothing short of outstanding. Below you are scattered clouds, and further below you see a falcon wheeling and banking in pursuit of its meal. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Festooned with trinkets and treasures, an elaborately designed shop cart stands proudly. A gilded pike with the decapitated heads of Maldrantus, Grulk, Averine, Veyris, and Dominius has been erected here. A sigil in the shape of a small, rectangular monolith is on the ground. A time-ravaged dragon snarls here, its ragged wings flared. Sir Antoninus Nithilar is here. He wields a Braincrusher flail in each hand. The soul of Grounde roams the land, bodiless. The Black Dragon Xylarys' imposing form looms. Papi Morduck Gloamwood, The Huntress' Shadow is here, hidden. He wields a scythe of shadows in his left hand and Gattan'lier's hunger in his right. The shapeless whorl of the Elemental Lord Trendric flows ever onwards. His features are obscured by a tenebrous dire wolf mask. He wields a petrified, magma-infused amaranth shield in his left hand and an amaranth cedar staff in his right. The Golden Dragon Sprucebruce's imposing form looms. The Black Dragon Harkon's imposing form looms. Commandant Saibel Aristata is here, hidden. Her features are obscured by a red wyvern mask. She wields Agith'maal's ire in her left hand and a sable shield webbed in silver damascene in her right. Eradicator Valkyri is here. She wields a Braincrusher flail in each hand. Na'vroth Pharaus Lichlord is here, shrouded. His features are obscured by a mask of lifevision beneath the raised hood of a Hood of the Sphinx. He wields an ebon war staff bound in blood-red leather in both hands. A temporary cart has been setup here, with a sign indicating there are CART WARES for sale. 
+16:46:26.629 | You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, up, down, and in.
+16:46:26.629 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:28.228 | Sprucebruce takes a drink from an elegant diamond vial.
+16:46:28.228 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:30.235 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:32.297 > pt status?>
+16:46:32.363 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:33.265 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:33.381 | Tharonus flies up from the ground, carried by a pair of eagle's wings that flare with power.
+16:46:33.382 > pt Tharonus IN!
+16:46:33.382 | Tharonus has entered the area.
+16:46:33.382 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:33.420 | Tharonus leaps majestically to the north.
+16:46:33.420 > pt Tharonus OUT!
+16:46:33.420 | Tharonus has left the area.
+16:46:33.420 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:33.459 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:33.459 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:33.548 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:33.548 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:34.164 | Antoninus's eyes gleam with generosity.
+16:46:34.166 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:34.529 | Antoninus drops the corpse of Grounde.
+16:46:34.530 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:34.603 | Xylarys picks up the corpse of Grounde.
+16:46:34.604 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:34.686 | Antoninus rubs his hands together greedily.
+16:46:34.688 P H: Full, M: High, E: High, W: High cexkdb-34-
+16:46:38.211 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:39.070 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:39.226 | You are dismayed as the corpse of a Tsol'teth berserker turns to dust in your hands.
+16:46:39.228 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:41.516 | Trendric waves goodbye.
+16:46:41.517 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:41.630 | Launching himself south with his powerful hindquarters, the Elder Dragon Xylarys unfurls his enormous prismatic wings and glides effortlessly into the distance.
+16:46:41.631 > pt Xylarys OUT!
+16:46:41.631 | Xylarys has left the area.
+16:46:41.631 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:41.683 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:41.684 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:42.291 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:42.714 > pt Esso IN!
+16:46:42.714 | Esso has entered the area.
+16:46:42.714 | Esso arrives, following Elaniara from the ether.
+16:46:42.714 > pt Elaniara IN!
+16:46:42.714 | Elaniara has entered the area.
+16:46:42.715 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:42.754 | Elaniara removes dread wings of fathomless woe.
+16:46:42.754 | Elaniara's demeanour visibly brightens as she removes dread wings of fathomless woe.
+16:46:42.754 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:42.754 | Elaniara removes dark monarch wings.
+16:46:42.755 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:42.832 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:42.832 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:42.833 P H: Full, M: Full, E: High, W: Full cexkdb-34-
+16:46:42.993 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:43.078 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:43.079 > pt Esso OUT!
+16:46:43.079 | Esso has left the area.
+16:46:43.079 | Esso leaves, following Elaniara to the west.
+16:46:43.079 > pt Elaniara OUT!
+16:46:43.079 | Elaniara has left the area.
+16:46:43.080 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:43.125 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:43.209 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:43.210 P H: Full, M: High, E: High, W: Full cexkdb-34-
+16:46:44.239 | Pharaus has left the group.
+16:46:44.239 | Pharaus leaves to the down.
+16:46:44.239 | Pharaus has left the area.
+16:46:44.240 P H: Full, M: High, E: High, W: Full cexkdb-24-
+16:46:44.322 | Mizik, riding Lethe, a great white bat, flies up from the ground, carried by a pair of eagle's wings that flare with power.
+16:46:44.322 > pt Mizik IN!
+16:46:44.322 | Mizik has entered the area.
+16:46:44.322 P H: Full, M: High, E: High, W: Full cexkdb-24-
+16:46:44.362 P H: Full, M: High, E: High, W: Full cexkdb-24-
+16:46:45.339 | Mizik, riding Lethe, a great white bat, leaves to the up.
+16:46:45.341 P H: Full, M: High, E: High, W: Full cexkdb-24-
+16:46:46.361 > queue addclear free d
+16:46:46.427 | [System]: Queued free commands cleared.
+16:46:46.427 | [System]: Added D to your free queue.
+16:46:46.427 | [System]: Running queued free command: D
+16:46:46.427 | Steep mountainside.
+16:46:46.427 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The sun shines down warmly from the cloudless sky, standing at the apex of its arc through the heavens. The broken fragments of a basalt altar litter the ground around the massive form of a bloodsteel stalagmite.
+16:46:46.427 | You see exits leading west, up, and in.
+16:46:46.427 P H: Full, M: High, E: High, W: Full cexkdb-24-
+16:46:46.908 > queue addclear free w
+16:46:46.967 | [System]: Queued free commands cleared.
+16:46:46.967 | [System]: Added W to your free queue.
+16:46:46.967 | [System]: Running queued free command: W
+16:46:46.967 | Treacherous mountain path. (road)
+16:46:46.967 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The sun shines down warmly from the cloudless sky, standing at the apex of its arc through the heavens. The tormented form of a hideous abomination writhes here.
+16:46:46.968 | You see exits leading east and down.
+16:46:46.968 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:46:47.242 > queue addclear free d
+16:46:47.286 | [System]: Queued free commands cleared.
+16:46:47.286 | [System]: Added D to your free queue.
+16:46:47.287 | [System]: Running queued free command: D
+16:46:47.287 | Treacherous mountain path. (road)
+16:46:47.287 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The sun shines down warmly from the cloudless sky, standing at the apex of its arc through the heavens.
+16:46:47.287 | You see exits leading up and down.
+16:46:47.287 | You are breathing lightly.
+16:46:47.287 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:46:47.455 > queue addclear free d
+16:46:47.498 | [System]: Queued free commands cleared.
+16:46:47.498 | [System]: Added D to your free queue.
+16:46:47.498 | [System]: Running queued free command: D
+16:46:47.499 | Treacherous mountain path. (road)
+16:46:47.499 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The sun shines down warmly from the cloudless sky, standing at the apex of its arc through the heavens.
+16:46:47.499 | You see exits leading up and down.
+16:46:47.499 | You are breathing lightly.
+16:46:47.499 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:46:47.660 > queue addclear free d
+16:46:47.700 | [System]: Queued free commands cleared.
+16:46:47.702 | [System]: Added D to your free queue.
+16:46:47.702 | [System]: Running queued free command: D
+16:46:47.702 | Before two towering mountains. (road)
+16:46:47.702 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The sun shines down warmly from the cloudless sky, standing at the apex of its arc through the heavens. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A runic totem is planted solidly in the ground. A decaying corpse has been impaled here upon a fifteen foot stake.
+16:46:47.702 | You see exits leading north, southwest, and up.
+16:46:47.703 | You are panting softly.
+16:46:47.703 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:46:47.851 | You are breathing lightly.
+16:46:47.853 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:46:47.855 > queue addclear free d
+16:46:47.893 | [System]: Queued free commands cleared.
+16:46:47.893 | [System]: Added D to your free queue.
+16:46:47.893 | [System]: Running queued free command: D
+16:46:47.893 | There is no exit in that direction.
+16:46:47.894 P H: Full, M: Full, E: High, W: High cexkdb-24-
+16:46:48.395 > queue addclear free n
+16:46:48.469 | [System]: Queued free commands cleared.
+16:46:48.469 | [System]: Added N to your free queue.
+16:46:48.469 | [System]: Running queued free command: N
+16:46:48.469 | The gates of Mhaldor.
+16:46:48.470 | You see exits leading east, south, west, and up.
+16:46:48.470 | You are breathing lightly.
+16:46:48.470 P H: Full, M: Full, E: High, W: High cexkdb-24-
+16:46:48.848 > queue addclear free u
+16:46:48.895 | [System]: Queued free commands cleared.
+16:46:48.895 | [System]: Added U to your free queue.
+16:46:48.895 | [System]: Running queued free command: U
+16:46:48.895 | Mhaldor Road.
+16:46:48.895 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The sun shines down warmly from the cloudless sky, standing at the apex of its arc through the heavens. A runic totem is planted solidly in the ground. There are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. There are 3 flail-wielding knights here. A wooden vat rests on a five-legged platform in the centre of the floor. There are 3 logosmas stockings here. A sigil in the shape of a small, rectangular monolith is on the ground. An explosive web bomb is partially hidden here. A spectral owl swoops here on silent wings. A phantom ankheg fades in and out of sight. A broken piece of a wickedly sharp, blackened blade has been discarded here. A bustling marketplace fills the area, its merchants haggling with villagers over goods bound for the city.
+16:46:48.896 | You see exits leading up and down.
+16:46:48.896 | You are breathing lightly.
+16:46:48.896 P H: Full, M: Full, E: High, W: High cexkdb-24-
+16:46:49.841 | You have recovered your wind and are breathing normally once again.
+16:46:49.841 P H: Full, M: Full, E: High, W: High cexkdb-24-
+16:46:50.170 P H: Full, M: Full, E: High, W: High cexkdb-24-
+16:46:50.337 | You are dismayed as the corpse of a Tsol'teth scientist turns to dust in your hands.
+16:46:50.337 P H: Full, M: Full, E: High, W: High cexkdb-24-
+16:46:53.767 P H: Full, M: Full, E: High, W: High cexkdb-24-
+16:46:53.886 P H: Full, M: Full, E: High, W: High cexkdb-24-
+16:46:54.661 P H: Full, M: Full, E: High, W: High cexkdb-24-
+16:46:57.833 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:47:01.852 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:47:05.661 | Crushed beneath the colossal weight of a blob of animated animal fat's gargantuan mass, Karalden is finally granted the mercy of complete digestion.
+16:47:05.661 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:47:05.661 | Crushed beneath the colossal weight of a blob of animated animal fat's gargantuan mass, Karalden is finally granted the mercy of complete digestion.
+16:47:05.663 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:47:07.425 | You are dismayed as the corpse of a Tsol'teth guard turns to dust in your hands.
+16:47:07.426 P H: Full, M: High, E: High, W: Full cexkdb-24-
+16:47:07.616 | Saibel has entered the area.
+16:47:07.618 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:47:07.707 | Saibel, riding a time-ravaged dragon, arrives from the down.
+16:47:07.708 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:47:07.708 | Saibel, riding a time-ravaged dragon, leaves to the up.
+16:47:07.709 P H: Full, M: High, E: High, W: High cexkdb-24-
+16:47:14.493 P H: Full, M: Full, E: Full, W: High cexkdb-14-
+16:47:15.975 | Sprucebruce has entered the area.
+16:47:15.975 | Harkon has entered the area.
+16:47:15.975 | Valkyri has entered the area.
+16:47:15.975 | Antoninus has entered the area.
+16:47:15.976 P H: Full, M: High, E: Full, W: High cexkdb-14-
+16:47:18.689 P H: Full, M: Full, E: Full, W: High cexkdb-14-
+16:47:22.397 | You are dismayed as the corpse of a Tsol'teth guard turns to dust in your hands.
+16:47:22.398 P H: Full, M: High, E: Full, W: High cexkdb-14-
+16:47:23.043 | Sinit has entered the area.
+16:47:23.043 P H: Full, M: High, E: Full, W: High cexkdb-14-
+16:47:27.491 > ab
+16:47:27.563 | You have requested a list of abilities but not specified a skill. To see the abilities in a skill, please use AB <skill>, naming any of your current skills (listed below):
+16:47:27.563 | 
+16:47:27.563 | +-Skills for Leviticus--------------------------------------------------------+
+16:47:27.564 | | Class Skills                                                                |
+16:47:27.564 | |   Telepathy                   100%  #########################  Transcendent |
+16:47:27.564 | |   Kaido                       100%  #########################  Transcendent |
+16:47:27.564 | |   Shikudo                     100%  #########################    Black belt |
+16:47:27.565 | | General Skills                                                              |
+16:47:27.566 | |   Vision                      100%  #########################  Transcendent |
+16:47:27.566 | |   Avoidance                   100%  #########################  Transcendent |
+16:47:27.566 | |   Tattoos                     100%  #########################  Transcendent |
+16:47:27.566 | |   Survival                    100%  #########################  Transcendent |
+16:47:27.566 | |   Weaponry                    100%  #########################  Transcendent |
+16:47:27.566 | |   Riding                      100%  #########################  Transcendent |
+16:47:27.566 | |   Seafaring                   100%  #########################  Transcendent |
+16:47:27.566 | |   Attainment                  100%  #########################  Transcendent |
+16:47:27.567 | | Mini Skills                                                                 |
+16:47:27.567 | |   Constitution                100%  #########################  Transcendent |
+16:47:27.567 | |   Thermology                  100%  #########################  Transcendent |
+16:47:27.567 | |   Frost                       100%  #########################  Transcendent |
+16:47:27.567 | |   Antidotes                   100%  #########################  Transcendent |
+16:47:27.567 | |   Fitness                     100%  #########################  Transcendent |
+16:47:27.567 | |   Galvanism                   100%  #########################  Transcendent |
+16:47:27.569 | |   Philosophy                  100%  #########################  Transcendent |
+16:47:27.570 | | Trade Skills                                                                |
+16:47:27.570 | |   Armoursmithing              100%  #########################  Transcendent |
+16:47:27.570 | |   Augmentation                100%  #########################  Transcendent |
+16:47:27.570 | +-----------------------------------------------------------------------------+
+16:47:27.570 | Use AB <skillname> to see what abilities you have in each skill and
+16:47:27.570 | HELP <skillname> to get more general information.
+16:47:27.571 P H: Full, M: High, E: Full, W: Full cexkdb-14-
+16:47:28.568 P H: Full, M: Full, E: Full, W: High cexkdb-14-
+16:47:30.076 > adopt rain form
+16:47:30.123 +def shikudoform
+16:47:30.124 | Dropping into a lower stance, you snap your weapon into an offensive position, tensing your muscles in preparation for the form of Willows in Rain Storm.
+16:47:30.125 P H: Full, M: Full, E: Full, W: High cexkdb-14-
+16:47:31.066 > l
+16:47:31.087 P H: Full, M: Full, E: Full, W: High cexkdb-14-
+16:47:31.110 | Mhaldor Road.
+16:47:31.110 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The sun shines down warmly from the cloudless sky, standing at the apex of its arc through the heavens. Twisting sharply as it ascends the mountainside, the desolate road moves along the edge of a steep ravine carved into the rocky terrain. Vicious stalagmites surge up from both sides of the path, upon which errant slaves are impaled. The wicked barbs of the rocks glisten menacingly with the blood of slaves which drips steadily to the ground below, gathering in a shallow puddle by the roadside. Iron poles are thrust into the side of the mountain, from which Mhaldor's heraldic pennons proudly fly. A runic totem is planted solidly in the ground. There are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. There are 3 flail-wielding knights here. A wooden vat rests on a five-legged platform in the centre of the floor. There are 3 logosmas stockings here. A sigil in the shape of a small, rectangular monolith is on the ground. An explosive web bomb is partially hidden here. A spectral owl swoops here on silent wings. A phantom ankheg fades in and out of sight. A broken piece of a wickedly sharp, blackened blade has been discarded here. A bustling marketplace fills the area, its merchants haggling with villagers over goods bound for the city.
+16:47:31.110 | You see exits leading up and down.
+16:47:31.144 P H: Full, M: Full, E: Full, W: High cexkdb-14-
+16:47:36.443 | Mhuswys has stopped her own heart, killing herself instantly.
+16:47:36.443 P H: Full, M: High, E: Full, W: High cexkdb-14-
+16:47:42.398 P H: Full, M: High, E: Full, W: High cexkdb-14-
+16:47:42.514 | Archaosa has stopped her own heart, killing herself instantly.
+16:47:42.514 P H: Full, M: High, E: Full, W: High cexkdb-14-
+# stopped: nothing naming Grounde for 60 s | 1120 rows | 100.0 s

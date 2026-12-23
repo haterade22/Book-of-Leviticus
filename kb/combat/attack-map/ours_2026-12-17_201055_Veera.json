@@ -1,0 +1,114 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 27,
+    "MEDIUM": 12,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Psion",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/019_Psion_Class_Grab.lua:37",
+      "row": 383
+     },
+     {
+      "ability": "Backhand",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaving_backhand_2373.txt:1",
+      "row": 762
+     },
+     {
+      "ability": "Overhand",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_overhand_2063.txt:1",
+      "row": 1636
+     }
+    ],
+    "votes": {
+     "Infernal": 1.61,
+     "Paladin": 1.61,
+     "Priest": 2.25,
+     "Psion": 25.09,
+     "Runewarden": 1.61,
+     "Unnamable": 1.61
+    },
+    "why": "one CAPTURED pattern"
+   },
+   "lines": 40,
+   "name": "Veera",
+   "on_us": 39
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 27,
+  "MEDIUM": 12,
+  "UNKNOWN": 1,
+  "chat": 0,
+  "generic": 28
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_201055_Veera.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Veera",
+ "sha1": "0447f767895ca72f89b9d9fdfb045a612c9b61a1",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 1,
+   "rows": [
+    2683
+   ]
+  }
+ ],
+ "lines": [
+  [52, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [119, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [193, "Veera", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [194, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [264, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [383, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [502, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [587, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [680, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [762, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [763, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [870, "Veera", "LOW", ["NAME Priest/Mace"]],
+  [871, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [935, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [1018, "Veera", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Sentinel/Darts"]],
+  [1019, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1109, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [1222, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [1343, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1434, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [1542, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [1636, "Veera", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [1699, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1786, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [1839, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [1901, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [1902, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1946, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [2048, "Veera", "MEDIUM", ["CAPTURED Psion/(class signature)"]],
+  [2142, "Veera", "LOW", ["NAME Psion/Backhand", "NAME Priest/Mace"]],
+  [2143, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2253, "Veera", "LOW", ["NAME Priest/Mace"]],
+  [2254, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2337, "Veera", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [2420, "Veera", "LOW", ["NAME Priest/Mace"]],
+  [2422, "Veera", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [2520, "Veera", "LOW", ["NAME Depthswalker/Blur", "NAME Infernal+Paladin+Runewarden+Unnamable/Devastate", "NAME Psion/Flurry"]],
+  [2626, "Veera", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Overhand", "NAME Psion/Overhand"]],
+  [2683, "Veera", "UNKNOWN", []],
+  [2750, "Veera", "LOW", ["NAME Depthswalker/Blur", "NAME Infernal+Paladin+Runewarden+Unnamable/Devastate", "NAME Psion/Flurry"]]
+ ]
+}

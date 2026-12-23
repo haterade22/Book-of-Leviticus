@@ -1,0 +1,54 @@
+7.27 Quivers
+
+       PREV |                                                   | NEXT
+       7.26 | Hunting                        Classes and Houses | 8
+
+Quivers allow you to store your arrows in a convenient location that has an
+added benefit of preventing your arrows from decaying. For ease of use, you can also dye and envenom arrows that are in a quiver.
+
+ INQ|INQUIVER [<amount>|ALL] ARROW[S]|METEOR[S]
+  - Put some arrows in your quiver
+
+ OUTQ|OUTQUIVER [<amount>] [<colour>] ARROW[S]
+  - Remove some arrows from your quiver
+
+ IQ|IQUIVER|INSPECT QUIVER
+  - View the arrows in your quiver
+
+ DYE # ARROWS <colour>
+  - Dye a certain number of arrows a particular colour.
+
+ ENVENOM ARROWS <colour> <venom>
+  - Envenom a particular colour of arrows.
+
+ SWITCH <colour>
+  - Switches to a particular set of arrows that will be used next on SHOOT.
+
+ SHOOT <tar> WITH METEOR
+  - Shoot your target with a meteor arrow.
+
+
+How Many Arrows Can A Quiver Hold?
+----------------------------------
+ - Regular quivers can hold 500 arrows.
+ - Artefact Dragonskin quivers can hold 1000 arrows and 10 meteor arrows.
+ - Artefact Atlantian quivers can hold 1500 arrows and 15 meteor arrows.
+ - Artefact moon-bright quivers can hold 2000 arrows and 25 meteor arrows.
+ - Auction Celestial quivers can hold 2000 arrows and 50 meteor arrows.
+
+Are Quivers Safe?
+----------------
+Yes, quivers are very safe. Not only do they prevent your arrows from
+decaying, but they also keep your arrows safe even if your quiver decays.
+Just get a new quiver, and you will have access to your previous quiver's
+contents as if nothing had happened.
+
+What Colour Can I Dye Arrows?
+-----------------------------
+
+Available colours for dyeing arrows are as follows:
+
+Black, blue, gold, green, grey, orange, purple, red, silver, and white.
+
+       PREV |                                                   | NEXT
+       7.26 | Hunting                        Classes and Houses | 8

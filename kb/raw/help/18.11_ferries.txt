@@ -1,0 +1,24 @@
+18.11 Ferries
+
+       PREV |                                                   | NEXT
+      18.10 | A few definitions                 Delosian Eagles | 18.12
+
+Several islands lie near enough to the mainland of Sapience that, rather than
+boarding a ship, adventurers may hire a rowboat to quickly ferry them to and
+from their chosen destination.
+
+Ferry routes regularly run between:
+- Shastaan and Ulangi
+- Ulangi and Mysia
+- Aalen Forest and Polyargos
+- Aalen Forest and Shala-Khulia
+- Tenwat and Minos
+- Kamleikan and Eirenwaar
+- the Southern Vashnars and the Notic Ocean
+
+To view available destinations, use FERRY DEPARTURES from the departure
+location. This is usually a beach marked by the presence of a ferryman or
+ferrywoman.
+
+To purchase passage, have the necessary coinage in your hands and BUY PASSAGE
+TO <destination>.

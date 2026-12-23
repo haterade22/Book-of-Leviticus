@@ -1,0 +1,38 @@
+# ab kaido  (2026-12-17T12:51:43Z)
+Abilities in Kaido:
+-------------------------------------------------------------------------------
+Weathering           Increase your ability to weather damage.
+Vitality             Call upon a rush of adrenaline to heal you.
+Sturdiness           Standing firm against attempts to move you.
+Toughness            Increased resistance to physical attacks.
+Deaf                 Blocking out sound by force of will.
+Hearing              Restoring your hearing.
+Clotting             Reduce the level of your bleeding.
+Regeneration         Regain health through strength of mind.
+Sight                Restoring your sight.
+Blind                Blinding yourself to prevent optical damage.
+Resistance           Reduce the damage taken from magical attacks.
+Nightsight           Gain the ability of infravision.
+Fitness              Controlling your breathing.
+Restoration          Healing damaged limbs by force of will.
+Projectiles          Avoiding many projectiles.
+Dodging              Avoiding attacks from the sky.
+Constitution         Maintaining your intestinal equilibrium.
+Splitting            Constant meditation by splitting your consciousness.
+Breathing            Holding your breath.
+Consciousness        The ability to stay conscious at all times.
+Immunity             Immunity from most poisons.
+Boosting             Increasing your rate of regeneration.
+Transmute            Instantly convert mana into health.
+Numbness             Delaying the effects of damage.
+Kaitrance            Entering the mystical Kai Trance.
+Kaichoke             Crush a victim's windpipe remotely.
+Kaicripple           Cripple your target completely.
+Kaiheal              Healing yourself with Kai energy.
+Surge                A blast of focussed power.
+Burst                When the external will not supply.
+Kaiboost             Increase your receptiveness to Kai energy.
+Enfeeble             Unleash a massive blast of kai energy at your opponent.
+Deliverance          Grant your enemies release from this mortal coil.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

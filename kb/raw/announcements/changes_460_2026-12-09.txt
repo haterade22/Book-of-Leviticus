@@ -1,0 +1,14 @@
+# Source: the game's news board changes, post 460, public API https://api.achaea.com/news/changes/460.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-09 21:24 UTC | Subject: Oniar QoL changes
+# Below the blank line: the message field, unedited.
+
+
+It is Wednesday, the 9th of December, and the following changes have been implemented:
+
+ - Oniar matching shouts can now be ignored via CONFIG ONIARSHOUTS.
+
+ - Oniar queue join notifications for ranked combatants will now use distinct wording for pairs vs solo queues.
+
+ - Oniar matches should see faster pairing assuming sufficient eligible combatants in the queue.
+
+Published by my decree on the 13th of Ero, in the year 1021 AF.

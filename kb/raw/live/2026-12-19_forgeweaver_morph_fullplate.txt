@@ -1,0 +1,44 @@
+Source: the maintainer (Leviticus, Bard, Mnemosyne wade ripple 17), 2026-12-19, pasted in chat. Verbatim.
+His words: "When we pick forgeweaver, we need to identify what we are wearing, put in the correct paragon to switch armour
+to fullplate and do it before we go D into the wade. We can only go it after they say GO as that is when the boon takes effect."
+"ii armour looks like the picture attached" (the screenshot, transcribed below).
+Live state read through the Mudlet bridge after it (OURS): embrasures 1=paragon361796, 2=paragon424404 (the nacreous
+deltahedral, "morphing (level 3)", kb/raw/live/2026-12-07_forgeweaver_fullplate.txt), 3=paragon514466; the bash profile
+serppve/bash keeps paragon343178 or paragon500167 in embrasure 2, so the morphing paragon was put in by hand.
+
+--- The claim (our echo) and the wade
+(MNEM): Claimed Forgeweaver (rare) -- now 1 echo(es)
+Heavy splashing echoes through the caverns as the trolls of Riagath wade in from the dark ahead.
+GO!
+You wade 17 ripples deep into the tides of memory:
+--------------------------------------------------------------------------------
+Remaining lives:              3
+Rerolls:                      2
+Stilled time remaining:       48 hours
+Wave progress:                0%
+Objective:                    defeat 1 waves of enemies (0/1)
+Reward:                       a fulgent eddy
+Divinity:                     64%
+Denizen levels increased by:  125
+Denizen speed increased by:   3
+Ongoing effects:
+--------------------------------------------------------------------------------
+Sanguine Restoration:    Pools of blood shall heal nearby denizens.
+Agoraphobic:             All rooms are outdoors and taking damage has a chance to call down a lightning storm to assault you.
+Grounded:                All electric damage you deal is reduced by 33%.
+--------------------------------------------------------------------------------
+11:05:48:662 [14830] [100] |(333747)|[ [ 1? ]]
+You are dismayed as the corpse of a fairy Knight of Sidhe turns to dust in your hands.
+11:05:56:675 [14830] [100] |(333747)|[ [ 1? ]]
+Drawing upon the power of the paragon, you morph a suit of leather armour into a shimmering suit of full plate armour.
+11:05:57:482 [14830] [100] |(333747)|[ [ 1? ]]
+You are now wearing a shimmering suit of full plate armour.
+
+--- ii armour (the screenshot, transcribed)
+You are holding:
+
+
+You are wearing:
+   fullplate440047     a shimmering suit of full plate armour
+--------------------------------------------------------------------------------
+1 items were shown.

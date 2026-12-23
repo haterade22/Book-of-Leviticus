@@ -1,0 +1,52 @@
+19.25.9 Polymegahedral Dice
+
+       PREV |                                                   | NEXT
+    19.25.8 | Delos Bank Vault                          Caskets | 19.25.10
+
+These promotional dice can be bought singly, or in groups of 5, 10, 25, or 50,
+each group with an increased discount.
+
+These purchases also award House and City credits, and, for Iron Elite members, every 10 you purchase grants you an extra die!
+
+You can roll up to five dice at one time.
+
+DICE ROLL [number of dice to roll (defaults to 1 if unspecified)]
+
+For each two dice rolled in combination in this way you will receive 1
+racetrack ticket (so 1 ticket if you roll 2 or 3 in combination, 2 tickets if
+you roll 4). There is a bonus for rolling all 5 together, so you will receive
+3 racetrack tickets if you roll 5 dice together.
+
+
+Dice currently have six sides. The prizes for each side are as follows (and
+yes, these dice are weighted).
+ 
+1: Credits (between 30 and 50).
+ 
+2: Interlocked caches that open for the Scholars, Eldergods, and Marks sets.
+
+3: Legend Deck card sleeves which open for all suits.
+ 
+4: 1 or 2 Mayan crowns
+ 
+5: Shining teardrops for use in the FAESHOP, see HELP FAESHOP for details!
+   * You will always receive between 10 and 15 of these, and they trade in for 3 bound credits per
+tear (FAESHOP TRADEIN <#>).
+   * These can also now be traded with FAESHOP GIVE <# of tears> TO <person>)
+
+6: One of: a silver giftbox, a golden giftbox, a bronze giftbox, or 100 credits.
+
+There is a very small chance for a particularly lucky dice to land on its
+corner. This dice will pay out a platinum giftbox instead of its standard prize.
+
+Every 500 dice rolled (gamewide), the lucky roller will also receive 500
+credits on top of their standard prizes.
+ 
+All of the credits for the above prizes are unbound.
+
+See ANNOUNCE NEWS #5766 for more information.
+
+UPDATED: 9/1/2026
+
+       PREV |                                                   | NEXT
+    19.25.8 | Delos Bank Vault                          Caskets | 19.25.10

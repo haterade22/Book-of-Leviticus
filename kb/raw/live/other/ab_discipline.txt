@@ -1,0 +1,36 @@
+# ab discipline  (2026-12-17T11:12:47Z)
+Abilities in Discipline:
+-------------------------------------------------------------------------------
+Falcon               Use the basic skills to interact with your falcon.
+Weathering           Increase your ability to weather damage.
+Seek                 Order your bird to seek out an adventurer.
+Glance               Look through the eyes of your bird.
+Block                Obstructing departure with your body.
+Fitness              Controlling your breathing.
+Follow               Order your falcon to aerially follow someone.
+Gripping             Grip your wielded items in a deathlock.
+Barge                Barging your opponents.
+Battlecry            Stun a target with the power of your voice.
+Bowmanship           Use of the valued projectile weapon.
+Quivers              Take full advantage of your quiver.
+Wind                 Further increase your accuracy through wind compensation.
+Aiming               Increase your accuracy in shooting.
+Sturdiness           Standing firm against attempts to move you.
+Deliver              Order your falcon to deliver an object to someone.
+Resistance           Reduce the damage taken from magical attacks.
+Crossbows            A powerful projectile weapon.
+Clotting             Reduce the level of your bleeding.
+Rage                 Throw off pacifying afflictions.
+Rake                 Command your falcon to strike with its talons.
+Retrieve             Command your falcon to fetch an object for you.
+Startle              Order your bird to harass an opponent's steed.
+Track                Order your falcon to follow and track someone.
+Defend               Attempt to protect someone else with swordwork.
+Observe              Your falcon can now report on the state of individuals.
+Darkbows             Using the infamous darkbows of Hashan.
+Warhawk              Equip your falcon with talons of steel.
+Engage               Damage a cowardly opponent.
+Swiftmount           Mount or vault your steeds at increased speed.
+Fury                 Temporarily raise your strength.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

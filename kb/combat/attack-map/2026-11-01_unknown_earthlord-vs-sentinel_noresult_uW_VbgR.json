@@ -1,0 +1,121 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Sentinel",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 13,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": "Sentinel",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:41",
+      "row": 59
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:43",
+      "row": 238
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/022_Sentinel_Class_Grab.lua:45",
+      "row": 495
+     }
+    ],
+    "votes": {
+     "Druid": 0.43,
+     "Infernal": 0.43,
+     "Magi": 0.5,
+     "Paladin": 0.43,
+     "Pariah": 0.43,
+     "Sentinel": 26.0
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 29,
+   "name": "Vothaec",
+   "on_us": 19
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 7,
+  "MEDIUM": 13,
+  "UNKNOWN": 9,
+  "chat": 0,
+  "generic": 0
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_unknown_earthlord-vs-sentinel_noresult_uW_VbgR.txt",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Vothaec",
+ "sha1": "d30d43fdf8b792f119884987d2b28210d9677e41",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 7,
+   "rows": [
+    31,
+    81,
+    125,
+    202,
+    326,
+    405
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    312,
+    522
+   ]
+  }
+ ],
+ "lines": [
+  [31, "Vothaec", "UNKNOWN", []],
+  [59, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [81, "Vothaec", "UNKNOWN", []],
+  [102, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [103, "Vothaec", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [125, "Vothaec", "UNKNOWN", []],
+  [136, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [161, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [162, "Vothaec", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [202, "Vothaec", "UNKNOWN", []],
+  [238, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [280, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [281, "Vothaec", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [312, "Vothaec", "UNKNOWN", []],
+  [326, "Vothaec", "UNKNOWN", []],
+  [355, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [356, "Vothaec", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [379, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [380, "Vothaec", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [405, "Vothaec", "UNKNOWN", []],
+  [436, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [454, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [455, "Vothaec", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [495, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [499, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]],
+  [513, "Vothaec", "LOW", ["NAME Magi/Dissipate"]],
+  [522, "Vothaec", "UNKNOWN", []],
+  [535, "Vothaec", "UNKNOWN", []],
+  [551, "Vothaec", "MEDIUM", ["CAPTURED Sentinel/(class signature)"]]
+ ]
+}

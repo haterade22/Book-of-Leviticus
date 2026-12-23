@@ -1,0 +1,38 @@
+# Source: the game's news board announce, post 5877, public API https://api.achaea.com/news/announce/5877.json (fetched 2026-12-21).
+# From: Ictinus, the Architect | To: Everyone | Posted: 2026-12-21 13:47 UTC | Subject: Some Library Organising Updates!
+# Below the blank line: the message field, unedited.
+
+Hi folks!
+
+Once more like brave Knights Templar we (or rather the coders) crusade against the various vagaries of legacy game systems to bring you an update to libraries!
+
+LIBRARY CATEGORIES
+--------------------
+
+- Each library can now be set up with up to 20 named categories, for example "History", "Romance", or "Poetry".
+- These are not permanent and can be changed, renamed, reordered, moved around, etc as desired.
+- Category names can be up to 30 characters.
+- Browsing will now show books grouped by category, similar to how HELP indices work.
+- Books without categories are listed last.
+- Removing a category reassigns any books in it to "Uncategorised".
+- Removing a book from circulation will also clear any categories associated with it.
+
+BOOK TAGS
+---------
+
+- Books can be only assigned to a single category, however...
+- Books can now be given tags for more diverse assignment options, e.g "dragons", "mhaldor", or "goose" (a truly terrifying combination should such a fell tome exist).
+- Tags must be one word using only letters and hyphens, up to 20 characters.
+- LIBRARY SEARCH <tag> will find every book in the library with a given tag, and will also display the category (if assigned).
+- Tagging is restricted to the appointed librarian and the organisation's leaders (if you can modify your library, you can tag).
+- Tags are local to the library, not only the book. As such, copies would share tags if they come from the same library.
+- This also includes when books are checked out. Tags remain when a book is checked out and back in.
+- Like categories, removing a book from circulation will also clear its tags.
+
+All syntaxes for both these new features can be found in the updated HELP LIBRARIES.
+
+Of particular note, this update does not actually touch the books themselves. Much of the problematic behaviour behind libraries is directly related to the extremely messy underlying book system, so we've opted to go this direction in order to avoid directly changing book code. Tags and categories are recorded separately to all of the book information proper and removing a tag or category won't affect the book in any way.
+
+As always, please report any issues right away, and enjoy getting your libraries organised!
+
+Penned by My hand on the 17th of Scarlatan, in the year 1022 AF.

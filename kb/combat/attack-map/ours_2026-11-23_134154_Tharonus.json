@@ -1,0 +1,550 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 2,
+    "UNKNOWN": 9
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/011_Knight_DWC_Class_Grab.lua:43",
+      "row": 674
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/029_Knight_SnB_Class_Grab.lua:35",
+      "row": 675
+     },
+     {
+      "ability": "Drive",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_drive_2083.txt:1",
+      "row": 391
+     }
+    ],
+    "votes": {
+     "Bard": 0.5,
+     "Blademaster": 0.52,
+     "Infernal": 0.43,
+     "Paladin": 0.43,
+     "Runewarden": 4.43,
+     "Unnamable": 0.43
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 19,
+   "name": "Desitru",
+   "on_us": 3
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 11,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Blademaster|Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Hamstring",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_hamstring_270.txt:1",
+      "row": 457
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 458
+     },
+     {
+      "ability": "Chin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_chin_273.txt:1",
+      "row": 530
+     }
+    ],
+    "votes": {
+     "Blademaster": 1.5,
+     "Druid": 1.5,
+     "Infernal": 0.5,
+     "Paladin": 0.5,
+     "Psion": 0.5,
+     "Runewarden": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 16,
+   "name": "Sinit",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 0,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 399
+     },
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 594
+     }
+    ],
+    "votes": {
+     "Druid": 0.83,
+     "Infernal": 0.37,
+     "Occultist": 0.5,
+     "Paladin": 0.37,
+     "Runewarden": 0.37,
+     "Unnamable": 0.37
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 16,
+   "name": "Titonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 15,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Falcon",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_falcon_511.txt:1",
+      "row": 686
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 690
+     },
+     {
+      "ability": "Clumsy",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/curses_clumsy_1343.txt:1",
+      "row": 888
+     }
+    ],
+    "votes": {
+     "Druid": 1.5,
+     "Infernal": 0.55,
+     "Magi": 0.5,
+     "Paladin": 0.55,
+     "Runewarden": 2.55,
+     "Unnamable": 0.55
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 15,
+   "name": "Jessia",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Footwork",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_footwork_3164.txt:1",
+      "row": 892
+     }
+    ],
+    "votes": {
+     "Bard": 2.5,
+     "Blademaster": 0.25,
+     "Priest": 0.75,
+     "Psion": 0.25,
+     "Sentinel": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 11,
+   "name": "Tharonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Icewall",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_icewall_729.txt:1",
+      "row": 1256
+     }
+    ],
+    "votes": {
+     "Bard": 0.75,
+     "Jester": 0.88,
+     "Magi": 1.5,
+     "Monk": 0.12,
+     "Sentinel": 0.12,
+     "Shaman": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 10,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 4,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 832
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 896
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.5,
+     "Magi": 8.0
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 9,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Forest",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_forest_772.txt:1",
+      "row": 139
+     }
+    ],
+    "votes": {
+     "Magi": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 6,
+   "name": "Old",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Preparation",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/twoarts_preparation_228.txt:1",
+      "row": 380
+     },
+     {
+      "ability": "Sight",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/evileye_sight_101.txt:1",
+      "row": 596
+     }
+    ],
+    "votes": {
+     "Apostate": 0.17,
+     "Blademaster": 0.67,
+     "Monk": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Dunn",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Jurixe",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 61,
+  "MEDIUM": 6,
+  "UNKNOWN": 43,
+  "chat": 0,
+  "generic": 86
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-23_134154_Tharonus.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Desitru",
+ "sha1": "c30f8171bb8d2cb32ef118ef872c14e1619c0bdf",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 5,
+   "rows": [
+    145,
+    186,
+    214,
+    238,
+    274
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    253,
+    289,
+    607,
+    766,
+    1020
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1262,
+    1264,
+    1268
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    454,
+    1066
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    742,
+    990
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    47
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    48
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    132
+   ]
+  }
+ ],
+ "lines": [
+  [47, "Tharonus", "UNKNOWN", []],
+  [48, "Antoninus", "UNKNOWN", []],
+  [53, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [132, "Tharonus", "UNKNOWN", []],
+  [139, "Old", "LOW", ["NAME Magi/Forest"]],
+  [145, "Old", "UNKNOWN", []],
+  [186, "Old", "UNKNOWN", []],
+  [191, "Titonus", "LOW", ["NAME Occultist/Slime"]],
+  [193, "Aegoth", "UNKNOWN", []],
+  [195, "Aegoth", "UNKNOWN", []],
+  [198, "Aegoth", "LOW", ["NAME Alchemist/Mouth"]],
+  [202, "Aegoth", "UNKNOWN", []],
+  [214, "Old", "UNKNOWN", []],
+  [233, "Jurixe", "UNKNOWN", []],
+  [238, "Old", "UNKNOWN", []],
+  [253, "Dunn", "UNKNOWN", []],
+  [274, "Old", "UNKNOWN", []],
+  [289, "Dunn", "UNKNOWN", []],
+  [380, "Dunn", "LOW", ["NAME Blademaster/Preparation"]],
+  [391, "Desitru", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Alchemist/Throat", "NAME Blademaster/Throat"]],
+  [395, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [397, "Titonus", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [398, "Titonus", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [399, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [454, "Sinit", "UNKNOWN", []],
+  [457, "Sinit", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [458, "Sinit", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [467, "Desitru", "UNKNOWN", []],
+  [468, "Desitru", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [470, "Desitru", "UNKNOWN", []],
+  [510, "Titonus", "UNKNOWN", []],
+  [512, "Dunn", "UNKNOWN", []],
+  [513, "Titonus", "UNKNOWN", []],
+  [527, "Antoninus", "LOW", ["NAME Jester/Fashion", "NAME Shaman/Fashion", "NAME Sentinel/Wrench"]],
+  [528, "Antoninus", "LOW", ["NAME Bard/Somersault", "NAME Jester/Somersault"]],
+  [530, "Sinit", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [531, "Sinit", "LOW", ["NAME Druid/Lash", "NAME Blademaster/Sternum"]],
+  [553, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [554, "Titonus", "UNKNOWN", []],
+  [583, "Sinit", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [584, "Sinit", "LOW", ["NAME Druid/Lash", "NAME Blademaster/Sternum"]],
+  [594, "Titonus", "LOW", ["NAME Druid/Lash"]],
+  [595, "Sinit", "LOW", ["NAME Druid/Lash"]],
+  [596, "Dunn", "LOW", ["NAME Apostate/Sight", "NAME Monk/Sight", "NAME Blademaster/Sight"]],
+  [607, "Desitru", "UNKNOWN", []],
+  [652, "Desitru", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [670, "Desitru", "UNKNOWN", []],
+  [671, "Desitru", "UNKNOWN", []],
+  [673, "Desitru", "UNKNOWN", []],
+  [674, "Desitru", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [675, "Desitru", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [678, "Desitru", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [686, "Jessia", "LOW", ["NAME Runewarden/Falcon", "NAME Runewarden/Falcons"]],
+  [687, "Jessia", "LOW", ["NAME Runewarden/Falcon", "NAME Runewarden/Falcons", "NAME Magi/Lightning"]],
+  [690, "Jessia", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [735, "Desitru", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [742, "Titonus", "UNKNOWN", []],
+  [743, "Titonus", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [744, "Titonus", "UNKNOWN", []],
+  [745, "Desitru", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [746, "Desitru", "LOW", ["NAME Bard/Footwork"]],
+  [752, "Jessia", "LOW", ["NAME Druid/Lash"]],
+  [766, "Tharonus", "UNKNOWN", []],
+  [784, "Jessia", "LOW", ["NAME Runewarden/Falcon", "NAME Runewarden/Falcons"]],
+  [785, "Jessia", "LOW", ["NAME Runewarden/Falcon", "NAME Runewarden/Falcons", "NAME Magi/Lightning"]],
+  [788, "Jessia", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [826, "Sinit", "UNKNOWN", []],
+  [830, "Sinit", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [832, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [835, "Tharonus", "LOW", ["NAME Priest/Ripples"]],
+  [848, "Tharonus", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [888, "Jessia", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [889, "Jessia", "LOW", ["NAME Runewarden/Falcon", "NAME Runewarden/Falcons"]],
+  [892, "Tharonus", "LOW", ["NAME Bard/Footwork"]],
+  [896, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [917, "Tharonus", "LOW", ["NAME Sentinel/Butterfly", "NAME Priest/Care"]],
+  [960, "Tharonus", "LOW", ["NAME Bard/Footwork"]],
+  [972, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [987, "Tharonus", "LOW", ["NAME Bard/Footwork"]],
+  [988, "Tharonus", "LOW", ["NAME Bard/Footwork"]],
+  [990, "Titonus", "UNKNOWN", []],
+  [991, "Tharonus", "LOW", ["NAME Bard/Footwork"]],
+  [992, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1020, "Desitru", "UNKNOWN", []],
+  [1027, "Desitru", "UNKNOWN", []],
+  [1064, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1065, "Desitru", "UNKNOWN", []],
+  [1066, "Sinit", "UNKNOWN", []],
+  [1069, "Sinit", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1070, "Sinit", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1079, "Jessia", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [1080, "Jessia", "LOW", ["NAME Runewarden/Falcon", "NAME Runewarden/Falcons", "NAME Magi/Lightning"]],
+  [1081, "Desitru", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [1082, "Jessia", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [1083, "Jessia", "LOW", ["NAME Runewarden/Falcon", "NAME Runewarden/Falcons", "NAME Magi/Lightning"]],
+  [1084, "Jessia", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1086, "Titonus", "UNKNOWN", []],
+  [1088, "Sinit", "LOW", ["NAME Druid/Lash"]],
+  [1089, "Jessia", "LOW", ["NAME Druid/Lash"]],
+  [1137, "Antoninus", "UNKNOWN", []],
+  [1203, "Jurixe", "UNKNOWN", []],
+  [1250, "Sinit", "UNKNOWN", []],
+  [1252, "Titonus", "UNKNOWN", []],
+  [1256, "Antoninus", "LOW", ["NAME Magi/Icewall"]],
+  [1260, "Antoninus", "LOW", ["NAME Magi/Icewall"]],
+  [1262, "Jurixe", "UNKNOWN", []],
+  [1264, "Aegoth", "UNKNOWN", []],
+  [1266, "Antoninus", "LOW", ["NAME Magi/Icewall"]],
+  [1268, "Sinit", "UNKNOWN", []],
+  [1273, "Antoninus", "UNKNOWN", []]
+ ]
+}

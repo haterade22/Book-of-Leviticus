@@ -1,0 +1,1277 @@
+# LEVI fight log | version 4.7.512 | started 2026-11-23 13:41:54 | opponent Tharonus | our class Serpent | our attack | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 104
+13:41:54.978 > queue addclear freestand dispel Tharonus
+13:41:54.979 > purge
+13:41:54.979 > g body
+13:41:54.979 > g gold
+13:41:54.979 > stand
+13:41:54.979 > wield shield dirk
+13:41:54.979 > dstab Tharonus curare kalmia
+13:41:55.030 -def rebounding
+13:41:55.031 | [System]: Queued freestand commands cleared.
+13:41:55.031 | [System]: Added DISPEL THARONUS to your freestand queue.
+13:41:55.031 | [System]: Running queued freestand command: DISPEL THARONUS
+13:41:55.032 | Your aura of weapons rebounding disappears.
+13:41:55.032 | You point a finger at Tharonus to dispel all his illusions.
+13:41:55.033 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:55.118 | You purge every drop of venom from your bloodstream.
+13:41:55.118 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:55.118 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:55.120 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:55.120 | You are not fallen or kneeling.
+13:41:55.120 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:55.120 | You are already wielding a Shield of Absorption.
+13:41:55.121 | You are already wielding Thoth's fang.
+13:41:55.121 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:55.121 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:41:55.121 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:41:55.121 | You quickly prick Tharonus with your dirk.
+13:41:55.121 +tar paralysis
+13:41:55.121 +tar asthma
+13:41:55.121 > pt Tharonus: paralysis asthma
+13:41:55.122 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:41:55.122 +tar paralysis
+13:41:55.122 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:41:55.122 | Balance used: 1.8s.
+13:41:55.123 P H: Full, M: High, E: High, W: High cekdb-
+13:41:55.168 -tar anorexia
+13:41:55.169 -tar paralysis
+13:41:55.169 | Tharonus eats a magnesium chip.
+13:41:55.170 P H: Full, M: High, E: High, W: High cekdb-
+13:41:55.285 | You are not the member of any party.
+13:41:55.285 P H: Full, M: High, E: High, W: High cekdb-
+13:41:55.432 -tar asthma
+13:41:55.433 | Tharonus touches a tree of life tattoo.
+13:41:55.434 P H: Full, M: High, E: High, W: High cekdb-
+13:41:55.521 | Tharonus points an imperious finger at Antoninus.
+13:41:55.521 | Antoninus seems diminished.
+13:41:55.521 | Blood begins to run from the eyes and nose of Antoninus.
+13:41:55.522 P H: Full, M: High, E: High, W: High cekdb-
+13:41:55.617 | Antoninus eats an aurum flake.
+13:41:55.618 P H: Full, M: High, E: High, W: High cekdb-
+13:41:55.784 | Antoninus's somersault takes him out of the room to the southwest.
+13:41:55.785 P H: Full, M: High, E: High, W: High cekdb-
+13:41:56.850 | You have recovered balance on all limbs.
+13:41:56.851 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:56.971 > queue addclear freestand purge
+13:41:56.971 > g body
+13:41:56.971 > g gold
+13:41:56.971 > stand
+13:41:56.971 > wield shield dirk
+13:41:56.971 > dstab Tharonus curare kalmia
+13:41:57.028 | [System]: Queued freestand commands cleared.
+13:41:57.028 | [System]: Added PURGE to your freestand queue.
+13:41:57.028 | [System]: Running queued freestand command: PURGE
+13:41:57.028 | You purge every drop of venom from your bloodstream.
+13:41:57.029 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:57.131 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:57.132 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:57.132 | You are not fallen or kneeling.
+13:41:57.133 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:57.133 | You are already wielding a Shield of Absorption.
+13:41:57.133 | You are already wielding Thoth's fang.
+13:41:57.134 P H: Full, M: High, E: Full, W: High cexkdb-
+13:41:57.134 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:41:57.134 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:41:57.134 | You quickly prick Tharonus with your dirk.
+13:41:57.134 +tar paralysis
+13:41:57.134 +tar asthma
+13:41:57.134 > pt Tharonus: paralysis asthma
+13:41:57.134 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:41:57.134 +tar paralysis
+13:41:57.134 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:41:57.134 | Balance used: 1.8s.
+13:41:57.135 P H: Full, M: High, E: High, W: High cekdb-
+13:41:57.195 | You are not the member of any party.
+13:41:57.195 P H: Full, M: High, E: High, W: High cekdb-
+13:41:57.286 -tar anorexia
+13:41:57.286 -tar paralysis
+13:41:57.286 | Tharonus eats a magnesium chip.
+13:41:57.287 P H: Full, M: High, E: High, W: High cekdb-
+13:41:58.828 -tar anorexia
+13:41:58.828 | Tharonus eats an aurum flake.
+13:41:58.829 P H: Full, M: High, E: High, W: High cekdb-
+13:41:58.925 | You have recovered balance on all limbs.
+13:41:58.926 P H: Full, M: High, E: High, W: High cexkdb-
+13:41:59.028 > queue addclear freestand purge
+13:41:59.028 > g body
+13:41:59.028 > g gold
+13:41:59.028 > stand
+13:41:59.028 > wield shield dirk
+13:41:59.028 > dstab Tharonus curare kalmia
+13:41:59.086 | [System]: Queued freestand commands cleared.
+13:41:59.086 | [System]: Added PURGE to your freestand queue.
+13:41:59.086 | [System]: Running queued freestand command: PURGE
+13:41:59.086 | You purge every drop of venom from your bloodstream.
+13:41:59.088 P H: Full, M: High, E: High, W: High cexkdb-
+13:41:59.171 P H: Full, M: High, E: High, W: High cexkdb-
+13:41:59.172 P H: Full, M: High, E: High, W: High cexkdb-
+13:41:59.172 | You are not fallen or kneeling.
+13:41:59.172 P H: Full, M: High, E: High, W: High cexkdb-
+13:41:59.172 | You are already wielding a Shield of Absorption.
+13:41:59.172 | You are already wielding Thoth's fang.
+13:41:59.173 P H: Full, M: High, E: High, W: High cexkdb-
+13:41:59.173 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:41:59.173 | You secrete kalmia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:41:59.173 | You quickly prick Tharonus with your dirk.
+13:41:59.173 +tar paralysis
+13:41:59.173 +tar asthma
+13:41:59.173 > pt Tharonus: paralysis asthma
+13:41:59.174 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:41:59.174 +tar paralysis
+13:41:59.174 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:41:59.174 | Balance used: 1.8s.
+13:41:59.175 P H: Full, M: High, E: High, W: High cekdb-
+13:41:59.224 | You are not the member of any party.
+13:41:59.224 P H: Full, M: High, E: High, W: High cekdb-
+13:42:00.412 -tar anorexia
+13:42:00.413 -tar paralysis
+13:42:00.413 | Tharonus eats a magnesium chip.
+13:42:00.413 P H: Full, M: Full, E: Full, W: High cekdb-
+13:42:00.502 | Tharonus stares at his doll of Dunn and disappears.
+13:42:00.503 P H: Full, M: Full, E: Full, W: High cekdb-
+13:42:00.875 | You have recovered balance on all limbs.
+13:42:00.875 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:01.902 -tar asthma
+13:42:01.902 -tar weariness
+13:42:02.239 > l
+13:42:02.288 | Old road along the Black Forest. (road)
+13:42:02.288 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The rain pours down beneath the darkness of night, the clouds blotting out the heaven and stars. Narrow and ill-maintained, this road is a lane cleared of brush and replaced with pebbles for traction. Trees grow on either side, thinner to the east, though both groups shed their leaves onto the roadway to mix with the layer of foliage of earlier years. A better-crafted road crosses to the northeast amid a vast intersection, while this path continues southward along the thickening trees.
+13:42:02.288 | You see exits leading northeast and southwest.
+13:42:02.290 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:05.095 > walk to Antoninus
+13:42:05.161 | Focusing on the innate bond with your citymate, you set off southwest toward your goal.
+13:42:05.161 | Old road passing Cottonwood Canyon. (road)
+13:42:05.161 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The rain pours down beneath the darkness of night, the clouds blotting out the heaven and stars. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. The burning frame of a chaos hound gleams with viridian light. A massive creature of rock and earth sits immobile as a stone. With blazing eyes surveying the room, Zephariel smoulders here in disdain. Holocaust King Aegoth Aristata, the Dread Hand is riding on Zephariel, an incandescent fiery jackdaw. His features are obscured by Revelation's Guise beneath the raised hood of a Hood of the Sphinx. He wields a blazing bloodsteel shield of the Black Hand in his left hand and a septuple-spined bloodsteel staff in his right. Sir Antoninus Nithilar is here. He is juggling a Deisian stiletto. Khaqith Titonus Lichlord, the Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. His face is partially concealed beneath the raised hood of a daemon-skin cloak of the Black Hand. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right.
+13:42:05.162 | You see exits leading northeast, east (open door), and southwest.
+13:42:05.162 | You have arrived at your destination!
+13:42:05.167 P H: Full, M: High, E: High, W: High cexkdb-
+13:42:05.705 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:42:05.706 P H: Full, M: High, E: High, W: High cexkdb-
+13:42:06.706 | A chaos hound lunges at Antoninus with a baying howl, ripping into him with its distended jaws.
+13:42:06.707 P H: Full, M: High, E: High, W: Full cexkdb-
+13:42:07.169 > follow ant
+13:42:07.261 | I do not recognise anything called that here.
+13:42:07.262 P H: Full, M: High, E: High, W: High cexkdb-
+13:42:07.415 | A look of extreme focus crosses the face of Aegoth.
+13:42:07.416 P H: Full, M: High, E: High, W: High cexkdb-
+13:42:08.996 > party accept
+13:42:09.065 | You have joined Antoninus's party.
+13:42:09.065 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:09.204 | A hulking stoneback makes a deep rumbling sound from deep within itself, and a magical shield flares into being surrounding Aegoth.
+13:42:09.205 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:09.352 > party accept
+13:42:09.402 | You have not been invited to join a party.
+13:42:09.402 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:09.696 | A chaos hound hurls itself at Antoninus in a frenzy of slashing claws.
+13:42:09.697 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:10.324 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:12.700 | A chaos hound hurls itself at Antoninus in a frenzy of slashing claws.
+13:42:12.700 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:12.799 | Antoninus takes a drink from a quartz crystal vial.
+13:42:12.799 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:12.999 | Antoninus takes a drink from a quartz crystal vial.
+13:42:12.999 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:13.926 | A nearly invisible magical shield forms around Antoninus.
+13:42:13.927 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:16.279 | Titonus ceases to favour his right arm.
+13:42:16.280 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:19.558 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:20.552 | A chaos hound looks up suddenly before fading away.
+13:42:20.552 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:22.389 > tell Antoninus lost internet sorry
+13:42:22.500 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:22.885 > l
+13:42:22.937 | Old road passing Cottonwood Canyon. (road)
+13:42:22.938 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The rain pours down beneath the darkness of night, the clouds blotting out the heaven and stars. The slender slash of a gorge lies alongside of the twisting, rock-strewn road, a canyon dotted with scraggly plants and jagged granite. Steep edges and loose sand make a descent perilous on this side, but a path is visible on the narrow floor, suggesting access from the other end. A dark forest rules beyond that dividing line, dense with trees and underbrush that stir with the movement of evasive wildlife. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A massive creature of rock and earth sits immobile as a stone. With blazing eyes surveying the room, Zephariel smoulders here in disdain. Holocaust King Aegoth Aristata, the Dread Hand is riding on Zephariel, an incandescent fiery jackdaw. His features are obscured by Revelation's Guise beneath the raised hood of a Hood of the Sphinx. He wields a blazing bloodsteel shield of the Black Hand in his left hand and a septuple-spined bloodsteel staff in his right. Sir Antoninus Nithilar is here. He is juggling a Deisian stiletto. Khaqith Titonus Lichlord, the Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. His face is partially concealed beneath the raised hood of a daemon-skin cloak of the Black Hand. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right. Historian Jurixe S. Nithilar, Scarlatti's Recall is here, hidden. She wields a Lupine bow in both hands.
+13:42:22.938 | You see exits leading northeast, east (open door), and southwest.
+13:42:22.939 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:42:26.747 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:26.747 | Titonus finally rids himself of the slime covering him.
+13:42:26.748 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:32.222 | Aegoth lays out a collection of inks.
+13:42:32.223 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:34.047 | Aegoth gathers his inks together in one hand.
+13:42:34.049 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:35.834 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:35.917 | Raising his hand to his mouth, Aegoth begins to gently blow the inks into the air.
+13:42:35.919 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:37.656 | The ink momentarily swirls above Aegoth's back and then begins to adhere.
+13:42:37.657 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:39.457 | Aegoth frowns in concentration, and the ink begins to shape itself into a starburst.
+13:42:39.458 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:42:40.094 | Jurixe leaves to the southwest.
+13:42:40.095 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:41.269 | As the starburst tattoo's shape is codified on the back of himself and the last of the ink leaves the air, Aegoth pauses for a moment, an admiring look on his face.
+13:42:41.269 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:42.853 > curing priority defence ghost reset mosstattoo reset 
+13:42:42.896 | You have set the 'ghost' defence to the 0 priority.
+13:42:42.896 | You have set the 'mosstattoo' defence to the 0 priority.
+13:42:42.897 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:42:44.443 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:47.231 > l
+13:42:47.283 | Old road passing Cottonwood Canyon. (road)
+13:42:47.284 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. The slender slash of a gorge lies alongside of the twisting, rock-strewn road, a canyon dotted with scraggly plants and jagged granite. Steep edges and loose sand make a descent perilous on this side, but a path is visible on the narrow floor, suggesting access from the other end. A dark forest rules beyond that dividing line, dense with trees and underbrush that stir with the movement of evasive wildlife. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A massive creature of rock and earth sits immobile as a stone. With blazing eyes surveying the room, Zephariel smoulders here in disdain. Holocaust King Aegoth Aristata, the Dread Hand is riding on Zephariel, an incandescent fiery jackdaw. His features are obscured by Revelation's Guise beneath the raised hood of a Hood of the Sphinx. He wields a blazing bloodsteel shield of the Black Hand in his left hand and a septuple-spined bloodsteel staff in his right. Sir Antoninus Nithilar is here. He is juggling a Deisian stiletto. Khaqith Titonus Lichlord, the Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. His face is partially concealed beneath the raised hood of a daemon-skin cloak of the Black Hand. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right.
+13:42:47.284 | You see exits leading northeast, east (open door), and southwest.
+13:42:47.285 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:42:47.746 | Aegoth, riding Zephariel, an incandescent fiery jackdaw, leaves to the southwest.
+13:42:47.746 | The tremors in the earth recede as a hulking stoneback stomps out to the southwest.
+13:42:47.746 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:42:48.691 > reply good
+13:42:48.810 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:49.490 > nod
+13:42:49.593 | You nod your head emphatically.
+13:42:49.593 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:49.631 > nod
+13:42:49.674 | You nod your head emphatically.
+13:42:49.674 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:42:53.298 | Titonus leaves, following Antoninus to the southwest.
+13:42:53.299 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:54.467 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:56.143 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:56.393 | Jurixe has been broken before the recondite onslaught of Dunn Lichlord, Avatar of Ruin.
+13:42:56.393 | Kill breakdown for Jurixe (4): Merador, Tharonus, Desitru, and Dunn.
+13:42:56.394 P H: Full, M: High, E: Full, W: High cexkdb-
+13:42:56.753 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:00.115 > l
+13:43:00.174 | Old road passing Cottonwood Canyon. (road)
+13:43:00.175 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. The slender slash of a gorge lies alongside of the twisting, rock-strewn road, a canyon dotted with scraggly plants and jagged granite. Steep edges and loose sand make a descent perilous on this side, but a path is visible on the narrow floor, suggesting access from the other end. A dark forest rules beyond that dividing line, dense with trees and underbrush that stir with the movement of evasive wildlife.
+13:43:00.175 | You see exits leading northeast, east (open door), and southwest.
+13:43:00.175 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:43:00.272 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:02.255 | Jurixe eats an aurum flake.
+13:43:02.255 | Jurixe takes a drink from a curved claw vial.
+13:43:02.257 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:03.322 > unally Dunn
+13:43:03.322 > enemy Dunn
+13:43:03.322 > st Dunn
+13:43:03.322 > settarget Dunn
+13:43:03.323 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:03.375 | Dunn is not currently an ally.
+13:43:03.375 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:03.488 | Dunn is already an enemy.
+13:43:03.489 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:03.489 | Your target is now: Dunn (an adventurer)
+13:43:03.490 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:03.490 | Your target is now: Dunn (an adventurer)
+13:43:03.490 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:03.491 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:03.887 | Jurixe eats an aurum flake.
+13:43:03.888 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:04.378 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:05.845 +tar paralysis
+13:43:05.846 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:06.053 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:06.620 +tar asthma
+13:43:06.621 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:06.729 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:07.389 > pt lock or damage?
+13:43:07.446 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:07.832 +tar paralysis
+13:43:07.834 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:08.314 >  l
+13:43:08.391 | Old road passing Cottonwood Canyon. (road)
+13:43:08.391 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. The slender slash of a gorge lies alongside of the twisting, rock-strewn road, a canyon dotted with scraggly plants and jagged granite. Steep edges and loose sand make a descent perilous on this side, but a path is visible on the narrow floor, suggesting access from the other end. A dark forest rules beyond that dividing line, dense with trees and underbrush that stir with the movement of evasive wildlife.
+13:43:08.391 | You see exits leading northeast, east (open door), and southwest.
+13:43:08.392 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:08.472 | Jurixe arrives from the northeast.
+13:43:08.473 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:08.569 | Jurixe leaves to the southwest.
+13:43:08.569 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:09.546 > unally Dunn
+13:43:09.547 > enemy Dunn
+13:43:09.547 > st Dunn
+13:43:09.547 > settarget Dunn
+13:43:09.547 > pt target: Dunn
+13:43:09.601 | Dunn is not currently an ally.
+13:43:09.601 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:43:09.699 | Dunn is already an enemy.
+13:43:09.699 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:43:09.700 | Your target is now: Dunn (an adventurer)
+13:43:09.700 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:43:09.700 | Your target is now: Dunn (an adventurer)
+13:43:09.700 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:43:09.702 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:43:09.958 +tar nausea
+13:43:09.958 +tar paralysis
+13:43:09.959 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:43:10.163 +tar aeon
+13:43:10.164 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:43:10.330 > clearqueue all
+13:43:10.330 > queue add free travel to antoninus with earring495017
+13:43:10.378 | [System]: All queued commands cleared.
+13:43:10.378 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:43:10.472 | [System]: Added TRAVEL TO ANTONINUS WITH EARRING495017 to your free queue.
+13:43:10.472 | [System]: Running queued free command: TRAVEL TO ANTONINUS WITH EARRING495017
+13:43:10.472 | You place your hand over an earring of Sinope, and it begins to warm beneath your palm.
+13:43:10.474 | Equilibrium used: 2.12s.
+13:43:10.474 P H: Full, M: Full, E: Full, W: High cxkdb-
+13:43:11.828 +tar paralysis
+13:43:11.829 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:11.896 | 
+13:43:11.897 | You think of your true love, Antoninus, and travel to him.
+13:43:11.897 | Passing the Black Forest. (road)
+13:43:11.897 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A black Zarathustran stallion stands stoically here, muscles shifting beneath his ebon coat. The burning frame of a chaos hound gleams with viridian light. A sigil in the shape of a small, rectangular monolith is on the ground. Dunn Lichlord, Avatar of Ruin is here. His features are obscured by a rotting mask of mangrove wood and swamp debris. He wields a colossal black iron sword in both hands. Marauder Desitru is here, giving off a truly ghastly stench. He wields a double-edged, Theran broadsword in his left hand and a solid northern buckler in his right. Sir Antoninus Nithilar is here. He is juggling a Deisian stiletto. Khaqith Titonus Lichlord, the Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. His face is partially concealed beneath the raised hood of a daemon-skin cloak of the Black Hand. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right. Merador Bravi'os is here, shrouded. His face is partially concealed beneath the raised hood of dark formal robes of stygian wool. He wields a gnarled mangrove shield with eldritch debossing in his left hand.
+13:43:11.897 | You see exits leading northeast, south, and northwest.
+13:43:11.925 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:12.212 > queue addclear freestand dispel Dunn
+13:43:12.212 > purge
+13:43:12.212 > g body
+13:43:12.212 > g gold
+13:43:12.212 > stand
+13:43:12.212 > wield shield dirk
+13:43:12.212 > dstab Dunn vardrax xentio
+13:43:12.219 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:12.312 | [System]: Queued freestand commands cleared.
+13:43:12.314 | [System]: Added DISPEL DUNN to your freestand queue.
+13:43:12.314 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:12.314 | You purge every drop of venom from your bloodstream.
+13:43:12.315 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:12.315 | You must regain equilibrium first.
+13:43:12.315 | g body was added to your equilibrium queue.
+13:43:12.315 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:12.315 | You must regain equilibrium first.
+13:43:12.316 | g gold was added to your equilibrium queue.
+13:43:12.316 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:12.316 | You must regain equilibrium first.
+13:43:12.316 | stand was added to your equilibrium queue.
+13:43:12.316 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:12.316 | You must regain equilibrium first.
+13:43:12.316 | wield shield dirk was added to your equilibrium queue.
+13:43:12.317 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:12.317 | You must regain equilibrium first.
+13:43:12.317 | dstab Dunn vardrax xentio was added to your equilibrium queue.
+13:43:12.317 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:12.469 | Antoninus takes a drink from a quartz crystal vial.
+13:43:12.470 | You have recovered equilibrium.
+13:43:12.470 | [System]: Running queued equilibrium command: DISPEL DUNN
+13:43:12.471 | You point a finger at Dunn to dispel all his illusions.
+13:43:12.471 | [System]: Running queued equilibrium command: G BODY
+13:43:12.471 | [System]: Running queued equilibrium command: G GOLD
+13:43:12.471 | [System]: Running queued equilibrium command: STAND
+13:43:12.471 | You are not fallen or kneeling.
+13:43:12.471 | [System]: Running queued equilibrium command: WIELD SHIELD DIRK
+13:43:12.472 | You are already wielding a Shield of Absorption.
+13:43:12.472 | You are already wielding Thoth's fang.
+13:43:12.472 | [System]: Running queued equilibrium command: DSTAB DUNN VARDRAX XENTIO
+13:43:12.472 | You secrete vardrax and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:12.472 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:12.472 | You quickly prick Dunn with your dirk.
+13:43:12.472 +tar addiction
+13:43:12.472 +tar clumsiness
+13:43:12.472 > pt Dunn: addiction clumsiness
+13:43:12.472 | Striking like a snake, you prick Dunn a second time with your dirk.
+13:43:12.472 | Balance used: 1.8s.
+13:43:12.474 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:12.524 P H: Full, M: High, E: High, W: High cekdb-
+13:43:12.611 -tar asthma
+13:43:12.611 -tar asthma
+13:43:12.611 | Dunn takes a long drag off his pipe.
+13:43:12.613 P H: Full, M: High, E: High, W: High cekdb-
+13:43:12.700 -tar anorexia
+13:43:12.701 -tar paralysis
+13:43:12.701 | Dunn eats a magnesium chip.
+13:43:12.701 -tar anorexia
+13:43:12.701 | Dunn takes a drink from an elegant diamond vial.
+13:43:12.702 P H: Full, M: High, E: High, W: High cekdb-
+13:43:12.840 | Antoninus eats an aurum flake.
+13:43:12.840 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:13.196 | Dunn steadies himself in preparation to avoid arcane based attacks.
+13:43:13.197 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:13.291 +tar shield
+13:43:13.291 > cq eqbal
+13:43:13.292 +tar shield
+13:43:13.292 | A nearly invisible magical shield forms around Dunn.
+13:43:13.293 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:13.332 | [System]: Queued eb commands cleared.
+13:43:13.334 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:13.416 | The blade of Desitru is a blur as he moves forward, slicing into Antoninus.
+13:43:13.416 | Horror overcomes Antoninus's face as his body stiffens into paralysis.
+13:43:13.416 | Desitru drives the edge of a solid northern buckler into the throat of Antoninus.
+13:43:13.417 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:13.514 | Merador ceases to favour his left leg.
+13:43:13.514 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:13.514 | Antoninus begins to somersault towards the northeast.
+13:43:13.515 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:13.916 | Titonus razes Dunn's magical shield with an ancient scimitar.
+13:43:13.916 | Titonus bats the clumsy attempt of Dunn to defend against his attack aside.
+13:43:13.916 | Lightning-quick, Titonus jabs Dunn with a blackened Maldaathi war-scimitar.
+13:43:13.916 +tar paralysis
+13:43:13.916 | Horror overcomes Dunn's face as his body stiffens into paralysis.
+13:43:13.917 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:13.995 +tar paralysis
+13:43:13.996 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:14.113 | You have recovered balance on all limbs.
+13:43:14.113 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:14.178 > queue addclear freestand purge
+13:43:14.178 > g body
+13:43:14.178 > g gold
+13:43:14.178 > stand
+13:43:14.178 > wield shield whip
+13:43:14.178 > flay Dunn shield vernalius
+13:43:14.226 -tar asthma
+13:43:14.226 -tar asthma
+13:43:14.226 | Dunn takes a long drag off his pipe.
+13:43:14.227 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:14.314 | [System]: Queued freestand commands cleared.
+13:43:14.314 | [System]: Added PURGE to your freestand queue.
+13:43:14.314 | [System]: Running queued freestand command: PURGE
+13:43:14.314 | You purge every drop of venom from your bloodstream.
+13:43:14.315 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:14.316 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:14.317 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:14.317 | You are not fallen or kneeling.
+13:43:14.317 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:14.317 | You are already wielding a Shield of Absorption.
+13:43:14.317 | You cease wielding Thoth's fang in your right hand.
+13:43:14.317 | You start to wield Elentari's Scourge in your right hand.
+13:43:14.318 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:14.320 | You secrete vernalius and deftly bring Elentari's Scourge to your mouth, letting the venom drip upon it.
+13:43:14.320 -tar shield
+13:43:14.320 | You try to flay a non-existent shield from Dunn.
+13:43:14.320 > pt Dunn: Rebounding Down
+13:43:14.321 > pt Dunn: Shield Down
+13:43:14.321 -tar rebounding
+13:43:14.321 -tar shield
+13:43:14.321 +tar weariness
+13:43:14.321 > pt Dunn: weariness
+13:43:14.321 | With your victim exposed, you crack Elentari's Scourge back for a second assault.
+13:43:14.321 | Balance used: 1.7s.
+13:43:14.321 P H: Full, M: High, E: High, W: High cekdb-
+13:43:14.368 P H: Full, M: High, E: High, W: High cekdb-
+13:43:14.447 P H: Full, M: High, E: High, W: High cekdb-
+13:43:14.447 P H: Full, M: High, E: High, W: High cekdb-
+13:43:14.447 -tar anorexia
+13:43:14.447 -tar paralysis
+13:43:14.447 | Dunn eats a magnesium chip.
+13:43:14.448 P H: Full, M: High, E: High, W: High cekdb-
+13:43:14.579 | Antoninus eats a magnesium chip.
+13:43:14.579 P H: Full, M: High, E: High, W: High cekdb-
+13:43:15.073 | Sinit arrives from the northeast.
+13:43:15.073 P H: Full, M: High, E: High, W: High cekdb-
+13:43:15.165 | Sinit's aura of weapons rebounding disappears.
+13:43:15.165 | Sinit whips Baleful Destiny through the air in front of Dunn, to no effect.
+13:43:15.166 +tar hamstring
+13:43:15.166 > pt Dunn: Hamstring
+13:43:15.167 | Ducking behind him, Sinit strikes at Dunn's hamstring with a rigid, practised grip.
+13:43:15.167 | Sinit moves in to engage Dunn.
+13:43:15.167 P H: Full, M: High, E: High, W: High cekdb-
+13:43:15.210 | Sinit takes a long drag off an enamel bubble pipe.
+13:43:15.210 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:15.297 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:15.426 | The chimera's goat head rams into Antoninus and knocks him sprawling.
+13:43:15.426 | A chaos hound hurls itself at Antoninus in a frenzy of slashing claws.
+13:43:15.427 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:15.639 | Desitru ceases to wield a double-edged, Theran broadsword in his left hand.
+13:43:15.639 | Desitru begins to wield a vorpal sword in his left hand.
+13:43:15.639 | Desitru draws back his blade and impales Antoninus to the hilt.
+13:43:15.640 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:15.715 | Desitru's eyes rage with fury.
+13:43:15.716 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:15.941 | You have recovered balance on all limbs.
+13:43:15.942 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:15.945 > queue addclear freestand purge
+13:43:15.945 > g body
+13:43:15.945 > g gold
+13:43:15.945 > stand
+13:43:15.945 > wield shield dirk
+13:43:15.945 > dstab Dunn gecko curare
+13:43:15.999 | [System]: Queued freestand commands cleared.
+13:43:16.000 | [System]: Added PURGE to your freestand queue.
+13:43:16.000 | [System]: Running queued freestand command: PURGE
+13:43:16.000 | You purge every drop of venom from your bloodstream.
+13:43:16.001 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:16.083 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:16.084 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:16.084 | You are not fallen or kneeling.
+13:43:16.084 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:16.084 | You are already wielding a Shield of Absorption.
+13:43:16.085 | You cease wielding Elentari's Scourge in your right hand.
+13:43:16.085 | You start to wield Thoth's fang in your right hand.
+13:43:16.085 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:16.085 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:16.086 | You secrete curare and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:16.086 | You quickly prick Dunn with your dirk.
+13:43:16.086 +tar paralysis
+13:43:16.086 +tar slickness
+13:43:16.086 +tar paralysis
+13:43:16.086 > pt Dunn: slickness paralysis
+13:43:16.086 | Horror overcomes Dunn's face as his body stiffens into paralysis.
+13:43:16.086 | Striking like a snake, you prick Dunn a second time with your dirk.
+13:43:16.086 +tar slickness
+13:43:16.086 -tar fangbarrier
+13:43:16.086 -tar sileris
+13:43:16.086 -tar fangbarrier
+13:43:16.086 -tar sileris
+13:43:16.086 | The protective coating covering the skin of Dunn sloughs off.
+13:43:16.086 | Balance used: 1.8s.
+13:43:16.087 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:16.087 | Titonus swings a blackened Maldaathi war-scimitar at Dunn's left leg with all his might.
+13:43:16.087 +tar healthleech
+13:43:16.087 | Dunn lets out a groan as his life is siphoned by the might of Evil.
+13:43:16.087 | Titonus swings an ancient scimitar at Dunn's left leg with all his might.
+13:43:16.087 +tar paralysis
+13:43:16.088 | Horror overcomes Dunn's face as his body stiffens into paralysis.
+13:43:16.088 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:16.088 -tar anorexia
+13:43:16.088 | Dunn eats a magnesium chip.
+13:43:16.088 | A look of extreme focus crosses the face of Antoninus.
+13:43:16.089 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:16.162 +tar healthleech
+13:43:16.162 +tar paralysis
+13:43:16.163 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:16.263 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:16.263 | Antoninus eats an aurum flake.
+13:43:16.263 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:16.485 | As Antoninus wrenches away from Desitru, the weapon pinning him to the ground rips through his innards in a violent fashion, leaving behind a pool of viscera.
+13:43:16.486 | Antoninus's somersault takes him out of the room to the northeast.
+13:43:16.486 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:16.738 | As Sinit draws Baleful Destiny from its scabbard, she drives the pommel into Dunn's chin.
+13:43:16.739 | Lashing out with a clenched fist, Sinit aims a precise strike at Dunn's sternum.
+13:43:16.740 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:17.232 -tar anorexia
+13:43:17.232 | Dunn takes a drink from an elegant diamond vial.
+13:43:17.234 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:17.605 -tar anorexia
+13:43:17.605 | Dunn eats a magnesium chip.
+13:43:17.605 -tar slickness
+13:43:17.605 -tar paralysis
+13:43:17.606 | Dunn applies a quicksilver droplet to himself.
+13:43:17.606 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:17.696 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:17.782 | You have recovered balance on all limbs.
+13:43:17.783 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:17.865 > queue addclear freestand purge
+13:43:17.865 > g body
+13:43:17.865 > g gold
+13:43:17.865 > stand
+13:43:17.865 > wield shield dirk
+13:43:17.865 > impulse Dunn confusion kalmia
+13:43:17.868 | Tharonus arrives from the south.
+13:43:17.869 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:17.869 | Lightning-quick, Titonus jabs Dunn's right leg with an ancient scimitar.
+13:43:17.869 | Titonus slashes into Dunn's right leg with a blackened Maldaathi war-scimitar.
+13:43:17.869 +tar paralysis
+13:43:17.869 | Horror overcomes Dunn's face as his body stiffens into paralysis.
+13:43:17.869 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:17.908 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:17.998 | [System]: Queued freestand commands cleared.
+13:43:17.998 | [System]: Added PURGE to your freestand queue.
+13:43:17.998 | [System]: Running queued freestand command: PURGE
+13:43:17.998 | You purge every drop of venom from your bloodstream.
+13:43:17.999 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:17.999 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:18.000 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:18.000 | You are not fallen or kneeling.
+13:43:18.000 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:18.000 | You are already wielding a Shield of Absorption.
+13:43:18.000 | You are already wielding Thoth's fang.
+13:43:18.002 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:18.002 +tar confusion
+13:43:18.002 | You craft the impulse of confusion in the mind of Dunn.
+13:43:18.002 +tar confusion
+13:43:18.002 | Dunn looks about bemusedly.
+13:43:18.002 | Equilibrium used: 1.44s.
+13:43:18.002 | You feel the power of the venom kalmia flowing through your veins.
+13:43:18.002 +tar asthma
+13:43:18.002 | You sink your fangs into Dunn, injecting just the proper amount of kalmia.
+13:43:18.003 +tar slickness
+13:43:18.003 | You sense the weakness in Dunn as your kalmia takes hold.
+13:43:18.003 | Balance used: 1.7s.
+13:43:18.003 P H: Full, M: High, E: High, W: High ckdb-
+13:43:18.003 | As Sinit draws Baleful Destiny from its scabbard, she drives the pommel into Dunn's chin.
+13:43:18.003 | Lashing out with a clenched fist, Sinit aims a precise strike at Dunn's sternum.
+13:43:18.003 P H: Full, M: High, E: High, W: High ckdb-
+13:43:18.003 | A look of extreme focus crosses the face of Dunn.
+13:43:18.004 P H: Full, M: High, E: High, W: High ckdb-
+13:43:18.005 +tar nodeaf
+13:43:18.005 +tar paralysis
+13:43:18.006 P H: Full, M: High, E: High, W: High ckdb-
+13:43:18.609 | The gremlin races around and between the legs of Titonus, his eyes tracking it as he sways unsteadily.
+13:43:18.610 P H: Full, M: High, E: High, W: High ckdb-
+13:43:18.695 | Dunn puts on a tainted pair of skeletal wings.
+13:43:18.695 | Titonus lashes out at Dunn as he turns to flee.
+13:43:18.695 | Sinit lashes out at Dunn as he turns to flee.
+13:43:18.695 | Dunn is swiftly carried into the skies and out of sight by a tainted pair of skeletal wings.
+13:43:18.696 P H: Full, M: High, E: High, W: High ckdb-
+13:43:18.789 | A look of extreme focus crosses the face of Titonus.
+13:43:18.790 P H: Full, M: High, E: High, W: High ckdb-
+13:43:18.851 > unally Desitru
+13:43:18.851 > enemy Desitru
+13:43:18.851 > st Desitru
+13:43:18.851 > settarget Desitru
+13:43:18.851 > pt target: Desitru
+13:43:18.922 | Desitru is not currently an ally.
+13:43:18.923 P H: Full, M: High, E: High, W: High ckdb-
+13:43:19.007 | Desitru is already an enemy.
+13:43:19.007 P H: Full, M: High, E: High, W: High ckdb-
+13:43:19.008 | Your target is now: Desitru (an adventurer)
+13:43:19.008 P H: Full, M: High, E: High, W: High ckdb-
+13:43:19.008 | Your target is now: Desitru (an adventurer)
+13:43:19.008 P H: Full, M: High, E: High, W: High ckdb-
+13:43:19.009 P H: Full, M: High, E: High, W: High ckdb-
+13:43:19.262 | Desitru ceases to wield a vorpal sword in his left hand.
+13:43:19.264 | Desitru ceases to wield a solid northern buckler in his right hand.
+13:43:19.264 | Desitru starts to wield an eagle-shaped darkbow in his hands.
+13:43:19.264 | You have recovered equilibrium.
+13:43:19.264 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:19.581 | You have recovered balance on all limbs.
+13:43:19.581 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:19.761 > queue addclear freestand dispel Desitru
+13:43:19.761 > purge
+13:43:19.761 > g body
+13:43:19.761 > g gold
+13:43:19.761 > stand
+13:43:19.761 > wield shield dirk
+13:43:19.761 > dstab Desitru vardrax euphorbia
+13:43:19.848 | [System]: Queued freestand commands cleared.
+13:43:19.848 | [System]: Added DISPEL DESITRU to your freestand queue.
+13:43:19.848 | [System]: Running queued freestand command: DISPEL DESITRU
+13:43:19.848 | You point a finger at Desitru to dispel all his illusions.
+13:43:19.849 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:19.942 | You purge every drop of venom from your bloodstream.
+13:43:19.944 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:19.944 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:19.945 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:19.946 | You are not fallen or kneeling.
+13:43:19.946 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:19.946 | You are already wielding a Shield of Absorption.
+13:43:19.947 | You are already wielding Thoth's fang.
+13:43:19.947 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:19.948 | You secrete vardrax and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:19.948 | You secrete euphorbia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:19.948 | You quickly prick Desitru with your dirk.
+13:43:19.948 +tar addiction
+13:43:19.948 +tar nausea
+13:43:19.949 > pt Desitru: addiction nausea
+13:43:19.949 | Striking like a snake, you prick Desitru a second time with your dirk.
+13:43:19.949 | Balance used: 1.8s.
+13:43:19.949 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:19.949 > pt Desitru used EPITOMISE - switch targets for 6 seconds!
+13:43:19.949 | Desitru moves with the grace of the wind, his stance the epitome of perfection beneath the flurry of blows.
+13:43:19.950 P H: Full, M: Full, E: High, W: Full cekdb-
+13:43:19.994 -tar anorexia
+13:43:19.994 | Desitru eats a ferrum flake.
+13:43:19.994 -tar nausea
+13:43:19.994 -tar addiction
+13:43:19.996 | Desitru touches a tree of life tattoo.
+13:43:19.997 P H: Full, M: Full, E: High, W: Full cekdb-
+13:43:20.077 P H: Full, M: Full, E: High, W: Full cekdb-
+13:43:20.078 P H: Full, M: Full, E: High, W: Full cekdb-
+13:43:20.411 | A daemonic hyena lets loose a wooping cackle as she lunges at Desitru, sinking her fangs into his flesh.
+13:43:20.411 P H: Full, M: Full, E: High, W: Full cekdb-
+13:43:21.066 | Jessia arrives from the northeast.
+13:43:21.067 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:21.420 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:21.516 +aff paralysis
+13:43:21.516 > endure
+13:43:21.516 | Desitru ceases to wield an eagle-shaped darkbow.
+13:43:21.516 | Desitru begins to wield a vorpal sword in his right hand.
+13:43:21.517 | Desitru begins to wield a solid northern buckler in his left hand.
+13:43:21.517 | Desitru ceases to wield a vorpal sword in his right hand.
+13:43:21.517 | Desitru begins to wield a double-edged, Theran broadsword in his right hand.
+13:43:21.517 | Desitru whips a double-edged, Theran broadsword through the air in front of you, to no effect.
+13:43:21.518 | Desitru quickly lunges to the side, bringing his shield around to smash into your spine.
+13:43:21.518 | Your muscles lock in painful contractions in reaction to the blow.
+13:43:21.518 | Your shield completely absorbs the damage.
+13:43:21.518 | Desitru moves in to engage you.
+13:43:21.519 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:21.519 -aff paralysis
+13:43:21.519 > endure stop
+13:43:21.519 | [Curing]: RIFTEAT MAGNESIUM
+13:43:21.520 | You eat a magnesium chip.
+13:43:21.520 | Your muscles unlock; you are no longer paralysed.
+13:43:21.520 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:21.568 | Jessia whips a Scimitar of Falcons through the air in front of Desitru, to no effect.
+13:43:21.568 | Lightning-quick, Jessia jabs Desitru with a Scimitar of Falcons.
+13:43:21.568 +tar paralysis
+13:43:21.569 | Horror overcomes Desitru's face as his body stiffens into paralysis.
+13:43:21.569 | Jessia moves in to engage Desitru.
+13:43:21.569 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:21.570 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:21.571 | You have recovered balance on all limbs.
+13:43:21.571 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:21.652 +def endure
+13:43:21.652 > curing priority defence endure reset
+13:43:21.654 | You begin focusing on driving off attempts to paralyse you.
+13:43:21.654 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:21.654 -def endure
+13:43:21.655 | You cease focusing on driving off attempts to paralyse you.
+13:43:21.655 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:21.679 > queue addclear freestand purge
+13:43:21.679 > g body
+13:43:21.679 > g gold
+13:43:21.679 > stand
+13:43:21.679 > wield shield dirk
+13:43:21.679 > dstab Desitru vardrax euphorbia
+13:43:21.700 -tar anorexia
+13:43:21.700 -tar paralysis
+13:43:21.700 | Desitru eats a magnesium chip.
+13:43:21.700 | You have set the 'endure' defence to the 0 priority.
+13:43:21.701 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:21.789 | [System]: Queued freestand commands cleared.
+13:43:21.789 | [System]: Added PURGE to your freestand queue.
+13:43:21.789 | [System]: Running queued freestand command: PURGE
+13:43:21.789 | You purge every drop of venom from your bloodstream.
+13:43:21.790 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:21.791 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:21.791 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:21.791 | You are not fallen or kneeling.
+13:43:21.791 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:21.791 | You are already wielding a Shield of Absorption.
+13:43:21.791 | You are already wielding Thoth's fang.
+13:43:21.792 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:21.792 | You secrete vardrax and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:21.792 | You secrete euphorbia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:21.792 | You quickly prick Desitru with your dirk.
+13:43:21.792 +tar addiction
+13:43:21.792 +tar nausea
+13:43:21.792 > pt Desitru: addiction nausea
+13:43:21.792 | Striking like a snake, you prick Desitru a second time with your dirk.
+13:43:21.792 | Balance used: 1.8s.
+13:43:21.793 P H: Full, M: High, E: High, W: High cekdb-
+13:43:21.794 +tar nausea
+13:43:21.794 | Desitru doubles over, vomiting violently.
+13:43:21.794 P H: Full, M: High, E: High, W: High cekdb-
+13:43:21.956 -tar anorexia
+13:43:21.956 | Desitru takes a drink from an oaken vial.
+13:43:21.957 | Desitru eats a potash crystal.
+13:43:21.957 P H: Full, M: High, E: High, W: High cekdb-
+13:43:22.057 P H: Full, M: High, E: High, W: High cekdb-
+13:43:22.774 | Titonus whips an ancient scimitar through the air in front of Desitru, to no effect.
+13:43:22.774 | Titonus bats the clumsy attempt of Desitru to defend against his attack aside.
+13:43:22.774 | Titonus swings a blackened Maldaathi war-scimitar at Desitru with all his might.
+13:43:22.774 | Gritting his teeth, Desitru drives off the attempt to afflict him with paralysis.
+13:43:22.774 | Desitru moves with preternatural grace, confounding Titonus with his perfect footwork.
+13:43:22.775 P H: Full, M: High, E: High, W: High cekdb-
+13:43:22.868 +tar paralysis
+13:43:22.869 P H: Full, M: High, E: High, W: High cekdb-
+13:43:23.062 | You may eat another plant or mineral.
+13:43:23.063 P H: Full, M: High, E: High, W: High cekdb-
+13:43:23.170 | Jessia lashes out at Desitru as he turns to flee.
+13:43:23.170 -tar paralysis
+13:43:23.170 > cq all
+13:43:23.170 | Desitru, riding a black Zarathustran stallion, gathers the reins and jumps off to the northwest.
+13:43:23.171 P H: Full, M: High, E: High, W: High cekdb-
+13:43:23.241 > unally Tharonus
+13:43:23.241 > enemy Tharonus
+13:43:23.241 > st Tharonus
+13:43:23.241 > settarget Tharonus
+13:43:23.241 > pt target: Tharonus
+13:43:23.264 | [System]: All queued commands cleared.
+13:43:23.265 P H: Full, M: High, E: High, W: High cekdb-
+13:43:23.346 | Tharonus is not currently an ally.
+13:43:23.347 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:23.347 | Tharonus is already an enemy.
+13:43:23.347 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:23.348 | Your target is now: Tharonus (an adventurer)
+13:43:23.348 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:23.348 | Your target is now: Tharonus (an adventurer)
+13:43:23.349 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:23.349 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:23.441 | A daemonic hyena snarls as she hurls herself at Tharonus, raking her claws across his face.
+13:43:23.442 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:23.526 | You have recovered balance on all limbs.
+13:43:23.528 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:23.629 > queue addclear freestand dispel Tharonus
+13:43:23.629 > purge
+13:43:23.629 > g body
+13:43:23.629 > g gold
+13:43:23.629 > stand
+13:43:23.629 > wield shield dirk
+13:43:23.629 > dstab Tharonus vardrax euphorbia
+13:43:23.714 | Jessia whips a Scimitar of Falcons through the air in front of Tharonus, to no effect.
+13:43:23.715 | Lightning-quick, Jessia jabs Tharonus with a Scimitar of Falcons.
+13:43:23.715 +tar paralysis
+13:43:23.715 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:43:23.715 | Jessia moves in to engage Tharonus.
+13:43:23.716 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:23.800 | You suddenly perceive the vague outline of an aura of rebounding around Sinit.
+13:43:23.801 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:23.801 | [System]: Queued freestand commands cleared.
+13:43:23.801 | [System]: Added DISPEL THARONUS to your freestand queue.
+13:43:23.802 | [System]: Running queued freestand command: DISPEL THARONUS
+13:43:23.802 | You point a finger at Tharonus to dispel all his illusions.
+13:43:23.802 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:23.802 | You purge every drop of venom from your bloodstream.
+13:43:23.804 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:23.804 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:23.805 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:23.805 | You are not fallen or kneeling.
+13:43:23.805 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:23.806 | You are already wielding a Shield of Absorption.
+13:43:23.806 | You are already wielding Thoth's fang.
+13:43:23.806 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:23.807 | You secrete vardrax and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:23.807 | You secrete euphorbia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:23.807 | You quickly prick Tharonus with your dirk.
+13:43:23.807 +tar addiction
+13:43:23.807 +tar nausea
+13:43:23.807 > pt Tharonus: addiction nausea
+13:43:23.807 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:43:23.807 | Balance used: 1.8s.
+13:43:23.808 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:23.852 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:23.972 -tar anorexia
+13:43:23.972 -tar paralysis
+13:43:23.972 | Tharonus eats a magnesium chip.
+13:43:23.975 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:24.076 | Aegoth, riding Zephariel, an incandescent fiery jackdaw, arrives from the northeast.
+13:43:24.077 | The ground quakes underfoot as a hulking stoneback stomps in from the northeast.
+13:43:24.077 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:24.173 | Tharonus touches a tree of life tattoo.
+13:43:24.174 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:24.174 | Sinit's aura of weapons rebounding disappears.
+13:43:24.175 | With masterful technique, Sinit draws Baleful Destiny from its scabbard and unleashes three precise strikes towards Tharonus.
+13:43:24.175 | The blade slices through the air, clear of his flesh.
+13:43:24.176 | The blade slices effortlessly through his flesh.
+13:43:24.176 | The blade slices effortlessly through his flesh.
+13:43:24.176 | Sinit moves in to engage Tharonus.
+13:43:24.177 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:24.277 | Aegoth weaves fire and earth in a complex pattern and bubbling magma boils into existence in a searing tide to crash down upon Tharonus.
+13:43:24.277 +tar brokenrightleg
+13:43:24.278 | A loud crack emanates from the right leg of Tharonus.
+13:43:24.278 | The air between Aegoth and Tharonus ripples with a haze of heat.
+13:43:24.278 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:24.359 -tar slickness
+13:43:24.359 -tar brokenrightleg
+13:43:24.359 -tar bloodfire
+13:43:24.359 -tar slickness
+13:43:24.359 | Tharonus takes some salve from a vial and rubs it on his legs.
+13:43:24.360 -tar anorexia
+13:43:24.360 | Tharonus takes a drink from an elegant diamond vial.
+13:43:24.360 | Tharonus eats a potash crystal.
+13:43:24.360 | Sinit takes a long drag off an enamel bubble pipe.
+13:43:24.360 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:24.471 > pt Tharonus used EPITOMISE - switch targets for 6 seconds!
+13:43:24.471 | Tharonus moves with the grace of the wind, his stance the epitome of perfection beneath the flurry of blows.
+13:43:24.473 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:24.515 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:24.605 +tar scalded
+13:43:24.606 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:24.801 | A supple metallic shell of quicksilver has formed around Aegoth.
+13:43:24.802 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:25.457 -tar anorexia
+13:43:25.458 | Tharonus eats a ferrum flake.
+13:43:25.458 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:25.542 | You have recovered balance on all limbs.
+13:43:25.542 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:25.710 > queue addclear freestand purge
+13:43:25.710 > g body
+13:43:25.710 > g gold
+13:43:25.710 > stand
+13:43:25.710 > wield shield dirk
+13:43:25.710 > dstab Tharonus vardrax euphorbia
+13:43:25.761 | [System]: Queued freestand commands cleared.
+13:43:25.761 | [System]: Added PURGE to your freestand queue.
+13:43:25.763 | [System]: Running queued freestand command: PURGE
+13:43:25.763 | You purge every drop of venom from your bloodstream.
+13:43:25.764 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:25.853 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:25.854 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:25.854 | You are not fallen or kneeling.
+13:43:25.854 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:25.854 | You are already wielding a Shield of Absorption.
+13:43:25.854 | You are already wielding Thoth's fang.
+13:43:25.855 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:25.855 | You secrete vardrax and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:25.855 | You secrete euphorbia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:25.855 | You quickly prick Tharonus with your dirk.
+13:43:25.855 +tar addiction
+13:43:25.855 +tar nausea
+13:43:25.855 > pt Tharonus: addiction nausea
+13:43:25.855 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:43:25.855 | Balance used: 1.8s.
+13:43:25.856 P H: Full, M: High, E: High, W: High cekdb-
+13:43:25.923 P H: Full, M: High, E: High, W: High cekdb-
+13:43:26.008 | Jessia bats the clumsy attempt of Tharonus to defend against her attack aside.
+13:43:26.008 | Jessia swings a Scimitar of Falcons at Tharonus with all her might.
+13:43:26.008 +tar paralysis
+13:43:26.008 | Horror overcomes Tharonus's face as his body stiffens into paralysis.
+13:43:26.008 | Tharonus moves with preternatural grace, confounding Jessia with his perfect footwork.
+13:43:26.009 P H: Full, M: High, E: High, W: High cekdb-
+13:43:26.106 | Jessia takes a drink from a stygian vial.
+13:43:26.107 P H: Full, M: High, E: High, W: High cekdb-
+13:43:26.107 | Aegoth weaves fire and water as he directs his arcane might against Tharonus.
+13:43:26.108 +tar weariness
+13:43:26.108 +tar nocaloric
+13:43:26.108 > pt Tharonus: weariness nausea
+13:43:26.108 | The skin of Tharonus begins to dry and crack as he grows pale.
+13:43:26.108 | The air between Aegoth and Tharonus ripple with a haze of heat, and flames ignite upon the skin of Tharonus.
+13:43:26.108 | A freezing wave of water materialises as if from nothing, crashing down upon Tharonus.
+13:43:26.109 P H: Full, M: High, E: High, W: High cekdb-
+13:43:26.154 P H: Full, M: High, E: High, W: High cekdb-
+13:43:26.244 -tar slickness
+13:43:26.244 -tar bloodfire
+13:43:26.245 -tar slickness
+13:43:26.245 | Tharonus takes some salve from a vial and rubs it on his skin.
+13:43:26.246 P H: Full, M: High, E: High, W: High cekdb-
+13:43:26.335 +tar weariness
+13:43:26.335 +tar nausea
+13:43:26.335 +tar burning
+13:43:26.335 +tar frostbite
+13:43:26.336 P H: Full, M: High, E: High, W: High cekdb-
+13:43:26.508 | A daemonic hyena snarls as she hurls herself at Tharonus, raking her claws across his face.
+13:43:26.509 P H: Full, M: High, E: High, W: High cekdb-
+13:43:26.687 | Tharonus draws forth a card depicting Vellis, the butterfly collector from his deck, displaying it for all the world to see.
+13:43:26.688 | An explosion of colour fills the room as a storm of butterflies rushes upwards into the sky.
+13:43:26.689 P H: Full, M: High, E: High, W: High cekdb-
+13:43:27.166 | Desitru, riding a black Zarathustran stallion, arrives from the northwest.
+13:43:27.167 P H: Full, M: High, E: High, W: High cekdb-
+13:43:27.247 -tar anorexia
+13:43:27.248 | Tharonus eats a piece of kelp.
+13:43:27.248 P H: Full, M: High, E: High, W: High cekdb-
+13:43:27.499 | You have recovered balance on all limbs.
+13:43:27.500 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:27.579 > queue addclear freestand purge
+13:43:27.579 > g body
+13:43:27.579 > g gold
+13:43:27.579 > stand
+13:43:27.579 > wield shield dirk
+13:43:27.579 > dstab Tharonus gecko xentio
+13:43:27.658 | [System]: Queued freestand commands cleared.
+13:43:27.659 | [System]: Added PURGE to your freestand queue.
+13:43:27.659 | [System]: Running queued freestand command: PURGE
+13:43:27.659 | You purge every drop of venom from your bloodstream.
+13:43:27.660 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:27.746 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:27.746 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:27.746 | You are not fallen or kneeling.
+13:43:27.747 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:27.747 | You are already wielding a Shield of Absorption.
+13:43:27.747 | You are already wielding Thoth's fang.
+13:43:27.747 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:27.748 | You secrete gecko and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:27.748 | You secrete xentio and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:27.748 | You quickly prick Tharonus with your dirk.
+13:43:27.748 +tar slickness
+13:43:27.748 +tar clumsiness
+13:43:27.748 > pt Tharonus: slickness clumsiness
+13:43:27.748 | Striking like a snake, you prick Tharonus a second time with your dirk.
+13:43:27.749 +tar slickness
+13:43:27.749 -tar fangbarrier
+13:43:27.749 -tar sileris
+13:43:27.749 -tar fangbarrier
+13:43:27.749 -tar sileris
+13:43:27.749 | The protective coating covering the skin of Tharonus sloughs off.
+13:43:27.749 | Balance used: 1.8s.
+13:43:27.749 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:27.749 | Tharonus moves with preternatural grace, confounding Sinit with his perfect footwork.
+13:43:27.750 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:27.797 -tar asthma
+13:43:27.797 -tar asthma
+13:43:27.797 | Tharonus takes a long drag off his pipe.
+13:43:27.797 -tar slickness
+13:43:27.797 -tar bloodfire
+13:43:27.797 -tar slickness
+13:43:27.797 | Tharonus takes some salve from a vial and rubs it on his skin.
+13:43:27.799 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:27.800 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:27.889 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:27.977 | Aegoth weaves fire and water as he directs his arcane might against Tharonus.
+13:43:27.978 +tar weariness
+13:43:27.978 +tar nocaloric
+13:43:27.978 > pt Tharonus: weariness nausea
+13:43:27.978 | The skin of Tharonus begins to dry and crack as he grows pale.
+13:43:27.978 | Blisters burst open across the body of Tharonus as his skin glows as if lit from within.
+13:43:27.978 | A flurry of freezing icicles materialise to slash at Tharonus in a shower of freezing daggers.
+13:43:27.979 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:28.022 | A look of extreme focus crosses the face of Tharonus.
+13:43:28.023 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:28.106 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:28.107 +tar weariness
+13:43:28.107 +tar nausea
+13:43:28.107 +tar scalded
+13:43:28.107 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:28.284 | Tharonus moves with preternatural grace, confounding Jessia with his perfect footwork.
+13:43:28.285 | Tharonus moves with preternatural grace, confounding Jessia with his perfect footwork.
+13:43:28.285 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:28.368 | Titonus whips an ancient scimitar through the air in front of Tharonus, to no effect.
+13:43:28.369 | Tharonus moves with preternatural grace, confounding Titonus with his perfect footwork.
+13:43:28.369 | Titonus moves in to engage Tharonus.
+13:43:28.369 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:28.456 | Titonus takes a drink from a quartz vial.
+13:43:28.457 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:28.459 P H: Full, M: High, E: High, W: Full cekdb-
+13:43:28.780 -tar anorexia
+13:43:28.780 -tar paralysis
+13:43:28.781 | Tharonus eats a magnesium chip.
+13:43:28.781 -tar slickness
+13:43:28.781 -tar paralysis
+13:43:28.781 | Tharonus applies a quicksilver droplet to himself.
+13:43:28.781 -tar anorexia
+13:43:28.781 | Tharonus takes a drink from an elegant diamond vial.
+13:43:28.781 P H: Full, M: High, E: Full, W: Full cekdb-
+13:43:28.866 | Rhythmic drumming fills the air as Tharonus is suddenly surrounded by an ethereal nimbus and is jerked away.
+13:43:28.866 -tar paralysis
+13:43:28.866 > cq all
+13:43:28.867 | Tharonus glances to the northwest and vanishes.
+13:43:28.868 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:28.909 > unally Desitru
+13:43:28.909 > enemy Desitru
+13:43:28.909 > st Desitru
+13:43:28.909 > settarget Desitru
+13:43:28.910 > pt target: Desitru
+13:43:28.916 | [System]: All queued commands cleared.
+13:43:28.916 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:29.005 | Desitru is not currently an ally.
+13:43:29.005 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:29.006 | Desitru is already an enemy.
+13:43:29.006 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:29.006 | Your target is now: Desitru (an adventurer)
+13:43:29.007 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:29.007 | Your target is now: Desitru (an adventurer)
+13:43:29.007 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:29.008 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:29.008 | Desitru no longer moves with such sublime alacrity.
+13:43:29.008 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:29.097 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:29.355 | You have recovered balance on all limbs.
+13:43:29.356 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:29.523 | A daemonic hyena lets loose a wooping cackle as she lunges at Desitru, sinking her fangs into his flesh.
+13:43:29.523 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:29.559 > queue addclear freestand dispel Desitru
+13:43:29.559 > purge
+13:43:29.559 > g body
+13:43:29.560 > g gold
+13:43:29.560 > stand
+13:43:29.560 > wield shield dirk
+13:43:29.560 > dstab Desitru vardrax euphorbia
+13:43:29.623 | [System]: Queued freestand commands cleared.
+13:43:29.623 | [System]: Added DISPEL DESITRU to your freestand queue.
+13:43:29.623 | [System]: Running queued freestand command: DISPEL DESITRU
+13:43:29.623 | You point a finger at Desitru to dispel all his illusions.
+13:43:29.624 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:29.708 | You purge every drop of venom from your bloodstream.
+13:43:29.708 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:29.710 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:29.710 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:29.711 | You are not fallen or kneeling.
+13:43:29.711 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:29.711 | You are already wielding a Shield of Absorption.
+13:43:29.711 | You are already wielding Thoth's fang.
+13:43:29.711 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:29.713 | You secrete vardrax and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:29.713 | You secrete euphorbia and deftly bring Thoth's fang to your mouth, letting the venom drip upon it.
+13:43:29.713 | You quickly prick Desitru with your dirk.
+13:43:29.713 +tar addiction
+13:43:29.713 +tar nausea
+13:43:29.713 > pt Desitru: addiction nausea
+13:43:29.713 | Striking like a snake, you prick Desitru a second time with your dirk.
+13:43:29.713 | Balance used: 1.8s.
+13:43:29.713 P H: Full, M: High, E: High, W: High cekdb-
+13:43:29.714 | Aegoth weaves fire and earth in a complex pattern and bubbling magma boils into existence in a searing tide to crash down upon Desitru.
+13:43:29.714 | Desitru buckles under an unseen blow.
+13:43:29.714 | Sinit whips Baleful Destiny through the air in front of Desitru, to no effect.
+13:43:29.714 +tar hamstring
+13:43:29.714 > pt Desitru: Hamstring
+13:43:29.714 | Ducking behind him, Sinit strikes at Desitru's hamstring with a rigid, practised grip.
+13:43:29.714 | Sinit moves in to engage Desitru.
+13:43:29.715 P H: Full, M: High, E: High, W: High cekdb-
+13:43:29.780 P H: Full, M: High, E: High, W: High cekdb-
+13:43:29.854 P H: Full, M: High, E: High, W: High cekdb-
+13:43:29.958 +tar scalded
+13:43:29.959 P H: Full, M: High, E: High, W: High cekdb-
+13:43:30.233 -tar anorexia
+13:43:30.233 | Desitru eats a magnesium chip.
+13:43:30.234 P H: Full, M: Full, E: Full, W: High cekdb-
+13:43:30.234 | Jessia bats the clumsy attempt of Desitru to defend against her attack aside.
+13:43:30.234 | Lightning-quick, Jessia jabs Desitru with a Scimitar of Falcons.
+13:43:30.235 | Gritting his teeth, Desitru drives off the attempt to afflict him with paralysis.
+13:43:30.235 | Jessia bats the clumsy attempt of Desitru to defend against her attack aside.
+13:43:30.235 | Lightning-quick, Jessia jabs Desitru with a Scimitar of Falcons.
+13:43:30.235 | Jessia moves in to engage Desitru.
+13:43:30.236 P H: Full, M: Full, E: Full, W: High cekdb-
+13:43:30.349 | Titonus carefully wipes all the venoms off of a blackened Maldaathi war-scimitar.
+13:43:30.349 P H: Full, M: Full, E: Full, W: High cekdb-
+13:43:30.427 | Sinit lashes out at Desitru as he turns to flee.
+13:43:30.428 | Jessia lashes out at Desitru as he turns to flee.
+13:43:30.428 | Desitru, riding a black Zarathustran stallion, is swiftly carried into the skies and out of sight by dread wings of fathomless woe.
+13:43:30.428 P H: Full, M: Full, E: Full, W: High cekdb-
+13:43:31.385 | You have recovered balance on all limbs.
+13:43:31.386 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:43:32.266 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:43:32.486 > l
+13:43:32.538 | Passing the Black Forest. (road)
+13:43:32.539 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. The forest hovers a few steps beyond the road, gradually expanding on both sides to make this segment darker through leafy shade. The distinctive scent of pine and the more faint perfume of musty leaves and loam mix within the air as it whirls through this narrow jaunt. Leaves are scattered across the road along with rocks and the occasional bird, briefly daring out of the Black Forest to search for discarded food or sparkling treasures. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A sigil in the shape of a small, rectangular monolith is on the ground. A massive creature of rock and earth sits immobile as a stone. With blazing eyes surveying the room, Zephariel smoulders here in disdain. Holocaust King Aegoth Aristata, the Dread Hand is riding on Zephariel, an incandescent fiery jackdaw. His features are obscured by Revelation's Guise beneath the raised hood of a Hood of the Sphinx. He wields a blazing bloodsteel shield of the Black Hand in his left hand and a septuple-spined bloodsteel staff in his right. Disciple Jessia is here. She wields a Scimitar of Falcons in each hand. Warden Sinit d'Ivoire is here. Khaqith Titonus Lichlord, the Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. His face is partially concealed beneath the raised hood of a daemon-skin cloak of the Black Hand. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right.
+13:43:32.539 | You see exits leading northeast, south, and northwest.
+13:43:32.539 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:43:32.819 | You suddenly perceive the vague outline of an aura of rebounding around Sinit.
+13:43:32.820 P H: Full, M: Full, E: Full, W: Full cexkdb-
+13:43:34.738 > follow Antoninus
+13:43:34.840 | Ahh, I am truly sorry, but I do not see anyone by that name here.
+13:43:34.840 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:35.210 | Antoninus arrives from the northeast.
+13:43:35.211 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:36.460 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:37.047 > l
+13:43:37.101 | Passing the Black Forest. (road)
+13:43:37.103 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. The forest hovers a few steps beyond the road, gradually expanding on both sides to make this segment darker through leafy shade. The distinctive scent of pine and the more faint perfume of musty leaves and loam mix within the air as it whirls through this narrow jaunt. Leaves are scattered across the road along with rocks and the occasional bird, briefly daring out of the Black Forest to search for discarded food or sparkling treasures. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A sigil in the shape of a small, rectangular monolith is on the ground. A massive creature of rock and earth sits immobile as a stone. With blazing eyes surveying the room, Zephariel smoulders here in disdain. Holocaust King Aegoth Aristata, the Dread Hand is riding on Zephariel, an incandescent fiery jackdaw. His features are obscured by Revelation's Guise beneath the raised hood of a Hood of the Sphinx. He wields a blazing bloodsteel shield of the Black Hand in his left hand and a septuple-spined bloodsteel staff in his right. Disciple Jessia is here. She wields a Scimitar of Falcons in each hand. Warden Sinit d'Ivoire is here. Sir Antoninus Nithilar is here. He wields an elegantly appointed ranger's bow in both hands. Khaqith Titonus Lichlord, the Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. His face is partially concealed beneath the raised hood of a daemon-skin cloak of the Black Hand. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right. Historian Jurixe S. Nithilar, Scarlatti's Recall is here, hidden. She wields a Lupine bow in both hands.
+13:43:37.104 | You see exits leading northeast, south, and northwest.
+13:43:37.104 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:37.191 | Aegoth, riding Zephariel, an incandescent fiery jackdaw, leaves to the northeast.
+13:43:37.191 | The tremors in the earth recede as a hulking stoneback stomps out to the northeast.
+13:43:37.191 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:37.477 | Sinit's aura of weapons rebounding disappears.
+13:43:37.478 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:37.563 | Sinit takes a long drag off an enamel bubble pipe.
+13:43:37.564 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:37.818 | Aegoth, riding Zephariel, an incandescent fiery jackdaw, arrives from the northeast.
+13:43:37.818 | The ground quakes underfoot as a hulking stoneback stomps in from the northeast.
+13:43:37.819 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:39.255 > l
+13:43:39.303 | Passing the Black Forest. (road)
+13:43:39.304 | The rumble of burdened caravan wheels carries across the area. Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Rain pours down from the sky, the dawn's light filtering dimly through the cloud cover. The forest hovers a few steps beyond the road, gradually expanding on both sides to make this segment darker through leafy shade. The distinctive scent of pine and the more faint perfume of musty leaves and loam mix within the air as it whirls through this narrow jaunt. Leaves are scattered across the road along with rocks and the occasional bird, briefly daring out of the Black Forest to search for discarded food or sparkling treasures. Mister Pemberton, an armoured badger is here. A daemonic hyena awaits in savage readiness, golden eyes burning with a cold, cunning malevolence amidst the steady exhalation of crimson fog from slavering jaws. A sigil in the shape of a small, rectangular monolith is on the ground. A massive creature of rock and earth sits immobile as a stone. With blazing eyes surveying the room, Zephariel smoulders here in disdain. Holocaust King Aegoth Aristata, the Dread Hand is riding on Zephariel, an incandescent fiery jackdaw. His features are obscured by Revelation's Guise beneath the raised hood of a Hood of the Sphinx. He wields a blazing bloodsteel shield of the Black Hand in his left hand and a septuple-spined bloodsteel staff in his right. Disciple Jessia is here. She wields a Scimitar of Falcons in each hand. Warden Sinit d'Ivoire is here. Sir Antoninus Nithilar is here. He wields an elegantly appointed ranger's bow in both hands. Khaqith Titonus Lichlord, the Confessor of Mhaldor is riding on Mister Pemberton, an armoured badger. His face is partially concealed beneath the raised hood of a daemon-skin cloak of the Black Hand. He wields an ancient scimitar in his left hand and a blackened Maldaathi war-scimitar in his right. Historian Jurixe S. Nithilar, Scarlatti's Recall is here, hidden. She wields a Lupine bow in both hands.
+13:43:39.304 | You see exits leading northeast, south, and northwest.
+13:43:39.305 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:39.553 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:43:39.554 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:39.715 -tar hamstring
+13:43:41.531 > follow Antoninus
+13:43:41.584 | You begin to follow Antoninus.
+13:43:41.584 | Balance used: 0.5s.
+13:43:41.585 P H: Full, M: High, E: Full, W: High cekdb-
+13:43:42.079 | You have recovered balance on all limbs.
+13:43:42.079 P H: Full, M: High, E: Full, W: High cexkdb-
+13:43:43.432 | Antoninus draws Camilla Prietta from within his deck, holding it on high for all to see.
+13:43:43.433 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:43.633 > def
+13:43:43.676 | You have the following defences:
+13:43:43.676 | You are blind.
+13:43:43.676 | The endurance of the great ox flows through you.
+13:43:43.677 | Mentally bolstered by the power of the megalith.
+13:43:43.677 | Illuminated by the light of the moon.
+13:43:43.677 | Your wounds are being staunched by the moss tattoo.
+13:43:43.677 | The vitality of the boar is energising you.
+13:43:43.677 | Your vision is heightened to see in the dark.
+13:43:43.677 | You are walking on a small cushion of air.
+13:43:43.677 | You are tempered against fire damage.
+13:43:43.677 | You are enchanted against cold damage.
+13:43:43.677 | You are surrounded by a cloak of protection.
+13:43:43.677 | You are enchanted against electric damage.
+13:43:43.677 | You are enchanted against magic damage.
+13:43:43.679 | You are coated in an insulating unguent.
+13:43:43.679 | You are feeling extremely energetic.
+13:43:43.679 | You are enchanted against fire damage.
+13:43:43.679 | Your resistance to damage by poison has been increased.
+13:43:43.679 | You possess the sight of the third eye.
+13:43:43.679 | Your sense of time is heightened, and your reactions are speeded.
+13:43:43.680 | Your mind has been attuned to the realm of Death.
+13:43:43.680 | You have enhanced your vision to be able to see traces of lifeforce.
+13:43:43.680 | Your senses are magically heightened.
+13:43:43.680 | You are protected from the fangs of serpents.
+13:43:43.680 | You are attempting to avoid physical attacks.
+13:43:43.680 | You are aware of movement on the ground.
+13:43:43.680 | You are extremely heavy and difficult to move.
+13:43:43.680 | Your actions are cloaked in secrecy.
+13:43:43.680 | You are shimmering with a ghostly light.
+13:43:43.680 | You are lipreading to overcome deafness.
+13:43:43.680 | Cobra-like, you are weaving back and forth to dodge blows.
+13:43:43.680 | You are feeling quite selfish.
+13:43:43.681 | Serpentine scales protect your body.
+13:43:43.681 | You have used great guile to conceal yourself.
+13:43:43.681 | You are deaf.
+13:43:43.681 | You have insomnia, and cannot easily go to sleep.
+13:43:43.681 | You are benefitting from a 15% bonus to experience gain.
+13:43:43.681 | You are benefitting from a 13% bonus to critical hits.
+13:43:43.681 | You have a critical hit bonus lasting 6 hours and 39 minutes.
+13:43:43.681 | You have a critical hit penalty lasting 5 hours and 9 minutes.
+13:43:43.681 > show str
+13:43:43.681 > show dex
+13:43:43.681 > show int
+13:43:43.681 > show con
+13:43:43.681 | You are protected by 37 defences.
+13:43:43.682 | Currently, we have invested our glorious wealth to obtain the following boons:
+13:43:43.682 | Draconic intellect
+13:43:43.682 | Draconic will
+13:43:43.682 | Draconic fortitude
+13:43:43.682 | Draconic fury
+13:43:43.682 | Equilibrium used: 0.42s.
+13:43:43.683 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:43.684 >  
+13:43:43.734 | Your strength is 16.
+13:43:43.735 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:43.820 | Your dexterity is 15.
+13:43:43.820 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:43.821 | Your intelligence is 15.
+13:43:43.821 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:43.821 | Your constitution is 18.
+13:43:43.821 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:43.823 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:43.914 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:44.000 | Jurixe clenches her fists and grits her teeth.
+13:43:44.001 P H: Full, M: High, E: Full, W: Full cxkdb-
+13:43:44.089 | You have recovered equilibrium.
+13:43:44.089 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:44.840 | Antoninus nods his head emphatically.
+13:43:44.840 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:43:45.831 | You follow Antoninus northeast to Old road passing Cottonwood Canyon.
+13:43:45.832 P H: Full, M: High, E: High, W: High cexkdb-
+13:43:46.067 | You suddenly perceive the vague outline of an aura of rebounding around Sinit.
+13:43:46.068 P H: Full, M: High, E: High, W: High cexkdb-
+13:43:46.167 | You follow Antoninus northeast to Old road along the Black Forest.
+13:43:46.168 P H: Full, M: High, E: High, W: High cexkdb-
+13:43:46.494 | You follow Antoninus northeast to North of New Thera.
+13:43:46.495 P H: Full, M: High, E: High, W: High cexkdb-
+13:43:47.469 | Sinit nods her head slowly, looking very wise.
+13:43:47.470 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:48.490 | You follow Antoninus southeast to Along the Prelatorian Highway.
+13:43:48.490 P H: Full, M: High, E: High, W: Full cexkdb-
+13:43:51.211 | Jurixe arrives from the northwest.
+13:43:51.211 P H: Full, M: Full, E: Full, W: High cexkdb-
+13:43:51.553 | You follow Antoninus east to Shunai Bridge.
+13:43:51.554 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:43:53.253 | You follow Antoninus east to East of the Shunai Bridge.
+13:43:53.254 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:43:55.597 | You follow Antoninus east to Skirting the Aureliana Forest.
+13:43:55.597 P H: Full, M: High, E: High, W: High cexkdb-
+13:43:55.826 | Jurixe arrives from the west.
+13:43:55.827 P H: Full, M: High, E: High, W: High cexkdb-
+13:43:57.058 | You follow Antoninus southeast to Highway skirting the Aureliana Forest.
+13:43:57.059 P H: Full, M: High, E: High, W: High cexkdb-
+13:43:59.475 | You follow Antoninus southeast to Passing the Aureliana Forest.
+13:43:59.475 P H: Full, M: High, E: High, W: High cexkdb-
+13:44:00.584 | Jurixe arrives from the northwest.
+13:44:00.585 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:44:01.081 | You follow Antoninus east to Highway north of the Aureliana.
+13:44:01.082 P H: Full, M: Full, E: High, W: Full cexkdb-
+13:44:02.804 | You follow Antoninus east to Nearing Lake Vundamere.
+13:44:02.805 P H: Full, M: High, E: High, W: High cexkdb-
+13:44:03.038 | Jurixe arrives from the west.
+13:44:03.039 P H: Full, M: High, E: High, W: High cexkdb-
+13:44:04.471 | Jurixe has left the group.
+13:44:04.471 | You follow Antoninus southeast to Lakeside highway.
+13:44:04.472 P H: Full, M: High, E: High, W: Full cexkdb-
+13:44:06.257 | Jurixe arrives from the northwest.
+13:44:06.258 P H: Full, M: High, E: Full, W: High cexkdb-
+13:44:08.911 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:44:10.337 P H: Full, M: High, E: Full, W: High cexkdb-
+13:44:15.483 | Sinit points accusingly at a cargo-laden cart.
+13:44:15.483 P H: Full, M: High, E: Full, W: High cexkdb-
+13:44:16.803 | Titonus pokes at a cargo-laden cart urgently.
+13:44:16.804 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:44:17.176 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:44:18.526 | Antoninus's aura of weapons rebounding disappears.
+13:44:18.526 | Antoninus raises his hands dramatically and summons an icewall to the northwest.
+13:44:18.527 P H: Full, M: High, E: Full, W: High cexkdb-
+13:44:18.712 | Antoninus takes a long drag off his pipe.
+13:44:18.713 P H: Full, M: High, E: Full, W: High cexkdb-
+13:44:21.440 | Antoninus raises his hands dramatically and summons an icewall to the east.
+13:44:21.441 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:44:22.460 | Jurixe begins rifling through the caravan's cargo.
+13:44:22.461 P H: Full, M: High, E: Full, W: High cexkdb-
+13:44:23.572 | Aegoth begins rifling through the caravan's cargo.
+13:44:23.573 P H: Full, M: High, E: Full, W: High cexkdb-
+13:44:24.447 | Antoninus raises his hands dramatically and summons an icewall to the south.
+13:44:24.447 P H: Full, M: High, E: Full, W: Full cexkdb-
+13:44:26.502 | Sinit begins rifling through the caravan's cargo.
+13:44:26.502 P H: Full, M: High, E: Full, W: High cexkdb-
+13:44:27.193 | You suddenly perceive the vague outline of an aura of rebounding around Antoninus.
+13:44:27.193 P H: Full, M: High, E: Full, W: High cexkdb-
+13:44:27.505 | Antoninus's aura of weapons rebounding disappears.
+13:44:27.505 | Antoninus hoots like a monkey and throws a handful of banana peels onto the ground.
+13:44:27.505 P H: Full, M: High, E: Full, W: High cexkdb-
+13:44:27.588 | Antoninus takes a long drag off his pipe.
+13:44:27.589 P H: Full, M: High, E: Full, W: High cexkdb-
+# stopped: nothing naming Tharonus for 60 s | 1377 rows | 154.0 s

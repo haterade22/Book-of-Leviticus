@@ -1,0 +1,21 @@
+{
+ "actors": [],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 0,
+  "generic": 0
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-02_141513_Mystor.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "56a62b8b47c8bbe2be556ee6a217fcace78ce645",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+ ]
+}

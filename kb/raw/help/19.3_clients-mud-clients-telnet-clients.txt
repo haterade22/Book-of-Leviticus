@@ -1,0 +1,61 @@
+19.3 Clients / MUD Clients / Telnet clients
+
+       PREV | REGISTERING, PRIVACY,        Nexus - Our Official | NEXT
+       19.2 | and the effects of INAC                    Client | 19.3.1
+
+A client is software that connects to Achaea to let you play it. It can be either browser-based, downloadable, or a mobile app.
+
+The best options to play Achaea with are:
+
+ * The Nexus client, which is our official client. It runs in a browser and will
+   work on all PCs/laptops (Windows, Macs, Linux), as well as tablets. It even
+   runs on mobile, though not with full functionality.
+   You can access Nexus at http://nexus.achaea.com
+   HELP NEXUS will tell you more.
+   NOTE: You can JOIN NEXUS to join the in-game clan for support and questions.
+
+ * The Mudlet client, which is a third-party downloadable client for PCs.
+   You can find Mudlet at http://www.mudlet.org
+   To connect you'll need to tell it to connect to achaea.com, and either port
+   23 or 2003. (Both work.)
+   NOTE: You can JOIN MUDLET to join the in-game clan for support and questions.
+
+   -For a GUI only, no curing/additions:
+    ZGUI git download: https://github.com/DigitalWarzone/zGUI
+    ZGUI Forums (tells you how to use it):
+     https://forums.achaea.com/index.php?p=/discussion/7391/mudlet-4-9-gui
+
+   -Legacy (requires Mudlet) is a player-created GUI + full system that works
+    with server-side curing and has many configurable settings.
+    Legacy git: https://github.com/Legacy-System/Legacy
+    Legacy discord: https://discord.gg/YNgxmv27Q
+
+   -Orion (requires Mudlet) is a player-created GUI + full system that works with
+    server-side curing and has many configurable settings.
+    https://discord.gg/kUCPWZ9vhg (all support and downloads are located on this Discord server)
+
+   -WunderSys (requires Mudlet) is a player-created curing system that works
+    alongside server-side curing and has many configurable settings. The
+    repository offers optional plugins to give a basic GUI among other helpful
+    features.
+    WunderSys Repository: https://github.com/Wundersys-Mudlet/WunderSys
+    WunderSys Documentation:
+    https://wundersys-mudlet.github.io/WunderSys/index.html
+
+ * The MUSHclient, its written in C++ for speed and compact in size.
+   https://www.gammon.com.au/mushclient/mushclient.htm
+
+ * If you're visually-impaired and using a screenreader, we recommend
+   checking out http://www.gmagames.com/vipmud.shtml
+
+ * A mobile client for Android phones (see HELP ANDROID)
+
+
+There are many other third-party clients (some free, some require purchase) that can be run.
+Some of these are listed on our website: https://www.achaea.com/how-to-connect/
+
+If you are having problems with registration, there are some notes in
+HELP REGISTERING related to various MUD clients.
+
+       PREV | REGISTERING, PRIVACY,        Nexus - Our Official | NEXT
+       19.2 | and the effects of INAC                    Client | 19.3.1

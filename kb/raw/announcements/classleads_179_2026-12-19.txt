@@ -1,0 +1,80 @@
+# Source: the game's news board classleads, post 179, public API https://api.achaea.com/news/classleads/179.json (fetched 2026-12-21).
+# From: Herald Edra, the Mycorizael Swarm | To: Everyone | Posted: 2026-12-19 00:23 UTC | Subject: Mnemosyne Boon/Affix Updates: December 2026
+# Below the blank line: the message field, unedited.
+
+The following changes to boons and affixes have been implemented in the Mnemosyne:
+
+System Changes
+--------------
+
+- The experience curve for Mnemosyne denizens has been adjusted: early ripples now reward slightly more experience, and the deepest ripples slightly less.
+- Separately, overall experience gain in the Mnemosyne has been reduced by a minor amount.
+- To offset this reduction, Ascension runs now grant additional experience from denizens slain in the Mnemosyne. The higher a run's Ascension level, the larger the bonus.
+- There is now a cap on how many threads can be earned in a single Mnemosyne run of 1000 threads. You will reach cap at around ripple 100.
+- Denizens in ripples 40-49 now attack slower. Ripples 50+ are unchanged.
+- The renown rewarded for wading through 10 ripples of the Mnemosyne has been increased to 1000 renown from 400.
+
+- Fixed an issue with how multiple boons granting resistance to the same damage type stacked. Boon resistances of the same damage type now combine multiplicatively, and they are applied after resistances from other sources. This means resistances from defences, gear and race (including permanent defences granted by boons) keep their full value. This slightly lowers the ceiling for stacking many boons for a single damage type, but keeps every source of resistance relevant and makes AUDIT <damage type> MOB report accurately.
+
+- Fixed an issue where boons granting critical hit chance or critical hit damage did not apply their bonuses consistently. Several of these boons have been rebalanced to account for the fix, but all of them should now be more effective than before.
+
+- The 'potency' defence has been added, which is accessible through certain boons.
+- The 'fortitude' defence has been added, which is accessible through certain boons.
+- The 'exhaustion' affliction has been added.
+
+Affixes
+-------
+
+* New affixes added:
+  - Volcanic (50+)
+  - Feeble Spirit (50+)
+  - Suppression (80+)
+
+* Removed affixes:
+  - Splinterbark
+
+* The health pools for all denizens summoned through affixes has been reduced.
+* The 'Venomous' affix no longer reduces poison resistance, but widens the pool of afflictions that loki procs can give.
+* The 'Venomous' affix is now mutually exclusive with 'Meldscorned', 'Mindworm', and 'Khentimen's Enmity'.
+* The 'Bravado' affix now only appears in ripples 65+.
+* The 'Crushing' affix now has an internal cooldown of 4 seconds before it can deliver fractures again.
+* The 'Ricketts' affix now only breaks 1 limb at a time, rather than 2.
+* The 'Prey on the Weak' affix now appears in ripples 80+.
+* The 'Prey on the Weak' affix now only permits mobs to critically strike for up to double damage, and reduces your resistance to damage by 25% rather than giving permanent sensitivity.
+* The 'Sorcerous' affix now can appear at ripples 90+ instead of 100+
+
+Boons
+-----
+
+* New boons added:
+  - Inhibitor
+  - Health Reserves
+  - Mana Reserves
+  - Legacy of Estach
+
+* Removed boons:
+  - Phaestean Fortitude (for now...)
+  - Pain Procrastinator (at least in this form...)
+
+* The various damage type mastery boons now give 15% resistance to their type instead of 10%.
+* The 'Hawk Eyes' boon is now Rare rather than Uncommon, and only stacks up to 3 times.
+* The 'Lady Luck's Legacy' boon is now Legendary rather than Rare and grants 3% critical strike chance. It no longer echoes.
+* The Ogre-themed Combo boon now gives 66% bonus critical strike damage instead of 100%.
+* The 'Singled Minded Focus' boon is now Rare rather than Uncommon now gives 4% critical strike chance rather than 5%.
+* The Alchemist Boon 'Extispicy' no longer echoes.
+* The Druid Combo boon now gives 10% critical strike damage rather than 25%. It still gives its other benefits.
+* The Sentinel Combo boon now gives 1% critical strike chance rather than 2%. It still gives its other benefits.
+* The Scarlatti 'Legacy' boon is now Legendary rather than Rare. Its base chance has been raised to 10%. Each echo raises that by 5%, up to 25% (4 stacks).
+* The 'Fae-lapse' boon is now Legendary rather than Rare. Its base chance has been raised to 10%. Each echo raises that by 5%, up to 25% (4 stacks).
+* The 'Siren's Song' boon is now Rare rather than Uncommon.
+* The 'Antidexterous' boon is now Rare rather than Uncommon.
+* The 'Gravedigger' boon now increases the maximum bonus of a fully-charged death cape to 100% of your health (doubling your max health) rather than 200%. It now also prevents your cape from fading on death (It still fades after a time without killing a denizen).
+* The 'Death's Demise' boon now gives 33% more health for each echo, but only echoes 3 times rather than 4.
+* The 'Negotiator' boon no longer grants access to the 'Renegotiate' boon every offering.
+* The 'Star of Winter' boon now gives you +3 lives. This can push you beyond the normal life cap.
+* The 'Second Wind' boon no longer can appear if you have 3 or more lives.
+* The 'Inevitable End' boon has been re-enabled.
+* The 'Corrupted Lineage' boon has been re-enabled.
+
+
+Penned by My hand on the 6th of Aeguary, in the year 1022 AF.

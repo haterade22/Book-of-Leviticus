@@ -1,0 +1,6 @@
+{
+  "_doc": "Every number of the Dragon solo fork simulator (tools/sim/dragon/dragon_sim.py) that is not read from the shipped route module (src_new/.../dragon/001_Dragon_Kill_Routes.lua: REND, CURSE_DELAY, DEVOUR_AFTER, DARKSHADE_KILL). tag: MODEL (a choice of the simulation, no game fact). Each key has a row in tools/sim/sources.json (id dragon_sim.<key>).",
+  "horizon": {"value": 60.0, "range": [30.0, 120.0], "tag": "MODEL", "source": "none: a solo fight is scored by a kill within this many seconds"},
+  "seeds": {"value": 200, "tag": "MODEL", "source": "none: seeds per cell"},
+  "give_gap": {"value": 0.05, "tag": "MODEL", "source": "none: the engine calls the policy again this long after a give; the policy then waits to its own clock"}
+}

@@ -1,0 +1,17 @@
+# classlead show 461  (2026-12-17T05:39:29Z)
+Report #461
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Anathema       Ability     : Mirror
+-------------------------------------------------------------------------------
+Problem:
+Unnamable currently has the most unreliable passive cure of the Warriors in that it doesn't do anything at all against targets without passive curing.
+-------------------------------------------------------------------------------
+Solution #1:
+Mirror now fires off class active cures with an added 10s cooldown.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Just a philosophical disagreement here - unnamable (and infernal) are meant to have some better offensive tools and suffer on defensive curing versatility compared to the other two. That's why agony and mirror are generally just not quite as good as alternatives but they do tend to get more tools on the other side of things
+-------------------------------------------------------------------------------

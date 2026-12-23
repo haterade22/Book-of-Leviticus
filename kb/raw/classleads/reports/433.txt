@@ -1,0 +1,18 @@
+# classlead show 433  (2026-12-17T05:39:10Z)
+Report #433
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 1
+Skill       : Dragoncraft    Ability     : Enmesh
+-------------------------------------------------------------------------------
+Problem:
+When enmesh gives you entangled because you arranged circumstances so that the opponent was prone when it landed, it gives you two or three seconds of parry bypass depending on the RNG writhe timer. This is shorter than the guaranteed three seconds of bypass you get if it lands when they aren't prone. It feels bad to be punished for trying to advantage of what seems to be a reward for more effort.
+-------------------------------------------------------------------------------
+Solution #1:
+Make the writhe affliction when enmesh lands while prone take at least three seconds to writhe out of.
+Solution #2:
+Give the 'enmeshed' affliction alongside the entanglement effect when enmesh lands while prone.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Solution 2 is fine
+-------------------------------------------------------------------------------

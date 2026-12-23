@@ -1,0 +1,28 @@
+# Source: the game's news board changes, post 464, public API https://api.achaea.com/news/changes/464.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-12-14 17:06 UTC | Subject: PVE Balance and Shop Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Monday, the 14th of December, and the following changes have been implemented:
+
+ - White Heaven's Shattered Star is now correctly an offensive boon.
+
+ - Pri'alysh moor archetype now has a spawning alert.
+
+ - Boxes of parts will now automatically decay and tradein as per all other consumables.
+
+ - Promo lanterns that were intended to decay into credits (as per the related announce some years ago), now actually do so.
+
+ - Stockroom reports will now be mailed to shop owners every serenade. For now shop reports will also remain in the stockrooms themselves, for comparison and possible bug reports. The letters will decay at the same rate as the reports to avoid creating too much item clutter.
+
+ - Mailed stockroom report letters will now include the name of each purchaser instead of prefacing every line with "Someone...". The posted stockroom reports will continue to use "Someone" for now.
+
+ - Interior Ministers can now use CITY SHOP TUN RESET <id> to return a tun to the original purchaser. In the event that the original purchaser is no longer valid, the tun will be destroyed.
+
+ - Shop owners can now use "NOVICE" as a group for price policies and bin visibility.
+
+ - Corrected several instances where leftover event or other "temporarily big and strong" denizens had their extra health (and thus their extra xp and extra gold) bleed into the Mnemosyne and main game. TLDR: some mobs that were giving way too much gold will no longer do so.
+
+ - After completing the Great Rock conspiracy, new players will now find that upon greeting their respective denizen allies that they are given some advice on areas to adventure in rather than just being dismissed utterly.
+
+Published by my decree on the 3rd of Glacian, in the year 1021 AF.

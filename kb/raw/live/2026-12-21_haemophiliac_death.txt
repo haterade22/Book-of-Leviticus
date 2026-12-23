@@ -1,0 +1,22 @@
+# Source: the maintainer's paste and his raw wade record, 2026-12-21, ripple 47 (Haemophiliac, Torrential, Agoraphobic; denizen levels +365,
+# speed +9), Runewarden with the Hunter's Avatar, maximum health 27165, v4.7.783 loaded. Game lines verbatim, selected; [hp / bleeding] is from GMCP.
+11:18:01.920 Haemophiliac:            Defeating a denizen causes you to bleed significantly (unless you are bleeding for more than 25% of your maximum health already) and clotting no longer consumes willpower.
+11:18:01.920 Torrential:              All rooms are underwater and denizen attacks have a chance to remove your waterbreathing defence.
+11:18:01.921 Agoraphobic:             All rooms are outdoors and taking damage has a chance to call down a lightning storm to assault you.
+11:23:24.732 Glancing to the north, you see:
+11:23:24.732 A lava wyrm rests nearby, its presence filling the room with intense heat. There are 2 giant centipedes here. There are 2 pit demons here. There are 2 hideous claw fiends here.
+11:23:25.068 [19636 / 357]    (the first prompt in the room; 27165 / 0 before the step)
+11:23:31.167 You have slain a giant centipede, retrieving the corpse.
+11:23:31.168 Blood runs freely from your pores as your attack connects.
+11:23:31.202 [21428 / 2773]
+11:23:31.563 Health lost: 2600 (raw).
+11:23:33.525 You have slain a lava wyrm, retrieving the corpse.
+11:23:33.526 Blood runs freely from your pores as your attack connects.
+11:23:33.525 [12398 / 6405]
+11:23:37.102 Health lost: 5680 (raw).
+11:23:37.102 You bleed 6683 health.
+11:23:38.460 You have slain a lava wyrm, retrieving the corpse.
+11:23:38.461 Blood runs freely from your pores as your attack connects.
+11:23:38.446 [1739 / 10431]
+11:23:41      You were afflicted with addiction, entangled, and epilepsy when you died.
+11:23:41      You have been slain by a pit demon.

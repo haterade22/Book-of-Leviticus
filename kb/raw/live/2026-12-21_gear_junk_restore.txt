@@ -1,0 +1,243 @@
+# Gear, live, 2026-12-21 (OURS, the maintainer's character, outside the tower). Captured through Mudlet; prompts taken out, nothing else.
+# Commands, 2 s apart: GEAR CLEANUP JUNK (without CONFIRM), GEAR LIST RESTORABLE, GEAR PROBE 16213 (worn), GEAR PROBE 126 (tagged junk),
+# AB ARMOURSMITHING RESTORE, GEAR PREVIEW DUNGEONEER. GEAR LIST ALL a minute before gave the same rows as the RESTORABLE list.
+
+Cleaning up your junk would scrap 3 pieces of gear:
+   fallen adventurer's boots of the blighted traveller (#126), worth 6
+   fallen adventurer's gauntlets of the Binding (#15697), worth 8
+   fallen adventurer's gauntlets of the Sharn (#16874), worth 17
+Together they are worth 31 arcane ephemera.
+Enter GEAR CLEANUP JUNK CONFIRM to scrap them.
+ID      Effect                       Constraint     Slot     Set        Months 
+-------------------------------------------------------------------------------
+Untagged:
+5057    [Buckawn] damage 7%          -              hands    adventurer 38/47
+7295    [Gnoll] damage 2%            -              hands    adventurer 39/48
+20136   [Mhun] damage 7%             -              hands    adventurer 35/37
+2054    [Undead] damage 5%           -              hands    istarion   10/63
+15693   [Undead] resist 6%           -              chest    istarion   29/48
+5546    [Undead] resist 4%           -              chest    istarion   34/39
+1273    afflict weakness 2%          -              head     adventurer 16/61
+16183   berserker 6%                 -              head     kelstaad   42/53
+*16085  (rare) cauterise 24%         mnemosyne      feet     dungeoneer 130/155
+11582   celerity 2                   kelstaad       feet     kelstaad   54/71
+16540   celerity 2                   moghedu underg feet     moghedu    36/53
+17213   celerity 2                   elemental      feet     fireplane  1/73
+19041   celerity 2                   kelstaad       feet     kelstaad   64/66
+144     celerity 1                   woodland       feet     istarion   44/62
+2814    celerity 1                   moghedu underg feet     moghedu    34/73
+7813    celerity 1                   ocean          feet     adventurer 56/57
+13232   celerity 1                   desert         feet     adventurer 35/58
+15626   celerity 1                   urban          feet     adventurer 41/60
+*16213  crit bleed 18%               mnemosyne      hands    dungeoneer 8/112
+4484    cutting burst 11%            -              hands    kelstaad   32/69
+13130   cutting burst 10%            -              hands    kelstaad   32/55
+*11866  cutting damage 3%            -              trinket  none       30/41
+3583    (rare) endurance regen 16%   moghedu underg head     moghedu    44/83
+16347   entangle resist 16%          -              feet     istarion   44/61
+5515    entangle resist 15%          -              feet     istarion   50/55
+13285   entangle resist 13%          -              feet     istarion   28/51
+2776    faster respawn 8%            -              hands    istarion   33/56
+5447    fire resist 7%               -              trinket  none       55/59
+1504    heal on kill 4%              -              head     istarion   17/62
+7414    heal on kill 3%              -              head     istarion   34/58
+15142   (rare) heal on kill 3%       -              head     istarion   70/90
+19789   heal on kill 1%              -              head     istarion   63/70
+*2840   health regen 37%             mnemosyne      head     dungeoneer 9/88
+20134   low-health damage 22%        -              head     kelstaad   51/53
+5111    max health 8%                moghedu underg chest    moghedu    38/47
+6724    physical resist 6%           -              chest    kelstaad   49/73
+10588   psychic damage 2%            -              trinket  none       33/42
+5457    rage cooldown 11%            -              head     istarion   56/60
+8360    rage cooldown 11%            -              head     istarion   55/68
+*24885  rage damage (40+) 23%        mnemosyne      chest    dungeoneer 43/68
+13123   slower respawn 8%            -              feet     adventurer 35/45
+16348   stagger 7%                   -              chest    kelstaad   33/50
+6904    stagger 3%                   -              chest    kelstaad   47/56
+Junk (GEAR CLEANUP JUNK to scrap):
+15697   [Tash'la] damage 2%          -              hands    adventurer 13/32
+16874   [Treemite] damage 2%         -              hands    adventurer 26/42
+126     celerity 1                   blighted       feet     adventurer 9/38
+-------------------------------------------------------------------------------
+You possess 120/999 arcane ephemera.
+Some dungeoneer's gloves of temporal atrophy:
+--------------------------------------------------------------------------------
+These gloves are cut from thick, oil-saturated leather, their surfaces creased and darkened, with patches worn smooth upon the gripping surface of the palms. Segmented iron plates are affixed across the backs of the hands and fingers, each piece dented and dulled, with a few slightly askew. The gloves are heavily reinforced, layered with roughened hide that has cracked and hardened in places, leaving an uneven texture. While still holding fast, the stitching along the seams is notably strained in places, with some threads darkened and stiffened where grimy residue has settled into the fibres.
+
+Set:                     Dungeoneer's Accoutrements of the Mnemosyne (dungeoneer)
+Status:                  equipped
+Slot:                    hands
+Rarity:                  common
+Decay time:              8/112 months
+Restorations made:       0/3
+Transformations made:    0/1
+Effects:
+--------------------------------------------------------------------------------
+When you critically strike, 18% of the damage will be dealt as an additional DoT over the next few seconds.
+This effect persists only within the waters of the Mnemosyne.
+--------------------------------------------------------------------------------
+
+[Mark as junk]
+Fallen adventurer's boots of the blighted traveller (JUNK):
+--------------------------------------------------------------------------------
+Crafted from heavy leather and reinforced with steel toecaps, these boots evince the weight of countless leagues and adventures innumerable. Once firm and proud in their make, they now sag with wear and decrepitude, loose stitching and frayed seams hanging like withered vines. Grim cakes the heel and toe, clinging stubbornly to the pitted metal in haphazard patches. Old buckles rattle in rusted sockets along the ankles, some functional, others entirely broken and bent. Though somehow still serviceable, much of the soles are worn near through, ravaged by the vagaries of time, travel, and terrain.
+
+Set:                     Fallen Adventurer's Gear (adventurer)
+Status:                  unequipped
+Slot:                    feet
+Rarity:                  common
+Decay time:              9/38 months
+Restorations made:       0/3
+Transformations made:    0/1
+Tagged as:               junk
+Effects:
+--------------------------------------------------------------------------------
+While you have any amount of stored battlerage, increases your celerity by 1.
+This effect requires you to be in the blighted environment.
+--------------------------------------------------------------------------------
+
+[Equip]
+Restore (Armoursmithing)  ABADMIN ID: 3255    Known: Yes
+-------------------------------------------------------------------------------
+Syntax:            GEAR RESTORE <gear>
+Cooldown:          3.50 seconds of balance
+Details:
+At a cost of arcane ephemera, you may restore a piece of gear to an
+undamaged state, clearing any decay that has taken place over time. You
+may do this for gear you personally own or for others by using the GEAR
+TRADE interface.
+
+* A restore costs one alteration, and a given piece of gear may only be
+altered up to three times.
+-------------------------------------------------------------------------------
+
+
+One who completes Dungeoneer's Accoutrements of the Mnemosyne can expect:
+Your attacks will ignore 20% of a denizen's all resistance.
+
+# ---------------------------------------------------------------------------------------------------------------------------------
+# The game's effect sentences of 52 pieces, from GEAR PROBE (gearAudit.data of the same day): id | name | set | slot | list effect | constraint
+# ---------------------------------------------------------------------------------------------------------------------------------
+126 | Fallen adventurer's boots of the blighted traveller | Fallen Adventurer's Gear | feet | celerity 1 | blighted
+    While you have any amount of stored battlerage, increases your celerity by 1.
+    This effect requires you to be in the blighted environment.
+144 | Tree-blessed sandals of the traveller | vestments of the Life Cabal | feet | celerity 1 | woodland
+    While you have any amount of stored battlerage, increases your celerity by 1.
+    This effect is only active in woodland environments: forest, grasslands, hills, jungle, trees, valleys, and Tsol'aa cities.
+1187 | Some dungeoneer's gloves of temporal atrophy | Dungeoneer's Accoutrements of the Mnemosyne | hands | crit bleed 18% | mnemosyne
+    When you critically strike, 18% of the damage will be dealt as an additional DoT over the next few seconds.
+    This effect persists only within the waters of the Mnemosyne.
+1273 | A fallen adventurer's helmet of frailty | Fallen Adventurer's Gear | head | afflict weakness 2% | nil
+    When struck by a denizen, you have a 2% chance to afflict them with the weakness affliction. This effect has a 20 second cooldown before it can trigger again.
+1504 | A tree-blessed hood of the harvest | vestments of the Life Cabal | head | heal on kill 4% | nil
+    When you slay a denizen, you will heal for 4% of your maximum health.
+2054 | Tree-blessed gloves of undead destruction | vestments of the Life Cabal | hands | [Undead] damage 5% | nil
+    Your attacks will deal an additional 5% damage as damage based on the triggering attack against those of the undead race.
+2776 | Tree-blessed gloves of revival | vestments of the Life Cabal | hands | faster respawn 8% | nil
+    Denizens you slay will respawn 8% faster.
+2814 | Moghedan boots of the subterranean traveller | Keeper's Elite Arms | feet | celerity 1 | moghedu underg
+    While you have any amount of stored battlerage, increases your celerity by 1.
+    This effect requires you to be within an underground environment.
+2840 | A dungeoneer's helm of health regeneration | Dungeoneer's Accoutrements of the Mnemosyne | head | health regen 37% | mnemosyne
+    While you have any amount of stored battlerage, your health will regenerate 37% faster.
+    This effect persists only within the waters of the Mnemosyne.
+3583 | A Moghedan helmet of unending stamina | Keeper's Elite Arms | head | endurance regen 16% | moghedu underg
+    While you have any amount of stored battlerage, your endurance will regenerate 16% faster.
+    This effect requires you to be within an underground environment.
+4484 | Interceptor's gauntlets of volatile slicing | Interceptor's Investiture | hands | cutting burst 11% | nil
+    Your attacks will deal an additional burst of 11% physical cutting damage. This effect has a 10 second cooldown before it can trigger again.
+5057 | Fallen adventurer's gauntlets of the Gardens | Fallen Adventurer's Gear | hands | [Buckawn] damage 7% | nil
+    Your attacks will deal an additional 7% damage as damage based on the triggering attack against those of the buckawn race.
+5111 | A Moghedan cuirass of vigour | Keeper's Elite Arms | chest | max health 8% | moghedu underg
+    While suffused with battlerage, your health is increased by 8%.
+    This effect requires you to be within an underground environment.
+5447 | A fallen adventurer's keepsake | nil | trinket | fire resist 7% | nil
+    You gain 7% resistance against fire damage.
+5457 | A tree-blessed hood of rageful relapse | vestments of the Life Cabal | head | rage cooldown 11% | nil
+    Your battlerage abilities will cool down 11% faster.
+5515 | Tree-blessed sandals of evasion | vestments of the Life Cabal | feet | entangle resist 15% | nil
+    Provides a 15% chance to avoid becoming entangled by a denizen.
+5546 | Tree-blessed robes of undead defiance | vestments of the Life Cabal | chest | [Undead] resist 4% | nil
+    You gain 4% resistance against all undead sourced damage.
+6724 | An interceptor's breastplate of resilience | Interceptor's Investiture | chest | physical resist 6% | nil
+    Reduces your physical damage taken by 6%.
+6904 | An interceptor's breastplate of staggering | Interceptor's Investiture | chest | stagger 3% | nil
+    3% of upfront damage taken will instead be taken over time.
+7295 | Fallen adventurer's gauntlets of the Mingruk | Fallen Adventurer's Gear | hands | [Gnoll] damage 2% | nil
+    Your attacks will deal an additional 2% damage as damage based on the triggering attack against those of the gnoll race.
+7414 | A tree-blessed hood of the harvest | vestments of the Life Cabal | head | heal on kill 3% | nil
+    When you slay a denizen, you will heal for 3% of your maximum health.
+7813 | Fallen adventurer's boots of the ocean traveller | Fallen Adventurer's Gear | feet | celerity 1 | ocean
+    While you have any amount of stored battlerage, increases your celerity by 1.
+    This effect requires you to be in the ocean environment.
+8360 | A tree-blessed hood of rageful relapse | vestments of the Life Cabal | head | rage cooldown 11% | nil
+    Your battlerage abilities will cool down 11% faster.
+9349 | Some dungeoneer's gloves of temporal atrophy | Dungeoneer's Accoutrements of the Mnemosyne | hands | crit bleed 17% | mnemosyne
+    When you critically strike, 17% of the damage will be dealt as an additional DoT over the next few seconds.
+    This effect persists only within the waters of the Mnemosyne.
+9382 | A regal crown of unending will | Addled Noble's Finery | head | willpower regen 13% | nil
+    While you have any amount of stored battlerage, your willpower will regenerate 13% faster.
+10588 | A fallen adventurer's keepsake | nil | trinket | psychic damage 2% | nil
+    Your attacks will deal an additional 2% damage as psychic.
+11206 | A dungeoneer's chestplate of enraged thresholds | Dungeoneer's Accoutrements of the Mnemosyne | chest | rage damage (40+) 23% | mnemosyne
+    Your attacks will deal 23% bonus damage so long as you have 40 battlerage or more.
+    This effect persists only within the waters of the Mnemosyne.
+11582 | Interceptor's boots of the traveller | Interceptor's Investiture | feet | celerity 2 | kelstaad
+    While you have any amount of stored battlerage, increases your celerity by 2.
+    This effect requires you to be on the Bjarndyr Plane or within the Etheric Manifestation of Yggdrasil.
+11866 | A fallen adventurer's keepsake | nil | trinket | cutting damage 3% | nil
+    Your attacks will deal an additional 3% damage as physical cutting.
+13123 | Fallen adventurer's boots of suppression | Fallen Adventurer's Gear | feet | slower respawn 8% | nil
+    Denizens you slay will respawn 8% more slowly.
+13130 | Interceptor's gauntlets of volatile slicing | Interceptor's Investiture | hands | cutting burst 10% | nil
+    Your attacks will deal an additional burst of 10% physical cutting damage. This effect has a 10 second cooldown before it can trigger again.
+13232 | Fallen adventurer's boots of the desert traveller | Fallen Adventurer's Gear | feet | celerity 1 | desert
+    While you have any amount of stored battlerage, increases your celerity by 1.
+    This effect requires you to be in the desert environment.
+13285 | Tree-blessed sandals of evasion | vestments of the Life Cabal | feet | entangle resist 13% | nil
+    Provides a 13% chance to avoid becoming entangled by a denizen.
+15142 | A tree-blessed hood of the harvest | vestments of the Life Cabal | head | heal on kill 3% | nil
+    When you slay a denizen, you will heal for 3% of your maximum health.
+15626 | Fallen adventurer's boots of the urban traveller | Fallen Adventurer's Gear | feet | celerity 1 | urban
+    While you have any amount of stored battlerage, increases your celerity by 1.
+    This effect requires you to be in the urban environment.
+15693 | Tree-blessed robes of undead defiance | vestments of the Life Cabal | chest | [Undead] resist 6% | nil
+    You gain 6% resistance against all undead sourced damage.
+15697 | Fallen adventurer's gauntlets of the Binding | Fallen Adventurer's Gear | hands | [Tash'la] damage 2% | nil
+    Your attacks will deal an additional 2% damage as damage based on the triggering attack against those of the tash'la race.
+16085 | Some dungeoneer's boots of cauterising | Dungeoneer's Accoutrements of the Mnemosyne | feet | cauterise 24% | mnemosyne
+    When sustaining bleeding from a denizen, you will automatically clot 24% of it.
+    This effect persists only within the waters of the Mnemosyne.
+16183 | An interceptor's helmet of berserking | Interceptor's Investiture | head | berserker 6% | nil
+    Your attacks against denizens deal 6% bonus damage, but you also take 6% increased damage.
+16213 | Some dungeoneer's gloves of temporal atrophy | Dungeoneer's Accoutrements of the Mnemosyne | hands | crit bleed 18% | mnemosyne
+    When you critically strike, 18% of the damage will be dealt as an additional DoT over the next few seconds.
+    This effect persists only within the waters of the Mnemosyne.
+16347 | Tree-blessed sandals of evasion | vestments of the Life Cabal | feet | entangle resist 16% | nil
+    Provides a 16% chance to avoid becoming entangled by a denizen.
+16348 | An interceptor's breastplate of staggering | Interceptor's Investiture | chest | stagger 7% | nil
+    7% of upfront damage taken will instead be taken over time.
+16540 | Moghedan boots of the subterranean traveller | Keeper's Elite Arms | feet | celerity 2 | moghedu underg
+    While you have any amount of stored battlerage, increases your celerity by 2.
+    This effect requires you to be within an underground environment.
+16568 | A regal robe of cold resistance | Addled Noble's Finery | chest | cold resist 3% | nil
+    You gain 3% resistance against cold damage.
+16874 | Fallen adventurer's gauntlets of the Sharn | Fallen Adventurer's Gear | hands | [Treemite] damage 2% | nil
+    Your attacks will deal an additional 2% damage as damage based on the triggering attack against those of the treemite race.
+17213 | Flame-wreathed boots of the traveller | Kkractle's Fiery Regalia | feet | celerity 2 | elemental
+    While you have any amount of stored battlerage, increases your celerity by 2.
+    This effect requires that you be on one of the Elemental Planes, or within the Elemental Fringes.
+18714 | A regal robe of serpentine revelation | Addled Noble's Finery | chest | loki insight 11% | nil
+    When suffering the loki venom from a denizen, you have a 11% chance for the affliction to not be hidden.
+19041 | Interceptor's boots of the traveller | Interceptor's Investiture | feet | celerity 2 | kelstaad
+    While you have any amount of stored battlerage, increases your celerity by 2.
+    This effect requires you to be on the Bjarndyr Plane or within the Etheric Manifestation of Yggdrasil.
+19789 | A tree-blessed hood of the harvest | vestments of the Life Cabal | head | heal on kill 1% | nil
+    When you slay a denizen, you will heal for 1% of your maximum health.
+20134 | An interceptor's helmet of the rageblade | Interceptor's Investiture | head | low-health damage 22% | nil
+    When below thirty percent max health, you will deal 22% more damage.
+20136 | Fallen adventurer's gauntlets of Mhaldor | Fallen Adventurer's Gear | hands | [Mhun] damage 7% | nil
+    Your attacks will deal an additional 7% damage as damage based on the triggering attack against those of the mhun race.
+24885 | A dungeoneer's chestplate of enraged thresholds | Dungeoneer's Accoutrements of the Mnemosyne | chest | rage damage (40+) 23% | mnemosyne
+    Your attacks will deal 23% bonus damage so long as you have 40 battlerage or more.
+    This effect persists only within the waters of the Mnemosyne.

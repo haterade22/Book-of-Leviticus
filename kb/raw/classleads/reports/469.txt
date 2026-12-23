@@ -1,0 +1,16 @@
+# classlead show 469  (2026-12-17T05:39:34Z)
+Report #469
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Kaido          Ability     : Kaicripple
+-------------------------------------------------------------------------------
+Problem:
+Kai cripple is a near unstoppable wall to momentum classes, costing a paltry 41 kai and only prevented by a broken arm. This lets a monk spam it whenever they're close to any kind of lock and have enough kai to repeat by the time it's needed again. This is on top of the rest of their defensive kit, which includes disrupt, para while prone, fitness, and pocket leg.
+-------------------------------------------------------------------------------
+Solution #1:
+Double the kai cost from 41 to 82 to make it harder to spam.
+Solution #2:
+Add afflictions which prevent it, such as weariness.
+Solution #3:
+Add an aura like enfeeble which prevents it from being used again while the target has the aura. This needs to be long enough that it can't be used again back to back when they're in danger again.
+-------------------------------------------------------------------------------

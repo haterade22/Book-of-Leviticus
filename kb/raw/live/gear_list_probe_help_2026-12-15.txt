@@ -1,0 +1,366 @@
+ID      Effect                       Constraint     Slot     Set        Months 
+-------------------------------------------------------------------------------
+5057    [Buckawn] damage 7%          -              hands    adventurer 44/47
+7295    [Gnoll] damage 2%            -              hands    adventurer 45/48
+15697   [Tash'la] damage 2%          -              hands    adventurer 19/32
+16874   [Treemite] damage 2%         -              hands    adventurer 32/42
+2054    [Undead] damage 5%           -              hands    istarion   16/63
+15693   [Undead] resist 6%           -              chest    istarion   35/48
+1273    afflict weakness 2%          -              head     adventurer 22/61
+16183   berserker 6%                 -              head     kelstaad   48/53
+*16085  (rare) cauterise 24%         mnemosyne      feet     dungeoneer 136/155
+10682   cauterise 21%                mnemosyne      feet     dungeoneer 3/102
+9916    celerity 2                   moghedu underg feet     moghedu    2/66
+11582   celerity 2                   kelstaad       feet     kelstaad   60/71
+16540   celerity 2                   moghedu underg feet     moghedu    42/53
+17213   celerity 2                   elemental      feet     fireplane  7/73
+126     celerity 1                   blighted       feet     adventurer 15/38
+144     celerity 1                   woodland       feet     istarion   50/62
+2814    celerity 1                   moghedu underg feet     moghedu    40/73
+13232   celerity 1                   desert         feet     adventurer 41/58
+15626   celerity 1                   urban          feet     adventurer 47/60
+16568   cold resist 3%               -              chest    waterplane 38/49
+1187    crit bleed 18%               mnemosyne      hands    dungeoneer 30/97
+*16213  crit bleed 18%               mnemosyne      hands    dungeoneer 14/112
+9349    crit bleed 17%               mnemosyne      hands    dungeoneer 49/123
+4484    cutting burst 11%            -              hands    kelstaad   38/69
+13130   cutting burst 10%            -              hands    kelstaad   38/55
+11866   cutting damage 3%            -              trinket  none       36/41
+3583    (rare) endurance regen 16%   moghedu underg head     moghedu    50/83
+16347   entangle resist 16%          -              feet     istarion   50/61
+5572    entangle resist 15%          -              feet     istarion   2/53
+13285   entangle resist 13%          -              feet     istarion   34/51
+2776    faster respawn 8%            -              hands    istarion   39/56
+1504    heal on kill 4%              -              head     istarion   23/62
+7414    heal on kill 3%              -              head     istarion   40/58
+15142   (rare) heal on kill 3%       -              head     istarion   76/90
+19789   heal on kill 1%              -              head     istarion   69/70
+*2840   health regen 37%             mnemosyne      head     dungeoneer 15/88
+18714   loki insight 11%             -              chest    waterplane 57/60
+5111    max health 8%                moghedu underg chest    moghedu    44/47
+6724    physical resist 6%           -              chest    kelstaad   55/73
+*5511   poison damage 4%             -              trinket  none       4/35
+10588   psychic damage 2%            -              trinket  none       39/42
+8360    rage cooldown 11%            -              head     istarion   61/68
+11206   rage damage (40+) 23%        mnemosyne      chest    dungeoneer 25/124
+*24885  rage damage (40+) 23%        mnemosyne      chest    dungeoneer 49/68
+13123   slower respawn 8%            -              feet     adventurer 41/45
+16348   stagger 7%                   -              chest    kelstaad   39/50
+6904    stagger 3%                   -              chest    kelstaad   53/56
+9382    willpower regen 13%          -              head     waterplane 16/70
+-------------------------------------------------------------------------------
+You possess 3/999 arcane ephemera.
+05:11:25:550 [8457] [98] |(<name>)|[]  
+1.26 Intro to Lore
+
+       PREV |                                                   | NEXT
+       1.25 | Intro to Sailing                   Basic Commands | 2
+
+Achaea has a rich history spanning ancient civilisations, legendary figures, Divine interventions, and world-changing 
+events. Whether you dream of becoming a historian, philosopher, researcher, or author, there's plenty to discover! You 
+don't need a special class or skill to become a scholar, just curiosity and a willingness to learn.
+
+PART ONE: LEARNING THE HISTORY
+
+Achaea's history stretches back to the Creation of the world and encompasses the rise and fall of great empires, wars 
+between the Gods, and the deeds of countless adventurers. HELP HISTORY (or HELP 16) is an excellent starting point, with
+information on the mythos, the Seleucarian Empire, and more recent events. The Achaea Wiki also contains historical 
+timelines and articles on important people, places, and events.
+
+Remember that history is sometimes told from different perspectives! Consider who recorded an event and whether their 
+account might be influenced by their beliefs or allegiances.
+
+Useful HELP files: HISTORY, MYTHOS, SELEUCAR, MODERNHISTORY
+
+
+PART TWO: RESEARCH AND DISCOVERY
+
+Libraries throughout Achaea contain books, journals, manuscripts, and other written works. Some belong to cities, 
+Houses, or Divine Orders, while others are maintained by individual adventurers. HELP LIBRARIES explains how to use 
+these collections, including borrowing books with CHECKOUT <book> and returning them with CHECKIN <book>. You can also 
+research historical events through the NEWS system. READNEWS EVENTS <number> lets you examine accounts of past events, 
+while SEARCHNEWS helps locate articles on particular subjects.
+
+During the celebrations of Year 1000, hundreds of memories were revealed throughout Achaea, allowing adventurers to 
+witness moments from the past. Some appear as ethereal mists in locations across the world, while memories of the Gods 
+can be viewed at the Crown of Uphimmin, high within Yggdrasil.
+
+Use MEMORY REMINISCE when standing within a location touched by Memory, or MEMORY LIST and MEMORY RECALL <memory> at the
+Crown of Uphimmin to explore Divine recollections. These memories offer fascinating glimpses into forgotten history, 
+legendary events, and even different perspectives on familiar tales.
+Don't hesitate to speak with other scholars, librarians, or knowledgeable adventurers. Some of Achaea's most interesting
+stories are preserved in personal accounts and organisational records!
+
+Useful HELP files: LIBRARIES, JOURNALS, NEWS, MEMORY, UPHIMMIN
+
+
+PART THREE: BECOMING A SCHOLAR
+
+Once you've discovered something interesting, why not contribute your own work? Scholars can write histories, essays, 
+poetry, philosophical arguments, and accounts of their adventures. Journals, manuscripts, and books allow you to record 
+your research and share it with others. You might even work with an existing library to preserve your writings for 
+future generations. Cities, Houses, and clans may also offer opportunities to participate in lectures, debates, research
+projects, or literary events. Don't be afraid to organise something yourself!
+
+Remember to distinguish established history from speculation or personal interpretation. A good scholar asks questions, 
+considers different perspectives, and recognises that not every mystery has an answer.
+
+Useful HELP files: JOURNALS, LIBRARIES, NEWS, EDITOR
+
+
+COMMON TERMS
+Scholar: An adventurer devoted to learning, research, or intellectual pursuits.
+Historian: Someone who studies and records past events.
+Lore: The established history, mythology, and knowledge of Achaea.
+Manuscript: A written work that can preserve research, stories, or other information.
+Library: A collection of books and written works available for reading or borrowing.
+Memory: A preserved glimpse of the past that adventurers can witness.
+Uphimmin: The sixth tier of Yggdrasil, home to the Realm of Memory.
+AF: After the Fall, the dating system used for Achaean history.
+IC: In Character, knowledge or information obtained within the game world.
+OOC: Out of Character, information obtained outside the game world.
+
+To read any HELP file, simply type HELP <topic>, such as HELP HISTORY or HELP MEMORY.
+
+       PREV |                                                   | NEXT
+       1.25 | Intro to Sailing                   Basic Commands | 2
+
+05:11:25:946 [8457] [100] |(<name>)|[]  
+Some dungeoneer's boots of cauterising:
+--------------------------------------------------------------------------------
+Constructed from thick, hardened leather, these boots rise high along the calf, their shafts rigid and heavily creased, 
+providing structured support along the ankles and protection for the lower legs. Their surfaces are deeply scuffed and 
+stained, with layered grime embedded into the grain and darkened patches concentrated around stress points. Iron studs 
+line the soles in dense rows, their edges blunted and flattened from the adventuresome abuse of a dungeoneer's stride. 
+Reinforced seams run thick and raised along the sides of the footwear, while the laces, threaded through heavy eyelets, 
+are beginning to fray at their edges.
+
+Set:                     Dungeoneer's Accoutrements of the Mnemosyne (dungeoneer)
+Status:                  equipped
+Slot:                    feet
+Rarity:                  rare
+Decay time:              136/155 months
+Restorations made:       1/3
+Transformations made:    0/1
+Effects:
+--------------------------------------------------------------------------------
+When sustaining bleeding from a denizen, you will automatically clot 24% of it.
+This effect persists only within the waters of the Mnemosyne.
+--------------------------------------------------------------------------------
+
+[Mark as junk]
+05:11:27:511 [8457] [100] |(<name>)|[]  
+A dungeoneer's chestplate of enraged thresholds:
+--------------------------------------------------------------------------------
+This chestplate is forged from thick, overlapping iron plates, each one is battered along its edges where impacts have 
+dulled and dented the metal. Its surface is heavily abraded, marked by intersecting scratches, heat-bloomed 
+discolouration, and streaks of dark staining that have settled into the scars and imperfections. Riveted seams feature 
+prominently across the structure, their heads flattened and rough-hammered, while the plates themselves show slight 
+warping between each fastening. Beneath the metal, heavy leather backing protrudes at the joints, stiffened, creased, 
+and darkened with embedded grime.
+
+Set:                     Dungeoneer's Accoutrements of the Mnemosyne (dungeoneer)
+Status:                  unequipped
+Slot:                    chest
+Rarity:                  common
+Decay time:              25/124 months
+Restorations made:       0/3
+Transformations made:    0/1
+Effects:
+--------------------------------------------------------------------------------
+Your attacks will deal 23% bonus damage so long as you have 40 battlerage or more.
+This effect persists only within the waters of the Mnemosyne.
+--------------------------------------------------------------------------------
+
+[Equip] [Mark as junk]
+05:11:29:569 [8457] [100] |(<name>)|[]  
+14.10 Gear and Loot
+
+       PREV |                                                   | NEXT
+       14.9 | Foray Bounties                       Gear Trading | 14.11
+
+Whilst hunting in Achaea you may find yourself coming into possession of some gear: specialist equipment obtained from 
+and designed for hunting and exploration. In many ways similar to artefacts, gear pieces each hold distinct effects 
+which provide various bonuses and augmentations while hunting enemies or while travelling about the land in search of 
+quests and other adventure.
+
+Note: Interacting with gear is done via the GEAR command. These are not items in the traditional sense and thus do not 
+bloat your inventory. They are entirely distinct.  While equipped, however, your specialist gear will be revealed 
+descriptively to those who LOOK at you.
+
+
+Acquiring Gear
+--------------
+
+Most commonly, gear can be obtained from denizens in the world when slain. Almost every area in Achaea that is worth 
+hunting has the chance for its denizens to relinquish a piece of loot when slain. Other sources of gear include 
+completing the toughest quests and defeating the most difficult denizens, whose rare trinkets and keepsakes contain 
+among some of the most valuable and powerful effects.
+
+Some of these items may be distinctly flavoured for the area where they are obtained (Annwyn or the Underworld, for 
+example), but many are simply the spoils of adventuring now left in your hands to enjoy.
+
+ GEAR LIST <filters> (filters being ALL, EQUIPPED, UNEQUIPPED, RESTORABLE, TRANSFORMABLE, or a slot)
+ 	- Displays your acquired gear based on your specific parameters.
+
+   *The list is grouped by tag, alphabetically, untagged, then junk last. Within each group it's sorted by effect, 
+highest value first.
+
+
+Gear Slots
+----------
+
+Gear pieces all adhere to a specific "slot" in which they can be worn. Typically these include the head, hands, feet, 
+chest, and trinket slots. Only one item can be equipped in each slot.
+ 
+ GEAR EQUIP <gear|set|tag>
+
+ GEAR UNEQUIP <gear|set|tag>
+  - Equips or unequips a piece of gear, or a set
+
+ GEAR [HIDE|REVEAL]
+  - Hides or reveals the appearance of gear on your person.
+
+
+Gear Effects and Sets
+----------
+
+All gear items carry their own independent effects and bonuses. These range in magnitude based on rarity, the set (if 
+any), and an element of randomness in addition. The types of effects on items vary wildly, ranging from additional 
+damage on your attacks to specific resistances, granular bonuses against certain denizen types, and a plethora of more 
+distinct powers, such as that akin to the Rageblade relic of old...
+
+GEAR PROBE <gear>
+	- Examine a piece of gear to learn its slot, its rarity, its set (if any), remaining decay time, any constraints on 
+where or how it operates (for instance a certain environment, area, or amount of battlerage), and of course its effect.
+
+GEAR SHOWOFF <gear> [FULL]
+	- Show off the description of a piece of gear to all present.
+	- FULL will additionally reveal the effect to those present.
+
+Some pieces combine to provide an extra benefit when worn as a full set. Sets typically consist of four pieces, with the
+trinket slot excluded. When probing a piece of gear, you will be able to determine which set, if any, it belongs to.
+
+GEAR [UNIQUE]TAG <gear> <tag>
+	- Tag your gear with a name for ease of handling.
+
+GEAR PREVIEW <set>
+	- While holding at least one piece from a set, view the bonus effect for that set, whether or not you currently have it 
+equipped.
+
+
+Tagging Gear
+---------
+
+GEAR UNTAG <gear...> removes tags.
+	- It is possible to untag multiple at once, separated by spaces.
+	- Example: GEAR UNTAG 5 6 1
+
+GEAR JUNK <gear...> tags pieces as junk.
+
+GEAR DEDUP <gear|ALL> tags as junk any untagged, unequipped, unpreserved piece that another piece outclasses.
+	- Outclassed means the same slot, set and constraint, the same or lower rarity, and the same effects at the same or 
+lower values.
+	- Multi-effect pieces are skipped from consideration on DEDUP due to complexity and no reasonable way to resolve a 
+comparison.
+
+GEAR CLEANUP JUNK [CONFIRM] shows what would be scrapped, then scraps all junk on CONFIRM. It skips equipped and 
+preserved pieces and warns when the ephemera cap would waste some of the value.
+
+(Note: A piece tagged junk needs no confirmation to scrap on its own.
+RESTORABLE and TRANSFORMABLE are also valid filters.)
+
+
+Rarity
+------
+
+Rarity determines the potential magnitude of its effect when obtained. Gear items come in three possible tiers of 
+rarity: Common, Rare, and Remnant.
+
+	- Rarity has its own band of values, meaning that when considering two like for like pieces, the higher rarity should 
+always outclass the lower.
+	- Rare piece effects will always be at the maximum end of the possible range, derived from the base item.
+	- Remnants will always go above the maximum effect range.
+	- Rarity does not affect decay time.
+
+
+Scrap
+-----
+
+Surplus gear pieces can be scrapped to obtain arcane ephemera. This unique material can then be utilised in 
+transformation (via Augmentation) or restoration (via Armoursmithing), either via trade (see HELP GEAR TRADING), or 
+directly if you possess the abilities yourself.
+
+GEAR SCRAP <piece#>
+	- Break down a piece of gear into arcane ephemera.
+	- The amount generated is based on the remaining decay time on the piece.
+
+GEAR LIST ALL
+	- Show your full list of gear as well as any ephemera obtained.
+	- Ephemera cannot be accumulated beyond 999 units.
+
+GEAR [UN]PRESERVE <tag>
+	- Flag (or unflag) a gear so as not to be scrapped
+
+
+Restoring and Transforming Gear
+-------------------------------
+
+Armoursmiths and those skilled with Augmentation will be able to offer their services in a gear trade to restore and 
+transform gear. This costs the owner an amount of arcane ephemera.
+
+Restoration will restore your piece up to its maximum original decay time, while Transformation will attempt to reroll a
+piece's effect into another from those available within its set and slot.
+
+In cases where the same affix is rolled as the original, the magnitude will still be generated fresh.
+
+A piece of gear may only be restored up to three times, and transforming is limited to once per piece, but does not use 
+up restoration charges.
+
+Note: trinkets cannot be transformed.
+
+
+Transform:
+
+GEAR TRANSFORM <gear> rerolls the piece within its slot. It upgrades common to rare 1% of the time and rare to remnant 
+0.1%.
+
+GEAR TRANSFORM <gear> INTO <slot> changes the piece to another slot in the same set. Not allowed to/from trinkets.
+
+  * Each piece can be transformed once, and transforming does not use up any of its 3 restorations.
+
+GEAR REVERT <gear>, within 60 seconds, undoes the transform, including any rarity upgrade. The transform still counts as
+used.
+
+
+Costs and values:
+
+RESTORE adds the piece's full maximum on top of what's left. It can only be used once the piece has decayed below its 
+maximum, and it charges for all the months it adds.
+
+SCRAP gives two thirds of what it used to. Restoring a piece and then scrapping it can't make a profit.
+
+
+
+
+Gear Trading/Giving:
+-----------------
+
+Trading gear between adventurers uses a unique interface in order to facilitate the exchange of pieces. When engaging in
+a trade proposal, you will enter negotiation with the other party and be prompted on how to proceed. This does not 
+follow typical Achaea item exchanges and gear does not behave like typical items.
+
+
+Giving gear:
+
+GEAR GIVE <gear> [TO] <person> hands a piece to someone in the room without opening a trade. It refuses equipped gear 
+and doesn't work while you're mid-trade.
+
+
+*HELP GEAR TRADING contains full details on exchanging gear and should be consulted next.
+
+       PREV |                                                   | NEXT
+       14.9 | Foray Bounties                       Gear Trading | 14.11
+
+05:11:31:520 [8457] [100] |(<name>)|[]  
+05:11:33:503 [8457] [99] |(<name>)|[]  

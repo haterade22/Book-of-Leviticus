@@ -1,0 +1,52 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Alchemist",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Mouth",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/physiology_mouth_33.txt:1",
+      "row": 39
+     }
+    ],
+    "votes": {
+     "Alchemist": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Antoninus",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 2,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 0,
+  "generic": 11
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-13_181138_Nikolais.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "8c9543aee2e1b75072797a9be28b4ac79507ac8f",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+  [39, "Antoninus", "LOW", ["NAME Alchemist/Mouth"]],
+  [44, "Antoninus", "LOW", ["NAME Alchemist/Mouth"]]
+ ]
+}

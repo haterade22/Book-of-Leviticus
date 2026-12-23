@@ -1,0 +1,42 @@
+19.3.1 Nexus - Our Official Client
+
+       PREV | Clients / MUD Clients /                           | NEXT
+       19.3 | Telnet clients                   The FLASH client | 19.3.2
+
+Nexus is the easiest and sleekest way to connect to Achaea. You can, of course, use other clients (HELP CLIENTS will show you some options), but Nexus is the official one.
+
+Nexus is a browser-based client that'll work on any computer (it works on tablets too, and even phones to a lesser extent), unless you're running Internet Explorer. If you are, check out the other client options above.
+
+You can access Nexus 3 at:
+-  http://play.achaea.com
+
+Nexus 3 can be downloaded as a desktop application (or Linux) from:
+- https://www.ironrealms.com/the-nexus-client/
+
+For Android users, the Nexus app is available on Google Play!
+
+- https://play.google.com/store/apps/details?id=com.ironrealms.nexus
+
+For all our iOS folks, you can get your hands on it via the App Store!
+
+- https://apps.apple.com/us/app/nexus-mud-client/id1641739522
+
+Documentation and various links for Nexus 3.0 can be found here:
+https://nexus.ironrealms.com/Main_Page
+
+               ~ ~ ~ ~ ~
+
+If you're looking for the previous version of Nexus (2.0), you can find it at http://legacy.achaea.com
+
+Nexus 3 will import your Nexus 2 settings when you first login to your character. However, it does NOT overwrite your Nexus 2 settings. In other words, if you decide to use Nexus 2, your settings and triggers will still be there, unaffected.
+
+Depending on the complexity of your system, some of your settings and triggers may not transfer to Nexus 3.0 correctly. We encourage you to join the Nexus Discord server in order to get help if you need it. https://discord.gg/Tz7t5SaD4q
+
+               ~ ~ ~ ~ ~
+
+To submit bugs regarding Nexus, please follow the following link:
+
+ https://nexus.ironrealms.com/How_To_Submit_Bugs
+
+       PREV | Clients / MUD Clients /                           | NEXT
+       19.3 | Telnet clients                   The FLASH client | 19.3.2

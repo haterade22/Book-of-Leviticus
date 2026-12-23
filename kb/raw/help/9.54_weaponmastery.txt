@@ -1,0 +1,133 @@
+9.54 Weaponmastery
+
+       PREV |                                                   | NEXT
+       9.53 | Vodun                              Weatherweaving | 9.55
+
+Masters of melee weapons, knights with the weaponmastery skill are a force to
+be reckoned with.
+
+Weaponmasters can select a specialisation based on the weapons they wish to
+use, these specialisations are as follows:
+
+Dual cutting
+------------
+Proficient in the use of two cutting weapons, knights with this specialisation
+use scimitars or battle axes to decimate their foes with damage and venoms.
+
+Key abilities: Duality, Lunge, Impale, and Disembowel.
+
+Dual blunt
+----------
+Master of destruction, these specialists obliterate an opponents limbs with
+flails and morningstars.
+
+Key abilities: Momentum, Whirl, Skullcrush, and Pulp.
+
+Two handed
+----------
+Wielding the largest weapons available, these warriors conquer their enemies
+with bastard swords and warhammers.
+
+Key abilities: Carve, Hew, Devastate, and Cleave.
+
+Sword and shield
+----------------
+Using their shields for both offence and defence, masters of the sword and
+shield specialisation are a foe to fear. They are also armed with longswords
+and broadswords.
+
+Key abilities: Ferocity, Drive, Strike, and Smash.
+
+Picking/Changing a specialisation
+=================================
+Picking and changing a specialisation is a simple task:
+
+SPECIALISE IN <specialisation>
+
+If you're already specialised, and wish to change, you can use the above
+command to change it. There is a fee of one hundred lessons to change a
+specialisation. Note that this fee applies whether or not you have embraced the class.
+
+These are the abilities available in this skill
+-----------------------------------------------
+General Abilities:
+Swordplay           Increased mastery of the shortsword.
+Specialise          Gain proficiency in one of the schools of weaponry.
+Envenom             Coat a weapon in venoms.
+Arc                 Swing your blade in a controlled arc.
+
+Two-handed Specialisation: 
+Continuation        Shrug off afflictions like the trivialities they are.
+Slaughter           Dispense with your opposition.
+Overhand            Split their skulls with a mighty blow.
+Carve               Carve through your victim's defences.
+Splinter            Splinter the defences protecting your opponent.
+Perceive            Perceive the state of your opponent.
+Underhand           Deliver a devastating rising stroke.
+Upset               Bring them down in a tangle of limbs.
+Hew                 Deliver precision strikes against your opponent's limbs.
+Pulverise           Pulp your opponent's limbs with crushing blows.
+Distract            Distract them with a deafening shout.
+Focus               Alter your technique.
+Discipline          Your technique is flawless.
+Retaliate           Strike back in defence.
+Deflect             Redirect incoming projectiles.
+Cleave              Rend your opponent's body in two.
+Skullcrush          Crush their skulls.
+Recover             A true warrior will die on his feet.
+Devastate           Destroy their limbs utterly.
+Brain               Put him out of his misery.
+Overwhelm           Dispatch them with a single catastrophic blow.
+Impale              Sink your blade into an opponent.
+Disembowel          Tear the entrails from a target.
+
+Sword and Shield Specialisation: 
+Rend                Rend the flesh of your foes.
+Raze                Remove the defences that would keep your weapons from your foe.
+Smash               Deliver a crushing blow with your shield.
+Combination         Link your blade and shield attacks into devastating combinations.
+Drive               Deny them of breath with a precise strike to the throat.
+Slice               Speed is the mark of a true master.
+Impale              Pin them to the ground with your blade.
+Concuss             Rattle their brain with a mighty blow.
+Trip                Send them sprawling.
+Anticipate          You see every blow that's coming.
+Club                A brutal display of power.
+Cleave              Rend your opponent's body in two.
+Dedication          Your dedication to victory can overcome all barriers.
+Ferocity            Channel the ferocity of battle.
+Strike              Unleash your ferocity against your foe.
+Guardbreak          Exploit holes in their guard.
+Disembowel          Tear the entrails from a target.
+
+Dual Cutting Specialisation: 
+Predict             Predict when your blows will damage their limbs.
+Raze                Attack the defences that would keep your weapons out.
+Duality             The ability to wield and use two weapons simultaneously.
+Lunge               A deep, piercing blow from an adjacent location.
+Impale              Sink your blade into an opponent.
+Razeslash           First penetrate his defences, then give him the sharp end.
+Undercut            Take them down to the ground.
+Cleave              Rend your opponent's body in two.
+Mastery             Through intense concentration, increase your blade mastery.
+Concuss             Rattle skulls with a brutal blow.
+Intimidate          Make them fear for their life.
+Disembowel          Tear the entrails from a target.
+
+Dual Blunt Specialisation: 
+Momentum            Strike them with ever greater power.
+Whirl               The most basic of blunt attacks.
+Fracture            Fracture the defences that would protect your opponent.
+Doublewhirl         Strike twice as fast.
+Sizeup              With the trained eye of a warrior.
+Predict             Predict when your blows will damage their limbs.
+Skullcrush          Crush their skulls.
+Discipline          Your form is flawless.
+Expend              Expend your momentum for crippling effects.
+Assault             Unleash a terrible assault against a helpless opponent.
+Furor               You have the high ground.
+Pulp                End their life in a single strike.
+
+
+       PREV |                                                   | NEXT
+       9.53 | Vodun                              Weatherweaving | 9.55

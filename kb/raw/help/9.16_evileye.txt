@@ -1,0 +1,51 @@
+9.16 Evileye
+
+       PREV |                                                   | NEXT
+       9.15 | Emulation                                  RIDING | 9.17
+
+Evileye is a skill that is perhaps related to the Curses skill used by the
+Shamans, albeit perhaps less powerful. With it, one may make eye contact with
+an opponent and give them the 'evil eye', imposing a wide variety of
+afflictions upon the opponent. At the high end of the ability, one learns the
+craft of giving multiple afflictions simultaneously.
+
+The syntax for all evil eye abilities, unless stated otherwise, is STARE
+<adventurer> <ability>.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Fear                Instill great fear in your target.
+Deaf                Dampen an opponent's hearing.
+Impatience          Inability to concentrate on focused tasks.
+Clumsy              Your victim will fumble about.
+Vertigo             A devastating fear of heights.
+Bleed               Curse your opponent with uncontrollable bleeding.
+Amnesia             Make your victim forget what he meant to do.
+Agoraphobia         Fear of open spaces.
+Deadeyes            Inflict multiple ailments simultaneously.
+Breach              Cut through an opponent's curseward.
+Dizzy               Causes problems when trying to move.
+Paralysis           Your victim's body shall betray them.
+Claustrophobia      Fear of being under cover.
+Paranoia            They are out to get you, believe me.
+Blind               Curse an opponent with blindness.
+Masochism           The love of your own pain.
+Asthma              Creates difficulty when breathing.
+Reckless            A dangerous disregard for personal well-being.
+Epilepsy            Disrupt the nervous system of your victim.
+Confusion           Befuddle the minds of your enemies.
+Peace               Fill your enemy's mind with thoughts of peace.
+Dementia            Distorts the victim's perceptions of the world.
+Sight               Restoring your sight.
+Sicken              Bring down disease upon them.
+Plague              Curse someone with the voyria affliction.
+Addiction           Creates a terrible addiction.
+Cowardice           Rob the courage from a victim.
+Stupid              Make a victim dumb as a rock.
+Manaleech           A terrible curse of the mind.
+Sensitivity         Cause your victim to become extremely sensitive to pain.
+Vomiting            Upset the stomach of your enemy.
+Sleep               Put an enemy to sleep, or remove his sleep defences.
+Anorexia            A terrible condition, preventing one from eating.
+Weariness           Weaken the body of your opponent.
+Truestare           Cast the evileye through magical shields.

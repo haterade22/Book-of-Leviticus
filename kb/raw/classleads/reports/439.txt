@@ -1,0 +1,16 @@
+# classlead show 439  (2026-12-17T05:39:14Z)
+Report #439
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Spiritlore     Ability     : Soulrend
+-------------------------------------------------------------------------------
+Problem:
+Soulrend is a slightly clunky skill to utilize for a number of reasons. The greatest of which is that the afflictions utilized are pretty easy to get rid of, you basically reset your affliction pressure every time, and it takes a significant amount of fashions for anything outside of soulscourge + imbibe.
+-------------------------------------------------------------------------------
+Solution #1:
+Remove the 90% mana threshold for non-affliction based soulrends. Allow the increased fashion count to start from 100% mana instead.
+Solution #2:
+Allow soulrend to invoke a small pool of afflictions. Perhaps the basic locking ones outside of slickness on invoke to allow for some pressure to be maintained.
+Solution #3:
+Increase the number of fashions given by soulrend.
+-------------------------------------------------------------------------------

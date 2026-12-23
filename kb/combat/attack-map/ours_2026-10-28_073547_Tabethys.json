@@ -1,0 +1,286 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 53
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Icewall",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_icewall_729.txt:1",
+      "row": 488
+     }
+    ],
+    "votes": {
+     "Magi": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 54,
+   "name": "Tabethys",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 16
+   },
+   "inferred": {
+    "class": "Priest|Sentinel",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Drag",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/skirmishing_drag_2129.txt:1",
+      "row": 799
+     }
+    ],
+    "votes": {
+     "Priest": 0.25,
+     "Sentinel": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 17,
+   "name": "Sinit",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Pathway",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Steep",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 2,
+  "MEDIUM": 0,
+  "UNKNOWN": 79,
+  "chat": 0,
+  "generic": 22
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-10-28_073547_Tabethys.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "97bd95102b87bbb608d7bee5db183bdcc6af5b4e",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 47,
+   "rows": [
+    105,
+    114,
+    120,
+    127,
+    149,
+    162
+   ]
+  },
+  {
+   "count": 10,
+   "rows": [
+    794,
+    805,
+    826,
+    834,
+    839,
+    862
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    86,
+    236,
+    348
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    303,
+    313,
+    320
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    500,
+    544,
+    606
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    827,
+    840,
+    880
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    65,
+    948
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    741,
+    912
+   ]
+  }
+ ],
+ "lines": [
+  [65, "Tabethys", "UNKNOWN", []],
+  [71, "Aegoth", "UNKNOWN", []],
+  [86, "Aegoth", "UNKNOWN", []],
+  [105, "Tabethys", "UNKNOWN", []],
+  [114, "Tabethys", "UNKNOWN", []],
+  [120, "Tabethys", "UNKNOWN", []],
+  [127, "Tabethys", "UNKNOWN", []],
+  [149, "Tabethys", "UNKNOWN", []],
+  [162, "Tabethys", "UNKNOWN", []],
+  [179, "Tabethys", "UNKNOWN", []],
+  [196, "Tabethys", "UNKNOWN", []],
+  [209, "Tabethys", "UNKNOWN", []],
+  [215, "Tabethys", "UNKNOWN", []],
+  [227, "Tabethys", "UNKNOWN", []],
+  [236, "Aegoth", "UNKNOWN", []],
+  [303, "Steep", "UNKNOWN", []],
+  [313, "Steep", "UNKNOWN", []],
+  [320, "Steep", "UNKNOWN", []],
+  [348, "Aegoth", "UNKNOWN", []],
+  [363, "Tabethys", "UNKNOWN", []],
+  [387, "Tabethys", "UNKNOWN", []],
+  [393, "Tabethys", "UNKNOWN", []],
+  [401, "Tabethys", "UNKNOWN", []],
+  [407, "Tabethys", "UNKNOWN", []],
+  [417, "Tabethys", "UNKNOWN", []],
+  [429, "Tabethys", "UNKNOWN", []],
+  [435, "Tabethys", "UNKNOWN", []],
+  [447, "Tabethys", "UNKNOWN", []],
+  [454, "Tabethys", "UNKNOWN", []],
+  [467, "Tabethys", "UNKNOWN", []],
+  [476, "Tabethys", "UNKNOWN", []],
+  [482, "Tabethys", "UNKNOWN", []],
+  [488, "Tabethys", "LOW", ["NAME Magi/Icewall"]],
+  [500, "Pathway", "UNKNOWN", []],
+  [504, "Tabethys", "UNKNOWN", []],
+  [510, "Tabethys", "UNKNOWN", []],
+  [529, "Tabethys", "UNKNOWN", []],
+  [544, "Pathway", "UNKNOWN", []],
+  [582, "Tabethys", "UNKNOWN", []],
+  [606, "Pathway", "UNKNOWN", []],
+  [618, "Tabethys", "UNKNOWN", []],
+  [625, "Tabethys", "UNKNOWN", []],
+  [632, "Tabethys", "UNKNOWN", []],
+  [638, "Tabethys", "UNKNOWN", []],
+  [648, "Tabethys", "UNKNOWN", []],
+  [654, "Tabethys", "UNKNOWN", []],
+  [665, "Tabethys", "UNKNOWN", []],
+  [671, "Tabethys", "UNKNOWN", []],
+  [741, "Tabethys", "UNKNOWN", []],
+  [743, "Tabethys", "UNKNOWN", []],
+  [751, "Tabethys", "UNKNOWN", []],
+  [761, "Tabethys", "UNKNOWN", []],
+  [769, "Tabethys", "UNKNOWN", []],
+  [779, "Tabethys", "UNKNOWN", []],
+  [785, "Tabethys", "UNKNOWN", []],
+  [791, "Tabethys", "UNKNOWN", []],
+  [794, "Sinit", "UNKNOWN", []],
+  [799, "Sinit", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [805, "Sinit", "UNKNOWN", []],
+  [826, "Sinit", "UNKNOWN", []],
+  [827, "Sinit", "UNKNOWN", []],
+  [834, "Sinit", "UNKNOWN", []],
+  [839, "Sinit", "UNKNOWN", []],
+  [840, "Sinit", "UNKNOWN", []],
+  [862, "Sinit", "UNKNOWN", []],
+  [879, "Sinit", "UNKNOWN", []],
+  [880, "Sinit", "UNKNOWN", []],
+  [887, "Sinit", "UNKNOWN", []],
+  [892, "Tabethys", "UNKNOWN", []],
+  [896, "Sinit", "UNKNOWN", []],
+  [905, "Sinit", "UNKNOWN", []],
+  [912, "Tabethys", "UNKNOWN", []],
+  [914, "Tabethys", "UNKNOWN", []],
+  [920, "Tabethys", "UNKNOWN", []],
+  [926, "Tabethys", "UNKNOWN", []],
+  [930, "Tabethys", "UNKNOWN", []],
+  [937, "Tabethys", "UNKNOWN", []],
+  [948, "Tabethys", "UNKNOWN", []],
+  [956, "Sinit", "UNKNOWN", []],
+  [988, "Sinit", "UNKNOWN", []],
+  [996, "Sinit", "UNKNOWN", []]
+ ]
+}

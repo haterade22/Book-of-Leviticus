@@ -1,0 +1,34 @@
+5.12 Recovery of Health, Mana, Endurance, and Willpower
+
+       PREV |                                                   | NEXT
+       5.11 | BREATHING                                  WARCRY | 5.13
+
+(See also: HELP REGEN, HELP HEAL)
+
+There is one basic way to recover health and one to recover mana. There are
+many other methods which you must discover for yourself. You will find some
+of them in HELP HEAL.
+
+To recover health: SLEEP          (also recovers endurance)
+To recover mana:   MEDITATE       (also recovers willpower)
+
+SLEEP: By typing SLEEP, you can put yourself to sleep. While asleep, you
+will be unable to perform most actions, but will slowly recover health and
+endurance. WAKE will wake you back up again. One major drawback to being
+asleep is that some abilities will do more damage to you.
+
+MEDITATE: By typing MEDITATE or MED, you can begin to meditate in order to
+recover your mana and willpower. While meditating, typing most commands will
+cause you to cease meditating. However, while meditating, a few abilities will
+do more damage to you than normal.
+
+
+Other Things
+------------
+For Endurance, the Sentinel's campfire, Druid's/Sylvan's Grove Rain, or
+even the Priest's endurance blessing may be of interest. There are other
+possibilities as well!
+
+
+
+(See also: HELP REGEN, HELP HEAL)

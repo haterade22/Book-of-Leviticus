@@ -1,0 +1,16 @@
+# classlead show 435  (2026-12-17T05:39:12Z)
+Report #435
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Pestilence     Ability     : Flushings
+-------------------------------------------------------------------------------
+Problem:
+There currently exists an anti-synergy between Flushings and Haemophilia. Flushings increases bleeds on ferrum eat, but the ferrum eat either catches flushings (preventing this bleed effect) or catches haemophilia (meaning the bleed it triggers is instantly clotted). If ferrum is further buffered with addiction, Pariah has no way of discerning bleed level, so too much ambiguity is added to its scourge kill path. The proposed solution seeks to leverage the flushings effect as a secondary method for Pariah to push towards the bleed threshold of a scourge kill while maintaining its current requirement of maintaining a key affliction over time.
+-------------------------------------------------------------------------------
+Solution #1:
+Swap the herb cure and triggering effect between flushings and rebbies. Flushings would become an aurum/kelp cure which causes bleeds upon a non-flushings aurum/kelp eat occurring. Rebbies would become a ginseng/ferrum cure with a 1p (previously 3p before the recent change) cure message when cured. For clarity: this is not a buff to haemophilia tracking--it is equally trackable as it was before. This just lets the flushings affliction effect actually see the light of day, as presently it will not stack bleed and haemophilia in any reasonable 1v1.
+Solution #2:
+Swap the flushings and rebbies cure only. So flushings still confirms its line on ferrum eat, but rebbies also has its confirm line on being cleared as a ferrum cure. This double dips on plague cure lines that intentionally were spread out across herbs and is a worse solution, but I wanted to propose it all the same. Solution 1 is preferred.
+Solution #3:
+Move flushings out of a ginseng cure to goldenseal or kelp, alongside its bleed effect moving to the new cure, but leave all the other plagues intact. Again not the best solution, as this double- or triple-dips in the same cure for multiple plagues respectively, and leaves haemophilia unbuffered by plagues.
+-------------------------------------------------------------------------------

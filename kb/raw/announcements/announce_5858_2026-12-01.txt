@@ -1,0 +1,103 @@
+# Source: the game's news board announce, post 5858, public API https://api.achaea.com/news/announce/5858.json (fetched 2026-12-15).
+# From: Ictinus, the Architect | To: Everyone | Posted: 2026-12-01 00:01 UTC | Subject: December in Achaea!
+# Below the blank line: the message field, unedited.
+
+December has arrived and what a month we have in store!
+
+First things first: Ironbeard's shenanigans have once again gotten out of control and that means we will be bringing back the IRE-wide cross game festive event this year with a slew of new presents, new rewards for sending gifts, a new honours line, and of course the return of Flintbeard and his boozy, renown-heavy boss battle! See HELP LOGOSMAS for details and look out for my next post to come!
+
+Mid month we will be unveiling the much-anticipated Mnemosyne Season 3! This is a large and ambitious update with some major changes, more content to conquer, and an entirely new boon archetype with some very cool things attached!
+
+Not to be outdone, Makesh will also be hawking his wares as usual as the month goes on, and we will also be wrangling Ironbeard back home to Achaea to begin his rounds once Merrywick opens up too!
+
+Meanwhile, stockings have returned to www.achaea.com/credits featuring the new Fallenelders talisman set (see below or HELP FALLENELDERS TALISMANS)!
+
+While there is no bonus for Iron Elite owners with stocking purchases, credits are also on sale at www.achaea.com/credits offering a 30% bonus on the purchase, that's 40% if you have Iron Elite!
+
+Stockings can also be opened for Logosmas talismans (OPEN STOCKING LOGOSMAS) if preferred!
+
+See HELP STOCKINGS for all stocking-related commands and to see a complete list of prizes and minimum stocking values!
+
+Every 150 stockings opened will trigger a bonus stocking in the next 50 to be opened, awarding massively increased prizes!
+
+ADDITIONALLY! For every 5 stockings of each type you purchase, you'll receive either a gold or platinum stocking of that tier! So if you purchase 5 fancy stockings, you'll get a gold (or platinum) fancy stocking. Gold and platinum stockings are special and fill up only on Christmas and New Year's Day, respectively!
+
+LAST BUT NOT LEAST! Stockings will also award raffle tickets when opened. Higher tier stockings award more tickets and gold/platinum stockings give double tickets.
+
+On January 6th (to give you all time to open your golds and platinums), ONE lucky winner of this raffle will take the grand prize of some CHENUBIAN WINGS!
+
+You can also earn a raffle ticket every day by capping renown throughout December, and of course, capping renown 7 times will also award a stocking!
+
+All previously hung stockings have been returned to their original owner's inventories, and can be hung fresh for yourselves or new recipients!
+
+And now presenting the Fallenelders talisman set...
+
+A smoke-filled hourglass (TALISMAN INFO AEON)
+	- Valued at 50 credits.
+	- Themed for the God of Time, this hourglass will grant access to MEMORY commands without requiring you to be at Uphimmin's Crown.
+
+A spool of living mana (TALISMAN INFO AEYR)
+	- Valued at 400 credits.
+	- Themed for the God of Magic, this spool will cause your critical hits on denizens to restore 2% of your mana.
+
+A black diamond (TALISMAN INFO AGATHEIS)
+	- Valued at 75 credits
+	- Themed for the God of the Elements, this consumable diamond can be CRACKed ten times to summon a random elemental.
+	- Defeating this elemental will award 100 renown and significantly increased experience.
+	- The diamond can also be interacted with for some ambient effects and lore!
+
+A coral gauntlet (TALISMAN INFO CASPIAN)
+	- Valued at 200 credits
+	- Themed for the Elder God of the Oceans, this gauntlet will cause any ferry journeys you undertake to be completed instantly.
+	- You must BUY PASSAGE as normal, but the journey will be instant.
+	- This has a 15 minute cooldown.
+
+A set of silver scales (TALISMAN INFO DAEDALUS)
+	- Valued at 500 credits
+	- Themed for the God of Balance, these scales will allow you to BALANCE them to set both your endurance and willpower to the average of the two.
+	- This has a 24 hour cooldown.
+
+A crumpled map (TALISMAN INFO KHALAS)
+	- Valued at 1200 credits
+	- Themed for the Wanderer, UNFURLing this map will create a universe map in the location.
+	- This has identical limitations and restrictions to other universe methods, and any changes to universe will also apply to this item going forward.
+	- Also contains an additional exit to... Tomacula, where else?
+	- This item has a 1 hour cooldown.
+
+A Lupine hunting horn (TALISMAN INFO LUPUS)
+	- Valued at 1000 credits
+	- Themed for the Wild God of the Beasts, BLOWing this horn AT a specific denizen (BLOW HORN AT UNDEAD for example) will cause any group you lead to deal 5% more damage against that mob type.
+	- The denizen must be present in the location and have a valid type.
+	- This does apply to the user, but only while leading a group.
+	- Lasts 30 minutes.
+	- This item has a 1 hour cooldown.
+
+A ceremonial blade of the Magistrar (TALISMAN INFO MATSUHAMA)
+	- Valued at 250 credits
+	- Themed for the God of Combat and Eternal Warrior, when defeating another player in single combat, this blade will leave behind a blood spatter in the location as a mark of your supreme prowess.
+	- This will linger for one Achaean month and identify you as the victor in battle against your foe.
+
+A gavel of the First Judge (TALISMAN INFO MIRAMAR)
+	- Valued at 350 credits
+	- Themed for the Goddess of Justice, POINTing this gavel at yourself or another player will reveal all adventurers who have declared you or them an enemy.
+
+A faceless coin (TALISMAN INFO RACLAWICE)
+	- Valued at 1600 credits
+	- Themed for the Goddess of Rogues and Wanderers, this coin can be FLIPped to elicit two possible effects.
+	- Requires you to be in a location suitable for gossip (i.e a tavern or similar).
+	- Heads will reveal the Crown of Yggdrasil and grant a 10% xp bonus for 1 hour.
+	- Tails will reveal the Root of the Underworld and grant a 2% critical hit bonus for 1 hour.
+	- The coin has a 2% chance to land on its edge and give both effects for 1 hour.
+	- These bonuses DO stack with other similar effects.
+	- This item has a 24 hour cooldown.
+
+A desiccated willow branch (TALISMAN INFO THOTH)
+	- Valued at 800 credits
+	- Themed for the Endbringer, when you slay another adventurer, the solemn power of Death will render their soul mute until they return to life.
+	- This functions similarly to telepathy isolation.
+	- There is a 5 minute cooldown between procs of this effect.
+
+Enjoy!
+
+
+Penned by My hand on the 25th of Phaestian, in the year 1020 AF.

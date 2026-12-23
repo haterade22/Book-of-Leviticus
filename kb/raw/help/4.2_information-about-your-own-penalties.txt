@@ -1,0 +1,22 @@
+4.2 Information about your own penalties
+
+       PREV | SHOW - to see just                                | NEXT
+        4.1 | about anything about yo      THE DEFENCES COMMAND | 4.3
+
+
+(See also: HELP CALENDAR)
+
+To see your own penalties, just use the command:
+
+  PENALTIES
+
+This will show you what sort of penalties you are under, such as having the
+ability to give a title taken away, or being unable to shout, or being in the
+form of a shrub or maggot, and so forth.
+
+The duration is given in Achaean units - Achaean days, Achaean months, and
+Achaean years, with a brief note of equivalency as well for those of you
+unwilling or unable to review such scrolls as HELP CALENDAR.
+
+
+(See also: HELP CALENDAR)

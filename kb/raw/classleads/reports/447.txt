@@ -1,0 +1,19 @@
+# classlead show 447  (2026-12-17T05:39:20Z)
+Report #447
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Spiritlore     Ability     : Kosuira
+-------------------------------------------------------------------------------
+Problem:
+Kosuira giving frozen ground is an agnostic room hinder that hurts yourself as much as the enemy.
+-------------------------------------------------------------------------------
+Solution #1:
+make the attune effect of Kosuira give the shaman immunity to frozen ground specifically created by the shaman.
+Solution #2:
+replace kosuira bind with an effect that stops flying in room for a duration.
+Solution #3:
+enhance the frozen ground to hinder the opponent more than the caster for kosuira specific frozen ground.
+-------------------------------------------------------------------------------
+Decision:
+Attune kosuira to make the shaman immune to frozen ground (all, not just their own). Fine with this given opportunity cost here
+-------------------------------------------------------------------------------

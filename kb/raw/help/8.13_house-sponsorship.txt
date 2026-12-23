@@ -1,0 +1,16 @@
+8.13 House Sponsorship
+
+       PREV | House tells and House          Promotion within a | NEXT
+       8.12 | channels                                    House | 8.14
+
+
+(See also HOUSE AUTHORITY)
+
+House members with the proper authority may HOUSE SPONSOR other members who are
+not yet House Rank 3 (HR3). To see if you have the authority to do this or not,
+simply use HOUSE AUTHORITY and look for the SPONSOR authority.
+
+The immediate result of HOUSE SPONSOR <person> is to move that person directly
+to house rank 3. Only one sponsor is needed.
+
+(See also HOUSE AUTHORITY)

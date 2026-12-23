@@ -1,0 +1,37 @@
+# ab shadowmancy  (2026-12-17T12:51:47Z)
+Abilities in Shadowmancy:
+-------------------------------------------------------------------------------
+Enshroud             Cloak your location in blackest night.
+Manifest             Forge weapons from the shadows that surround you.
+Cull                 Your foes are wheat before the storm.
+Intone               The shadows are your voice and more.
+Cloak                The cloak of power from ancient lore.
+Ascend               Take to the sky upon a surge of shadows.
+Disperse             Melt away into the darkness.
+Strike               You shall not suffer obstructions.
+Phylactery           A prison for the fallen.
+Atrophy              The strength just slips away.
+Instill              The might of the Overlords directed through your weapon.
+Degeneration         Attack their physical capability.
+Envenom              Coat a weapon in venoms.
+Convey               Good help is hard to find.
+Reap                 Your onslaught shall claim them all.
+Depression           Turn their focus inward.
+Vortex               Bring the fight to you.
+Retribution          There shall be no salvation.
+Sever                A minor mercy.
+Step                 None are beyond your reach.
+Preeminence          The shadows tell you all.
+Madness              Insanity is a torture all its own.
+Consume              They shall sustain you.
+Redeem               Grant respite to a former foe.
+Contemplation        Perceive the state of another's mental strength.
+Attune               Minor alterations can have major repercussions.
+Leach                Their weakness is your strength.
+Veil                 Cloak your movements to the paramount degree.
+Mutilate             Beyond all recognition.
+Extinguish           The shadows are your dominion.
+Assimilate           You will take it all.
+Dictate              Death is but a word away.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.

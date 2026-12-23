@@ -1,0 +1,18 @@
+# classlead show 476  (2026-12-17T05:39:39Z)
+Report #476
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved in Principle
+Skill       : Shadowmancy    Ability     : Assimilate
+-------------------------------------------------------------------------------
+Problem:
+Two problems, one solution. Problem one: the aeonics class can't really make use of aeon in duels. Problem two: assimilate speed encourages uninteractive play similar to occultist feed. The target wants to just leave, and the DW uses balance and a shadow for nothing because they can't kill someone who is just running away. Assimilate strength and years are less obviously impactful so they don't really have the same problem. Strength only affects reap/cull so you still need to eat magnesium for standing, moving and razing shields. Years is good but hard to quantify, and given how many ways we have to manage age now I don't think it's a lynchpin for anything.
+-------------------------------------------------------------------------------
+Solution #1:
+Remove the balance cost on assimilate, possibly reduce the duration for strength/years. Rework speed into a balanceless speed strip, so you can combo it with a reap. This would still have the speed strip delay so there is time to react. Possibly even extra delay so you can't aeon immediately on balance return and the target has a bigger window to shield. Since it requires getting a shadow AND stacking affs and is countered by a single shield, I think this is a fair compromise and it's a lot easier to counterplay than jester bomb/aeon or occie truename
+Solution #2:
+If aeon idea is rejected because it is too cool and thematic, then maybe just reduce the duration of all assimilates to 10s (speed) and 15s (years/strength) and make it balance-free to activate. That mitigates one of the stated problems at least
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Something like solution 2, comments welcome. We won't be tying shadowmancy directly with aeonics for lore reasons. What about loop, you ask? Loop is aeonics and its fine for aeonics to enhance shadowmancy
+-------------------------------------------------------------------------------

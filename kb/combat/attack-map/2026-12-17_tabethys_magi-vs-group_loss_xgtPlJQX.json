@@ -1,0 +1,261 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Pariah",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Scourge",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/pestilence_scourge_2894.txt:1",
+      "row": 62
+     }
+    ],
+    "votes": {
+     "Druid": 0.17,
+     "Pariah": 0.67,
+     "Sentinel": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 8,
+   "name": "Gavai",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 2,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Depthswalker",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/009_Depthswalker_Class_Grab.lua:37",
+      "row": 195
+     },
+     {
+      "ability": "Hunger",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/anathema_hunger_3061.txt:1",
+      "row": 99
+     }
+    ],
+    "votes": {
+     "Depthswalker": 4.25,
+     "Unnamable": 0.75
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 6,
+   "name": "Desitru",
+   "on_us": 2
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 2,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:41",
+      "row": 50
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:39",
+      "row": 52
+     }
+    ],
+    "votes": {
+     "Apostate": 0.12,
+     "Blademaster": 0.12,
+     "Monk": 0.12,
+     "Serpent": 4.0,
+     "Unnamable": 0.12
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 4,
+   "name": "Dunn",
+   "on_us": 2
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Druid|Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Barrier",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/groves_barrier_456.txt:1",
+      "row": 9
+     }
+    ],
+    "votes": {
+     "Druid": 0.33,
+     "Monk": 0.33,
+     "Sylvan": 0.33
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Agathon",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Flay",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/subterfuge_flay_1213.txt:1",
+      "row": 63
+     }
+    ],
+    "votes": {
+     "Dragon": 0.17,
+     "Druid": 0.17,
+     "Serpent": 0.5,
+     "Sylvan": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 3,
+   "name": "Mizik",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 9,
+  "MEDIUM": 4,
+  "UNKNOWN": 11,
+  "chat": 0,
+  "generic": 38
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-group_loss_xgtPlJQX.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Desitru",
+ "sha1": "2304e157ff91c8d2abcede1d0a6b3f37caf8b3ad",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 3,
+   "rows": [
+    61,
+    144,
+    269
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    15
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    91
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    148
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    150
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    194
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    199
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    244
+   ]
+  }
+ ],
+ "lines": [
+  [9, "Agathon", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [15, "Mizik", "UNKNOWN", []],
+  [33, "Mizik", "LOW", ["NAME Druid+Sylvan/Shake", "NAME Dragon/Stream"]],
+  [50, "Dunn", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [52, "Dunn", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [61, "Gavai", "UNKNOWN", []],
+  [62, "Gavai", "LOW", ["NAME Pariah/Scourge"]],
+  [63, "Mizik", "LOW", ["NAME Serpent/Flay"]],
+  [64, "Gavai", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [88, "Desitru", "LOW", ["NAME Unnamable/Hunger"]],
+  [91, "Desitru", "UNKNOWN", []],
+  [99, "Desitru", "LOW", ["NAME Unnamable/Hunger", "NAME Depthswalker/Phylactery"]],
+  [117, "Agathon", "LOW", ["NAME Druid+Sylvan/Barrier", "NAME Monk/Barrier"]],
+  [144, "Gavai", "UNKNOWN", []],
+  [148, "Gavai", "UNKNOWN", []],
+  [150, "Gavai", "UNKNOWN", []],
+  [194, "Desitru", "UNKNOWN", []],
+  [195, "Desitru", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [199, "Agathon", "UNKNOWN", []],
+  [244, "Dunn", "UNKNOWN", []],
+  [247, "Desitru", "MEDIUM", ["CAPTURED Depthswalker/(class signature)", "CAPTURED Depthswalker/Watch"]],
+  [260, "Gavai", "UNKNOWN", []],
+  [266, "Dunn", "LOW", ["NAME Unnamable/Scream", "NAME Apostate/Sight", "NAME Monk/Sight"]],
+  [269, "Gavai", "UNKNOWN", []]
+ ]
+}

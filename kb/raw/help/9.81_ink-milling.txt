@@ -1,0 +1,39 @@
+9.81 Ink Milling
+
+       PREV |                                                   | NEXT
+       9.80 | Harvesting                               Remedies | 9.82
+
+This trade skill allows you to create your own inks and pigments as well as
+increase the speed of inking tattoos, create custom-dyed letters and posters,
+create warpaint, and more!
+
+Inkmilling requires a mill, and various reagents. For example, if one was to
+mill for a red ink, the reagents are one red reagent and one common reagent.
+You would put a piece of red clay (or a sliver of red chitin), and a fish
+scale into your mill and MILL FOR RED.
+
+Mills are available for purchase from various player-owned shops, as well as
+from Jingo in Delos.
+
+To begin your journey as a craftsman, seek out Amarisse at the Delosian
+Crafters Union in Delos. Once there, ASK AMARISSE GAIN <trade skill>.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Milling             Mill reagents to create inks or pigments.
+Reagents            Knowledge of the common ingredients.
+Redink              Create a red ink.
+Fluidity            Mastery of inkmilling increases tattooing speed.
+Blueink             Create a blue ink.
+Dyeing              Ability to dye white letters with inks.
+Yellowink           Create a yellow ink.
+Warpaint            Create warpaints for people to wear.
+Supplies            Supplies for the Artists amongst us.
+Greenink            Create a green ink.
+Calligraphy         Further mastery of inkmilling increases tattooing speed.
+Purpleink           Create a purple ink.
+Poster              Posters that can be hung in rooms like graffiti.
+Goldink             Create a gold ink.
+Mastery             Expert milling techniques can produce an extra ink.
+Blackink            Create a black ink.
+Potency             Absolute mastery of inkmilling gives tattoos more charges.

@@ -1,0 +1,18 @@
+# classlead show 465  (2026-12-17T05:39:32Z)
+Report #465
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : -1
+Skill       : Tattoos        Ability     : Talon
+-------------------------------------------------------------------------------
+Problem:
+The talon tattoo needs an upgrade. It only pulls people out of houses, and the target can avoid it just by stepping out of the dwelling during the long delay. Meanwhile, househalls and temples are basically untouchable. People can sit in them mindless, safe from everything, and can also sit there watching deathsights and reporting what they see. It's the same problem as a serpent phased on their own ship who can't be bribed off- someone completely out of reach while still taking part. No place in the game should let someone stay that safe while still playing a role in the fight.
+-------------------------------------------------------------------------------
+Solution #1:
+Rework or replace the talon tattoo to let users enter into househalls and temples if the other player is under aggression. The tattoo would keep its normal delay, so the target would have to leave the temple or househall to avoid it. No place stays completely untouchable for someone actively watching and reporting. Not even a ship with a serpent phased on it.
+Solution #2:
+Rework the talon so it can pull targets out of househalls and temples, sort of like bribe should do to a phased serpent on a ship, am I right. And give it more than one charge or a cheaper ink cost. It stays a slow, deliberate tool, but finally reaches the places people use to hide.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+We're already planning to make talon work on temples, it was just coming post congregations. Stay tuned on that
+-------------------------------------------------------------------------------

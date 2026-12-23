@@ -1,0 +1,14 @@
+# classlead show 482  (2026-12-17T05:39:43Z)
+Report #482
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Venom          Ability     : Fratricide
+-------------------------------------------------------------------------------
+Problem:
+Fratricide can relapse an impulse before 2.5s. This means on a mental/slike bite, a target can focus the mental and relapse it back before they get focus balance back, perpetuating the vortex that is a Serpent softlock.
+-------------------------------------------------------------------------------
+Solution #1:
+Set minimum timer for fratricide relapse to 3s after delivery.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------

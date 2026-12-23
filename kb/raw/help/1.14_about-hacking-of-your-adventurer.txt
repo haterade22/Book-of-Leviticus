@@ -1,0 +1,40 @@
+1.14 About hacking of your adventurer
+
+       PREV | Failed attempts to log             New Adventurer | NEXT
+       1.13 | on                                   Introduction | 1.15
+
+(see also: HELP PASSWORD)
+
+By hacking, we mean when someone steals, guesses, or otherwise obtains access to your adventurer's password or account. This is unlikely.
+
+
+Failed Login Attempts
+---------------------
+The message you get about failed login attempts is not always a sign of hacking: sometimes it's just someone curious, perhaps to see if a name is being used, or even may have mistyped the name. Nearly every adventurer sees this message a few times, and it is usually nothing to worry about.
+
+In any event, when you see the message about failed login attempts, please don't immediately ISSUE! Just make sure your password is secure. See below for suggestions on how to help with that.
+ 
+
+Password Security
+-----------------
+The security of your accounts for all of your adventurers is your concern and your sole responsibility. You choose the password, and it is your job to protect it! We don't want you to be hacked or lose your character, so here are a few ways to reduce the risk of hacking and protect your passwords.
+
+
+1) Never tell your password to anyone.
+
+2) Don't write your password down where anybody else can find it.
+
+3) Use a password that is difficult to guess. Use letters, numbers, AND special characters. Don't just use a name or common words.
+   Good: this:is?agood1
+   Bad:  johndavis
+
+4) Don't have your mud/telnet client save your adventurer's password if there is ANY chance that someone else might use your machine.
+
+5) Make sure that your registration on the adventurer is accurate. If there is ever a problem with your account, you must be able to verify your identity. The only way to identify yourself is to provide your real-world name, birthdate, and email address, along with your adventurer name. If you can't do that, then we won't be sure that you are the rightful owner of the adventurer.
+
+6) In cases where failed login attempts happen more than a few times, you may wish to email your complete, proper registration information to support@achaea.com, who can record it separately in case of a successful hack, and can record the internet addressing information of the failed login attempts.
+
+(see also: HELP PASSWORD)
+
+       PREV | Failed attempts to log             New Adventurer | NEXT
+       1.13 | on                                   Introduction | 1.15

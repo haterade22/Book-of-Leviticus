@@ -1,0 +1,38 @@
+{
+  "about": "The copy in git of the PreToolUse block that the start folder's .claude/settings.json holds (C:/Users/<user>/source/repos/Achaea/.claude/settings.json). tools/check_processes.py row `hook-python-stdin` compares the two each day. The guard runs the hook only when its file exists; a missing file exits 0 and writes an `error` run line, so a lost file never blocks every shell call. The `Stop` block (tools/hook_number_labels.py, no matcher) works the same way: same guard, run lines in hook-number-labels.jsonl. The second PreToolUse entry (tools/hook_delete_guard.py, control delete-guard) is installed in REPORT mode: it reports a recursive delete of shared work in the record and never blocks (MODE in the file; the rule for switching to block is in its docstring). Change both together.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "C:/Python314/python.exe -B -c \"import os,runpy,json,time;p='C:/Users/<user>/source/repos/Achaea/LEVI-Achaea/tools/hook_python_stdin.py';d='C:/Users/<user>/source/repos/Achaea/.wades/repeats';os.path.exists(p) and runpy.run_path(p,run_name='__main__');os.makedirs(d,exist_ok=True);open(d+'/hook-missing.jsonl','a').write(json.dumps({'kind':'run','id':'r-missing-%d'%time.time_ns(),'time':time.strftime('%Y-%m-%dT%H:%M:%S'),'session':'unknown','control':'python-stdin','result':'error','detail':'hook file missing: '+p})+chr(10))\"",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "C:/Python314/python.exe -B -c \"import os,runpy,json,time;p='C:/Users/<user>/source/repos/Achaea/LEVI-Achaea/tools/hook_delete_guard.py';d='C:/Users/<user>/source/repos/Achaea/.wades/repeats';os.path.exists(p) and runpy.run_path(p,run_name='__main__');os.makedirs(d,exist_ok=True);open(d+'/hook-missing.jsonl','a').write(json.dumps({'kind':'run','id':'r-missing-%d'%time.time_ns(),'time':time.strftime('%Y-%m-%dT%H:%M:%S'),'session':'unknown','control':'delete-guard','result':'error','detail':'hook file missing: '+p})+chr(10))\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "C:/Python314/python.exe -B -c \"import os,runpy,json,time;p='C:/Users/<user>/source/repos/Achaea/LEVI-Achaea/tools/hook_number_labels.py';d='C:/Users/<user>/source/repos/Achaea/.wades/repeats';os.path.exists(p) and runpy.run_path(p,run_name='__main__');os.makedirs(d,exist_ok=True);open(d+'/hook-number-labels.jsonl','a').write(json.dumps({'kind':'run','id':'r-missing-%d'%time.time_ns(),'time':time.strftime('%Y-%m-%dT%H:%M:%S'),'session':'unknown','control':'number-labels','result':'error','detail':'hook file missing: '+p})+chr(10))\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

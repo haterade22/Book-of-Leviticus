@@ -1,0 +1,14 @@
+# classlead show 445  (2026-12-17T05:39:18Z)
+Report #445
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Weatherweaving Ability     : Aerial
+-------------------------------------------------------------------------------
+Problem:
+When you are following someone who flies, if your only means of flying is the aerial ability, you will not follow them. This is annoying. There are several different outcomes: the leader may have a flying carpet artifact to bring you along with them; you may cast aerial and refollow, which takes a few extra seconds and requires a skill floor from both the leader (to wait to reform the group) and the follower; if the skill floor isn't met, the group will get broken up. I contend that the skill floor is low enough and the workaround non-costly enough (a few seconds) that this does not justify the annoyance. Even without this factor, flying carpets will still be significantly useful artifacts for leaders due to the many other classes that don't have any access to flight at all without other investment. (I assume everything here also applies to elementalism aerial, and may also apply to the Depthswalker flight ability.)
+-------------------------------------------------------------------------------
+Solution #1:
+Allow following through flight if your only means of flying is the aerial ability. Check that channels are open, sure, and even impose a mana cost, sure, but don't make me do the oops-need-to-fly-and-refollow dance.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------

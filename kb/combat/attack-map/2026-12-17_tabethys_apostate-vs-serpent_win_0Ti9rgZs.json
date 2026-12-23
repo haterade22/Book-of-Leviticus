@@ -1,0 +1,456 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Serpent",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 41,
+    "MEDIUM": 50,
+    "UNKNOWN": 57
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:45",
+      "row": 1951
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:41",
+      "row": 2243
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:39",
+      "row": 2245
+     }
+    ],
+    "votes": {
+     "Blademaster": 3.0,
+     "Depthswalker": 1.25,
+     "Druid": 5.0,
+     "Pariah": 4.5,
+     "Sentinel": 4.83,
+     "Serpent": 100.0
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 148,
+   "name": "Kalys",
+   "on_us": 68
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 26
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 26,
+   "name": "Along",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 5,
+   "name": "Amid",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 4,
+   "name": "Outside",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "Desert",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Hranth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 1,
+   "name": "Lasyll",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 41,
+  "MEDIUM": 50,
+  "UNKNOWN": 98,
+  "chat": 0,
+  "generic": 295
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_apostate-vs-serpent_win_0Ti9rgZs.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Kalys",
+ "sha1": "5d0bfac3eb6fa020d065e0fa3b34d5c6fb7b96de",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 26,
+   "rows": [
+    3568,
+    3607,
+    3670,
+    4272,
+    4782,
+    6122
+   ]
+  },
+  {
+   "count": 18,
+   "rows": [
+    3486,
+    3866,
+    4040,
+    4204,
+    4600,
+    5584
+   ]
+  },
+  {
+   "count": 18,
+   "rows": [
+    3555,
+    3893,
+    4080,
+    4180,
+    4491,
+    4530
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    4384,
+    6893,
+    7018,
+    10278,
+    11198
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    5212,
+    5232,
+    5254,
+    5281,
+    5307
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    1417,
+    1712,
+    3292,
+    5385
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    1896,
+    2659,
+    3830,
+    8996
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    2808,
+    7481,
+    10652
+   ]
+  }
+ ],
+ "lines": [
+  [1417, "Outside", "UNKNOWN", []],
+  [1625, "Hranth", "UNKNOWN", []],
+  [1712, "Outside", "UNKNOWN", []],
+  [1821, "Kalys", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze"]],
+  [1896, "Kalys", "UNKNOWN", []],
+  [1951, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2208, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [2243, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2245, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2271, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2273, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2416, "Kalys", "LOW", ["NAME Blademaster/Shoulder"]],
+  [2522, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2524, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2554, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2556, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2602, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [2605, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2659, "Kalys", "UNKNOWN", []],
+  [2661, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [2713, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [2742, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [2808, "Kalys", "UNKNOWN", []],
+  [2853, "Kalys", "UNKNOWN", []],
+  [2856, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [2887, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2889, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2914, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [2916, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [3292, "Outside", "UNKNOWN", []],
+  [3337, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [3486, "Kalys", "UNKNOWN", []],
+  [3555, "Kalys", "UNKNOWN", []],
+  [3556, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [3559, "Kalys", "LOW", ["NAME Blademaster/Shoulder"]],
+  [3568, "Along", "UNKNOWN", []],
+  [3607, "Along", "UNKNOWN", []],
+  [3670, "Along", "UNKNOWN", []],
+  [3691, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [3693, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [3736, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [3814, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [3830, "Kalys", "UNKNOWN", []],
+  [3833, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [3866, "Kalys", "UNKNOWN", []],
+  [3893, "Kalys", "UNKNOWN", []],
+  [3894, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4034, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [4040, "Kalys", "UNKNOWN", []],
+  [4080, "Kalys", "UNKNOWN", []],
+  [4081, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4180, "Kalys", "UNKNOWN", []],
+  [4181, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4204, "Kalys", "UNKNOWN", []],
+  [4272, "Along", "UNKNOWN", []],
+  [4334, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [4337, "Kalys", "LOW", ["NAME Blademaster/Shoulder"]],
+  [4384, "Kalys", "UNKNOWN", []],
+  [4441, "Kalys", "LOW", ["NAME Apostate/Lifevision", "NAME Pariah/Scourge", "NAME Bard/Thoth"]],
+  [4455, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4491, "Kalys", "UNKNOWN", []],
+  [4492, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4530, "Kalys", "UNKNOWN", []],
+  [4531, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4600, "Kalys", "UNKNOWN", []],
+  [4673, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4675, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4782, "Along", "UNKNOWN", []],
+  [5154, "Desert", "UNKNOWN", []],
+  [5171, "Desert", "UNKNOWN", []],
+  [5189, "Desert", "UNKNOWN", []],
+  [5212, "Amid", "UNKNOWN", []],
+  [5232, "Amid", "UNKNOWN", []],
+  [5254, "Amid", "UNKNOWN", []],
+  [5281, "Amid", "UNKNOWN", []],
+  [5307, "Amid", "UNKNOWN", []],
+  [5385, "Outside", "UNKNOWN", []],
+  [5480, "Hranth", "UNKNOWN", []],
+  [5490, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [5576, "Kalys", "UNKNOWN", []],
+  [5579, "Kalys", "UNKNOWN", []],
+  [5580, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [5584, "Kalys", "UNKNOWN", []],
+  [5757, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [5834, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [5873, "Kalys", "UNKNOWN", []],
+  [6122, "Along", "UNKNOWN", []],
+  [6140, "Along", "UNKNOWN", []],
+  [6152, "Kalys", "LOW", ["NAME Druid+Sentinel/View"]],
+  [6181, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [6217, "Kalys", "UNKNOWN", []],
+  [6218, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [6251, "Kalys", "UNKNOWN", []],
+  [6320, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [6363, "Kalys", "UNKNOWN", []],
+  [6364, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [6415, "Along", "UNKNOWN", []],
+  [6457, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [6538, "Kalys", "LOW", ["NAME Apostate/Lifevision", "NAME Pariah/Scourge", "NAME Bard/Thoth"]],
+  [6638, "Along", "UNKNOWN", []],
+  [6694, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [6748, "Kalys", "UNKNOWN", []],
+  [6774, "Kalys", "LOW", ["NAME Depthswalker/Disperse", "NAME Dragon/Stream"]],
+  [6801, "Kalys", "UNKNOWN", []],
+  [6802, "Kalys", "UNKNOWN", []],
+  [6840, "Kalys", "UNKNOWN", []],
+  [6841, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [6893, "Kalys", "UNKNOWN", []],
+  [6945, "Kalys", "LOW", ["NAME Depthswalker/Step"]],
+  [6946, "Kalys", "UNKNOWN", []],
+  [7018, "Kalys", "UNKNOWN", []],
+  [7032, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [7197, "Kalys", "UNKNOWN", []],
+  [7245, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [7333, "Along", "UNKNOWN", []],
+  [7389, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [7391, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [7481, "Kalys", "UNKNOWN", []],
+  [7572, "Kalys", "UNKNOWN", []],
+  [7589, "Kalys", "UNKNOWN", []],
+  [7590, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [7702, "Along", "UNKNOWN", []],
+  [7816, "Along", "UNKNOWN", []],
+  [7872, "Kalys", "LOW", ["NAME Magi/Icewall"]],
+  [7929, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [7973, "Kalys", "UNKNOWN", []],
+  [7981, "Kalys", "UNKNOWN", []],
+  [7982, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [7984, "Kalys", "LOW", ["NAME Blademaster/Shoulder"]],
+  [8213, "Along", "UNKNOWN", []],
+  [8284, "Kalys", "UNKNOWN", []],
+  [8285, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [8354, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [8356, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [8506, "Along", "UNKNOWN", []],
+  [8603, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [8740, "Kalys", "UNKNOWN", []],
+  [8741, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [8782, "Kalys", "UNKNOWN", []],
+  [8825, "Along", "UNKNOWN", []],
+  [8886, "Kalys", "LOW", ["NAME Depthswalker/Ascend"]],
+  [8961, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [8996, "Kalys", "UNKNOWN", []],
+  [8998, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [9225, "Along", "UNKNOWN", []],
+  [9249, "Kalys", "LOW", ["NAME Druid+Sentinel/View"]],
+  [9288, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [9368, "Kalys", "UNKNOWN", []],
+  [9450, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [9517, "Lasyll", "UNKNOWN", []],
+  [9540, "Kalys", "UNKNOWN", []],
+  [9712, "Along", "UNKNOWN", []],
+  [9758, "Along", "UNKNOWN", []],
+  [9797, "Along", "UNKNOWN", []],
+  [9888, "Kalys", "UNKNOWN", []],
+  [9910, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [9952, "Kalys", "UNKNOWN", []],
+  [10116, "Kalys", "UNKNOWN", []],
+  [10130, "Kalys", "UNKNOWN", []],
+  [10131, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [10209, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [10212, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [10278, "Kalys", "UNKNOWN", []],
+  [10328, "Along", "UNKNOWN", []],
+  [10365, "Along", "UNKNOWN", []],
+  [10421, "Kalys", "LOW", ["NAME Blademaster/Shoulder"]],
+  [10497, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [10499, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [10516, "Kalys", "UNKNOWN", []],
+  [10524, "Along", "UNKNOWN", []],
+  [10550, "Along", "UNKNOWN", []],
+  [10583, "Along", "UNKNOWN", []],
+  [10644, "Kalys", "UNKNOWN", []],
+  [10652, "Kalys", "UNKNOWN", []],
+  [10686, "Kalys", "UNKNOWN", []],
+  [10687, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [10718, "Kalys", "UNKNOWN", []],
+  [10728, "Kalys", "UNKNOWN", []],
+  [10729, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [10731, "Kalys", "LOW", ["NAME Blademaster/Shoulder"]],
+  [10882, "Along", "UNKNOWN", []],
+  [10936, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [11011, "Kalys", "UNKNOWN", []],
+  [11012, "Kalys", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [11026, "Kalys", "UNKNOWN", []],
+  [11092, "Kalys", "LOW", ["NAME Pariah/Scourge", "NAME Druid+Sentinel/Snap"]],
+  [11198, "Kalys", "UNKNOWN", []],
+  [11345, "Along", "UNKNOWN", []],
+  [11463, "Kalys", "LOW", ["NAME Alchemist/Mouth", "NAME Druid+Sylvan/Shake"]]
+ ]
+}

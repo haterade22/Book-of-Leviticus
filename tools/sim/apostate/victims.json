@@ -1,0 +1,44 @@
+{
+ "_doc": "Victim classes for the Apostate fork simulator. What differs between them is what our Apostate has to beat: the class cures (kb/afflictions/class-cures.md, 'Active cures' and 'Passive cures'; kb/classes/threat-matrix.json rows) and, for the Runewarden row, the clocks we measured on Arcturus (.claude/classes/runewarden.md:1238-1248, OURS). Cure kinds: one = one affliction by priority; asthma / paralysis = that one only; all = every affliction; bellwort = one affliction of the bellwort herb; impatience_first, three as in tools/sim/bard/victims.json. passive_first: a passive cure takes voyria first (kb/afflictions/class-cures.md:22). A lockout or period names a params.json key. blocked_by: the affliction that stops the cure. class_lock: the curse word our code sends as the class lock (getLockingAffliction, src_new/scripts/_groups.yaml:322); 'haemophilia' is no evileye (kb/raw/abadmin/evileye_*.txt: no such record). Optional: eat_clock [p10, median, p90] overrides kb/sim/rules.json clock.eat; disrupt_rate / disrupt_s override params.json; prio overrides one SSC priority; falcon: he fights with a loyal falcon (disloyalty turns it on him: kb/afflictions/README.md:184-190).",
+ "victims": [
+  {"id": "Runewarden", "row": "Runewarden", "class_lock": "weariness", "falcon": true,
+   "eat_clock": [1.538, 1.642, 1.901], "disrupt_rate": 0.4, "disrupt_s": 3.0,
+   "note": "Arcturus, dual cutting (OURS, .claude/classes/runewarden.md:1369-1374): eat busy p10/median/p90, our paralysis 143 times in 532.1 s (0.269 a second), 1.19 s each; Dagaz 15.06 s. The row uses disrupt 0.4 a second, 3.0 s each: CALIBRATED so that today's fork sends one DEADEYES every 3.25 s, as in that log (apostate_sim.py --calibrate); the paralysis alone gives one every 2.08 s, and the log also lost rounds to prone, broken legs, sleep, shield touches and room changes",
+   "cures": [
+    {"name": "fitness", "kind": "asthma", "blocked_by": ["weariness"], "lockout": "lockout_fitness"},
+    {"name": "rage", "kind": "bellwort", "blocked_by": [], "lockout": "lockout_active"},
+    {"name": "dagaz", "kind": "one", "passive": true, "passive_first": true, "period": "period_dagaz"}]},
+  {"id": "RW-asthma1st", "row": "Runewarden", "class_lock": "weariness", "falcon": true,
+   "eat_clock": [1.538, 1.642, 1.901], "disrupt_rate": 0.4, "disrupt_s": 3.0, "prio": {"asthma": 2},
+   "note": "the same Runewarden with asthma above paralysis in his curing (a MODEL variant: tests that the adaptive fork learns a different cure order)",
+   "cures": [
+    {"name": "fitness", "kind": "asthma", "blocked_by": ["weariness"], "lockout": "lockout_fitness"},
+    {"name": "rage", "kind": "bellwort", "blocked_by": [], "lockout": "lockout_active"},
+    {"name": "dagaz", "kind": "one", "passive": true, "passive_first": true, "period": "period_dagaz"}]},
+  {"id": "Monk", "row": "Monk/Tekura", "class_lock": "weariness",
+   "cures": [{"name": "fitness", "kind": "asthma", "blocked_by": ["weariness"], "lockout": "lockout_fitness"}]},
+  {"id": "Blademaster", "row": "Blademaster", "class_lock": "weariness",
+   "cures": [
+    {"name": "fitness", "kind": "asthma", "blocked_by": ["weariness"], "lockout": "lockout_fitness"},
+    {"name": "alleviate", "kind": "one", "blocked_by": ["paralysis"], "lockout": "lockout_active"},
+    {"name": "phoenix", "kind": "all", "blocked_by": ["prone"], "lockout": "lockout_phoenix", "min_affs": 4}]},
+  {"id": "Serpent", "row": "Serpent", "class_lock": "weariness",
+   "cures": [{"name": "shrugging", "kind": "one", "blocked_by": ["weariness"], "lockout": "lockout_active"}]},
+  {"id": "Magi", "row": "Magi", "class_lock": "haemophilia",
+   "cures": [
+    {"name": "bloodboil", "kind": "one", "blocked_by": ["haemophilia"], "lockout": "lockout_active"},
+    {"name": "harmony", "kind": "one", "passive": true, "passive_first": true, "period": "passive_period"}]},
+  {"id": "Apostate", "row": "Apostate", "class_lock": "plague",
+   "cures": [{"name": "syphon", "kind": "one", "passive": true, "passive_first": true, "period": "period_syphon"}]},
+  {"id": "Psion", "row": "Psion", "class_lock": "confusion",
+   "cures": [{"name": "expunge", "kind": "impatience_first", "blocked_by": ["confusion"], "lockout": "lockout_active"}]},
+  {"id": "Depthswalker", "row": "Depthswalker", "class_lock": "reckless",
+   "cures": [{"name": "accelerate", "kind": "one", "blocked_by": ["recklessness"], "lockout": "lockout_accelerate"}]},
+  {"id": "Alchemist", "row": "Alchemist", "class_lock": "stupid",
+   "cures": [{"name": "salt", "kind": "one", "blocked_by": ["stupidity"], "lockout": "lockout_salt"}]},
+  {"id": "Jester", "row": "Jester", "class_lock": "paralysis",
+   "cures": [
+    {"name": "fool", "kind": "three", "blocked_by": ["paralysis", "prone"], "lockout": "lockout_fool", "min_affs": 3},
+    {"name": "sun", "kind": "one", "passive": true, "passive_first": true, "period": "passive_period"}]}
+ ]
+}

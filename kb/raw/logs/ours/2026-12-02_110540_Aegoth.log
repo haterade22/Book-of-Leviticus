@@ -1,0 +1,460 @@
+# LEVI fight log | version 4.7.554 | started 2026-12-02 11:05:40 | opponent Aegoth | our class Magi | attacked by Magi | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 24
+11:05:40.621 | Aegoth weaves earth and water and a torrent of thick mud thunders forth to roll over Boulden, knocking him sprawling.
+11:05:40.621 +tar slickness
+11:05:40.621 -tar fangbarrier
+11:05:40.621 -tar sileris
+11:05:40.621 -tar fangbarrier
+11:05:40.621 -tar sileris
+11:05:40.621 | The protective coating covering the skin of Boulden sloughs off.
+11:05:40.621 +tar brokenrightleg
+11:05:40.621 > pt Boulden: Resonance Earth (broken right leg)
+11:05:40.621 | A loud crack emanates from the right leg of Boulden.
+11:05:40.621 | Aegoth makes no motion or word, but Boulden turns shockingly pale and staggers as if struck.
+11:05:40.621 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:40.666 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:40.757 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:40.852 +tar slickness
+11:05:40.852 +tar prone
+11:05:40.852 +tar anorexia
+11:05:40.854 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:41.545 | A look of extreme focus crosses the face of Boulden.
+11:05:41.545 -tar anorexia
+11:05:41.546 | Boulden eats an aurum flake.
+11:05:41.546 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:41.755 | Aegoth takes a drink from an elegant diamond vial.
+11:05:41.756 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:42.026 | You have recovered equilibrium.
+11:05:42.026 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:42.113 | Boulden touches a tree of life tattoo.
+11:05:42.113 -tar prone
+11:05:42.113 -tar paralysis
+11:05:42.113 -tar brokenleftleg
+11:05:42.113 -tar damagedleftleg
+11:05:42.114 -tar brokenrightleg
+11:05:42.114 -tar damagedrightleg
+11:05:42.114 -tar prone
+11:05:42.114 -tar paralysis
+11:05:42.114 +tar slickness
+11:05:42.114 | Boulden stands up.
+11:05:42.114 | Boulden easily vaults onto the back of a furious kelpie.
+11:05:42.114 | Skeins of silvery light fall from a furious kelpie's silken mane as he stands still, deigning to allow himself to be mounted.
+11:05:42.116 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:42.134 > queue addclearfull freestand stand
+11:05:42.134 > wield left staff569815
+11:05:42.134 > wield right shield45368
+11:05:42.134 > staffcast scintilla at Boulden
+11:05:42.175 | [System]: All queued commands cleared.
+11:05:42.176 | [System]: Added STAND to your freestand queue.
+11:05:42.176 | [System]: Running queued freestand command: STAND
+11:05:42.176 | You are not fallen or kneeling.
+11:05:42.176 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:42.268 | You are already wielding that.
+11:05:42.268 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:42.270 | You are already wielding that.
+11:05:42.270 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:42.270 | As you point a primordial staff at Boulden, a scintilla of bright, burning light shoots out, striking him with focused elemental power.
+11:05:42.270 > pt Boulden: Scintilla spark (4s)
+11:05:42.270 | You sense a combustive spark take hold of Boulden.
+11:05:42.271 | Boulden backs away and eases off.
+11:05:42.271 | The burning light punches through Boulden, evaporating his inner organs. He retches before he dies, as the horrible smell of charred flesh fills the air.
+11:05:42.271 > pt Slain Boulden
+11:05:42.271 > cq all
+11:05:42.271 | You have slain Boulden.
+11:05:42.271 | A cloak of the Blood Maiden seems to grow hot against your skin.
+11:05:42.271 | You have gained 422 experience.
+11:05:42.271 | Your triumph suffuses you with a great rush of experience.
+11:05:42.271 | You have gained 133 experience.
+11:05:42.271 | Equilibrium used: 1.56s.
+11:05:42.272 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:42.340 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:42.426 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:42.427 | [System]: All queued commands cleared.
+11:05:42.428 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:43.660 | You have recovered equilibrium.
+11:05:43.661 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:43.931 | Aegoth picks up the corpse of Boulden.
+11:05:43.932 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:44.168 > l
+11:05:44.213 | In a stand of young oaks.
+11:05:44.214 | You see exits leading north, east, and northwest.
+11:05:44.215 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:44.712 > curing priority defence megalithtattoo reset simultaneity reset moontattoo reset boartattoo reset mosstattoo reset shroud reset 
+11:05:44.754 | You have set the 'megalithtattoo' defence to the 0 priority.
+11:05:44.754 | We know of no defence named 'simultaneity'.
+11:05:44.754 | You have set the 'moontattoo' defence to the 0 priority.
+11:05:44.754 | You have set the 'boartattoo' defence to the 0 priority.
+11:05:44.754 | You have set the 'mosstattoo' defence to the 0 priority.
+11:05:44.755 | You have set the 'shroud' defence to the 0 priority.
+11:05:44.755 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:45.022 | You are no longer resonant with the Elemental Plane of Fire.
+11:05:45.022 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:45.106 +def rebounding
+11:05:45.107 | You feel an aura of rebounding surround you.
+11:05:45.108 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:45.200 | With almost magical swiftness, a snarling wolf leaps out at Aegoth, rakes its claws across his face, and disappears into the surrounding forest.
+11:05:45.201 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:05:45.201 | Health lost: 318 (magical).
+11:05:45.202 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:45.202 | Aegoth howls in pain as thorny vines lash out at him from all sides.
+11:05:45.202 | You howl in pain as thorny vines lash out at you from all sides.
+11:05:45.202 | Health lost: 318 (magical).
+11:05:45.203 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:45.886 | In the sky high above, you hear a high-pitched keening sound, and are appalled to see a flaming meteor streaking towards the ground.
+11:05:45.886 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:05:46.345 | Aegoth nods his head emphatically.
+11:05:46.346 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:05:46.589 > fullsense
+11:05:46.668 | You seek out all mental presences within your reach:
+11:05:46.670 | You sense Titonus at Coppice of mature oaks.
+11:05:46.670 | You sense Agathon at Coppice of mature oaks.
+11:05:46.670 | You sense Aegoth at In a stand of young oaks.
+11:05:46.673 | You sense Talo at A copse of oaks.
+11:05:46.673 | You sense Kushy at A cairn stone.
+11:05:46.673 | You sense Ryssa at A verdant clearing laden with cherry blossoms.
+11:05:46.673 | Equilibrium used: 3.12s.
+11:05:46.674 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:46.937 | You are no longer resonant with the Elemental Plane of Air.
+11:05:46.937 | You are now minorly resonant with the Elemental Plane of Earth.
+11:05:46.938 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:47.118 | Seeing his situation to be hopeless, Boulden embraces the cold clutches of death.
+11:05:47.118 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:48.958 | You sigh in relief as you realise the meteor is not heading for you.
+11:05:48.959 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:49.020 > unally Kushy
+11:05:49.021 > enemy Kushy
+11:05:49.021 > st Kushy
+11:05:49.021 > settarget Kushy
+11:05:49.021 > pt target: Kushy
+11:05:49.064 | Kushy is not currently an ally.
+11:05:49.065 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:49.145 | Kushy is already an enemy.
+11:05:49.146 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:49.146 | Your target is now: Kushy (an adventurer)
+11:05:49.147 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:49.147 | Your target is now: Kushy (an adventurer)
+11:05:49.148 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:49.148 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:05:49.790 | You have recovered equilibrium.
+11:05:49.790 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:50.122 | With almost magical swiftness, a snarling wolf leaps out at Aegoth, rakes its claws across his face, and disappears into the surrounding forest.
+11:05:50.122 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:05:50.122 | Health lost: 318 (magical).
+11:05:50.123 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:50.123 | Aegoth howls in pain as thorny vines lash out at him from all sides.
+11:05:50.123 | You howl in pain as thorny vines lash out at you from all sides.
+11:05:50.123 | Health lost: 318 (magical).
+11:05:50.123 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:50.230 > queue addclear free nw
+11:05:50.292 | [System]: Queued free commands cleared.
+11:05:50.292 | [System]: Added NW to your free queue.
+11:05:50.293 | [System]: Running queued free command: NW
+11:05:50.293 | Surrounded by towering oaks.
+11:05:50.293 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. A rune that looks like a stick man has been sketched into the ground here. A small Lupine plinth stands here in harmony with nature. Light glints warmly off a golden honeycomb dripping with honey. A lush, viridian plant flourishes amongst the surrounding vegetation. A slender formicary judders with restless motion from swarms of black insects. A large beehive hangs down from the trees above. Glistening with a crimson sheen, a large mass of intestines piles upon the ground.
+11:05:50.293 | You see exits leading southeast and west.
+11:05:50.294 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:51.426 > queue addclear free w
+11:05:51.473 | [System]: Queued free commands cleared.
+11:05:51.474 | [System]: Added W to your free queue.
+11:05:51.474 | [System]: Running queued free command: W
+11:05:51.474 | A swarm of insects emerges from the formicary and descends upon you, slowing your egress.
+11:05:51.474 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:51.774 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:53.491 | A verdant clearing laden with cherry blossoms.
+11:05:53.491 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. A rune resembling a horse has been sketched into the ground here. A slender formicary judders with restless motion from swarms of black insects. Petals falling from its flowering branches, a cherry blossom tree thrives here. A symmetrical leather tent is constructed here, providing shelter against the elements. A logosmas stocking has been hung here, awaiting gifts.
+11:05:53.492 | You see exits leading northeast, east, and south.
+11:05:53.492 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:53.584 -tar notemperance
+11:05:54.708 > glance w
+11:05:54.796 | You realise that there is nothing westwards for you to glance at!
+11:05:54.796 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:55.320 > l
+11:05:55.416 | You are no longer resonant with the Elemental Plane of Earth.
+11:05:55.416 | A verdant clearing laden with cherry blossoms.
+11:05:55.416 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. A carpet of loamy moss spreads out across the open clearing between the trees, painting the forest floor in a panoply of verdurous hues. Curling up from the soft ground, small ivory flowers bloom here and there, each opened to reveal a tiny yellow stamen. The flora sprouting from the earth is barely noticeable, however, amidst thousands of delicate lavender petals that litter the clearing, and each breeze fills the air with the gentle perfume of cherry blossoms. A rune resembling a horse has been sketched into the ground here. A slender formicary judders with restless motion from swarms of black insects. Petals falling from its flowering branches, a cherry blossom tree thrives here. A symmetrical leather tent is constructed here, providing shelter against the elements. A logosmas stocking has been hung here, awaiting gifts. The opaque form of a phantom harp seal drifts here.
+11:05:55.416 | You see exits leading northeast, east, and south.
+11:05:55.417 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:05:56.838 > queue addclear free ne
+11:05:56.958 | [System]: Queued free commands cleared.
+11:05:56.959 | [System]: Added NE to your free queue.
+11:05:56.959 | [System]: Running queued free command: NE
+11:05:56.959 | A copse of oaks.
+11:05:56.960 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. A lush, viridian plant flourishes amongst the surrounding vegetation. A slender formicary judders with restless motion from swarms of black insects. A large beehive hangs down from the trees above. A logosmas stocking has been hung here, awaiting gifts. A wheeled mourning litter rests here, drawn by a silver panther in funereal trappings. Ducking under leaves and exposed roots, a golden-crested wren chirps as it searches for insects.
+11:05:56.960 | You see exits leading north and southwest.
+11:05:56.960 P H: Full, M: Full, E: High, W: High cexkdb-
+11:05:57.246 P H: Full, M: Full, E: High, W: High cexkdb-
+11:05:57.639 > queue addclear free n
+11:05:57.716 | [System]: Queued free commands cleared.
+11:05:57.716 | [System]: Added N to your free queue.
+11:05:57.716 | [System]: Running queued free command: N
+11:05:57.717 | Dense thicket in Eastern Ithmia.
+11:05:57.717 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. Light glints warmly off a golden honeycomb dripping with honey. A lush, viridian plant flourishes amongst the surrounding vegetation. A large beehive hangs down from the trees above. A slender formicary judders with restless motion from swarms of black insects. A sigil in the shape of a small, rectangular monolith is on the ground. An unopened flower bud of brilliant crimson grows here, atop a slender stem. Glistening with a crimson sheen, a large mass of intestines piles upon the ground. A large wall of stone stands here, blocking passage to the southwest. A large wall of stone stands here, blocking passage to the northwest. A large wall of stone stands here, blocking passage to the north. A large wall of stone stands here, blocking passage to the southeast.
+11:05:57.717 | You see exits leading north, southeast, south, southwest, and northwest.
+11:05:57.718 P H: Full, M: Full, E: High, W: High cexkdb-
+11:05:59.265 > fullsense
+11:05:59.325 | You seek out all mental presences within your reach:
+11:05:59.326 | You sense Titonus at Coppice of mature oaks.
+11:05:59.326 | You sense Agathon at Coppice of mature oaks.
+11:05:59.326 | You sense Aegoth at In a stand of young oaks.
+11:05:59.330 | You sense Talo at Surrounded by maples.
+11:05:59.330 | You sense Kushy at A cairn stone.
+11:05:59.331 | Equilibrium used: 3.12s.
+11:05:59.331 P H: Full, M: High, E: High, W: High cxkdb-
+11:06:00.119 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:00.119 | Health lost: 318 (magical).
+11:06:00.120 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:06:00.120 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:00.120 | Health lost: 318 (magical).
+11:06:00.120 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:06:00.651 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:06:02.121 > queue addclear free s
+11:06:02.165 | [System]: Queued free commands cleared.
+11:06:02.165 | [System]: Added S to your free queue.
+11:06:02.166 P H: Healthy, M: High, E: High, W: High cxkdb-
+11:06:02.377 | You have recovered equilibrium.
+11:06:02.377 | [System]: Running queued free command: S
+11:06:02.377 | A copse of oaks.
+11:06:02.377 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. A lush, viridian plant flourishes amongst the surrounding vegetation. A slender formicary judders with restless motion from swarms of black insects. A large beehive hangs down from the trees above. A logosmas stocking has been hung here, awaiting gifts. A wheeled mourning litter rests here, drawn by a silver panther in funereal trappings. Ducking under leaves and exposed roots, a golden-crested wren chirps as it searches for insects.
+11:06:02.378 | You see exits leading north and southwest.
+11:06:02.379 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:06:04.672 > unally Kushy
+11:06:04.672 > enemy Kushy
+11:06:04.672 > st Kushy
+11:06:04.672 > settarget Kushy
+11:06:04.672 > pt target: Kushy
+11:06:04.725 | Kushy is not currently an ally.
+11:06:04.725 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:06:04.819 | Kushy is already an enemy.
+11:06:04.819 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:06:04.820 | Your target is now: Kushy (an adventurer)
+11:06:04.820 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:06:04.820 | Your target is now: Kushy (an adventurer)
+11:06:04.820 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:06:04.821 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:06:05.154 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:05.155 | Health lost: 318 (magical).
+11:06:05.155 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:06:05.156 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:05.156 | Health lost: 318 (magical).
+11:06:05.156 P H: Healthy, M: High, E: High, W: High cexkdb-
+11:06:07.029 > n
+11:06:07.097 | Dense thicket in Eastern Ithmia.
+11:06:07.097 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. Light glints warmly off a golden honeycomb dripping with honey. A lush, viridian plant flourishes amongst the surrounding vegetation. A large beehive hangs down from the trees above. A slender formicary judders with restless motion from swarms of black insects. A sigil in the shape of a small, rectangular monolith is on the ground. An unopened flower bud of brilliant crimson grows here, atop a slender stem. Glistening with a crimson sheen, a large mass of intestines piles upon the ground. A large wall of stone stands here, blocking passage to the southwest. A large wall of stone stands here, blocking passage to the northwest. A large wall of stone stands here, blocking passage to the north. A large wall of stone stands here, blocking passage to the southeast.
+11:06:07.099 | You see exits leading north, southeast, south, southwest, and northwest.
+11:06:07.099 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:07.099 > n
+11:06:07.142 > queue addclearfull freestand leap t Kushy
+11:06:07.142 | A wall blocks your way.
+11:06:07.143 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:07.186 | [System]: All queued commands cleared.
+11:06:07.187 | [System]: Added LEAP T KUSHY to your freestand queue.
+11:06:07.187 | [System]: Running queued freestand command: LEAP T KUSHY
+11:06:07.187 | You cannot do that while mounted.
+11:06:07.188 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:10.133 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:10.133 | Health lost: 318 (magical).
+11:06:10.134 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:10.134 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:10.134 | Health lost: 318 (magical).
+11:06:10.134 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:10.203 > mj ne
+11:06:10.316 | There is no exit in that direction.
+11:06:10.317 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:11.942 > l
+11:06:11.989 | Dense thicket in Eastern Ithmia.
+11:06:11.989 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. Small oaks and cedars crowd together, competing for space and sunlight. The young oaks grow quickly upwards, stretching their lanky frames as high as possible before sprouting limbs. Green, broad leaves form small canopies over the other trees, stealing the sun from those below them. The cedars, while short and squat, stretch their full boughs of dense needles as far outwards as possible, often entangling themselves with other cedars or engulfing sapling oaks as they try to grow past them into the light. Light glints warmly off a golden honeycomb dripping with honey. A lush, viridian plant flourishes amongst the surrounding vegetation. A large beehive hangs down from the trees above. A slender formicary judders with restless motion from swarms of black insects. A sigil in the shape of a small, rectangular monolith is on the ground. An unopened flower bud of brilliant crimson grows here, atop a slender stem. Glistening with a crimson sheen, a large mass of intestines piles upon the ground. A large wall of stone stands here, blocking passage to the southwest. A large wall of stone stands here, blocking passage to the northwest. A large wall of stone stands here, blocking passage to the north. A large wall of stone stands here, blocking passage to the southeast. The opaque form of a phantom harp seal drifts here.
+11:06:11.989 | You see exits leading north, southeast, south, southwest, and northwest.
+11:06:11.990 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:15.139 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:15.139 | Health lost: 318 (magical).
+11:06:15.140 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:15.140 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:15.141 | Health lost: 318 (magical).
+11:06:15.141 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:16.853 > yell this forest is mine
+11:06:16.905 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:17.381 > l
+11:06:17.443 | Dense thicket in Eastern Ithmia.
+11:06:17.444 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. Small oaks and cedars crowd together, competing for space and sunlight. The young oaks grow quickly upwards, stretching their lanky frames as high as possible before sprouting limbs. Green, broad leaves form small canopies over the other trees, stealing the sun from those below them. The cedars, while short and squat, stretch their full boughs of dense needles as far outwards as possible, often entangling themselves with other cedars or engulfing sapling oaks as they try to grow past them into the light. Light glints warmly off a golden honeycomb dripping with honey. A lush, viridian plant flourishes amongst the surrounding vegetation. A large beehive hangs down from the trees above. A slender formicary judders with restless motion from swarms of black insects. A sigil in the shape of a small, rectangular monolith is on the ground. An unopened flower bud of brilliant crimson grows here, atop a slender stem. Glistening with a crimson sheen, a large mass of intestines piles upon the ground. A large wall of stone stands here, blocking passage to the southwest. A large wall of stone stands here, blocking passage to the northwest. A large wall of stone stands here, blocking passage to the north. A large wall of stone stands here, blocking passage to the southeast. The opaque form of a phantom harp seal drifts here.
+11:06:17.445 | You see exits leading north, southeast, south, southwest, and northwest.
+11:06:17.446 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:18.395 > queue addclear free n
+11:06:18.440 | [System]: Queued free commands cleared.
+11:06:18.441 | [System]: Added N to your free queue.
+11:06:18.441 | [System]: Running queued free command: N
+11:06:18.441 > queue addclearfull freestand leap n
+11:06:18.441 | A wall blocks your way.
+11:06:18.442 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:18.485 | [System]: All queued commands cleared.
+11:06:18.485 | [System]: Added LEAP N to your freestand queue.
+11:06:18.485 | [System]: Running queued freestand command: LEAP N
+11:06:18.485 | You cannot do that while mounted.
+11:06:18.486 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:19.244 > queue addclear free n
+11:06:19.287 | [System]: Queued free commands cleared.
+11:06:19.287 | [System]: Added N to your free queue.
+11:06:19.289 | [System]: Running queued free command: N
+11:06:19.289 > queue addclearfull freestand leap n
+11:06:19.289 | A wall blocks your way.
+11:06:19.289 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:19.331 | [System]: All queued commands cleared.
+11:06:19.331 | [System]: Added LEAP N to your freestand queue.
+11:06:19.331 | [System]: Running queued freestand command: LEAP N
+11:06:19.331 | You cannot do that while mounted.
+11:06:19.332 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:20.129 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:20.129 | Health lost: 318 (magical).
+11:06:20.129 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:20.129 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:20.130 | Health lost: 318 (magical).
+11:06:20.130 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:20.536 > mj n
+11:06:20.586 | You pull back the reins on your mount and jump off to the north.
+11:06:20.586 | A cairn stone.
+11:06:20.587 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. A rune resembling a horse has been sketched into the ground here. A weathered cairn stone stands solemnly in the centre of the glade. A lush, viridian plant flourishes amongst the surrounding vegetation. A small Gaian plinth stands here in harmony with nature. Bursting through the earth in natural dominion, a magnificent cherry tree weeps translucent, pale blossoms in silent reverence to the Earthmother. There are 4 walnuts here. A large wall of stone stands here, blocking passage to the south.
+11:06:20.587 | You see exits leading north, east, south, and west.
+11:06:20.588 | Balance used: 1.0s.
+11:06:20.589 P H: Healthy, M: Full, E: High, W: High cekdb-
+11:06:21.503 | You have recovered balance on all limbs.
+11:06:21.504 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:21.534 > queue addclear free e
+11:06:21.618 | [System]: Queued free commands cleared.
+11:06:21.618 | [System]: Added E to your free queue.
+11:06:21.618 | [System]: Running queued free command: E
+11:06:21.618 | Tangled in brambles.
+11:06:21.618 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. A rune that looks like a stick man has been sketched into the ground here. A small Lupine plinth stands here in harmony with nature. Ethereal mist traces a pale echo of days past and times forgotten.
+11:06:21.618 | You see exits leading northeast, southeast, and west.
+11:06:21.619 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:21.786 > queue addclear free e
+11:06:21.913 | [System]: Queued free commands cleared.
+11:06:21.913 | [System]: Added E to your free queue.
+11:06:21.913 | [System]: Running queued free command: E
+11:06:21.913 | There is no exit in that direction.
+11:06:21.914 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:22.236 > queue addclear free ne
+11:06:22.318 | [System]: Queued free commands cleared.
+11:06:22.318 | [System]: Added NE to your free queue.
+11:06:22.318 | [System]: Running queued free command: NE
+11:06:22.318 | A coppice of maples.
+11:06:22.318 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. There is a walnut hiding among the leaves littering the ground.
+11:06:22.319 | You see exits leading north, east, southeast, and southwest.
+11:06:22.319 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:22.840 > queue addclear free se
+11:06:22.905 | [System]: Queued free commands cleared.
+11:06:22.906 | [System]: Added SE to your free queue.
+11:06:22.906 | [System]: Running queued free command: SE
+11:06:22.906 | A cairn stone.
+11:06:22.906 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. A weathered cairn stone stands solemnly in the centre of the glade. Paws grubby with fresh dirt, a stocky badger peeks out of the undergrowth.
+11:06:22.906 | You see exits leading north, east, southwest, and northwest.
+11:06:22.907 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:23.561 > queue addclear free e
+11:06:23.628 | [System]: Queued free commands cleared.
+11:06:23.628 | [System]: Added E to your free queue.
+11:06:23.628 | [System]: Running queued free command: E
+11:06:23.628 | Beneath the towering oaks.
+11:06:23.629 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. A small Lupine plinth stands here in harmony with nature. There is a walnut hiding among the leaves littering the ground. Paws grubby with fresh dirt, a stocky badger peeks out of the undergrowth. Ethereal mist traces a pale echo of days past and times forgotten.
+11:06:23.629 | You see exits leading north, south, and west.
+11:06:23.630 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:24.202 > queue addclear free n
+11:06:24.271 | [System]: Queued free commands cleared.
+11:06:24.271 | [System]: Added N to your free queue.
+11:06:24.272 | [System]: Running queued free command: N
+11:06:24.272 | A dense stand of maples.
+11:06:24.272 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow. A rune resembling a horse has been sketched into the ground here. A small Lupine plinth stands here in harmony with nature. A small cluster of violets grows here.
+11:06:24.273 | You see exits leading north, east, south, and west.
+11:06:24.274 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:24.784 > queue addclear free e
+11:06:24.872 | [System]: Queued free commands cleared.
+11:06:24.872 | [System]: Added E to your free queue.
+11:06:24.873 | [System]: Running queued free command: E
+11:06:24.873 | A cluster of elms.
+11:06:24.873 | Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have overtaken this location. Pale radiance bathes the land, a subtle ripple in the celestial vault forming into a faded moonbow.
+11:06:24.873 | You see exits leading northeast, southeast, and west.
+11:06:24.874 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:24.959 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:25.140 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:25.140 | Health lost: 318 (magical).
+11:06:25.141 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:25.141 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:25.141 | Health lost: 318 (magical).
+11:06:25.141 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:28.331 P H: Healthy, M: Full, E: High, W: High cexkdb-
+11:06:30.139 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:30.139 | Health lost: 318 (magical).
+11:06:30.140 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:30.140 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:30.140 | Health lost: 318 (magical).
+11:06:30.141 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:35.133 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:35.134 | Health lost: 318 (magical).
+11:06:35.134 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:35.135 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:35.135 | Health lost: 318 (magical).
+11:06:35.135 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:37.933 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:40.132 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:40.132 | Health lost: 318 (magical).
+11:06:40.132 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:40.132 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:40.132 | Health lost: 318 (magical).
+11:06:40.132 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:45.128 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:45.128 | Health lost: 318 (magical).
+11:06:45.129 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:45.129 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:45.129 | Health lost: 318 (magical).
+11:06:45.130 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:46.940 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:50.138 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:50.138 | Health lost: 318 (magical).
+11:06:50.139 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:50.139 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:50.139 | Health lost: 318 (magical).
+11:06:50.140 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:53.215 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:55.137 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:06:55.138 | Health lost: 318 (magical).
+11:06:55.138 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:06:55.139 | You howl in pain as thorny vines lash out at you from all sides.
+11:06:55.139 | Health lost: 318 (magical).
+11:06:55.139 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:00.047 | A flash of gold and a joyous burst of song accompany the arrival of a little wren from the northeast.
+11:07:00.048 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:00.148 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:07:00.148 | Health lost: 318 (magical).
+11:07:00.149 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:00.149 | You howl in pain as thorny vines lash out at you from all sides.
+11:07:00.150 | Health lost: 318 (magical).
+11:07:00.150 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:05.142 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:07:05.142 | Health lost: 318 (magical).
+11:07:05.144 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:05.235 | You howl in pain as thorny vines lash out at you from all sides.
+11:07:05.235 | Health lost: 318 (magical).
+11:07:05.235 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:10.203 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:07:10.203 | Health lost: 318 (magical).
+11:07:10.204 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:10.205 | You howl in pain as thorny vines lash out at you from all sides.
+11:07:10.205 | Health lost: 318 (magical).
+11:07:10.205 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:15.242 | With almost magical swiftness, a snarling wolf leaps at you from out of nowhere, rakes its claws across your face, and disappears into the surrounding forest.
+11:07:15.242 | Health lost: 318 (magical).
+11:07:15.243 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:15.243 | You howl in pain as thorny vines lash out at you from all sides.
+11:07:15.243 | Health lost: 318 (magical).
+11:07:15.244 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:15.326 | The forest falls still, branches no longer seeking those that would trespass upon nature.
+11:07:15.326 | 
+11:07:15.326 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:15.451 | [Curing]: SIP HEALTH
+11:07:15.452 | You take a drink from a stone vial.
+11:07:15.452 | The elixir heals and soothes you.
+11:07:15.452 P H: Healthy, M: Full, E: High, W: Full cexkdb-
+11:07:19.750 | You may drink another health or mana elixir.
+11:07:19.750 P H: Full, M: Full, E: High, W: Full cexkdb-
+11:07:21.194 P H: Full, M: Full, E: High, W: Full cexkdb-
+11:07:29.430 > pt heartbeats
+11:07:29.476 P H: Full, M: Full, E: High, W: Full cexkdb-
+# stopped: nothing naming Aegoth for 60 s | 480 rows | 118.0 s

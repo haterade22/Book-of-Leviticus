@@ -1,0 +1,15 @@
+2.9.1 Slitting Your Wrist
+
+       PREV | A list of basic                                   | NEXT
+        2.9 | commands                                    Audit | 2.9.2
+
+Syntax: SLIT WRIST OVER <fluid container>
+
+For example, SLIT WRIST OVER vial
+
+The result of this activity is to fill your container (which must be empty
+before the operation) with fresh blood. Blood does not necessarily stay fresh
+very long. Different containers will be filled to different levels. Watch your
+bleeding carefully!
+
+Certain skills may use SLIT in a different way.

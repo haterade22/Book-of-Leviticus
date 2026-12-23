@@ -1,0 +1,15 @@
+# classlead show 477  (2026-12-17T05:39:40Z)
+Report #477
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Survival       Ability     : Focusing
+-------------------------------------------------------------------------------
+Problem:
+Mana kills are extremely effective at low escrow/mana pools and comparatively quite weak at max arties, especially the mana kills that have curing counterplay. Rather than classleading bespoke solutions for each individual mana kill, I think it's worth trying to address the systemic problem - though this would potentially require more work and possibly has wider ramifications. For health levels, most attacks do part percent and part flat damage so they scale better into higher health pools. Most of the things that reduce mana in combat (focus, clot, ability costs) do not scale at all so they disproportionately punish people with low mana pools. Those people are also much less likely to have robes of the magi and suremekh'neina, which can all but negate many mana costs when combined with moss/potash and large mana pools from int/reserves. As a priest/dw/sub alch it's obvious within the first 10 seconds of a fight whether somebody has naturally sustainable mana or not. Artied combatants will sit above 90% the entire fight without even needing to sip, while those without the mana package will frequently end up in mana kill range before I've even started to attack their mana - just from clotting, focusing, using their abilities and so on.
+-------------------------------------------------------------------------------
+Solution #1:
+Change mana costs for focus and clot to be partly flat and partly percent-based to follow the health scaling pattern. For instance, focus base cost changed from 250 to 2% of max mana and 120 flat. This would mean focus costs 320 mana or 3.2% at 10000 mana, 250 or 3.8% at 6500 mana (unchanged) and 180 mana or 6% at 3000 mana. Perhaps extend this to other mana costs like class abilities, restore, contemplate, etc. This wouldn't instantly make mana kills perform the same at all levels, but it would flatten the difference a lot
+Solution #2:
+Possibly link this to aggression timer if it would cause problems for bashing, but seems like it would complicate things.
+Solution #3:
+-------------------------------------------------------------------------------

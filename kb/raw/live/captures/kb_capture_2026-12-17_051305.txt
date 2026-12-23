@@ -1,0 +1,501 @@
+##### KBCAPTURE 2026-12-17T11:12:42Z | ab subterfuge
+Abilities in Subterfuge:
+-------------------------------------------------------------------------------
+Rattle               Knowledge of the coded Serpent Lord tongue.
+Hide                 Conceal yourself from view.
+Scales               Coat yourself in protective, serpentine scales.
+Garrote              Choke the life out of a target with your whip.
+Evade                Misleading your pursuer.
+Shadow               Shadowing a target in order to track them.
+Flay                 Flay the anti-venom sileris coatings from your enemies.
+Waiting              Awaiting a target to be shadowed.
+Pacing               The ability to anticipate and keep pace with others.
+Bask                 Bathing in the hot sun.
+Block                Obstructing departure with your body.
+Swinging             Swinging up into the treetops.
+Secret               Give someone an item without their knowledge.
+Scan                 Scanning the forest floor from the treetops.
+Bowmanship           Use of the valued projectile weapon.
+Seize                Grabbing unwary victims from the forest floor.
+Colours              Dye your arrows to categorise them.
+Shove                Sending a hapless victim crashing to the forest floor.
+Noose                Covert and deadly assassination from the trees.
+Aiming               Increase your accuracy in shooting.
+Listen               Detect action and conversations nearby.
+Dispel               Rid your environment of illusions.
+Lipread              The ability to understand what is said while deaf.
+Eavesdrop            Listen even through closed doors.
+Slit                 Cut the throat of a helpless victim.
+Wind                 Further increase your accuracy through wind compensation.
+Ghost                Give yourself a ghostly appearance.
+Doublestab           Quickly administer two venoms to a target with your dirk.
+Envenom              Dip your arrows in venom.
+Seek                 Sense for dimensional wormholes.
+Warp                 Open and enter a dimensional wormhole.
+Illusion             Create an illusion of your choosing.
+Crossbows            A powerful projectile weapon.
+Cloak                Hide your actions from others.
+Dash                 Sprint in a particular direction.
+Lightwall            Create a palpable wall of light.
+Resonance            Allow sounds to resonate through a distant wormhole.
+Darkbows             Using the infamous darkbows of Hashan.
+Splice               Create a dimensional wormhole.
+Pinshot              Focus your fire upon the feet of your victim.
+Appraise             View the contents of another adventurer's inventory.
+Backstab             Attack from the shadows.
+Channel              Hurl an object through a dimensional wormhole.
+Pickpocket           Deftly pilfer from unsuspecting targets.
+Case                 The more you know...
+Bind                 Hog-tie an unconscious or sleeping opponent.
+Execute              Subject your enemy to a merciless execution.
+Sources              Sense out all dimensional wormholes.
+Weaving              Weave and dodge like the cobra itself.
+Yank                 Use a whip to pull an opponent into your room.
+Vortex               Suck an unwilling target into a wormhole.
+Snipe                The ability to sharpshoot.
+Cancel               Destroy a wormhole.
+Secondsight          See wormholes with greater clarity.
+Snake                A pet snake to assist you in combat.
+Distraction          The blindspot is where you thrive.
+Phase                Alter your status in space-time itself.
+-------------------------------------------------------------------------------
+[Type MORE if you wish to continue reading. (99% shown)]
+[File continued via MORE]
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:43Z | ab venom
+Abilities in Venom:
+-------------------------------------------------------------------------------
+Secrete              The ancient ability of producing venom.
+Bite                 Sinking your fangs into an unfortunate victim.
+Purge                Cleansing your venom sacs of poison.
+Shrugging            Resist the detrimental effects of venoms.
+Sumac                Minor damage.
+Xentio               Loss of coordination.
+Oleander             Blindness.
+Eurypteria           Gives the victim delusions of invulnerability.
+Kalmia               Inhibits the respiratory system.
+Digitalis            Causes unbearable shyness.
+Darkshade            Makes the victim allergic to sunlight.
+Curare               A venom of muscular paralysis.
+Epteth               Shrivel up the arms of your unlucky victim.
+Prefarar             Increase the recipient's sensitivity.
+Monkshood            Disfigure your victim, causing disloyalty in those around.
+Euphorbia            Induces spasmodic vomiting.
+Colocasia            Gives blindness and deafness.
+Oculus               Forces the recipient's eyelids open.
+Camus                A more powerful version of Sumac.
+Vernalius            A venom that weakens the muscles.
+Epseth               Cause the legs of your victim to become useless.
+Larkspur             Causes great dizziness.
+Slike                Give the curse of anorexia to your victim.
+Voyria               The deadliest venom known to mankind.
+Delphinium           Put your victim to sleep.
+Transcretion         The ability to instantly secrete a venom.
+Notechis             Induce haemophilia in a target.
+Vardrax              Grants an insatiable addiction.
+Loki                 An unpredictable toxin.
+Aconite              Cause sheer stupidity in your opponent.
+Selarnia             Forcing your victim back into mortal form.
+Gecko                Causes the recipient to become foully oily.
+Scytherus            A venom that thins the blood.
+Nechamandra          A venom that chills the veins.
+Ekanelia             A lethality profound.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:43Z | ab hypnosis
+Abilities in Hypnosis:
+-------------------------------------------------------------------------------
+
+Hypnotic techniques
+Hypnotise            Their minds are yours.
+Seal                 Poised to strike.
+Analyse              Discover the implanted suggestions in someone.
+Impulse              Some pressure here, some manipulation there.
+Cleanse              Clean yourself or another of suggestions.
+Mesmerise            Much subtler, near-undetectable hypnosis.
+Imprint              Store the mental state of your subject.
+
+Trivial suggestions
+Amnesia              Causes the victim to forget to do his next action.
+Paranoia             They are out to get you, believe me.
+Loneliness           Fear of being left on your own.
+Claustrophobia       Fear of enclosed spaces.
+Stuttering           Anxious difficulty with speech.
+Hallucinations       Vivid hallucinations to plague your foe.
+Dementia             Hugely distorts victim's perception of the world.
+Deadening            Weakening of the mind.
+Epilepsy             Throw your victim's nervous system into disarray.
+Agoraphobia          Fear of open spaces.
+Masochism            The love of your own pain.
+Recklessness         Ignorance of health and disregard for well-being.
+Vertigo              Fear of heights.
+Confusion            Causes the mind to become confounded.
+Stupidity            Abject, stumbling idiocy.
+
+Complex suggestions
+Clumsiness           Inability to use weaponry effectively.
+Addiction            A terrible addiction.
+Pacifism             Loss of desire to cause anyone harm.
+Hypersomnia          A condition that prevents insomnia.
+Nausea               A distinctly miserable feeling.
+Anorexia             Loss of desire to eat.
+Disrupt              Destroy your opponent's mental equilibrium.
+Generosity           Indiscriminate, overwhelming generosity.
+Action               The ability to suggest an action of your choice.
+Hypochondria         The conviction that one is constantly afflicted.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:44Z | ab spiritlore
+Abilities in Spiritlore:
+-------------------------------------------------------------------------------
+Commune              Commune with the spirits.
+Daina                Daina, The Viridian.
+Jhulian              Jhulian, The Nomad.
+Arius                Arius, The Druid.
+Silvanix             Silvanix, The Fool.
+Ri'shen              Ri'shen, The Master.
+Maligus              Maligus, The Cleric.
+Aspar                Aspar, The Iron Handed.
+Aelkesh              Aelkesh, The Faceless.
+Teraile              Teraile, The Swordsman.
+Arcanor              Arcanor, The Sorcerer.
+Syvis                Syvis, The Venomous.
+Marak                Marak, The Eviscerator.
+Anthius              Anthius, The Crusader.
+Garon                Garon, The Knight.
+Designate            Designate the owners of your tribal totems.
+Tarnel               Tarnel, The Walker.
+Kosuira              Kosuira, The Child Sorceress.
+Enkindle             For the most desperate of times.
+Arayan               Arayan, The Healer.
+Tether               Desperate times lead to temporary measures.
+Spiritwalk           Walk free of the confines of mortal flesh.
+Khentimen            If you dare.
+Mastery              Mastery of the spiritual arts.
+Adchachel            Demiurge Adchachel, The Rose of Pain.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:45Z | ab curses
+Abilities in Curses:
+-------------------------------------------------------------------------------
+Fear                 Instill great fear in your target.
+Discernment          Discern the severity of your victim's wounds.
+Deaf                 Dampen an opponent's hearing.
+Bleed                Curse your opponent with uncontrollable bleeding.
+Clumsy               Your victim will fumble about.
+Vertigo              A devastating fear of heights.
+Impatience           Inability to concentrate on focused tasks.
+Amnesia              Make your victim forget what he meant to do.
+Agoraphobia          Fear of open spaces.
+Breach               Cut through an opponent's curseward.
+Dizzy                Causes problems when trying to move.
+Claustrophobia       Fear of being under cover.
+Paranoia             They are out to get you, believe me.
+Blind                Curse an opponent with blindness.
+Masochism            The love of your own pain.
+Asthma               Creates difficulty when breathing.
+Truecurse            The ability to drive your curses through magic shields.
+Reckless             A dangerous disregard for personal well-being.
+Epilepsy             Disrupt the nervous system of your victim.
+Manaleech            Cause the victim's mana to bleed away.
+Peace                Fill your enemy's mind with thoughts of peace.
+Dementia             Distorts the victim's perceptions of the world.
+Paralyse             Freeze the limbs of your enemy.
+Plague               Curse someone with the voyria affliction.
+Addiction            Creates a terrible addiction.
+Swiftcurse           The ability to deliver curses much more quickly.
+Stupid               Make a victim dumb as a rock.
+Healthleech          A victim's health will slowly bleed away.
+Sensitivity          Cause your victim to become extremely sensitive to pain.
+Vomiting             Upset the stomach of your enemy.
+Sleep                Put an enemy to sleep, or remove his sleep defences.
+Haemophilia          Deny them respite from their wounds.
+Anorexia             A terrible condition, preventing one from eating.
+Weariness            Weaken the body of your opponent.
+Blight               The most feared of the Curse abilities.
+Inflame              Set a victim's very blood aflame.
+Tzantza              Bring a most painful end to your victim.
+Jinx                 The ultimate shamanic curse.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:45Z | ab vodun
+Abilities in Vodun:
+-------------------------------------------------------------------------------
+Fashion              Fashion vodun dolls from rope and cloth.
+Gripping             Grip your dolls tighter than ever before.
+Confusion            Muddle the thoughts of your victim.
+Dizzy                Cause your enemy to become unsteady on his feet.
+Sleep                Send someone to the dreamworld.
+Illusion             Cause your victim to see an image of your choosing.
+Spy                  See the surroundings of your target.
+Status               Find out what the health and mana of your target is.
+Strip                Strip someone's defences.
+Paralyse             Lock up the muscle system of your victim.
+Break                Break both the arms or both the legs of someone.
+Throttle             Crush the life out of your victim.
+Reckless             Induce a sense of extreme bravado in your opponent.
+Tickle               Tickle the feet of your doll.
+Burn                 Set your victim alight.
+Bleed                Bloodlet your enemy.
+Travel               Travel through the spirit pathways to your doll.
+Cripple              Break all the limbs of a victim.
+Command              Your wish is their command.
+Slow                 Make a victim move through time more slowly.
+Puncture             Destroy your target's internal organs.
+Blackout             Rob your victim of some of his senses.
+Summon               Summon your victim to you.
+Bind                 Tie up your hapless opponent.
+Listen               Hear talking through your target's ears.
+Intuition            You know them more than they know themselves.
+Inventory            See the inventory of your target.
+Imbibe               Afflict your opponent through your doll.
+Mangle               A pain beyond that of mere breaking.
+Concussion           Bruise the very brain of your doll's model.
+Leech                Attach yourself to the spirit of your victim.
+Truefashion          The hallmark of a master of Vodun.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:46Z | ab weaponmastery
+Abilities in Weaponmastery:
+-------------------------------------------------------------------------------
+General Abilities:
+Swordplay            Increased mastery of the shortsword.
+Specialise           Gain proficiency in one of the schools of weaponry.
+Envenom              Coat a weapon in venoms.
+Arc                  Swing your blade in a controlled arc.
+
+Sword and Shield Specialisation: 
+Rend                 Rend the flesh of your foes.
+Raze                 Remove the defences that would keep your weapons from your foe.
+Smash                Deliver a crushing blow with your shield.
+Combination          Link your blade and shield attacks into devastating combinations.
+Drive                Deny them of breath with a precise strike to the throat.
+Slice                Speed is the mark of a true master.
+Impale               Pin them to the ground with your blade.
+Concuss              Rattle their brain with a mighty blow.
+Trip                 Send them sprawling.
+Anticipate           You see every blow that's coming.
+Club                 A brutal display of power.
+Cleave               Rend your opponent's body in two.
+Dedication           Your dedication to victory can overcome all barriers.
+Ferocity             Channel the ferocity of battle.
+Strike               Unleash your ferocity against your foe.
+Guardbreak           Exploit holes in their guard.
+Disembowel           Tear the entrails from a target.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:47Z | ab runelore
+Abilities in Runelore:
+-------------------------------------------------------------------------------
+Smudge               Ability to destroy runes.
+Sketch               Sketch runes with expert precision.
+Kena                 A rune to inspire fear.
+Uruz                 Heal your allies with earth magic.
+Fehu                 Causes sleeping urges.
+Pithakhan            Attack the mental reserves of your enemies.
+Jera                 A rune to increase the vitality of the bearer.
+Inguz                A rune with the ability to paralyse.
+Wunjo                Upon encountering this, an enemy's sight will be returned.
+Lagul                Add an element of bleeding to your strategem.
+Sowulu               Damages the health of enemies.
+Algiz                A rune of protection from damage.
+Isaz                 A rune to call shockwaves to take your enemies off balance.
+Totems               The symbol of the master of Runelore.
+Dagaz                This rune will heal afflictions from you at random.
+Gebu                 This rune will increase the blunt protection of armour.
+Gebo                 A rune to increase the cutting protection of armour.
+Gular                Drawing on the power of the earth, raise a stone wall.
+Raido                Summon a spiritual steed to bear you home.
+Thurisaz             Call forth a spout of molten lava from the earth.
+Lagua                Further punish your foe.
+Hugalaz              Call down a hailstorm around you.
+Truesketch           Sketch more than one rune on the ground.
+Nauthiz              Suck the nourishment from your foes.
+Mannaz               Return hearing to a victim.
+Othala               Besiege your enemies with multiple spouts of molten lava.
+Sleizak              Afflict a foe with the horrible voyria poison.
+Tiwaz                This rune will remove the defenses of your enemies.
+Berkana              Provides health regeneration to the bearer.
+Nairat               A rune to entangle.
+Eihwaz               A powerful vibration-dampening rune.
+Runebinding          Bind your runes to your body.
+Laguz                Increased damage to the limbs of your foe.
+Runicarmour          Empower armour with the strength of the earth.
+Runeblades           Runewardens may empower a weapon as a legendary runeblade.
+Loshre               Cause an opponent to become afflicted with anorexia.
+Configuration        Combining runes about a central point.
+Implant              Create a bond between your totem and the earth.
+Empower              Enable smudge reporting.
+Designate            Arrange clear title and ownership.
+Bisect               As relentless as the storm.
+Adapt                Battle waits for no one.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:47Z | ab discipline
+Abilities in Discipline:
+-------------------------------------------------------------------------------
+Falcon               Use the basic skills to interact with your falcon.
+Weathering           Increase your ability to weather damage.
+Seek                 Order your bird to seek out an adventurer.
+Glance               Look through the eyes of your bird.
+Block                Obstructing departure with your body.
+Fitness              Controlling your breathing.
+Follow               Order your falcon to aerially follow someone.
+Gripping             Grip your wielded items in a deathlock.
+Barge                Barging your opponents.
+Battlecry            Stun a target with the power of your voice.
+Bowmanship           Use of the valued projectile weapon.
+Quivers              Take full advantage of your quiver.
+Wind                 Further increase your accuracy through wind compensation.
+Aiming               Increase your accuracy in shooting.
+Sturdiness           Standing firm against attempts to move you.
+Deliver              Order your falcon to deliver an object to someone.
+Resistance           Reduce the damage taken from magical attacks.
+Crossbows            A powerful projectile weapon.
+Clotting             Reduce the level of your bleeding.
+Rage                 Throw off pacifying afflictions.
+Rake                 Command your falcon to strike with its talons.
+Retrieve             Command your falcon to fetch an object for you.
+Startle              Order your bird to harass an opponent's steed.
+Track                Order your falcon to follow and track someone.
+Defend               Attempt to protect someone else with swordwork.
+Observe              Your falcon can now report on the state of individuals.
+Darkbows             Using the infamous darkbows of Hashan.
+Warhawk              Equip your falcon with talons of steel.
+Engage               Damage a cowardly opponent.
+Swiftmount           Mount or vault your steeds at increased speed.
+Fury                 Temporarily raise your strength.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:48Z | ab twoarts
+Abilities in Twoarts:
+-------------------------------------------------------------------------------
+Preparation          A scabbard is as important as one's blade.
+Bladename            Every sword is unique.
+Drawslash            A single, measured slash.
+Gripping             Clench your blade with an unshakable grip.
+Doya                 Strike true with the slow might of the Earth stance.
+Raze                 Cleave through defensive auras.
+Armslash             Cut across the arms.
+Engage               Lash out at a cowardly foe.
+Discernment          Quickly assess an opponent's wounds.
+Legslash             Slash across the legs.
+Thyr                 The whirling Wind stance neglects power for speed.
+Impale               Drive your blade straight through your target.
+Centreslash          Carve up or down across the head and chest.
+Balanceslash         Drive your enemy back with a balanced slash.
+Infusefire           Wreathe your blade in crackling flame.
+Pommelstrike         Deliver a stunning blow with the hilt of your sword.
+Mir                  The adaptive Water stance favours defence.
+Predict              Know yourself, know your foe.
+Bladesuicide         If death must come, be it by your own blade.
+Retaliationstrike    Unleash a fierce strike against your attacker.
+Infuselightning      Command lightning into your sword.
+Bladetwist           Torment an impaled foe.
+Arash                Aggressive and powerful, the Fire stance is one of attack.
+Infuseice            Suffuse your blade with ice.
+Multislash           Spill blood with a succession of slashes.
+Compassslash         Send their blood to the points of the compass.
+Infusevoid           Wield the Void and your sword as one.
+Infuseearth          The unyielding earth shall empower your blade.
+Impaleslash          Let their blood flow freely.
+Sanya                The total focus of the Void stance amplifies inner power.
+Brokenstar           Draw the broken star across your foe.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:49Z | ab striking
+Abilities in Striking:
+-------------------------------------------------------------------------------
+Constitution         Maintaining your intestinal equilibrium.
+Sternum              A painful blow to the breastbone.
+Shoulder             Induce a state of weariness in your target.
+Hands                Send a numbing pain into your foe's hands.
+Fitness              Control your breathing.
+Ears                 Turn your opponent into a clumsy fool.
+Nose                 A disfiguring strike to turn even the most loyal.
+Knees                Send your target sprawling to the ground.
+Alleviate            Cure yourself of pesky afflictions.
+Neck                 Cause your opponent's limbs to lock up.
+Kidney               Impede your foe's ability to process elixirs.
+Eyes                 Force your enemy to witness madness.
+Airfist              Channel Shindo into a blustering gale.
+Hamstring            Cripple your target's movement.
+Temple               Send your foe into a stupor.
+Chin                 Envelop your opponent in a restful sleep.
+Icefist              Channel Shindo into an icy strike.
+Flamefist            Channel Shindo into a fiery strike.
+Voidfist             Channel Shindo into a powerful vortex.
+Groin                Instill a sense of heroism into your target.
+Chest                Afflict your enemy with constant affliction.
+Throat               Remove your foe's ability to breathe.
+Stomach              Imbue a loss of desire to eat.
+Underarm             Force them to secrete a slick sweat.
+Deathstrike          Unleash the fury of your martial prowess.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END
+##### KBCAPTURE 2026-12-17T11:12:49Z | ab shindo
+Abilities in Shindo:
+-------------------------------------------------------------------------------
+Weathering           Rigorous training yields a toughened physique.
+Augment              Your bladework reaches new heights of potency.
+Breathing            Control your breathing to resist choking attacks.
+Shintrance           Sink into a reverie of battle.
+Shadow               Surveil from the shadows.
+Detect               Find others throughout the land.
+Deaf                 Will silence upon the world.
+Hearing              Restore aural sensation.
+Blind                Render your eyes unseeing.
+Sight                See the world anew.
+Nightsight           Vision in darkness as in light.
+Bind                 Brace yourself with Shin energy.
+Blocking             Deny them escape.
+Toughness            Strengthen your body against assault.
+Projectiles          Weave and dodge missiles.
+Dodging              Elude attacks from the air.
+Sturdiness           Stand steadfast against acts of force.
+Leap                 Vault over obstacles.
+Immunity             Withstand the foulest of poisons.
+Burst                A crude release of force.
+Dash                 Fly across the ground.
+Waterwalk            Dance over the waves.
+Clarity              Behold no deception.
+Mindnet              Know of all who approach.
+Consciousness        Maintain awareness at all times.
+Healthtrans          Heal your wounds with Shin power.
+Manatrans            Fortify your mind with Shin power.
+Highleap             The sky is within your reach.
+Annihilation         Fury given fiery form.
+Thunderstorm         Unleash a galvanic surge of power.
+Blizzard             Quench your foes with a storm of ice.
+Bounding             Leap great distances in but one soaring step.
+Vitiate              Your strength becomes another's frailty.
+Meditate             Your focus is without compare.
+Fullsense            Reach out with your mind to touch others nearby.
+Perfection           Alone against the horde.
+Phoenix              Rebirth through cleansing flame.
+-------------------------------------------------------------------------------
+To gain further information on an ability, AB <ability>.
+
+##### END

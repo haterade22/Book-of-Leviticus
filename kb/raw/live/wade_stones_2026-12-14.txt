@@ -1,0 +1,86 @@
+Wade stones: game text captured 2026-12-14 through the Mudlet MCP (commands that only ask), Leviticus, v4.7.665.
+
+== ii stone (pasted by the maintainer) ==
+   stone607604         a wade stone of Classes
+   stone394236         a wade stone of Classes
+   stone394430         a wade stone of Classes
+   stone472109         a wade stone of Classes
+   stone264203         a wade stone of Legend
+   stone472201         a wade stone of Lessers
+
+== memshop list (pasted by the maintainer) ==
+-------------------------------------------------------------------------------
+ID    Wade Stones                              Price (threads)
+-------------------------------------------------------------------------------
+97    a wade stone of Offence                  30
+98    a wade stone of Defence                  30
+99    a wade stone of Utility                  30
+100   a wade stone of Classes                  50
+101   a wade stone of Legend                   100
+102   a wade stone of Lessers                  75
+-------------------------------------------------------------------------------
+
+== memshop show 100 / 101 / 102 / 97 ==
+A wade stone of Classes:
+--------------------------------------------------------------------------------
+Price:                   50 shimmering threads
+Extra Info:              WADE SKIP <stone> to tailor your next non-boss boon offering in the Mnemosyne to Class/Racial
+boons. This stone decays even in stockrooms, and is consumed on use.
+--------------------------------------------------------------------------------
+A wade stone of Legend:
+--------------------------------------------------------------------------------
+Price:                   100 shimmering threads
+Extra Info:              WADE SKIP <stone> to tailor your next non-boss boon offering in the Mnemosyne to Legendary
+boons. This stone decays even in stockrooms, and is consumed on use.
+--------------------------------------------------------------------------------
+A wade stone of Lessers:
+--------------------------------------------------------------------------------
+Price:                   75 shimmering threads
+Extra Info:              WADE SKIP <stone> to tailor your next non-boss boon offering in the Mnemosyne to Starter boons.
+Currently this include: Strength of Lessers, Resilience of Lessers, and Death's Demise. This stone decays even in
+stockrooms, and is consumed on use.
+--------------------------------------------------------------------------------
+A wade stone of Offence:
+--------------------------------------------------------------------------------
+Price:                   30 shimmering threads
+Extra Info:              WADE SKIP <stone> to tailor your next non-boss boon offering in the Mnemosyne to Offensive
+boons. This stone decays even in stockrooms, and is consumed on use.
+--------------------------------------------------------------------------------
+
+== probe (stone264203, stone472201, stone607604): no effect text; "It has 30 months of usefulness left." (Legend, Lessers); "It has 27 months of usefulness left." (Classes stone607604); "It weighs 2 ounce(s)."
+
+== HELP 14.12 (The Trials of Mnemosyne), section "Boon Tailoring" ==
+Boon Tailoring
+--------------
+
+Wade stones are tokens attuned to a particular flavour of boon: Offence, Defence, Utility, Classes, Legendary, or
+Starter Boons. Skipping one across the river Mnemosyne will shape the very next set of boons you are offered, letting
+you steer your build with more purpose than chance alone allows.
+
+There are several categories of stones:
+
+    Offence  - Boons that sharpen your ability to hurt your foes or buff your offensive stats.
+    Defence  - Boons that improve your survivability.
+    Utility  - Boons that enhance your resource management, mobility, and other conveniences. Also includes affliction
+immunities and general battlerage afflictions.
+    Classes  - Boons tied to your class, race, or a specific skill you possess.
+    Legend   - Legendary boons only.
+    Lessers  - Starter boons that empower you in significant ways. Includes: Strength of Lessers, Resilience of Lessers,
+and Death's Demise.
+
+WADE SKIP <stone>
+    - Skip a wade stone across the river Mnemosyne, tailoring your next non-boss boon offering towards the category
+inscribed upon it.
+    - You may only have one tailoring pending at a time, and it is consumed the moment your next set of boon options is
+generated. Any active tailoring will show on WADE STATUS.
+    - Tailoring limits per run:
+         Classes  - up to three times
+         Legend   - once, only in ripples 10+
+         Lessers  - once
+         Offence, Defence, Utility - no limit
+    - This cannot be done while you are already in the midst of choosing boons.
+    - This has no effect on the boon offerings that follow the completion of a boss floor. A pending tailoring simply
+carries over to the offering after that.
+
+NOTE: In some instances, it is possible to roll less than 3 options in a specific tailored pool. However, if a boon
+tailoring would generate no options at all, your boons will instead be drawn from the typical pool.

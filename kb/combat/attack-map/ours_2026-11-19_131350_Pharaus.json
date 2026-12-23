@@ -1,0 +1,1179 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 62,
+    "MEDIUM": 0,
+    "UNKNOWN": 62
+   },
+   "inferred": {
+    "class": "Unnamable",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Hunger",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/anathema_hunger_3061.txt:1",
+      "row": 1329
+     }
+    ],
+    "votes": {
+     "Depthswalker": 3.25,
+     "Druid": 3.25,
+     "Unnamable": 24.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 124,
+   "name": "Layta",
+   "on_us": 3
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 33,
+    "MEDIUM": 0,
+    "UNKNOWN": 29
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Spin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_spin_748.txt:1",
+      "row": 963
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.21,
+     "Bard": 0.25,
+     "Jester": 1.25,
+     "Magi": 7.0,
+     "Priest": 5.58,
+     "Shaman": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 62,
+   "name": "Antoninus",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 10,
+    "MEDIUM": 18,
+    "UNKNOWN": 27
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:35",
+      "row": 547
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:37",
+      "row": 549
+     }
+    ],
+    "votes": {
+     "Apostate": 0.5,
+     "Blademaster": 0.75,
+     "Infernal": 0.58,
+     "Paladin": 0.5,
+     "Priest": 0.5,
+     "Serpent": 36.0
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 55,
+   "name": "Mizik",
+   "on_us": 11
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 25,
+    "MEDIUM": 0,
+    "UNKNOWN": 22
+   },
+   "inferred": {
+    "class": "Priest",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Ripples",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/spirituality_ripples_1025.txt:1",
+      "row": 1072
+     },
+     {
+      "ability": "Reflection",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_reflection_703.txt:1",
+      "row": 1375
+     }
+    ],
+    "votes": {
+     "Bard": 1.5,
+     "Blademaster": 2.28,
+     "Magi": 1.5,
+     "Monk": 0.67,
+     "Priest": 2.5,
+     "Sylvan": 1.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 47,
+   "name": "Dunn",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 25,
+    "MEDIUM": 0,
+    "UNKNOWN": 11
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Icewall",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_icewall_729.txt:1",
+      "row": 1840
+     },
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 2346
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.5,
+     "Depthswalker": 3.25,
+     "Druid": 3.58,
+     "Priest": 0.5,
+     "Psion": 1.0,
+     "Unnamable": 2.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 36,
+   "name": "Saibel",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 26
+   },
+   "inferred": {
+    "class": "Alchemist|Apostate",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 271
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.17,
+     "Apostate": 0.17,
+     "Blademaster": 0.17,
+     "Depthswalker": 0.17,
+     "Magi": 0.17,
+     "Pariah": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 28,
+   "name": "Mystor",
+   "on_us": 0
+  },
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "our recorder's header ('attacked by')",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 11,
+    "UNKNOWN": 8
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 4
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:41",
+      "row": 1236
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:43",
+      "row": 1317
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.29,
+     "Dragon": 0.29,
+     "Druid": 0.79,
+     "Magi": 22.62,
+     "Sentinel": 0.45,
+     "Sylvan": 0.45
+    },
+    "why": "5 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 27,
+   "name": "Pharaus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 22,
+    "MEDIUM": 2,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:35",
+      "row": 2431
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 2525
+     },
+     {
+      "ability": "Freeze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/elementalism_freeze_710.txt:1",
+      "row": 765
+     }
+    ],
+    "votes": {
+     "Apostate": 0.45,
+     "Bard": 0.25,
+     "Druid": 0.67,
+     "Magi": 9.87,
+     "Priest": 1.25,
+     "Sentinel": 0.67
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 25,
+   "name": "Aegoth",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 10,
+    "MEDIUM": 0,
+    "UNKNOWN": 10
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 2532
+     },
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 4518
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.4,
+     "Druid": 1.17,
+     "Infernal": 0.4,
+     "Magi": 0.67,
+     "Paladin": 0.4,
+     "Sylvan": 0.67
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 20,
+   "name": "Titonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 2,
+    "UNKNOWN": 10
+   },
+   "inferred": {
+    "class": "Serpent",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:35",
+      "row": 4256
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/002_Serpent_Class_Grab.lua:37",
+      "row": 4258
+     }
+    ],
+    "votes": {
+     "Apostate": 0.08,
+     "Blademaster": 1.08,
+     "Druid": 0.08,
+     "Monk": 0.08,
+     "Priest": 0.5,
+     "Serpent": 4.0
+    },
+    "why": "2 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 16,
+   "name": "Archaeon",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Depthswalker",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Ascend",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shadowmancy_ascend_2380.txt:1",
+      "row": 3867
+     }
+    ],
+    "votes": {
+     "Depthswalker": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 7,
+   "name": "Path",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Path",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_path_2485.txt:1",
+      "row": 93
+     }
+    ],
+    "votes": {
+     "Monk": 2.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Mountain",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 5,
+   "name": "Wide",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Depthswalker",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Step",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shadowmancy_step_2392.txt:1",
+      "row": 1837
+     }
+    ],
+    "votes": {
+     "Depthswalker": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 5,
+   "name": "Ysindrolir",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Path",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_path_2485.txt:1",
+      "row": 315
+     }
+    ],
+    "votes": {
+     "Monk": 2.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Steep",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Atop",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Depthswalker|Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Portal",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/groves_portal_432.txt:1",
+      "row": 53
+     }
+    ],
+    "votes": {
+     "Apostate": 0.08,
+     "Depthswalker": 0.17,
+     "Druid": 0.17,
+     "Infernal": 0.08,
+     "Paladin": 0.08,
+     "Sylvan": 0.17
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Minkai",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Druid|Sentinel",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Blaze",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_blaze_2165.txt:1",
+      "row": 4299
+     }
+    ],
+    "votes": {
+     "Druid": 0.25,
+     "Sentinel": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 1,
+   "name": "Oenae",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 215,
+  "MEDIUM": 33,
+  "UNKNOWN": 223,
+  "chat": 0,
+  "generic": 522
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-19_131350_Pharaus.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Mizik",
+ "sha1": "f7bf7602046db7b0a2f47385c5056b6f23596b74",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 48,
+   "rows": [
+    1444,
+    2438,
+    2753,
+    2758,
+    2763,
+    2768
+   ]
+  },
+  {
+   "count": 20,
+   "rows": [
+    122,
+    144,
+    523,
+    531,
+    1027,
+    1091
+   ]
+  },
+  {
+   "count": 20,
+   "rows": [
+    365,
+    3724,
+    3735,
+    3737,
+    3824,
+    5531
+   ]
+  },
+  {
+   "count": 14,
+   "rows": [
+    961,
+    1324,
+    1386,
+    1404,
+    2549,
+    2556
+   ]
+  },
+  {
+   "count": 9,
+   "rows": [
+    818,
+    1190,
+    1517,
+    2452,
+    3246,
+    3393
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    267,
+    823,
+    967,
+    1280,
+    2473,
+    3226
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    4034,
+    4266,
+    4373,
+    5234,
+    5267,
+    5317
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    1162,
+    1249,
+    2603,
+    3331
+   ]
+  }
+ ],
+ "lines": [
+  [4, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [39, "Minkai", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [53, "Minkai", "LOW", ["NAME Druid+Sylvan/Portal", "NAME Depthswalker/Step"]],
+  [93, "Mountain", "LOW", ["NAME Monk/Path"]],
+  [122, "Mizik", "UNKNOWN", []],
+  [133, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [144, "Mizik", "UNKNOWN", []],
+  [151, "Titonus", "UNKNOWN", []],
+  [153, "Titonus", "UNKNOWN", []],
+  [156, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [191, "Mizik", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [203, "Layta", "UNKNOWN", []],
+  [205, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [206, "Mizik", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [218, "Titonus", "UNKNOWN", []],
+  [220, "Mizik", "UNKNOWN", []],
+  [221, "Titonus", "UNKNOWN", []],
+  [238, "Antoninus", "LOW", ["NAME Jester/Fashion", "NAME Shaman/Fashion"]],
+  [267, "Mizik", "UNKNOWN", []],
+  [271, "Mystor", "LOW", ["NAME Magi/Breath", "NAME Depthswalker/Step", "NAME Alchemist/Throat"]],
+  [282, "Titonus", "UNKNOWN", []],
+  [315, "Steep", "LOW", ["NAME Monk/Path"]],
+  [323, "Mountain", "LOW", ["NAME Monk/Path"]],
+  [332, "Mountain", "UNKNOWN", []],
+  [346, "Mountain", "LOW", ["NAME Monk/Path"]],
+  [354, "Steep", "LOW", ["NAME Monk/Path"]],
+  [359, "Saibel", "UNKNOWN", []],
+  [365, "Mystor", "UNKNOWN", []],
+  [509, "Mizik", "LOW", ["NAME Blademaster/Preparation"]],
+  [523, "Dunn", "UNKNOWN", []],
+  [531, "Mizik", "UNKNOWN", []],
+  [544, "Mizik", "UNKNOWN", []],
+  [547, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [549, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [625, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [627, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [751, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [765, "Aegoth", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze", "NAME Magi/Spin"]],
+  [815, "Aegoth", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze", "NAME Magi/Spin"]],
+  [818, "Antoninus", "UNKNOWN", []],
+  [823, "Mizik", "UNKNOWN", []],
+  [906, "Dunn", "UNKNOWN", []],
+  [907, "Dunn", "LOW", ["NAME Druid+Sentinel/Wreathe"]],
+  [908, "Dunn", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [913, "Titonus", "UNKNOWN", []],
+  [915, "Mizik", "UNKNOWN", []],
+  [916, "Titonus", "UNKNOWN", []],
+  [961, "Antoninus", "UNKNOWN", []],
+  [962, "Mizik", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [963, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [967, "Mizik", "UNKNOWN", []],
+  [975, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [1008, "Dunn", "LOW", ["NAME Occultist/Warp", "NAME Serpent/Warp"]],
+  [1027, "Dunn", "UNKNOWN", []],
+  [1063, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [1067, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [1069, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1072, "Dunn", "LOW", ["NAME Priest/Ripples"]],
+  [1091, "Dunn", "UNKNOWN", []],
+  [1098, "Aegoth", "LOW", ["NAME Magi/Transfix"]],
+  [1159, "Dunn", "UNKNOWN", []],
+  [1162, "Layta", "UNKNOWN", []],
+  [1163, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [1190, "Antoninus", "UNKNOWN", []],
+  [1198, "Dunn", "UNKNOWN", []],
+  [1236, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1237, "Dunn", "LOW", ["NAME Blademaster/Chest"]],
+  [1249, "Layta", "UNKNOWN", []],
+  [1250, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [1267, "Antoninus", "UNKNOWN", []],
+  [1269, "Antoninus", "UNKNOWN", []],
+  [1280, "Dunn", "UNKNOWN", []],
+  [1314, "Dunn", "UNKNOWN", []],
+  [1317, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1324, "Antoninus", "UNKNOWN", []],
+  [1325, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [1329, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [1330, "Layta", "UNKNOWN", []],
+  [1337, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [1338, "Dunn", "LOW", ["NAME Alchemist/Mouth", "NAME Blademaster/Nose", "NAME Infernal/Torment"]],
+  [1339, "Dunn", "UNKNOWN", []],
+  [1349, "Dunn", "UNKNOWN", []],
+  [1359, "Dunn", "UNKNOWN", []],
+  [1375, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1378, "Dunn", "LOW", ["NAME Blademaster/Preparation"]],
+  [1380, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1386, "Antoninus", "UNKNOWN", []],
+  [1388, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [1403, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1404, "Antoninus", "UNKNOWN", []],
+  [1405, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1406, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [1424, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1425, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1428, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1433, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1437, "Dunn", "LOW", ["NAME Magi/Reflection", "NAME Sylvan/Reflection", "NAME Priest/Reflection"]],
+  [1444, "Layta", "UNKNOWN", []],
+  [1445, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [1491, "Pharaus", "UNKNOWN", []],
+  [1507, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [1517, "Antoninus", "UNKNOWN", []],
+  [1549, "Pharaus", "UNKNOWN", []],
+  [1552, "Pharaus", "UNKNOWN", []],
+  [1561, "Dunn", "LOW", ["NAME Monk/Surge"]],
+  [1564, "Mystor", "UNKNOWN", []],
+  [1575, "Layta", "UNKNOWN", []],
+  [1587, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [1642, "Antoninus", "UNKNOWN", []],
+  [1680, "Steep", "LOW", ["NAME Monk/Path"]],
+  [1695, "Mountain", "LOW", ["NAME Monk/Path"]],
+  [1714, "Steep", "LOW", ["NAME Monk/Path"]],
+  [1735, "Aegoth", "LOW", ["NAME Priest/Lift"]],
+  [1754, "Aegoth", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1767, "Aegoth", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [1831, "Aegoth", "LOW", ["NAME Magi/Muffle"]],
+  [1837, "Ysindrolir", "LOW", ["NAME Depthswalker/Step"]],
+  [1840, "Saibel", "LOW", ["NAME Magi/Icewall", "NAME Druid/Lash", "NAME Pariah/Scourge"]],
+  [1927, "Antoninus", "LOW", ["NAME Alchemist/Cascade", "NAME Apostate/Sight", "NAME Monk/Sight"]],
+  [1984, "Saibel", "UNKNOWN", []],
+  [2026, "Aegoth", "LOW", ["NAME Priest/Lift"]],
+  [2119, "Ysindrolir", "UNKNOWN", []],
+  [2143, "Ysindrolir", "UNKNOWN", []],
+  [2147, "Saibel", "LOW", ["NAME Magi/Icewall", "NAME Druid/Lash", "NAME Pariah/Scourge"]],
+  [2154, "Atop", "UNKNOWN", []],
+  [2170, "Atop", "UNKNOWN", []],
+  [2206, "Saibel", "LOW", ["NAME Priest/Lift"]],
+  [2233, "Mizik", "UNKNOWN", []],
+  [2247, "Archaeon", "UNKNOWN", []],
+  [2267, "Dunn", "UNKNOWN", []],
+  [2278, "Dunn", "UNKNOWN", []],
+  [2281, "Dunn", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2306, "Titonus", "LOW", ["NAME Apostate/Armour", "NAME Dragon/Armour", "NAME Sentinel/Badger"]],
+  [2336, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [2341, "Aegoth", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze", "NAME Magi/Spin"]],
+  [2345, "Saibel", "LOW", ["NAME Unnamable/Hunger"]],
+  [2346, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [2362, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2365, "Dunn", "LOW", ["NAME Priest/Ripples"]],
+  [2388, "Titonus", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [2389, "Titonus", "UNKNOWN", []],
+  [2392, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2431, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2434, "Aegoth", "LOW", ["NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [2437, "Layta", "UNKNOWN", []],
+  [2438, "Layta", "UNKNOWN", []],
+  [2452, "Antoninus", "UNKNOWN", []],
+  [2457, "Dunn", "UNKNOWN", []],
+  [2464, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [2470, "Mystor", "UNKNOWN", []],
+  [2473, "Dunn", "UNKNOWN", []],
+  [2516, "Dunn", "UNKNOWN", []],
+  [2519, "Dunn", "UNKNOWN", []],
+  [2521, "Dunn", "UNKNOWN", []],
+  [2522, "Dunn", "UNKNOWN", []],
+  [2525, "Aegoth", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2532, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2533, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2549, "Antoninus", "UNKNOWN", []],
+  [2550, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2553, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2554, "Dunn", "LOW", ["NAME Blademaster/Chest"]],
+  [2556, "Antoninus", "UNKNOWN", []],
+  [2557, "Dunn", "UNKNOWN", []],
+  [2565, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2567, "Dunn", "UNKNOWN", []],
+  [2580, "Dunn", "UNKNOWN", []],
+  [2603, "Saibel", "UNKNOWN", []],
+  [2604, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [2617, "Dunn", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [2625, "Mystor", "UNKNOWN", []],
+  [2627, "Mystor", "LOW", ["NAME Magi/Breath", "NAME Depthswalker/Step", "NAME Alchemist/Throat"]],
+  [2636, "Antoninus", "UNKNOWN", []],
+  [2637, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2667, "Dunn", "LOW", ["NAME Bard/Footwork"]],
+  [2668, "Dunn", "LOW", ["NAME Bard/Footwork"]],
+  [2670, "Dunn", "LOW", ["NAME Bard/Footwork"]],
+  [2677, "Antoninus", "UNKNOWN", []],
+  [2680, "Pharaus", "LOW", ["NAME Priest/Smite", "NAME Monk/Willow"]],
+  [2693, "Dunn", "LOW", ["NAME Apostate/Sight", "NAME Monk/Sight", "NAME Blademaster/Sight"]],
+  [2711, "Archaeon", "UNKNOWN", []],
+  [2735, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2736, "Layta", "UNKNOWN", []],
+  [2753, "Layta", "UNKNOWN", []],
+  [2755, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2758, "Layta", "UNKNOWN", []],
+  [2760, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2763, "Layta", "UNKNOWN", []],
+  [2765, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2768, "Layta", "UNKNOWN", []],
+  [2770, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2773, "Layta", "UNKNOWN", []],
+  [2775, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2778, "Layta", "UNKNOWN", []],
+  [2780, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2783, "Layta", "UNKNOWN", []],
+  [2785, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2788, "Layta", "UNKNOWN", []],
+  [2790, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2793, "Layta", "UNKNOWN", []],
+  [2795, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2798, "Layta", "UNKNOWN", []],
+  [2800, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2803, "Layta", "UNKNOWN", []],
+  [2805, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2808, "Layta", "UNKNOWN", []],
+  [2810, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2820, "Layta", "UNKNOWN", []],
+  [2822, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2825, "Layta", "UNKNOWN", []],
+  [2827, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2835, "Layta", "UNKNOWN", []],
+  [2837, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2840, "Layta", "UNKNOWN", []],
+  [2842, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2845, "Layta", "UNKNOWN", []],
+  [2847, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2850, "Layta", "UNKNOWN", []],
+  [2852, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2855, "Layta", "UNKNOWN", []],
+  [2857, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2868, "Layta", "UNKNOWN", []],
+  [2870, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2880, "Layta", "UNKNOWN", []],
+  [2882, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2888, "Layta", "UNKNOWN", []],
+  [2890, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2893, "Layta", "UNKNOWN", []],
+  [2895, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2898, "Layta", "UNKNOWN", []],
+  [2900, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2903, "Layta", "UNKNOWN", []],
+  [2905, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2908, "Layta", "UNKNOWN", []],
+  [2910, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2913, "Layta", "UNKNOWN", []],
+  [2915, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2918, "Layta", "UNKNOWN", []],
+  [2920, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2923, "Layta", "UNKNOWN", []],
+  [2925, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2928, "Layta", "UNKNOWN", []],
+  [2930, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2933, "Layta", "UNKNOWN", []],
+  [2935, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2938, "Layta", "UNKNOWN", []],
+  [2940, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2943, "Layta", "UNKNOWN", []],
+  [2945, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2948, "Layta", "UNKNOWN", []],
+  [2950, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2953, "Layta", "UNKNOWN", []],
+  [2955, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2958, "Layta", "UNKNOWN", []],
+  [2960, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2966, "Layta", "UNKNOWN", []],
+  [2968, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2971, "Layta", "UNKNOWN", []],
+  [2973, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2976, "Layta", "UNKNOWN", []],
+  [2978, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2981, "Layta", "UNKNOWN", []],
+  [2983, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2991, "Layta", "UNKNOWN", []],
+  [2993, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [2996, "Layta", "UNKNOWN", []],
+  [2998, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [3002, "Layta", "UNKNOWN", []],
+  [3004, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [3007, "Layta", "UNKNOWN", []],
+  [3009, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [3012, "Layta", "UNKNOWN", []],
+  [3014, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [3027, "Mizik", "UNKNOWN", []],
+  [3137, "Saibel", "LOW", ["NAME Unnamable/Hunger"]],
+  [3138, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [3151, "Aegoth", "LOW", ["NAME Magi/Freeze", "NAME Druid+Sentinel/Freeze", "NAME Magi/Spin"]],
+  [3163, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [3204, "Aegoth", "LOW", ["NAME Magi/Transfix"]],
+  [3207, "Mizik", "LOW", ["NAME Priest/Ripples"]],
+  [3211, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [3226, "Mizik", "UNKNOWN", []],
+  [3239, "Mizik", "UNKNOWN", []],
+  [3246, "Antoninus", "UNKNOWN", []],
+  [3276, "Layta", "UNKNOWN", []],
+  [3286, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [3301, "Wide", "UNKNOWN", []],
+  [3324, "Wide", "UNKNOWN", []],
+  [3331, "Layta", "UNKNOWN", []],
+  [3332, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [3339, "Antoninus", "UNKNOWN", []],
+  [3340, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [3384, "Aegoth", "LOW", ["NAME Magi/Transfix"]],
+  [3393, "Antoninus", "UNKNOWN", []],
+  [3409, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [3418, "Antoninus", "UNKNOWN", []],
+  [3419, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [3430, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [3463, "Mizik", "UNKNOWN", []],
+  [3469, "Antoninus", "UNKNOWN", []],
+  [3470, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [3473, "Aegoth", "LOW", ["NAME Shaman/Blind", "NAME Apostate/Blind", "NAME Monk/Blind"]],
+  [3479, "Antoninus", "LOW", ["NAME Jester/Fashion", "NAME Shaman/Fashion"]],
+  [3489, "Aegoth", "LOW", ["NAME Shaman/Blind", "NAME Apostate/Blind", "NAME Monk/Blind"]],
+  [3491, "Mystor", "UNKNOWN", []],
+  [3495, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [3499, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [3510, "Mizik", "UNKNOWN", []],
+  [3512, "Mystor", "UNKNOWN", []],
+  [3555, "Mizik", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [3575, "Archaeon", "UNKNOWN", []],
+  [3587, "Mystor", "UNKNOWN", []],
+  [3598, "Wide", "UNKNOWN", []],
+  [3604, "Archaeon", "LOW", ["NAME Blademaster/Preparation"]],
+  [3608, "Saibel", "UNKNOWN", []],
+  [3618, "Mystor", "UNKNOWN", []],
+  [3649, "Archaeon", "UNKNOWN", []],
+  [3660, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [3684, "Layta", "UNKNOWN", []],
+  [3708, "Wide", "UNKNOWN", []],
+  [3724, "Mystor", "UNKNOWN", []],
+  [3727, "Saibel", "LOW", ["NAME Psion/Rally"]],
+  [3729, "Saibel", "LOW", ["NAME Psion/Rally"]],
+  [3735, "Aegoth", "UNKNOWN", []],
+  [3737, "Layta", "UNKNOWN", []],
+  [3752, "Wide", "UNKNOWN", []],
+  [3764, "Antoninus", "UNKNOWN", []],
+  [3776, "Saibel", "LOW", ["NAME Apostate/Sight", "NAME Monk/Sight", "NAME Blademaster/Sight"]],
+  [3807, "Aegoth", "LOW", ["NAME Dragon/Incantation", "NAME Bard/Recite"]],
+  [3824, "Mystor", "UNKNOWN", []],
+  [3830, "Antoninus", "LOW", ["NAME Jester/Concussion", "NAME Shaman/Concussion"]],
+  [3833, "Antoninus", "LOW", ["NAME Jester/Concussion", "NAME Shaman/Concussion"]],
+  [3848, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [3859, "Archaeon", "UNKNOWN", []],
+  [3867, "Path", "LOW", ["NAME Depthswalker/Ascend"]],
+  [3872, "Antoninus", "UNKNOWN", []],
+  [3914, "Pharaus", "LOW", ["NAME Magi/Icewall", "NAME Druid/Lash", "NAME Pariah/Scourge"]],
+  [3983, "Layta", "UNKNOWN", []],
+  [4012, "Mizik", "UNKNOWN", []],
+  [4025, "Archaeon", "UNKNOWN", []],
+  [4034, "Path", "UNKNOWN", []],
+  [4046, "Mizik", "UNKNOWN", []],
+  [4060, "Mizik", "UNKNOWN", []],
+  [4078, "Archaeon", "UNKNOWN", []],
+  [4119, "Archaeon", "LOW", ["NAME Blademaster/Preparation"]],
+  [4145, "Mizik", "UNKNOWN", []],
+  [4146, "Mizik", "UNKNOWN", []],
+  [4149, "Mizik", "UNKNOWN", []],
+  [4153, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4155, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4207, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4209, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4256, "Archaeon", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4258, "Archaeon", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4263, "Aegoth", "LOW", ["NAME Magi/Transfix"]],
+  [4266, "Path", "UNKNOWN", []],
+  [4272, "Layta", "UNKNOWN", []],
+  [4276, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [4299, "Oenae", "LOW", ["NAME Druid+Sentinel/Blaze"]],
+  [4323, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4325, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4373, "Path", "UNKNOWN", []],
+  [4382, "Antoninus", "UNKNOWN", []],
+  [4383, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [4396, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4399, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4431, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [4434, "Archaeon", "LOW", ["NAME Priest/Ripples"]],
+  [4437, "Archaeon", "UNKNOWN", []],
+  [4460, "Titonus", "UNKNOWN", []],
+  [4462, "Archaeon", "UNKNOWN", []],
+  [4463, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [4487, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [4496, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4498, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4501, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [4509, "Saibel", "LOW", ["NAME Unnamable/Hunger"]],
+  [4510, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [4516, "Archaeon", "UNKNOWN", []],
+  [4518, "Titonus", "LOW", ["NAME Druid/Lash"]],
+  [4519, "Archaeon", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [4577, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4579, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4584, "Mizik", "UNKNOWN", []],
+  [4622, "Antoninus", "UNKNOWN", []],
+  [4658, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4660, "Mizik", "MEDIUM", ["CAPTURED Serpent/(class signature)"]],
+  [4681, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [4686, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [4719, "Aegoth", "LOW", ["NAME Magi/Transfix"]],
+  [4726, "Saibel", "LOW", ["NAME Unnamable/Hunger"]],
+  [4727, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [4759, "Mizik", "UNKNOWN", []],
+  [4781, "Mizik", "UNKNOWN", []],
+  [4843, "Aegoth", "LOW", ["NAME Magi/Transfix"]],
+  [4847, "Antoninus", "UNKNOWN", []],
+  [4848, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [4877, "Saibel", "UNKNOWN", []],
+  [4878, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [4893, "Antoninus", "UNKNOWN", []],
+  [4900, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [4921, "Pharaus", "UNKNOWN", []],
+  [4949, "Antoninus", "UNKNOWN", []],
+  [4950, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [4959, "Antoninus", "UNKNOWN", []],
+  [4961, "Antoninus", "LOW", ["NAME Serpent/Appraise", "NAME Runewarden/Glance", "NAME Unnamable/Glance"]],
+  [4970, "Aegoth", "LOW", ["NAME Magi/Transfix"]],
+  [4982, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [4991, "Mizik", "UNKNOWN", []],
+  [5004, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [5043, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [5070, "Aegoth", "LOW", ["NAME Magi/Transfix"]],
+  [5074, "Pharaus", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [5075, "Mizik", "UNKNOWN", []],
+  [5090, "Mizik", "UNKNOWN", []],
+  [5107, "Saibel", "UNKNOWN", []],
+  [5117, "Saibel", "LOW", ["NAME Unnamable/Hunger"]],
+  [5118, "Mizik", "LOW", ["NAME Alchemist/Mouth", "NAME Blademaster/Nose", "NAME Infernal/Torment"]],
+  [5144, "Titonus", "UNKNOWN", []],
+  [5145, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5146, "Mizik", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [5147, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [5178, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [5179, "Mizik", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [5194, "Pharaus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5234, "Path", "UNKNOWN", []],
+  [5267, "Path", "UNKNOWN", []],
+  [5274, "Mizik", "LOW", ["NAME Pariah/Embrace", "NAME Druid/Embrace"]],
+  [5277, "Saibel", "UNKNOWN", []],
+  [5294, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [5299, "Layta", "UNKNOWN", []],
+  [5317, "Path", "UNKNOWN", []],
+  [5356, "Saibel", "UNKNOWN", []],
+  [5358, "Layta", "UNKNOWN", []],
+  [5399, "Aegoth", "LOW", ["NAME Magi/Muffle"]],
+  [5437, "Saibel", "UNKNOWN", []],
+  [5471, "Ysindrolir", "UNKNOWN", []],
+  [5531, "Mystor", "UNKNOWN", []],
+  [5545, "Mystor", "UNKNOWN", []],
+  [5557, "Mystor", "UNKNOWN", []],
+  [5568, "Mystor", "UNKNOWN", []],
+  [5587, "Mystor", "UNKNOWN", []],
+  [5596, "Mystor", "UNKNOWN", []],
+  [5608, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [5609, "Saibel", "UNKNOWN", []],
+  [5611, "Mystor", "UNKNOWN", []],
+  [5616, "Saibel", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [5617, "Saibel", "UNKNOWN", []],
+  [5634, "Mystor", "UNKNOWN", []],
+  [5650, "Mystor", "UNKNOWN", []],
+  [5657, "Pharaus", "LOW", ["NAME Alchemist/Cascade", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5658, "Pharaus", "UNKNOWN", []],
+  [5660, "Mystor", "UNKNOWN", []],
+  [5667, "Pharaus", "LOW", ["NAME Alchemist/Cascade", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5668, "Pharaus", "UNKNOWN", []],
+  [5672, "Pharaus", "LOW", ["NAME Alchemist/Cascade", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5673, "Pharaus", "UNKNOWN", []],
+  [5683, "Mystor", "UNKNOWN", []],
+  [5690, "Mystor", "UNKNOWN", []],
+  [5697, "Antoninus", "UNKNOWN", []],
+  [5699, "Mystor", "UNKNOWN", []],
+  [5709, "Mystor", "UNKNOWN", []],
+  [5712, "Antoninus", "LOW", ["NAME Alchemist/Seek", "NAME Runewarden/Seek", "NAME Unnamable/Seek"]],
+  [5716, "Pharaus", "LOW", ["NAME Alchemist/Cascade", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [5717, "Pharaus", "UNKNOWN", []],
+  [5727, "Saibel", "LOW", ["NAME Alchemist/Mouth"]],
+  [5731, "Pharaus", "LOW", ["NAME Psion/Perception", "NAME Sentinel/Returning", "NAME Druid+Sentinel/View"]],
+  [5741, "Mystor", "UNKNOWN", []],
+  [5761, "Mystor", "UNKNOWN", []],
+  [5771, "Antoninus", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [5789, "Ysindrolir", "LOW", ["NAME Depthswalker/Step"]]
+ ]
+}

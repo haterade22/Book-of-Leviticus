@@ -1,0 +1,14 @@
+# Source: the game's news board changes, post 454, public API https://api.achaea.com/news/changes/454.json (fetched 2026-12-15).
+# From: The Achaean Coder Team | To: Everyone | Posted: 2026-11-30 16:00 UTC | Subject: Updates
+# Below the blank line: the message field, unedited.
+
+
+It is Monday, the 30th of November, and the following changes have been implemented:
+
+ - You can now view how much stilled time remains in your Mnemosyne run via WADE STATUS. If your run is stilled, this will count down the hours and minutes until it collapses.
+
+ - You now have a total of 48 hours of stilled time per dungeon refreshed upon reaching every 5th floor (so floors five, ten, fifteen, etc.).
+
+ - HELP MNEMOSYNE has been updated with this information.
+
+Published by my decree on the 17th of Phaestian, in the year 1020 AF.

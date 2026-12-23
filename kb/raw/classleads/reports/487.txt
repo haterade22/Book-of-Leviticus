@@ -1,0 +1,14 @@
+# classlead show 487  (2026-12-17T05:39:46Z)
+Report #487
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Shikudo        Ability     : Thrust
+-------------------------------------------------------------------------------
+Problem:
+Thrust has a significantly longer balance recovery than most other Shikudo staff attacks, despite being the most basic strike available to the practitioner and delivering no afflictions. While its ability to target any limb provides some versatility against adventurers, this advantage is largely irrelevant against denizens. Testing against denizens shows that Thrust takes approximately 2.7 seconds to recover balance, compared to 2.1 seconds for most other staff attacks. Despite its increased damage against denizens, this longer recovery results in Tykonos having lower damage output over time than several other forms.
+-------------------------------------------------------------------------------
+Solution #1:
+Reduce the balance recovery of Thrust against denizens to 2.1 seconds, bringing it in line with most other Shikudo staff attacks without affecting adventurer combat.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------

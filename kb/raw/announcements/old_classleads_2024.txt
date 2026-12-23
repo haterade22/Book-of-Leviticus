@@ -1,0 +1,370 @@
+# Source: the game's news board classleads, public API https://api.achaea.com/news/classleads/<id>.json (fetched 2026-12-15), the posts of 2024 that came before the first judged post (id below 176).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST classleads 124 1704805620 {"from": "Makarios, the Meticulous", "subject": "First batch of classleads for 2024", "to": "Everyone"}
+Here is the first batch of classleads for 2024.
+
+Anathema
+--------
+* ANARCHY now shows up in room similar to deliverance and other such channeled actions.
+
+Apostasy
+--------
+* DEMON SYPHON is now a twelve second tick, up from ten.
+
+Discipline (and clones)
+----------
+* BATTLECRY is no longer useable while prone.
+
+Evileye
+-------
+* CONFUSION is no longer masked.
+
+Kaido
+-----
+* TRANSITION can now be used off balance/equilibrium.
+
+Memorium
+--------
+* LEECH is now a twelve second tick, up from ten.
+* The JARS_CAPACITY artefact power now also increases blood yield by three as well as its current benefit for jars.
+* EPITAPH chain timeout vs players has been increased from five seconds to six.
+
+Oppression
+----------
+* AGONY via HEALTHLEECH is now a twelve second passive cure cooldown, up from ten.
+
+Runelore
+--------
+* KENA now attunes below twenty percent of mana rather than ten.
+
+Pestilence
+----------
+* LATENCY no longer can refresh itself. It still overrides other immunity blockers.
+
+Pranks
+------
+* The SHIELD defence is now a +1 for GALLOWSHUMOUR.
+* JUGGLED daggers now return to your hands (though are unjuggled in the process) when you throw them at someone in your location.
+
+Shadowmancy
+-----------
+* ASSIMILATE has had its balance reduced from 2.6 seconds to 1.8 seconds.
+
+Shindo
+------
+* ANNIHILATION can now throw people who are off balance/equilibrium. It still respects various hinders, and this has been cleaned up to not show them still being thrown when they've not been.
+
+Spirituality
+------------
+* ANGEL CARE is now a twelve second cooldown, up from ten.
+
+Swashbuckling
+------------
+* HEARTSFURY has had its success rate reduced slightly.
+
+Weaponmastery
+-------------
+* (Two handed): TORN TENDONS now fire below most other traditional room hinders, to prevent you nerfing your room hinder by accident as two h.
+* (Dual blunt): expend arms for flails has become paralysis instead of darkshade.
+* (Dual blunt): FUROR now counts paralysis as a prone condition.
+
+Weaving
+-------
+* PROJECTION DESTROY is now much faster and no longer a channel (there is still a short delay on the destroy happening).
+
+Misc
+----
+* The YUDHISHTHIRA card has had its balance cost raised from 1.2 seconds to 2.0 seconds.
+* SCALDED is now a timed cure, no more epidermal juggling.
+* Level two head breaks now give STUTTERING and CLUMSINESS in place of CONCUSSION. Messages have changed here too, for the one or two of you that actually care about that line.
+
+Enjoy!
+
+=====POST classleads 125 1705489920 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+Another batch of classleads for you all:
+
+
+Discipline (and clones):
+----------
+* ENGAGE has had its damage tied to spec. This is a reduction across the board for all warrior engage output as it was pretty crazy in the context of modern warriors. Snb and dual blunt saw the smallest reduction, dual cutting and two handed saw the greatest. Blademaster retains old engage damage.
+
+Dragoncraft
+-----------
+* New ability: SWIPE.
+* Cleaned up some messaging for when REND misses.
+
+Weaving
+-------
+* New prepare: INCISIVE.
+
+Misc
+----
+* There is now a line present on look and similar (the same as beacons and liberations) when a sanctioned raid is taking place in the current city.
+* Entering sewer grates now respects room hinder. Its also impossible if the room in question is destroyed (from tanks or similar).
+* You can no longer dodge weapons and similar while aeoned.
+* You can no longer SANCTION LIBERATIONS while beacon fortified. You can still fortify after a liberation starts, though that is liable to change after some monitoring.
+
+Enjoy!
+
+Penned by My hand on the 17th of Mayan, in the year 936 AF.
+
+=====POST classleads 126 1705672980 {"from": "Makarios, the Meticulous", "subject": "More classleads", "to": "Everyone"}
+More classleads for Friday!
+
+Alchemy
+-------
+* SEEK now supports the SPHINX artefact power.
+
+Anathema
+--------
+* PRESENCE damage has been reduced slightly.
+
+Artifice
+--------
+* The DJINN now permits standard flight.
+* Newly summoned DJINNS and ZEPHYRS can now fly themselves for... obvious reasons.
+* Artifice elementals now correctly wipe on switching class or similar (they still don't wipe on death, that is by design).
+
+Chivalry
+--------
+* New ability: FLYTING.
+
+Elementalism
+------------
+* FIRE RESONANCE has been changed at both minor and moderate levels. See the abfile for details.
+* SCRY now supports the SPHINX artefact power.
+
+Memorium
+--------
+* Tracing will now EXPOSE targets at one instead of two traces while in sandy locations (eternity, desert, etc).
+
+Necromancy
+----------
+* SENSE now supports the SPHINX artefact power.
+
+Occultism
+---------
+* AURAGLANCE now supports the SPHINX artefact power.
+
+Oppression
+----------
+* DEATHAURA damage has been reduced slightly.
+* PREDATOR now supports the SPHINX artefact power.
+
+Runelore
+--------
+* ISAZ enhanced ENGAGE no longer is stopped by being paralysed or similar.
+
+Shindo
+------
+* DETECT now supports the SPHINX artefact power.
+
+Tattoos
+-------
+* All tattoos that tick passively now have fifty guaranteed ticks of working before the random fade chance can occur.
+
+Tekura
+------
+* The COMBO command now supports JUMPKICK better. See the abfile for details.
+
+Weatherweaving
+--------------
+* SCRY now supports the SPHINX artefact power.
+
+Woodlore
+--------
+* You can now CALL ANIMALS off balance (but not off equilibrium).
+
+Misc
+----
+* Some oddities with afflictions not unmasking to serverside when symptoms have been detected on fly attempts have been resolved.
+* Grace is now stripped on a delay when moving through conquest areas. If you enter an area, the delay is ten seconds. If you are already in the area when graced (for instance, you rezzed via the cave or such) you will have thirty seconds after your first move before your grace is stripped. The cave and inside Yggdrasil are exempt from this, and moving to or from these rooms will not begin the countdown. As a result, you can no longer raise beacons or place tanks in either of these rooms or directly adjacent to said rooms.
+* Endurance and willpower no longer heal to full upon resurrection. See announce 5559 for a thorough explanation for this change.
+
+
+
+Enjoy!
+
+Penned by My hand on the 17th of Daedalan, in the year 937 AF.
+
+=====POST classleads 127 1708447980 {"from": "Makarios, the Meticulous", "subject": "Some more updates.", "to": "Everyone"}
+A few more additions/changes:
+
+Crystalism
+----------
+* FOCUS is now a standalone ability rather than a vibration.
+
+Elementalism
+------------
+* DEHYDRATE has undergone some significant additions. See the abfile for details.
+* Some spells have had there damage reduced. Specifically: FULMINATE, MUDSLIDE, MAGMA, and FREEZE.
+
+Seafaring
+---------
+* SHIPWARNING no longer informs you of information while PHASED.
+
+Shikudo
+-------
+* The second and third attacks of a combo are now immune to clumsiness if they are different to the first attack of the combo.
+
+Vodun
+-----
+* New ability: INTUITION.
+
+Weaponmastery
+-------------
+* (Sword and Shield): DEDICATION now requires max ferocity and halves your ferocity upon use. The willpower cost has been removed.
+
+Enjoy!
+
+=====POST classleads 128 1712375460 {"from": "Makarios, the Meticulous", "subject": "A magi change.", "to": "Everyone"}
+Just a quick but significant Magi change to be aware of:
+
+Crystalism
+----------
+* STRIDULATION no longer disrupts or similar. Instead, when you shield in a stridulation vibration, you will become stridulating for a time. If you shield again while under the affect of this affliction, the shield will instantly fail and the status will be cured.
+
+Enjoy!
+
+Penned by My hand on the 3rd of Scarlatan, in the year 943 AF.
+
+=====POST classleads 129 1718523060 {"from": "Makarios, the Meticulous", "subject": "Magi tweaks.", "to": "Everyone"}
+Some adjustments to the passive output of Magi. There is likely more to come here, but this is the first step:
+
+Crystalism
+----------
+* PLAGUE has had its tick increased from seven seconds to eight seconds.
+* CLUMSINESS has been removed from the plague list.
+* CREEPS has had its tick rate increased from eight seconds to ten.
+* LONELINESS has been removed from CREEPS - no longer required.
+
+Enjoy! (If you're not a Magi, sorry Magi.)
+
+
+Penned by My hand on the 9th of Sarapin, in the year 949 AF.
+
+=====POST classleads 130 1720615260 {"from": "Makarios, the Meticulous", "subject": "First batch of classleads from the small classlead round.", "to": "Everyone"}
+Here are the first batch of classleads from the scoped classlead round:
+
+Bladedance
+----------
+* Slight increase to bladedance attack damage across the board.
+* CRESCENDO is no longer cureable via passives or random affliction cures (tree etc).
+* PUNCTUATE no longer advances your footwork when used.
+* DEATHFROMBELOW has had its damage increased, now gives a blackout, and scales with dex like other bladedance attacks.
+
+
+Charnel
+-------
+* ETERNITY now disperses magical flood. True watery rooms still prevent it.
+
+Composition
+-----------
+* BHAJAN FINALE focus knock has been extended and now gives some additional afflictions. See the abfile for specifics.
+
+Dragoncraft
+-----------
+* DIMINISHED now applies to DRAGONHEAL.
+* DRAGONHEAL now correctly unmasks its blocker afflictions when they stop its use.
+
+Elementalism
+-----------
+* SUPPRESSION has been deleted.
+* DEHYDRATE now behaves as the abfile describes.
+
+Sagas
+-----
+* VERTANI now bypasses the indoors check if you are in an adjacent room to the target.
+* The OURANIA talisman now applies to VERTANI in all cases.
+* ENDBRINGER now resolves faster against a target with more than a single stack of the CRESCENDO afflictions. The more stacks, the faster the resolution.
+
+Tekura
+------
+* The duration on SCRAMBLED BRAINS given by SLAM has been reduced. Unusually, this nerf is in fact a buff and should make the throw much more useful now.
+
+Woe
+---
+* SLITH no longer has an eq cost.
+* SLITH now resolves faster against a target with more than a single stack of the CRESCENDO afflictions. The more stacks, the faster the resolution.
+
+
+Weaponmastery
+------------
+* (Dual Blunt): FUROR now does the relevant checks before the whirl combo, not after the attacks start landing.
+* (Dual Blunt): ASSAULT TORSO no longer breaks the torso. It now does two fractures against no torso break, three against mild internal trauma, and four against serious internal trauma.
+* (Sword and Shield): SMASH HIGH now gives the scrambled brains affliction instead of a focus knock.
+
+Misc
+----
+* The SCRAMBLED BRAINS affliction has been given additional functionality. AFFLICTION SHOW SCRAMBLEDBRAINS for details, but essentially it delays the affliction cure of focus mind to shortly before you'd regain focus balance. This does scale with focus balance extenders or similar, and affects that fire off of focus are also delayed (for example, guilt will afflict when the affliction is cured, not when the focus takes place).
+
+Enjoy!
+
+
+Penned by My hand on the 15th of Mayan, in the year 950 AF.
+
+=====POST classleads 131 1721062860 {"from": "Makarios, the Meticulous", "subject": "A couple of changes.", "to": "Everyone"}
+Weaponmastery
+------------
+* (Sword and board): Broadsword slashes now do significantly more limb damage than their longsword counterparts. Health damage remains unchanged.
+
+Misc
+----
+* LIMB HEALTH IS NOW A FIXED VALUE FOR ALL PLAYERS, IT NO LONGER SCALES OFF OF MAX HEALTH. See announce
+
+Penned by My hand on the 14th of Scarlatan, in the year 951 AF.
+
+=====POST classleads 132 1722642420 {"from": "Makarios, the Meticulous", "subject": "Two magi changes.", "to": "Everyone"}
+Two Magi changes:
+
+Elementalism
+-----------
+* CONFLAGRATE is now a pure fire spell, the air requirement has been removed.
+* ERODE now decreases all resonance on your person by one when it successfully strips something.
+
+Enjoy!
+
+
+Penned by My hand on the 1st of Glacian, in the year 952 AF.
+
+=====POST classleads 133 1725314880 {"from": "Makarios, the Meticulous", "subject": "A magi change.", "to": "Everyone"}
+Elementalism
+-----------
+* CALCIFIED SKULL now causes earth resonance to be increased by two levels on earth casts instead of one. This does not give both affects, only the affect for the level it lands on: its intended as a way to punish ignoring calcified skull to let you cycle into big earth resonance under it more quickly.
+
+Penned by My hand on the 18th of Miraman, in the year 955 AF.
+
+=====POST classleads 134 1735476120 {"from": "Makarios, the Meticulous", "subject": "Some very unfestive changes.", "to": "Everyone"}
+Charnel
+-------
+* New ability: CONGREGATION. This is a pretty significant addition to the meta that might prove too potent, but its the first step in addressing the zero sum game that the mass defence currently proves to be. We'll see how things play out with it and adjust if it proves too strong.
+
+Sagas
+-----
+* ACCORD now has a 33% chance to make a configured ally be counted as unallied in addition to its previous affect on any given check. This was changed from the proposal in the classlead report (make anyone have a chance to be considered an ally) to both be more thematic to the nature of the ability and to avoid problematic interactions with empress tarot and similar.
+
+Spirituality
+------------
+* CHASTEN BODY capstone changed from manaleech to addiction. In practice manaleech very rarely saw play and this should add an alternative route that may be worth building towards with chasten body in its place that doesn't double down on the already very strong options for priest's primary route.
+
+Enjoy!
+
+
+Penned by My hand on the 14th of Phaestian, in the year 964 AF.
+
+=====POST classleads 135 1735553100 {"from": "Makarios, the Meticulous", "subject": "More changes.", "to": "Everyone"}
+Terminus
+--------
+* FULCRUM STATUS has been added.
+* As a consequence, you can now FULCRUM GO as well as GO FULCRUM just for convenience.
+
+Misc
+----
+* KAIDO TRANSMUTE has been integrated into serverside under the CURING KAIDOTRANSMUTE command. Let me know if you encounter any oddities, this was a little fiddly and there are several edge cases. Note that currently you simply will not transmute if you know you have recklessness, because the chance that it will just kill you almost certainly outweighs the chance it won't. Transmute will be checked before your queues fire, so you should no longer have to handle all of that clientside.
+* Fixed an issue with serverside which meant OPPRESSION BLOODLUST sometimes was being treat as masked recklessness, which would cause you to cure suboptimally under it.
+
+
+Penned by My hand on the 10th of Chronos, in the year 964 AF.
+

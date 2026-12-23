@@ -1,0 +1,82 @@
+9.19 Groves
+
+       PREV |                                                   | NEXT
+       9.18 | Formulation                              Hypnosis | 9.20
+
+Groves is the skill of interacting with the great forests of Achaea. It will
+allow you to establish a private Grove from which you will base your power.
+Groves absorb and accumulate sunlight, which you use to power the abilities.
+Every night, you will lose some of the sunlight, as the Grove must maintain
+itself even when everything else is sleeping soundly. Further, most abilities
+in Groves will use up some of this sunlight energy.
+
+Before you can make a Grove of your own, you must use your abilities to
+discover an unclaimed forest location.
+
+** Harmony only available to those druids in appropriate forestal
+   organisations. **
+
+These are the abilities available in this skill
+-----------------------------------------------
+Imprint             Choose a forest location as your grove.
+Perceive            Determine if a forest area has been claimed as a grove.
+Sever               Erase your imprint permanently from your grove.
+Energy              Determine how much sunlight your grove has stored.
+Who                 Sense who is in the forest.
+Status              Discover information on the status of your grove.
+Look                See through the eyes of a forest into a distant location.
+Shake               Send a tremor throughout your grove.
+Elevate             Ascend into the treetops.
+Watch               Command your grove to report certain activity within it.
+Eject               Toss all but yourself out of your grove.
+Return              Return instantly to your grove from anywhere in the forest.
+Eyes                Locate everyone in the forest.
+Forestwatch         Know all entry and exit from the forest.
+Seal                Prevent night-time draining sunlight from your grove.
+Tend                Lovingly caring for your grove.
+Naturalism          Discover who exterminated a room last.
+Screen              Raise a screen against telepathy within your grove.
+Roots               Secure yourself to the ground with tree roots.
+Preservation        For one year, shield your grove from damage.
+Smudge              Remove ground-based runes from your grove.
+Quarterstaff        Summon a powerful quarterstaff from your grove.
+Calling             Call your loyal creatures back to your grove.
+Track               Constantly track the movement of anyone in the forest.
+Portal              Open a portal to your grove for anyone in the forest.
+Summon              After a time, bring anyone in the forest to your grove.
+Flow                Slip instantly from your grove to anyone in the forest.
+Imbue               Infuse your quarterstaff with the power of sunlight.
+Regrowth            Reform a sharpened quarterstaff.
+Cure                Cure someone of an affliction.
+Isolation           Transport yourself to the Glade of Isolation.
+Channel             Transfer energy to the grove of another.
+Vigour              Call on the invigorating warmth of sunlight.
+Remedy              Heal another of maladies and ailments.
+Rain                Conjuring a magical shower of rejuvenating rain.
+Fertility           Perform the rites of fertility.
+Concealment         Hide all those within your grove from prying eyes.
+Sharing             Granting the use of your grove to your allies.
+Flash               Illuminate the surroundings with a revealing flash of light.
+Gate                Open a gateway of light.
+Thornlash           Lash your prey with Nature's fury
+Hive                Create a hive of stinging bees to defend your grove.
+Overgrowth          Return a totem to the embrace of Nature.
+Rejuvenate          Restore an exterminated room to its natural state.
+Snowstorm           Spread the white cloak of winter across the land.
+Wildgrowth          Ensnare your enemies with tenacious plantlife.
+Barrier             Form an impenetrable barrier of light itself.
+Forestbinding       Prevent all entry and exit from the forest.
+Resurrection        Restore yourself or a friend to life.
+Guardian            Summon an earth golem to guard your grove.
+Dampen              Put an end to aural interferences.
+Lightning           Strike your foes with nature's fury.
+Vivify              Bring forth life from blight.
+Panacea             Nature's touch can heal all ills.
+Portability         The ultimate expression of the bond with your grove.
+
+Druid specific Specialisation: 
+Harmony             Seek Nature's blessing through absolute harmony.
+
+Eleusis specific Specialisation: 
+Formicary           Summon the swarm to defend a natural location.
+Swarmsense          Sense the size of the swarm.

@@ -1,0 +1,44 @@
+9.41 Spiritlore
+
+       PREV |                                                   | NEXT
+       9.40 | Skirmishing                          Spirituality | 9.42
+
+Gifted with the power to pierce the layers of reality and commune with the
+Spirit Realm, members of the Shaman class have access to wells of power thought
+long-lost.
+
+Upon entering a trance, practitioners of Spiritlore may bind the spirits of one
+or more ancient spirits to them, augmenting the Shaman's already impressive
+arsenal of abilities with new features. Additionally, one may choose to further
+attune oneself with a particular spirit and unlock even greater powers. The
+most skilled practitioners are even rumoured to be able to attune themselves
+with multiple spirits, or even of being able to sever their spirit from their
+body and traverse incorporeally.
+
+These are the abilities available in this skill
+-----------------------------------------------
+Commune             Commune with the spirits.
+Daina               Daina, The Viridian.
+Jhulian             Jhulian, The Nomad.
+Arius               Arius, The Druid.
+Silvanix            Silvanix, The Fool.
+Ri'shen             Ri'shen, The Master.
+Maligus             Maligus, The Cleric.
+Aspar               Aspar, The Iron Handed.
+Aelkesh             Aelkesh, The Faceless.
+Teraile             Teraile, The Swordsman.
+Arcanor             Arcanor, The Sorcerer.
+Syvis               Syvis, The Venomous.
+Marak               Marak, The Eviscerator.
+Anthius             Anthius, The Crusader.
+Garon               Garon, The Knight.
+Designate           Designate the owners of your tribal totems.
+Tarnel              Tarnel, The Walker.
+Kosuira             Kosuira, The Child Sorceress.
+Enkindle            For the most desperate of times.
+Arayan              Arayan, The Healer.
+Tether              Desperate times lead to temporary measures.
+Spiritwalk          Walk free of the confines of mortal flesh.
+Khentimen           If you dare.
+Mastery             Mastery of the spiritual arts.
+Adchachel           Demiurge Adchachel, The Rose of Pain.

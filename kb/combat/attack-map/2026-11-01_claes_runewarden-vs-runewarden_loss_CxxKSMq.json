@@ -1,0 +1,211 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Runewarden",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 39,
+    "MEDIUM": 17,
+    "UNKNOWN": 24
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/028_Knight_2H_Class_Grab.lua:39",
+      "row": 59
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/028_Knight_2H_Class_Grab.lua:35",
+      "row": 225
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/028_Knight_2H_Class_Grab.lua:37",
+      "row": 560
+     }
+    ],
+    "votes": {
+     "Blademaster": 2.08,
+     "Druid": 1.14,
+     "Infernal": 3.55,
+     "Paladin": 3.55,
+     "Runewarden": 37.55,
+     "Unnamable": 3.55
+    },
+    "why": "4 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 80,
+   "name": "Blonk",
+   "on_us": 58
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 39,
+  "MEDIUM": 17,
+  "UNKNOWN": 24,
+  "chat": 3,
+  "generic": 96
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-01_claes_runewarden-vs-runewarden_loss_CxxKSMq.txt",
+ "logger": "Claes",
+ "logger_check": null,
+ "main_attacker": "Blonk",
+ "sha1": "384463adf1641da4b8dc4b9c4dcf38505d91d09e",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 11,
+   "rows": [
+    224,
+    280,
+    361,
+    559,
+    634,
+    837
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    56,
+    1298
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    191,
+    228
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    660,
+    1665
+   ]
+  },
+  {
+   "count": 2,
+   "rows": [
+    1077,
+    1402
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    83
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    390
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1716
+   ]
+  }
+ ],
+ "lines": [
+  [56, "Blonk", "UNKNOWN", []],
+  [59, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [61, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [68, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [83, "Blonk", "UNKNOWN", []],
+  [109, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [111, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [121, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [189, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [191, "Blonk", "UNKNOWN", []],
+  [192, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [224, "Blonk", "UNKNOWN", []],
+  [225, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [228, "Blonk", "UNKNOWN", []],
+  [229, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [280, "Blonk", "UNKNOWN", []],
+  [281, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [282, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [295, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [361, "Blonk", "UNKNOWN", []],
+  [362, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [364, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [371, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [390, "Blonk", "UNKNOWN", []],
+  [431, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [433, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [437, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [507, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [509, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [513, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [559, "Blonk", "UNKNOWN", []],
+  [560, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [562, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [567, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [634, "Blonk", "UNKNOWN", []],
+  [635, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [637, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [643, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [660, "Blonk", "UNKNOWN", []],
+  [747, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [750, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [762, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [837, "Blonk", "UNKNOWN", []],
+  [838, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [839, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [844, "Blonk", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Paladin/Withdraw"]],
+  [853, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [991, "Blonk", "UNKNOWN", []],
+  [992, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [994, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1077, "Blonk", "UNKNOWN", []],
+  [1078, "Blonk", "UNKNOWN", []],
+  [1079, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1081, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1091, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1132, "Blonk", "LOW", ["NAME Shaman/Vomiting", "NAME Apostate/Vomiting"]],
+  [1193, "Blonk", "UNKNOWN", []],
+  [1194, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1196, "Blonk", "LOW", ["NAME Druid+Sylvan/Perceive", "NAME Infernal+Paladin+Runewarden+Unnamable/Perceive"]],
+  [1202, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1298, "Blonk", "UNKNOWN", []],
+  [1299, "Blonk", "UNKNOWN", []],
+  [1300, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1302, "Blonk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1309, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1402, "Blonk", "UNKNOWN", []],
+  [1403, "Blonk", "UNKNOWN", []],
+  [1404, "Blonk", "MEDIUM", ["CAPTURED Runewarden/(class signature)"]],
+  [1406, "Blonk", "LOW", ["NAME Pariah/Carve", "NAME Infernal+Paladin+Runewarden+Unnamable/Carve", "NAME Druid+Sylvan/Perceive"]],
+  [1414, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1521, "Blonk", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Cleave", "NAME Psion/Cleave"]],
+  [1538, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1604, "Blonk", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Cleave", "NAME Psion/Cleave", "NAME Infernal+Paladin+Runewarden+Unnamable/Devastate"]],
+  [1615, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1665, "Blonk", "UNKNOWN", []],
+  [1716, "Blonk", "UNKNOWN", []],
+  [1718, "Blonk", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1789, "Blonk", "UNKNOWN", []],
+  [1814, "Blonk", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [1818, "Blonk", "UNKNOWN", []]
+ ]
+}

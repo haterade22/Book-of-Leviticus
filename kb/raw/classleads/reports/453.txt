@@ -1,0 +1,16 @@
+# classlead show 453  (2026-12-17T05:39:24Z)
+Report #453
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Subterfuge     Ability     : Noose
+-------------------------------------------------------------------------------
+Problem:
+Noose is almost a perfect Serpent skill, but there are two key problems that render it effectively useless. The first and most glaring problem is that the name of the attacking Serpent is given to the target the moment they are hoisted. This allows the person to mindlessly touch tentacle via trigger, completely negating the skill even when they are not sitting at their computer. I have seen other variations of this, such as the use of bolas, but in all instances, the effect is the same. The skill is directly canceled. The second problem is a bit of legacy code from the old noose skill before it was changed: anyone walking into the room causes the attempt to automatically cancel. This makes it almost useless in a group combat situation or commonly traversed area. Neither limitation makes any logical sense. The hoisted target should not be able to see who hoisted them, and someone walking into the room should not automatically cause the noose to vanish.
+-------------------------------------------------------------------------------
+Solution #1:
+Remove the line that gives the name of the hoisting Serpent. There are a half dozen ways to get out of the noose already, some of them quite cheesy. The skill should not be completely negated by a simple trigger. Also remove the skill cancellation when someone else enters the room.
+Solution #2:
+Remove the ability to touch tentacle, use a bola, shake a tree, or take any action once hoisted. A bystander can still see the name and pull the Serpent down, but the victim cannot. This would keep the thematic idea of someone else being there potentially ruining the attempt, while fixing the problem of everyone having a simple trigger that negates the skill entirely. The skill would remain a poor one for group combat, but would be viable for assassination, which is arguably what it is for. The Serpent version of a channeled stealth kill.
+Solution #3:
+Give the Serpent counter-play to the skill negation trigger at the cost of setup time. For example: cling in its current form is basically useless, but it is SUPPOSED to do this already. If the Serpent clings to the tree (which costs balance, lengthening the already long noose setup time), then that Serpent should be immune to being pulled down and having the skill automatically canceled. Alternatively, cards like Urania when used from the trees could obfuscate the Serpents identity. Or possibly the Shadowcloak SHROUD ability could do this, since in theory, it is kinda supposed to do that already. Or even better, the GHOST ability which is also kinda supposed to do this already. You could even add an artefact Noose that is quicker, hides the identity of the hoisting Serpent, and/or narrows the viable escape methods. Either way, an entire skill which is already super situational, slow, and difficult to setup, should not be made useless by one simple trigger that everyone now has.
+-------------------------------------------------------------------------------

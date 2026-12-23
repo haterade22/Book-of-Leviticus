@@ -1,0 +1,457 @@
+Mnemosyne Season 3 boons: legendary and recipe ("Unlocked By") boons, 2026-12-19.
+Source: pasted by the maintainer from a player channel, 2026-12-19. Two forms: the game's BOON SHOW panel (the
+dashed blocks, "Can echo") and the Mnemosyne run tracker's posts ("Lowest Ripple Seen" is the tracker's, not the
+game's). Player names, times and chat lines are left out (they stay off git). Text below is as pasted otherwise.
+Posted with no boon: Infernal, Jester, Occultist, Priest, Sentinel, Sylvan "Unknown"; Psion "Roth - Unknown
+Required Boons - Unkonwn Effect".
+
+== BOON SHOW panels (legendary, no "Unlocked By" shown)
+
+Apollyon
+Ultimate Wounding:
+Rarity: legendary
+Category: Defence
+Can echo: No
+When you would take damage, you will instead receive a grievous wound. Your constitution is reduced by 5.
+"Yes! Yes! Again! These wounds shall be proud trophies as we bask in your blood."
+
+Bal'met
+Endless Hunger:
+Rarity:             legendary
+Category:           Offence
+Can echo:           No
+Your critical strikes deal 50% bonus damage and all damage you deal is UNBLOCKABLE, but whenever you
+critically strike you will lose some health.
+"HUNGER. THIRST. NEED."
+
+Pazuzu
+Blood Prince:
+Rarity:             legendary
+Category:           Offence
+Can echo:           No
+You deal 1% more damage for every 10 bleeding you suffer from (up to 1000 bleeding).
+"How do you not side with Me?! Am I not the New God? Do I not offer you all of Creation? I would raise you to be kings of all the worlds!"
+
+Cataclysm:
+Rarity:             legendary
+Category:           Offence
+Can echo:           No
+You will periodically erupt with flame, dealing a burst of fire damage to all denizens in your
+location.
+"The Cataclysm does not forget your transgressions upon Nature and its Protectors."
+
+== Recipe boons (name (rarity) / Category / Unlocked By / [Conflicts With] / [Class] / [Race] / text / quote / Lowest Ripple Seen)
+
+Corruption (legendary)
+Category: Offence
+Unlocked By: Corrupted Blood, Corrupted Breath, Corrupted Cold, Corrupted Current, Corrupted Flesh, and Corrupted Mind
+Race: fayad
+You deal 25% more damage for each permanent affliction you are suffering from.
+"Fear not the cost of power."
+Lowest Ripple Seen: 51
+
+Hot Mess (legendary)
+Category: Offence
+Unlocked By: Meathead, Poindexter, Snowflake, and Sprightly
+Class: dragon
+Race: dragon
+You gain 2% bonus damage for each point of strength, intelligence and dexterity you have, but you suffer from permanent stuttering.
+"You might be a mess, but in time they will be too."
+Lowest Ripple Seen: 89
+
+Excellence (rare)
+Category: Defence
+Unlocked By: Elder Wisdom, Heroic Strength, Indomitable, and Serpentine
+You gain 1 additional strength, intelligence, constitution and dexterity.
+"Simply perfect."
+Lowest Ripple Seen: 42
+
+Ivory Scales (legendary)
+Category: Defence
+Unlocked By: Argent Scales, Aurum Scales, Azure Scales, Crimson Scales, Onyx Scales, and Verdant Scales
+You take 25% less damage from attacks that deal UNBLOCKABLE damage.
+"The most ancient lineage of Krenindala."
+Lowest Ripple Seen: 47
+
+-- Soul Immunities
+
+Arcane Soul (rare)
+Category: Defence
+Unlocked By: Antimagic Shell, Arcane Mastery, and Loquacious
+Gain immunity to magic damage for 60 seconds at the start of each new ripple.
+"Magic isn't even real."
+Lowest Ripple Seen: 70
+
+Flame Soul (rare)
+Category: Defence
+Unlocked By: Crimson Scales, Fire Mastery, and Flameheart
+Gain immunity to fire damage for 60 seconds at the start of each new ripple.
+"Hotter!"
+Lowest Ripple Seen: 16
+
+Frost Soul (rare)
+Category: Defence
+Unlocked By: Azure Scales, Cold Mastery, and Nightwalker
+Gain immunity to cold damage for 60 seconds at the start of each new ripple.
+"It can always be colder."
+Lowest Ripple Seen: 14
+
+Lightning Soul (rare)
+Category: Defence
+Unlocked By: Argent Scales, Electric Mastery, and Energetic
+Gain immunity to electric damage for 60 seconds at the start of each new ripple.
+"Thunderstruck!"
+Lowest Ripple Seen: 22
+
+Psychic Soul (rare)
+Category: Defence
+Unlocked By: Aurum Scales, Hyperfixate, and Psychic Mastery
+Gain immunity to psychic damage for 60 seconds at the start of each new ripple.
+"I've long since learned to ignore the horrors of my own mind."
+Lowest Ripple Seen: 19
+
+Steel Soul (rare)
+Category: Defence
+Unlocked By: Battle-Scarred, Physical Mastery, and Self-Preservation
+Gain immunity to physical damage for 60 seconds at the start of each new ripple.
+"Harder!"
+Lowest Ripple Seen: 59
+
+Vapour Soul (rare)
+Category: Defence
+Unlocked By: Asphyxiation Mastery, Iron Throat, and Oxygenated
+Gain immunity to asphyxiation damage for 60 seconds at the start of each new ripple.
+"One. Two. Three. Breathe!"
+Lowest Ripple Seen: 75
+
+Venom Soul (rare)
+Category: Defence
+Unlocked By: Plasmatic, Venom Mastery, and Verdant Scales
+Gain immunity to poison damage for 60 seconds at the start of each new ripple.
+"A dose of voyria a day keeps the reaper away."
+Lowest Ripple Seen: 7
+
+-- Themed
+
+Sea and Sky (legendary)
+Category: Offence
+Unlocked By: Furious Speed and Impetuous
+For 60 seconds after commencing a new ripple, the Divine conflict between Sea and Sky will empower you with 2% additional critical strike chance and 25% bonus critical strike damage.
+"Sky and Sea have been locked in a hate-filled conflict since the demise of Caspian - the original Elder God of Oceans and twin to Vastar."
+Lowest Ripple Seen: 14
+
+Bloodsworn Gods (rare)
+Category: Offence
+Unlocked By: Candour and Wrath and Righteousness
+You gain the dawnhand defence and deal 10% more fire damage.
+"I grant You My strength. I grant You a measure of My power. I take in return the blows of Your enemies. I bind Myself to You and name You Bloodsworn."
+Lowest Ripple Seen: 16
+
+It All Ogre Now (legendary)
+Category: Unset
+Unlocked By: Ogre's Defence, Ogre's Speed, and Ogre's Strike
+Your critical strikes deal 100% more damage.
+"Strength and idiocy, married in perfect union."
+Lowest Ripple Seen: 17
+
+Steel Uppercut (legendary)
+Category: Offence
+Unlocked By: Brawler, Heelbreaker, and Thick Skull
+Your basic punch ability has a 50% chance to be an unblockable uppercut instead, dealing 50% more base damage.
+"Sting like a bee. A kvkir-powered Yggdrasian bee."
+Lowest Ripple Seen: 22
+
+Ragestrike (legendary)
+Category: Offence
+Unlocked By: Battle Frenzy, Rage Within, Rage-Fuelled, and Reckless Rage
+Class: dragon
+Race: dragon
+You can now use the RAGESTRIKE battlerage attack which consumes your entire reserves of battlerage to damage all denizens in your location. It requires at least 15 battlerage and does more damage the more rage is consumed.
+"RAAAAAARGGH!"
+Lowest Ripple Seen: 20
+
+Alacrity of the Genesis (rare)
+Category: Offence
+Unlocked By: Alacritous, Temporal Anomaly, and Timeless Speed
+While you possess the blur defence you will recover balance and equilibrium 10% faster.
+"Forged from an amalgamation of Tsol'teth and essence harvested from the murder of the God of Death, Tlalaiad serves no Divine realm and has no grand design that spans all the planes of existence."
+Lowest Ripple Seen: 19
+
+Tsol'teth Heart (rare)
+Category: Offence
+Unlocked By: Bloodquell, Rose of Pain, and Temporal Anomaly
+Empowered by echoes of the Tsol'teth, you permanently gain the Trusad precision defence and the Tsuura durability defence.
+"The dreams. They never stop coming. Filling your mind with madness, twisting you, changing you. All because of what you did. Because of that singularly arrogant choice."
+Lowest Ripple Seen: 37
+
+-- Stimulants
+
+Physical Stimulant (rare)
+Category: Defence
+Unlocked By: Elixir Addict, Healing Metabolism, and Tainted Grail
+Class: shaman
+Race: fayad
+When sipping health, you will cure yourself of a random affliction. This effect can only occur once every 10 seconds.
+"It's not quite gleam, but its close."
+Lowest Ripple Seen: 186
+
+Mental Stimulant (rare)
+Category: Defence
+Unlocked By: Expansive Mind, Sharp Mind, and Thirst for Power
+When sipping mana, you will cure yourself of a random mental affliction.
+"I normally prefer kawhe to focus my mind."
+Lowest Ripple Seen: 26
+
+-- Damage To Denizen Types
+
+Deerstalker (rare)
+Category: Offence
+Unlocked By: Bloodscent, Obligate Carnivore, and Resourceful
+You deal 50% bonus damage to animals.
+"One more set of bones for the Hunting Grounds."
+Lowest Ripple Seen: 36
+
+Murderous (rare)
+Category: Offence
+Unlocked By: Conqueror, Revel in Slaughter, and Violent Impulse
+You deal 50% bonus damage to humanoid denizens.
+"Do not let weakness and mercy plague you."
+Lowest Ripple Seen: 31
+
+-- Miscellaneous
+
+Ancient Will (rare)
+Category: Utility
+Unlocked By: Arcane Will and Earthen Will
+Your willpower reserves are increased to 150% of their maximum.
+"The endless hatred and will of Parni deSangre both terrifying and pitiable. Such is the burden of his curse."
+Lowest Ripple Seen: 5
+
+Drunken Stamina (rare)
+Category: Utility
+Unlocked By: Dulled Senses and Phaestian Fortitude
+Your endurance reserves are increased to 150% of their maximum and you gain 10% resistance to damage.
+"Pour me another ale, I can keep going!"
+Lowest Ripple Seen: 67
+
+Lifebloom (rare)
+Category: Defence
+Unlocked By: Abundance, Font of Life, and Vigorous
+Class: dragon
+Race: dragon
+While you possess the panacea defence your health elixirs will be 10% more effective.
+"With every footfall of the beast, every twitch of the vine, and every turn of the season does the world thrum in perfect unison with Her pulse."
+Lowest Ripple Seen: 51
+
+Luck of Spades (rare)
+Category: Utility
+Unlocked By: Hidden Gem, Lady Luck's Legacy, and Prodigy
+When you first enter a ripple, you have a 10% chance to gain a free boon reroll up to your maximum of 3.
+"Winning the bet, He gained her godhood and took over her realm of Wanderers and Rogues - and now Luck more than ever."
+Lowest Ripple Seen: 26
+
+Mirror Calm (rare)
+Category: Defence
+Unlocked By: Ashaxei's Mirror, Crystal Blue Protection, and Shattered Glass
+Gain a bubble of serenity for 10 seconds when you enter a ripple for the first time.
+"Not a ripple upon the lake's surface."
+Lowest Ripple Seen: 47
+
+Splendour (rare)
+Category: Defence
+Unlocked By: Miracle and Prodigy
+Your class-related active curing ability now heals you for 10% of your maximum health in additional to its other effects.
+"Beautiful. Splendorous. Without flaw."
+Lowest Ripple Seen: 11
+
+-- Class Specific
+
+Paramount of Air (legendary)
+Category: Defence
+Unlocked By: Greater Air, Lighter Than Air, and Western Wind
+Class: air_elemental
+Race: elemental
+Your maximum health is increased to 120% of its maximum and your attacks bypass denizen shields while in Air Lord Form.
+"Behold the terrifying storm of Whiirh's greatest pawn."
+Lowest Ripple Seen: 4
+
+Astronomical (rare)
+Category: Defence
+Unlocked By: Pavonian, Symbol of the Moon, and Symbol of the Sun
+Class: alchemist
+Race: siren
+Enhanced by astronomical energies, your health and mana are increased to 110% of their maximum.
+"Now, all that remained of the star was a desolate comet - the hard, burning core of a once-magnificent sun."
+Lowest Ripple Seen: 21
+
+Graveborn (rare)
+Category: Offence
+Unlocked By: Army of the Dead, Maliceborn, and Necrotic Aura
+Class: apostate
+While standing in gravehands, your attacks will command them to ravage your enemies, damaging all denizens in your location. This can only trigger every 15 seconds.
+"Without your failure. Without your weakness. With pain."
+
+Coda (legendary)
+Category: Offence
+Unlocked By: Deadly Flourish, Shadow Tempo, and Songstep
+Class: bard
+Race: atavian
+Your bladedance will carry you in a much more lethal tempo around your foe. (Front: 1 Side: 1 Back: 4)
+"A final note to usher them into Ugrach's arms."
+Lowest Ripple Seen: 10
+
+The Abyssal Edge of Eternity (legendary)
+Category: Offence
+Unlocked By: Divine Thunder Cataclysm, Inner Spiritfire Detonation, and Midnight Snow's Icy Heart
+Class: blademaster
+You can now unleash a SHIN VOIDSTORM for 30 shin, dealing a large amount of unblockable damage to all denizens in your location.
+"Abandoned by His creator to stand an eternal vigil upon the edge of Nothing."
+Lowest Ripple Seen: 9
+
+Chiliad (rare)
+Category: Defence
+Unlocked By: Aeonic Wisdom, Herald of Infirmity, and Old as Humanity
+Class: depthswalker
+Race: troll
+While you have aged yourself over a thousand years, you gain 20% bonus damage and 10% bonus resistance to all damage.
+"History is in your hands, now. Live it. There is no more Logos to guide it. Dwell not upon failed Seleucar."
+Lowest Ripple Seen: 12
+
+Dala'myrr Claws (legendary)
+Category: Offence
+Unlocked By: Disembowel, Organ Piercer, and Ormyrr Claws
+Class: dragon
+Race: dragon
+Your draconic GUT and REND abilities are transformed by echoes of the dreaded Dala'myrr of Krenindala. They now deal unblockable damage and their base damage is increased by 50%, and all unblockable damage you deal is increased by a further 50%.
+"While the cowardly dragons claimed the sky, we ruled the earth. Stone and soil our armour, gnashing teeth and monstrous claws our weapons. They flee and taunt us from the blinding light above, but we will eat and we will grow. We will adapt and we will devour. We will burrow through the air and tear scale and wing asunder!"
+Lowest Ripple Seen: 14
+
+Flame of Sycaerunax (legendary)
+Category: Offence
+Unlocked By: Acidbreath, Dragonfire, Frostbite, Psiblast, Thundercry, and Wyrmvenom
+Class: dragon
+Race: dragon
+Your draconic blast attack is imbued with a White Dragon's breath, granting it a 6% chance to instantly slay any non-boss denizen target.
+"A dragon?" "Only a drag-"
+Lowest Ripple Seen: 38
+
+Spirit of the Forest (legendary)
+Category: Offence
+Unlocked By: Half Shell, Hydra's Fury, and Wyvern's Ferocity
+Class: druid
+Race: satyr
+Suffused with the spirits of Nature, you gain 1% bonus critical chance, 25% bonus critical strike damage, 1 constitution, and your balance recovers 10% faster.
+"Born of tree and root, flower and fruit."
+Lowest Ripple Seen: 26
+
+Paramount of Earth (legendary)
+Category: Utility
+Unlocked By: Garash's Grief, Greater Earth, and Immovable Mountain
+Class: earth_elemental
+Race: elemental
+Your maximum health is increased to 120% of its maximum and your endurance costs are reduced by 50% while in Earth Elemental form.
+"Behold the terrifying stature of Garash's greatest steward."
+Lowest Ripple Seen: 7
+
+Paramount of Fire:
+Rarity:             legendary
+Category:           Offence
+Can echo:           No
+Unlocked By:        Eternal Fire, Greater Fire, and Torrid Soul
+Your maximum health is increased to 120% of its maximum and you deal 33% more fire damage while in
+Fire Elemental form.
+"Behold the terrifying fury of Kkractle's greatest servant."
+
+Elementalist (legendary)
+Category: Offence
+Unlocked By: Evocation of Air, Evocation of Earth, Evocation of Fire, and Evocation of Water
+Class: magi
+Race: grook
+As a master of the Elements, you deal 50% bonus elemental and physical damage.
+"A Master of Mannamot."
+Lowest Ripple Seen: 29
+
+Master of Body:
+Rarity:             rare
+Category:           Offence
+Can echo:           No
+Unlocked By:        Patience of Mind, Senseless Flurry, and Spirit and Soul
+You gain 1% bonus damage for every point of strength you have.
+"Mastery of the physical."
+
+Master of Mind:
+Rarity:             rare
+Category:           Offence
+Can echo:           No
+Unlocked By:        Patience of Mind, Senseless Flurry, and Spirit and Soul
+You gain 1% bonus damage for every point of intelligence you have.
+"Mastery of the mental."
+
+Master of Soul (rare)
+Category: Utility
+Unlocked By: Patience of Mind, Senseless Flurry, and Spirit and Soul
+Class: monk
+Race: fayad
+Fully restore your willpower at the start of each new ripple.
+"Mastery of the spiritual."
+Lowest Ripple Seen: 16
+
+Fiendslayer (rare)
+Category: Offence
+Unlocked By: Crusader, Holy Consecration, and Sword of Creation
+Class: paladin
+Race: troll
+Sworn as you are to defend Creation, you will deal 33% bonus damage against fiendish denizens.
+"By aegis of Flame, the undead will break themselves upon you. With sword of Light, you shall deny the undead any claim."
+Lowest Ripple Seen: 10
+
+Accursed Blood (rare)
+Category: Utility
+Unlocked By: Blood Feast, Epidemic, and Rivers of Blood
+Class: pariah
+Race: fayad
+While you bleed for more than 3% of your maximum health, you will blight all those around you when taking damage, afflicting denizens with the weakness and inhibit afflictions for 15 seconds. This effect can only trigger once every 15 seconds.
+"Once you hurt me you cannot undo it. It will be in the air, in your lungs - condemning you."
+Lowest Ripple Seen: 8
+
+Yggdrasian Reserves (rare)
+Category: Utility
+Unlocked By: Algiz Protect, Berkana Surround, and Good Jera
+Class: runewarden
+Your endurance and willpower are increased to 120% of their maximum.
+"Inheritors of an ancient discipline, the practitioners of Runelore draw their strength from the original symbols etched upon Yggdrasil, the World Tree, by Ayar Himself."
+Lowest Ripple Seen: 25
+
+Desert Viper (rare)
+Category: Utility
+Unlocked By: Searing Light, Serpent's Grace, and Sinuosity
+Conflicts With: Nightwalker
+Class: serpent
+You are immune to sandfever and darkshade.
+"Bask where others burn."
+Lowest Ripple Seen: 51
+
+Spiritborn (legendary)
+Category: Utility
+Unlocked By: Full Mettle Alchemist, Knight's Resolve, and Viridian Balm
+Class: shaman
+Race: human
+You gain all the benefits of attunement for each spirit in Spiritlore.
+"By the Warrior, I call you! Ai-e al spiritas, I summon you! By the Wolf, I command you! Be here! Be of earth and sky, fire and ice. Be! I command you, BE!"
+Lowest Ripple Seen: 25
+
+Aberrant (rare)
+Category: Utility
+Unlocked By: Fleshy Growth, Gaze of the Void, and Horror's Embrace
+Class: unnamable
+You are immune to fear, horror, and vertigo.
+"I was born in fear. Moulded by it."
+
+Paramount of Water (legendary)
+Category: Defence
+Unlocked By: Great Ocean, Greater Water, and Liquidinous
+Class: water_elemental
+Race: elemental
+Your maximum health is increased to 120% of its maximum and you heal 15% more health and mana from elixirs while in Water Elemental Form.
+"Behold the terrifying depths of Sllshya's greatest vessel."
+Lowest Ripple Seen: 10

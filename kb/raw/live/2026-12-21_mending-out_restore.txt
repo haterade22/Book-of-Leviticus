@@ -1,0 +1,65 @@
+# Source: the maintainer's own raw wade record, 2026-12-21 (Runewarden, Hunter's Avatar, ripple 52: Ricketts, Rimewrought, Meldscorned; OURS), selected rows, verbatim.
+# `>` is a command of ours, `+aff`/`-aff` is GMCP, `|` is a line of the game. Rows of the prompt, the vitals and the decision log are left out.
+
+# 1. The last mending goes: the game does not say which salve it was.
+11:51:18.035 -aff brokenrightarm
+11:51:18.040 | [Curing]: APPLY MENDING TO ARMS
+11:51:18.040 | You take out some salve and quickly rub it on your arms.
+11:51:18.041 | You have emptied a stygian vial of its salve.
+11:51:18.042 | The bones in your right arm mend.
+
+# 2. An empty vial refills itself from the rift while the rift has that fluid.
+11:54:16.693 | You have emptied a stygian vial of its salve.
+11:54:16.693 | You quickly refill a stygian vial with a caloric salve from your rift, bringing the total sips remaining in your rift to 200.
+10:08:37.428 | You quickly refill a stone vial with an elixir of health from your rift, bringing the total sips remaining in your rift to 2600.
+10:14:47.076 | You quickly refill a stygian vial with a caloric salve from your rift, bringing the total sips remaining in your rift to 400.
+
+# 3. RESTORE typed off balance, then with balance: four broken limbs, no boon held for it.
+11:54:19.748 > restore
+11:54:19.900 | Your gear enhances your strike with additional physical cutting damage.
+11:54:19.986 | You must regain balance first.
+11:54:19.986 | restore was added to your balance queue.
+11:54:22.709 > restore
+11:54:22.792 -aff brokenleftleg
+11:54:22.792 -aff brokenrightarm
+11:54:22.793 -aff brokenrightleg
+11:54:22.794 | Energy wreathes itself about your body to heal your limbs.
+11:54:22.794 | The bones in your left arm mend.
+11:54:22.795 | The bones in your left leg mend.
+11:54:22.795 | The bones in your right arm mend.
+11:54:22.795 | The bones in your right leg mend.
+11:54:22.795 | Equilibrium used: 7.14s.
+
+# 4. The second and the third one: four limbs, then one.
+11:56:54.201 > restore
+11:56:54.337 -aff brokenleftarm
+11:56:54.337 -aff brokenleftleg
+11:56:54.337 -aff brokenrightarm
+11:56:54.337 -aff brokenrightleg
+11:56:54.338 | Energy wreathes itself about your body to heal your limbs.
+11:56:54.339 | The bones in your left arm mend.
+11:56:54.339 | The bones in your left leg mend.
+11:56:54.340 | The bones in your right arm mend.
+11:56:54.340 | The bones in your right leg mend.
+11:56:54.340 | Equilibrium used: 7.14s.
+11:57:06.501 > restore
+11:57:06.565 -aff brokenrightarm
+11:57:06.568 | Energy wreathes itself about your body to heal your limbs.
+11:57:06.568 | The bones in your right arm mend.
+11:57:06.568 | Equilibrium used: 2.14s.
+
+# 5. The priorities of the bash set, sent with that set active.
+11:59:31.141 > curing priority paralysis 2 hypochondria 3 shadowmadness 3 depression 3
+11:59:31.191 | You have set the 'paralysis' affliction to the 2 priority.
+11:59:31.191 | You have set the 'hypochondria' affliction to the 3 priority.
+11:59:31.191 | You have set the 'shadowmadness' affliction to the 3 priority.
+11:59:31.193 | You have set the 'depression' affliction to the 3 priority.
+
+# 6. ELIXLIST MENDING with none left.
+11:58:33.257 | Vial                          Fluid                          Sips     Months
+11:58:33.257 | -------------------------------------------------------------------------------
+11:58:33.257 | -------------------------------------------------------------------------------
+11:58:33.257 |
+11:58:33.353 | You have no sips of a salve of mending stored in the rift.
+11:58:37.532 | You are dismayed as the corpse of a dryad handmaiden turns to dust in your hands.
+11:58:37.533 | You are dismayed as the corpse of a dryad handmaiden turns to dust in your hands.

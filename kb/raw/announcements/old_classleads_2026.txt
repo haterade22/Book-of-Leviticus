@@ -1,0 +1,433 @@
+# Source: the game's news board classleads, public API https://api.achaea.com/news/classleads/<id>.json (fetched 2026-12-15), the posts of 2026 that came before the first judged post (id below 176).
+# One block for each post: the line `=====POST <section> <id> <epoch seconds> {from, to, subject}`, then the message field unedited.
+# Written by `python -B tools/news_watch.py old-files --write`; `old-files` without --write checks the store against these files.
+
+=====POST classleads 168 1769883540 {"from": "Makarios, the Meticulous", "subject": "Classleads", "to": "Everyone"}
+Some classleads:
+
+Metamorphosis
+-------------
+* (336): FRENZY STING now paralyses if you sting with darkshade when they already have darkshade.
+* (336 adjacent): KALMIA is now an acceptable venom for FRENZY.
+* More to come still for these changes.
+
+Reclamation
+-----------
+* (326): REVIVE can now be performed on reclaimed ground in general, not only ground owned by the druid.
+
+Tekura
+------
+* (83): In addition to its standard effect, WRENCH TORSO now prones if both of the target's arms are also broken.
+* (91): Head kicks (WWK and AXK) now give the SCRAMBLED BRAINS affliction when they land. This is significantly shorter lived than when given by SLAM.
+
+Misc
+----
+* (186): You may now RELAX MASS/DENSITY to strip your mass defence. This is instant if not under aggression and has a three second delay if it is under aggression. This also both requires balance/equilibrium and incurs a three second equilibrium cost in both the aggressive and non-aggressive cases.
+
+Enjoy!
+
+Penned by My hand on the 7th of Valnuary, in the year 996 AF.
+
+=====POST classleads 169 1775991180 {"from": "Makarios, the Meticulous", "subject": "Some updates.", "to": "Everyone"}
+Elementalism
+------------
+* (admin) CONFLAGRATION now has a message when it goes out.
+* (21) EMANATE WATER now additionally gives stuttering.
+* (220) EMENATE AIR now gives asthma if dizziness is already present.
+* Note on 219 and 220: I'll be watching these closely. Its possible this might tilt things too far the other way.
+
+Skirmishing
+-----------
+* (321) GOUGE, LACERATE, and DOUBLESTRIKE have been refactored significantly:
+- Reflections are checked before everything, so you don't get attack messages then the reflection fading - the reflection fades first as is standard behaviour.
+- Check for clumsy before other calculations and have special clumsy messages. This should make misses look much less thematically weird (no more you stab them, then you somehow clumsily missed anyway).
+- The second parts of the combo always apply even when you miss the first part. Doublestrike already had this behaviour, but gouge and lacerate did not. This does not apply if the attack rebounds, that works as before. The major consequence of this is sentinel no longer misses the entire skirmishing attack on a clumsy miss.
+- Note that barbs do not fire on clumsy misses. The full attack must still land for this bonus to apply.
+
+Weaving
+-------
+* (admin) The rebounding blocking weaving attacks change has been reverted. This hasn't really worked out, it might be something we revisit down the line in a different form.
+* (admin) PREPARE INSUBSTANTIAL remains for reflections.
+
+Misc
+----
+* (admin) The standard clumsy rate has been reduced from 33% to 25% across the board. I'm doing this now to give us some time before the championship events, if it proves to be unwise we'll move it back (but I suspect this will feel just generally better on all fronts).
+
+Enjoy!
+
+Penned by My hand on the 1st of Aeguary, in the year 1002 AF.
+
+=====POST classleads 170 1780658940 {"from": "Makarios, the Meticulous", "subject": "Some meta adjustments.", "to": "Everyone"}
+A general note on some of these changes: we've always been in a bit of an arms race with teamfight automation and we've definitely been losing that one lately. We'll be experimenting with a few things to see how they work out now that the Championship games are over and hopefully we'll be able to dial things back a little in that department. Some of these might prove problematic and we'll revert if so, feedback of course welcome. The goal is to make teamfights last a bit longer and to mitigate the power of the old 'alpha strike' so to speak.
+
+Avoidance
+----------
+* (Admin): EPITOMISE duration increased from six seconds to nine.
+* (Admin): EPITOMISE cooldown reduced from sixty seconds to fifty.
+- Note: both of the above are pre light stepper modifiers.
+* (Admin): EPITOMISE is now far more forgiving in terms of fire conditions. Stock hinder states now longer prevent it, as these generally meant it just never fired in most group comps.
+* (Admin): New ability: METABOLISE. This is the big one, please read the abfile carefully if you're a frequent team fight participent!
+
+Hypnosis
+--------
+* (Admin): The DISRUPT suggestion now only truly disrupts if they are confused. Otherwise it imposes a short eq knock.
+- Note: I mostly don't want this just being baked in as a powerful hinder into already strong hypno chains, but do want to keep the locking potential available since I feel its distinctly serpent. This is a small nudge and we might need to go a little further, but we shall see.
+
+Twoarts
+-------
+* (Bug): MULTISLASH can no longer miss against prone/hindered targets.
+
+Misc
+----
+* (Admin): Fog now hides gmcp and names of people entering or leaving the room.
+* (Admin): Fog now blocks who here.
+- Note: these two are to try to mitigate the perfect trackable information state of a given room.
+
+Enjoy!
+
+Penned by My hand on the 22nd of Ero, in the year 1006 AF.
+
+=====POST classleads 171 1785860880 {"from": "Makarios, the Meticulous", "subject": "Changes.", "to": "Everyone"}
+A batch of classleads to start off August!
+
+Bladedance
+----------
+* (153): Switching dances out of HARRYING now is balance free (still requires, but does not consume). I.e. you can go from harrying into another dance for no balance, but going back into harrying (or into a dance from no dance) still costs balance.
+* (153): Dance balance times have been reduced across the board, that of WAVEDANCE more so than others.
+* (Admin): FLOURISH balance reduced to match JAB.
+
+Crystalism
+----------
+* (211): PLAGUE has had its double leg break tick changed to break a random arm/leg. Messages have changed here, you'll want to become aware of them. It still prones if both legs are broken, there is also now a message for when this happens.
+
+Elementalism
+-----------
+* (97): CONVERGENCE is now plane-wide. Tremble, enemy of the magi. (And fix your curing.)
+
+Groves
+------
+* (283): ELEVATE sunlight cost increased from 20 to 100.
+
+Oppression
+-----------
+* (52): AGONY reworked somewhat. The bleed on hit functionality remains unchanged, but rather than being cured when you hit someone with healthleech you are now passively cured of an affliction when healthleech ticks, similar to paladin's analogue with burning. The cooldown remains unchanged.
+* (Admin): AGONY abfile updated to accurately reflect the cooldown - its twelve seconds, not ten.
+
+Physiology
+----------
+* (231): New ability: CASCADE. I changed my mind and let sublimation alchemists have access to this too, but it may prove too much so we'll keep an eye on it.
+
+Runelore
+--------
+* MANNAZ configuration effect changed to give manaleech. If it fires against someone with manaleech already present, it gives the old empowered mannaz affliction.
+
+Shadowmancy
+-----------
+* (125): CONSUME now does increased mana drain for each of DEPRESSION, RETRIBUTION, and SHADOW MADNESS present.
+
+Terminus
+--------
+* (298): TUAD now strips magical shields if one is present. It still does no damage in cases where this occurs.
+* (126): FLIENNAD (Longevity four) now restores a chunk of age in addition to its old effect (up to 300 years). Hopefully this makes it more situationally worth putting points into.
+
+Weaponmastery
+-------------
+* (100): (Two handed): DISTRACT no longer interrupts channels that are set as unstoppable. Notably Aeonics Doom and Dragoncraft Devour in the relevant contexts.
+
+Woodlore
+--------
+* (338): THORNSPRAY can now be used in reclaimed rooms that are not natively a forest/jungle.
+
+
+
+
+
+
+- But is cutting damage not unblockable in this case.
+
+Misc
+----
+* (309): Shrine consecrations are now disabled during active conquest/liberation battles (active meaning the windup period is concluded and a tank is present if applicable). You do not need to reconsecrate your shrines once the battle ends.
+
+
+Enjoy!
+
+Penned by My hand on the 15th of Miraman, in the year 1011 AF.
+
+=====POST classleads 172 1786475640 {"from": "Makarios, the Meticulous", "subject": "More changes.", "to": "Everyone"}
+Some more changes!
+
+Groves
+------
+* FORESTBINDING no longer blocks those in an entirely incorporeal state such as blackwind or astralform.
+
+Ignition
+--------
+* New ability: DETONATION.
+* LATENCY now has both first and third person messages for each of the three levels that it can achieve.
+
+Pranks
+------
+* (61): If you cure itching before the first tick, the first tick now still occurs. I have left this masked for now, but may revisit this decision depending on how strong this proves.
+* CALL MICE now requires a second argument, HERE/INVENTORY. Calling to here drops the mice in your room, inventory moves them to your inventory as before.
+
+Tattoos
+-------
+* TALON now applies balance knocks in all scenarios (shorter in the common case, though pulling out of a bed still has the long bal knock).
+
+Misc
+----
+* Commands that bypass stun now bypass stun in all cases (previously being stunned under aeon would lock some out). These lists have now been fully unified so should always match going forward.
+* CRUSHED THROAT now functions as a silencing affliction in addition to its other features.
+
+Enjoy!
+
+=====POST classleads 173 1787118600 {"from": "Makarios, the Meticulous", "subject": "New toys ahoy.", "to": "Everyone"}
+More changes! Some fun ones here:
+
+Charnel
+-------
+* (180): New ability: GUIDE.
+
+Pranks
+------
+* (Admin): KOLA and QUARTZ no longer consume the mickey status, you sneaky devils.
+
+Reclamation
+-----------
+* (297): WINDWHISPER now respects language fluency.
+
+Sculpting
+---------
+* (320): New ability: MAGNETLAUNCH.
+
+Spiritlore
+----------
+* (134): New ability: ENKINDLE.
+
+Twoarts
+-------
+* (174): You can now include INFUSEELEMENT in inline blademaster attacks. For example, COMPASSSLASH MAKARIOS NORTH INFUSEFIRE STERNUM. You must specify infuse<element> rather than just element name - this is to avoid various permutations of the syntax that might clash with serverside targeting against elemental based denizens otherwise.
+
+Venom
+-----
+* (12/33/admin): the CURARE ekanelia has been reworked. For a bit of exposition here, I feel we're very much overloading things in the hypno window with how current ekanelias worked so am endeavouring to move this away from the hypno chain. Consequently this does mean the ekanelia has more requirements, but they're relatively distinct from the traditional lock approach and should open up some non-hypno oriented forks without seriously overlapping with the already potent hypno based approaches. I generally envisioned this as a backup option and not a primary one, but its proved very good at weaving into offenses as a mainstay so I'll keep an eye on this change.
+
+Woe
+---
+* (6): CHAOSWARS has been reworked. It now is a room effect which makes everyone considered an enemy to everyone else while it persists, similar to the conquest beacon effect.
+* (291): New ability: CONDEMNED.
+
+Misc
+----
+* (183): The stack level for Kkractlebrand is now revealed to gmcp etc.
+* (183): Serverside now sips for if brand is present, similar to latch. No way to set for the level to sip at currently, but it will now cure it.
+
+Enjoy!
+
+
+Penned by My hand on the 14th of Ero, in the year 1012 AF.
+
+=====POST classleads 174 1788224040 {"from": "Herald Edra, the Mycorizael Swarm", "subject": "Mnemosyne Boon/Affix Updates: September 2026", "to": "Everyone"}
+The following changes to boons and affixes have been implemented in the Mnemosyne:
+
+Affixes
+-------
+
+* New affixes added:
+  - Sanctioned Wade (30+)
+  - Khentimen's Enmity (25+)
+  - Suffering of Abbadon (20+)
+  - Deathmarked (50+)
+  - Deathbound (65+)
+  - Thunderous (70+)
+  - Fulminous (85+)
+  - Starforged (80+)
+  - Starborn (95+)
+  - Lone Hunter (90+)
+  - Pack Hunter (105+)
+  - Sorcerous (100+)
+  - Reckoning (115+)
+
+* Removed affixes:
+  - Dreamwracked
+  - Dream of Tavarius
+
+* Manifested nightmares attack speed has been reduced.
+* 'Meldscorned', 'Mindworm', and 'Khentimen's Enmity' are all mutually exclusive with one another.
+* All affixes that spawn new enemies upon killing denizens are mutually exclusive with one another.
+* 'Apathetic', 'Torrential' are no longer removed from the affix pool in late ripples.
+* 'Heretical' no longer reduces your fire resistance.
+* 'Iconoclast' no longer increases all damage you take.
+
+Neutral Boons
+-------------
+
+* New boons added:
+  - Fire Mastery
+  - Physical Mastery
+  - Arcane Mastery
+  - Cold Mastery
+  - Electric Mastery
+  - Venom Mastery
+  - Asphyxiation Mastery
+  - Psychic Mastery
+  - Arcane Will
+  - Antimagic Shell
+  - Heelbreaker
+  - Thick Skull
+  - Ogre's Strike
+  - Ogre's Defence
+  - Ogre's Speed
+  - Mana Powered
+  - Brute Force
+  - Mental Prowess
+  - Deadly Finesse
+  - Training Arc
+  - Violent Impulse
+  - Battle Frenzy
+  - Rage Within
+  - Glass Cannon
+  - Fired Up
+  - Vigorous
+  - Desperation
+  - Slow And Steady
+  - Healing Metabolism
+  - Bloodquell
+  - Cavalry
+  - Phaestian Fortitude
+  - Death Stare
+
+* Removed boons:
+  - Reaper
+  - Reaped
+  - Reaver
+
+* 'Negotiator' is now a legendary boon, and grants 5 additional rerolls when claimed.
+* 'Conqueror' is now stackable, echoing up to 3 times.
+* 'Battlemaster's Fury' has been changed. It now grants 30% faster balance and equilibrium recovery while under 50% of your health.
+* 'Offspring's Error' now reduced psychic damage by 10% rather than 15%.
+* 'Sapwise' now gives an additional 10% resistance to poison damage.
+* 'Elixir Addict' can now echo up to 3 times.
+* 'Thirst for Power' no longer reduced your damage when below 90% mana.
+* 'Silvestri's Grace' has been changed. It now grants 25% more damage but you lose 1 constitution.
+* 'Robust Restoration' has been changed. It now empowers your restoration ability to cure a random affliction and heal you for 15% of your maximum health.
+* 'Sohtanate's Suffering' now cures an additional mental affliction, rather than any treeable affliction.
+* 'Coarse Flesh' now grants immunity to slickness without other downsides.
+* 'Meathead' now gives permanent confusion rather than stupidity.
+* 'Trenchfoot' is now named 'Sprightly' and gives permanent clumsiness instead of hamstring.
+* 'Master of Harmony' is now a legendary boon, but has a 10 second cooldown before it can proc again.
+* The echo of 'Hidden Gem' is now more powerful.
+* 'Serpentine' is no longer a Serpent only boon.
+* The output of BOON CONTEMPLATE now shows a boon's category.
+* If a boon is unlocked by another, the output of BOON CONTEMPLATE will now show you what boon unlocked it.
+
+Dragon
+------
+* New boons: Draconic Sweep, Organ Piercer
+* The various affliction on blast boons are now gated behind the boon 'Might of Sycaerunax'.
+* 'Disembowel' now has a 50% chance to inflict your target with inhibit.
+
+Firelord
+--------
+* New boons: Eternal Spark (Legendary), Greater Fire (Legendary), Firepower
+
+Airlord
+-------
+* New boons: Essence of Whiirh (Legendary), Greater Air (Legendary)
+* Fixed a bug with the boon 'Storm Anvil' not working.
+
+Earthlord
+---------
+* New boons: Flawless Sculpture (Legendary), Greater Earth (Legendary), Molten Eruption
+
+Waterlord
+---------
+* New boons: Hadal Touch (Legendary), Greater Water (Legendary)
+
+Alchemist
+---------
+* New boons: Philosopher's Focus (Legendary), Purifying Salt
+
+Bard
+----
+* New boons: Deadly Flourish
+
+Depthswalker
+------------
+* New boons: Aeonic Wisdom
+* 'Timequake' damage has been reduced by approximately 25%.
+* 'Sow' now echoes up to a maximum of 2 times, rather than 3.
+
+Magi
+----
+* New boons: Evocation of Water, Evocation of Earth, Evocation of Air, Evocation of Fire
+
+Monk
+----
+* New boons: Spirit Rend (Legendary), Way of the Empty Hand, Way of the Long Staff
+
+Pariah
+------
+* New boons: Blood Feast, Insect Swarm
+
+Psion
+-----
+* New boons: Bloodletter's Fury (Legendary), Psiwave
+* 'Third Skin' is now a common boon.
+
+Runewarden
+----------
+* 'Hammer and Nail' now deals approximately 20% less base damage. (The numbers on this boon were tuned with the assumption that sketching a rune was a larger downside than it ended up being in practice.)
+* 'Fury of Ages' now only grants 4 bonus strength while fury is active. This applies to Infernal, Unnamable, and Paladin as well.
+
+Serpent
+-------
+* New boons: Serpent's Maw (Legendary), Flayer. Four additional boons unlocked via Serpent's Maw.
+* 'Assassin's Blade' is now an uncommon boon.
+
+Shaman
+------
+* New boons: Thrice Cursed (Legendary), Blood Omen
+
+Sylvan
+------
+* New boons: Mycorizael Toxin (Legendary), Vinewhip
+
+Unnamable
+---------
+* New boons: Fleshy Growth, Gaze of the Void
+* 'Shimite's Blessing' is now a rare boon.
+* 'Horror's Embrace' is now an uncommon boon.
+
+
+Penned by My hand on the 20th of Ero, in the year 1013 AF.
+
+=====POST classleads 175 1788888600 {"from": "Makarios, the Meticulous", "subject": "More changes.", "to": "Everyone"}
+More changes!
+
+Crystalism
+----------
+* (82): New ability: DETUNE.
+* (82): VIBES and similar vibration listing outputs now note detuned status if its present.
+* (82): The message when a vibration resonates with someone has changed slightly, and there is a new one for when a detuned vibration ticks.
+
+Runelore
+--------
+* (128): Added RUNEBLADESLIST.
+* (128): Configurations are now set per-weapon.
+
+Survival
+--------
+* (164): CLOTTING now takes an amount of bleeding to clot.
+
+Misc
+----
+* (214): Various things that didn't pull comms from rift now do. Notably campfires and various artificing checks.
+* (237): General improvements made to how defences operate. Enchantments notably are handled much better now.
+
+Enjoy!
+
+
+Penned by My hand on the 4th of Daedalan, in the year 1014 AF.
+

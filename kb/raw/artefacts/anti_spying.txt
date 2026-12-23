@@ -1,0 +1,9 @@
+# artefact power show anti_spying  (2026-11-24T23:22:26Z)
+The anti_spying artefact power:
+--------------------------------------------------------------------------------
+Levels:                  None
+Owner only:              No
+Must be worn:            No
+Owned:                   Anake's Hood (578658)
+Price:                   400
+--------------------------------------------------------------------------------

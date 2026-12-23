@@ -1,0 +1,768 @@
+{
+ "about": "Hand-kept: the limbs an opponent's KILL needs, per matrix row key. Read by tools/kb_threat_matrix.py (field kill_limbs). A key the matrix lacks fails its --check. A class with no row here gets kill_limbs 'unknown'. steps = the limbs in the order the kill needs them (a step is the limbs broken in the same round); levels = the break level per step (1 first state, 2 second state, 3 mangled at 200%; null = the source does not say); confidence is one of BASE (the game's ABADMIN record), OURS, ANOTHER PLAYER, WIKI, MAINTAINER, UNVERIFIED; sources are 'path:line' or 'path' (checked to exist) or a MAINTAINER quote. An empty steps list means no source states the kill's limbs. parry_only = our parry covers these limbs, but the fight state (054_Fight_State.lua, F.KILLS) has no LEAVE alarm for this kill: no fight has shown that the limbs alone announce it.",
+ "rows": {
+  "Runewarden/DWB": [
+   {
+    "kill": "ASSAULT torso (rwtorso)",
+    "steps": [
+     [
+      "right leg"
+     ],
+     [
+      "left leg",
+      "torso"
+     ]
+    ],
+    "levels": [
+     2,
+     2
+    ],
+    "confidence": "MAINTAINER",
+    "sources": [
+     "MAINTAINER 2026-12-17: \"Some classes need your head or torso more than your legs (DWB, Runewarden DWC, Monk, etc)\" (kb/afflictions/limb-damage.md:53)",
+     ".claude/classes/runewarden.md:127",
+     ".claude/classes/runewarden.md:428"
+    ],
+    "note": "Torso or head is the maintainer's word for DWB. The leg-first order (right leg expend = prone, then left leg + torso) is OUR own route, not an observed opponent order; ASSAULT needs a prone target (kb/raw/abadmin/weaponmastery_assault_2102.txt)."
+   },
+   {
+    "kill": "PULP (head)",
+    "steps": [
+     [
+      "right leg"
+     ],
+     [
+      "left leg",
+      "head"
+     ]
+    ],
+    "levels": [
+     2,
+     3
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/weaponmastery_pulp_2103.txt",
+     "MAINTAINER 2026-12-17: \"Some classes need your head or torso more than your legs (DWB, Runewarden DWC, Monk, etc)\" (kb/afflictions/limb-damage.md:53)",
+     ".claude/classes/runewarden.md:138"
+    ],
+    "note": "Record: prone with a mangled head OR 5+ skull fractures. Head level 3 = mangled; leg-first order is OUR route."
+   }
+  ],
+  "Runewarden/DWC": [
+   {
+    "kill": "Head route (broken head drains mana, then the venom truelock)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     null
+    ],
+    "confidence": "MAINTAINER",
+    "sources": [
+     "MAINTAINER 2026-12-17: \"Some classes need your head or torso more than your legs (DWB, Runewarden DWC, Monk, etc)\" (kb/afflictions/limb-damage.md:53)",
+     ".claude/classes/runewarden.md:72"
+    ],
+    "note": "The break level of the head is not stated in the row ('a broken head'). Torso (IMPALE, DISEMBOWEL: .claude/classes/runewarden.md:75) is listed but not built and rejected in classlead #268; no limb order known."
+   }
+  ],
+  "Runewarden/2H": [
+   {
+    "kill": "IMPALE then DISEMBOWEL (prone by a broken leg or 6 torn tendons)",
+    "steps": [
+     [
+      "any leg"
+     ]
+    ],
+    "levels": [
+     2
+    ],
+    "confidence": "ANOTHER PLAYER",
+    "sources": [
+     ".claude/classes/runewarden.md:79",
+     ".claude/classes/runewarden.md:80"
+    ],
+    "note": "A leg at 100% broken then UPSET (prone) is the leg route; the tendon route (6 torn tendons, DEVASTATE LEGS) needs no break. DISEMBOWEL itself needs IMPALE only (kb/raw/abadmin/weaponmastery_disembowel_2094.txt). The level 2 for a broken leg is the row's wording, not a measured opponent."
+   },
+   {
+    "kill": "OVERWHELM then BRAIN (warhammer)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     null
+    ],
+    "confidence": "ANOTHER PLAYER",
+    "sources": [
+     ".claude/classes/runewarden.md:81",
+     "kb/raw/abadmin/weaponmastery_brain_2339.txt"
+    ],
+    "note": "A broken head plus 5 skull fractures on a prone target; the head's break level is not stated."
+   }
+  ],
+  "Runewarden/SnB": [
+   {
+    "kill": "IMPALE, CLUB, DISEMBOWEL",
+    "steps": [
+     [
+      "any leg"
+     ]
+    ],
+    "levels": [
+     2
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/weaponmastery_club_2088.txt",
+     ".claude/classes/runewarden.md:76"
+    ],
+    "note": "CLUB needs one broken limb and an impaled target (record); the row names a broken leg (TRIP then prone). Which limb the opponent breaks is not fixed by the record."
+   }
+  ],
+  "Infernal/DWC": [
+   {
+    "kill": "VIVISECT (all four limbs withered)",
+    "steps": [
+     [
+      "left arm",
+      "right arm",
+      "left leg",
+      "right leg"
+     ]
+    ],
+    "levels": [
+     1
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/oppression_vivisect_2846.txt",
+     ".claude/classes/infernal.md:447",
+     ".claude/classes/infernal.md:483"
+    ],
+    "note": "All four limbs at level 1 or more, no order; no prone needed. Our own offense prepped arms to 90% then the left leg (.claude/classes/infernal.md:542); the opponent order is not known. The record is the Oppression skill (class pages place it in the Infernal DWC route)."
+   }
+  ],
+  "Infernal/2H": [
+   {
+    "kill": "DISEMBOWEL after torso prep (double disembowel at 6+ tendons)",
+    "steps": [
+     [
+      "torso"
+     ]
+    ],
+    "levels": [
+     2
+    ],
+    "confidence": "ANOTHER PLAYER",
+    "sources": [
+     ".claude/classes/infernal.md:361",
+     ".claude/classes/infernal.md:368"
+    ],
+    "note": "'Experienced fighters watch for torso break'; 'Break torso with epseth' (a player's guide in the dossier). Prone through DEVASTATE/UPSET."
+   }
+  ],
+  "Infernal/DWB": [
+   {
+    "kill": "PULP (head)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/weaponmastery_pulp_2103.txt",
+     "MAINTAINER 2026-12-17: \"Some classes need your head or torso more than your legs (DWB, Runewarden DWC, Monk, etc)\" (kb/afflictions/limb-damage.md:53)"
+    ],
+    "note": "Weaponmastery record: prone with a mangled head or 5+ skull fractures. That Infernal DWB uses it: .claude/classes/runewarden.md:665 names the pulp and 'infernal.md, vs_dwb_spec'."
+   }
+  ],
+  "Paladin/DWB": [
+   {
+    "kill": "PULP (head)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/weaponmastery_pulp_2103.txt",
+     "MAINTAINER 2026-12-17: \"Some classes need your head or torso more than your legs (DWB, Runewarden DWC, Monk, etc)\" (kb/afflictions/limb-damage.md:53)"
+    ],
+    "note": "Same Weaponmastery record as for Runewarden DWB; the class page has no DWB route of its own, so the class is assumed to share it."
+   },
+   {
+    "kill": "DAMNATION (a damaged head and the glimpse of hell)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     2
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/devotion_damnation_1075.txt",
+     ".claude/classes/paladin.md:94"
+    ],
+    "note": "The record: 'suffer from a damaged head'. Every Paladin has Devotion, so each spec row carries it.",
+    "parry_only": true
+   }
+  ],
+  "Unnamable/DWB": [
+   {
+    "kill": "PULP (head)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/weaponmastery_pulp_2103.txt",
+     "MAINTAINER 2026-12-17: \"Some classes need your head or torso more than your legs (DWB, Runewarden DWC, Monk, etc)\" (kb/afflictions/limb-damage.md:53)"
+    ],
+    "note": "Same Weaponmastery record as for Runewarden DWB; the class page has no DWB route of its own, so the class is assumed to share it."
+   },
+   {
+    "kill": "CATASTROPHE (two mangled limbs: one arm and one limb that is no arm)",
+    "steps": [
+     [
+      "any arm",
+      "any leg"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/anathema_catastrophe_3075.txt",
+     ".claude/classes/unnamable.md:62"
+    ],
+    "note": "The second limb may be a leg, the head or the torso; a leg is listed because it also puts the target down.",
+    "parry_only": true
+   }
+  ],
+  "Infernal": [
+   {
+    "kill": "Disembowel / Behead (limb-based, per the old class guide)",
+    "steps": [],
+    "levels": [],
+    "confidence": "UNVERIFIED",
+    "sources": [
+     ".claude/classes/infernal.md"
+    ],
+    "note": "The dossier says 'break both legs and an arm' (disembowel) and 'head level 3' (behead). The game records say otherwise: DISEMBOWEL needs IMPALE (kb/raw/abadmin/weaponmastery_disembowel_2094.txt), BEHEAD needs a prone target and a sword or battleaxe (kb/raw/abadmin/weaponry_behead_1472.txt). No limb need is stated by a record; the dossier text is a guide's and is not used."
+   }
+  ],
+  "Paladin": [
+   {
+    "kill": "Disembowel / Behead (limb-based, per the old class guide)",
+    "steps": [],
+    "levels": [],
+    "confidence": "UNVERIFIED",
+    "sources": [
+     ".claude/classes/paladin.md"
+    ],
+    "note": "The dossier says 'break both legs and an arm' (disembowel) and 'head level 3' (behead). The game records say otherwise: DISEMBOWEL needs IMPALE (kb/raw/abadmin/weaponmastery_disembowel_2094.txt), BEHEAD needs a prone target and a sword or battleaxe (kb/raw/abadmin/weaponry_behead_1472.txt). No limb need is stated by a record; the dossier text is a guide's and is not used."
+   },
+   {
+    "kill": "DAMNATION (a damaged head and the glimpse of hell)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     2
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/devotion_damnation_1075.txt",
+     ".claude/classes/paladin.md:94"
+    ],
+    "note": "The record: 'suffer from a damaged head'. Every Paladin has Devotion, so each spec row carries it.",
+    "parry_only": true
+   }
+  ],
+  "Unnamable": [
+   {
+    "kill": "Disembowel / Behead (limb-based, per the old class guide)",
+    "steps": [],
+    "levels": [],
+    "confidence": "UNVERIFIED",
+    "sources": [
+     ".claude/classes/unnamable.md"
+    ],
+    "note": "The dossier says 'break both legs and an arm' (disembowel) and 'head level 3' (behead). The game records say otherwise: DISEMBOWEL needs IMPALE (kb/raw/abadmin/weaponmastery_disembowel_2094.txt), BEHEAD needs a prone target and a sword or battleaxe (kb/raw/abadmin/weaponry_behead_1472.txt). No limb need is stated by a record; the dossier text is a guide's and is not used."
+   },
+   {
+    "kill": "CATASTROPHE (two mangled limbs: one arm and one limb that is no arm)",
+    "steps": [
+     [
+      "any arm",
+      "any leg"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/anathema_catastrophe_3075.txt",
+     ".claude/classes/unnamable.md:62"
+    ],
+    "note": "The second limb may be a leg, the head or the torso; a leg is listed because it also puts the target down.",
+    "parry_only": true
+   }
+  ],
+  "Monk/Tekura": [
+   {
+    "kill": "BACKBREAKER (six-limb prep)",
+    "steps": [
+     [
+      "left arm",
+      "right arm",
+      "torso"
+     ],
+     [
+      "left leg",
+      "right leg"
+     ]
+    ],
+    "levels": [
+     2,
+     2
+    ],
+    "confidence": "OURS",
+    "sources": [
+     ".claude/classes/monk.md:42",
+     ".claude/classes/monk.md:79",
+     ".claude/classes/monk.md:80",
+     "kb/raw/abadmin/tekura_backbreaker_868.txt"
+    ],
+    "note": "Our own TK6 order: Horse stance breaks arms and torso, then Bear stance wrenches the torso and breaks the legs (prone). The head is prepped, not broken. The record says only: prone target, damage scales with torso damage. Break level 2 is OUR code's break, not an opponent's measured rung; The maintainer names Monk among the head-or-torso classes (.claude/classes/monk.md:42 is the Tekura row)."
+   },
+   {
+    "kill": "BACKBREAKER (sweep route: head, torso, both legs)",
+    "steps": [
+     [
+      "head",
+      "torso"
+     ],
+     [
+      "left leg",
+      "right leg"
+     ]
+    ],
+    "levels": [
+     2,
+     2
+    ],
+    "confidence": "MAINTAINER",
+    "sources": [
+     "src_new/scripts/levi_ataxia/levi/levi_scripts/tekura/002_Tekura_6Limb_Offense.lua",
+     "kb/raw/abadmin/tekura_sweep_854.txt"
+    ],
+    "note": "The maintainer's kill path 1 (2026-12-17): prep head, torso and both legs in Scorpion; the head and torso break (WWK, HKP, HKP); the sweep breaks both legs and prones; four backbreakers (no ribs). TK6 breaks the head and torso first (salve bait); the maintainer's own order (sweepLegsFirst) breaks the legs first. Not an opponent's measured rung."
+   },
+   {
+    "kill": "MIND SCYTHE (head)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "WIKI",
+    "sources": [
+     ".claude/classes/monk.md:43"
+    ],
+    "note": "A mangled head and two of five mental afflictions; the row quotes the game's text."
+   }
+  ],
+  "Monk/Shikudo": [
+   {
+    "kill": "DISPATCH (prone, damaged head and windpipe)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     1
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/shikudo_dispatch_2513.txt",
+     ".claude/classes/monk.md:44",
+     ".claude/classes/monk.md:364"
+    ],
+    "note": "Damaged head (100%+) and a crushed windpipe (NEEDLE) on a prone target; a leg broken by FLASHHEEL keeps the target down (the recorded kill) but is not a requirement."
+   },
+   {
+    "kill": "MIND SCYTHE (head)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "WIKI",
+    "sources": [
+     ".claude/classes/monk.md:43"
+    ],
+    "note": "A mangled head and two of five mental afflictions."
+   }
+  ],
+  "Sentinel": [
+   {
+    "kill": "SKULLBASH (prone and broken head)",
+    "steps": [
+     [
+      "any leg"
+     ],
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     2,
+     null
+    ],
+    "confidence": "MAINTAINER",
+    "sources": [
+     ".claude/classes/sentinel.md:75",
+     ".claude/classes/sentinel.md:212",
+     "kb/raw/abadmin/skirmishing_skullbash_2126.txt"
+    ],
+    "note": "Confirmed by the maintainer from the 2026-08-19 death log: right leg broken + prone (TRIP), then HEAD BROKEN (THROW), then SKULLBASH. The record says prone and damage scales with head damage; the log says broken head is needed too. Break level of the head is not stated."
+   },
+   {
+    "kill": "EVISCERATE",
+    "steps": [],
+    "levels": [],
+    "confidence": "UNVERIFIED",
+    "sources": [
+     ".claude/classes/sentinel.md:547"
+    ],
+    "note": "The dossier calls it 'ASSUMED, and probably wrong'; no limb need is stated."
+   }
+  ],
+  "Druid": [
+   {
+    "kill": "EMBRACE (reclaimed land)",
+    "steps": [
+     [
+      "left arm",
+      "right arm",
+      "left leg",
+      "right leg"
+     ]
+    ],
+    "levels": [
+     2
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/reclamation_embrace_2162.txt",
+     ".claude/classes/druid.md:223"
+    ],
+    "note": "Both arms and both legs damaged to the point of needing restoration; one healthy limb stops it. No order; level 2 is the dossier's reading ('a level 1 break does not count', druid.md:236)."
+   }
+  ],
+  "Dragon": [
+   {
+    "kill": "DEVOUR (speed rises with broken limbs and torso)",
+    "steps": [],
+    "levels": [],
+    "confidence": "UNVERIFIED",
+    "sources": [
+     ".claude/classes/dragon.md:91"
+    ],
+    "note": "Broken limbs and a damaged torso make the devour faster (record dragoncraft_devour_1561.txt); the record names no required limb and the numbers are not known (live check 434)."
+   },
+   {
+    "kill": "Torso and both legs, then BITE on a prone target",
+    "steps": [
+     [
+      "torso"
+     ],
+     [
+      "left leg",
+      "right leg"
+     ]
+    ],
+    "levels": [
+     2,
+     2
+    ],
+    "confidence": "UNVERIFIED",
+    "sources": [
+     ".claude/classes/dragon.md:192",
+     "kb/raw/abadmin/dragoncraft_bite_1559.txt"
+    ],
+    "note": "The dossier's route. The filed Dragon fights spread their hits and show no order.",
+    "parry_only": true
+   }
+  ],
+  "Earthlord": [
+   {
+    "kill": "Calcify head (instant kill at the maximum)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/sculpting_calcify_2543.txt",
+     ".claude/classes/earthlord.md:46"
+    ],
+    "note": "Record: if the head is at the maximum (mangled), a calcify completing has an alternative effect; the dossier says kill and 'level 2 head break' (a guide's number, contradicting 'mangled'). SQUEEZE needs serious internal trauma, not a limb break (kb/raw/abadmin/sculpting_squeeze_2544.txt)."
+   }
+  ],
+  "Bard": [
+   {
+    "kill": "RECITE SLITH (Woe) or ENDBRINGER (Sagas) on a truelock; its impatience only from SUNSET (head + adjacent arm)",
+    "steps": [
+     [
+      "head",
+      "left arm"
+     ]
+    ],
+    "levels": [
+     1
+    ],
+    "confidence": "ANOTHER PLAYER",
+    "sources": [
+     "kb/combat/fights/2026-12-16_sprucebruce_vs-bard-salisa.md:106",
+     "kb/combat/fights/2026-12-16_sprucebruce_vs-bard-salisa.md:166",
+     "kb/raw/abadmin/bladedance_sunset_3161.txt",
+     "kb/raw/abadmin/bladedance_tonal_3167.txt"
+    ],
+    "note": "Salisa (Woe), two logs: head and the LEFT arm four hits each, then SUNSET breaks both in one strike (impatience and stupidity by the head, slickness by the arm), then SLITH on the truelock. The recital itself needs no limb. The right arm is the other adjacent arm (SUNSET 3161), never seen. Pre-restoration of the head was simulated and gained nothing (tools/sim/bard/bard_sim.py --vset prerestore, .claude/classes/bard.md 'Fighting Against This Class'); the delay is impatience first."
+   }
+  ],
+  "Apostate": [
+   {
+    "kill": "VIVISECT after two TRAMPLEs of a sleeper (Pharaus's route)",
+    "steps": [
+     [
+      "right leg",
+      "left arm",
+      "right arm"
+     ],
+     [
+      "left leg"
+     ]
+    ],
+    "levels": [
+     1,
+     1
+    ],
+    "confidence": "ANOTHER PLAYER",
+    "sources": [
+     "kb/raw/logs/2026-11-01_claes_runewarden-vs-apostate_loss_LcJC-rJ5.txt:960",
+     "kb/raw/logs/2026-11-01_claes_runewarden-vs-apostate_loss_LcJC-rJ5.txt:996",
+     "kb/raw/abadmin/necromancy_vivisect_157.txt"
+    ],
+    "note": "One log (n=1): the first trample broke three limbs (:960-967), the second the fourth (:996-997), then VIVISECT. The record asks four WITHERED limbs (record 157); the captured win shows four BROKEN ones (CONFLICT, captured wins). The limbs break while the victim SLEEPS and lies prone: no hit pace to forecast and no salve while asleep, so pre-restoration does not apply; the delay is the sleep (hypersomnia, insomnia). .claude/classes/apostate.md, 'Phase 3'."
+   }
+  ],
+  "Blademaster": [
+   {
+    "kill": "Both legs broken at once, then IMPALE and BROKENSTAR (the torso raises the BLADETWIST bleeding)",
+    "steps": [
+     [
+      "left leg",
+      "right leg"
+     ],
+     [
+      "torso"
+     ]
+    ],
+    "levels": [
+     2,
+     2
+    ],
+    "confidence": "OURS",
+    "sources": [
+     ".claude/classes/blademaster.md:224",
+     ".claude/classes/blademaster.md:234",
+     ".claude/classes/blademaster.md:520",
+     "kb/raw/logs/2026-11-01_unknown_blademaster-vs-monk_win_KtdftABt.txt"
+    ],
+    "note": "Our own route, and the logged Blademasters alternate the two legs. The torso variant breaks the torso first. AIRFIST passes every parry.",
+    "parry_only": true
+   }
+  ],
+  "Priest": [
+   {
+    "kill": "Both legs, ANGEL SAP twice, ABSOLVE (below half mana)",
+    "steps": [
+     [
+      "left leg",
+      "right leg"
+     ]
+    ],
+    "levels": [
+     2
+    ],
+    "confidence": "ANOTHER PLAYER",
+    "sources": [
+     ".claude/classes/priest.md:18",
+     "kb/raw/abadmin/spirituality_absolve_1039.txt"
+    ],
+    "note": "The players of classlead #252. ABSOLVE itself needs no limb: the broken legs hold the target while the mana goes. Two filed Priest fights hammer one leg through the parry.",
+    "parry_only": true
+   }
+  ],
+  "Paladin/DWC": [
+   {
+    "kill": "DAMNATION (a damaged head and the glimpse of hell)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     2
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/devotion_damnation_1075.txt",
+     ".claude/classes/paladin.md:94"
+    ],
+    "note": "The record: 'suffer from a damaged head'. Every Paladin has Devotion, so each spec row carries it.",
+    "parry_only": true
+   }
+  ],
+  "Paladin/2H": [
+   {
+    "kill": "DAMNATION (a damaged head and the glimpse of hell)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     2
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/devotion_damnation_1075.txt",
+     ".claude/classes/paladin.md:94"
+    ],
+    "note": "The record: 'suffer from a damaged head'. Every Paladin has Devotion, so each spec row carries it.",
+    "parry_only": true
+   }
+  ],
+  "Paladin/SnB": [
+   {
+    "kill": "DAMNATION (a damaged head and the glimpse of hell)",
+    "steps": [
+     [
+      "head"
+     ]
+    ],
+    "levels": [
+     2
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/devotion_damnation_1075.txt",
+     ".claude/classes/paladin.md:94"
+    ],
+    "note": "The record: 'suffer from a damaged head'. Every Paladin has Devotion, so each spec row carries it.",
+    "parry_only": true
+   }
+  ],
+  "Unnamable/DWC": [
+   {
+    "kill": "CATASTROPHE (two mangled limbs: one arm and one limb that is no arm)",
+    "steps": [
+     [
+      "any arm",
+      "any leg"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/anathema_catastrophe_3075.txt",
+     ".claude/classes/unnamable.md:62"
+    ],
+    "note": "The second limb may be a leg, the head or the torso; a leg is listed because it also puts the target down.",
+    "parry_only": true
+   }
+  ],
+  "Unnamable/2H": [
+   {
+    "kill": "CATASTROPHE (two mangled limbs: one arm and one limb that is no arm)",
+    "steps": [
+     [
+      "any arm",
+      "any leg"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/anathema_catastrophe_3075.txt",
+     ".claude/classes/unnamable.md:62"
+    ],
+    "note": "The second limb may be a leg, the head or the torso; a leg is listed because it also puts the target down.",
+    "parry_only": true
+   }
+  ],
+  "Unnamable/SnB": [
+   {
+    "kill": "CATASTROPHE (two mangled limbs: one arm and one limb that is no arm)",
+    "steps": [
+     [
+      "any arm",
+      "any leg"
+     ]
+    ],
+    "levels": [
+     3
+    ],
+    "confidence": "BASE",
+    "sources": [
+     "kb/raw/abadmin/anathema_catastrophe_3075.txt",
+     ".claude/classes/unnamable.md:62"
+    ],
+    "note": "The second limb may be a leg, the head or the torso; a leg is listed because it also puts the target down.",
+    "parry_only": true
+   }
+  ]
+ }
+}

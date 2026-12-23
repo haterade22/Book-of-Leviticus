@@ -1,0 +1,89 @@
+12.16.27 Map of Lodi
+
+       PREV |                                                   | NEXT
+   12.16.26 | Map of Azdun              Map of the Black Forest | 12.16.28
+
+______________________________________________________________________
+|/ Exits to:                      |            Key of Symbols       \|
+|  1- To the Southern Wilderness  |                                  |
+|                                 |              |    N-S            |
+|                                 |              /    NE-SW          |
+|  Points of Interest:            |              -    W-E            |
+|  S- Scylina  B- Beck            |              \    NW-SE          |
+|  T- Tenobob  P- Poraeus         |              ^    UP-DOWN        |
+|  D- Dorven, the mine foreman    |            : or = IN-OUT         |
+|  V- Verld, the fisherman        |                                  |
+|                                 |            # Land room           |
+|                                 |            % Water room          |
+|                                 |            & Underwater room     |
+|                                 |            $ Shop room           |
+|                                 |            ? Inaccessible        |
+|                                 |            @ Wilderness exit     |
+|\________________________________|_________________________________/|
+                                                                      
+                                 #^# #             #                  
+                                   : |             |                  
+               #-#-#           #-# # #-#   #       #-#                
+              /   /              | |  /   / \      |                  
+             #   #-#         #=# #-#-#---#   #     #                  
+             |  / \ \           \ /     /    |\     \                 
+             | #   # #           #-#   # #   % V     #                
+             |  \   /           /  :   | :   |/     /|                
+             #   # S #-# #   #-# #^#-# #-#   %     / #                
+              \     /  |\|\ /                     /                   
+               #---#   # # #                     #-#                  
+                       |/ \|\                   /                     
+                       # # # #         D^#     #   #-#                
+                       |/ \| |         : ^     |  /                   
+                       #-# # #     #---# #-#-#-#-#                    
+                          \ /      ^           |  \                   
+                       #   #       #           #   #-#                
+                        \  |      /             \                     
+                       #-# #     /               #       #            
+                          \|    /                |\      |            
+                           #   /                 # \     #            
+                           |  /                  |  \   /             
+                           # /                   #   #-#              
+                           |/                       /                 
+                           #-----#-----P-----1     #                  
+                           |                                          
+                   #       |       #                                  
+                   ^       |       ^                                  
+                   #=#     #     #=#                                  
+                      \    |    /                                     
+                       # # | # #                                      
+                        \: | :/                                       
+                     T   #-#-#                                        
+                     :  /     \                                       
+                     #-#       #=B-#                                  
+                        \     /                                       
+                     #-#=# $ #                                        
+                      /   \|/                                         
+                     #   $-#-$                                        
+                          /|\                                         
+                       #=# $ #                                        
+                        /     \                                       
+                       / #     #=#                                    
+                      /  :    / \                                     
+                   #=#---#---# #=#                                    
+                      \     /                                         
+                       \   /                                          
+                        \ /                                           
+                         #                                            
+                        /|\                                           
+                   #   # # #   #                                      
+                   ^  /  |  \  ^                                      
+                   #=#   #   #=#                                      
+                        /                                             
+                       #                                              
+                       |                                              
+                       #                                              
+                      /                                               
+                     # #                                              
+                     | |                                              
+                     #=#                                              
+
+Map by Soludra Ar'thela
+
+       PREV |                                                   | NEXT
+   12.16.26 | Map of Azdun              Map of the Black Forest | 12.16.28

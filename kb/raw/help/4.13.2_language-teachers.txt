@@ -1,0 +1,31 @@
+4.13.2 Language Teachers
+
+       PREV |                                Language Fluency - | NEXT
+     4.13.1 | Language Learning                 Names, in order | 4.13.3
+
+(see HELP LANGUAGE LEARNING, HELP LANGUAGE FLUENCY, and HELP LANGUAGE LIST)
+
+Scattered across the realms are denizens whose purpose is to aid you in
+your pursuit of multilinguality:
+
+
+Teacher                         Language   Location
+-------                         --------   --------
+Silenus, the Satyr              Satyri     Bagwar's copse
+Amae, the Atavian Teacher       Atavian    Arcadia
+Rowena, Sireni Instructress     Sireni     Orilla
+Drokan Bitterale                Dwarven    Inbhir Ness
+Cadell, the Horkvali Educator   Horkvali   Ulangi
+Numenesse, a Rajamalan Scholar  Rajamalan  Dun Valley
+Gorbit, a Grook Scholar         Grook      Ulangi
+Telemnar, a Tsol'aa Instructor  Tsol'aa    Aalen/Tsol'aa village
+Vala, the Xorani trainer        Xorani     Desert
+Maeglor, a Troll trainer        Troll      Mannaseh
+Garil, the Mhun Linguist        Mhun       Moghedu
+Oranil, the Human Teacher       Human      Delos
+Quartermaster Hemtosh           Tash'la    Qerstead
+Ciananna                        Fayad      Aerinewild
+Sycaerunax                      Dragon     Parthren Gare
+
+
+(see HELP LANGUAGE LEARNING, HELP LANGUAGE FLUENCY, and HELP LANGUAGE LIST)

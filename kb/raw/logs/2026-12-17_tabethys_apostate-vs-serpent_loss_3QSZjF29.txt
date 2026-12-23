@@ -1,0 +1,1441 @@
+There is currently a City credit sale in progress, but you have already purchased your limit.
+----[ Mhaldor City announcement ]----
+HIS Dominion is not granted, it is taken. Makta Vroth. Dha Khovarast-ith! Glory to the LORD, HE who 
+is Dominion.
+  The Elder Dragon project is open once more for those who wish to contribute or be added to the 
+list. See PROJECT 537 for more information.
+  Tulak, the Oppressor of Gar'nok has opened commissions to help rebuild Gar'nok. You may forward 
+letters with ideas for parts of the village to be rebuilt in the image of Evil, but more importantly
+you will deliver commodities to the Black Gates of Gar'nok. Through Hardship is HIS will endured, 
+and in it, Gar'nok finds Perfection.
+-------------------------------------
+7032h, 7180m cxkdb-
+[  LUA  ] - object: <Heartbeat> function:<Trigger5>
+            <[string "Script: tag object"]:27: attempt to index field 'Room' (a nil value)>
+[  LUA  ] - object: <AC Heartbeat> function:<Trigger621>
+            <[string "Trigger: AC Heartbeat"]:1: attempt to index global 'ac' (a nil value)>
+Tiny tremours spread through your body as the world seems to slow down.
+7032h, 7180m cxkdb-
+[  LUA  ] - object: <Heartbeat> function:<Trigger5>
+            <[string "Script: tag object"]:27: attempt to index field 'Room' (a nil value)>
+[  LUA  ] - object: <AC Heartbeat> function:<Trigger621>
+            <[string "Trigger: AC Heartbeat"]:1: attempt to index global 'ac' (a nil value)>
+You peer about yourself dubiously.
+7032h, 7180m cxkdb-
+[  LUA  ] - object: <Heartbeat> function:<Trigger5>
+            <[string "Script: tag object"]:27: attempt to index field 'Room' (a nil value)>
+[  LUA  ] - object: <AC Heartbeat> function:<Trigger621>
+            <[string "Trigger: AC Heartbeat"]:1: attempt to index global 'ac' (a nil value)>
+You have recovered equilibrium.
+7032h, 7180m cexkdb-
+[  LUA  ] - object: <Heartbeat> function:<Trigger5>
+            <[string "Script: tag object"]:27: attempt to index field 'Room' (a nil value)>
+[  LUA  ] - object: <AC Heartbeat> function:<Trigger621>
+            <[string "Trigger: AC Heartbeat"]:1: attempt to index global 'ac' (a nil value)>
+[  LUA  ] - object: <event handler function> function:<AC_Room>
+            <[string "Script: AC_Room"]:3: attempt to index global 'ac' (a nil value)>
+Arms of the Maldaathi. (indoors)
+-- v12453 ---
+        /
+ [=]  /
+\   /
+-[@]-[+]
+             
+ [=]
+             
+-- 1:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This illustrious shop 
+boasts walls of robust granite that stand as a testament to Strength and the Truths. Beneath, a 
+darkwood floor is adorned with a meticulously crafted rug depicting intricate battle scenes, a 
+masterpiece woven with threads that seem to tell tales of valour and conquest. Artfully placed 
+around the shop, mannequins donned in gleaming armour catch the ambient light, creating a 
+captivating display of martial prowess. Each piece, meticulously crafted, reflects the expert 
+artisanship that defines the Maldaathi knights. Iron sconces, housing torches that flicker with an 
+unwavering flame, cast a warm and inviting glow upon the space. One wall, adorned with a discreet 
+inscription in Qith from the Apocrypha, whispers one of the Truths in subtle silver letters. 
+Preserving the rich history of the Maldaathi knights, the proud guild flag hangs regally, a symbol 
+of their importance within the city of Mhaldor and a constant reminder of the honour and steadfast 
+courage that echoes through the ages. A runic totem is planted solidly in the ground. An obsidian 
+eye sigil is here. Plodding about with a lumbering stride, a heavy workhorse meanders here. A ladder
+of long, soft leaves comprises a wispy Weaver's Fern along the ground. Lying flat on the ground is a
+key-shaped sigil. A sigil in the shape of a small, rectangular monolith is on the ground. There are 
+5 Blackrock clerics here. Exuding umbral menace, a phantom jaguar is crouched here. Crimson eyes 
+burn ardently beneath the black crown of feathers encircling the head of a giant nycticorax. A 
+chisel rests on the ground. A stone gargoyle flies overhead on leathery, grey wings.  You see a sign
+indicating there are WARES for sale here.
+You see exits leading west (closed door) and down (closed door).
+7032h, 7180m ckdb-   
+You remove 3 magnesium, bringing the total in the rift to 10.
+You remove 5 ferrum, bringing the total in the rift to 1472.
+You remove 5 aurum, bringing the total in the rift to 4518.
+You remove 3 plumbum, bringing the total in the rift to 1867.
+7032h, 7180m ckdb-   
+Message #6188       Sent by Achaea
+2026/11/19/3:16 Due to your elite membership, you receive 1 additional items as part of this 
+purchase.
+7032h, 7180m ckdb-   
+You have no further news to read.
+7032h, 7156m ckdb-   
+7032h, 7156m ckdb-   
+You feel an aura of rebounding surround you.
+7032h, 7154m ckdb-   
+about it."
+7032h, 7130m ckdb-   
+Channel History for: the Clan of Holocaust Inc
+a chance?"
+of buying outright."
+the main prize that cycle."
+thing I can't remember."
+I want."
+the heart."
+aegoth."
+worry about it."
+7032h, 7130m ckdb-   
+The quicksilver hardens into a supple metallic shell.
+7032h, 7128m ckdb-   
+7032h, 7128m ckdb-   
+gauntlets."
+7032h, 7227m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7319m ckdb-   
+7032h, 7293m ckdb-   
+7032h, 7291m ckdb-   
+7032h, 7291m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7290m ckdb-   
+7032h, 7270m ckdb-   
+Channel History for: the Clan of Holocaust Inc
+thing I can't remember."
+I want."
+the heart."
+aegoth."
+worry about it."
+7032h, 7321m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7265m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7298m ckdb-   
+1650
+7032h, 7321m ckdb-   
+7032h, 7294m ckdb-   
+7032h, 7290m ckdb-   
+7032h, 7298m ckdb-   
+7032h, 7297m ckdb-   
+7032h, 7267m ckdb-   
+7032h, 7319m ckdb-   
+Rollanz has succumbed to an Unsidhe Banshee's ghastly wails of eternal torment.
+7032h, 7291m ckdb-   
+7032h, 7291m ckdb-   
+7032h, 7291m ckdb-   
+7032h, 7265m ckdb-   
+7032h, 7299m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7319m ckdb-   
+7032h, 7319m ckdb-   
+7032h, 7293m ckdb-   
+Arms of the Maldaathi. (indoors)
+-- v12453 ---
+        /
+ [=]  /
+\   /
+-[@]-[+]
+             
+ [=]
+             
+-- 1:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. This illustrious shop 
+boasts walls of robust granite that stand as a testament to Strength and the Truths. Beneath, a 
+darkwood floor is adorned with a meticulously crafted rug depicting intricate battle scenes, a 
+masterpiece woven with threads that seem to tell tales of valour and conquest. Artfully placed 
+around the shop, mannequins donned in gleaming armour catch the ambient light, creating a 
+captivating display of martial prowess. Each piece, meticulously crafted, reflects the expert 
+artisanship that defines the Maldaathi knights. Iron sconces, housing torches that flicker with an 
+unwavering flame, cast a warm and inviting glow upon the space. One wall, adorned with a discreet 
+inscription in Qith from the Apocrypha, whispers one of the Truths in subtle silver letters. 
+Preserving the rich history of the Maldaathi knights, the proud guild flag hangs regally, a symbol 
+of their importance within the city of Mhaldor and a constant reminder of the honour and steadfast 
+courage that echoes through the ages. A runic totem is planted solidly in the ground. An obsidian 
+eye sigil is here. Plodding about with a lumbering stride, a heavy workhorse meanders here. A ladder
+of long, soft leaves comprises a wispy Weaver's Fern along the ground. Lying flat on the ground is a
+key-shaped sigil. A sigil in the shape of a small, rectangular monolith is on the ground. There are 
+5 Blackrock clerics here. Exuding umbral menace, a phantom jaguar is crouched here. Crimson eyes 
+burn ardently beneath the black crown of feathers encircling the head of a giant nycticorax. A 
+chisel rests on the ground. A stone gargoyle flies overhead on leathery, grey wings.  You see a sign
+indicating there are WARES for sale here.
+You see exits leading west (closed door) and down (closed door).
+7032h, 7261m ckdb-   
+You open the door to the west.
+Stygian Crossroads.
+-- v11090 ---
+\           /
+  \  [=]  /
+    \   /
+ [S]-[+]-[S]
+             
+     [=]
+             
+-- 0:-4:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down 
+beneath the darkness of night, the clouds blotting out the heaven and stars. Some graffiti has been 
+scrawled here. It reads, "Through Brutality are the feeble destroyed." A runic totem is planted 
+solidly in the ground. A small mhun miner has been nailed upon a ridged, blood stained cross and 
+left to perish. The cadaverous figure here atop the Idol of Corruption seethes with hatred. A large 
+school of piranha swims here inside a deep, murky pool. An obsidian eye sigil is here. A sewer grate
+looms darkly beneath your feet. There are 2 baleful apostates here. There are 2 logosmas stockings 
+here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. There are 2 
+flail-wielding knights here. A look of disgust plastered across his face, Mhaldorus intently surveys
+his surroundings. A great snowdrift blankets the area in a mantle of wintry white. Lying flat on the
+ground is a key-shaped sigil. A flesh-wrought amalgamation prowls restlessly, its mismatched limbs 
+moving with eerie precision. Tasting the air with its long tongue, a plated fernbeast claws at the 
+ground in agitation. A gilded pike with the decapitated heads of Talo, Amranu, and Naytorlin has 
+been erected here. A pike with the decapitated head of Saibel has been erected. An elegant 
+bloodstone bench is here. Holocaust King Aegoth Aristata, the Dread Hand is here. His features are 
+obscured by Revelation's Guise beneath the raised hood of a Hood of the Sphinx. He wields a blazing 
+bloodsteel shield of the Black Hand in his left hand and a septuple-spined bloodsteel staff in his 
+right. You may ENTER SUBDIVISION from here.
+You see exits leading northeast, east (open door), west (closed door), northwest, up, and down.
+The door to the east slams shut.
+7032h, 7321m ckdb-   (6 - down)
+keneanung: Priority list changed to:
+	a mighty ghost basilisk
+Mhaldor Road.
+-- v11089 ---
+    \   /
+ [S]-[@]-[S]
+             
+     [+]
+             
+ [ ]-[^]-[ ]
+      |
+-- 0:-5:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down 
+beneath the darkness of night, the clouds blotting out the heaven and stars. A runic totem is 
+planted solidly in the ground. There are 2 baleful apostates here. A ladder of long, soft leaves 
+comprises a wispy Weaver's Fern along the ground. There are 3 flail-wielding knights here. A wooden 
+vat rests on a five-legged platform in the centre of the floor. There are 3 logosmas stockings here.
+A sigil in the shape of a small, rectangular monolith is on the ground. An obsidian eye sigil is 
+here. A metallic flake of ferrum rests on the ground here, in danger of blowing away. A mighty ghost
+basilisk lingers, its great, ethereal shape shifting subtly. A bustling marketplace fills the area, 
+its merchants haggling with villagers over goods bound for the city.
+You see exits leading up and down.
+7032h, 7321m ckdb-   (5 - down)
+keneanung: Priority list changed to:
+The gates of Mhaldor.
+-- v11400 ---
+             
+     [=]
+             
+ [ ]-[+]-[ ]
+      |
+             
+             
+-- 0:-6:1 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down 
+beneath the darkness of night, the clouds blotting out the heaven and stars. Some graffiti has been 
+scrawled here. It reads, "Through Subjugation shall His word be law." A runic totem is planted 
+solidly in the ground. A baleful apostate looms here, her daemonic companion at one side, and unholy
+daegger hovering at the other. An enormous slab of volcanic obsidian towers over this area, the 
+regulations of Mhaldor etched upon its face. An occupied iron gibbet, suspended from a wooden 
+gallows, creaks ominously in the breeze. A ladder of long, soft leaves comprises a wispy Weaver's 
+Fern along the ground. There are 2 flail-wielding knights here. An enormous slab of volcanic 
+obsidian towers over this area, the laws of Mhaldor etched upon its face. There are 2 malignant 
+baalhuezen here. Taller than some houses, a cart waits here. The broken fragments of a basalt altar 
+litter the ground around the massive form of a bloodsteel stalagmite. A sigil in the shape of a 
+small, rectangular monolith is on the ground. Jagged lines and strictly defined boundaries create a 
+vague, humanoid outline of Mhaldor's guardian spirit. A huge statue of the Scimitar of Yen-Sorte 
+stands here, thrusting skywards. Acolyte Makaeyla is here. Her features are obscured by a 
+nightmarish black mask with bloody slashes.
+You see exits leading east, south, west, and up.
+7032h, 7321m ckdb-   (4 - s)
+Before two towering mountains. (road)
+-- v10577 ---
+             
+             
+      |
+     [+]
+    /
+ [ ]
+/   \
+-- 0:-6:0 ---
+A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The rain pours down 
+beneath the darkness of night, the clouds blotting out the heaven and stars. An occupied iron 
+gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A runic totem is planted 
+solidly in the ground. A decaying corpse has been impaled here upon a fifteen foot stake.
+You see exits leading north, southwest, and up.
+7032h, 7319m ckdb-   (3 - <script>)
+You are now wearing storm-grey wings cloaked in lightning.
+A phantom wind whips past, the air resonating with primordial, untrammelled power as a faint nimbus 
+of dissipating coruscation forms about you and a word echoes in your mind: Duanatharan.
+7032h, 7319m ckdb-   
+keneanung: WARNING: No exit to flee found, reusing north.
+You quickly utter "Duanathar" and your wings flare with power before swiftly carrying you up to on 
+the clouds.
+On the clouds. (indoors)
+--- v3885 ---
+             
+             
+    \ | /
+    -[+]-
+    / | \
+             
+             
+--- 0:0:0 ---
+A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Festooned with 
+trinkets and treasures, an elaborately designed shop cart stands proudly. Resting on the ground is a
+cube-shaped silver sigil. The nebulous form of a phantom grizzly bear lumbers here. A temporary cart
+has been setup here, with a sign indicating there are CART WARES for sale. 
+You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, up, 
+down, and in.
+7032h, 7319m ckdb-   (2 - se)
+You remove storm-grey wings cloaked in lightning.
+The air about you stills, wind and tempest retreating as one beyond your perception into the eternal
+skies above and leaving behind only the faint scent of ozone and rain-touched petrichor.
+7032h, 7319m ckdb-   
+keneanung: WARNING: No exit to flee found, reusing north.
+Before the bridge to Delos. (road)
+--- v1180 ---
+             
+             
+             
+-[ ]-[+]-
+      | 
+             
+             
+--- 1:0:0 ---
+Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. The rain 
+pours down beneath the darkness of night, the clouds blotting out the heaven and stars. Festooned 
+with trinkets and treasures, an elaborately designed shop cart stands proudly. An ornately carved 
+wooden sign is posted here. Sethrin, the ore merchant, waits here impatiently. Ethereal mist traces 
+a pale echo of days past and times forgotten. A temporary cart has been setup here, with a sign 
+indicating there are CART WARES for sale. 
+You see exits leading east, south, and west.
+7032h, 7319m ckdb-   (1 - e)
+On the Delosian bridge.
+--- v1181 ---
+        \ | /
+         [ ]-
+        /
+    -[+]
+        \
+          \
+            \
+-- -1:-1:0 --
+The stars glimmer down, broken only upon occasion by thin wisps of clouds. Dressed in a smart 
+uniform of maroon and silver, a young boy stands at the ready. A ladder of long, soft leaves 
+comprises a wispy Weaver's Fern along the ground. Razor sneaks here. A prominent sign stands here, 
+beckoning you to READ it. An obsidian eye sigil is here. Reading his own wares inside a shoddily 
+constructed newsstand, an old man waits for the next sale. Bedecked with brass bells and covered in 
+trinkets, a travelling cart leans here. Ethereal mist traces a pale echo of days past and times 
+forgotten. A temporary cart has been setup here, with a sign indicating there are CART WARES for 
+sale. You may ENTER the WILDERNESS map from here.
+You see exits leading northeast, southeast, west, and down.
+A wormhole is here, leading to: Shunai Bridge (#1360) in Central Wilderness.
+7032h, 7319m ckdb-   
+You are breathing heavily.
+7032h, 7291m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|SE|P MIRROR HERE
+[  LUA  ] - object: <Queue run> function:<Trigger115>
+            <[string "Script: Bashing Script"]:261: attempt to index field 'Target' (a nil value)>
+=f STAND|STAND|SE|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+A bustling intersection.
+-- v32247 ---
+\
+  \
+    \
+     [+]- - -
+        \
+          \
+            \
+-- 2:-4:0 ---
+The stars glimmer down, broken only upon occasion by thin wisps of clouds.
+You see exits leading east, southeast, and northwest.
+A wormhole is here, leading to: End of the road (#23412) in Nimick.
+What do you wish to examine?
+7032h, 7291m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|SE|P MIRROR HERE
+[  LUA  ] - object: <Queue run> function:<Trigger115>
+            <[string "Script: Bashing Script"]:261: attempt to index field 'Target' (a nil value)>
+=f STAND|STAND|SE|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Western Ithmia Street.
+--- v1182 ---
+\
+  \      [S]
+    \       \
+     [+]- - -
+      |
+     [ ]
+             
+-- 5:-7:0 ---
+The stars glimmer down, broken only upon occasion by thin wisps of clouds. Some graffiti has been 
+scrawled here. It reads, "Certimene - [S]." An elegantly dressed but diminutive mime loiters here, 
+pretending to lean on an invisible structure.
+You see exits leading east, south (open door), and northwest.
+What do you wish to examine?
+7032h, 7291m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE
+[  LUA  ] - object: <Queue run> function:<Trigger115>
+            <[string "Script: Bashing Script"]:261: attempt to index field 'Target' (a nil value)>
+=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Ithmia Street atop a small rise.
+-- v32240 ---
+             
+ [S] [S] [S]-
+    \ |
+- - -[+]- - -
+      |
+     [S]
+             
+-- 7:-7:0 ---
+The stars glimmer down, broken only upon occasion by thin wisps of clouds. Lying flat on the ground 
+is a key-shaped sigil.
+You see exits leading north (open door), east, south (closed door), west, and northwest.
+What do you wish to examine?
+7032h, 7291m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE
+[  LUA  ] - object: <Queue run> function:<Trigger115>
+            <[string "Script: Bashing Script"]:261: attempt to index field 'Target' (a nil value)>
+=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Shaded greenway along Ithmia Street.
+-- v28241 ---
+  |   |   |
+-[ ]-[ ]-[ ]-
+      |
+- - -[+]-[ ]-
+    / |   |
+ [S] [ ] [N]
+             
+-- 10:-7:0 --
+The stars glimmer down, broken only upon occasion by thin wisps of clouds. Some graffiti has been 
+scrawled here. It reads, "Small Bits of Dirt for High Prices! Comms Market, S."
+You see exits leading north, east, south, southwest, and west.
+What do you wish to examine?
+7032h, 7291m ckdb-   
+You are breathing heavily.
+7032h, 7291m ckdb-   
+Your target is now: Archaeon (an adventurer)
+7032h, 7291m ckdb-   
+7032h, 7291m ckdb-   
+Archaeon is now one of your enemies.
+7032h, 7291m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Before a marble temple.
+--- v1183 ---
+  |   |
+-[ ]-[ ]-[ ]
+  |
+-[ ]-[+]- - -
+/ |   |
+ [ ] [N]
+             
+-- 11:-7:0 --
+The stars glimmer down, broken only upon occasion by thin wisps of clouds. Some graffiti has been 
+scrawled here. It reads, "Spread Information Behind the Post Office's Back! News, S."
+You see exits leading east, south (open door), and west.
+What do you wish to examine?
+7032h, 7291m ckdb-   
+Alias "pve" will now execute: "touch nose/stand/assist/wield staff shield/staff cast horripilation 
+at &tar"
+7032h, 7291m ckdb-   
+You are panting softly.
+7032h, 7291m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Approaching the eastern end of Ithmia Street.
+-- v32213 ---
+             
+-[ ] [S]
+      |
+- - -[+]- - -
+      |
+     [P]
+             
+-- 13:-7:0 --
+The stars glimmer down, broken only upon occasion by thin wisps of clouds. Some graffiti has been 
+scrawled here. It reads, "Don't Get Bullied on the News! Post Office, S."
+You see exits leading north (open door), east, south (open door), and west.
+What do you wish to examine?
+7032h, 7261m ckdb-   
+You are breathing lightly.
+7032h, 7259m ckdb-   
+7032h, 7259m ckdb-   
+7032h, 7321m ckdb-   
+You have recovered your wind and are breathing normally once again.
+7032h, 7321m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|E|P MIRROR HERE=f STAND|STAND|E|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+Eastern Ithmia Street.
+--- v1184 ---
+            /
+     [S]  /
+      | /
+- - -[+]-[<]-
+      | \
+     [$] [<]
+             
+-- 15:-7:0 --
+The stars glimmer down, broken only upon occasion by thin wisps of clouds. Lying flat on the ground 
+is a key-shaped sigil.
+You see exits leading north (closed door), northeast, east, southeast, south, and west.
+What do you wish to examine?
+7032h, 7321m ckdb-   
+7032h, 7319m ckdb-   
+[System]: All queued commands cleared.+f STAND|STAND|S|P MIRROR HERE=f STAND|STAND|S|P MIRROR HERE
+You are not fallen or kneeling.
+You are not fallen or kneeling.
+The Delosian Trust. (indoors)
+-- v38931 ---
+      | /
+- - -[ ]-[<]-
+      | \
+     [+] [<]
+             
+             
+             
+-- 15:-8:0 --
+A richly dressed banker stands here, his hands clasped behind him. A large, cabinet-shaped sign 
+proclaims 'Kutcher's Kurios' in bold lettering, with finer print beneath.
+You see a single exit leading north.
+What do you wish to examine?
+7032h, 7319m ckdb-   
+7032h, 7291m ckdb-   
+7032h, 7267m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7295m ckdb-   
+7032h, 7295m ckdb-   
+7032h, 7272m ckdb-   
+7032h, 7291m ckdb-   
+7032h, 7291m ckdb-   
+7032h, 7267m ckdb-   
+7032h, 7265m ckdb-   
+The Delosian Trust. (indoors)
+-- v38931 ---
+      | /
+- - -[ ]-[<]-
+      | \
+     [+] [<]
+             
+             
+             
+-- 15:-8:0 --
+From the ermine-carpeted floor to the glittering ceiling, this bank oozes with inordinate opulence. 
+Thick golden pillars bear the weight of an arched ceiling, its entire surface covered in gold leaf 
+and inlaid with jewels the size of roc eggs. Diamonds drip from extravagant chandeliers overhead, 
+illuminating the room with a shower of radiant light. At the far end of the space looms an immense 
+vault door of solid steel; separating it from the public area of the bank is a high counter of 
+polished mahogany and gold inlay, at which customers can conduct business with the bank's staff. A 
+richly dressed banker stands here, his hands clasped behind him. A large, cabinet-shaped sign 
+proclaims 'Kutcher's Kurios' in bold lettering, with finer print beneath. Exuding umbral menace, a 
+phantom jaguar is crouched here.
+You see a single exit leading north.
+7032h, 7265m ckdb-   
+Syntax:
+   BANK TRANSFER amount GOLD TO person bank.
+   BANK TRANSFER amount GOLD org bank <optional reason>.
+Do you wish to perform a BANK TRANSFER?
+7032h, 7289m ckdb-   
+19.25.8 Delos Bank Vault
+    19.25.7 < Logosmas Stockings            Polymegahedral Dice > 19.25.9
+DELOSBANK                    - view the board
+DELOSBANK PRIZES             - view remaining prizes
+DELOSBANK OPEN NUMBER <#>    - open a specific unopened vault
+DELOSBANK OPEN <x> <y>       - open an unopened vault by coordinates
+DELOSBANK OPENED             - list all opened vaults
+DELOSBANK CLOSED             - list vaults still to be opened
+DELOSBANK <number> / <x> <y> - view a specific vault
+~~~
+Keys to the vault can be obtained via the Achaea website, and visiting the bank in Delos (v38931) 
+will allow you to open one of the vaults!
+The prize list that is hidden behind the locked doors is unchanging and listed below, but which door
+they are behind will be subject to change.
+Before you choose which door to open you can even see what has been won from already opened doors!
+When there are no prizes left on the board, the bank will reset the contents to full once more!
+The board will also reset when the special prize is claimed, as well as every in-game month on the 
+1st.
+5 doors will each conceal 25 scintillating gems,
+3 doors will each conceal a silver giftbox,
+10 doors will each conceal 40 credits (unbound),
+5 doors will each conceal 3 artefact discount vouchers,
+10 doors will each conceal a decorated sleeve
+3 doors will each conceal a Mayan crown,
+2 doors will each conceal two Mayan crowns,
+1 door will conceal 100 credits (unbound),
+1 doors will conceal 3 Mayan crowns,
+10 doors will each conceal a talisman cache (Blackwave, Contenders, Planes)
+2 doors will conceal 2 decorated sleeves,
+5 doors will each conceal a bronze giftbox,
+5 doors will each conceal a pair of artefact vials,
+1 door will conceal a phial of shimmering ink,
+and,
+1 door will conceal the special prize*
+The special prize varies and changes when the board resets; it will always be one of the following:
+800 credits
+A golden giftbox
+A platinum giftbox
+A token that can be redeemed for any talisman piece other than those in the miscellaneous set (PROMO
+REDEEM for syntax!)
+    19.25.7 < Logosmas Stockings            Polymegahedral Dice > 19.25.9
+7032h, 7267m ckdb-   
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   57   |   XX   |   59   |   60   |   61   |   62   |   63   |   64   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   49   |   XX   |   51   |   52   |   53   |   54   |   55   |   56   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   41   |   42   |   43   |   44   |   45   |   46   |   XX   |   48   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   33   |   34   |   XX   |   XX   |   37   |   38   |   XX   |   40   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   25   |   26   |   27   |   28   |   29   |   XX   |   31   |   32   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   17   |   18   |   19   |   20   |   XX   |   22   |   XX   |   24   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   9    |   10   |   11   |   12   |   13   |   14   |   15   |   16   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   X    |   2    |   3    |   4    |   5    |   6    |   7    |   8    |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+7032h, 7321m ckdb-   
+The Iron Bank vaults still potentially contain:
+-----------------------------------------------
+2 Mayan crowns (x2)
+2 decorated sleeves (x2)
+2 elegant diamond vials (x4)
+25 scintillating gems (x5)
+3 Mayan crowns (x1)
+3 artefact discount vouchers (x4)
+40 credits (x7)
+A Mayan crown (x3)
+A bronze giftbox (x4)
+A decorated sleeve (x9)
+A golden giftbox (x1)
+A phial of shimmering ink (x1)
+A silver giftbox (x2)
+A talisman cache (x9)
+7032h, 7293m ckdb-   
+7032h, 7296m ckdb-   
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   57   |   XX   |   59   |   60   |   61   |   62   |   63   |   64   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   49   |   XX   |   51   |   52   |   53   |   54   |   55   |   56   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   41   |   42   |   43   |   44   |   45   |   46   |   XX   |   48   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   33   |   34   |   XX   |   XX   |   37   |   38   |   XX   |   40   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   25   |   26   |   27   |   28   |   29   |   XX   |   31   |   32   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   17   |   18   |   19   |   20   |   XX   |   22   |   XX   |   24   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   9    |   10   |   11   |   12   |   13   |   14   |   15   |   16   |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+|        |        |        |        |        |        |        |        |
+|   X    |   2    |   3    |   4    |   5    |   6    |   7    |   8    |
+|        |        |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
+7032h, 7265m ckdb-   
+The opened vaults are: 1, 21, 23, 30, 35, 36, 39, 47, 50, and 58.
+7032h, 7321m ckdb-   
+Inserting your key into the vault's lock, you swing the door open on surprisingly well oiled hinges.
+Reaching into the vault, you triumphantly draw out a Mayan crown!
+A key to the vault dissolves to dust, the forces holding it together gone.
+7032h, 7291m ckdb-   
+7032h, 7232m ckdb-   
+Inserting your key into the vault's lock, you swing the door open on surprisingly well oiled hinges.
+Reaching into the vault, you triumphantly draw out 2 Mayan crowns!
+A key to the vault dissolves to dust, the forces holding it together gone.
+7032h, 7295m ckdb-   
+Inserting your key into the vault's lock, you swing the door open on surprisingly well oiled hinges.
+Reaching into the vault, you triumphantly draw out a decorated sleeve!
+A key to the vault dissolves to dust, the forces holding it together gone.
+7032h, 7272m ckdb-   
+Inserting your key into the vault's lock, you swing the door open on surprisingly well oiled hinges.
+Reaching into the vault, you triumphantly draw out 3 artefact discount vouchers!
+A key to the vault dissolves to dust, the forces holding it together gone.
+7032h, 7272m ckdb-   
++-Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim-------------------+
+| Level  : 109 (22.53%) "3rd Stratum of Puissance"                            |
+| Age    : 115         Birthdate: 22nd Scarlatan, 904AF   Class: Apostate     |
+| Gender : female      Race     : Siren Guardian                 Full member  |
+|                                                                             |
+| XP Rank: 192         Explorer Rank: 331     Combat Rank: 0                  |
++-Vitals----------------------------------------------------------------------+
+| Health  : 7032/7032   Willpower: 23838/28740 Strength : 12 Intelligence: 16 |
+| Mana    : 7246/7321   Endurance: 30375/30375 Dexterity: 11 Constitution: 17 |
+|                                                                             |
+| Rest    : fully rested                       Bleeding : 0                   |
+| Hunger  : utterly satiated                   Sobriety : completely sober    |
+| Timeout : 0 minutes                                                         |
++-Resources-------------------------------------------------------------------+
+| You have an active Iron Elite Membership subscription.                      |
+| Gold                   Credits           House Credits  Mayan Crowns        |
+|   Holding: 0             Unbound: 0        Room: 0        Unbound: 4        |
+|   Packs  : 1074847       Bound  : 129                     Bound  : 0        |
+|   Banks  : 1702041       Lessons: 547                                       |
+|                          Customs: 0                                         |
+|                          Upgrade: 0                                         |
+| Delosian Eagles        Renown            Exploration                        |
+|   Awarded: 86            Awarded: 0        Maps: 0                          |
++-Organisations---------------------------------------------------------------+
+| City                                                                        |
+|   Mhaldor           : Rank 6 - Exsusiai                                     |
+|   Aideships         : the Ambassador and the Minister of Defence            |
+|   Soldier           : Yes                                                   |
+| House                                                                       |
+|   The Insidium                                                              |
+|   (Rank 14 - an Agent of Fate)                                              |
+| Order                                                                       |
+|   Sartan (Rank 8 - Tyndran)                                                 |
+| Clans                                                                       |
+|   Combat Reflexes Institute            Ministries of Mhaldor (head)         |
+|   GLAAM!                               Clergy of the Damned (head)          |
+|   Holocaust Inc *                      Mhaldorian Mining Conglomerate       |
+|   Nexus Client Support                 Reavers of the Red Isle (head)       |
+|   The Infernal Rite (head)             Mhaldorian Mourners                  |
+|   heck!                                Viceroys (head)                      |
+|   House Aristata                       Aspirants of Evil                    |
+|   Mhaldorian Cultural Committee (head) Military Institute of Baelgrim (head |
+|   Divine Champions of Sapience (head)  Iniquitous Rants (head)              |
+|   Mudlet Clan                          The Council of Mhaldor (head)        |
+|   Colloquium Iniquus (head)            Asterian Restoration                 |
+|   Pillars to Precepts Program          Assembly of Influence                |
+|   The Hidden Hand (head)               Achaean Combat Council               |
+|   County of Saravoia                   Keepers of the Song                  |
+|                                                                             |
+| You are an Assassin of the Quisalis Mark.                                   |
+|                                                                             |
+| Enemied to: Aalen_tsol'aa, Aegis, Ashtan, Babel, Cyrene, Deucalion,         |
+|             Eleusis, Gaia, Hashan, Neraeos, Pandora, Targossas, The         |
+|             Forests, and Twilight                                           |
++-----------------------------------------------------------------------------+
+(SCORE FULL will let you see your full score output.)
+7032h, 7246m ckdb-   
+--------------------------------------------------------------------------------
+You are holding:
+Misc:
+   key646717           a key to the vault
+   key646799           a key to the vault
+   key646800           a key to the vault
+   key646803           a key to the vault
+   key646808           a key to the vault
+   key646813           a key to the vault
+   key646814           a key to the vault
+You are wearing:
+--------------------------------------------------------------------------------
+7 items were shown.
+7032h, 7321m ckdb-   
+Inserting your key into the vault's lock, you swing the door open on surprisingly well oiled hinges.
+Reaching into the vault, you triumphantly draw out 40 credits!
+A key to the vault dissolves to dust, the forces holding it together gone.
+7032h, 7321m ckdb-   
+Inserting your key into the vault's lock, you swing the door open on surprisingly well oiled hinges.
+Reaching into the vault, you triumphantly draw out 40 credits!
+A key to the vault dissolves to dust, the forces holding it together gone.
+7032h, 7295m ckdb-   
+--------------------------------------------------------------------------------
+You are holding:
+Misc:
+   key646800           a key to the vault
+   key646803           a key to the vault
+   key646808           a key to the vault
+   key646813           a key to the vault
+   key646814           a key to the vault
+You are wearing:
+--------------------------------------------------------------------------------
+5 items were shown.
+7032h, 7275m ckdb-   
+You curl your nose up and grimace awfully.
+7032h, 7275m ckdb-   
++-Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim-------------------+
+| Level  : 109 (22.53%) "3rd Stratum of Puissance"                            |
+| Age    : 115         Birthdate: 22nd Scarlatan, 904AF   Class: Apostate     |
+| Gender : female      Race     : Siren Guardian                 Full member  |
+|                                                                             |
+| XP Rank: 192         Explorer Rank: 331     Combat Rank: 0                  |
++-Vitals----------------------------------------------------------------------+
+| Health  : 7032/7032   Willpower: 23979/28740 Strength : 12 Intelligence: 16 |
+| Mana    : 7321/7321   Endurance: 30375/30375 Dexterity: 11 Constitution: 17 |
+|                                                                             |
+| Rest    : fully rested                       Bleeding : 0                   |
+| Hunger  : utterly satiated                   Sobriety : completely sober    |
+| Timeout : 0 minutes                                                         |
++-Resources-------------------------------------------------------------------+
+| You have an active Iron Elite Membership subscription.                      |
+| Gold                   Credits           House Credits  Mayan Crowns        |
+|   Holding: 0             Unbound: 80       Room: 0        Unbound: 4        |
+|   Packs  : 1074847       Bound  : 129                     Bound  : 0        |
+|   Banks  : 1702041       Lessons: 547                                       |
+|                          Customs: 0                                         |
+|                          Upgrade: 0                                         |
+| Delosian Eagles        Renown            Exploration                        |
+|   Awarded: 86            Awarded: 0        Maps: 0                          |
++-Organisations---------------------------------------------------------------+
+| City                                                                        |
+|   Mhaldor           : Rank 6 - Exsusiai                                     |
+|   Aideships         : the Ambassador and the Minister of Defence            |
+|   Soldier           : Yes                                                   |
+| House                                                                       |
+|   The Insidium                                                              |
+|   (Rank 14 - an Agent of Fate)                                              |
+| Order                                                                       |
+|   Sartan (Rank 8 - Tyndran)                                                 |
+| Clans                                                                       |
+|   Combat Reflexes Institute            Ministries of Mhaldor (head)         |
+|   GLAAM!                               Clergy of the Damned (head)          |
+|   Holocaust Inc *                      Mhaldorian Mining Conglomerate       |
+|   Nexus Client Support                 Reavers of the Red Isle (head)       |
+|   The Infernal Rite (head)             Mhaldorian Mourners                  |
+|   heck!                                Viceroys (head)                      |
+|   House Aristata                       Aspirants of Evil                    |
+|   Mhaldorian Cultural Committee (head) Military Institute of Baelgrim (head |
+|   Divine Champions of Sapience (head)  Iniquitous Rants (head)              |
+|   Mudlet Clan                          The Council of Mhaldor (head)        |
+|   Colloquium Iniquus (head)            Asterian Restoration                 |
+|   Pillars to Precepts Program          Assembly of Influence                |
+|   The Hidden Hand (head)               Achaean Combat Council               |
+|   County of Saravoia                   Keepers of the Song                  |
+|                                                                             |
+| You are an Assassin of the Quisalis Mark.                                   |
+|                                                                             |
+| Enemied to: Aalen_tsol'aa, Aegis, Ashtan, Babel, Cyrene, Deucalion,         |
+|             Eleusis, Gaia, Hashan, Neraeos, Pandora, Targossas, The         |
+|             Forests, and Twilight                                           |
++-----------------------------------------------------------------------------+
+(SCORE FULL will let you see your full score output.)
+7032h, 7321m ckdb-   
+--------------------------------------------------------------------------------
+You are holding:
+Misc:
+   sleeve670255        a decorated sleeve
+You are wearing:
+--------------------------------------------------------------------------------
+1 items were shown.
+7032h, 7321m ckdb-   
+No match found for "morimbuul", trying a search...
+Search results for "morimbuul":
+  1) File:  apostate                 
+     Title: THE APOSTATE CLASS
+     ...e angel was resurrected and the rift closed, but not before a
+     daemon general by the name of Morimbuul had come through the aperture. The
+     daemon genera...
+  2) File:  Renowned Collection      
+     Title: Renowned Collection
+     ...arget>   3 charges, regenerates one per hour.   Not effective on
+     "boss" level enemies.  31. Morimbuul:   Shrug off denizen ropes or
+     bindings for five ...
+7032h, 7291m ckdb-   
+You tear open a decorated sleeve and victoriously pull a playing card featuring Morimbuul, the Bound
+from within!
+7032h, 7321m ckdb-   
+You do not see that in your inventory.
+7032h, 7293m ckdb-   
+featuring Morimbuul, the Bound from within!"
+7032h, 7319m ckdb-   
+7032h, 7295m ckdb-   
+7032h, 7295m ckdb-   
+7032h, 7297m ckdb-   
+7032h, 7297m ckdb-   
+7032h, 7277m ckdb-   
+7032h, 7275m ckdb-   
+Rollanz has succumbed to an Unsidhe Banshee's ghastly wails of eternal torment.
+7032h, 7297m ckdb-   
+7032h, 7297m ckdb-   
+7032h, 7266m ckdb-   
+7032h, 7266m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7319m ckdb-   
+7032h, 7321m ckdb-   
+7032h, 7289m ckdb-   
+7032h, 7321m ckdb-   
+None.
+Plus another 4 whose presence you cannot fully sense (0 total).
+7032h, 7293m ckdb-   
+The Delosian Trust. (indoors)
+-- v38931 ---
+      | /
+- - -[ ]-[<]-
+      | \
+     [+] [<]
+             
+             
+             
+-- 15:-8:0 --
+From the ermine-carpeted floor to the glittering ceiling, this bank oozes with inordinate opulence. 
+Thick golden pillars bear the weight of an arched ceiling, its entire surface covered in gold leaf 
+and inlaid with jewels the size of roc eggs. Diamonds drip from extravagant chandeliers overhead, 
+illuminating the room with a shower of radiant light. At the far end of the space looms an immense 
+vault door of solid steel; separating it from the public area of the bank is a high counter of 
+polished mahogany and gold inlay, at which customers can conduct business with the bank's staff. A 
+richly dressed banker stands here, his hands clasped behind him. A large, cabinet-shaped sign 
+proclaims 'Kutcher's Kurios' in bold lettering, with finer print beneath. Exuding umbral menace, a 
+phantom jaguar is crouched here.
+You see a single exit leading north.
+7032h, 7293m ckdb-   
+Message #6189       Sent by Achaea
+2026/11/19/3:16 Your account has been credited with 10 keys to the vault.
+7032h, 7293m ckdb-   
+You have no further news to read.
+7032h, 7293m ckdb-   
+There is no next message to read.
+7032h, 7321m ckdb-   
+--------------------------------------------------------------------------------
+You are holding:
+Misc:
+   key646800           a key to the vault
+   key646803           a key to the vault
+   key646808           a key to the vault
+   key646813           a key to the vault
+   key646814           a key to the vault
+You are wearing:
+--------------------------------------------------------------------------------
+5 items were shown.
+7032h, 7295m ckdb-   
+--------------------------------------------------------------------------------
+You are holding:
+You are wearing:
+--------------------------------------------------------------------------------
+No items were shown.
+7032h, 7295m ckdb-   
+--------------------------------------------------------------------------------
+You are holding:
+You are wearing:
+--------------------------------------------------------------------------------
+No items were shown.
+7032h, 7293m ckdb-   
+him one for 600."
+7032h, 7267m ckdb-   
+--------------------------------------------------------------------------------
+You are holding:
+Misc:
+   voucher636763       an artefact discount voucher
+   voucher687165       an artefact discount voucher
+   voucher687189       an artefact discount voucher
+You are wearing:
+--------------------------------------------------------------------------------
+3 items were shown.
+7032h, 7301m ckdb-   
+--------------------------------------------------------------------------------
+You are holding:
+Clothes:
+   hat360634           a festive hat crowned by a drooping gold star
+You are wearing:
+--------------------------------------------------------------------------------
+1 items were shown.
+7032h, 7319m ckdb-   
++-Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim-------------------+
+| Level  : 109 (22.53%) "3rd Stratum of Puissance"                            |
+| Age    : 115         Birthdate: 22nd Scarlatan, 904AF   Class: Apostate     |
+| Gender : female      Race     : Siren Guardian                 Full member  |
+|                                                                             |
+| XP Rank: 192         Explorer Rank: 331     Combat Rank: 0                  |
++-Vitals----------------------------------------------------------------------+
+| Health  : 7032/7032   Willpower: 24444/28740 Strength : 12 Intelligence: 16 |
+| Mana    : 7319/7321   Endurance: 30375/30375 Dexterity: 11 Constitution: 17 |
+|                                                                             |
+| Rest    : fully rested                       Bleeding : 0                   |
+| Hunger  : utterly satiated                   Sobriety : completely sober    |
+| Timeout : 0 minutes                                                         |
++-Resources-------------------------------------------------------------------+
+| You have an active Iron Elite Membership subscription.                      |
+| Gold                   Credits           House Credits  Mayan Crowns        |
+|   Holding: 0             Unbound: 80       Room: 0        Unbound: 4        |
+|   Packs  : 1074847       Bound  : 129                     Bound  : 0        |
+|   Banks  : 1702041       Lessons: 547                                       |
+|                          Customs: 0                                         |
+|                          Upgrade: 0                                         |
+| Delosian Eagles        Renown            Exploration                        |
+|   Awarded: 86            Awarded: 0        Maps: 0                          |
++-Organisations---------------------------------------------------------------+
+| City                                                                        |
+|   Mhaldor           : Rank 6 - Exsusiai                                     |
+|   Aideships         : the Ambassador and the Minister of Defence            |
+|   Soldier           : Yes                                                   |
+| House                                                                       |
+|   The Insidium                                                              |
+|   (Rank 14 - an Agent of Fate)                                              |
+| Order                                                                       |
+|   Sartan (Rank 8 - Tyndran)                                                 |
+| Clans                                                                       |
+|   Combat Reflexes Institute            Ministries of Mhaldor (head)         |
+|   GLAAM!                               Clergy of the Damned (head)          |
+|   Holocaust Inc *                      Mhaldorian Mining Conglomerate       |
+|   Nexus Client Support                 Reavers of the Red Isle (head)       |
+|   The Infernal Rite (head)             Mhaldorian Mourners                  |
+|   heck!                                Viceroys (head)                      |
+|   House Aristata                       Aspirants of Evil                    |
+|   Mhaldorian Cultural Committee (head) Military Institute of Baelgrim (head |
+|   Divine Champions of Sapience (head)  Iniquitous Rants (head)              |
+|   Mudlet Clan                          The Council of Mhaldor (head)        |
+|   Colloquium Iniquus (head)            Asterian Restoration                 |
+|   Pillars to Precepts Program          Assembly of Influence                |
+|   The Hidden Hand (head)               Achaean Combat Council               |
+|   County of Saravoia                   Keepers of the Song                  |
+|                                                                             |
+| You are an Assassin of the Quisalis Mark.                                   |
+|                                                                             |
+| Enemied to: Aalen_tsol'aa, Aegis, Ashtan, Babel, Cyrene, Deucalion,         |
+|             Eleusis, Gaia, Hashan, Neraeos, Pandora, Targossas, The         |
+|             Forests, and Twilight                                           |
++-----------------------------------------------------------------------------+
+(SCORE FULL will let you see your full score output.)
+7032h, 7319m ckdb-   
+You already have a racial specialisation.
+7032h, 7321m ckdb-   
+-+fs WEAR RINGMAIL|WEAR CUIRASS|WEAR HELM=fs WEAR RINGMAIL|WEAR CUIRASS|WEAR HELM
+You are already wearing this item.
+You are already wearing this item.
+You are already wearing this item.
+7032h, 7291m ckdb-   
+-+fs AVOID PHYSICAL=fs AVOID PHYSICAL
+You prepare yourself to avoid the brunt of physical attacks.
+7032h, 7291m ckdb-   
+-+fs METABOLISE PARALYSIS=fs METABOLISE PARALYSIS
+You begin to focus upon advanced metabolisation of the paralysis affliction.
+7032h, 7291m cekdb-  (2.55) 
+-+fs TRUESTARE
+7032h, 7291m cekdb-   
+You have recovered equilibrium.=fs TRUESTARE
+A sharp pain spikes through your skull, before settling into a dull throbbing just behind your eyes.
+7032h, 7255m ckdb-   
+-+fs LIFEVISION=fs LIFEVISION
+You narrow your eyes and blink rapidly, enhancing your vision to seek out sources of lifeforce in 
+others.
+7032h, 6855m cekdb-  (2.97) 
+-+fs PUTREFACTION
+7032h, 6855m cekdb-   
+You have recovered equilibrium.=fs PUTREFACTION
+You concentrate for a moment and your flesh begins to dissolve away, becoming slimy and wet.
+7032h, 6834m cekdb-  (2.97) 
+-+fs SUMMON BAALZADEEN
+7032h, 6834m cekdb-   
+You have recovered equilibrium.=fs SUMMON BAALZADEEN
+Imposing your will on Hell itself, you summon forth a Baalzadeen to serve your whim.
+7032h, 6952m cekdb-  (1.7) 
+-+fs DEMON ARMOUR
+7032h, 6952m cekdb-   
+You have recovered equilibrium.=fs DEMON ARMOUR
+You ask your Baalzadeen for its protection, and it summons a thin black protecting sheen over you.
+7032h, 6952m cekdb-  (2.12) 
+-+fs DEMON SYPHON
+7032h, 6952m cekdb-   
+A ghostly apparition glides into view from the north.
+7032h, 7025m cekdb-   
+You have recovered equilibrium.=fs DEMON SYPHON
+You implore your Baalzadeen to help its beloved master, and the heat of its power begins to wash 
+over you.
+Your Baalzadeen begins to shimmer with a demonic red light.
+7032h, 6999m cekdb-  (1.53) 
+Kalys's aura of weapons rebounding disappears.
+Kalys moves over to block the north exit.
+7032h, 6999m cekdb-   
+Kalys takes a long drag off his pipe.
+7032h, 6999m cekdb-   
+You have recovered equilibrium.
+7032h, 6999m ckdb-   
+A small grey-brown rattlesnake begins to follow Kalys obediently.
+7032h, 6999m ckdb-   
+Kalys: Flay (rebounding) -> You
+The protective coating covering your skin is ripped away along with your protections.
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 6999m ckdb- [♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: OUTR QUICKSILVER
+You remove 1 quicksilver, bringing the total in the rift to 153.
+[Curing]: APPLY QUICKSILVER
+You apply a quicksilver droplet to yourself.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+7032h, 6999m ckdb-   
+Kalys attaches a flame-shaped sigil to a cube sigil.
+7032h, 6997m ckdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+You may eat another plant or mineral.
+7032h, 6997m ckdb-   
+Kalys: Doublestab -> You
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 6975m ckdb- [🥴 ♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 6975m ckdb- [🥴]  
+Armali futilely gasps one final time for air before dying, slain by Chancellor Salisa Desmijr, Voice
+of the Imperium in Ainghaeal's Nest.
+7032h, 6975m ckdb- [🥴]  
+You may eat another plant or mineral.
+7032h, 7121m ckdb- [🥴]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+7032h, 7121m ckdb-   
+Kalys: Doublestab -> You
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7121m ckdb- [🥴 ♿]  
+[Curing]: Scenario serpent triggered.
+7032h, 7121m ckdb- [🥴 ♿]  
+You may eat another plant or mineral.
+7032h, 7121m ckdb- [🥴 ♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: Scenario serpent ended.
+7032h, 7121m ckdb- [🥴]  
+The icicle shatters and a roar of hyperboreal air buffets you as the breath of Ainghaeal sweeps 
+across the ground, leaving it coated with ice.
+7032h, 7093m ckdb- [🥴]  
+You may eat another plant or mineral.
+7032h, 7093m ckdb- [🥴]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+7032h, 7093m ckdb-   
+Kalys: Doublestab -> You
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7168m ckdb- [🥴 ♿]  
+[Curing]: Scenario serpent triggered.
+7032h, 7168m ckdb- [🥴 ♿]  
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+7032h, 7168m ckdb- [🥴 🤷 ♿]  
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+7032h, 7168m ckdb- [🥴 🤷 ♿]  
+You may eat another plant or mineral.
+7032h, 7166m ckdb- [🥴 🤷 ♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7166m ckdb- [🥴 🤷]  
+You feel an aura of rebounding surround you.
+7032h, 7166m ckdb- [🥴 🤷]  
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+You rid yourself of the insidious venom plaguing you.
+7032h, 7166m ckdb- [🥴]  
+[Curing]: Scenario serpent ended.
+7032h, 7166m ckdb- [🥴]  
+Kalys's aura of weapons rebounding disappears.
+Kalys: Flay (rebounding) -> You
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7166m ckdb- [🥴 ♿]  
+Kalys takes a long drag off his pipe.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+[Curing]: Scenario serpent triggered.
+7032h, 7166m ckdb- [🥴 ♿]  
+You may eat another plant or mineral.
+7032h, 7136m ckdb- [🥴 ♿]  
+The quicksilver hardens into a supple metallic shell.
+7032h, 7136m ckdb- [🥴 ♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[Curing]: Scenario serpent ended.
+7032h, 7136m ckdb- [🥴]  
+Your baalzadeen syphons your afflictions.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+7032h, 7136m ckdb-   
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 7136m ckdb-   
+Kalys moves over to block the north exit.
+Kalys: Doublestab -> You
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+A prickly stinging overcomes your body, fading away into numbness.
+Kalys snaps his fingers in front of you.
+7032h, 7136m ckdb- [🥴 ♿]  
+You may eat another plant or mineral.
+7032h, 7136m ckdb- [🥴 ♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7136m ckdb- [🥴]  
+Kalys: Doublestab -> You
+You feel your allergy to the sun going into temporary remission.
+Your vision is flooded with light, and your face suddenly reddens.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7134m ckdb- [🥴 🌑 ♿]  
+[Curing]: Scenario serpent triggered.
+7032h, 7280m ckdb- [🥴 🌑 ♿]  
+You may eat another plant or mineral.
+7032h, 7280m ckdb- [🥴 🌑 ♿]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7280m ckdb- [🥴 🌑]  
+A terrible sense of unease comes over you.
+7032h, 7251m ckdb- [🥴 🌑 🩺]  
+Kalys: Doublestab -> You
+Your limbs grow heavy and you groan feebly.
+A prickly stinging overcomes your body, fading away into numbness.
+You may eat another plant or mineral.
+7032h, 7251m ckdb- [🥴 🌑 🩺 ♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7251m ckdb- [🥴 🌑 🩺 😩]  
+You may once more shift your defensive posture.
+7032h, 7251m ckdb- [🥴 🌑 🩺 😩]  
+A small grey-brown rattlesnake lunges for your throat, its fangs sinking into the waxy coating that 
+protects you.
+The protective barrier coating your skin begins to rapidly dissolve.
+7032h, 7249m ckdb- [🥴 🌑 🩺 😩]  
+You may eat another plant or mineral.
+7032h, 7249m ckdb- [🥴 🌑 🩺 😩]  
+[Curing]: RIFTEAT FERRUM
+You eat a ferrum flake.
+No longer will the sunlight harm you.
+Kalys: Doublestab -> You
+You feel a tightening sensation grow in your lungs.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7249m ckdb- [😤 🥴 🩺 ♿ 😩]  
+A sense of extreme nausea washes over you.
+7032h, 7249m ckdb- [😤 🥴 🩺 🤢 ♿ 😩]  
+You feel your energy robbed from you as lethargy overtakes you.
+7032h, 7321m ckdb- [😤 🥴 🩺 🛌 🤢 ♿ 😩]  
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+7032h, 7295m ckdb- [😤 🥴 🩺 🛌 🤢 ♿ 😩]  
+You feel an aura of rebounding surround you.
+7032h, 7295m ckdb- [😤 🥴 🩺 🛌 🤢 ♿ 😩]  
+You may eat another plant or mineral.
+7032h, 7295m ckdb- [😤 🥴 🩺 🛌 🤢 ♿ 😩]  
+[Curing]: RIFTEAT MAGNESIUM
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7295m ckdb- [😤 🥴 🩺 🛌 🤢 😩]  
+Kalys's aura of weapons rebounding disappears.
+Kalys: Flay (rebounding) -> You
+The protective coating covering your skin is ripped away along with your protections.
+With fluid grace, Kalys snaps his wrist, bringing Elentari's Scourge back to crack viciously into 
+you.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+7032h, 7295m ckdb- [😤 🥴 🩺 🛌 🤢 🧼 😩]  
+Kalys takes a long drag off his pipe.
+7032h, 7295m ckdb- [😤 🥴 🩺 🛌 🤢 🧼 😩]  
+You may eat another plant or mineral.
+7032h, 7295m ckdb- [😤 🥴 🩺 🛌 🤢 🧼 😩]  
+[Curing]: RIFTEAT AURUM
+You eat an aurum flake.
+Your limbs strengthen and you feel stronger.
+7032h, 7295m ckdb- [😤 🥴 🩺 🛌 🤢 🧼]  
+Kalys fixes his gaze to yours and hisses a sharp command.
+You grit your teeth, resolving to battle on through the mightiest blows.
+Kalys sinks his fangs into your body and you wince in pain.
+The idea of eating or drinking is repulsive to you.
+7032h, 7321m ckdb- [🍽 😤 🥴 🩺 🛌 🤢 🤸 🧼]  
+[Curing]: FOCUS MIND
+You focus your mind intently on curing your mental maladies.
+Food is no longer repulsive to you.
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+[Curing]: RIFTEAT POTASH
+You eat a potash crystal.
+You feel your health and mana replenished.
+7032h, 7321m ckdb- [😤 🥴 🩺 🛌 🤢 🤸 🧼]  
+You feel a terrible hunger grow within you.
+7032h, 7321m ckdb- [💊 😤 🥴 🩺 🛌 🤢 🤸 🧼]  
+You remove 1 arsenic, bringing the total in the rift to 1895.
+7032h, 7321m ckdb- [💊 😤 🥴 🩺 🛌 🤢 🤸 🧼]  
+You shuffle your feet noisily, suddenly bored.
+7032h, 7321m ckdb- [💊 😤 🥴 🩺 ⏰ 🛌 🤢 🤸 🧼]  
+You may eat another plant or mineral.
+7032h, 7321m ckdb- [💊 😤 🥴 🩺 ⏰ 🛌 🤢 🤸 🧼]  
+Your thoughts cease racing.
+7032h, 7321m ckdb- [💊 😤 🥴 🩺 ⏰ 🛌 🤢 🤸 🧼]  
+[Curing]: EAT AURUM
+You eat an aurum flake.
+Your addiction can never be sated.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+7032h, 7321m ckdb- [💊 😤 🩺 ⏰ 🛌 🤢 🤸 🧼]  
+You remove 1 aurum, bringing the total in the rift to 4514.
+7032h, 7321m ckdb- [💊 😤 🩺 ⏰ 🛌 🤢 🤸 🧼]  
+Kalys fixes his gaze to yours and hisses a sharp command.
+You glance nervously around the room.
+Kalys sinks his fangs into your body and you wince in pain.
+The idea of eating or drinking is repulsive to you.
+7032h, 7321m ckdb- [💊 🍽 😤 🩺 ⏰ 🛌 💔 🤢 🤸 🧼]  
+Your baalzadeen syphons your afflictions.
+My, you feel healthier than you have in years.
+7032h, 7321m ckdb- [💊 🍽 😤 ⏰ 🛌 💔 🤢 🤸 🧼]  
+Your mind is able to focus once again.
+7032h, 7321m ckdb- [💊 🍽 😤 ⏰ 🛌 💔 🤢 🤸 🧼]  
+You may utilise the tree tattoo again.
+7032h, 7321m ckdb- [💊 🍽 😤 ⏰ 🛌 💔 🤢 🤸 🧼]  
+[Curing]: TOUCH TREE
+You touch the tree of life tattoo.
+Your glands cease their oily secretion.
+7032h, 7321m ckdb- [💊 🍽 😤 ⏰ 🛌 💔 🤢 🤸]  
+[Curing]: APPLY EPIDERMAL TO BODY
+You take out some salve and quickly rub it on your body.
+Food is no longer repulsive to you.
+[Curing]: OUTR QUICKSILVER
+You remove 1 quicksilver, bringing the total in the rift to 152.
+[Curing]: APPLY QUICKSILVER
+You apply a quicksilver droplet to yourself.
+7032h, 7321m ckdb- [💊 😤 ⏰ 🛌 💔 🤢 🤸]  
+You may eat another plant or mineral.
+7032h, 7321m ckdb- [💊 😤 ⏰ 🛌 💔 🤢 🤸]  
+[Curing]: EAT AURUM
+You eat an aurum flake.
+Your addiction can never be sated.
+Your bronchial tubes open up and your asthma is cured.
+[Curing]: SMOKE MALACHITE
+You take a long drag of malachite off your pipe.
+7032h, 7321m ckdb- [💊 ⏰ 🛌 💔 🤢 🤸]  
+You remove 1 aurum, bringing the total in the rift to 4513.
+7032h, 7321m ckdb- [💊 ⏰ 🛌 💔 🤢 🤸]  
+Kalys: Doublestab -> You
+A prickly stinging overcomes your body, fading away into numbness.
+You feel a tightening sensation grow in your lungs.
+7032h, 7321m ckdb- [💊 😤 ⏰ 🛌 💔 🤢 ♿ 🤸]  
+You may apply another salve to yourself.
+7032h, 7321m ckdb- [💊 😤 ⏰ 🛌 💔 🤢 ♿ 🤸]  
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+7032h, 7321m ckdb- [💊 😤 🤷 ⏰ 🛌 💔 🤢 ♿ 🤸]  
+You may drink another health or mana elixir.
+7032h, 7321m ckdb- [💊 😤 🤷 ⏰ 🛌 💔 🤢 ♿ 🤸]  
+Your lungs have recovered enough to smoke another mineral or plant.
+7032h, 7321m ckdb- [💊 😤 🤷 ⏰ 🛌 💔 🤢 ♿ 🤸]  
+[Curing]: SIP HEALTH
+You take a drink from an oaken vial.
+The elixir heals and soothes you.
+You may eat another plant or mineral.
+7032h, 7321m ckdb- [💊 😤 🤷 ⏰ 🛌 💔 🤢 ♿ 🤸]  
+[Curing]: EAT MAGNESIUM
+You eat a magnesium chip.
+Your addiction can never be sated.
+Your muscles unlock; you are no longer paralysed.
+7032h, 7321m ckdb- [💊 😤 🤷 ⏰ 🛌 💔 🤢 🤸]  
+You remove 1 magnesium, bringing the total in the rift to 0.
+7032h, 7321m ckdb- [💊 😤 🤷 ⏰ 🛌 💔 🤢 🤸]  
+You cannot contain the convulsions in your stomach any longer and double over, retching violently.
+Kalys: Doublestab -> You
+The idea of eating or drinking is repulsive to you.
+You notice that your sweat glands have begun to rapidly secrete a foul, oily substance.
+7032h, 7321m ckdb- [💊 🍽 😤 🤷 ⏰ 🛌 💔 🤢 🤸 🧼]  
+You may eat another bit of irid moss or potash.
+7032h, 7321m ckdb- [💊 🍽 😤 🤷 ⏰ 🛌 💔 🤢 🤸 🧼]  
+You may eat another plant or mineral.
+7032h, 7321m ckdb- [💊 🍽 😤 🤷 ⏰ 🛌 💔 🤢 🤸 🧼]  
+You suddenly perceive the vague outline of an aura of rebounding around Kalys.
+7032h, 7321m ckdb- [💊 🍽 😤 🤷 ⏰ 🛌 💔 🤢 🤸 🧼]  
+Kalys's aura of weapons rebounding disappears.
+Kalys fixes his gaze to yours and hisses a sharp command.
+Your mind feels somewhat slower and more plodding.
+Kalys sinks his fangs into your body and you wince in pain.
+A prickly stinging overcomes your body, fading away into numbness.
+7032h, 7321m ckdb- [💊 🍽 😤 🤷 ⏰ 🛌 💔 🤢 ♿ 🤸 🧼 🤪]  
+Kalys takes a long drag off his pipe.
+7032h, 7321m ckdb- [💊 🍽 😤 🤷 ⏰ 🛌 💔 🤢 ♿ 🤸 🧼 🤪]  
+Kalys fixes his gaze to yours and hisses a sharp command.
+You are gripped with fear - you cannot leave the ground.
+Kalys sinks his fangs into your body and you wince in pain.
+Your head spins as your mind is drowned in chaos and confusion.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ 🤸 🧼 🤪 🌪]  
+You may drink another health or mana elixir.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ 🤸 🧼 🤪 🌪]  
+You feel your mind fracturing under the remnants of an insidious compulsion.
+Your mind feels somewhat slower and more plodding.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ 🤸 🧼 🤪 🌪]  
+Kalys: Doublestab -> You
+Your insomnia has cleared up.
+You lose purchase on a phantom jaguar.
+You feel incredibly tired, and fall asleep immediately.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 sle 🧼 🤪 🌪]  
+[Curing]: WAKE
+You open your eyes and yawn mightily.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+[Curing]: INSOMNIA
+You clench your fists, grit your teeth, and banish all possibility of sleep.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+You feel your mind fracturing under the remnants of an insidious compulsion.
+You are gripped with fear - you cannot leave the ground.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+You feel an aura of rebounding surround you.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+Kalys ceases to wield Thoth's fang in his left hand.
+Kalys starts to wield a jagged fae sword in his left hand.
+Kalys raises his sword over his head and begins to swing it in a wide circle, gaining speed as he 
+goes.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+You begin feeling slightly flushed.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪 ☠]  
+Your baalzadeen syphons your afflictions.
+Mercifully, the voyria venom has been cleansed from your body.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+[System]: All queued commands cleared.+eb STAND|EPITOMISE|TUMBLE N
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+You may utilise the tree tattoo again.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+Kalys begins to bear down on you with his whirling sword.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+You are paralysed and cannot do that.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+A small grey-brown rattlesnake sinks its fangs into your neck and injects a potent dose of toxin.
+Something subtle and yet insidious overcomes you.
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+7032h, 7321m cekdb- [💊 🍽 😤 🤔 dis 🤷 ⏰ 🛌 💔 🤢 ♿ pro 🤸 🧼 🤪 🌪]  
+A roar of triumph bursts from Kalys and with horrified realization, you watch as he brings his 
+whirling sword towards your neck, severing your head from your body. The last thing you see before 
+death is your own crumpling body, neck spitting blood like a fountain.
+You have been slain by Kalys.
+You have lost 13125 experience.
+You store 5 ferrum, bringing the total in the rift to 1476.
+You store 3 plumbum, bringing the total in the rift to 1870.
+You store 1 arsenic, bringing the total in the rift to 1896.
+You store 1 aurum, bringing the total in the rift to 4514.
+You store 1 magnesium, bringing the total in the rift to 1.

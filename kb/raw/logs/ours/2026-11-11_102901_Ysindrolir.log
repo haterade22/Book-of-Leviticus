@@ -1,0 +1,259 @@
+# LEVI fight log | version 4.7.487 | started 2026-11-11 10:29:01 | opponent Ysindrolir | our class Serpent | attacked by Magi | serpent attackfirst off | rounds raw
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 34
+10:29:01.335 | Ysindrolir weaves fire and earth in a complex pattern and magma boils into existence in a bubbling tide which crashes down upon you in a wash of heat and pain.
+10:29:01.335 | Health lost: 575 (fire).
+10:29:01.335 | A lance of pain radiates from your left arm as it snaps beneath the ravages of some arcane force.
+10:29:01.335 | The temperance defence which protects you burns away at the will of Ysindrolir.
+10:29:01.335 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:01.411 -def shroud
+10:29:01.411 -def ghost
+10:29:01.412 | You are suddenly revealed!
+10:29:01.412 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:01.498 -aff brokenleftarm
+10:29:01.498 | [Curing]: APPLY MENDING TO ARMS
+10:29:01.499 | You take out some salve and quickly rub it on your arms.
+10:29:01.499 | The bones in your left arm mend.
+10:29:01.499 | Ysindrolir takes a long drag off his pipe.
+10:29:01.499 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:01.604 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:02.398 | A hideous abomination wails in torment as it limps in from the northwest.
+10:29:02.399 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:02.664 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:03.027 | You may apply another salve to yourself.
+10:29:03.028 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:03.312 +aff clumsiness
+10:29:03.312 > curing prioaff asthma
+10:29:03.312 +aff asthma
+10:29:03.312 > endure
+10:29:03.312 +aff paralysis
+10:29:03.312 | The air thrums about Ysindrolir as he weaves Elemental Earth, a flurry of rocks materialising to batter and disorient you.
+10:29:03.312 | Health lost: 724 (physical blunt).
+10:29:03.312 | You clutch at your throat as an invisible noose snaps close about your neck.
+10:29:03.313 | A wave of arcane force slams into you, your bones shuddering and your vision swimming.
+10:29:03.313 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:29:03.355 | Now prioritising the asthma affliction.
+10:29:03.356 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:29:03.439 | You are too stunned to be able to do anything.
+10:29:03.439 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:29:03.439 | Ysindrolir takes a drink from a moonstone vial.
+10:29:03.440 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:29:03.826 | You are no longer stunned.
+10:29:03.827 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:29:04.011 -aff clumsiness
+10:29:04.011 | [Curing]: RIFTEAT AURUM
+10:29:04.011 | You eat an aurum flake.
+10:29:04.011 | Thank Maya, the Great Mother! Your clumsiness has been cured.
+10:29:04.012 P H: Healthy, M: High, E: Full, W: High cexkdb-
+10:29:04.341 > queue addclear free s
+10:29:04.411 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:29:04.411 | [System]: Queued free commands cleared.
+10:29:04.411 | [System]: Added S to your free queue.
+10:29:04.412 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:29:05.365 | Ysindrolir inhales and begins holding his breath.
+10:29:05.365 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:05.615 | You may eat another plant or mineral.
+10:29:05.615 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:05.781 -aff asthma
+10:29:05.781 | [Curing]: RIFTEAT AURUM
+10:29:05.781 | You eat an aurum flake.
+10:29:05.781 | Your bronchial tubes open up and your asthma is cured.
+10:29:05.781 | [Curing]: No longer prioritising the asthma affliction.
+10:29:05.783 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:05.978 > queue addclear free s
+10:29:06.020 | [System]: Queued free commands cleared.
+10:29:06.020 | [System]: Added S to your free queue.
+10:29:06.020 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:06.229 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:07.298 | You may eat another plant or mineral.
+10:29:07.298 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:07.394 > endure stop
+10:29:07.394 -aff paralysis
+10:29:07.396 | [Curing]: RIFTEAT MAGNESIUM
+10:29:07.396 | You eat a magnesium chip.
+10:29:07.396 | Your muscles unlock; you are no longer paralysed.
+10:29:07.397 | [System]: Running queued free command: S
+10:29:07.397 | Wasteland.
+10:29:07.397 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. Only the occasional, fleeting star is visible past the dark clouds blanketing the sky above. Hands of rotting flesh and white bone push up from the ground.
+10:29:07.397 | You see exits leading north and northwest.
+10:29:07.397 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:07.442 | You are not currently enduring attempts to paralyse you.
+10:29:07.442 P H: Full, M: Full, E: High, W: High cexkdb-
+10:29:07.462 > evade s
+10:29:07.532 | You can't evade in that direction.
+10:29:07.532 P H: Full, M: Full, E: High, W: High cexkdb-
+10:29:08.917 | You may eat another plant or mineral.
+10:29:08.918 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:29:10.819 > pt ... how
+10:29:10.947 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:13.390 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:16.003 > pt ah
+10:29:16.068 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:29:16.338 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:29:16.700 > queue addclear free n
+10:29:16.820 | [System]: Queued free commands cleared.
+10:29:16.820 | [System]: Added N to your free queue.
+10:29:16.821 | [System]: Running queued free command: N
+10:29:16.821 | Wasteland. (road)
+10:29:16.821 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The morning sun struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A decaying corpse has been impaled here upon a fifteen foot stake. The broken fragments of a basalt altar litter the ground around the massive form of a bloodsteel stalagmite. The nebulous form of a phantom grizzly bear lumbers here. The tormented form of a hideous abomination writhes here. Hands of rotting flesh and white bone push up from the ground. Sir Antoninus Nithilar is here. He wields a vorpal sword in his left hand and a timeless Mhaldorian buckler in his right. Proselyte Makaeyla is here. Her features are obscured by a nightmarish black mask with bloody slashes. Adherent Ysindrolir is here. His face is partially concealed beneath the raised hood of a royal purple wanderer's cloak. He wields a solid Theran cavalry shield in his left hand and an elemental staff in his right.
+10:29:16.821 | You see exits leading east, south, southwest, and northwest.
+10:29:16.822 P H: Full, M: Full, E: High, W: High cexkdb-
+10:29:17.568 > say *mhaldorian Duanatharan.
+10:29:17.644 | High above the clouds. (indoors)
+10:29:17.644 | You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, and down.
+10:29:17.644 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:18.345 > queue addclear free d
+10:29:18.389 | [System]: Queued free commands cleared.
+10:29:18.389 | [System]: Added D to your free queue.
+10:29:18.389 | [System]: Running queued free command: D
+10:29:18.389 | Above the clouds over central Sapience. (indoors)
+10:29:18.389 | A fairly large group of chunks of animal fat lies discarded here. A sigil in the shape of a small, rectangular monolith is on the ground.
+10:29:18.390 | You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, and down.
+10:29:18.390 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:18.628 > queue addclear free d
+10:29:18.682 | [System]: Queued free commands cleared.
+10:29:18.682 | [System]: Added D to your free queue.
+10:29:18.682 | [System]: Running queued free command: D
+10:29:18.682 | On the clouds. (indoors)
+10:29:18.683 | A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. Festooned with trinkets and treasures, an elaborately designed shop cart stands proudly. A gilded pike with the decapitated heads of Maldrantus, Grulk, Averine, Veyris, Dominius, Aerek, and Ilsevar has been erected here. A sigil in the shape of a small, rectangular monolith is on the ground. A temporary cart has been setup here, with a sign indicating there are CART WARES for sale. 
+10:29:18.683 | You see exits leading north, northeast, east, southeast, south, southwest, west, northwest, up, down, and in.
+10:29:18.683 | You are breathing lightly.
+10:29:18.683 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:18.991 | You have recovered your wind and are breathing normally once again.
+10:29:18.992 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:19.167 > queue addclear free d
+10:29:19.262 | [System]: Queued free commands cleared.
+10:29:19.262 | [System]: Added D to your free queue.
+10:29:19.262 | [System]: Running queued free command: D
+10:29:19.262 | Steep mountainside.
+10:29:19.262 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The morning sun struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. The broken fragments of a basalt altar litter the ground around the massive form of a bloodsteel stalagmite.
+10:29:19.263 | You see exits leading west, up, and in.
+10:29:19.263 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:19.695 > queue addclear free w
+10:29:19.751 | [System]: Queued free commands cleared.
+10:29:19.751 | [System]: Added W to your free queue.
+10:29:19.751 | [System]: Running queued free command: W
+10:29:19.751 | Treacherous mountain path. (road)
+10:29:19.751 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The morning sun struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. An icewall is here, blocking passage to the down. A choice selection of whitened bones forms a haphazard pile.
+10:29:19.751 | You see exits leading east and down.
+10:29:19.752 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:20.005 > queue addclear free d
+10:29:20.063 | [System]: Queued free commands cleared.
+10:29:20.064 | [System]: Added D to your free queue.
+10:29:20.064 | [System]: Running queued free command: D
+10:29:20.064 > queue addclearfull freestand leap d
+10:29:20.064 | A wall blocks your way.
+10:29:20.064 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:20.121 | [System]: All queued commands cleared.
+10:29:20.121 | [System]: Added LEAP D to your freestand queue.
+10:29:20.122 | [System]: Running queued freestand command: LEAP D
+10:29:20.122 | You bunch your powerful muscles and launch yourself in a majestic leap downwards.
+10:29:20.122 | Treacherous mountain path. (road)
+10:29:20.122 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The morning sun struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. A group of chunks of animal fat lies here in a pile. There is a small group of pieces of meat here. An icewall is here, blocking passage to the down. An icewall is here, blocking passage to the up.
+10:29:20.122 | You see exits leading up and down.
+10:29:20.122 | Balance used: 1.0s.
+10:29:20.122 P H: Full, M: High, E: High, W: High cekdb-
+10:29:20.293 > queue addclear free d
+10:29:20.459 | [System]: Queued free commands cleared.
+10:29:20.459 | [System]: Added D to your free queue.
+10:29:20.460 P H: Full, M: High, E: High, W: High cekdb-
+10:29:20.460 | You feel that you have recovered enough to absorb frost elixirs once again.
+10:29:20.460 P H: Full, M: High, E: High, W: High cekdb-
+10:29:20.522 > queue addclear free d
+10:29:20.541 P H: Full, M: High, E: High, W: High cekdb-
+10:29:20.541 -aff scalded
+10:29:20.542 | The terrible burning of your skin fades.
+10:29:20.542 P H: Full, M: High, E: High, W: High cekdb-
+10:29:20.620 | [System]: Queued free commands cleared.
+10:29:20.620 | [System]: Added D to your free queue.
+10:29:20.621 P H: Full, M: High, E: High, W: High cekdb-
+10:29:20.715 +def temperance
+10:29:20.716 | [Curing]: SIP FROST
+10:29:20.716 | You take a drink from a stone vial.
+10:29:20.716 | A chill runs over your icy skin.
+10:29:20.716 P H: Full, M: High, E: High, W: High cekdb-
+10:29:20.946 | You have recovered balance on all limbs.
+10:29:20.946 | [System]: Running queued free command: D
+10:29:20.946 > queue addclearfull freestand leap d
+10:29:20.946 | A wall blocks your way.
+10:29:20.946 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:21.091 | [System]: All queued commands cleared.
+10:29:21.091 | [System]: Added LEAP D to your freestand queue.
+10:29:21.092 | [System]: Running queued freestand command: LEAP D
+10:29:21.092 | You bunch your powerful muscles and launch yourself in a majestic leap downwards.
+10:29:21.092 | Treacherous mountain path. (road)
+10:29:21.092 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The morning sun struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. An icewall is here, blocking passage to the up.
+10:29:21.092 | You see exits leading up and down.
+10:29:21.092 | Balance used: 1.0s.
+10:29:21.093 P H: Full, M: High, E: High, W: High cekdb-
+10:29:22.083 | You have recovered balance on all limbs.
+10:29:22.083 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:22.264 > queue addclear free d
+10:29:22.314 | [System]: Queued free commands cleared.
+10:29:22.314 | [System]: Added D to your free queue.
+10:29:22.315 | [System]: Running queued free command: D
+10:29:22.315 | Before two towering mountains. (road)
+10:29:22.315 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The morning sun struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. An occupied iron gibbet, suspended from a wooden gallows, creaks ominously in the breeze. A runic totem is planted solidly in the ground. A decaying corpse has been impaled here upon a fifteen foot stake.
+10:29:22.315 | You see exits leading north, southwest, and up.
+10:29:22.315 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:22.458 > curing priority defence ghost reset mosstattoo reset 
+10:29:22.506 | You have set the 'ghost' defence to the 0 priority.
+10:29:22.506 | You have set the 'mosstattoo' defence to the 0 priority.
+10:29:22.506 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:22.742 > queue addclear free n
+10:29:22.803 | [System]: Queued free commands cleared.
+10:29:22.803 | [System]: Added N to your free queue.
+10:29:22.803 | [System]: Running queued free command: N
+10:29:22.803 | The gates of Mhaldor.
+10:29:22.804 | You see exits leading east, south, west, and up.
+10:29:22.804 | You are breathing lightly.
+10:29:22.805 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:22.883 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:22.967 | You have recovered your wind and are breathing normally once again.
+10:29:22.967 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:24.481 > queue addclear free u
+10:29:24.618 | [System]: Queued free commands cleared.
+10:29:24.619 | [System]: Added U to your free queue.
+10:29:24.619 | [System]: Running queued free command: U
+10:29:24.619 | Mhaldor Road.
+10:29:24.619 | A noxious, red-hued fog overwhelms the area with a thick, palpable vapour. The morning sun struggles to pierce the veil of thick, black clouds, edging their dark shapes in silver. A runic totem is planted solidly in the ground. There are 2 baleful apostates here. A ladder of long, soft leaves comprises a wispy Weaver's Fern along the ground. There are 3 flail-wielding knights here. A wooden vat rests on a five-legged platform in the centre of the floor. There are 3 logosmas stockings here. A sigil in the shape of a small, rectangular monolith is on the ground. An explosive web bomb is partially hidden here. An obsidian eye sigil is here. A razor-beaked falcon looms overhead, seeking prey. A bustling marketplace fills the area, its merchants haggling with villagers over goods bound for the city. Tyndran Tabethys Aristata, Tyrannical Butcher of Baelgrim is here. She wields a Shield of Absorption in her left hand and an exquisite Mhaldorian staff of sterling silver in her right. Miseria, Recruit of Evil is here. She wields a resilient lightweight cavalry shield in her left hand and a living vodun doll of Harkon in her right.
+10:29:24.620 | You see exits leading up and down.
+10:29:24.620 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:24.806 | Mystor arrives from the down.
+10:29:24.807 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:25.123 P H: Full, M: Full, E: High, W: High cexkdb-
+10:29:26.839 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:27.030 > pt with all due respect
+10:29:27.086 P H: Full, M: High, E: High, W: High cexkdb-
+10:29:28.336 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:29:30.663 > pt when we are killing Crixos
+10:29:30.714 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:34.455 > pt and he dies twice
+10:29:34.529 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:37.509 > pt dont switch to Akri
+10:29:37.607 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:29:42.441 > pt kill that man dead
+10:29:42.494 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:46.188 > pt happened like 3 times
+10:29:46.248 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:48.668 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:29:52.172 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:53.090 > pt yeah
+10:29:53.190 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:53.280 | Makaeyla arrives from the down.
+10:29:53.281 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:53.561 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:54.647 P H: Full, M: High, E: Full, W: High cexkdb-
+10:29:57.912 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:30:00.689 P H: Full, M: High, E: Full, W: High cexkdb-
+10:30:00.802 P H: Full, M: High, E: Full, W: High cexkdb-
+10:30:09.814 P H: Full, M: Full, E: Full, W: High cexkdb-
+10:30:10.538 > race specialise as champion
+10:30:10.584 | You are now a Human Champion.
+10:30:10.585 P H: Healthy, M: Full, E: High, W: High cexkdb-
+10:30:10.986 | Makaeyla takes a drink from an oaken vial.
+10:30:10.986 P H: Healthy, M: High, E: High, W: High cexkdb-
+10:30:11.738 P H: Healthy, M: High, E: High, W: High cexkdb-
+10:30:13.566 P H: Healthy, M: High, E: High, W: High cexkdb-
+10:30:15.497 P H: Healthy, M: High, E: High, W: High cexkdb-
+# stopped: nothing naming Ysindrolir for 60 s | 289 rows | 76.0 s

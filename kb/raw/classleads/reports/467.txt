@@ -1,0 +1,19 @@
+# classlead show 467  (2026-12-17T05:39:33Z)
+Report #467
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Physiology     Ability     : Inundate
+-------------------------------------------------------------------------------
+Problem:
+Formulation alchemists can't really aurify which is a shame. The kill paths are also quite linear, and melancholic tempers are basically unused. Now that melancholic caps mana regen we can add some more support for aurify.
+-------------------------------------------------------------------------------
+Solution #1:
+Inundate can target two tempers, but still only a maximum of 8 stacks consumed. So you could INUNDATE TARGET CHOLERIC MELANCHOLIC and it would consume up to 8 humour stacks from those two humours (distributed evenly, so if you had 8 chol 8 mel it would do 4 of each). Sublimation doesn't get this ability because they're bad at inundating
+Solution #2:
+Same as solution 1, but the amount can be specified. INUNDATE TARGET 5 CHOLERIC 3 MELANCHOLIC. Probably unnecessary, maybe too flexible.
+Solution #3:
+Same as solution 1 or 2, but requires phlogistication on the target. Also add phlogisticate cascade
+-------------------------------------------------------------------------------
+Decision:
+This is cool, solution 1
+-------------------------------------------------------------------------------

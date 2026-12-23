@@ -1,0 +1,67 @@
+19.10.41 Serpent Artefacs
+
+       PREV |                                                   | NEXT
+   19.10.40 | Sentinel Artefacts               Shaman Artefacts | 19.10.42
+
+(see also: HELP ARTEFACTS, HELP ARTEFACT TRANSFERS, HELP ARTEFACT TRADEINS)
+
+Artefacts are special items that can be purchased only with Bound Credits. Unless otherwise stated, artefacts can be purchased in Merentesh's series of shops in Delos. They will reset into your inventory frequently, which means they cannot be loaned out, or stolen(!), for very long. Some only work for the owner. They never decay. They cannot be changed to reset to anyone else's inventory, so do not buy artefacts of any kind if you intend to sell them.
+
+Note About Stacking
+-------------------
+Artefact effects (for similar artefacts) don't combine or stack. If you have, say, a Collar of Ceylon and a Collar of Agatheis, then only one will boost damage of a magical nature. If you have a Logosian Ring and a Mayan Ring, then only one will increase the value of sipping a health elixir. In general, the best item rules, but there may be exceptions. So don't count on having two artefacts and somehow stacking their effects.
+
+
+An assassin's dirk:                                           350 Credits
+ - Artefact Serpent dirk - 11/150/205
+
+A sharpened buckawn's spine:                                  800 Credits
+ - Artefact Serpent dirk - 15/198/235
+
+Thoth's fang:                                                 1600 Credits
+ - Artefact Serpent dirk - 20/204/255
+
+A Viper's Coil:                                               350 Credits
+ - Artefact Serpent lash - 55/164/187
+
+A Wyvern's Lash:                                              800 Credits
+ - Artefact Serpent lash - 59/174/209
+
+Elentari's Scourge:                                           1600 Credits
+ - Artefact Serpent lash - 65/191/225
+
+A Whip of Thorns:                                             350 Credits
+ - Artefact Serpent whip - 77/187/165
+
+A Razor Whip:                                                 800 Credits
+ - Artefact Serpent whip - 81/196/173
+
+A Serpentis Whip:                                             1600 Credits
+ - Artefact Serpent whip - 84/204/180
+
+A hypnotist's fetish:                                         200 Credits
+Artefact power: imprint_capacity
+ - Increase a hypnotist's imprint capacity by 3.
+
+A mesmer's fetish:                                            400 Credits
+Artefact power: imprint_capacity
+ - Increase a hypnotist's imprint capacity by 6.
+
+A Syraxian fetish:                                            800 Credits
+Artefact power: imprint_capacity
+ - Increase a hypnotist's imprint capacity by 9.
+
+An Ekanelian Jewel:                                           350 Credits
+Artefact power: enhanced_wormholes
+ - Halves wormhole splicing and cancelling time for the Serpent. Must be worn.
+ - If splicing, only one of the duo needs a Jewel, and the Jewel-bearer must be the one to accept the link for the splice. I.e., the second one to WORM SPLICE <target>.
+
+A shiny charm:                                                500 Credits
+Artefact power: insidious_gaze
+ - This charm gifts the Serpent with a boost to hypnosis trance, completing hypnotism 33% faster.
+
+Silver fangs:                                                 600 Credits
+ - Sumac and Camus do 15% extra damage.
+
+       PREV |                                                   | NEXT
+   19.10.40 | Sentinel Artefacts               Shaman Artefacts | 19.10.42

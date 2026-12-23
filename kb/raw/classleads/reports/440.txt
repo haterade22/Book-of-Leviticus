@@ -1,0 +1,19 @@
+# classlead show 440  (2026-12-17T05:39:15Z)
+Report #440
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Spiritlore     Ability     : Arayan
+-------------------------------------------------------------------------------
+Problem:
+Arayan is a handy, and powerful ability. But the cooldown on it is pretty lengthy, to the point of being almost punishing despite the fact it burns a doll.
+-------------------------------------------------------------------------------
+Solution #1:
+Decrease cooldown to 1 minute. That's spread out enough it won't decisively make up the difference in a large scale skirmish.
+Solution #2:
+Remove the cooldown entirely, with the loss of the doll this means you still need to spend materials and time refashioning, which during a skirmish you don't have if you're trying to get allies back up.
+Solution #3:
+Keep the current cooldown, but remove the doll destruction on revive. A lengthy cooldown and requiring fashions is already a pretty significant requirement.
+-------------------------------------------------------------------------------
+Decision:
+I could tell you a grand tale about a certain battle on Nishnatoba, but decisions must remain relatively concise so you'll just have to trust this cooldown exists with very good reason
+-------------------------------------------------------------------------------

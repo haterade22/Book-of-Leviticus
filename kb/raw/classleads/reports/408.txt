@@ -1,0 +1,18 @@
+# classlead show 408  (2026-12-17T05:38:54Z)
+Report #408
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved in Principle
+Skill       : Crystalism     Ability     : Destabilise
+-------------------------------------------------------------------------------
+Problem:
+Destabilise currently destroys a vibration once it's used. This is an extremely agonizing and tedious mechanic to have to deal with, a downside that's often not worth the cost of keeping the passive effect active. After you destabilise, if your dastardly plan goes awry from the foul machinations of RNG, you have to spend ten thousand years setting up the vibe once more.
+-------------------------------------------------------------------------------
+Solution #1:
+Change destabilise to, instead of extirpating the vibration, to instead place its frequencies into a gentle interlude with which it becomes mute as a lamb, whereupon after a set amount of time has passed (5-10s) it awakens like a roaring lion unto a fierce spring to once again accost the magi's hated foe.
+Solution #2:
+That's pretty much it. Occam's Razor, my friend.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Fair warning, I am pretty sure I'm going to reject this because I don't think letting creeps for example passively come back so you can keep spamming it into a focus lock is a good idea, but people can argue the case for it. I think the respin downtime will ultimately prove necessary though
+-------------------------------------------------------------------------------

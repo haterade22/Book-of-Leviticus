@@ -1,0 +1,18 @@
+# classlead show 422  (2026-12-17T05:39:03Z)
+Report #422
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Rejected
+Skill       : Survival       Ability     : Selfishness
+-------------------------------------------------------------------------------
+Problem:
+The 3p message for selfishness  and generosity is immersion breaking and spammy in pretty much every scenario and is largely unnecessary, barring theft. It's also odd that my eyes would need to gleam with generosity before summoning a pet hummingbird or the like.
+-------------------------------------------------------------------------------
+Solution #1:
+Remove the 3p messages from the room, but allow it for any Serpent with an active CASE on the person dropping or raising selfishness.
+Solution #2:
+Remove the 3p messages for selfishness and generosity entirely, thieves can go suck an elf.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+You may grind your teeth and curse my name, but by Sarapis your eyes will gleam
+-------------------------------------------------------------------------------

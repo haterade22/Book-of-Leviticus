@@ -1,0 +1,17 @@
+17.3.3 Nai-an'tzai-an'har
+
+       PREV |                                                   | NEXT
+     17.3.2 | HOT BERET                            KING'S CHESS | 17.3.4
+
+Nai-an'tzai-an'har is a Tsol'dasi game for two players that utilises a special
+game board, ten "qui" or playing pieces, and three pyramidal dice.
+
+To play, one must journey to Istarion and seek an audience with the queen. A full
+copy of the game rules can be found within the palace's royal library.
+
+Basic Commands for Nai-an'tzai-an'har
+-------------------------------------
+TOUCH BOARD       -- view the game board
+SHAKE BOARD       -- roll the dice
+PUSH BOARD <1-5>  -- advance the specified qui
+PUSH BOARD PASS   -- end turn

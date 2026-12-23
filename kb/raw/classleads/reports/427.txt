@@ -1,0 +1,19 @@
+# classlead show 427  (2026-12-17T05:39:06Z)
+Report #427
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 1
+Skill       : Pestilence     Ability     : Rebbies
+-------------------------------------------------------------------------------
+Problem:
+Rebbies core concept of punishing salve applications with sensitivity is interesting, but Pariah has no practical way to meaningfully engage with it. With the exception of very slowly transposing toxins, or hoping their mass wares off, the only salve affliction Pariah applies is anorexia via virulence. In the vast majority of cases where virulence does generate an apply into rebbies, this will only cure their deafness, not actually afflict them with sensitivity. This renders the plague's actual effects largely useless. Pariah is frightening enough that radical changes aren't needed here, but there are opportunities for small changes to increase the depth of the class offensively and the choices opponents must make against them.
+-------------------------------------------------------------------------------
+Solution #1:
+Leave Rebbies as it is, but have Trace Sun in Memorium which currently afflicts with Epilepsy also afflict with ablaze/burning. Against a target without Rebbies, this would be cured instantly. Against a target with rebbies, a cure would only strip deafness. Against a target who has already had deafness cured by this, it would give sensitivity, opening up some interesting damage fork options or simply making traces and stings scarier.
+Solution #2:
+Change the effect from Rebbies to either give sensitivity that bypasses deafness, or to effectively give sensitivity twice. The result would be to have a virulence that includes flushings, sandfever and rebbies likely see the enemy sensitive shortly after curing the anorexia - making any follow up Blood Wrack more dangerous.
+Solution #3:
+Change Rebbies entirely, without massively increasing the strength of the class. To offer an imperfect example, to fit with the skin theme of the plague, Rebbies could make the target's bleeding give a third party message when it ticks.
+-------------------------------------------------------------------------------
+Decision:
+Fine with sun giving ablaze alongside current effects
+-------------------------------------------------------------------------------

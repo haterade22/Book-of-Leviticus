@@ -1,0 +1,47 @@
+9.25 Necromancy
+
+       PREV |                                                   | NEXT
+       9.24 | Discipline                              Occultism | 9.26
+
+Necromancy is the dark art of death magic. At the lower levels, there is an
+assortment of rather nefarious abilities. Soon though, the ability of
+Cannibalism is gained, a skill which has inspired wide-spread fear of those
+practicing Necromancy. Through cannibalism, a Necromancer increases his life
+essence, which powers the higher abilities. At the very highest level, a
+Necromancer gains the power to protect his very soul from death.
+
+These are the abilities available in this skill
+-----------------------------------------------
+General Abilities:
+Deathsight          Attune yourself to the Underworld.
+Chill               Send the cold of the grave to plague an opponent.
+Sense               Seek out the life force of another being.
+Decay               Causing your opponent's flesh to decay.
+Night               Create darkness in the room.
+Shroud              Perform many actions in secret.
+Screech             The shriek of the banshee.
+Taint               Attack those with pure souls.
+Feed                Derive sustenance from another being.
+Leech               Leech away the mental energy of your target.
+Lifevision          Allows you to see many hidden beings.
+Shrivel             Cause your opponent's limbs to shrivel up.
+Cannibalism         Rip out and consume the heart of your victims.
+Essence             Sense about how much life essence you have.
+Sapience            Draw upon your essence to increase your mana.
+Vigour              Draw upon your essence to increase your health.
+Putrefaction        Cause your flesh to decay and melt.
+Drain               Drain your life essence into another Necromancer.
+Belch               Spew forth a noxious gas.
+Deathaura           Surround yourself in a miasma of evil.
+Disfigure           Curse someone with the visage of a rotting corpse.
+Soulstorm           Mark their souls with profane essence.
+Gravehands          Summon the hands of the grave to hinder your opponents.
+Leprosy             Spread disease to all around you.
+Exterminate         Destroy all plant life in a location.
+Vengeance           Revenge with your dying breath.
+Soulspear           Meld soul-matter from the dead into a physical weapon.
+Transverse          Cross vast distances in a single step.
+Blackwind           Assume the form of the deadly blackwind.
+Desecration         Banish the holy rites of the Bloodsworn Gods.
+Vivisect            Rip your victim's chest open and torture him to death.
+Soulcage            Harness your life essence to escape death itself.

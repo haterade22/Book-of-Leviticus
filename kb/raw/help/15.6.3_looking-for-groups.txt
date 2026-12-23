@@ -1,0 +1,14 @@
+15.6.3 Looking for groups!
+
+       PREV | RPWHO - A way to                                  | NEXT
+     15.6.2 | discover roleplaying op                  SPAMMING | 15.7
+
+Need a few more adventurers for a quest? Want to open up and advertise a celebration to other adventurers? Looking for something to do, or someone to help out?
+
+Look no further than LOOKINGFOR and LFG! This system is a simple way of advertising that you are looking for other adventurers for group activities.
+
+Commands:
+
+   LOOKINGFOR ADD <reason>  - Add yourself as available for a group.
+   LOOKINGFOR REMOVE        - Removes you from the grouping list.
+   LOOKINGFOR WHO or LFG    - Find others looking for a group.

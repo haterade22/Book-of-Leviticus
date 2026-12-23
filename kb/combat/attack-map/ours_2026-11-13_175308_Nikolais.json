@@ -1,0 +1,21 @@
+{
+ "actors": [],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 0,
+  "generic": 0
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-13_175308_Nikolais.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "d8993e0c610038d3ad1a8463f8e86aaac13aa086",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+ ]
+}

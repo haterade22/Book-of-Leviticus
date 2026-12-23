@@ -1,0 +1,17 @@
+# classlead show 480  (2026-12-17T05:39:42Z)
+Report #480
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Weaving        Ability     : Prepare
+-------------------------------------------------------------------------------
+Problem:
+Psion ought to be updated to be able to use preparations inline with their weaves, much like the rest of the other class attacks that have had this done.
+-------------------------------------------------------------------------------
+Solution #1:
+WEAVE ATTACK TARGET PREPARATION, or whatever syntax makes sense.
+Solution #2:
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+Solution 1
+-------------------------------------------------------------------------------

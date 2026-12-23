@@ -1,0 +1,18 @@
+# classlead show 481  (2026-12-17T05:39:42Z)
+Report #481
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Spiritlore     Ability     : Teraile
+-------------------------------------------------------------------------------
+Problem:
+Theres no difference in the flavortext of Teraile giving haemophilia and increasing the bleed that is currently present.
+-------------------------------------------------------------------------------
+Solution #1:
+Currently you see "Lacerations appear upon <his/hers> form, as if slashed by an invisible blade." This could be the regular message for giving Haemophila, and a much more flavorful message for when it increases bleed something like, "The cuts deepen, causing blood to spurt out." Or whatever flavor you think fits.
+Solution #2:
+There doesnt need to be a difference. wallow in the lack of flavor.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+I'm fine with solution 1. I don't generally like things that confirm afflictions reliably as its proven too good for automation and similar, but this is a narrow enough case that doesn't perform too well currently that I think its likely warrented
+-------------------------------------------------------------------------------

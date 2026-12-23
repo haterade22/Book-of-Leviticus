@@ -1,0 +1,44 @@
+4.13.3 Language Fluency - Names, in order
+
+       PREV |                                 A List of Achaean | NEXT
+     4.13.2 | Language Teachers                       Languages | 4.13.4
+
+
+(see HELP LANGUAGE TEACHERS, HELP LANGUAGE LEARNING, and HELP LANGUAGE LIST)
+
+The information provided from SPEAK lists fluency using names.
+These names, in order, are:
+
+    Non-existent
+    Barely beginning
+    Beginning
+    Just beyond beginning
+    Far beyond beginning
+    Well below basic
+    Just below basic
+    Basic
+    Just above basic
+    Far above basic
+    Below minimal
+    Minimal
+    Above minimal
+    Mediocre
+    Above mediocre
+    Far below average
+    Below average
+    Just below average
+    Average
+    Just above average
+    Above average
+    Far above average
+    Very high
+    Extremely high
+    Nearing perfect
+    Essentially perfect
+    Perfect
+
+(see HELP LANGUAGE TEACHERS, HELP LANGUAGE LEARNING, and HELP LANGUAGE LIST)
+
+
+       PREV |                                 A List of Achaean | NEXT
+     4.13.2 | Language Teachers                       Languages | 4.13.4

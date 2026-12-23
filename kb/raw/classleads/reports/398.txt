@@ -1,0 +1,18 @@
+# classlead show 398  (2026-12-17T05:38:47Z)
+Report #398
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       : Formulation    Ability     : New
+-------------------------------------------------------------------------------
+Problem:
+Formulation alchemist has languished in its capacity to duel for a long time but was not helped by the change to single wrack being impacted by clumsiness. It is even arguable that an L3 handaxe is better than wracking. This is unsatisfying, and one reason why alchemist struggles in duels.
+-------------------------------------------------------------------------------
+Solution #1:
+Give formulation a new ability - ACUITY, which allows the alchemist to hit when they would miss for the first time after imbibing the formulation. This encourages the use of truewrack at the start of a fight and improves alchemist's dueling consistency.
+Solution #2:
+Make ACUITY cause the alchemist to ignore clumsiness for a short period (with the same balance cost as a truewrack).
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+New formulation phial that grants clumsy immunity for fifteen seconds, one minute cooldown. Also can be administered to others...
+-------------------------------------------------------------------------------

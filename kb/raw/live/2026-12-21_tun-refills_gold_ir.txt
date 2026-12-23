@@ -1,0 +1,52 @@
+# Source: the maintainer's Mudlet console, 2026-12-21 12:05-12:16 Central, read with getLines through the Mudlet MCP while the maintainer restocked by hand in Mhaldor.
+# Console rows (Mudlet wraps them at 120 columns; the game sends one line). Repeated rows are counted in brackets by the reader, not by the game.
+# The maintainer's typed commands are not in the console. HELP 6.8.5: FILL <container|rift> WITH <tun>.
+
+# 1. DIRECTORY MENDING, then the fills of the rift at The Fourth Pillar (90gp).
+Price          Item description                 Shop
+--------------------------------------------------------------------------------
+90gp           a copper-banded oak tun          (The Fourth Pillar)
+130gp          a copper-banded oak tun          (Drake Gloom)
+140gp          a copper-banded oak tun          (Merchant Emporium Mhaldor)
+160gp          a copper-banded oak tun          (Truth's Serum)
+240gp          a copper-banded oak tun          (Redwater Armoury)
+--------------------------------------------------------------------------------
+Balance used: 2.9s.
+You get 50000 gold sovereigns from a wyrmskin pack.   [3 times]
+You pay 90 gold sovereigns and fill your rift with 200 applications of a salve of mending from a copper-banded oak tun, bringing the total in your rift to 200.
+[... 400, 600 ... one fill for each 200, to:]
+You pay 90 gold sovereigns and fill your rift with 200 applications of a salve of mending from a copper-banded oak tun, bringing the total in your rift to 4000.
+Your rift is too full.   [each further try]
+
+# 2. The vials: 25 at 90gp, then the tun had no refill left.
+You carefully turn a small spigot on a copper-banded oak tun and fill a stygian vial with a salve of mending, paying 90 gold sovereigns.   [24 times]
+You carefully turn a small spigot on a copper-banded oak tun and fill a glazed runic vial with a salve of mending, paying 90 gold sovereigns.
+There are no tuns matching that description stocked in this shop.   [each further try]
+# DIRECTORY MENDING after it: The Fourth Pillar is gone from the list; the walk to Drake Gloom, and there:
+You carefully turn a small spigot on a copper-banded oak tun and fill a stygian vial with a salve of mending, paying 130 gold sovereigns.   [3 times]
+What do you wish to fill?   [each further try: no empty vial left]
+
+# 3. At Drake Gloom, caloric and venom for the rift.
+You pay 110 gold sovereigns and fill your rift with 200 sips of an elixir of venom from a copper-banded oak tun, bringing the total in your rift to 4000.
+# 4. At The Fourth Pillar, health for the rift, 200 a fill.
+You pay 90 gold sovereigns and fill your rift with 200 sips of an elixir of health from a copper-banded oak tun, bringing the total in your rift to 8000.
+Your rift is too full.
+
+# 5. FILL in a shop with no tun at all (Arms of the Maldaathi), for "fill rift with mending", "fill empty with mending" and "fill rift with banana".
+Syntax:
+   FILL <container|RIFT> WITH <tun>
+   FILL <container> WITH <fluid> FROM RIFT
+
+# 6. GOLD. GMCP Char.Status.gold was 4552783 = 145560 + 4407223: the hand AND the containers.
+You have 145560 gold sovereigns in your inventory, 4407223 gold sovereigns in your containers, and 36950072 gold sovereigns in your bank accounts.
+# With none in the hand (GMCP 4547083):
+You have 4547083 gold sovereigns in your containers and 36950072 gold sovereigns in your bank accounts.
+
+# 7. DIRECTORY of three more fluids at 12:11 (each used 2.9 s of balance).
+# caloric: 140gp Drake Gloom, 150gp Merchant Emporium Mhaldor, 180gp Truth's Serum, 205gp Redwater Armoury
+# health: 90gp The Fourth Pillar, 160gp Merchant Emporium Mhaldor, 160gp Truth's Serum, 280gp Redwater Armoury
+# immunity: 55gp Course of Hardship, 100gp Merchant Emporium Mhaldor, 100gp Drake Gloom, 120gp Truth's Serum, 145gp Redwater Armoury, 150gp Aristata Maleficent Emporium
+
+# 8. GMCP: each fill of the rift sends IRE.Rift.Change ({"name":"caloric","amount":"4000","desc":"a caloric salve"}). Our own table (ataxiaTemp.riftContents)
+# followed it for health and did not follow it for mending, caloric and venom (cause UNKNOWN). IRE.Rift.Request brings the whole list within 0.06 s, before the
+# rows of an ELIXSUM sent right behind it.

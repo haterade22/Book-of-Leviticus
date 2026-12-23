@@ -1,0 +1,14 @@
+19.4.6 Artefact Upgrade Credits
+
+       PREV |                                                   | NEXT
+     19.4.5 | Credit Loans               BUGS, IDEAS, AND TYPOS | 19.5
+
+ARTEFACT UPGRADE CREDITS - what are these for?
+---------------------------------------------------
+As their name suggests, Artefact Upgrade Credits can only be put towards the cost of upgrading an artefact.
+
+These credits are valued at a 1:1 ratio to standard credits, and are used when upgrading an artefact* via the ARTEFACT <artefact> UPGRADE syntax. (See HELP ARTEFACTUPGRADES for additional details.)
+
+These can also be traded in for 3 lessons per credit ARTEFACT UPGRADECREDIT TRADEIN <# of credits to trade in>
+
+(*) NOTE: These only apply to artefacts that have levels. For example: upgrading an Orcsplitter battleaxe to a Stonereaver battleaxe, or upgrading a Sash of Wisdom to a Sash of Caymus. They cannot be used to upgrade pet functionality.

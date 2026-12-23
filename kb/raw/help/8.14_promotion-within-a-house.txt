@@ -1,0 +1,11 @@
+8.14 Promotion within a House
+
+       PREV |                                   HOUSEFAVOUR and | NEXT
+       8.13 | House Sponsorship                  HOUSEDISFAVOUR | 8.15
+
+House members with the proper authority may HOUSE PROMOTE another member. This
+will immediately ascend the person to the next rank within the House. To see if
+you have the authority to do this or not, simply use HOUSE AUTHORITY and look
+for the PROMOTE ability.
+
+See also: HOUSE AUTHORITY, HELP 8.

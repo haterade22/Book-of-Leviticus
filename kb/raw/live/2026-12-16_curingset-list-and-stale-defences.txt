@@ -1,0 +1,60 @@
+Source: the maintainer's own client (Leviticus, Bard), 2026-12-16 ~17:20 Central, Mhaldor, asked by the PM session through Mudlet's MCP. Verbatim from the client buffer (prompts kept in the switch block).
+
+> curingset list
+Your current curing sets
+--------------------------------------------------------------------------------
+normal (current)
+slowcuring
+infernal
+waterlord
+general
+depthswalker
+sentinel
+occultist
+alchemist
+apostate
+bashing
+knights
+paladin
+serpent
+pariah
+druid
+shikudo
+runewarden
+priest
+unnamable
+blademaster
+bash
+You are using a total of 22 of your allowed 22 curing sets.
+
+> curingset switch infernal   (as a Bard; the set still held an Infernal defence list)
+You will now cure using the infernal set.
+17:21:10:852 [16771] [100] |(277888)|[]  
++ ( def groundwatch ) +
++ ( def selfishness ) +
+I cannot fathom the meaning of "conjure".
+You begin to keep a watchful eye on the ground below.
+I cannot fathom the meaning of "lipread".
+You rub your hands together greedily.
+Equilibrium used: 0.42s.
+17:21:10:949 [16771] [100] |(277888)|[]  
+(((((((((((((((((((( EQUILIBRIUM:0.303 ))))))))))))))))))))
+I cannot fathom the meaning of "conjure".
+I'm sorry, I don't know what "lipread" does.
+I cannot fathom the meaning of "weaving".
+I'm sorry, I don't know what "scales" does.
+17:21:11:340 [16771] [100] |(277888)|[]  
+I cannot fathom the meaning of "conjure".
+I'm sorry, I don't know what "lipread" does.
+I'm sorry, I don't know what "weaving" does.
+I'm sorry, I don't know what "scales" does.
+17:21:11:448 [16771] [100] |(277888)|[]  
+I'm sorry, I don't know what "conjure" does.
+I'm sorry, I don't know what "lipread" does.
+I cannot fathom the meaning of "weaving".
+I cannot fathom the meaning of "scales".
+17:21:11:659 [16771] [100] |(277888)|[]  
+I'm sorry, I don't know what "conjure" does.
+I'm sorry, I don't know what "lipread" does.
+I'm sorry, I don't know what "weaving" does.
+I'm sorry, I don't know what "scales" does.

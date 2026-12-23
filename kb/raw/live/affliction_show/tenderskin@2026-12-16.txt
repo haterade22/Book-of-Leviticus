@@ -1,0 +1,13 @@
+# affliction show tenderskin  (2026-12-16, about 19:00-20:30 Central, through Mudlet's MCP; PARTIAL CAPTURE: the record's last line (CadmusCurse) was not captured, nor any wrapped continuation line that is not shown)
+Affliction:         Tenderskin
+Diagnose:           suffering from tender skin.
+Afflicted msg:      Your skin is left tender and raw from the flames.
+Cured msg:          Your skin is no longer so tender.
+Cure(s):            Eat Lobelia / Eat Argentum
+Description:        This affliction causes applying salves to cause health and mana damage, more so for restoration
+applies.
+NoRandomCure:       No
+WhisperingMadness:  No
+Enlighten:          No
+Tzantza:            No
+Accentato:          No

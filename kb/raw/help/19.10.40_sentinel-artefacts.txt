@@ -1,0 +1,73 @@
+19.10.40 Sentinel Artefacts
+
+       PREV |                                                   | NEXT
+   19.10.39 | Runewarden Artefacts             Serpent Artefacs | 19.10.41
+
+(see also: HELP ARTEFACTS, HELP ARTEFACT TRANSFERS, HELP ARTEFACT TRADEINS)
+
+Artefacts are special items that can be purchased only with Bound Credits. Unless otherwise stated, artefacts can be purchased in Merentesh's series of shops in Delos. They will reset into your inventory frequently, which means they cannot be loaned out, or stolen(!), for very long. Some only work for the owner. They never decay. They cannot be changed to reset to anyone else's inventory, so do not buy artefacts of any kind if you intend to sell them.
+
+Note About Stacking
+-------------------
+Artefact effects (for similar artefacts) don't combine or stack. If you have, say, a Collar of Ceylon and a Collar of Agatheis, then only one will boost damage of a magical nature. If you have a Logosian Ring and a Mayan Ring, then only one will increase the value of sipping a health elixir. In general, the best item rules, but there may be exceptions. So don't count on having two artefacts and somehow stacking their effects.
+
+
+A miniature toolkit:                                          500 Credits
+Artefact power: trapmaster
+ - Give the owner access to the TRAPS and DISARM abilities. If owner is Sentinel or Jester, DISARM will never fail.
+ - Disarm does have a chance to fail, if it fails, you will be hit by the trap as if you moved through it. If you are successful, the trap will be disarmed and you will receive any of the commodities used when it was created.
+ - If you are of the Sentinel or Jester class, this item removes the failure chance on disarming other people's traps! (This extra effect only applies if you have learned the Disarm ability in Woodlore/Pranks.)
+
+Copper knuckles:                                              400 Credits
+Artefact power: hand_to_hand
+ - Increase the damage of Tekura punches by 15%.
+ - Also increases Metamorphosis MAUL damage by 10%.
+
+Brass knuckles:                                               800 Credits
+Artefact power: hand_to_hand
+ - Increase the damage of Tekura punches by 25%.
+ - Also increases Metamorphosis MAUL damage by 15%.
+
+Spiked knuckles:                                              1600 Credits
+Artefact power: hand_to_hand
+ - Increase the damage of Tekura punches by 35%.
+ - Also increases Metamorphosis MAUL damage by 20%.
+
+A clasp of the animal spirit:                                 500 Credits
+Artefact power: bonding
+ - This clasp will make it so abilities that sever your bond with your morph will never succeed.
+ - Completely defeats the morph breaking of Soulstorm, Cleanseaura, Selarnia, and other abilities that force the morpher to 'human'/'unmorph'.
+
+Rakia's flame:                                                350 Credits
+Artefact power: wyvern_flame
+ - This artefact speeds up how quickly a metamorph can summon their inner flame.
+
+A Defender's Trident:                                         350 Credits
+ - Artefact Sentinel trident - 96/215/200.
+
+A Devil's Fork:                                               800 Credits
+ - Artefact Sentinel trident - 101/219/205.
+
+Neraeos' Fork:                                                1600 Credits
+ - Artefact Sentinel trident - 106/224/210.
+
+A spiked steel spear:                                         350 Credits
+ - Artefact Sentinel spear - 96/215/200.
+
+A mithril spear:                                              800 Credits
+ - Artefact Sentinel spear - 101/219/205.
+
+A Stormspear:                                                 1600 Credits
+ - Artefact Sentinel spear - 106/224/210.
+
+A Sylvan axe:                                                 350 Credits
+ - Artefact handaxe - 97/198/225.
+
+An Axe of the Hunt:                                           800 Credits
+ - Artefact handaxe - 101/207/232.
+
+An Axe of Gaian Fury:                                         1600 Credits
+ - Artefact handaxe - 106/216/242.
+
+       PREV |                                                   | NEXT
+   19.10.39 | Runewarden Artefacts             Serpent Artefacs | 19.10.41

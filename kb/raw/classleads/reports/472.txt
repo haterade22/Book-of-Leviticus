@@ -1,0 +1,16 @@
+# classlead show 472  (2026-12-17T05:39:36Z)
+Report #472
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Submitted
+Skill       : Venom          Ability     : Ekanelia
+-------------------------------------------------------------------------------
+Problem:
+Ekanelia is currently where much of the power of serpent resides. The issue is that bite speeds match and exceed herb balance during a key time of the offense where you must choose cures carefully. This is further magnified during a focuslock when bite is utilized to quickly bury the target in relapsing mental impulses and bite afflictions. Even if you happen to break this focuslock, you're likely prioritizing something else that will kill you quickly like darkshade or scytherus or hypochondria.
+-------------------------------------------------------------------------------
+Solution #1:
+Make more ekanelias consume the conditional afflictions as opportunity cost for the power it provides. This doesn't need to be all of them, and maybe some need to be adjusted, but this would make this period of the offense less oppressive
+Solution #2:
+Add an internal cooldown to impulse relapses. As it stands now, slike impulse is the best way to seal focuslocks and it immediately punishes you for missing the anorexia cure RNG.
+Solution #3:
+Slow down bite speed.
+-------------------------------------------------------------------------------

@@ -1,0 +1,12 @@
+5.3 ENDURANCE
+
+       PREV |                                                   | NEXT
+        5.2 | MANA                                    WILLPOWER | 5.4
+
+Endurance represents how worn down you are by constant activity. It goes up
+naturally, and goes down as you move or perform other physical actions. When
+you run out of endurance, you'll be unable to perform many taxing physical
+actions.
+
+The rate at which your endurance recovers is determined by race and the level
+of your miniskill called Fitness.

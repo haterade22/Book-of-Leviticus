@@ -1,0 +1,170 @@
+CONSIDER with the table of exact resistances (Changes 467, contendersglass). OURS, the wade of 2026-12-21, from the raw record of the
+wade (20, `| ` marks a line of the game). Every block with a table, whole and unedited.
+
+[wades-raw, 2026-12-21, Runewarden]
+09:55:31.078 | An Arcadian archer almost glows with nearly god-like power.
+09:55:31.078 | Sentience governs this creature's actions.
+09:55:31.078 | It can fly.
+09:55:31.078 | He has 100% health remaining.
+09:55:31.078 | Resistance              Value
+09:55:31.078 | -------------------------------------------------------------------------------
+09:55:31.078 | Asphyxiation:             33%
+09:55:31.079 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+09:55:37.676 | An Arcadian sentry almost glows with nearly god-like power.
+09:55:37.676 | Sentience governs this creature's actions.
+09:55:37.676 | It can fly.
+09:55:37.676 | He has 100% health remaining.
+09:55:37.676 | Resistance              Value
+09:55:37.676 | -------------------------------------------------------------------------------
+09:55:37.677 | Asphyxiation:             33%
+09:55:37.677 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:00:09.869 | Ramean, the Arcadian gatekeeper almost glows with nearly god-like power.
+10:00:09.869 | Sentience governs this creature's actions.
+10:00:09.869 | It can fly.
+10:00:09.870 | It will track foes who flee.
+10:00:09.870 | It cannot be dealt a critical strike.
+10:00:09.870 | It is hardened against critical strikes.
+10:00:09.870 | He has 100% health remaining.
+10:00:09.870 | Resistance              Value
+10:00:09.870 | -------------------------------------------------------------------------------
+10:00:09.870 | Physical cutting:         33%
+10:00:09.870 | Physical blunt:           33%
+10:00:09.870 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:06:17.222 | An iron malagma does not even register your presence as a threat.
+10:06:17.223 | Sentience governs this creature's actions.
+10:06:17.223 | He has 100% health remaining.
+10:06:17.223 | Resistance              Value
+10:06:17.223 | -------------------------------------------------------------------------------
+10:06:17.224 | Physical cutting:         66%
+10:06:17.224 | Physical blunt:           66%
+10:06:17.224 | Cold:                     66%
+10:06:17.224 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:06:42.125 | A steel malagma does not even register your presence as a threat.
+10:06:42.125 | Sentience governs this creature's actions.
+10:06:42.125 | He has 100% health remaining.
+10:06:42.125 | Resistance              Value
+10:06:42.125 | -------------------------------------------------------------------------------
+10:06:42.125 | Physical cutting:         66%
+10:06:42.125 | Physical blunt:           66%
+10:06:42.126 | Cold:                     66%
+10:06:42.126 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:06:55.569 | An invar malagma does not even register your presence as a threat.
+10:06:55.570 | Sentience governs this creature's actions.
+10:06:55.570 | He has 2% health remaining.
+10:06:55.570 | Resistance              Value
+10:06:55.570 | -------------------------------------------------------------------------------
+10:06:55.570 | Physical cutting:         66%
+10:06:55.570 | Physical blunt:           66%
+10:06:55.570 | Cold:                     66%
+10:06:55.570 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:21:17.771 | A pestilent horror almost glows with nearly god-like power.
+10:21:17.771 | Sentience governs this creature's actions.
+10:21:17.771 | He has 100% health remaining.
+10:21:17.771 | Resistance              Value
+10:21:17.772 | -------------------------------------------------------------------------------
+10:21:17.772 | Poison:                  100%
+10:21:17.772 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:21:35.844 | A seven-armed specimen almost glows with nearly god-like power.
+10:21:35.844 | Sentience governs this creature's actions.
+10:21:35.844 | He has 100% health remaining.
+10:21:35.844 | Resistance              Value
+10:21:35.844 | -------------------------------------------------------------------------------
+10:21:35.845 | Electricity:              25%
+10:21:35.845 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:23:14.443 | An earth wyrm almost glows with nearly god-like power.
+10:23:14.443 | He has 100% health remaining.
+10:23:14.443 | Resistance              Value
+10:23:14.443 | -------------------------------------------------------------------------------
+10:23:14.443 | Physical cutting:         33%
+10:23:14.443 | Physical blunt:           33%
+10:23:14.443 | Fire:                     33%
+10:23:14.443 | Electricity:             100%
+10:23:14.444 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:23:43.562 | A lithic cave bat almost glows with nearly god-like power.
+10:23:43.564 | It can fly.
+10:23:43.564 | He has 100% health remaining.
+10:23:43.564 | Resistance              Value
+10:23:43.564 | -------------------------------------------------------------------------------
+10:23:43.564 | Physical cutting:         33%
+10:23:43.565 | Physical blunt:           33%
+10:23:43.565 | Electricity:              75%
+10:23:43.565 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:42:06.249 | A towering black-skinned daemon almost glows with nearly god-like power.
+10:42:06.249 | Sentience governs this creature's actions.
+10:42:06.249 | It will track foes who flee.
+10:42:06.250 | He has 100% health remaining.
+10:42:06.250 | Resistance              Value
+10:42:06.250 | -------------------------------------------------------------------------------
+10:42:06.250 | Fire:                     66%
+10:42:06.250 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:42:17.228 | A crimson-skinned daemon almost glows with nearly god-like power.
+10:42:17.228 | Sentience governs this creature's actions.
+10:42:17.228 | It will track foes who flee.
+10:42:17.229 | He has 100% health remaining.
+10:42:17.229 | Resistance              Value
+10:42:17.230 | -------------------------------------------------------------------------------
+10:42:17.230 | Fire:                     66%
+10:42:17.230 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:42:30.369 | A spectral daemon almost glows with nearly god-like power.
+10:42:30.369 | Sentience governs this creature's actions.
+10:42:30.369 | He has 100% health remaining.
+10:42:30.369 | Resistance              Value
+10:42:30.369 | -------------------------------------------------------------------------------
+10:42:30.370 | Fire:                     66%
+10:42:30.370 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:42:51.013 | A speared daemon almost glows with nearly god-like power.
+10:42:51.013 | Sentience governs this creature's actions.
+10:42:51.013 | She has 100% health remaining.
+10:42:51.014 | Resistance              Value
+10:42:51.014 | -------------------------------------------------------------------------------
+10:42:51.014 | Fire:                     66%
+10:42:51.015 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+10:49:44.572 | A manifested nightmare almost glows with nearly god-like power.
+10:49:44.573 | It can fly.
+10:49:44.573 | It will block those who attempt to flee.
+10:49:44.573 | It will track foes who flee.
+10:49:44.573 | It is hardened against critical strikes.
+10:49:44.573 | He has 100% health remaining.
+10:49:44.573 | Resistance              Value
+10:49:44.574 | -------------------------------------------------------------------------------
+10:49:44.574 | Cold:                     50%
+10:49:44.574 | Psychic:                  50%
+10:49:44.574 | -------------------------------------------------------------------------------
+
+[wades-raw, 2026-12-21, Runewarden]
+11:35:09.603 | An undead knight almost glows with nearly god-like power.
+11:35:09.603 | It will enrage at low health.
+11:35:09.603 | He has 100% health remaining.
+11:35:09.603 | Resistance              Value
+11:35:09.603 | -------------------------------------------------------------------------------
+11:35:09.603 | Poison:                  100%
+11:35:09.604 | Asphyxiation:            100%
+11:35:09.604 | -------------------------------------------------------------------------------

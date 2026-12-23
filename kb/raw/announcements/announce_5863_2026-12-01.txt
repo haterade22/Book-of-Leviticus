@@ -1,0 +1,9 @@
+# Source: the game's news board announce, post 5863, public API https://api.achaea.com/news/announce/5863.json (fetched 2026-12-15).
+# From: Makarios, the Meticulous | To: Everyone | Posted: 2026-12-01 15:32 UTC | Subject: Minor classlead addition.
+# Below the blank line: the message field, unedited.
+
+I completely forgot to put this in the last announce. Forgive me.
+
+Please do not file any blademaster reports this round. We are going to be reworking some mechanics of the class in December then will run a snap classlead round to address any concerns with it in January or February depending on adoption etc.
+
+Penned by My hand on the 15th of Chronos, in the year 1020 AF.

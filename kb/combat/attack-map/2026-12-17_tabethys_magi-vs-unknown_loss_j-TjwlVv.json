@@ -1,0 +1,21 @@
+{
+ "actors": [],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 0,
+  "MEDIUM": 0,
+  "UNKNOWN": 0,
+  "chat": 0,
+  "generic": 0
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-unknown_loss_j-TjwlVv.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "c7508dd2c8fa8d3b071047fe87735113316bbaaa",
+ "stated": {},
+ "top_unknown": [],
+ "lines": [
+ ]
+}

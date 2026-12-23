@@ -1,0 +1,19 @@
+# classlead show 457  (2026-12-17T05:39:26Z)
+Report #457
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved
+Skill       :                Ability     : Uses
+-------------------------------------------------------------------------------
+Problem:
+For people who hunt a lot, we get *way* too much gear and nowhere near enough ways to use it other than to just scrap them to have them gone.
+-------------------------------------------------------------------------------
+Solution #1:
+Add some ways to sell/convert them into some other asset, maybe some gold (respecting gold cap)
+Solution #2:
+allow something akin to talisman refining, where 3+ pieces can be transformed to yield a higher chance at a better quality gear piece
+Solution #3:
+Add a way to use a lot more epherera towards transforming (better chance at quality) or Restoring (durability).   Solution 4: Add higher-tier (above rare) possible results that are super rare to give us a reason to keep rerolling hundreds of pieces of gear.
+-------------------------------------------------------------------------------
+Decision:
+We need to do more here. This is potentially larger scope but its definitely something that needs to go on the agenda now that gear has been out for a while
+-------------------------------------------------------------------------------

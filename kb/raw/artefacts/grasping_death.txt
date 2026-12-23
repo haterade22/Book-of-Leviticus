@@ -1,0 +1,9 @@
+# artefact power show grasping_death  (2026-11-24T23:22:44Z)
+The grasping_death artefact power:
+--------------------------------------------------------------------------------
+Levels:                  None
+Owner only:              No
+Must be worn:            No
+Owned:                   a preserved hand (332303)
+Price:                   200
+--------------------------------------------------------------------------------

@@ -1,0 +1,778 @@
+[a tell, removed: other players' chat stays out of git]
+H:6013 (100%) M:6411 (86%) Parrying: head Fully Healed  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+[northwest - Salisa (1)]
+H:6013 (100%) M:6401 (86%) Parrying: head Fully Healed  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+
+[Strategy]: Quick 2 Strategy Engaged
+Salisa arrives from the northwest.
+
+[DEF]: Shield
+[DEF]: Rebounding
+With a deadly grace Salisa begins to circle you, rapier poised and ready to strike.
+The nomos of Salisa sings out as it shatters the shield surrounding you.
+The staccato song of an oceanic rapier wreathed in an azurite storm punctuates a flurry of blows as Salisa's blade pursues you relentlessly.
+The anti-weapon field surrounding you shatters under the flurry of strikes.
+(Smoked - Defense - Rebounding)
+H:6013 (100%) M:6401 (86%) Parrying: head Fully Healed  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+[  Parrying  ] left arm
+[  Nightmare  ] Slay : Salisa
+  [ CoCheck ] [0%]  [ CoReady ] [NOT READY]
+Salisa shuffles her feet in boredom.
+ -- Target Gained Impatience -- 
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : impatience paralysis)
+  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [98%]  [ CoCheck ] [14%]  [ CoReady ] [NOT READY]
+[Health]: 5638/5704 (98%)
+Salisa eats a bloodroot leaf.
+ -- Target Cured paralysis -- 
+H:6013 (100%) M:6259 (84%) Parrying: head Fully Healed  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp
+(Party): You say, "Salisa: impatience paralysis."
+H:6013 (100%) M:6259 (84%) Parrying: head Fully Healed  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp
+Salisa touches a tree of life tattoo.
+ -- Target Cured impatience -- 
+
+ -- Target Used Tree --
+H:6013 (100%) M:6259 (84%) Parrying: head Fully Healed  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs]  Smoke (1.557)
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+[Legacy]: Curing against Bard (Salisa).
+[AFF]: Paralysis
+Salisa flicks out with an oceanic rapier wreathed in an azurite storm towards you, a keening note raising from the blade's lunge.
+A rich, vibrant hum rises from the blade of Salisa as it finds your flesh.
+[AFF]: Crescendo
+Health lost: 692 (physical cutting).
+H:5321 (88%) M:6259 (84%) Parrying: head[crescendo(1) PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+Song swells about you as you begin to move inevitably towards a grand crescendo.
+Salisa's bhajan of trouble and toil conjures up dark worries.
+[AFF]: Fear
+Song swells about you as a grand crescendo draws ever closer to actualisation.
+H:5321 (88%) M:6219 (84%) Parrying: head[crescendo(3) fear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+There is nothing to fear but fear itself.
+[OUTR]: 1 Magnesium (1022)
+H:5321 (88%) M:6219 (84%) Parrying: head[crescendo(3)]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+You have recovered balance on all limbs.
+[  Parrying  ] head
+  [ CoCheck ] [0%]  [ CoReady ] [NOT READY]
+Salisa shuffles her feet in boredom.
+ -- Target Gained Impatience -- 
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : impatience paralysis)
+  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [98%]  [ CoCheck ] [14%]  [ CoReady ] [NOT READY]
+[Health]: 5638/5704 (98%)
+Salisa eats a bloodroot leaf.
+ -- Target Cured paralysis -- 
+H:5621 (93%) M:6152 (83%) Parrying: head[crescendo(3)]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp ( +300h 4% )
+(Party): You say, "Salisa: impatience paralysis."
+H:5621 (93%) M:6152 (83%) Parrying: head[crescendo(3)]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp
+(( Herb Balance )) Eat (1.599)
+You eat a stannum flake.
+The building crescendo about you is greatly diminished.
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+[AFF]: Paralysis
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade slicing at your left arm.
+ Damage Taken : left arm | 21.0
+The song of an oceanic rapier wreathed in an azurite storm rings out as the point slashes through your flesh to cut into the tendons beneath.
+[AFF]: Clumsiness
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Health lost: 692 (physical cutting).
+H:4929 (81%) M:6152 (83%) Parrying: head[crescendo(1) clum PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp ( -692h 11% )  ( 0, 0, 21, 0, 0, 0,)
+H:4929 (81%) M:6152 (83%) Parrying: head[crescendo(1) clum PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp
+[OUTR]: 1 Stannum (382)
+The elixir heals and soothes you.
+Salisa eats a goldenseal root.
+ -- Target Cured impatience -- 
+H:5975 (99%) M:6102 (82%) Parrying: head[crescendo(1) clum PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+You have recovered balance on all limbs.
+H:5975 (99%) M:6102 (82%) Parrying: head[crescendo(1) clum PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+(( Herb Balance )) Eat (1.442)
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+Song swells about you as you begin to move inevitably towards a grand crescendo.
+[  Parrying  ] head
+  [ CoCheck ] [0%]  [ CoReady ] [NOT READY]
+Salisa shuffles her feet in boredom.
+ -- Target Gained Impatience -- 
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : impatience paralysis)
+  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [98%]  [ CoCheck ] [14%]  [ CoReady ] [NOT READY]
+[Health]: 5638/5704 (98%)
+[OUTR]: 1 Magnesium (1021)
+You touch the tree of life tattoo.
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[AFF]: Clumsiness
+(Party): You say, "Salisa: impatience paralysis."
+H:5975 (99%) M:5960 (80%) Parrying: head[crescendo(2)]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, para
+Salisa eats a bloodroot leaf.
+ -- Target Cured paralysis -- 
+H:5975 (99%) M:5960 (80%) Parrying: head[crescendo(2)]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+[AFF]: Paralysis
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade slicing at your left arm.
+ Damage Taken : left arm | 21.0
+The song of an oceanic rapier wreathed in an azurite storm rings out as the point slashes through your flesh to cut into the tendons beneath.
+[AFF]: Clumsiness
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Health lost: 692 (physical cutting).
+Salisa continues to circle you, her deadly dance carrying her poised and ready around to your flank.  ( 0, 0, 42, 0, 0, 0,)
+H:5283 (87%) M:5960 (80%) Parrying: head[crescendo(2) clum PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp
+You suddenly perceive the vague outline of an aura of rebounding around Salisa.
+(( Herb Balance )) Eat (1.389)
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+Song swells about you as a grand crescendo draws ever closer to actualisation.
+A song can be heard on the edge of hearing as the air distorts about Salisa.
+ -- Target Cured impatience -- 
+H:5283 (87%) M:5920 (80%) Parrying: head[crescendo(3) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+[OUTR]: 1 Magnesium (1020)
+You have recovered balance on all limbs.
+[  Parrying  ] head
+  [ CoCheck ] [0%]  [ CoReady ] [NOT READY]
+Salisa shuffles her feet in boredom.
+ -- Target Gained Impatience -- 
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : impatience paralysis)
+  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [100%]  [ CoCheck ] [14%]  [ CoReady ] [NOT READY]
+[Health]: 5704/5704 (100%)
+Salisa suddenly appears tired all of a sudden.
+[ Nightmare ] Phase 1
+ -- Target Gained Hypersomnia -- 
+H:5283 (87%) M:5778 (78%) Parrying: head[crescendo(3) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper, para
+(Party): You say, "Salisa: impatience paralysis."
+H:5283 (87%) M:5778 (78%) Parrying: head[crescendo(3) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper, para
+Salisa eats a bloodroot leaf.
+ -- Target Cured paralysis -- 
+H:5283 (87%) M:5778 (78%) Parrying: head[crescendo(3) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper
+Salisa's aura of weapons rebounding disappears.
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+[AFF]: Paralysis
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade slicing at your left arm.
+ Damage Taken : left arm | 21.0
+The song of an oceanic rapier wreathed in an azurite storm reverberates as it slices into your flesh and sends a line of icy fire across the bone 
+beneath.
+[AFF]: Weariness
+Your limbs grow heavy and you groan feebly.
+Your shield completely absorbs the damage.  ( 0, 0, 63, 0, 0, 0,)
+Salisa takes a long drag off her pipe.
+H:5283 (87%) M:5778 (78%) Parrying: head[crescendo(3) clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper
+(( Sip Balance )) Health (4.331)
+
+[DEF]: Rebounding
+(( Herb Balance )) Eat (1.631)
+[ Baalzadeen ]  Syphon
+Your limbs strengthen and you feel stronger.
+[AFF]: Weariness
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+Song swells about you as a grand crescendo draws ever closer to actualisation.
+[OUTR]: 1 Magnesium (1019)
+
+[DEF]: Rebounding
+You have recovered balance on all limbs.
+[  Parrying  ] head
+  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : asthma paralysis)
+  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [100%]  [ CoCheck ] [14%]  [ CoReady ] [NOT READY]
+[Health]: 5704/5704 (100%)
+ -- Target Gained Asthma -- 
+(Smoked - Defense - Rebounding)
+(Party): You say, "Salisa: asthma paralysis."
+H:5283 (87%) M:5623 (76%) Parrying: head[crescendo(4) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, ast, hyper, para
+Salisa eats a bloodroot leaf.
+ -- Target Cured paralysis -- 
+H:5283 (87%) M:5623 (76%) Parrying: head[crescendo(4) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, ast, hyper
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+[AFF]: Paralysis
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade slicing at your left arm.
+ Damage Taken : left arm | 21.0
+The song of an oceanic rapier wreathed in an azurite storm reverberates as it slices into your flesh and sends a line of icy fire across the bone 
+beneath.
+[AFF]: Weariness
+Your limbs grow heavy and you groan feebly.
+Health lost: 692 (physical cutting).
+Salisa continues to circle you, slipping in and out of your blindspot as she dances behind you.  ( 0, 0, 84, 0, 0, 0,)
+H:4711 (78%) M:5623 (76%) Parrying: head[crescendo(4) clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, ast, hyper
+The elixir heals and soothes you.
+(( Herb Balance )) Eat (1.629)
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+Song swells about you as a grand crescendo draws ever closer to actualisation.
+H:5796 (96%) M:5583 (75%) Parrying: head[crescendo(5) clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, ast, hyper
+[OUTR]: 1 Magnesium (1018) Smoke (1.487)
+Salisa eats a goldenseal root.
+ -- Target Cured impatience -- 
+You have recovered balance on all limbs.
+[  Parrying  ] head
+  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : sicken paralysis)
+  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [98%]  [ CoCheck ] [14%]  [ CoReady ] [NOT READY]
+[Health]: 5638/5704 (98%)
+H:5796 (96%) M:5435 (73%) Parrying: head[crescendo(5) clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] ast, hyper, para
+ -- Target Gained Manaleech -- 
+(Party): You say, "Salisa: paralysis."
+H:5796 (96%) M:5435 (73%) Parrying: head[crescendo(5) clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper, para
+(( Herb Balance )) Eat (1.432)
+[Warning]  Your left arm is prepped!
+Salisa's bhajan of trouble and toil conjures up dark worries.
+[AFF]: Fear
+The music swells about you in grand crescendo, and your heart begins to pound with the knowing of what must surely come.
+There is nothing to fear but fear itself.
+You eat a stannum flake.
+The building crescendo about you is greatly diminished.
+H:5796 (96%) M:5435 (73%) Parrying: head[crescendo(1) clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper, para
+H:5796 (96%) M:5435 (73%) Parrying: head[crescendo(1) clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper, para
+[OUTR]: 1 Stannum (381)
+Salisa eats a bloodroot leaf.
+ -- Target Cured paralysis -- 
+Salisa's refrain leaves you gasping for breath.
+[AFF]: Asthma
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade slicing at your head.
+ Damage Taken : head | 21.0
+Your legs almost give out from under you as the blade of Salisa slashes into the back of your head, a line of keening ice.
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+Health lost: 692 (physical cutting).
+H:5321 (88%) M:5510 (74%) Parrying: head[crescendo(1) AST clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper ( -475h 7% )  ( 21, 0, 84, 0, 0, 0,)
+H:5321 (88%) M:5510 (74%) Parrying: head[crescendo(1) AST clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper
+You have recovered balance on all limbs.
+H:5321 (88%) M:5470 (74%) Parrying: head[crescendo(1) AST clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper
+(( Herb Balance )) Eat (1.587)
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+Song swells about you as you begin to move inevitably towards a grand crescendo.
+[  Parrying  ] head
+  [ CoCheck ] [16%]  [ CoReady ] [NOT READY]
+Salisa shuffles her feet in boredom.
+ -- Target Gained Impatience -- 
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : impatience paralysis)
+  [ CoCheck ] [23%]  [ CoReady ] [NOT READY]
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [98%]  [ CoCheck ] [30%]  [ CoReady ] [NOT READY]
+[Health]: 5638/5704 (98%)
+[OUTR]: 1 Magnesium (1017)
+[Warning]  Your left arm is prepped!
+(Party): You say, "Salisa: impatience paralysis."
+H:5321 (88%) M:5328 (72%) Parrying: head[crescendo(2) AST clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, imp, ast, hyper, para
+Salisa eats a bloodroot leaf.
+ -- Target Cured paralysis -- 
+H:5321 (88%) M:5318 (72%) Parrying: head[crescendo(2) AST clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, imp, ast, hyper
+(( Sip Balance )) Health (4.422)
+Your mind feels stronger and more alert.
+(( Sipped Mana ))
+H:5321 (88%) M:6638 (89%) Parrying: head[crescendo(2) AST clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, imp, ast, hyper
+Salisa's refrain leaves you gasping for breath.
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade slicing at your head.
+ Damage Taken : head | 21.0
+Your legs almost give out from under you as the blade of Salisa slashes into the back of your head, a line of keening ice.
+[AFF]: Paralysis
+A prickly stinging overcomes your body, fading away into numbness.
+Health lost: 692 (physical cutting).
+Salisa circles back to your front, rapier languidly swaying with the hypnotic grace of her dance.  ( 42, 0, 84, 0, 0, 0,)
+H:4629 (76%) M:6638 (89%) Parrying: head[crescendo(2) AST clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, imp, ast, hyper
+Salisa touches a tree of life tattoo.
+ -- Target Cured asthma impatience manaleech hypersomnia -- 
+
+ -- Target Used Tree --
+H:4629 (76%) M:6598 (89%) Parrying: head[crescendo(2) AST clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech[67], imp[67], ast, hyper[67]
+(( Herb Balance )) Eat (1.496)
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+Song swells about you as a grand crescendo draws ever closer to actualisation.
+H:4629 (76%) M:6598 (89%) Parrying: head[crescendo(3) AST clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech[67], imp[67], ast, hyper[67]
+[OUTR]: 1 Magnesium (1016)
+Salisa suddenly appears tired all of a sudden.
+[ Nightmare ] Phase 1
+ -- Target Gained Hypersomnia -- 
+You have recovered balance on all limbs.
+[  Parrying  ] head
+  [ CoCheck ] [23%]  [ CoReady ] [NOT READY]
+Your attempt to invoke the evileye was so clumsy that the malignant power unravels long before it can take form.
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : anorexia sicken)
+  [ CoCheck ] [23%]  [ CoReady ] [NOT READY]
+The protective coating covering the skin of Salisa sloughs off.
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [98%]  [ CoCheck ] [23%]  [ CoReady ] [NOT READY]
+[Health]: 5638/5704 (98%)
+H:4629 (76%) M:6496 (88%) Parrying: head[crescendo(3) AST clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech[67], imp[67], ast, hyper
+ -- Target Gained Manaleech -- 
+Salisa eats a goldenseal root.
+[Warning]  Your left arm is prepped!
+ -- Target Cured impatience -- 
+H:4629 (76%) M:6496 (88%) Parrying: head[crescendo(3) AST clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper
+You suddenly perceive the vague outline of an aura of rebounding around Salisa.
+(( Herb Balance )) Eat (1.473)
+You eat an aurum flake.
+Your bronchial tubes open up and your asthma is cured.
+[AFF]: Asthma
+Song swells about you as a grand crescendo draws ever closer to actualisation.
+Salisa's aura of weapons rebounding disappears.
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+[AFF]: Paralysis
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade slicing at your head.
+ Damage Taken : head | 21.0
+The song of an oceanic rapier wreathed in an azurite storm rings in your ears as the point cuts deep into your flesh.
+[AFF]: Recklessness
+None may stand in your way! You are invincible!
+H:6013 (100%) M:7381 (100%) Parrying: head[crescendo(4) rek clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper ( +1384h 23% +885m 11% )  ( 63, 0, 84, 0, 0, 0,)
+H:6013 (100%) M:7381 (100%) Parrying: head[crescendo(4) rek clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper
+You focus your mind intently on curing your mental maladies.
+Prudence rules your psyche once again.
+[AFF]: Recklessness
+You eat a potash crystal.
+You feel your health and mana replenished.
+[OUTR]: 1 Aurum (799)
+H:4418 (73%) M:6880 (93%) Parrying: head[crescendo(4) clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper
+[OUTR]: 1 Potash (633)
+You have recovered balance on all limbs.
+H:4418 (73%) M:6880 (93%) Parrying: head[crescendo(4) clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, ast, hyper
+
+[DEF]: Rebounding
+Salisa eats a piece of kelp.
+Salisa takes a long drag off her pipe.
+ -- Target Cured asthma -- 
+H:4418 (73%) M:6880 (93%) Parrying: head[crescendo(4) clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, hyper
+[Warning]  Your left arm is prepped!
+(( Herb Balance )) Eat (1.404)
+
+[DEF]: Rebounding
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+Song swells about you as a grand crescendo draws ever closer to actualisation.
+[  Parrying  ] head
+  [ CoCheck ] [9%]  [ CoReady ] [NOT READY]
+Your attempt to invoke the evileye was so clumsy that the malignant power unravels long before it can take form.
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : impatience paralysis)
+  [ CoCheck ] [9%]  [ CoReady ] [NOT READY]
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [100%]  [ CoCheck ] [16%]  [ CoReady ] [NOT READY]
+[Health]: 5704/5704 (100%)
+(Smoked - Defense - Rebounding)
+[OUTR]: 1 Magnesium (1015)
+(Party): You say, "Salisa: paralysis."
+H:4418 (73%) M:6768 (91%) Parrying: head[crescendo(5) clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, hyper, para
+(( Sip Balance )) Mana (4.339)
+The elixir heals and soothes you.
+H:5831 (96%) M:6758 (91%) Parrying: head[crescendo(5) clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] mleech, hyper, para
+Salisa eats a bloodroot leaf.
+Salisa takes a long drag off her pipe.
+ -- Target Cured paralysis -- 
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+[AFF]: Paralysis
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade slicing at your head.
+ Damage Taken : head | 21.0
+The song of an oceanic rapier wreathed in an azurite storm rings in your ears as the point cuts deep into your flesh.
+[AFF]: Recklessness
+None may stand in your way! You are invincible!
+You may utilise the tree tattoo again. Tree (14.179)  ( 84, 0, 84, 0, 0, 0,)
+Your mind is able to focus once again. Focus (2.573)
+H:6013 (100%) M:7381 (100%) Parrying: head[crescendo(5) rek clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] hyper
+H:6013 (100%) M:7381 (100%) Parrying: head[crescendo(5) rek clum wear PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] hyper
+You focus your mind intently on curing your mental maladies.
+Prudence rules your psyche once again.
+[AFF]: Recklessness
+(( Herb Balance )) Eat (1.481) Smoke (1.498)
+[Warning]  Your head is prepped!
+[Warning]  Your left arm is prepped!
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+The music swells about you in grand crescendo, and your heart begins to pound with the knowing of what must surely come.
+H:5259 (87%) M:6552 (88%) Parrying: head[crescendo(6) clum wear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] hyper
+You have recovered balance on all limbs.
+[  Parrying  ] head
+  [ CoCheck ] [0%]  [ CoReady ] [NOT READY]
+Your attempt to invoke the evileye was so clumsy that the malignant power unravels long before it can take form.
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : impatience paralysis)
+  [ CoCheck ] [0%]  [ CoReady ] [NOT READY]
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [100%]  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+[Health]: 5704/5704 (100%)
+You touch the tree of life tattoo.
+Your limbs strengthen and you feel stronger.
+[AFF]: Weariness
+[OUTR]: 1 Magnesium (1014)
+(Party): You say, "Salisa: paralysis."
+H:5259 (87%) M:6440 (87%) Parrying: head[crescendo(6) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] hyper, para
+[ Baalzadeen ]  Syphon
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[AFF]: Clumsiness
+Salisa eats a bloodroot leaf.
+Salisa takes a long drag off her pipe.
+ -- Target Cured paralysis -- 
+
+[Strategy]: Weariness Strategy Engaged
+H:5259 (87%) M:6440 (87%) Parrying: head[crescendo(6)]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] hyper
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+[AFF]: Paralysis
+With a flourish of an oceanic rapier wreathed in an azurite storm Salisa steps in close, her blade slicing at your right arm.
+ Damage Taken : right arm | 21.0
+The song of an oceanic rapier wreathed in an azurite storm rings out as the point slashes through your flesh to cut into the tendons beneath.
+[AFF]: Clumsiness
+You gasp as your fine-tuned reflexes disappear into a haze of confusion.
+Your shield completely absorbs the damage.
+Salisa continues to circle you, her deadly dance carrying her poised and ready around to your flank.  ( 84, 0, 84, 21, 0, 0,)
+H:5259 (87%) M:6440 (87%) Parrying: head[crescendo(6) clum PAR]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] hyper
+(( Herb Balance )) Eat (1.517)
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+A song can be heard on the edge of hearing as the air distorts about Salisa.
+Salisa's bhajan of trouble and toil conjures up dark worries.
+ -- Target Cured hypersomnia -- 
+[AFF]: Fear
+[OUTR]: 1 Magnesium (1013)
+There is nothing to fear but fear itself.
+H:5259 (87%) M:6440 (87%) Parrying: head[crescendo(6) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+Your mind is able to focus once again. Focus (2.452)
+H:5259 (87%) M:6440 (87%) Parrying: head[crescendo(6) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+You have recovered balance on all limbs.
+[  Parrying  ] head
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : weariness paralysis)
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [100%]  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+[Health]: 5704/5704 (100%)
+[Warning]  Your head is prepped!
+[Warning]  Your left arm is prepped!
+ -- Target Gained Weariness -- 
+(Party): You say, "Salisa: weariness paralysis."
+H:5259 (87%) M:6278 (85%) Parrying: head[crescendo(6) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] weari, para
+Salisa eats a bloodroot leaf.
+ -- Target Cured paralysis -- 
+H:5259 (87%) M:6278 (85%) Parrying: head[crescendo(6) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] weari
+You may eat another bit of irid moss or potash.
+H:5559 (92%) M:6353 (86%) Parrying: head[crescendo(6) clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] weari ( +300h 4% )
+
+[Strategy]: Quick 2 Strategy Engaged
+(( Herb Balance )) Eat (1.583)
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+[AFF]: Paralysis
+Salisa darts out with an oceanic rapier wreathed in an azurite storm in a lightning-fast jab towards your torso.
+ Damage Taken : torso | 21.0
+You feel the brief bite of cold steel between your ribs as your breath becomes laboured.
+[AFF]: Asthma
+Health lost: 535 (physical cutting).  ( 84, 21, 84, 21, 0, 0,)
+You eat a magnesium chip.
+Your muscles unlock; you are no longer paralysed.
+[AFF]: Paralysis
+H:5024 (83%) M:6313 (85%) Parrying: head[crescendo(6) AST clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] weari
+Salisa suddenly appears tired all of a sudden.
+[ Nightmare ] Phase 1
+ -- Target Gained Hypersomnia -- 
+[OUTR]: 1 Magnesium (1012)
+H:5024 (83%) M:6313 (85%) Parrying: head[crescendo(6) AST clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] weari, hyper
+(( Sip Balance )) Health (4.427)
+The elixir heals and soothes you.
+H:6013 (100%) M:6313 (85%) Parrying: head[crescendo(6) AST clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] weari, hyper
+Salisa eats a piece of kelp.
+You have recovered balance on all limbs.
+ -- Target Cured weariness -- 
+[  Parrying  ] head
+  [ CoCheck ] [0%]  [ CoReady ] [NOT READY]
+Salisa shuffles her feet in boredom.
+ -- Target Gained Impatience -- 
+Balance used: 1.7s.
+[ Deadeye ] Salisa (Curse : impatience paralysis)
+  [ CoCheck ] [7%]  [ CoReady ] [NOT READY]
+Horror overcomes Salisa's face as her body stiffens into paralysis.
+ -- Target Gained Paralysis -- 
+Balance used: 1.7s.
+Balance used: 2.0s.
+[ HpCheck ] [100%]  [ CoCheck ] [14%]  [ CoReady ] [NOT READY]
+[Health]: 5704/5704 (100%)
+[Warning]  Your head is prepped!
+[Warning]  Your left arm is prepped!
+(Party): You say, "Salisa: impatience paralysis."
+H:6013 (100%) M:6161 (83%) Parrying: head[crescendo(6) AST clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper, para
+(( Herb Balance )) Eat (1.489)
+You eat a stannum flake.
+The building crescendo about you is greatly diminished.
+H:6013 (100%) M:6161 (83%) Parrying: head[crescendo(1) AST clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper, para
+[OUTR]: 1 Stannum (380)
+
+[Strategy]: Weariness Strategy Engaged
+Salisa eats a bloodroot leaf.
+ -- Target Cured paralysis -- 
+H:6013 (100%) M:6161 (83%) Parrying: head[crescendo(1) AST clum]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper
+
+[DEF]: Fangbarrier
+Salisa's paean slams into you with all the weight of history's greatest triumphs.
+[AFF]: Paralysis
+Like a setting sun does the blade of Salisa move from high to low, cutting across your left shoulder.
+[AFF]: Brokenleftarm
+You cease to wield a Shield of Absorption.
+[AFF]: Damagedleftarm
+Your left arm is greatly damaged from the beating.
+Blood sprays in a crimson fountain from arteries as they rupture in your left arm, the liquid drenching your skin in its sanguine slipperiness.
+[AFF]: Slickness
+The protective covering coating your skin sloughs off.
+[AFF]: Damagedhead
+[AFF]: Stupidity
+Your mind feels suddenly dulled and slow.
+[AFF]: Impatience
+Health lost: 740 (physical cutting).
+Salisa continues to circle you, slipping in and out of your blindspot as she dances behind you.
+H:5273 (87%) M:6161 (83%) Parrying: head[LA2 H2 crescendo(1) IMP STUP AST clum PAR SLCK]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper
+You stumble and poke yourself in the eye.
+H:5273 (87%) M:6161 (83%) Parrying: head[LA2 H2 crescendo(1) IMP STUP AST clum PAR SLCK]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper
+[Prio]: Stupidity (1)
+You make a strangled meowing noise and quickly shut up in embarrassment.
+You have recovered balance on all limbs.
+H:5273 (87%) M:6161 (83%) Parrying: head[LA2 H2 crescendo(1) IMP STUP AST clum PAR SLCK]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper
+[Warning]  Your head is prepped!
+H:5273 (87%) M:6161 (83%) Parrying: head[LA2 H2 crescendo(1) IMP STUP AST clum PAR SLCK]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper
+(( Herb Balance )) Eat (1.487)
+You fondle yourself absently.
+You attempt to do a standing backflip, but merely stumble over your own feet.
+[OUTR]: 1 Plumbum (200)
+You eat a plumbum flake.
+You aren't such a complete idiot anymore.
+[AFF]: Stupidity
+Song swells about you as you begin to move inevitably towards a grand crescendo.
+H:5273 (87%) M:6121 (82%) Parrying: head[LA2 H2 crescendo(2) IMP AST clum PAR SLCK]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] imp, hyper
+[OUTR]: 1 Plumbum (199)
+[Prio]: Impatience (1)
+
+[DEF]: Rebounding
+Salisa eats a goldenseal root.
+ -- Target Cured impatience -- 
+H:5273 (87%) M:6121 (82%) Parrying: head[LA2 H2 crescendo(2) IMP AST clum PAR SLCK]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] hyper
+
+[DEF]: Rebounding
+The nomos of Salisa sings out as it shatters the anti-weapon field surrounding you.
+Salisa darts out with an oceanic rapier wreathed in an azurite storm in a lightning-fast jab towards your torso.
+ Damage Taken : torso | 21.0
+Your gorge rises and body rebels as cold steel sinks low into your unprotected back.
+[AFF]: Anorexia
+Health lost: 740 (physical cutting).  ( 84, 42, 100, 21, 0, 0,)
+H:4533 (75%) M:6121 (82%) Parrying: head[LA2 H2 crescendo(2) IMP AST clum PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] hyper
+(( Sip Balance )) Health (4.34)
+(( Herb Balance )) Eat (1.576)
+[Warning]  Your head is prepped!
+
+[Strategy]: Quick 2 Strategy Engaged
+Salisa eats some prickly ash bark.
+ -- Target Cured hypersomnia -- 
+You suddenly perceive the vague outline of an aura of rebounding around Salisa.
+H:4533 (75%) M:6071 (82%) Parrying: head[LA2 H2 crescendo(2) IMP AST clum PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+
+[DEF]: Deafness
+Salisa's aura of weapons rebounding disappears.
+The nobility of Salisa's prosodion brings misfortune unto you.
+Your hearing is suddenly restored.
+Salisa darts out with an oceanic rapier wreathed in an azurite storm in a lightning-fast jab towards your left arm.
+ Damage Taken : left arm | 21.0
+Exhaustion claws at you as cold steel bites into your left arm just below the shoulder.
+[AFF]: Weariness
+Health lost: 740 (physical cutting).
+Salisa circles back to your front, rapier languidly swaying with the hypnotic grace of her dance.  ( 84, 42, 100, 21, 0, 0,)
+Salisa takes a long drag off her pipe.
+H:3793 (63%) M:6031 (81%) Parrying: head[LA2 H2 crescendo(2) IMP AST clum wear PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+H:3793 (63%) M:6031 (81%) Parrying: head[LA2 H2 crescendo(2) IMP AST clum wear PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+[Warning]  Your head is prepped!
+Salisa suddenly appears tired all of a sudden.
+[ Nightmare ] Phase 1
+ -- Target Gained Hypersomnia -- 
+H:3913 (65%) M:6031 (81%) Parrying: head[LA2 H2 crescendo(2) IMP AST clum wear PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] hyper
+Salisa eats some prickly ash bark.
+ -- Target Cured hypersomnia -- 
+H:3913 (65%) M:6031 (81%) Parrying: head[LA2 H2 crescendo(2) IMP AST clum wear PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+Salisa's bhajan of trouble and toil conjures up dark worries.
+[AFF]: Fear
+Song swells about you as a grand crescendo draws ever closer to actualisation.
+Salisa regales you with the tale of the rift between the New God and Undeath. Of Sapience's efforts, striking at the Underworld's own eidolon with the
+blade called Soulfinder. Of Pazuzu's imposition upon Slith, of the abandonment of sanity that Undeath might wax yet greater again.
+H:3913 (65%) M:6031 (81%) Parrying: head[LA2 H2 crescendo(3) IMP AST clum wear PAR SLCK ANO fear]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+There is nothing to fear but fear itself.
+H:3913 (65%) M:6031 (81%) Parrying: head[LA2 H2 crescendo(3) IMP AST clum wear PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+[ Baalzadeen ]  Syphon
+Thank Maya, the Great Mother! Your clumsiness has been cured.
+[AFF]: Clumsiness
+[Warning]  Your head is prepped!
+You may utilise the tree tattoo again. Tree (13.874)
+H:4213 (70%) M:6096 (82%) Parrying: head[LA2 H2 crescendo(3) IMP AST wear PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+[Warning]  Your head is prepped!
+Salisa recounts to you the argument between eons-long comrades. The response to Woe's demand on the part of Undeath. Of Slith's cold, grim resolve, 
+for he would see his realm preserved even at cost of victory. Even at cost of his life.
+H:4213 (70%) M:6096 (82%) Parrying: head[LA2 H2 crescendo(3) IMP AST wear PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+[Warning]  Your head is prepped!
+You suddenly perceive the vague outline of an aura of rebounding around Salisa.
+H:4213 (70%) M:6096 (82%) Parrying: head[LA2 H2 crescendo(3) IMP AST wear PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] 
+Salisa suddenly appears tired all of a sudden.
+[ Nightmare ] Phase 1
+ -- Target Gained Hypersomnia -- 
+[Warning]  Your head is prepped!
+H:4213 (70%) M:6086 (82%) Parrying: head[LA2 H2 crescendo(3) IMP AST wear PAR SLCK ANO]  
+[Salisa][Tree][Focus][Shield][Curseward] [Affs] hyper
+
+[DEF]: Magicresist
+[DEF]: Electricresist
+[DEF]: Poisonresist
+[DEF]: Fireresist
+[DEF]: Cloak
+[DEF]: Thirdeye
+[DEF]: Insomnia
+[DEF]: Kola
+[DEF]: Levitating
+[DEF]: Nightsight
+[DEF]: Insulation
+[DEF]: Coldresist
+[DEF]: Mindseye
+[DEF]: Deathsight
+[DEF]: Truestare
+[DEF]: Demonarmour
+[DEF]: Lifevision
+[DEF]: Alertness
+[DEF]: Putrefaction
+[DEF]: Avoid
+[DEF]: Blindness
+
+Salisa's aura of weapons rebounding disappears.
+At last Salisa brings you to tale's end. How Death's Demise struck accord with Merchant Lord. Of a meeting on Memory's endless Road and agreed-upon 
+terms: Slith to claim the Golden Chain, and Gods to rally an army made new. And Slith's price was his Underworld. Left free in perpetuity, to him and 
+him alone.
+You were afflicted with anorexia, asthma, blindness, crescendo, damagedhead, damagedleftarm, impatience, paralysis, slickness, and weariness when you 
+died.
+The building crescendo about you is greatly diminished.
+You have been slain by Salisa.
+ 

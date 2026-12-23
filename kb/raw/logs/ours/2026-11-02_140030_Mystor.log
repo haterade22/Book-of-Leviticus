@@ -1,0 +1,106 @@
+# LEVI fight log | version 4.7.470 | started 2026-11-02 14:00:30 | opponent Mystor | our class Monk | attacked by Shaman | rounds alias
+# rows: <time> <kind> <text>. kinds: | line, P prompt, > we sent, +aff/-aff ours (GMCP), +def/-def ours (GMCP), +tar/-tar our tracker on the target, # note
+# chat rows removed: 1
+# alias lvfree holds: stand/g body/g gold/wield staff489282/combo Titonus nervestrike livestrike risingkick head
+14:00:30.808 | You take out some salve and quickly rub it on your head.
+14:00:30.809 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:00:32.174 | Health lost: 80 (raw).
+14:00:32.175 | You bleed 80 health.
+14:00:32.176 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:00:32.410 +aff impatience
+14:00:32.410 +aff anorexia
+14:00:32.411 | Mystor gestures imperiously at you.
+14:00:32.411 | You shuffle your feet noisily, suddenly bored.
+14:00:32.411 | The idea of eating or drinking is repulsive to you.
+14:00:32.411 | The insidious power saps at your physical and mental reserves.
+14:00:32.411 | Health lost: 300 (raw).
+14:00:32.411 | A dull ache builds behind your eyes.
+14:00:32.412 P H: Full, M: High, E: Full, W: Full cexkdb-
+14:00:32.507 | [Curing]: CLOT 147
+14:00:32.507 | You clot your wounds 8 times.
+14:00:32.508 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:34.829 | The topical remedy dissolves into your skin with no effect.
+14:00:34.829 | You may apply another salve to yourself.
+14:00:34.830 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:34.968 -aff anorexia
+14:00:34.968 -aff impatience
+14:00:34.969 | [Curing]: APPLY EPIDERMAL TO BODY
+14:00:34.969 | You take out some salve and quickly rub it on your body.
+14:00:34.969 | Food is no longer repulsive to you.
+14:00:34.970 | [Curing]: RIFTEAT PLUMBUM
+14:00:34.970 | You eat a plumbum flake.
+14:00:34.970 | You are patient once again.
+14:00:34.970 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:35.331 +aff impatience
+14:00:35.332 | Mystor points an imperious finger at you.
+14:00:35.332 | You shuffle your feet noisily, suddenly bored.
+14:00:35.332 | The insidious power saps at your physical and mental reserves.
+14:00:35.332 | Health lost: 150 (raw).
+14:00:35.332 | A dull ache builds behind your eyes.
+14:00:35.333 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:35.875 | You may apply another salve to yourself.
+14:00:35.876 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:36.168 > endure
+14:00:36.168 +aff paralysis
+14:00:36.168 +aff haemophilia
+14:00:36.168 | Mystor points an imperious finger at you.
+14:00:36.169 | A prickly stinging overcomes your body, fading away into numbness.
+14:00:36.169 | The insidious power saps at your physical and mental reserves.
+14:00:36.169 | Health lost: 150 (unblockable).
+14:00:36.169 | A dull ache builds behind your eyes.
+14:00:36.169 | As Mystor gestures toward you, lines of sharp pain slash across your skin.
+14:00:36.170 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:36.224 > curing priority defence endure reset
+14:00:36.224 +def endure
+14:00:36.224 | You begin focusing on driving off attempts to paralyse you.
+14:00:36.225 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:36.290 | You have set the 'endure' defence to the 0 priority.
+14:00:36.292 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:36.524 | You may eat another plant or mineral.
+14:00:36.525 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:36.676 | You suddenly perceive the vague outline of an aura of rebounding around Mystor.
+14:00:36.677 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:36.761 > endure stop
+14:00:36.761 -aff paralysis
+14:00:36.762 | [Curing]: RIFTEAT MAGNESIUM
+14:00:36.762 | You eat a magnesium chip.
+14:00:36.762 | Your muscles unlock; you are no longer paralysed.
+14:00:36.763 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:36.819 -def endure
+14:00:36.819 | You cease focusing on driving off attempts to paralyse you.
+14:00:36.820 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:37.688 | Health lost: 80 (raw).
+14:00:37.688 | You bleed 80 health.
+14:00:37.688 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:38.144 | You may eat another plant or mineral.
+14:00:38.146 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:38.316 -aff impatience
+14:00:38.316 | [Curing]: RIFTEAT PLUMBUM
+14:00:38.316 | You eat a plumbum flake.
+14:00:38.318 | You are patient once again.
+14:00:38.319 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:39.972 | You may eat another plant or mineral.
+14:00:39.973 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:40.058 -aff haemophilia
+14:00:40.059 | [Curing]: RIFTEAT FERRUM
+14:00:40.059 | You eat a ferrum flake.
+14:00:40.059 | Your blood regains its ability to clot.
+14:00:40.060 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:41.584 | You may eat another plant or mineral.
+14:00:41.585 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:43.115 | You may utilise the tree tattoo again.
+14:00:43.116 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:43.203 | Health lost: 30 (raw).
+14:00:43.204 | You bleed 30 health.
+14:00:43.205 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:48.712 | Health lost: 20 (raw).
+14:00:48.712 | You bleed 20 health.
+14:00:48.713 P H: Full, M: High, E: Full, W: High cexkdb-
+14:00:54.189 | Health lost: 9 (raw).
+14:00:54.189 | You bleed 9 health.
+14:00:54.190 P H: Full, M: High, E: Full, W: High cexkdb-
+14:01:05.913 | Gnarled roots erupt beneath Dierdre, driving through her at the command of an unbound swamp elemental.
+14:01:05.915 P H: Full, M: High, E: Full, W: High cexkdb-
+14:01:30.861 | Gnarled roots erupt beneath Dierdre, driving through her at the command of an unbound swamp elemental.
+14:01:30.862 P H: Full, M: Full, E: Full, W: High cexkdb-
+# stopped: nothing naming Mystor for 60 s | 102 rows | 66.0 s

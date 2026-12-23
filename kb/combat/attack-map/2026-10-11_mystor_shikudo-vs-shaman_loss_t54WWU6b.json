@@ -1,0 +1,145 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Shaman",
+     "source": "file name (the opponent's class)",
+     "verdict": "DISAGREE-LOW"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 0,
+    "UNKNOWN": 20
+   },
+   "inferred": {
+    "class": "Sentinel",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Drag",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/skirmishing_drag_2129.txt:1",
+      "row": 39
+     },
+     {
+      "ability": "Bear",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/memorium_bear_2870.txt:1",
+      "row": 3732
+     }
+    ],
+    "votes": {
+     "Druid": 0.06,
+     "Infernal": 0.06,
+     "Magi": 0.5,
+     "Monk": 0.06,
+     "Priest": 1.5,
+     "Sentinel": 1.56
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 28,
+   "name": "Agathon",
+   "on_us": 14
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 8,
+  "MEDIUM": 0,
+  "UNKNOWN": 20,
+  "chat": 0,
+  "generic": 45
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-10-11_mystor_shikudo-vs-shaman_loss_t54WWU6b.txt",
+ "logger": "Mystor",
+ "logger_check": null,
+ "main_attacker": "Agathon",
+ "sha1": "4492602a222e6c5bdd1c2352ce1fb9faa2c7731d",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 12,
+   "rows": [
+    1289,
+    1298,
+    1304,
+    1682,
+    1709,
+    1761
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    632,
+    1810,
+    2409
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    31
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    3508
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    3635
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    3691
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    3718
+   ]
+  }
+ ],
+ "lines": [
+  [31, "Agathon", "UNKNOWN", []],
+  [39, "Agathon", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [224, "Agathon", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [627, "Agathon", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [632, "Agathon", "UNKNOWN", []],
+  [1289, "Agathon", "UNKNOWN", []],
+  [1292, "Agathon", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [1298, "Agathon", "UNKNOWN", []],
+  [1304, "Agathon", "UNKNOWN", []],
+  [1682, "Agathon", "UNKNOWN", []],
+  [1709, "Agathon", "UNKNOWN", []],
+  [1761, "Agathon", "UNKNOWN", []],
+  [1810, "Agathon", "UNKNOWN", []],
+  [2409, "Agathon", "UNKNOWN", []],
+  [2521, "Agathon", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [2685, "Agathon", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [3477, "Agathon", "UNKNOWN", []],
+  [3495, "Agathon", "UNKNOWN", []],
+  [3502, "Agathon", "UNKNOWN", []],
+  [3508, "Agathon", "UNKNOWN", []],
+  [3516, "Agathon", "UNKNOWN", []],
+  [3597, "Agathon", "UNKNOWN", []],
+  [3628, "Agathon", "LOW", ["NAME Magi/Breath"]],
+  [3635, "Agathon", "UNKNOWN", []],
+  [3680, "Agathon", "UNKNOWN", []],
+  [3691, "Agathon", "UNKNOWN", []],
+  [3718, "Agathon", "UNKNOWN", []],
+  [3732, "Agathon", "LOW", ["NAME Pariah/Bear", "NAME Druid+Sentinel/Bear", "NAME Monk/Bear"]]
+ ]
+}

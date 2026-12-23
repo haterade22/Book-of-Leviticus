@@ -1,0 +1,177 @@
+{
+ "actors": [
+  {
+   "claims": [
+    {
+     "class": "Magi",
+     "source": "file name (the opponent's class)",
+     "verdict": "AGREE"
+    }
+   ],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 10,
+    "MEDIUM": 13,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "MEDIUM",
+    "decisive": [
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:53",
+      "row": 1839
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:51",
+      "row": 1872
+     },
+     {
+      "ability": "(class signature)",
+      "grade": "MEDIUM",
+      "origin": "src_new/triggers/levi_ataxia/for_levi/leviticus/determine_class/008_Magi_Class_Grab.lua:55",
+      "row": 1947
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.2,
+     "Blademaster": 0.2,
+     "Druid": 0.27,
+     "Magi": 29.27,
+     "Priest": 0.2,
+     "Sylvan": 0.27
+    },
+    "why": "6 distinct CAPTURED patterns, 100% of MEDIUM weight"
+   },
+   "lines": 28,
+   "name": "Lyrin",
+   "on_us": 17
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 3,
+   "name": "North",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 0
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Efreeti",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_efreeti_736.txt:1",
+      "row": 292
+     }
+    ],
+    "votes": {
+     "Magi": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Sprucebruce",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 12,
+  "MEDIUM": 13,
+  "UNKNOWN": 8,
+  "chat": 3,
+  "generic": 75
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-17_tabethys_magi-vs-magi_win_mV9yn4uA.txt",
+ "logger": "Tabethys",
+ "logger_check": null,
+ "main_attacker": "Lyrin",
+ "sha1": "e9723817e4e1b268c1e4821a90900cec715f4e90",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 4,
+   "rows": [
+    1760,
+    2047,
+    2435,
+    2813
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    449,
+    822,
+    950
+   ]
+  },
+  {
+   "count": 1,
+   "rows": [
+    1703
+   ]
+  }
+ ],
+ "lines": [
+  [292, "Sprucebruce", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [323, "Sprucebruce", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [449, "North", "UNKNOWN", []],
+  [822, "North", "UNKNOWN", []],
+  [950, "North", "UNKNOWN", []],
+  [1703, "Lyrin", "UNKNOWN", []],
+  [1760, "Lyrin", "UNKNOWN", []],
+  [1839, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1872, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1893, "Lyrin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [1947, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [1991, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2047, "Lyrin", "UNKNOWN", []],
+  [2122, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2127, "Lyrin", "LOW", ["NAME Shaman/Dizziness", "NAME Shaman/Nausea", "NAME Serpent/Nausea"]],
+  [2167, "Lyrin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2299, "Lyrin", "LOW", ["NAME Sylvan/Deluge", "NAME Bard/Flick", "NAME Magi/Freeze"]],
+  [2378, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2387, "Lyrin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2435, "Lyrin", "UNKNOWN", []],
+  [2438, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2504, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2555, "Lyrin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2564, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2691, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2696, "Lyrin", "LOW", ["NAME Shaman/Dizziness", "NAME Shaman/Nausea", "NAME Serpent/Nausea"]],
+  [2717, "Lyrin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2758, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2813, "Lyrin", "UNKNOWN", []],
+  [2824, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]],
+  [2887, "Lyrin", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning", "NAME Magi/Oscillate"]],
+  [2918, "Lyrin", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2941, "Lyrin", "MEDIUM", ["CAPTURED Magi/(class signature)"]]
+ ]
+}

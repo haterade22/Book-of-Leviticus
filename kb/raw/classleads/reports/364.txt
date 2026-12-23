@@ -1,0 +1,18 @@
+# classlead show 364  (2026-12-17T05:38:25Z)
+Report #364
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved in Principle
+Skill       : Miscellaneous  Ability     : Rare minerals
+-------------------------------------------------------------------------------
+Problem:
+Rare minerals have the ability to significantly tilt the playing field greatly in one direction. Between minerals that give insane amounts of regen, as well as allow for super-speed in any class, there should be limitations to these delicious chunks of death
+-------------------------------------------------------------------------------
+Solution #1:
+Clear rare mineral powers on True Death. This still allows them to be useful (especially for bashing), but also limits their functions so as to allow for viable counterplay in situations like group combat.
+Solution #2:
+halve the time that rare minerals can be active.
+Solution #3:
+-------------------------------------------------------------------------------
+Decision:
+We'll talk about this, but I think a couple of no brainer things is disabling them in oniar and possibly in Mnemosyne invasions
+-------------------------------------------------------------------------------

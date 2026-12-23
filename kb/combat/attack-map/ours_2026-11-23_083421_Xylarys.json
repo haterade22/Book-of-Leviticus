@@ -1,0 +1,782 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 49,
+    "MEDIUM": 0,
+    "UNKNOWN": 22
+   },
+   "inferred": {
+    "class": "Monk",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Crescent",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/shikudo_crescent_2512.txt:1",
+      "row": 171
+     }
+    ],
+    "votes": {
+     "Blademaster": 4.42,
+     "Infernal": 2.07,
+     "Monk": 7.48,
+     "Paladin": 2.07,
+     "Psion": 3.75,
+     "Runewarden": 2.07
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 71,
+   "name": "Makaeyla",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 27,
+    "MEDIUM": 0,
+    "UNKNOWN": 32
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Spin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/crystalism_spin_748.txt:1",
+      "row": 60
+     }
+    ],
+    "votes": {
+     "Jester": 0.5,
+     "Magi": 10.0,
+     "Priest": 2.5,
+     "Shaman": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 59,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 28,
+    "MEDIUM": 0,
+    "UNKNOWN": 31
+   },
+   "inferred": {
+    "class": "Druid|Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 64
+     },
+     {
+      "ability": "Backhand",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaving_backhand_2373.txt:1",
+      "row": 828
+     }
+    ],
+    "votes": {
+     "Druid": 2.87,
+     "Infernal": 0.97,
+     "Magi": 2.87,
+     "Paladin": 0.97,
+     "Runewarden": 0.97,
+     "Sylvan": 2.87
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 59,
+   "name": "Titonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 18,
+    "MEDIUM": 0,
+    "UNKNOWN": 14
+   },
+   "inferred": {
+    "class": "Blademaster",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Chin",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_chin_273.txt:1",
+      "row": 52
+     },
+     {
+      "ability": "Iron",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/alchemy_iron_4.txt:1",
+      "row": 53
+     },
+     {
+      "ability": "Hamstring",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/striking_hamstring_270.txt:1",
+      "row": 170
+     }
+    ],
+    "votes": {
+     "Blademaster": 1.93,
+     "Infernal": 1.05,
+     "Paladin": 1.05,
+     "Runewarden": 1.05,
+     "Serpent": 1.0,
+     "Unnamable": 1.05
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 32,
+   "name": "Belaziel",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 8,
+    "MEDIUM": 0,
+    "UNKNOWN": 20
+   },
+   "inferred": {
+    "class": "Jester",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Surge",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/kaido_surge_899.txt:1",
+      "row": 1531
+     },
+     {
+      "ability": "Backflip",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_backflip_3157.txt:1",
+      "row": 1963
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.5,
+     "Dragon": 0.5,
+     "Jester": 0.58,
+     "Monk": 0.33,
+     "Psion": 0.5,
+     "Sentinel": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 28,
+   "name": "Xylarys",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 13,
+    "MEDIUM": 0,
+    "UNKNOWN": 3
+   },
+   "inferred": {
+    "class": "Infernal|Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Whirl",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_whirl_2096.txt:1",
+      "row": 995
+     }
+    ],
+    "votes": {
+     "Apostate": 0.12,
+     "Infernal": 1.5,
+     "Jester": 0.12,
+     "Paladin": 1.5,
+     "Runewarden": 1.5,
+     "Unnamable": 1.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 16,
+   "name": "Valkyri",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 7,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Furor",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_furor_3094.txt:1",
+      "row": 183
+     },
+     {
+      "ability": "Agony",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/oppression_agony_2844.txt:1",
+      "row": 368
+     },
+     {
+      "ability": "Condemn",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/excision_condemn_3104.txt:1",
+      "row": 2830
+     }
+    ],
+    "votes": {
+     "Bard": 0.25,
+     "Blademaster": 0.28,
+     "Monk": 0.32,
+     "Paladin": 0.5,
+     "Sentinel": 0.45,
+     "Shaman": 0.32
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 13,
+   "name": "Lauryyn",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 10
+   },
+   "inferred": {
+    "class": "Psion",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Vanish",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/psionics_vanish_2722.txt:1",
+      "row": 1597
+     }
+    ],
+    "votes": {
+     "Psion": 1.0
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 12,
+   "name": "Trendric",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 3,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Runewarden",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Observe",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_observe_551.txt:1",
+      "row": 1366
+     },
+     {
+      "ability": "Bisect",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/runelore_bisect_3107.txt:1",
+      "row": 2824
+     }
+    ],
+    "votes": {
+     "Apostate": 0.12,
+     "Druid": 0.12,
+     "Paladin": 0.25,
+     "Priest": 0.12,
+     "Runewarden": 0.75,
+     "Sylvan": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 7,
+   "name": "Ilsevar",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Scratch",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/metamorphosis_scratch_328.txt:1",
+      "row": 693
+     },
+     {
+      "ability": "Backhand",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaving_backhand_2373.txt:1",
+      "row": 2828
+     }
+    ],
+    "votes": {
+     "Druid": 0.38,
+     "Magi": 0.12,
+     "Psion": 0.12,
+     "Sentinel": 0.25,
+     "Sylvan": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 4,
+   "name": "Sjeng",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 157,
+  "MEDIUM": 0,
+  "UNKNOWN": 144,
+  "chat": 0,
+  "generic": 300
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-11-23_083421_Xylarys.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": null,
+ "sha1": "cc8f89600bb457063872616ff3619b47800e2bfc",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 20,
+   "rows": [
+    59,
+    72,
+    87,
+    271,
+    284,
+    302
+   ]
+  },
+  {
+   "count": 12,
+   "rows": [
+    659,
+    697,
+    734,
+    925,
+    1734,
+    1828
+   ]
+  },
+  {
+   "count": 10,
+   "rows": [
+    201,
+    343,
+    559,
+    604,
+    691,
+    826
+   ]
+  },
+  {
+   "count": 10,
+   "rows": [
+    1161,
+    1164,
+    1376,
+    1378,
+    2046,
+    2047
+   ]
+  },
+  {
+   "count": 9,
+   "rows": [
+    65,
+    150,
+    276,
+    345,
+    492,
+    622
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    149,
+    347,
+    621,
+    670,
+    710,
+    1273
+   ]
+  },
+  {
+   "count": 8,
+   "rows": [
+    211,
+    535,
+    1078,
+    1391,
+    1469,
+    1608
+   ]
+  },
+  {
+   "count": 6,
+   "rows": [
+    595,
+    671,
+    686,
+    711,
+    1212,
+    2524
+   ]
+  }
+ ],
+ "lines": [
+  [12, "Xylarys", "UNKNOWN", []],
+  [48, "Xylarys", "UNKNOWN", []],
+  [52, "Belaziel", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [53, "Belaziel", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [59, "Antoninus", "UNKNOWN", []],
+  [60, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [64, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [65, "Titonus", "UNKNOWN", []],
+  [72, "Antoninus", "UNKNOWN", []],
+  [73, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [82, "Belaziel", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [83, "Belaziel", "LOW", ["NAME Serpent/Snake"]],
+  [84, "Makaeyla", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [87, "Antoninus", "UNKNOWN", []],
+  [88, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [123, "Xylarys", "UNKNOWN", []],
+  [129, "Xylarys", "UNKNOWN", []],
+  [149, "Titonus", "UNKNOWN", []],
+  [150, "Titonus", "UNKNOWN", []],
+  [151, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [167, "Belaziel", "UNKNOWN", []],
+  [170, "Belaziel", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [171, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [174, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [183, "Lauryyn", "LOW", ["NAME Druid+Sentinel/Furor", "NAME Infernal+Paladin+Runewarden+Unnamable/Furor"]],
+  [184, "Lauryyn", "UNKNOWN", []],
+  [191, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [192, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [201, "Antoninus", "UNKNOWN", []],
+  [211, "Lauryyn", "UNKNOWN", []],
+  [257, "Belaziel", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [258, "Belaziel", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [262, "Xylarys", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [271, "Antoninus", "UNKNOWN", []],
+  [272, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [275, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [276, "Titonus", "UNKNOWN", []],
+  [280, "Makaeyla", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [284, "Antoninus", "UNKNOWN", []],
+  [286, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [291, "Belaziel", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [292, "Belaziel", "LOW", ["NAME Monk/Dart", "NAME Sentinel/Dart", "NAME Alchemist/Iron"]],
+  [302, "Antoninus", "UNKNOWN", []],
+  [303, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [343, "Antoninus", "UNKNOWN", []],
+  [345, "Titonus", "UNKNOWN", []],
+  [347, "Titonus", "UNKNOWN", []],
+  [355, "Belaziel", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [356, "Belaziel", "LOW", ["NAME Serpent/Snake"]],
+  [368, "Lauryyn", "LOW", ["NAME Infernal/Agony", "NAME Sentinel/Impale", "NAME Blademaster/Impale"]],
+  [396, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [399, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [403, "Antoninus", "UNKNOWN", []],
+  [404, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [407, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [408, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [415, "Antoninus", "UNKNOWN", []],
+  [416, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [422, "Belaziel", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [468, "Makaeyla", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [473, "Belaziel", "UNKNOWN", []],
+  [476, "Belaziel", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [488, "Belaziel", "LOW", ["NAME Blademaster/Chin", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [489, "Belaziel", "LOW", ["NAME Alchemist/Iron", "NAME Blademaster/Neck"]],
+  [491, "Titonus", "UNKNOWN", []],
+  [492, "Titonus", "UNKNOWN", []],
+  [495, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [504, "Lauryyn", "LOW", ["NAME Jester/Fashion", "NAME Shaman/Fashion", "NAME Sentinel/Wrench"]],
+  [535, "Xylarys", "UNKNOWN", []],
+  [559, "Antoninus", "UNKNOWN", []],
+  [594, "Titonus", "UNKNOWN", []],
+  [595, "Titonus", "UNKNOWN", []],
+  [597, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [604, "Antoninus", "UNKNOWN", []],
+  [606, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [607, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [611, "Antoninus", "UNKNOWN", []],
+  [612, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [621, "Titonus", "UNKNOWN", []],
+  [622, "Titonus", "UNKNOWN", []],
+  [628, "Antoninus", "UNKNOWN", []],
+  [629, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [658, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [659, "Makaeyla", "UNKNOWN", []],
+  [662, "Antoninus", "UNKNOWN", []],
+  [663, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [670, "Titonus", "UNKNOWN", []],
+  [671, "Titonus", "UNKNOWN", []],
+  [677, "Makaeyla", "UNKNOWN", []],
+  [685, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [686, "Titonus", "UNKNOWN", []],
+  [691, "Antoninus", "UNKNOWN", []],
+  [693, "Sjeng", "LOW", ["NAME Druid+Sentinel/Scratch"]],
+  [696, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [697, "Makaeyla", "UNKNOWN", []],
+  [706, "Antoninus", "UNKNOWN", []],
+  [707, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [710, "Titonus", "UNKNOWN", []],
+  [711, "Titonus", "UNKNOWN", []],
+  [733, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [734, "Makaeyla", "UNKNOWN", []],
+  [738, "Antoninus", "UNKNOWN", []],
+  [739, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [776, "Antoninus", "UNKNOWN", []],
+  [779, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [783, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [785, "Sjeng", "UNKNOWN", []],
+  [786, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [788, "Makaeyla", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [826, "Antoninus", "UNKNOWN", []],
+  [828, "Titonus", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [834, "Titonus", "UNKNOWN", []],
+  [862, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [865, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [869, "Antoninus", "UNKNOWN", []],
+  [870, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [908, "Antoninus", "UNKNOWN", []],
+  [909, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [919, "Antoninus", "UNKNOWN", []],
+  [920, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [924, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [925, "Makaeyla", "UNKNOWN", []],
+  [938, "Valkyri", "UNKNOWN", []],
+  [942, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [977, "Ilsevar", "UNKNOWN", []],
+  [982, "Makaeyla", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [984, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [985, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [989, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [995, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [998, "Sjeng", "UNKNOWN", []],
+  [999, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1032, "Antoninus", "LOW", ["NAME Jester/Fashion", "NAME Shaman/Fashion"]],
+  [1053, "Antoninus", "UNKNOWN", []],
+  [1078, "Lauryyn", "UNKNOWN", []],
+  [1092, "Lauryyn", "UNKNOWN", []],
+  [1095, "Titonus", "UNKNOWN", []],
+  [1096, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1099, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1107, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [1110, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1113, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [1119, "Belaziel", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1122, "Belaziel", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1159, "Ilsevar", "UNKNOWN", []],
+  [1161, "Ilsevar", "UNKNOWN", []],
+  [1164, "Valkyri", "UNKNOWN", []],
+  [1166, "Makaeyla", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [1173, "Lauryyn", "LOW", ["NAME Shaman/Blind", "NAME Apostate/Blind", "NAME Monk/Blind"]],
+  [1174, "Lauryyn", "LOW", ["NAME Druid+Sentinel/Furor", "NAME Infernal+Paladin+Runewarden+Unnamable/Furor"]],
+  [1175, "Lauryyn", "UNKNOWN", []],
+  [1180, "Belaziel", "UNKNOWN", []],
+  [1209, "Lauryyn", "UNKNOWN", []],
+  [1211, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1212, "Titonus", "UNKNOWN", []],
+  [1213, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1221, "Antoninus", "LOW", ["NAME Jester/Fashion", "NAME Shaman/Fashion"]],
+  [1267, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [1270, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1273, "Titonus", "UNKNOWN", []],
+  [1274, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1327, "Antoninus", "UNKNOWN", []],
+  [1340, "Titonus", "UNKNOWN", []],
+  [1353, "Ilsevar", "UNKNOWN", []],
+  [1366, "Ilsevar", "LOW", ["NAME Runewarden/Observe", "NAME Paladin/Observe"]],
+  [1374, "Belaziel", "UNKNOWN", []],
+  [1376, "Belaziel", "UNKNOWN", []],
+  [1378, "Makaeyla", "UNKNOWN", []],
+  [1391, "Xylarys", "UNKNOWN", []],
+  [1469, "Trendric", "UNKNOWN", []],
+  [1485, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [1488, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1531, "Xylarys", "LOW", ["NAME Monk/Surge", "NAME Jester+Occultist/Tower"]],
+  [1539, "Valkyri", "UNKNOWN", []],
+  [1542, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [1575, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [1578, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1587, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1589, "Trendric", "UNKNOWN", []],
+  [1590, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1592, "Trendric", "UNKNOWN", []],
+  [1597, "Trendric", "LOW", ["NAME Psion/Vanish"]],
+  [1608, "Xylarys", "UNKNOWN", []],
+  [1620, "Antoninus", "UNKNOWN", []],
+  [1659, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [1662, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1697, "Xylarys", "LOW", ["NAME Sentinel/Drag", "NAME Priest/Shine"]],
+  [1733, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1734, "Makaeyla", "UNKNOWN", []],
+  [1790, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [1793, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [1806, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1808, "Xylarys", "UNKNOWN", []],
+  [1809, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1818, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [1827, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [1828, "Makaeyla", "UNKNOWN", []],
+  [1875, "Xylarys", "UNKNOWN", []],
+  [1899, "Makaeyla", "UNKNOWN", []],
+  [1907, "Antoninus", "UNKNOWN", []],
+  [1911, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1914, "Xylarys", "UNKNOWN", []],
+  [1915, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1958, "Xylarys", "UNKNOWN", []],
+  [1961, "Xylarys", "UNKNOWN", []],
+  [1963, "Xylarys", "LOW", ["NAME Bard/Backflip", "NAME Jester/Backflip"]],
+  [1968, "Xylarys", "UNKNOWN", []],
+  [1976, "Xylarys", "UNKNOWN", []],
+  [1979, "Xylarys", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [1987, "Xylarys", "UNKNOWN", []],
+  [1990, "Xylarys", "UNKNOWN", []],
+  [1999, "Xylarys", "UNKNOWN", []],
+  [2002, "Xylarys", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [2004, "Xylarys", "UNKNOWN", []],
+  [2008, "Xylarys", "UNKNOWN", []],
+  [2021, "Xylarys", "UNKNOWN", []],
+  [2046, "Belaziel", "UNKNOWN", []],
+  [2047, "Makaeyla", "UNKNOWN", []],
+  [2055, "Belaziel", "UNKNOWN", []],
+  [2056, "Makaeyla", "UNKNOWN", []],
+  [2066, "Belaziel", "UNKNOWN", []],
+  [2067, "Makaeyla", "UNKNOWN", []],
+  [2121, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [2124, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [2140, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2141, "Makaeyla", "UNKNOWN", []],
+  [2164, "Makaeyla", "UNKNOWN", []],
+  [2172, "Trendric", "UNKNOWN", []],
+  [2177, "Xylarys", "LOW", ["NAME Monk/Surge", "NAME Jester+Occultist/Tower"]],
+  [2178, "Xylarys", "LOW", ["NAME Psion/Vanish"]],
+  [2183, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2184, "Makaeyla", "UNKNOWN", []],
+  [2219, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2220, "Makaeyla", "UNKNOWN", []],
+  [2252, "Makaeyla", "UNKNOWN", []],
+  [2269, "Belaziel", "UNKNOWN", []],
+  [2281, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2283, "Titonus", "UNKNOWN", []],
+  [2284, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2297, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2300, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [2321, "Trendric", "UNKNOWN", []],
+  [2327, "Titonus", "UNKNOWN", []],
+  [2330, "Titonus", "UNKNOWN", []],
+  [2340, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [2348, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [2351, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [2372, "Titonus", "UNKNOWN", []],
+  [2374, "Titonus", "UNKNOWN", []],
+  [2380, "Trendric", "UNKNOWN", []],
+  [2391, "Trendric", "UNKNOWN", []],
+  [2430, "Antoninus", "UNKNOWN", []],
+  [2433, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [2436, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [2446, "Titonus", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [2447, "Titonus", "UNKNOWN", []],
+  [2454, "Titonus", "LOW", ["NAME Shaman/Clumsy", "NAME Apostate/Clumsy", "NAME Runewarden/Defend"]],
+  [2455, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2461, "Antoninus", "UNKNOWN", []],
+  [2462, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2496, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2498, "Trendric", "UNKNOWN", []],
+  [2499, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2505, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2507, "Makaeyla", "UNKNOWN", []],
+  [2514, "Antoninus", "UNKNOWN", []],
+  [2515, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2523, "Titonus", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [2524, "Titonus", "UNKNOWN", []],
+  [2530, "Antoninus", "UNKNOWN", []],
+  [2531, "Antoninus", "LOW", ["NAME Magi/Spin"]],
+  [2571, "Trendric", "UNKNOWN", []],
+  [2577, "Antoninus", "UNKNOWN", []],
+  [2579, "Makaeyla", "LOW", ["NAME Sentinel/Impale", "NAME Blademaster/Impale", "NAME Infernal+Paladin+Runewarden+Unnamable/Impale"]],
+  [2582, "Titonus", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2583, "Titonus", "UNKNOWN", []],
+  [2587, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2590, "Trendric", "UNKNOWN", []],
+  [2591, "Valkyri", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2602, "Trendric", "LOW", ["NAME Psion/Vanish"]],
+  [2669, "Makaeyla", "LOW", ["NAME Monk/Crescent"]],
+  [2672, "Makaeyla", "LOW", ["NAME Blademaster/Hamstring", "NAME Psion/Hamstring"]],
+  [2690, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2691, "Makaeyla", "UNKNOWN", []],
+  [2711, "Makaeyla", "UNKNOWN", []],
+  [2715, "Belaziel", "UNKNOWN", []],
+  [2726, "Belaziel", "UNKNOWN", []],
+  [2728, "Makaeyla", "LOW", ["NAME Monk/Crescent", "NAME Infernal+Paladin+Runewarden+Unnamable/Drive"]],
+  [2729, "Makaeyla", "UNKNOWN", []],
+  [2751, "Makaeyla", "UNKNOWN", []],
+  [2755, "Belaziel", "UNKNOWN", []],
+  [2762, "Belaziel", "UNKNOWN", []],
+  [2790, "Belaziel", "LOW", ["NAME Runewarden/Deliver", "NAME Unnamable/Deliver", "NAME Infernal/Deliver"]],
+  [2824, "Ilsevar", "LOW", ["NAME Runewarden/Bisect"]],
+  [2825, "Ilsevar", "LOW", ["NAME Druid+Sylvan/Energy", "NAME Apostate/Sear", "NAME Priest/Sear"]],
+  [2828, "Sjeng", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2829, "Valkyri", "LOW", ["NAME Pariah/Leech", "NAME Apostate/Leech", "NAME Jester/Leech"]],
+  [2830, "Lauryyn", "LOW", ["NAME Paladin/Condemn", "NAME Bard/Condemned"]],
+  [2831, "Lauryyn", "LOW", ["NAME Monk/Batter", "NAME Blademaster/Neck", "NAME Jester/Throttle"]],
+  [2846, "Belaziel", "UNKNOWN", []],
+  [2909, "Titonus", "UNKNOWN", []]
+ ]
+}

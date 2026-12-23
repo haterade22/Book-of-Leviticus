@@ -1,0 +1,14 @@
+8.9 Head of Newcomers
+
+       PREV | Customisable House                                | NEXT
+        8.8 | Positions                         House Newcomers | 8.10
+
+The Leader of each House appoints a Head of Newcomers to induct, aide,
+educate, and interview new House members. The Head of Newcomers, for most
+Houses, is both teacher and disciplinarian. He or she may appoint any number
+of trusted Aides to assist in his or her duties.
+
+The Head of Newcomers will earn 100 renown per hour while logged in, up to 400
+renown per day or until they hit renown cap (see HELP RENOWN.)
+
+See also: HELP 8

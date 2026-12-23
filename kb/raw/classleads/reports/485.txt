@@ -1,0 +1,19 @@
+# classlead show 485  (2026-12-17T05:39:45Z)
+Report #485
+-------------------------------------------------------------------------------
+Submitted by: Anonymous      Status      : Approved                 Priority : 1
+Skill       : Telepathy      Ability     : Sapience
+-------------------------------------------------------------------------------
+Problem:
+Sapience in it's current form is a completely unstoppable and silent area-wide espionage tool. I don't think there's really a beneficial reason for this skill to exist as it currently does. The anake's hood artifact costs 400cr and was designed to prevent eavesdropping, but monks actually bypass it entirely via sapience and mindcloak/synaptic_lock artifact. It has some limited pvp use cases where one team can spy on another team's communications, but beyond that it's most known as a tool where individuals essentially stalk other players. I believe there should at the very least be some kind of actual counter-play that doesn't involve changing your class to Psion or having another monk break the lock. The biggest issue perhaps is that it's typically completely silent and not even a psion can identify the perpetrator if they hold a synaptic_lock artifact which leaves any issues, grievances, or attempts to handle this in-character completely null and void as the person remains completely anonymous. It can be argued that you shouldn't expect privacy in achaea, but I believe that actually should only really apply to administration. Not every player needs to be capable of picking up an artifact and becoming judge, jury, and executioner by invasively infiltrating the comms and actions of random players while retaining their own anonymity and walking away completely free of consequence.
+-------------------------------------------------------------------------------
+Solution #1:
+Anake's hood blocks sapience. This is the most obvious solution, but also carries a cost as you now need an artifact to handle this, but it offers counter-play to an otherwise uncounterable offensive action.
+Solution #2:
+Sapience doesn't benefit from synaptic_lock or mindcloak and reveals to the player that they are being watched by another player. This doesn't block it, but it at least offers counter-play in the form of becoming aware that this is taking place.
+Solution #3:
+We delete Sapience. Is this actually even conducive to a fun or engaging experience?
+-------------------------------------------------------------------------------
+Decision:
+Solution 2, Synaptic lock no longer functions if the lock breaks while sapience is active (yes, we'll discuss refunds if appropriate)
+-------------------------------------------------------------------------------

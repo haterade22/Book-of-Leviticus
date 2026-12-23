@@ -1,0 +1,19 @@
+5.24 GOLDCAP
+
+       PREV | Personalisation (Custom                           | NEXT
+       5.23 | Forms)                        SPECIFICS OF ACHAEA | 6
+
+Certain gold generating activities in Achaea are "capped".
+
+On a per person, per Achaean month basis, gold earned from certain activities starts to throttle down once 350,000 gold is earned, until it reaches maximum effect at 450,000 gold earned amount.
+
+The throttling effect and gold earned count resets at the start of the next Achaean month after they have been achieved.
+
+The affected activities are:
+   - Hunting denizens (gold drops on kill.)
+   - Fishing catch turnins (deep sea, lake and river, and Ausafoss.)
+   - Seamonster trophy turnins (the Sorceress' trophy is unaffected.)
+   - Deepsea diving (chest contents.)
+   - Voyage completions.
+
+You can utilise GOLDCAP to view your current progress toward the cap!
