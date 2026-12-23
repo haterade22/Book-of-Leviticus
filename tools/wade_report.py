@@ -368,6 +368,11 @@ def focus_line(boon, c):
 
 
 def boon_line(boon, row):
+    if boon == "Shattered Glass":
+        text = "%s: %.2f shields a ripple held" % (boon, row["rate"])
+        if row.get("wasted_ripples"):
+            text += ", %.2f denizen attacks wasted on them" % (row["wasted"] / row["wasted_ripples"])
+        return text
     text = "%s: %.2f a ripple held" % (boon, row["rate"])
     if row["kind"] == "kill":
         text += " (%.2f kills a ripple)" % row["kills_per_ripple"]

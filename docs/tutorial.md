@@ -380,7 +380,7 @@ A retreat indoors is a LEAP (the Survival skill, or chitin greaves), and outdoor
 4. `mnem swarm fly off` - only when you cannot `fly`
 5. `defup hunt` - your hunting defences
 6. `mnem map on` - the little map of the ripple; drag it where you want it
-7. `mnem stones` - wade stones (MEMSHOP): `mnem stones on` lets WADE SKIP go out by itself: Lessers (Death's Demise) on ripple 1, Classes, Legend on ripple 11
+7. `mnem stones` - wade stones (MEMSHOP): `mnem stones on` lets WADE SKIP go out by itself: Lessers (Death's Demise) on ripple 1, Classes, Legend on ripple 11, Defence up to ripple 19
 
 You are ready for the next lesson when:
 

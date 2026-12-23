@@ -59,6 +59,37 @@ describe("boons that stop damage (v4.7.838)", function()
     end
   end)
 
+  -- v4.7.840, the maintainer: "the purpose of this boon is how many times a MOB had to waste an attack razing our shield!"
+  it("Shattered Glass: the attacks wasted on its shield, never the kills", function()
+    data()
+    ataxiaWades.offence = function() return { kills = 14.12, n = 275 } end
+    ataxiaWades.procCounted = function() return true end
+    ataxiaWades.procLine = function() return "Shattered Glass: 13.05 a ripple held (15.74 kills a ripple)" end
+    local r = score("Shattered Glass")
+    expect(r.primary[1]).toBe("denizens waste 2.2 attacks a ripple on its shield = 5.1% of the hits we take (13 of 68 shields)")
+    expect(part(r, "hits denied")).toBe(46)                       -- 14.12 x 0.83 x 13/68 = 2.24 of 44.2 hits, x 3 x 3
+    ins.off = { Serpent = {} }                                    -- the rows that the screen prints
+    local shown = table.concat(M.offenceRows(r, M._advisorContext(), "Serpent"), "\n")
+    expect(shown:find("denizens waste 2.2 attacks a ripple", 1, true) ~= nil).toBeTrue()
+    expect(shown:find("kills a ripple", 1, true)).toBeNil()
+    ins.boon_usage.Serpent.glass = { shields = 32, wasted = 17 }  -- what the wades count from now on joins the 68
+    expect(part(score("Shattered Glass"), "hits denied")).toBe(72)
+    ins.boon_usage.Serpent.glass, ins.boon_usage.Serpent.denial.kills = nil, 28.24 -- the kills of the same ripples go first
+    expect(part(score("Shattered Glass"), "hits denied")).toBe(91)
+    ins.boon_usage.Serpent.denial.kills = nil
+    r = score("Shattered Glass", nil, nil, { "Reckless Rage" })
+    expect(part(r, "hits denied")).toBeNil()
+    expect(r.primary[1]).toBe("Reckless Rage is held: its shield does nothing")
+    expect(part(r, "rarity credit removed") < 0).toBeTrue()
+    r = score("(ECHO) Shattered Glass", nil, nil, { "Shattered Glass" })
+    expect(part(r, "hits denied")).toBeNil()
+    expect(table.concat(r.primary, " "):find("this echo adds", 1, true)).toBeNil()
+    ataxiaWades.offence = function() return nil, 0 end
+    r = score("Shattered Glass")
+    expect(part(r, "rarity credit removed")).toBeNil()            -- no data is no reason to rank it lower
+    expect(part(r, "hits denied")).toBeNil()
+    expect(r.primary[1]:find("not known yet", 1, true) ~= nil).toBeTrue()
+  end)
   it("Forgeweaver: the cut of our depth on the scale of resistance to all damage, the magic loss charged once", function()
     data()
     local r = score("Forgeweaver")

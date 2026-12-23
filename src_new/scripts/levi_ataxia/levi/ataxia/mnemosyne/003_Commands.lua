@@ -134,7 +134,7 @@ function M.help()
     { "mnem advise", "Score the last boon offer against what you hold (defence first) and recommend one" },
     { "mnem capepick [on|off|at <s>|reset <s>|forget]", "Death cape: claim the RECOMMEND <s> s (60) before the stack's reset (180 s told, or measured); bare = status" },
     { "mnem autopick [on|off]", "Claim the advisor's RECOMMEND on each boon screen by itself, and sanctify the first shrine; waits (one line) on a block, a harm, a tie, no description, the cape's pick or a fight (OFF by default); bare = status" },
-    { "mnem stones [on|off|check]", "Wade stones: WADE SKIP by itself (Lessers on the screen of ripple 1, Classes on the next ones, Legend on ripple 11); bare = stock, uses and the next one" },
+    { "mnem stones [on|off|check]", "Wade stones: WADE SKIP by itself (Lessers on the screen of ripple 1, Classes on the next ones, Legend on ripple 11, Defence on the others up to ripple 19); bare = stock, uses and the next one" },
     { "mnem use [on|off]", "The boons that you hold: which ones the package uses by itself, and which ones it cannot; off stops the commands of mnemosyne/024 (RESTORE, CURSEWARD)" },
     { "mnem use homebound on|sketch|off", "Homebound: lay the raido on the descent, RIDE HOME at the panic floor (on by default)" },
     { "mnem use seclusion on|sketch|off", "Seclusion: activate the hermit on the descent, fling it at the panic floor (on by default)" },

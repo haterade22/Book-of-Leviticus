@@ -604,6 +604,8 @@
     {"id": 871, "why": "person: an ascension wade past ripple 25 with autopick on; the rows are read from the decision log and the raw record"},
     {"id": 872, "why": "person: the import in Mudlet, then a boon screen in a profile without its own analysis"},
     {"id": 873, "why": "person: a wade that holds Cataclysm; the look of the line, and the times from the raw record"},
+    {"id": 879, "why": "person: a wade in which Shattered Glass is held; the count is read from the wade's ripple rows"},
+    {"id": 878, "why": "person: a wade that starts with Defence stones held; the casts are read from the decision log"},
     {"id": 877, "why": "person: a wade as Serpent with Searing Light; the casts for each room are counted in the raw record"},
     {"id": 876, "why": "person: a boon screen that offers Forgeweaver to a class without full plate"},
     {"id": 875, "why": "person: a climb that holds Self-Preservation and is offered Careless Whisperer; the screen and the answer to the claim"}

@@ -1,0 +1,19 @@
+Source: our raw wade records of 2026-12-21 to 2026-12-23 (client lines, verbatim; times are local).
+
+[boon screen, 2026-12-23]
+Shattered Glass:              Defeating a denizen surrounds you in a magical shield for three seconds.
+
+[the shield comes, with the kill]
+A magical shield springs up around you in the wake of your triumph.
+
+[a denizen razes it: 21 lines in the records, 10 of them on this boon's shield]
+A massive, translucent hammer rises out of a dwarf initiate's tattoo and smashes your magical shield.
+A massive, translucent hammer rises out of a fairy Knight of Sidhe's tattoo and smashes your magical shield.
+A massive, translucent hammer rises out of Chief Inspector Wavel El-Mellon Cloussoi the Third's tattoo and smashes your magical shield.
+
+[a blow struck in vain: the shield stays]
+A pit demon hurls itself against your shield in a futile attempt to harm you.
+
+[our own attack, and our own step, drop it]
+Your action causes the nearly invisible magical shield around you to fade away.
+Your movement causes your magical shield to dissipate.

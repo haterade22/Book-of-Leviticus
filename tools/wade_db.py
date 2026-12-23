@@ -55,7 +55,7 @@ import urllib.request
 
 import decision_import as di
 from decision_import import mask
-from wade_stats import LINE_COUNTED
+from wade_stats import GLASS_WASTED, LINE_COUNTED
 
 # The line before a hit that nobody claims, when it is our own text: the prompt, an echo ("(MNEM): ", "[RIFT]: ", "(((( EQUILIBRIUM", "- ( def")
 # or the time of our last action. It names no cause.
@@ -636,7 +636,7 @@ def apply_row(w, r):
         out = r.get("out") if isinstance(r.get("out"), dict) else {}
         procs = out.get("procs") if isinstance(out.get("procs"), dict) else {}
         missing = rip.setdefault("boon_lines_missing", set())
-        missing.update(set(LINE_COUNTED) - procs.keys())
+        missing.update((set(LINE_COUNTED) | {GLASS_WASTED}) - procs.keys())
         if isinstance(r.get("out"), dict):
             add_out(w, n, r["out"])
         if n in w["out"]:

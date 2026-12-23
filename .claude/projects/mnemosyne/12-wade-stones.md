@@ -17,7 +17,8 @@ its answer). First match:
 3. Lessers, once a run: unless Gravedigger is held, and from ripple 15 on only with Death's Demise held (for its echo; v4.7.784).
 4. Legend, once a run, from `U >= 10` (so the screen of ripple 11).
 5. Classes, `St.classUses(class)` a run: 3 for Runewarden, Blademaster, Monk, Serpent, Bard, Magi, Dragon; 1 for any
-   other class (`St.CLASS_USES`).
+   other class (`St.CLASS_USES`). Not when the class's goal boon is held (`St.CLASS_GOAL`: Toxicologist for a Serpent; v4.7.840).
+6. Defence, on any other non-boss screen up to `St.DEFENCE_TO` (19; v4.7.840). Offence and Utility never.
 
 Classes go on the NEXT non-boss screens (ripples 2-4) on purpose: measured 2026-12-14 (v4.7.672), no later ripple band gains
 enough to make up for the shorter hold. The full table and the reasons: `kb/mechanics/wade-stones.md`, "When to throw the
@@ -30,7 +31,7 @@ Classes stones". Pooled, 202 wades:
 | 11-20 | 1,327 | 4.4% | 7.0% | 42 vs 47 | 59 vs 57 = +2 (-4.1 .. +5.6) | 48% vs 29% | 87% | 15.1 | +27 |
 | 21+ | 1,676 | 3.8% | 6.4% | 40 vs 49 | 57 vs 55 = +1 (-3.3 .. +4.3) | 41% vs 26% | 62% | 7.8 | +9 |
 
-A kind that is due and not held is "short": one echo a run, `MEMSHOP BUY <n>` and its price, and nothing is bought.
+A kind that is due and not held is "short": one echo a run, `MEMSHOP BUY <n>`, its price and how many a wade uses (`St.perWade`), and nothing is bought.
 
 ## The send moment
 
@@ -71,6 +72,5 @@ tried at most `St.FAIL_MAX` (2) times a run; the stock is read again before the 
 
 ## Not known yet (live checks in `docs/live-checks.md`)
 
-The refusal lines (a screen open, a limit, Legend before ripple 10, a second pending); the WADE STATUS row of a pending
-tailoring; the pool words of the cast line for Lessers and Classes; whether WADE SKIP works before the wade (then the
+The refusal lines (a screen open, a limit, Legend before ripple 10, a second pending); whether WADE SKIP works before the wade (then the
 starter screen could be tailored too).

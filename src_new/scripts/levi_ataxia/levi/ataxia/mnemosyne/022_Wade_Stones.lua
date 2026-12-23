@@ -32,8 +32,10 @@ packageName: ''
                    screen, so it tailors the screen of ripple 11. Earlier is held longer; nothing is learned
                    by waiting, because the stone tailors a screen that we cannot see yet.
       * Classes  - the next non-boss screens, up to St.classUses(class) a run (3; 1 for a thin or unmeasured
-                   class pool).
-      * Offence, Defence, Utility - never: we hold none, and buying is the maintainer's decision.
+                   class pool). A class whose stones look for ONE boon (St.CLASS_GOAL) stops when that boon is held.
+      * Defence  - each other non-boss screen up to St.DEFENCE_TO (v4.7.840, the maintainer, 2026-12-23: "Do analysis on if there are
+                   stones we should be throwing and when to maximize our wades"), while we hold some.
+      * Offence, Utility - never: Offence is worth less than a normal screen at every depth, Utility on the first screens; later it gains little.
     The SEND MOMENT: after the last claim of a screen (St.SETTLE s, so "Claim another boon." has come), before
     GO!. Never while a screen is open, never in a wave (GO! to the next screen), never in a paused climb,
     never when the next ripple is a boss floor (we wait one screen instead of relying on the carry-over),
@@ -60,6 +62,9 @@ local St = ataxiaStones
 
 St.LIMIT = { Classes = 3, Legend = 1, Lessers = 1 }          -- per run, HELP 14.12
 St.LEGEND_FROM = 10                                          -- "Legend - once, only in ripples 10+"
+St.DEFENCE_TO = 19                                           -- past it 24 more stones gained 1% at most (kb/mechanics/wade-stones.md, 2026-12-23)
+-- What a class's Classes stones are for, when it is one boon. Toxicologist: +71% damage (OURS, 2026-12-23).
+St.CLASS_GOAL = { serpent = "Toxicologist" }
 St.SHOP = {                                                   -- MEMSHOP LIST, 2026-12-14: { item, threads }
   Offence = { 97, 30 }, Defence = { 98, 30 }, Utility = { 99, 30 },
   Classes = { 100, 50 }, Legend = { 101, 100 }, Lessers = { 102, 75 },
@@ -101,7 +106,7 @@ function St.tellOnce()
   if ataxia_saveSettings then pcall(ataxia_saveSettings, false) end
   local M = MN()
   local msg = "<gold>stones:<reset> wade stones (MEMSHOP) can be skipped by themselves: Lessers for Death's Demise on "
-    .. "ripple 1, Classes, Legend on ripple 11. It is off; <white>mnem stones on<reset> switches it on."
+    .. "ripple 1, Classes, Legend on ripple 11, Defence up to ripple 19. It is off; <white>mnem stones on<reset> switches it on."
   if M and M.echo then M.echo(msg) elseif ataxiaEcho then ataxiaEcho(msg) end
   return true
 end
@@ -247,7 +252,10 @@ function St.plan(c)
   end
   -- Classes: the next screens, as many as the class pool is worth.
   local lim = St.classUses(c.class)
-  if used("Classes") < lim and not tried("Classes") then
+  local goal = St.CLASS_GOAL[type(c.class) == "string" and c.class:lower() or ""]
+  if goal and held[goal] then
+    skips[#skips + 1] = { "Classes", goal .. " is held: that is what they are for" }
+  elseif used("Classes") < lim and not tried("Classes") then
     if (stock.Classes or 0) > 0 then
       return "Classes", "class boons on the screen of ripple " .. U .. " (" .. (used("Classes") + 1) .. " of "
         .. lim .. " for " .. tostring(c.class or "this class") .. ")", short, skips
@@ -255,7 +263,26 @@ function St.plan(c)
       short[#short + 1] = "Classes"
     end
   end
+  -- Defence: the other screens while a boon is still held for long.
+  if U > St.DEFENCE_TO then
+    skips[#skips + 1] = { "Defence", "ripple " .. U .. ": worth it only up to ripple " .. St.DEFENCE_TO }
+  elseif not tried("Defence") then
+    if (stock.Defence or 0) > 0 then
+      return "Defence", "defensive boons on the screen of ripple " .. U .. " (worth it up to ripple " .. St.DEFENCE_TO .. ")", short, skips
+    end
+    short[#short + 1] = "Defence"
+  end
   return nil, "no stone is due", short, skips
+end
+
+-- About how many stones of a kind a wade from ripple 1 uses, for the shopping line. Defence: the non-boss screens up to
+-- St.DEFENCE_TO that Lessers, Legend and Classes leave free (more when one of those is not thrown: 16 at most).
+function St.perWade(kind, class)
+  if kind == "Classes" then return St.classUses(class) end
+  if kind ~= "Defence" then return St.LIMIT[kind] or 0 end
+  local n = 0
+  for r = 1, St.DEFENCE_TO do if r % 5 ~= 0 then n = n + 1 end end
+  return n - St.LIMIT.Lessers - St.LIMIT.Legend - St.classUses(class)
 end
 
 local function stockCounts()
@@ -494,7 +521,7 @@ function St.consider(why)
       r.warned[k] = true
       local shop = St.SHOP[k]
       say("<yellow>no wade stone of " .. k .. " is held<reset>: buy one with <white>MEMSHOP BUY " .. shop[1]
-        .. "<reset> (" .. shop[2] .. " threads) -- nothing is bought for you.")
+        .. "<reset> (" .. shop[2] .. " threads; a wade uses about " .. St.perWade(k, c.class) .. ") -- nothing is bought for you.")
       save()
     end
   end
@@ -616,13 +643,14 @@ function St.status()
   for _, k in ipairs({ "Lessers", "Legend", "Classes", "Offence", "Defence", "Utility" }) do
     local used = r and tonumber(r.uses[k]) or 0
     cecho(string.format("\n  <white>%-8s<reset> held %d  used this run %d%s", k, St.count(k), used,
-      limits[k] and (" of " .. limits[k]) or "  (never used: buying is your call)"))
+      limits[k] and (" of " .. limits[k]) or (k == "Defence" and ("  (up to ripple " .. St.DEFENCE_TO .. ")"))
+        or "  (never used: a normal screen is as good or better)"))
   end
   if r and r.pending then cecho("\n  pending: <gold>" .. tostring(r.pending.kind) .. "<reset> (the next non-boss screen)") end
   local kind, why = St.plan(ctxNow())
   cecho("\n  next: " .. (kind and ("<gold>" .. kind .. "<reset> -- " .. why) or ("none now -- " .. tostring(why))))
   cecho("\n  rule: Lessers after the first claim (screen of ripple 1); Classes on the next non-boss screens; "
-    .. "Legend on the screen of ripple 11 (the first non-boss one from ripple 10).")
+    .. "Legend on the screen of ripple 11 (the first non-boss one from ripple 10); Defence on the others up to ripple " .. St.DEFENCE_TO .. ".")
 end
 
 function St.command(arg)

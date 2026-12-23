@@ -265,6 +265,31 @@ describe("the plan (St.plan)", function()
     expect((St.plan(ctx({ U = 11, uses = { Lessers = 1, Legend = 1, Classes = 3 } })))).toBeNil()
     expect((St.plan(ctx({ U = 1, uses = { Lessers = 1 } })))).toBe("Classes")
   end)
+  -- v4.7.840: kb/mechanics/wade-stones.md, "Which stones, and until when".
+  it("Defence on the other screens up to ripple 19, after the stones with a limit", function()
+    local all = { Lessers = 1, Legend = 1, Classes = 3 }
+    local stock = { Lessers = 1, Legend = 1, Classes = 4, Defence = 9, Offence = 5, Utility = 5 }
+    local got = {}
+    for u = 1, 22 do got[u] = St.plan(ctx({ U = u, uses = all, stock = stock })) or "-" end
+    expect(table.concat(got, " ")).toBe("Defence Defence Defence Defence - Defence Defence Defence Defence - "
+      .. "Defence Defence Defence Defence - Defence Defence Defence Defence - - -")
+    expect((St.plan(ctx({ U = 2, uses = { Lessers = 1 }, stock = stock })))).toBe("Classes")
+    expect((St.plan(ctx({ U = 11, uses = { Lessers = 1, Classes = 3 }, stock = stock })))).toBe("Legend")
+    local kind, _, short = St.plan(ctx({ U = 6, uses = all }))          -- none held: said, never bought
+    expect(kind).toBeNil()
+    expect(short[1]).toBe("Defence")
+    expect(St.perWade("Defence", "serpent")).toBe(11)
+    expect(St.perWade("Defence", "apostate")).toBe(13)
+    expect(St.perWade("Classes", "serpent")).toBe(3)
+  end)
+  it("a Serpent's Classes stones stop when Toxicologist is held; another class's do not", function()
+    local u, stock = { Lessers = 1, Classes = 1 }, { Classes = 3, Defence = 2 }
+    local kind, _, _, skips = St.plan(ctx({ U = 3, uses = u, stock = stock, held = { Toxicologist = true } }))
+    expect(kind).toBe("Defence")
+    expect(skips[#skips][2]:find("Toxicologist is held", 1, true) ~= nil).toBeTrue()
+    expect((St.plan(ctx({ U = 3, uses = u, stock = stock })))).toBe("Classes")
+    expect((St.plan(ctx({ U = 3, uses = u, stock = stock, class = "runewarden", held = { Toxicologist = true } })))).toBe("Classes")
+  end)
   it("a kind with no stone is short, not bought", function()
     local kind, _, short = St.plan(ctx({ U = 1, stock = { Classes = 2 } }))
     expect(kind).toBe("Classes")
@@ -616,6 +641,7 @@ describe("never a buy", function()
     fire("stockTimer")
     local said = table.concat(mock.echoed_lines, "\n")
     expect(said:find("MEMSHOP BUY 102", 1, true) ~= nil).toBeTrue()
+    expect(said:find("75 threads; a wade uses about 1)", 1, true) ~= nil).toBeTrue()
     expect(sent("wade skip")[1]).toBe("wade skip stone607604")
     expect(#sent("memshop")).toBe(0)
     expect(M.history.stones.warned.Lessers).toBeTrue()

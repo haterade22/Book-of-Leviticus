@@ -966,6 +966,7 @@ BOON_LINES = {
     'Miracle': {"trigger": 'mnemosyne/140', "kind": 'cure'},
     "Ankh's Blessing": {"trigger": 'mnemosyne/141', "kind": 'ripple'},
 }
+GLASS_WASTED = "Shattered Glass wasted"  # 020 R.GLASS_WASTED: attacks that denizens spent on the boon's shield
 PROC_COUNTED = tuple(b for b, row in BOON_LINES.items() if row["kind"] == "proc")
 DODGE_COUNTED = tuple(b for b, row in BOON_LINES.items() if row["kind"] == "dodge")
 FOCUS_COUNTED = tuple(b for b, row in BOON_LINES.items() if row["kind"] == "focus")
@@ -1054,6 +1055,9 @@ def boon_lines(data):
             out[c][boon] = {"kind": BOON_LINES[boon]["kind"], "lines": n, "ripples": len(keys),
                             "kills": kills, "rate": n / len(keys), "kills_per_ripple": kills / len(keys),
                             "probable": boon == "Ankh's Blessing"}
+            if boon == "Shattered Glass":
+                seen = [counted[k] for k in keys if GLASS_WASTED in counted[k]]
+                out[c][boon].update(wasted=sum(x[GLASS_WASTED] for x in seen), wasted_ripples=len(seen), wasted_shields=sum(x[boon] for x in seen))
     return dict(out)
 
 
@@ -1496,6 +1500,10 @@ def advisor_usage(data, all_wades=None):
         if match and arrived.pop(key, False):
             followers[key].append(int(match[1]))
     stat_names = stat_boons()
+    lines = boon_lines(data)
+    slain = collections.Counter()
+    for k in data.get("kills") or []:
+        slain[k["wade"], k["ripple"]] += k["n"]
     out = {}
     for cls in sorted({c for c in classes.values() if c}):
         own = lambda k: classes.get(k[0]) == cls
@@ -1506,10 +1514,12 @@ def advisor_usage(data, all_wades=None):
         held = [k for k in paired if k in cells.get("Fae-Lapse", set()) and outs[k].get("procs") is not None]
         denial = {"n": len(paired), "atk": atk / len(paired) if paired else None,
                   "hits": sum(hits[k] for k in paired) / len(paired) if paired else None,
+                  "kills": sum(slain[k] for k in paired) / len(paired) if paired else None,
                   "interval": sum(outs[k]["fight"] for k in fight_keys) / timed_atk if timed_atk else None,
                   "held_n": len(held), "held_atk": sum(outs[k]["atk"] for k in held),
                   "held_hits": sum(hits[k] for k in held),
                   "held_procs": sum(json.loads(outs[k]["procs"] or "{}").get("Fae-Lapse", 0) for k in held)}
+        glass = (lines.get(cls) or {}).get("Shattered Glass") or {}
         stat_hits = {}
         for name in stat_names:
             groups = {}
@@ -1534,7 +1544,7 @@ def advisor_usage(data, all_wades=None):
         damage_data = {"wades": [dict(w, maxhp=w.get("maxhp")) for w in data["wades"] if w.get("class") == cls],
                        "hits": [h for h in data["hits"] if own((h["wade"], h["ripple"]))
                                 and (h["wade"], h["ripple"]) in ripples and h.get("total") is not None and h.get("kind")]}
-        out[cls] = {"denial": denial, "stat_hits": stat_hits, "escape": escape, "combo": combo,
+        out[cls] = {"denial": denial, "glass": {"shields": glass.get("wasted_shields", 0), "wasted": glass.get("wasted", 0)}, "stat_hits": stat_hits, "escape": escape, "combo": combo,
                     "damage": damage_types(damage_data)}
     return out
 

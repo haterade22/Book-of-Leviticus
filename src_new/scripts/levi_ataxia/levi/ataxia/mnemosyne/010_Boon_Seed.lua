@@ -302,7 +302,7 @@ M.BOON_SEED = {
   ["Serpentine"] = { description = "Gain 1 additional dexterity.", rarity = "common" },
   ["Shadow Tempo"] = { description = "Increase the bonus damage when striking denizens from the back position with bladedance attacks to 100%.", rarity = "rare" },
   ["Sharp Mind"] = { description = "Critical strikes restore 5% of your mana.", rarity = "common", echo = "Critical strikes restore 15% of your mana." },
-  ["Shattered Glass"] = { description = "Defeating a denizen surrounds you in a magical shield for three seconds, but also causes you to bleed for 5% of your maximum health.", rarity = "uncommon" },
+  ["Shattered Glass"] = { description = "Defeating a denizen surrounds you in a magical shield for three seconds.", rarity = "uncommon" },
   ["Shimite's Blessing"] = { description = "While you have mutated tentacles, your attacks will cause them to strike at another denizen in the location, dealing blunt damage.", rarity = "uncommon" },
   ["Shin Enhanced"] = { description = "While in the Shin trance you gain an additional 10% resistance to fire, cold, electric, and magic damage.", rarity = "common" },
   ["Silvestri's Grace"] = { description = "You deal 25% more damage but lose 1 constitution.", rarity = "uncommon" },

@@ -8,7 +8,7 @@ maintainer's `ii stone`; captured 2026-12-14). Our code: `src_new/scripts/levi_a
 
 - `WADE SKIP <stone>` tailors the NEXT NON-BOSS boon offering to the stone's pool. **CONFIRMED (HELP 14.12)**
 - One tailoring pending at a time; it is consumed when the next options are generated; WADE STATUS shows a pending
-  one. **CONFIRMED (HELP)**; the WADE STATUS row itself is **UNVERIFIED** (not captured).
+  one. **CONFIRMED (HELP)**; the row: "Your next non-boss offering of boons shall be tailored to Legendary Boons." **CONFIRMED (OURS, 2026-12-22)**.
 - Not while choosing boons (a boon screen is open). **CONFIRMED (HELP)**; the refusal's words are **UNVERIFIED**.
 - A boss floor's offering is not tailored; a pending tailoring carries over to the offering after it. **CONFIRMED (HELP)**
 - Per run: Classes up to 3, Legend once and only in ripples 10+, Lessers once, Offence/Defence/Utility no limit.
@@ -23,7 +23,7 @@ maintainer's `ii stone`; captured 2026-12-14). Our code: `src_new/scripts/levi_a
   Lessers 102 at 75. **CONFIRMED (MEMSHOP LIST)**
 - The cast line: "You cast the wade stone across the river Mnemosyne, ... your next boon offering shall be tailored
   to Legendary Boons." **CONFIRMED (live, 2026-09-01, quoted in trigger `highlighting/059`)**. The pool word for
-  Lessers and Classes ("Starter"? "Class/Racial"?) is **UNVERIFIED**.
+  Lessers is "Starter Boons", for Classes "Class/Racial Boons". **CONFIRMED (OURS, 2026-12-22)**. A race boon (The Human Spirit) came on a Classes screen.
 
 ## When the screens come (OURS, the wade log)
 
@@ -65,7 +65,43 @@ class boon, and race boons are not counted (Human: 2-3). **INFERRED**.
 | Lessers (1) | After the starter screen's claim: the screen at the end of ripple 1 | Death's Demise is the top band (the maintainer's order). By chance it comes by ripple 4 in 10% of our wades and never in 48%. With the stone it is held from ripple 1: 28.4 ripples on average. Not beside Gravedigger |
 | Classes (3; 1 for a thin or unmeasured pool) | The next non-boss screens (ripples 2, 3, 4 after Lessers) | Our class boons are claimed 1.3x to 2.2x as often as other options, and their legendaries nearly always. Earlier = held longer. A pool of 8-9 boons (Apostate, Psion, Depthswalker, Shaman, Infernal) and a class we never measured get 1: a thin pool repeats |
 | Legend (1) | The screen of ripple 11, sent after the ripple 10 boss screen's claim | The first non-boss screen the rule allows. Each five ripples of delay costs about 4.5 ripples of hold (18.6 / 14.1 / 10.4). Waiting teaches nothing: the stone tailors a screen we cannot see yet |
-| Offence / Defence / Utility | Never (we hold none; buying is the maintainer's call) | A natural screen already has the category 70-75% of the time, so a 30-thread stone changes about one screen in four |
+| Defence (v4.7.840) | Each other non-boss screen up to ripple 19 | +10 a screen early, and nothing for the wade past ripple 19: "Which stones, and until when" below |
+| Offence / Utility | Never | Such a screen is worth less than a normal one: Offence -9 at every depth, Utility -3 at first |
+
+A Serpent's Classes stones stop when Toxicologist is held (v4.7.840).
+
+## Which stones, and until when (OURS, simulated 2026-12-23)
+
+The maintainer, 2026-12-23: "Do analysis on if there are stones we should be throwing and when to maximize our wades". **INFERRED**: a simulation of whole wades
+to ripple 50, not a count of wades. The options come at the rate of our 5,500 non-boss screens (216 wades), the advisor of v4.7.839 scores them with the boons
+held so far and picks the best, and the held boons go on. The model's best option of a Serpent screen scores 64 on average, the real screens' 63 (119 screens).
+**Worth** = the score of each pick x the ripples that it is held, over 50. It is our advisor's scale (defence first), not damage or survival. 55 wades a row.
+
+| Plan | Serpent: worth, against no stones | Runewarden | Threads |
+|---|---|---|---|
+| No stones | 2,139 +-40 | 2,223 +-37 | 0 |
+| Lessers and Legend | +4% | +5% | 175 |
+| ... and Classes at 2-4 (the plan until v4.7.839) | +4% | +6% | 325 |
+| ... and Defence up to ripple 9 | +4% | +7% | about 430 |
+| **... and Defence up to ripple 19 (the plan now)** | **+6%** | **+9%** | about 640 |
+| ... and Defence on every screen | +7% | +9% | about 1,360 |
+
+An earlier run with only Offence or only Utility on the other screens (45 wades, before Toxicologist was corrected) gave 18% and 7% less than the old plan.
+
+**What one stone adds to the best option of its screen** (12 Serpent wades, the live choice at each step; Runewarden's run is too small to quote):
+
+| Stone | Ripples 1-10 | 11-20 | 21-30 | 31-40 | 41-50 |
+|---|---|---|---|---|---|
+| Legend | not allowed | +44 | - | - | - |
+| Defence | +10 | +9 | +7 | +3 | +2 |
+| Classes | +4 | +1 | -2 | -4 | -5 |
+| Utility | -3 | +1 | +2 | +4 | +5 |
+| Offence | -9 | -9 | -9 | -9 | -7 |
+
+- **Classes for a Serpent are for Toxicologist.** Its second dose is 67 to 81% of the bite's own damage in every band of both Serpent wades of 2026-12-23. With
+  the stones at 2-4 it is held by ripple 10 in 95% of the simulated wades, without them in about 40%. **The rate rests on 5 offers in 222 labelled Serpent screens.**
+- Classes at 6-8 or 12-14 instead of 2-4: within the noise.
+- Not covered: damage and survival themselves; races other than Human; the other classes; how the rates changed in Season 3.
 
 ## When to throw the Classes stones (OURS, measured 2026-12-14)
 

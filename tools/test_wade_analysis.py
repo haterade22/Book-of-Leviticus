@@ -2622,6 +2622,19 @@ class BoonLines(unittest.TestCase):
         self.assertIn((1, 2), stats.recorded(data)[0])
         self.assertNotIn("Tireless", stats.procs(data).get("Magi", {}))
 
+    def test_shattered_glass_counts_the_attacks_wasted_on_its_shield(self):
+        data = {"wades": [{"id": 1, "class": "Magi", "last_ripple": 4}],
+                "ripples": [{"wade": 1, "ripple": n, "sec": 20, "kills": 10, "partial": 0} for n in (2, 3, 4)],
+                "boons": [{"wade": 1, "ripple": 1, "boon": "Shattered Glass"}], "library": [],
+                "offence": [{"wade": 1, "ripple": n, "atk": 0, "passive": 100, "crit": 0, "procs": json.dumps(p)}
+                            for n, p in ((2, {"Shattered Glass": 9}), (3, {"Shattered Glass": 8, "Shattered Glass wasted": 3}),
+                                         (4, {"Shattered Glass": 4, "Shattered Glass wasted": 0}))]}
+        got = stats.boon_lines(data)["Magi"]["Shattered Glass"]
+        # Ripple 2 is from a client without the counter: its shields say nothing about the attacks.
+        self.assertEqual((got["lines"], got["wasted"], got["wasted_shields"], got["wasted_ripples"]), (21, 3, 12, 2))
+        self.assertEqual(report.boon_line("Shattered Glass", got), "Shattered Glass: 7.00 shields a ripple held, 1.50 denizen attacks wasted on them")
+        self.assertNotIn("kills", report.boon_line("Shattered Glass", dict(got, wasted_ripples=0)))
+
     def test_merged_pieces_require_each_line_counter_in_every_nonempty_piece(self):
         for old_out in ({}, {"out": dict(OUT_A, procs={})}):
             for old_first in (True, False):

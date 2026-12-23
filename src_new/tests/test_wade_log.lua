@@ -2685,6 +2685,37 @@ describe("tagged boon lines", function()
     end
   end)
 
+  it("Shattered Glass counts the attacks that denizens waste on its shield", function()
+    local W = "Shattered Glass wasted"
+    local path = TRG .. "mnemosyne/174_Shattered_Glass_Wasted.lua"
+    local function says(l)
+      local m = TL.captures(TL.patterns(path), l)
+      if m then line, matches = l, m; dofile(path) end
+      return m ~= nil
+    end
+    local RAZE = "A massive, translucent hammer rises out of a dwarf initiate's tattoo and smashes your magical shield."
+    local VAIN = "A pit demon hurls itself against your shield in a futile attempt to harm you."
+    local glass = cases[6]
+    local r = start("Shattered Glass")
+    expect(r.out.procs[W]).toBe(0)
+    says(RAZE); expect(r.out.procs[W]).toBe(0)                 -- a shield that we touched
+    fire(glass); wait(1); expect(says(VAIN)).toBeTrue(); says(RAZE); says(RAZE)
+    expect(r.out.procs[W]).toBe(2)                             -- the blow in vain, one raze; that shield is gone
+    fire(glass); wait(3.5); says(RAZE); expect(r.out.procs[W]).toBe(2) -- its three seconds are over
+    for _, ours in ipairs({ "Your movement causes your magical shield to dissipate.",
+        "Your action causes the nearly invisible magical shield around you to fade away." }) do
+      fire(glass); wait(0.5); expect(says(ours)).toBeTrue(); wait(1); says(RAZE) -- a shield that we touched after it
+      expect(r.out.procs[W]).toBe(2)
+    end
+    for i, l in ipairs({ "Spinning violently, an errant firestorm elemental crashes into you, exploding your magical shield in a burst of",
+        "Your shield breaks into shimmering shards as a scorching-hot gale blows out of an unbound firestorm elemental." }) do
+      fire(glass); wait(1); says(l); expect(r.out.procs[W]).toBe(2 + i)
+    end
+    ataxiaWades.onScreen()
+    expect(has(rows("rip")[1], '"Shattered Glass wasted":4')).toBeTrue()
+    r = start("Tireless"); says(RAZE); expect(r.out.procs[W]).toBeNil()
+  end)
+
   it("new lines need the boon held, an active counted ripple and an enabled recorder", function()
     for _, row in ipairs(cases) do
       local r = start("another boon"); fire(row)

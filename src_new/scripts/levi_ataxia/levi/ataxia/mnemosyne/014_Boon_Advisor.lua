@@ -763,6 +763,30 @@ local function currentDamage(name, ctx)
   return nil, nil, "not a current-value boon"
 end
 
+-- SHATTERED GLASS (v4.7.840): "the purpose of this boon is how many times a MOB had to waste an attack razing our shield". OURS, the raw
+-- records of 2026-12-22 and 23: 68 of its shields, 10 razed and 3 blows struck in vain = 13 attacks wasted. A raze costs the denizen its
+-- whole attack: 16 of 16 razes by a denizen alone of its name had its next blow 1.45 s or more later. A shield comes with 83% of our kills.
+local GLASS = { shields = 68, wasted = 13, perKill = 0.83 }
+-- The attacks that denizens waste on its shield, as a share of the hits we take. The rate a shield is these 68
+-- and every shield counted since (wade_stats.advisor_usage `glass`).
+local function glassFacts(ctx, again)
+  if ctx.held["Reckless Rage"] then return 0, "Reckless Rage is held: its shield does nothing" end
+  if again then return nil, "what an echo adds is not known: no points for it" end
+  local R = ataxiaWades
+  local use = usageOf(ctx)
+  local off = R and R.offence and ctx.class and R.offence(ctx.class, 1, 1)
+  local d = type(use.denial) == "table" and use.denial or {}
+  local kills, hits = tonumber(d.kills) or off and tonumber(off.kills), tonumber(d.hits) -- the kills of the same ripples, when the file has them
+  if not (kills and hits and hits > 0) then return nil, "attacks wasted on its shield: our kills and hits a ripple not known yet" end
+  local g = type(use.glass) == "table" and use.glass or {}
+  local shields = GLASS.shields + (tonumber(g.shields) or 0)
+  local wasted = GLASS.wasted + (tonumber(g.wasted) or 0)
+  local a = kills * GLASS.perKill * wasted / shields
+  local share = math.min(1, a / hits)
+  return share, string.format("denizens waste %.1f attacks a ripple on its shield = %.1f%% of the hits we take (%d of %d shields)",
+    a, share * 100, wasted, shields)
+end
+
 local function denialFacts(name, desc, ctx)
   if name == "Oracle" then
     local chance = tonumber((desc or ""):match("(%d+)%% chance to fully miss"))
@@ -935,6 +959,10 @@ local function comboChance(reward, offered, prog, ctx)
   return chance, string.format("%s: needs %s: about %d%% to see it in the %.0f ripples left", reward,
     table.concat(lines, "; "), math.floor(chance * 100 + 0.5), remaining)
 end
+
+-- OURS, two Serpent wades of 2026-12-23 (kb/minmax): the second dose of Toxicologist is 67 to 81% of the bite's own damage in each band of ten
+-- ripples, with Serpent's Maw or without. Damage a second after the claim: +71% (1 claim, corrected), +100% (3 older claims).
+local CLASS_DAMAGE = { ["Toxicologist"] = { serpent = 71 } }
 
 -- THE SOUL BOONS (v4.7.837). OURS, ten raw records of 2026-12-21 to 23 (Runewarden and Serpent, 158 ripples): the damage of one
 -- type in the 60 s after GO!, as a percent of ALL damage of those ripples, for ripples 1-10, 11-20, .. 51 and deeper. Ripples in
@@ -1274,8 +1302,11 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
   if name == "Forgeweaver" and not ctx.held[name] then plateCut, plateWhy = M.forgeweaverCut(ctx.class, ctx.ripple, W) end
   local cs, ckey = M.classSynergyFor(name, ctx.class or M.boonClass())
   if cs and cs[1] ~= "bad" and name == "Forgeweaver" and (plateCut or M.forgeweaverOff()) then cs = nil end -- counted once, or not worn at all
+  -- The damage that it adds for this class, measured: it replaces the flat "fits" points when it is more (v4.7.840).
+  local gain = cs and CLASS_DAMAGE[name] and CLASS_DAMAGE[name][ckey]
+  gain = gain and not ctx.held[name] and gain * W.damagePerPct or nil
   if cs and W.classSynergy and W.classSynergy[cs[1]] then
-    add(r, W.classSynergy[cs[1]], (cs[1] == "bad" and "worse for " or "fits ") .. ckey .. ": " .. cs[2])
+    add(r, math.max(gain or W.classSynergy[cs[1]], W.classSynergy[cs[1]]), (cs[1] == "bad" and "worse for " or "fits ") .. ckey .. ": " .. cs[2])
     r.effects[#r.effects + 1] = (cs[1] == "bad" and "worse for " or "fits ") .. ckey
   end
 
@@ -1364,10 +1395,12 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
     r.primary, r.lowValue = { "20 s phased each ripple" }, "phase cost"
     add(r, -W.phaseCost, "cost: 20 s phased each ripple")
   end
-  if name == "Fae-Lapse" or name == "Oracle" then
-    local share, line = denialFacts(name, isEcho and ctx.held[name] and descFor(name, false) or desc, ctx)
+  if name == "Fae-Lapse" or name == "Oracle" or name == "Shattered Glass" then
+    local share, line
+    if name == "Shattered Glass" then share, line = glassFacts(ctx, isEcho and ctx.held[name])
+    else share, line = denialFacts(name, isEcho and ctx.held[name] and descFor(name, false) or desc, ctx) end
     r.primary, r.denial = { line }, true
-    if share and isEcho and ctx.held[name] then
+    if share and isEcho and ctx.held[name] and name ~= "Shattered Glass" then
       -- An echo adds one step to the copy that we hold, not the whole chance again: the seed's first echo against its base (10% to 15% is half
       -- a copy), or the number of the screen, one copy at most. The measured share knows no chance, so the step is a part of it.
       local pat = name == "Oracle" and "(%d+)%% chance to fully miss" or "(%d+)%% chance"
@@ -1384,7 +1417,8 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
     end
     -- Both denial boons use their denied-hit share as their inner value. Rarity alone
     -- must not put a tiny on-hit denial above +1 constitution (maintainer, TASK B).
-    if rar and W.rarity[rar] then add(r, -W.rarity[rar], "denial valued by hit share: rarity credit removed") end
+    -- Shattered Glass keeps it while its share is not known: no data is no reason to rank it lower.
+    if rar and W.rarity[rar] and (share or name ~= "Shattered Glass") then add(r, -W.rarity[rar], "denial valued by hit share: rarity credit removed") end
     if share then add(r, share * 100 * W.resistAllPerPct * W.resistTop, string.format("%.1f%% hits denied", share * 100)) end
   end
   if plateCut then add(r, plateCut * 100 * W.resistAllPerPct * W.resistTop, plateWhy) end
@@ -2215,6 +2249,7 @@ end
 
 -- The proc row of a boon: how often its line came while we held it (020 R.procLine, wade_stats.procs), or why there is no count.
 local function procRow(R, class, r)
+  if r.name == "Shattered Glass" then return nil end -- its fact is the attacks wasted, not the kills
   if R.procCounted and R.procCounted(r.name) then
     if R.FOCUS_BOONS and R.FOCUS_BOONS[r.name] then
       return (R.procLine and R.procLine(class, r.name)) or (r.name .. ": no FOCUS count yet (no ripple recorded with it)")

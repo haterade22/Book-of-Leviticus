@@ -664,3 +664,21 @@ The line: "<name> blinks his eyes as he forgets what he was doing." It ends with
   Difference 1.08 s, p 0.001 (permutation). Within 2.2 s it hit us 45% of the time after a proc, 77% after a plain attack.
 - **It is not one hit for each proc:** about 0.6 (INFERRED: 1.08 s of a blow every 1.8 s). An imp guard hit on time, 2.0 s after the line (2026-12-23, 16:20:35).
 - The advisor scores the share of hits that this stops as it scores resistance to all damage (v4.7.838).
+
+## Shattered Glass: the attacks that its shield wastes (OURS, 2026-12-23)
+
+The maintainer: "the purpose of this boon is how many times a MOB had to waste an attack razing our shield". Text and lines: `kb/raw/live/shattered_glass_2026-12-23.txt`.
+Season 3 dropped the bleeding from the text.
+
+| How its shield ended (68 shields, 2 wades: 56 as Serpent, 12 as Runewarden) | Count |
+|---|---|
+| Our own attack dropped it | 33 |
+| Ran out after 3 s | 21 |
+| **A denizen razed it** | **10** |
+| We walked | 4 |
+
+- 3 more blows were struck in vain, so **13 attacks wasted on 68 shields: 0.19 a shield**. A shield comes with 83% of our kills (13.05 of 15.74 a ripple).
+- **A raze costs the denizen its whole attack. CONFIRMED (OURS)**: 21 razes on any shield. In the 16 by a denizen alone of its name in the room, its next blow came
+  1.45 s or more later. In the other 5 a blow came in the same instant, and 2 or 3 denizens of that name stood there.
+- Two other razes are on file, both of firestorm elementals ("exploding your magical shield", "Your shield breaks into shimmering shards"); they are counted too.
+- For a Serpent that is 2.3 attacks a ripple, 4 to 6% of the hits that we take (which ripples are counted moves it). Small sample: each wade adds to it from v4.7.840 on (`Shattered Glass wasted`).

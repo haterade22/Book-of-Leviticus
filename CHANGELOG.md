@@ -2,6 +2,16 @@
 
 ---
 
+## 2026-12-23 - v4.7.840: Defence stones up to ripple 19, Toxicologist's damage, and Shattered Glass by the attacks it wastes
+
+- **Defence stones.** With `mnem stones on`, LEVI now throws a Defence stone for each normal boon screen up to ripple 19 that no other stone takes, as long as you hold some. In our simulation that is worth 2 to 3% more over a wade of 50 ripples. Past ripple 19 it gains almost nothing. Offence stones make a screen worse at every depth, and Utility stones do so early, so LEVI never throws them.
+- **A Serpent's Classes stones stop when you hold Toxicologist.** It is the boon that they are for: it raised our damage a second by about 71%. LEVI then throws Defence stones instead.
+- **Toxicologist scores its measured damage** on the boon screen (57 points for a Serpent instead of 30).
+- **The shopping line says about how many a wade uses.** LEVI still never buys a stone.
+- **Shattered Glass is scored by the attacks that denizens waste on its shield**, not by kills. A denizen that razes the shield loses its whole attack. In our records that is about 2.3 attacks a ripple for a Serpent, 4 to 6% of the hits you take, and LEVI counts them from now on. It gets no points while you hold Reckless Rage, which switches shields off. The boon's text no longer mentions bleeding.
+
+**How:** `St.plan`, `St.DEFENCE_TO`, `St.CLASS_GOAL`, `St.perWade` (`mnemosyne/022`); `CLASS_DAMAGE`, `glassFacts` (`014`), `R.onShieldWaste` (`020`, trigger `mnemosyne/174`), `advisor_usage` `glass` (`tools/wade_stats.py`). The analysis: `kb/mechanics/wade-stones.md`, "Which stones, and until when"; `kb/mechanics/mnemosyne-boons.md`, "Shattered Glass". Tests: `test_wade_stones.lua`, `test_boon_class_synergy.lua`, `test_boon_damage_cut_2026_12_23.lua`, `test_wade_log.lua`. Live checks 878, 879. Not covered: the live game; the gain is measured on the advisor's own scale, not in ripples reached.
+
 ## 2026-12-23 - v4.7.839: Searing Light's lightwall goes up once per room again
 
 - **One lightwall per room.** With Searing Light, LEVI cast a second (and sometimes a third) lightwall in a room that was already done. In one wade that was 93 of 217 casts, and 316 seconds of equilibrium. Now it is one per room again, as you set it.

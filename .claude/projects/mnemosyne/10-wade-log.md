@@ -1206,7 +1206,7 @@ and `FOCUS_BOONS` are derived views, so their callers still work.
 | Expansive Mind | `mnemosyne/135` | `kill` | Filed in kb/raw |
 | Bodybuilder | `mnemosyne/136` | `kill` | Filed in kb/raw |
 | Rage-Fuelled | `mnemosyne/137` | `kill` | Filed in kb/raw |
-| Shattered Glass | `mnemosyne/138` | `kill` | Filed in kb/raw |
+| Shattered Glass | `mnemosyne/138` | `kill` | Filed in kb/raw. Its worth is the second counter, `Shattered Glass wasted` (`R.onShieldWaste`, v4.7.840): razes and blows in vain on its shield |
 | Dulled Senses | `mnemosyne/139` | `ripple` | Filed in kb/raw |
 | Miracle | `mnemosyne/140` | `cure` | Filed in kb/raw |
 | Ankh's Blessing | `mnemosyne/141` | `ripple` | PROBABLE attribution |

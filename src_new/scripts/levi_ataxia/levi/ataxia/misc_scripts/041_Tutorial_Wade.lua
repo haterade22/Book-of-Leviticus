@@ -64,7 +64,7 @@ ataxiaTutorial.addChapter({
         { "mnem swarm fly off", "only when you cannot {!fly}" },
         { "defup hunt", "your hunting defences" },
         { "mnem map on", "the little map of the ripple; drag it where you want it" },
-        { "mnem stones", "wade stones (MEMSHOP): {mnem stones on} lets WADE SKIP go out by itself: Lessers (Death's Demise) on ripple 1, Classes, Legend on ripple 11" },
+        { "mnem stones", "wade stones (MEMSHOP): {mnem stones on} lets WADE SKIP go out by itself: Lessers (Death's Demise) on ripple 1, Classes, Legend on ripple 11, Defence up to ripple 19" },
       },
       check = {
         { "the crowd tactics are on", function() return swarm().enabled == true end },

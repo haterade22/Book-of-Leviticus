@@ -259,6 +259,9 @@ end
 -- ---------------------------------------------------------------------------
 -- One ripple's totals
 -- ---------------------------------------------------------------------------
+-- The attacks that denizens wasted on Shattered Glass's shield (R.onShieldWaste): a count beside the shields' own, no boon of its own.
+R.GLASS_WASTED = "Shattered Glass wasted"
+R.GLASS_SECONDS = 3.3   -- the boon's three seconds, and a prompt
 -- Our hits in one ripple (the header: OUR HITS). `nb` (attacks made while the basher was off) is set only when one is.
 local function newOut(held)
   local procs = {}
@@ -266,6 +269,7 @@ local function newOut(held)
     if held[boon] and boon ~= "Revel in Slaughter"
       and (row.kind == "kill" or row.kind == "cure" or row.kind == "ripple") then procs[boon] = 0 end
   end
+  if held["Shattered Glass"] then procs[R.GLASS_WASTED] = 0 end
   return { atk = 0, eq = 0, bal = 0, dmg = {}, crit = 0, tier = {}, cdmg = 0, pdmg = 0, pas = {}, pcrit = 0, pk = {}, npk = 0, lines = {}, tv = 2,
            procs = procs }
 end
@@ -1115,6 +1119,20 @@ entry("closePrompt", function(s)
   if b.tier then o.pcrit = o.pcrit + 1 end
 end)
 
+-- A denizen spent an attack on our shield: it razed it ("A massive, translucent hammer rises out of X's tattoo and smashes your magical
+-- shield."), or struck it in vain (how = "vain", the shield stays). "ours" = our own attack or step dropped it. Counted while Shattered Glass's shield can be up (v4.7.840, the maintainer:
+-- "the purpose of this boon is how many times a MOB had to waste an attack razing our shield"). Trigger mnemosyne/174.
+entry("onShieldWaste", function(s, how)
+  local r = rip(s)
+  if not (r and r.out) then return nil, "no counted ripple" end
+  if not r.out.procs[R.GLASS_WASTED] then return nil, "Shattered Glass not held at ripple start" end
+  if not r.glassAt or now() - r.glassAt > R.GLASS_SECONDS then return nil, "not its shield" end
+  if how ~= "vain" then r.glassAt = nil end
+  if how == "ours" then return nil, "we dropped it" end
+  r.out.procs[R.GLASS_WASTED] = r.out.procs[R.GLASS_WASTED] + 1
+  return true
+end)
+
 -- A boon's line (R.BOON_LINES). Kill/cure/ripple kinds count every held line directly.
 -- The proc kind keeps ONE PROC PER BOON PER ATTACK (review of v4.7.610: Sharp Mind printed 3 lines in one
 -- stormhammer, the Cleave line 43 in 42 attacks). The line is held in the open block and counts once when a cost line closes the
@@ -1136,6 +1154,7 @@ entry("onProc", function(s, boon)
       if not age or age < 0 or age > R.ANKH_WINDOW then return nil, "outside Ankh GO window" end
     end
     r.out.procs[boon] = r.out.procs[boon] + 1
+    if boon == "Shattered Glass" then r.glassAt = now() end
     return true
   end
   if row.kind ~= "proc" then return nil, "boon uses its own counter entry" end

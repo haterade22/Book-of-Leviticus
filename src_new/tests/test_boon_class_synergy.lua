@@ -37,6 +37,17 @@ describe("a boon that fits the class that we play", function()
     expect(score("Thorn of the Ithmia", "druid").score - score("Thorn of the Ithmia", "magi").score).toBe(0)  -- verified: no
   end)
 
+  it("Toxicologist counts for the damage that we measured, for a Serpent only and not again for its echo", function()
+    local function fit(class, have)
+      for _, p in ipairs(M.scoreBoon("Toxicologist", { held = have or {}, cats = {}, resists = {}, immune = {}, permanent = {}, class = class }, M.BOON_WEIGHTS).parts) do
+        if p.why:find("^fits ") then return p.pts end
+      end
+    end
+    expect(fit("Serpent")).toBe(57)                                -- 71% x 0.8
+    expect(fit("Serpent", { Toxicologist = true })).toBe(30)
+    expect(fit("Runewarden")).toBeNil()
+  end)
+
   it("no class, no part", function()
     expect(says(score("Sharp Mind", nil), "fits")).toBeNil()
   end)
