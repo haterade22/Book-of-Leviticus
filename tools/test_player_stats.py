@@ -85,7 +85,8 @@ class Stats(unittest.TestCase):
         self.run_tool(source())
         good = json.loads(self.made())
         name = sorted(NAMES)[0]
-        for extra in ({"top": ["x"]}, {"armour": {}}, {"later": 1}, {"procs": {"Magi": {"a": name}}}, {"format": 2}):
+        for extra in ({"top": ["x"]}, {"armour": {}}, {"later": 1}, {"procs": {"Magi": {"a": name}}}, {"format": 2}, {"made": "9999-99-99"},
+                      {"made": "2099-01-01"}, {"made": "2026-1-2"}, {"made": 5}):
             with open(self.out, "wb") as f:
                 f.write(P.dump(dict(good, **extra)))
             self.assertEqual(self.run_tool(None, "--check", "--out", self.out)[0], 1, list(extra))

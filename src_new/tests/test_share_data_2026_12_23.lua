@@ -98,7 +98,7 @@ describe("levi share: nothing is sent", function()
   it("it says that all recorded wades go in, with their times and the kinds of rows", function()
     make({ { e = "start", t = 2, who = WHO }, DEATH })
     local s = table.concat(shown, " ")
-    for _, yes in ipairs({ "all your recorded wades", "the time of each", "afflictions", "defences", "deaths", "rewards", "what LEVI chose", "The page is public" }) do
+    for _, yes in ipairs({ "all your recorded wades", "the time of each", "afflictions", "defences", "deaths", "rewards", "what LEVI chose", "a random number that ties your files together", "The page is public" }) do
       expect(s).toContain(yes)
     end
   end)
@@ -166,8 +166,17 @@ describe("the question after a wade", function()
     D.command("on"); expect(#wrote).toBe(1)
     links = {}; ends(30); expect(#wrote).toBe(1); expect(#links).toBe(1); press("Write the file"); expect(#wrote).toBe(2)
     D.command("off"); links = {}; ends(30); expect(#wrote).toBe(2); expect(#links).toBe(0)
-    fresh(); ends(12); saves = 0; press("Yes"); expect(ataxia.settings.share.answer).toBe("yes"); expect(saves).toBe(1); expect(#wrote).toBe(1)
+    fresh(); ends(12); saves = 0; press("Yes"); expect(ataxia.settings.share.answer).toBe("yes"); expect(saves).toBe(2); expect(#wrote).toBe(1)
     fresh(); ends(12); press("Show me the file"); expect(#wrote).toBe(1); expect(ataxia.settings.share.answer).toBeNil()
+  end)
+  it("one random number for all files of a player, forgotten by levi share off", function()
+    local function id() D.command(); return wrote[#wrote].s:match('^[^\n]*"id":"(%x+)"') end
+    fresh(); local one = id()
+    expect(#one).toBe(12); expect(id()).toBe(one); expect(ataxia.settings.share.id).toBe(one)
+    D.command("off"); expect(ataxia.settings.share.id).toBeNil()
+    local two = id(); expect(#two).toBe(12); expect(two ~= one).toBe(true)
+    ataxia.settings.share.id = "Agathon"; expect(id():find("^%x+$") ~= nil).toBe(true) -- a hand-edited setting does not go out
+    ataxia.settings = nil; D.command(); expect(wrote[#wrote].s:match("^[^\n]*"):find('"id"', 1, true)).toBeNil()
   end)
   it("not inside the next wade, and that is no question asked", function()
     fresh(); ataxiaBasher.inMnemosyne = true

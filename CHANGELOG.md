@@ -2,6 +2,14 @@
 
 ---
 
+## 2026-12-23 - v4.7.843: newer numbers from the LEVI team once a day, and share files that belong together
+
+- **Newer numbers without a new package.** The boon screen of a player with no analysis of their own uses numbers that the LEVI team measured. LEVI now looks for newer ones on its public GitHub page, at most once a day when Mudlet starts, checks them, and says when it has them. It sends nothing about you; GitHub sees your internet address, as each web page does. The first time LEVI says so and waits a minute. `levi stats` says whose numbers you use and of which day, `levi stats now` looks at once, `levi stats off` ends it.
+- **`levi share`: two files of one player are one player.** The file's first line now holds a random number, made on your computer and not from your name. The question names it, and `levi share off` forgets it.
+- **Nothing changes** for a player with an analysis of their own.
+
+**How:** `misc_scripts/062_Fresh_Numbers.lua` (`ataxiaStats`, alias `219_Fresh_Numbers.lua`), `R.readStats` and `R.teamStats` in `mnemosyne/020` (the newer of the packaged and the downloaded file by its date), `shareId` in `061`; `tools/player_import.py` knows a sender by the number. Tests: `test_fresh_numbers_2026_12_23.lua`, `test_share_data_2026_12_23.lua`, `tools/test_player_import.py`. Live check 882. Not covered: a real download in Mudlet.
+
 ## 2026-12-23 - v4.7.842: stay and fight one or two hard hitters while our health covers their blows
 
 - **Fewer hit and runs.** In a wade, one attack of 4,000 health made LEVI fight the room as hit and run: one attack, out, back in. At 30,000 health that is only 13%. Against one or two denizens LEVI now stays and fights while your health covers their next blows, and starts the hit and run when it no longer does. It says `STAY AND FIGHT` with the numbers, once a room.

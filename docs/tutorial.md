@@ -1043,7 +1043,9 @@ The flag is for reporting problems to the maintainer team of the package. It is 
 
 Your wades can make LEVI better for your class: we have records of few classes. Type `levi share`. It writes one file with your wade records and shows three links: read it, open its folder, open the page where you can send it.
 
-Nothing is sent by itself. In the file: all your recorded wades, the newest 3 MB, with the time of each: class, race, level, stats, boons, damage, afflictions, defences, denizens, deaths, lives, rewards, and what LEVI chose. Not in it: your name, gold, chat and rooms. The page is public, so read the file first. Mudlet stands still for a few seconds while it is written.
+Nothing is sent by itself. In the file: all your recorded wades, the newest 3 MB, with the time of each: class, race, level, stats, boons, damage, afflictions, defences, denizens, deaths, lives, rewards, what LEVI chose, and a random number that ties your files together. Not in it: your name, gold, chat and rooms. The page is public, so read the file first. Mudlet stands still for a few seconds while it is written.
+
+It works the other way too: the boon screen uses numbers that the LEVI team measured. LEVI reads the newest ones from its public GitHub page, at most once a day when Mudlet starts. That sends nothing about you; GitHub sees your internet address, as each web page does. `levi stats off` ends it.
 
 After a wade that ended at ripple 5 or deeper LEVI asks if it may learn from your wades. After a yes, each such wade ends with a link that writes the file. It asks three times at most, and a no is final.
 
@@ -1051,7 +1053,10 @@ After a wade that ended at ripple 5 or deeper LEVI asks if it may learn from you
 |---|---|
 | `levi share` | write the file and show the links; you send it by hand, if you want to |
 | `levi share on` | write the file, and show a link for it after each wade; you still send it by hand |
-| `levi share off` | no link after a wade, and no question |
+| `levi stats` | whose numbers the boon screen uses, and of which day |
+| `levi stats now` | look for newer numbers now |
+| `levi stats off` | do not look for newer numbers (`levi stats on` starts it again) |
+| `levi share off` | no link after a wade, no question, and the random number is forgotten |
 
 ### 10. Pillage a caravan
 

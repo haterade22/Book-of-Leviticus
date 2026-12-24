@@ -1135,6 +1135,9 @@ shows three links: the file, its folder, and a new issue in the public repositor
   (one word, a possessive, a capital, or `~` and the start of a game line: 020 `onHit`); so does a claim that names no boon we know; the character's own name becomes `me`.
 - **The question (v4.7.841).** 020 `onEnd` gives the last ripple to `D.onWadeEnd`. From ripple 5 on, 15 s later and not inside the next wade, LEVI asks: Yes, No, Show me the file.
   Three times at most; a no is final until `levi share on`; after a yes each such wade ends with one link that writes the file (not by itself: the write holds Mudlet for 1 to 3 s, and a fight can have begun). The maintainer is never asked. Saved in `ataxia.settings.share`.
+- **The random number (v4.7.843).** The file's first line has `id`: 12 hex digits, made once from the clock, a table's address and `math.random`, kept in
+  `ataxia.settings.share.id`, forgotten by `levi share off`, and named in the question. It ties two files of one player that share no row (more than 3 MB recorded between them).
+  It is no proof: the page is public, so anyone can copy it, as they can copy the rows. No settings loaded = no number.
 - **Size:** the newest records up to 3 MB (`D.MAX_BYTES`). 2.7 MB of ours took 3.4 s under lupa.
 - **Read such a file:** `tools/player_import.py add FILE...` checks it and keeps its new rows in `%LOCALAPPDATA%/LEVI/players/<random id>/wades/`, apart from our
   database; `report` prints each sender's classes, wades, deepest ripple and deaths. For the full database of one sender: `tools/wade_db.py --profile
@@ -1144,7 +1147,7 @@ shows three links: the file, its folder, and a new issue in the public repositor
 ## The numbers for every other player (`levi-stats.json`, 2026-12-23)
 
 `insights.json` needs Python and this repository, so until this step only the maintainer's client had measured numbers. The plan:
-`docs/plans/player-data-pipeline.md`, step 1 (the download half waits for the public repository).
+`docs/plans/player-data-pipeline.md`, step 1 (built whole since v4.7.843).
 
 - **Made by** `python -B tools/player_stats.py` (the newest `<profile>/wades/insights.json`, or `--from`): `data/levi-stats.json`,
   `format` 1, `made`, `wades`, `ripples` (the recorded ripples of the damage rows from ripple 1) and the keys of `ALLOWED`: `affn affw affs
@@ -1154,9 +1157,13 @@ shows three links: the file, its folder, and a new issue in the public repositor
   newer numbers**; CI checks the file (`--check`), not its age.
 - **Gets to the player** in the package: `tools/convert_to_muddler.py` copies it to `src/resources`, Mudlet unpacks it to
   `<profile>/Book_of_Leviticus/levi-stats.json`.
-- **Read** by `R.insights()` (020): the player's own `insights.json` when it parses to a table with content, else the packaged file.
+- **Read** by `R.insights()` (020): the player's own `insights.json` when it parses to a table with content, else `R.teamStats()`, the newer of the packaged and the downloaded file.
   Nothing is merged. A packaged file that does not parse, has another `format` or is 2 MB or more is ignored, with one decision row.
   `R.insightsSource()` is `"own"`, `"shipped"` or nil.
+- **Newer than the package (v4.7.843):** `misc_scripts/062_Fresh_Numbers.lua` (`ataxiaStats`). A minute after a start of Mudlet, at most once in 24 h (`ataxia.settings.stats.at`; a failed read does not count), and the first time after a notice and one more minute (`.told`), it reads
+  `data/levi-stats.json` from the public repository into `<profile>/wades/levi-stats.part`. `R.readStats` checks it (under 2 MB, JSON, `format` 1, `made` a date); newer than what is in use = it becomes
+  `<profile>/wades/levi-stats.json`, else it is deleted. `R.teamStats()` gives the newer of the two files, so a newer package goes first again. Not for a player with an own analysis, so never in the
+  maintainer's profile. A plain read of a public address: nothing about the player is in it; GitHub sees the internet address. The old file steps aside as `.old` during the swap and comes back when the swap fails. **A correction needs a new date:** a file of the same `made` is not taken. `levi stats [on|off|now]`; off keeps the file that is here. **To publish newer numbers:** `tools/player_stats.py`, commit, `tools/publish_public.py`.
 - **On the screen:** with `"shipped"` and a measured number on the boon screen, one grey line: `numbers: 215 wades of the LEVI team`.
   `wadelog` says it too. The older rows keep their words ("our damage", "we FOCUS"): there they mean the team.
 - Tests: `src_new/tests/test_shipped_stats_2026_12_23.lua`, `tools/test_player_stats.py`.

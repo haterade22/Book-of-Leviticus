@@ -1543,28 +1543,38 @@ local function parsed(text)
   return nil
 end
 
--- The packaged numbers, or nil. A bad file is ignored with one decision row a session, never an error.
-local function shipped()
-  local home = getMudletHomeDir and getMudletHomeDir()
-  local text = home and readText(home .. R.SHIPPED)
+-- A file of the team's numbers, or nil and why not (no reason: no file).
+function R.readStats(path)
+  local text = readText(path)
   if not text then return nil end
-  local why, t
-  if #text >= R.SHIPPED_MAX then
-    why = "it is " .. #text .. " bytes"
-  else
-    t = parsed(text)
-    if not t then why = "it does not parse"
-    elseif t.format ~= 1 then why = "its format is not 1" end
+  if #text >= R.SHIPPED_MAX then return nil, "it is " .. #text .. " bytes" end
+  local t = parsed(text)
+  if not t then return nil, "it does not parse" end
+  if t.format ~= 1 then return nil, "its format is not 1" end
+  if type(t.made) ~= "string" or not t.made:find("^%d%d%d%d%-%d%d%-%d%d$") then return nil, "it has no date" end
+  return t
+end
+function R.fresh() return R.dir() .. "/levi-stats.json" end -- the downloaded file (misc_scripts/062)
+function R.forgetInsights() R._ins.data = nil end
+
+-- The team's numbers: the newer of the packaged and the downloaded file, or nil. A bad file is ignored with one decision row a session, never an error.
+function R.teamStats()
+  local home = getMudletHomeDir and getMudletHomeDir()
+  if not home then return nil end
+  local best
+  for _, f in ipairs({ { home .. R.SHIPPED, "packaged" }, { R.fresh(), "downloaded" } }) do
+    local t, why = R.readStats(f[1])
+    if t and (not best or t.made > best.made) then best = t end
+    why = why and f[2] .. " numbers are ignored: " .. why
+    if why and R._ins.said ~= why then
+      R._ins.said = why
+      if ataxia_decision then ataxia_decision("wades", "hold", "the " .. why) end
+    end
   end
-  if not why then return t end
-  if R._ins.said ~= why then
-    R._ins.said = why
-    if ataxia_decision then ataxia_decision("wades", "hold", "the packaged numbers are ignored: " .. why) end
-  end
-  return nil
+  return best
 end
 
--- One source at a time, nothing merged: the player's own analysis when it parses to a table with content, else the package's.
+-- One source at a time, nothing merged: the player's own analysis when it parses to a table with content, else the team's.
 function R.insights()
   local c = R._ins
   if c.data and now() - c.at < 300 then return c.data end
@@ -1575,7 +1585,7 @@ function R.insights()
     c.data, c.src = own, "own"
     return c.data
   end
-  local t = shipped()
+  local t = R.teamStats()
   if t then c.data, c.src = t, "shipped" end
   return c.data
 end

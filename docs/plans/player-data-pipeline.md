@@ -3,9 +3,8 @@
 The maintainer, 2026-12-23: "how do players use the database and our analysis for their system that they get off of our github and how do we get their data
 and analysis while asking them for it automatically? the whole pipeline".
 
-**Step 1, state on 2026-12-23:** built without the download half: `tools/player_stats.py`, `data/levi-stats.json` in the package, the loader
-and its line on the boon screen (`.claude/projects/mnemosyne/10-wade-log.md`, "The numbers for every other player"). Open: the download from
-the public repository and `levi stats off`. Step 2 (the question, `levi share on|off`) is built in v4.7.841 with way A behind it: after a yes each wade ends with a link that writes the file, and the player sends it by hand. Step 3 (the import) is
+**Step 1, state on 2026-12-23:** built: `tools/player_stats.py`, `data/levi-stats.json` in the package, the loader and its line on the boon screen, and since v4.7.843 the daily read of a newer file from
+the public repository with `levi stats [on|off|now]` (`.claude/projects/mnemosyne/10-wade-log.md`, "The numbers for every other player"). Step 2 (the question, `levi share on|off`) is built in v4.7.841 with way A behind it: after a yes each wade ends with a link that writes the file, and the player sends it by hand. Step 3 (the import) is
 built in its first half: `tools/player_import.py`, see "4. Merge". Step 4 (the receiver) is not started. The table below is the state before step 1.
 
 ## The state on 2026-12-23
@@ -54,7 +53,7 @@ Recommendation: B, with A as the way that always works. B needs the maintainer: 
 
 - **Built (2026-12-23): `tools/player_import.py add FILE...` and `report`.** It takes only the rows and fields that `levi share` writes (it reads the lists KINDS and WHO from
   `misc_scripts/061`, so there is one list), checks type, size and depth of each value, the time, the ripple (0 to 200) and the class, and refuses a file with more than 2% bad rows.
-  A sender gets a random id. The next file of a sender is known by a `start` row that we have, and only its new rows are taken. The store is `%LOCALAPPDATA%/LEVI/players`, outside git
+  A sender gets a random id. The next file of a sender is known by the random number in its first line (v4.7.843) or by a `start` row that we have, and only its new rows are taken. The store is `%LOCALAPPDATA%/LEVI/players`, outside git
   and apart from our database. Tried with one file of our own: 6,252 rows, 21 wades, 0 dropped; the same file a second time added 0 rows. No file of another player has been read yet.
 - **Open:** a limit on each single number (a hit under 200% of the health), the statistics over all senders, and the two rules below. They need real files of at least three senders.
 - Each row keeps its source: OURS or ANOTHER PLAYER (rule 5 of the knowledge base: their artefacts are not known). One sender counts for at most 25% of a number, and a number is
@@ -63,7 +62,7 @@ Recommendation: B, with A as the way that always works. B needs the maintainer: 
 
 ## Order of work
 
-1. Down (no decision needed; the download half waits for the public repository, T72).
+1. Down: done (v4.7.843).
 2. The ask, and `levi share on|off`, with way A behind it.
 3. The import, tested with our own share files.
 4. The receiver, when the maintainer has chosen it.

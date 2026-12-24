@@ -9,9 +9,10 @@ The plan: docs/plans/player-data-pipeline.md, step 4. THE FILE COMES FROM A STRA
 code, a row or a field that `levi share` does not write is dropped (KINDS and WHO are read from 061, so the two lists are one), a value has a
 type, a size and a limit, and a file with too many bad rows is refused whole. No text of a file is ever printed but a class name that we know.
 
-A SENDER HAS NO NAME. The first file of a sender makes a random id. A later file is the same sender's when it holds a `start` row that we have (a share
-file repeats the newest 3 MB); its known rows are not taken twice. Two limits, to check by hand before a number counts "three senders": a player who
-recorded more than 3 MB between two files gets a second id, and a file that copies the public file of another player joins that player's rows.
+A SENDER HAS NO NAME. The first file of a sender makes a random id. A later file is the same sender's when its first line has the random number of an
+earlier file (4.7.843 and later), or when it holds a `start` row that we have (a share file repeats the newest 3 MB); its known rows are not taken
+twice. Two limits, to check by hand before a number counts "three senders": a player on two computers, or on an older version with more than 3 MB
+between two files, gets a second id; and a file that copies the public file of another player joins that player's rows.
 
 THE ROWS ARE ANOTHER PLAYER'S (rule 5 of the knowledge base): their artefacts are not known. They are never merged into our own database, and
 the store is outside git. Nothing here publishes a number: that needs three senders (the plan, "Merge").
@@ -155,7 +156,18 @@ def read_file(path, now=None):
         raise Refused("no start of a wade in it")
     if bad > BAD_SHARE * (bad + len(rows)):
         raise Refused("%d of %d rows are not what `levi share` writes" % (bad, bad + len(rows)))
-    return rows, bad
+    number = head.get("id")
+    return rows, bad, number if isinstance(number, str) and re.fullmatch(r"[0-9a-f]{12}", number) else None
+
+
+def numbers(store, sender):
+    """The random numbers of a sender's files. A broken list is an empty one: the rows still tell who it is."""
+    try:
+        with open(os.path.join(store, sender, "numbers.json"), encoding="utf-8") as fh:
+            got = json.load(fh)
+    except (OSError, ValueError):
+        return []
+    return got if isinstance(got, list) else []
 
 
 def senders(store):
@@ -182,10 +194,10 @@ def write(store, sender, rows):
 
 def add(store, path, now=None):
     """Take one file. Returns (sender, new rows, dropped rows, a new sender?)."""
-    rows, bad = read_file(path, now)
+    rows, bad, number = read_file(path, now)
     starts = {key(r) for r in rows if r["e"] == "start"}
     known = senders(store)
-    mine = [s for s, have in known.items() if starts & {key(r) for r in have if r["e"] == "start"}]
+    mine = [s for s, have in known.items() if number in numbers(store, s) or starts & {key(r) for r in have if r["e"] == "start"}]
     if len(mine) > 1:
         raise Refused("it matches %d senders" % len(mine))
     sender = mine[0] if mine else uuid.uuid4().hex[:12]
@@ -204,6 +216,12 @@ def add(store, path, now=None):
         raise Refused("its rows cannot be read as wades") from None
     if fresh:
         write(store, sender, have + fresh)
+    old = numbers(store, sender)
+    if number and number not in old:
+        path = os.path.join(store, sender, "numbers.json")
+        with open(path + ".tmp", "w", encoding="utf-8") as fh:
+            json.dump(old + [number], fh)
+        os.replace(path + ".tmp", path)
     return sender, len(fresh), bad, not mine
 
 

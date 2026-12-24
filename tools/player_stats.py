@@ -143,7 +143,10 @@ def check(path, names):
     bad = ["a key that is not allowed: %s" % k for k in sorted(data) if k not in ALLOWED and k not in HEADER and not personal(k, names)]
     if any(personal(k, names) for k in data):
         bad.append("a personal key at the top")
-    if not re.match(r"\d{4}-\d\d-\d\d$", str(data.get("made"))):
+    try:                        # a date in the future would win over each later file in every player's client
+        if time.strptime(str(data.get("made")), "%Y-%m-%d") > time.gmtime(time.time() + 86400) or len(str(data["made"])) != 10:
+            bad.append("`made` is in the future")
+    except ValueError:
         bad.append("`made` is no date")
     bad += ["`%s` is no number" % k for k in ("wades", "ripples") if type(data.get(k)) is not int]
     if bad:

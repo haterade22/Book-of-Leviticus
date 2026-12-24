@@ -48,7 +48,7 @@ class Import(unittest.TestCase):
         self.assertNotIn("log", kinds["death"])
 
     def test_a_field_that_levi_share_does_not_write_is_dropped(self):
-        rows, bad = pi.read_file(self.file([start(NOW - 90, room="x"), rip(NOW, 3, gold=5),
+        rows, bad, _ = pi.read_file(self.file([start(NOW - 90, room="x"), rip(NOW, 3, gold=5),
                                             dict(start(NOW), who=dict(WHO, name="Someone", lvl="high"))]), NOW)
         self.assertEqual(bad, 0)
         self.assertNotIn("room", rows[0])
@@ -60,13 +60,13 @@ class Import(unittest.TestCase):
         deep = {"a": {"a": {"a": {"a": {"a": {"a": {"a": 1}}}}}}}
         bad = [rip(NOW, 5000), rip(NOW, 3, aff="x" * 500), rip(NOW, 3, boss="<script>"), rip(NOW, 3, hit=deep), rip(5, 3),
                {"e": "chat", "t": NOW}, "[1,2]", '{"e":"rip","t":%d,"n":3,"din":NaN' % NOW, start(NOW, who={"class": "Someone"})]
-        rows, dropped = pi.read_file(self.file(good + bad), NOW)
+        rows, dropped, _ = pi.read_file(self.file(good + bad), NOW)
         self.assertEqual((len(rows), dropped), (601, len(bad)))
 
     def test_a_number_that_is_no_number_does_not_come_in(self):
         self.assertFalse(pi.value(float("inf")))
         self.assertFalse(pi.value({"x": 1e300}))
-        rows, dropped = pi.read_file(self.file([start(NOW), '{"e":"rip","t":%d,"n":3,"din":Infinity}' % NOW]), NOW)
+        rows, dropped, _ = pi.read_file(self.file([start(NOW), '{"e":"rip","t":%d,"n":3,"din":Infinity}' % NOW]), NOW)
         self.assertEqual((rows[1].get("din"), dropped), (None, 0))
 
     def test_rows_of_a_wrong_type(self):
@@ -75,7 +75,7 @@ class Import(unittest.TestCase):
                 {"e": "held", "t": NOW, "n": 3, "b": [["boon %d" % i, 100, "r"] for i in range(11)]},
                 '{"e":"rip","t":%d,"n":3,"din":1%s}' % (NOW, "0" * 400), {"e": ["rip"], "t": NOW}, rip(NOW + 10 ** 6, 3), dict(rip(NOW, 3), hit=[0] * 3000)]
         good = [start(NOW - 900)] + [rip(NOW - 800 + i, 1 + i % 50) for i in range(600)]
-        got, dropped = pi.read_file(self.file(good + rows + [dict(rip(NOW, 4), n=4.0)]), NOW)
+        got, dropped, _ = pi.read_file(self.file(good + rows + [dict(rip(NOW, 4), n=4.0)]), NOW)
         self.assertEqual((len(got), dropped), (602, len(rows)))
         self.assertEqual(repr(got[-1]["n"]), "4")
 
@@ -121,7 +121,7 @@ class Import(unittest.TestCase):
               { e = "left", n = 6 }, { e = "end", n = 6, threads = 20 } }) do
               r.t = t + #out + 0.123; out[#out + 1] = ataxiaFightShare.enc(ataxiaShare.clean(r)) end
             return table.concat(out, string.char(10)) end)(%d)""" % (NOW - 100))
-        got, dropped = pi.read_file(self.file(rows.split("\n")), NOW)
+        got, dropped, _ = pi.read_file(self.file(rows.split("\n")), NOW)
         self.assertEqual((len(got), dropped), (10, 0))
         self.assertNotIn("Someone", json.dumps(got))
         pi.add(self.store, self.file(rows.split("\n")), NOW)
@@ -157,6 +157,32 @@ class Import(unittest.TestCase):
         lines = pi.report(self.store)
         self.assertEqual(len(lines), 3)
         self.assertTrue(any("deepest ripple 9, 0 deaths  (Serpent 2)" in x for x in lines), lines)
+
+    def test_the_random_number_ties_files_that_share_no_row(self):
+        def head(number):
+            return {"e": "share", "v": 1, "ver": "4.7.843", "files": 1, "id": number}
+        a, b = "0123456789ab", "ba9876543210"
+        one = pi.add(self.store, self.file([start(NOW - 900)], head(a)), NOW)[0]
+        self.assertEqual(pi.add(self.store, self.file([start(NOW - 90)], head(a)), NOW), (one, 1, 0, False))
+        self.assertNotEqual(pi.add(self.store, self.file([start(NOW - 80)], head(b)), NOW)[0], one)
+        # `levi share off` and on again: a new number, but a row that we have. Both numbers are this sender's from then on.
+        c = "c" * 12
+        self.assertEqual(pi.add(self.store, self.file([start(NOW - 90)], head(c)), NOW), (one, 0, 0, False))
+        self.assertEqual(pi.add(self.store, self.file([start(NOW - 70)], head(c)), NOW)[0], one)
+        self.assertEqual(pi.add(self.store, self.file([start(NOW - 60)], head(a)), NOW)[0], one)
+        # The number of one sender and a row of another: a person looks at it.
+        with self.assertRaisesRegex(pi.Refused, "matches 2 senders"):
+            pi.add(self.store, self.file([start(NOW - 80)], head(a)), NOW)
+        # A broken list of numbers stops nobody: the rows still tell who it is.
+        for broken in ("", "[", "null", "5"):
+            with open(os.path.join(self.store, one, "numbers.json"), "w", encoding="utf-8") as fh:
+                fh.write(broken)
+            self.assertEqual(pi.add(self.store, self.file([start(NOW - 90)], head(a)), NOW), (one, 0, 0, False), broken)
+        self.assertEqual(pi.numbers(self.store, one), [a])
+        # What is no such number is no number, and it ties nothing.
+        for i, wrong in enumerate(("../../x", "0123456789AB", 5, ["a"], a + "\n", None)):
+            for t in (NOW - 50 + i, NOW - 40 + i):
+                self.assertTrue(pi.add(self.store, self.file([start(t)], head(wrong)), NOW)[3], wrong)
 
     def test_no_text_of_a_file_is_printed(self):
         path = self.file(["Someone says, hello"] * 9, name="Someone.txt")

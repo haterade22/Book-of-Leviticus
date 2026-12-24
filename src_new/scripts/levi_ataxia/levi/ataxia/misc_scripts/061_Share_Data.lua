@@ -15,8 +15,8 @@ packageName: ''
 -- SHARE DATA -- `levi share`: one cleaned file of your wade records, for the people who make LEVI better (the maintainer, 2026-12-23: "make an
 -- option for the players who use our system to send us logs and data if they want to that we could use").
 --
--- NOTHING LEAVES THE COMPUTER. The command writes a file and shows it; the player attaches it to a page by hand. There is no upload, no token and no
--- address of ours in this package.
+-- NOTHING LEAVES THE COMPUTER. The command writes a file and shows it; the player attaches it to a page by hand. There is no upload and no token in
+-- this package; D.PAGE is a page that the player opens.
 -- WHAT IS IN IT: a LIST OF WHAT MAY GO (KINDS, WHO), so a new field of the wade log (mnemosyne/020) stays out until it is named here. Left out:
 -- the character's name, gold, room names, the text of the game's lines, our reasons, the file names of the death logs. A source of damage that our
 -- denizen table does not know and that can be a person (one word, or a possessive: a pet) becomes "?", and so does a claim that names no boon we know (it
@@ -48,7 +48,7 @@ local function say(text)
 end
 -- What the file holds, for each place that says it. KINDS and WHO above are the truth: a field that goes in there is named here.
 local IN_IT = "In it: <white>all your recorded wades<reset>, the newest 3 MB, with the time of each: class, race, level, stats, boons, damage, afflictions, "
-  .. "defences, denizens, deaths, lives, rewards, and what LEVI chose. Not in it: your name, gold, chat, rooms."
+  .. "defences, denizens, deaths, lives, rewards, what LEVI chose, and a random number that ties your files together. Not in it: your name, gold, chat, rooms."
 local function link(text, code, tip)
   if cechoLink then cechoLink("<cyan>[" .. text .. "]<reset> ", code, tip, true) end
 end
@@ -160,6 +160,28 @@ function D.hideNames(v, list)
   end))
 end
 
+-- `ataxia.settings.share = { answer = "yes" | "no" | nil, asked = n, id = "12 hex digits" }`, saved.
+local function cfg()
+  if not (ataxia and type(ataxia.settings) == "table") then return {} end
+  if type(ataxia.settings.share) ~= "table" then ataxia.settings.share = {} end
+  return ataxia.settings.share
+end
+local function save() if ataxia_saveSettings then pcall(ataxia_saveSettings, false, { keepNdb = true }) end end
+
+-- The random number in the file's first line: two files of one player are one player (tools/player_import.py), also when they share no row. Made of the
+-- clock, a table's address and math.random, never of a name. `levi share off` forgets it. Nil before the settings load: it could not be kept.
+local function shareId()
+  if not (ataxia and type(ataxia.settings) == "table") then return nil end
+  local c = cfg()
+  if type(c.id) ~= "string" or not c.id:find("^%x%x%x%x%x%x%x%x%x%x%x%x$") then
+    local s, a, b = tostring({}) .. tostring(getEpoch and getEpoch() or os.time()) .. tostring(math.random()), 5381, 52711
+    for i = 1, #s do a, b = (a * 33 + s:byte(i)) % 16777216, (b * 31 + s:byte(i) * 7) % 16777216 end
+    c.id = string.format("%06x%06x", a, b)
+    save()
+  end
+  return c.id
+end
+
 -- Writes the file. Its path and what is in it, or nil and why.
 function D.make()
   local codec = ataxiaFightShare
@@ -191,7 +213,7 @@ function D.make()
     end
   end
   if #rows == 0 or info.deepest == 0 then return nil, "no wade is recorded yet (<profile>/wades)" end
-  local text = codec.enc({ e = "share", v = 1, ver = tostring(ataxiaVersion), files = used }) .. "\n" .. table.concat(rows, "\n") .. "\n"
+  local text = codec.enc({ e = "share", v = 1, ver = tostring(ataxiaVersion), files = used, id = shareId() }) .. "\n" .. table.concat(rows, "\n") .. "\n"
   if lfs and lfs.mkdir then pcall(lfs.mkdir, D.outDir()) end
   local path = D.outDir() .. "/levi-wades.txt" -- written over: the new one holds what the old one held, up to MAX_BYTES
   local h = io.open(path, "wb")
@@ -220,15 +242,7 @@ end
 -- deeper is followed by one question, three times at most. A no is final until `levi share on`. After a yes each such wade is followed by one link
 -- that writes the file. LEVI does not write it by itself: Mudlet stands still for 1 to 3 s meanwhile, and the player can be in a fight by then.
 -- Nothing is sent. The maintainer is never asked: those wades are copied by the tools.
--- `ataxia.settings.share = { answer = "yes" | "no" | nil, asked = n }`, saved.
 D.ASK_FROM, D.ASK_MOST, D.ASK_WAIT = 5, 3, 15 -- the wait in seconds: the lines of the wade's end come first
-
-local function cfg()
-  if not (ataxia and type(ataxia.settings) == "table") then return {} end
-  if type(ataxia.settings.share) ~= "table" then ataxia.settings.share = {} end
-  return ataxia.settings.share
-end
-local function save() if ataxia_saveSettings then pcall(ataxia_saveSettings, false, { keepNdb = true }) end end
 
 local function ask(n)
   local c = cfg()
@@ -248,6 +262,7 @@ function D.answer(a)
     return say("<indian_red>not kept<reset> -- your settings are not loaded yet. Type it again after the login.")
   end
   cfg().answer = a
+  if a ~= "yes" then cfg().id = nil end
   save()
   if a == "yes" then
     say("<green>ON<reset> -- a link for the file after each wade from ripple " .. D.ASK_FROM .. " on. Nothing is sent by itself. <white>levi share off<reset> ends it.")
