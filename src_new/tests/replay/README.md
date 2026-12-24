@@ -14,7 +14,7 @@ attack the replay instead of reading paths between states (role "death replay en
 
 ## What runs, and what is mocked
 
-Real: `ataxia/003` (the queue alias), `basher/001`, `002`, `003`, `008`, `genrunning/004` (the round and its dispatcher),
+Real: `ataxia/003` (the queue alias), `basher/001`, `002`, `003`, `008`, `020` and `021` (the denizens' blows, since v4.7.848: the sum of a deadly room), `genrunning/004` (the round and its dispatcher),
 `misc_scripts/002`, `mnemosyne/005` (the map), `008` (the explorer), `009` (the swarm), `018` (the Magi kite), and the
 bodies of the triggers in `harness.lua` `H.TRIGGERS` (`Health lost:`, the tumble, the ice slip, the flight lines, the
 move answers). Event handlers run in load order, as in Mudlet: the basher's `gmcp.Char.Vitals` dispatch before the
@@ -40,10 +40,13 @@ return {
 }
 ```
 
-Events: `room` (+ `dir`, `exits`: the arrival, gmcp `Room.Info` then the exits line), `vit = { hp, bal, eq }` (gmcp
+Events: `room` (+ `dir`, `exits`, `indoors`: the arrival, gmcp `Room.Info` then the exits line), `vit = { hp, bal, eq }` (gmcp
 vitals: the swarm and basher handlers run), `prompt = true` (the prompt line: the basher's round), `hit = { n, type }` (the
 `Health lost:` trigger), `line = "..."` (any line through `H.TRIGGERS`), `den = { [id] = name }` (`Char.Items`, then
 "targets updated"), `target = { id, hp, name }`, `aff`, `explore`, `basher`, `walk` (below), `tick` and `pin` (below).
+
+`indoors = true` (on `init` and on a `room`) says that the room is under a roof, so no FLY goes there. `tools/death_replay.py` writes it from the room's own text; it was missing until
+v4.7.848, and a replay had flown out of an indoor room.
 
 GMCP COMES BEFORE THE TEXT. A prompt's vitals and the room's `Room.Info` are placed at the time of the first game line of
 their packet, before its `Health lost:` lines: the live code decided on them first (2026-12-14_145525 at 14:54:06.397).

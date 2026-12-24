@@ -4604,9 +4604,9 @@ function ataxiaBasher_pariahBashing()
 		if W then W.pick("trace fissure", "a denizen shield is up: fissure strips it") end
 		command = "trace fissure "..target
 	elseif ataxiaBasher.swarmDevourReady then
-		-- Swarm devour ready - unwield shield, devour, then epitaph advance
+		-- Swarm devour ready: devour, then epitaph advance. No free hand is needed against a denizen (changes 361, v4.7.848)
 		if W then W.skip("trace fissure", "no denizen shield up"); W.pick("swarm devour", "the swarm devour is ready (swarmDevourReady)") end
-		command = "unwield shield"..sp.."swarm devour flushings "..target..sp..brage.."epitaph advance "..target
+		command = "swarm devour flushings "..target..sp..brage.."epitaph advance "..target
 	else
 		-- Swarm devour on cooldown - wield shield and epitaph advance
 		if W then W.skip("trace fissure", "no denizen shield up"); W.skip("swarm devour", "the swarm devour is not ready (swarmDevourReady is false)"); W.pick("epitaph advance", "the default hit: no shield, no devour ready") end

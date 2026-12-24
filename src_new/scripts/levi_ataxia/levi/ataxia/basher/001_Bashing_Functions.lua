@@ -351,6 +351,15 @@ local function attackRound()
     whySkip("diagnose", "%s", tostring(diagNot))
   end
 
+  -- BEFORE THE FIRST SWING OF A VISIT (v4.7.848, mnemosyne/009 S.firstLook): a pull or a hit and run that this room calls for starts here, so that
+  -- this round carries its step out. When the step goes without a hit, there is no round.
+  local SWL = danger == "attack" and ataxia.mnemosyne and ataxia.mnemosyne.swarm
+  if SWL and SWL.firstLook then
+    local okL, errL = pcall(SWL.firstLook)
+    if not okL then whySkip("the first look", "error: %s", tostring(errL)) end
+    if ataxiaTemp.swarmHold or ataxiaTemp.escapeMode then return whyHold("the swarm leaves without a hit") end
+  end
+
   -- danger == "attack"
   local class = gmcp.Char.Status.class:title():gsub(" Lady", ""):gsub(" Lord", "")
 
@@ -3528,7 +3537,8 @@ end
 -- next swing). True, or false and why not.
 local RIDER_ROUND = "queue addclearfull freestand "
 
-function ataxiaBasher_riderGate()
+-- `asHit` (v4.7.848): the rider would BE the pull's hit (ataxiaBasher_pullHitRider below), so the pull does not shut the gate.
+function ataxiaBasher_riderGate(asHit)
   if ataxiaTemp and ataxiaTemp.bashFlee then return false, "a flee is under way" end
   local a = (ataxia and ataxia.afflictions) or {}
   for _, k in ipairs(ATTACK_GATE_AFFS) do
@@ -3536,8 +3546,8 @@ function ataxiaBasher_riderGate()
   end
   if a.prone then return false, "prone: a freestand entry would wait and nothing would stand us" end
   if ataxia_escapeOwnsEq then
-    local okE, owns, ownWhy = pcall(ataxia_escapeOwnsEq, true)
-    if okE and owns then return false, "the escape owns the equilibrium: " .. tostring(ownWhy) end
+    local okE, owns, ownWhy, kind = pcall(ataxia_escapeOwnsEq, true)
+    if okE and owns and not (asHit and kind == "pull") then return false, "the escape owns the equilibrium: " .. tostring(ownWhy) end
   end
   return true
 end
@@ -3581,6 +3591,42 @@ function ataxiaBasher_riderRound(name, cmd, cost, why)
   ataxiaBasher_diagnoseNoteSent(RIDER_ROUND .. bare, "the " .. tostring(name) .. " round")
   whyPick(name, "its own round, at %s; the swing waits for it: %s", tostring(cost), tostring(why))
   return true
+end
+
+-- A PULL'S HIT MAY BE THE BLOW THAT KILLS (v4.7.848, its review). From v4.7.848 a pull starts before the first round of a visit, and the gate above
+-- refuses every rider while a pull's hit is the next round. So a crowd that is pulled at each visit never got Death Stare, which the maintainer wants
+-- there "immediately" (the same from ripple 20 on since the count rule of 2026-12-14). Three of the riders are blows on a room: they go as the hit
+-- itself, in the class swing's place, and the step out rides them as it rides the swing (mnemosyne/009 S.decorate).
+--   death stare  2.55 s OURS: under the bite's 2.8 s, and one of them is gone for good. Always.
+--   belch, deepfreeze  3.40 s OURS: a hit on all of them, when those seconds leave us above the escape line (S.hitMayCost).
+-- Only with balance and equilibrium up: this line goes raw behind `stand`, as the swing does, and a rider picked off balance is refused. The card,
+-- Nicator, the soulstorm and the bloodshield do not hit the room and wait for the next round without a pull, next door or later.
+-- The command and its name, or nil. Asking stamps the pick, so it is asked only when it goes.
+function ataxiaBasher_pullHitRider(sp, class)
+  local M = ataxia and ataxia.mnemosyne
+  local S = M and M.swarm
+  if not (S and S.pullHitPending and S.pullHitPending()) then return nil end
+  if not ataxiaBasher_riderGate(true) or (M._balEqUp and not M._balEqUp()) then return nil end
+  local function ask(fn, ...)
+    if not fn then return nil end
+    local ok, res = pcall(fn, ...)
+    local bare = ok and riderBare(res, sp) or ""
+    return bare ~= "" and bare or nil
+  end
+  local cmd = ask(ataxiaBasher_deathStare, sp)
+  if cmd then return cmd, "death stare" end
+  if not (S.hitMayCost and S.hitMayCost(3.4)) then return nil end
+  cmd = not ataxiaBasher_areaHeld() and not (ataxiaBasher_ownGasHere and ataxiaBasher_ownGasHere()) and ask(ataxiaBasher_deadBreathBelch, sp)
+  if cmd then
+    if ataxiaBasher_belchLaid then ataxiaBasher_belchLaid() end
+    return cmd, "belch"
+  end
+  cmd = ask(ataxiaBasher_deepfreezeRider, sp, class)
+  if cmd then -- nobody asks again in this room, so its landing is not seen: the swing's turn (DEEPFREEZE_GAP) starts now
+    ataxiaTemp.deepfreezePendingAt, ataxiaTemp.deepfreezeGapAt = nil, (getEpoch and getEpoch()) or os.time()
+    return cmd, "deepfreeze"
+  end
+  return nil
 end
 
 -- THE NICATOR CARD (the `nicator` toggle, configs/003). A card draw costs BALANCE, a whole swing (above).
@@ -4225,6 +4271,8 @@ function ataxiaBasher_assembleAttack()
     elseif whyLive() then
       whySkip("riders", "no rider round: %s", tostring(riderNo))
     end
+    local hitCmd, hitName -- the pull's hit is a blow on the room (ataxiaBasher_pullHitRider)
+    if not riderOk and not armsRefusing then hitCmd, hitName = ataxiaBasher_pullHitRider(sp, class) end
     -- Resistance recon: a direct send, never in the chain (CONSIDER is balanceless and would execute
     -- on every rebuild); it stands down while Death Stare is held.
     if ataxiaBasher_considerRecon then pcall(ataxiaBasher_considerRecon) end
@@ -4236,6 +4284,10 @@ function ataxiaBasher_assembleAttack()
       if classCmd == "" then return whyHold("%s", armsWhy) end
       if ataxiaBasher_piecesNoteSent then ataxiaBasher_piecesNoteSent() end
       whyPick("arms out", "%s: only the free orders go", armsWhy)
+    elseif hitCmd then
+      classCmd = hitCmd
+      if ataxiaBasher_piecesNoteSent then ataxiaBasher_piecesNoteSent() end
+      whyPick(hitName, "the pull's hit, in the swing's place")
     else
       classCmd = ataxiaBasher_lycanRound(sp)
       if classCmd then
@@ -4252,7 +4304,7 @@ function ataxiaBasher_assembleAttack()
     -- The class's own part goes too (2026-12-01): a hit and run keeps it for its way back in.
     local swarm = ataxia.mnemosyne and ataxia.mnemosyne.swarm
     if swarm and swarm.decorate then
-      local ok, decorated = pcall(swarm.decorate, command, sp, classCmd)
+      local ok, decorated = pcall(swarm.decorate, command, sp, not hitCmd and classCmd or nil) -- a way back in repeats a swing, never the one kill
       if ok and type(decorated) == "string" then
         if decorated ~= command then whySkip("+swarm pull", "the swarm's pull rides the swing: %s", decorated:sub(#command + 1)) end
         command = decorated

@@ -600,7 +600,7 @@ golden_dragon_battlerage:  # v4.7.129 -- ataxiaBasher_goldenDragonBattlerage (ba
        draconic-gaze psychic line is likely it -- verify in Golden form, then move it to a
        confirm trigger)"
     - "Deaden aeon wear-off line (measure aeon uptime like the psidaze recovery does)"
-    - "Atrophy DoT source (which boon/affix/gear grants the crit proc?) + tick damage size"
+    - "RESOLVED: the atrophy DoT is gear, not class (depthswalker.md, 'The atrophy DoT is gear, not class'): ~178 a tick, decaying"
     - "RESOLVED: 332's 'rummage...deadening it' line is Psion's -- Golden's Deaden line differs
        (captured above), so 332's Psion dispatch stands"
 

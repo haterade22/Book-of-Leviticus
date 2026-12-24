@@ -457,6 +457,11 @@ describe("stage 3: Occultist, Sylvan, Pariah, Paladin, Priest, Knight", function
     local c2, r2 = both(ataxiaBasher_pariahBashing, function() ataxiaBasher.shielded = true end)
     expect(has(c2, "trace fissure 101")).toBeTrue()
     expect(r2.pick).toBe("trace fissure")
+    local c3, r3 = both(ataxiaBasher_pariahBashing, function() ataxiaBasher.swarmDevourReady = true end)
+    ataxiaBasher.swarmDevourReady = nil
+    expect(r3.pick).toBe("swarm devour")
+    expect(has(c3, "swarm devour flushings 101;")).toBeTrue()
+    expect(has(c3, "unwield")).toBeFalse()             -- no free hand against a denizen (changes 361, v4.7.848)
     tab("Pariah", rec)
   end)
 

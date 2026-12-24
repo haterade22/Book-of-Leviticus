@@ -1393,7 +1393,7 @@ User: "at what point is stormhammering 3 targets more than the other AOEs in dam
 - **Stormhammer never beats the surge**, at any number: the surge at 2 denizens does more than stormhammer at 3. So with the boon and the beast near, the surge is also the hit of a pull and of the kite (v4.7.579; before, those two cast stormhammer at 3+).
 - **Stormhammer beats the staffcast at 3** (+68% to +88% in wade B; +18% in wade A, where our boons raised the staffcast more: 2646 x 3 in 4.22 s against 2235 in 1.40 s). At 2 it is +12% to +25% in wade B and -21% in wade A, for 1200 mana and a 3 times longer wait: the user's line of 3 is right.
 - **The 30 s procs go first at 2+.** Wade A, base for each denizen: Hellfumes 3195 in 2.80 s (1141 a second), Flood 4260 in 2.80 s (1521), Quake about 6229 in 2.24 s (2781; its base is the least certain), against stormhammer 2646 in 4.22 s (627). Two denizens under any of them are more than three under stormhammer.
-- **One denizen:** the surge is equal to the staffcast or up to 23% better in base damage. The user's rule is the staffcast. It hits 1.8 times as often (Cleave and other effects of each hit) and leaves us free to move after 1.56 s.
+- **One denizen:** the surge is equal to the staffcast or up to 23% better in base damage. The user's rule is the staffcast. It hits 1.8 times as often (the effects of each hit; not Cleave, which does nothing with one denizen in the room, changes 387) and leaves us free to move after 1.56 s.
 - Not measured: Simultaneity (Master of Four), Gust, Deepfreeze, and Cleave's share. Few stormhammers: 11 casts, 33 hits.
 
 ### Ashbeast (do-not-kill)

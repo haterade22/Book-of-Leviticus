@@ -12,7 +12,7 @@ Run it when the change is complete and before the push. The reviewers only read.
 ## 1. Gates first
 
 Run `C:/Python314/python.exe -B tools/ci_local.py` on this exact change. Correct a red step before a reviewer starts: a machine is better at
-syntax, dead callees, load order, width and versions, so no checklist asks for them.
+syntax, dead callees, load order, width and versions, so no checklist asks for them. Did the change touch a way out (`mnemosyne/009`, the ladder)? Run `C:/Python314/python.exe -B tools/escape_matrix.py` too (5 to 40 s).
 
 ## 2. Scope: what runs, and why
 

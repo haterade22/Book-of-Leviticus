@@ -3411,10 +3411,15 @@
      }
     },
     "wade": {
-     "verdict": "never",
-     "when": "Not used.",
-     "status": "none",
-     "why": "No gold to stash in the tower."
+     "verdict": "auto",
+     "when": "As in bashing: a gold pickup outside a round runs `get gold` then `put gold in tophat` for the maintainer (ataxia_goldGrab).",
+     "status": "built",
+     "why": "Denizens of the tower drop gold: about 25% of the open world (changes 391), no more from about ripple 25 on (changes 437).",
+     "hook": {
+      "file": "src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/038_Own_Items.lua",
+      "anchor": "put gold in \" .. LEVITICUS.goldHat",
+      "what": "ataxia_goldGrab, no gate for the tower"
+     }
     },
     "pvp": {
      "verdict": "never",

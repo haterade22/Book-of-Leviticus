@@ -13,6 +13,7 @@ return {
   stop = "12:09:43.500",
   init = {
     class = "Runewarden", ripple = 52, maxhp = 16371, room = 69088,
+    indoors = true, -- the title of that room says so
     globals = { mnemRollHide = true },
     explore = false, -- the last "[explore] on/off" line before the window
     walk = "log", -- the explorer's route is the log's (the `walk` events); README.md, "The explorer's route"
@@ -106,7 +107,7 @@ return {
     { at = "12:09:41.641", line = "You begin to tumble agilely to the south." },
     { at = "12:09:41.641", prompt = true },
     { at = "12:09:41.644", den = { ["570060"] = "a robed dwarf", ["569868"] = "a robed dwarf" } }, -- Char.Items
-    { at = "12:09:41.646", room = 69087, dir = "south", exits = { "north", "southwest" } },
+    { at = "12:09:41.646", room = 69087, indoors = true, dir = "south", exits = { "north", "southwest" } },
     { at = "12:09:41.647", target = { id = 570060, name = "a robed dwarf" } },
     { at = "12:09:41.647", prompt = true },
     { at = "12:09:41.690", target = { id = 570060, hp = 83, name = "a robed dwarf" } },

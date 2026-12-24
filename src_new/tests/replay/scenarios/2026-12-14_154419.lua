@@ -68,7 +68,7 @@ return {
     { at = "15:43:24.626", prompt = true },
     { at = "15:43:24.631", prompt = true },
     { at = "15:43:24.679", prompt = true },
-    { at = "15:43:24.767", room = 70041, dir = "southeast", exits = { "west", "northwest" } },
+    { at = "15:43:24.767", room = 70041, indoors = true, dir = "southeast", exits = { "west", "northwest" } },
     { at = "15:43:24.767", prompt = true },
     { at = "15:43:25.277", walk = "w" }, -- the explorer: "room clear -> moving w"
     { at = "15:43:25.320", prompt = true },
@@ -81,7 +81,7 @@ return {
     { at = "15:43:25.683", line = "You slip and fall on the ice as you try to leave." },
     { at = "15:43:25.683", prompt = true },
     { at = "15:43:25.759", prompt = true },
-    { at = "15:43:25.844", room = 69942, dir = "west", exits = { "northeast", "east", "southeast" } },
+    { at = "15:43:25.844", room = 69942, indoors = true, dir = "west", exits = { "northeast", "east", "southeast" } },
     { at = "15:43:25.844", prompt = true },
     { at = "15:43:26.089", prompt = true },
     { at = "15:43:26.307", prompt = true },
@@ -169,12 +169,12 @@ return {
     { at = "15:43:34.251", prompt = true },
     { at = "15:43:35.104", line = "You begin to tumble agilely to the northwest." },
     { at = "15:43:35.104", prompt = true },
-    { at = "15:43:35.177", room = 69942, dir = "northwest", exits = { "northeast", "east", "southeast" } },
+    { at = "15:43:35.177", room = 69942, indoors = true, dir = "northwest", exits = { "northeast", "east", "southeast" } },
     { at = "15:43:35.178", prompt = true },
     { at = "15:43:35.468", prompt = true },
     { at = "15:43:35.686", den = {  } },
     -- ours 15:43:35.686: swarm funnel: in the funnel room -- fighting what follows (window 2s); then one heal and back in (hit and run).
-    { at = "15:43:35.739", room = 69942, exits = { "northeast", "east", "southeast" } }, -- a look: no move line since the last room
+    { at = "15:43:35.739", room = 69942, indoors = true, exits = { "northeast", "east", "southeast" } }, -- a look: no move line since the last room
     { at = "15:43:35.740", prompt = true },
     { at = "15:43:35.908", hit = { 38, "raw" } },
     -- ours 15:43:37.787: swarm recover here: NOT going back in at 99% and bleeding 30 -- healing here first.
@@ -223,13 +223,13 @@ return {
     { at = "15:43:48.808", vit = { hp = 13108, bal = 0, eq = 1 } },
     { at = "15:43:48.808", line = "You begin to tumble agilely to the northwest." },
     { at = "15:43:48.809", prompt = true },
-    { at = "15:43:48.907", room = 69942, dir = "northwest", exits = { "northeast", "east", "southeast" } },
+    { at = "15:43:48.907", room = 69942, indoors = true, dir = "northwest", exits = { "northeast", "east", "southeast" } },
     { at = "15:43:48.908", prompt = true },
     { at = "15:43:49.000", prompt = true },
     { at = "15:43:49.202", prompt = true },
     { at = "15:43:49.416", den = {  } },
     { at = "15:43:53.666", prompt = true },
-    { at = "15:43:55.466", room = 69942, exits = { "northeast", "east", "southeast" } }, -- a look: no move line since the last room
+    { at = "15:43:55.466", room = 69942, indoors = true, exits = { "northeast", "east", "southeast" } }, -- a look: no move line since the last room
     { at = "15:43:55.467", prompt = true },
     -- ours 15:43:55.973: swarm diagnose: healed by our own tracking (100%): one DIAGNOSE confirms before we land
     { at = "15:43:56.611", prompt = true },
@@ -290,13 +290,13 @@ return {
     { at = "15:44:03.404", vit = { hp = 10356, bal = 0, eq = 1 } },
     { at = "15:44:03.404", line = "You begin to tumble agilely to the northwest." },
     { at = "15:44:03.404", prompt = true },
-    { at = "15:44:03.494", room = 69942, dir = "northwest", exits = { "northeast", "east", "southeast" } },
+    { at = "15:44:03.494", room = 69942, indoors = true, dir = "northwest", exits = { "northeast", "east", "southeast" } },
     { at = "15:44:03.496", prompt = true },
     { at = "15:44:03.506", vit = { hp = 10618, bal = 0, eq = 1 } },
     { at = "15:44:03.512", prompt = true },
     { at = "15:44:04.023", den = {  } },
     -- ours 15:44:04.023: swarm funnel: in the funnel room -- fighting what follows (window 2s); then one heal and back in (hit and run).
-    { at = "15:44:04.074", room = 69942, exits = { "northeast", "east", "southeast" } }, -- a look: no move line since the last room
+    { at = "15:44:04.074", room = 69942, indoors = true, exits = { "northeast", "east", "southeast" } }, -- a look: no move line since the last room
     { at = "15:44:04.075", prompt = true },
     -- THE LIVE SECOND CYCLE, PINNED for the form line only (04.400 to 04.510). Since v4.7.676 the replay refuses the
     -- first way back in (15:43:53.907 "NOT going back in -- the way in is a tumble") and hovers, so it never starts the

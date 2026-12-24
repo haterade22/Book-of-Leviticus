@@ -136,6 +136,19 @@ function ataxiaBasher_deadBreathBelch(sp)
   return "belch" .. sp
 end
 
+-- IS OUR OWN GAS IN THIS ROOM (v4.7.848)? Asked before the belch goes as a PULL'S HIT (basher/001 ataxiaBasher_pullHitRider): there a refusal costs the
+-- whole trip, because the step out goes with no hit; as a round of its own it costs 0.3 s, and FOUL_HOLD is enough. Stamped at the pick, the
+-- landing and the refusal. How long the gas stays is not known (no record of ours holds a belch): GAS_HOLD is ASSUMED, long on purpose.
+local GAS_HOLD = 60
+function ataxiaBasher_belchLaid()
+  ataxiaTemp = ataxiaTemp or {}
+  ataxiaTemp.belchLaidRoom, ataxiaTemp.belchLaidAt = roomKey(), (getEpoch and getEpoch()) or os.time()
+end
+function ataxiaBasher_ownGasHere()
+  local at = tonumber(ataxiaTemp and ataxiaTemp.belchLaidAt)
+  return at ~= nil and ataxiaTemp.belchLaidRoom == roomKey() and ((getEpoch and getEpoch()) or os.time()) - at < GAS_HOLD
+end
+
 -- "You belch a cloud of stinking gas out of your lungs and into your surroundings." and the boon's
 -- own "Your rotten breath befouls the air...". Stamps the send as landed and -- since the second
 -- line cannot print without the boon -- latches the flag.
@@ -144,6 +157,7 @@ function ataxiaBasher_belchLanded(fromBoonLine)
   ataxiaTemp.belchAt = (getEpoch and getEpoch()) or os.time()
   ataxiaTemp.belchFouledRoom, ataxiaTemp.belchFouledAt = nil, nil
   ataxiaTemp.belchPendingAt, ataxiaTemp.belchPendingRoom = nil, nil -- it ran: the replay ends
+  ataxiaBasher_belchLaid()
   if fromBoonLine then mnemDeadBreath = true end
   return true
 end
@@ -153,6 +167,7 @@ function ataxiaBasher_belchFouled()
   ataxiaTemp = ataxiaTemp or {}
   ataxiaTemp.belchPendingAt, ataxiaTemp.belchPendingRoom = nil, nil -- refused: the replay ends
   ataxiaTemp.belchFouledRoom = roomKey()
+  ataxiaBasher_belchLaid()
   ataxiaTemp.belchFouledAt = (getEpoch and getEpoch()) or os.time()
   return true
 end

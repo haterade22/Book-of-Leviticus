@@ -2613,8 +2613,7 @@ function M._glanceAble()
   -- NOTHING TO SEE WHILE BLIND (v4.7.319, deep review). The Monk/BM keeper (v4.7.315) holds
   -- BLIND up in the tower too; a glance then prints nothing we parse, and the only release is
   -- the timeout -- one wasted second per never-walked door, ~16-24 a ripple, silently. The same
-  -- GMCP key the keeper reads. (Single Minded Focus -- "you can no longer squint, glance, or
-  -- observe" -- has no latch yet; it would belong here.)
+  -- GMCP key the keeper reads.
   -- MINDSEYE RESTORES THE GLANCE (v4.7.432, user: "without blind and mindseye is the same
   -- thing"). Blind with no mindseye, the glanced room shows only "A mysterious entity abides."
   -- (live, 2026-10-21); with mindseye up it reads as if we were not blind, denizens included.

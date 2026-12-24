@@ -1044,6 +1044,11 @@ shares one Lua state, so it is the load order that chooses. After the Shikudo ca
 Before you name a global function, `git grep` the name. The gate names the script that loses and the function. A test that loads
 one file cannot see this: load both, in the order of the package.
 
+**The same inside one script (2026-12-24, before the push of v4.7.848).** `mnemosyne/009` has more than 9,000 lines. A new helper
+`S._idsHere` took the name of an old one 900 lines above it: number keys became text keys for five callers, and the hit and run
+stopped going back in. The gate now fails on a function that one script defines twice, with both lines. A `local function` and an
+indented definition are not counted: the first hides only what is below it, the second is a choice.
+
 ## Nine scripts stopped at load, and no one saw it (v4.7.590)
 
 Mudlet runs each script once, from top to bottom. An error skips the REST of it and the other scripts go on, so the package
@@ -2886,3 +2891,15 @@ replay itself, set when the hit is seen to run, not at the send (a lost entry go
 
 `talkOf` answers with two values: "this is talk", and for a row that repeats our own command the row without the words. The new reader for gowade kept only the first, so "Added tell X ... to your eqbal queue" went into its record whole, under a note
 that said "no chat". When you wrap a function that returns more than one value, pass each one on, and test the wrapper with the rows that need the second.
+
+### "It decides on the first prompt" is a claim about the client: measure it, and ask at the round itself (2026-12-24, v4.7.848)
+
+A decision that must come before the first attack was put into the handler of our vitals, because one reader found vitals before the attack in all but 8 of 2,139 arrivals. The decision logs said otherwise: of 72 rooms that the
+count rule took, it decided first in 46 only. The tests passed, because they called the handler themselves; a replay of a real death, whose first prompt had no vitals before it, showed the plain attack going out. What must be true when a round is
+built is asked where the round is built (`attackRound`), and the earlier handler is only the faster of two askers.
+
+### A rule that prefers one way out must not take another away: compare old and new over all states (2026-12-24, v4.7.848)
+
+A rule for a boss alone with us said "Roll Hide does not help here", and every reader of the boon believed it. In five states the tumble had been the only way out, and nothing was sent at 29% health. Each fix of a found state left another one open, until the rule chose
+only the verb (step or tumble) and the boon stayed held for every other question. The tests had passed: they held the states that the author had thought of. `tools/escape_matrix.py` asks the version on main and this tree in 21,504 states and fails when a way out is lost. And the FIRST decision is not the test of a way out: that rule passed all 21,504 states and still left us beside a boss who came along, because five other rules (a pause, "the room we fled", "left alive", the
+explorer's own bookkeeping, who asks first) were made for a tumble that nobody follows. So the tool also plays 640 sequences with a clock. Run it for each change in the escapes (`docs/reviews/rca-lone-boss-848-2026-12-24.md`).

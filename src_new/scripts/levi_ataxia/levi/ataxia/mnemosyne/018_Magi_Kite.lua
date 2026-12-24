@@ -502,7 +502,10 @@ function K.flyWhyNot(k, quiet)
     local ok, why = sw._canFly(quiet ~= false) -- status and eligibility queries never announce a flight decision
     if not ok then return why or "bound" end
   end
-  if sw._canHover and not sw._canHover(true) then return "the room is ablaze (the air burns)" end
+  if sw._canHover then
+    local ok, why = sw._canHover(true)
+    if not ok then return why or "the room is ablaze (the air burns)" end
+  end
   return nil
 end
 

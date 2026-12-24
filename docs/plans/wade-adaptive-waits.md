@@ -83,7 +83,8 @@ each finding read again by a second one). What was built is in `CHANGELOG.md`, v
 | Leave the cloak tattoo off after each tumble | 88 touches, about 25 to 30 s; it waits for live check 248 (does the cloak do anything against denizens) |
 | Leave a room because the GLANCE names a hard room, before we enter | only a shadow row can prove it: the sum over 10 s was over 150% in rooms that we won. No hold |
 | Jump our own icewall when the leap is refused | about 2 s, in four places at once; optional |
-| Put a deadly room off at the door by its sum, not by its count | watch it first |
+| Put a deadly room off at the door by its sum, not by its count | watch it first. 2026-12-24: of 2,413 glances (OURS, UNCHECKED), rooms of three or more were named in full in 68 of 104, in 89 with a table of the sentences; each unnamed denizen must count as a usual one (two pythons alone 123%, with the unnamed toad 201%). First step: a shadow row at the glance, nothing sent |
+| ONE known round of 40% of our health as the bar of a deadly room, not 145% in 10 s | 6 arrivals below ripple 50, 2 deaths: too few (`kb/mechanics/deadly-rooms.md`) |
 | A tactic for Prey on the Weak without a boon that sheds | the data does not carry one; the affix is now recorded reliably |
 | Leave a wade when the explorer is off and health falls | the player walks alone then; the ESCAPE button is the answer |
 

@@ -88,7 +88,7 @@ due to those". So before an affliction is called a denizen's, look for the line 
   the attacks while it runs.
 - **Confidence:** CONFIRMED for this one pair of denizens (one log).
 - **Boons that cancel it (the maintainer, 2026-12-03: "Prey is canceled out by specific boons like roll hide,
-  maklak's promise, etc."):** Roll Hide (only when we TUMBLE out), Terror of the Skies (any move, not the boss) and
+  maklak's promise, etc."):** Roll Hide (only when we TUMBLE out; OPEN for a boss: changes 394, 2026-07-02, say "Boons that lose trackers and similar no longer work on bosses." and name no boon; live check 908), Terror of the Skies (any move, not the boss) and
   Maklak's Promise (only behind our own icewall, not the boss). Not yet seen in a log of ours.
 - **Code (v4.7.486):** `S._preyTracks()` (009:574) matches the affix name WHOLE, for this ripple only (until v4.7.597: for the run),
   and returns false with Roll Hide or Terror of the Skies. `S._retreatBlock` then refuses

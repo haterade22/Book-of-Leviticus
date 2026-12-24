@@ -156,6 +156,7 @@ setting of `misc_scripts/057_Kept_Settings.lua` that is lost after the import or
 clock, prompts and afflictions of the log. It reports Lua errors that only real lines in real order give. `--against <tree>` also runs the tree of another version (a
 `git archive` of the last release, with this version's `tools/check_bodies.*`, `check_alias_clash.py` and `replay_fights.*` copied over its own) and lists each command that the two
 send a different number of times: the answer to "what else did this change do?". Limits: no aliases, made vitals, no rooms.
+Since v4.7.848 `check_load.py` also fails on a function that ONE script defines twice at the start of a line (the last one wins for all its callers).
 Since v4.7.591 `check_load.py` also fails on a script that is switched off, and on a script that replaces a function of another script of ours
 ("one function, one script"): Mudlet runs both, and the later one wins in silence.
 Since 2026-12-03 it also compiles the code text of each timer, `tempTimer(2, [[code]])`: Mudlet compiles that text when the timer fires, so a

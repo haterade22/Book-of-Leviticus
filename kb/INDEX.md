@@ -58,6 +58,7 @@ One line per page. Kept up to date by `/kb-ingest`.
 - [mechanics/mnemosyne-boons.md](mechanics/mnemosyne-boons.md): which combo boons the game GIVES and which it only opens for a later offer, counted from 27,286 offers; what a paused climb keeps; the masteries (texts, which boon word is which dealt damage type, magic = `magical` INFERRED) and how the advisor weighs their damage half
 - [mechanics/launched-into-sky.md](mechanics/launched-into-sky.md): the piercing note that launches us into the sky, its lines, and the LAND we send (v4.7.491)
 - [mechanics/wings-escape.md](mechanics/wings-escape.md): SAY DUANATHARAN (`sd`): instant, no balance, and it works while we are paralysed
+- [mechanics/deadly-rooms.md](mechanics/deadly-rooms.md): what the sum of the known blows of a room tells (below ripple 50: 5 deaths in 17 rooms at 145% in 10 s, 1 in 53 at 100 to 145%), what happens in the first second of an arrival, and why we do not step out without a hit
 - [mechanics/walls-and-jumps.md](mechanics/walls-and-jumps.md): the wall line, LEAP refused from the saddle, MOUNTJUMP over a wall of stone (1.0 s of balance), and a river current that prints the same wall line (v4.7.558)
 - [mechanics/mindnet.md](mechanics/mindnet.md): MINDNET's lines, who we call to the party and why, and what `Comm.Channel.List` says about party and city
 - [mechanics/caravans.md](mechanics/caravans.md): caravans, a new game system that means PvP: the departure, border and preparation lines, and our ALERT highlight and banner (v4.7.621)

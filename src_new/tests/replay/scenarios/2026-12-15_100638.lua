@@ -37,7 +37,7 @@ return {
     { at = "10:06:11.717", walk = "d" }, -- the explorer: "room clear -> moving d"
     { at = "10:06:11.761", prompt = true },
     { at = "10:06:11.846", den = { ["337411"] = "a lesser water elemental" } }, -- Char.Items
-    { at = "10:06:11.848", room = 68131, dir = "down", exits = { "south" } },
+    { at = "10:06:11.848", room = 68131, indoors = true, dir = "down", exits = { "south" } },
     { at = "10:06:11.848", target = { id = 337411, name = "a lesser water elemental" } },
     { at = "10:06:11.848", prompt = true },
     { at = "10:06:11.856", vit = { hp = 12291, bal = 1, eq = 1 } },
@@ -166,7 +166,7 @@ return {
     { at = "10:06:31.465", line = "You begin to tumble agilely to the south." },
     { at = "10:06:31.466", prompt = true },
     { at = "10:06:31.537", den = {} }, -- Char.Items
-    { at = "10:06:31.543", room = 68116, dir = "south", exits = { "north", "southeast" } },
+    { at = "10:06:31.543", room = 68116, indoors = true, dir = "south", exits = { "north", "southeast" } },
     { at = "10:06:31.545", prompt = true },
     { at = "10:06:31.938", den = { ["335841"] = "a lesser water elemental", ["337411"] = "a lesser water elemental" } }, -- Char.Items
     { at = "10:06:31.939", prompt = true },
@@ -214,7 +214,7 @@ return {
     { at = "10:06:37.718", line = "You begin to tumble agilely to the southeast." },
     { at = "10:06:37.719", prompt = true },
     { at = "10:06:37.892", den = { ["335789"] = "a lesser water elemental" } }, -- Char.Items
-    { at = "10:06:37.896", room = 68192, dir = "southeast", exits = { "northeast", "south", "northwest" } },
+    { at = "10:06:37.896", room = 68192, indoors = true, dir = "southeast", exits = { "northeast", "south", "northwest" } },
     { at = "10:06:37.897", target = { id = 335789, name = "a lesser water elemental" } },
     { at = "10:06:37.897", prompt = true },
     { at = "10:06:37.915", hit = { 1929, "cold" } },

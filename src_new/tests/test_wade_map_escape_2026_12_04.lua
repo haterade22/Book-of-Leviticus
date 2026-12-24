@@ -510,6 +510,47 @@ describe("ESCAPE (S.playerOut, mnem out)", function()
     expect(row("retreat anyway", "the player pressed ESCAPE; leaving although we already left one room") ~= nil).toBe(true)
   end)
 
+  -- v4.7.848, its review: a fly that never took is not sent again while a door is open to us.
+  it("outdoors, after a fly that never took: the press takes the SAFE door and says so; with no SAFE room it flies again", function()
+    local indoors = gmcp.Room.Info.details
+    local okF, errF = pcall(function()
+      for _, safe in ipairs({ true, false }) do
+        world({ unexplored = not safe })
+        gmcp.Room.Info.details = {}
+        S.retreatSpentAt = clock - 20                         -- an automatic way out on foot is refused here
+        S._flyNotTook = { room = 200, at = clock - 1 }
+        expect(S.playerOut()).toBe(true)
+        expect(sentHas("leap s")).toBe(safe)
+        expect(sentHas("fly")).toBe(not safe)
+        expect(row("player escape", safe and "-> s; heal" or "flying up") ~= nil).toBe(true)
+      end
+    end)
+    S._flyNotTook, gmcp.Room.Info.details = nil, indoors
+    if not okF then error(errF, 0) end
+  end)
+
+  it("a deadly room, one left alive behind us, a cleared room east: after a fly that never took the escape leaps east", function()
+    local indoors = gmcp.Room.Info.details
+    local okF, errF = pcall(function()
+      world()
+      gmcp.Room.Info.details = {}
+      MAP.rooms[300] = { visited = true, exits = { west = 200 }, edges = { west = 200 } }
+      MAP.rooms[200].exits.east, MAP.rooms[200].edges.east = 300, 300
+      setRaw(MAXHP * 0.4)
+      S.retreatSpentAt = clock - 20
+      ataxiaTemp.mnemLeftRooms = { ripple = 18, rooms = { [100] = { ids = { ["5"] = "a fire imp" }, at = clock - 20 } } }
+      ataxiaTemp.mnemRoomHits = { { t = clock - 1, amount = 9000, room = 200, who = "x" } }
+      S._flyNotTook = { room = 200, at = clock - 1 }
+      expect(S._retreatBlock("s")).toContain("goes back to 1")
+      expect(S._footGoes()).toBeTrue()
+      expect(S._beginEscape("test")).toBeTrue()
+      expect(sentHas("leap e")).toBe(true)
+      expect(sentHas("fly")).toBe(false)
+    end)
+    S._flyNotTook, gmcp.Room.Info.details = nil, indoors
+    if not okF then error(errF, 0) end
+  end)
+
   it("a second press cancels: the order ends, attacks resume where we stand", function()
     world()
     S.playerOut()

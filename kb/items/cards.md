@@ -1139,7 +1139,8 @@ The database of talismans and legend deck cards: what each one does, what it cos
 - Uses:
   - **bash**: auto, built. When: Every gold pickup outside a round runs `get gold` then `put gold in tophat` for the maintainer (ataxia_goldGrab). Why: INFERRED that the maintainer's `tophat` is this talisman (its keyword is tophat).
     - hook: `src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/038_Own_Items.lua` `put gold in " .. LEVITICUS.goldHat` - ataxia_goldGrab; the `pgp` alias does the same
-  - **wade**: never, none. When: Not used. Why: No gold to stash in the tower.
+  - **wade**: auto, built. When: As in bashing: a gold pickup outside a round runs `get gold` then `put gold in tophat` for the maintainer (ataxia_goldGrab). Why: Denizens of the tower drop gold: about 25% of the open world (changes 391), no more from about ripple 25 on (changes 437).
+    - hook: `src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/038_Own_Items.lua` `put gold in " .. LEVITICUS.goldHat` - ataxia_goldGrab, no gate for the tower
   - **pvp**: never, none. When: Not used. Why: No effect.
 - Notes: 4 pieces (kb/raw/talismans/2026-12-07_talisman_info.txt:419-422). TALISMAN INFO answer: kb/raw/talismans/2026-12-07_talisman_info.txt:412-427.
 

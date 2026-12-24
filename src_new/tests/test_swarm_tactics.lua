@@ -2914,6 +2914,50 @@ describe("the recovery hover checks its own premise", function()
     done()
   end)
 
+  -- v4.7.848. OURS, 2026-12-19 16:45:36: "the fly never took; retreating on foot", and the ladder sent FLY for 10 s more.
+  it("after a fly that never took, the retreat goes on foot and not up again", function()
+    fixture(2)
+    ataxia.vitals = { hpp = 30 }
+    S.onTick()
+    gmcp.Room.Info.name = "A corridor."
+    clock = clock + 11                          -- past FLY_CONFIRM_MAX, still 30% and the two are still here
+    local cmds = capture(function() expect(S.onTick()).toBeTrue() end)
+    expect(has(cmds, FLY)).toBe(nil)
+    local ok, why = S._canHover(true)
+    expect(ok).toBeFalse()
+    expect(why).toContain("never took")
+    expect(S._canFly(true)).toBeTrue()          -- the ripple may still fly
+    local here = S._flyNotTook.room
+    S._flyNotTook.room = "another room"         -- a new room is a new fly
+    expect(S._canHover(true)).toBeTrue()
+    S._flyNotTook.room = here
+    local back, swap, last = S._backDir, S._leftAliveSwapDoor, S._escapeLastResort
+    local spent = S._spentRefuses
+    S._spentRefuses = function() return true end -- the real S._retreatBlock, which asks S._canHover first
+    expect(S._canHover(true)).toBeTrue()        -- no way out on foot: the fly is tried again
+    S._spentRefuses = spent
+    S._backDir, S._leftAliveSwapDoor, S._escapeLastResort = function() end, function() end, function() end
+    expect(S._canHover(true)).toBeTrue()
+    S._backDir, S._leftAliveSwapDoor, S._escapeLastResort = back, swap, last
+    expect(S._canHover(true)).toBeFalse()
+    clock = clock + 10                          -- and so is a later one
+    expect(S._canHover(true)).toBeTrue()
+    done()
+  end)
+
+  it("moved while the hover waited for its fly: the new room's fly is a second old and is no failed one", function()
+    fixture(2)
+    ataxia.vitals = { hpp = 30 }
+    S.onTick()
+    gmcp.Room.Info.name = "A corridor."
+    clock = clock + 11
+    ataxiaTemp.mnemRoomEnteredAt = clock - 1
+    S.onTick()
+    expect(S._flyNotTook).toBe(nil)
+    ataxiaTemp.mnemRoomEnteredAt = nil
+    done()
+  end)
+
   it("a stale confirmation from an earlier hover is not evidence for this one", function()
     fixture(2)
     S.flightConfirmed, S.flightUpAt = true, clock - 30 -- an earlier hover's, never cleared

@@ -9,6 +9,7 @@ import glob
 import importlib.util
 import io
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -122,6 +123,36 @@ class Privacy(Fixture):
         self.assertEqual(code, 3)
         self.assertIn("another player's line", err)
         self.assertFalse(os.path.exists(self.out))
+
+    def test_a_boon_is_held_by_a_line_of_the_game_and_not_by_our_own_echo(self):
+        with open(self.raw, encoding="utf-8") as f:
+            text = f.read()
+        ours, game = "10:14:00.050 (MNEM): affix Prey: only Roll Hide or Convocation helps.\n", "10:14:00.050 You roll up in your Roll Hide.\n"
+        for row, held in ((ours, False), (game, True)):
+            write(os.path.dirname(self.raw), os.path.basename(self.raw), text.replace("10:14:00.200 Burning crater.", row + "10:14:00.200 Burning crater.", 1))
+            self.assertEqual(self.run_main()[0], 0)
+            self.assertEqual("mnemRollHide" in self.draft(), held, row)
+            self.assertNotIn("mnemConvocation", self.draft())
+            os.remove(self.out)                                     # the tool writes over no draft
+
+    def test_a_room_under_a_roof_says_so(self):
+        # Without it the replay flies out of a room where no flight is possible (2026-12-14_153804, room 69788).
+        with open(self.raw, encoding="utf-8") as f:
+            text = f.read()
+        glance = "10:14:09.970 Glancing to the south, you see:\n10:14:09.970 A deep cave. (indoors)\n10:14:09.970 You see exits leading north.\n"
+        write(os.path.dirname(self.raw), os.path.basename(self.raw),
+              text.replace("Amid ash and flame.", "Amid ash and flame. (indoors)").replace("Raging lava rapids.", "Raging lava rapids. (indoors)")
+              .replace("10:14:11.520 Burning", glance.replace("10:14:09.970", "10:14:11.490") + "10:14:11.520 Burning"))
+        self.assertEqual(self.run_main()[0], 0)
+        out = self.draft()
+        self.assertIn("    indoors = true, --", out)                                   # where the window opens
+        rooms = {int(m.group(1)): "indoors = true" in m.group(0) for m in re.finditer(r"at = .*room = (\d+).*", out)}
+        self.assertEqual(rooms, {501: False, 502: True})                               # and a glance marks no room of ours
+        os.remove(self.out)                                                            # the glance alone, in the packet of an outdoor arrival
+        write(os.path.dirname(self.raw), os.path.basename(self.raw),
+              text.replace("10:14:11.520 Burning", glance.replace("10:14:09.970", "10:14:11.520") + "10:14:11.520 Burning"))
+        self.assertEqual(self.run_main()[0], 0)
+        self.assertNotIn("indoors = true", self.draft())
 
     def test_the_patterns(self):
         for line in ('(Party): Bob says, "hi."', 'Bob tells you, "hi."', 'You tell Bob, "hi."', '(Web): Bob: hi',

@@ -124,11 +124,32 @@ class Owners(unittest.TestCase):
         self.assertEqual(replaced("bm = {a = {}} function bm.a.hit() end", "x = 1", "function bm.a.hit() end"),
                          [("a/2.lua", "bm.a.hit", "a/0.lua")])
 
-    def test_a_script_can_define_its_own_function_twice(self):
+    def test_a_script_that_defines_its_own_function_twice_is_no_change_of_owner(self):
         self.assertEqual(replaced("function f() end function f() end", "g = f"), [])
 
     def test_a_function_of_mudlet_can_be_wrapped(self):
         self.assertEqual(replaced("local s = send function send(x) s(x) end"), [])
+
+
+class Twice(unittest.TestCase):
+    def twice(self, code):
+        return cl.twice([("a/0.lua", code, False)])
+
+    def test_a_second_definition_in_the_same_script_is_named_with_its_lines(self):
+        self.assertEqual(self.twice("function S.here() return 1 end\nlocal x = S.here()\nfunction S.here() return 'a' end\n"),
+                         [("a/0.lua", "S.here", [1, 3])])
+
+    def test_the_other_ways_to_write_it(self):
+        for second in ("S.here = function() end", "S.here=function () end", "function S:here() end", "function  S.here () end"):
+            self.assertEqual(self.twice("function S.here() end\n" + second), [("a/0.lua", "S.here", [1, 2])], second)
+
+    def test_what_is_no_second_definition(self):
+        for second in ("local function here() end", "if not S.here then\n  function S.here() end\nend", "--[[\nfunction S.here() end\n]]",
+                       "-- function S.here() end", "function S.hereToo() end", "function T.here() end", "S.here = functions"):
+            self.assertEqual(self.twice("function S.here() end\n" + second), [], second)
+
+    def test_two_scripts_are_the_business_of_the_owners(self):
+        self.assertEqual(cl.twice([("a", "function f() end", False), ("b", "function f() end", False)]), [])
 
 
 class Main(unittest.TestCase):
@@ -158,6 +179,11 @@ class Main(unittest.TestCase):
         status, text = self.run_main(ROWS + [("x/008_Old.lua", "function shikudo.dispatch() end", False)])
         self.assertEqual(status, 1)
         self.assertRegex(text, r"x/008_Old\.lua\n +replaces shikudo\.dispatch of .*006_CC_Shikudo_Dispatch\.lua")
+
+    def test_a_function_that_is_defined_twice_fails(self):
+        status, text = self.run_main(ROWS + [("x/099_New.lua", "xNew = {}\nfunction xNew.a() end\nfunction xNew.a() end", False)])
+        self.assertEqual(status, 1)
+        self.assertIn("defines xNew.a 2 times (lines 2, 3 of its code)", text)
 
     def test_no_timer_at_all_is_not_a_pass(self):
         with mock.patch.object(cl, "timer_texts", lambda: []):

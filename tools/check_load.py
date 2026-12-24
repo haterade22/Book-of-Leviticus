@@ -19,6 +19,8 @@ Until v4.7.591 the switched-off `CC_Shikudo_Offense_ALL` replaced 28 functions o
 An ACTIVE script does the same when it defines a function that another script already has; the later one wins, and nobody
 sees it. Two systems were dead in this way (the legend deck, the crowd skills of the bard basher). So that is an error too:
 one function, one script.
+And one function, one definition (2026-12-24): a second `function S.x(` further down in the SAME script replaces the first one as silently. A
+new helper of 4.7.848 took the name of an old one, 900 lines above it, and the hit and run stopped going back in.
 
 How. The scripts come from the converter's own tree (tools/convert_to_muddler.py), with the scripts of the groups. They run
 in one Lua 5.1 state with the mock of the test suite. A Mudlet function that the mock does not have does nothing. A name of
@@ -30,7 +32,7 @@ error and does nothing but raise one later. Two shipped timers were like that; K
 It cannot see an error that needs a real window, a saved file or a value that Mudlet returns. For those: a real Mudlet by hand
 (tools/mudlet_install_test.py drove one until 2026-12-18; it is in git history).
 
-Exit status: 0 = clean, 1 = an error, a switched-off script or a replaced function, 2 = NOT RUN (no lupa, no yaml, or no scripts were found).
+Exit status: 0 = clean, 1 = an error, a switched-off script, a replaced function or one that a script defines twice, 2 = NOT RUN (no lupa, no yaml, or no scripts were found).
 """
 import contextlib
 import io
@@ -158,6 +160,23 @@ def load(rows):
     return bad, replaced
 
 
+# A named function at the start of a line, in either form. A `local function` is not one: it hides the first one only for the code below it. Nor is an
+# indented one: that is a choice (`if not X then`) or a restore.
+DEFINITION = re.compile(r"^(?:function[ \t]+([\w.:]+)[ \t]*\(|([\w.]+)[ \t]*=[ \t]*function\b)", re.M)
+
+
+def twice(rows):
+    """[(script, function, [its lines])] of each function that one script defines more than once."""
+    out = []
+    for name, code, _ in rows:
+        text = COMMENT.sub(lambda m: "\n" * m.group(0).count("\n"), code)
+        lines = {}
+        for m in DEFINITION.finditer(text):
+            lines.setdefault((m.group(1) or m.group(2)).replace(":", "."), []).append(text.count("\n", 0, m.start()) + 1)
+        out += [(name, function, at) for function, at in lines.items() if len(at) > 1]
+    return out
+
+
 # A timer whose code is one literal: the delay, then the text, then the end of the arguments. Not read: a text that is put together with `..` or that
 # stands in another long string, a delay with an index or with a call inside a call, `permTimer`, and the inline scripts of `_groups.yaml`.
 TIMER = re.compile(r"""\btempTimer\s*\((?:[^"'\[\]()\n]|\([^()"'\n]*\))*,\s*(\[(=*)\[(?:(?!\]=*\]).)*\]\2\]|"(?:\\.|[^"\\\n])*"|'(?:\\.|[^'\\\n])*')\s*[,)]""", re.S)
@@ -239,13 +258,19 @@ def main(argv=None):
     if replaced:
         print("\ncheck_load: %d function(s) have two owners, and the later script wins. Delete the old one, or rename one."
               % len(replaced))
+    doubled = twice(rows)
+    for name, function, at in doubled:
+        print("%s\n    defines %s %d times (lines %s of its code)" % (name, function, len(at), ", ".join(map(str, at))))
+    if doubled:
+        print("\ncheck_load: %d function(s) are defined twice in one script, and the last one wins for every caller. Rename one, or delete the old one."
+              % len(doubled))
     texts = timer_texts()
     if not texts:
         not_run("no timer with a literal text found below src_new")
-    if report_timers(texts) or bad or off or replaced:
+    if report_timers(texts) or bad or off or replaced or doubled:
         return 1
     known = sum(count for count, _ in KNOWN_TIMERS.values())
-    print("check_load: OK -- %d scripts load in the order of the package; none is switched off, and each function has one owner; "
+    print("check_load: OK -- %d scripts load in the order of the package; none is switched off, and each function has one owner and one definition; "
           "the text of %d timers compiles (%d known faults)" % (len(rows), len(texts) - known, known))
     return 0
 

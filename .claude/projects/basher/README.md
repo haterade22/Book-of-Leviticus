@@ -490,7 +490,7 @@ v4.7.780 the measured DPS of the last 20 uses chose between claw, devour and the
 | Priest | battlerage | angel power (2.75 s eq, WIKI) |
 | Serpent | battlerage | lightwall (4.00 s eq), wield, purge and secrete (hands, venom) |
 | Shaman | battlerage | the curses and jinxes (balance), `stand;wield shield` |
-| Pariah | battlerage | `wield shield`, `unwield shield` (hands) |
+| Pariah | battlerage | `wield shield` (hands) |
 | Sentinel, Occultist, Sylvan, the four elementals | battlerage | no other rider in their class round (WARP, rivestrike, thrust, the manifests are the attack) |
 
 The three new riders take no arm and no `classRiderHeld` (no equilibrium goes), so `ataxiaBasher_armsFreeRound` sends them too. Tests: `src_new/tests/test_lupus_avatar_2026_12_19.lua` (Blademaster, Psion, Depthswalker, Golden Dragon).

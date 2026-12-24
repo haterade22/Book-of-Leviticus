@@ -71,20 +71,20 @@ return {
     { at = "11:58:43.284", vit = { hp = 16369 } },
     { at = "11:58:43.285", prompt = true },
     { at = "11:58:43.825", den = { ["569796"] = "a robed dwarf" } }, -- Char.Items
-    { at = "11:58:43.829", room = 69088, exits = { "south" } },
+    { at = "11:58:43.829", room = 69088, indoors = true, exits = { "south" } },
     { at = "11:58:43.829", target = { id = 569796, name = "a robed dwarf" } },
     { at = "11:58:43.829", prompt = true },
     -- 11:58:43.977 slain: a robed dwarf (remove its id from the next `den`)
     -- ours 11:58:43.977: swarm note: room 69088: the denizen we left there (569796) is slain -- the room ranks as cleared again
     { at = "11:58:44.133", prompt = true },
     { at = "11:58:44.271", prompt = true },
-    { at = "11:58:45.889", room = 69088, exits = { "south" } }, -- a look: no move line since the last room
+    { at = "11:58:45.889", room = 69088, indoors = true, exits = { "south" } }, -- a look: no move line since the last room
     { at = "11:58:45.890", prompt = true },
     { at = "11:58:46.256", prompt = true },
-    { at = "11:58:47.291", room = 69087, exits = { "north", "southwest" } },
+    { at = "11:58:47.291", room = 69087, indoors = true, exits = { "north", "southwest" } },
     { at = "11:58:47.292", prompt = true },
     { at = "11:58:48.562", den = { ["570044"] = "a robed dwarf", ["569868"] = "a robed dwarf", ["569780"] = "a robed dwarf", ["570069"] = "a robed dwarf" } }, -- Char.Items
-    { at = "11:58:48.569", room = 69024, exits = { "northeast", "southeast", "southwest" } },
+    { at = "11:58:48.569", room = 69024, indoors = true, exits = { "northeast", "southeast", "southwest" } },
     { at = "11:58:48.569", prompt = true },
     { at = "11:58:48.625", aff = { burning = 1 } }, -- +aff burning (1)
     { at = "11:58:48.626", vit = { hp = 10211, bal = 1, eq = 1 } },
@@ -106,7 +106,7 @@ return {
     { at = "11:58:49.683", prompt = true },
     { at = "11:58:49.687", line = "You begin to tumble agilely to the southeast." },
     { at = "11:58:49.687", prompt = true },
-    { at = "11:58:49.690", room = 69056, dir = "southeast", exits = { "northwest" } },
+    { at = "11:58:49.690", room = 69056, indoors = true, dir = "southeast", exits = { "northwest" } },
     { at = "11:58:49.690", den = { ["175675"] = "a razor-beaked falcon", ["494261"] = "a phantom grizzly bear" } }, -- Char.Items
     { at = "11:58:49.690", aff = { burning = 0 } }, -- -aff burning (1)
     { at = "11:58:49.707", prompt = true },
@@ -117,18 +117,18 @@ return {
     { at = "11:58:53.065", vit = { hp = 15593, bal = 0, eq = 1 } },
     { at = "11:58:53.065", prompt = true },
     { at = "11:58:53.149", den = { ["175675"] = "a razor-beaked falcon", ["494261"] = "a phantom grizzly bear" } }, -- Char.Items
-    { at = "11:58:53.151", room = 69056, exits = { "northwest" } }, -- a look: no move line since the last room
+    { at = "11:58:53.151", room = 69056, indoors = true, exits = { "northwest" } }, -- a look: no move line since the last room
     { at = "11:58:53.151", prompt = true },
     -- ours 11:58:53.555: swarm recover end: recovered (95%, aff-free) -- the attacks are free again; the explorer is off, so you move by hand.
     { at = "11:58:54.558", prompt = true },
     { at = "11:58:56.310", vit = { hp = 16371, bal = 0, eq = 1 } },
     { at = "11:58:56.311", prompt = true },
     { at = "11:58:56.555", den = { ["175675"] = "a razor-beaked falcon", ["494261"] = "a phantom grizzly bear" } }, -- Char.Items
-    { at = "11:58:56.556", room = 69056, exits = { "northwest" } }, -- a look: no move line since the last room
+    { at = "11:58:56.556", room = 69056, indoors = true, exits = { "northwest" } }, -- a look: no move line since the last room
     { at = "11:58:56.558", prompt = true },
     { at = "11:58:57.366", prompt = true },
     { at = "11:58:57.368", den = { ["570044"] = "a robed dwarf", ["569868"] = "a robed dwarf", ["569780"] = "a robed dwarf", ["570069"] = "a robed dwarf" } }, -- Char.Items
-    { at = "11:58:57.372", room = 69024, exits = { "northeast", "southeast", "southwest" } },
+    { at = "11:58:57.372", room = 69024, indoors = true, exits = { "northeast", "southeast", "southwest" } },
     { at = "11:58:57.374", prompt = true },
     { at = "11:58:57.423", aff = { burning = 1 } }, -- +aff burning (1)
     { at = "11:58:57.423", aff = { shivering = 1 } }, -- +aff shivering

@@ -621,6 +621,13 @@
     {"id": 900, "why": "person: one night or `levi refresh` with Mudlet open; the capture file"},
     {"id": 901, "why": "person: a Monk wade that holds Spirit Rend"},
     {"id": 902, "why": "person: a shrine that offers Ultimate Wounding"},
-    {"id": 903, "why": "person: a Bard outside a fight, two commands"}
+    {"id": 903, "why": "person: a Bard outside a fight, two commands"},
+    {"id": 904, "why": "person: a wade with rooms of three or more; the order of rows and sends in the decision log"},
+    {"id": 905, "why": "person: a wade with a deadly room below ripple 20; the decision log"},
+    {"id": 906, "why": "person: a wade indoors with the Bracers of Frost; the decision log and the raw record"},
+    {"id": 907, "why": "person: a refused FLY in a wade; the decision log"},
+    {"id": 908, "why": "person: needs Roll Hide and a boss who follows; two tumbles by hand"},
+    {"id": 909, "why": "person: needs Death Stare in a wade; the raw record shows the round and the kill line"},
+    {"id": 910, "why": "person: needs a Pariah with a shield in hand"}
   ]
 }

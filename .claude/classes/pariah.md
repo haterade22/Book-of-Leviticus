@@ -412,7 +412,7 @@ and numbered them 256 to 263.
 # this block said "BATTLERAGE DRAIN <target>", which the code does not send). A ladder of three, battlerage first in each:
 attack_round:
   - shielded: "trace fissure <target>"      # a denizen shield is up: fissure strips it
-  - devour_ready: "unwield shield;swarm devour flushings <target>;<battlerage>epitaph advance <target>"
+  - devour_ready: "swarm devour flushings <target>;<battlerage>epitaph advance <target>" (no free hand needed against a denizen: changes 361; v4.7.848)
   - default: "wield shield;<battlerage>epitaph advance <target>"
 attack_skill: Charnel (epitaph advance); swarm devour; trace fissure
 battlerage: "ataxiaBasher_assembleBattlerage(); its raze is ataxiaBasher.battlerage.Pariah.raze"

@@ -1026,13 +1026,14 @@ end
 -- DPS and or defence increase, free battlerage after killing a mob. Huge. Should be weighed higher" (basher/001 spends the free one
 -- on the dearest ability that is ready). Inevitable End at 27, 2026-12-22: "this boon is very significant for dps. Should be weighed higher"
 -- Roll Hide at 42, band 1, rank 205 of 414 for a Serpent, 2026-12-23, after two deaths to a boss who came after each leap: "this is why roll hide and
--- others like it is so important". OURS: plain leaps, Wavel came along 3 of 3 and Celepharn 0 of 3; tumbles with it, Terias 0 of 2. Terror of the Skies is the Dragon's (the class table).
+-- others like it is so important". OURS: plain leaps, Wavel came along 3 of 3 and Celepharn 0 of 3; tumbles with it, Terias 0 of 2.
+-- But changes 394 (2026-07-02): "Boons that lose trackers and similar no longer work on bosses.", whether that means Roll Hide too is open (live check 908); the rank stays the maintainer's. Terror of the Skies is the Dragon's (the class table).
 -- (Inevitable End, OURS: each boss that we CONSIDERed was immune, six bosses in 7 looks; boss ripples took 28% of the time of five records, 49% in one from ripple 65 to 75). A file local: a table on M is saved, and an old copy would come back over this one.
 local STRONG_PICKS = {
   ["Legacy of the Scrula"] = "a parry covers every limb: less damage, fewer afflictions",
   ["Rage-Fuelled"] = "a free battlerage after each kill",
   ["Inevitable End"] = "critical hits on bosses, x2 each: without it a boss takes none",
-  ["Roll Hide"] = "a tumble sheds every follower, a boss too: the way out that lets us heal",
+  ["Roll Hide"] = "a tumble sheds every follower (a boss perhaps not): the way out that lets us heal",
 }
 
 -- MEASURED WORTH (2026-12-24). File locals, as above. Numbers are OURS.

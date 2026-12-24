@@ -164,6 +164,12 @@ local function world(opts)
   for i = 1, (opts.n or 4) do ataxia.denizensHere[tostring(472160 + i)] = PASTE[i] or WYRM end
   target = 472161
   setHp(opts.hp or MAXHP)
+  -- The beat of the denizens by the shipped table (basher/020), and no blow from it: this file files its own.
+  local B = {}
+  for line in io.lines("src_new/scripts/levi_ataxia/levi/ataxia/basher/020_Denizen_Blows_Data.lua") do
+    if line:find("^ataxiaMobs.RHYTHM = ") then B = loadstring("return " .. line:match("= (.*)$"))() end
+  end
+  ataxiaMobs = { beat = function(r) return B[math.min(14, math.max(1, math.floor(r / 5)))] end }
 end
 
 -- Each kind's blow, as S.noteRoomHit files it (018 K.noteBlow), and the room's biggest attack (basher/001).
@@ -176,18 +182,18 @@ end
 
 local ok, err = pcall(function()
 
-describe("1. the step out: no new wall when two rounds of them would put us under the escape line", function()
+describe("1. the step out: no new wall when the rounds of its seconds would put us under the escape line", function()
   it("the death: 4 here (wyrm 1854, centipede 1137, the attack of 4253), 94%: the plain step, said", function()
     world({ hp = 12400 })
     blows(1854, 1137, 4253)
     S.onVitals()
     expect(S.state).toBe("pulling")
     expect(S.mode).toBe("pull")                    -- was "wall": point, then the leap after 2.37 s of equilibrium
-    expect(row("swarm", "no wall", "two rounds leave") ~= nil).toBe(true)
+    expect(row("swarm", "no wall", "2.3 rounds of the 4 here") ~= nil).toBe(true)
     expect(S._hitRun.shedBy).toBeNil()             -- no new wall: Maklak's Promise sheds nobody, said so
   end)
 
-  it("the control: blows of 500 and 300 at full health -- two rounds leave 72%, the wall goes up", function()
+  it("the control: blows of 500 and 300 at full health -- 2.3 rounds leave 68%, the wall goes up", function()
     world()
     blows(500, 300, 4253)
     S.onVitals()
@@ -203,7 +209,37 @@ describe("1. the step out: no new wall when two rounds of them would put us unde
     S.onTick()
     expect(S.state).toBe("pulling")
     expect(S.mode).toBe("pull")
-    expect(row("swarm", "no wall", "two rounds leave") ~= nil).toBe(true)
+    expect(row("swarm", "no wall", "2.3 rounds of the 4 here") ~= nil).toBe(true)
+  end)
+end)
+
+describe("1b. how many rounds a new wall costs (v4.7.848): 2.97 s of equilibrium after the short swing, at the beat of the ripple", function()
+  -- The room of the death with a round of 3000 of 13192 each: two rounds leave 54%, 2.3 leave 48%, 3.1 leave 30%; the escape line stands at 40%.
+  local function wall(ripple, hp)
+    world({ hp = hp })
+    M.run.ripple = ripple
+    local line = S.escapeLine
+    S.escapeLine = function() return 40 end
+    local round = S._roomRound
+    S._roomRound = function() return 3000, 4, 4 end
+    local why = S._wallCostWhy(4)
+    S.escapeLine, S._roomRound = line, round
+    return why
+  end
+  it("ripple 24: 2.0 rounds; 49: 2.3; 50: 3.1", function()
+    expect(wall(24)).toBeNil(); expect(wall(49)).toBeNil()
+    expect(has(wall(50), "3.1 rounds of the 4 here (~3000 a round, 4 known by their own blow) leave 30%, under the escape line 40%")).toBe(true)
+    expect(wall(24, 11300)).toBeNil()                  -- two rounds leave 40.2%
+    expect(has(wall(25, 11300), "2.3 rounds of the 4 here")).toBe(true)
+    expect(has(wall(24, 11200), "it costs 2.97 s of equilibrium (OURS) after the hit's balance; 2.0 rounds")).toBe(true)
+  end)
+  it("no table of the beats: two rounds, as before", function()
+    world(); ataxiaMobs = nil
+    local round = S._roomRound
+    S._roomRound = function() return 5000, 4, 4 end
+    local why = S._wallCostWhy(4)
+    S._roomRound = round
+    expect(has(why, "2.0 rounds of the 4 here")).toBe(true)
   end)
 end)
 

@@ -39,6 +39,8 @@ H.LOAD = {
   "basher/002_Class_Bashing.lua",
   "basher/003_Bash_Stats_Functions.lua",
   "basher/008_Denizen_State.lua",
+  "basher/020_Denizen_Blows_Data.lua", -- what each kind deals (S._knownDeadly, S._roomRound), v4.7.848
+  "basher/021_Denizen_Blows.lua",
   "genrunning/004_Autobashing_Functions.lua",
   "mnemosyne/005_Ripple_Map.lua",
   "mnemosyne/008_Explorer.lua",

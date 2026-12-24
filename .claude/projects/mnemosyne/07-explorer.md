@@ -804,7 +804,7 @@ Bounded by `S.PULL_RETRIES`, hold re-armed on each retry.
 While the move cannot fire (off balance, stunned, bound), `S._legMendCheck` asks `S.moveVerb`
 again (since 2026-12-14 on every prompt, on the queue's "Added LVMOVE" line and on the mend line; the 0.25 s watch tick is
 the fallback; never once the "Running queued" line or a begun tumble says that the queue ran it); when no leg is out and the answer is no longer "tumble", it sends the move once more through
-the same sender (`cq all`, then the leap or the mountjump; in Maklak's Promise wall mode it points the wall first, about 2.45 s of equilibrium, still faster than the 4 s tumble). That re-send spends none of the
+the same sender (`cq all`, then the leap or the mountjump; in Maklak's Promise wall mode it points the wall first, about 2.97 s of equilibrium, still faster than the 4 s tumble). That re-send spends none of the
 `MOVE_RESENDS` and happens once. A tumble chosen for ice, Roll Hide under Prey or `leap = false`
 stays a tumble. Why: the death of 2026-12-07 16:44, ripple 26: the leg healed at 23.1 while we were
 off balance, the queued 4 s tumble still went out at 24.0, and two rounds in the room took 14,828 hp.
@@ -1007,7 +1007,10 @@ premise every tick -- but only once we are IN the air:
   converting to one, carries no earlier hover's evidence.
 - **Before any evidence**, the only question is the budget: no evidence within `FLY_CONFIRM_MAX`
   (10s -- FLY needs balance, and one to two balances is 4-9s on the slower classes) means the fly
-  was refused, eaten or bound. Not latched: every such cause is transient.
+  was refused, eaten or bound. Not latched: every such cause is transient. But this room gets no other hover for
+  `FLY_RETRY_AFTER` (10 s, v4.7.848, `S._canHover`), so "retreating on foot" is a door and not the same FLY again
+  (OURS, 2026-12-19 16:45:36). In our raw wade records (2026-12-21 to 23, 38 emergency flights) 32 were up within 3.0 s, two waited
+  5.3 and 7.7 s for the balance of the tumble before them, and four were replaced by a tumble.
 - **From `ARRIVE_SETTLE` after the first evidence**: a hover SEEN up that gmcp no longer names
   "Flying above" was knocked, dragged or dropped out of the sky (skipped under dementia, where the
   name is an invention, and when gmcp names no room); company in `Char.Items` while gmcp says we are
@@ -1167,7 +1170,7 @@ the same gap said "no route out" and we stayed.
   were listed under dementia (also after the cure: a `dr:` room key). Replay: `scenarios/2026-12-10_132307.lua`.
 - **Our own icewall in that door** is no way back while a leg is out: the game refuses the jump, and the code does not use the tumble there. The log says a tumble does cross an icewall (`kb/mechanics/walls-and-jumps.md`, "Open"); used on ice only so far. With good legs `S.moveVerb` jumps.
 - **No new wall with a leg out** (`S._escapeCmds`, `S._tacticalGo`): the pull becomes a plain walk, and an escape becomes the tumble. The reason is in the decision log
-  ("a leg is out: no wall"). A wall costs 2.45 s of equilibrium before the jump (`kb/mechanics/walls-and-jumps.md`).
+  ("a leg is out: no wall"). A wall costs 2.97 s of equilibrium before the jump (`kb/mechanics/walls-and-jumps.md`).
 - **Not proven:** that this saves a life. In the death that showed it (2026-12-03 10:24, a nascent vampire, ripple 41) the leg broke again after the pull was sent,
   and that denizen follows through a door. Tests: `test_way_back_in_a_pull.lua`. Not yet seen in a fight.
 
@@ -2048,6 +2051,10 @@ stand` with the margin `health - 2.5 x S._roomRound - the escape line` (in healt
 a blow priced by the biggest hit instead of its own, one of the ripple's first 3 rooms, wade 40 or more, the ripple's boss here,
 Bravado, health hidden, our last life or lives not known, a permanent affliction. The logs will show whether it would have been
 safe before anybody builds it.
+*First reading (2026-12-24; OURS, the decision logs of 2026-12-21 to 23, the 48 rows of 129 that carry a margin; "low" is the lowest health in the 20 s after
+the row, a death counts within 30 s).* Below wade 50: margin under -10,000: 11 rooms, 2 deaths, median low 46%; any better margin: 17 rooms, no
+death, median lows 61% to 89%. From wade 50 on (20 rooms) no death, and the lows do not follow the margin. So the sum points the right way
+below wade 50, on two deaths only. "Would stand" was said 3 times (median low 91%): too few to build standing on it. Read it again after more wades.
 **Rooms of 1 and 2 are a second record (2026-12-21), not to be counted with it.** When the room rate or the big hit has started a cycle there
 (wades 20 and over; not the player's press), `S._maybeHitRun` writes one row per visit after the step is on its way: `small room: stand` /
 `small room: step out` / `small room: unknown`, text `SHADOW 1-2`, the same margin and the target's health. It sends nothing, and a fault in it
@@ -2061,7 +2068,7 @@ Tests: `src_new/tests/test_faster_sweep_2026_12_21.lua` (31; the game's order of
 
 The death of 2026-12-14 (Serpent, wade 33, `<profile>/wades/deaths/2026-12-14_103943.txt`; decision log `2026-12-14_075051_Serpent.log` rows 5513-5545; OURS, seen live 2026-12-14). Room 62057: "There are 3 lava wyrms here. A massive centipede is coiled tightly in a corner."
 
-**1. No new wall when two rounds of them would put us under the escape line** (`S._wallCostWhy`, 009:1624; asked by `S._maybeHitRun`, 009:1697, and by the pull in `onTick`, 009:5987). In the death the step out was `stand/point bracers417868 east/leap e`, and a round already sent (row 5513) fired first: bite 10:38:55.087, the cycle's own bite 10:38:57.761, the wall 10:39:00.523 ("Equilibrium used: 2.37s."), the leap 10:39:02.977 -- 8.3 s among four, 94% to 39%. The wyrms bit every 2.0-2.1 s (10:38:56.231, :58.257, :39:00.275, :02.351), so the wall's equilibrium (2.45 s OURS, `kb/mechanics/walls-and-jumps.md`) is one more round of every denizen before the leap. A room's round is `S._roomRound` (009:1592): each denizen's own biggest attack this ripple (`K.knownBlow`, mnemosyne/018, filed for every class by `S.noteRoomHit`), else the room's biggest attack of 30 s. A NEW wall goes up only when health minus TWO rounds (the hit's balance and the wall's equilibrium) stays above the escape line; else the plain step through the open door at the hit's balance, said (`no wall: it costs 2.45 s ...`, decision `no wall`). With no new wall, Maklak's Promise sheds nobody, and a followed swarm refuses the cycle as before (`S._hitRunShedBy(noWall)`). A wall that already stands is still leapt. Not changed: the round already sent before the cycle starts is not counted as the cycle's hit (the 10:38:55.087 bite), so the cycle still waits one more balance for its own.
+**1. No new wall when two rounds of them would put us under the escape line** (`S._wallCostWhy`, 009:1624; asked by `S._maybeHitRun`, 009:1697, and by the pull in `onTick`, 009:5987). In the death the step out was `stand/point bracers417868 east/leap e`, and a round already sent (row 5513) fired first: bite 10:38:55.087, the cycle's own bite 10:38:57.761, the wall 10:39:00.523 ("Equilibrium used: 2.37s."), the leap 10:39:02.977 -- 8.3 s among four, 94% to 39%. The wyrms bit every 2.0-2.1 s (10:38:56.231, :58.257, :39:00.275, :02.351), so the wall's equilibrium (2.97 s OURS in 17 of 28, `kb/mechanics/walls-and-jumps.md`) is one more round of every denizen before the leap. **Since v4.7.848 the rounds are counted, not fixed at two:** the short swing's 1.7 s and the wall's 2.97 s divided by the ripple's beat (`WALL_STAY`): 2.0 rounds below ripple 25, 2.3 from 25, 3.1 from 50. A room's round is `S._roomRound` (009:1592): each denizen's own biggest attack this ripple (`K.knownBlow`, mnemosyne/018, filed for every class by `S.noteRoomHit`), else the room's biggest attack of 30 s. A NEW wall goes up only when health minus TWO rounds (the hit's balance and the wall's equilibrium) stays above the escape line; else the plain step through the open door at the hit's balance, said (`no wall: it costs 2.45 s ...`, decision `no wall`). With no new wall, Maklak's Promise sheds nobody, and a followed swarm refuses the cycle as before (`S._hitRunShedBy(noWall)`). A wall that already stands is still leapt. Not changed: the round already sent before the cycle starts is not counted as the cycle's hit (the 10:38:55.087 bite), so the cycle still waits one more balance for its own.
 
 **2. Back in only with one round of EVERY denizen there above the escape line** (`S._hitRunReady`, 009:1812). In the death: "one health sip (87%), one blow in there is not lethal: back in" (10:39:05.876), and five denizens took 64% in 0.73 s. Now the room's last seen count and kinds (`S._hitRun.count`, `.kinds`, live in the room) give one round; the need is that round plus the escape line's share of our maximum, capped at our maximum (full health goes in). The health is `ataxiaBasher_safeHp` (the estimate while hidden, held to the same bar). No blow known (Bravado prints no `Health lost:` line; the count rule's first round): the ordinary bar, `returnAt` and cured (`S._mayReturn`), and the cycle goes on. Both rules apply to a room of two or more: with one denizen its round is one blow, and the rules of 2026-12-01 stand (one blow must not kill; Maklak walls at any count). In the death the need was 3 x 2265 + 1315 + 4618 = 12728 against 11566. Not covered: a count that grew next door while we were out is not seen (nothing reads the swarm room from next door; the glance counts denizens since v4.7.785, but only at never-walked doors).
 
@@ -3365,3 +3372,34 @@ and "true" after that, and nobody healed. In a quiet funnel room the hover does 
 **Not covered:** the live game. `S._standsIn` still counts its own rounds (3, and 2 more for a tumble without Acrobat, "a blow each 2 s"): they were measured in blows, not in seconds, in a wade to ripple 54.
 Measured again for ripples 50 to 76 (2026-12-24, OURS, UNCHECKED, 11 raw records): in the 6 s after a hard hit (4 rounds of 1.5 s) a stay beside one cost 0.78 rounds (median), 2.10 (worst twentieth), 3.31 at most, over 3 in 1 of 47;
 beside two 1.00, 2.86 and 3.06, over 4 in 0 of 37. Stays that we broke off are not in it. So the rule counts no round more there.
+
+## The first swing carries the way out (v4.7.848)
+
+The numbers, the death and the ideas not built are in `kb/mechanics/deadly-rooms.md`. All in `mnemosyne/009` but the call in `basher/001`. Tests: `test_first_swing_2026_12_24.lua`, replay scenario `2026-12-23_134328`.
+
+| What happened | The rule now |
+|---|---|
+| **The tick decided the pull 0.5 s after the arrival, the first attack had gone out after 7 ms**, so the pull hit a second time before its step: 3.3 s in the room instead of 1.5 | `S._arrivalPull` in `S.onVitals`: once a visit, in its first second (`ARRIVAL_LOOK`), idle, on this room's own list, with nothing that refuses a hit and run, and with a way back known. The pull itself is `S._maybePull`, the same code that the tick calls |
+| **The way back in ended at the tick too**, so its first swing had no step behind it (67 of 67, 115 of 119) | `S._landBackIn`, on the first prompt that has the room's own list. A cycle that ended there is decided afresh |
+| **Our vitals do not always come between the room and the first attack** (26 of 72) | `S.firstLook`, asked by `attackRound` (`basher/001`) before the round is built, below the danger level: the same questions, once a visit. When the step went without a hit, there is no round ("the swarm leaves without a hit") |
+| **A deadly room below ripple 20 was no hit and run** (2026-12-23 13:43:23, ripple 19) | `S._knownDeadly`: 145% of our maximum in 10 s by the known blows of who stands here, at every ripple. A reason of `S._hitRunWhy` behind the big hit and the room rate and before the count; `S._standsIn` is asked first; not with the ripple's boss here, not for the alarm, not with `swarm.leaveRate 0`. Next door `S._hitRunStill` asks it by the kinds that stood there |
+| **The pull remembered the last room's target** when it was decided before the basher had picked | `S.decorate` writes the target that the swing really hits into the pull's snapshot, so a chip on it counts as progress. With no health read yet it stands at 100% |
+| **No rider while a pull's hit is the next round**, and now the pull starts first: Death Stare would never go in a crowd that is pulled at each visit (found by the review) | `ataxiaBasher_pullHitRider` (`basher/001`): the blow on the room IS the pull's hit. Death Stare always; the belch (not within 60 s in a room where our own gas lies, `ataxiaBasher_ownGasHere`: a refusal would cost the whole trip; the 60 s are ASSUMED) and the deepfreeze (3.40 s) when `S.hitMayCost` says that their seconds leave us above the escape line. Only with balance and equilibrium up. The card, Nicator, the soulstorm and the bloodshield hit nobody and wait. The way back in does not repeat it |
+| **A tumble without Acrobat stays 4 s in the room that we leave because it is deadly** | `S._outTumbles`: from a known-deadly room we walk. The reasons to get away (no hit, dying fast, a lock, Prey, a swarm that followed, a summoner, hidden health) still tumble |
+| **The cycle of a deadly crowd** lost the pull's wall and its 8 s behind it, because its reason was no longer the count | `countOnly` holds for a crowd that is known to be deadly. The one-retreat rule does not stop such a cycle (a deadly room is left again, v4.7.833) |
+
+**Roll Hide and a boss alone with us: the step first (v4.7.848).** `S._bossStepFirst(kinds)`: Roll Hide without Acrobat, the ripple's boss alone, no Prey, he has not followed us in this ripple (`ataxiaTemp.mnemBossFollows`) nor summoned us back (`mnemSummoner`), and `S.chases`
+does not know his kind as a follower. Then the way out is a step: a tumble without Acrobat stays 4 s beside him, and a boss came along on 4 of 32 first ways out without a tumble (OURS, raw wade records; after he had done it once, 11 of 11).
+**It chooses the verb only**: `S._shedCmd`, `S.moveVerb`, `S._standsIn` and `S._outTumbles` (after the summoner, before the other reasons) read it, or `S._rollTumbles`. `S._shedsPursuers` and every other reader still count the boon as held, so no way out is taken away.
+Ice and legs that are out keep the tumble. Our own wall on the door: the panic tumbles through it, the ladder leaps over it.
+**One step for each room.** The step's record says `bossStep`, and `S._noteLanding` then keeps `mnemWalkedOut` for an escape too (`boss = true`, he is the one who is left there). While that record names the room we stand in, `S._bossStepFirst` is false: whoever is beside us there gets the tumble, soon or late.
+It is read from the landing itself, because the basher asks before `S._checkPursuit`, and with the explorer off nothing calls that. The panic's 10 s pause belongs to a tumble, so it does not hold after a step (`S._afterPanicStep`), nor does the recovery that the step began.
+**He came along, so the room behind us is empty** (`S._cameAlong(room)`): each rule that refuses the way back asks it first (`S._isUTurn`, `S._fledDeadly`, `S._deadlyDoorNo`, `S._leftAlive`). They were made for a tumble, after which he is still in there; in a room with one door they left us beside him. Only for a step from a boss alone; a pull's walk from others keeps its rules.
+OPEN: changes 394 (2026-07-02) say "Boons that lose trackers and similar no longer work on bosses.", but name no boon, and in our records no boss followed a tumble (two tumbles only): live check 908. If a tumble does not lose him, the step and then the tumble cost up to 7 s more beside him than the tumble alone (the simulator).
+**Before you change a way out, run `tools/escape_matrix.py`** (5 to 40 s): it asks the version on main and yours in 21,504 states and 640 sequences, and fails when a way out is lost. `--trace soon,xoff` prints one sequence line by line. After a push name an older `--base`. Why: `docs/reviews/rca-lone-boss-848-2026-12-24.md`.
+
+**Why a room with no way back is not written off at the arrival.** `S._maybePull` marks a room without a route (`S.noTactics`); at the arrival the exits can still be on their way. So `S._arrivalPull` asks
+`S._backDir` first and leaves such a room to the tick.
+
+**A fly that never took (OURS, 2026-12-19 16:45:36).** After 10 s with no proof of flight LEVI said "retreating on foot" and sent the same FLY again. Now that room gets no hover for `S.FLY_RETRY_AFTER` (10 s), but only while a
+retreat on foot can go (`S._footGoes`: a door, and nothing that blocks it, asked with no door named, because the ladder may take the cleared door instead). The player's ESCAPE asks its SAFE door in place of that (`S._canHover(quiet, foot)`): with no door the FLY is the only way out and stays. The boiling lava's ripple clears it.

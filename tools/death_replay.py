@@ -43,6 +43,7 @@ PROMPT = re.compile(r"^\d\d:\d\d:\d\d:\d\d\d \[(\d+)\] \[(\d+)\]")
 PROMPT_TARGET = re.compile(r"\|\((\d+)\|(\d+)%\)\|")      # our prompt: |(<target id>|<its health>%)|
 EXITS = re.compile(r"^You see (?:exits leading (.+)|a single exit leading (\w+))\.$")
 NO_EXITS = "There are no obvious exits."
+INDOORS = re.compile(r"^[A-Z].*\. \(indoors\)$")   # a room's title: no flight from there (GMCP: details "indoors")
 HEALTH_LOST = re.compile(r"^Health lost: (\d+) \(([\w ]+)\)\.")
 TUMBLE = re.compile(r"^You begin to tumble agilely to the (\w+)\.$")
 LEAP = re.compile(r"\bleap (\w+?)wards\b")
@@ -252,7 +253,7 @@ def build(death_id, raw_path, dec_paths, analysis_path, lo=None, hi=None):
     # The rooms we stood in: an exits line that is no glance, with the room of the next D row (when no other exits line
     # comes first), and the direction of the last move line before it.
     events, ours, names = [], [], {}
-    last_move, glance_until = None, -math.inf
+    last_move, glance_until, indoors_at = None, -math.inf, -math.inf
     arrivals = []
     # The whole ripple is read for the rooms (the map the window starts with); the other events only in the window. The
     # tower reuses room numbers in every ripple, so the map starts at the last "You wade N ripples deep" line before
@@ -285,6 +286,8 @@ def build(death_id, raw_path, dec_paths, analysis_path, lo=None, hi=None):
             if packet_start is None or (last_line_t is not None and t - last_line_t > PACKET_GAP):
                 packet_start = t
             last_line_t = t
+        if t > glance_until and INDOORS.match(x):
+            indoors_at = t
         if t < lo and (EXPLORE_OFF.match(x) or EXPLORE_ON.match(x)):
             continue
         if t < lo and not (GLANCE.match(x) or TUMBLE.match(x) or LEAP.search(x) or MOVE_ECHO.match(x)
@@ -326,7 +329,7 @@ def build(death_id, raw_path, dec_paths, analysis_path, lo=None, hi=None):
             room = room_at(drows, t, after=min(6.0, max(0.0, limit)))
             # Room.Info is GMCP too: the arrival goes at the start of its packet, before the packet's vitals.
             arrivals.append({"t": packet_start if (packet_start is not None and packet_start <= t) else t,
-                             "room": room, "dir": last_move, "exits": dirs})
+                             "room": room, "dir": last_move, "exits": dirs, "indoors": t - indoors_at <= 0.05})
             last_move = None
             continue
         mh = HEALTH_LOST.match(x)
@@ -460,7 +463,8 @@ def build(death_id, raw_path, dec_paths, analysis_path, lo=None, hi=None):
 
     sections = analysis_sections(analysis_path)
     globals_hint = {}
-    text_all = " ".join(x for _, x in rows)
+    # Not from our own echoes (2026-12-24): the notice of the affix Prey names "Roll Hide", and so does each boon screen that offers it.
+    text_all = " ".join(x for _, x in rows if not OURS_LINE.match(x))
     if "Roll Hide" in text_all:
         globals_hint["mnemRollHide"] = "true"
     if "Convocation" in text_all:
@@ -494,6 +498,8 @@ def build(death_id, raw_path, dec_paths, analysis_path, lo=None, hi=None):
     w("    -- TODO: the boons this death held (004 sets one global each). Seen in the text: %s"
       % (", ".join(sorted(globals_hint)) or "none"))
     w("    globals = { %s }," % ", ".join("%s = %s" % kv for kv in sorted(globals_hint.items())))
+    if prior and prior[-1].get("indoors"):
+        w("    indoors = true, -- the title of that room says so")
     if explore_at_start is not None:
         w("    explore = %s, -- the last \"[explore] on/off\" line before the window" % ("true" if explore_at_start else "false"))
     w("    walk = \"log\", -- the explorer's route is the log's (the `walk` events); README.md, \"The explorer's route\"")
@@ -543,6 +549,7 @@ def build(death_id, raw_path, dec_paths, analysis_path, lo=None, hi=None):
             room = v["room"] if v["room"] else "nil --[[TODO: the room id]]"
             dpart = (", dir = %s" % lua_str(v["dir"])) if v["dir"] else ""
             look = " -- a look: no move line since the last room" if v.get("look") else ""
+            dpart += ", indoors = true" if v.get("indoors") else ""
             w("    { %s, room = %s%s, exits = { %s } },%s" % (at, room, dpart, ", ".join(lua_str(d) for d in v["exits"]), look))
         elif kind == "hit":
             w("    { %s, hit = { %d, %s } }," % (at, v[0], lua_str(v[1])))

@@ -11,6 +11,7 @@ return {
   stop = "15:37:50.000",
   init = {
     class = "Serpent", ripple = 40, maxhp = 13192, room = 69942,
+    indoors = true, -- the title of that room says so
     -- The boons the text shows in use: Roll Hide (the panic tumbles) and Convocation (the brazier).
     globals = { mnemConvocation = true, mnemRollHide = true },
     explore = true, -- the last "[explore] on/off" line before the window
@@ -84,7 +85,7 @@ return {
     { at = "15:35:56.339", prompt = true },
     { at = "15:35:56.895", line = "You begin to tumble agilely to the east." },
     { at = "15:35:56.896", prompt = true },
-    { at = "15:35:56.987", room = 70041, dir = "east", exits = { "west", "northwest" } },
+    { at = "15:35:56.987", room = 70041, indoors = true, dir = "east", exits = { "west", "northwest" } },
     { at = "15:35:56.988", prompt = true },
     { at = "15:35:57.495", den = {  } },
     { at = "15:35:58.339", vit = { hp = 10519, bal = 0, eq = 1 } },
@@ -93,13 +94,13 @@ return {
     { at = "15:35:59.132", prompt = true },
     { at = "15:36:02.865", vit = { hp = 12265, bal = 0, eq = 1 } },
     { at = "15:36:02.865", prompt = true },
-    { at = "15:36:03.542", room = 70041, exits = { "west", "northwest" } }, -- a look: no move line since the last room
+    { at = "15:36:03.542", room = 70041, indoors = true, exits = { "west", "northwest" } }, -- a look: no move line since the last room
     { at = "15:36:03.542", prompt = true },
     { at = "15:36:04.818", vit = { hp = 13192, bal = 0, eq = 1 } },
     { at = "15:36:04.818", prompt = true },
     { at = "15:36:08.100", prompt = true },
     -- ours 15:36:10.054: swarm diagnose: healed by our own tracking (100%): one DIAGNOSE confirms before we land
-    { at = "15:36:10.102", room = 70041, exits = { "west", "northwest" } }, -- a look: no move line since the last room
+    { at = "15:36:10.102", room = 70041, indoors = true, exits = { "west", "northwest" } }, -- a look: no move line since the last room
     { at = "15:36:10.104", prompt = true },
     { at = "15:36:10.190", prompt = true },
     -- ours 15:36:10.614: swarm land and resume: fully recovered (100%, aff-free) -- landing and resuming.
@@ -129,16 +130,16 @@ return {
     { at = "15:36:15.647", vit = { hp = 13192, bal = 1, eq = 0 } },
     { at = "15:36:15.648", prompt = true },
     { at = "15:36:17.558", prompt = true },
-    { at = "15:36:17.606", room = 70041, exits = { "west", "northwest" } }, -- a look: no move line since the last room
+    { at = "15:36:17.606", room = 70041, indoors = true, exits = { "west", "northwest" } }, -- a look: no move line since the last room
     { at = "15:36:17.607", prompt = true },
     -- ours 15:36:18.167: swarm resend move: escape move lost -- refused: must regain equilibrium; re-sending 1/2 w.
     { at = "15:36:18.290", prompt = true },
     { at = "15:36:18.295", line = "You begin to tumble agilely to the west." },
     { at = "15:36:18.296", prompt = true },
-    { at = "15:36:18.305", room = 69942, dir = "west", exits = { "northeast", "east", "southeast" } },
+    { at = "15:36:18.305", room = 69942, indoors = true, dir = "west", exits = { "northeast", "east", "southeast" } },
     { at = "15:36:18.306", prompt = true },
     -- ours 15:36:18.816: swarm funnel: in the funnel room -- fighting what follows (window 2s); then one heal and back in (hit and run).
-    { at = "15:36:18.863", room = 69942, exits = { "northeast", "east", "southeast" } }, -- a look: no move line since the last room
+    { at = "15:36:18.863", room = 69942, indoors = true, exits = { "northeast", "east", "southeast" } }, -- a look: no move line since the last room
     { at = "15:36:18.864", prompt = true },
     { at = "15:36:19.646", prompt = true },
     -- ours 15:36:20.916: swarm note: back in room 69942: no denizen here -- the target is gone; the escape bound counts again from 0
@@ -154,7 +155,7 @@ return {
     { at = "15:36:28.998", prompt = true },
     { at = "15:36:29.004", line = "You begin to tumble agilely to the east." },
     { at = "15:36:29.004", prompt = true },
-    { at = "15:36:29.011", room = 70041, dir = "east", exits = { "west", "northwest" } },
+    { at = "15:36:29.011", room = 70041, indoors = true, dir = "east", exits = { "west", "northwest" } },
     { at = "15:36:29.013", prompt = true },
     { at = "15:36:29.522", walk = "w" }, -- the explorer: "room clear -> moving w"
     { at = "15:36:29.677", prompt = true },
@@ -166,7 +167,7 @@ return {
     { at = "15:36:37.446", line = "You slip and fall on the ice as you try to leave." },
     { at = "15:36:37.447", prompt = true },
     { at = "15:36:37.495", prompt = true },
-    { at = "15:36:37.581", room = 69942, dir = "west", exits = { "northeast", "east", "southeast" } },
+    { at = "15:36:37.581", room = 69942, indoors = true, dir = "west", exits = { "northeast", "east", "southeast" } },
     { at = "15:36:37.583", prompt = true },
     { at = "15:36:38.150", prompt = true },
     { at = "15:36:38.250", walk = "ne" }, -- the explorer: "room clear -> moving ne"
@@ -199,7 +200,7 @@ return {
     { at = "15:36:40.194", line = "You slip and fall on the ice as you try to leave." },
     { at = "15:36:40.195", prompt = true },
     { at = "15:36:40.243", prompt = true },
-    { at = "15:36:40.342", room = 69942, dir = "southwest", exits = { "northeast", "east", "southeast" } },
+    { at = "15:36:40.342", room = 69942, indoors = true, dir = "southwest", exits = { "northeast", "east", "southeast" } },
     { at = "15:36:40.342", prompt = true },
     { at = "15:36:40.900", prompt = true },
     { at = "15:36:41.001", walk = "se" }, -- the explorer: "room clear -> moving se"
@@ -278,11 +279,11 @@ return {
     { at = "15:36:50.833", prompt = true },
     { at = "15:36:51.860", line = "You begin to tumble agilely to the northwest." },
     { at = "15:36:51.860", prompt = true },
-    { at = "15:36:51.951", room = 69942, dir = "northwest", exits = { "northeast", "east", "southeast" } },
+    { at = "15:36:51.951", room = 69942, indoors = true, dir = "northwest", exits = { "northeast", "east", "southeast" } },
     { at = "15:36:51.952", prompt = true },
     { at = "15:36:52.461", den = {  } },
     -- ours 15:36:52.461: swarm funnel: in the funnel room -- fighting what follows (window 2s); then one heal and back in (hit and run).
-    { at = "15:36:52.514", room = 69942, exits = { "northeast", "east", "southeast" } }, -- a look: no move line since the last room
+    { at = "15:36:52.514", room = 69942, indoors = true, exits = { "northeast", "east", "southeast" } }, -- a look: no move line since the last room
     { at = "15:36:52.514", prompt = true },
     { at = "15:36:52.859", hit = { 19, "raw" } },
     { at = "15:36:57.086", vit = { hp = 13108, bal = 0, eq = 1 } },
@@ -390,7 +391,7 @@ return {
     { at = "15:37:21.265", prompt = true },
     { at = "15:37:21.335", prompt = true },
     { at = "15:37:21.421", prompt = true },
-    { at = "15:37:22.074", room = 69788, dir = "southwest", exits = { "north", "northeast" } },
+    { at = "15:37:22.074", room = 69788, indoors = true, dir = "southwest", exits = { "north", "northeast" } },
     { at = "15:37:22.076", target = { id = 343650, name = "an inquisitor angel" } },
     { at = "15:37:22.076", prompt = true },
     { at = "15:37:22.077", den = { ["343650"] = "an inquisitor angel", ["?2"] = "a denizen the log does not name", ["?3"] = "a denizen the log does not name", ["?4"] = "a denizen the log does not name" } }, -- den=4 in the D row
@@ -524,7 +525,7 @@ return {
     { at = "15:37:48.234", prompt = true },
     { at = "15:37:48.962", line = "You begin to tumble agilely to the southwest." },
     { at = "15:37:48.962", prompt = true },
-    { at = "15:37:48.969", room = 69788, dir = "southwest", exits = { "north", "northeast" } },
+    { at = "15:37:48.969", room = 69788, indoors = true, dir = "southwest", exits = { "north", "northeast" } },
     { at = "15:37:48.970", target = { id = 343650, name = "an inquisitor angel" } },
     { at = "15:37:48.970", prompt = true },
     { at = "15:37:48.971", den = { ["343650"] = "an inquisitor angel", ["?2"] = "a denizen the log does not name", ["?3"] = "a denizen the log does not name" } }, -- den=3 in the D row
@@ -537,7 +538,7 @@ return {
     { at = "15:37:49.290", prompt = true },
     { at = "15:37:49.363", prompt = true },
     -- ours 15:37:49.477: swarm funnel: in the funnel room -- fighting what follows (window 2s); then one heal and back in (hit and run).
-    { at = "15:37:49.553", room = 69788, exits = { "north", "northeast" } }, -- a look: no move line since the last room
+    { at = "15:37:49.553", room = 69788, indoors = true, exits = { "north", "northeast" } }, -- a look: no move line since the last room
     { at = "15:37:49.553", prompt = true },
     { at = "15:37:49.734", target = { id = 343650, hp = 18, name = "an inquisitor angel" } },
     { at = "15:37:49.735", prompt = true },
