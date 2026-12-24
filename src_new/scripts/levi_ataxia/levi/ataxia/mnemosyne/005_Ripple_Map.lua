@@ -376,7 +376,14 @@ function MAP.onExitsLine(text)
   -- named doors, so the zero is stale.
   local dr = MAP.drActive()
   local holding = dirs.down and next(dirs, next(dirs)) == nil
-  if holding and dr and ataxia_deathJustNow and ataxia_deathJustNow() then MAP.drHome(true) end
+  if holding and dr and ataxia_deathJustNow and ataxia_deathJustNow() then
+    MAP.drHome(true)
+  elseif holding then
+    -- A ride home or a hermit's fling that landed under dementia: the room's name and number were inventions, this line is not (2026-12-24,
+    -- 009 S._homeHere). It moves the reckoning to the origin, so it comes before this line is written.
+    local S = ataxia.mnemosyne.swarm
+    if S and S.onSeclusionRoom then pcall(S.onSeclusionRoom, "exits") end
+  end
   local key = dr and MAP.drHereKey() or MAP.current
   if key == nil then return false end
   if holding and not dr then holdingRoomEdges(key) end
@@ -458,7 +465,8 @@ function MAP.drArrive(exits)
   MAP.onRoom(MAP.drHereKey(), nil, exits, movedDir)
 end
 
-function MAP.reset()
+-- `why`: "load" from this script's own load, which is no new ripple (008 M.onRippleReset keeps the raido then).
+function MAP.reset(why)
   MAP.rooms = {} -- [num] = room record
   MAP.order = {} -- visit order (nums)
   MAP.current = nil
@@ -471,9 +479,9 @@ function MAP.reset()
   -- meaningful for the level it was learned on -- the tower reuses real room ids across ripples.
   -- Guarded: 005 loads first, and reset() runs once at load before 008 exists.
   local ex = ataxia.mnemosyne
-  if ex and ex.onRippleReset then pcall(ex.onRippleReset) end
+  if ex and ex.onRippleReset then pcall(ex.onRippleReset, why) end
 end
-MAP.reset()
+MAP.reset("load")
 
 -- Record arrival in room `num`. `exits` = gmcp dir->dest table. `moveDir` = the
 -- direction moved to get here (any form) or nil to infer.

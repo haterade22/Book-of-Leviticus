@@ -13,7 +13,8 @@ for k, v in pairs(_G) do before[k] = v end
 local TL = dofile("src_new/tests/trigger_lib.lua")
 local T_SLAIN = "src_new/triggers/levi_ataxia/for_levi/leviticus/340_Slain.lua"
 local T_DEALT = "src_new/triggers/levi_ataxia/for_levi/leviticus/350_Damage_Dealt.lua"
--- Both in the data of basher/020: the elemental hits harder than the toad.
+-- The elemental hits harder than the toad: rows of this test (below), because the generated table changes at each export. In that of
+-- 2026-12-24 the toad is the harder one (24 blows, it had 9).
 local ELEM, TOAD, RAT = "a lesser water elemental", "a fungal toad", "a sewer rat"
 
 local echoes, decisions = {}, {}
@@ -30,6 +31,7 @@ gmcp = { Room = { Info = { area = "", num = 300 } }, Char = { Status = { class =
 ataxia = { settings = { separator = ";" }, vitals = { hpp = 100 }, afflictions = {}, defences = {}, denizensHere = {} }
 ataxiaBasher = { enabled = true, manual = false, targetList = {}, noShieldBreak = { mobs = {} } }
 ataxiaTemp, bashStats = {}, {}
+ataxiaMobs = nil -- a table of our own: the one of another test file keeps its rows
 
 local SCR = "src_new/scripts/levi_ataxia/levi/ataxia/"
 for _, p in ipairs({ "basher/001_Bashing_Functions.lua", "basher/020_Denizen_Blows_Data.lua", "basher/021_Denizen_Blows.lua",
@@ -38,6 +40,8 @@ for _, p in ipairs({ "basher/001_Bashing_Functions.lua", "basher/020_Denizen_Blo
   if not okL then error("failed to load " .. p .. ": " .. tostring(errL), 0) end
 end
 local P = ataxiaTargetPrio
+ataxiaMobs.data["lesser water elemental"] = { n = 95, b = 1400, m = 3000, mk = "cold", x = 1.2, e = 2, t = { cold = { 1400, 3000, 100 } } }
+ataxiaMobs.data["fungal toad"] = { n = 9, b = 1124, m = 2415, mk = "cold", x = 1.0, e = 1.8, t = { cold = { 1124, 2415, 100 } } }
 
 local function has(s, part) return tostring(s):find(part, 1, true) ~= nil end
 local function reset()

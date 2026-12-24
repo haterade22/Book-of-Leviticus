@@ -321,7 +321,9 @@ player" below):
     and raw damage count only in the total. It is shown from 10 recorded ripples on, and **from 30 ripples of 3 wades on it is scored**: the per-% weight of a
     resistance or a weakness is multiplied by the share / (1/3), at least 0.25 and at most 2.0 (`resistShare` and its neighbours). Three types of
     a third each make all damage, so the scale stays that of `resistAllPerPct` (3). A type that ranks in our top 4 by share in the same row (`ataxiaWades.dmgRank`) and is 10% of our damage or more counts 3 times on top (`resistTopN`, `resistTopLeast`, `resistTop`; the maintainer, 2026-12-07: a reduction to our top types "reduces the most damage we take ... a lot throughout a wade"). Battle-Scarred (10% physical, physical 40%) went from 12 points to 36. There is one row for each start ripple (1, 11, 21, 31); the screen
-    takes the deepest one at or below its ripple that has 30 ripples of 3 wades, because a boon taken now pays from now on. The share is what came
+    takes the deepest one at or below its ripple that has 30 ripples of 3 wades, because a boon taken now pays from now on. **A class with 30 ripples but fewer wades
+    uses its own row all the same (2026-12-24)**, and the line says so: `physical: 46% of damage taken (58 ripples from ripple 11, 2 wades)`. Until then every type weighed the same for it. A class
+    with no row stays flat. The share is what came
     through our resistances: a resistance that we held makes its type look smaller, and 014 also cuts a type that we resist 30% or more
     (`resistSaturated`), so such a type counts low twice;
   - `wade ends: 24% MORE per "..." boon held (310 wades)` (its kind; the base is the wades of the analysis), or `wade ends: 20% fewer while
@@ -389,7 +391,8 @@ and next vitals within 2 s after it. These windows are recorder rules, not game 
 Overlaps, class changes and late samples retain rejection reasons. Missing maxima exclude that pool.
 **A stat boon takes effect at the next GO!, not at the claim** (OURS, 2026-12-21: Indomitable claimed at 09:52:29.884, the maxima rose at
 09:52:41.963, 2 ms before `GO!`; the same on 2026-12-20). So each sample of the first 2 s said "no change". Since v4.7.808 `finishGoClaims`
-writes a claim that has no reason a second time, at the first vitals after GO!: `"go":true`, the same `before`, `dt` over 2 s. Two or more claims on
+writes a claim that has no reason a second time, after GO!: `"go":true`, the same `before`, `dt` over 2 s. At the first vitals until 2026-12-24, 2 s after GO! since then
+(`GO_SETTLE`): the new maximum came 0.70 to 0.86 s after GO! in 4 of 4 records. `stat_pool_claims` leaves out a pool that did not change. Two or more claims on
 one screen share the change: `overlapping claims`. `wade_stats.stat_pool_claims` counts these rows only.
 Start, end, pause, leave, rearm and reload clear all logger claim state and cached pool readings.
 Pending confirmations get rejected rows before the lifecycle row closes the wade. No later vitals
@@ -470,6 +473,8 @@ For the session that gets that sentence:
    taken. The first four (2026-12-14_145525, _152538, _153804, _154419) reproduce on v4.7.675.
 3. In your own worktree: `git cherry-pick death/<date>` for each one that you take, correct the document that the message names, then the normal
    release (version, change log, full check, push, tag: `docs/ai-includes/git-and-release.md`).
+   **Before the full check, bring the table of blows up to date:** `python -B tools/mob_db.py export` (it merges), then `python -B tools/mob_db.py --check` shows no
+   `WARNING`; commit `kb/mechanics/denizen-blows.json`, `.md` and `basher/020` together. Nobody did it from 2026-12-22 to 2026-12-24: 100 of 199 denizens were behind.
 4. Read the list "Why we died, and how we improve" in the report. An `[open]` change of our code has no branch: the tool could not prove it with a
    test, or a rule of the maintainer is in the way. Examine the first ones (they cover most deaths), make those that are right, and ask the maintainer
    about a rule. After the release, close each one: `tools/wade_report.py done <date> "v<version>: <what>"`. Do the same for a change that you made outside
@@ -584,13 +589,14 @@ stays (`merged`: measured before rough, then more blows). `--replace` writes thi
 | Whose damage? | The line right before `Health lost:`. A hazard (the inferno, thorns, the ceiling, a corpse) has its own line and is never a denizen's |
 | Whose affliction? | The one attacker of the block, and then only with the effects out. **own**: 3 times and one attack in five with no effect that can explain it (no such effect in the ripple, or its line is not there). **effect**: only with it. **not known**: we never saw enough attacks without it. The page shows each count |
 | How often? | Attacks while ONE of that name stands in the room. A death log does not know who stands there, so it gives no rhythm. The beat goes in steps with the speed row: 2.0 s from +5 to +9, 1.5 s from +10 (ripple 50); below ripple 20 not measured. In Season 2 the 1.5 s began at ripple 40, so records of ripples 40-49 from before 2026-12-19 are left out (`old_beat`) |
-| Which cells of `hits`? | Not the type of a hazard of that ripple (`HAZARD_TYPE`: Blazing fire, Agoraphobic electricity, Claustrophobic blunt, Last Word unblockable, Suffering of Abbadon cutting): the wade log credits a tick of the inferno to the only denizen in the room ("elite mhun keeper", 13 fire hits of 871 under Blazing; the inferno's were 873). A ripple from 5 on whose effects nobody wrote down counts as having all of them |
+| Which cells of `hits`? | Not the type of a hazard of that ripple (`HAZARD_TYPE`: Blazing and Volcanic fire, Agoraphobic electricity, Claustrophobic blunt, Last Word unblockable, Suffering of Abbadon cutting): the wade log credits a tick of the inferno to the only denizen in the room ("elite mhun keeper", 13 fire hits of 871 under Blazing; the inferno's were 873). A ripple from 5 on whose effects nobody wrote down counts as having all of them |
 | How good is the level? | `.wades/mobs/README.md`, "How a blow grows with the level": about +0.4% of the level-0 blow for each level for the types that are not physical; for cutting and blunt UNVERIFIED (0.0004 from totals, 0.0034 from the attacks of one wade), so the table uses none |
 | The blow that killed us | Left out: it shows the health that was left, not its size |
 
 **The page for a person** is `.wades/mobs/README.md` (the top list), one page for each family, and `effects.md` (what each ongoing effect adds, and who killed us under it).
 The wade report has the top 20. **The package's table** is written by `export` at a release, not by the scheduled run (it is in git); the report says for how many
-denizens it is behind. The gate `mobs` (`--check`) compares the Lua, the kb page and the JSON, and refuses a name of ours in them.
+denizens it is behind. The gate `mobs` (`--check`) compares the Lua, the kb page and the JSON, and refuses a name of ours in them. On a computer that has a `.wades/mobs.db` its row
+also says `WARNING: the table is behind ...` (never a failure) when more than 20 denizens are behind, or when one that dealt us 100,000 damage has no row (v4.7.846; `stale`).
 
 **Known gaps.** The rhythm, following and healing need raw records: one wade has one (2026-12-15). A denizen's number is what came through OUR armour and boons; a wade with other
 boons moves it. "Whole room" is what the line says: we wade alone, so nobody else shows it. Under Mysterious the names are equal, and a blow can be under the wrong one (not handled).
@@ -915,7 +921,8 @@ the ripple):
   `R.procLine`, the `procs` key of `insights.json`) reads `Oracle: dodged 4 of 212 hits and dodges (1.9%, 12 ripples)`.
 - **Flow State / Serpent's Grace** (`highlighting/082`, `R.onForesight`, `R.DODGE_LINES`, name with "/"): "You effortlessly evade the efforts of
   <denizen>." (the Bard acrobatics and the weaving 10% dodge; `kb/raw/live/2026-12-17_flow-state-dodge.txt`). Counted as `dodge` like Oracle's
-  line; `wade_stats.dodges` gives it to the one of the two that the ripple held (the maintainer holds Flow State). UNVERIFIED: that no other
+  line; `wade_stats.dodges` gives it to the one of the two that the ripple held (the maintainer holds Flow State), and only from client 4.7.730 on, the first with the
+  trigger (`SHARED_DODGE_SINCE`, 2026-12-24: an older wade read "dodged 0 of 1213"). UNVERIFIED: that no other
   source prints this line.
 - **Sohtanate's Suffering** (`R.FOCUS_BOONS`; the maintainer, 2026-12-07: "How many times have we focused overall and cured two
   afflictions? Whats the usuage of this boon? Does that impact the weight, I think it should"; "How many times regardless of the

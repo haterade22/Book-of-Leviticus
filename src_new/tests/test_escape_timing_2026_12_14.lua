@@ -704,7 +704,7 @@ describe("5. 2026-12-11_101622: a lethal hit does not open a room that kills us 
     opts = opts or {}
     scene(15400, { south = 400 }, { [400] = { visited = true, exits = exits } }, { den = LESSERS })
     target = 508951
-    affix.Blazing = opts.blazing ~= false
+    affix.Blazing, affix.Volcanic = opts.blazing ~= false, opts.volcanic
     local t0 = clock
     ataxiaBasher_recordIncoming(lesserHit, "physical blunt")
     lastHp = nil
@@ -856,6 +856,13 @@ describe("5. 2026-12-11_101622: a lethal hit does not open a room that kills us 
     -- 2337 alone does not kill us: without the Blazing tick the room stays open.
     fled({ north = 200 }, 2337, { unmarked = true, blazing = false })
     expect((S._fledDeadly(200))).toBeFalse()
+    -- v4.7.846: Volcanic burns like Blazing (its own tick when we saw one, else 5%).
+    fled({ north = 200 }, 2337, { unmarked = true, blazing = false, volcanic = true })
+    expect(select(2, S._fledDeadly(200))).toBe("one attack in there took 2337 and the fire takes 770, and we have 2717")
+    ataxiaTemp.infernoLineAt = clock
+    S.noteRoomHit(924, "fire", "", nil)
+    expect(select(2, S._fledDeadly(200)):find("the fire takes 924", 1, true) ~= nil).toBeTrue()
+    affix.Volcanic = nil
   end)
 end)
 

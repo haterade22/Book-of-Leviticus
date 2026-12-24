@@ -120,9 +120,9 @@
    "site": "tools/sim/bard/params.json",
    "anchor": "\"bal_factor\": {\"value\": 0.905",
    "sources": [
-    "kb/mechanics/mnemosyne-boons.md:234"
+    "kb/mechanics/mnemosyne-boons.md:242"
    ],
-   "note": "OURS: kb/mechanics/mnemosyne-boons.md:234 'Balance used' 1.9 s for a flick (BASE 2.10) in our wade; PvP without boons not measured, so swept up to 1.0"
+   "note": "OURS: kb/mechanics/mnemosyne-boons.md:242 'Balance used' 1.9 s for a flick (BASE 2.10) in our wade; PvP without boons not measured, so swept up to 1.0"
   },
   {
    "id": "bard_sim.eq_factor",
@@ -3325,8 +3325,8 @@
    "by": "bardfork-agent"
   },
   "bard_sim.bal_factor": {
-   "sha": "f770d1d5b35a9322",
-   "reviewed": "2026-12-22",
+   "sha": "6ab6d1a089d56453",
+   "reviewed": "2026-12-24",
    "by": "main"
   },
   "bard_sim.cost_compose": {

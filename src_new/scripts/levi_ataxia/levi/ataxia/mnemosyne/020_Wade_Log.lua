@@ -33,7 +33,7 @@ packageName: ''
       offer   n, at, b            a boon screen: the names. `at` = the ripple that was beaten before it (0 at the
                                   start): WADE STATUS moves n on while the screen, a reroll or a second pick is still up
       claim   n, at, b, ok, how   a claim; ok = the game's own line confirmed it; how = "combo"; before = max pools
-      claim_pools b, before, after, dt, class   next vitals after confirmation, and again (go) at the first vitals after GO!; reason excludes an ambiguous/late change
+      claim_pools b, before, after, dt, class   next vitals after confirmation, and again (go) at the first vitals 2 s after GO!; reason excludes an ambiguous/late change
       held    n, b                the BOONS list: { name, echoes, rarity } rows
       band    n, at, arm, band,   a screen that the boon advisor judged (014, the boon bands trial): arm = bands on;
               today, how          the RECOMMEND of the bands and of today's sort; how = trial | setting
@@ -460,10 +460,14 @@ end
 
 -- A STAT BOON CHANGES THE MAXIMA AT THE NEXT RIPPLE'S GO!, NOT AT THE CLAIM (v4.7.808). OURS, 2026-12-21: Indomitable claimed at 09:52:29.884, STAT at
 -- 30.019 with the old numbers, and `maxep=57350 maxhp=21523` (was 55340 / 20738) at 41.963, 2 ms before "GO!". Until then each such sample said
--- "no change". So a clean claim is written a second time at the first vitals after GO!, with the same `before`; its `dt` is over 2 s and it has
+-- "no change". So a clean claim is written a second time after GO!, with the same `before`; its `dt` is over 2 s and it has
 -- no reason, which no older row can have. Another claim on the same screen changes the same maxima: then no sample.
+-- The sample waits GO_SETTLE seconds (2026-12-24): OURS, in 4 of 4 raw records of wades 215 and 216 the new maximum came 0.70 to 0.86 s AFTER
+-- GO!, so the first vitals after it still held the old one, and Strength of Lessers (+19.7%) was filed as +0 health a point.
+local GO_SETTLE = 2
 local function finishGoClaims(s)
-  if not (s.goSample and s.goClaims) then return nil, "no claim waits for GO!" end
+  if not (tonumber(s.goSample) and s.goClaims) then return nil, "no claim waits for GO!" end -- before v4.7.846 it was `true`: a reload keeps it
+  if now() - s.goSample < GO_SETTLE then return nil, "the maxima can still be the old ones" end
   local inside = ataxiaBasher and ataxiaBasher.inMnemosyne and not s.paused
   local after = inside and maxSnapshot() or {}
   for _, row in ipairs(s.goClaims) do
@@ -740,7 +744,7 @@ entry("onGo", function(s, spawn)
   local guess = s.between and not s.known
   if guess then s.n = s.beat and s.beat + 1 or nil end
   s.between, s.beat = false, nil
-  if s.goClaims then s.goSample = true else s.goCount = nil end -- finishGoClaims, at the next vitals
+  if s.goClaims then s.goSample = now() else s.goCount = nil end -- finishGoClaims, at the first vitals GO_SETTLE s later
   local r = s.rip
   if not r or (r.partial and r.waves == 0 and r.nk == 0 and r.din == 0) then r = newRip(s) end -- that one was the boon screen
   r.guess = (guess and r.waves == 0) or nil

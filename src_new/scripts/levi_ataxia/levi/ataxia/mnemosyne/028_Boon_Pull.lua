@@ -28,7 +28,10 @@ packageName: ''
     THE LIST IS ANOTHER PERSON'S SERVER: every value has its type and its length checked, and text loses "<" and ">" (our
     echoes read them as colours) and control characters.
 
-    WHEN: with reporting on, 20 s after the profile loads, if the last pull is 12 hours old; `mnem boondb pull` at any time.
+    WHEN: with reporting on, if the last pull is 12 hours old: 20 s after the profile loads, and (v4.7.846) 2 s after a wade
+    begins, because a session that stays open for days never loads again. `mnem boondb pull` at any time.
+    AN ITEM IS NO BOON (v4.7.846): the list has two rows that are a PROBE of a gear piece ("A regal robe of serpentine
+    revelation", 2026-12-24). They are not read, and one that is in the saved catalogue already is taken out (P.clean).
     Depends on 001 (the address), 004 (`_splitBoonList`) and 007 (the catalogue).
 ]]--
 
@@ -39,6 +42,7 @@ local P = M.pull
 
 local EVERY = 12 * 3600   -- seconds between two pulls of our own
 local LOAD_WAIT = 20      -- seconds after the load: the saved data is merged by then, and the tracker's resume has gone out
+local ENTER_WAIT = 2      -- seconds after a wade begins: the start line and the run's own request to the tracker go first
 local ANSWER_WAIT = 60    -- a pull with no answer after this is given up
 local MAX_BODY = 4000000  -- bytes; the list had 216,782 on 2026-12-21
 local MAX_NAME, MAX_TEXT, MAX_LIST = 60, 2000, 40
@@ -74,12 +78,37 @@ end
 
 local RARITY = { common = true, uncommon = true, rare = true, epic = true, legendary = true, divine = true, mythical = true }
 
+-- The text of a gear piece: PROBE's two fields that every piece has and no boon can have.
+local function isItem(...)
+  for i = 1, select("#", ...) do
+    local v = select(i, ...)
+    if type(v) == "string" and (v:find("Decay time:", 1, true) or v:find("Restorations made:", 1, true)) then return true end
+  end
+  return false
+end
+
+-- The gear pieces that an earlier pull stored as boons go out of the saved catalogue. Returns how many went.
+function P.clean()
+  local lib, n = M.history.boonLibrary, 0
+  if type(lib) ~= "table" then return 0 end
+  for name, rec in pairs(lib) do
+    if type(rec) == "table" and isItem(rec.description, rec.quote, rec.baseDescription) then
+      lib[name], n = nil, n + 1
+    end
+  end
+  if n > 0 then
+    M._boonLibGen = (M._boonLibGen or 0) + 1 -- the combo index reads the catalogue (015)
+    if M._historySaveSoon then M._historySaveSoon() end
+  end
+  return n
+end
+
 -- One row of the list as a row of our catalogue, or nil.
 -- `known`: every name of the list, so that a recipe with "Foo and Bar" in it splits right.
 function P.row(b, known)
   if type(b) ~= "table" then return nil end
   local name = text(b.name, MAX_NAME)
-  if not name or name:find("^%(ECHO%)") then return nil end
+  if not name or name:find("^%(ECHO%)") or isItem(b.description, b.quote) then return nil end
   local rarity = text(b.rarity, 20)
   local category = text(b.category, 20)
   -- Before `text` closes the gaps that mark a screen line glued to the front ("Combo Boon?:        Yes ...").
@@ -118,6 +147,7 @@ function P.apply(list)
   for _, d in ipairs(M.seasonStarts()) do if d.season == S then start = d.at end end
   -- A row from before the season's start says nothing about it. The same form as the server's, so the strings compare.
   local since = os.date("!%Y-%m-%dT%H:%M:%S", start)
+  P.clean()
   local known = M._knownBoonNames()
   for _, b in ipairs(list) do
     local name = type(b) == "table" and text(b.name, MAX_NAME)
@@ -231,10 +261,13 @@ end
 -- Session ids on ataxiaTemp, and the old ones go first: a reinstall must not answer twice.
 do
   local s = state()
-  for _, k in ipairs({ "hDone", "hErr", "hLoad" }) do
+  for _, k in ipairs({ "hDone", "hErr", "hLoad", "hEnter" }) do
     if s[k] then pcall(killAnonymousEventHandler, s[k]) end
   end
   s.hDone = registerAnonymousEventHandler("sysGetHttpDone", function(...) M.pull.onDone(...) end)
   s.hErr = registerAnonymousEventHandler("sysGetHttpError", function(...) M.pull.onError(...) end)
-  s.hLoad = registerAnonymousEventHandler("sysLoadEvent", function() tempTimer(LOAD_WAIT, function() M.pull.auto() end) end)
+  -- The clean asks nobody, so it runs with reporting off too.
+  local function after(wait) return function() tempTimer(wait, function() M.pull.clean(); M.pull.auto() end) end end
+  s.hLoad = registerAnonymousEventHandler("sysLoadEvent", after(LOAD_WAIT))
+  s.hEnter = registerAnonymousEventHandler("mnemosyne entered", after(ENTER_WAIT))
 end

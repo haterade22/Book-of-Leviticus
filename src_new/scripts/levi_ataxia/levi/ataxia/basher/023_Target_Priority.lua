@@ -30,7 +30,7 @@ packageName: ''
 -- Where data is missing: a denizen with no measured threat gets the middle of the measured ones in the room, one never
 -- killed gets the middle of the known kill damages (or counts as 1 when none is known). When no candidate has a measured
 -- threat or kill damage, nil comes back and search_targets keeps the target list's order, as before. The spawn-first
--- rule (genrunning/002) stays above this. `ataxiaBasher.targetPrio = false` (saved) turns it off.
+-- rule (genrunning/002) stays above this, and asks it which of several spawns (v4.7.846). `ataxiaBasher.targetPrio = false` (saved) turns it off.
 --
 -- HOW WOUNDED EACH ONE IS COUNTS (v4.7.816; the maintainer, 2026-12-22: "ensure you re prioritize our targeting list which is static. Can we
 -- make it dyanmic?"). The kill damage is what is LEFT of it: the game tells the health of the target in hand (GMCP IRE.Target.Info), and we
@@ -131,6 +131,9 @@ function P.left(id)
   return math.min(1, math.max(h.pct / 100, 0.02))
 end
 
+-- One hit more and its blows end: such a target is finished (P.better, and the spawn rule of genrunning/002).
+function P.nearlyDead(id) return P.left(id) <= FINISH end
+
 function P.ehp(name)
   local s, k = st(), key(name)
   if not k then return nil end
@@ -213,7 +216,7 @@ function P.better(list)
     local ok, pull = pcall(SW.pullHitPending)
     if ok and pull then return nil end
   end
-  if P.left(id) <= FINISH then return nil end
+  if P.nearlyDead(id) then return nil end
   local cands = list()
   local best, why = P.pick(cands)
   if not best or tonumber(best.id) == id then return nil end

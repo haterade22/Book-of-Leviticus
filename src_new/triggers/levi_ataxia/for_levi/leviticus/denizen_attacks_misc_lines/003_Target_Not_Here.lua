@@ -51,6 +51,12 @@ if ataxia and ataxia.mnemosyne and ataxia.mnemosyne.onBrazierRefused then
 	ataxia.mnemosyne.onBrazierRefused()
 end
 
+-- The hit and run: the target of the queued hit is gone (mnemosyne/009, v4.7.846).
+do
+	local SW = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.swarm
+	if SW and SW.onTargetMissing then pcall(SW.onTargetMissing) end
+end
+
 if ataxiaBasher and ataxiaBasher.enabled then
 	if type(target) == "number" then
 		bashConsoleEcho("target", "Target is gone!")

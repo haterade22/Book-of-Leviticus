@@ -12046,7 +12046,7 @@
       ".claude/classes/serpent.md:848",
       "kb/classes/venom-gaps.md"
      ],
-     "home": ".claude/classes/serpent.md:2758"
+     "home": ".claude/classes/serpent.md:2759"
     },
     {
      "text": "EXECUTE kills a prone target once the lock is held and a whip is wielded",
@@ -12055,7 +12055,7 @@
       ".claude/classes/serpent.md:848",
       "kb/raw/abadmin/subterfuge_execute_1256.txt"
      ],
-     "home": ".claude/classes/serpent.md:2759"
+     "home": ".claude/classes/serpent.md:2760"
     },
     {
      "text": "A built group truelock (`sr`) on the lock engine",
@@ -12063,7 +12063,7 @@
      "sources": [
       ".claude/classes/serpent.md:848"
      ],
-     "home": ".claude/classes/serpent.md:2760"
+     "home": ".claude/classes/serpent.md:2761"
     },
     {
      "text": "One bite can carry two or three afflictions through EKANELIA reactions",
@@ -12071,7 +12071,7 @@
      "sources": [
       ".claude/classes/serpent.md:1662"
      ],
-     "home": ".claude/classes/serpent.md:2761"
+     "home": ".claude/classes/serpent.md:2762"
     },
     {
      "text": "Two DSTAB venoms a round on balance alone: two lock pieces a round",
@@ -12080,7 +12080,7 @@
       ".claude/classes/serpent.md:848",
       "kb/classes/abadmin.json"
      ],
-     "home": ".claude/classes/serpent.md:2762"
+     "home": ".claude/classes/serpent.md:2763"
     },
     {
      "text": "One DSTAB that carried voyria with anorexia onto a target holding impatience, asthma, slickness and paralysis completed the truelock, and the target made no cure for the next 182 rows and died (the Shaman Sohl, no passive cure)",
@@ -12089,7 +12089,7 @@
       "kb/combat/fights/2026-12-17_unnamed_serpent-vs-shaman_win_9e-EGgiY.md",
       "kb/raw/logs/2026-12-17_unnamed_serpent-vs-shaman_win_9e-EGgiY.txt:8826"
      ],
-     "home": ".claude/classes/serpent.md:2763"
+     "home": ".claude/classes/serpent.md:2764"
     },
     {
      "text": "Paralysis on every DSTAB with a second venom and a hypnosis chain (hypochondria, hypersomnia, disrupt) kept a Shaman cycling bloodroot, aurum and the tree for about 9,000 rows (112 DSTABs) until the lock",
@@ -12097,7 +12097,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_unnamed_serpent-vs-shaman_win_9e-EGgiY.md"
      ],
-     "home": ".claude/classes/serpent.md:2764"
+     "home": ".claude/classes/serpent.md:2765"
     },
     {
      "text": "Keeps paralysis up with every dirk prick (132 pricks in 8,206 rows), so the tree and the herb cure stay one balance behind; the full five pieces stood only in the last 85 rows",
@@ -12106,7 +12106,7 @@
       "kb/combat/fights/2026-12-17_sprucebruce_apostate-vs-serpent_loss_PmCcQWxy.md",
       "kb/raw/logs/2026-12-17_sprucebruce_apostate-vs-serpent_loss_PmCcQWxy.txt"
      ],
-     "home": ".claude/classes/serpent.md:2765"
+     "home": ".claude/classes/serpent.md:2766"
     },
     {
      "text": "A hypnosis SUGGEST then SNAP (9 and 16 in one fight) adds masochism, disloyalty and impatience between venoms",
@@ -12115,7 +12115,7 @@
       "kb/combat/fights/2026-12-17_sprucebruce_apostate-vs-serpent_loss_PmCcQWxy.md",
       "kb/raw/logs/2026-12-17_sprucebruce_apostate-vs-serpent_loss_PmCcQWxy.txt"
      ],
-     "home": ".claude/classes/serpent.md:2766"
+     "home": ".claude/classes/serpent.md:2767"
     },
     {
      "text": "Gavai's DOUBLESTAB pairs lead with paralysis (25 of 31) and an impulse with a suggestion adds scytherus for -1160",
@@ -12124,7 +12124,7 @@
       "kb/combat/gavai-serpent.md",
       "kb/combat/fights/2026-12-17_tabethys_magi-vs-serpent_win_4_mWCLES.md"
      ],
-     "home": ".claude/classes/serpent.md:2767"
+     "home": ".claude/classes/serpent.md:2768"
     },
     {
      "text": "Sohl's hypnosis bite gave anorexia, then addiction, haemophilia and a scytherus bite killed a Magi with no lock",
@@ -12132,7 +12132,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_tabethys_magi-vs-serpent_loss_94Frpqxo.md"
      ],
-     "home": ".claude/classes/serpent.md:2768"
+     "home": ".claude/classes/serpent.md:2769"
     },
     {
      "text": "A hypnosis chain, DSTAB sleep, a sword swap and BEHEAD took Tabethys's head 26 to 29 rows after the sword was raised, twice",
@@ -12140,7 +12140,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_tabethys_apostate-vs-serpent_five-fights.md"
      ],
-     "home": ".claude/classes/serpent.md:2769"
+     "home": ".claude/classes/serpent.md:2770"
     },
     {
      "text": "The pet snake's bite gives fratricide, and its relapse did 604 to 1,483 poison damage seven times (8,908 in all) to an Apostate who had not cured it",
@@ -12148,7 +12148,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_tabethys_apostate-vs-serpent_five-fights.md"
      ],
-     "home": ".claude/classes/serpent.md:2770"
+     "home": ".claude/classes/serpent.md:2771"
     }
    ],
    "weaknesses": [
@@ -12158,7 +12158,7 @@
      "sources": [
       ".claude/classes/serpent.md:1662"
      ],
-     "home": ".claude/classes/serpent.md:2773"
+     "home": ".claude/classes/serpent.md:2774"
     },
     {
      "text": "No ability stops a sip, so voyria is not a route",
@@ -12167,7 +12167,7 @@
       ".claude/classes/serpent.md:848",
       "kb/raw/abadmin/venom_voyria_1297.txt"
      ],
-     "home": ".claude/classes/serpent.md:2774"
+     "home": ".claude/classes/serpent.md:2775"
     },
     {
      "text": "The bomb (addiction, nausea, scytherus) breaks on one ginseng or ferrum eat between the venoms",
@@ -12176,7 +12176,7 @@
       ".claude/classes/serpent.md:848",
       "kb/raw/logs/ours/2026-11-23_083421_Xylarys.log"
      ],
-     "home": ".claude/classes/serpent.md:2775"
+     "home": ".claude/classes/serpent.md:2776"
     },
     {
      "text": "EXECUTE needs a prone target and a whip",
@@ -12184,7 +12184,7 @@
      "sources": [
       ".claude/classes/serpent.md:848"
      ],
-     "home": ".claude/classes/serpent.md:2776"
+     "home": ".claude/classes/serpent.md:2777"
     },
     {
      "text": "Indoors with no lightwall the lock is its only certain kill; darkshade kills outdoors or beside a lightwall",
@@ -12193,7 +12193,7 @@
       ".claude/classes/serpent.md:848",
       "kb/raw/live/affliction_show/darkshade.txt"
      ],
-     "home": ".claude/classes/serpent.md:2777"
+     "home": ".claude/classes/serpent.md:2778"
     },
     {
      "text": "The lock is a race of the victim's eats against the DSTAB: with the victim's cure clocks x0.9 the simulated kill share fell from about 85% to 22-26% (MODEL)",
@@ -12202,7 +12202,7 @@
       ".claude/classes/serpent.md",
       "tools/sim/serpent/serpent_sim.py"
      ],
-     "home": ".claude/classes/serpent.md:2778"
+     "home": ".claude/classes/serpent.md:2779"
     },
     {
      "text": "A Sylvan's weather round (static paralysis, cyclone, razorwind) every balance kept the Serpent curing paralysis with magnesium, never touching the tree, and the five-piece lock stood 149 rows after her first round",
@@ -12210,7 +12210,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_unnamed_serpent-vs-sylvan_loss_Z9yFAnzi.md"
      ],
-     "home": ".claude/classes/serpent.md:2779"
+     "home": ".claude/classes/serpent.md:2780"
     },
     {
      "text": "Mirror: 123 DSTABs against a Serpent who ate bloodroot 126 times left a draw; paralysis never stayed, and 4 of 5 lock pieces showed in 26 of 2,025 prompts",
@@ -12218,7 +12218,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_unnamed_serpent-vs-serpent_noresult_tRUG9RVQ.md"
      ],
-     "home": ".claude/classes/serpent.md:2780"
+     "home": ".claude/classes/serpent.md:2781"
     },
     {
      "text": "The wrong finisher is easy to call: START BEHEAD NOW twice with no sword wielded",
@@ -12227,7 +12227,7 @@
       "kb/combat/fights/2026-12-17_unnamed_serpent-vs-shaman_win_9e-EGgiY.md",
       "kb/raw/logs/2026-12-17_unnamed_serpent-vs-shaman_win_9e-EGgiY.txt:8992"
      ],
-     "home": ".claude/classes/serpent.md:2781"
+     "home": ".claude/classes/serpent.md:2782"
     },
     {
      "text": "Spent the tree on cooldown 22 times with at most 2 of 5 lock pieces on him, and broke a 4/5 soft lock without it by shrugging, a salve, aurum, a pipe and quicksilver",
@@ -12236,7 +12236,7 @@
       "kb/combat/fights/2026-12-17_sprucebruce_apostate-vs-serpent_loss_PmCcQWxy.md",
       "kb/raw/logs/2026-12-17_sprucebruce_apostate-vs-serpent_loss_PmCcQWxy.txt"
      ],
-     "home": ".claude/classes/serpent.md:2782"
+     "home": ".claude/classes/serpent.md:2783"
     },
     {
      "text": "Gavai stayed in a room with timed HOLOCAUST globes and died to them",
@@ -12244,7 +12244,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_tabethys_magi-vs-serpent_win_4_mWCLES.md"
      ],
-     "home": ".claude/classes/serpent.md:2783"
+     "home": ".claude/classes/serpent.md:2784"
     },
     {
      "text": "No impatience line in the Gavai log: two venoms a round never became a lock against magnesium, aurum and the tree",
@@ -12252,7 +12252,7 @@
      "sources": [
       "kb/combat/gavai-serpent.md"
      ],
-     "home": ".claude/classes/serpent.md:2784"
+     "home": ".claude/classes/serpent.md:2785"
     },
     {
      "text": "Anorexia, slickness and paralysis together held him: both Tabethys wins ended in TRAMPLE and BEHEAD after that",
@@ -12260,7 +12260,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_tabethys_apostate-vs-serpent_five-fights.md"
      ],
-     "home": ".claude/classes/serpent.md:2785"
+     "home": ".claude/classes/serpent.md:2786"
     }
    ],
    "delays_it": [
@@ -12270,7 +12270,7 @@
      "sources": [
       ".claude/classes/serpent.md:1662"
      ],
-     "home": ".claude/classes/serpent.md:2788"
+     "home": ".claude/classes/serpent.md:2789"
     },
     {
      "text": "Curing asthma first while asthma and weariness are both up delays the impulse's impatience",
@@ -12278,7 +12278,7 @@
      "sources": [
       ".claude/classes/serpent.md:1662"
      ],
-     "home": ".claude/classes/serpent.md:2789"
+     "home": ".claude/classes/serpent.md:2790"
     },
     {
      "text": "Touching the tree on approach to the lock, before paralysis, delays the lock",
@@ -12287,7 +12287,7 @@
       ".claude/classes/serpent.md:1662",
       ".claude/projects/defense/README.md"
      ],
-     "home": ".claude/classes/serpent.md:2790"
+     "home": ".claude/classes/serpent.md:2791"
     },
     {
      "text": "Curing hypochondria early delays its impatience (9.3 s alone)",
@@ -12295,7 +12295,7 @@
      "sources": [
       ".claude/classes/serpent.md:1662"
      ],
-     "home": ".claude/classes/serpent.md:2791"
+     "home": ".claude/classes/serpent.md:2792"
     },
     {
      "text": "Lobelia or argentum for the fratricide relapse",
@@ -12303,7 +12303,7 @@
      "sources": [
       ".claude/classes/serpent.md:1662"
      ],
-     "home": ".claude/classes/serpent.md:2792"
+     "home": ".claude/classes/serpent.md:2793"
     },
     {
      "text": "One ginseng or ferrum eat between addiction + nausea and the scytherus bite delays the bomb (our bomb herb)",
@@ -12312,7 +12312,7 @@
       ".claude/projects/defense/README.md",
       "kb/raw/logs/ours/2026-11-23_083421_Xylarys.log"
      ],
-     "home": ".claude/classes/serpent.md:2793"
+     "home": ".claude/classes/serpent.md:2794"
     },
     {
      "text": "Curing fast: an eat clock under its DSTAB slows the lock most (MODEL)",
@@ -12321,7 +12321,7 @@
       ".claude/classes/serpent.md",
       "tools/sim/serpent/serpent_sim.py"
      ],
-     "home": ".claude/classes/serpent.md:2794"
+     "home": ".claude/classes/serpent.md:2795"
     },
     {
      "text": "Darkshade's cure prioritised at the 5th sunlight tick, backstop 11 s with a lightwall and 39 s by day (the darkshade clock)",
@@ -12330,7 +12330,7 @@
       "src_new/scripts/levi_ataxia/levi/ataxia/004_Aff_gains_losses.lua",
       ".claude/projects/defense/README.md"
      ],
-     "home": ".claude/classes/serpent.md:2795"
+     "home": ".claude/classes/serpent.md:2796"
     },
     {
      "text": "A Serpent opponent's sileris coat (25 berries in the mirror) delays the DSTAB until a FLAY strips it",
@@ -12339,7 +12339,7 @@
       "kb/combat/fights/2026-12-17_unnamed_serpent-vs-serpent_noresult_tRUG9RVQ.md",
       "kb/curing/curatives.md:37"
      ],
-     "home": ".claude/classes/serpent.md:2796"
+     "home": ".claude/classes/serpent.md:2797"
     },
     {
      "text": "Hypnosis refused with 'too alert to the subtleties of hypnosis ... as of this time': 4 times against Thato, 5 against Sohl",
@@ -12348,7 +12348,7 @@
       "kb/combat/fights/2026-12-17_unnamed_serpent-vs-serpent_noresult_tRUG9RVQ.md",
       "kb/combat/fights/2026-12-17_unnamed_serpent-vs-shaman_win_9e-EGgiY.md"
      ],
-     "home": ".claude/classes/serpent.md:2797"
+     "home": ".claude/classes/serpent.md:2798"
     },
     {
      "text": "An exit by wings or by the drum-and-nimbus line (Shaman Sohl, six exits, 4 to 12 afflictions up each time) delays the lock by 32 to 137 rows",
@@ -12356,7 +12356,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_unnamed_serpent-vs-shaman_win_9e-EGgiY.md"
      ],
-     "home": ".claude/classes/serpent.md:2798"
+     "home": ".claude/classes/serpent.md:2799"
     },
     {
      "text": "A Serpent who flays rebounding (19) and shield (5) every time they are raised makes each re-raise cost a balance",
@@ -12365,7 +12365,7 @@
       "kb/combat/fights/2026-12-17_sprucebruce_apostate-vs-serpent_loss_PmCcQWxy.md",
       "kb/raw/logs/2026-12-17_sprucebruce_apostate-vs-serpent_loss_PmCcQWxy.txt"
      ],
-     "home": ".claude/classes/serpent.md:2799"
+     "home": ".claude/classes/serpent.md:2800"
     },
     {
      "text": "CURING PRIORITY PARALYSIS first, rift herbs and the tree cleared each pair",
@@ -12373,7 +12373,7 @@
      "sources": [
       "kb/combat/gavai-serpent.md"
      ],
-     "home": ".claude/classes/serpent.md:2800"
+     "home": ".claude/classes/serpent.md:2801"
     },
     {
      "text": "Epidermal for anorexia would have opened the herbs against Sohl",
@@ -12381,7 +12381,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_tabethys_magi-vs-serpent_loss_94Frpqxo.md"
      ],
-     "home": ".claude/classes/serpent.md:2801"
+     "home": ".claude/classes/serpent.md:2802"
     },
     {
      "text": "Argentum, lobelia or the tree at the fratricide bite: the 4 of 5 and 17 of 19 cured bites had no relapse",
@@ -12389,7 +12389,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_tabethys_apostate-vs-serpent_five-fights.md"
      ],
-     "home": ".claude/classes/serpent.md:2802"
+     "home": ".claude/classes/serpent.md:2803"
     },
     {
      "text": "Insomnia re-cast before it lapses, and paralysis cured, delay the sleep and BEHEAD route",
@@ -12397,7 +12397,7 @@
      "sources": [
       "kb/combat/fights/2026-12-17_tabethys_apostate-vs-serpent_five-fights.md"
      ],
-     "home": ".claude/classes/serpent.md:2803"
+     "home": ".claude/classes/serpent.md:2804"
     }
    ],
    "dossier_status": "written",
@@ -12633,7 +12633,7 @@
       "sources": [
        "kb/raw/abadmin/subterfuge_execute_1256.txt"
       ],
-      "home": ".claude/classes/serpent.md:2806"
+      "home": ".claude/classes/serpent.md:2807"
      },
      {
       "fact": "Voyria is `a quick death`",
@@ -12643,7 +12643,7 @@
       "sources": [
        "kb/raw/abadmin/venom_voyria_1297.txt"
       ],
-      "home": ".claude/classes/serpent.md:2807"
+      "home": ".claude/classes/serpent.md:2808"
      },
      {
       "fact": "One ginseng or ferrum eat broke the bomb every time we saw it",
@@ -12654,7 +12654,7 @@
        "kb/raw/logs/ours/2026-11-23_083421_Xylarys.log",
        ".claude/classes/serpent.md:848"
       ],
-      "home": ".claude/classes/serpent.md:2808"
+      "home": ".claude/classes/serpent.md:2809"
      },
      {
       "fact": "One herb eat takes one held affliction of that herb at random, so a learned order within one herb gives nothing to act on",
@@ -12664,7 +12664,7 @@
       "sources": [
        "kb/CONFLICTS.md"
       ],
-      "home": ".claude/classes/serpent.md:2809"
+      "home": ".claude/classes/serpent.md:2810"
      },
      {
       "fact": "Curare may leave the first slot when the opponent model is confident about his order: \"Yes for all classes\" (the maintainer, 2026-12-17, to \"may curare leave the first slot when the model is confident he cures kelp afflictions before bloodroot?\"); built as the piece he cures last goes first",
@@ -12674,7 +12674,7 @@
       "sources": [
        ".claude/classes/serpent.md"
       ],
-      "home": ".claude/classes/serpent.md:2810"
+      "home": ".claude/classes/serpent.md:2811"
      },
      {
       "fact": "Psion's EXPUNGE is blocked by confusion and a mangled head, not stupidity, so aconite blocks nothing a Psion cures with",
@@ -12685,7 +12685,7 @@
        "kb/afflictions/class-cures.md",
        "kb/classes/threat-matrix.json"
       ],
-      "home": ".claude/classes/serpent.md:2811"
+      "home": ".claude/classes/serpent.md:2812"
      },
      {
       "fact": "BEHEAD kills a prone (paralysed, sleeping, frozen) target who stays in the room",
@@ -12695,7 +12695,7 @@
       "sources": [
        "kb/raw/abadmin/weaponry_behead_1472.txt"
       ],
-      "home": ".claude/classes/serpent.md:2812"
+      "home": ".claude/classes/serpent.md:2813"
      }
     ],
     "believed": [
@@ -12708,7 +12708,7 @@
        ".claude/classes/serpent.md:1662",
        "kb/raw/abadmin/hypnosis_impulse_3251.txt"
       ],
-      "home": ".claude/classes/serpent.md:2815"
+      "home": ".claude/classes/serpent.md:2816"
      },
      {
       "fact": "Fangbarrier stops the impulse's venom too",
@@ -12718,7 +12718,7 @@
       "sources": [
        ".claude/classes/serpent.md:1662"
       ],
-      "home": ".claude/classes/serpent.md:2816"
+      "home": ".claude/classes/serpent.md:2817"
      },
      {
       "fact": "Darkshade held about 60 s outdoors by day kills, 22 s with a lightwall",
@@ -12729,7 +12729,7 @@
        ".claude/classes/serpent.md:848",
        "docs/live-checks.md"
       ],
-      "home": ".claude/classes/serpent.md:2817"
+      "home": ".claude/classes/serpent.md:2818"
      },
      {
       "fact": "A class venom its target cures before each next round stalls the lock; moving it behind the kelp pieces kills sooner (Alchemist 21% to 88% indoors)",
@@ -12740,7 +12740,7 @@
        ".claude/classes/serpent.md",
        "tools/sim/serpent/serpent_sim.py"
       ],
-      "home": ".claude/classes/serpent.md:2818"
+      "home": ".claude/classes/serpent.md:2819"
      },
      {
       "fact": "Darkshade held about 26 s outdoors kills",
@@ -12750,7 +12750,7 @@
       "sources": [
        ".claude/classes/serpent.md:848"
       ],
-      "home": ".claude/classes/serpent.md:2819"
+      "home": ".claude/classes/serpent.md:2820"
      },
      {
       "fact": "The Ekanelia voyria reaction (voyria with anorexia in the same bite; ours already, `serpent.md:689-692`) kills a class with no passive cure in at least 14.7 s of recorded balance",
@@ -12760,7 +12760,7 @@
       "sources": [
        "kb/combat/fights/2026-12-17_unnamed_serpent-vs-shaman_win_9e-EGgiY.md"
       ],
-      "home": ".claude/classes/serpent.md:2820"
+      "home": ".claude/classes/serpent.md:2821"
      },
      {
       "fact": "BEHEAD needs a longsword, broadsword, scimitar, bastard sword or battleaxe wielded",
@@ -12770,7 +12770,7 @@
       "sources": [
        "kb/combat/fights/2026-12-17_unnamed_serpent-vs-shaman_win_9e-EGgiY.md"
       ],
-      "home": ".claude/classes/serpent.md:2821"
+      "home": ".claude/classes/serpent.md:2822"
      },
      {
       "fact": "Voyria sent right after the target's passive cure used itself kills with anorexia, slickness, asthma, impatience and paralysis up, with no cure line after it: 31 rows from the second voyria to the death, and 30.0 s from a Jester's voyria to the death in a second log",
@@ -12781,7 +12781,7 @@
        "kb/combat/fights/2026-12-17_sprucebruce_apostate-vs-serpent_loss_PmCcQWxy.md",
        "kb/combat/fights/2026-12-17_unknown_jester-monk-vs-serpent-knight_win_ZFg8NcfR.md"
       ],
-      "home": ".claude/classes/serpent.md:2822"
+      "home": ".claude/classes/serpent.md:2823"
      },
      {
       "fact": "The relapse poison damage (604 to 1,483) is scytherus's; fratricide adds 22%",
@@ -12791,7 +12791,7 @@
       "sources": [
        "kb/combat/fights/2026-12-17_tabethys_apostate-vs-serpent_five-fights.md"
       ],
-      "home": ".claude/classes/serpent.md:2823"
+      "home": ".claude/classes/serpent.md:2824"
      },
      {
       "fact": "DISFIGURE turns his pet snake on him",
@@ -12801,7 +12801,7 @@
       "sources": [
        "kb/combat/fights/2026-12-17_tabethys_apostate-vs-serpent_five-fights.md"
       ],
-      "home": ".claude/classes/serpent.md:2824"
+      "home": ".claude/classes/serpent.md:2825"
      }
     ],
     "unknown": [
@@ -12813,7 +12813,7 @@
       "sources": [
        ".claude/classes/serpent.md:1662"
       ],
-      "home": ".claude/classes/serpent.md:2827"
+      "home": ".claude/classes/serpent.md:2828"
      },
      {
       "fact": "The Hypnosis fratricide route",
@@ -12824,7 +12824,7 @@
        ".claude/classes/serpent.md:848",
        "kb/classes/threat-matrix.json"
       ],
-      "home": ".claude/classes/serpent.md:2828"
+      "home": ".claude/classes/serpent.md:2829"
      },
      {
       "fact": "Whether darkshade should be pursued outdoors before the lock in a duel",
@@ -12834,7 +12834,7 @@
       "sources": [
        ".claude/classes/serpent.md:848"
       ],
-      "home": ".claude/classes/serpent.md:2829"
+      "home": ".claude/classes/serpent.md:2830"
      },
      {
       "fact": "A real opponent's eat clock against our DSTAB (1.63 s OURS)",
@@ -12845,7 +12845,7 @@
        ".claude/classes/serpent.md",
        "docs/live-checks.md"
       ],
-      "home": ".claude/classes/serpent.md:2830"
+      "home": ".claude/classes/serpent.md:2831"
      },
      {
       "fact": "How long 'too alert ... as of this time' lasts after a trance",
@@ -12855,7 +12855,7 @@
       "sources": [
        "kb/combat/fights/2026-12-17_unnamed_serpent-vs-serpent_noresult_tRUG9RVQ.md"
       ],
-      "home": ".claude/classes/serpent.md:2831"
+      "home": ".claude/classes/serpent.md:2832"
      },
      {
       "fact": "Whether a scourge lash after a flay lands a venom through a Magi's rebounding",
@@ -12865,7 +12865,7 @@
       "sources": [
        "kb/combat/gavai-serpent.md"
       ],
-      "home": ".claude/classes/serpent.md:2832"
+      "home": ".claude/classes/serpent.md:2833"
      },
      {
       "fact": "Whether leaving the room stops his BEHEAD",
@@ -12875,7 +12875,7 @@
       "sources": [
        "kb/raw/abadmin/weaponry_behead_1472.txt"
       ],
-      "home": ".claude/classes/serpent.md:2833"
+      "home": ".claude/classes/serpent.md:2834"
      },
      {
       "fact": "live check 87: Claim Toxicologist, then inspect Venom Mastery after a completed BITE ripple. Confirm the baseline and BITE damage shares, count and DPS agree with...",

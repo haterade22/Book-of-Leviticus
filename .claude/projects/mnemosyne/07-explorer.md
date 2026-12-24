@@ -1311,6 +1311,8 @@ the server answers with a full `Char.Afflictions.List` and `afflictionList()` (0
   and since 2026-11-30 while `ataxia_escapeOwnsEq()` holds ("no DIAGNOSE yet: <reason>"). The
   recovery's confirming DIAGNOSE waits the same way. The Dyissan death's arrival DIAGNOSE took the
   equilibrium 2.9 s before the death (above).
+- Since v4.7.846 `_enterFunnel` sends it only when `S._blockingAffs()` is not empty: 169 of them in the wade of 2026-12-23 held a move for about
+  45 s in all, and 1 of all 234 named a new affliction (OURS). A phantom that would hold the way back in is in that list, so it still gets one.
 - Sent from `_enterFunnel`, `_recoverHere`, the refusing branch of `_beginReenter`, the first
   `_recoverWatch` tick of a recovery (unless one went out in the last 3s), and every
   `S.RECOVER_DIAG` (8s) while `_blockingAffs()` is non-empty.
@@ -1895,6 +1897,12 @@ queue addclear free lvmove
 
 Why bounded: a move that cannot go after these is not going to go by repeating it; the ladder, the last stand and the panic own the health below the escape line in any case. The paralysis refusal lines (`You are paralysed and unable to do that.`, `You are paralysed and cannot do that.`, 45 each in `kb/raw`) are not wired: which one answers a MOVE is not captured, and the watch does not need them (it reads the affliction).
 
+**The hit's target was gone (v4.7.846, `S.onTargetMissing`, `S.onEntryExits`).** "Nothing can be seen here by that name." (trigger
+denizen_attacks_misc_lines/003) clears `hr.hit`, so no re-send carries that hit. When the exits line of a room came before it and another one after it, within
+0.3 s of "Running queued free command: LVMOVE", with balance up and the map still next door (not under dementia), we went in and out in one tick: the funnel
+decides again at once (row `in and out`), the cycle is given back and is not counted as lost. OURS, 2026-12-23: 9 times a second entry went in for the same
+missing target 1.1 to 1.9 s later. A refused step prints no exits line before the hit, so it keeps the re-send.
+
 **The entry never took us in** (the explorer's timeout, or `HOLD_TIMEOUT` with no arrival seen): `S._hitRunInLost` (009:1356) refunds the cycle and the funnel decides again, said ("in, hit, out lost"). Twice lost: the old way.
 
 **The old way** (the plain step back in; the assess inside starts the next cycle) when: no hit was recorded (the last cycle left without one); the hit's target was not in the room when we left, or the basher's target changed; no attack of the bar in 30 s (the hits are no longer hard); the step in is a tumble; the door the step out names from next door leads to a room that is not cleared or is lava (if the step in fails, the step out runs from there); the entry cannot be one alias (`/`, `%`, `{`, over 138 characters); the entry was lost twice. Each is a `hold` row, skip `in, hit, out`. The cycle budget is the pull's: each entry counts one against `MAX_PULLS`, and progress seen on arrival (`S._pullProgress`, 009:1174) refunds it.
@@ -2272,7 +2280,7 @@ Else none ("no cleared room next to this one"), and the map marks nothing SAFE.
 
 1. **Attacks stop.** When the escape goes, `S._beginEscape` arms escape mode (it holds the basher's round, `basher/001`:201), and the ladder's move goes after `cq all` (our queued attack; curing is server-side and in neither queue). The press itself does NOT arm escape mode (review of 2026-12-04, 009:4187). It used to, before it knew it could leave, and that hold sits above the danger level. So a wait (bound, a stand's shield) also held the danger level's flee and shield and the last stand's re-send for 10 s, broke "BOUND IS NOT AN ESCAPE" (`S._beginEscape`), and stamped `S._leftAt`, the dying-fast memory's "an escape started", for an escape that never started.
 2. **Out by the ladder's own move to the SAFE door.** `S._outLeave` (009:4096) sets the file local `outLeaving = { dir, room }` for one call of `S._beginEscape`, which takes that door through `S._escapeDoor` (009:4033, call site 009:3811) instead of `_backDir`. The move is the ladder's: a leap, a tumble on ice or a bad leg, a mountjump, and under Prey with Maklak's Promise the wall and the leap. Outdoors with flight it is the ladder's hover (heal in the air to `returnAt`, then the order ends). Already flying: the hover takes over. A retreat already queued (`S._retreatInFlight`) counts as leaving.
-3. **The order waits, and holds the attacks only.** It waits while we are bound, while a last stand's shield is queued, while a ride home or a Seclusion fling is in flight (`ataxiaTemp.seclusionSentAt` within `S.SECLUSION_WAIT`, or `S.rideWaits()` while it waits for our balance: it takes us home and heals) and while the phial tree and its shield are queued (`ataxiaTemp.phialHold`, the lock answer). The last two were added in the review, because our escape's `cq all` deleted them. Since 2026-12-21 it also waits while our own icewall shuts the only safe door and the game refuses the leap (hamstrung). The wait lasts up to 10 s (`OUT_WAIT`), and the order leaves the moment it can (`S._outTick`, 009:4263, on every prompt and room change), or ends and says so. While it waits, `ataxia_playerOutWaits()` (009:4076, side-effect-free) gives the reason ("bound (webbed) (0 of 10 s)"). Two places read it:
+3. **The order waits, and holds the attacks only.** It waits while we are bound, while a last stand's shield is queued, while a ride home or a Seclusion fling is in flight (`S.rideInFlight()`: its last send is less than `S.SECLUSION_WAIT` old, or `S.rideWaits()` while it waits for our balance: it takes us home and heals) and while the phial tree and its shield are queued (`ataxiaTemp.phialHold`, the lock answer). The last two were added in the review, because our escape's `cq all` deleted them. Since 2026-12-21 it also waits while our own icewall shuts the only safe door and the game refuses the leap (hamstrung). The wait lasts up to 10 s (`OUT_WAIT`), and the order leaves the moment it can (`S._outTick`, 009:4263, on every prompt and room change), or ends and says so. While it waits, `ataxia_playerOutWaits()` (009:4076, side-effect-free) gives the reason ("bound (webbed) (0 of 10 s)"). Two places read it:
    - the basher's round, which holds BELOW the danger level (`basher/001`:291), so the flee, the shield and the last stand's re-send still go;
    - `ataxia_escapeOwnsEq` (009:3228), as kind `player`, so the optional equilibrium spenders wait too. `activeOnly` callers do not count it.
 4. **The one-retreat rule does not limit it.** `S._spentExemption` returns `player` while `outLeaving` is set (009:750), and `S._spendExemption` records "ESCAPE -- the player pressed ESCAPE; leaving although we already left one room (a press is the player's order, not an automatic retreat)" (decision `retreat anyway`). Pursued, Prey without the wall, a queued stand shield and the U-turn rule still refuse, and say why. `outLeaving` is a FILE LOCAL (009:743) and lives for one call: everything between its set and its clear runs in one `pcall` (009:4129), and it is cleared on every path, in `S._outCancel` and in `S.outForget`. It used to be `S._outLeaving`, on the saved `S`: a call that died between the set and the clear left it set, which exempted every later escape and gave it the door of an old room. `S._outLeaving = nil` (009:4004) drops a value an older save carried.
@@ -2851,7 +2859,7 @@ first only so its echo wins when both are up.
 | Bleed (every wade, 2026-12-11) | `M._bleedHold()` | bleed under the game's clot line (`M._bleedBars()`: 30 to 100), or no lower bleed for 20 s (`BLEED_STALL`) |
 | Haemophiliac | `M._haemoHold()` | the bleed hold above **AND** HP >= 90 **AND** mana >= 95 % (v4.7.783, the maintainer; `M._manaHoldWaits` lets go after 15 s with no rise, or 30 s in all) |
 | Last Word | `M._lastWordHold()` | HP >= 90 only |
-| Spawn on kill (v4.7.511): Deathmarked, Deathbound, Dreambound, Dreamcursed, Heretical, Suffering of Abbadon | `M._spawnHold()` (017) | HP >= 90 only |
+| Spawn on kill (v4.7.511): Deathmarked, Deathbound, Dreambound, Dreamcursed, Heretical, Suffering of Abbadon, Thunderous (v4.7.846) | `M._spawnHold()` (017) | HP >= 90 only |
 
 **The sip in the wait (v4.7.796, `mnemosyne/030_Wait_Sip.lua`, `M._waitSip`; the maintainer, 2026-12-21: "it should just do the math").**
 The bars stay (90% health, 95% mana). The server sips health only under 80% and mana under 75% (`curing siphealth`, `sipmana`), so from
@@ -2908,7 +2916,7 @@ rule and its reasons: [the basher's safety doc](../basher/05-safety-systems.md),
 The spawn hold comes after the Last Word hold and has the same shape: a kill can bring an elite
 assassin, a nightmare spirit or a priest into the room, so the moment the room goes quiet is the
 wrong moment to walk at half health. The list is the `spawnsOnKill` rows of `M.AFFIX_REGISTRY`.
-A row with a `spawnName` (Dreambound, Dreamcursed: `manifested nightmare`, v4.7.662) also changes the target order,
+A row with a `spawnName` (Dreambound, Dreamcursed: `manifested nightmare`, v4.7.662; the assassin, the priest and the Stormshaper, v4.7.846) also changes the target order,
 explorer on or off: the basher attacks the spawn before any normal denizen ([the basher's README](../basher/README.md),
 "The spawn first").
 
@@ -3171,7 +3179,12 @@ missing it sips. `S._beginReenter` keeps every gate of its own. Decision row: `b
 
 The whole 8 s stay: under Haemophiliac, Dreambound or Dreamcursed; on the last life, or when our lives are not known; when the swarm followed a retreat; when a kind in that
 room is known to chase (`S.chases`); when the kinds or one round are not known; while health is hidden. The short windows (2 s, and 1.5 s when
-every kind stays) are as they were.
+every kind stays) are as they were. Since v4.7.846 each such window has a row with its reason (`S._funnelSayWhole`: `hold`, "the whole 8 s next door: ...").
+
+**All of them followed us and died here (v4.7.846, `S._funnelDeath`, `S._funnelAllDead`).** The slain lines in the funnel room are counted by kind. When every
+denizen that stood in the room we left (`hr.kinds`, or `S.entrySnap` without a cycle) has died here, the window is 0 and `S._beginReenter` ends the cycle as for
+an emptied room (`S._hitRunDone`). OURS, 2026-12-23 17:23: the third of three died at 17:23:35.4, and 5.6 s later we leaped back into an empty room. By kind
+and not by the basher's target, which was another spider than the one that died. A stranger, a nightmare or a kill in another room counts for nobody.
 
 ## After a tower death (2026-12-14, `mnemosyne/023_After_Death.lua`)
 
@@ -3300,3 +3313,22 @@ One robed dwarf to a room at the start, about 95,000 health each, and they walk 
 Only a kite that the game shows in the air (`kiteUp`: `S._gmcpFlying()` or `S.flightConfirmed`) becomes the hover in place (`S._convertToHover`). A kite on the ground takes the normal
 ladder (`S._beginEscape`): it flies at once, or leaves on foot, and asks first about a web, a fire, a queued shield and the escape bound. Before, "staying airborne" sent nothing and the first look
 came 2 s later. The first build of this release flew from inside the conversion and skipped those questions: `docs/reviews/rca-ground-kite-2026-12-23.md`. Why a kite can stand on the ground, with the numbers: `kb/mechanics/flight-in-the-tower.md`.
+
+## The way out, corrected from one wade (v4.7.846)
+
+All of it is OURS: the Serpent wade of 2026-12-23 (raw record `2026-12-23_142055`, ripples 1 to 54, about 30,800 health, Roll Hide and Acrobat held). Two readers
+found each case, a third read it again in the raw record. Tests: `test_escape_answers_2026_12_24.lua`, `test_explorer_downtime_2026_12_14.lua`.
+
+| What happened | What it cost | The rule now (`mnemosyne/009` where nothing else is named) |
+|---|---|---|
+| **Our hit killed the last one, and the tumble queued behind it ran all the same.** 26 of 160 tumbles left an empty room; in 23 the kill came 0.74 to 4.8 s before the tumble | 8.3 s of balance each, about 120 s with the stays of v4.7.842 already counted | `S._emptyLook`: 0.15 s after the prompt that shows nobody (a nightmare can form 36 ms after the slain line) the queue is cleared and the sweep goes on here; the one retreat stays ours. Not for a wall pull, nor in lava, nor once the tumble began. A clear that comes too late clears again where the tumble lands (`S._emptyBackLate`) |
+| **A sweep step that the game refused** ("Now now, don't be so hasty!", 10 times; "[System]: Your queue is full.", 4 times) | 59 s: each waited out the 5 s move timeout | `008` `M._stepQueueLine`: the tick decides again after 0.5 s, or when the balance is back. The refusal comes at the 4th step within 0.86 to 0.98 s; about 77 other runs of 4 steps in a second went through |
+| **DYING FAST while a walk out still waited for the hit's balance** (17:11:49, 85%; prone; the walk went at 53%, all three followed, the panic at 19%) | the lowest health of that ripple | `S._walkToTumble`: with Roll Hide and Acrobat the waiting walk becomes the tumble, with no hit in front, once a cycle. Without Acrobat the tumble keeps us 4 s in the room, so the walk stays |
+| **An alarm that was only held started the 2 s clock of an emergency**, and that clock refused the panic where the walk landed, at 42% and at 24% | two alarms in 0.5 s | the third value of `S.hitRunOwnsAlarm`: held is not started |
+| **Dragged out of the air** (17:35:25, an elite Quisalis assassin): the second fly still waited and ran; "the room is clear -- healing here" twice, on the empty list of the sky; the one retreat was spent | two garrotes, 11,371 health | `S.onDraggedDown`: `cq all`, one `ql`, no decision on the sky's list until the room's own is in or 1.5 s are over (`S._skyList`), and the drag opens the one retreat once a ripple (`S._draggedBack`), because the hover never took us away |
+| **The way out led to the room where we had left a hard hitter alive** 15 s before (17:35:30, 44% health) | we landed beside it with 8.3 s of balance to wait | `S._stayedLately`: another cleared room first; with none, a healthy cycle does not start, and one that is dying fast goes there all the same. `S._leftHereNow` keeps the record true on each prompt that we stand in such a room; it ends after 120 s |
+| **A stun or a web ate the step out** (8 times: the queue ran the direction itself, the next line refused it) | 0.5 to 1.2 s each | `S.onMoveLine`: it goes again on "You are no longer stunned." or "You have writhed free of your ...", at most `S.GRAVE_RESENDS` (6) times in a row |
+| **The ride home waited behind another escape's clock** (wade 213, ripple 47: Homebound held, the rune laid, 6% health) | the death | `S._maybeSeclusion` is asked on each prompt, not behind the 2 s. Since the review `S._maybePanic` asks it too, because the basher's danger level and the tick start a tumble before `S.onVitals` has its turn; a tumble that a rate alarm queued and that still waits for the balance gives way to the ride at the panic floor (`S._rideNotTumble`); while the ride is under way (`S.rideInFlight`) `S.panicFirst`, `S.disengage`, `S._emptyBackLate` and `S._takeBackLate` send no `cq all` |
+
+**Not covered:** the live game (live checks 885 to 890). The names of the rules in the decision log: `stay` (step out), `tumble out` (walk out), `hold` (escape, step out), `retreat anyway` with DRAGGED DOWN,
+`resend move`.

@@ -774,9 +774,9 @@ local ok, err = pcall(function()
 
     -- The third review of v4.7.808: the ride home waits for our balance, and the explorer's own move (the lava's way out) writes the same alias.
     it("the lava's way out replaces a ride home that waits: the landing next door is no landing at home", function()
-      local keep = { mnemHomebound, M._raidoRipple, ataxiaTemp.raidoRoom, ataxiaTemp.raidoUsed }
+      local keep = { mnemHomebound, ataxiaTemp.raidoRipple, ataxiaTemp.raidoRoom, ataxiaTemp.raidoUsed }
       intoLava(60)
-      mnemHomebound, M._raidoRipple, ataxiaTemp.raidoRoom, ataxiaTemp.raidoUsed = true, true, 1, nil
+      mnemHomebound, ataxiaTemp.raidoRipple, ataxiaTemp.raidoRoom, ataxiaTemp.raidoUsed = true, true, 1, nil
       gmcp.Char.Vitals.bal, gmcp.Char.Vitals.eq = "0", "1"
       M.explore.moving = true                                -- a step of the sweep in flight
       expect(S._maybeSeclusion(20)).toBeTrue()
@@ -790,7 +790,7 @@ local ok, err = pcall(function()
       MAP.current = 300
       expect(S.onSeclusionRoom()).toBeFalse()
       gmcp.Char.Vitals.bal = "1"
-      mnemHomebound, M._raidoRipple, ataxiaTemp.raidoRoom, ataxiaTemp.raidoUsed = keep[1], keep[2], keep[3], keep[4]
+      mnemHomebound, ataxiaTemp.raidoRipple, ataxiaTemp.raidoRoom, ataxiaTemp.raidoUsed = keep[1], keep[2], keep[3], keep[4]
     end)
 
     -- Live, 2026-12-23: "Health lost: 903 (physical cutting)." at 12:18:04.125 in 64787, the lava room at 12:18:05.078, and the retreat went back.

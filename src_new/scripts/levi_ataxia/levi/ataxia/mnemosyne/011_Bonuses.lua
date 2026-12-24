@@ -289,9 +289,24 @@ end
 --   "Gain 1 points of constitution."
 --   "Your strength is increased by 5, but ..."
 --   "grants you an additional 3 strength while active"
+--   "Your strength, dexterity, constitution, and intelligence are each increased by 4." (Providence; no pattern read it until 2026-12-24)
+--   "You gain 1 additional strength, intelligence, constitution and dexterity." (Excellence)
 function M._statFrom(desc)
   if type(desc) ~= "string" then return nil end
   local out = {}
+  local names, each = desc:match("[Yy]our ([%a%s,]+) are each increased by%s+(%d+)")
+  if names then
+    for w in names:lower():gmatch("%a+") do if STAT_NAMES[w] then out[STAT_NAMES[w]] = tonumber(each) end end
+    return next(out) and out or nil
+  end
+  -- "You gain 1 additional strength, intelligence, constitution and dexterity." (Excellence), "Gain 1 additional dexterity." (Serpentine), and
+  -- "Jera increases your strength and constitution by an additional 1." (Good Jera): no pattern read them until 2026-12-24.
+  each, names = desc:match("[Gg]ain (%d+) additional ([%a%s,]+)")
+  if not names then names, each = desc:match("increases your ([%a%s,]+) by an additional (%d+)") end
+  if names then
+    for w in names:lower():gmatch("%a+") do if STAT_NAMES[w] then out[STAT_NAMES[w]] = tonumber(each) end end
+    if next(out) then return out end
+  end
   local s, n = desc:match("increases your (%a+) by%s+(%d+)")
   if not s then s, n = desc:match("[Yy]our (%a+) is increased by%s+(%d+)") end
   if not s then n, s = desc:match("[Gg]ain (%d+) points? of (%a+)") end

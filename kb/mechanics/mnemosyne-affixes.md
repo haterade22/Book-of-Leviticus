@@ -32,12 +32,12 @@ fight we have seen in a log.
 
 ## Season 3 changes (classleads 179 (2026-12-19), BASE)
 
-The game's post of 2026-12-19 (`kb/raw/announcements/classleads_179_2026-12-19.txt`; numbers are BASE, the game's own; no line of any of them is captured yet, so each stays
+The game's post of 2026-12-19 (`kb/raw/announcements/classleads_179_2026-12-19.txt`; numbers are BASE, the game's own; a row with no line of ours stays
 SINGLE until a WADE STATUS sentence is filed):
 
 | Affix | Season 3 | Season 2 (what the rows below describe) | In our code |
 |---|---|---|---|
-| Volcanic | NEW, from ripple 50 | -- | a registry row with the floor and `effect` "unknown"; no response |
+| Volcanic | NEW, from ripple 50. Captured (OURS, 2026-12-22, ripples 54 and 63): `All rooms are on fire and falling prone will deal damage to you.` The fire prints Blazing's line and burns every 5 s for about 6% of our live maximum health (72 ticks, a Runewarden). What a fall costs is not measured | -- | since v4.7.846 its tick counts as Blazing's does (`mnemosyne/009` `S._infernoTick`: the way back into a room we fled, a tumble that we take back); `tools/mob_db.py` keeps its ticks apart from Blazing's and from the denizens; nothing acts on a fall |
 | Feeble Spirit | NEW, from ripple 50. Captured (OURS, 2026-12-21, ripple 51): `You are permanently diminished and you take 40% more physical damage.` | -- | diminished holds no recovery and no cure (below, "Permanent afflictions") |
 | Apathetic | `You are plagued with indifference and your apathy reduces your critical hit damage by 33%.` (OURS, 2026-12-21, ripple 50) | "reduces damage dealt by 20%" | the same, for indifference |
 | Suppression | NEW, from ripple 80 | -- | the same, floor 80 |
@@ -48,7 +48,7 @@ SINGLE until a WADE STATUS sentence is filed):
 | Ricketts | breaks 1 limb at a time | 2 | brief; trigger 344 stays (successive procs can still break both arms) |
 | Prey on the Weak | ripples 80+; mobs crit for up to double damage; our resistance to damage -25%; no permanent sensitivity | crits and a permanent sensitivity, ripples 100+ (`raw/announcements/old_changes_2026.txt:845`) | a registry row, no response. It is NOT `Prey` (trackers) |
 | Sorcerous | from ripple 90 | 100 | the table in `.claude/projects/mnemosyne/03-parsing-triggers.md` |
-| every affix-summoned denizen | its health pool is reduced (no number) | -- | `Dreambound` / `Dreamcursed` name the nightmare; its health is not coded |
+| every affix-summoned denizen | its health pool is reduced (no number) | -- | the registry names the spawns ("A kill can call a spawn", below); their health is not coded |
 
 The rows below are Season 2 captures: keep them as the record of what the lines were.
 
@@ -149,6 +149,25 @@ The boon: "Tumbling out of a room will cause you to lose all pursuing denizens."
   When the mending ran out in ripple 52, both arms were broken for 164 of 423 seconds. Take 3,500 sips for a wade of 100 ripples
   (`.claude/projects/supplies/README.md`, "The use by depth").
 - **Confidence:** CONFIRMED lines. **Code:** trigger 344; since v4.7.787 RESTORE goes when no salve mends the limbs (`024`, "Broken limbs").
+
+### A kill can call a spawn: five affixes, about 4 kills in 10 (2026-12-24)
+
+OURS, the raw wade records of 2026-12-21 to -23, counted by one script (UNCHECKED). A spawn is counted by its own line, which each time came within 4 s of a kill; a "normal kill" is
+the kill of any denizen that is not such a spawn:
+
+| Affix | The spawn's room name | Its line begins | After normal kills | After the kill of a spawn |
+|---|---|---|---|---|
+| Dreambound (Dreamcursed INFERRED) | `a manifested nightmare` | `A twisted nightmare forms in the wake` | 39 of 96 | 0 of 39 |
+| Deathmarked (Deathbound INFERRED: its sentence names the same assassins, "one or more") | `an elite Quisalis assassin` | `Out of the shadows steps an elite Quisalis assassin` | 35 of 84 | 0 of 36 |
+| Heretical | `a corrupted priest` | `Blinding light flashes across your vision, the sacred flames` | 26 of 56 | 0 of 23 |
+| Thunderous (ripples 70+) | `an armoured Stormshaper` | `A flash of lightning blinds you as an armoured Stormshaper` | 5 of 12 | 0 of 4 |
+
+- So a normal kill costs a new enemy about 4 times in 10. The "6 of 6" of 2026-12-11 (below, "The manifested nightmare") was a small sample.
+- A spawn's threat to us is about 1.2 to 1.9 times a usual denizen's (`denizen-blows.md`, the column of the blow against a usual one).
+- An armoured Stormshaper and an elite Quisalis assassin break a magical shield (4 and 2 raw lines): both are in `SHIELD_BREAKERS` (`basher/001`).
+- **Our code (v4.7.846):** every spawn above goes before the normal denizens; of two spawns the most wounded one goes first; a normal denizen at 25% health or less is
+  finished first. `.claude/projects/basher/README.md`, "The spawn first".
+- Iconoclast (ripple 100, it replaces Heretical: `kb/raw/announcements/old_changes_2026.txt:729`, `:745`) also calls priests; it has no registry row yet.
 
 ### Suffering of Abbadon: a kill can spawn a thornwall or gravehands
 - Sentence: "Slaying a denizen has a chance to evoke a memory of the Suffering God and spawn either a
@@ -417,8 +436,8 @@ Dreambound, Famine, Haemophiliac; not yet filed in `kb/raw/`). OURS.
 - **Our code (v4.7.677):** trigger `mnemosyne/143` reads the form line and the walk-in line (`mnemosyne/009`
   `S.onSpawnFormed`): a nightmare in the room the hit and run waits to go back into is added to its count; one in the room
   we wait in ends that wait and is fought there. `.claude/projects/mnemosyne/07-explorer.md`, "A nightmare forms, or walks in".
-- **Our code (v4.7.662):** under Dreambound or Dreamcursed the basher attacks a manifested nightmare before any normal
-  denizen, explorer on or off (`mnemosyne/017` `M.spawnHere`, `genrunning/002` `search_targets`); a room with a
+- **Our code (v4.7.662; the other spawns since v4.7.846):** under Dreambound or Dreamcursed the basher attacks a manifested nightmare before any normal
+  denizen (but one at 25% health or less), explorer on or off (`mnemosyne/017` `M.spawnHere`, `genrunning/002` `search_targets`); a room with a
   manifested nightmare is a shield-pass room from the start: no last stand, no `touch shield` (`basher/001`
   `SHIELD_PASSERS`, `ataxiaBasher_shieldPassHere`). Docs: `.claude/projects/basher/README.md`, "The spawn first";
   `.claude/projects/basher/05-safety-systems.md`, "Known by name".

@@ -622,6 +622,27 @@ class Store(unittest.TestCase):
         self.assertNotIn("every", new["denizens"]["b"])
         self.assertEqual(old["denizens"]["gone"]["x"], 0.9)     # the inputs stay as they were
 
+    def test_the_fire_of_volcanic_is_its_own_and_no_denizens(self):
+        """2026-12-22: Volcanic burns with the line of Blazing. "buckawn swordsman": 13 fire hits, the biggest 1,964 = the tick; and its 72 ticks
+        moved the tick of Blazing from 808 to 926."""
+        self.hits((1, 37, "a buckawn swordsman", "fire", 13, 17450, 1964), (1, 37, "a buckawn swordsman", "physical cutting", 30, 30 * 871, 1503))
+        with contextlib.closing(sqlite3.connect(self.db)) as c:
+            c.execute("update affixes set affix = 'Volcanic' where ripple = 37")
+            c.commit()
+        with contextlib.closing(M.dd.ro(self.db)) as src, contextlib.closing(sqlite3.connect(":memory:")) as db:
+            db.executescript(M.DB)
+            db.execute("insert into sources(key, kind) values('r', 'raw')")
+            for ripple, amount, on in ((36, 555, ["Blazing"]), (37, 1956, ["Volcanic"])):
+                db.executemany("insert into hazards values('r', ?, 'burning ground', ?, 'fire', ?, 280, ?, '[]', 33700)",
+                               [(1000 * ripple + 5 * i, amount, ripple, json.dumps(on)) for i in range(10)])
+            fx = M.effects_of(src)
+            got = M.effects(db, src, fx, {})
+        self.assertEqual({k: (got[k]["tick"]["n"], got[k]["tick"]["median"]) for k in ("Blazing", "Volcanic")}, {"Blazing": (10, 555), "Volcanic": (10, 1956)})
+        self.assertEqual(M.effect_rows(got, {})["Volcanic"], {"blow": 1956, "type": "fire", "n": 10, "every": 5})
+        records = M.build(self.db, self.profile, self.out, now=EPOCH + 100)[0]
+        self.assertEqual(set(records["buckawn swordsman"]["hits"]), {"physical cutting"})
+        self.assertEqual(M.proof({"fx": ["Volcanic"], "marks": ["Blazing"]}, "burning"), "effect")
+
     def test_fire_in_a_ripple_with_no_inferno_is_the_denizens(self):
         self.hits((1, 37, "a fire wyrm", "fire", 30, 30 * 500, 800))
         self.assertEqual(M.build(self.db, self.profile, self.out, now=EPOCH + 100)[0]["fire wyrm"]["hits"]["fire"]["n"], 30)
@@ -748,6 +769,34 @@ class Package(unittest.TestCase):
         self.change(M.JSON_FILE, '"lesser water elemental"', '"leviticus"')
         M.render()
         self.assertIn("not a game fact: leviticus", M.check())
+
+    def test_a_table_behind_the_records_is_a_warning_and_no_failure(self):
+        """2026-12-24: 100 of 199 denizens were behind for two days, and only a line in a report said so."""
+        made = os.path.join(self.dir, "mobs.db")
+        def store(**records):
+            with contextlib.closing(sqlite3.connect(made)) as c:
+                c.execute("drop table if exists mob")
+                c.execute("create table mob(name text, record text)")
+                c.executemany("insert into mob values(?, ?)", [(n, json.dumps(dict({"name": n, "enough": True, "blows": 50, "total": 0}, **r))) for n, r in records.items()])
+                c.commit()
+        def run():
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                code = M.main(["--check", "--out", self.dir])
+            return code, buf.getvalue().strip()
+        fine = "denizen blows: the Lua table and the page match denizen-blows.json"
+        self.assertEqual(run(), (0, fine), "CI: no mobs.db")
+        store(**{"zz mob %d" % i: {} for i in range(M.STALE_ROWS)})
+        self.assertEqual(run(), (0, fine), "a few new ones wait for the next release")
+        store(**{"zz mob %d" % i: {} for i in range(M.STALE_ROWS + 1)})
+        self.assertEqual(run(), (0, fine + "; WARNING: the table is behind this computer's records for 21 of 21 denizens: run python -B tools/mob_db.py export before the release"))
+        store(**{"zz stormshaper": {"total": M.STALE_DAMAGE}})
+        self.assertIn("behind this computer's records for 1 of 1 denizens (no row at all: zz stormshaper)", run()[1])
+        with open(made, "w") as f:
+            f.write("no database, longer than the sixteen bytes of a header" * 40)
+        code, text = run()
+        self.assertEqual(code, 0)
+        self.assertIn("WARNING: not compared with the records of this computer", text)
 
     def test_too_large_fails(self):
         with mock.patch.object(M, "LUA_MAX", 1000):

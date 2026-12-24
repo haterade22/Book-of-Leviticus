@@ -42,6 +42,20 @@ patterns:
   type: 1
 - pattern: ^(.+) was added to your (.+) queue\.$
   type: 1
+- pattern: '^\[System\]: Running queued \w+ command: (?:(?:TUMBLE|LEAP|MOUNTJUMP|BACKFLIP) )?(?:N|NE|E|SE|S|SW|W|NW|U|D|IN|OUT)$'
+  type: 1
+- pattern: You are too stunned to be able to do anything.
+  type: 3
+- pattern: Your legs are tangled in a mass of rope and you cannot move.
+  type: 3
+- pattern: You are no longer stunned.
+  type: 3
+- pattern: '^You have writhed free of your (?:entanglement by|state of) \w+\.$'
+  type: 1
+- pattern: Now now, don't be so hasty!
+  type: 3
+- pattern: '[System]: Your queue is full.'
+  type: 3
 ]]--
 
 -- THE GAME'S ANSWER TO A WATCHED ESCAPE MOVE (v4.7.515, from the malagma death of 2026-11-24).
@@ -60,7 +74,7 @@ if line:find("[System]: Added ", 1, true) == 1 or line:find("[System]: Prepended
   end
 end
 -- The sweep's own step (mnemosyne/008, M._stepPoll, 2026-12-14): Added and Running lines of LVMOVE tell a step
--- that waits from one that a queue clear took.
+-- that waits from one that a queue clear took; the last two patterns are the game's refusals of it (v4.7.846).
 if ataxia.mnemosyne and ataxia.mnemosyne._stepQueueLine then ataxia.mnemosyne._stepQueueLine(line) end
 if ataxia.mnemosyne and ataxia.mnemosyne.swarm and ataxia.mnemosyne.swarm.onMoveLine then
   ataxia.mnemosyne.swarm.onMoveLine(line)

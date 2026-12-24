@@ -226,47 +226,6 @@ local function targetChosen(mob, id, rank, oldTarget, lives)
   return ok
 end
 
--- THE SPAWN FIRST (2026-12-11, the maintainer: "We need a better plan to beat nightmares"). Under a spawn-on-kill
--- affix whose spawn has a known name (mnemosyne/017 `spawnName`: Dreambound and Dreamcursed, "a manifested nightmare"),
--- the spawn is attacked before any normal denizen while it is in the room, explorer on or off, even when the old
--- target, a normal denizen, still lives. Why: each normal kill can bring another spawn (Dreambound: 6 of 6 normal kills
--- in the death record 2026-12-11_144044, 0 of 8 nightmare kills), and Haemophiliac adds about 2,400-2,800 bleeding
--- per kill. One nightmare cost us about -100 HP/s net (we won); two nightmares and a kill's bleed about -1,000 HP/s (we
--- lose in about 12 s). Deaths 1 and 3 of that ripple began with a normal kill that made a second nightmare. This is
--- target ORDER only: no killing blow is held back (a Cleave splash kills at random). A shield swap in progress
--- (ataxiaBasher_shieldedTarget, ataxiaTemp.retarget) is left alone: its timer brings the spawn back.
--- Returns true when it set the target.
-local function spawnFirst()
-  local MN = ataxia and ataxia.mnemosyne
-  if not (MN and MN.spawnHere) then return false end
-  local id, name, affix = MN.spawnHere()
-  if not id then return false end
-  if ataxiaTemp and ataxiaTemp.retarget ~= nil then return false end
-  local curName
-  for i, mob in pairs(ataxia.denizensHere or {}) do
-    if tonumber(i) == tonumber(target) then curName = mob end
-  end
-  -- Already on a spawn: it stays the target, and this prompt has found it (review of v4.7.662: returning false fell
-  -- through to the area-list guard, which returns with found_target false when the tower has no list yet).
-  if curName and MN.spawnAffixOf and MN.spawnAffixOf(curName) then
-    found_target = true
-    return true
-  end
-  local oldTarget, oldName = target, curName
-  target = tonumber(id) or id
-  secondTarget = name
-  found_target = true
-  local why = string.format("%s: a kill here can make another %s, so the spawn goes before normal denizens%s",
-    tostring(affix), tostring(name):gsub("^an? ", ""), oldName and (" (" .. tostring(oldName) .. " #" .. tostring(oldTarget) .. " waits)") or "")
-  if ataxia_decision then pcall(ataxia_decision, "target", name, why) end
-  local text = "SPAWN FIRST -- " .. tostring(name) .. " (#" .. tostring(target) .. "): " .. why .. "."
-  if leviEcho then leviEcho("bash", text) elseif ataxiaEcho then ataxiaEcho(text) end
-  ataxiaBasher_setServerTarget(target)
-  raiseEvent("changed target")
-  if mmp and mmp.speedWalkCounter and mmp.speedWalkCounter > 0 and not mmp.paused then mmp.pause("on") end
-  return true
-end
-
 -- Every listed denizen here, in list order: { id, name, rank }. `without`: an id to leave out.
 local function listedHere(without)
 	local cands, seen = {}, {}
@@ -312,6 +271,83 @@ local function sayPick(pick, pickWhy)
 	if ataxia_decision then pcall(ataxia_decision, "target", pick.name, pickWhy) end
 end
 
+-- The best of these by threat per kill (basher/023), and why; the first one, with no why, when nothing is known.
+local function bestOf(cands)
+	if ataxiaTargetPrio and ataxiaTargetPrio.pick then
+		local ok, pick, why = pcall(ataxiaTargetPrio.pick, cands)
+		if ok and pick then return pick, why end
+	end
+	return cands[1]
+end
+
+-- A MUCH BETTER ONE BESIDE THE TARGET IN HAND (v4.7.816): nearly always one that we left wounded. `list` gives the candidates.
+local function changeInFight(list)
+	if not (ataxiaTargetPrio and ataxiaTargetPrio.better) then return end
+	local ok, b, why = pcall(ataxiaTargetPrio.better, list)
+	if not (ok and b) then return end
+	sayPick(b, why)
+	local text = "TARGET " .. tostring(b.name) .. " (#" .. tostring(b.id) .. "): " .. tostring(why) .. "."
+	if leviEcho then leviEcho("bash", text) elseif ataxiaEcho then ataxiaEcho(text) end
+	takeTarget(b, target, true)
+end
+
+-- THE SPAWN FIRST (2026-12-11, the maintainer: "We need a better plan to beat nightmares"). Under a spawn-on-kill
+-- affix whose spawn has a known name (mnemosyne/017 `spawnName`: a manifested nightmare, an elite Quisalis assassin, a corrupted
+-- priest, an armoured Stormshaper), the spawn is attacked before any normal denizen while it is in the room, explorer on or
+-- off, even when the old target, a normal denizen, still lives. Why: each normal kill can bring another spawn (Dreambound: 6 of
+-- 6 normal kills in the death record 2026-12-11_144044, 0 of 8 nightmare kills), and Haemophiliac adds about 2,400-2,800 bleeding
+-- per kill. One nightmare cost us about -100 HP/s net (we won); two nightmares and a kill's bleed about -1,000 HP/s (we
+-- lose in about 12 s). Deaths 1 and 3 of that ripple began with a normal kill that made a second nightmare. This is
+-- target ORDER only: no killing blow is held back (a Cleave splash kills at random). A shield swap in progress
+-- (ataxiaBasher_shieldedTarget, ataxiaTemp.retarget) is left alone: its timer brings the spawn back.
+-- SEVERAL SPAWNS (v4.7.846): the best one by basher/023, not the oldest, and a much better one may take over in the fight. Until
+-- then the rule held us on the spawn in hand: raw record of 2026-12-22, 16:42:17, two Stormshapers at 64% and 28% (OURS).
+-- A NEARLY DEAD normal denizen is finished first (basher/023 P.nearlyDead): about 4 of 10 normal kills bring a spawn (39 of 96 under
+-- Dreambound, 66 of 152 under the three others, OURS, raw records of 2026-12-21 to -23), and that kill has to come anyway.
+-- A BOSS at 25% or less too: his death ends the ripple and the spawn goes with it (11 of 11 boss kills, OURS, 2026-12-23).
+-- Returns true when it set the target.
+local function spawnFirst()
+  local MN = ataxia and ataxia.mnemosyne
+  if not (MN and MN.spawnHere) then return false end
+  local id, _, affix, all = MN.spawnHere()
+  if not id then return false end
+  if ataxiaTemp and ataxiaTemp.retarget ~= nil then return false end
+  local curName
+  for i, mob in pairs(ataxia.denizensHere or {}) do
+    if tonumber(i) == tonumber(target) then curName = mob end
+  end
+  -- Already on a spawn: it stays the target, and this prompt has found it (review of v4.7.662: returning false fell
+  -- through to the area-list guard, which returns with found_target false when the tower has no list yet).
+  if curName and MN.spawnAffixOf and MN.spawnAffixOf(curName) then
+    found_target = true
+    changeInFight(function() return all end)
+    return true
+  end
+  if curName and ataxiaBasher.targetPrio ~= false and ataxiaTargetPrio and ataxiaTargetPrio.nearlyDead and ataxiaTargetPrio.nearlyDead(target) then
+    found_target = true
+    return true
+  end
+  local pick, pickWhy = bestOf(all)
+  local name = pick.name
+  affix = pick.affix
+  local oldTarget, oldName = target, curName
+  target = pick.id
+  secondTarget = name
+  found_target = true
+  if ataxiaTargetPrio and ataxiaTargetPrio.chosen then pcall(ataxiaTargetPrio.chosen, target) end
+  if oldName then ataxiaBasher.shielded = false end -- the old one's shield does not come with us
+  local why = string.format("%s: a kill here can make another %s, so the spawn goes before normal denizens%s",
+    tostring(affix), tostring(name):gsub("^an? ", ""), oldName and (" (" .. tostring(oldName) .. " #" .. tostring(oldTarget) .. " waits)") or "")
+  if pickWhy then why = why .. "; of " .. #all .. " here: " .. pickWhy end
+  if ataxia_decision then pcall(ataxia_decision, "target", name, why) end
+  local text = "SPAWN FIRST -- " .. tostring(name) .. " (#" .. tostring(target) .. "): " .. why .. "."
+  if leviEcho then leviEcho("bash", text) elseif ataxiaEcho then ataxiaEcho(text) end
+  ataxiaBasher_setServerTarget(target)
+  raiseEvent("changed target")
+  if mmp and mmp.speedWalkCounter and mmp.speedWalkCounter > 0 and not mmp.paused then mmp.pause("on") end
+  return true
+end
+
 function search_targets()
 	if (not ataxiaBasher.enabled) or need_roomCheck then return false end
   if autoHarvesting or autoExtracting then return false end
@@ -325,16 +361,7 @@ function search_targets()
 		-- tonumber on both sides (review of v4.7.662): a target set as a numeric string ("681400") matched nothing here.
 		if tonumber(i) ~= nil and tonumber(i) == tonumber(target) then
 			found_target = true
-			-- A MUCH BETTER ONE BESIDE IT (v4.7.816): nearly always one that we left wounded.
-			if ataxiaTargetPrio and ataxiaTargetPrio.better then
-				local ok, b, why = pcall(ataxiaTargetPrio.better, listedHere)
-				if ok and b then
-					sayPick(b, why)
-					local text = "TARGET " .. tostring(b.name) .. " (#" .. tostring(b.id) .. "): " .. tostring(why) .. "."
-					if leviEcho then leviEcho("bash", text) elseif ataxiaEcho then ataxiaEcho(text) end
-					takeTarget(b, target, true)
-				end
-			end
+			changeInFight(listedHere)
 			return
 
 		end
@@ -359,12 +386,7 @@ function search_targets()
 		-- Every listed denizen here, in list order; the first one is the old choice. basher/023 may pick another by
 		-- threat per kill (v4.7.763).
 		local cands = listedHere()
-		local pick, pickWhy
-		if ataxiaTargetPrio and ataxiaTargetPrio.pick then
-			local ok, a, b = pcall(ataxiaTargetPrio.pick, cands)
-			if ok and a then pick, pickWhy = a, b end
-		end
-		pick = pick or cands[1]
+		local pick, pickWhy = bestOf(cands)
 		if pick then
 			if pickWhy then sayPick(pick, pickWhy) end
 			if pickWhy and pick ~= cands[1] then

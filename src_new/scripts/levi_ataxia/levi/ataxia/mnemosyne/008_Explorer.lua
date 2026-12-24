@@ -56,6 +56,7 @@ local MOVE_TIMEOUT = 5 -- a move that produces no arrival -> retry / unstick
 local STEP_POLL = 0.25 -- s between two looks at a queued step
 local STEP_LOST_AFTER = 1.5 -- s able to move (M._stepAble) with no run line: the step left the queue unrun
 local STEP_LOST_MAX = 2 -- hand-backs per room; then the step keeps MOVE_TIMEOUT (a clear that repeats is no loop)
+local STEP_HASTY_WAIT = 0.5 -- s after "Now now, don't be so hasty!" before the tick decides the step again (M._stepQueueLine)
 local function nowE() return (getEpoch and getEpoch()) or 0 end
 -- A glance off balance or equilibrium gave no exits line and burned GLANCE_TIMEOUT (519 of 607 glance timeouts
 -- in three decision logs of 2026-12-11 and 2026-12-14 had balance down). The step waits for both anyway, so
@@ -2069,7 +2070,18 @@ M.explore.lavaEdges = M.explore.lavaEdges or {}
 --
 -- `failed` is the same hazard and was carrying the same way: an exit condemned on the old level
 -- (a wall, or an invented dementia exit) stayed condemned on a level where it is a real door.
-function M.onRippleReset()
+--
+-- WHAT LIES IN THE HOLDING ROOM OF THIS RIPPLE: ataxiaTemp.raidoRipple and hermitRipple, the ripple's number (`true` when nobody knows it), nil
+-- when nothing is laid. They were fields of M, and the reset at a script load cleared them. OURS, 2026-12-22, wade 213, ripple 55: a package
+-- reload at 09:26:32.762, then three panics at 16%, 12% and 14% health with no ride home. A reload moves nobody, so `why` == "load" keeps them in
+-- the same ripple; every other reset is a new ripple or a new visit. A restart of Mudlet loses ataxiaTemp: nothing is laid as far as we know,
+-- no return goes, and the next step down from the holding room lays again.
+local function rippleNow()
+  local n = tonumber(ataxiaTemp and ataxiaTemp.mnemVisitRipple) or tonumber(M.run and M.run.ripple) -- the game's word, else the tracker's
+  return n and n > 0 and n or nil
+end
+
+function M.onRippleReset(why)
   -- THE FLYER LATCH IS PER RIPPLE (deep review, v4.7.321). S.grounded was cleared only by
   -- S.onRipple, which only the explorer's resume/on paths call -- a missed boon screen carried
   -- "no flying" into the whole next ripple. This is the genuine ripple boundary (MAP.reset).
@@ -2095,8 +2107,12 @@ function M.onRippleReset()
   M.explore.fromRoom = nil
   M.explore.fromDir = nil
   -- A new ripple, a new holding room: the raido and the hermit are laid again (Gemini's review: only the resume cleared them, so an
-  -- `explore on` without a resume kept the last ripple's, and they are fields of the saved M).
-  M._raidoRipple, M._hermitRipple = nil, nil
+  -- `explore on` without a resume kept the last ripple's).
+  if ataxiaTemp then
+    for _, k in ipairs({ "raidoRipple", "hermitRipple" }) do
+      if not (why == "load" and ataxiaTemp[k] ~= nil and ataxiaTemp[k] == rippleNow()) then ataxiaTemp[k] = nil end
+    end
+  end
   M.explore._noExitLooks = nil
   M.explore._noExitHolds = nil
   M.explore._retriedFailed = nil
@@ -3076,11 +3092,10 @@ function M._exploreMove(dir, isRetry)
   local set = (ataxia and ataxia.settings) or {}
   local layRaido = set.homeboundReturn ~= false
   local layHermit = set.seclusionReturn ~= false
-  if mnemHomebound and layRaido and isDown and not M._raidoRipple then
-    M._raidoRipple = true
-    ataxiaTemp = ataxiaTemp or {}
+  if mnemHomebound and layRaido and isDown and not ataxiaTemp.raidoRipple then
+    ataxiaTemp.raidoRipple = rippleNow() or true
     ataxiaTemp.raidoRoom = MAP and MAP.current -- "Not effective in the same location" (009 S._seclusionReady)
-    ataxiaTemp.raidoUsed = nil
+    ataxiaTemp.raidoUsed, ataxiaTemp.rideBacks = nil, nil
     pre = "sketch raido on ground" .. sep
     M._exploreEcho("<cyan>Homebound<reset> -- raido sketched in the holding room.")
   end
@@ -3089,11 +3104,10 @@ function M._exploreMove(dir, isRetry)
   -- can only occur once per ripple." User: "do hermit in the room when we first enter the wade
   -- and go DOWN". ACTIVATE HERMIT (AB 608, 2s equilibrium) remembers this room; the swarm module's
   -- `S._maybeSeclusion` flings back to it at the panic floor. Same moment and shape as the raido.
-  if mnemSeclusion and layHermit and isDown and not M._hermitRipple then
-    M._hermitRipple = true
-    ataxiaTemp = ataxiaTemp or {}
+  if mnemSeclusion and layHermit and isDown and not ataxiaTemp.hermitRipple then
+    ataxiaTemp.hermitRipple = rippleNow() or true
     ataxiaTemp.seclusionRoom = MAP and MAP.current
-    ataxiaTemp.seclusionUsed = nil
+    ataxiaTemp.seclusionUsed, ataxiaTemp.rideBacks = nil, nil
     pre = pre .. "activate hermit" .. sep
     M._exploreEcho("<cyan>Seclusion<reset> -- hermit activated in the holding room.")
   end
@@ -3277,6 +3291,8 @@ end
 
 -- The game's queue lines about our step (trigger mnemosyne/114): "[System]: Added LVMOVE to your free queue."
 -- and "[System]: Running queued free command: LVMOVE". Only while a watched step waits. Returns true when used.
+-- TWO REFUSALS (v4.7.846): "Now now, don't be so hasty!" (the step ran and was refused: too many moves within a second) and "[System]: Your queue is
+-- full." (it was never added). Both waited out MOVE_TIMEOUT: 14 times and 59 s in the Serpent wade of 2026-12-23 (OURS), each with the way free.
 function M._stepQueueLine(text)
   if type(text) == "string" and ataxiaTemp and ataxiaTemp.mnemSetupPre and not ataxiaTemp.mnemSetupRan
      and text:find("^%[System%]: Running queued [%w! ]+ command: LVMOVE") then
@@ -3286,11 +3302,19 @@ function M._stepQueueLine(text)
   local e = M.explore
   if type(text) ~= "string" or not (st and e and e.moving) or e.tacticalMove then return false end
   if text:find("^%[System%]: Running queued [%w! ]+ command: LVMOVE") then
-    st.ran = nowE()
+    st.ran, st.refused = nowE(), nil
     return true
   end
   if text:find("^%[System%]: Added LVMOVE to your ") then
-    st.added = nowE()
+    st.added, st.refused = nowE(), nil -- the full queue was another command's
+    return true
+  end
+  if text:find("^Now now, don't be so hasty!") and st.ran then
+    st.refused, st.goAt = "the game wants a slower step", nowE() + STEP_HASTY_WAIT
+    return true
+  end
+  if text:find("^%[System%]: Your queue is full%.") and not st.added then
+    st.refused, st.goAt = "the queue was full", nowE()
     return true
   end
   return false
@@ -3313,7 +3337,7 @@ end
 -- gate, the pauses and the swarm see it first. That is no second move: the game said the first never ran,
 -- and the next step is `queue addclear free lvmove`, which replaces any copy. While the swarm or an escape owns
 -- the move the watch stops and leaves it to MOVE_TIMEOUT; so does the lava exit. At most STEP_LOST_MAX hand-backs
--- per room. Returns what it did and why.
+-- per room. A step that the game refused (`st.refused`, M._stepQueueLine) goes back the same way, at `st.goAt`. Returns what it did and why.
 function M._stepPoll()
   M._explMoveT = nil
   local e = M.explore
@@ -3342,10 +3366,10 @@ function M._stepPoll()
   local owner = M._swarmOwnsMove()
   if owner then return stepWatchOff(st, owner) end
   local stillHere = MAP and e.fromRoom ~= nil and MAP.current == e.fromRoom
-  if st.added and not st.ran and stillHere then
+  if stillHere and (st.refused or (st.added and not st.ran)) then
     if M._stepAble() then
       st.readyAt = st.readyAt or nowT
-      if nowT - st.readyAt >= STEP_LOST_AFTER then
+      if (st.refused and nowT >= st.goAt) or (not st.refused and nowT - st.readyAt >= STEP_LOST_AFTER) then
         local lava = M.lavaOwnsMove and M.lavaOwnsMove()
         if lava then return stepWatchOff(st, lava) end
         local lost = ataxiaTemp.mnemStepLost
@@ -3355,8 +3379,9 @@ function M._stepPoll()
         ataxiaTemp.mnemStep = nil
         disarmReckoning()
         e.moving = false
-        M._exploreEcho("<goldenrod>the step " .. tostring(st.dir) .. " left the queue without running<reset> (a queue"
-          .. " clear took it; able to move " .. string.format("%.1f", nowT - st.readyAt) .. " s) -- deciding again.")
+        M._exploreEcho(st.refused and ("<grey>the step " .. tostring(st.dir) .. " was refused (" .. st.refused .. ")<reset> -- deciding again.")
+          or ("<goldenrod>the step " .. tostring(st.dir) .. " left the queue without running<reset> (a queue"
+          .. " clear took it; able to move " .. string.format("%.1f", nowT - st.readyAt) .. " s) -- deciding again."))
         M._exploreTick()
         return true, "handed back to the tick"
       end
@@ -4801,8 +4826,7 @@ function M._exploreResume(reason)
   M.explore.patrolLoops = 0
   M.explore.iceSlips = 0
   M.explore.settling = true -- treat the current room like an arrival: let denizens settle first
-  M._raidoRipple = nil      -- new ripple, new holding room: the Homebound raido re-arms
-  M._hermitRipple = nil     -- ...and so does the Seclusion hermit (v4.7.385)
+  if ataxiaTemp then ataxiaTemp.raidoRipple, ataxiaTemp.hermitRipple = nil, nil end -- new ripple, new holding room: both are laid again
   -- Resume is the per-RIPPLE entry point (GO calls it after every boon screen), so this is
   -- also where armour gets re-checked before each dive -- not just on the first `explore on`.
   M._wearArmour()

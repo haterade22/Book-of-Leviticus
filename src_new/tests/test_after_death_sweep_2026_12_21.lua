@@ -339,6 +339,7 @@ local ok, err = pcall(function()
         dead()
         arrive(KILLERS, "east")
         ataxiaTemp.seclusionSentAt, ataxiaTemp.seclusionFrom, ataxiaTemp.swarmHold = clock, KILLERS, true
+        ataxiaTemp.seclusionRoom = HUB -- only home is a landing (2026-12-24)
         S._holdT = tempTimer(8, function() end)
         ataxiaTemp.seclusionOwn = { hold = S._holdT, esc = S._escapeT }
         ataxiaTemp.rfDeathHold = { at = clock }

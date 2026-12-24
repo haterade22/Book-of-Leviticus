@@ -58,6 +58,19 @@ describe("icefisted: the tattoo touches wait", function()
     expect(ataxiaBasher_tattoosWhy()).toBe("icefisted: no tattoo works until the rime falls away")
   end)
 
+  it("Mudlet's own send refuses a nil second argument: a touch goes with none, and an echo of ours is passed on", function()
+    setup()
+    local args = {}
+    send = function(c, ...)
+      if select("#", ...) > 0 and type((...)) ~= "boolean" then error("send: bad argument #2 type") end
+      sent[#sent + 1] = c; args[#args + 1] = select("#", ...) > 0 and tostring((...)) or "none"
+    end
+    expect(ataxia_sendTattoo("touch tree")).toBe("touch tree")
+    expect(ataxia_sendTattoo("cq all;touch shield", false)).toBe("cq all;touch shield")
+    expect(table.concat(sent, "|")).toBe("touch tree|cq all;touch shield")
+    expect(table.concat(args, "|")).toBe("none|false")
+  end)
+
   it("the refusal line holds the touches for 15 s, and the expire line ends the hold at once", function()
     setup()
     fire("827_Icefist_Refusal.lua", "The thick rime of ice covering your skin prevents your tattoos from activating.")

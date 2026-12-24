@@ -226,6 +226,68 @@ describe("The tracker's boon list", function()
     expect(M.pull.auto()).toBe(true)
   end)
 
+  -- A session that stays open for days never loads again: the start of a wade asks too (v4.7.846).
+  it("at the start of a wade: one request 2 s later, not again for 12 hours, and none with reporting off", function()
+    reset(true)
+    fire("mnemosyne entered", "wade started")
+    expect(#gets).toBe(0); expect(#timers).toBe(1); expect(timers[1].s).toBe(2)   -- nothing on the line itself
+    timers[1].f(); expect(#gets).toBe(1); expect(gets[1]).toBe(URL)
+    answer = { row("Zz Test") }; fire("sysGetHttpDone", URL, "BODY")
+    expect(lib("Zz Test").description).toBe("New text of Zz Test.")
+    fire("mnemosyne entered", "wade status"); timers[#timers].f(); expect(#gets).toBe(1)   -- the last one is fresh
+    M.history.trackerPullAt = os.time() - 12 * 3600 - 1
+    fire("mnemosyne entered", "wade started"); timers[#timers].f(); expect(#gets).toBe(2)
+    reset(false)
+    fire("mnemosyne entered", "wade started"); timers[1].f(); expect(#gets).toBe(0)
+  end)
+
+  it("each handler's id is kept, so that a second load of the script answers once", function()
+    local s, killed = ataxiaTemp.boonPull, {}
+    local ids = { s.hDone, s.hErr, s.hLoad, s.hEnter }
+    expect(#ids).toBe(4)
+    local old = killAnonymousEventHandler
+    killAnonymousEventHandler = function(id) killed[#killed + 1] = id end
+    local before, pull = {}, M.pull
+    for e, l in pairs(handlers) do before[e] = #l end
+    dofile(DIR .. "028_Boon_Pull.lua")
+    killAnonymousEventHandler = old
+    expect(#killed).toBe(4)
+    for i, id in ipairs(ids) do expect(killed[i]).toBe(id) end
+    for e, l in pairs(handlers) do while #l > before[e] do table.remove(l) end end   -- the mock kills nothing itself
+    M.pull = pull
+  end)
+
+  -- Two rows of the list of 2026-12-24 are a PROBE of a gear piece (the text shortened here).
+  local PROBE = "Cut from the abyssal silk. Status:                  unequipped Slot:                    chest Decay time:              73/73 months Restorations made:       0/3 Transformations made:    0/1 Effects:"
+  it("a gear piece in the list is no boon", function()
+    reset(true)
+    local n = M.pull.apply({ row("A regal robe", { description = PROBE }), row("A keepsake", { description = "Worn. Restorations made:       0/3" }),
+      row("Zz Test") })
+    expect(n.total).toBe(1); expect(n.new).toBe(1)
+    expect(lib("A regal robe")).toBeNil(); expect(lib("A keepsake")).toBeNil(); expect(lib("Zz Test").rarity).toBe("rare")
+  end)
+
+  it("a gear piece that is saved as a boon goes at the load, also with reporting off, and at a pull; a boon stays", function()
+    for _, how in ipairs({ "load", "pull" }) do
+      reset(how == "pull")
+      local gen, saves = M._boonLibGen or 0, 0
+      local soon = M._historySaveSoon
+      M._historySaveSoon = function() saves = saves + 1 end
+      M.history.boonLibrary["A regal robe"] = { description = PROBE:gsub("%s+", " "), rarity = "common", newSeason = 3, trackerText = true }
+      M.history.boonLibrary["Legacy"] = { description = "Your set bonuses need less time.", seenSeason = 3 }
+      M.history.boonLibrary["Broken"] = "no table"
+      if how == "load" then
+        fire("sysLoadEvent"); for _, t in ipairs(timers) do if t.s == 20 then t.f() end end
+      else
+        M.pull.apply({ row("Zz Test") })
+      end
+      expect(lib("A regal robe")).toBeNil(); expect(lib("Legacy").seenSeason).toBe(3)
+      expect(M._boonLibGen > gen).toBe(true); expect(saves).toBe(1)
+      expect(M.pull.clean()).toBe(0); expect(saves).toBe(1)   -- nothing left: no second save
+      M._historySaveSoon = soon
+    end
+  end)
+
   it("reporting off: no request of its own, but `mnem boondb pull` asks", function()
     reset(false)
     expect(M.pull.auto()).toBe(false); expect(#gets).toBe(0)

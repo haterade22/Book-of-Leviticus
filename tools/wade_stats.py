@@ -1061,12 +1061,23 @@ def boon_lines(data):
     return dict(out)
 
 
+SHARED_DODGE_SINCE = (4, 7, 730)        # CHANGELOG 2026-12-17: trigger highlighting/082 counts "You effortlessly evade the efforts of"
+
+
+def client_version(text):
+    """(4, 7, 730) of "4.7.730"; () when the wade names no version: older than every version."""
+    return tuple(int(x) for x in re.findall(r"\d+", str(text or "")))
+
+
 def dodges(data):
     """Per class and dodge boon (DODGE_COUNTED), over the ripples in which we held it that a client with the counter recorded: the
     attacks it stopped (`dodge`), the hits that landed (the ripple's `hits` rows, every "Health lost:" line with damage), the attacks
     against us (stopped + landed) and the share that it stopped. The base is all landed damage events, a burn tick too: the rate is a
-    floor of the true share. A ripple with no `dodge` (an older client) is left out, not counted as 0."""
+    floor of the true share. A ripple with no `dodge` (an older client) is left out, not counted as 0. The line that Flow State and
+    Serpent's Grace share is counted since SHARED_DODGE_SINCE only: a `dodge` of an older client is Oracle's count, so a 0 there means
+    "not counted" (OURS: wade 207, client 4.7.665, 1,213 hits and "0 dodges" with Serpent's Grace held). No known version: left out."""
     cls = {w["id"]: w["class"] for w in data["wades"]}
+    new = {w["id"] for w in data["wades"] if client_version(w.get("version")) >= SHARED_DODGE_SINCE}
     rip = {(r["wade"], r["ripple"]): r for r in data["ripples"]
            if r["sec"] and not r["partial"] and r.get("dodge") is not None}
     landed = collections.Counter()
@@ -1076,15 +1087,17 @@ def dodges(data):
     for name, cs in boon_cells(data).items():
         for cell in cs:
             held[cell].add(name)
-    text = {b["boon"]: b["description"] or "" for b in data["library"]}
+    text = {b["boon"]: b["description"] or "" for b in data.get("library") or []}
     out = collections.defaultdict(dict)
     # a "/" line is two boons' line: the one that we held owns it. Every dodge line adds to the ripple's ONE `dodge` count, so a
     # ripple that held two dodge boons (Oracle and Flow State, say) cannot be split: it is left out of each one's rate.
     names = [n for key in DODGE_COUNTED for n in key.split("/")]
     alone = lambda k, b: b in held[k] and not any(o in held[k] for o in names if o != b)
     for b in names:
-        for c in sorted({cls[k[0]] for k in rip if cls.get(k[0]) and alone(k, b)}):
-            keys = [k for k in rip if cls.get(k[0]) == c and alone(k, b)]
+        shared = any("/" in key and b in key.split("/") for key in DODGE_COUNTED)
+        mine = [k for k in rip if cls.get(k[0]) and alone(k, b) and (k[0] in new or not shared)]
+        for c in sorted({cls[k[0]] for k in mine}):
+            keys = [k for k in mine if cls[k[0]] == c]
             n, hit = sum(rip[k]["dodge"] for k in keys), sum(landed[k] for k in keys)
             chance, _, _ = proc_terms(text.get(b))
             out[c][b] = {"ripples": len(keys), "dodges": n, "landed": hit, "against": n + hit, "chance": chance,
@@ -1408,6 +1421,9 @@ def stat_pool_claims(data):
     v4.7.808) has no reason and a `dt` over 2 s, which no older row has: only that one counts. Its `before` was fresh at the claim, or
     the first row would have had a reason.
 
+    A pool that did NOT change is left out, never a 0: until 2026-12-24 the recorder read the first vitals after GO!, and the new
+    maximum comes 0.70 to 0.86 s after it (OURS, 4 of 4 raw records of wades 215 and 216). Strength of Lessers read 0.0 a point.
+
     Cape changes and other max-pool effects can share that window. HELP 4.20 maps constitution to health/endurance,
     intelligence to mana. Each pool uses its own signed stat delta. Echo wording replaces the base wording.
     """
@@ -1429,7 +1445,7 @@ def stat_pool_claims(data):
             if not abs(amount) > 0:
                 continue  # Strength/dexterity and unchanged echo stats have no pool sample.
             a, b = before.get(pool), after.get(pool)
-            if isinstance(a, (int, float)) and isinstance(b, (int, float)) and a > 0 and b > 0 and math.isfinite(a) and math.isfinite(b):
+            if isinstance(a, (int, float)) and isinstance(b, (int, float)) and a > 0 and b > 0 and a != b and math.isfinite(a) and math.isfinite(b):
                 groups[(class_name(r["class"]), name)][pool].append((b - a) / amount)
     out = {}
     for (cls, name), pools in sorted(groups.items()):
@@ -1501,6 +1517,7 @@ def advisor_usage(data, all_wades=None):
             followers[key].append(int(match[1]))
     stat_names = stat_boons()
     lines = boon_lines(data)
+    dodged = dodges(data)
     slain = collections.Counter()
     for k in data.get("kills") or []:
         slain[k["wade"], k["ripple"]] += k["n"]
@@ -1520,6 +1537,8 @@ def advisor_usage(data, all_wades=None):
                   "held_hits": sum(hits[k] for k in held),
                   "held_procs": sum(json.loads(outs[k]["procs"] or "{}").get("Fae-Lapse", 0) for k in held)}
         glass = (lines.get(cls) or {}).get("Shattered Glass") or {}
+        shared = [dodged.get(cls, {}).get(b) for key in DODGE_COUNTED if "/" in key for b in key.split("/")]
+        dodge = {k: sum(x[v] for x in shared if x) for k, v in (("n", "ripples"), ("dodges", "dodges"), ("against", "against"))}
         stat_hits = {}
         for name in stat_names:
             groups = {}
@@ -1544,7 +1563,7 @@ def advisor_usage(data, all_wades=None):
         damage_data = {"wades": [dict(w, maxhp=w.get("maxhp")) for w in data["wades"] if w.get("class") == cls],
                        "hits": [h for h in data["hits"] if own((h["wade"], h["ripple"]))
                                 and (h["wade"], h["ripple"]) in ripples and h.get("total") is not None and h.get("kind")]}
-        out[cls] = {"denial": denial, "glass": {"shields": glass.get("wasted_shields", 0), "wasted": glass.get("wasted", 0)}, "stat_hits": stat_hits, "escape": escape, "combo": combo,
+        out[cls] = {"denial": denial, "dodge": dodge, "glass": {"shields": glass.get("wasted_shields", 0), "wasted": glass.get("wasted", 0)}, "stat_hits": stat_hits, "escape": escape, "combo": combo,
                     "damage": damage_types(damage_data)}
     return out
 

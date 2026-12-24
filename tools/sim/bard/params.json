@@ -1,7 +1,7 @@
 {
   "_doc": "Every number of the Bard fork simulator (tools/sim/bard/bard_sim.py). tag: BASE (a game record or HELP), OURS (our logs), ANOTHER PLAYER (a named logger's fight), PLAYER (a player's words), CORROBORATED (two sources agree), ASSUMPTION (no source: swept over range by --sweep-all). Each key has a row in tools/sim/sources.json (id bard_sim.<key>) that names the kb line it rests on or the reason it is a model choice. The victim's cure clocks, channels, blockers, herb groups and SSC priorities are read from kb/sim/rules.json at run time.",
 
-  "bal_factor": {"value": 0.905, "range": [0.905, 1.0], "tag": "OURS", "source": "kb/mechanics/mnemosyne-boons.md:234 'Balance used' 1.9 s for a flick (BASE 2.10) in our wade; PvP without boons not measured, so swept up to 1.0"},
+  "bal_factor": {"value": 0.905, "range": [0.905, 1.0], "tag": "OURS", "source": "kb/mechanics/mnemosyne-boons.md:242 'Balance used' 1.9 s for a flick (BASE 2.10) in our wade; PvP without boons not measured, so swept up to 1.0"},
   "eq_factor": {"value": 0.85, "tag": "OURS", "source": "kb/mechanics/balance-and-queueing.md:35 (Aldar Diadem x0.85 on every equilibrium cost)"},
   "round_gap": {"value": 0.05, "range": [0.0, 0.3], "tag": "ASSUMPTION", "source": "the press-to-server time after balance returns; queued rounds lose 0-2 ms, a fresh press 0.13-0.28 s (kb/mechanics/balance-and-queueing.md:185-186)"},
 

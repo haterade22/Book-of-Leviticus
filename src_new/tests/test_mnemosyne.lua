@@ -5471,14 +5471,14 @@ describe("Seclusion -- the hermit goes up with the descent", function()
   end
 
   it("lays nothing with the switches off, and lays with `sketch` (tier 1 review of v4.7.696)", function()
-    mnemSeclusion, mnemHomebound, M._hermitRipple, M._raidoRipple = true, true, nil, nil
+    mnemSeclusion, mnemHomebound, ataxiaTemp.hermitRipple, ataxiaTemp.raidoRipple = true, true, nil, nil
     lay.homeboundReturn, lay.seclusionReturn = false, false
     local off = capture(function() M._exploreMove("d") end)
-    local offRaido, offHermit = M._raidoRipple, M._hermitRipple
+    local offRaido, offHermit = ataxiaTemp.raidoRipple, ataxiaTemp.hermitRipple
     lay.homeboundReturn, lay.seclusionReturn = "sketch", "sketch"
     local sk = capture(function() M._exploreMove("d") end)
     lay.homeboundReturn, lay.seclusionReturn = nil, nil
-    mnemSeclusion, mnemHomebound, M._hermitRipple, M._raidoRipple = false, false, nil, nil
+    mnemSeclusion, mnemHomebound, ataxiaTemp.hermitRipple, ataxiaTemp.raidoRipple = false, false, nil, nil
     expect(off[1]).toBe("queue addclear free lvmove <stand/d>") -- no sketch, no activate: 10 s of balance and an ink saved
     expect(offRaido).toBeNil()
     expect(offHermit).toBeNil()
@@ -5487,14 +5487,14 @@ describe("Seclusion -- the hermit goes up with the descent", function()
   end)
 
   it("a setup that ran is not sent again: the retry sends the step alone (tier 1 review of v4.7.696)", function()
-    mnemHomebound, M._raidoRipple = true, nil
+    mnemHomebound, ataxiaTemp.raidoRipple = true, nil
     local out = capture(function()
       M._exploreMove("d")
       M._stepQueueLine("[System]: Running queued free command: LVMOVE")
       M._exploreMove("d", true)
     end)
     local ran = ataxiaTemp.mnemSetupRan
-    mnemHomebound, M._raidoRipple = false, nil
+    mnemHomebound, ataxiaTemp.raidoRipple = false, nil
     ataxiaTemp.mnemSetupPre, ataxiaTemp.mnemSetupRan = nil, nil
     expect(ran).toBeTrue()
     expect(out[3]).toBe("queue addclear free lvmove <stand/d>")
@@ -5508,7 +5508,7 @@ describe("Seclusion -- the hermit goes up with the descent", function()
     gmcp.Char = gmcp.Char or {}
     local out, out2
     local ok, err = pcall(function()
-      mnemHomebound, M._raidoRipple = true, nil
+      mnemHomebound, ataxiaTemp.raidoRipple = true, nil
       out = capture(function()
         M._exploreMove("d")
         M.explore.moving = true
@@ -5516,7 +5516,7 @@ describe("Seclusion -- the hermit goes up with the descent", function()
         fns[#fns]() -- the move timeout fires while the sketch spends the balance
       end)
       -- once the setup ran, balance down is the basher's and the old way stands: the step is re-sent
-      M._raidoRipple = true
+      ataxiaTemp.raidoRipple = true
       ataxiaTemp.mnemSetupPre, ataxiaTemp.mnemSetupRan = "sketch raido on ground;", true
       M.explore.tries = 0
       out2 = capture(function()
@@ -5528,7 +5528,7 @@ describe("Seclusion -- the hermit goes up with the descent", function()
     end)
     tempTimer = realTimer
     gmcp.Char.Vitals = realV
-    mnemHomebound, M._raidoRipple = false, nil
+    mnemHomebound, ataxiaTemp.raidoRipple = false, nil
     M.explore.queueWaitAt, M.explore.queueWaitSaid, M.explore.tries = nil, nil, nil
     ataxiaTemp.mnemSetupPre, ataxiaTemp.mnemSetupRan = nil, nil
     if not ok then error(err, 0) end
@@ -5538,7 +5538,7 @@ describe("Seclusion -- the hermit goes up with the descent", function()
   end)
 
   it("prepends activate hermit to the first down of the ripple, once", function()
-    mnemSeclusion, mnemHomebound, M._hermitRipple = true, false, nil
+    mnemSeclusion, mnemHomebound, ataxiaTemp.hermitRipple = true, false, nil
     local out = capture(function()
       M._exploreMove("down")
       M._exploreMove("down")
@@ -5547,39 +5547,39 @@ describe("Seclusion -- the hermit goes up with the descent", function()
     expect(out[1]).toBe("queue addclear free lvmove <stand/activate hermit>")
     expect(out[2]).toBe("queue add free down")
     expect(out[3]).toBe("queue addclear free lvmove <stand/down>")
-    expect(M._hermitRipple).toBeTrue()
-    mnemSeclusion, M._hermitRipple = false, nil
+    expect(ataxiaTemp.hermitRipple ~= nil).toBeTrue()
+    mnemSeclusion, ataxiaTemp.hermitRipple = false, nil
   end)
 
   it("never on a planar move", function()
-    mnemSeclusion, M._hermitRipple = true, nil
+    mnemSeclusion, ataxiaTemp.hermitRipple = true, nil
     local out = capture(function() M._exploreMove("s") end)
     expect(out[1]).toBe("queue addclear free lvmove <stand/s>")
-    mnemSeclusion, M._hermitRipple = false, nil
+    mnemSeclusion, ataxiaTemp.hermitRipple = false, nil
   end)
 
   it("stacks with the Homebound raido", function()
-    mnemSeclusion, mnemHomebound, M._hermitRipple, M._raidoRipple = true, true, nil, nil
+    mnemSeclusion, mnemHomebound, ataxiaTemp.hermitRipple, ataxiaTemp.raidoRipple = true, true, nil, nil
     local out = capture(function() M._exploreMove("down") end)
     expect(out[1]).toBe("queue addclear free lvmove <stand/sketch raido on ground>")
     expect(out[2]).toBe("queue add free activate hermit")
     expect(out[3]).toBe("queue add free down")
     expect(ataxiaTemp.raidoRoom ~= nil and ataxiaTemp.raidoRoom == M.map.current).toBe(true) -- "Not effective in the same location" (009)
-    mnemSeclusion, mnemHomebound, M._hermitRipple, M._raidoRipple = false, false, nil, nil
+    mnemSeclusion, mnemHomebound, ataxiaTemp.hermitRipple, ataxiaTemp.raidoRipple = false, false, nil, nil
   end)
 
   it("the sweep sends the descent as \"d\": the setup is laid all the same (Gemini's review)", function()
-    mnemSeclusion, mnemHomebound, M._hermitRipple, M._raidoRipple = true, true, nil, nil
+    mnemSeclusion, mnemHomebound, ataxiaTemp.hermitRipple, ataxiaTemp.raidoRipple = true, true, nil, nil
     local out = capture(function() M._exploreMove("d") end)
     expect(out[1]).toBe("queue addclear free lvmove <stand/sketch raido on ground>")
     expect(out[2]).toBe("queue add free activate hermit")   -- its own entry: it would be refused behind the sketch's balance
     expect(out[3]).toBe("queue add free d")
-    expect(M._raidoRipple).toBeTrue()
-    mnemSeclusion, mnemHomebound, M._hermitRipple, M._raidoRipple = false, false, nil, nil
+    expect(ataxiaTemp.raidoRipple ~= nil).toBeTrue()
+    mnemSeclusion, mnemHomebound, ataxiaTemp.hermitRipple, ataxiaTemp.raidoRipple = false, false, nil, nil
   end)
 
   it("a retry keeps the setup; a new step does not (Kimi's review)", function()
-    mnemHomebound, M._raidoRipple = true, nil
+    mnemHomebound, ataxiaTemp.raidoRipple = true, nil
     local out = capture(function()
       M._exploreMove("d")
       M._exploreMove("d", true)
@@ -5588,39 +5588,39 @@ describe("Seclusion -- the hermit goes up with the descent", function()
     expect(out[3]).toBe("queue addclear free lvmove <stand/sketch raido on ground>")
     expect(out[4]).toBe("queue add free d")
     expect(out[5]).toBe("queue addclear free lvmove <stand/d>")
-    mnemHomebound, M._raidoRipple = false, nil
+    mnemHomebound, ataxiaTemp.raidoRipple = false, nil
   end)
 
   it("the move timeout waits for the setup's own time: the raido 11 s more, the hermit 3 s (Gemini's review)", function()
     local realTimer, delays = tempTimer, {}
     tempTimer = function(s, f) delays[#delays + 1] = s; return realTimer(s, f) end
     local ok, err = pcall(function()
-      mnemHomebound, M._raidoRipple = true, nil
+      mnemHomebound, ataxiaTemp.raidoRipple = true, nil
       capture(function() M._exploreMove("d") end)
       local raido = delays[#delays]
-      mnemHomebound, mnemSeclusion, M._hermitRipple = false, true, nil
+      mnemHomebound, mnemSeclusion, ataxiaTemp.hermitRipple = false, true, nil
       capture(function() M._exploreMove("d") end)
       local hermit = delays[#delays]
       expect(raido).toBe(5 + 11)
       expect(hermit).toBe(5 + 3)
     end)
     tempTimer = realTimer
-    mnemHomebound, mnemSeclusion, M._raidoRipple, M._hermitRipple = false, false, nil, nil
+    mnemHomebound, mnemSeclusion, ataxiaTemp.raidoRipple, ataxiaTemp.hermitRipple = false, false, nil, nil
     if not ok then error(err, 0) end
   end)
 
   it("a new ripple lays them again (Gemini's review)", function()
-    M._raidoRipple, M._hermitRipple = true, true
+    ataxiaTemp.raidoRipple, ataxiaTemp.hermitRipple = true, true
     M.onRippleReset()
-    expect(M._raidoRipple).toBeNil()
-    expect(M._hermitRipple).toBeNil()
+    expect(ataxiaTemp.raidoRipple).toBeNil()
+    expect(ataxiaTemp.hermitRipple).toBeNil()
   end)
 
   it("does nothing without the boon", function()
-    mnemSeclusion, M._hermitRipple = false, nil
+    mnemSeclusion, ataxiaTemp.hermitRipple = false, nil
     local out = capture(function() M._exploreMove("down") end)
     expect(out[1]).toBe("queue addclear free lvmove <stand/down>")
-    expect(M._hermitRipple).toBeNil()
+    expect(ataxiaTemp.hermitRipple).toBeNil()
   end)
 end)
 

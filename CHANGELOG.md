@@ -2,6 +2,34 @@
 
 ---
 
+## 2026-12-24 - v4.7.846: what the last wades taught us: ways out that go at once, the ride home, spawned enemies first, and boon scores from our own numbers
+
+**Getting out alive**
+- **Homebound and Seclusion.** LEVI knows when you are really home. It took the next room for home once, and walked "back down" among denizens. When the game refuses SAY RIDE HOME or the hermit (off balance, off equilibrium, stunned, paralysed), LEVI sends it again, up to two times, and a ride that never happened is not counted as used. The ride no longer waits behind another escape: it goes first, whoever asks for the way out, and nothing else clears the queue while it is under way. The raido and the hermit are remembered when you update LEVI in the middle of a ripple.
+- **Dying fast while a walk out waits.** With Roll Hide and Acrobat the walk becomes the tumble, and nobody follows.
+- **Dragged out of the air.** LEVI empties the queue, asks who is in the room, and may leave once more. Before, it flew again into the same tentacle and called the room clear.
+- **Not out to a room where we left one alive.** Another cleared room comes first; with none, LEVI stays and fights while your health is good.
+- **A step that a stun or a web ate** goes again the moment you are free.
+- **Tattoos work again from LEVI's own hand.** Since v4.7.773 (2026-12-19) each touch that LEVI sent by itself, outside the curing of the game, stopped at an error: the tree in a blackout, the tree against a phial lock, the shield at a Kill Alarm. (Your game's own tree curing was never touched by this.)
+- **Pulls in hard rooms.** A Serpent's hit is now the short garrote from the first trip on, by what we know of the denizens there, and also when the bloodshield went first.
+
+**Less time lost**
+- **No tumble out of an empty room.** When your hit kills the last one, LEVI takes the step out back. In one wade that was about 120 seconds.
+- **"Now now, don't be so hasty!" and a full queue** cost half a second, or the wait for the balance, not five seconds. In one wade that was 59 seconds.
+- **When everyone who followed you is dead,** the sweep goes on at once, not after up to 8 seconds, and not back into the empty room.
+- **No DIAGNOSE after each step out** when no affliction is tracked. It held the way back in.
+- **When the target of a hit and run has died,** LEVI does not go in a second time for it.
+
+**Targets and boons**
+- **Four more ongoing effects bring a new enemy when you kill something:** Deathmarked and Deathbound (assassins), Heretical (a priest), Thunderous (a Stormshaper). LEVI attacks that enemy first, as it did with nightmares; with two of them the wounded one. Any other target at 25% health or less, a boss too, is finished first.
+- **In a blackout** LEVI counts your swing by "Balance used", so it no longer waits for a line that a blackout hides.
+- **The damage numbers of 309 tower enemies** (it was 290), all measured again. The fire of Volcanic counts when LEVI decides to go back into a room.
+- **The boon screen counts what boons really did in our wades.** More maximum health, constitution, a dodge and The Human Spirit's healing have points. Furious Speed counts only for its first 60 seconds. Icosse's Favour and Crystal Blue Protection say "little use", because your next attack ends them; Crystal Blue still counts in full when it completes Mirror Calm. A Runewarden sees Homebound just under Legacy of the Scrula. Your own class's damage counts after 30 ripples, and the screen says from how many wades. The LEVI team's own order stays: a boon that they rank first says "kept just over ...".
+- **More on the boon screen.** Negotiator stands first only while it still gives two more boons or more. A defence that takes more than it gives (Arcane Will for a class that takes physical damage) and a boon that transfixes you no longer lead the screen. Constitution that you give up counts less than constitution that you gain. Excellence, Serpentine and Good Jera count the stats that they give.
+- **The shared boon list** is also read when a wade starts, at most every 12 hours and only with reporting on. Two gear pieces in it are no longer shown as boons.
+
+**How:** `mnemosyne/009`: `S._emptyLook`, `S._walkToTumble`, `S.onDraggedDown`, `S._skyList`, `S._stayedLately`, `S.onMoveLine`, `S.onRideLine`, `S._homeHere`, `S.rideWaits`, `S._funnelAllDead`, `S.onEntryExits`; `008` `M._stepQueueLine`; `basher/002` `ataxiaBasher_serpentShortSwing`; `genrunning/002` `spawnFirst`; `014`, `020`, `024` for the boons; triggers `mnemosyne/114`, `mnemosyne/175` (new), `serpent/026` (new). Each case with its time and numbers: `.claude/projects/mnemosyne/07-explorer.md`, "The way out, corrected from one wade", and `kb/mechanics/mnemosyne-boons.md`; what was looked at and not built: `docs/plans/wade-adaptive-waits.md`. After its review: `S._maybePanic`, `S.panicFirst` and `S.disengage` leave the ride alone, `S._rideNotTumble`, `ataxia_sendTattoo`, `holdUnderPlaced`; the faults and why no test saw them: `docs/reviews/rca-wade-846-2026-12-24.md`. The DIAGNOSE at a step out was the maintainer's rule of v4.7.390; it still goes when an affliction is tracked. Tests: `test_escape_answers_2026_12_24.lua`, `test_ride_home_2026_12_24.lua`, `test_funnel_and_swing_2026_12_24.lua`, `test_affix_spawns_2026_12_24.lua`, `test_boon_scores_2026_12_24.lua`. Live checks 203, 206, 885 to 895. Not covered: the live game; FLING HERMIT; a second ride in the same ripple after a refusal.
+
 ## 2026-12-24 - v4.7.845: Roll Hide first, no lightwall at a lone denizen, and an older analysis no longer replaces a newer one
 
 - **Roll Hide stands above Forgeweaver** on the boon screen, for every class and at every depth, and so above each boon under Forgeweaver. The maintainer's choice: it is the more impactful of the two.
@@ -14,7 +42,7 @@
 ## 2026-12-23 - v4.7.844: no more waiting at full health after an escape
 
 - **The wait is gone.** After an escape in a wade LEVI could stand at 100% health and mana for up to a minute ("healing: 100%/95%, waiting on unknown(6)"). It wanted one DIAGNOSE to see if hidden afflictions were left, and held that DIAGNOSE back because of its own rule that keeps attacks off while we heal. Now the DIAGNOSE goes within about two seconds of full health, balance and equilibrium, and the wade goes on a few seconds after the answer.
-- **What it cost:** 36 and 53 seconds in ripple 50 of the Serpent wade of 2026-12-23, and about a dozen waits of 17 seconds or more in five days of logs.
+- **What it cost:** 36 and 53 seconds in ripple 51 of the Serpent wade of 2026-12-23, and about a dozen waits of 17 seconds or more in five days of logs.
 - **Nothing changes** while an escape, a pull, a shield or a flight up is still queued: the DIAGNOSE waits for those as before.
 
 **How:** `S._recoverHoldOnly` (`mnemosyne/009`) and the argument `attacksOnly` of `ataxiaBasher_queueOwnedWhy` (`basher/001`), asked by `S._askHidden` only. Tests: `test_hidden_afflictions.lua`, two new cases. Live check 883. Not covered: the live game.

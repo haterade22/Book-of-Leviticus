@@ -2532,6 +2532,21 @@ class CritAndProcs(unittest.TestCase):
         self.assertEqual((d["ripples"], d["dodges"]), (1, 3))
         self.assertNotIn("Flow State", stats.dodges(data).get("Magi", {}))
 
+    def test_the_shared_dodge_line_counts_from_the_client_that_has_its_trigger(self):
+        # OURS: wade 207 (client 4.7.665) held Serpent's Grace for 20 ripples and read "dodged 0 of 1213": its `dodge` is Oracle's
+        # count alone. The line of Flow State and Serpent's Grace is counted since 4.7.730.
+        for boon, version, want in (("Serpent's Grace", "4.7.665", None), ("Serpent's Grace", None, None), ("Serpent's Grace", "4.7.729", None),
+                                    ("Serpent's Grace", "4.7.730", 2), ("Flow State", "4.8.1", 2), ("Oracle", "4.7.665", 2)):
+            data = self.dodge_data()
+            data["wades"][0].update(version=version, first_ripple=1, end_reason="died")
+            for b in data["boons"]:
+                b["boon"] = boon
+            data["library"] = [{"boon": boon, "description": "You have a 10% chance to dodge denizen attacks outright."}]
+            d = stats.dodges(data).get("Magi", {}).get(boon)
+            self.assertEqual(d and d["ripples"], want, (boon, version))
+            usage = stats.advisor_usage(dict(data, offers=[], decisions=[]))["Magi"]["dodge"]
+            self.assertEqual(usage, {"n": 2, "dodges": 4, "against": 200} if want and boon != "Oracle" else {"n": 0, "dodges": 0, "against": 0})
+
     def test_oracle_with_no_hit_and_no_dodge_says_no_count(self):
         data = self.dodge_data(0)
         data["hits"], data["ripples"][1]["dodge"] = [], 0
@@ -3027,7 +3042,7 @@ class StatPoolClaims(unittest.TestCase):
         self.assertNotIn("Sprightly", c)
         self.assertEqual(c["Elusive Foolery"]["stats"], {"dexterity": 2, "constitution": -1})
         self.assertEqual(c["Elusive Foolery"]["pools"]["maxhp"]["per_point"], 200)
-        self.assertEqual(set(c["Elusive Foolery"]["pools"]), {"maxhp", "maxep"})
+        self.assertEqual(set(c["Elusive Foolery"]["pools"]), {"maxhp"})  # the row's endurance did not change: no sample of it
         for name in ("Providence", "Wisdom of Aeloratha"):
             self.assertEqual(c[name]["pools"]["maxhp"]["per_point"], 200)
             self.assertEqual(c[name]["pools"]["maxmp"]["per_point"], 100)
@@ -3067,7 +3082,17 @@ class StatPoolClaims(unittest.TestCase):
         self.assertEqual(c["Providence"]["pools"]["maxhp"]["per_point"], 200)
         self.assertEqual(a["stat_pools"]["Serpent"]["Indomitable"]["pools"]["maxhp"]["per_point"], 80)
         self.assertEqual(report.insights(a, [], [], TA)["stat_pools"], a["stat_pools"])
-        self.assertIn("first vitals after the next GO!", report.page(a, [], "", TA))
+        self.assertIn("first vitals 2 s after the next GO!", report.page(a, [], "", TA))
+
+    def test_a_maximum_that_did_not_change_is_no_sample_and_no_zero(self):
+        # OURS, wades 215 and 216: the row at GO! still held the old maximum (the new one comes 0.7 to 0.9 s later), so Strength of
+        # Lessers (+19.7% in the raw record) read "0.0 health a point", and a Serpent's Indomitable 335, the mean of 670 and 0.
+        rows = [status(TA, 1), self.claim(TA + 1, "Strength of Lessers", hp=0), self.claim(TA + 4, "Indomitable", hp=0),
+                self.claim(TA + 7, "Indomitable", hp=670), rip(TA + 100, 1)]
+        with tempfile.TemporaryDirectory() as folder:
+            c = stats.analyse(make_db(folder, rows))["stat_pools"]["Magi"]
+        self.assertNotIn("Strength of Lessers", c)
+        self.assertEqual(c["Indomitable"]["pools"], {"maxhp": {"per_point": 670, "claims": 1}})
 
     def test_all_positive_stat_boons_in_the_seed_have_points_without_invented_health(self):
         expected = {"Earthen Weights", "Elder Wisdom", "Fury of Ages", "Good Jera", "Heroic Strength", "Indomitable",

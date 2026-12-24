@@ -366,6 +366,10 @@ describe("the review of 78f5febf: the player's own moves, the price, the known b
     ataxiaTemp.mnemInfernoTick = { ripple = 48, amount = 820 }
     heal()
     expect(count(CLEAR)).toBe(0)
+    panicked(); blow(); affix.Volcanic = true                      -- v4.7.846: the same fire
+    ataxiaTemp.mnemInfernoTick = { ripple = 48, amount = 820 }
+    heal()
+    expect(count(CLEAR)).toBe(0)
   end)
   it("the kind's known blow counts when it is larger than this room's", function()
     local old = M.magiKite

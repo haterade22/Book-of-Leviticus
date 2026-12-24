@@ -118,7 +118,7 @@ local function world(hp)
   ataxiaTemp = {}
   mnemRobustRestoration, curable, rate, held, info = true, 0, 0, {}, {}
   ataxiaBasher_groundRuneFree = nil -- the ground runes have a test of their own
-  mnemMindPalace, mnemHomebound, mnemSeclusion, M._raidoRipple, M._hermitRipple = false, false, false, nil, nil
+  mnemMindPalace, mnemHomebound, mnemSeclusion, ataxiaTemp.raidoRipple, ataxiaTemp.hermitRipple = false, false, false, nil, nil
   ataxia_healthHidden, bashStats = nil, nil -- a test that set them and failed must not leak into the next
   ataxia.settings = { separator = ";" }
   ataxia.afflictions, ataxia.defences, ataxia.denizensHere = {}, {}, {}
@@ -355,7 +355,7 @@ end)
 describe("Homebound: the ride home at the panic floor (stage 2, on by default: the maintainer, 2026-12-15)", function()
   local function arm()
     world(20); mnemRobustRestoration = false
-    mnemHomebound, M._raidoRipple = true, true
+    mnemHomebound, ataxiaTemp.raidoRipple = true, true
     ataxiaTemp.raidoRoom = 100
     S._panicHpHit = function() return true end
   end
@@ -396,7 +396,7 @@ describe("Homebound: the ride home at the panic floor (stage 2, on by default: t
     S.state = "idle"; ataxiaTemp.swarmHold = nil
   end)
   it("the hermit goes first when both are armed, and a spent hermit leaves the raido (Kimi's and Gemini's review)", function()
-    arm(); ataxia.settings.homeboundReturn, ataxia.settings.seclusionReturn = true, true; mnemSeclusion, M._hermitRipple = true, true
+    arm(); ataxia.settings.homeboundReturn, ataxia.settings.seclusionReturn = true, true; mnemSeclusion, ataxiaTemp.hermitRipple = true, true
     expect(S._maybeSeclusion(20)).toBe(true)
     expect(table.concat(sent, "|"):find("fling hermit at ground", 1, true) ~= nil).toBe(true)
     expect(table.concat(sent, "|"):find("say ride home", 1, true)).toBeNil()
@@ -413,7 +413,7 @@ describe("the hermit: on by default, `off` and `sketch`, and a short wait (tier 
   local realPanic = S._panicHpHit
   local function arm()
     world(20); mnemRobustRestoration = false
-    mnemSeclusion, M._hermitRipple = true, true
+    mnemSeclusion, ataxiaTemp.hermitRipple = true, true
     ataxiaTemp.seclusionRoom = 100
     S._panicHpHit = function() return true end
   end
@@ -454,8 +454,8 @@ describe("a return that did not land gives the room back (re-review of v4.7.696)
   local realPanic = S._panicHpHit
   local function arm(kind)
     world(20); mnemRobustRestoration = false
-    if kind == "raido" then mnemHomebound, M._raidoRipple, ataxiaTemp.raidoRoom = true, true, 100
-    else mnemSeclusion, M._hermitRipple, ataxiaTemp.seclusionRoom = true, true, 100 end
+    if kind == "raido" then mnemHomebound, ataxiaTemp.raidoRipple, ataxiaTemp.raidoRoom = true, true, 100
+    else mnemSeclusion, ataxiaTemp.hermitRipple, ataxiaTemp.seclusionRoom = true, true, 100 end
     S._panicHpHit = function() return true end
   end
   local function done()

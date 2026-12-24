@@ -364,13 +364,15 @@ unlocked-by, conflicts, echo counts, and `classes_seen` / `races_seen` / `min_ri
 `combo_boon` and no shrine fields. It is the only read endpoint: effects, pick rates and runs exist only in the tracker's
 Discord bot (2026-12-21). On that day it held 358 boons, each created since Season 3 began.
 
-`028_Boon_Pull.lua` reads it 20 s after the load (reporting on, the last pull 12 hours old; not again in a session that stays open) and on `mnem boondb pull`:
+`028_Boon_Pull.lua` reads it 20 s after the load and, since v4.7.846, 2 s after a wade begins (event `mnemosyne entered`; a session that stays open for days never loads again), each time only with reporting on and
+the last pull 12 hours old; and on `mnem boondb pull`. The real list of 401 rows takes 24 ms to apply (2026-12-24, this machine's Lua 5.1, not Mudlet):
 
 - **A boon that we saw this season is ours** (`seenSeason`, or a contemplate since the start): only empty fields are filled, and
   after a whole contemplate not the conflicts and the recipe: what the game did not name is not there.
 - **Any other boon takes the list's text, rarity, echo count and recipe**, through `_learnBoon`, so the NEW and CHANGED marks stay
   right; quote, category and conflicts only fill. Where we had only the seed's text, our first own text is still the base. `seenSeason` is not set, so its first offer is still contemplated. `trackerText` marks it.
 - `trackerClasses`, `trackerMin`, `trackerMax` are always the list's; `mnem boondb` prints them.
+- **An item is no boon (v4.7.846).** On 2026-12-24 two rows were a PROBE of a gear piece. A row whose text holds `Decay time:` or `Restorations made:` is not read, and one that is saved already goes (`P.clean`: at the load, at a wade's start, at a pull).
 - **Untrusted input:** types and lengths are checked; `<`, `>` and control characters go. On 2026-09-18 the list held ten
   descriptions with a glued screen line (`Combo Boon?:        Yes`); 028 peels those (`_splitGluedMeta`), and on 2026-12-21 there were none.
 - In a season set by hand (`mnem season <n>`) nothing is taken.

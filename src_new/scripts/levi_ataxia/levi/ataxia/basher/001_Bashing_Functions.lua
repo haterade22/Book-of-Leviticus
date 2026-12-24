@@ -471,7 +471,9 @@ end
 function ataxia_sendTattoo(cmd, echo)
   local left = ataxia_tattooFilter(cmd)
   if left ~= cmd and leviDebug and ataxiaBasher_tattoosWhy then leviDebug("def", "tattoo touch held: " .. ataxiaBasher_tattoosWhy()) end
-  if left then send(left, echo) end
+  -- Mudlet refuses a nil second argument ("bad argument #2 type (showOnScreen as boolean is optional, got nil!)"). From v4.7.773 to v4.7.845 every
+  -- touch that went through here died with that error, and with it the rest of the handler that asked for it (OURS: 3 rows of 2026-12-22 and 23).
+  if left and echo == nil then send(left) elseif left then send(left, echo) end
   return left
 end
 
@@ -1242,9 +1244,11 @@ end
 -- the stand held our attacks from 16.28 to 19.79; lich 2026-12-07 09:50:30.290 and 09:52:46.254; dream horror 2026-12-03 19:41:51.158).
 -- Two more, each with its raw line: a robed dwarf (kb/raw/live/2026-12-15_tenderised_flesh_salve_death.txt 11:56:22.862) and a
 -- hideous claw fiend (wades-raw 2026-12-21_094634 part 2, 11:23:37.201; its sentence "rises out of a hideous claw fiend's
--- tattoo and smashes your magical shield"). Learned in the maintainer's save but with no raw line found: greater earth elemental,
+-- tattoo and smashes your magical shield"). Two spawns of an affix (mnemosyne/017): an armoured Stormshaper (4 such lines, wades-raw
+-- 2026-12-22_154314) and an elite Quisalis assassin (2, 2026-12-22_090406). Learned in the maintainer's save but with no raw line found: greater earth elemental,
 -- unbound magma elemental, tash'la warrior, delosian guard (kb/mechanics/denizen-chase.md); those stay learned, not built in.
-local SHIELD_BREAKERS = { "firestorm elemental", "shade of nature", "lich of nemuritoaure", "dream horror", "robed dwarf", "hideous claw fiend" }
+local SHIELD_BREAKERS = { "firestorm elemental", "shade of nature", "lich of nemuritoaure", "dream horror", "robed dwarf", "hideous claw fiend",
+  "armoured stormshaper", "elite quisalis assassin" }
 
 -- Does this denizen break shields: built in, or learned (saved)?
 function ataxiaBasher_breaksShields(name)

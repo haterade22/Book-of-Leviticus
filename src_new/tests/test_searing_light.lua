@@ -584,6 +584,7 @@ describe("the venom boons: the garrote when in a hard room, first or as a pull's
   local function round(o)
     reset({ boon = false }); mnemToxicologist = o.boon ~= false
     ataxiaTemp.mnemArrival = o.ago and { at = clock - o.ago } or nil
+    ataxiaTemp.serpentSwungAt = o.swung and clock - o.swung or nil
     ataxiaBasher.biteRate = o.line
     ataxia_escapeOwnsEq = function(active) expect(active).toBeTrue(); if o.out then return true, "why", o.out end return false end
     ataxiaBasher_roomRatePct = function(share) expect(share).toBe(1); return o.pct or 0 end
@@ -597,7 +598,9 @@ describe("the venom boons: the garrote when in a hard room, first or as a pull's
     end)
     it("the first swing in a hard room: the garrote; then the bite", function()
       expect(round({ ago = 0.1, pct = 21 })).toBe(GAR)
-      expect(round({ ago = 3, pct = 21 })).toBe(BITE)
+      expect(round({ ago = 3, pct = 21 })).toBe(GAR) -- v4.7.846: the first that WENT, not the first 1.5 s
+      expect(round({ ago = 3, swung = 5, pct = 21 })).toBe(GAR)
+      expect(round({ ago = 3, swung = 1, pct = 21 })).toBe(BITE)
     end)
     it("an ordinary room, or no arrival known (outside the tower): the bite, as before", function()
       expect(round({ ago = 0.1, pct = 7 })).toBe(BITE)

@@ -102,7 +102,7 @@ The maintainer, 2026-12-19: "who to target as a priority, either highest threat 
 gathers every listed denizen in the room in list order and asks `ataxiaTargetPrio.pick`. The score is threat per kill: `ataxiaMobs.expect` blow over its beat, times
 1 + 0.25 per own affliction (the 0.25 is ASSUMED), over the damage one of that name took us to kill (learned this session: our hits on the target, trigger 350, closed
 by its slain line, trigger 340; median of the last 5, per name and ripple). Killing in that order takes the least damage over the room. Missing values take the room's
-middle; with no data at all the list's order stays. Rules that stay above it: the spawn first (Dreambound) and the diamond's elemental; a target of the player
+middle; with no data at all the list's order stays. Rules that stay above it: the spawn first (which asks it for the best of several spawns) and the diamond's elemental; a target of the player
 or of a leader's call is never dropped.
 **Wounds (v4.7.816, the maintainer 2026-12-22: "our targeting list which is static. Can we make it dyanmic?").** The kill damage counts by the health that is left (`P.left`: GMCP `IRE.Target.Info`, kept by id for
 60 s; OURS, the wade records of December: 0 of 137 denizens healed 10 points within 60 s, 6 of 11 within 3 minutes, then most are full). **In a fight** `P.better` changes a target that WE chose when another is
@@ -123,7 +123,7 @@ The maintainer: "create a database of each mob and what they afflict and typical
 |---|---|
 | `blow`, `big`, `bigKind` | the typical and the biggest damage of ONE attack, all its types together, at this ripple; the main type of the biggest |
 | `types` | `{ ["cold"] = { blow, big, share } }`, the names as the game prints them |
-| `every`, `everyKnown` | seconds between two attacks of one of them; the beat of all denizens at that speed and false when its own is not measured (2.0 s, and 1.5 s from ripple 40) |
+| `every`, `everyKnown` | seconds between two attacks of one of them; the beat of all denizens at that speed and false when its own is not measured (2.0 s, and 1.5 s from ripple 50; it was 40 before Season 3) |
 | `room` | the typical damage of its blow for the whole room, or nil |
 | `affs` | the afflictions that are its OWN: no ongoing effect of the ripple explains them |
 | `effects` | what the ongoing effects that are on NOW add beside it: `{ name, affs, rate, blow, kind, every }` |
@@ -138,8 +138,15 @@ The maintainer: "create a database of each mob and what they afflict and typical
   health in 10 s got no line, among them a greater and a lesser water elemental at ripple 36, where we died twice.
 - The real script, run over the two raw wades of 2026-12-15 (ripples 28 to 50, 1,665 room lists), said 25 lines; three were the lesser water elementals of ripple 36 ("up to 4,510 cold",
   the biggest wave was 4,606). Against 924 hits its typical blow was 8% off at the median, 27 to 35% at the worst tenth (the table was made from these wades too, so a new wade can be worse).
+- **The table changes at an export, and these limits read it:** the DANGER line (`B.ONE`, `B.TEN`), `biteRate` 10 (the Serpent's short swing) and `bisectOutRate` 6.5 (`basher/002`), the Bard's
+  `expectedRate` and `floorBlow` 30, and the two that were counted again: `KNOWN_SHARE` 15/13 (`mnemosyne/009`: a room is known to hurt) and `MODEL_SHARE` 0.54 (`basher/002`: Uruz's sketch).
+  Checked again with the table of 2026-12-24 (309 denizens, it was 290; OURS, one derivation, UNCHECKED), the real 021 over 4,594 room visits: a room of 15% of our live maximum
+  health a second or more: 69 visits before, 55 now, and of those the worst 4 s really took 13% a second in 12 before, 17 now; 3 or more denizens: taken over known 0.90 before, 0.85 now
+  (13/15 is 0.87). Uruz with 3 or more denizens (65 sketches): 0.54 stops 13 before, 15 now. So both limits stay, and a new table moves these two little because `ataxiaMobs.onHit` learns the player's own factor.
+- **The two whole-sum limits moved more** (OURS, one derivation, UNCHECKED, the raw records of 2026-12-21 to 23): over the 10% line of the bite 34 of 996 Serpent room states before,
+  60 now; over the 6.5% line of BISECT 212 of 2,279 Runewarden room states before, 305 now. Both go the careful way (the shorter swing, no BISECT with a step out waiting). Live check 891.
 - Below ripple 30 the beat of all denizens is not measured (no raw record yet): `every` is 2.0 s there and says "about". `mnem mob off` stops it (`ataxiaBasher.mobWarn`, saved).
-- It sends nothing and no escape rule reads it yet. The session "waterdeath" owns those rules.
+- It sends nothing. The escape rules read it: `S._roomRound`, `S._roomDeadly`, `S._standsIn` (`mnemosyne/009`).
 - Tests: `src_new/tests/test_denizen_blows.lua`, `tools/test_mob_db.py`.
 
 ## Card and talisman rules (basher/019, 2026-12-07)
@@ -159,12 +166,16 @@ diamond, horn and map echo ON only for the maintainer's character, `ataxia_isMai
   no answer line stops it for the session. In
   manual mode a try is sent but nothing waits (there is no walk). The diamond's elemental is `ataxiaTemp.diamondPrey` (never while another player is in the room);
   `search_targets` (genrunning/002) takes it before the target list.
-- **The spawn first (v4.7.662, 2026-12-11).** Under a spawn-on-kill affix whose spawn has a room name (`spawnName` in
-  `mnemosyne/017` `M.AFFIX_REGISTRY`: Dreambound and Dreamcursed, `manifested nightmare`), `search_targets` attacks the
-  spawn (`M.spawnHere()`, the lowest id) before any normal denizen, even while the old normal target lives, explorer on
-  or off. It keeps a spawn it already fights, and leaves a shield swap (`ataxiaTemp.retarget`) alone. Each switch is a
-  `target` decision row and one `SPAWN FIRST -- ...` echo. Target order only: no killing blow is held. Why: each normal
-  kill can make another nightmare ([kb](../../../kb/mechanics/mnemosyne-affixes.md), "The manifested nightmare").
+- **The spawn first (v4.7.662, 2026-12-11; five affixes since v4.7.846).** Under a spawn-on-kill affix whose spawn has a room name (`spawnName` in
+  `mnemosyne/017` `M.AFFIX_REGISTRY`: Dreambound and Dreamcursed `manifested nightmare`, Deathmarked and Deathbound `elite quisalis
+  assassin`, Heretical `corrupted priest`, Thunderous `armoured stormshaper`), `search_targets` attacks the spawn (`M.spawnHere()`) before any
+  normal denizen, even while the old normal target lives, explorer on or off. It leaves a shield swap (`ataxiaTemp.retarget`) alone. Each switch is a
+  `target` decision row and one `SPAWN FIRST -- ...` echo. Target order only: no killing blow is held. Why: about 4 normal
+  kills in 10 call another one ([kb](../../../kb/mechanics/mnemosyne-affixes.md), "A kill can call a spawn").
+  **Since v4.7.846:** any other target at 25% health or less, a boss too (his death ends the ripple and the spawn goes with it), is finished first (`ataxiaTargetPrio.nearlyDead`; not with `targetPrio` off); of several spawns `ataxiaTargetPrio.pick`
+  takes the best (the most wounded, as they are of one name); a spawn that we fight stays the target unless `P.better` finds another spawn 2 times as good. Until then
+  the oldest one was held (OURS, raw record 2026-12-22, 16:42:17: two Stormshapers at 64% and 28%, and we died). The gain is not measured yet.
+  Tests: `src_new/tests/test_affix_spawns_2026_12_24.lua`.
 - **The Death's Call** is asked at the end of the path (`ataxiaBasher_nextRoom`, path empty): "hold" while its try runs,
   then "rerun" (`ataxiaBasher_generatePath` and on), else the hunt ends as before. `ataxiaBasher_areaoff` clears the
   rerun and any clear-room try.

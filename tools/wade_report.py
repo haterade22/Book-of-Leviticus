@@ -708,7 +708,8 @@ def resource_section(a):
                'This is not measured restoration or proof of a survival benefit. Thirst for Power states 10% more damage above 90% mana, '
                'not a refill; exactly 90% does not satisfy it. Sharp Mind states 5% mana on critical strikes (15% echoed); '
                'pool exposure does not measure its useful refill.</p></section>')
-    out.append('<section><h2>Stat boon pool changes</h2><p class="sub">The first vitals after the next GO!, when a stat boon takes effect, against the claim\'s own send snapshot. '
+    out.append('<section><h2>Stat boon pool changes</h2><p class="sub">The first vitals 2 s after the next GO! (a stat boon takes effect up to 0.9 s after it), against the claim\'s own send snapshot. '
+               'A maximum that did not change was read too early and is left out. '
                'Overlapping, unknown and class-changing claims are excluded. Cape and other max-pool effects in this window can '
                'still contribute. These are observed changes associated with a boon, not a health formula. Each pool uses its own '
                'signed stat change: constitution for health/endurance, intelligence for mana. A stat loss reverses the measured change per point.</p>')

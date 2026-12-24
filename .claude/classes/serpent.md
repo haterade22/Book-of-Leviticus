@@ -1651,7 +1651,8 @@ venom_boons: |
 short_swing: |
   v4.7.833, `ataxiaBasher_serpentShortSwing` (basher/002). With a venom boon the round is the bite; the GARROTE goes instead
   in a room over `ataxiaBasher.biteRate` (10% of our full health a second by `ataxiaMobs.expect`, ASSUMED) as the first swing
-  (1.5 s after the arrival) and as the hit of a pull. Why: the death of 2026-12-23 13:43:28 at ripple 19 (docs/reviews/rca-bee-deaths-2026-12-23.md).
+  and as the hit of a pull. Since v4.7.846 the first swing is the first one that WENT in this room (trigger serpent/026 stamps it), not a swing
+  of the first 1.5 s, and a pull's hit takes the larger of that rate and one round of the room by the blows we know (`S._roomRound`). Why: the death of 2026-12-23 13:43:28 at ripple 19 (docs/reviews/rca-bee-deaths-2026-12-23.md).
   In an easier room a pull's hit stays the bite: more damage for each second in the room (see measured_wade).
 measured_wade: |
   OURS, wade of 2026-12-23 to ripple 8 (raw record, base damage without critical hits): bite 1,803 per 2.8 s = 644/s, garrote 815 per

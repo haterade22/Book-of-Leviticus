@@ -385,15 +385,24 @@ quotes the screen lines): three `stand;leap ne` sends in 8.7 s with no game line
 queue (`cq all`) before each re-send. The auto-queue holds a refused raw command on the balance or equilibrium queue, which does
 not wait for a stun. `free` waits for balance, equilibrium, unbound, not paralysed and not stunned.
 
+**A held move piece runs into a stun or a web and is lost (OURS, 2026-12-23, the Serpent wade of 54 ripples, 11 times).** The entry LVMOVE left the free queue, the game held its
+refused `stand` and direction on the BALANCE queue, that queue ran the direction, and the next line was "You are too stunned to be able to do anything." (10) or "Your legs are tangled in a
+mass of rope and you cannot move." (1). Nothing goes again by itself. LEVI sends it again on "You are no longer stunned." or "You have writhed free of your ..." (v4.7.846).
+
+**Two refusals of a step (OURS, the same wade).** "Now now, don't be so hasty!": the step RAN and was refused, each time the 4th step within 0.86 to 0.98 s (10 of 10; about 77 other runs of 4
+steps in a second went through, so the limit is near there). "[System]: Your queue is full.": the entry was never added (5 times).
+
 **What the screen hides.** `006_GAG` and `clean-up/002` delete "You must regain balance first." and "You must regain equilibrium
 first."; `006_GAG` deletes every line that contains `[System]` (so `Added ... to your ... queue` and `Running queued ...` never
 show); `001` and `007` delete "... was added to your balance/equilibrium queue." While a swarm move is watched, trigger
 `mnemosyne/114` says these in the swarm's words and re-sends a lost move ([07-explorer.md](../../.claude/projects/mnemosyne/07-explorer.md),
 "A lost escape move is found in a second").
 
-**Not seen yet (UNVERIFIED).** No capture holds a move inside a server alias. Two things follow from the documented alias
-behaviour and are not measured: that a refused move piece inside the alias is HELD like a refused attack (rows 2685 and 406-411
-above show it for `mind crush` and `wield`/`combo`), and that the move costs the same. `free` waits for balance too, so a leap
+**A refused piece of the alias is HELD (OURS, 2026-12-22 16:42:10.619 to 11.862, the raw record of wade 213).** `Running queued free command:
+LVMOVE`, "You must regain balance first.", `stand was added to your balance queue.`, `tumble n was added to your balance queue.`, and 1.2 s later
+`Running queued balance command: TUMBLE N`. So a refused move goes again by itself, but from the balance or equilibrium queue, which does not wait
+for a stun: a ride home held that way ran into one at 16:42:36.955 and was lost (the row is cut in the record, so INFERRED). A new `free` entry is safer.
+**Not seen yet (UNVERIFIED):** that the move costs the same inside the alias. `free` waits for balance too, so a leap
 that needs only equilibrium now also waits for balance. LEAP itself costs 1.0 s of balance (OURS, "What a move costs" below);
 whether it is refused off balance is not captured.
 

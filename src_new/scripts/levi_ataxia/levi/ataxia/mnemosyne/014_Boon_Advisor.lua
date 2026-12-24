@@ -92,7 +92,12 @@ M.BOON_WEIGHTS = {
   -- nothing here: we carry it in every ripple. The same size as the charge for taking it (drawbackAffFlat). It assumes, as the
   -- class cure does since v4.7.495, that the immunity ends the affliction that we already carry: not yet seen live.
   immunityEndsPermanent = 35,
-  constitutionPerPoint = 5, -- health is survival
+  -- CONSTITUTION IS HEALTH (2026-12-24; 5 until then). OURS, raw records of 2026-12-21 to 23: one point gave 3.0 to 6.1% maximum health in 5 claims,
+  -- five points 19.7%. A new name (it was constitutionPerPoint): a save holds the old 5 and merges it over this table at login (001 deepMerge).
+  constitutionPoint = 20,
+  -- A point that a boon takes away stays at the old 5: "losing a stat but gaining X is a lot better" than a permanent affliction (the maintainer,
+  -- lossPerPct below). At 20 Silvestri's Grace (+25% damage, -1 constitution) fell under Corrupted Breath (review of v4.7.846).
+  constitutionLost = 5,
   statPerPoint = 2,
   mainStatPerPoint = 4,     -- sourced main stat, or base + (main-base) x our damage share
   -- ORACLE, FAE-LAPSE, FORGEWEAVER: LESS DAMAGE TAKEN (v4.7.838). The maintainer, 2026-12-23, on a screen with Power Up 33, Fae-Lapse 28,
@@ -132,6 +137,7 @@ M.BOON_WEIGHTS = {
   escapeWall = 50,          -- Maklak's Promise while we do not hold it and we hold Bracers of Frost
   -- A BOON THAT THE MAINTAINER CALLS STRONG (STRONG_PICKS below): the size of an escape wall, and band 3 at least.
   strongPick = 50,          -- while we do not hold it
+  homeboundPick = 44,       -- the ride home of a Runewarden (scoreBoon): one point under Legacy of the Scrula
   -- ROLL HIDE (the maintainer, 2026-12-24, asked if Forgeweaver or Roll Hide comes first: "Roll hide, its overall more impactful"). The most that
   -- full plate stops for a class whose armour we know is 14.3% (Serpent, ripple 1: 129 points), and Roll Hide stands `shedOver` above our class's own.
   shedPick = 120,
@@ -979,7 +985,13 @@ local START_DAMAGE = { -- a file local: a table on M is saved, and an old save w
 }
 
 -- The mean of that share over the ripples left (this ripple alone when we do not know how many are left); nil for an unknown type.
+-- "all" is the sum of the types: what a resistance to all damage can stop when it holds for the same 60 s (Furious Speed, 2026-12-24).
 function M.startDamageShare(kind, ctx)
+  if kind == "all" then
+    local sum = 0
+    for k in pairs(START_DAMAGE) do sum = sum + M.startDamageShare(k, ctx) end
+    return sum
+  end
   local row = type(kind) == "string" and START_DAMAGE[kind:lower():sub(1, 4)] or nil
   if not row then return nil end
   local at = math.max(1, tonumber(ctx.ripple) or 1)
@@ -997,10 +1009,10 @@ function M.negotiatorValue(ctx, W)
   local left = type(combo) == "table" and type(combo.remaining) == "table" and tonumber(combo.remaining[tostring(ctx.ripple or 1)]) or nil
   local picks, n, worth = (left or 0) * 1.2, 0, 0
   for at = 5, picks, 4 do n, worth = n + 1, worth + W.extraPick * (1 - at / picks) end
-  if not left then return W.strongPick, "a second pick on every fifth claim" end -- the depth is not known
-  if n == 0 then return 0, string.format("no fifth claim is expected in the %.0f ripples left", left) end
+  if not left then return W.strongPick, "a second pick on every fifth claim", math.huge end -- the depth is not known
+  if n == 0 then return 0, string.format("no fifth claim is expected in the %.0f ripples left", left), 0 end
   local pts = math.floor(math.min(W.extraPickMost, worth) + 0.5)
-  return pts, string.format("a second pick on every fifth claim: about %d more boon%s in the %.0f ripples left", n, n == 1 and "" or "s", left)
+  return pts, string.format("a second pick on every fifth claim: about %d more boon%s in the %.0f ripples left", n, n == 1 and "" or "s", left), n
 end
 
 -- The maintainer's word, 2026-12-21. Legacy of the Scrula at 52: "Parrying attacks should be weighted higher, as it reduces damage
@@ -1016,6 +1028,48 @@ local STRONG_PICKS = {
   ["Inevitable End"] = "critical hits on bosses, x2 each: without it a boss takes none",
   ["Roll Hide"] = "a tumble sheds every follower, a boss too: the way out that lets us heal",
 }
+
+-- MEASURED WORTH (2026-12-24). File locals, as above. Numbers are OURS.
+-- Maximum health: the text says more than we get. The jump of maxhp after GO!: Legacy of Estach (20%) +14.0 and +14.9%, Health Reserves (10%) +5.4%.
+-- A text that nobody measured counts by the smaller of the two shares.
+local MAX_HEALTH = { ["Legacy of Estach"] = { stated = 20, got = 14.5, claims = 2 }, ["Health Reserves"] = { stated = 10, got = 5.4, claims = 1 } }
+local MAX_HEALTH_SHARE = 0.54
+-- A dodge: Flow State held in 29 ripples of one Bard wade (tools/wade_stats.py `dodges`, clients from 4.7.730 on). Serpent's Grace has the same words
+-- and no count of its own yet. The base is every hit that landed, a burn tick too, so it is a floor.
+local DODGE = { dodges = 233, against = 3021, stated = 10, ripples = 30 }
+-- The Human Spirit, raw records of 2026-12-22 and 23: health that came back with a critical hit, per damage taken: a Serpent 16 and 19%, a Runewarden
+-- 23 and 31%. Few points: the wade ends show no gain (54 wades held), and regeneration and moss would give a part of it anyway (INFERRED).
+local HEAL = { ["The Human Spirit"] = { 18, "heals 16 to 31% of the damage we take (measured on a Serpent and a Runewarden)" } }
+-- Little use to anybody who plays our way: { words of the text that it was read from, why }.
+-- Icosse's Favour: wade 213, ripples 61 to 76: all 8 reflections gone 0.1 to 2.0 s after they came, 16 of 16; 5 or 6 of 128 took a blow.
+-- Crystal Blue Protection: 154 barriers in 7 records of 2 classes: gone after 0.06 s (middle), 0.46 s at most, because our next command ends them.
+local LITTLE_USE = {
+  ["Icosse's Favour"] = { "reflections", "our first attack ends the reflections (16 of 16 ripples)" },
+  ["Crystal Blue Protection"] = { "prismatic", "our next attack ends the barrier in under 0.5 s (154 of 154)" },
+}
+
+-- The share of the damage that more maximum health is worth (health x 1.145 = each blow takes 1/1.145 of it), and the line; nil for a text with a
+-- condition, for a top pick (its own points) and for every other text. `again`: an echo of a held copy adds one step of the first copy's size.
+local function maxHealthFacts(name, desc, again)
+  local low = type(desc) == "string" and desc:lower() or ""
+  if M.BOON_TOP_TIER[name] or low:find(" while ", 1, true) then return nil, "no plain maximum health" end
+  local stated = tonumber(low:match("maximum health is increased by (%d+)%%") or low:match("maximum health and mana are increased by (%d+)%%"))
+  if not stated then return nil, "no maximum health in the text" end
+  local m = MAX_HEALTH[name]
+  if again and m then stated = math.min(stated, m.stated) end
+  local pct = stated * (m and m.got / m.stated or MAX_HEALTH_SHARE)
+  return 1 - 1 / (1 + pct / 100), string.format("+%d%% maximum health: %s %.1f%% more", stated,
+    m and string.format("measured (%d claim%s)", m.claims, m.claims == 1 and "" or "s") or "not measured, about", pct), stated
+end
+
+-- The share of the attacks that a dodge boon stops: our class's own count when it has enough ripples, else the Bard's.
+local function dodgeFacts(stated, ctx)
+  local own = usageOf(ctx).dodge
+  local mine = type(own) == "table" and (tonumber(own.n) or 0) >= DODGE.ripples and (tonumber(own.against) or 0) > 0
+  local n, of = mine and tonumber(own.dodges) or DODGE.dodges, mine and tonumber(own.against) or DODGE.against
+  local share = math.min(1, (n or 0) / of * stated / DODGE.stated)
+  return share, string.format("dodges %.1f%% of the attacks (%d of %d%s)", share * 100, n or 0, of, mine and "" or ", one Bard wade")
+end
 
 -- BOONS THAT GIVE ONLY WILLPOWER OR ENDURANCE (the maintainer, 2026-12-22, of Yggdrasian Reserves: "this would be good for others without
 -- our artefacts but we rarely need willpower or endurance ever"). OURS, five wade records of 2026-12-21 and 22: endurance never under 60%,
@@ -1133,7 +1187,7 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
   -- unbounded -- two near-complete chains paid 35 + 35, enough to outweigh the -100 for a boon we
   -- cannot even hold beside one we have. You can only claim the boon once, so it earns one
   -- chain's worth; the rest are named in the summary without adding to the score.
-  local bestCombo, bestPts, bestPrimary = nil, 0, {}
+  local bestCombo, bestPts, bestPrimary, bestCompletes, comboPts = nil, 0, {}, false, 0
   for _, reward in ipairs((not ctx.comboValuing and M.comboFeeds and M.comboFeeds(name)) or {}) do
     local prog = M.comboProgress and M.comboProgress(reward, ctx.held)
     if prog and not prog.complete and not ctx.held[name] then
@@ -1194,13 +1248,18 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
       end
       r.effects[#r.effects + 1] = text
       if pts > bestPts then
-        bestPts, bestCombo = pts, (completes and ("COMPLETES the " .. reward .. " combo") or text)
+        bestPts, bestCombo, bestCompletes = pts, (completes and ("COMPLETES the " .. reward .. " combo") or text), completes
         bestPrimary = primary
         r.gives = gives or r.gives -- M.bandOf reads its band
       end
     end
   end
-  if bestCombo then add(r, bestPts, bestCombo); r.primary = bestPrimary; r.combo = true end
+  if bestCombo then
+    local before = r.score
+    add(r, bestPts, bestCombo); r.primary = bestPrimary; r.combo = true
+    comboPts = r.score - before
+    if bestCompletes and r.gives then r.raised = r.gives.raised end -- the reward's worth is in these points (holdUnderPlaced)
+  end
 
   -- The best boons (v4.7.363) -- by name, before the description check.
   local top = M.BOON_TOP_TIER[name]
@@ -1251,6 +1310,17 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
     end
   end
 
+  -- Little use to us (LITTLE_USE): only the points of a combo step stay, and it is Costly in the bands. The pick that COMPLETES the combo keeps all.
+  local little = LITTLE_USE[name]
+  if little and type(topDesc) == "string" and not topDesc:lower():find(little[1], 1, true) then little = nil end -- the game changed its text
+  if little and not bestCompletes then
+    local why, catPts = "little use: " .. little[2], cat and (W.category[cat] or W.categoryUnknown) or W.categoryUnknown
+    add(r, -catPts, cat and rec.category or "category unknown") -- under its own name: the bands count it once
+    add(r, comboPts - r.score, why)
+    table.insert(r.primary, 1, why)
+    r.lowValue, r.littleUse = "little use", true
+  end
+
   if STRONG_PICKS[name] and not ctx.held[name] then
     local pts = W.strongPick
     if name == "Roll Hide" then
@@ -1258,8 +1328,22 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
       pts = math.max(W.shedPick, plate and plate * 100 * W.resistAllPerPct * W.resistTop + W.shedOver or 0)
     end
     add(r, pts, STRONG_PICKS[name])
+    r.placed = true -- holdUnderPlaced
   end
-  if name == "Negotiator" and not ctx.held[name] and type(topDesc) == "string" and topDesc:find("fifth boon", 1, true) then add(r, M.negotiatorValue(ctx, W)) end
+  if name == "Negotiator" and not ctx.held[name] and type(topDesc) == "string" and topDesc:find("fifth boon", 1, true) then
+    local pts, why, more = M.negotiatorValue(ctx, W)
+    add(r, pts, why)
+    r.placed = more >= 2 -- one more boon for the pick that it costs is no gain (holdUnderPlaced)
+  end
+  -- THE RIDE HOME OF A RUNEWARDEN (2026-12-24). The maintainer, 2026-12-15: the raido is "one of the best defence items in the game". OURS, one wade: 6 of
+  -- 8 rides landed, each with 200% health and every cure, and none of these 6 ripples had a death. One wade is no proof, so it stands one point under
+  -- Legacy of the Scrula. Only while the ride is on (`mnem use homebound`), and only for the class that sketches the rune.
+  local ride = ataxia and ataxia.settings and ataxia.settings.homeboundReturn
+  if name == "Homebound" and not ctx.held[name] and ride ~= false and ride ~= "sketch" and M.synergyClass(ctx.class or M.boonClass()) == "runewarden" then
+    add(r, W.homeboundPick, "the ride home: 200% health and every cure (6 of 8 rides landed)")
+    r.raised = (r.raised or 0) + W.homeboundPick
+    r.rideHome = true -- a defence (band 3), also before the game told us its category
+  end
   -- An escape wall (W.escapeWall) -- by name. The game calls it Utility; for us it is a defence.
   if name == "Maklak's Promise" and not ctx.held[name] then
     -- The swarm's own checks, as S._maklakWallable uses them (009): the wall needs the bracers AND the icewall and
@@ -1347,6 +1431,7 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
     end
     if type(desc) == "string" and desc:find("[Tt]umbling completes instantly") then
       local gain, cost, tline, costLine = M.tumbleValue(W, ctx.class)
+      r.wayOut = true -- holdUnderPlaced; for each class, also one with no measured number
       if gain then
         add(r, gain, tline)
         add(r, -cost, costLine)
@@ -1432,7 +1517,32 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
     if rar and W.rarity[rar] and (share or name ~= "Shattered Glass") then add(r, -W.rarity[rar], "denial valued by hit share: rarity credit removed") end
     if share then add(r, share * 100 * W.resistAllPerPct * W.resistTop, string.format("%.1f%% hits denied", share * 100)) end
   end
-  if plateCut then add(r, plateCut * 100 * W.resistAllPerPct * W.resistTop, plateWhy) end
+  if plateCut then add(r, plateCut * 100 * W.resistAllPerPct * W.resistTop, plateWhy); r.placed = true end
+
+  -- MEASURED WORTH (the tables above, 2026-12-24), on the scale of the damage that never lands. `raised`: what these rules gave (holdUnderPlaced).
+  local again = isEcho and ctx.held[name]
+  local function measuredPart(pts, why)
+    add(r, pts, why)
+    r.raised = (r.raised or 0) + pts
+  end
+  local more, moreWhy, stated = maxHealthFacts(name, desc, again)
+  if more then
+    measuredPart(more * 100 * W.resistAllPerPct * W.resistTop, moreWhy)
+    r.effects[#r.effects + 1] = "+" .. stated .. "% maximum health"
+  end
+  -- The dodge works through a defence of the class (weaving, acrobatics): only for a class with a row in M.BOON_CLASS_SYNERGY.
+  local dodge = tonumber(desc:match("(%d+)%% chance to dodge denizen attacks"))
+  if dodge and cs and cs[1] ~= "bad" and not ctx.held[name] then
+    local share, why = dodgeFacts(dodge, ctx)
+    r.denial = true
+    measuredPart(share * 100 * W.resistAllPerPct * W.resistTop, why)
+    r.effects[#r.effects + 1] = why
+  end
+  if HEAL[name] and not ctx.held[name] then
+    r.underPhysical = true
+    measuredPart(HEAL[name][1], HEAL[name][2])
+    r.effects[#r.effects + 1] = HEAL[name][2]
+  end
 
   -- A DAMAGE CUT THAT TRANSFIXES US (2026-12-11, Echo of Nemuritoaure: "You take 25% less physical damage, but falling
   -- below 35% health causes you to become transfixed and lose the benefit for 7 seconds."). A liability for us: the cut
@@ -1464,8 +1574,16 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
   local all = allText:match("(%d+)%%%s+resistance to all") or allText:match("resists an additional (%d+)%% damage")
   if all then
     -- It covers our top types too, so it takes the same x3 (review 2026-12-07: else 10% physical alone outscored 10% to all).
-    local base = tonumber(all) * W.resistAllPerPct
-    add(r, base * W.resistTop, "+" .. all .. "% resistance to all damage, our top types too")
+    local base, how = tonumber(all) * W.resistAllPerPct, ", our top types too"
+    -- FOR 60 SECONDS ONLY (Furious Speed, 2026-12-24): it stops nothing after them, so it counts by the damage of those 60 s (START_DAMAGE, OURS), and
+    -- its "30% increased damage" counts as damage under a condition. Until then it had 180 points at each ripple, over every other legendary.
+    if desc:lower():find("for 60 seconds at the start of each new ripple", 1, true) then
+      local share = M.startDamageShare("all", ctx)
+      base, how = base * share / 100, string.format(" for 60 s: %.0f%% of our damage comes then", share)
+      local dmg = tonumber(desc:match("(%d+)%% increased damage"))
+      if dmg then add(r, dmg * W.damageConditionalPerPct, "+" .. dmg .. "% damage in the first 60 s of a ripple") end
+    end
+    add(r, base * W.resistTop, "+" .. all .. "% resistance to all damage" .. how)
     r.topExtra = (r.topExtra or 0) + base * (W.resistTop - 1)
     r.effects[#r.effects + 1] = "+" .. all .. "% all resistance"
   else
@@ -1475,17 +1593,21 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
     local oldFile = type(insights.boon_usage) ~= "table"
     local mastery = M._dmgBoostFrom and M._dmgBoostFrom(desc) ~= nil
     local ownDamage = usageOf(ctx).damage
-    local ownRow, ownFallback
+    -- FEW WADES, ENOUGH RIPPLES (2026-12-24): a class's own row counts from resistRipples on, also with fewer than resistWades wades, and the screen says how
+    -- many. Until then each type had the same weight for it: a Serpent (78 ripples of 2 wades, 51% physical, 3% magical) was told to trade physical
+    -- resistance for magical. Its own row, not the pool of all classes: the pool holds 16% fire, the Serpent 6%. No row: the flat weight, as before.
+    local ownRow, ownYoung, ownFallback
     for _, row in ipairs(type(ownDamage) == "table" and ownDamage or {}) do
       if type(row) == "table" and (tonumber(row.from) or 1) <= (tonumber(ctx.ripple) or 1) then
         ownFallback = row
-        if mastery or ((tonumber(row.n) or 0) >= W.resistRipples and (tonumber(row.w) or 0) >= W.resistWades) then ownRow = row end
+        local enough = (tonumber(row.n) or 0) >= W.resistRipples
+        if mastery or (enough and (tonumber(row.w) or 0) >= W.resistWades) then ownRow = row elseif enough then ownYoung = row end
       end
     end
-    ownRow = ownRow or ownFallback -- a small sample is shown; the score gate below still applies
+    ownRow = ownRow or ownYoung or ownFallback -- a small sample is shown; the score gate below still applies
     for t, v in pairs((M._resistFrom and M._resistFrom(resistDesc)) or {}) do
       -- Our share of this type's damage (above): shown from 10 recorded ripples on, scored from resistRipples on.
-      local times, of, top = 1, "", 0
+      local times, of, top, young = 1, "", 0, false
       local text, s, n, w, from
       if ownRow and type(ownRow.share) == "table" then
         s, n, w, from = tonumber(ownRow.share[t]) or 0, tonumber(ownRow.n) or 0, tonumber(ownRow.w) or 0, ownRow.from
@@ -1495,10 +1617,12 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
       end
       if text then
         -- Short (the maintainer, 2026-12-04): the name, the one number, its base. The long text stays in the file and the report.
-        r.rates[#r.rates + 1] = string.format("%s: %d%% of damage taken (%d ripples%s)", t:lower(), math.floor(s * 100 + 0.5), n,
-          (tonumber(from) or 1) > 1 and (" from ripple " .. from) or "")
+        young = ownRow ~= nil and n >= W.resistRipples and w < W.resistWades
+        local fewWades = young and string.format(", %d wade%s", w, w == 1 and "" or "s") or ""
+        r.rates[#r.rates + 1] = string.format("%s: %d%% of damage taken (%d ripples%s%s)", t:lower(), math.floor(s * 100 + 0.5), n,
+          (tonumber(from) or 1) > 1 and (" from ripple " .. from) or "", fewWades)
         -- A mastery's measured zero is zero for that half. Other resist rules keep their sample gates and bounds.
-        if (mastery and v > 0) or (n >= W.resistRipples and w >= W.resistWades) then
+        if (mastery and v > 0) or (n >= W.resistRipples and (w >= W.resistWades or young)) then
           times = math.max(mastery and v > 0 and 0 or W.resistLeast, math.min(W.resistMost, s / W.resistShare))
           of = string.format(", %d%% of our damage", math.floor(s * 100 + 0.5))
           local rank
@@ -1513,8 +1637,10 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
             times = times * W.resistTop
             of = of .. string.format(", our no. %d type", rank)
           end
+          of = of .. fewWades
         end
       end
+      if t == "Physical" and v > 0 then r.physical = true end
       if v > 0 then
         -- `have` is the MULTIPLICATIVE boon total of this type (011 combineResists; classleads 179 #8, 2026-12-19,
         -- BASE: same-type boon resistances multiply and apply after defences, gear and race). Each further boon
@@ -1525,13 +1651,22 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
         add(r, v * per * times, "+" .. v .. "% " .. t .. " resistance" .. (have >= W.resistSaturatedAt
           and (" (you have " .. have .. "%)") or "") .. of)
         r.topExtra = (r.topExtra or 0) + v * per * top
+        r.overFlat = (r.overFlat or 0) + v * per * (times - 1)
+        if young and not mastery then r.raised = (r.raised or 0) + v * per * (times - 1) end -- over the flat weight that it had (holdUnderPlaced)
         r.effects[#r.effects + 1] = "+" .. v .. "% " .. t .. " resist"
       else
         -- Forgeweaver's cut has the magic loss in it already: charged once.
         if not plateCut then add(r, v * W.weaknessPerPct * times, v .. "% " .. t .. " weakness" .. of) end
+        if young and not mastery and not plateCut then r.raised = (r.raised or 0) + v * W.weaknessPerPct * (times - 1) end
         r.effects[#r.effects + 1] = v .. "% " .. t .. " resist"
       end
     end
+  end
+  -- Our own share of the damage does not buy a transfix (review of v4.7.846): a Serpent's 46% physical made Echo of Nemuritoaure 115 points, first on
+  -- the screen, and autopick takes the first. It stands at the flat weight, for each class: it stops the tumble that saves us.
+  if r.lowValue == "transfix" and (r.overFlat or 0) > 0 then
+    add(r, -r.overFlat, "no more than the flat weight: it transfixes us")
+    if r.raised then r.raised = math.max(0, r.raised - r.overFlat) end
   end
 
   -- Immunities: only the new ones count.
@@ -1586,11 +1721,25 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
   end
 
   local st = (M._statFrom and M._statFrom(desc)) or {}
-  for s, n in pairs(st) do
-    if s == "Constitution" then add(r, n * W.constitutionPerPoint, "+" .. n .. " constitution")
+  local order = {}
+  for _, s in ipairs({ "Constitution", "Strength", "Dexterity", "Intelligence" }) do if st[s] then order[#order + 1] = s end end
+  for _, s in ipairs(order) do
+    local n = st[s]
+    if s == "Constitution" then
+      -- An echo's text is a total ("Gain 2 points"): beside the held copy only the rest is new. A boon that does not work for this class (Strength of
+      -- Lessers as a Dragon) gives none. `raised`: 5 a point until 2026-12-24, and nothing for a text with several stats (Providence).
+      local seed = again and M.BOON_SEED and M.BOON_SEED[name]
+      local first = seed and M._statFrom(seed.description)
+      local new = n - (first and first.Constitution or 0)
+      if new <= 0 then new = n end
+      if cs and cs[1] == "bad" then new = 0 end
+      add(r, new * W.constitutionPoint, "+" .. new .. " constitution")
+      r.conRaised = new * (W.constitutionPoint - (#order > 1 and 0 or 5))
+      r.raised = (r.raised or 0) + r.conRaised
     else
       local per, why = statWeight(s:lower(), ctx, W)
       add(r, n * per, "+" .. n .. " " .. s:lower() .. ": " .. why)
+      if #order > 1 then r.raised = (r.raised or 0) + n * per end
       table.insert(r.primary, 1, "+" .. n .. " " .. s:lower() .. ": " .. why)
     end
     local goal, held = trainwreckGoal(ctx)
@@ -1689,7 +1838,7 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
     if loss.kind == "pct" then
       pts, text = loss.amount * W.lossPerPct, "-" .. loss.amount .. "% " .. loss.what
     else
-      local per = (loss.what == "constitution") and W.constitutionPerPoint or W.statPerPoint
+      local per = (loss.what == "constitution") and (tonumber(W.constitutionLost) or 5) or W.statPerPoint
       pts, text = loss.amount * per, "-" .. loss.amount .. " " .. loss.what
     end
     add(r, -pts, "costs " .. text:gsub("^%-", ""))
@@ -1732,7 +1881,11 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
       if focusStupid and c == "stupidity" and ataxiaWades and ataxiaWades.affRate then
         text, share, n, w, seen = ataxiaWades.affRate(c)
       end
-      if text and n >= W.immunityRipples and (tonumber(w) or 0) >= W.immunityWades then
+      local counted = text and n >= W.immunityRipples and (tonumber(w) or 0) >= W.immunityWades
+      if counted and not r.measured then
+        -- The gain was not counted (no FOCUS rate of this class, or an echo), so its price is not either (re-check of v4.7.846: the Bard's -22).
+        r.flags[#r.flags + 1] = "cost: " .. c .. " -- NOT immune (not in the points: nor is the extra cure)"
+      elseif counted then
         local times = math.max(W.immunityLeast, math.min(W.immunityMost, share / W.immunityShare))
         local pct = math.floor((seen or share) * 100 + 0.5)
         add(r, -W.focusStupidity * times, "stupidity is muddled further: it comes in " .. pct .. "% of ripples")
@@ -1805,10 +1958,16 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
   -- subtracting a fixed amount from it, so a big enough number could otherwise buy any price.
   -- Only ever a deduction -- a boon already scoring at or below zero is not "improved" by a cost.
   if #costsOpen > 0 then
+    r.openCost = true -- holdUnderPlaced
     -- The x3 for our top types does not buy a cost (review 2026-12-07): without it a Corrupted boon with no immunity scored above
     -- zero again, against the rule of v4.7.600 (a Corrupted boon is worth it only with the immunity).
     if (r.topExtra or 0) > 0 then
       add(r, -math.floor(r.topExtra + 0.5), "no x3 for our top types: a cost you are not immune to")
+    end
+    -- Nor does the higher price of constitution (2026-12-24): Snowflake (+5, permanent sensitivity) stays under Restoration, as it was.
+    if (r.conRaised or 0) > 0 then
+      add(r, -r.conRaised, "health does not buy a cost you are not immune to")
+      r.raised = r.raised - r.conRaised
     end
     -- The rarity does not buy a cost either (v4.7.638 review): with legendary at 40 the half that the cut keeps left Trainwreck
     -- (legendary, permanent stuttering) at +12, above Restoration; the maintainer's rule of v4.7.331 says such a boon scores
@@ -2631,7 +2790,9 @@ local function bandTag(pts, why, category)
   if type(why) ~= "string" then return nil end
   if BAND_CATEGORY[why] or (type(category) == "string" and why == category) then return "category" end
   if BAND_RARITY[why] then return "rarity" end
-  if why == "rarity counts for nothing here" or why == "rarity does not buy a cost you are not immune to" then return "rarityCancel" end
+  -- The third text is a denial boon's (scoreBoon). Until 2026-12-24 it had no tag: band 4 left Fae-Lapse's +40 out and kept the -40.
+  if why == "rarity counts for nothing here" or why == "rarity does not buy a cost you are not immune to"
+    or why == "denial valued by hit share: rarity credit removed" then return "rarityCancel" end
   if why:find("^top tier:") then return "topTier" end
   if why:find("^immune to ") then return "immunityNew" end
   if why:find("^ends the permanent ") then return "endsPermanent" end
@@ -2766,7 +2927,7 @@ function M.bandOf(r, ctx, W, stat)
   elseif pair and not r.tooLate then kind = 5
   elseif r.tooLate then kind = 1 -- Death's Demise from DEMISE_BEFORE on
   elseif BAND_LEGENDARY[rar] or has.legendary then kind = 4
-  elseif defence or STRONG_PICKS[r.name] or (r.name == "Maklak's Promise" and (has.escapeWall or r.escapeUsable)) then kind = 3
+  elseif defence or STRONG_PICKS[r.name] or r.rideHome or (r.name == "Maklak's Promise" and (has.escapeWall or r.escapeUsable)) then kind = 3
   elseif has.immunityNew or has.endsPermanent then kind = 2
   else kind = 1 end
   info.kind = kind
@@ -2782,18 +2943,27 @@ function M.bandOf(r, ctx, W, stat)
     if has[t] and not mossPaid(r, t) then costlyT = t; break end -- a permanent affliction and lost shields stay Costly
   end
   if r.harmGift then costlyT = costlyT or "givesHarm" end
-  local inner = 0
+  local inner, taken = 0, 0 -- `taken`: the same without "nothing new"
   for i, p in ipairs(r.parts or {}) do
     local t = word[i]
     local skip = t == "category" or (t == "topTier" and (pair ~= nil or kind == 6))
       or (kind == 4 and not costlyT and t == "rarity" and (BAND_LEGENDARY[p.why] or p.why == "mythical"))
       or (kind == 4 and not costlyT and t == "rarityCancel" and legendaryWord)
-    if not skip then inner = inner + p.pts end
+    if not skip then
+      inner = inner + p.pts
+      if t ~= "immunityAllRedundant" then taken = taken + p.pts end
+    end
   end
   if kind == 5 then return 5, inner, info end            -- Health never moves
   if kind == 6 and not costlyT then return 6, inner, info end -- nor do lives; with a permanent cost (a changed text) it is Costly
   -- BAND 0.5, COSTLY: a permanent affliction we are not immune to, no healing from moss or potash, no shields, a bad class fit.
   if costlyT then info.costly = costlyT; return 0.5, inner, info end
+  -- NOR A DEFENCE THAT TAKES MORE THAN IT GIVES (review of v4.7.846): Arcane Will for a Bard (-52: it takes physical resistance, 57% of our damage, and
+  -- gives magical) was the RECOMMEND over a harmless Crystal Blue Protection, because it is a defence by its kind; M.rerollAdvice called it good.
+  -- An immunity that we already have ("nothing new") takes nothing. At -5 or better it stays: Stoneform gives 10% cutting for 5% blunt, and no
+  -- reader of ours counts "cutting" (re-check of v4.7.846). Only a defence: a damage boon with its price (Violent Impulse, which the maintainer took
+  -- both times) is an offence boon of band 1 as before.
+  if kind == 3 and taken < -5 then info.costly = "takes more than it gives"; return 0.5, inner, info end
   if givesBand >= 1 then
     local lifted = math.max(kind, 3, math.min(givesBand, 4))
     if lifted > kind then
@@ -3114,6 +3284,7 @@ end
 
 local function liftPairRow(r, p, bands, first)
   local out = copyRow(r)
+  out.raised = (p.a.raised or 0) + (p.b.raised or 0) -- the pair is one decision with one value
   out.pairBase = first and p.a or p.baseB
   out.pairOrder = first and 1 or 2
   if bands then
@@ -3128,8 +3299,77 @@ local function liftPairRow(r, p, bands, first)
   return out
 end
 
+-- THE MAINTAINER'S ORDER STAYS (2026-12-24). The corrections of that day give a boon its measured worth (`raised` is their part of its points). Where
+-- that part alone would lift it over a boon that the maintainer placed (`placed`: STRONG_PICKS, Negotiator, Forgeweaver), the placed one stands one
+-- point over it. The placed one goes up; the other does not come down, or a third boon between the two would win, which is worth less than either
+-- (ripple 50: Legacy of Estach 114, Unhurried 19, Negotiator 17, and Unhurried was the RECOMMEND; review of v4.7.846). Only the value that
+-- sorts changes, never a part of the score, so the trial's other order starts from the plain score again (M.otherRecommend).
+-- NEGOTIATOR is placed while it gives two more boons or more for the pick that it costs (the screen of 2026-12-23: "should be weighed higher as it
+-- allows us to select more boons overall"); one more boon for one pick is no gain.
+-- DOWN go two kinds, one point under: The Human Spirit, whose wade ends show no gain, under each physical resistance and under the tumble that leaves
+-- at once (Acrobat); and a boon with a cost that stays with us, under a boon of little use that costs nothing. One that transfixes us goes under
+-- each boon that costs nothing and has points: autopick took it over Fae-Lapse in the score order (re-check of v4.7.846).
+local function stays(r) return r.openCost or r.lowValue == "transfix" end
+local function holdUnderPlaced(out, bands)
+  local changed, plain, under = false, {}, {}
+  local function value(r) if bands then return r.pairInner or r.inner end return r.score end
+  for _, r in ipairs(out) do plain[r] = value(r) end
+  -- The two rows of a pair have one value, so none of them moves alone.
+  local function together(x, p) return p ~= x and not p.blocked and not p.redundant and not p.pairOrder and (not bands or p.band == x.band) end
+  local function set(r, v, why)
+    changed, r.holdWhy = true, why
+    if bands then r.inner = v else r.scoreFree, r.score = r.scoreFree or r.score, v end
+  end
+  local function lift(x)
+    local over = {}
+    for _, p in ipairs(out) do
+      if p.placed and together(x, p) and plain[x] - x.raised < plain[p] then over[#over + 1] = p end
+    end
+    table.sort(over, function(p, q) if plain[p] ~= plain[q] then return plain[p] < plain[q] end return p.name > q.name end)
+    local v = value(x)
+    for _, p in ipairs(over) do -- several over one keep their own order
+      if value(p) <= v then
+        v = v + 1
+        set(p, v, "kept just over " .. x.name .. ": the LEVI team ranks this one first")
+      else v = value(p) end
+    end
+  end
+  local function push(x, rule)
+    local at, boss, why
+    for _, p in ipairs(out) do
+      local r = together(x, p) and value(x) >= value(p) and rule(p)
+      if r then
+        local u = (under[p] or value(p)) - 1 -- two boons under one keep their own order
+        if not at or u < at then at, boss, why = u, p, r end
+      end
+    end
+    if at then under[boss] = at; set(x, at, "kept just under " .. boss.name .. ": " .. why) end
+  end
+  local list = {}
+  for i, r in ipairs(out) do list[i] = r end
+  for i = #list, 1, -1 do -- the lowest first, so a placed boon ends over the highest of them
+    local x = list[i]
+    if (x.raised or 0) > 0 and not x.blocked and not x.redundant then lift(x) end
+  end
+  for _, x in ipairs(list) do
+    if not x.blocked and not x.redundant and not x.pairOrder then
+      if x.underPhysical then
+        push(x, function(p) return p.physical and not stays(p) and "a physical resistance comes first" or p.wayOut and "a way out that goes at once comes first" end)
+      end
+      if stays(x) then
+        push(x, function(p)
+          if stays(p) or p.restore then return false end
+          return (p.littleUse or (x.lowValue == "transfix" and (value(p) or 0) > 0 and not M.harmOf(p))) and "that one costs us nothing"
+        end)
+      end
+    end
+  end
+  if changed then if bands then bandSort(out) else scoreSort(out) end end
+  return out
+end
+
 -- Shared by the shown ranking and the trial's other order. Only copies of selected rows are lifted.
-local function rankScored(out, ctx, W, bands)
+local function rankPlain(out, ctx, W, bands)
   if bands then M.applyBands(out, ctx, W) else scoreSort(out) end
   local p = bestPair(out, ctx, W, bands)
   local s = pairState(false)
@@ -3170,6 +3410,8 @@ local function rankScored(out, ctx, W, bands)
   return out
 end
 
+local function rankScored(out, ctx, W, bands) return holdUnderPlaced(rankPlain(out, ctx, W, bands), bands) end
+
 -- Every offered boon, best first (ties by name, so the order never flickers). `bands`: true sorts by kind bands, false by the
 -- score; nil asks M.bandRankOn (without a draw: the cape pick, 021, follows the arm the screen drew).
 function M.rankOffer(list, ctx, W, bands)
@@ -3200,6 +3442,7 @@ function M.otherRecommend(ranked, ctx, W, bands)
     for k, v in pairs(r.pairBase or r) do c[k] = v end
     -- A block that the bands set is no block of today's sort: the copy starts from scoreBoon's own block.
     if c.bandBlocked then c.blocked, c.bandBlocked = nil, nil end
+    c.score, c.scoreFree, c.holdWhy = c.scoreFree or c.score, nil, nil -- a hold belongs to its own order
     c.band, c.inner, c.bandInfo, c.boonStat = nil, nil, nil, nil
     c.pairBase, c.pairInner, c.pairOrder = nil, nil, nil
     copy[i] = c
@@ -3480,6 +3723,7 @@ offerSummaryBody = function(list, opts)
     local effects = table.concat(r.effects, ", ")
     if #effects > 160 then effects = effects:sub(1, 157) .. "..." end
     if effects ~= "" then cecho("\n      <grey>" .. effects .. "<reset>") end
+    if r.holdWhy then cecho("\n      <cadet_blue>" .. r.holdWhy .. "<reset>") end
     local lock = lockoutLine(r, ctx.held, offered)
     if lock then cecho("\n      " .. lock .. "<reset>") end
     -- What our own wades say about it (the wade log, 020), in cadet blue, one short line a fact. The rate of an affliction and

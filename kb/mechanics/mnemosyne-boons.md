@@ -168,7 +168,7 @@ SAY RIDE HOME, after SKETCH RAIDO ON GROUND (`kb/raw/abadmin/runelore_raido_1150
 health, off balance; the game: "You hear the distant whinny of a wild horse and are carried through the ether back to your rune.", then "As the rune fades, so too
 does the burden and pain upon your body.": home, cured, at 54,330 health. A second sketch while one lies: "You already have a raido rune in the realms, thus a
 second would have no magical powers." Morudai's return in the tower is not captured. What our code does:
-`.claude/projects/mnemosyne/README.md`, "Stage 2".
+`.claude/projects/mnemosyne/README.md`, "Stage 2". The landing, the refusal and 8 rides: "Homebound: the ride, measured", at the end of this page.
 
 ### Homebound and Seclusion: worth and cost (2026-12-15)
 
@@ -185,22 +185,30 @@ same location. This effect can only occur once per ripple."
   Runewarden wades of 2026-12-15 were 2.0 s or less. So most of these deaths left time for it.
 - Homebound was held in 89 Runewarden ripples (5 wades). 4 of them reached the panic floor, and 3 deaths came in them (wade 198,
   ripples 38 and 40). No raido was laid in any of them: the sweep compared `dir == "down"` and sends "d" (fixed in v4.7.696).
+- **With the ride working (OURS, counted twice on 2026-12-24; one wade, one Runewarden): 8 rides sent, 6 landed** (wade 213, ripples 52, 57, 60, 61, 73, 75), at 3,245 to
+  17,678 health before and 54,330 to 66,896 after, and none of these 6 ripples had a death. The other two: slain 1.2 s after the choice while it waited for the balance
+  (ripple 64), and cancelled by our own code (ripple 76, the end of the wade). In a third ripple at 6% health no ride was sent (47: the 2 s emergency clock was running).
+- **It is not proved the best way out:** with it held, 10 ripples reached the floor and 2 of them had a death (47, 55), a third ended the wade. Season 3 without it: 7 deaths in 15
+  such ripples. All seasons: 66 ripples at 35% health or less, 33 with a death. It was on 33 screens in seasons 2 and 3 and taken 6 times.
 - Seclusion was never picked in a recorded wade (0 picks, 2 Jester wades): its worth is the raido's, its cost lower.
 
 **The cost.**
 - SKETCH RAIDO: 10.00 s of balance BASE and 1 green ink (`kb/raw/abadmin/runelore_raido_1150.txt`), once a ripple. In the wade of 2026-12-21 it took 2.9 s (OURS). ACTIVATE HERMIT:
   2.00 s of equilibrium BASE (`kb/raw/abadmin/tarot_hermit_608.txt`), 1.70 s OURS (the diadem, calculated).
-- **When it is paid:** in the holding room, right before the step down into the 4x4, so before the first fight of the ripple. The step
-  waits behind it in the free queue: each ripple starts about 10 s later. The median Runewarden ripple with Homebound held lasted 179 s
-  (31 ripples with a duration), so the cost is about 6% of a ripple's time, and over the 89 ripples about 890 s and 89 green inks.
-- **The return itself:** SAY RIDE HOME has no listed cost, and it needs our balance; FLING HERMIT costs 3.00 s of balance BASE. The ride was seen once
-  (2026-12-21, above), the hermit never; no refusal line of either is known. A return that does nothing costs at most one balance: the panic tumble follows after the
+- **When it is paid:** in the holding room, right before the step down into the 4x4, so before the first fight of the ripple. **Once for each ride, not once a ripple:** the rune
+  stays until a ride uses it. OURS, two records of 2026-12-21: 20 later sketches were refused, "You already have a raido rune in the realms, thus a second would have no
+  magical powers." 7 sketches that finished took 2.3 to 3.1 s. So a ride costs about 3 s and one green ink.
+- **The return itself:** SAY RIDE HOME has no listed cost, and it needs our balance and equilibrium; FLING HERMIT costs 3.00 s of balance BASE. The ride landed
+  6 times of 8 (the end of this page); the hermit was never flung, and its lines are not known. A return that does nothing costs at most one balance: the panic tumble follows after the
   2 s emergency clock (`009`, `S.onVitals`), and the sweep and the player's ESCAPE wait `S.SECLUSION_WAIT` (3 s, one balance).
 
 **Decision (v4.7.696):** both are laid by default, and both returns go at the panic floor by default. The worth (most ripples at that
 floor ended in a death) beats the cost of a command that may do nothing (one balance, once a ripple). `mnem use homebound|seclusion
-off|sketch` turns it down. Live checks 203 (SAY RIDE HOME) and 206 (FLING HERMIT) prove the return in the tower. What would change it:
+off|sketch` turns it down. The ride is proved (above); live check 206 (FLING HERMIT) is open. What would change it:
 a return that the tower refuses, or a sketch that costs more than its balance (an ink stock that runs out).
+
+**The advisor (2026-12-24):** a Runewarden whose ride is on sees Homebound one point under Legacy of the Scrula (`homeboundPick`; it was 44 points lower). Not above it: one wade is
+no proof, and the maintainer placed Scrula. Every other class, `off` and `sketch`: unchanged.
 
 ## Revel in Slaughter: the cure line
 
@@ -349,6 +357,22 @@ The seed gives these effects. These are source texts, not measured refill result
 | Indomitable | Gain 1 constitution; the echo text says 2 | `010_Boon_Seed.lua:191` |
 | Elder Wisdom | Gain 1 intelligence; the echo text says 2 | `010_Boon_Seed.lua:127` |
 | Strength of Lessers | Gain 5 constitution in lesserform, excluding Dragon and Elemental Lord | `010_Boon_Seed.lua:322` |
+| Providence | Strength, dexterity, constitution and intelligence each +4 | `010_Boon_Seed.lua`, "Providence" |
+| Legacy of Estach | "Your maximum health is increased by 20%" (legendary, no echo) | contemplated in our wades of 2026-12-19 to 22 |
+| Health Reserves, Mana Reserves | "Your maximum health is increased by 10%.", "Your maximum mana is increased by 10%." (rare, 10 echoes) | the same |
+
+**What we really got (OURS, the raw records of 2026-12-21 to 23: the jump of maximum health after GO!; a kill in the same window adds 0.6 to 0.7% through the cape):**
+
+| Boon | Maximum health | Claims | Its text says |
+|---|---|---|---|
+| Legacy of Estach | +14.0%, +14.9% | 2 | 20% |
+| Health Reserves | +5.4% | 1 | 10% |
+| Death's Demise (first copy) | +14.1 to +17.9% | 5 | 33% |
+| Indomitable (1 constitution) | +3.0 to +6.1% | 5 | - |
+| Strength of Lessers (5 constitution) | +19.7% | 1 | - |
+
+A boon of maximum health gives half to three quarters of its number. Why is not known (UNVERIFIED: a base without gear, cape and other boons). The advisor counts the measured percent as
+the damage that it takes off (14.5% more health = each blow is 12.7% less of it), and a point of constitution as 20 (`M.BOON_WEIGHTS.constitutionPoint`; 5 until 2026-12-24).
 
 `raw/help/4.20_character-statistics.txt:13-16` relates constitution to maximum health and endurance,
 and intelligence to maximum mana and magical damage. It gives no amount of health per point.
@@ -366,8 +390,9 @@ not exact Thirst downtime: exactly 90% also fails the boon's stated above-90% co
 (`(ECHO) Indomitable`, Runewarden). Death's Demise does change maximum health within 2 s of its claim.
 
 Confirmed claims record maximum health, mana, willpower and endurance before the command, at
-the next vitals after the claim line, and (since v4.7.808) at the first vitals after the next GO!. Analysis
-uses only the last one. It excludes overlapping claims and class changes. It measures every positive-stat
+the next vitals after the claim line, and (since v4.7.808) after the next GO!: at the first vitals until 2026-12-24, 2 s after it since
+then, because the new maximum comes 0.70 to 0.86 s after GO! (OURS, 4 of 4 records of wades 215 and 216). Until then Strength of Lessers read "+0 health". Analysis
+uses only the last one, and leaves out a maximum that did not change. It excludes overlapping claims and class changes. It measures every positive-stat
 boon named in the seed, by class and boon. For boons that change several stats, change per point
 means one point of all those stats together. The cape and other percentage-health boons can still
 change maximum health in that same window. A causal stat-only effect is **UNVERIFIED**.
@@ -487,7 +512,10 @@ gaining the prismatic defence for 5 seconds."
 - 87 barriers in 871 kills, 10% as the boon says, each right after a slain line. CONFIRMED (count).
 - **None lasted its 5 s: 0.00 to 0.46 s, median 0.06.** PLAUSIBLE cause: our own commands. HELP 19.10.3 (the Lasallian lyre, the same barrier): "What you can do while in one is severely limited", and its list of what is
   allowed has no attack, no item and no cure. In 86 of the 87 our `put gold in tophat` was on its way when the barrier went up (in 59 of the 87 our record shows no command sent while it was up). UNVERIFIED: that it stays up when we send nothing.
+- **More records, the same (OURS, 2026-12-24): 154 barriers in 7 records of a Runewarden (110) and a Serpent (44), median 0.063 s, longest 0.46 s.** It was on 4 screens of
+  3 wades in season 3 and taken 3 times, each time as a step toward Mirror Calm.
 - So for us the boon does nothing today. To use it we would have to stand still for 5 s after one kill in ten: no attack, no gold, and probably no cure. Not built.
+- The advisor (014 `LITTLE_USE`, 2026-12-24): as a first or second step toward Mirror Calm it has only the points of that step, and band 0.5. The pick that COMPLETES the combo keeps all.
 - "You may weave another barrier of prismatic light about your person." is the end of the barrier's cooldown, 2.0 to 3.0 s after the loss (87 readings). Trigger `highlighting/085` marks it.
 
 ## Five boons of 2026-12-22: Pure Harmony, Arbiter of Justice, Soulbleed, Font of Creation, Sin Eater
@@ -663,7 +691,23 @@ The line: "<name> blinks his eyes as he forgets what he was doing." It ends with
 - **It holds the next hit back. CONFIRMED (count, OURS, ten raw records of 2026-12-21 to 23):** time to the denizen's next hit on us, 6 s at most: 2.68 s after a proc (29), 1.60 s after a plain attack of ours in the same rooms (662).
   Difference 1.08 s, p 0.001 (permutation). Within 2.2 s it hit us 45% of the time after a proc, 77% after a plain attack.
 - **It is not one hit for each proc:** about 0.6 (INFERRED: 1.08 s of a blow every 1.8 s). An imp guard hit on time, 2.0 s after the line (2026-12-23, 16:20:35).
-- The advisor scores the share of hits that this stops as it scores resistance to all damage (v4.7.838).
+- The advisor scores the share of hits that this stops as it scores resistance to all damage (v4.7.838). Its rarity counts in neither order: until 2026-12-24 the legendary band left
+  the +40 out and kept the -40 (Serpent 4/-35, now 4/5; Runewarden 4/-17, now 4/23).
+
+## Four effects with a number of our own (OURS, 2026-12-24)
+
+- **Flow State and Serpent's Grace ("10% chance to dodge denizen attacks outright"): 7.7%.** 233 of 3,021 attacks in 29 ripples of one Bard wade with Flow State (`tools/wade_stats.py`
+  `dodges`). The base is every hit that landed, a burn tick too, so it is a floor. Serpent's Grace has no count of its own. The report's "dodged 0 of 1213" for it was false: that
+  wade (207) ran on client 4.7.665, and the line is counted since 4.7.730. The advisor: 69 points, only for a class with the defence (Serpent, Bard, Jester).
+- **The Human Spirit ("Critical strikes restore 2% of your health"): it heals 16 to 31% of the damage we take.** Health that really came back, overheal left out, raw records of
+  2026-12-22 and 23: Serpent 16% (41.6 of 266.7 health bars) and 19% while held, Runewarden 23% (30.2 of 130.8) and 31%. No crit, no heal: nothing on a boss without Inevitable End.
+  **No survival gain is seen:** 54 wades held it, with 1.02 times the wade ends that their depth and class expect. So 18 points, and never above a physical resistance. Healing Metabolism
+  (up to 12% by the same count, wade ends 0.98 in 28 wades): no change.
+- **Furious Speed: its 20% resistance holds 60 s of a ripple, and 35 to 38% of our damage comes in them at ripples 1 to 40, 26% at 41 to 50, 12% deeper** (the table of the Soul boons, all types
+  together). The advisor gave it 180 points at each depth; now 67 at ripple 1 and 21 from ripple 51. Wade ends while held: 1.00 of the expected number (22 wades).
+- **Icosse's Favour ("Begin each ripple with 8 reflections"): our first attack ends them all.** Wade 213 (Runewarden), ripples 61 to 76: gone 0.10 to 1.98 s after they came in 16 of
+  16 ripples ("All your reflections wink out of existence!"), and 5 or 6 of 128 took a blow. Offered 126 times, taken 9 times. The advisor: 0 points, band 0.5. INFERRED, not seen:
+  Ashaxei's Mirror ("gain 1 reflections") has the same fault.
 
 ## Shattered Glass: the attacks that its shield wastes (OURS, 2026-12-23)
 
@@ -682,3 +726,18 @@ Season 3 dropped the bleeding from the text.
   1.45 s or more later. In the other 5 a blow came in the same instant, and 2 or 3 denizens of that name stood there.
 - Two other razes are on file, both of firestorm elementals ("exploding your magical shield", "Your shield breaks into shimmering shards"); they are counted too.
 - For a Serpent that is 2.3 attacks a ripple, 4 to 6% of the hits that we take (which ripples are counted moves it). Small sample: each wade adds to it from v4.7.840 on (`Shattered Glass wasted`).
+
+## Homebound: the ride, measured (2026-12-24)
+
+Read in our raw wade records of 2026-12-21 to 23 (OURS, Runewarden).
+
+- 8 rides sent, 6 landed: 2026-12-21 11:54:54; 2026-12-22 09:36:30, 09:59:00, 10:08:35, 16:20:50, 16:34:03. The two that did not: 2026-12-22 10:28:46.480
+  (another entry of our queue had just spent the balance; dead about 1.2 s later) and 16:42:34 (below).
+- **The landing** is one packet: `gmcp.Room.Info` "Wading the Mnemosyne" first, then `Running queued free command: LVMOVE`, the room, "You see a single exit
+  leading down.", the whinny line and the "burden and pain" line, the last ones 4 to 7 ms after the room message.
+- **The holding room is "Wading the Mnemosyne"** and has one number for a whole wade (506 room messages, 4 numbers; no other room had the number in the same
+  wade). In another wade the same number can be a room of the grid (70443), so only the number that this ripple's raido was laid under counts.
+- **It needs balance AND equilibrium, and no stun. The refusal: "You must regain equilibrium first."** (2026-12-22 16:42:35.538, 2 ms after stupidity had spent the
+  equilibrium). The game then HOLDS the words and runs them when the equilibrium is back, also into a stun, where they are lost (INFERRED: the row is cut)
+  (`balance-and-queueing.md`, "Movement is one queue entry"). A refused ride is not spent: INFERRED from the boon's text ("Returning ..."), not tried.
+- A raido lies on after the ripple that it was sketched in: most later sketches of a wade got "You already have a raido rune in the realms".

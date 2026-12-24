@@ -33,7 +33,7 @@ packageName: ''
 --   x        its blow against the usual blow of a denizen (nil for a rough row); n = blows measured; rough = true: the
 --            numbers come from the totals of ripples, part of them can be another denizen's
 --   sure     true when the numbers are scaled to THIS player (below)
--- It sends nothing and decides nothing. The escape rules (009) do not read it yet.
+-- It sends nothing and decides nothing. The escape rules read it: S._roomRound, S._roomDeadly and S._standsIn (mnemosyne/009).
 --
 -- THE ONGOING EFFECTS. The maintainer, 2026-12-15: "You need to also account for the wade ongoing effects because they
 -- denizens may just be afflicting us due to those". Under Meldscorned every denizen gives depression. So `affs` and `types`

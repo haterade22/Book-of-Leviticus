@@ -404,7 +404,7 @@ describe("\"A wall blocks your way.\" on a walk of ours", function()
                     M = ataxia.mnemosyne, me = ataxiaTemp.me, class = ataxiaTemp.class, Char = gmcp.Char,
                     blocked = walkblocked }
     local realSend = send
-    send = function(cmd, echo) sendSeen("sysDataSendRequest", cmd); return realSend(cmd, echo) end
+    send = function(cmd, ...) sendSeen("sysDataSendRequest", cmd); return realSend(cmd, ...) end
     command = "t Kushy"
     mmp = { autowalking = false, speedWalkDir = {} }
     tChaseTimer, dir_left = nil, nil

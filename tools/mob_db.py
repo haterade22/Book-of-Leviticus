@@ -11,7 +11,8 @@ type, its afflictions, its rhythm. It writes, beside the wade database (.wades):
     python -B tools/mob_db.py show "lesser water elemental"
     python -B tools/mob_db.py export            # kb/mechanics/denizen-blows.json and the Lua table of the package, from mobs.db; merged with the
                                                 # committed table, the better measured row of each denizen (--replace: this computer's data alone)
-    python -B tools/mob_db.py --check           # CI: the Lua table is what the JSON gives, its size, no private name
+    python -B tools/mob_db.py --check           # CI: the Lua table is what the JSON gives, its size, no private name; with a mobs.db here also a
+                                                # WARNING (never a failure) when the table is behind it
 
 SOURCES, the best first:
   raw    a raw wade record (tools/wade_raw.py): every line with its time, gmcp afflictions, the ids in the room. The stored ones and the open one.
@@ -116,6 +117,9 @@ EFFECTS = {
     "Rimewrought": (None, COLD), "Torrential": (None, set()),
     "Tundral": (None, COLD),        # no line of it is known, and 483 hits of others under it gave none: kept as "can", so nobody is credited too much
     "Tenderised Flesh": (None, {"tenderskin", "sensitivity"}), "Outcast": (None, {"disloyalty"}), "Apathetic": (None, {"indifference"}),
+    # Volcanic (Season 3, ripple 50+) burns with the line of Blazing (OURS, 2026-12-22, 72 ticks), and `marks` knows one name for a line: no line here, so
+    # a burning in its ripples is "can be its".
+    "Volcanic": (None, {"burning"}),
     "Bravado": (None, {"recklessness"}), "Famine": (None, {"hunger"}), "Haemophiliac": (None, {"haemophilia"}), "Sanctioned Wade": (None, {"weakened"}),
 }
 # Not an affliction: what an effect does to a blow or to us. A hazard has its line in ENV.
@@ -123,7 +127,7 @@ HAZARD_OF = {"burning ground": "Blazing", "lightning of the affix Agoraphobic": 
              "explosion of a corpse": "Last Word", "thorns": "Suffering of Abbadon"}
 # The type of the blow of each of them. `hits` credits a blow to the only denizen in the room also when its line names nobody, so in a ripple with the
 # effect a cell of this type can be the hazard's: "elite mhun keeper: fire, 13 hits, mean 871" was 13 ticks of the inferno. Such a cell is never used.
-HAZARD_TYPE = {"Blazing": "fire", "Agoraphobic": "electricity", "Claustrophobic": "physical blunt", "Last Word": "unblockable", "Suffering of Abbadon": "physical cutting"}
+HAZARD_TYPE = {"Blazing": "fire", "Volcanic": "fire", "Agoraphobic": "electricity", "Claustrophobic": "physical blunt", "Last Word": "unblockable", "Suffering of Abbadon": "physical cutting"}
 AFFIX_ROW = re.compile(r"^([A-Z][A-Za-z' -]+): {2,}\S")
 PERMANENT = re.compile(r"permanent (\w+)")
 IMMUNE = re.compile(r"^Your immunity shields you from (\w+)\.")
@@ -836,9 +840,11 @@ def effects(db, src, fx, factor):
         "select fx, marks, affs from attacks where fx is not null and dmg <> '[]'")]
     loose = [(json.loads(f), json.loads(m), a, why) for f, m, a, why in db.execute("select fx, marks, aff, why from loose where fx is not null")]
     ticks = collections.defaultdict(list)
-    for s, t, kind, amount, typ, maxhp, sk in db.execute("select h.src, h.t, h.kind, h.amount, h.type, h.maxhp, s.kind from hazards h join sources s on s.key = h.src order by h.src, h.t"):
+    for s, t, kind, amount, typ, maxhp, sk, on in db.execute(
+            "select h.src, h.t, h.kind, h.amount, h.type, h.maxhp, s.kind, h.fx from hazards h join sources s on s.key = h.src order by h.src, h.t"):
         if kind in HAZARD_OF:
-            ticks[HAZARD_OF[kind]].append((s, t, amount, typ, maxhp if sk == "raw" else None))
+            owner = "Volcanic" if kind == "burning ground" and "Volcanic" in json.loads(on or "[]") else HAZARD_OF[kind]      # one line, two effects
+            ticks[owner].append((s, t, amount, typ, maxhp if sk == "raw" else None))
     deaths, killers, faced = collections.Counter(), collections.defaultdict(collections.Counter), collections.Counter()
     for wade, ripple, killer in src.execute("select wade, ripple, killer from deaths"):
         for e in fx.get((wade, ripple), ()):
@@ -1336,7 +1342,8 @@ def pages(records, meta, src):
 JSON_FILE = os.path.join(ROOT, "kb", "mechanics", "denizen-blows.json")
 LUA_FILE = os.path.join(ROOT, "src_new", "scripts", "levi_ataxia", "levi", "ataxia", "basher", "020_Denizen_Blows_Data.lua")
 PAGE_FILE = os.path.join(ROOT, "kb", "mechanics", "denizen-blows.md")
-LUA_MAX = 40000             # bytes: the table is read at each start of Mudlet
+LUA_MAX = 48000             # bytes: the table is read at each start of Mudlet (2026-12-24: 43 KB for 309 denizens, 204 of them measured, 1.5 ms; it was 36 KB, 1.2 ms)
+STALE_ROWS, STALE_DAMAGE = 20, 100000      # `--check` warns when more denizens are behind, or when one that dealt us this much has no row
 NOT_PUBLIC = re.compile(r"leviticus|mudlet|profile|\\|[a-z]:/|\d{4}-\d\d-\d\d|@", re.I)
 SHORT = {"physical cutting": "cutting", "physical blunt": "blunt"}
 
@@ -1572,6 +1579,25 @@ def behind(records):
     return len(now), sorted(r["name"] for r in now if have.get(r["name"], {}).get("rough") or 2 * have.get(r["name"], {}).get("n", 0) < r["blows"])
 
 
+def stale(made):
+    """The WARNING of `--check`, or "": the shipped table is far behind the records of this computer (`made`: its mobs.db). Never a failure: CI has no
+    records, and another computer has others. 2026-12-24: 100 of 199 were behind for two days, 17 with no row, and only a line in a report said so."""
+    if not os.path.isfile(made):
+        return ""
+    try:
+        with contextlib.closing(dd.ro(made)) as db:
+            records = {n: json.loads(r) for n, r in db.execute("select name, record from mob")}
+        n, old = behind(records)
+        have = load_json()["denizens"]
+    except (sqlite3.Error, OSError, ValueError, KeyError) as e:
+        return "WARNING: not compared with the records of this computer (%s)" % type(e).__name__
+    none = [x for x in old if x not in have and records[x]["total"] >= STALE_DAMAGE]
+    if len(old) <= STALE_ROWS and not none:
+        return ""
+    return "WARNING: the table is behind this computer's records for %d of %d denizens%s: run python -B tools/mob_db.py export before the release" % (
+        len(old), n, " (no row at all: %s)" % ", ".join(none[:3]) if none else "")
+
+
 def build(db_path, profile, out, now=None):
     """Read what is new, make the numbers, write the pages. Returns (records, meta)."""
     now = now or time.time()
@@ -1620,7 +1646,10 @@ def main(argv=None):
     a = ap.parse_args(argv)
     if a.check:
         bad = check()
-        print("\n".join(bad) if bad else "denizen blows: the Lua table and the page match denizen-blows.json")
+        import wade_db
+        old = stale(os.path.join(a.out or (os.path.dirname(os.path.abspath(a.db)) if a.db else wade_db.OUT), "mobs.db"))
+        # one row: tools/ci_local.py shows the last line of a step that passes
+        print("\n".join(bad) if bad else "; ".join(["denizen blows: the Lua table and the page match denizen-blows.json"] + ([old] if old else [])))
         return 1 if bad else 0
     if a.command == "render":
         render()

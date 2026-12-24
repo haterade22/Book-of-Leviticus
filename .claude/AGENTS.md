@@ -2821,3 +2821,17 @@ the first release that adds the guard also writes under a new name. A scheduled 
 Two fixes of the deadly-room rule passed their tests and were open in the game: the tests wrote `S._fled` and `mnemWalkedOut` themselves, and the panic tumble never sets the first, a walk without Roll Hide
 never the second. The re-check found it by going in through `S.onVitals`. **For a guard that reads a record, let the test make the record the way the game does (the retreat, the landing, the next prompt), and check that every
 path that needs the guard also writes the record.** The same release: **a pause, a shield or a retreat is worth what it stops. Ask what the other side does meanwhile:** a boss alone follows, heals and hits through the shield.
+
+### `send(x, nil)` is an error in Mudlet, and a mock that is kinder than the game hides it (2026-12-24, v4.7.846)
+
+`ataxia_sendTattoo(cmd, echo)` ended with `send(left, echo)`. A caller that gave no `echo` passed a nil that is THERE, and Mudlet refuses it: "bad argument #2 type (showOnScreen as boolean is optional, got nil!)".
+For 73 versions each tattoo that we touched ourselves died there, with the rest of its handler: no tree in a blackout, none against a phial lock, no shield at a Kill Alarm. The tests passed, because our `send` took anything.
+The error stood three times in our own decision logs, and nobody read them for errors.
+
+**The rule:** a wrapper around a Mudlet function hands an optional argument on only when it is there (`if echo == nil then send(x) else send(x, echo) end`, or `...`). The mock refuses what Mudlet refuses (`src_new/tests/mock_mudlet.lua`);
+when the game's client answers with an error, teach the mock that error first. And a review of our logs starts with the rows `# lua error`.
+
+### A new way out must be asked by every door that starts an escape, and each `cq all` can delete it (2026-12-24, v4.7.846)
+
+The ride home was put first in `S.onVitals`. The basher's danger level and the tick reach the tumble by another door (`S.panicFirst`, `S._maybePanic`), so in a probe at 20% health the tumble went and the ride stayed unused; and four
+places that clear the queue could delete a ride that waited in it. **The rule:** for a new escape, list the callers of the old one and every `cq all` that can run while the new one is queued. (`docs/reviews/rca-wade-846-2026-12-24.md`.)

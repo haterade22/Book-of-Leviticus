@@ -305,7 +305,8 @@ the Seclusion fling (it is an escape), the tincture (a heal, no equilibrium), th
 empty, idle room only). Not covered: the PvP keepers and defence keepers outside the basher.
 
 **One owner at the panic.** The danger level asks `S.panicFirst` (001:774) before the disengage and
-the last stand: a ready shed tumbles and the round waits, so no stand starts behind it. When a stand
+the last stand: a ready shed tumbles and the round waits, so no stand starts behind it. The ride home goes
+before the shed (v4.7.846, `S._maybePanic`), and while it is under way `S.panicFirst` answers "the ride home owns the moment". When a stand
 did start, `S._standOwnsMove()` (009:759) refuses the panic and every swarm move until the shield is
 up (each opens with `cq all`). The losing path sends nothing. `S.panicFirst` also refuses a dying-fast shed
 (not the panic floor) in a room with no denizen: "dying fast, but no denizen is here: the rate is from the room

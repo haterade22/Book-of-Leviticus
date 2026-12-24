@@ -61,3 +61,8 @@ if ataxia and ataxia.mnemosyne and ataxia.mnemosyne.map
    and ataxia.mnemosyne.map.onExitsLine then
   ataxia.mnemosyne.map.onExitsLine(line)
 end
+-- A queued entry that went in and out in one tick (mnemosyne/009 S.onEntryExits, v4.7.846).
+do
+  local SW = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.swarm
+  if SW and SW.onEntryExits then pcall(SW.onEntryExits) end
+end

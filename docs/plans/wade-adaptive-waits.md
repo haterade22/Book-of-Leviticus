@@ -67,3 +67,24 @@ Balance and equilibrium up, nothing sent, from GO to the end of each ripple.
 - The explorer's fixed 0.5 s after a look (686 glances) is gone since v4.7.831 (`M._lookHere`): 0.15 s now, the time a denizen list needs.
 - What is left is in few long gaps: 28 of more than 3 s hold 252 of the 632 s. The two longest (86 s) were the recovery that waited for its own DIAGNOSE: fixed in v4.7.844.
 - Read line by line of the rest: two (13 and 11 s, ripples 44 and 34) are the patrol of a swept grid, not a wait of ours; one (10.6 s, ripple 49) is equilibrium that stayed down after a DIAGNOSE of 0.85 s. That is one event: of 5,527 equilibrium costs in all raw records, one other came back more than 1.5 s late. The others are not read yet.
+
+## The review of all wade data (2026-12-24)
+
+The maintainer: "Please review our data and analysis and ensure we have the most up to date and best system we can for wading." Two sweeps read the raw records and the analysis (nine readers,
+each finding read again by a second one). What was built is in `CHANGELOG.md`, v4.7.846, and in `.claude/projects/mnemosyne/07-explorer.md`, "The way out, corrected from one wade".
+
+**Looked at and not built, with the reason (OURS, the Serpent wade of 2026-12-23 unless another is named):**
+
+| Idea | Why not |
+|---|---|
+| End hit and run only when nothing died, not after three cycles | 9 such ends; health fell under 35% once in the 20 s after, 64 to 95% in the other eight |
+| Sip in the hover between 80 and 95% health | two cases in 54 ripples, about 8 s; needs a hold of the landing until the sip is back |
+| The garrote in place of the bite to finish a denizen at 25% health or less | a model only: the garrote's balance is 1.15 s against 2.83 s, about 40 s a wade if it holds. Measure it first |
+| Leave the cloak tattoo off after each tumble | 88 touches, about 25 to 30 s; it waits for live check 248 (does the cloak do anything against denizens) |
+| Leave a room because the GLANCE names a hard room, before we enter | only a shadow row can prove it: the sum over 10 s was over 150% in rooms that we won. No hold |
+| Jump our own icewall when the leap is refused | about 2 s, in four places at once; optional |
+| Put a deadly room off at the door by its sum, not by its count | watch it first |
+| A tactic for Prey on the Weak without a boon that sheds | the data does not carry one; the affix is now recorded reliably |
+| Leave a wade when the explorer is off and health falls | the player walks alone then; the ESCAPE button is the answer |
+
+**The bloodshield** took 247 s of balance in the same wade (291 casts) and was not judged: how much damage its blocks stopped is not measured.

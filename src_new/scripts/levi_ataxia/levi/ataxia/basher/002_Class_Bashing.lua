@@ -6223,15 +6223,48 @@ end
 -- garrote goes in a room whose denizens deal more than ataxiaBasher.biteRate % (10, ASSUMED) of our full health a second by our records (that room: 21%),
 -- as the first swing and as the hit of a pull. The hit of a pull in an easier room stays the bite: 644 damage for each second in there, the garrote 479
 -- (OURS), so the garrote would need about twice the trips. While an escape waits no round goes at all (basher/001 attackRound).
+-- A PULL'S HIT ASKS OUR OWN RECORD OF THE BLOWS TOO (v4.7.846): one round of all of them (S._roomRound) in S.HIT_RUN_ROUND_SEC s. After the first
+-- blow, or for a kind with no record, the rate above is low; the same decision had just priced one round at 9,516 or 10,624 (15 and 17% a second)
+-- and the bite went: 78 to 40%, 66 to 43% and 71 to 50% health behind its 2.8 s (OURS, wade 2026-12-23, 17:11:03, 17:15:28, 17:35:11).
+local function knownRoundPct()
+   local S = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.swarm
+   local max = tonumber(ataxia and ataxia.vitals and ataxia.vitals.maxhp) or 0
+   if max <= 0 or not (S and S._roomRound) then return 0 end
+   local ok, round = pcall(S._roomRound)
+   round = ok and tonumber(round) or 0
+   return round / (tonumber(S.HIT_RUN_ROUND_SEC) or 2) * 100 / max, round
+end
+
+-- THE FIRST SWING IS THE FIRST ONE THAT WENT, not a swing of the first 1.5 s (v4.7.846). OURS, 2026-12-23 16:35:44: the bloodshield went first,
+-- the bite was picked 1.67 s after we came in, and the tumble waited behind it from 57 to 31%. The room's own stamp (S.onRoomInfo), so a way back
+-- in counts as well; under dementia each look gives a new room number, so there only the sweep's own step counts. The swing's line is trigger
+-- serpent/026: a round that is only queued can still be replaced.
+function ataxiaBasher_serpentSwung()
+   ataxiaTemp = ataxiaTemp or {}
+   ataxiaTemp.serpentSwungAt = getEpoch()
+end
+local function firstSwingHere()
+   local T = ataxiaTemp or {}
+   local map = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.map
+   local demented = map and map.drActive and map.drActive()
+   local at = (not demented and tonumber(T.mnemRoomEnteredAt)) or (type(T.mnemArrival) == "table" and tonumber(T.mnemArrival.at)) or nil
+   return at ~= nil and (tonumber(T.serpentSwungAt) or -math.huge) < at
+end
+
 -- True and the reason, or false.
 function ataxiaBasher_serpentShortSwing()
    local ok, owns, _, kind = pcall(ataxia_escapeOwnsEq or function() end, true)
    local pull = ok and owns and kind == "pull"
-   local at = ataxiaTemp and ataxiaTemp.mnemArrival and tonumber(ataxiaTemp.mnemArrival.at)
-   if not pull and (not at or getEpoch() - at > 1.5) then return false end
+   if not pull and not firstSwingHere() then return false end
    local pct, line = ataxiaBasher_roomRatePct(1), tonumber(ataxiaBasher.biteRate) or 10
+   local by = ""
+   if pull then
+      local known, round = knownRoundPct()
+      if known > pct then pct, by = known, string.format(" by the blows we know of them (one round ~%d)", round) end
+   end
    if pct <= line then return false end
-   return true, string.format((pull and "a pull's hit" or "the first swing") .. " where we take about %.0f%% of our health a second (line %.0f%%): the garrote is 1.1 s shorter than the bite", pct, line)
+   return true, string.format("%s where we take about %.0f%% of our health a second%s (line %.0f%%): the garrote is 1.1 s shorter than the bite",
+      pull and "a pull's hit" or "the first swing", pct, by, line)
 end
 
 -- The Serpent round's rungs in order (the lightwall and battlerage ride beside whichever is picked).

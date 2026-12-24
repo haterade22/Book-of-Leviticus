@@ -287,8 +287,7 @@ describe("swarm funnel phase", function()
     pullAndArrive()
     expect(S.state).toBe("funnel")
     expect(ataxiaTemp.swarmHold).toBe(nil)
-    expect(sent[#sent - 1]).toBe("ql")
-    expect(sent[#sent]).toBe("diagnose") -- v4.7.390: we just left a swarm
+    expect(sent[#sent]).toBe("ql") -- v4.7.846: no DIAGNOSE with nothing tracked
   end)
   it("holds navigation while followers are being fought", function()
     pullAndArrive()
@@ -5690,7 +5689,7 @@ describe("Seclusion -- the hermit fling at the panic floor", function()
     if realSwitch == nil then realSwitch = { v = ataxia.settings.seclusionReturn } end
     ataxia.settings.seclusionReturn = nil -- the default: on (the maintainer, 2026-12-15)
     mnemSeclusion, mnemRollHide = true, false
-    M._hermitRipple = true
+    ataxiaTemp.hermitRipple = true
     ataxiaTemp.seclusionRoom = 1
     gmcp.Char = { Vitals = { hp = tostring(hp or 3000), maxhp = "10000" } }
   end
@@ -5701,7 +5700,7 @@ describe("Seclusion -- the hermit fling at the panic floor", function()
   local function teardown()
     send, M._exploreMove = realSend, realMove
     if realSwitch then ataxia.settings.seclusionReturn = realSwitch.v; realSwitch = nil end
-    mnemSeclusion, mnemRollHide, M._hermitRipple = false, false, nil
+    mnemSeclusion, mnemRollHide, ataxiaTemp.hermitRipple = false, false, nil
     if S._seclusionT then pcall(killTimer, S._seclusionT); S._seclusionT = nil end
   end
   local function run(fn) local ok, err = pcall(fn); teardown(); if not ok then error(err, 0) end end
@@ -5721,7 +5720,7 @@ describe("Seclusion -- the hermit fling at the panic floor", function()
   end) end)
 
   it("needs the hermit activated this ripple", function() run(function()
-    setup(3000); M._hermitRipple = nil
+    setup(3000); ataxiaTemp.hermitRipple = nil
     expect(S._maybeSeclusion(30)).toBeFalse()
   end) end)
 
@@ -6012,10 +6011,16 @@ describe("v4.7.390 -- diagnose whenever we leave", function()
     end
   end
 
-  it("diagnoses on entering the funnel room", function()
+  it("diagnoses on entering the funnel room when an affliction is tracked, and only then (v4.7.846)", function()
     fixture(3)
     capture(function() S._enterFunnel() end)
+    expect(count("diagnose")).toBe(0)
+    S.reset("test")
+    fixture(3)
+    ataxia.afflictions = { asthma = true }
+    capture(function() S._enterFunnel() end)
     expect(count("diagnose")).toBe(1)
+    ataxia.afflictions = {}
     S.reset("test")
   end)
 

@@ -61,6 +61,8 @@ M.AFFIX_BRIEF = {
   ["Bravado"] = { "reckless, shields are useless", "hit and run from 2 denizens" },     -- ripples 65+ (Season 3)
   ["Claustrophobic"] = { "hits can give a concussion" },
   ["Crushing"] = { "hits cause fractures, 4 s apart" },     -- an internal cooldown of 4 s (Season 3, classleads 179 #23, BASE)
+  ["Deathbound"] = { "a kill can call assassins", "we kill them first" },
+  ["Deathmarked"] = { "a kill can call an assassin", "we kill it first" },
   ["Deluge"] = { "underwater, no flying", "we escape on foot" },
   ["Dreambound"] = { "a kill can call a nightmare", "we kill it first" },
   ["Dreamcursed"] = { "a kill can call a nightmare", "we kill it first" },
@@ -68,6 +70,7 @@ M.AFFIX_BRIEF = {
   ["Famine"] = { "healing -20%, hunger", "we eat on kills" },
   ["Feeble Spirit"] = { "diminished, physical damage +40%" },     -- the game's sentence (OURS, 2026-12-21, ripple 51)
   ["Haemophiliac"] = { "each kill makes you bleed", "we clot, go on at 90% health" },
+  ["Heretical"] = { "a kill can call a priest", "we kill it first" },
   ["Iceblood"] = { "hits freeze you" },
   ["Impasse"] = { "denizens block the exits" },
   ["Khentimen's Enmity"] = { "hits add plagues" },
@@ -86,10 +89,12 @@ M.AFFIX_BRIEF = {
   ["Suffering of Abbadon"] = { "a kill can wall or grab you", "we go on at 90% health" },
   ["Tenderised Flesh"] = { "every salve costs 5.6% health", "burning is left on (a 10 s tick)" },
   ["Terraforming"] = { "random environments" },
+  ["Thunderous"] = { "a kill can call a Stormshaper", "we kill it first" },
   ["Torrential"] = { "underwater, hits stop breathing" },
   ["Tundral"] = { "ice: walking can slip", "we tumble, no icewalls" },
   -- Season 3 (classleads 179 #20, BASE): no longer lowers poison resistance; it widens the pool of afflictions that loki procs give.
   ["Venomous"] = { "hits add more kinds of venom" },
+  ["Volcanic"] = { "fire burns every 5 s, falls hurt" },     -- Season 3, ripples 50+ (OURS, 2026-12-22)
   -- Season 3 (classleads 179 #25-26, BASE): ripples 80+; mobs crit for at most double damage and our resistance to damage is -25%
   -- (it was a permanent sensitivity). The name is NOT "Prey" (trackers, `M.AFFIX_REGISTRY.Prey`).
   ["Prey on the Weak"] = { "crits up to 2x, our resist -25%" },
@@ -145,9 +150,11 @@ M.AFFIX_REGISTRY = {
   -- Season 3 (classleads 179 #24, BASE): one limb a proc, not two. Successive procs can still leave both arms broken, so the handler stays.
   ["Ricketts"] = { does = "SSC mends the breaks; a refused swing with both arms broken is handled (trigger 344)" },
   -- Season 3 (classleads 179 #14-16, #25-26, 2026-12-19, BASE): the post names these and the ripple they start at, nothing else about the
-  -- effect, and no game line of them is captured. `since` is the ripple floor; `effect` is not a response of ours (it is not `does`). Capture the
-  -- WADE STATUS sentence and its proc lines (docs/live-checks.md), then write the row.
-  ["Volcanic"] = { since = 50, effect = "unknown (classleads 179; capture the game's line)" },
+  -- effect. `since` is the ripple floor; `effect` is not a response of ours (it is not `does`). Where it says so, no game line is captured: capture
+  -- the WADE STATUS sentence and its proc lines (docs/live-checks.md), then write the row.
+  -- Volcanic: "All rooms are on fire and falling prone will deal damage to you." (OURS, 2026-12-22, ripples 54 and 63): the line and the 5 s of Blazing,
+  -- about 6% of our live maximum health a tick (72 ticks). What a fall costs is not measured, so nothing here acts on it.
+  ["Volcanic"] = { since = 50, does = "its fire tick counts when we judge the way back into a room we fled, and a tumble that we take back (009 S._infernoTick); a fall is not priced" },
   ["Feeble Spirit"] = { since = 50, wholeRipple = { aff = "diminished", says = "permanently diminished" },
     does = "diminished stays all ripple, so it is not counted for cures and no recovery waits for it (017 wholeRipple)" },
   ["Suppression"] = { since = 80, effect = "unknown (classleads 179; capture the game's line)" },
@@ -160,20 +167,27 @@ M.AFFIX_REGISTRY = {
   ["Outcast"] = { does = "permanent disloyalty not counted for cures (004 runPermanentAffs)" },
   -- A kill can bring a new enemy. The explorer waits for 90% HP after a room (M._spawnHold), so
   -- the spawn, or the next room, does not meet a half-spent health pool.
-  ["Deathmarked"] = { spawnsOnKill = true, does = "explorer waits for 90% HP after a room (017 M._spawnHold)" },
-  ["Deathbound"] = { spawnsOnKill = true, does = "explorer waits for 90% HP after a room (017 M._spawnHold)" },
   -- `spawnName` (2026-12-11): the spawn's room name, part of the lower-case name. While one is in the room the
   -- basher attacks it before any normal denizen (M.spawnHere, genrunning/002 search_targets), explorer on or off:
   -- each normal kill can make another. Dreambound's spawn is "a manifested nightmare" (OURS, CONFIRMED: "A twisted
   -- nightmare forms in the wake of fresh death" after 6 of 6 normal kills and 0 of 8 nightmare kills, death record
   -- 2026-12-11_144044). Dreamcursed's "nightmarish spirits" are taken to be the same denizen (INFERRED: the same
-  -- words as Dreambound's sentence, kb/raw/live/2026-11-23_mnemosyne-affix-library.txt:16-17). The spawns of
-  -- Deathmarked, Deathbound and Heretical have no captured room name, so they have no `spawnName`.
+  -- words as Dreambound's sentence, kb/raw/live/2026-11-23_mnemosyne-affix-library.txt:16-17).
+  -- The three others (v4.7.846): each of their 66 spawns came within 4 s of a normal kill, none after a spawn's (OURS, raw records of 2026-12-21
+  -- to -23: 35 assassins, 26 priests, 5 Stormshapers in 152 normal kills). Deathbound: INFERRED, its sentence names the assassins of Deathmarked
+  -- (the same file, :13-14). "elite" keeps a normal Quisalis assassin out. Thunderous starts at ripple 70 (old_classleads_2026.txt:243).
   ["Dreambound"] = { spawnsOnKill = true, spawnName = "manifested nightmare",
     does = "a manifested nightmare is attacked before normal denizens (017 M.spawnHere); explorer waits for 90% HP after a room (017 M._spawnHold)" },
   ["Dreamcursed"] = { spawnsOnKill = true, spawnName = "manifested nightmare",
     does = "a manifested nightmare is attacked before normal denizens (017 M.spawnHere); explorer waits for 90% HP after a room (017 M._spawnHold)" },
-  ["Heretical"] = { spawnsOnKill = true, does = "explorer waits for 90% HP after a room (017 M._spawnHold)" },
+  ["Deathmarked"] = { spawnsOnKill = true, spawnName = "elite quisalis assassin",
+    does = "an elite Quisalis assassin is attacked before normal denizens (017 M.spawnHere); explorer waits for 90% HP after a room (017 M._spawnHold)" },
+  ["Deathbound"] = { spawnsOnKill = true, spawnName = "elite quisalis assassin",
+    does = "an elite Quisalis assassin is attacked before normal denizens (017 M.spawnHere); explorer waits for 90% HP after a room (017 M._spawnHold)" },
+  ["Heretical"] = { spawnsOnKill = true, spawnName = "corrupted priest",
+    does = "a corrupted priest is attacked before normal denizens (017 M.spawnHere); explorer waits for 90% HP after a room (017 M._spawnHold)" },
+  ["Thunderous"] = { since = 70, spawnsOnKill = true, spawnName = "armoured stormshaper",
+    does = "an armoured Stormshaper is attacked before normal denizens (017 M.spawnHere); explorer waits for 90% HP after a room (017 M._spawnHold)" },
   -- A thornwall stops no move and cuts for about 5% of our health; gravehands stop a move at about 4 of 10
   -- tries and take 1.0s of balance, and the same step goes out again (trigger 125, 008 M.onGraveGrab,
   -- v4.7.593; kb/mechanics/mnemosyne-affixes.md).
@@ -264,21 +278,22 @@ function M.spawnAffixOf(name)
 end
 
 -- The spawn in this room that the basher attacks before a normal denizen: id, name, affix; or nil. The lowest id
--- when there are two (pairs() has no order; the older spawn). Our own denizens never count.
+-- when there are two (pairs() has no order; the older spawn). Our own denizens never count. Fourth: all of them by id, as
+-- candidates for basher/023 ({ id, name, affix, rank }), which takes the most wounded one (genrunning/002 spawnFirst).
 function M.spawnHere()
   if not inTower() then return nil end
   local dz = ataxia and ataxia.denizensHere
   if type(dz) ~= "table" then return nil end
-  local best, bestName, bestAffix
+  local all = {}
   for id, name in pairs(dz) do
-    local affix = M.spawnAffixOf(name)
-    if affix and not (ataxiaBasher_isOwnDenizen and ataxiaBasher_isOwnDenizen(name)) then
-      local n = tonumber(id)
-      if n and (best == nil or n < best) then best, bestName, bestAffix = n, name, affix end
+    local affix, n = M.spawnAffixOf(name), tonumber(id)
+    if affix and n and not (ataxiaBasher_isOwnDenizen and ataxiaBasher_isOwnDenizen(name)) then
+      all[#all + 1] = { id = n, name = name, affix = affix, rank = affix .. "'s spawn" }
     end
   end
-  if not best then return nil end
-  return best, bestName, bestAffix
+  if not all[1] then return nil end
+  table.sort(all, function(a, b) return a.id < b.id end)
+  return all[1].id, all[1].name, all[1].affix, all
 end
 
 -- TRUE while the explorer should wait after a cleared room: a spawn-on-kill affix is up and HP

@@ -35,7 +35,12 @@ end
 -- replaces `send` with its own does not get it.
 
 -- Core send functions
-function send(cmd, echo)
+-- And as Mudlet does, it refuses a second argument that is there and no boolean, also a nil that a variable carries (v4.7.846:
+-- `send(left, echo)` with no echo killed every tattoo touch for 73 versions, and no test saw it).
+function send(cmd, ...)
+  if select("#", ...) > 0 and type((...)) ~= "boolean" then
+    error("send: bad argument #2 type (showOnScreen as boolean is optional, got " .. type((...)) .. "!)", 2)
+  end
   if type(cmd) ~= "string" then
     table.insert(M.sent_commands, cmd)
     return
