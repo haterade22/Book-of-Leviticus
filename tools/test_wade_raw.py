@@ -13,10 +13,15 @@ import sys
 import tempfile
 import time
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fightlog_import
 import live_proof
+import minmax_db
+import mob_db
+import supply_use
+import wade_db
 import wade_raw as wr
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -41,6 +46,18 @@ class Folder(unittest.TestCase):
         else:
             os.environ["LEVI_WADE_RAW"] = self.env
         shutil.rmtree(self.dir, ignore_errors=True)
+
+    def shared(self, computer, name, text=HEAD + BODY + STOP):
+        """A record as `shared_store.py get wades` writes it."""
+        path = os.path.join(self.dir, "shared", computer, "Some Profile", name)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+        return path
+
+    def every(self, **kw):
+        with mock.patch.dict(os.environ, {"LEVI_WADE_SHARED": os.path.join(self.dir, "shared")}):
+            return wr.every_record(self.profile, [self.out], **kw)
 
     def write(self, name="2026-12-14_235958_Serpent.log", text=HEAD + BODY + STOP):
         path = os.path.join(self.client, name)
@@ -248,6 +265,51 @@ class Store(Folder):
         finally:
             sys.argv = argv
         self.assertIn("never goes into kb/raw", str(stop.exception))
+
+
+class Every(Folder):
+    """One list of the records for every reader (2026-12-24: three of four never read the other computer's, and supply_use.py said "no raw wade
+    records" on a computer whose client folder held eleven)."""
+    OWN, STORED, OTHER = "2026-12-16_100000_Magi.log", "2026-12-15_100000_Serpent.log", "2026-12-14_100000_Runewarden.log"
+
+    def three(self):
+        self.write(self.STORED)
+        wr.store(self.profile, self.out, time.time())
+        self.write(self.OWN)
+        for name in (self.OWN, self.STORED, self.OTHER):
+            self.shared("DESKTOP", name)
+
+    def test_the_client_the_store_and_the_other_computer_one_entry_a_name(self):
+        self.three()
+        got = self.every()
+        self.assertEqual(list(got), [self.OTHER, self.STORED, self.OWN], "in the order of time")
+        self.assertEqual(got[self.OWN], os.path.join(self.client, self.OWN), "our own file first")
+        self.assertEqual(got[self.STORED], os.path.join(wr.folder(self.out), self.STORED + ".gz"), "then the store")
+        self.assertIn("DESKTOP", got[self.OTHER])
+        self.assertEqual(list(self.every(shared=False)), [self.STORED, self.OWN])
+
+    def test_a_file_that_the_client_still_writes_is_not_closed(self):
+        self.write(self.OWN, HEAD + BODY)
+        self.assertEqual(list(self.every()), [self.OWN])
+        self.assertEqual(list(self.every(closed_only=True)), [])
+        self.assertEqual(list(self.every(closed_only=True, now=time.time() + wr.ABANDONED + 60)), [self.OWN])
+
+    def test_each_reader_sees_all_three(self):
+        self.three()
+        names = [self.OTHER, self.STORED, self.OWN]
+        plain = lambda paths: [os.path.basename(p).replace(".gz", "") for p in paths]
+        env = {"LEVI_WADE_SHARED": os.path.join(self.dir, "shared")}
+        with mock.patch.dict(os.environ, env), mock.patch.object(wade_db, "OUT", self.out), mock.patch.object(wade_db, "find_profile", return_value=self.profile):
+            self.assertEqual(plain(p for p, k in live_proof.records(self.profile, self.out)), names)
+            self.assertEqual(sorted(mob_db.raw_files(self.profile, [self.out])), names)
+            self.assertEqual(plain(minmax_db.raw_files(self.profile)), names)
+            self.assertEqual([n + ".log" for n, _ in supply_use.records(self.out)], names)
+            said = io.StringIO()
+            with contextlib.redirect_stdout(said):
+                self.assertEqual(supply_use.main(["--out", self.out]), 0)
+            self.assertIn("2026-12-14_100000_Runewarden 0.00 h", said.getvalue())
+        with mock.patch.dict(os.environ, env), mock.patch.object(wade_db, "find_profile", side_effect=AssertionError("a trial folder reads no profile")):
+            self.assertEqual([n + ".log" for n, _ in supply_use.records(self.out)], [self.STORED], "another --out: only the records in it")
 
 
 class Read(Folder):

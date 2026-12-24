@@ -436,7 +436,8 @@ def killers(data):
         for d in ds:
             for h in json.loads(d["detail"]).get("hits") or []:
                 kinds[h[2]] += h[1]
-        out.append({"killer": k, "n": len(ds), "ripples": sorted(d["ripple"] or 0 for d in ds),
+        out.append({"killer": k, "n": len(ds), "ripples": sorted(d["ripple"] or 0 for d in ds), "last": max(d["t"] or 0 for d in ds),
+                    "wades": sorted({d["wade"] for d in ds}),
                     "kinds": [x for x, _ in kinds.most_common(3)]})
     out.sort(key=lambda r: (-r["n"], r["killer"]))
     return out

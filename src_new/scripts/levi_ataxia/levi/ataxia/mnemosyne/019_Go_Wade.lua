@@ -253,9 +253,52 @@ local function gallopBack(r)
   if mmp and mmp.settings and mmp.settings.setOption then mmp.settings:setOption("gallop", true) end
 end
 
+-- THE GAME'S WORDS AT THE WADE (v4.7.847). gowade stopped at the statue on 2026-12-23 14:20:00 after three tries, and no record of ours held what the
+-- game had answered: the wade record begins with the wade. So from the first wade command until the wade begins or the run ends, the game's lines and
+-- our wade commands are kept, at most REC_ROWS in one run, and go into the decision log as `# gowade` rows. No talk: the fight log's own test
+-- (misc_scripts/026 F.talkReader), and the write waits REC_LATE s for a gmcp message that comes after its line.
+local REC_ROWS, REC_LATE = 40, 1
+local function wadeRec(r, cmd)
+  local c = r.rec
+  if not c then
+    local reader = ataxiaFight and ataxiaFight.talkReader and ataxiaFight.talkReader()
+    if not (reader and ataxiaWhy and ataxiaWhy.note) then return end
+    c = { rows = {}, over = 0 }
+    c.add = function(text)
+      if (r.recRows or 0) >= REC_ROWS then c.over = c.over + 1 return end
+      r.recRows = (r.recRows or 0) + 1
+      c.rows[#c.rows + 1] = { at = getEpoch(), text = text }
+    end
+    c.trig = tempRegexTrigger("^(.*)$", function()
+      if isPrompt and isPrompt() then return end
+      local text = line or ""
+      if not text:find("%S") then return end
+      local talk, clean = reader.talk(text)
+      if not talk then c.add(clean) end
+    end)
+    c.chat = registerAnonymousEventHandler("gmcp.Comm.Channel.Text", function() reader.heard(c.rows) end)
+    r.rec = c
+  end
+  c.add("> " .. cmd)
+end
+local function wadeRecEnd(r, how)
+  local c = r.rec
+  if not c then return end
+  r.rec = nil
+  killTrigger(c.trig)
+  tempTimer(REC_LATE, function()
+    killAnonymousEventHandler(c.chat)
+    for _, row in ipairs(c.rows) do
+      ataxiaWhy.note("gowade " .. os.date("%H:%M:%S", math.floor(row.at)) .. string.format(".%03d", math.floor(row.at % 1 * 1000)) .. " " .. row.text)
+    end
+    ataxiaWhy.note("gowade: " .. how .. (c.over > 0 and ("; " .. c.over .. " more lines not kept") or ""))
+  end)
+end
+
 local function cleanup()
   local r = run()
   if not r then return end
+  wadeRecEnd(r, "the run ended at '" .. tostring(r.stage) .. "'")
   gallopBack(r)
   dropCollector(r)
   if r.tick then killTimer(r.tick) end
@@ -1199,8 +1242,9 @@ end
 -- wade
 ---------------------------------------------------------------------------
 -- WADE MNEMOSYNE <mode> NEEDS CONFIRM (Changes 469, 2026-12-23: "you will now be prompted what modes you are about to wade in and will need
--- to append CONFIRM to the command to begin your wade"). The prompt's text is not captured, and whether a wade without a mode asks too is
--- not known: so with a mode `confirm` goes at once, without one it does not, and an answer (or no start line in 5 s) turns it round.
+-- to append CONFIRM to the command to begin your wade"). The prompt: trigger mnemosyne/169. Whether a wade without a mode asks too is not
+-- known: so with a mode `confirm` goes at once, without one it does not, and an answer (or no start line in 5 s) turns it round. Once the game
+-- ASKED, the word stays (v4.7.847): on 2026-12-23 14:19:55 the third try dropped it again, 5 s after the game had asked for it.
 local function wadeConfirm(r)
   if r.confirm ~= nil then return r.confirm end
   return G.data.mode ~= nil
@@ -1216,7 +1260,7 @@ function S.wade(r)
   if r.sentAt then
     if now - r.sentAt < 5 then return end
     r.sentAt = nil                                      -- no start line: one try is used
-    r.confirm = not wadeConfirm(r)                      -- the other form next: which one the game wants here we may have wrong
+    if not r.asked then r.confirm = not wadeConfirm(r) end -- the other form next: which one the game wants here we may have wrong
   end
   if r.tries >= G.WADE_TRIES then return ataxiaGoWade_stop("the wade did not start or did not last, " .. r.tries .. " tries") end
 
@@ -1238,6 +1282,7 @@ function S.wade(r)
   r.tries, r.sentAt = r.tries + 1, now
   local cmd = ataxiaGoWade_wadeCommand(wadeConfirm(r))
   if G.data.mode then say("mode " .. G.data.mode:upper() .. ": sending " .. cmd .. ".") end
+  wadeRec(r, cmd)
   send(cmd)
 end
 
@@ -1251,10 +1296,12 @@ end
 function ataxiaGoWade_onConfirmAsked()
   local r = run()
   if not r or r.stage ~= "wade" or not r.sentAt or r.wadeAt or getEpoch() - r.sentAt > 5 then return end
-  if wadeConfirm(r) then return end                     -- it had one: the next try goes without
+  r.asked = true                                        -- the form is known now: S.wade keeps it for the later tries
+  if wadeConfirm(r) then return end                     -- it had one: the next try goes when this one is over
   r.confirm, r.sentAt = true, getEpoch()
   local cmd = ataxiaGoWade_wadeCommand(true)
   say("the game asks for CONFIRM: sending " .. cmd .. ".")
+  wadeRec(r, cmd)
   send(cmd)
 end
 
@@ -1269,6 +1316,7 @@ function ataxiaGoWade_onGrace()
   r.graceAt, r.pausedAt = getEpoch(), getEpoch()
   r.sentAt, r.quietAt, r.tries = nil, nil, math.max(0, r.tries - 1)
   say("Divine Grace refuses the wade: sending renounce grace, then the wade again.")
+  wadeRec(r, "renounce grace")
   send("renounce grace")
 end
 
@@ -1292,7 +1340,7 @@ end
 -- Trigger mnemosyne/001, the start line. A wade by hand has no run and changes nothing.
 function ataxiaGoWade_onWadeStart()
   local r = run()
-  if r and r.stage == "wade" then r.wadeAt = getEpoch() end
+  if r and r.stage == "wade" then r.wadeAt = getEpoch(); wadeRecEnd(r, "the wade began") end
 end
 
 -- Trigger mnemosyne/118: "You cease wading into the depths of the Mnemosyne."

@@ -6377,6 +6377,23 @@ describe("wade entry: fury", function()
     expect(paired).toBe(2)
   end)
 
+  -- 2026-12-22: 11 refusals in 8 minutes, some of them from the descents (v4.7.847).
+  it("does not ask while the game's refusal holds, and asks again after it", function()
+    setup("Runewarden", true)
+    ataxiaTemp = ataxiaTemp or {}
+    local keep = ataxiaBasher_furyHeld
+    ataxiaBasher_furyHeld = function() return 200 end
+    M._furyCheck()
+    local held = sentFury()
+    ataxiaBasher_furyHeld = function() return nil end
+    M._furyCheck()
+    local after = sentFury()
+    ataxiaBasher_furyHeld = keep
+    restore()
+    expect(held).toBeFalse()
+    expect(after).toBeTrue()
+  end)
+
   it("still asks when we already believe fury is up", function()
     setup("Runewarden", true)
     ataxiaTemp = ataxiaTemp or {}
@@ -13191,7 +13208,7 @@ describe("boon advisor resource and stat measurements", function()
 
   it("shows pool placeholders only for pool stats in every stat boon in the seed", function()
     local wanted = {}
-    for _, name in ipairs({ "Earthen Weights", "Elder Wisdom", "Fury of Ages", "Good Jera", "Heroic Strength", "Indomitable",
+    for _, name in ipairs({ "Elder Wisdom", "Fury of Ages", "Good Jera", "Heroic Strength", "Indomitable",
       "Meathead", "Offspring's Error", "Poindexter", "Providence", "Rose of Pain", "Serpentine", "Snowflake",
       "Strength of Lessers", "Sprightly", "Elusive Foolery", "Wisdom of Aeloratha" }) do wanted[name] = true end
     local f = assert(io.open("src_new/scripts/levi_ataxia/levi/ataxia/mnemosyne/010_Boon_Seed.lua", "r"))

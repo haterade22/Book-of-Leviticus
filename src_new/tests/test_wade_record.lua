@@ -560,6 +560,22 @@ describe("wade record: no word that anybody says", function()
     expect(done():lower():find("quokka", 1, true)).toBe(nil)
   end)
 
+  -- OURS, 2026-12-24: only `;` and `/` were known as marks between commands, so the words behind a `|` stayed.
+  it("talk behind a `|`, or behind the separator that the player set, is talk too", function()
+    for _, c in ipairs({ { "g body|pt quokka" }, { "g body|stand|tell zorvek quokka" }, { "g body##pt quokka", "##" }, { "g body%pt quokka", "%" },
+      { "g body;;pt quokka", ";;" }, { "stand|pt quokka", "##" }, { "tell zorvek quokka waits", " " }, { "tell zorvek quokka", "" } }) do
+      enter()
+      ataxia.settings.separator = c[2]                          -- enter() makes a new `ataxia` each time
+      fire("sysDataSendRequest", "queue add freestand " .. c[1])
+      feed("[System]: Added " .. c[1]:upper() .. " to your freestand queue.")
+      feed("[System]: Running queued freestand command: " .. c[1]:upper())
+      feed("[System]: Inserted " .. c[1]:upper() .. " at position 1 of your freestand queue.")
+      local text = done()
+      if text:lower():find("quokka", 1, true) then error(c[1] .. "\n" .. text, 0) end
+      if c[1]:find("g body", 1, true) then expect(text:find("g body", 1, true) ~= nil).toBeTrue() end   -- what is no talk stays
+    end
+  end)
+
   it("the lag rows repeat our command: cut too", function()
     enter()
     fire("sysDataSendRequest", "queue add free tell zorvek quokka")

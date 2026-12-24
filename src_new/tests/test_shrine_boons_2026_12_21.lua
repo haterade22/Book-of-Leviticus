@@ -425,17 +425,18 @@ describe("The boons of a shrine", function()
     M.run.ripple = o.old or o.ripple or 26
     M.scoreBoon = o.score or function() return o.danger and { blocked = "no more walking", noMove = true } or {} end
     M._heldRunOn = function() return true end
-    game(LUPUS[1]); game(OPTIONS)
+    local block = o.block or LUPUS_PREVIEW
+    game(o.arrive or LUPUS[1]); game(OPTIONS)
     runTimer(1)
     if o.unread then runTimer(8); runTimer(2); runTimer(8)
     elseif o.cut then
       for _ = 1, o.cut do -- each look: the first boon, then another capture takes the slot
         local closed = 0
-        for _, l in ipairs(LUPUS_PREVIEW) do game(l); if l:find("^%-%-%-") then closed = closed + 1 end; if closed == 2 then break end end
+        for _, l in ipairs(block) do game(l); if l:find("^%-%-%-") then closed = closed + 1 end; if closed == 2 then break end end
         M._captureForceFinish(); runTimer(2)
       end
-      if o.cut == 1 then game(LUPUS_PREVIEW); quiet() end
-    else game(LUPUS_PREVIEW); quiet() end
+      if o.cut == 1 then game(block); quiet() end
+    else game(block); quiet() end
     while runTimer(0) do end
   end
   local function said(w) for _, e in ipairs(echoes) do if e:find(w, 1, true) then return true end end return false end
@@ -530,6 +531,50 @@ describe("The boons of a shrine", function()
     expect(saves).toBe(1)
     runTimer(ataxiaAutoPick.REROLL_WAIT); expect(said("did not answer SHRINE SANCTIFY")).toBeFalse()
     ataxiaAutoPick, bashStats, M.scoreBoon, M._heldRunOn, getEpoch, M.history.run, M.history.avatar, M.harmOf, matches, M._historySave, M.history.claims, M._historySaveSoon = unpack(keep, 1, 12)
+  end)
+
+  -- v4.7.847. Ultimate Wounding turns every hit into a wound: our health then shows no danger, and nothing of ours counts the wounds. It is not
+  -- proved bad (no red line), but no automatic choice may take it. The real advisor (014) judges, and the real autopick (027) decides.
+  -- The paste says "reduced by 5" and "legendary"; our wade record of 2026-12-23 17:06:01 says 7 and divine: this is that text.
+  it("Ultimate Wounding: autopick leaves the shrine to the player with a plain line, not the red one; a danger beside it comes first", function()
+    local keep = {}
+    for k, v in pairs(M) do keep[k] = v end
+    local g = { ataxiaAutoPick, bashStats, getEpoch }
+    getEpoch = nil
+    for _, f in ipairs({ "010_Boon_Seed", "011_Bonuses", "014_Boon_Advisor" }) do dofile(DIR .. f .. ".lua") end
+    dofile(DIR .. "027_Auto_Pick.lua")
+    M._offerAdvice, M._historySave, M._historySaveSoon = keep._offerAdvice, function() end, function() end
+    local real = M.scoreBoon
+    local now = {}
+    for i, l in ipairs(WOUNDING) do now[i] = l:gsub("reduced by 5", "reduced by 7"):gsub("legendary", "divine") end
+    expect(table.concat(now, " "):find("reduced by 7", 1, true) ~= nil).toBeTrue()
+    expect(M.BOON_SEED["Ultimate Wounding"].rarity).toBe("divine")
+    expect(M.BOON_SEED["Ultimate Wounding"].description).toBe("When you would take damage, you will instead receive a grievous wound. Your constitution is reduced by 7.")
+
+    atShrine({ arrive = APOLLYON, block = now, score = real })
+    expect(count("shrine sanctify")).toBe(0)
+    expect(said("your health will not show the danger; wounds are cured by health applied to the torso")).toBeTrue()
+    expect(said("DO NOT SANCTIFY")).toBeFalse(); expect(said("TAKE THIS SHRINE")).toBeFalse()
+    expect(count("shrine rebuke")).toBe(0)
+    -- The same shrine with autopick off: the same line.
+    atShrine({ arrive = APOLLYON, block = now, score = real, on = false })
+    expect(said("your health will not show the danger")).toBeTrue(); expect(said("TAKE THIS SHRINE")).toBeFalse()
+    -- Another boon of the shrine is a danger: that one is said, whichever comes first.
+    local font = { "Font of Creation:", "-----", "Rarity:             divine", "Category:           Defence", "Can echo:           No", "",
+      M.BOON_SEED["Font of Creation"].description, "", "-----" }
+    for _, order in ipairs({ { font, now }, { now, font } }) do
+      local both = {}
+      for _, part in ipairs(order) do for _, l in ipairs(part) do both[#both + 1] = l end end
+      atShrine({ arrive = APOLLYON, block = both, score = real })
+      expect(count("shrine sanctify")).toBe(0); expect(said("DO NOT SANCTIFY")).toBeTrue(); expect(said("Font of Creation")).toBeTrue()
+      expect(said("your health will not show the danger")).toBeFalse()
+    end
+    -- The same real advisor takes the shrine of Lupus: the line above is not a stop for every shrine.
+    atShrine({ score = real }); expect(count("shrine sanctify")).toBe(1)
+
+    for k in pairs(M) do if keep[k] == nil then M[k] = nil end end
+    for k, v in pairs(keep) do M[k] = v end
+    ataxiaAutoPick, bashStats, getEpoch = g[1], g[2], g[3]
   end)
 
   it("the sanctify line of a shrine we never saw starts nothing", function()

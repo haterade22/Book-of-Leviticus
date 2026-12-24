@@ -171,7 +171,7 @@
   "boon": "Name That Tune",
   "class": "bard",
   "level": "some",
-  "why": "Blade tune is a Bard defence kept up by his keepup list; boon adds 10% resistance",
+  "why": "Blade tune is a Bard defence kept up by his keepup list; boon adds 20% resistance",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/deffing/004_Defence_Sorting_-_Cleaner.lua:86 \"tune = \\\"blade tune\\\"\"; the keepup list `bard` in the saved profile holds tune (read by the PM 2026-12-18; the maintainer 2026-12-07: \"By scripts or aliases or triggers yes\")",
   "verified": true
  },
@@ -195,7 +195,7 @@
   "boon": "Warmarch",
   "class": "bard",
   "level": "strong",
-  "why": "The bash swing becomes blade flick on the paean refrain, psychic damage tripled",
+  "why": "The bash swing becomes blade flick on the paean refrain, psychic damage doubled",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1085 \"atk = 'blade flick '..target..' paean'  -- Warmarch boon\"",
   "verified": true
  },
@@ -347,7 +347,7 @@
   "boon": "Acidbreath",
   "class": "dragon",
   "level": "some",
-  "why": "Black Dragon only: blast gains 20% sensitivity, only when blast is the round",
+  "why": "Black Dragon only: blast gains 33% sensitivity, only when blast is the round",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 \"Breath element is derived from the dragon's colour\"",
   "verified": true
  },
@@ -379,7 +379,7 @@
   "boon": "Dragonfire",
   "class": "dragon",
   "level": "some",
-  "why": "Red Dragon only: blast gains 20% inhibit, only when blast is the round",
+  "why": "Red Dragon only: blast gains 33% inhibit, only when blast is the round",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 \"Breath element is derived from the dragon's colour\"",
   "verified": true
  },
@@ -387,7 +387,7 @@
   "boon": "Frostbite",
   "class": "dragon",
   "level": "some",
-  "why": "Blue Dragon only: blast gains 20% aeon, only when blast is the round",
+  "why": "Blue Dragon only: blast gains 33% aeon, only when blast is the round",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 \"Breath element is derived from the dragon's colour\"",
   "verified": true
  },
@@ -419,7 +419,7 @@
   "boon": "Psiblast",
   "class": "dragon",
   "level": "some",
-  "why": "Gold Dragon only: blast gains 20% clumsiness, only when blast is the round",
+  "why": "Gold Dragon only: blast gains 33% clumsiness, only when blast is the round",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 \"Breath element is derived from the dragon's colour\"",
   "verified": true
  },
@@ -448,10 +448,10 @@
   "verified": true
  },
  {
-  "boon": "Thundercry",
+  "boon": "Thunderspark",
   "class": "dragon",
   "level": "some",
-  "why": "Silver Dragon only: blast gains 20% fear, only when blast is the round",
+  "why": "Silver Dragon only: blast gains 33% recklessness, only when blast is the round",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 \"Breath element is derived from the dragon's colour\"",
   "verified": true
  },
@@ -459,7 +459,7 @@
   "boon": "Wyrmvenom",
   "class": "dragon",
   "level": "some",
-  "why": "Green Dragon only: blast gains 20% weakness, only when blast is the round",
+  "why": "Green Dragon only: blast gains 33% weakness, only when blast is the round",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 \"Breath element is derived from the dragon's colour\"",
   "verified": true
  },
@@ -736,22 +736,6 @@
   "verified": false
  },
  {
-  "boon": "Halfthought",
-  "class": "monk",
-  "level": "some",
-  "why": "Kaido split mind gives psychic resist; the basher does not split the mind",
-  "evidence": "kb/classes/monk.md:221 \"SPLIT MIND / JOIN MIND | 3.00 seconds of equilibrium\"; no split mind in basher/",
-  "verified": false
- },
- {
-  "boon": "Kevadrin's Patience",
-  "class": "monk",
-  "level": "some",
-  "why": "Mind cloak is a Monk Telepathy defence; boon adds impatience immunity",
-  "evidence": "kb/classes/monk.md:311 \"MIND CLOAK [ON|OFF] | Mana drain\"; not shown kept up while bashing",
-  "verified": false
- },
- {
   "boon": "Senseless Flurry",
   "class": "monk",
   "level": "strong",
@@ -771,7 +755,7 @@
   "boon": "Spirit Rend",
   "class": "monk",
   "level": "strong",
-  "why": "Kai enfeeble halves a denizen health every 60 s; basher sends it with the boon",
+  "why": "Kai enfeeble halves a denizen health every 30 s; basher sends it with the boon",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3652 \"if not mnemSpiritRend then return wNil('spirit rend', 'no Spirit Rend boon')\"",
   "verified": true
  },

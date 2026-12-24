@@ -247,10 +247,10 @@ function C.outlook()
   return { stack = stack, deaths = C.deaths() }
 end
 
--- Bodybuilder (010_Boon_Seed.lua:72, SEED text): "Each kill on a denizen grants you 3 additional maximum health",
--- 6 with its echo. That maxhp is not the cape's stack, so the standard grows with it at each kill. The maximum
--- health one kill adds this run: 3 for each claim of it in the run (two claims = the echo's 6; more is INFERRED).
-C.BODYBUILDER = 3
+-- Bodybuilder (OURS, the offer screens of our wade records): "Each kill on a denizen grants you 2 additional maximum health." It was 3, with an
+-- echo, until Changes 409 (2026-08-10); this number stayed at 3 until v4.7.847, so the standard ran 1 point too high at each kill. That maxhp is
+-- not the cape's stack, so the standard grows with it. The maximum health one kill adds this run: 2 for each claim of it in the run.
+C.BODYBUILDER = 2
 function C.bodybuilder()
   local M = MN()
   local h = M and M.history

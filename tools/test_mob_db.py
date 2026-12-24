@@ -21,6 +21,7 @@ sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+os.environ["LEVI_WADE_SHARED"] = os.path.join(tempfile.gettempdir(), "no-shared-records-lv")     # wade_raw.shared_folder: never the real one
 import mob_db as M  # noqa: E402
 import wade_report  # noqa: E402
 
@@ -336,6 +337,22 @@ class Interval(unittest.TestCase):
         two = {n: [(s, t, 2, speed) for s, t, _, speed in rs] for n, rs in rows.items()}
         self.assertEqual(M.rhythm(two), {}, "with two of a name in the room a gap is not the rhythm of one")
 
+    def test_a_fast_kind_does_not_slow_down_at_low_speeds(self):
+        """2026-12-24: Duke Semiro attacks every 2.03 s at +1, where the others need 3.0, and the table said 1.4 s at +6."""
+        beat = {1: (3.0, 19), 2: (2.5, 19), 6: (2.0, 13), 10: (1.5, 21)}
+        run = lambda gaps, speed: [("r", sum(gaps[:i]), 1, speed, "7") for i in range(len(gaps) + 1)]
+        self.assertTrue(M.fast(run([2.0] * 8, 1)))
+        self.assertEqual(M.intervals(run([2.0] * 8, 1), M.fast_beat(beat))[0], 2.0)
+        self.assertEqual(M.intervals(run([2.0] * 8, 1), beat)[0], 1.3, "scaled as the others are: the old fault")
+        self.assertEqual({s: v for s, (v, _) in M.fast_beat(beat).items()}, {1: 2.0, 2: 2.0, 6: 2.0, 10: 1.5})
+        self.assertFalse(M.fast(run([2.0] * 7, 1)), "few gaps mark nothing")
+        self.assertFalse(M.fast(run([2.5] * 30, 1)))
+        self.assertFalse(M.fast(run([2.0] * 20, 6)), "at the speed of reference everybody attacks every 2 s")
+        self.assertFalse(M.fast(run([2.0] * 5 + [2.5] * 3, 2)), "5 of 8 can be chance")
+        self.assertTrue(M.fast(run([2.0] * 7 + [4.0] * 5, 4)), "4 s is one line that we did not count")
+        self.assertFalse(M.fast([(s, t, 2, v, w) for s, t, _, v, w in run([2.0] * 9, 1)]), "two of the name in the room")
+        self.assertEqual((M.fast([]), M.fast_beat({})), (False, {}))
+
     def test_the_beat_of_ripples_40_to_49_counts_from_season_3_only(self):
         before, after = M.SEASON_3 - 1, M.SEASON_3
         self.assertEqual([M.old_beat(before, s) for s in (7, 8, 9, 10, None)], [False, True, True, False, False])
@@ -621,6 +638,30 @@ class Store(unittest.TestCase):
         self.assertEqual((got["denizens"]["b"]["every"], got["denizens"]["b"]["every_n"]), (3.1, 9), "the better row has no beat: the other one's stays")
         self.assertNotIn("every", new["denizens"]["b"])
         self.assertEqual(old["denizens"]["gone"]["x"], 0.9)     # the inputs stay as they were
+
+    def test_the_merge_keeps_the_beat_and_its_mark_together(self):
+        def table(**row):
+            return {"usual": 100, "rhythm": {}, "effects": {}, "denizens": {"duke": dict({"n": 50, "blow": 100, "x": 1.0}, **row)}}
+        def got(new, old):
+            r = M.merged(table(**new), table(**old))["denizens"]["duke"]
+            return r["n"], r["every"], r["every_n"], r.get("fast")
+        never = dict(n=90, every=1.4, every_n=60)                   # a row from before v4.7.847: nobody asked
+        self.assertEqual(got(dict(every=2.0, every_n=47, fast=True), never), (90, 2.0, 47, True))
+        self.assertEqual(got(dict(every=2.5, every_n=47, fast=False), never), (90, 1.4, 60, None))
+        self.assertEqual(got(dict(every=2.0, every_n=9, fast=True), dict(n=90, every=2.5, every_n=60, fast=False)), (90, 2.5, 60, False), "more gaps win")
+        self.assertEqual(got(dict(every=2.0, every_n=9, fast=True), dict(n=90, every=None)), (90, 2.0, 9, True))
+
+    def test_a_record_of_a_fast_kind_comes_out_of_the_export_with_its_mark(self):
+        """10 attacks at 2.0 s in a record of speed +1, where all the others need 3.0 s."""
+        lines = [x.replace("speed increased by:   7", "speed increased by:   1") for x in water_lines()]
+        self.assertNotEqual(lines, water_lines())
+        record(self.raw, lines)
+        with mock.patch.object(M, "rhythm", lambda rows: {1: (3.0, 5), 6: (2.0, 5)}):
+            records, meta = M.build(self.db, self.profile, self.out, now=EPOCH + 100)
+        row = M.export_rows(records, meta)["denizens"]["lesser water elemental"]
+        self.assertEqual((row["every"], row["fast"]), (2.0, True), "scaled as the others are it said 1.3")
+        data = {"ref": 200, "usual": 1, "growth": {"physical": 0, "other": 0}, "rhythm": {}, "effects": {}, "denizens": {"a": dict(row, x=1.0), "b": dict(row, x=1.0, fast=False)}}
+        self.assertEqual([x.count("e=2.0,q=true") for x in M.lua(data).splitlines() if x.startswith(("  a=", "  b="))], [1, 0])
 
     def test_the_fire_of_volcanic_is_its_own_and_no_denizens(self):
         """2026-12-22: Volcanic burns with the line of Blazing. "buckawn swordsman": 13 fire hits, the biggest 1,964 = the tick; and its 72 ticks

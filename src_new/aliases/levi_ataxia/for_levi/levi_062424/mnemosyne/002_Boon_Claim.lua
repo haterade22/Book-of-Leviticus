@@ -44,7 +44,7 @@ local function arm(name)
   -- the Shikudo basher keeps NUMB up in Rain form (eq rider, choke outranks it).
   if claimed:find("senseless flurry") then mnemSenselessFlurry = true end
   -- Spirit Rend: KAI ENFEEBLE costs no kai, may target denizens, and HALVES their current
-  -- health once every 60s; the Shikudo basher fires it in Rain form above 50% target health.
+  -- health once every 30s; the Shikudo basher fires it in Rain form above 50% target health.
   if claimed:find("spirit rend") then mnemSpiritRend = true end
   -- Obligate Carnivore: corpses become food, so they outrank the horn's six charges.
   if claimed:find("obligate carnivore") then mnemObligateCarnivore = true end

@@ -315,7 +315,7 @@ describe("echoed boons", function()
     expect(M.bonusTotals().offense.total).toBe(15)
   end)
 
-  -- Furious Speed's echo DROPS the "20% resistance to all damage" clause. Counting the base twice
+  -- An echo text without a clause of the first copy (that was our old text of Furious Speed; the game's keeps the 20%, v4.7.847). Counting the base twice
   -- credited a resistance the upgraded form no longer grants at all -- worse than a wrong number,
   -- a wrong FACT.
   it("does not keep a clause the echo dropped", function()

@@ -343,6 +343,11 @@ describe("a dodge, a heal and 60 seconds count for what they do (2026-12-24)", f
     expect(part(score("Furious Speed", nil, 55), "resistance to all damage")).toBe(21)
     expect(part(score("Furious Speed"), "+30% damage in the first 60 s")).toBe(9)
     expect(part(score("Ogre's Defence"), "resistance to all damage")).toBe(90) -- all the time: as before
+    -- a second copy adds 30% damage and no resistance: its text says the new sum
+    local again = score("(ECHO) Furious Speed", nil, 20, { "Furious Speed" })
+    expect(part(again, "resistance to all damage")).toBe(nil)
+    expect(part(again, "+30% damage in the first 60 s")).toBe(9)
+    expect(again.score < score("Mana Powered", nil, 20, { "Furious Speed" }).score).toBeTrue()
   end)
 end)
 

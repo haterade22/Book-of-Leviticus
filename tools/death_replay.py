@@ -22,7 +22,6 @@ replay test fails on a draft until its properties are written (src_new/tests/rep
 """
 import argparse
 import datetime
-import glob
 import math
 import os
 import re
@@ -183,7 +182,7 @@ def find_decisions(profile, day, t):
     `t`, and those of the day before (a session that went on past midnight), newest start first."""
     found = []
     before = previous_day(day)
-    for path in glob.glob(os.path.join(profile or "", "decisions", "*.log")):
+    for path in di.logs_in(os.path.join(profile or "", "decisions")):
         head = di.parse(path)["header"]
         if not head:
             continue

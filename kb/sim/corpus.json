@@ -3,7 +3,7 @@
  "census": {
   "by_grade": {
    "ANOTHER PLAYER": 80,
-   "OURS": 77
+   "OURS": 79
   },
   "classes": {
    "Airlord": [
@@ -105,43 +105,43 @@
     "OURS opponent"
    ]
   },
-  "events": 164833,
-  "fights": 157,
+  "events": 166319,
+  "fights": 159,
   "kinds": {
-   "A attack lines": 5832,
-   "A attack.part lines": 741,
-   "A block lines": 443,
+   "A attack lines": 5841,
+   "A attack.part lines": 747,
+   "A block lines": 450,
    "A classcure lines": 105,
    "A command lines": 3377,
-   "A cure lines": 22085,
-   "A defence lines": 4792,
+   "A cure lines": 22448,
+   "A defence lines": 4885,
    "A hypnosis lines": 233,
-   "A tar.gain tracker": 6685,
-   "A tar.lose tracker": 9793,
+   "A tar.gain tracker": 7004,
+   "A tar.lose tracker": 10194,
    "V attack lines": 934,
-   "V attack sent": 2457,
-   "V block lines": 997,
+   "V attack sent": 2514,
+   "V block lines": 1003,
    "V classcure lines": 85,
-   "V cure lines": 11039,
+   "V cure lines": 11043,
    "V death lines": 60,
-   "V defence gmcp": 1867,
+   "V defence gmcp": 1875,
    "V defence lines": 2540,
-   "V gain gmcp": 1863,
-   "V gain lines": 6696,
-   "V intent echo": 37571,
+   "V gain gmcp": 1868,
+   "V gain lines": 6697,
+   "V intent echo": 37578,
    "V kill lines": 65,
-   "V lose gmcp": 1930,
-   "V lose lines": 8128,
-   "V recover lines": 18561,
-   "V refused lines": 11097,
-   "V spend lines": 4069,
+   "V lose gmcp": 1935,
+   "V lose lines": 8131,
+   "V recover lines": 18637,
+   "V refused lines": 11118,
+   "V spend lines": 4152,
    "W attack.part lines": 27,
    "W hypnosis lines": 4,
-   "W kill lines": 273,
+   "W kill lines": 285,
    "W pet lines": 292,
    "W venom lines": 192
   },
-  "timed": 107
+  "timed": 109
  },
  "derived": {
   "cadence": [
@@ -572,16 +572,17 @@
      "ours/081009_Froedine": 2,
      "ours/085948_Arcturus": 521,
      "ours/101957_Desitru": 6,
-     "ours/112717_Tabethys": 26
+     "ours/112717_Tabethys": 26,
+     "ours/175548_Minkai": 1
     },
     "stats": {
      "max": 9.57,
      "median": 1.924,
      "min": 1.566,
-     "n": 556,
-     "p10": 1.799,
+     "n": 557,
+     "p10": 1.8,
      "p90": 3.027,
-     "spread": 1.228
+     "spread": 1.227
     },
     "view": "lines",
     "who": "opponent"
@@ -591,16 +592,18 @@
     "grade": "OURS",
     "logs": {
      "ours/073547_Tabethys": 6,
-     "ours/101957_Desitru": 2
+     "ours/101957_Desitru": 2,
+     "ours/135420_Titonus": 14,
+     "ours/175548_Minkai": 25
     },
     "stats": {
-     "max": 7.054,
-     "median": 4.865,
-     "min": 0.446,
-     "n": 8,
-     "p10": 0.478,
-     "p90": 6.894,
-     "spread": 6.416
+     "max": 8.532,
+     "median": 2.327,
+     "min": 0.354,
+     "n": 47,
+     "p10": 0.607,
+     "p90": 5.475,
+     "spread": 4.868
     },
     "view": "sent",
     "who": "self"
@@ -1301,6 +1304,52 @@
     "weak_votes": 0
    },
    {
+    "class": "Magi",
+    "class_how": "result row",
+    "cure_events": 31,
+    "curer": "Minkai",
+    "grade": "OURS",
+    "logs": 1,
+    "orders": {
+     "apply": [
+      "anorexia",
+      "frozen"
+     ],
+     "eat": [
+      "paralysis",
+      "slickness",
+      "weariness",
+      "asthma",
+      "clumsiness",
+      "healthleech",
+      "hypersomnia",
+      "paranoia",
+      "haemophilia",
+      "lethargy",
+      "timeloop"
+     ],
+     "focus": [
+      "anorexia",
+      "paranoia"
+     ],
+     "smoke": [
+      "slickness"
+     ]
+    },
+    "react": {
+     "max": 0.362,
+     "median": 0.362,
+     "min": 0.362,
+     "n": 1,
+     "p10": 0.362,
+     "p90": 0.362,
+     "spread": 0.0
+    },
+    "role": "opponent",
+    "strong_votes": 34,
+    "weak_votes": 0
+   },
+   {
     "class": null,
     "class_how": "unknown",
     "cure_events": 86,
@@ -1531,12 +1580,12 @@
     "weak_votes": 0
    },
    {
-    "class": null,
-    "class_how": "candidates Blademaster,Druid,Infernal,Monk,Paladin,Runewarden,Sentinel",
-    "cure_events": 31,
+    "class": "Infernal",
+    "class_how": "result row",
+    "cure_events": 42,
     "curer": "Titonus",
     "grade": "OURS",
-    "logs": 1,
+    "logs": 2,
     "orders": {
      "eat": [
       "asthma",
@@ -1549,7 +1598,15 @@
       "slickness"
      ]
     },
-    "react": null,
+    "react": {
+     "max": 0.103,
+     "median": 0.103,
+     "min": 0.103,
+     "n": 1,
+     "p10": 0.103,
+     "p90": 0.103,
+     "spread": 0.0
+    },
     "role": "opponent",
     "strong_votes": 1,
     "weak_votes": 0
@@ -2612,18 +2669,25 @@
     "class_how": "logger",
     "curer": "us",
     "fights": [
-     "ours/101957_Desitru"
+     "ours/101957_Desitru",
+     "ours/135420_Titonus",
+     "ours/175548_Minkai"
     ],
     "grade": "OURS",
-    "logs": 1,
+    "logs": 3,
     "orders": {
+     "apply": [
+      "burning"
+     ],
      "eat": [
       "paralysis",
       "slickness",
+      "recklessness",
       "lethargy",
       "dizziness"
      ],
      "focus": [
+      "recklessness",
       "dizziness"
      ],
      "smoke": [
@@ -4172,49 +4236,49 @@
      {
       "aff": "paralysis",
       "count": 4,
-      "share": 0.085
+      "share": 0.074
      },
      {
       "aff": "impatience",
       "count": 3,
-      "share": 0.064
+      "share": 0.056
      },
      {
       "aff": "clumsiness",
       "count": 2,
-      "share": 0.043
+      "share": 0.037
      },
      {
       "aff": "dizziness",
       "count": 2,
-      "share": 0.043
+      "share": 0.037
      },
      {
       "aff": "mangledhead",
       "count": 2,
-      "share": 0.043
+      "share": 0.037
      },
      {
       "aff": "sensitivity",
       "count": 2,
-      "share": 0.043
+      "share": 0.037
      },
      {
       "aff": "stuttering",
       "count": 2,
-      "share": 0.043
+      "share": 0.037
      },
      {
       "aff": "anorexia",
       "count": 1,
-      "share": 0.021
+      "share": 0.019
      }
     ],
     "grades": {
      "ANOTHER PLAYER": 20,
-     "OURS": 27
+     "OURS": 34
     },
-    "n": 47
+    "n": 54
    },
    {
     "attack": "Lightning-quick, X jabs you with ....",
@@ -5282,7 +5346,7 @@
     "OURS": {
      "miss (on the logger)": 15,
      "miss (the logger's)": 12,
-     "refused.balance": 9283,
+     "refused.balance": 9304,
      "refused.paralysis": 740,
      "refused.weary": 10
     }
@@ -8055,15 +8119,15 @@
      "without": {
       "mean": 2.535,
       "median": 2.052,
-      "n": 804,
+      "n": 805,
       "p10": 1.79,
-      "p90": 4.084
+      "p90": 4.081
      }
     },
     {
      "aff": "Nausea",
      "clock": "attack",
-     "delta_median": 0.189,
+     "delta_median": 0.188,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8076,10 +8140,10 @@
      },
      "without": {
       "mean": 2.501,
-      "median": 2.043,
-      "n": 760,
+      "median": 2.044,
+      "n": 761,
       "p10": 1.791,
-      "p90": 3.857
+      "p90": 3.835
      }
     },
     {
@@ -8099,15 +8163,15 @@
      "without": {
       "mean": 2.535,
       "median": 2.052,
-      "n": 804,
+      "n": 805,
       "p10": 1.79,
-      "p90": 4.084
+      "p90": 4.081
      }
     },
     {
      "aff": "Weariness",
      "clock": "attack",
-     "delta_median": 0.189,
+     "delta_median": 0.188,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8120,10 +8184,10 @@
      },
      "without": {
       "mean": 2.501,
-      "median": 2.043,
-      "n": 760,
+      "median": 2.044,
+      "n": 761,
       "p10": 1.791,
-      "p90": 3.857
+      "p90": 3.835
      }
     },
     {
@@ -8143,9 +8207,9 @@
      "without": {
       "mean": 2.502,
       "median": 2.048,
-      "n": 740,
+      "n": 741,
       "p10": 1.793,
-      "p90": 3.893
+      "p90": 3.875
      }
     },
     {
@@ -8165,9 +8229,9 @@
      "without": {
       "mean": 2.537,
       "median": 2.055,
-      "n": 803,
+      "n": 804,
       "p10": 1.791,
-      "p90": 4.088
+      "p90": 4.084
      }
     },
     {
@@ -8187,24 +8251,24 @@
      "without": {
       "mean": 2.537,
       "median": 2.052,
-      "n": 802,
+      "n": 803,
       "p10": 1.791,
-      "p90": 4.091
+      "p90": 4.088
      }
     },
     {
      "aff": "asthma",
      "clock": "attack",
-     "delta_median": -0.056,
+     "delta_median": -0.055,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
-      "mean": 2.47,
-      "median": 2.013,
-      "n": 320,
+      "mean": 2.469,
+      "median": 2.014,
+      "n": 321,
       "p10": 1.792,
-      "p90": 3.768
+      "p90": 3.762
      },
      "without": {
       "mean": 2.576,
@@ -8217,16 +8281,16 @@
     {
      "aff": "blindness",
      "clock": "attack",
-     "delta_median": -0.02,
+     "delta_median": -0.019,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
-      "mean": 2.671,
-      "median": 2.038,
-      "n": 134,
-      "p10": 1.733,
-      "p90": 5.275
+      "mean": 2.669,
+      "median": 2.039,
+      "n": 135,
+      "p10": 1.734,
+      "p90": 5.255
      },
      "without": {
       "mean": 2.507,
@@ -8239,7 +8303,7 @@
     {
      "aff": "blistered",
      "clock": "attack",
-     "delta_median": -0.226,
+     "delta_median": -0.227,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8251,17 +8315,17 @@
       "p90": 4.838
      },
      "without": {
-      "mean": 2.538,
-      "median": 2.062,
-      "n": 740,
+      "mean": 2.537,
+      "median": 2.063,
+      "n": 741,
       "p10": 1.807,
-      "p90": 4.054
+      "p90": 4.053
      }
     },
     {
      "aff": "brokenleftarm",
      "clock": "attack",
-     "delta_median": -0.246,
+     "delta_median": -0.247,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8273,11 +8337,11 @@
       "p90": 3.966
      },
      "without": {
-      "mean": 2.537,
-      "median": 2.056,
-      "n": 788,
+      "mean": 2.536,
+      "median": 2.057,
+      "n": 789,
       "p10": 1.792,
-      "p90": 4.07
+      "p90": 4.066
      }
     },
     {
@@ -8295,11 +8359,11 @@
       "p90": 3.482
      },
      "without": {
-      "mean": 2.536,
+      "mean": 2.535,
       "median": 2.055,
-      "n": 789,
+      "n": 790,
       "p10": 1.789,
-      "p90": 4.066
+      "p90": 4.063
      }
     },
     {
@@ -8319,9 +8383,9 @@
      "without": {
       "mean": 2.528,
       "median": 2.052,
-      "n": 801,
+      "n": 802,
       "p10": 1.791,
-      "p90": 4.059
+      "p90": 4.058
      }
     },
     {
@@ -8341,9 +8405,9 @@
      "without": {
       "mean": 2.535,
       "median": 2.055,
-      "n": 801,
+      "n": 802,
       "p10": 1.789,
-      "p90": 4.059
+      "p90": 4.058
      }
     },
     {
@@ -8361,11 +8425,11 @@
       "p90": 4.007
      },
      "without": {
-      "mean": 2.541,
+      "mean": 2.54,
       "median": 2.064,
-      "n": 730,
+      "n": 731,
       "p10": 1.808,
-      "p90": 4.063
+      "p90": 4.059
      }
     },
     {
@@ -8378,9 +8442,9 @@
      "with": {
       "mean": 2.495,
       "median": 2.042,
-      "n": 666,
-      "p10": 1.793,
-      "p90": 3.774
+      "n": 667,
+      "p10": 1.794,
+      "p90": 3.772
      },
      "without": {
       "mean": 2.721,
@@ -8405,11 +8469,11 @@
       "p90": 4.21
      },
      "without": {
-      "mean": 2.49,
+      "mean": 2.489,
       "median": 1.987,
-      "n": 467,
-      "p10": 1.776,
-      "p90": 3.75
+      "n": 468,
+      "p10": 1.777,
+      "p90": 3.744
      }
     },
     {
@@ -8420,11 +8484,11 @@
      "side": "opponent",
      "thin": false,
      "with": {
-      "mean": 2.472,
+      "mean": 2.468,
       "median": 1.881,
-      "n": 43,
+      "n": 44,
       "p10": 1.725,
-      "p90": 3.832
+      "p90": 3.831
      },
      "without": {
       "mean": 2.538,
@@ -8451,7 +8515,7 @@
      "without": {
       "mean": 2.535,
       "median": 2.044,
-      "n": 754,
+      "n": 755,
       "p10": 1.783,
       "p90": 4.057
      }
@@ -8473,15 +8537,15 @@
      "without": {
       "mean": 2.536,
       "median": 2.055,
-      "n": 803,
-      "p10": 1.789,
-      "p90": 4.088
+      "n": 804,
+      "p10": 1.79,
+      "p90": 4.084
      }
     },
     {
      "aff": "deafness",
      "clock": "attack",
-     "delta_median": -0.093,
+     "delta_median": -0.094,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8494,25 +8558,25 @@
      },
      "without": {
       "mean": 2.485,
-      "median": 2.059,
-      "n": 675,
+      "median": 2.06,
+      "n": 676,
       "p10": 1.793,
-      "p90": 3.691
+      "p90": 3.689
      }
     },
     {
      "aff": "depression",
      "clock": "attack",
-     "delta_median": -0.224,
+     "delta_median": -0.206,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
-      "mean": 2.55,
-      "median": 1.831,
-      "n": 10,
-      "p10": 1.708,
-      "p90": 4.001
+      "mean": 2.526,
+      "median": 1.849,
+      "n": 11,
+      "p10": 1.714,
+      "p90": 3.835
      },
      "without": {
       "mean": 2.534,
@@ -8539,15 +8603,15 @@
      "without": {
       "mean": 2.548,
       "median": 2.057,
-      "n": 701,
+      "n": 702,
       "p10": 1.783,
-      "p90": 4.095
+      "p90": 4.091
      }
     },
     {
      "aff": "disrupted",
      "clock": "attack",
-     "delta_median": 0.047,
+     "delta_median": 0.046,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8560,10 +8624,10 @@
      },
      "without": {
       "mean": 2.52,
-      "median": 2.045,
-      "n": 783,
+      "median": 2.046,
+      "n": 784,
       "p10": 1.786,
-      "p90": 3.832
+      "p90": 3.831
      }
     },
     {
@@ -8583,15 +8647,15 @@
      "without": {
       "mean": 2.611,
       "median": 2.077,
-      "n": 598,
+      "n": 599,
       "p10": 1.781,
-      "p90": 4.197
+      "p90": 4.196
      }
     },
     {
      "aff": "epilepsy",
      "clock": "attack",
-     "delta_median": 0.549,
+     "delta_median": 0.548,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8603,11 +8667,11 @@
       "p90": 5.296
      },
      "without": {
-      "mean": 2.519,
-      "median": 2.045,
-      "n": 781,
+      "mean": 2.518,
+      "median": 2.046,
+      "n": 782,
       "p10": 1.789,
-      "p90": 4.053
+      "p90": 4.035
      }
     },
     {
@@ -8627,9 +8691,9 @@
      "without": {
       "mean": 2.576,
       "median": 2.029,
-      "n": 568,
-      "p10": 1.769,
-      "p90": 4.222
+      "n": 569,
+      "p10": 1.77,
+      "p90": 4.213
      }
     },
     {
@@ -8649,15 +8713,15 @@
      "without": {
       "mean": 2.516,
       "median": 1.969,
-      "n": 511,
-      "p10": 1.747,
-      "p90": 3.835
+      "n": 512,
+      "p10": 1.748,
+      "p90": 3.83
      }
     },
     {
      "aff": "frostbite",
      "clock": "attack",
-     "delta_median": -0.218,
+     "delta_median": -0.219,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8670,10 +8734,32 @@
      },
      "without": {
       "mean": 2.538,
-      "median": 2.062,
-      "n": 734,
+      "median": 2.063,
+      "n": 735,
       "p10": 1.811,
       "p90": 4.057
+     }
+    },
+    {
+     "aff": "frozen",
+     "clock": "attack",
+     "delta_median": 0.231,
+     "grade": "OURS",
+     "side": "opponent",
+     "thin": true,
+     "with": {
+      "mean": 2.285,
+      "median": 2.285,
+      "n": 1,
+      "p10": 2.285,
+      "p90": 2.285
+     },
+     "without": {
+      "mean": 2.534,
+      "median": 2.054,
+      "n": 806,
+      "p10": 1.79,
+      "p90": 4.077
      }
     },
     {
@@ -8693,9 +8779,9 @@
      "without": {
       "mean": 2.535,
       "median": 2.055,
-      "n": 805,
+      "n": 806,
       "p10": 1.79,
-      "p90": 4.081
+      "p90": 4.077
      }
     },
     {
@@ -8715,15 +8801,15 @@
      "without": {
       "mean": 2.542,
       "median": 2.055,
-      "n": 791,
+      "n": 792,
       "p10": 1.787,
-      "p90": 4.125
+      "p90": 4.122
      }
     },
     {
      "aff": "haemophilia",
      "clock": "attack",
-     "delta_median": 0.133,
+     "delta_median": 0.132,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8735,11 +8821,11 @@
       "p90": 5.676
      },
      "without": {
-      "mean": 2.499,
-      "median": 2.044,
-      "n": 736,
-      "p10": 1.793,
-      "p90": 3.829
+      "mean": 2.498,
+      "median": 2.045,
+      "n": 737,
+      "p10": 1.794,
+      "p90": 3.827
      }
     },
     {
@@ -8759,24 +8845,24 @@
      "without": {
       "mean": 2.531,
       "median": 2.059,
-      "n": 738,
+      "n": 739,
       "p10": 1.793,
-      "p90": 4.055
+      "p90": 4.054
      }
     },
     {
      "aff": "healthleech",
      "clock": "attack",
-     "delta_median": -0.016,
+     "delta_median": -0.013,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
-      "mean": 2.828,
-      "median": 2.04,
-      "n": 164,
+      "mean": 2.825,
+      "median": 2.043,
+      "n": 165,
       "p10": 1.737,
-      "p90": 5.564
+      "p90": 5.554
      },
      "without": {
       "mean": 2.459,
@@ -8789,7 +8875,7 @@
     {
      "aff": "horripilation",
      "clock": "attack",
-     "delta_median": -0.163,
+     "delta_median": -0.164,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8802,10 +8888,32 @@
      },
      "without": {
       "mean": 2.541,
-      "median": 2.057,
-      "n": 787,
+      "median": 2.058,
+      "n": 788,
       "p10": 1.79,
-      "p90": 4.107
+      "p90": 4.104
+     }
+    },
+    {
+     "aff": "hypersomnia",
+     "clock": "attack",
+     "delta_median": 0.231,
+     "grade": "OURS",
+     "side": "opponent",
+     "thin": true,
+     "with": {
+      "mean": 2.285,
+      "median": 2.285,
+      "n": 1,
+      "p10": 2.285,
+      "p90": 2.285
+     },
+     "without": {
+      "mean": 2.534,
+      "median": 2.054,
+      "n": 806,
+      "p10": 1.79,
+      "p90": 4.077
      }
     },
     {
@@ -8825,9 +8933,9 @@
      "without": {
       "mean": 2.537,
       "median": 2.05,
-      "n": 792,
+      "n": 793,
       "p10": 1.787,
-      "p90": 4.122
+      "p90": 4.119
      }
     },
     {
@@ -8847,7 +8955,7 @@
      "without": {
       "mean": 2.554,
       "median": 2.037,
-      "n": 691,
+      "n": 692,
       "p10": 1.779,
       "p90": 4.172
      }
@@ -8867,17 +8975,17 @@
       "p90": 3.119
      },
      "without": {
-      "mean": 2.551,
+      "mean": 2.55,
       "median": 2.031,
-      "n": 666,
+      "n": 667,
       "p10": 1.777,
-      "p90": 4.175
+      "p90": 4.174
      }
     },
     {
      "aff": "hypochondria",
      "clock": "attack",
-     "delta_median": 0.075,
+     "delta_median": 0.074,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8889,26 +8997,26 @@
       "p90": 3.482
      },
      "without": {
-      "mean": 2.562,
-      "median": 2.01,
-      "n": 581,
-      "p10": 1.76,
-      "p90": 4.193
+      "mean": 2.561,
+      "median": 2.011,
+      "n": 582,
+      "p10": 1.761,
+      "p90": 4.191
      }
     },
     {
      "aff": "impatience",
      "clock": "attack",
-     "delta_median": -0.083,
+     "delta_median": -0.081,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
       "mean": 2.524,
-      "median": 1.989,
-      "n": 371,
+      "median": 1.991,
+      "n": 372,
       "p10": 1.787,
-      "p90": 4.17
+      "p90": 4.159
      },
      "without": {
       "mean": 2.543,
@@ -8921,7 +9029,7 @@
     {
      "aff": "itching",
      "clock": "attack",
-     "delta_median": 0.202,
+     "delta_median": 0.201,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -8934,10 +9042,10 @@
      },
      "without": {
       "mean": 2.52,
-      "median": 2.044,
-      "n": 786,
+      "median": 2.045,
+      "n": 787,
       "p10": 1.787,
-      "p90": 3.855
+      "p90": 3.851
      }
     },
     {
@@ -8957,24 +9065,24 @@
      "without": {
       "mean": 2.521,
       "median": 2.055,
-      "n": 785,
+      "n": 786,
       "p10": 1.791,
-      "p90": 3.982
+      "p90": 3.964
      }
     },
     {
      "aff": "lethargy",
      "clock": "attack",
-     "delta_median": -0.05,
+     "delta_median": -0.047,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
-      "mean": 2.783,
-      "median": 2.008,
-      "n": 90,
-      "p10": 1.717,
-      "p90": 6.027
+      "mean": 2.777,
+      "median": 2.011,
+      "n": 91,
+      "p10": 1.718,
+      "p90": 5.991
      },
      "without": {
       "mean": 2.503,
@@ -9001,9 +9109,9 @@
      "without": {
       "mean": 2.627,
       "median": 2.077,
-      "n": 567,
+      "n": 568,
       "p10": 1.781,
-      "p90": 4.295
+      "p90": 4.294
      }
     },
     {
@@ -9023,15 +9131,15 @@
      "without": {
       "mean": 2.547,
       "median": 2.044,
-      "n": 682,
+      "n": 683,
       "p10": 1.781,
-      "p90": 4.091
+      "p90": 4.088
      }
     },
     {
      "aff": "nausea",
      "clock": "attack",
-     "delta_median": -0.049,
+     "delta_median": -0.052,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -9043,11 +9151,11 @@
       "p90": 5.32
      },
      "without": {
-      "mean": 2.455,
-      "median": 2.063,
-      "n": 563,
+      "mean": 2.454,
+      "median": 2.066,
+      "n": 564,
       "p10": 1.816,
-      "p90": 3.602
+      "p90": 3.599
      }
     },
     {
@@ -9065,11 +9173,11 @@
       "p90": 4.632
      },
      "without": {
-      "mean": 2.531,
+      "mean": 2.53,
       "median": 2.057,
-      "n": 781,
+      "n": 782,
       "p10": 1.793,
-      "p90": 4.059
+      "p90": 4.058
      }
     },
     {
@@ -9089,15 +9197,15 @@
      "without": {
       "mean": 2.453,
       "median": 2.052,
-      "n": 698,
+      "n": 699,
       "p10": 1.795,
-      "p90": 3.614
+      "p90": 3.611
      }
     },
     {
      "aff": "nospeed",
      "clock": "attack",
-     "delta_median": 0.125,
+     "delta_median": 0.124,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -9110,10 +9218,10 @@
      },
      "without": {
       "mean": 2.54,
-      "median": 2.048,
-      "n": 779,
+      "median": 2.049,
+      "n": 780,
       "p10": 1.791,
-      "p90": 4.134
+      "p90": 4.129
      }
     },
     {
@@ -9133,24 +9241,24 @@
      "without": {
       "mean": 2.525,
       "median": 2.055,
-      "n": 793,
-      "p10": 1.789,
-      "p90": 4.017
+      "n": 794,
+      "p10": 1.79,
+      "p90": 4.0
      }
     },
     {
      "aff": "paralysis",
      "clock": "attack",
-     "delta_median": -0.006,
+     "delta_median": 0.006,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
-      "mean": 2.937,
-      "median": 2.048,
-      "n": 118,
+      "mean": 2.932,
+      "median": 2.06,
+      "n": 119,
       "p10": 1.738,
-      "p90": 6.525
+      "p90": 6.519
      },
      "without": {
       "mean": 2.465,
@@ -9163,16 +9271,16 @@
     {
      "aff": "paranoia",
      "clock": "attack",
-     "delta_median": -0.09,
+     "delta_median": 0.018,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
-      "mean": 3.126,
-      "median": 1.964,
-      "n": 42,
-      "p10": 1.724,
-      "p90": 6.344
+      "mean": 3.106,
+      "median": 2.072,
+      "n": 43,
+      "p10": 1.725,
+      "p90": 6.26
      },
      "without": {
       "mean": 2.502,
@@ -9185,7 +9293,7 @@
     {
      "aff": "parasite",
      "clock": "attack",
-     "delta_median": 0.192,
+     "delta_median": 0.191,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -9198,10 +9306,10 @@
      },
      "without": {
       "mean": 2.478,
-      "median": 2.047,
-      "n": 746,
+      "median": 2.048,
+      "n": 747,
       "p10": 1.793,
-      "p90": 3.702
+      "p90": 3.701
      }
     },
     {
@@ -9221,9 +9329,9 @@
      "without": {
       "mean": 2.518,
       "median": 2.05,
-      "n": 758,
+      "n": 759,
       "p10": 1.792,
-      "p90": 3.928
+      "p90": 3.911
      }
     },
     {
@@ -9243,9 +9351,9 @@
      "without": {
       "mean": 2.535,
       "median": 2.057,
-      "n": 757,
+      "n": 758,
       "p10": 1.79,
-      "p90": 4.107
+      "p90": 4.104
      }
     },
     {
@@ -9263,11 +9371,11 @@
       "p90": 6.351
      },
      "without": {
-      "mean": 2.514,
+      "mean": 2.513,
       "median": 2.044,
-      "n": 779,
+      "n": 780,
       "p10": 1.789,
-      "p90": 3.825
+      "p90": 3.823
      }
     },
     {
@@ -9287,15 +9395,15 @@
      "without": {
       "mean": 2.521,
       "median": 2.055,
-      "n": 785,
+      "n": 786,
       "p10": 1.791,
-      "p90": 3.982
+      "p90": 3.964
      }
     },
     {
      "aff": "sandfever",
      "clock": "attack",
-     "delta_median": 0.342,
+     "delta_median": 0.341,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -9307,11 +9415,11 @@
       "p90": 2.992
      },
      "without": {
-      "mean": 2.536,
-      "median": 2.05,
-      "n": 797,
+      "mean": 2.535,
+      "median": 2.051,
+      "n": 798,
       "p10": 1.791,
-      "p90": 4.107
+      "p90": 4.104
      }
     },
     {
@@ -9331,15 +9439,15 @@
      "without": {
       "mean": 2.545,
       "median": 2.062,
-      "n": 747,
+      "n": 748,
       "p10": 1.793,
-      "p90": 4.107
+      "p90": 4.104
      }
     },
     {
      "aff": "scytherus",
      "clock": "attack",
-     "delta_median": 0.064,
+     "delta_median": 0.063,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -9352,16 +9460,16 @@
      },
      "without": {
       "mean": 2.527,
-      "median": 2.05,
-      "n": 767,
+      "median": 2.051,
+      "n": 768,
       "p10": 1.792,
-      "p90": 4.073
+      "p90": 4.07
      }
     },
     {
      "aff": "selarnia",
      "clock": "attack",
-     "delta_median": 0.052,
+     "delta_median": 0.051,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -9374,16 +9482,16 @@
      },
      "without": {
       "mean": 2.52,
-      "median": 2.044,
-      "n": 784,
+      "median": 2.045,
+      "n": 785,
       "p10": 1.788,
-      "p90": 3.831
+      "p90": 3.83
      }
     },
     {
      "aff": "sensitivity",
      "clock": "attack",
-     "delta_median": -0.022,
+     "delta_median": -0.023,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -9395,26 +9503,26 @@
       "p90": 5.426
      },
      "without": {
-      "mean": 2.504,
-      "median": 2.054,
-      "n": 730,
+      "mean": 2.503,
+      "median": 2.055,
+      "n": 731,
       "p10": 1.792,
-      "p90": 3.73
+      "p90": 3.726
      }
     },
     {
      "aff": "shadowmadness",
      "clock": "attack",
-     "delta_median": -0.116,
+     "delta_median": 0.057,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
-      "mean": 3.298,
-      "median": 1.939,
-      "n": 17,
-      "p10": 1.72,
-      "p90": 5.87
+      "mean": 3.241,
+      "median": 2.112,
+      "n": 18,
+      "p10": 1.721,
+      "p90": 5.777
      },
      "without": {
       "mean": 2.518,
@@ -9439,11 +9547,11 @@
       "p90": 3.333
      },
      "without": {
-      "mean": 2.538,
+      "mean": 2.537,
       "median": 2.058,
-      "n": 782,
+      "n": 783,
       "p10": 1.791,
-      "p90": 4.091
+      "p90": 4.088
      }
     },
     {
@@ -9463,9 +9571,9 @@
      "without": {
       "mean": 2.576,
       "median": 2.029,
-      "n": 568,
-      "p10": 1.769,
-      "p90": 4.222
+      "n": 569,
+      "p10": 1.77,
+      "p90": 4.213
      }
     },
     {
@@ -9483,17 +9591,17 @@
       "p90": 3.678
      },
      "without": {
-      "mean": 2.545,
+      "mean": 2.544,
       "median": 2.055,
-      "n": 733,
+      "n": 734,
       "p10": 1.791,
-      "p90": 4.119
+      "p90": 4.116
      }
     },
     {
      "aff": "snapped",
      "clock": "attack",
-     "delta_median": 0.075,
+     "delta_median": 0.074,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -9505,17 +9613,17 @@
       "p90": 3.45
      },
      "without": {
-      "mean": 2.538,
-      "median": 2.049,
-      "n": 785,
+      "mean": 2.537,
+      "median": 2.05,
+      "n": 786,
       "p10": 1.788,
-      "p90": 4.113
+      "p90": 4.11
      }
     },
     {
      "aff": "stun",
      "clock": "attack",
-     "delta_median": 1.77,
+     "delta_median": 1.768,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -9527,26 +9635,26 @@
       "p90": 7.452
      },
      "without": {
-      "mean": 2.521,
-      "median": 2.052,
-      "n": 799,
+      "mean": 2.52,
+      "median": 2.054,
+      "n": 800,
       "p10": 1.791,
-      "p90": 3.911
+      "p90": 3.893
      }
     },
     {
      "aff": "stupidity",
      "clock": "attack",
-     "delta_median": -0.091,
+     "delta_median": -0.089,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
       "mean": 2.408,
-      "median": 1.978,
-      "n": 319,
-      "p10": 1.79,
-      "p90": 3.475
+      "median": 1.98,
+      "n": 320,
+      "p10": 1.791,
+      "p90": 3.472
      },
      "without": {
       "mean": 2.617,
@@ -9573,24 +9681,24 @@
      "without": {
       "mean": 2.545,
       "median": 2.058,
-      "n": 762,
+      "n": 763,
       "p10": 1.801,
-      "p90": 4.091
+      "p90": 4.088
      }
     },
     {
      "aff": "timeloop",
      "clock": "attack",
-     "delta_median": -0.007,
+     "delta_median": -0.004,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
      "with": {
-      "mean": 3.123,
-      "median": 2.048,
-      "n": 83,
-      "p10": 1.747,
-      "p90": 6.432
+      "mean": 3.113,
+      "median": 2.051,
+      "n": 84,
+      "p10": 1.749,
+      "p90": 6.431
      },
      "without": {
       "mean": 2.467,
@@ -9617,15 +9725,15 @@
      "without": {
       "mean": 2.605,
       "median": 2.073,
-      "n": 617,
+      "n": 618,
       "p10": 1.782,
-      "p90": 4.214
+      "p90": 4.212
      }
     },
     {
      "aff": "voyria",
      "clock": "attack",
-     "delta_median": 0.071,
+     "delta_median": 0.07,
      "grade": "OURS",
      "side": "opponent",
      "thin": false,
@@ -9637,11 +9745,11 @@
       "p90": 5.454
      },
      "without": {
-      "mean": 2.523,
-      "median": 2.043,
-      "n": 778,
+      "mean": 2.522,
+      "median": 2.044,
+      "n": 779,
       "p10": 1.787,
-      "p90": 3.847
+      "p90": 3.843
      }
     },
     {
@@ -9661,9 +9769,9 @@
      "without": {
       "mean": 2.54,
       "median": 2.057,
-      "n": 788,
-      "p10": 1.79,
-      "p90": 4.104
+      "n": 789,
+      "p10": 1.791,
+      "p90": 4.101
      }
     },
     {
@@ -9676,9 +9784,9 @@
      "with": {
       "mean": 2.469,
       "median": 2.036,
-      "n": 479,
+      "n": 480,
       "p10": 1.776,
-      "p90": 3.712
+      "p90": 3.71
      },
      "without": {
       "mean": 2.63,
@@ -9691,7 +9799,7 @@
     {
      "aff": "addiction",
      "clock": "bal",
-     "delta_median": 0.021,
+     "delta_median": 0.019,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -9703,17 +9811,17 @@
       "p90": 2.293
      },
      "without": {
-      "mean": 0.739,
-      "median": 0.12,
-      "n": 685,
+      "mean": 0.788,
+      "median": 0.122,
+      "n": 727,
       "p10": 0.014,
-      "p90": 2.487
+      "p90": 2.722
      }
     },
     {
      "aff": "asthma",
      "clock": "bal",
-     "delta_median": 0.04,
+     "delta_median": 0.039,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -9725,17 +9833,17 @@
       "p90": 4.643
      },
      "without": {
-      "mean": 0.707,
-      "median": 0.119,
-      "n": 647,
+      "mean": 0.76,
+      "median": 0.12,
+      "n": 689,
       "p10": 0.017,
-      "p90": 2.16
+      "p90": 2.593
      }
     },
     {
      "aff": "blindness",
      "clock": "bal",
-     "delta_median": 0.015,
+     "delta_median": 0.014,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -9747,17 +9855,17 @@
       "p90": 2.999
      },
      "without": {
-      "mean": 0.713,
-      "median": 0.118,
-      "n": 558,
+      "mean": 0.773,
+      "median": 0.119,
+      "n": 600,
       "p10": 0.017,
-      "p90": 2.325
+      "p90": 2.72
      }
     },
     {
      "aff": "clumsiness",
      "clock": "bal",
-     "delta_median": 0.002,
+     "delta_median": 0.0,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -9769,17 +9877,17 @@
       "p90": 0.35
      },
      "without": {
-      "mean": 0.788,
-      "median": 0.12,
-      "n": 630,
+      "mean": 0.837,
+      "median": 0.122,
+      "n": 672,
       "p10": 0.014,
-      "p90": 2.72
+      "p90": 2.83
      }
     },
     {
      "aff": "damagedhead",
      "clock": "bal",
-     "delta_median": -0.017,
+     "delta_median": -0.019,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -9791,17 +9899,17 @@
       "p90": 1.722
      },
      "without": {
-      "mean": 0.738,
-      "median": 0.12,
-      "n": 690,
+      "mean": 0.786,
+      "median": 0.122,
+      "n": 732,
       "p10": 0.014,
-      "p90": 2.532
+      "p90": 2.725
      }
     },
     {
      "aff": "darkshade",
      "clock": "bal",
-     "delta_median": 0.654,
+     "delta_median": 0.652,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -9813,17 +9921,17 @@
       "p90": 4.767
      },
      "without": {
-      "mean": 0.719,
-      "median": 0.119,
-      "n": 680,
+      "mean": 0.769,
+      "median": 0.121,
+      "n": 722,
       "p10": 0.014,
-      "p90": 2.303
+      "p90": 2.605
      }
     },
     {
      "aff": "deafness",
      "clock": "bal",
-     "delta_median": -0.005,
+     "delta_median": -0.007,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -9835,17 +9943,17 @@
       "p90": 1.232
      },
      "without": {
-      "mean": 0.801,
-      "median": 0.122,
-      "n": 538,
-      "p10": 0.014,
-      "p90": 2.825
+      "mean": 0.857,
+      "median": 0.124,
+      "n": 580,
+      "p10": 0.013,
+      "p90": 3.009
      }
     },
     {
      "aff": "depression",
      "clock": "bal",
-     "delta_median": 5.21,
+     "delta_median": 5.208,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -9857,17 +9965,17 @@
       "p90": 5.33
      },
      "without": {
-      "mean": 0.734,
-      "median": 0.12,
-      "n": 698,
+      "mean": 0.782,
+      "median": 0.122,
+      "n": 740,
       "p10": 0.014,
-      "p90": 2.454
+      "p90": 2.72
      }
     },
     {
      "aff": "dizziness",
      "clock": "bal",
-     "delta_median": 0.091,
+     "delta_median": 0.089,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -9879,17 +9987,17 @@
       "p90": 5.024
      },
      "without": {
-      "mean": 0.733,
-      "median": 0.119,
-      "n": 694,
+      "mean": 0.781,
+      "median": 0.121,
+      "n": 736,
       "p10": 0.014,
-      "p90": 2.498
+      "p90": 2.722
      }
     },
     {
      "aff": "entangled",
      "clock": "bal",
-     "delta_median": 6.808,
+     "delta_median": 6.806,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -9901,17 +10009,17 @@
       "p90": 7.197
      },
      "without": {
-      "mean": 0.724,
-      "median": 0.12,
-      "n": 696,
+      "mean": 0.772,
+      "median": 0.122,
+      "n": 738,
       "p10": 0.014,
-      "p90": 2.411
+      "p90": 2.65
      }
     },
     {
      "aff": "haemophilia",
      "clock": "bal",
-     "delta_median": 0.002,
+     "delta_median": 0.0,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -9923,17 +10031,17 @@
       "p90": 3.272
      },
      "without": {
-      "mean": 0.727,
-      "median": 0.12,
-      "n": 670,
-      "p10": 0.016,
-      "p90": 2.433
+      "mean": 0.777,
+      "median": 0.122,
+      "n": 712,
+      "p10": 0.014,
+      "p90": 2.725
      }
     },
     {
      "aff": "hatred",
      "clock": "bal",
-     "delta_median": 0.051,
+     "delta_median": 0.049,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -9945,17 +10053,17 @@
       "p90": 0.186
      },
      "without": {
-      "mean": 0.744,
-      "median": 0.12,
-      "n": 696,
+      "mean": 0.791,
+      "median": 0.122,
+      "n": 738,
       "p10": 0.014,
-      "p90": 2.54
+      "p90": 2.733
      }
     },
     {
      "aff": "healthleech",
      "clock": "bal",
-     "delta_median": 0.007,
+     "delta_median": 0.005,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -9967,17 +10075,17 @@
       "p90": 0.894
      },
      "without": {
-      "mean": 0.74,
-      "median": 0.12,
-      "n": 677,
+      "mean": 0.789,
+      "median": 0.122,
+      "n": 719,
       "p10": 0.014,
-      "p90": 2.538
+      "p90": 2.731
      }
     },
     {
      "aff": "homunculusmercury",
      "clock": "bal",
-     "delta_median": 0.001,
+     "delta_median": -0.001,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -9989,17 +10097,17 @@
       "p90": 0.192
      },
      "without": {
-      "mean": 0.743,
-      "median": 0.12,
-      "n": 697,
+      "mean": 0.79,
+      "median": 0.122,
+      "n": 739,
       "p10": 0.014,
-      "p90": 2.538
+      "p90": 2.731
      }
     },
     {
      "aff": "impatience",
      "clock": "bal",
-     "delta_median": 0.016,
+     "delta_median": 0.014,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10011,39 +10119,39 @@
       "p90": 2.347
      },
      "without": {
-      "mean": 0.738,
-      "median": 0.119,
-      "n": 676,
+      "mean": 0.787,
+      "median": 0.121,
+      "n": 718,
       "p10": 0.014,
-      "p90": 2.476
+      "p90": 2.733
      }
     },
     {
      "aff": "insomnia",
      "clock": "bal",
-     "delta_median": 1.28,
+     "delta_median": 0.031,
      "grade": "OURS",
      "side": "self",
      "thin": false,
      "with": {
-      "mean": 3.868,
-      "median": 1.4,
-      "n": 9,
-      "p10": 0.059,
-      "p90": 9.436
+      "mean": 2.052,
+      "median": 0.153,
+      "n": 20,
+      "p10": 0.006,
+      "p90": 7.214
      },
      "without": {
-      "mean": 0.7,
-      "median": 0.12,
-      "n": 690,
+      "mean": 0.753,
+      "median": 0.122,
+      "n": 721,
       "p10": 0.014,
-      "p90": 2.303
+      "p90": 2.607
      }
     },
     {
      "aff": "justice",
      "clock": "bal",
-     "delta_median": 1.036,
+     "delta_median": 1.034,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10055,17 +10163,17 @@
       "p90": 1.156
      },
      "without": {
-      "mean": 0.74,
-      "median": 0.12,
-      "n": 698,
+      "mean": 0.788,
+      "median": 0.122,
+      "n": 740,
       "p10": 0.014,
-      "p90": 2.536
+      "p90": 2.728
      }
     },
     {
      "aff": "leftarm2",
      "clock": "bal",
-     "delta_median": 3.01,
+     "delta_median": 3.008,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10077,17 +10185,17 @@
       "p90": 5.551
      },
      "without": {
-      "mean": 0.734,
-      "median": 0.12,
-      "n": 697,
+      "mean": 0.782,
+      "median": 0.122,
+      "n": 739,
       "p10": 0.014,
-      "p90": 2.465
+      "p90": 2.72
      }
     },
     {
      "aff": "lethargy",
      "clock": "bal",
-     "delta_median": -0.009,
+     "delta_median": -0.011,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10099,17 +10207,17 @@
       "p90": 2.278
      },
      "without": {
-      "mean": 0.74,
-      "median": 0.12,
-      "n": 692,
+      "mean": 0.788,
+      "median": 0.122,
+      "n": 734,
       "p10": 0.014,
-      "p90": 2.519
+      "p90": 2.724
      }
     },
     {
      "aff": "lightbind",
      "clock": "bal",
-     "delta_median": 0.003,
+     "delta_median": 0.001,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10121,17 +10229,17 @@
       "p90": 6.272
      },
      "without": {
-      "mean": 0.715,
-      "median": 0.12,
-      "n": 655,
+      "mean": 0.767,
+      "median": 0.122,
+      "n": 697,
       "p10": 0.014,
-      "p90": 2.414
+      "p90": 2.66
      }
     },
     {
      "aff": "masochism",
      "clock": "bal",
-     "delta_median": 5.21,
+     "delta_median": 5.208,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10143,17 +10251,17 @@
       "p90": 5.33
      },
      "without": {
-      "mean": 0.734,
-      "median": 0.12,
-      "n": 698,
+      "mean": 0.782,
+      "median": 0.122,
+      "n": 740,
       "p10": 0.014,
-      "p90": 2.454
+      "p90": 2.72
      }
     },
     {
      "aff": "nausea",
      "clock": "bal",
-     "delta_median": 0.002,
+     "delta_median": 0.0,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10165,17 +10273,17 @@
       "p90": 5.596
      },
      "without": {
-      "mean": 0.71,
-      "median": 0.12,
-      "n": 676,
+      "mean": 0.76,
+      "median": 0.122,
+      "n": 718,
       "p10": 0.014,
-      "p90": 2.289
+      "p90": 2.594
      }
     },
     {
      "aff": "paralysis",
      "clock": "bal",
-     "delta_median": 0.072,
+     "delta_median": 0.071,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10187,17 +10295,17 @@
       "p90": 3.398
      },
      "without": {
-      "mean": 0.715,
-      "median": 0.118,
-      "n": 637,
+      "mean": 0.768,
+      "median": 0.119,
+      "n": 679,
       "p10": 0.014,
-      "p90": 2.409
+      "p90": 2.64
      }
     },
     {
      "aff": "paranoia",
      "clock": "bal",
-     "delta_median": 0.203,
+     "delta_median": 0.201,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10209,17 +10317,17 @@
       "p90": 0.323
      },
      "without": {
-      "mean": 0.742,
-      "median": 0.12,
-      "n": 698,
+      "mean": 0.789,
+      "median": 0.122,
+      "n": 740,
       "p10": 0.014,
-      "p90": 2.536
+      "p90": 2.728
      }
     },
     {
      "aff": "parasite",
      "clock": "bal",
-     "delta_median": 0.018,
+     "delta_median": 0.016,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10231,17 +10339,17 @@
       "p90": 4.152
      },
      "without": {
-      "mean": 0.736,
-      "median": 0.12,
-      "n": 694,
+      "mean": 0.784,
+      "median": 0.122,
+      "n": 736,
       "p10": 0.014,
-      "p90": 2.498
+      "p90": 2.722
      }
     },
     {
      "aff": "pinshot",
      "clock": "bal",
-     "delta_median": 0.05,
+     "delta_median": 0.047,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10253,17 +10361,17 @@
       "p90": 4.758
      },
      "without": {
-      "mean": 0.731,
-      "median": 0.119,
-      "n": 688,
+      "mean": 0.78,
+      "median": 0.122,
+      "n": 730,
       "p10": 0.014,
-      "p90": 2.454
+      "p90": 2.72
      }
     },
     {
      "aff": "prone",
      "clock": "bal",
-     "delta_median": 0.033,
+     "delta_median": 0.032,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10275,17 +10383,39 @@
       "p90": 5.675
      },
      "without": {
-      "mean": 0.72,
-      "median": 0.119,
-      "n": 666,
-      "p10": 0.015,
-      "p90": 2.411
+      "mean": 0.771,
+      "median": 0.12,
+      "n": 708,
+      "p10": 0.014,
+      "p90": 2.65
+     }
+    },
+    {
+     "aff": "recklessness",
+     "clock": "bal",
+     "delta_median": -0.112,
+     "grade": "OURS",
+     "side": "self",
+     "thin": true,
+     "with": {
+      "mean": 0.01,
+      "median": 0.01,
+      "n": 1,
+      "p10": 0.01,
+      "p90": 0.01
+     },
+     "without": {
+      "mean": 0.789,
+      "median": 0.122,
+      "n": 740,
+      "p10": 0.014,
+      "p90": 2.728
      }
     },
     {
      "aff": "revealed",
      "clock": "bal",
-     "delta_median": 0.016,
+     "delta_median": 0.014,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10297,17 +10427,17 @@
       "p90": 0.214
      },
      "without": {
-      "mean": 0.747,
-      "median": 0.12,
-      "n": 692,
+      "mean": 0.794,
+      "median": 0.122,
+      "n": 734,
       "p10": 0.014,
-      "p90": 2.549
+      "p90": 2.742
      }
     },
     {
      "aff": "rightarm2",
      "clock": "bal",
-     "delta_median": 9.756,
+     "delta_median": 9.754,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10319,17 +10449,17 @@
       "p90": 9.876
      },
      "without": {
-      "mean": 0.728,
-      "median": 0.12,
-      "n": 698,
+      "mean": 0.776,
+      "median": 0.122,
+      "n": 740,
       "p10": 0.014,
-      "p90": 2.454
+      "p90": 2.72
      }
     },
     {
      "aff": "scrambledbrains",
      "clock": "bal",
-     "delta_median": 0.002,
+     "delta_median": 0.0,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10341,17 +10471,17 @@
       "p90": 0.122
      },
      "without": {
-      "mean": 0.742,
-      "median": 0.12,
-      "n": 698,
+      "mean": 0.789,
+      "median": 0.122,
+      "n": 740,
       "p10": 0.014,
-      "p90": 2.536
+      "p90": 2.728
      }
     },
     {
      "aff": "sensitivity",
      "clock": "bal",
-     "delta_median": -0.025,
+     "delta_median": -0.027,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10363,17 +10493,17 @@
       "p90": 0.821
      },
      "without": {
-      "mean": 0.751,
-      "median": 0.12,
-      "n": 685,
+      "mean": 0.799,
+      "median": 0.122,
+      "n": 727,
       "p10": 0.014,
-      "p90": 2.574
+      "p90": 2.756
      }
     },
     {
      "aff": "shadowmadness",
      "clock": "bal",
-     "delta_median": 0.063,
+     "delta_median": 0.061,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10385,17 +10515,17 @@
       "p90": 2.925
      },
      "without": {
-      "mean": 0.739,
-      "median": 0.12,
-      "n": 696,
+      "mean": 0.786,
+      "median": 0.122,
+      "n": 738,
       "p10": 0.014,
-      "p90": 2.476
+      "p90": 2.721
      }
     },
     {
      "aff": "slickness",
      "clock": "bal",
-     "delta_median": 3.06,
+     "delta_median": 3.057,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10407,17 +10537,17 @@
       "p90": 4.399
      },
      "without": {
-      "mean": 0.729,
-      "median": 0.119,
-      "n": 695,
+      "mean": 0.777,
+      "median": 0.122,
+      "n": 737,
       "p10": 0.014,
-      "p90": 2.357
+      "p90": 2.612
      }
     },
     {
      "aff": "stupidity",
      "clock": "bal",
-     "delta_median": 0.009,
+     "delta_median": 0.007,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10429,17 +10559,17 @@
       "p90": 5.581
      },
      "without": {
-      "mean": 0.729,
-      "median": 0.12,
-      "n": 689,
+      "mean": 0.778,
+      "median": 0.122,
+      "n": 731,
       "p10": 0.014,
-      "p90": 2.444
+      "p90": 2.719
      }
     },
     {
      "aff": "temperedphlegmatic (1)",
      "clock": "bal",
-     "delta_median": 0.016,
+     "delta_median": 0.014,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10451,17 +10581,17 @@
       "p90": 0.204
      },
      "without": {
-      "mean": 0.745,
-      "median": 0.12,
-      "n": 694,
+      "mean": 0.793,
+      "median": 0.122,
+      "n": 736,
       "p10": 0.014,
-      "p90": 2.545
+      "p90": 2.738
      }
     },
     {
      "aff": "temperedphlegmatic (2)",
      "clock": "bal",
-     "delta_median": -0.012,
+     "delta_median": -0.014,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10473,17 +10603,17 @@
       "p90": 6.358
      },
      "without": {
-      "mean": 0.733,
-      "median": 0.12,
-      "n": 696,
+      "mean": 0.781,
+      "median": 0.122,
+      "n": 738,
       "p10": 0.014,
-      "p90": 2.476
+      "p90": 2.721
      }
     },
     {
      "aff": "temperedphlegmatic (3)",
      "clock": "bal",
-     "delta_median": 0.007,
+     "delta_median": 0.005,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10495,17 +10625,17 @@
       "p90": 0.19
      },
      "without": {
-      "mean": 0.743,
-      "median": 0.12,
-      "n": 697,
+      "mean": 0.79,
+      "median": 0.122,
+      "n": 739,
       "p10": 0.014,
-      "p90": 2.538
+      "p90": 2.731
      }
     },
     {
      "aff": "temperedphlegmatic (4)",
      "clock": "bal",
-     "delta_median": 0.094,
+     "delta_median": 0.092,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10517,17 +10647,17 @@
       "p90": 0.214
      },
      "without": {
-      "mean": 0.742,
-      "median": 0.12,
-      "n": 698,
+      "mean": 0.789,
+      "median": 0.122,
+      "n": 740,
       "p10": 0.014,
-      "p90": 2.536
+      "p90": 2.728
      }
     },
     {
      "aff": "temperedsanguine (1)",
      "clock": "bal",
-     "delta_median": -0.074,
+     "delta_median": -0.076,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10539,17 +10669,17 @@
       "p90": 0.142
      },
      "without": {
-      "mean": 0.746,
-      "median": 0.12,
-      "n": 694,
+      "mean": 0.793,
+      "median": 0.122,
+      "n": 736,
       "p10": 0.014,
-      "p90": 2.545
+      "p90": 2.738
      }
     },
     {
      "aff": "temperedsanguine (2)",
      "clock": "bal",
-     "delta_median": 0.047,
+     "delta_median": 0.045,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10561,17 +10691,17 @@
       "p90": 0.214
      },
      "without": {
-      "mean": 0.74,
-      "median": 0.119,
-      "n": 687,
+      "mean": 0.788,
+      "median": 0.121,
+      "n": 729,
       "p10": 0.014,
-      "p90": 2.538
+      "p90": 2.731
      }
     },
     {
      "aff": "temperedsanguine (3)",
      "clock": "bal",
-     "delta_median": -0.114,
+     "delta_median": -0.116,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10583,17 +10713,17 @@
       "p90": 0.008
      },
      "without": {
-      "mean": 0.743,
-      "median": 0.12,
-      "n": 697,
-      "p10": 0.015,
-      "p90": 2.538
+      "mean": 0.79,
+      "median": 0.122,
+      "n": 739,
+      "p10": 0.014,
+      "p90": 2.731
      }
     },
     {
      "aff": "unweavingbody (1)",
      "clock": "bal",
-     "delta_median": 0.006,
+     "delta_median": 0.003,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10605,17 +10735,17 @@
       "p90": 0.198
      },
      "without": {
-      "mean": 0.75,
-      "median": 0.119,
-      "n": 689,
+      "mean": 0.797,
+      "median": 0.122,
+      "n": 731,
       "p10": 0.014,
-      "p90": 2.559
+      "p90": 2.749
      }
     },
     {
      "aff": "unweavingbody (2)",
      "clock": "bal",
-     "delta_median": -0.117,
+     "delta_median": -0.119,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10627,17 +10757,17 @@
       "p90": 0.003
      },
      "without": {
-      "mean": 0.742,
-      "median": 0.12,
-      "n": 698,
+      "mean": 0.789,
+      "median": 0.122,
+      "n": 740,
       "p10": 0.014,
-      "p90": 2.536
+      "p90": 2.728
      }
     },
     {
      "aff": "unweavingmind (1)",
      "clock": "bal",
-     "delta_median": 0.021,
+     "delta_median": 0.019,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10649,17 +10779,17 @@
       "p90": 0.276
      },
      "without": {
-      "mean": 0.751,
-      "median": 0.12,
-      "n": 685,
+      "mean": 0.799,
+      "median": 0.122,
+      "n": 727,
       "p10": 0.014,
-      "p90": 2.574
+      "p90": 2.756
      }
     },
     {
      "aff": "unweavingmind (2)",
      "clock": "bal",
-     "delta_median": -0.093,
+     "delta_median": -0.095,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10671,17 +10801,17 @@
       "p90": 0.159
      },
      "without": {
-      "mean": 0.744,
-      "median": 0.12,
-      "n": 696,
+      "mean": 0.791,
+      "median": 0.122,
+      "n": 738,
       "p10": 0.014,
-      "p90": 2.54
+      "p90": 2.733
      }
     },
     {
      "aff": "unweavingspirit (1)",
      "clock": "bal",
-     "delta_median": -0.024,
+     "delta_median": -0.026,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10693,17 +10823,17 @@
       "p90": 2.003
      },
      "without": {
-      "mean": 0.74,
-      "median": 0.12,
-      "n": 691,
+      "mean": 0.788,
+      "median": 0.122,
+      "n": 733,
       "p10": 0.014,
-      "p90": 2.53
+      "p90": 2.725
      }
     },
     {
      "aff": "unweavingspirit (2)",
      "clock": "bal",
-     "delta_median": -0.064,
+     "delta_median": -0.066,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10715,17 +10845,17 @@
       "p90": 0.057
      },
      "without": {
-      "mean": 0.743,
-      "median": 0.12,
-      "n": 697,
+      "mean": 0.79,
+      "median": 0.122,
+      "n": 739,
       "p10": 0.014,
-      "p90": 2.538
+      "p90": 2.731
      }
     },
     {
      "aff": "unweavingspirit (3)",
      "clock": "bal",
-     "delta_median": 0.066,
+     "delta_median": 0.064,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -10737,17 +10867,17 @@
       "p90": 0.186
      },
      "without": {
-      "mean": 0.742,
-      "median": 0.12,
-      "n": 698,
+      "mean": 0.789,
+      "median": 0.122,
+      "n": 740,
       "p10": 0.014,
-      "p90": 2.536
+      "p90": 2.728
      }
     },
     {
      "aff": "weariness",
      "clock": "bal",
-     "delta_median": 0.002,
+     "delta_median": 0.0,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -10759,11 +10889,11 @@
       "p90": 0.922
      },
      "without": {
-      "mean": 0.738,
-      "median": 0.12,
-      "n": 663,
+      "mean": 0.788,
+      "median": 0.122,
+      "n": 705,
       "p10": 0.014,
-      "p90": 2.547
+      "p90": 2.74
      }
     },
     {
@@ -12617,7 +12747,7 @@
     {
      "aff": "addiction",
      "clock": "eq",
-     "delta_median": 0.078,
+     "delta_median": 0.072,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -12629,17 +12759,17 @@
       "p90": 2.61
      },
      "without": {
-      "mean": 1.307,
-      "median": 0.361,
-      "n": 350,
-      "p10": 0.018,
-      "p90": 4.493
+      "mean": 1.289,
+      "median": 0.367,
+      "n": 369,
+      "p10": 0.02,
+      "p90": 4.429
      }
     },
     {
      "aff": "aeon",
      "clock": "eq",
-     "delta_median": 1.881,
+     "delta_median": 1.875,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -12651,17 +12781,17 @@
       "p90": 2.242
      },
      "without": {
-      "mean": 1.289,
-      "median": 0.361,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.468
+      "mean": 1.273,
+      "median": 0.367,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.329
      }
     },
     {
      "aff": "anorexia",
      "clock": "eq",
-     "delta_median": 1.068,
+     "delta_median": 1.062,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -12673,17 +12803,17 @@
       "p90": 1.429
      },
      "without": {
-      "mean": 1.292,
-      "median": 0.361,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.468
+      "mean": 1.275,
+      "median": 0.367,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.329
      }
     },
     {
      "aff": "asthma",
      "clock": "eq",
-     "delta_median": 0.059,
+     "delta_median": 0.052,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -12695,17 +12825,17 @@
       "p90": 1.815
      },
      "without": {
-      "mean": 1.342,
-      "median": 0.354,
-      "n": 325,
-      "p10": 0.02,
-      "p90": 4.531
+      "mean": 1.32,
+      "median": 0.361,
+      "n": 344,
+      "p10": 0.028,
+      "p90": 4.457
      }
     },
     {
      "aff": "blindness",
      "clock": "eq",
-     "delta_median": -0.011,
+     "delta_median": -0.013,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -12717,17 +12847,17 @@
       "p90": 3.366
      },
      "without": {
-      "mean": 1.303,
-      "median": 0.368,
-      "n": 314,
-      "p10": 0.015,
-      "p90": 4.486
+      "mean": 1.283,
+      "median": 0.37,
+      "n": 333,
+      "p10": 0.017,
+      "p90": 4.4
      }
     },
     {
      "aff": "clumsiness",
      "clock": "eq",
-     "delta_median": -0.113,
+     "delta_median": -0.114,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -12739,17 +12869,17 @@
       "p90": 1.917
      },
      "without": {
-      "mean": 1.349,
-      "median": 0.37,
-      "n": 330,
-      "p10": 0.029,
-      "p90": 4.549
+      "mean": 1.328,
+      "median": 0.371,
+      "n": 349,
+      "p10": 0.031,
+      "p90": 4.482
      }
     },
     {
      "aff": "damagedhead",
      "clock": "eq",
-     "delta_median": 0.8,
+     "delta_median": 0.793,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -12761,17 +12891,17 @@
       "p90": 1.339
      },
      "without": {
-      "mean": 1.298,
-      "median": 0.354,
-      "n": 357,
-      "p10": 0.017,
-      "p90": 4.481
+      "mean": 1.281,
+      "median": 0.361,
+      "n": 376,
+      "p10": 0.018,
+      "p90": 4.373
      }
     },
     {
      "aff": "darkshade",
      "clock": "eq",
-     "delta_median": 0.01,
+     "delta_median": 0.008,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -12783,17 +12913,17 @@
       "p90": 2.764
      },
      "without": {
-      "mean": 1.31,
-      "median": 0.366,
-      "n": 347,
-      "p10": 0.019,
-      "p90": 4.5
+      "mean": 1.292,
+      "median": 0.368,
+      "n": 366,
+      "p10": 0.021,
+      "p90": 4.446
      }
     },
     {
      "aff": "deafness",
      "clock": "eq",
-     "delta_median": -0.018,
+     "delta_median": -0.019,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -12805,17 +12935,17 @@
       "p90": 5.138
      },
      "without": {
-      "mean": 1.266,
-      "median": 0.369,
-      "n": 289,
+      "mean": 1.246,
+      "median": 0.37,
+      "n": 308,
       "p10": 0.018,
-      "p90": 4.323
+      "p90": 4.269
      }
     },
     {
      "aff": "depression",
      "clock": "eq",
-     "delta_median": 5.812,
+     "delta_median": 5.802,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -12827,17 +12957,17 @@
       "p90": 6.92
      },
      "without": {
-      "mean": 1.265,
-      "median": 0.357,
-      "n": 361,
-      "p10": 0.017,
-      "p90": 4.329
+      "mean": 1.249,
+      "median": 0.367,
+      "n": 380,
+      "p10": 0.018,
+      "p90": 4.308
      }
     },
     {
      "aff": "dizziness",
      "clock": "eq",
-     "delta_median": 0.31,
+     "delta_median": 0.299,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -12849,17 +12979,17 @@
       "p90": 1.289
      },
      "without": {
-      "mean": 1.3,
-      "median": 0.355,
-      "n": 358,
+      "mean": 1.282,
+      "median": 0.366,
+      "n": 377,
       "p10": 0.018,
-      "p90": 4.479
+      "p90": 4.365
      }
     },
     {
      "aff": "entangled",
      "clock": "eq",
-     "delta_median": -0.018,
+     "delta_median": -0.02,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -12871,17 +13001,17 @@
       "p90": 0.349
      },
      "without": {
-      "mean": 1.295,
-      "median": 0.367,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.468
+      "mean": 1.278,
+      "median": 0.369,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.329
      }
     },
     {
      "aff": "fulminated",
      "clock": "eq",
-     "delta_median": 1.881,
+     "delta_median": 1.875,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -12893,17 +13023,17 @@
       "p90": 2.242
      },
      "without": {
-      "mean": 1.289,
-      "median": 0.361,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.468
+      "mean": 1.273,
+      "median": 0.367,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.329
      }
     },
     {
      "aff": "haemophilia",
      "clock": "eq",
-     "delta_median": -0.145,
+     "delta_median": -0.148,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -12915,17 +13045,17 @@
       "p90": 1.26
      },
      "without": {
-      "mean": 1.314,
-      "median": 0.367,
-      "n": 341,
-      "p10": 0.018,
-      "p90": 4.491
+      "mean": 1.295,
+      "median": 0.37,
+      "n": 360,
+      "p10": 0.02,
+      "p90": 4.424
      }
     },
     {
      "aff": "healthleech",
      "clock": "eq",
-     "delta_median": -0.321,
+     "delta_median": -0.322,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -12937,17 +13067,17 @@
       "p90": 1.098
      },
      "without": {
-      "mean": 1.319,
-      "median": 0.37,
-      "n": 350,
-      "p10": 0.02,
-      "p90": 4.493
+      "mean": 1.301,
+      "median": 0.371,
+      "n": 369,
+      "p10": 0.021,
+      "p90": 4.429
      }
     },
     {
      "aff": "homunculusmercury",
      "clock": "eq",
-     "delta_median": 0.79,
+     "delta_median": 0.788,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -12959,17 +13089,17 @@
       "p90": 1.875
      },
      "without": {
-      "mean": 1.293,
-      "median": 0.366,
-      "n": 361,
-      "p10": 0.017,
-      "p90": 4.474
+      "mean": 1.276,
+      "median": 0.368,
+      "n": 380,
+      "p10": 0.018,
+      "p90": 4.338
      }
     },
     {
      "aff": "hypochondria",
      "clock": "eq",
-     "delta_median": 6.746,
+     "delta_median": 6.74,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -12981,17 +13111,17 @@
       "p90": 7.107
      },
      "without": {
-      "mean": 1.276,
-      "median": 0.361,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.409
+      "mean": 1.26,
+      "median": 0.367,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.322
      }
     },
     {
      "aff": "impatience",
      "clock": "eq",
-     "delta_median": 0.01,
+     "delta_median": 0.004,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13003,39 +13133,39 @@
       "p90": 3.866
      },
      "without": {
-      "mean": 1.29,
-      "median": 0.361,
-      "n": 350,
+      "mean": 1.272,
+      "median": 0.367,
+      "n": 369,
       "p10": 0.018,
-      "p90": 4.424
+      "p90": 4.323
      }
     },
     {
      "aff": "insomnia",
      "clock": "eq",
-     "delta_median": -0.246,
+     "delta_median": -0.225,
      "grade": "OURS",
      "side": "self",
      "thin": false,
      "with": {
-      "mean": 1.241,
-      "median": 0.135,
-      "n": 29,
+      "mean": 1.245,
+      "median": 0.162,
+      "n": 34,
       "p10": 0.018,
-      "p90": 6.103
+      "p90": 5.328
      },
      "without": {
-      "mean": 1.296,
-      "median": 0.381,
-      "n": 334,
-      "p10": 0.016,
-      "p90": 4.391
+      "mean": 1.278,
+      "median": 0.387,
+      "n": 348,
+      "p10": 0.018,
+      "p90": 4.324
      }
     },
     {
      "aff": "lethargy",
      "clock": "eq",
-     "delta_median": 0.527,
+     "delta_median": 0.516,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13047,17 +13177,17 @@
       "p90": 6.061
      },
      "without": {
-      "mean": 1.274,
-      "median": 0.355,
-      "n": 358,
+      "mean": 1.258,
+      "median": 0.366,
+      "n": 377,
       "p10": 0.018,
-      "p90": 4.356
+      "p90": 4.312
      }
     },
     {
      "aff": "lightbind",
      "clock": "eq",
-     "delta_median": 0.185,
+     "delta_median": 0.178,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13069,17 +13199,17 @@
       "p90": 2.996
      },
      "without": {
-      "mean": 1.307,
-      "median": 0.354,
-      "n": 335,
-      "p10": 0.019,
-      "p90": 4.504
+      "mean": 1.288,
+      "median": 0.361,
+      "n": 354,
+      "p10": 0.02,
+      "p90": 4.457
      }
     },
     {
      "aff": "masochism",
      "clock": "eq",
-     "delta_median": 5.442,
+     "delta_median": 5.432,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13091,17 +13221,17 @@
       "p90": 6.845
      },
      "without": {
-      "mean": 1.267,
-      "median": 0.357,
-      "n": 361,
-      "p10": 0.017,
-      "p90": 4.329
+      "mean": 1.251,
+      "median": 0.367,
+      "n": 380,
+      "p10": 0.018,
+      "p90": 4.308
      }
     },
     {
      "aff": "nausea",
      "clock": "eq",
-     "delta_median": 0.078,
+     "delta_median": 0.072,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13113,17 +13243,17 @@
       "p90": 3.222
      },
      "without": {
-      "mean": 1.303,
-      "median": 0.361,
-      "n": 344,
-      "p10": 0.019,
-      "p90": 4.457
+      "mean": 1.284,
+      "median": 0.367,
+      "n": 363,
+      "p10": 0.02,
+      "p90": 4.328
      }
     },
     {
      "aff": "paralysis",
      "clock": "eq",
-     "delta_median": 0.529,
+     "delta_median": 0.525,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13135,17 +13265,17 @@
       "p90": 3.182
      },
      "without": {
-      "mean": 1.285,
-      "median": 0.345,
-      "n": 328,
-      "p10": 0.016,
-      "p90": 4.522
+      "mean": 1.267,
+      "median": 0.349,
+      "n": 347,
+      "p10": 0.017,
+      "p90": 4.481
      }
     },
     {
      "aff": "paranoia",
      "clock": "eq",
-     "delta_median": -0.291,
+     "delta_median": -0.293,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13157,17 +13287,17 @@
       "p90": 0.076
      },
      "without": {
-      "mean": 1.295,
-      "median": 0.367,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.468
+      "mean": 1.278,
+      "median": 0.369,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.329
      }
     },
     {
      "aff": "pinshot",
      "clock": "eq",
-     "delta_median": 2.261,
+     "delta_median": 2.255,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13179,17 +13309,17 @@
       "p90": 2.622
      },
      "without": {
-      "mean": 1.288,
-      "median": 0.361,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.468
+      "mean": 1.272,
+      "median": 0.367,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.329
      }
     },
     {
      "aff": "prone",
      "clock": "eq",
-     "delta_median": 0.754,
+     "delta_median": 0.753,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13201,17 +13331,17 @@
       "p90": 4.1
      },
      "without": {
-      "mean": 1.266,
-      "median": 0.353,
-      "n": 343,
-      "p10": 0.017,
-      "p90": 4.488
+      "mean": 1.25,
+      "median": 0.354,
+      "n": 362,
+      "p10": 0.018,
+      "p90": 4.409
      }
     },
     {
      "aff": "revealed",
      "clock": "eq",
-     "delta_median": 0.199,
+     "delta_median": 0.189,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13223,17 +13353,17 @@
       "p90": 1.645
      },
      "without": {
-      "mean": 1.297,
-      "median": 0.357,
-      "n": 359,
-      "p10": 0.017,
-      "p90": 4.477
+      "mean": 1.279,
+      "median": 0.367,
+      "n": 378,
+      "p10": 0.018,
+      "p90": 4.356
      }
     },
     {
      "aff": "scrambledbrains",
      "clock": "eq",
-     "delta_median": 0.349,
+     "delta_median": 0.347,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13245,17 +13375,17 @@
       "p90": 1.286
      },
      "without": {
-      "mean": 1.295,
-      "median": 0.366,
-      "n": 361,
+      "mean": 1.278,
+      "median": 0.368,
+      "n": 380,
       "p10": 0.018,
-      "p90": 4.474
+      "p90": 4.338
      }
     },
     {
      "aff": "sensitivity",
      "clock": "eq",
-     "delta_median": -0.263,
+     "delta_median": -0.264,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13267,17 +13397,17 @@
       "p90": 0.515
      },
      "without": {
-      "mean": 1.323,
-      "median": 0.369,
-      "n": 353,
-      "p10": 0.018,
-      "p90": 4.488
+      "mean": 1.304,
+      "median": 0.37,
+      "n": 372,
+      "p10": 0.02,
+      "p90": 4.409
      }
     },
     {
      "aff": "shadowmadness",
      "clock": "eq",
-     "delta_median": 6.392,
+     "delta_median": 6.386,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13289,17 +13419,17 @@
       "p90": 6.753
      },
      "without": {
-      "mean": 1.277,
-      "median": 0.361,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.409
+      "mean": 1.261,
+      "median": 0.367,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.322
      }
     },
     {
      "aff": "slickness",
      "clock": "eq",
-     "delta_median": 2.216,
+     "delta_median": 2.206,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13311,17 +13441,17 @@
       "p90": 3.886
      },
      "without": {
-      "mean": 1.28,
-      "median": 0.357,
-      "n": 359,
+      "mean": 1.264,
+      "median": 0.367,
+      "n": 378,
       "p10": 0.018,
-      "p90": 4.477
+      "p90": 4.356
      }
     },
     {
      "aff": "stupidity",
      "clock": "eq",
-     "delta_median": 0.479,
+     "delta_median": 0.469,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13333,17 +13463,17 @@
       "p90": 5.799
      },
      "without": {
-      "mean": 1.275,
-      "median": 0.357,
-      "n": 357,
-      "p10": 0.017,
-      "p90": 4.365
+      "mean": 1.259,
+      "median": 0.367,
+      "n": 376,
+      "p10": 0.018,
+      "p90": 4.314
      }
     },
     {
      "aff": "temperedphlegmatic (1)",
      "clock": "eq",
-     "delta_median": -0.032,
+     "delta_median": -0.034,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13355,17 +13485,17 @@
       "p90": 0.617
      },
      "without": {
-      "mean": 1.299,
-      "median": 0.367,
-      "n": 360,
-      "p10": 0.017,
-      "p90": 4.476
+      "mean": 1.282,
+      "median": 0.369,
+      "n": 379,
+      "p10": 0.018,
+      "p90": 4.347
      }
     },
     {
      "aff": "temperedphlegmatic (2)",
      "clock": "eq",
-     "delta_median": 4.405,
+     "delta_median": 4.399,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13377,17 +13507,17 @@
       "p90": 4.766
      },
      "without": {
-      "mean": 1.282,
-      "median": 0.361,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.409
+      "mean": 1.266,
+      "median": 0.367,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.322
      }
     },
     {
      "aff": "temperedphlegmatic (3)",
      "clock": "eq",
-     "delta_median": 1.005,
+     "delta_median": 0.999,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13399,17 +13529,17 @@
       "p90": 1.366
      },
      "without": {
-      "mean": 1.292,
-      "median": 0.361,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.468
+      "mean": 1.275,
+      "median": 0.367,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.329
      }
     },
     {
      "aff": "temperedphlegmatic (4)",
      "clock": "eq",
-     "delta_median": -0.364,
+     "delta_median": -0.366,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13421,17 +13551,17 @@
       "p90": 0.003
      },
      "without": {
-      "mean": 1.296,
-      "median": 0.367,
-      "n": 362,
+      "mean": 1.278,
+      "median": 0.369,
+      "n": 381,
       "p10": 0.018,
-      "p90": 4.468
+      "p90": 4.329
      }
     },
     {
      "aff": "temperedsanguine (1)",
      "clock": "eq",
-     "delta_median": 0.257,
+     "delta_median": 0.251,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13443,17 +13573,17 @@
       "p90": 0.618
      },
      "without": {
-      "mean": 1.294,
-      "median": 0.361,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.468
+      "mean": 1.277,
+      "median": 0.367,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.329
      }
     },
     {
      "aff": "temperedsanguine (2)",
      "clock": "eq",
-     "delta_median": 0.145,
+     "delta_median": 0.143,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13465,17 +13595,17 @@
       "p90": 1.711
      },
      "without": {
-      "mean": 1.301,
-      "median": 0.366,
-      "n": 357,
+      "mean": 1.283,
+      "median": 0.368,
+      "n": 376,
       "p10": 0.018,
-      "p90": 4.481
+      "p90": 4.373
      }
     },
     {
      "aff": "timeloop",
      "clock": "eq",
-     "delta_median": 6.573,
+     "delta_median": 6.563,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13487,17 +13617,17 @@
       "p90": 7.072
      },
      "without": {
-      "mean": 1.261,
-      "median": 0.357,
-      "n": 361,
-      "p10": 0.017,
-      "p90": 4.329
+      "mean": 1.245,
+      "median": 0.367,
+      "n": 380,
+      "p10": 0.018,
+      "p90": 4.308
      }
     },
     {
      "aff": "unweavingbody (1)",
      "clock": "eq",
-     "delta_median": -0.273,
+     "delta_median": -0.274,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13509,17 +13639,17 @@
       "p90": 0.241
      },
      "without": {
-      "mean": 1.305,
-      "median": 0.369,
-      "n": 359,
+      "mean": 1.287,
+      "median": 0.37,
+      "n": 378,
       "p10": 0.018,
-      "p90": 4.477
+      "p90": 4.356
      }
     },
     {
      "aff": "unweavingbody (2)",
      "clock": "eq",
-     "delta_median": -0.367,
+     "delta_median": -0.369,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13531,17 +13661,17 @@
       "p90": 0.0
      },
      "without": {
-      "mean": 1.296,
-      "median": 0.367,
-      "n": 362,
+      "mean": 1.278,
+      "median": 0.369,
+      "n": 381,
       "p10": 0.018,
-      "p90": 4.468
+      "p90": 4.329
      }
     },
     {
      "aff": "unweavingmind (1)",
      "clock": "eq",
-     "delta_median": 0.265,
+     "delta_median": 0.255,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13553,17 +13683,17 @@
       "p90": 3.949
      },
      "without": {
-      "mean": 1.282,
-      "median": 0.357,
-      "n": 355,
-      "p10": 0.017,
-      "p90": 4.452
+      "mean": 1.265,
+      "median": 0.367,
+      "n": 374,
+      "p10": 0.018,
+      "p90": 4.327
      }
     },
     {
      "aff": "unweavingmind (2)",
      "clock": "eq",
-     "delta_median": 0.976,
+     "delta_median": 0.966,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13575,17 +13705,17 @@
       "p90": 1.386
      },
      "without": {
-      "mean": 1.292,
-      "median": 0.357,
-      "n": 361,
-      "p10": 0.017,
-      "p90": 4.474
+      "mean": 1.275,
+      "median": 0.367,
+      "n": 380,
+      "p10": 0.018,
+      "p90": 4.338
      }
     },
     {
      "aff": "unweavingspirit (1)",
      "clock": "eq",
-     "delta_median": -0.191,
+     "delta_median": -0.193,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13597,17 +13727,17 @@
       "p90": 0.625
      },
      "without": {
-      "mean": 1.306,
-      "median": 0.367,
-      "n": 358,
+      "mean": 1.288,
+      "median": 0.369,
+      "n": 377,
       "p10": 0.018,
-      "p90": 4.479
+      "p90": 4.365
      }
     },
     {
      "aff": "unweavingspirit (2)",
      "clock": "eq",
-     "delta_median": 0.01,
+     "delta_median": 0.004,
      "grade": "OURS",
      "side": "self",
      "thin": true,
@@ -13619,17 +13749,17 @@
       "p90": 0.371
      },
      "without": {
-      "mean": 1.295,
-      "median": 0.361,
-      "n": 362,
-      "p10": 0.017,
-      "p90": 4.468
+      "mean": 1.277,
+      "median": 0.367,
+      "n": 381,
+      "p10": 0.018,
+      "p90": 4.329
      }
     },
     {
      "aff": "weariness",
      "clock": "eq",
-     "delta_median": -0.351,
+     "delta_median": -0.352,
      "grade": "OURS",
      "side": "self",
      "thin": false,
@@ -13641,11 +13771,11 @@
       "p90": 0.629
      },
      "without": {
-      "mean": 1.344,
-      "median": 0.379,
-      "n": 347,
-      "p10": 0.021,
-      "p90": 4.5
+      "mean": 1.324,
+      "median": 0.38,
+      "n": 366,
+      "p10": 0.028,
+      "p90": 4.446
      }
     },
     {
@@ -19535,10 +19665,10 @@
    },
    {
     "delay": null,
-    "n": 2884,
+    "n": 2887,
     "open": 0,
     "outcomes": {
-     "not graded": 2884
+     "not graded": 2887
     },
     "owner": "ours",
     "right": 0,
@@ -19591,19 +19721,19 @@
      "max": 0.0,
      "median": 0.0,
      "min": 0.0,
-     "n": 96,
+     "n": 97,
      "p10": 0.0,
      "p90": 0.0,
      "spread": 0.0
     },
-    "n": 96,
+    "n": 97,
     "open": 0,
     "outcomes": {
-     "done": 75,
+     "done": 76,
      "nothing cured": 21
     },
     "owner": "ours",
-    "right": 75,
+    "right": 76,
     "sample": "kb/raw/logs/ours/2026-10-27_112717_Tabethys.log:8854",
     "system": "Curing",
     "type": "cure:focus",
@@ -19614,20 +19744,20 @@
      "max": 2.612,
      "median": 0.0,
      "min": 0.0,
-     "n": 159,
+     "n": 161,
      "p10": 0.0,
-     "p90": 0.504,
-     "spread": 0.504
+     "p90": 0.487,
+     "spread": 0.487
     },
-    "n": 175,
+    "n": 177,
     "open": 16,
     "outcomes": {
-     "done": 121,
+     "done": 123,
      "not done": 16,
      "refused": 38
     },
     "owner": "ours",
-    "right": 121,
+    "right": 123,
     "sample": "kb/raw/logs/ours/2026-10-27_112717_Tabethys.log:9512",
     "system": "Curing",
     "type": "cure:salve",
@@ -19638,19 +19768,19 @@
      "max": 0.493,
      "median": 0.0,
      "min": 0.0,
-     "n": 324,
+     "n": 325,
      "p10": 0.0,
      "p90": 0.0,
      "spread": 0.0
     },
-    "n": 325,
+    "n": 326,
     "open": 1,
     "outcomes": {
-     "done": 324,
+     "done": 325,
      "not done": 1
     },
     "owner": "ours",
-    "right": 324,
+    "right": 325,
     "sample": "kb/raw/logs/ours/2026-10-27_112717_Tabethys.log:8880",
     "system": "Curing",
     "type": "cure:sip",
@@ -20084,20 +20214,20 @@
    {
     "delay": {
      "max": 2.958,
-     "median": 0.153,
+     "median": 0.154,
      "min": 0.013,
-     "n": 929,
+     "n": 935,
      "p10": 0.123,
-     "p90": 1.815,
-     "spread": 1.692
+     "p90": 1.847,
+     "spread": 1.724
     },
-    "n": 2457,
-    "open": 1731,
+    "n": 2514,
+    "open": 1788,
     "outcomes": {
-     "blocked": 203,
+     "blocked": 209,
      "died": 1,
      "done": 643,
-     "not done": 1527,
+     "not done": 1578,
      "refused": 83
     },
     "owner": "ours",
@@ -24147,10 +24277,10 @@
      "max": 169.901,
      "median": 0.137,
      "min": 0.042,
-     "n": 43,
-     "p10": 0.05,
-     "p90": 4.734,
-     "spread": 4.684
+     "n": 45,
+     "p10": 0.051,
+     "p90": 4.065,
+     "spread": 4.013
     }
    },
    "pool": [
@@ -24160,10 +24290,10 @@
     "max": 169.901,
     "median": 0.137,
     "min": 0.042,
-    "n": 43,
-    "p10": 0.05,
-    "p90": 4.734,
-    "spread": 4.684
+    "n": 45,
+    "p10": 0.051,
+    "p90": 4.065,
+    "spread": 4.013
    },
    "rule": "opponent_model.Learner: an affliction landed (or was gained) while the eat channel had been idle more than 2.5 s, to the eat that cured it; only logs stamped to 0.01 s or better; values under 0.02 s dropped (an eat in the same packet as the landing, not a reaction); pooled: opponent OURS"
   }
@@ -28729,6 +28859,64 @@
    "same_fight_as": null,
    "seconds": 57.7,
    "timed": true
+  },
+  {
+   "date": "2026-12-21",
+   "deaths": 0,
+   "events": 569,
+   "family": "ours",
+   "file": "kb/raw/logs/ours/2026-12-21_135420_Titonus.log",
+   "grade": "OURS",
+   "group": false,
+   "id": "ours/135420_Titonus",
+   "logger": "us",
+   "logger_class": "Runewarden",
+   "opponents": [
+    {
+     "attacks": 0,
+     "class": null,
+     "class_how": null,
+     "name": "Titonus"
+    }
+   ],
+   "resolution": 0.001,
+   "result": "noresult",
+   "rows": 4233,
+   "same_fight_as": null,
+   "seconds": 529.5,
+   "timed": true
+  },
+  {
+   "date": "2026-12-22",
+   "deaths": 0,
+   "events": 917,
+   "family": "ours",
+   "file": "kb/raw/logs/ours/2026-12-22_175548_Minkai.log",
+   "grade": "OURS",
+   "group": false,
+   "id": "ours/175548_Minkai",
+   "logger": "us",
+   "logger_class": "Runewarden",
+   "opponents": [
+    {
+     "attacks": 7,
+     "class": "Runewarden",
+     "class_how": "lines",
+     "name": "Gavai"
+    },
+    {
+     "attacks": 0,
+     "class": null,
+     "class_how": null,
+     "name": "Minkai"
+    }
+   ],
+   "resolution": 0.001,
+   "result": "noresult",
+   "rows": 4319,
+   "same_fight_as": null,
+   "seconds": 123.6,
+   "timed": true
   }
  ],
  "learned": {
@@ -28830,7 +29018,7 @@
     "key": "corpus:cadence:Runewarden:ours",
     "kind": "timing differs from a simulator input",
     "note": "a gap is a distribution, not a cost (foundations.md, item 8); another player's artefacts are not known, and the period may be one ability while the gap mixes all of them",
-    "observed": "median attack gap 1.92 s (p10 1.80, p90 3.03, n=556, 5 logs)"
+    "observed": "median attack gap 1.92 s (p10 1.80, p90 3.03, n=557, 6 logs)"
    },
    {
     "class": "Serpent",
@@ -28862,14 +29050,14 @@
     "lines": 323018
    },
    "OURS": {
-    "coverage": 0.6411,
-    "known": 101197,
-    "lines": 157838
+    "coverage": 0.6366,
+    "known": 103176,
+    "lines": 162065
    },
    "all": {
-    "coverage": 0.7079,
-    "known": 340407,
-    "lines": 480856
+    "coverage": 0.7058,
+    "known": 342386,
+    "lines": 485083
    }
   },
   "per_log": [
@@ -29096,7 +29284,7 @@
     "known": 1359,
     "lines": 1776,
     "unknown": 417,
-    "unknown_shapes_only_here": 29
+    "unknown_shapes_only_here": 28
    },
    {
     "categories": {
@@ -29262,7 +29450,7 @@
     "known": 4385,
     "lines": 5160,
     "unknown": 775,
-    "unknown_shapes_only_here": 53
+    "unknown_shapes_only_here": 52
    },
    {
     "categories": {
@@ -29497,7 +29685,7 @@
     "known": 2547,
     "lines": 3583,
     "unknown": 1036,
-    "unknown_shapes_only_here": 74
+    "unknown_shapes_only_here": 73
    },
    {
     "categories": {
@@ -29822,7 +30010,7 @@
     "known": 5622,
     "lines": 9318,
     "unknown": 3696,
-    "unknown_shapes_only_here": 143
+    "unknown_shapes_only_here": 142
    },
    {
     "categories": {
@@ -30144,7 +30332,7 @@
     "known": 4672,
     "lines": 6408,
     "unknown": 1736,
-    "unknown_shapes_only_here": 192
+    "unknown_shapes_only_here": 191
    },
    {
     "categories": {
@@ -30174,7 +30362,7 @@
     "known": 7356,
     "lines": 10525,
     "unknown": 3169,
-    "unknown_shapes_only_here": 527
+    "unknown_shapes_only_here": 526
    },
    {
     "categories": {
@@ -30248,7 +30436,7 @@
     "known": 1477,
     "lines": 2351,
     "unknown": 874,
-    "unknown_shapes_only_here": 205
+    "unknown_shapes_only_here": 204
    },
    {
     "categories": {
@@ -30325,7 +30513,7 @@
     "known": 655,
     "lines": 1886,
     "unknown": 1231,
-    "unknown_shapes_only_here": 196
+    "unknown_shapes_only_here": 194
    },
    {
     "categories": {
@@ -30614,7 +30802,7 @@
     "known": 7058,
     "lines": 8898,
     "unknown": 1840,
-    "unknown_shapes_only_here": 124
+    "unknown_shapes_only_here": 123
    },
    {
     "categories": {
@@ -30645,7 +30833,7 @@
     "known": 3321,
     "lines": 5524,
     "unknown": 2203,
-    "unknown_shapes_only_here": 476
+    "unknown_shapes_only_here": 475
    },
    {
     "categories": {
@@ -30672,7 +30860,7 @@
     "known": 2231,
     "lines": 2798,
     "unknown": 567,
-    "unknown_shapes_only_here": 83
+    "unknown_shapes_only_here": 82
    },
    {
     "categories": {
@@ -30729,7 +30917,7 @@
     "known": 7592,
     "lines": 10687,
     "unknown": 3095,
-    "unknown_shapes_only_here": 378
+    "unknown_shapes_only_here": 369
    },
    {
     "categories": {
@@ -30953,7 +31141,7 @@
     "known": 6243,
     "lines": 7786,
     "unknown": 1543,
-    "unknown_shapes_only_here": 160
+    "unknown_shapes_only_here": 159
    },
    {
     "categories": {
@@ -31161,7 +31349,7 @@
     "known": 6955,
     "lines": 11082,
     "unknown": 4127,
-    "unknown_shapes_only_here": 967
+    "unknown_shapes_only_here": 965
    },
    {
     "categories": {
@@ -31241,7 +31429,7 @@
     "known": 1019,
     "lines": 2071,
     "unknown": 1052,
-    "unknown_shapes_only_here": 158
+    "unknown_shapes_only_here": 157
    },
    {
     "categories": {
@@ -31411,7 +31599,7 @@
     "known": 4697,
     "lines": 6389,
     "unknown": 1692,
-    "unknown_shapes_only_here": 23
+    "unknown_shapes_only_here": 22
    },
    {
     "categories": {
@@ -31444,7 +31632,7 @@
     "known": 4210,
     "lines": 7279,
     "unknown": 3069,
-    "unknown_shapes_only_here": 450
+    "unknown_shapes_only_here": 447
    },
    {
     "categories": {
@@ -31471,7 +31659,7 @@
     "known": 199,
     "lines": 711,
     "unknown": 512,
-    "unknown_shapes_only_here": 116
+    "unknown_shapes_only_here": 86
    },
    {
     "categories": {
@@ -31499,7 +31687,7 @@
     "known": 1160,
     "lines": 1653,
     "unknown": 493,
-    "unknown_shapes_only_here": 49
+    "unknown_shapes_only_here": 48
    },
    {
     "categories": {
@@ -31768,7 +31956,7 @@
     "known": 3818,
     "lines": 6116,
     "unknown": 2298,
-    "unknown_shapes_only_here": 50
+    "unknown_shapes_only_here": 46
    },
    {
     "categories": {
@@ -31833,7 +32021,7 @@
     "known": 2545,
     "lines": 3779,
     "unknown": 1234,
-    "unknown_shapes_only_here": 110
+    "unknown_shapes_only_here": 105
    },
    {
     "categories": {
@@ -31966,7 +32154,7 @@
     "known": 250,
     "lines": 570,
     "unknown": 320,
-    "unknown_shapes_only_here": 84
+    "unknown_shapes_only_here": 82
    },
    {
     "categories": {
@@ -32054,7 +32242,7 @@
     "known": 1750,
     "lines": 3905,
     "unknown": 2155,
-    "unknown_shapes_only_here": 96
+    "unknown_shapes_only_here": 94
    },
    {
     "categories": {
@@ -32263,7 +32451,7 @@
     "known": 448,
     "lines": 1203,
     "unknown": 755,
-    "unknown_shapes_only_here": 102
+    "unknown_shapes_only_here": 95
    },
    {
     "categories": {
@@ -32499,7 +32687,7 @@
     "known": 689,
     "lines": 1408,
     "unknown": 719,
-    "unknown_shapes_only_here": 104
+    "unknown_shapes_only_here": 103
    },
    {
     "categories": {
@@ -32613,7 +32801,7 @@
     "known": 1061,
     "lines": 1807,
     "unknown": 746,
-    "unknown_shapes_only_here": 167
+    "unknown_shapes_only_here": 164
    },
    {
     "categories": {
@@ -32787,7 +32975,7 @@
     "known": 1810,
     "lines": 3432,
     "unknown": 1622,
-    "unknown_shapes_only_here": 97
+    "unknown_shapes_only_here": 95
    },
    {
     "categories": {
@@ -32838,7 +33026,7 @@
     "known": 1446,
     "lines": 2412,
     "unknown": 966,
-    "unknown_shapes_only_here": 120
+    "unknown_shapes_only_here": 118
    },
    {
     "categories": {
@@ -32871,7 +33059,7 @@
     "known": 1045,
     "lines": 1978,
     "unknown": 933,
-    "unknown_shapes_only_here": 52
+    "unknown_shapes_only_here": 51
    },
    {
     "categories": {
@@ -32954,7 +33142,7 @@
     "known": 1159,
     "lines": 2032,
     "unknown": 873,
-    "unknown_shapes_only_here": 78
+    "unknown_shapes_only_here": 76
    },
    {
     "categories": {
@@ -32970,14 +33158,14 @@
      "cure-self": 496,
      "death": 1,
      "defence": 509,
-     "echo": 7791,
+     "echo": 7894,
      "health": 592,
      "intent": 671,
      "movement": 31,
      "note": 4,
      "prompt": 8831,
      "refused": 176,
-     "system": 4553,
+     "system": 4450,
      "tracker": 1236,
      "venom": 2
     },
@@ -33027,14 +33215,14 @@
      "cure-self": 122,
      "death": 1,
      "defence": 165,
-     "echo": 525,
+     "echo": 595,
      "health": 14,
      "intent": 137,
      "movement": 24,
      "note": 5,
      "prompt": 1097,
      "refused": 126,
-     "system": 1020,
+     "system": 950,
      "tracker": 243
     },
     "coverage": 0.7027,
@@ -33060,14 +33248,14 @@
      "cure-self": 379,
      "death": 1,
      "defence": 334,
-     "echo": 861,
+     "echo": 885,
      "health": 232,
      "intent": 389,
      "movement": 65,
      "note": 5,
      "prompt": 2253,
      "refused": 163,
-     "system": 855,
+     "system": 831,
      "tracker": 581,
      "venom": 1
     },
@@ -33094,14 +33282,14 @@
      "cure-self": 116,
      "death": 1,
      "defence": 103,
-     "echo": 337,
+     "echo": 349,
      "health": 91,
      "intent": 158,
      "movement": 30,
      "note": 5,
      "prompt": 710,
      "refused": 97,
-     "system": 185,
+     "system": 173,
      "tracker": 109,
      "venom": 1
     },
@@ -33128,14 +33316,14 @@
      "cure-self": 95,
      "death": 1,
      "defence": 97,
-     "echo": 303,
+     "echo": 323,
      "health": 76,
      "intent": 136,
      "movement": 26,
      "note": 5,
      "prompt": 589,
      "refused": 57,
-     "system": 185,
+     "system": 165,
      "tracker": 81
     },
     "coverage": 0.7467,
@@ -33161,14 +33349,14 @@
      "cure-self": 245,
      "death": 1,
      "defence": 254,
-     "echo": 522,
+     "echo": 552,
      "health": 315,
      "intent": 272,
      "movement": 25,
      "note": 5,
      "prompt": 1376,
      "refused": 16,
-     "system": 926,
+     "system": 896,
      "tracker": 488,
      "venom": 2
     },
@@ -33178,7 +33366,7 @@
     "known": 3164,
     "lines": 4512,
     "unknown": 1348,
-    "unknown_shapes_only_here": 44
+    "unknown_shapes_only_here": 43
    },
    {
     "categories": {
@@ -33209,7 +33397,7 @@
     "known": 378,
     "lines": 826,
     "unknown": 448,
-    "unknown_shapes_only_here": 36
+    "unknown_shapes_only_here": 34
    },
    {
     "categories": {
@@ -33226,7 +33414,7 @@
      "cure-self": 80,
      "death": 1,
      "defence": 82,
-     "echo": 216,
+     "echo": 225,
      "health": 57,
      "intent": 98,
      "kill": 1,
@@ -33234,7 +33422,7 @@
      "note": 5,
      "prompt": 743,
      "refused": 3,
-     "system": 182,
+     "system": 173,
      "tracker": 201
     },
     "coverage": 0.6574,
@@ -33243,7 +33431,7 @@
     "known": 988,
     "lines": 1503,
     "unknown": 515,
-    "unknown_shapes_only_here": 40
+    "unknown_shapes_only_here": 39
    },
    {
     "categories": {
@@ -33276,7 +33464,7 @@
     "known": 1125,
     "lines": 2216,
     "unknown": 1091,
-    "unknown_shapes_only_here": 79
+    "unknown_shapes_only_here": 77
    },
    {
     "categories": {
@@ -33302,29 +33490,92 @@
     "lines": 303,
     "unknown": 137,
     "unknown_shapes_only_here": 12
+   },
+   {
+    "categories": {
+     "UNKNOWN": 1094,
+     "aff-gain": 5,
+     "aff-loss": 6,
+     "attack-self": 30,
+     "balance": 94,
+     "blank": 74,
+     "block": 2,
+     "command": 385,
+     "cure-other": 100,
+     "cure-self": 3,
+     "defence": 35,
+     "echo": 481,
+     "health": 4,
+     "intent": 6,
+     "kill": 2,
+     "movement": 118,
+     "note": 6,
+     "prompt": 1000,
+     "system": 498,
+     "tracker": 290
+    },
+    "coverage": 0.49,
+    "fight": "ours/135420_Titonus",
+    "grade": "OURS",
+    "known": 1051,
+    "lines": 2145,
+    "unknown": 1094,
+    "unknown_shapes_only_here": 178
+   },
+   {
+    "categories": {
+     "UNKNOWN": 1154,
+     "aff-gain": 1,
+     "aff-loss": 2,
+     "attack-other": 9,
+     "attack-self": 27,
+     "balance": 89,
+     "blank": 9,
+     "block": 11,
+     "command": 270,
+     "cure-other": 263,
+     "cure-self": 1,
+     "defence": 68,
+     "echo": 226,
+     "health": 1,
+     "intent": 1,
+     "kill": 10,
+     "movement": 11,
+     "note": 5,
+     "prompt": 1272,
+     "system": 459,
+     "tracker": 430
+    },
+    "coverage": 0.4457,
+    "fight": "ours/175548_Minkai",
+    "grade": "OURS",
+    "known": 928,
+    "lines": 2082,
+    "unknown": 1154,
+    "unknown_shapes_only_here": 114
    }
   ],
   "unknown_queue": {
-   "rows": 140449,
-   "shapes": 22542,
+   "rows": 142697,
+   "shapes": 22842,
    "top": [
     {
-     "count": 1515,
+     "count": 1545,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 55,
+     "logs": 57,
      "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:660",
      "shape": "Horror overcomes X's face as his body stiffens into paralysis."
     },
     {
-     "count": 945,
+     "count": 1005,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 42,
+     "logs": 44,
      "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:26",
      "shape": "X exhales loudly."
     },
@@ -33347,24 +33598,34 @@
      "shape": "[+]"
     },
     {
-     "count": 587,
+     "count": 646,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 39,
+     "logs": 41,
      "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:6",
      "shape": "X inhales and begins holding his breath."
     },
     {
-     "count": 586,
+     "count": 603,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 40,
+     "logs": 42,
      "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:378",
      "shape": "Horror overcomes X's face as her body stiffens into paralysis."
+    },
+    {
+     "count": 581,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 29,
+     "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:352",
+     "shape": "X lashes out with a swift, reaping blow at X."
     },
     {
      "count": 575,
@@ -33377,16 +33638,6 @@
      "shape": "You clot your wounds N times."
     },
     {
-     "count": 554,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 27,
-     "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:352",
-     "shape": "X lashes out with a swift, reaping blow at X."
-    },
-    {
      "count": 520,
      "grades": [
       "ANOTHER PLAYER"
@@ -33394,6 +33645,16 @@
      "logs": 7,
      "sample": "kb/raw/logs/2026-12-17_tabethys_apostate-vs-psion_win_4SX0tqDC.txt:987",
      "shape": "You cannot order a Baalzadeen to do that."
+    },
+    {
+     "count": 422,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 41,
+     "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:281",
+     "shape": "X moves in to engage X."
     },
     {
      "count": 420,
@@ -33425,16 +33686,6 @@
      "shape": "You begin focusing on driving off attempts to paralyse you."
     },
     {
-     "count": 386,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 39,
-     "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:281",
-     "shape": "X moves in to engage X."
-    },
-    {
      "count": 367,
      "grades": [
       "ANOTHER PLAYER",
@@ -33464,22 +33715,22 @@
      "shape": "A fiendish nightmare is already hostile towards X."
     },
     {
-     "count": 353,
+     "count": 354,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 50,
+     "logs": 51,
      "sample": "kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt:3875",
      "shape": "You are breathing lightly."
     },
     {
-     "count": 340,
+     "count": 344,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 59,
+     "logs": 61,
      "sample": "kb/raw/logs/2026-11-01_claes_runewarden-vs-pariah_loss_WKuEakBZ.txt:462",
      "shape": "X clenches his fists and grits his teeth."
     },
@@ -33504,6 +33755,25 @@
      "shape": "X inhales and begins holding her breath."
     },
     {
+     "count": 328,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 20,
+     "sample": "kb/raw/logs/2026-11-29_tabethys_magi-vs-paladin_loss_5Ur-R6it.txt:1513",
+     "shape": "X bursts into flame as a fiery efreeti spins into him."
+    },
+    {
+     "count": 326,
+     "grades": [
+      "OURS"
+     ],
+     "logs": 5,
+     "sample": "kb/raw/logs/ours/2026-11-11_144415_Lauryyn.log:34",
+     "shape": "N:"
+    },
+    {
      "count": 325,
      "grades": [
       "ANOTHER PLAYER",
@@ -33512,16 +33782,6 @@
      "logs": 11,
      "sample": "kb/raw/logs/2026-10-11_mystor_shikudo-vs-shaman_loss_t54WWU6b.txt:35",
      "shape": "A dull ache builds behind your eyes."
-    },
-    {
-     "count": 325,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 19,
-     "sample": "kb/raw/logs/2026-11-29_tabethys_magi-vs-paladin_loss_5Ur-R6it.txt:1513",
-     "shape": "X bursts into flame as a fiery efreeti spins into him."
     },
     {
      "count": 323,
@@ -33543,13 +33803,24 @@
      "shape": "You must be standing first."
     },
     {
-     "count": 314,
+     "count": 308,
      "grades": [
+      "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 4,
-     "sample": "kb/raw/logs/ours/2026-11-11_144415_Lauryyn.log:34",
-     "shape": "N:"
+     "logs": 31,
+     "sample": "kb/raw/logs/2026-11-03_shikudo-group-alias-2.txt:329",
+     "shape": "X moves with preternatural grace, confounding X with his perfect footwork."
+    },
+    {
+     "count": 304,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 54,
+     "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:1076",
+     "shape": "Nothing can be seen here by that name."
     },
     {
      "count": 302,
@@ -33561,26 +33832,6 @@
      "shape": "[bro N.N sen N.N bro N.N ano N.N nau N.N cra N.N sli N.N clu N.N imp N.N par N.N ast N.N"
     },
     {
-     "count": 295,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 52,
-     "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:1076",
-     "shape": "Nothing can be seen here by that name."
-    },
-    {
-     "count": 293,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 30,
-     "sample": "kb/raw/logs/2026-11-03_shikudo-group-alias-2.txt:329",
-     "shape": "X moves with preternatural grace, confounding X with his perfect footwork."
-    },
-    {
      "count": 287,
      "grades": [
       "OURS"
@@ -33588,6 +33839,16 @@
      "logs": 13,
      "sample": "kb/raw/logs/2026-11-03_shikudo-group-alias-2.txt:4796",
      "shape": "The rumble of burdened caravan wheels carries across the area. A noxious, red-hued fog overwhelms the area with a thick,"
+    },
+    {
+     "count": 278,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 20,
+     "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:217",
+     "shape": "A caravan rumbles into view."
     },
     {
      "count": 277,
@@ -33598,6 +33859,16 @@
      "logs": 20,
      "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:1557",
      "shape": "A razor-beaked falcon flaps its powerful wings and departs."
+    },
+    {
+     "count": 270,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 27,
+     "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:379",
+     "shape": "As the weapon strikes X, the contact area begins to rot before your eyes."
     },
     {
      "count": 268,
@@ -33614,29 +33885,9 @@
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 19,
-     "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:217",
-     "shape": "A caravan rumbles into view."
-    },
-    {
-     "count": 267,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
      "logs": 11,
      "sample": "kb/raw/logs/2026-12-17_tabethys_apostate-vs-runewarden_loss_Os9e6eNs.txt:1714",
      "shape": "X points an imperious finger at X."
-    },
-    {
-     "count": 254,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 25,
-     "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:379",
-     "shape": "As the weapon strikes X, the contact area begins to rot before your eyes."
     },
     {
      "count": 246,
@@ -33658,14 +33909,24 @@
      "shape": "The skin of X begins to dry and crack as he grows pale."
     },
     {
-     "count": 240,
+     "count": 244,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 65,
+     "logs": 67,
      "sample": "kb/raw/logs/2026-10-11_mystor_shikudo-vs-infernal-dwc_win_FceAmb0o.txt:3273",
      "shape": "X applies a quicksilver droplet to himself."
+    },
+    {
+     "count": 238,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 69,
+     "sample": "kb/raw/logs/2026-10-11_mystor_shikudo-vs-infernal-dwc_win_FceAmb0o.txt:3084",
+     "shape": "The protective coating covering the skin of X sloughs off."
     },
     {
      "count": 237,
@@ -33716,16 +33977,6 @@
      "shape": "[=]"
     },
     {
-     "count": 229,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 67,
-     "sample": "kb/raw/logs/2026-10-11_mystor_shikudo-vs-infernal-dwc_win_FceAmb0o.txt:3084",
-     "shape": "The protective coating covering the skin of X sloughs off."
-    },
-    {
      "count": 225,
      "grades": [
       "OURS"
@@ -33771,6 +34022,16 @@
      "shape": "a Baalzadeen"
     },
     {
+     "count": 203,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 34,
+     "sample": "kb/raw/logs/2026-11-01_elmer_alchemist-vs-serpent_loss_Z5cyffxx.txt:92",
+     "shape": "X shuffles his feet in boredom."
+    },
+    {
      "count": 202,
      "grades": [
       "ANOTHER PLAYER",
@@ -33790,14 +34051,14 @@
      "shape": "X eats a potash crystal.ILLUSION"
     },
     {
-     "count": 198,
+     "count": 197,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 32,
-     "sample": "kb/raw/logs/2026-11-01_elmer_alchemist-vs-serpent_loss_Z5cyffxx.txt:92",
-     "shape": "X shuffles his feet in boredom."
+     "logs": 17,
+     "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:396",
+     "shape": "Lightning-quick, X jabs X with a Scimitar of Eagles."
     },
     {
      "count": 197,
@@ -33828,16 +34089,6 @@
      "logs": 23,
      "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:413",
      "shape": "The fires consuming X diminish somewhat."
-    },
-    {
-     "count": 193,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 16,
-     "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:396",
-     "shape": "Lightning-quick, X jabs X with a Scimitar of Eagles."
     },
     {
      "count": 193,
@@ -33879,14 +34130,34 @@
      "shape": "You remove N magnesium, bringing the total in the rift to N."
     },
     {
+     "count": 175,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 57,
+     "sample": "kb/raw/logs/2026-10-11_mystor_shikudo-vs-infernal-dwc_win_FceAmb0o.txt:3487",
+     "shape": "A supple metallic shell of quicksilver has formed around X."
+    },
+    {
      "count": 173,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 55,
-     "sample": "kb/raw/logs/2026-10-11_mystor_shikudo-vs-infernal-dwc_win_FceAmb0o.txt:3487",
-     "shape": "A supple metallic shell of quicksilver has formed around X."
+     "logs": 13,
+     "sample": "kb/raw/logs/2026-11-03_shikudo-group-alias-2.txt:161",
+     "shape": "X skilfully whirls a Braincrusher flail toward the head of X."
+    },
+    {
+     "count": 170,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 15,
+     "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:277",
+     "shape": "X slashes into X with a Scimitar of Eagles."
     },
     {
      "count": 169,
@@ -33913,6 +34184,16 @@
       "ANOTHER PLAYER",
       "OURS"
      ],
+     "logs": 24,
+     "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:377",
+     "shape": "As the weapon strikes X, he seems greatly diminished."
+    },
+    {
+     "count": 166,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
      "logs": 36,
      "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:504",
      "shape": "You remove N quicksilver, bringing the total in the rift to N."
@@ -33927,26 +34208,6 @@
      "shape": "Nature's fecundity floods the surrounds with the clamour of life in a chittering refrain. Vines have"
     },
     {
-     "count": 165,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 14,
-     "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:277",
-     "shape": "X slashes into X with a Scimitar of Eagles."
-    },
-    {
-     "count": 164,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 23,
-     "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:377",
-     "shape": "As the weapon strikes X, he seems greatly diminished."
-    },
-    {
      "count": 162,
      "grades": [
       "ANOTHER PLAYER"
@@ -33956,24 +34217,34 @@
      "shape": "- -N:N:N --"
     },
     {
-     "count": 158,
+     "count": 162,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 38,
+     "logs": 40,
      "sample": "kb/raw/logs/2026-10-19_tabethys_magi-group_kalys_o6UKnyyy.txt:735",
      "shape": "A starburst tattoo flares and bathes X in red light."
     },
     {
-     "count": 158,
+     "count": 160,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 29,
+     "logs": 30,
      "sample": "kb/raw/logs/2026-10-27_shikudo-group-mhaldor.txt:6",
      "shape": "Mhaldor Road."
+    },
+    {
+     "count": 159,
+     "grades": [
+      "ANOTHER PLAYER",
+      "OURS"
+     ],
+     "logs": 14,
+     "sample": "kb/raw/logs/2026-12-16_sprucebruce_apostate-vs-bard_loss_1cmdikIP.txt:194",
+     "shape": "X suddenly appears tired all of a sudden."
     },
     {
      "count": 157,
@@ -33995,12 +34266,12 @@
      "shape": "You move sluggishly into action."
     },
     {
-     "count": 154,
+     "count": 155,
      "grades": [
       "ANOTHER PLAYER",
       "OURS"
      ],
-     "logs": 36,
+     "logs": 37,
      "sample": "kb/raw/logs/2026-11-29_tabethys_magi-vs-paladin_loss_5Ur-R6it.txt:1274",
      "shape": "You are panting softly."
     },
@@ -34013,16 +34284,6 @@
      "logs": 8,
      "sample": "kb/raw/logs/2026-12-17_tabethys_apostate-vs-psion_win_4SX0tqDC.txt:1199",
      "shape": "Your baalzadeen syphons your afflictions."
-    },
-    {
-     "count": 153,
-     "grades": [
-      "ANOTHER PLAYER",
-      "OURS"
-     ],
-     "logs": 11,
-     "sample": "kb/raw/logs/2026-11-03_shikudo-group-alias-2.txt:161",
-     "shape": "X skilfully whirls a Braincrusher flail toward the head of X."
     },
     {
      "count": 153,
@@ -34099,15 +34360,6 @@
      "logs": 3,
      "sample": "kb/raw/logs/2026-11-29_tabethys_magi-vs-priest_loss_Xo-Puy14.txt:2027",
      "shape": "X strikes you with a dark bolt of energy directed through his mace."
-    },
-    {
-     "count": 151,
-     "grades": [
-      "ANOTHER PLAYER"
-     ],
-     "logs": 13,
-     "sample": "kb/raw/logs/2026-12-16_sprucebruce_apostate-vs-bard_loss_1cmdikIP.txt:194",
-     "shape": "X suddenly appears tired all of a sudden."
     },
     {
      "count": 148,

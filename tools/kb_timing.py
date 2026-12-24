@@ -1039,9 +1039,10 @@ ALIAS_NORMAL = re.compile(r'^(?:Alias "\S+" will now execute:|You have cleared a
 # What spends a round, for the classes the plan reaches. A class's next log may add words here. mind lock and the rest are
 # setup, because Elmer's alias sends "mind lock X" ahead of its combo (3ys7NuHA row 3496).
 # The Serpent words spend balance (ours/2026-11-07_164635_Saibel). IMPULSE spends equilibrium, and with a venom it also
-# bites. No log has the offence's hypnosis words (hypnotise, suggest, seal, snap), so they stay out.
+# bites. COMBINATION is the sword and shield round of the Runewarden (ours/2026-12-22_175548_Minkai); `combo\b` does not match it.
+# No log has the offence's hypnosis words (hypnotise, suggest, seal, snap), so they stay out.
 SPENDER = re.compile(
-    r"^(?:combo\b|mind (?!lock\b|blackout\b|sapience\b|print\b|sense\b|cloak\b|cease\b|net\b)\w+"
+    r"^(?:combo\b|combination\b|mind (?!lock\b|blackout\b|sapience\b|print\b|sense\b|cloak\b|cease\b|net\b)\w+"
     r"|kai (?:choke|crush|strike)\b|dsl\b|rsl\b|dispatch\b|arc\b|bisect\b|impale\b|disembowel\b|slice\b|rend\b|sketch\b"
     r"|dstab\b|flay\b|bite\b|impulse\b|pinshot\b)",
     re.I)

@@ -18,7 +18,7 @@ kb/classes/<class>.md for a decision. It prints four things:
 
 STALE when: no capture date is known; the newest ABADMIN capture is older than --max-abadmin-age days (default 8: the nightly refresh,
 misc_scripts/052, sweeps the ABADMIN records once a week and the PM session imports it; the maintainer, 2026-12-17); the news store is missing, empty
-or has not had a good run within --max-age days (default 2); a news line since the capture names the class (a post of the day of the capture
+or has not had a good run within --max-age days (default 2); state.json says that posts are not read yet (`unread`); a news line since the capture names the class (a post of the day of the capture
 counts as covered; a later day does not); the classlead list is older than --max-age days (the classleads are asked each night).
 Missing evidence is never FRESH.
 
@@ -174,11 +174,16 @@ def news_ok_at(out):
     return float(v) if isinstance(v, (int, float)) else None
 
 
+def news_unread(out):
+    """What the news watcher has not read yet ("15 posts of changes not read yet"), or ""."""
+    return nw.unread_text(load_json(os.path.join(out, "state.json"), {}))
+
+
 def days_between(a, b):
     return (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days
 
 
-def verdict(cap, today, max_age, news_day, n_news, list_day, news_present, max_abadmin=MAX_ABADMIN_AGE):
+def verdict(cap, today, max_age, news_day, n_news, list_day, news_present, max_abadmin=MAX_ABADMIN_AGE, unread=""):
     """(True, 'FRESH ...') or (False, 'STALE: reasons')."""
     why = []
     if cap is None:
@@ -191,6 +196,8 @@ def verdict(cap, today, max_age, news_day, n_news, list_day, news_present, max_a
         why.append("the news watcher has no good run on record")
     elif days_between(news_day, today) > max_age:
         why.append("the news store was last updated %s (%d days ago, limit %d)" % (news_day, days_between(news_day, today), max_age))
+    if unread:
+        why.append("the news store is behind: %s (run tools/news_watch.py update again)" % unread)
     if n_news:
         why.append("%d news line(s) name the class since %s: capture again and give each a verdict" % (n_news, cap or "the start"))
     if list_day is None:
@@ -250,7 +257,7 @@ def report(cls, since, out, max_age, today, root=ROOT, reports=None, list_stamp=
     news_day = day_of(ok_at) if ok_at else None
     present = os.path.isdir(out) and any(nw.held(out, s) for s in nw.LINE_BOARDS)
     list_day = list_stamp[:10] if list_stamp else None
-    good, v = verdict(cap, today, max_age, news_day, len(news_lines(skills, cap, out, root)) if present else 0, list_day, present, max_abadmin)
+    good, v = verdict(cap, today, max_age, news_day, len(news_lines(skills, cap, out, root)) if present else 0, list_day, present, max_abadmin, news_unread(out))
     lines.append("== verdict ==")
     lines.append(v)
     return good, lines

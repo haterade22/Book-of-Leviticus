@@ -111,6 +111,7 @@ the attractor trigger (clean-up/014) clears `ataxiaTemp.goldInRoom`, and a coin 
 (`update_stuff/003`, room only), so the round's `get gold` stays for gold on the ground. A plain spill still GETs: the
 attractor works only on our own kills. Since v4.7.706 014 clears it only for a coin GMCP added in the same 0.5 s (a
 groupmate's earlier spill stays), and a coin REMOVED from the inventory (our own PUT) no longer clears it either. Live check 245.
+Both gold sends (trigger 009 and `ataxia_queueGold`) carry the mark "gold pickup" since v4.7.847: they do not count as the player's, so they do not stop the nightly capture (`misc_scripts/052`).
 
 ### Knight Pet Attacks (cooldown-tracked)
 

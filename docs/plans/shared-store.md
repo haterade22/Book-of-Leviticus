@@ -66,5 +66,6 @@ write make conflict copies, not a merge. So each computer keeps its database at 
 - Nothing runs `push` by itself: no timer, no hook, no call from `wadelog`.
 - A merge of the two ledgers is not built: each computer keeps its own, and `tasks` only reads the other. Memory notes are copied,
   never merged back: a rule written on one computer is copied to the other by hand.
-- `tools/wade_report.py` does not read `wades-shared/` yet.
+- `tools/wade_report.py` makes its wade numbers from this computer's copy of the profile only. The readers of the raw records (`mob_db`, `minmax_db`,
+  `live_proof`, `supply_use`, `food_use`) read `wades-shared/` too (`wade_raw.every_record`, 2026-12-24).
 - Old records stay in the store after the local limit deletes them: the store only grows.

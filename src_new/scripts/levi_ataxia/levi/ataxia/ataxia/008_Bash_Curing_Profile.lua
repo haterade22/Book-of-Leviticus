@@ -201,7 +201,7 @@ function ataxia_bashCuringPrios()
     -----------------------------------------------------------
     ["recklessness"] = 6,     -- (8) +50% damage taken.
     ["sensitivity"] = 6,      -- (7) Damage amplifier.
-    ["clumsiness"] = 6,       -- (7) 33% miss chance -- straight DPS loss.
+    ["clumsiness"] = 6,       -- (7) 25% of our attacks miss, and 33% of battlerage abilities fail with their rage and cooldown spent (Changes 427).
     ["healthleech"] = 6,      -- (9) Ticking damage.
 
     -----------------------------------------------------------

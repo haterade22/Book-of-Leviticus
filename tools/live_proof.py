@@ -5,7 +5,7 @@ row is data: docs/live-checks-proof.json (the maintainer approved this role on 2
 loaded" and the false-positive notes are in .claude/projects/mnemosyne/10-wade-log.md ("The live proof collector").
 
 WHAT IT READS  `<profile>/decisions/*.log` (the decision logs: the `E` echoes and the `D` rows), `<profile>/wades/deaths/*.txt` (the death
-texts: the game's own lines before a death), and, since v4.7.684, the RECORDS: the newest RAW_FILES stored wade records (tools/wade_raw.py) and the
+texts: the game's own lines before a death), and, since v4.7.684, the RECORDS: the newest RAW_FILES closed wade records (tools/wade_raw.py) and the
 newest FIGHT_FILES fight logs (`<profile>/fightlogs/*.log`). A record is read TOGETHER with the decision logs of its time: both stamp with the same
 clock, so one stream holds the game's lines (`|`, `P`), our sends (`>`), the gmcp rows, our echoes (`E`) and our decisions (`D`). It never touches the game.
 
@@ -75,7 +75,7 @@ PAGE = "live_proof.md"
 KEY = "live_proof"
 OPEN_CAP = 130                  # the work-in-progress cap of docs/achaea-register.md ("while more than 130 live-check rows are open"); tools/test_live_proof.py compares the two
 OVER_CAP_NOTE = "OVER THE CAP: no new feature or system starts (docs/achaea-register.md); exempt: death fixes, data-loss fixes, the maintainer's asks"
-RAW_FILES = 12                 # the newest stored parts; a proof stays in state.json, so an older one is never needed again
+RAW_FILES = 12                 # the newest closed parts; a proof stays in state.json, so an older one is never needed again
 FIGHT_FILES = 30
 TAKE_FOR = 5                    # seconds in which `take` collects
 TAKE_AFTER = 0.04               # and it starts this long after a raw send: no answer in our logs came in under 0.045 s, so an earlier line is not one
@@ -733,15 +733,15 @@ def judge(row, per_file):
 
 # --------------------------------------------------------------------------- the run
 def records(profile, out):
-    """The newest records: the stored wades (closed by their nature) and the fight logs of the profile. A fight that still runs is read again when
+    """The newest records: the CLOSED wades this computer can read (wade_raw.every_record) and the fight logs of the profile. A fight that still runs is read again when
     its file has grown; an `absent` step can not be met by the end of a file, so a half-written one proves nothing too early."""
-    raw = sorted(glob.glob(os.path.join(wade_raw.folder(out), "*.log.gz")), key=wade_raw.key)[-RAW_FILES:] if out else []
-    fights = sorted(glob.glob(os.path.join(profile or "", "fightlogs", "*.log")), key=os.path.basename)[-FIGHT_FILES:]
+    raw = list(wade_raw.every_record(profile, [out], closed_only=True).values())[-RAW_FILES:] if out else []
+    fights = sorted(di.without_copies(glob.glob(os.path.join(profile or "", "fightlogs", "*.log"))), key=os.path.basename)[-FIGHT_FILES:]
     return [(p, "record") for p in raw + fights]
 
 
 def source_files(profile, since=None, out=None):
-    files = [(p, "decision") for p in glob.glob(os.path.join(profile or "", "decisions", "*.log"))]
+    files = [(p, "decision") for p in di.logs_in(os.path.join(profile or "", "decisions"))]
     files += [(p, "death") for p in glob.glob(os.path.join(profile or "", "wades", "deaths", "*.txt"))]
     files += records(profile, out)
     if since is not None:

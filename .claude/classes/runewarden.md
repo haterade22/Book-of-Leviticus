@@ -787,7 +787,7 @@ because if it is not, the refusal tells us the state anyway.
 `ataxiaBasher_infFury` (the `inf` prefix is legacy, kept deliberately) is now prefixed to every
 Runewarden branch including the shielded one. A raise costs 1.36 s and 1.42 s of equilibrium (OURS, 2026-12-21; 2.00 s in the AB) and holds 45 min 15 s; with it a COMBINATION takes 1.2 s, without it 1.6 s (OURS). When it runs out the game says "You suddenly lose the fury in your eyes." and GMCP removes the defence `fury`: `lostDef` (deffing/001) clears our flag and the next round raises it again (v4.7.810; before, 13 min 47 s without FURY in one wade).
 It holds fury while EP >= 60% and drops it under 25%, with a 30s anti-flap floor: **the off
-switch matters as much as the on**, because quadrupled endurance is what strands a long grind.
+switch matters as much as the on**, because quadrupled endurance is what strands a long grind. The game can also refuse the raise: "The limit of FURY", near the end of this page.
 
 
 ## Runeblades and the `remweap` empower job (v4.7.465)
@@ -1449,12 +1449,17 @@ runeblade_snb:
   UNVERIFIED live: whether `wield left <sword>` moves a sword that is already in the right hand (conf: NONE | ask: game:WIELD LEFT VALAFAR with Valafar in the right hand, row 787 | source: docs/live-checks.md)
 - **SKETCH CONFIGURATION** took 3.7 s of balance (OURS; AB 4.00 s BASE) and no ink line was printed. `RUNEBLADESLIST` shows the core,
   the configuration and the priority of every runeblade.
-- **The three lines of a rune and what each proves** (AB RUNELORE, 2026-12-21): the attune ("The sleizak rune upon <sword> flashes as
-  you strike <name>.", trigger 194) proves the attune condition (weary or lethargic; paralysed) and gives nothing; the empower ("... flashes
-  upon <sword> as you channel energy into it.", runie_dom/015); the effect: sleizak "The sleizak rune glitters bright upon <sword>."
-  (double_slash/012: nausea, or voyria when nausea was there), inguz "Bones are broken by the might of inguz as <sword> cleaves the
-  flesh of <name>." (233: one cracked rib). Until v4.7.797 the attune gave the effect too, one trigger per sword named Valafar, and a sleizak
-  was called "nausea" and then taken for voyria. The order of the effect lines is ASSUMED from their wording (conf: NONE | ask: spar:a sleizak and an inguz hit on a weary, paralysed target, row 787 | source: docs/live-checks.md)
+- **The lines of our own rune, in order** (v4.7.847; OURS, `<profile>/fightlogs/2026-12-22_175548_Minkai.log`):
+  1. the attune: "<sword> grows warm in your hand as you feel yourself become attuned to the sleizak rune sketched upon it." (it can name two
+     runes, "the inguz and sleizak runes"). The target was weary or lethargic (sleizak) or paralysed (inguz) then. No trigger reads it: it changes no decision;
+  2. the empower: "The sleizak rune flashes upon <sword> as you channel energy into it." The game picks the rune by the priority we set;
+  3. the HIT. Sleizak: "The sleizak rune upon <sword> flashes as you strike <name>." = nausea, or voyria when nausea was there, called to the
+     party (trigger 194). Inguz: "Bones are broken by the might of inguz as <sword> cleaves the flesh of <name>." (233: one cracked rib). Or, when
+     no hit came in about 4.4 s: "The empowerment of the sleizak rune fades."
+  Evidence for line 3 of sleizak: 5 attunes, none with "flashes as you strike"; 5 empowers, 4 end in the fade and the fifth in this line with no
+  fade. ONE such line exists, and the nausea itself was not seen (the target died 0.4 s later): SINGLE. From v4.7.797 to v4.7.846 we read it as the attune and gave weariness.
+  "The sleizak rune glitters bright upon <sword>." (double_slash/012) is in no log that we hold; the trigger stays, and both lines within 0.5 s count as one hit
+  (`ataxia_sleizakHit`, ataxia/016). Loshre in runie_dom/015 (addiction at its strike line) is ASSUMED: no line of it is captured. (conf: SINGLE | ask: spar:a sleizak hit on a weary target, then its DIAGNOSE or ASSESS, row 787 | source: docs/live-checks.md)
 
 ## Rage at 40 and more is no waste to fix (measured 2026-12-22)
 
@@ -1478,6 +1483,24 @@ OURS, `2026-12-22_175548_Minkai.log`: 27 rounds of `sr` as Sword and Shield in 2
   `Ildiko: HIT slice asthma | EVADED`.
 - **Seen, not changed:** one round went at Arcturus inside the bubble of an OLIVE BRANCH (17:55:57.848: "The blow is robbed of all force"; the venom landed); the
   echo says it now. After a kill the next round waits for our own choice of the next target (1 to 7 s).
+
+## The limit of FURY (v4.7.847)
+
+OURS, the raw wade records of 2026-12-21 to 23. The game can refuse the raise: "Too much fury in a day is
+unhealthy!". What the limit is: UNKNOWN. The five times that FURY ran out ("You suddenly lose the fury in your eyes."):
+
+| Day | First raise | Ran out | The next ask |
+|---|---|---|---|
+| 12-21 | 09:47:32 | 10:32:47 | accepted at 10:34:09, 82 s later |
+| 12-21 | 10:34:09 | 11:19:25 | accepted at 11:33:12 (not asked before) |
+| 12-22 | 09:04:45 (raised again 09:28 and 09:29) | 09:51:04 | REFUSED 11 times, 09:51:38 to 09:59:07; accepted at 09:59:59 |
+| 12-22 | 15:44:09 | 16:29:31 | accepted 0.15 s later |
+| 12-23 | 11:44:44 | 12:30:03 | accepted 0.14 s later |
+
+(A sixth, 12-23 10:29:34, was not asked again.) The one refused case is also the only one where the whole use fell inside one real hour; in the others the hour
+had turned since the first raise. So "45 minutes, counted by the real hour of the raise" fits all five, but one refusal is no proof (SINGLE). The wiki's
+"1/4th of each Achaean day" does not fit. The refusals took no balance that we saw. `ataxiaBasher_furyRefused` (trigger highlighting/090) says once why
+FURY is down; the round and the descent (`M._furyCheck`) then ask again every 5 minutes and at the turn of the real hour (`ataxiaBasher_furyHeld`), not every 30 s.
 
 ## Dossier
 

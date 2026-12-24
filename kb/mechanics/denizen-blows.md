@@ -14,7 +14,7 @@ Damage at `Denizen levels increased by: 200`, to the maintainer's characters, af
 
 **Growth with the level** (blow = a x (1 + b x level), fitted inside one wade, OURS): b = 0.0034 for fire, cold, electricity, magical, psychic, poison and asphyxiation; b = 0.0 for cutting and blunt. That of cutting and blunt is UNVERIFIED: the totals of ripples give 0.0002, single attacks of raw records 0.0034. 0 = no growth is used.
 
-**The speed row and the rhythm.** `Denizen speed increased by` is ripple div 5 (OURS: all 471 rows that have it). One denizen attacks every 3.0 s at +1, 2.5 s at +2, 2.5 s at +3, 2.5 s at +4, 2.1 s at +5, 2.0 s at +6, 2.0 s at +7, 2.0 s at +8, 2.0 s at +9, 1.5 s at +10, 1.5 s at +11, 1.5 s at +12, 1.5 s at +13, 1.5 s at +14 (OURS, raw record, one denizen in the room, the middle of 5 denizens or more at each speed). So from ripple 50 on the same denizen hits about a third more often. **CONFIRMED (OURS, Season 3, records of 2026-12-21 and 2026-12-22): 2.0 s in ripples 40-49 (20 medians of one denizen), 1.5 s from ripple 50.** In Season 2 the 1.5 s began at ripple 40; the game slowed the denizens of ripples 40-49 (classleads 179 (2026-12-19), BASE).
+**The speed row and the rhythm.** `Denizen speed increased by` is ripple div 5 (OURS: all 471 rows that have it). One denizen attacks every 3.0 s at +1, 2.5 s at +2, 2.5 s at +3, 2.5 s at +4, 2.1 s at +5, 2.0 s at +6, 2.0 s at +7, 2.0 s at +8, 2.0 s at +9, 1.5 s at +10, 1.5 s at +11, 1.5 s at +12, 1.5 s at +13, 1.5 s at +14 (OURS, raw record, one denizen in the room, the middle of 5 denizens or more at each speed). So from ripple 50 on the same denizen hits about a third more often. **CONFIRMED (OURS, Season 3, records of 2026-12-21 and 2026-12-22): 2.0 s in ripples 40-49 (20 medians of one denizen), 1.5 s from ripple 50.** In Season 2 the 1.5 s began at ripple 40; the game slowed the denizens of ripples 40-49 (classleads 179 (2026-12-19), BASE). **A fast one** (`(fast)` in the tables; most ripple bosses and some strong kinds) does not slow down below ripple 25: it attacks every 2.0 s or faster there too, where the others need 2.5 to 3.5 s (OURS, 2026-12-24, 8 lone gaps or more of each).
 
 ## The ongoing effects
 
@@ -64,7 +64,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | giant honey bee | 91 | 2260 | 4815 | 1.85 | 2.0 | 3134 | physical cutting 73%, psychic 27% | confusion, dizziness, epilepsy, slashedthroat, stupidity |
 | bulbous banovaettr | 15 | 2119 | 3564 | 1.74 | 4.5 |  | poison 100% | sensitivity |
 | scarred bull elephant | 11 | 2046 | 4963 | 1.68 | 2.0 |  | unblockable 67%, physical blunt 33% | disrupted |
-| fungal toad | 24 | 1920 | 3571 | 1.57 | 1.7 | 1761 | unblockable 58%, poison 24%, physical blunt 18% | asthma, brokenrightarm |
+| fungal toad | 24 | 1920 | 3571 | 1.57 | 2.1 (fast) | 1761 | unblockable 58%, poison 24%, physical blunt 18% | asthma, brokenrightarm |
 | massive swamp python | 10 | 1783 | 3867 | 1.46 | 2.0 |  | physical blunt 49%, physical cutting 33%, asphyxiation 18% | brokenleftleg, brokenrightleg, prone |
 | shaggy water buffalo | 26 | 1772 | 2577 | 1.45 | 2.0 |  | physical blunt 100% | brokenleftleg, brokenrightarm, brokenrightleg, crackedribs, nausea, prone, sensitivity |
 | regal bloodhound | 63 | 1727 | 3248 | 1.42 | 2.0 |  | psychic 51%, physical blunt 33%, physical cutting 16% | brokenleftleg, brokenrightleg, prone, sensitivity |
@@ -78,9 +78,9 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | lesser black treemite | 9 | 1096 | 1378 | 0.9 | 2.0 |  | physical blunt 84%, physical cutting 16% |  |
 | large phocine flyer | 47 | 1053 | 1956 | 0.86 | 2.1 |  | physical blunt 75%, psychic 25% | brokenleftarm, brokenrightarm, prone |
 | whisper spider outrider | 10 | 1028 | 3280 | 0.84 | 4.0 |  | asphyxiation 70%, physical blunt 30% |  |
-| huge, ferocious manticore | 32 | 972 | 2507 | 0.8 | 1.6 |  | physical cutting 60%, physical blunt 40% |  |
+| huge, ferocious manticore | 32 | 972 | 2507 | 0.8 | 2.0 (fast) |  | physical cutting 60%, physical blunt 40% |  |
 | monstrous lycopod | 9 | 938 | 1447 | 0.77 | 2.0 |  | poison 100% | nausea |
-| school of bloodthirsty piranha | 36 | 903 | 1282 | 0.74 | 0.9 |  | physical cutting 100% | haemophilia |
+| school of bloodthirsty piranha | 36 | 903 | 1282 | 0.74 | 1.0 (fast) |  | physical cutting 100% | haemophilia |
 | savage morsuleus | 23 | 895 | 2982 | 0.73 | 2.1 |  | poison 54%, physical cutting 36%, physical blunt 10% |  |
 | massive polar bear | 32 | 883 | 1511 | 0.72 | 2.2 |  | asphyxiation 62%, physical cutting 38% |  |
 | woolly mammoth | 49 | 883 | 1341 | 0.72 | 2.6 |  | unblockable 76%, physical blunt 24% |  |
@@ -206,7 +206,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | hideous claw fiend | 30 | 800 | 1614 | 0.66 | 2.0 |  | physical cutting 75%, poison 25% | entangled |
 | slavering chaos hound | 27 | 776 | 1998 | 0.64 | 2.1 |  | physical blunt 53%, physical cutting 47% |  |
 | diminutive sarcuva demon | 9 | 653 | 773 | 0.54 | 1.5 |  | fire 67%, physical cutting 33% | burning |
-| imp lord | 44 | 564 | 669 | 0.46 | 2.0 |  | physical cutting 100% |  |
+| imp lord | 44 | 564 | 669 | 0.46 | 2.0 (fast) |  | physical cutting 100% |  |
 | rotskull demon (rough) | 54 | 1452 | - | - | - |  | poison 91% |  |
 | undead daemon jaguar (rough) | 43 | 760 | - | - | - |  | physical cutting 100% |  |
 
@@ -270,19 +270,19 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| unsidhe wretch | 60 | 1811 | 3106 | 1.48 | 1.6 |  | asphyxiation 29%, psychic 26%, physical cutting 25%, poison 20% | hatred |
+| unsidhe wretch | 60 | 1811 | 3106 | 1.48 | 2.0 (fast) |  | asphyxiation 29%, psychic 26%, physical cutting 25%, poison 20% | hatred |
 | lyaeus, the travelling bard | 25 | 1559 | 2010 | 1.28 | 2.0 |  | psychic 66%, physical blunt 34% | dizziness, prone, sensitivity, stupidity |
-| fairy knight of sidhe | 31 | 1413 | 1968 | 1.16 | 1.7 |  | physical blunt 69%, physical cutting 31% |  |
-| unsidhe banshee | 77 | 1248 | 1794 | 1.02 | 1.6 |  | magical 39%, cold 38%, physical cutting 22% | paralysis |
-| fomori of unsidhe | 62 | 1157 | 2055 | 0.95 | 1.7 |  | magical 46%, physical blunt 33%, physical cutting 21% |  |
+| fairy knight of sidhe | 31 | 1413 | 1968 | 1.16 | 2.1 (fast) |  | physical blunt 69%, physical cutting 31% |  |
+| unsidhe banshee | 77 | 1248 | 1794 | 1.02 | 2.0 (fast) |  | magical 39%, cold 38%, physical cutting 22% | paralysis |
+| fomori of unsidhe | 62 | 1157 | 2055 | 0.95 | 2.1 (fast) |  | magical 46%, physical blunt 33%, physical cutting 21% |  |
 | arcadian archer | 117 | 1119 | 2104 | 0.92 | 2.0 |  | physical blunt 61%, physical cutting 39% |  |
 | swamp nymph | 9 | 1023 | 1124 | 0.84 | 2.0 |  | physical blunt 92%, physical cutting 8% |  |
-| ramean, the arcadian gatekeeper | 38 | 1014 | 2169 | 0.83 | 1.7 |  | physical cutting 66%, physical blunt 34% | lethargy, nausea, skullfractures |
+| ramean, the arcadian gatekeeper | 38 | 1014 | 2169 | 0.83 | 2.1 (fast) |  | physical cutting 66%, physical blunt 34% | lethargy, nausea, skullfractures |
 | drunk bar patron | 75 | 987 | 1807 | 0.81 | 2.1 |  | poison 61%, physical blunt 25%, physical cutting 14% | confusion, dizziness, nausea |
 | arcadian sentry | 88 | 907 | 1486 | 0.74 | 2.1 |  | physical blunt 66%, physical cutting 34% | prone |
 | fairy minstrel of sidhe | 14 | 651 | 1157 | 0.53 | 2.0 |  | psychic 68%, physical cutting 27%, physical blunt 5% | dissonance |
 | arcadian royal guard | 49 | 576 | 1080 | 0.47 | 2.0 |  | physical cutting 68%, physical blunt 32% | lethargy, nausea, skullfractures |
-| fairy lady of sidhe | 40 | 485 | 644 | 0.4 | 2.0 |  | fire 66%, physical cutting 21%, physical blunt 13% | entangled |
+| fairy lady of sidhe | 40 | 485 | 644 | 0.4 | 2.0 (fast) |  | fire 66%, physical cutting 21%, physical blunt 13% | entangled |
 | kelpie of the sidhe court (rough) | 42 | 1127 | - | - | - |  | physical blunt 72%, poison 28% |  |
 
 - **arcadian archer**: "with a fierce cry, <d> smashes you over the head with a short truncheon." (n 108, 913 physical blunt) / "<d> rapidly nocks and looses an arrow, striking true into your flesh." (n 41, 1529 physical cutting)
@@ -309,7 +309,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | elite quisalis assassin | 273 | 1688 | 6774 | 1.38 | 2.1 |  | poison 44%, asphyxiation 41%, physical cutting 15% | asthma, fratricide, haemophilia, paralysis, scytherus, slashedthroat, weariness |
 | mutated horkvali inmate | 35 | 1674 | 2860 | 1.37 | 2.1 |  | physical blunt 57%, physical cutting 43% |  |
 | avid junior detective | 39 | 1624 | 3024 | 1.33 | 2.1 |  | physical blunt 65%, physical cutting 35% | crackedribs, nausea, sensitivity |
-| hildabroom, the wicked witch | 23 | 1599 | 3962 | 1.31 | 1.7 |  | psychic 28%, electricity 24%, cold 22%, fire 19%, physical blunt 7% | burning, fear, nausea, prone, stupidity |
+| hildabroom, the wicked witch | 23 | 1599 | 3962 | 1.31 | 2.1 (fast) |  | psychic 28%, electricity 24%, cold 22%, fire 19%, physical blunt 7% | burning, fear, nausea, prone, stupidity |
 | deranged assassin | 15 | 1502 | 3305 | 1.23 | 2.0 | 1496 | physical blunt 87%, physical cutting 13% | amnesia, prone |
 | tash'la interceptor | 55 | 1472 | 2435 | 1.21 | 2.0 |  | physical blunt 56%, physical cutting 44% | brokenleftleg, brokenrightleg, entangled, prone, stupidity |
 | dwarf initiate | 25 | 1438 | 1828 | 1.18 | 2.0 |  | physical blunt 80%, magical 20% | webbed |
@@ -329,7 +329,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | enormous two-headed ettin | 15 | 1051 | 2064 | 0.86 | 2.1 |  | physical blunt 100% | prone |
 | master assassin | 21 | 1018 | 2048 | 0.83 | 2.1 |  | physical cutting 82%, physical blunt 18% | webbed |
 | quisalis assassin | 81 | 988 | 1613 | 0.81 | 2.1 |  | physical cutting 77%, physical blunt 23% | prone, recklessness, shyness |
-| duke semiro | 44 | 986 | 3600 | 0.81 | 1.4 |  | physical blunt 100% | brokenleftleg, brokenrightleg, hamstrung, prone |
+| duke semiro | 44 | 986 | 3600 | 0.81 | 2.0 (fast) |  | physical blunt 100% | brokenleftleg, brokenrightleg, hamstrung, prone |
 | muscular ormyrr | 20 | 978 | 1139 | 0.8 | - |  | physical blunt 47%, fire 32%, physical cutting 21% | burning, prone |
 | trained dwarven sentry | 55 | 974 | 3290 | 0.8 | 2.0 |  | physical cutting 54%, physical blunt 36%, poison 10% | asthma, brokenleftleg, brokenrightleg, crackedribs, prone, sensitivity |
 | rajamala slaver | 19 | 958 | 1374 | 0.79 | 2.0 |  | physical blunt 52%, physical cutting 48% | brokenleftleg, brokenrightleg, prone |
@@ -338,7 +338,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | elder centaur | 12 | 696 | 3422 | 0.57 | 2.0 |  | unblockable 71%, physical blunt 29% | asthma, nausea, stupidity |
 | cannibalistic lunatic | 22 | 612 | 1268 | 0.5 | 2.8 |  | physical cutting 100% |  |
 | sturdy troll woman | 49 | 579 | 926 | 0.47 | 2.1 |  | physical cutting 81%, physical blunt 19% |  |
-| massive wendigo | 118 | 561 | 797 | 0.46 | 2.0 |  | physical blunt 92%, physical cutting 8% | prone |
+| massive wendigo | 118 | 561 | 797 | 0.46 | 2.1 (fast) |  | physical blunt 92%, physical cutting 8% | prone |
 | astrologer | 54 | 519 | 2545 | 0.43 | - |  | cold 53%, physical blunt 29%, physical cutting 18% |  |
 | horkval worker | 10 | 396 | 481 | 0.32 | 5.1 |  | physical blunt 65%, physical cutting 35% |  |
 | frenzied wendigo (rough) | 89 | 1871 | - | - | - |  | physical blunt 57%, physical cutting 42% |  |
@@ -445,9 +445,9 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| giacinto, the golden | 39 | 1242 | 1865 | 1.02 | 1.4 |  | magical 66%, physical cutting 34% | healthleech, lethargy, paralysis, sensitivity |
+| giacinto, the golden | 39 | 1242 | 1865 | 1.02 | 2.0 (fast) |  | magical 66%, physical cutting 34% | healthleech, lethargy, paralysis, sensitivity |
 | hohoho halfling | 33 | 1192 | 1678 | 0.98 | 2.0 |  | cold 37%, psychic 33%, physical cutting 30% | disloyalty |
-| ironbeard, the magnanimous | 75 | 1101 | 2553 | 0.9 | 1.6 |  | physical blunt 63%, physical cutting 37% | brokenleftarm, brokenrightarm, clumsiness, prone, stuttering, torntendons |
+| ironbeard, the magnanimous | 75 | 1101 | 2553 | 0.9 | 2.0 (fast) |  | physical blunt 63%, physical cutting 37% | brokenleftarm, brokenrightarm, clumsiness, prone, stuttering, torntendons |
 | hahaha lancer | 59 | 932 | 1086 | 0.76 | 2.0 |  | physical blunt 91%, physical cutting 9% | brokenleftarm, brokenrightarm, impaled, prone |
 | seasone the industrious | 21 | 884 | 2057 | 0.72 | 2.1 |  | poison 75%, physical cutting 25% | itching, nausea |
 | halfling semi-soldier | 29 | 727 | 2340 | 0.6 | 2.0 |  | physical cutting 56%, unblockable 44% | brokenleftleg, brokenrightleg |
@@ -477,8 +477,8 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 |---|---|---|---|---|---|---|---|---|
 | armoured stormshaper | 43 | 2274 | 6454 | 1.86 | 2.0 |  | electricity 90%, physical blunt 8% | blackout, brokenleftarm, claustrophobia, epilepsy, fulminated, impaled, paralysis, prone, vertigo, wristfractures |
 | blade-ravaged ghoul | 17 | 1824 | 3406 | 1.5 | 2.0 |  | poison 64%, physical cutting 36% | sensitivity |
-| vampiric apparition | 24 | 1670 | 2181 | 1.37 | 1.6 |  | cold 62%, magical 38% | clumsiness, dizziness, hypothermia, manaleech |
-| dr. kortoxian | 18 | 1596 | 3667 | 1.31 | 2.0 |  | asphyxiation 39%, poison 34%, unblockable 27% | asthma, haemophilia |
+| vampiric apparition | 24 | 1670 | 2181 | 1.37 | 2.0 (fast) |  | cold 62%, magical 38% | clumsiness, dizziness, hypothermia, manaleech |
+| dr. kortoxian | 18 | 1596 | 3667 | 1.31 | 2.1 (fast) |  | asphyxiation 39%, poison 34%, unblockable 27% | asthma, haemophilia |
 | roaming bubonis | 27 | 1164 | 2229 | 0.95 | 2.1 |  | poison 72%, physical blunt 28% |  |
 | cat wearing a hat | 42 | 1101 | 1583 | 0.9 | 2.0 |  | physical cutting 59%, physical blunt 41% | brokenleftleg, brokenrightleg |
 | ravager of the infernal legion (rough) | 82 | 1370 | - | - | - |  | unblockable 58%, physical cutting 24%, physical blunt 18% |  |
@@ -517,7 +517,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | burly troll guard | 37 | 722 | 996 | 0.59 | 2.0 |  | physical cutting 85%, physical blunt 15% |  |
 | delosian guard | 166 | 720 | 940 | 0.59 | - |  | physical cutting 60%, physical blunt 40% |  |
 | stout footsoldier | 92 | 708 | 2890 | 0.58 | 2.3 |  | physical cutting 100% |  |
-| royal guard of zanzibaar | 92 | 704 | 887 | 0.58 | 1.2 |  | physical cutting 100% |  |
+| royal guard of zanzibaar | 92 | 704 | 887 | 0.58 | 1.5 (fast) |  | physical cutting 100% |  |
 | horkval guard | 15 | 522 | 627 | 0.43 | 3.0 |  | physical blunt 83%, physical cutting 17% | stupidity |
 | qurnok guard | 12 | 514 | 732 | 0.42 | - |  | physical cutting 80%, physical blunt 20% |  |
 | house hasii guard (rough) | 20 | 1520 | - | - | - |  | physical cutting 79% |  |
@@ -585,7 +585,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | ghostly deckhand | 16 | 758 | 1393 | 0.62 | 1.9 |  | physical blunt 94%, physical cutting 6% | blackout, nausea |
 | small zombie | 26 | 676 | 1815 | 0.55 | 2.0 |  | physical blunt 97% |  |
 | spectral shipmate | 11 | 650 | 964 | 0.53 | - |  | physical cutting 66%, physical blunt 34% |  |
-| mindless thrall | 89 | 503 | 1210 | 0.41 | 1.7 |  | physical cutting 100% | haemophilia |
+| mindless thrall | 89 | 503 | 1210 | 0.41 | 2.0 (fast) |  | physical cutting 100% | haemophilia |
 | aristocratic vampiress (rough) | 32 | 1449 | - | - | - |  | asphyxiation 86% |  |
 | wraith (rough) | 37 | 1056 | - | - | - |  | psychic 73%, cold 26% |  |
 | ghostly troll senator (rough) | 118 | 986 | - | - | - |  | cold 100% |  |
@@ -624,7 +624,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | earth wyrm | 22 | 1564 | 2361 | 1.28 | 2.0 |  | physical cutting 87%, physical blunt 13% | brokenleftarm, brokenleftleg, brokenrightarm, brokenrightleg, crackedribs, impaled, prone, sensitivity |
 | lava wyrm | 46 | 1331 | 2121 | 1.09 | 2.0 | 1022 | asphyxiation 43%, physical blunt 30%, physical cutting 24% |  |
 | fire wyrm | 48 | 1295 | 2780 | 1.06 | 2.1 |  | physical cutting 93%, fire 7% |  |
-| wyrm lord | 28 | 1098 | 3186 | 0.9 | 1.6 |  | fire 69%, physical cutting 22%, physical blunt 9% | burning, scalded, tenderskin |
+| wyrm lord | 28 | 1098 | 3186 | 0.9 | 2.0 (fast) |  | fire 69%, physical cutting 22%, physical blunt 9% | burning, scalded, tenderskin |
 | wyrm whelp | 17 | 1012 | 1451 | 0.83 | 2.0 |  | physical cutting 82%, physical blunt 18% |  |
 
 - **earth wyrm**: "razor-sharp fangs and claws tear apart your flesh and bone as <d> latches onto you." (n 24, 1901 physical cutting, gives brokenrightleg, brokenleftleg, brokenleftarm, brokenrightarm) / "chittering loudly, <d> rushes forward and slams his onyx-plated bulk into you." (n 10, 1084 physical blunt, gives crackedribs, sensitivity) / "stilling for a moment with his tri-horned skull raised, <d> drives forward in your direction, impaling you in the stomach." (n 5, 979 physical cutting, gives impaled, prone)

@@ -18,7 +18,7 @@ packageName: ''
 -- shouldve search for any changes to the class you were working on, immediately fixes immediately and keep
 -- ongoing". A class job starts with live data (tools/class_fresh.py), and the records it reads must not be old.
 -- At a set hour of the local day this script runs `kbcapture` (misc_scripts/025):
---   * EVERY day: `classlead list` and `classlead show <n>` for every report (about 5 minutes);
+--   * EVERY day: `classlead list` and `classlead show <n>` for every report (about 5 minutes), the open ones first: THE ORDER below;
 --   * ONE weekday a week (default Sunday): also the whole ABADMIN sweep (`ABADMIN SHOW 1-4000`, about 45 minutes).
 -- tools/class_fresh.py calls ABADMIN STALE after 8 days and the classleads after 2 (the maintainer, 2026-12-17).
 -- The answers go to <profile>/kb_capture.txt; the PM session imports them (kb/README.md, "The nightly refresh").
@@ -45,9 +45,16 @@ packageName: ''
 -- WHILE IT RUNS it looks again at each answer and each minute, and STOPS (after the current answer) on: a fight, a wade,
 -- the basher on, the curing idle check failing, the link marked down, a disconnect, a reconnect or a login, GMCP gone, two answers
 -- in a row that timed out (the link is gone; a `classlead show` that times out is a missing report, not a link loss), `levi refresh
--- nightly off`, or ANY send that is not the capture's own. A stop is not tried again that day, and the sweep is marked for another try
--- the next day (it is marked at its START and cleared only when it ends done, so a crash also leaves it marked). The main window shows
--- two lines, the start and the end (the capture is quiet: ataxiaKB.start opts.quiet); the game's answers are hidden as in any kbcapture.
+-- nightly off`, or ANY send that is not the capture's own. A stopped run GOES ON WHERE IT STOPPED after the next N.IDLE seconds of idle time,
+-- at most N.STARTS starts a day (v4.7.847; `kbcapture stop` and a start that fails end it for the day). What is left is in the saved setting
+-- (`left`), so the next day's sweep goes on at its next ABADMIN id too. The sweep is marked at its START and cleared only when it ends done, so
+-- a crash also leaves it due the next day (`left` is written at a stop, so a crash goes back to the last stop). The main window shows
+-- two lines a start, the start and the end (the capture is quiet: ataxiaKB.start opts.quiet); the game's answers are hidden as in any kbcapture.
+--
+-- THE ORDER (v4.7.847). OURS, 2026-12-22: 105 answers in 71 s, 1 to 104 in rising order, then a stop; not one of the reports that are still
+-- open was reached. So: the reports whose decision is still to come and the numbers above the top, newest first; then the approved ones
+-- (their status changes once more, when the change is live); then the rest, newest first. The game's list names no status, so each answer's
+-- status is remembered in the saved setting (`status`, "499" -> "Submitted"), and N.OPEN_START is the list until a report was answered here.
 --
 -- PLAYER OR AUTOMATIC. Mudlet does not send the typed text when an alias matches: the alias script calls `send`, so an alias, a key and a
 -- mapper speedwalk all arrive as script sends (Host.cpp: `if (!mAliasUnit.processDataStream(command)) mTelnet.sendData(...)`), and the
@@ -58,7 +65,8 @@ packageName: ''
 --     "bard compose timer"        timers/.../my_timers/004_Bard_Performance.lua (ataxiaBasher_bardCompose every 15 minutes);
 --     "battlefury perceive timer" timers/.../my_timers/001_Battlefury_Perceive.lua (a one-second timer in a fight);
 --     "ndb honours"               ataxia_ndb/006_ataxiaNDB_Success.lua (the `honours` the NDB sends by itself: a mindnet lookup starts it);
---     "horn of plenty"            misc_scripts/022_Horn_Of_Plenty.lua (GET and EAT from the horn, and the Obligate Carnivore's corpse EAT: a hunger line).
+--     "horn of plenty"            misc_scripts/022_Horn_Of_Plenty.lua (GET and EAT from the horn, and the Obligate Carnivore's corpse EAT: a hunger line);
+--     "gold pickup"               leviticus/009_GET_GOLD.lua and misc_scripts/038 ataxia_queueGold (the gold of a corpse; it stopped the run of 2026-12-22).
 -- ACCEPTED, not marked (found by grep for a sender driven by a timer or an event that can run while the player idles; each stops the run, the
 -- safe side): the auto-follow (update_stuff/001), the room updates (update_stuff/002 form bubble; 003 beckon, wsalute, get), the defence
 -- re-ups (deffing/002, 007), the Glass Lily (misc_scripts/024), the weapon scan (misc_scripts/023), the login timers (login/001), the
@@ -82,13 +90,20 @@ N.FIGHT_FOR = 120       -- seconds after damage dealt or taken, or a paladin's a
 N.HOUR = 5              -- default local hour
 N.WEEKDAY = 1           -- default sweep day: os.date("*t").wday, 1 = Sunday
 N.OVERDUE = 7           -- a sweep older than this many days is due on any day
+N.STARTS = 3            -- starts a day: the first one, and two that go on after a stop
 N.TIMEOUTS = 2          -- answers in a row that timed out: the link is gone
 N.CLASSLEAD_TOP = 500   -- default highest classlead report number we know (2026-12-17: the highest is 500; kb/raw/classleads/reports)
 N.CLASSLEAD_AHEAD = 20  -- numbers asked above the highest answered one, for new reports
+-- The rank of a report's status (tools/kb_classleads.py STAGES): 1 = the decision is still to come, 2 = approved, not live yet; any other = 3.
+N.STATUS_RANK = { Submitted = 1, Unsubmitted = 1, Approved = 2, ["Approved in Principle"] = 2 }
+-- The 52 reports with the status Submitted in kb/raw/classleads/reports (2026-12-24, 457 reports).
+N.OPEN_START = { 132, 199, 204, 350, 352, 353, 358, 362, 365, 367, 371, 372, 379, 383, 385, 391, 396, 397, 405, 409, 410, 411, 412, 413,
+  418, 420, 434, 435, 437, 439, 441, 442, 445, 449, 453, 454, 460, 469, 470, 471, 472, 473, 474, 475, 477, 482, 487, 489, 490, 494, 497, 499 }
 N.DAYS = { sun = 1, mon = 2, tue = 3, wed = 4, thu = 5, fri = 6, sat = 7 }
 -- the known automatic senders: the mark each sets around its send (ataxiaTemp.sendMark) -> its file (see PLAYER OR AUTOMATIC)
 N.AUTOMATIC = { ["bard compose timer"] = "my_timers/004_Bard_Performance.lua", ["battlefury perceive timer"] = "my_timers/001_Battlefury_Perceive.lua",
-  ["ndb honours"] = "ataxia_ndb/006_ataxiaNDB_Success.lua", ["horn of plenty"] = "misc_scripts/022_Horn_Of_Plenty.lua" }
+  ["ndb honours"] = "ataxia_ndb/006_ataxiaNDB_Success.lua", ["horn of plenty"] = "misc_scripts/022_Horn_Of_Plenty.lua",
+  ["gold pickup"] = "leviticus/009_GET_GOLD.lua, misc_scripts/038_Own_Items.lua" }
 N.OWN_MARK = "kbcapture"
 
 local function say(text)
@@ -109,6 +124,8 @@ local function cfg()
   if type(c.hour) ~= "number" or c.hour < 0 or c.hour > 23 then c.hour = N.HOUR end
   if type(c.weekday) ~= "number" or c.weekday < 1 or c.weekday > 7 then c.weekday = N.WEEKDAY end
   if type(c.classleadTop) ~= "number" then c.classleadTop = N.CLASSLEAD_TOP end
+  if type(c.status) ~= "table" then c.status = {} end          -- string keys: a table with holes and number keys is no list in a JSON backup
+  if type(c.left) ~= "table" then c.left = nil end
   return c
 end
 N.cfg = cfg
@@ -198,10 +215,15 @@ function N.inFight()
   return false
 end
 
--- Which run is due today: "full" (classleads and the ABADMIN sweep), "classleads", or nil, and the reason.
+-- The starts of today.
+local function starts(c, d) return c.startsDate == d and tonumber(c.starts) or 0 end
+
+-- Which run is due today: "full" (classleads and the ABADMIN sweep), "classleads", or nil, and the reason. A run that was stopped today is due.
 function N.due()
   local c, t = cfg(), N.dateFn()
   local d = today(t)
+  if starts(c, d) >= N.STARTS then return nil, "no more starts today (" .. d .. ")" end
+  if c.left and c.left.date == d then return c.left.kind end
   local sweep = false
   if c.lastSweepDate ~= d then
     local age = dayNumber(c.lastSweepDate) and (dayNumber(d) - dayNumber(c.lastSweepDate)) or nil
@@ -221,6 +243,9 @@ function N.gate()
   if t.hour < c.hour then return "before the set hour (" .. c.hour .. ":00 local)" end
   if s.running or (ataxiaTemp.kbcap and ataxiaTemp.kbcap.running) then return "a capture is running" end
   if not N.connected() then return "not connected and logged in" end
+  if s.stoppedAt and N.now() - s.stoppedAt < N.IDLE then
+    return string.format("the run was stopped %d min ago, it goes on after %d", math.floor((N.now() - s.stoppedAt) / 60), N.IDLE / 60)
+  end
   local idle = N.now() - (s.lastSend or N.now())
   if idle < N.IDLE then return string.format("not idle: the last command of yours was %d min ago, %d needed", math.floor(idle / 60), N.IDLE / 60) end
   if type(ataxia_curingSyncIdle) ~= "function" then return "the curing idle check (ataxia/010) is not loaded" end
@@ -235,14 +260,60 @@ end
 -- ---------------------------------------------------------------------------------------------
 -- The run
 -- ---------------------------------------------------------------------------------------------
+-- The report numbers in the order of asking (THE ORDER, at the top).
+function N.classleadOrder()
+  local c, first = cfg(), {}
+  for _, n in ipairs(N.OPEN_START) do first[n] = true end
+  local groups = { {}, {}, {} }
+  for n = c.classleadTop + N.CLASSLEAD_AHEAD, 1, -1 do
+    local st = c.status[tostring(n)]
+    local rank = (n > c.classleadTop and 1) or (st and (N.STATUS_RANK[st] or 3)) or (first[n] and 1) or 3
+    table.insert(groups[rank], n)
+  end
+  local out = {}
+  for _, g in ipairs(groups) do for _, n in ipairs(g) do out[#out + 1] = n end end
+  return out
+end
+
+-- The commands of a run. After a stop: only what is left (today: of the whole run; on a later day: of the sweep, and the classleads anew).
 function N.commands(kind)
-  local c = cfg()
-  local cmds = { "classlead list" }
-  for n = 1, c.classleadTop + N.CLASSLEAD_AHEAD do cmds[#cmds + 1] = "classlead show " .. n end
+  local c, cmds = cfg(), {}
+  local left = c.left
+  if left and left.date == today(N.dateFn()) then
+    if left.list then cmds[1] = "classlead list" end
+    for n in tostring(left.shows or ""):gmatch("%d+") do cmds[#cmds + 1] = "classlead show " .. n end
+  else
+    cmds[1] = "classlead list"
+    for _, n in ipairs(N.classleadOrder()) do cmds[#cmds + 1] = "classlead show " .. n end
+  end
   if kind == "full" then
-    for _, a in ipairs(ataxiaKB.abilityCommands()) do cmds[#cmds + 1] = a end
+    for _, a in ipairs(ataxiaKB.abilityCommands(N.sweepFrom())) do cmds[#cmds + 1] = a end
   end
   return cmds
+end
+
+-- The first ABADMIN id to ask, and the date of the first part of this sweep: after a stop the next id, unless that part is too old.
+function N.sweepFrom()
+  local left, d = cfg().left, today(N.dateFn())
+  local from, began = left and tonumber(left.abadmin), left and dayNumber(left.began)
+  if from and began and dayNumber(d) - began >= 0 and dayNumber(d) - began <= N.OVERDUE then return from, left.began end
+  return 1, d
+end
+
+-- What a stopped run did not ask, as plain values. An answer that timed out just before the stop is asked again: the link may have been gone.
+local function whatIsLeft(s)
+  local left = { date = s.date, kind = s.kind, began = s.began }
+  local shows = {}
+  for i = (s.good or 0) + 1, #s.cmds do
+    local cmd = s.cmds[i]
+    local n, id = cmd:match("^classlead show (%d+)$"), cmd:match("^abadmin show (%d+)$")
+    if n then shows[#shows + 1] = n
+    elseif id then left.abadmin = tonumber(id); break          -- they stand last, in rising order
+    else left.list = true end
+  end
+  left.shows = table.concat(shows, ",")
+  if not (left.list or left.abadmin or #shows > 0) then return nil end
+  return left
 end
 
 -- While it runs: the reasons to stop.
@@ -266,6 +337,8 @@ end
 
 function N.onAnswer(cmd, lines, timedOut)
   local s = tmp()
+  s.asked = (s.asked or 0) + 1
+  if not timedOut then s.good = s.asked end                -- whatIsLeft
   -- A `classlead show` of a number that does not exist may be answered with the refusal line only, or not at all (tools/kb_classleads.py:66
   -- holds the one refusal text, SINGLE): it is a miss, never a sign of a lost link, and does not touch the count. Only the commands that always
   -- answer (`classlead list`, `abadmin show`) count.
@@ -275,12 +348,18 @@ function N.onAnswer(cmd, lines, timedOut)
   if (s.timeouts or 0) >= N.TIMEOUTS then N.stop(N.TIMEOUTS .. " answers in a row timed out: the link is gone") end
   N.recheck()
   if not tostring(cmd or ""):match("^classlead show (%d+)$") then return end
+  local id
   for _, l in ipairs(lines or {}) do
-    local id = l:match("^Report #(%d+)")
-    if id then
-      local c = cfg()
-      if tonumber(id) > c.classleadTop then c.classleadTop = tonumber(id) end
-      return
+    if not id then
+      id = l:match("^Report #(%d+)")
+      if id then
+        local c = cfg()
+        if tonumber(id) > c.classleadTop then c.classleadTop = tonumber(id) end
+      end
+    else
+      -- "Submitted by: Anonymous      Status      : Finalised                Archived" (kb/raw/classleads/reports/1.txt)
+      local st = l:match("^Submitted by:.-%sStatus%s*:%s*(%S.*)$")
+      if st then cfg().status[id] = st:gsub("%s%s.*$", ""):gsub("%s+$", ""); return end
     end
   end
 end
@@ -291,16 +370,24 @@ function N.onDone(stopped, st)
   local n = tostring(st and st.done or 0)
   if stopped then
     s.lastResult = "stopped"
+    s.stoppedAt = N.now()
     if s.kind == "full" then c.sweepRetry = true end
+    if s.cmds then c.left = whatIsLeft(s) end
+    if not s.stopWhy then c.starts = N.STARTS end             -- `kbcapture stop`: the player's word, for today
+    local used = starts(c, s.date)
     say("<goldenrod>REFRESH STOPPED<reset> -- " .. tostring(s.stopWhy or "kbcapture stop") .. "; " .. n
-      .. " answer(s) kept in the capture file. Not tried again today.")
+      .. " answer(s) kept in the capture file. " .. ((c.left and used < N.STARTS and N.enabled())
+        and string.format("It goes on here after %d idle minutes (start %d of %d today is done).", N.IDLE / 60, used, N.STARTS)
+        or "Not tried again today."))
   else
     s.lastResult = "done"
+    c.left = nil
     if s.kind == "full" then c.sweepRetry = false end         -- marked at the start; cleared only by a run that ended done
     say("<green>REFRESH DONE<reset> -- " .. n .. " answer(s) written to " .. ataxiaKB.path()
-      .. ". The PM session imports them (kb/README.md, the nightly refresh).")
+      .. ". The PM session imports them (kb/README.md, the nightly refresh)."
+      .. ((s.kind == "full" and s.began and s.began ~= s.date) and (" The first part of this sweep is of " .. s.began .. ".") or ""))
   end
-  s.stopWhy, s.foreign, s.timeouts = nil, nil, 0
+  s.stopWhy, s.foreign, s.timeouts, s.cmds = nil, nil, 0, nil
   save()
 end
 
@@ -332,15 +419,24 @@ function N.run()
   if not ok or type(cmds) ~= "table" or #cmds == 0 then
     return held("no command list: " .. tostring(cmds))
   end
+  local d = today(t)
+  local goesOn = c.left ~= nil and c.left.date == d
   s.running, s.stopWhy, s.foreign, s.timeouts, s.kind, s.holdKey = true, nil, nil, 0, kind, nil
-  c.lastDate = today(t)                                      -- before the start: a run that stops is not tried again today
+  s.cmds, s.asked, s.good, s.date, s.stoppedAt = cmds, 0, 0, d, nil
+  s.began = kind == "full" and select(2, N.sweepFrom()) or d
+  c.starts = starts(c, d) + 1                                -- before the start: a run that fails counts
+  c.startsDate = d
+  c.lastDate = d
   if kind == "full" then c.lastSweepDate, c.sweepRetry = today(t), true end   -- retry stays set until a run ends done (a crash leaves it)
   save()
-  say("<dark_turquoise>REFRESH<reset> -- the " .. (kind == "full" and "weekly capture starts (the classlead reports, then the ABADMIN records; about 50 minutes"
+  say("<dark_turquoise>REFRESH<reset> -- the " .. (goesOn and ((kind == "full" and "weekly" or "nightly") .. " capture goes on where it stopped ("
+      .. #cmds .. " questions left, start " .. c.starts .. " of " .. N.STARTS .. " today")
+    or kind == "full" and "weekly capture starts (the classlead reports, then the ABADMIN records; about 50 minutes"
     or "nightly capture starts (the classlead reports; about 5 minutes") .. ", output hidden). Any send that is not its own stops it: an alias, a key, a speedwalk.")
   local okStart, started = pcall(ataxiaKB.start, cmds, { abilityRun = kind == "full", quiet = true, onAnswer = N.onAnswer, onDone = N.onDone })
   if not okStart or not started then
-    s.running = false
+    s.running, s.cmds, c.starts = false, nil, N.STARTS
+    save()
     s.lastReason = okStart and "kbcapture refused to start" or ("kbcapture failed to start: " .. tostring(started))
     if not okStart and ataxiaTemp.kbcap and ataxiaTemp.kbcap.running and ataxiaKB.stop then ataxiaKB.stop() end   -- no capture runs on after REFRESH FAILED
     say("<indian_red>REFRESH FAILED<reset> -- " .. s.lastReason .. ". Not tried again today.")
@@ -366,7 +462,7 @@ function N.status()
   local days = { "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday" }
   say("<dark_turquoise>REFRESH<reset> -- nightly " .. (on and "<green>ON<reset>" or "<indian_red>OFF<reset>") .. " (" .. why .. ") at "
     .. c.hour .. ":00 local, sweep on " .. days[c.weekday] .. ". Last classleads: " .. tostring(c.lastDate or "never") .. ", last sweep: "
-    .. tostring(c.lastSweepDate or "never") .. " (" .. tostring(s.lastResult or "not this session") .. "). Idle " .. idle
+    .. tostring(c.lastSweepDate or "never") .. ", starts today: " .. starts(c, today(N.dateFn())) .. " of " .. N.STARTS .. " (" .. tostring(s.lastResult or "not this session") .. "). Idle " .. idle
     .. " min. Last answer of the gate: " .. tostring(s.lastReason or "not asked yet") .. ".")
 end
 

@@ -38,11 +38,12 @@ patterns:
   type: 1
 ]]--
 
--- The attune and the empower lines of our runes. Sleizak and inguz are read by trigger 194 (what the attune proves) and by their
--- effect lines (012, 233): this one called "nausea" to the party at the attune, before the rune had given it (until v4.7.797).
+-- The strike and the empower lines of our runes. Sleizak is read by trigger 194 (its strike line) and 012, inguz by its effect line (233).
+-- ASSUMED: loshre and addiction. No loshre line of ours is captured; for sleizak the strike line proved to be the HIT (194, v4.7.847), and
+-- loshre's own effect is anorexia, so this can be wrong.
 if not ataxiaTemp.ignoreShield and matches[2] == "loshre" then
 	moveCursor(0, getLineNumber())
-	tarAffed("addiction") -- loshre attunes on an addicted target
+	tarAffed("addiction") -- ASSUMED: loshre attunes on an addicted target
 	moveCursorEnd()
 end
 ataxiaTemp.ignoreShield = nil

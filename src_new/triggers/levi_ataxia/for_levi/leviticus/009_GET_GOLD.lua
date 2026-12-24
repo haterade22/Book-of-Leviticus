@@ -40,4 +40,7 @@ patterns:
 -- The attractor's line puts the gold in our hands: no GET then, only the PUT (misc_scripts/038, v4.7.708).
 local cmd, why = ataxia_goldSpillCommand(line)
 if why and ataxia_pveNote then ataxia_pveNote("get gold", why, "gold") end
-if cmd then send(cmd) end
+-- Marked as automatic: this send stopped the weekly capture of 2026-12-22 after 70 s (misc_scripts/052, v4.7.847).
+if cmd then
+  if ataxia_sendMarked then ataxia_sendMarked("gold pickup", cmd) else send(cmd) end
+end

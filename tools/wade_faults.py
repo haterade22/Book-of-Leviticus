@@ -648,7 +648,7 @@ def handoff(out, now, poster=None):
 
 # --------------------------------------------------------------------------- the run
 def decision_logs(profile, since):
-    return [p for p in glob.glob(os.path.join(profile or "", "decisions", "*.log")) if os.path.getmtime(p) >= since - 86400]
+    return [p for p in di.logs_in(os.path.join(profile or "", "decisions")) if os.path.getmtime(p) >= since - 86400]
 
 
 def detect_all(db_path, events, ctx, since, now):

@@ -1724,7 +1724,7 @@ end
 --                    blocks SMOKING, which is one of only two ways to cure anorexia.
 --   3. SENSITIVITY-- measured +33% damage taken (wolf 1,113->1,480; leech 1,062->1,390).
 --   4. HEALTHLEECH-- 16.5% of all damage taken in that fight, never cured once.
---   5. CLUMSINESS -- 33% miss chance; real, but it only costs offence, not survival.
+--   5. CLUMSINESS -- 25% miss chance (classleads 169), 33% for a battlerage ability (Changes 427); real, but it only costs offence, not survival.
 --
 -- The static table cannot express this because the right answer depends on whether FITNESS is
 -- available, so it is done here with `curing prioaff` (temporary, writes no stored priority --

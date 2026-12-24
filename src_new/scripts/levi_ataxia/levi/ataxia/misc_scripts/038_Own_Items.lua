@@ -175,7 +175,8 @@ function ataxia_queueGold(cmd)
   local at = tonumber(ataxiaTemp.goldQueuedAt)
   if at and now - at >= 0 and now - at < GOLD_QUEUE_GAP then return false, "a gold entry is already queued" end
   ataxiaTemp.goldQueuedAt = now
-  send("queue add eqbal " .. tostring(cmd or ataxia_goldCommand()))
+  local full = "queue add eqbal " .. tostring(cmd or ataxia_goldCommand())
+  if ataxia_sendMarked then ataxia_sendMarked("gold pickup", full) else send(full) end -- not the player's: misc_scripts/052
   return true
 end
 

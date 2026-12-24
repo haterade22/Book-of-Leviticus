@@ -749,6 +749,16 @@ describe("decision log: the send wrapper (031)", function()
     expect(has(r.dropped, "prone-shield hold: a stand and a shield wait in the queue")).toBeTrue()
   end)
 
+  it("W.note: one `#` row for what is no decision; nothing with the log off (v4.7.847)", function()
+    local w = fresh()
+    W.note("gowade 14:19:50.079 You are about to wade."); W.flush()
+    local text = files[w.path]
+    expect(text:find("\n%d%d:%d%d:%d%d%.%d%d%d # gowade 14:19:50%.079 You are about to wade%.\n") ~= nil).toBeTrue()
+    ataxia.settings.why = { on = false }
+    W.note("not this one"); ataxia.settings.why = nil; W.flush()
+    expect(has(files[w.path], "not this one")).toBeFalse()
+  end)
+
   it("byte for byte the same sends and returns: log on, log off, log not loaded", function()
     fresh()
     loadWrapper()

@@ -737,6 +737,16 @@ ALIAS_FIGHT = [
 ]
 
 
+class SwordAndShield(unittest.TestCase):
+    def test_the_combination_is_a_round(self):
+        # kb/raw/logs/ours/2026-12-22_175548_Minkai.log:5 and :31. `combo\\b` does not match it.
+        self.assertTrue(kb.SPENDER.match("combination Minkai slice kalmia smash mid"))
+        self.assertTrue(kb.SPENDER.match("COMBINATION MINKAI SLICE KALMIA SMASH MID"))
+        self.assertFalse(kb.SPENDER.match("combinations"))
+        self.assertEqual(kb.first_spender(["wield left longsword", "engage Minkai", "combination Minkai slice kalmia smash mid"]),
+                         "combination Minkai slice kalmia smash mid")
+
+
 class Scoreboard(unittest.TestCase):
     def parts(self, rows=None):
         return kb.score_log(kb.parse_rows("2026-11-01_150000_Sadey.log", rows or ALIAS_FIGHT))

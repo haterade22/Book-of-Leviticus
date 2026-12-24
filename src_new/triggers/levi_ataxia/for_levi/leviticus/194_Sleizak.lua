@@ -35,14 +35,9 @@ patterns:
   type: 1
 ]]--
 
--- A rune ATTUNED on our hit: it proves what the target HAS (the attune condition), it gives nothing yet (AB RUNELORE, 2026-12-21).
---   sleizak: "strikes a weary or lethargic target"    inguz: "strikes a paralysed target"
--- The effect has its own line when the empower fires: double_slash/012 (nausea, or voyria) and 233 (a cracked rib). Until v4.7.797
--- this gave the effect here too, so a sleizak was nausea at the attune and then voyria at the effect.
-if isTargeted(matches[3]) then
-  if matches[2] == "sleizak" and not haveAff("weariness") and not haveAff("lethargy") then
-    tarAffed("weariness")
-  elseif matches[2] == "inguz" and not haveAff("paralysis") then
-    tarAffed("paralysis")
-  end
-end
+-- "flashes as you strike" is the HIT of an empowered sleizak, not its attune (v4.7.847). OURS, fightlogs/2026-12-22_175548_Minkai.log: 5
+-- attunes print "grows warm in your hand as you feel yourself become attuned" and none prints this line; of 5 sleizak empowers 4 end in
+-- "The empowerment of the sleizak rune fades." and the fifth ends in this line, with no fade. ONE such line exists. So it gives the
+-- nausea, or voyria. Until v4.7.847 it was read as the attune and gave a weariness that the target could have cured by then.
+-- Inguz has its own effect line (233); loshre (runie_dom/015) is ASSUMED: no line of it is captured.
+if matches[2] == "sleizak" and isTargeted(matches[3]) then ataxia_sleizakHit() end

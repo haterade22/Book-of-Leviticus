@@ -59,7 +59,7 @@
   "shield_start": {"value": 0.5, "range": [0.0, 1.0], "tag": "ASSUMPTION", "source": "the chance the victim's shield is up when the fight starts (Sprucebruce: log A yes, log B yes; ANOTHER PLAYER)"},
   "shield_reraise": {"value": [3.238, 5.826, 13.821], "tag": "ANOTHER PLAYER", "source": "kb/sim/rules.json defence.shield.reraise p10/median/p90 (a FLAY of the shield to the next shield)"},
   "p_reraise": {"value": 0.5, "range": [0.0, 1.0], "tag": "ASSUMPTION", "source": "the chance he raises the shield again after we strip it; kb/sim/rules.json defence.shield.reraise saw 19 of 26 FLAYs answered within 20 s (Serpent fights); Sprucebruce never re-raised (ANOTHER PLAYER)"},
-  "rebound_up": {"value": 8.49, "tag": "ANOTHER PLAYER", "source": "kb/sim/rules.json clock.rebounding, a swept range 8.416-8.621 (median 8.494, not usable: p90-p10 0.205 > 0.2): the aura comes up this long after the smoke"},
+  "rebound_up": {"value": 8.49, "tag": "ANOTHER PLAYER", "source": "kb/sim/rules.json clock.rebounding, p10 to p90 8.417-8.611 (median 8.493, n 1261, usable since the logs of 2026-12-21/22: p90-p10 0.194): the aura comes up this long after the smoke"},
   "sunset_wait": {"value": 6.0, "range": [2.0, 10.0], "tag": "ASSUMPTION", "source": "how long the zz Sunset waits for the last side slot or a back slot once the head and an arm are prepped (bard/001 bard.SUNSET_WAIT_SECS): about three rounds at our 2.2 s BASE x0.905; no log measures it"},
   "fight_cap": {"value": 90.0, "range": [60.0, 120.0], "tag": "ASSUMPTION", "source": "a fight not won by then counts as lost (the victim's own kill clock is not modelled)"}
 }

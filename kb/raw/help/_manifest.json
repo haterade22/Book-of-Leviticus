@@ -2806,6 +2806,14 @@
   "sha256": "de961501d3c3a6d73aa738476ac6d63213abf216e192945cc7a5961a1de73c6f",
   "title": "The Trials of Mnemosyne"
  },
+ "14.12_the-trials-of-mnemosyne@2026-12-23.txt": {
+  "captured": "2026-12-23T16:24:00Z",
+  "command": "help 14.12",
+  "number": "14.12",
+  "sha256": "92ed3f653abe5a19ff69ec3a4571b5f9b25e2635dec2d622b0692eefa4587c8c",
+  "source": "live capture through Mudlet, 2026-12-23 10:24 Central, from kb/raw/live/2026-12-23_help_14.12_mnemosyne.txt; supersedes 14.12_the-trials-of-mnemosyne.txt",
+  "title": "The Trials of Mnemosyne"
+ },
  "14.13_memory-shop.txt": {
   "captured": "2026-12-15T11:28:16Z",
   "command": "help memoryshop",

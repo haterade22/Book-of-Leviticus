@@ -204,6 +204,16 @@ class Whole(Tree):
         self.assertTrue(good, "\n".join(lines))
         self.assertIn("FRESH", lines[-1])
 
+    def test_posts_that_are_not_read_yet_make_it_stale(self):
+        write(os.path.join(self.root, cf.SWEEPS), "2026-12-16  sweep\n")
+        self.post("changes", 1, "2026-12-16", "x\n - EPITAPH on the day of the capture")
+        for unread, fresh in (({"changes": 15, "classleads": 4}, False), ({}, True)):
+            write(os.path.join(self.out, "state.json"), json.dumps({"ok_at": T["2026-12-17"] + 3600, "unread": unread}))
+            good, lines = self.go()
+            self.assertEqual(good, fresh, lines[-1])
+        write(os.path.join(self.out, "state.json"), json.dumps({"ok_at": T["2026-12-17"] + 3600, "unread": {"changes": 1}}))
+        self.assertIn("STALE: the news store is behind: 1 post of changes not read yet", self.go()[1][-1])
+
     def test_a_line_after_the_capture_makes_it_stale_and_is_printed(self):
         write(os.path.join(self.root, cf.SWEEPS), "2026-12-16  sweep\n")
         self.post("changes", 1, "2026-12-17", "x\n - EPITAPH changed today")

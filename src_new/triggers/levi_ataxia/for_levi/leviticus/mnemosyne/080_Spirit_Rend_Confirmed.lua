@@ -40,9 +40,9 @@ patterns:
 --
 --   "You violently propel your kai energy at a haskrovska vine, enfeebling him."
 --
--- The boon's 60s denizen cooldown starts from THIS line, not from the send -- a command the
--- server ate or refused has not spent it, and stamping on send would lock the ability out for a
--- full minute over a round that never happened (the Kai Choke reasoning, v4.7.122).
+-- The boon's 30s denizen cooldown (60s until 2026-09-18) starts from THIS line, not from the send -- a command the
+-- server ate or refused has not spent it, and stamping on send would lock the ability out for
+-- half a minute over a round that never happened (the Kai Choke reasoning, v4.7.122).
 --
 -- TWO SUBSTRING FRAGMENTS, not one anchored regex spanning the denizen name (fixed in review,
 -- 2026-09-03; the earlier single-pattern version matched the captured line by luck). The name in
@@ -50,7 +50,7 @@ patterns:
 -- `057_Barons_Bro_Proc.lua`/`058_Human_Spirit_Proc.lua`), so a longer or titled denizen name pushes
 -- ", enfeebling" onto a second physical line and a single `.+`-spanning pattern fails outright --
 -- silently, since nothing else stamps the cooldown, which then lets `ataxiaBasher_spiritRend`
--- re-fire the ability every SPIRIT_REND_RETRY (6s) against a server-enforced 60s cooldown. Either
+-- re-fire the ability every SPIRIT_REND_RETRY (6s) against a server-enforced 30s cooldown. Either
 -- fragment alone is enough to confirm (both call the same handler below), so a wrap that splits the
 -- line still lands one hit. The opening fragment stops well short of the name; the pronoun
 -- ("him"/"her"/"it", by the denizen's gender -- "a haskrovska vine" is a plant and still took

@@ -35,7 +35,7 @@ patterns:
 ]]--
 
 -- A row in the BOONS list (name / echoes / rarity) confirms Spirit Rend is active: KAI ENFEEBLE
--- costs no kai, may target denizens, and HALVES the target's current health, once every 60
+-- costs no kai, may target denizens, and HALVES the target's current health, once every 30
 -- seconds. The Shikudo basher fires it in Rain form above `ataxiaBasher.spiritRendAt` (50%)
 -- health (`ataxiaBasher_spiritRend`, basher/002). Cleared on Mnemosyne run start/end, like every
 -- other boon flag. Type BOONS to re-sync if needed.

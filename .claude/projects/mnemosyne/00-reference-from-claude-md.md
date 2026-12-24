@@ -116,7 +116,7 @@ first, then pre-season, then the oldest. Still only the offered boons: the game 
 
 **DIVINITY (Season 3, 2026-12-19).** WADE STATUS has a row `Divinity: N%` (OURS: 12% at ripple 4, 20% at ripple 6). Trigger 123 reads it; the wade log (020 `onStatusRow`) writes `divinity` as a number in the status row, and `M.run.divinity` holds the last value. It rises 4% a ripple: a shrine stands after ripple 25, 50 and 75 (`kb/mechanics/mnemosyne-entry.md`).
 
-**SHRINES (Season 3).** A shrine to a god forms and offers boons of its own: `SHRINE PREVIEW` shows them, `SHRINE SANCTIFY` accepts, `SHRINE REBUKE` rejects, and after a rebuke comes another set of boon options, which can be another shrine (the maintainer, 2026-12-21: Miramar rebuked, then Bal'met). Text: `kb/raw/live/2026-12-19_lupus_shrine_lycanthropy.txt`, `kb/raw/live/2026-12-21_shrine_rebuke_balmet.txt`. We report the boons since v4.7.777: `02-reporting.md`. **The first shrine is taken (v4.7.834, the maintainer 2026-12-23):** `M._shrineDecide` (004) runs when the preview was read; with `mnem autopick on` 027 `A.decideShrine` sends `shrine sanctify`. SANCTIFY replaces the avatar that we are, so each doubt waits for the player with its reason: `M._avatar()` names one in this climb (the sanctify row, or a claim row that says "divine"), `M._notFirstShrine()` (past ripple 40, or no ripple line in this visit: `ataxiaTemp.mnemVisitRipple`, the game's own number), `M._shrineWarn` (a dangerous boon, a permanent harm, or the advisor failed), a preview that was cut twice, a shrine from before GO!.
+**SHRINES (Season 3).** A shrine to a god forms and offers boons of its own: `SHRINE PREVIEW` shows them, `SHRINE SANCTIFY` accepts, `SHRINE REBUKE` rejects, and after a rebuke comes another set of boon options, which can be another shrine (the maintainer, 2026-12-21: Miramar rebuked, then Bal'met). Text: `kb/raw/live/2026-12-19_lupus_shrine_lycanthropy.txt`, `kb/raw/live/2026-12-21_shrine_rebuke_balmet.txt`. We report the boons since v4.7.777: `02-reporting.md`. **The first shrine is taken (v4.7.834, the maintainer 2026-12-23):** `M._shrineDecide` (004) runs when the preview was read; with `mnem autopick on` 027 `A.decideShrine` sends `shrine sanctify`. SANCTIFY replaces the avatar that we are, so each doubt waits for the player with its reason: `M._avatar()` names one in this climb (the sanctify row, or a claim row that says "divine"), `M._notFirstShrine()` (past ripple 40, or no ripple line in this visit: `ataxiaTemp.mnemVisitRipple`, the game's own number), `M._shrineWarn` (a dangerous boon, a permanent harm, or the advisor failed; since v4.7.847 also Ultimate Wounding, which turns damage into wounds: a plain line and no DO NOT SANCTIFY, because nothing proves it bad), a preview that was cut twice, a shrine from before GO!.
 
 **CONTEMPLATE EVERY BOON, EVERY TIME (v4.7.324, user: "we should boon contemplate all boons no
 matter what as they constantly change these"; offer-screen half REVERSED in v4.7.391, above).** A boon
@@ -261,7 +261,7 @@ continues to use TASK A's `off` and attack profiles.
 | Maximum health, a dodge, The Human Spirit (2026-12-24) | File locals of 014: `MAX_HEALTH` (Estach 14.5% of its 20, Health Reserves 5.4% of its 10; another text 0.54 of its number; a text with "while" none), `DODGE` (7.7%, a Bard; our class's own `boon_usage.<class>.dodge` from 30 ripples on; only for a class with a synergy row), `HEAL` (18 points, never above a physical resistance). Scale: 9 points for each percent of damage that never lands. Numbers: `kb/mechanics/mnemosyne-boons.md`. |
 | Little use (2026-12-24): `LITTLE_USE` | Icosse's Favour and Crystal Blue Protection: our own attack ends them. Category and rarity taken back, band 0.5; the points of a combo step stay, and the pick that completes the combo keeps everything. A changed text ends the rule. |
 | Homebound (2026-12-24) | A Runewarden with `homeboundReturn` on: `homeboundPick` (44), one point under Legacy of the Scrula, and band 3. |
-| A resistance for 60 s (2026-12-24) | "for 60 seconds at the start of each new ripple" with "resistance to all" (Furious Speed): the points times `M.startDamageShare("all")`, and its damage at `damageConditionalPerPct`. |
+| A resistance for 60 s (2026-12-24) | "for 60 seconds at the start of each new ripple" with "resistance to all" (Furious Speed): the points times `M.startDamageShare("all")`, and its damage at `damageConditionalPerPct`. A second copy counts for its step over the first one only (30% damage, no resistance). |
 | Roll Hide above Forgeweaver (v4.7.845; the maintainer, 2026-12-24, asked which one LEVI takes first: "Roll hide, its overall more impactful") | `shedPick` (120), or `shedOver` (20) above what full plate is worth for this class at this depth when that is more. It was 72 against 146 to 169 for a Serpent. So it also stands above each boon under Forgeweaver. Its category Defence is the game's own (CONTEMPLATE, 2026-12-21) and now in the seed. |
 | Maklak's Promise | The wall must still be usable. Points are `escapeWall` times walled exits per ripple while held times the positive difference between followers per exit without and with it. No usable comparison gives no measured bonus. Its defence kind remains. The line gives both samples. The comparison is an association, not a causal estimate. |
 | Stat boons | `M.CLASS_MAIN_STATS` has only `serpent = { "dexterity" }`, sourced to the maintainer in `<scratch>/fix_bra (scratch file, not kept)`, item 6. Main-stat points weigh 4. Strength and intelligence weigh `2 + 2 * share`, using physical and magical outgoing shares respectively. A zero share keeps 2. Constitution is 20 since 2026-12-24 (`constitutionPoint`, a new name: a save merges its old `constitutionPerPoint` 5 over the table at login), and the rise does not buy a permanent affliction (Snowflake). An immune drawback costs 0, with no second immunity bonus. |
@@ -343,8 +343,8 @@ UNVERIFIED. The current explorer already has recovery holds (`008` `_engageHold`
 but it has no Deliquesce hold. See `docs/live-checks.md`, TASK B.
 
 **A NUMBER TRADED AWAY IS NOT A PRICE** (v4.7.332, user: "Ogre is a bit different... losing a stat
-but gaining X is a lot better"): `M._costLosses` reads "lose N% <thing>" / "lose N <stat>" (never
-"reduced by", and since v4.7.605 never "lose N% <type> resistance": `_resistFrom` reads both as a negative
+but gaining X is a lot better"): `M._costLosses` reads "lose N% <thing>" / "lose N <stat>", and since v4.7.847 "your <stat> is reduced by N"
+(Ultimate Wounding 7 constitution, Elusive Foolery 1; no other "reduced by", and since v4.7.605 never "lose N% <type> resistance": `_resistFrom` reads both as a negative
 resistance, which the weakness rule charges at `weaknessPerPct` weighted by our share of that damage; Arcane Will
 scored 48 on 2026-12-04 with its physical loss charged as a flat 10) and subtracts it in the same currency as the gain
 -- `lossPerPct`, or the stat's own weight, so losing constitution costs more than losing dexterity --
@@ -894,8 +894,8 @@ refusal here would be invisible (no balance is spent, so nothing else looks wron
 `.claude/classes/monk.md`. **Trigger `080`'s pattern spanned the denizen name in one anchored
 regex (found in review, fixed v4.7.297)**: the name is arbitrary length, Achaea wraps server-side
 at the player's WIDTH (the v4.7.286 rule), and a longer or titled denizen name pushes ", enfeebling"
-onto a second physical line -- silently failing the match, so nothing ever stamped the 60s cooldown
-and the ability would spam every `SPIRIT_REND_RETRY` (6s) against a server-enforced 60s cooldown.
+onto a second physical line -- silently failing the match, so nothing ever stamped the cooldown
+and the ability would spam every `SPIRIT_REND_RETRY` (6s) against a server-enforced cooldown (60 s then, 30 s since 2026-09-18).
 Split into two substring fragments (the `057`/`058` convention) so either half of a wrapped line
 still confirms.
 
@@ -991,11 +991,14 @@ text in. `_bonusDesc` prefers the library over the seed, so the stale numbers wo
 `M._boonSeedRetcon()` overwrites the named boons and drops the deleted ones **once per epoch**
 (`M.BOON_SEED_EPOCH`, the `controlMobsSeeded`/`panicAt35` shape) -- once, because an unconditional
 rewrite would undo a real in-game sighting on every load, which is the fill-only rule broken in the
-other direction. `_learnBoon` DOES overwrite, so a sighting still wins afterwards; that
+other direction. **Since v4.7.847 it leaves alone what the player learned** (`gameText`, `contemplatedAt`, `comboChecked`, `trackerText`), a
+seed row with no `maxEchoes` no longer wipes a count, and `M.BOON_RETCONNED` holds every row that said something else in an earlier release: correct a row, add its name, raise the epoch. **The seed itself was reverted at login:**
+`ataxia` is saved with every table on it, and 001 `deepMerge` put the saved `M.BOON_SEED` and `M.BOON_CLASS_SYNERGY` over the new ones (OURS: the settings file of 2026-12-23 holds both). They and `M.BOON_TOP_TIER` carry a metatable now, so they are neither saved nor
+merged over. `_learnBoon` DOES overwrite, so a sighting still wins afterwards; that
 self-healing is not enough alone, since a boon may not come round for many runs and a RENAMED one
 (`Trenchfoot` -> `Sprightly`) never comes round under the old name at all. **The 30 new boons whose
 effects the announcement did not state are seeded as NAMES WITH NO DESCRIPTION** -- that is the
-entry, not a gap: it makes the boon known so `mnem boondb` shows it as an explicit hole. They are
+entry, not a gap (each has its text since v4.7.847, from our library): it makes the boon known so `mnem boondb` shows it as an explicit hole. They are
 DECLARED in `M.BOON_UNDESCRIBED` rather than written inline, so the invariant got stricter -- the
 suite asserts every undescribed entry is declared (an accidental omission still fails) and every
 declaration is present (a stale one fails). Deliberately NOT extrapolated from the three Mastery

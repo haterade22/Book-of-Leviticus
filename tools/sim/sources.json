@@ -521,7 +521,7 @@
    "sources": [
     "kb/mechanics/clocks.json#clocks.rebounding"
    ],
-   "note": "ANOTHER PLAYER: kb/sim/rules.json clock.rebounding swept range 8.416-8.621 (median 8.494, not usable: p90-p10 0.205 > 0.2): the aura comes up this long after the smoke"
+   "note": "ANOTHER PLAYER: kb/sim/rules.json clock.rebounding p10 to p90 8.417-8.611 (median 8.493, n 1261, usable since the logs of 2026-12-21/22: p90-p10 0.194): the aura comes up this long after the smoke"
   },
   {
    "id": "bard_sim.fight_cap",
@@ -552,7 +552,7 @@
    "site": "tools/kb_sim.py",
    "anchor": "GAP_MIN, GAP_P10, GAP_MEDIAN, GAP_P90 = 1.545, 1.73, 1.83, 3.10",
    "sources": [
-    "kb/mechanics/clocks.md:349"
+    "kb/mechanics/clocks.md:351"
    ],
    "note": "DSTAB to the same person's next attack, all loggers: min 1.54, p10 1.73, median 1.83, p90 3.10 (n=209)"
   },
@@ -561,7 +561,7 @@
    "site": "tools/kb_sim.py",
    "anchor": "GAP_MIN, GAP_P10, GAP_MEDIAN, GAP_P90 = 1.545, 1.73, 1.83, 3.10",
    "sources": [
-    "kb/mechanics/clocks.md:349"
+    "kb/mechanics/clocks.md:351"
    ]
   },
   {
@@ -569,7 +569,7 @@
    "site": "tools/kb_sim.py",
    "anchor": "GAP_MIN, GAP_P10, GAP_MEDIAN, GAP_P90 = 1.545, 1.73, 1.83, 3.10",
    "sources": [
-    "kb/mechanics/clocks.md:349"
+    "kb/mechanics/clocks.md:351"
    ]
   },
   {
@@ -577,7 +577,7 @@
    "site": "tools/kb_sim.py",
    "anchor": "GAP_MIN, GAP_P10, GAP_MEDIAN, GAP_P90 = 1.545, 1.73, 1.83, 3.10",
    "sources": [
-    "kb/mechanics/clocks.md:349"
+    "kb/mechanics/clocks.md:351"
    ]
   },
   {
@@ -585,7 +585,7 @@
    "site": "tools/kb_sim.py",
    "anchor": "\"gap\": GAP_MEDIAN, \"floor\": GAP_MIN, \"gapSd\": 0.2,",
    "sources": [
-    "kb/mechanics/clocks.md:349",
+    "kb/mechanics/clocks.md:351",
     "kb/mechanics/foundations.md:58-61"
    ],
    "note": "within 0.25 s of the median 78% of the time (clocks.md), so a draw with sd 0.2"
@@ -2064,10 +2064,10 @@
    "site": "tools/sim/apostate/params.json",
    "anchor": "\"rebound_up\": {\"value\": 8.49",
    "sources": [
-    "kb/sim/rules.json:753-766",
+    "kb/sim/rules.json:753-768",
     "kb/CONFLICTS.md:86"
    ],
-   "note": "ANOTHER PLAYER: kb/sim/rules.json clock.rebounding swept range 8.416-8.621 (median 8.494, not usable: p90-p10 0.205 > 0.2): the aura comes up this long after the smoke; our attack drops it (kb/CONFLICTS.md:86, row 102)"
+   "note": "ANOTHER PLAYER: kb/sim/rules.json clock.rebounding p10 to p90 8.417-8.611 (median 8.493, n 1261, usable since the logs of 2026-12-21/22: p90-p10 0.194): the aura comes up this long after the smoke; our attack drops it (kb/CONFLICTS.md:86, row 102)"
   },
   {
    "id": "apostate_sim.shield_every",
@@ -2256,7 +2256,7 @@
    "site": "tools/sim/apostate/params.json",
    "anchor": "\"lockout_salt\": {\"value\": 9.3",
    "sources": [
-    "kb/sim/rules.json:787-806"
+    "kb/sim/rules.json:781-800"
    ],
    "note": "ANOTHER PLAYER: kb/sim/rules.json clock.salt median"
   },
@@ -3190,9 +3190,9 @@
    "by": "apostfork agent (2026-12-16 Apostate fork study)"
   },
   "apostate_sim.lockout_salt": {
-   "sha": "3fe1b13a86cfa41e",
-   "reviewed": "2026-12-17",
-   "by": "rel740 merge 2026-12-17: after alch-spar+veera-spar merge and regeneration; rebounding median 8.494 n 1158, model 8.49 holds; fitness median 9.886 n 6, 9.81 inside swept range; salt 9.313; react pooled median moved 1.603 (n=11) -> 0.137 s (n=40), site reads it at run time, MODEL; citation lines moved to rules.json 665/753/787"
+   "sha": "1c6e215648825e60",
+   "reviewed": "2026-12-24",
+   "by": "b847-tools 2026-12-24: the row moved from rules.json:787 to 781; same text: median 9.313, n 7; 9.3 holds"
   },
   "apostate_sim.manaleech_drain": {
    "sha": "54fb568d1d760a58",
@@ -3245,9 +3245,9 @@
    "by": "apostfork agent (2026-12-17: the lines moved by 2, passages re-read)"
   },
   "apostate_sim.rebound_up": {
-   "sha": "d0a6e0880858ea75",
-   "reviewed": "2026-12-19",
-   "by": "achaea-cf 2026-12-19: after the 2026-12-18 raid logs; rebounding median 8.494 n 1221 (was n 1158), model 8.49 holds; MODEL"
+   "sha": "8783e80327e4119c",
+   "reviewed": "2026-12-24",
+   "by": "b847-tools 2026-12-24: after the logs of 2026-12-21/22; rebounding median 8.493 n 1261 (was 8.494, n 1221), p10 8.417, p90 8.611; model 8.49 holds"
   },
   "apostate_sim.restore": {
    "sha": "4d85d70d29810a13",
@@ -3505,9 +3505,9 @@
    "by": "bardfork-agent"
   },
   "bard_sim.rebound_up": {
-   "sha": "42e59ff8b61b6222",
-   "reviewed": "2026-12-19",
-   "by": "achaea-cf 2026-12-19: after the 2026-12-18 raid logs; rebounding median 8.494 n 1221 (was n 1158), model 8.49 holds; MODEL"
+   "sha": "71c731dd59aa7eca",
+   "reviewed": "2026-12-24",
+   "by": "b847-tools 2026-12-24: after the logs of 2026-12-21/22; rebounding median 8.493 n 1261 (was 8.494, n 1221), p10 8.417, p90 8.611; model 8.49 holds"
   },
   "bard_sim.reeling_s": {
    "sha": "abf4a8f148c9091e",
@@ -3735,9 +3735,9 @@
    "by": "simsync agent (2026-12-16 audit)"
   },
   "kb_sim.BASE_ENV.gapSd": {
-   "sha": "b77e958241d5b2f4",
-   "reviewed": "2026-12-17",
-   "by": "oldlogs-agent 2026-12-17: source moved to clocks.md:349 (DSTAB all row, anchored); read there: n=209, min 1.54, p10 1.73, median 1.83, p90 3.10, 78% within 0.25 s; values hold"
+   "sha": "3e3df5cb76c3bc09",
+   "reviewed": "2026-12-24",
+   "by": "b847-tools 2026-12-24: the row moved from clocks.md:349 to 351 (the logs of 2026-12-21/22 filed); its text is the same: n=209, min 1.54, p10 1.73, median 1.83, p90 3.10; values hold"
   },
   "kb_sim.BASE_ENV.lockout": {
    "sha": "074465232b39a0d9",
@@ -3775,24 +3775,24 @@
    "by": "simsync agent (2026-12-16 audit)"
   },
   "kb_sim.GAP_MEDIAN": {
-   "sha": "026d13bb4c2553f0",
-   "reviewed": "2026-12-17",
-   "by": "oldlogs-agent 2026-12-17: source moved to clocks.md:349 (DSTAB all row, anchored); read there: n=209, min 1.54, p10 1.73, median 1.83, p90 3.10, 78% within 0.25 s; values hold"
+   "sha": "20432b212fadc4a0",
+   "reviewed": "2026-12-24",
+   "by": "b847-tools 2026-12-24: the row moved from clocks.md:349 to 351 (the logs of 2026-12-21/22 filed); its text is the same: n=209, min 1.54, p10 1.73, median 1.83, p90 3.10; values hold"
   },
   "kb_sim.GAP_MIN": {
-   "sha": "026d13bb4c2553f0",
-   "reviewed": "2026-12-17",
-   "by": "oldlogs-agent 2026-12-17: source moved to clocks.md:349 (DSTAB all row, anchored); read there: n=209, min 1.54, p10 1.73, median 1.83, p90 3.10, 78% within 0.25 s; values hold"
+   "sha": "20432b212fadc4a0",
+   "reviewed": "2026-12-24",
+   "by": "b847-tools 2026-12-24: the row moved from clocks.md:349 to 351 (the logs of 2026-12-21/22 filed); its text is the same: n=209, min 1.54, p10 1.73, median 1.83, p90 3.10; values hold"
   },
   "kb_sim.GAP_P10": {
-   "sha": "026d13bb4c2553f0",
-   "reviewed": "2026-12-17",
-   "by": "oldlogs-agent 2026-12-17: source moved to clocks.md:349 (DSTAB all row, anchored); read there: n=209, min 1.54, p10 1.73, median 1.83, p90 3.10, 78% within 0.25 s; values hold"
+   "sha": "20432b212fadc4a0",
+   "reviewed": "2026-12-24",
+   "by": "b847-tools 2026-12-24: the row moved from clocks.md:349 to 351 (the logs of 2026-12-21/22 filed); its text is the same: n=209, min 1.54, p10 1.73, median 1.83, p90 3.10; values hold"
   },
   "kb_sim.GAP_P90": {
-   "sha": "026d13bb4c2553f0",
-   "reviewed": "2026-12-17",
-   "by": "oldlogs-agent 2026-12-17: source moved to clocks.md:349 (DSTAB all row, anchored); read there: n=209, min 1.54, p10 1.73, median 1.83, p90 3.10, 78% within 0.25 s; values hold"
+   "sha": "20432b212fadc4a0",
+   "reviewed": "2026-12-24",
+   "by": "b847-tools 2026-12-24: the row moved from clocks.md:349 to 351 (the logs of 2026-12-21/22 filed); its text is the same: n=209, min 1.54, p10 1.73, median 1.83, p90 3.10; values hold"
   },
   "kb_sim.HORIZON": {
    "sha": "845fc9ee92438688",
@@ -5060,9 +5060,9 @@
    "by": "simsync agent (2026-12-16 audit)"
   },
   "rule:ssc.order": {
-   "sha": "71939d0e27afe8ac",
-   "reviewed": "2026-12-16",
-   "by": "PM (v4.7.713 changed only code and comments in 001: the reset guard and the spam-refusal re-check; no priority value)"
+   "sha": "36ae1619f538c921",
+   "reviewed": "2026-12-24",
+   "by": "main"
   },
   "rule:ssc.phi": {
    "sha": "b9d138a3c2a8cb7f",
@@ -5356,7 +5356,7 @@
   }
  },
  "anchors": {
-  "kb/mechanics/clocks.md:349": "Subterfuge/Doublestab: 2.80 seconds of balance (ABADMIN 1235) | all |",
+  "kb/mechanics/clocks.md:351": "Subterfuge/Doublestab: 2.80 seconds of balance (ABADMIN 1235) | all |",
   "kb/mechanics/clocks.md:40": "| FITNESS lockout |",
   "kb/sim/rules.json:411": "\"class.accelerate.lockout\"",
   "kb/sim/rules.json:50": "\"attack.cost.own.dstab\"",
@@ -5367,6 +5367,6 @@
   "kb/sim/rules.md:72": "`defence.shield.reraise`",
   "kb/sim/rules.json:665": "\"clock.fitness\"",
   "kb/sim/rules.json:753": "\"clock.rebounding\"",
-  "kb/sim/rules.json:787": "\"clock.salt\""
+  "kb/sim/rules.json:781": "\"clock.salt\""
  }
 }

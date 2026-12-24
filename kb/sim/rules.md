@@ -63,7 +63,7 @@ Freeze file `tools/sim/gates_whole.json`, sha256 `faacb19e4aee1fd632e4d06cf1995f
 | `class.salt` | classes Alchemist, cures one, blocked_by stupidity, needs eq, spends eq class.salt.eq, lockout clock.salt |  | READ |  | kb/afflictions/class-cures.md:37 | which affliction salt takes is not known: random, as the tree. It needs and spends equilibrium (class.salt.eq) |
 | `class.salt.eq` | 2.55 | 3.0 | MEASURED | 7 | kb/raw/logs/2026-11-01_elmer_alchemist-vs-serpent_loss_Z5cyffxx.txt:497,824,1783,2232,4033,4497,4920 | 'Equilibrium used: 2.55s.' three rows before each of the 7 'Directing the energy of salt' lines (two before 'Drawing upon the latent alchemical energies'). The wiki says 3.00 (kb/raw/wiki/Alchemy.wiki:92); Elmer's shield shows the same 0.85 ratio (3.40 of 4.00) |
 | `cure.options_join` | or |  | READ |  | kb/afflictions/cure-channels.md:23 | the groups of cure_options are alternatives: focus alone cures anorexia. kb_affliction_db.py joins them with 'and' (kb/CONFLICTS.md #60) |
-| `defence.rebounding.delay` | clock.rebounding |  | MEASURED | 1221 | kb/mechanics/clocks.json, clocks.rebounding (n=528; kb/mechanics/foundations.md:148 gives the older n=67) | the aura comes up this long after the smoke, and the smoke spends the lungs clock. n is the clock's |
+| `defence.rebounding.delay` | clock.rebounding |  | MEASURED | 1261 | kb/mechanics/clocks.json, clocks.rebounding (n=528; kb/mechanics/foundations.md:148 gives the older n=67) | the aura comes up this long after the smoke, and the smoke spends the lungs clock. n is the clock's |
 | `defence.rebounding.smoke` | skullcap / malachite |  | MEASURED | 49 | kb/sim/events.json streams: kb/raw/logs/2026-11-01_claes_runewarden-vs-serpent_loss_azbErKcK.txt (skullcap, 16), kb/raw/logs/2026-11-01_elmer_shikudo-vs-serpent_noresult_g-lD00-h.txt (malachite, 9), kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt (malachite, 24); first pair az 102 -> rebounding.up 8.52 s later | the smoke items that raise rebounding. 48 of the 49 smokes of these items saw 'You feel an aura of rebounding surround you' 7.59-8.59 s later, before the next such smoke (g 2887 did not: the log ends). One of az's 16 is its firefly pipe's own line (az 573, after '[Curing]: SMOKE SKULLCAP'; the aura came at 743, 8.475 s later), which kb_events reads since review R3-docs-2. No smoke of another item (valerian, slippery elm, realgar) comes before a rebounding line without one of these first. A fork reads a logged smoke of these items as rebounding on its way (tools/theorycraft.py). tools/test_kb_rules.py re-counts it |
 | `defence.shield.cost` | 3.4 | 2.89 / 4.0 | ASSUMED |  | kb/sim/rules.json defence.shield.cost.* | a victim with no logger: the cost two of the three loggers show. The game's base is 4.00 (ABADMIN 1476), the alt that Claes shows |
 | `defence.shield.cost.Claes` | 4.0 |  | MEASURED | 13 | kb/raw/logs/2026-11-01_claes_runewarden-vs-serpent_loss_azbErKcK.txt:1258,1521,2041 | 'Equilibrium used: 4.00s.' after all 13 of Claes's shields. That is the base cost in the game's record (kb/raw/abadmin/tattoos_shield_1476.txt: 4.00 seconds of equilibrium), so Claes shows no equilibrium speed-up |
@@ -111,14 +111,14 @@ Seconds. A clock that is not usable is swept over the range in the last column.
 | `clock.eat.Elmer` | 1.492 | 0.075 | 1.401 | 1.593 | 232 | yes |  | kb/mechanics/clocks.json clocks.eat.by_logger (Elmer, line) |
 | `clock.eat.Nikita` | 1.540 | 0.055 | 1.460 | 1.600 | 249 | yes |  | kb/mechanics/clocks.json clocks.eat.by_logger (Nikita, line) |
 | `clock.fitness` | 9.886 | 0.333 | 9.150 | 10.004 | 6 | no | 9.059 / 9.886 / 10.039 | kb/mechanics/clocks.json clocks.fitness |
-| `clock.focus` | 2.428 | 0.079 | 2.334 | 2.536 | 243 | no | 2.334 / 2.428 / 2.536 | kb/mechanics/clocks.json clocks.focus |
+| `clock.focus` | 2.428 | 0.078 | 2.334 | 2.535 | 244 | no | 2.334 / 2.428 / 2.535 | kb/mechanics/clocks.json clocks.focus |
 | `clock.humour` | 1.546 | 0.073 | 1.435 | 1.622 | 41 | yes |  | kb/mechanics/clocks.json clocks.humour |
 | `clock.immunity` | 7.470 | 0.247 | 7.153 | 7.786 | 7 | no | 7.024 / 7.47 / 7.819 | kb/mechanics/clocks.json clocks.immunity |
 | `clock.moss` | 5.916 | 0.068 | 5.823 | 5.998 | 263 | yes |  | kb/mechanics/clocks.json clocks.moss |
-| `clock.rebounding` | 8.494 | 0.080 | 8.417 | 8.621 | 1221 | no | 8.417 / 8.494 / 8.621 | kb/mechanics/clocks.json clocks.rebounding |
+| `clock.rebounding` | 8.493 | 0.076 | 8.417 | 8.611 | 1261 | yes |  | kb/mechanics/clocks.json clocks.rebounding |
 | `clock.restoration` | 4.011 | 0.047 | 3.943 | 4.064 | 65 | yes |  | kb/mechanics/clocks.json clocks.restoration |
 | `clock.salt` | 9.313 | 0.288 | 9.165 | 9.903 | 7 | no | 9.117 / 9.313 / 9.999 | kb/mechanics/clocks.json clocks.salt |
-| `clock.salve_short` | 0.915 | 0.075 | 0.822 | 1.014 | 234 | yes |  | kb/mechanics/clocks.json clocks.salve_short |
+| `clock.salve_short` | 0.915 | 0.075 | 0.823 | 1.014 | 236 | yes |  | kb/mechanics/clocks.json clocks.salve_short |
 | `clock.salve_unknown` | 0.871 | 1.258 | 0.798 | 4.023 | 19 | no | 0.798 / 0.871 / 4.023 | kb/mechanics/clocks.json clocks.salve_unknown |
 | `clock.sip` | 4.409 | 0.075 | 4.312 | 4.504 | 686 | yes |  | kb/mechanics/clocks.json clocks.sip |
 | `clock.smoke` | 1.487 | 0.057 | 1.419 | 1.565 | 498 | yes |  | kb/mechanics/clocks.json clocks.smoke |
@@ -421,10 +421,10 @@ The package's default priority for a stack (`burning4`) or an affliction afflict
 | File | sha256 (16) |
 |---|---|
 | `kb/sim/rules_hand.json` | `0e4c9c9f95c79fe2` |
-| `kb/mechanics/clocks.json` | `2337504969e9a567` |
+| `kb/mechanics/clocks.json` | `58f9acaa4653b923` |
 | `kb/afflictions/afflictions.json` | `e22a7bc306aec149` |
 | `.claude/databases/venoms.yaml` | `da9f100670a46530` |
-| `src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Default_Curing_Prios.lua` | `ac5d8442a498d51f` |
+| `src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Default_Curing_Prios.lua` | `2dc1469b6740bbc6` |
 | `src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Miscellaneous_Aff_Tracking_Methods.lua` | `2bac9c9f9a15da46` |
 | `src_new/scripts/levi_ataxia/levi/ataxia/affliction_tracking_core/008_V3_Integration.lua` | `b673a7231daaccca` |
 | `src_new/scripts/levi_ataxia/levi/ataxia/can(x)/003_Lock_breakers.lua` | `0f20b36b4550286d` |

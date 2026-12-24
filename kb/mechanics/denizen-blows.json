@@ -216,7 +216,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "acolyte of life": {
    "family": "life and priests",
@@ -289,7 +290,8 @@
       "transfixation"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "agitated jaguar": {
    "family": "beast",
@@ -371,7 +373,8 @@
       "brokenrightarm"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "alert dwarven guard": {
    "family": "soldier",
@@ -434,7 +437,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "apathetic gnoll sentinel": {
    "family": "humanoid",
@@ -509,7 +513,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "arcadian royal guard": {
    "family": "fae",
@@ -651,7 +656,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "aristocratic vampiress": {
    "family": "undead",
@@ -782,7 +788,8 @@
       "brokenleftarm"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "astrologer": {
    "family": "humanoid",
@@ -933,7 +940,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "axe-wielding revenant": {
    "family": "undead",
@@ -976,7 +984,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "barrow bat": {
    "family": "beast",
@@ -1035,7 +1044,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "bighorn sheep": {
    "family": "beast",
@@ -1139,7 +1149,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "bloated cabin boy": {
    "family": "humanoid",
@@ -1201,7 +1212,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "bow-wielding exemplar": {
    "family": "humanoid",
@@ -1294,7 +1306,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "buckawn swordsman": {
    "family": "humanoid",
@@ -1327,7 +1340,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "bulbous banovaettr": {
    "family": "beast",
@@ -1372,7 +1386,8 @@
       "sensitivity"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "burly ioje guard": {
    "family": "soldier",
@@ -1436,7 +1451,8 @@
       "sensitivity"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "burly troll guard": {
    "family": "soldier",
@@ -1495,7 +1511,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "burning mutant": {
    "family": "construct and plant",
@@ -1572,7 +1589,8 @@
       "brokenrightleg"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "cannibalistic lunatic": {
    "family": "humanoid",
@@ -1625,7 +1643,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "cat wearing a hat": {
    "family": "other",
@@ -1690,7 +1709,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "celepharn, high priest of life": {
    "family": "life and priests",
@@ -1772,7 +1792,8 @@
       "asthma"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "centaur sage": {
    "family": "humanoid",
@@ -1926,7 +1947,8 @@
      "room": "not at us",
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "chief constable beck": {
    "family": "soldier",
@@ -2015,7 +2037,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "chimeric specimen": {
    "family": "construct and plant",
@@ -2090,7 +2113,8 @@
       "paralysis"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "conniving imp guard": {
    "family": "daemon",
@@ -2158,7 +2182,8 @@
       "blackout"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "corrupted priest": {
    "family": "life and priests",
@@ -2197,7 +2222,8 @@
       "stupidity"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "corrupted treekin": {
    "family": "construct and plant",
@@ -2443,7 +2469,8 @@
       "sensitivity"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "dark, lithe puma": {
    "family": "beast",
@@ -2496,7 +2523,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "decaying zombie": {
    "family": "undead",
@@ -2558,7 +2586,8 @@
       "nausea"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "decrepit deckhand": {
    "family": "humanoid",
@@ -2695,7 +2724,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "diamond-back rattlesnake": {
    "family": "beast",
@@ -2779,7 +2809,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "disfigured ghost": {
    "family": "undead",
@@ -2853,7 +2884,8 @@
       "fear"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "disgusting goblin": {
    "family": "humanoid",
@@ -2899,7 +2931,7 @@
      "n": 3
     }
    },
-   "every": 2.0,
+   "every": 2.1,
    "every_n": 15,
    "room": null,
    "room_type": null,
@@ -2943,7 +2975,8 @@
       "haemophilia"
      ]
     }
-   ]
+   ],
+   "fast": true
   },
   "dream horror": {
    "family": "nightmare",
@@ -3060,7 +3093,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "drunk bar patron": {
    "family": "fae",
@@ -3146,7 +3180,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "dryad handmaiden": {
    "family": "humanoid",
@@ -3220,7 +3255,8 @@
       "entangled"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "duke semiro": {
    "family": "humanoid",
@@ -3236,7 +3272,7 @@
      "n": 44
     }
    },
-   "every": 1.4,
+   "every": 2.0,
    "every_n": 53,
    "room": null,
    "room_type": null,
@@ -3307,7 +3343,8 @@
       "hamstrung"
      ]
     }
-   ]
+   ],
+   "fast": true
   },
   "dutiful maid": {
    "family": "humanoid",
@@ -3421,7 +3458,8 @@
       "webbed"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "dwarven priest": {
    "family": "life and priests",
@@ -3586,7 +3624,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "ebon-hued prowler": {
    "family": "beast",
@@ -3737,7 +3776,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "elite mhun keeper": {
    "family": "humanoid",
@@ -3833,7 +3873,8 @@
       "slashedthroat"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "enormous two-headed ettin": {
    "family": "humanoid",
@@ -3890,7 +3931,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "errant dust elemental": {
    "family": "elemental",
@@ -3991,7 +4033,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "errant fog elemental": {
    "family": "elemental",
@@ -4253,7 +4296,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "fairy knight of sidhe": {
    "family": "fae",
@@ -4275,7 +4319,7 @@
      "n": 12
     }
    },
-   "every": 1.7,
+   "every": 2.1,
    "every_n": 16,
    "room": null,
    "room_type": null,
@@ -4302,7 +4346,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "fairy lady of sidhe": {
    "family": "fae",
@@ -4331,7 +4376,7 @@
     }
    },
    "every": 2.0,
-   "every_n": 27,
+   "every_n": 12,
    "room": null,
    "room_type": null,
    "biggest_type": "physical blunt",
@@ -4371,7 +4416,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "fairy minstrel of sidhe": {
    "family": "fae",
@@ -4547,7 +4593,8 @@
       "haemophilia"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "ferocious manticore": {
    "family": "beast",
@@ -4596,7 +4643,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "fierce black panther": {
    "family": "beast",
@@ -4673,7 +4721,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "flail-wielding gnoll sentry": {
    "family": "humanoid",
@@ -4749,7 +4798,8 @@
       "torntendons"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "flame-scarred imp": {
    "family": "daemon",
@@ -4837,7 +4887,7 @@
      "n": 15
     }
    },
-   "every": 1.7,
+   "every": 2.1,
    "every_n": 35,
    "room": null,
    "room_type": null,
@@ -4874,7 +4924,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "frenzied wendigo": {
    "family": "humanoid",
@@ -4920,7 +4971,7 @@
      "n": 6
     }
    },
-   "every": 1.7,
+   "every": 2.1,
    "every_n": 18,
    "room": 1761,
    "room_type": "poison",
@@ -4964,7 +5015,8 @@
       "brokenrightarm"
      ]
     }
-   ]
+   ],
+   "fast": true
   },
   "ghast": {
    "family": "other",
@@ -5049,7 +5101,8 @@
       "blackout"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "ghostly troll senator": {
    "family": "undead",
@@ -5084,7 +5137,7 @@
      "n": 15
     }
    },
-   "every": 1.4,
+   "every": 2.0,
    "every_n": 35,
    "room": null,
    "room_type": null,
@@ -5154,7 +5207,8 @@
      "room": "not at us",
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "giant bat": {
    "family": "beast",
@@ -5220,7 +5274,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "giant crow": {
    "family": "beast",
@@ -5305,7 +5360,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "giant quartz beetle": {
    "family": "beast",
@@ -5371,7 +5427,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "golden malagma": {
    "family": "construct and plant",
@@ -5440,7 +5497,8 @@
       "paralysis"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "great mhunna": {
    "family": "humanoid",
@@ -5530,7 +5588,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "greater earth elemental": {
    "family": "elemental",
@@ -5929,7 +5988,8 @@
       "burning"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "haskrovska vine": {
    "family": "construct and plant",
@@ -5999,7 +6059,8 @@
       "slashedthroat"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "hepatizon malagma": {
    "family": "construct and plant",
@@ -6078,7 +6139,8 @@
       "entangled"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "hildabroom, the wicked witch": {
    "family": "humanoid",
@@ -6118,7 +6180,7 @@
      "n": 2
     }
    },
-   "every": 1.7,
+   "every": 2.1,
    "every_n": 19,
    "room": null,
    "room_type": null,
@@ -6190,7 +6252,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": true
   },
   "hohoho halfling": {
    "family": "logosmas",
@@ -6259,7 +6322,8 @@
       "disloyalty"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "horkval drone": {
    "family": "humanoid",
@@ -6345,7 +6409,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "horkval worker": {
    "family": "humanoid",
@@ -6404,7 +6469,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "house hasii guard": {
    "family": "soldier",
@@ -6519,7 +6585,8 @@
       "transfixation"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "house tsez earth mage": {
    "family": "humanoid",
@@ -6627,7 +6694,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "hriddan warrior": {
    "family": "soldier",
@@ -6682,7 +6750,8 @@
       "wristfractures"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "huge, ferocious manticore": {
    "family": "beast",
@@ -6704,7 +6773,7 @@
      "n": 7
     }
    },
-   "every": 1.6,
+   "every": 2.0,
    "every_n": 25,
    "room": null,
    "room_type": null,
@@ -6731,7 +6800,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "hulking hobgoblin": {
    "family": "humanoid",
@@ -6882,7 +6952,7 @@
     }
    },
    "every": 2.0,
-   "every_n": 47,
+   "every_n": 35,
    "room": null,
    "room_type": null,
    "biggest_type": "physical cutting",
@@ -6908,7 +6978,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "imposing cockatrice": {
    "family": "beast",
@@ -6951,7 +7022,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "infernal hellspawn": {
    "family": "daemon",
@@ -7103,7 +7175,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "invar malagma": {
    "family": "construct and plant",
@@ -7168,7 +7241,8 @@
       "brokenrightarm"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "iron malagma": {
    "family": "construct and plant",
@@ -7233,7 +7307,8 @@
       "brokenrightarm"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "ironbeard, the magnanimous": {
    "family": "logosmas",
@@ -7255,7 +7330,7 @@
      "n": 21
     }
    },
-   "every": 1.6,
+   "every": 2.0,
    "every_n": 66,
    "room": null,
    "room_type": null,
@@ -7349,7 +7424,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": true
   },
   "jackalope": {
    "family": "beast",
@@ -7411,7 +7487,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "kelpie of the sidhe court": {
    "family": "fae",
@@ -7495,7 +7572,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "lake fairy": {
    "family": "other",
@@ -7599,7 +7677,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "lava wyrm": {
    "family": "wyrm",
@@ -7664,7 +7743,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "lean dirangi": {
    "family": "beast",
@@ -7727,7 +7807,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "lesser air elemental": {
    "family": "elemental",
@@ -7803,7 +7884,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "lesser black treemite": {
    "family": "beast",
@@ -7862,7 +7944,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "lesser blue treemite": {
    "family": "beast",
@@ -7938,7 +8021,8 @@
       "addiction"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "lesser earth elemental": {
    "family": "elemental",
@@ -8001,7 +8085,8 @@
       "dizziness"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "lesser fire elemental": {
    "family": "elemental",
@@ -8076,7 +8161,8 @@
       "burning"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "lesser red treemite": {
    "family": "beast",
@@ -8255,7 +8341,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "lich of nemuritoaure": {
    "family": "undead",
@@ -8403,7 +8490,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "lithic cave bat": {
    "family": "beast",
@@ -8524,7 +8612,8 @@
       "dizziness"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "manifested nightmare": {
    "family": "nightmare",
@@ -8597,7 +8686,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "masked ogre": {
    "family": "humanoid",
@@ -8699,7 +8789,8 @@
       "stupidity"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "massive jade spider": {
    "family": "beast",
@@ -8776,7 +8867,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "massive swamp python": {
    "family": "beast",
@@ -8839,7 +8931,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "massive wendigo": {
    "family": "humanoid",
@@ -8861,7 +8954,7 @@
      "n": 10
     }
    },
-   "every": 2.0,
+   "every": 2.1,
    "every_n": 45,
    "room": null,
    "room_type": null,
@@ -8893,7 +8986,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": true
   },
   "master assassin": {
    "family": "humanoid",
@@ -8966,7 +9060,8 @@
       "webbed"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "master mhun miner": {
    "family": "humanoid",
@@ -9070,7 +9165,7 @@
      "n": 89
     }
    },
-   "every": 1.7,
+   "every": 2.0,
    "every_n": 46,
    "room": null,
    "room_type": null,
@@ -9091,7 +9186,8 @@
       "haemophilia"
      ]
     }
-   ]
+   ],
+   "fast": true
   },
   "monitor lizard": {
    "family": "beast",
@@ -9191,7 +9287,8 @@
      "room": "words",
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "monstrous lycopod": {
    "family": "beast",
@@ -9238,7 +9335,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "moon bear": {
    "family": "beast",
@@ -9371,7 +9469,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "muscular merman": {
    "family": "humanoid",
@@ -9541,7 +9640,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "nascent vampire": {
    "family": "undead",
@@ -9619,7 +9719,8 @@
       "haemophilia"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "ochre-necked oryx": {
    "family": "beast",
@@ -9703,7 +9804,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "ogre mage": {
    "family": "humanoid",
@@ -9772,7 +9874,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "one-eyed, convulsing priest": {
    "family": "life and priests",
@@ -9837,7 +9940,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "ormyrr guard": {
    "family": "soldier",
@@ -10048,7 +10152,8 @@
      "room": "not at us",
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "pit demon": {
    "family": "daemon",
@@ -10111,7 +10216,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "plated fernbeast": {
    "family": "beast",
@@ -10265,7 +10371,8 @@
       "shyness"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "qurnok guard": {
    "family": "soldier",
@@ -10395,7 +10502,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "ramean, the arcadian gatekeeper": {
    "family": "fae",
@@ -10417,7 +10525,7 @@
      "n": 12
     }
    },
-   "every": 1.7,
+   "every": 2.1,
    "every_n": 40,
    "room": null,
    "room_type": null,
@@ -10474,7 +10582,8 @@
      "room": "not at us",
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "rank pirate": {
    "family": "humanoid",
@@ -10601,7 +10710,8 @@
       "slashedthroat"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "ravenous troll inmate": {
    "family": "humanoid",
@@ -10660,7 +10770,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "razor-winged demon": {
    "family": "daemon",
@@ -10803,7 +10914,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "revolting ghoul": {
    "family": "other",
@@ -10885,7 +10997,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "robed dwarf": {
    "family": "humanoid",
@@ -10982,7 +11095,8 @@
      "room": "not at us",
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "robed exemplar": {
    "family": "humanoid",
@@ -11060,7 +11174,7 @@
      "n": 92
     }
    },
-   "every": 1.2,
+   "every": 1.5,
    "every_n": 41,
    "room": null,
    "room_type": null,
@@ -11097,7 +11211,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "savage boar": {
    "family": "beast",
@@ -11174,7 +11289,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "savage morsuleus": {
    "family": "beast",
@@ -11240,7 +11356,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "scarred bull elephant": {
    "family": "beast",
@@ -11303,7 +11420,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "school of bloodthirsty piranha": {
    "family": "beast",
@@ -11319,7 +11437,7 @@
      "n": 36
     }
    },
-   "every": 0.9,
+   "every": 1.0,
    "every_n": 28,
    "room": null,
    "room_type": null,
@@ -11370,7 +11488,8 @@
       "haemophilia"
      ]
     }
-   ]
+   ],
+   "fast": true
   },
   "scimitar-wielding vertani soldier": {
    "family": "soldier",
@@ -11469,7 +11588,8 @@
       "itching"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "shade of magic": {
    "family": "undead",
@@ -11736,7 +11856,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "shadowy basilisk": {
    "family": "beast",
@@ -11870,7 +11991,8 @@
       "sensitivity"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "shambling slave": {
    "family": "humanoid",
@@ -11963,7 +12085,8 @@
       "brokenleftleg"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "slavering chaos hound": {
    "family": "daemon",
@@ -12022,7 +12145,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "sleek dirangi": {
    "family": "beast",
@@ -12085,7 +12209,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "slick-looking selkie": {
    "family": "humanoid",
@@ -12131,7 +12256,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "sneering gnoll guard": {
    "family": "soldier",
@@ -12203,7 +12329,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "soldier of nemuritoaure": {
    "family": "soldier",
@@ -12273,7 +12400,8 @@
       "paralysis"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "soldier of osterrych": {
    "family": "undead",
@@ -12454,7 +12582,8 @@
       "transfixation"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "spectral shipmate": {
    "family": "undead",
@@ -12580,7 +12709,8 @@
       "brokenrightarm"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "steel-encased death knight": {
    "family": "undead",
@@ -12678,7 +12808,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "stout footsoldier": {
    "family": "soldier",
@@ -12731,7 +12862,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "striped adder": {
    "family": "beast",
@@ -12813,7 +12945,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "swamp nymph": {
    "family": "fae",
@@ -12852,7 +12985,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "swarm of shards": {
    "family": "construct and plant",
@@ -12907,7 +13041,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "sword-wielding vertani infantryman": {
    "family": "humanoid",
@@ -13024,7 +13159,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "tash'la miner": {
    "family": "humanoid",
@@ -13103,7 +13239,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "terias, the observer": {
    "family": "angel",
@@ -13164,7 +13301,8 @@
       "dizziness"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "theran villager": {
    "family": "humanoid",
@@ -13214,7 +13352,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "towering black-skinned daemon": {
    "family": "daemon",
@@ -13283,7 +13422,8 @@
       "crackedribs"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "trained dwarven sentry": {
    "family": "humanoid",
@@ -13399,7 +13539,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "tsol'dasi warrior": {
    "family": "soldier",
@@ -13438,7 +13579,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "tsol'teth berserker": {
    "family": "humanoid",
@@ -13524,7 +13666,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "tumbaga malagma": {
    "family": "construct and plant",
@@ -13586,7 +13729,8 @@
       "paralysis"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "unbound dust elemental": {
    "family": "elemental",
@@ -13942,7 +14086,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "undead spearman of cor kanth": {
    "family": "undead",
@@ -14031,7 +14176,8 @@
       "prone"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "unholy praying mantis": {
    "family": "beast",
@@ -14101,7 +14247,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "unsidhe banshee": {
    "family": "fae",
@@ -14129,7 +14276,7 @@
      "n": 21
     }
    },
-   "every": 1.6,
+   "every": 2.0,
    "every_n": 27,
    "room": null,
    "room_type": null,
@@ -14180,7 +14327,8 @@
      "room": "not at us",
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "unsidhe wretch": {
    "family": "fae",
@@ -14214,7 +14362,7 @@
      "n": 14
     }
    },
-   "every": 1.6,
+   "every": 2.0,
    "every_n": 30,
    "room": null,
    "room_type": null,
@@ -14265,7 +14413,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "ursu man": {
    "family": "humanoid",
@@ -14315,7 +14464,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "vampire": {
    "family": "undead",
@@ -14395,7 +14545,8 @@
       "clumsiness"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "vampire noblewoman": {
    "family": "undead",
@@ -14483,7 +14634,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "vampiric apparition": {
    "family": "other",
@@ -14505,7 +14657,7 @@
      "n": 10
     }
    },
-   "every": 1.6,
+   "every": 2.0,
    "every_n": 17,
    "room": null,
    "room_type": null,
@@ -14554,7 +14706,8 @@
       "manaleech"
      ]
     }
-   ]
+   ],
+   "fast": true
   },
   "vashnarian condor": {
    "family": "beast",
@@ -14635,7 +14788,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "veteran death knight commander": {
    "family": "undead",
@@ -14796,7 +14950,8 @@
       "asthma"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "whisper spider outrider": {
    "family": "beast",
@@ -14845,7 +15000,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "wild centaur": {
    "family": "humanoid",
@@ -15043,7 +15199,8 @@
       "stupidity"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "woolly mammoth": {
    "family": "beast",
@@ -15092,7 +15249,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "wraith": {
    "family": "undead",
@@ -15138,7 +15296,7 @@
      "n": 2
     }
    },
-   "every": 1.6,
+   "every": 2.0,
    "every_n": 22,
    "room": null,
    "room_type": null,
@@ -15195,7 +15353,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": true
   },
   "wyrm whelp": {
    "family": "wyrm",
@@ -15254,7 +15413,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "xorani priestess": {
    "family": "life and priests",
@@ -15327,7 +15487,8 @@
      "room": null,
      "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "young monk": {
    "family": "humanoid",
@@ -15407,7 +15568,8 @@
       "nausea"
      ]
     }
-   ]
+   ],
+   "fast": false
   }
  }
 }

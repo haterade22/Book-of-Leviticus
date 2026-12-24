@@ -35,7 +35,7 @@ hits, which will come more often as you rise farther."
 | ANNIHILATINGLY POWERFUL CRITICAL | 16x | HELP 13.8 |
 | WORLD-SHATTERING CRITICAL | 32x | HELP 13.8 |
 | PLANE-RAZING CRITICAL | 64x | HELP 13.8 of 2026-12-15: only from a paragon, as a psion or in the Mnemosyne |
-| creation-rending (the HELP writes CREATIION-RENDING) | 128x | the same; our own line is NOT captured |
+| CREATION-RENDING CRITICAL (the HELP writes CREATIION-RENDING) | 128x | the same; our own line is captured (OURS, 2026-12-21, "The line" below) |
 
 **The two upper tiers (CONFIRMED).** The HELP 13.8 of 2026-12-15 adds: "there are two levels of critical hits that are only available from a
 paragon, as a psion or in the Mnemosyne", "PLANE-RAZING : 64x damage" and "CREATIION-RENDING : 128x damage"; the copy of 2026-12-04
@@ -63,7 +63,9 @@ of its attack. 334 deletes the line while the basher runs (not in manual mode), 
 only other players' ("Saibel has scored a CRUSHING CRITICAL hit!", `kb/raw/logs/ours/2026-12-01_091132_Aegoth.log:6166`; "Tabethys has
 scored an ANNIHILATINGLY POWERFUL CRITICAL hit!", `2026-10-28_073547_Tabethys.log:743`). 020 reads the tier by one word:
 crushing, obliterating, annihilating, shattering, plane, rending. **CAPTURED by the wade log (OURS):** "You have scored a WORLD-SHATTERING CRITICAL
-hit!!!" (three marks) and "You have scored a PLANE-RAZING CRITICAL hit!". **Not captured:** the rending line. Since 2026-12-04 the wade log keeps the first line of each tier in a session as the game wrote it
+hit!!!" (three marks) and "You have scored a PLANE-RAZING CRITICAL hit!". With Worldreaver: "You have scored a CREATION-RENDING
+CRITICAL hit!" (one mark; first at 2026-12-21 10:01:46.959, the raw wade record 2026-12-21_094634_Runewarden.log:24143; 361 lines on 2026-12-21 to 23).
+Since 2026-12-04 the wade log keeps the first line of each tier in a session as the game wrote it
 (`out.lines` of the rip row, column `lines` of the table `offence`).
 
 ## Our crits (OURS)

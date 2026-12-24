@@ -26,7 +26,7 @@ cloth strong, leather some, full plate bad. The numbers behind it: `10-wade-log.
 verified rows cite basher code that already changes the round for that boon (`mnem<Boon>` flags in `basher/002`).
 Boons that are worth the same to every class (resistances, immunities, flat damage, stats, battlerage) have no row.
 
-## The rows (163, 119 verified)
+## The rows (161, 119 verified)
 
 ### airlord
 
@@ -68,10 +68,10 @@ Boons that are worth the same to every class (resistances, immunities, flat dama
 | Coda | strong | Changes the bladedance tempo to front 1 side 1 back 4; more back hits per cycle | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:933 "function ataxiaBasher_bardDanceRates(stance, bonus)" (tempo math; no Coda entry in the code) | yes |
 | Shadow Tempo | strong | Back-position hits from the bladedance tempo get 100% bonus; basher rates it | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:926 "if (ataxiaBasher_shadowTempo and ataxiaBasher_shadowTempo()) then return 1, 'Shadow Tempo'" | yes |
 | Songstep | strong | Bard bashes in harrying or hawkstep dances; boon adds 50% damage or 25% resist | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:832 "if not mnemSongstep then return wStr('dance', 'no Songstep boon')" | yes |
-| Warmarch | strong | The bash swing becomes blade flick on the paean refrain, psychic damage tripled | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1085 "atk = 'blade flick '..target..' paean'  -- Warmarch boon" | yes |
+| Warmarch | strong | The bash swing becomes blade flick on the paean refrain, psychic damage doubled | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1085 "atk = 'blade flick '..target..' paean'  -- Warmarch boon" | yes |
 | Deadly Flourish | some | Flourish becomes a room cutting hit every 15 s; basher flourishes at 2+ denizens | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:994 "if mnemDeadlyFlourish then"; src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:905 "local FLOURISH_CD = 15" | yes |
 | Flow State | some | Acrobatics is a Bard defence kept up by his keepup list; boon adds a 10% dodge | src_new/scripts/levi_ataxia/levi/ataxia/deffing/004_Defence_Sorting_-_Cleaner.lua:88 "acrobatics = \"acrobatics on\""; the keepup list `bard` in the saved profile holds acrobatics (read by the PM 2026-12-18; the maintainer 2026-12-07: "By scripts or aliases or triggers yes") | yes |
-| Name That Tune | some | Blade tune is a Bard defence kept up by his keepup list; boon adds 10% resistance | src_new/scripts/levi_ataxia/levi/ataxia/deffing/004_Defence_Sorting_-_Cleaner.lua:86 "tune = \"blade tune\""; the keepup list `bard` in the saved profile holds tune (read by the PM 2026-12-18; the maintainer 2026-12-07: "By scripts or aliases or triggers yes") | yes |
+| Name That Tune | some | Blade tune is a Bard defence kept up by his keepup list; boon adds 20% resistance | src_new/scripts/levi_ataxia/levi/ataxia/deffing/004_Defence_Sorting_-_Cleaner.lua:86 "tune = \"blade tune\""; the keepup list `bard` in the saved profile holds tune (read by the PM 2026-12-18; the maintainer 2026-12-07: "By scripts or aliases or triggers yes") | yes |
 
 ### blademaster
 
@@ -110,14 +110,14 @@ Boons that are worth the same to every class (resistances, immunities, flat dama
 | Might of Sycaerunax | strong | Blast 25% stronger and breath persists; basher blasts every round with it | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:149 "local weaveable = dragonMightSycaerunax" | yes |
 | Spark Extant | strong | Incantation hits every denizen for less willpower; basher opens with it in crowds | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:187 "if not round and ataxiaBasher_dragonSparkPick() then round = 'incantation ' ..target" | yes |
 | Terror of the Skies | strong | No non-boss denizen follows a Dragon out: the escape and the hit and run heal in peace | src_new/scripts/levi_ataxia/levi/ataxia/mnemosyne/009_Swarm_Tactics.lua:5786 "return mnemTerrorSkies == true and not S._bossHere()" | yes |
-| Acidbreath | some | Black Dragon only: blast gains 20% sensitivity, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
+| Acidbreath | some | Black Dragon only: blast gains 33% sensitivity, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
 | Disembowel | some | Gut is the default dragon swing; boon gives it 50% inhibit on the denizen | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:129 "return 'gut ' ..target" | yes |
-| Dragonfire | some | Red Dragon only: blast gains 20% inhibit, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
-| Frostbite | some | Blue Dragon only: blast gains 20% aeon, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
+| Dragonfire | some | Red Dragon only: blast gains 33% inhibit, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
+| Frostbite | some | Blue Dragon only: blast gains 33% aeon, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
 | Organ Piercer | some | Rend gets a 3% vitals strike; basher swaps gut for rend with the boon | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:126 "elseif dragonOrganPiercer then" | yes |
-| Psiblast | some | Gold Dragon only: blast gains 20% clumsiness, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
-| Thundercry | some | Silver Dragon only: blast gains 20% fear, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
-| Wyrmvenom | some | Green Dragon only: blast gains 20% weakness, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
+| Psiblast | some | Gold Dragon only: blast gains 33% clumsiness, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
+| Thunderspark | some | Silver Dragon only: blast gains 33% recklessness, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
+| Wyrmvenom | some | Green Dragon only: blast gains 33% weakness, only when blast is the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:93 "Breath element is derived from the dragon's colour" | yes |
 | Resilience of Lessers | bad | Only works out of dragonform; a Dragon bashes as a dragon, so it gives nothing | src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua:107 "['Red Dragon'] = 'ataxiaBasher_dragonBashing'" | yes |
 | Strength of Lessers | bad | Only works out of dragonform; a Dragon bashes as a dragon, so it gives nothing | src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua:107 "['Red Dragon'] = 'ataxiaBasher_dragonBashing'" | yes |
 
@@ -190,9 +190,7 @@ Boons that are worth the same to every class (resistances, immunities, flat dama
 |---|---|---|---|---|
 | Senseless Flurry | strong | Balance 30% faster under numbness; basher keeps numb up with the boon | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3761 "if not mnemSenselessFlurry then return wNil('numb', 'no Senseless Flurry boon')" | yes |
 | Sharp Mind | strong | Crits refill mana and transmute turns mana into health; basher tops up with it | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3945 "local sharpMind = mnemSharpMind and ataxiaBasher.inMnemosyne and true or false" | yes |
-| Spirit Rend | strong | Kai enfeeble halves a denizen health every 60 s; basher sends it with the boon | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3652 "if not mnemSpiritRend then return wNil('spirit rend', 'no Spirit Rend boon')" | yes |
-| Halfthought | some | Kaido split mind gives psychic resist; the basher does not split the mind | kb/classes/monk.md:221 "SPLIT MIND / JOIN MIND \| 3.00 seconds of equilibrium"; no split mind in basher/ | NO (UNVERIFIED) |
-| Kevadrin's Patience | some | Mind cloak is a Monk Telepathy defence; boon adds impatience immunity | kb/classes/monk.md:311 "MIND CLOAK [ON\|OFF] \| Mana drain"; not shown kept up while bashing | NO (UNVERIFIED) |
+| Spirit Rend | strong | Kai enfeeble halves a denizen health every 30 s; basher sends it with the boon | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3652 "if not mnemSpiritRend then return wNil('spirit rend', 'no Spirit Rend boon')" | yes |
 | Blood Pact | bad | Transmute turns mana into health; if mana costs become health it may be useless | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3945 "local sharpMind = mnemSharpMind" (transmute block); whether transmute counts as a mana cost is not captured | NO (UNVERIFIED) |
 
 ### occultist

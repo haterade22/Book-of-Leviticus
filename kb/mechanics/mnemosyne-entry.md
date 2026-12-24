@@ -36,8 +36,9 @@ Outside a wade the game does not know it: `BOON CONTEMPLATE <boon>` answered `I'
 - `WADE` with no argument gives the syntax list: MNEMOSYNE, INSPECT <person>, STATUS, LEAVE, SKIP <stone>,
   INVADE <target>. In the hub of a running wade it lists STATUS, LEAVE, SKIP <stone> and ASCENSION MODIFIERS only (2026-12-23).
 - **The mode (HELP 14.12, 2026-12-23): `WADE MNEMOSYNE [ASCENSION <level>]`.** Without a word it is INFINITE, the default. There is no NORMAL.
-- **A wade with a mode needs CONFIRM** (Changes 469, 2026-12-23): the game shows the modes and wants the command again with `CONFIRM` behind it. The
-  prompt's text is **UNCAPTURED**, and so is whether a wade without a mode asks (live check 855). By hand: `wade mnemosyne ascension confirm`.
+- **A wade with a mode needs CONFIRM** (Changes 469, 2026-12-23): the game shows the modes and wants the command again with `CONFIRM` behind it.
+  The prompt (OURS, 2026-12-23 14:19:50): "You are about to wade the Mnemosyne with the following modes: ascension 0." / "Enter WADE MNEMOSYNE ASCENSION
+  CONFIRM to proceed." Whether a wade without a mode asks is **UNCAPTURED** (live check 855). By hand: `wade mnemosyne ascension confirm`.
 - A new run is possible 10 minutes after the last one began, also after an abandon or a death (HELP 14.12).
 
 ## Ascension: levels, the clear time, the Divinity meter

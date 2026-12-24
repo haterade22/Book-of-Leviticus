@@ -476,15 +476,18 @@ describe("Spirit Rend -- KAI ENFEEBLE as an eq rider", function()
     expect(has(ataxiaBasher_monkBashing2(), "kai enfeeble")).toBeFalse()
   end)
 
-  -- The 60s clock starts at the CONFIRMED line, never at send: a command the server ate has not
-  -- spent the cooldown, and stamping on send would lock the ability out for a minute over a round
+  -- The 30s clock (60s until Changes 427, 2026-09-18) starts at the CONFIRMED line, never at send: a command the server ate has not
+  -- spent the cooldown, and stamping on send would lock the ability out for half a minute over a round
   -- that never happened.
-  it("holds for 60s after a CONFIRMED enfeeble, not after a send", function()
+  it("holds for 30s after a CONFIRMED enfeeble, not after a send", function()
     rendReset()
     expect(has(ataxiaBasher_monkBashing2(), "kai enfeeble")).toBeTrue()
     ataxiaBasher_spiritRendConfirm()
     expect(has(ataxiaBasher_monkBashing2(), "kai enfeeble")).toBeFalse()
-    ataxiaTemp.spiritRendAt = ((getEpoch and getEpoch()) or os.time()) - 61
+    ataxiaTemp.spiritRendAt = ((getEpoch and getEpoch()) or os.time()) - 28
+    ataxiaTemp.spiritRendPendingAt = nil
+    expect(has(ataxiaBasher_monkBashing2(), "kai enfeeble")).toBeFalse()
+    ataxiaTemp.spiritRendAt = ((getEpoch and getEpoch()) or os.time()) - 31
     ataxiaTemp.spiritRendPendingAt = nil
     expect(has(ataxiaBasher_monkBashing2(), "kai enfeeble")).toBeTrue()
   end)
@@ -501,7 +504,7 @@ describe("Spirit Rend -- KAI ENFEEBLE as an eq rider", function()
     expect(has(ataxiaBasher_monkBashing2(), "kai enfeeble")).toBeTrue()
     expect(has(ataxiaBasher_monkBashing2(), "kai enfeeble")).toBeFalse() -- inside the retry hold
     ataxiaTemp.spiritRendPendingAt = ((getEpoch and getEpoch()) or os.time()) - 7
-    expect(has(ataxiaBasher_monkBashing2(), "kai enfeeble")).toBeTrue()  -- not 60s later
+    expect(has(ataxiaBasher_monkBashing2(), "kai enfeeble")).toBeTrue()  -- not 30s later
   end)
 
   -- A threshold we cannot evaluate is not a threshold we may assume. But refusing SILENTLY is
@@ -536,7 +539,7 @@ describe("Spirit Rend -- KAI ENFEEBLE as an eq rider", function()
     rendReset()
     mnemKaiUnleashed = true
     ataxia.mnemosyne._denizenCount = function() return 3 end
-    ataxiaBasher_spiritRendConfirm()          -- rend now held for 60s
+    ataxiaBasher_spiritRendConfirm()          -- rend now held for 30s
     local cmd = ataxiaBasher_monkBashing2()
     expect(has(cmd, "kai enfeeble")).toBeFalse()
     expect(has(cmd, "kai choke")).toBeTrue()

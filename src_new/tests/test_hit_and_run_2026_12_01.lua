@@ -104,6 +104,8 @@ load(SCR .. "ataxia/003_Queueing_Related.lua")
 load(SCR .. "basher/001_Bashing_Functions.lua")
 load(SCR .. "basher/002_Class_Bashing.lua")
 load(SCR .. "basher/003_Bash_Stats_Functions.lua")
+load(SCR .. "basher/005_Falcon_Cooldowns.lua")
+load(SCR .. "basher/011_Battlerage_Ready_Lines.lua")
 load(SCR .. "basher/017_Magi_Reflection.lua")
 load(SCR .. "mnemosyne/009_Swarm_Tactics.lua")
 load(SCR .. "mnemosyne/018_Magi_Kite.lua")
@@ -224,7 +226,7 @@ describe("the stand rule in shadow for a room of 1 or 2", function()
   local function start(opts)
     world(opts)
     for i = 1, 5 do MAP.rooms[300 + i] = { visited = true, exits = {} } end
-    M.run.lives = 3
+    M.run.lives = opts and opts.lives or 3
     gmcp.IRE = { Target = { Info = { id = "9001", hpperc = "62%" } } }
     flare()
     setRaw(8000)
@@ -259,6 +261,23 @@ describe("the stand rule in shadow for a room of 1 or 2", function()
     expect(has(r.why, "margin ")).toBe(true)
     expect(#small()).toBe(1)
     expect(has(small()[1].why, "(the room rate): 1 here at wade 25, the target at 62%")).toBe(true)
+  end)
+  it("v4.7.847: the study's own limits are notes, the verdict stands, and the row names why the live rule did not stay", function()
+    local kb, perm = K.knownBlow, M.runPermanentAffs
+    K.knownBlow = function() return 500, 45 end
+    M.runPermanentAffs = function() return { nausea = true } end
+    start({ ripple = 45, lives = 1 })
+    local r, n = small()[1], #small()
+    K.knownBlow = nil -- the blow is not known: that stays unknown, with its notes
+    start({ ripple = 45, lives = 1 })
+    local u = small()[1]
+    K.knownBlow, M.runPermanentAffs = kb, perm
+    expect(n).toBe(1)
+    expect(r.act).toBe("small room: stand")
+    expect(has(r.why, "; the stay rule: our last life; with wade 45 is 40 or more, our last life, a permanent affliction -- margin ")).toBe(true)
+    expect(u.act).toBe("small room: unknown")
+    expect(has(u.why, "with wade 45 is 40 or more, our last life, a permanent affliction -- ")).toBe(true)
+    expect(has(u.why, "blows are not known by their own")).toBe(true)
   end)
   it("nothing is sent for it, and a fault in it does not stop the way out", function()
     local shadow = S._standShadow
@@ -1100,6 +1119,201 @@ describe("hit and run: followers and the boons that shed them", function()
     run, held = go(nil)                                -- 4,995 health in this moment: left again
     expect(run ~= nil).toBe(true)
     expect(held).toBeNil()
+  end)
+end)
+
+-- v4.7.847. The kept hit is a TEXT, and no rotation builds the way in: OURS, 2026-12-22 15:45:24, "stand/w/reap 466900/falcon rake 466900/
+-- frenzy/stand/e" 8 s after all three had run: three refusals, no hit, and out again.
+describe("in, hit, out: the kept hit goes in without what is on its cooldown", function()
+  local FIRED = {
+    reap = { "342_Culling_Blade", "You swing the culling blade in a great arc, black energy leaping from the blade." },
+    rake = { "370_Runewarden_Falcon_Rake_Cooldown", "You whistle to your falcon, commanding it to assail a lesser fire elemental." },
+    frenzy = { "824_Attack_Line", "With a bestial howl you surrender to lycanthropic fury, tearing into everything around you." },
+    onslaught = { "331_Battlerage_Large", "You unleash a ferocious onslaught on a lesser fire elemental, relentlessly pounding it with Valafar, a longsword." },
+    thrash = { "330_Battlerage_Small", "You crack a whip over your head before repeatedly lashing a lesser fire elemental with it." },
+  }
+  local function game(what)
+    clock = clock + 0.2
+    matches, line = { FIRED[what][2], "a lesser fire elemental" }, FIRED[what][2]
+    dofile(TRIG .. FIRED[what][1] .. ".lua")
+  end
+  local function ready(verb)
+    matches, line = { "You can use " .. verb .. " again.", verb }, "You can use " .. verb .. " again."
+    dofile(TRIG .. "328_Battlerage_Ready.lua")
+  end
+  -- The pull's round, built by the REAL basher (or `hit`, for a class whose rotation this file does not load), then next door, healed.
+  local stubs = { "deleteFull", "deselect", "resetFormat", "selectString", "fg", "bashConsoleEcho", "bashConsoleEchom", "battleRage_Timers",
+    "mnemLycFury", "mnemLycClaws", "mnemLycFangs", "ataxiaBasher_validTargets" }
+  local function cycle(o)
+    hardRoom(o)
+    battleRage_Timers = {}
+    bashStats.attacks = 0
+    ataxiaBasher.battlerage = { Runewarden = { raze = "fragment 9001" } }
+    ataxiaBasher.falconRakeReady = true
+    mnemLycFury, mnemLycClaws, mnemLycFangs = o.fury, o.claws, o.fangs
+    if o.set then o.set() end
+    S.onVitals()
+    expect(S.state).toBe("pulling")
+    sent = {}
+    if o.hit then S.decorate("x", ";", o.hit) else ataxiaBasher_assembleAttack() end
+    local round = table.concat(sent, "|")
+    for _, what in ipairs(o.fired or {}) do game(what) end
+    at(100)
+    ataxia.denizensHere = {}
+    S.onTick()
+    expect(S.state).toBe("funnel")
+    clock = clock + 2.5
+    sip()
+    setRaw(9400)
+    if o.next then o.next() end
+    sent, rows = {}, {}
+    S.onTick()
+    return round
+  end
+  local function case(name, fn)
+    it(name, function()
+      local kept = {}
+      for _, k in ipairs(stubs) do kept[k] = _G[k] end
+      for i = 1, 7 do _G[stubs[i]] = function() end end
+      local rage = ataxia.vitals.rage
+      local okC, e = pcall(fn)
+      ataxia.vitals.rage = rage
+      for _, k in ipairs(stubs) do _G[k] = kept[k] end
+      gmcp.IRE = nil
+      if not okC then error(e, 0) end
+    end)
+  end
+  local function noBulwark() ataxiaTemp.rwBrAt, ataxia.vitals.rage = { bulwark = clock }, 47 end
+  local function blade() ataxiaBasher.cullingBlade, ataxia.vitals.rage = true, 47 end
+
+  case("the record: REAP, the falcon and FRENZY all ran: CLAW goes in, and nothing that the game refuses", function()
+    local round = cycle({ fury = true, claws = true, set = blade, fired = { "reap", "rake", "frenzy" } })
+    expect(has(round, "reap 9001;falcon rake 9001;frenzy")).toBe(true)
+    expect(sentHas("setalias lvmove stand/n/claw 9001/stand/s")).toBe(true)
+    expect(row("swarm", "in, hit, out", "left out: reap 9001 (on its cooldown), falcon rake 9001 (on its cooldown), frenzy") ~= nil).toBe(true)
+    -- the entry is lost and sent again: the same rule
+    sent = {}
+    expect((S._hitRunSendInHit(true))).toBe(true)
+    expect(sentHas("reap")).toBe(false); expect(sentHas("frenzy")).toBe(false); expect(sentHas("claw 9001")).toBe(true)
+    -- the basher has another target by then: the trip keeps its own
+    sent, target = {}, 9555
+    expect((S._hitRunSendInHit(true))).toBe(true)
+    expect(sentHas("claw 9001")).toBe(true); expect(sentHas("9555")).toBe(false)
+  end)
+
+  case("at 15% and less DEVOUR goes in for the spent FRENZY", function()
+    gmcp.IRE = { Target = { Info = { id = "9001", hpperc = "62%" } } }
+    cycle({ fury = true, claws = true, fangs = true, hit = "frenzy", fired = { "frenzy" },
+      next = function() gmcp.IRE.Target.Info.hpperc = "14%" end })
+    expect(sentHas("setalias lvmove stand/n/devour 9001/stand/s")).toBe(true)
+    -- sent again while the basher has another target at 14%: that is not the health of the trip's own
+    sent, target = {}, 9555
+    gmcp.IRE.Target.Info.id = "9555"
+    expect((S._hitRunSendInHit(true))).toBe(true)
+    expect(sentHas("claw 9001")).toBe(true); expect(sentHas("devour")).toBe(false)
+  end)
+
+  case("a kept CLAW is chosen again: DEVOUR at 15% and less, else a FRENZY that is ready (v4.7.847)", function()
+    local function goes(piece, hp, frenzyAgo, set)
+      world({})
+      ataxiaBasher.inMnemosyne, target = true, 9001
+      mnemLycClaws, mnemLycFury, mnemLycFangs, mnemHaemophiliac = true, true, true, nil
+      if set then set() end
+      gmcp.IRE = { Target = { Info = { id = "9001", hpperc = hp and hp .. "%" or nil } } }
+      ataxiaTemp.lycFrenzyAt = frenzyAgo and clock - frenzyAgo or nil
+      local a, b = ataxiaBasher_refreshHit(piece, clock)
+      mnemLycClaws, mnemLycFury, mnemLycFangs, mnemHaemophiliac = nil, nil, nil, nil
+      return a, b
+    end
+    expect((goes("claw 9001", 14, 5))).toBe("devour 9001")
+    expect((goes("frenzy", 14))).toBe("devour 9001")
+    expect((goes("claw 9001", 60, 5))).toBe("claw 9001")
+    expect((goes("claw 9001", 60, 31))).toBe("frenzy")
+    expect((goes("devour 9001", 60, 5))).toBe("claw 9001")                                     -- it healed next door
+    expect((goes("devour 9001", nil, 5))).toBe("devour 9001")                                  -- its health is not known
+    expect((goes("claw 9001", 60, nil, function() mnemHaemophiliac = true end))).toBe("claw 9001") -- an area hit: the room's count decides there
+    local none, why = goes("devour 9001", 60, 5, function() mnemLycClaws = nil end)
+    expect(none).toBeNil(); expect(has(why, "the target is at 60%")).toBe(true)
+    expect((goes("devour 9001", 60, 5, function() mnemLycClaws, mnemLycFury, mnemLycFangs = nil, nil, nil end))).toBe("devour 9001") -- a class's own
+  end)
+
+  case("an ability with no fire line: its cooldown counts from the trip that took it in (v4.7.847)", function()
+    for _, c in ipairs({ { "Psion", "psi devastate 9001", 23 }, { "Magi", "cast windlash at 9001", 16, { small = "cast windlash at 9001" } },
+                         { "Bard", "cyclone 9001", 23 } }) do
+      local o = { class = c[1], hit = c[2] .. ";strike 9001", set = function()
+        ataxia.vitals.rage = 60
+        ataxiaBasher.battlerage = { [c[1]] = c[4] }
+      end }
+      cycle(o)
+      expect(sentHas("/" .. c[2] .. "/strike 9001/")).toBe(true)
+      expect((ataxiaBasher_refreshHit(o.hit, 0))).toBe(o.hit)       -- sent, not yet in: nothing is spent
+      at(200)
+      ataxia.denizensHere = { ["9001"] = "a lesser fire elemental" }
+      S.onVitals()
+      expect(S._hitRun.arrivedIn ~= nil).toBe(true)
+      expect(S._hitRun.stamps).toBeNil()                            -- set once
+      expect((ataxiaBasher_refreshHit(o.hit, 0))).toBe("strike 9001")
+      clock = clock + c[3] + 1
+      expect((ataxiaBasher_refreshHit(o.hit, 0))).toBe(o.hit)
+    end
+  end)
+
+  case("FRENZY spent and no CLAW: the kept round has no attack, so we step in and the room's own round decides", function()
+    cycle({ fury = true, hit = "falcon rake 9001;frenzy", fired = { "rake", "frenzy" } })
+    expect(sentHas("frenzy")).toBe(false); expect(sentHas("rake")).toBe(false)
+    expect(sentHas("setalias lvmove stand/")).toBe(true)
+    expect(S._hitRun == nil or S._hitRun.inHit == nil).toBe(true)
+    expect(row("swarm", "hold", "FRENZY, and it is on its 30 s") ~= nil).toBe(true)
+  end)
+
+  case("a round that never ran keeps its abilities: the send stamp of ONSLAUGHT and of the blade is no use", function()
+    local round = cycle({ set = noBulwark })
+    expect(has(round, "onslaught 9001")).toBe(true)
+    expect(ataxiaTemp.rwBrAt.onslaught ~= nil).toBe(true)
+    expect(sentHas("/onslaught 9001/")).toBe(true)
+    cycle({ set = blade })
+    expect(sentHas("/reap 9001/")).toBe(true)
+  end)
+
+  case("ONSLAUGHT ran: left out; the game's ready line puts it back, and only when the rage pays for it", function()
+    local spent = { set = noBulwark, fired = { "onslaught" } }
+    cycle(spent)
+    expect(S._hitRun.inHit).toBe(true)
+    expect(sentHas("onslaught")).toBe(false); expect(sentHas("combination 9001 slice smash")).toBe(true)
+    spent.next = function() ready("Onslaught") end
+    cycle(spent)
+    expect(sentHas("/onslaught 9001/")).toBe(true)
+    spent.next = function() ready("Onslaught"); ataxia.vitals.rage = 11 end
+    cycle(spent)
+    expect(S._hitRun.inHit).toBe(true); expect(sentHas("onslaught")).toBe(false)
+  end)
+
+  case("a class on the shared slots: the Serpent's THRASH, by its fire line and its ready line", function()
+    local o = { class = "Serpent", hit = "thrash 9001;purge;secrete camus;bite 9001", fired = { "thrash" }, set = function()
+      ataxia.vitals.rage = 40
+      ataxiaBasher.battlerage = { Serpent = { small = "thrash 9001", large = "throatrip 9001", special = "obliviate 9001" } }
+    end }
+    cycle(o)
+    expect(sentHas("setalias lvmove stand/n/purge/secrete camus/bite 9001/stand/s")).toBe(true)
+    o.next = function() ready("Thrash") end
+    cycle(o)
+    expect(sentHas("setalias lvmove stand/n/thrash 9001/purge/secrete camus/bite 9001/stand/s")).toBe(true)
+  end)
+
+  case("the Magi's stamps, and an alias of two slots with one command (the Apostate)", function()
+    local function left(class, hit, br, prep)
+      world({ class = class })
+      battleRage_Timers, ataxia.vitals.rage = {}, 60
+      ataxiaBasher.battlerage = { [class] = br }
+      prep()
+      return (ataxiaBasher_refreshHit(hit, clock))
+    end
+    expect(left("Magi", "cast windlash at 9001;staff cast horripilation at 9001", { small = "cast windlash at 9001" },
+      function() ataxiaTemp.magiWindlashReadyAt = clock + 9 end)).toBe("staff cast horripilation at 9001")
+    expect(left("Magi", "cast windlash at 9001;staff cast horripilation at 9001", { small = "cast windlash at 9001" },
+      function() ataxiaTemp.magiWindlashReadyAt = clock - 1 end)).toBe("cast windlash at 9001;staff cast horripilation at 9001")
+    expect(left("Apostate", "possess 9001;deadeyes 9001", { special = "possess 9001", specialafflict = "possess 9001" },
+      function() battleRage_Timers.special = 5 end)).toBe("deadeyes 9001")
   end)
 end)
 

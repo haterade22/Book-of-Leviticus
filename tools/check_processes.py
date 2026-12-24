@@ -36,7 +36,9 @@ import time
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, TOOLS)
-import wade_raw                                           # standard library only, like this file
+import decision_import                                    # standard library only, like this file
+import fightlog_import
+import wade_raw
 
 ROOT = os.path.dirname(TOOLS)
 REGISTER = os.path.join(ROOT, "docs", "processes.md")
@@ -254,6 +256,17 @@ def judge_raw(waiting, stored, now):
     late = sorted(n for n, t in (waiting or {}).items() if now - t > HOUR)
     text = "%d records stored, %d closed ones wait" % (stored, len(waiting or {}))
     return (LATE, text + "; not stored after an hour: " + ", ".join(late[:5]) + " (auto.log, lines `wade_raw:`)") if late else (OK, text)
+
+
+def judge_fightlogs(logs, waiting):
+    """The fight logs of the game against kb/raw/logs/ours. `waiting`: what `fightlog_import.py --dry-run` would copy."""
+    if not logs:
+        return UNVERIFIED, "no fight log in the profile"
+    names = [os.path.basename(p) for p in waiting]
+    if not names:
+        return OK, "%d logs, 0 logs not filed; newest %s" % (len(logs), os.path.basename(logs[-1])[:10])
+    return LATE, "%d log%s not filed: %s. Run tools/fightlog_import.py, then the generators that read the logs (kb_timing, kb_replay, kb_attack_map, kb_rules, fight_corpus, kb_sim)" % (
+        len(names), "" if len(names) == 1 else "s", ", ".join(names[-5:]))
 
 
 def judge_strategy(state, now):
@@ -600,7 +613,7 @@ def rows(now=None):
     add("repeats-read", judge_repeats_read(reads, now))
     add("sim-audit", judge_sim_audit(sim_audit_evidence(), now))
     add("game-update", judge_update(installed_version(), local_build_version()))
-    played = newest(os.path.join(PROFILE, "decisions"), r".*\.log$")[1]
+    played = max((mtime(p) or 0 for p in decision_import.logs_in(os.path.join(PROFILE, "decisions"))), default=None)
     # The decision log against the other file that play writes: the saved settings (the profile saves at each change and at quit).
     add("game-decisions", judge_written(played, mtime(os.path.join(PROFILE, "ataxia")), "the decision log", home_seen=os.path.isdir(PROFILE)))
     add("game-save", judge_written(mtime(os.path.join(PROFILE, "ataxia")), played, "the saved settings (ataxia)", home_seen=os.path.isdir(PROFILE)))
@@ -608,9 +621,11 @@ def rows(now=None):
     add("game-wadelog", judge_written(newest(os.path.join(PROFILE, "wades"), r".*\.jsonl$")[1], played, "the wade log", slack=7 * DAY, home_seen=os.path.isdir(PROFILE)))
     add("wade-import", judge_written(mtime(os.path.join(WADES, "wades.db")), newest(os.path.join(PROFILE, "wades"), r".*\.jsonl$")[1],
                                      "the wade database", slack=HOUR, home_seen=os.path.isdir(WADES)))
-    t = newest(os.path.join(PROFILE, "fightlogs"))[1]
-    add("game-fightlog", (UNVERIFIED, "it records a PvP fight; newest %s; no source says when the last fight was" % (
-        time.strftime("%Y-%m-%d", time.localtime(t)) if t else "none")))
+    fights = decision_import.without_copies(glob.glob(os.path.join(glob.escape(PROFILE), "fightlogs", "*.log")))
+    try:
+        add("game-fightlog", judge_fightlogs(fights, fightlog_import.not_filed(fights)))
+    except OSError as e:                                    # locked, or in OneDrive only: this row says so and the others still come
+        add("game-fightlog", (UNVERIFIED, "a fight log could not be read: %s" % os.path.basename(str(e.filename or e))))
     for rid in ("timer-bard", "timer-nightmare", "timer-mapper"):
         add(rid, (UNVERIFIED, "a game timer that writes nothing: only its source can be read (docs/processes.md)"))
     return out

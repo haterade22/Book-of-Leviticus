@@ -69,6 +69,7 @@ is then a little longer than its fighting, which is the safe error for a stock t
 Caloric, mana, epidermal (104) and argentum (141) are from the record of 2026-12-21 (Runewarden, 2.22 h, ripples 17-53): up to twice the older rates. Potash was 760; it is the upper bound of the replay at the tower line of 90% (v4.7.818, `kb/curing/server-side-curing.md`), not a measured use: measure it again after a wade with that line.
 No herb was used: we cure with minerals. A row counts a cure that SSC SENT, so a refused one counts too: a little
 high, which is the safe side. Re-run the tool when more records exist and paste `--lua` into `SUP.NEED`.
+The tool reads every CLOSED record of this computer and of the other one (`wade_raw.every_record`, 2026-12-24); with `--out <folder>` only the records in that folder.
 
 On 2026-12-16 every cure lasts one long wade. The tightest is **mending**: 2047 sips in 11 vials against 1666 for one
 long wade, and two long wades (3332) is more than 11 vials hold (2200), with none in the rift.
@@ -89,7 +90,34 @@ Sips and applications of a ripple, from the `[Curing]:` rows of the raw record. 
 | speed, frost, venom | | | 2 | 15 | 100 each |
 
 The plan column is `SUP.DEEP` in 025 (levitation 100 too). It is an ESTIMATE: ripples 53 to 100 at 1.5 times the rate of 41 to 53, a margin, and the higher rates of the wades of 2026-12-15 for health and
-immunity. Nothing below ripple 53 is measured. The affixes decide more than the depth: Ricketts for mending, ice for caloric.
+immunity. The affixes decide more than the depth: Ricketts for mending, ice for caloric.
+
+**Below ripple 53 (OURS, one wade: number 213 in `.wades`, Runewarden, December 2026; sips or applications a ripple, UNCHECKED).**
+
+| Fluid | Ripples 41-52 | Ripples 54-76 |
+|---|---|---|
+| mending | 20.4 | 16.3 |
+| caloric | 18.2 | 4.9 |
+| health | 9.6 | 10.8 |
+| mana | 15.3 | 11.9 |
+
+So the rate did not go up by 1.5 below ripple 53: three of the four fell. Ripple 53 itself is left out, with 143 mending in the one ripple; 53 to 76 is
+21.6 mending a ripple. The Serpent's wade 216 used 29.4 at 41 to 54. One wade each, so its affixes weigh heavily.
+
+**The need of one long wade (OURS, UNCHECKED).** The highest use an hour in the 11 records of 2026-12-21 to 23, times 5.14 h (`tools/supply_use.py --lua`):
+
+| Cure | `SUP.NEED` as shipped | Measured |
+|---|---|---|
+| antimony | 97 | 305 |
+| argentum | 141 | 272 |
+| epidermal | 104 | 328 |
+| mana | 432 | 751 |
+| plumbum | 478 | 828 |
+| restoration | 51 | 78 |
+| immunity | 90 | 98 |
+
+`SUP.NEED` is still the shipped column. The next change to `mnemosyne/025_Supplies.lua` raises it to the higher of the two; `SUP.DEEP` stays. Our
+stocks were several times the new need, so the old numbers let no wade start short.
 
 ## The cure watch (v4.7.787, `mnemosyne/029_Cure_Watch.lua`)
 

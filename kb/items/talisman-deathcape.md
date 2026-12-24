@@ -66,8 +66,8 @@ this page stays the home of how the stack is measured.
 - **Death's Demise, measured (OURS, Season 2):** the claim sets `maxhp` to 1.33 times the standard, the first echo to 1.55, the second to 1.77 (Season 3, classleads 179 (2026-12-19), BASE: +33% for each echo and 3 echoes at most, so 1.66 and 1.99 expected: not measured by us)
   (wades 197, 203, 206, 207, 208). A death does not take it (wade 202: 14909 after a death on a standard of 11210). With it held the
   cape gives about 1 point a ripple, not a kill, and loses it at a reset (at most +10 in our wades).
-- **A boon that moves `maxhp` per kill:** Bodybuilder ("Each kill on a denizen grants you 3 additional
-  maximum health", 6 with its echo; **SEED**, `010_Boon_Seed.lua:72`, not measured by us). That health is
+- **A boon that moves `maxhp` per kill:** Bodybuilder ("Each kill on a denizen grants you 2 additional
+  maximum health", no echo; the game's text, contemplated 2026-12-19; until then 3, and 6 with its echo; not measured by us). That health is
   not the cape's, so the code raises the standard by it at each kill while the boon is held this run
   (`C.bodybuilder`, `021:203`; 3 for each claim of it in the run, more than two claims **INFERRED**).
   Without it a reset fell 0.9% above the standard after 30 kills and was never seen.

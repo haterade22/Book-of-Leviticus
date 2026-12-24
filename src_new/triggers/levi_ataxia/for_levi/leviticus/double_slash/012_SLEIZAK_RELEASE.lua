@@ -37,9 +37,7 @@ patterns:
   type: 1
 ]]--
 
--- SLEIZAK fired: "delivers nausea. If they are already afflicted with nausea, delivers voyria instead" (AB RUNELORE SLEIZAK,
--- 2026-12-21). The one reader of this line since v4.7.797: trigger 232 read it too for our longsword, gave the nausea first, and this
--- one then took it for voyria.
-local gave = tAffs.nausea and "voyria" or "nausea"
-tarAffed(gave)
-if partyrelay and ataxia_partyCallAllowed(target) then ataxia_partyAffs(target, gave) end
+-- SLEIZAK fired (nausea, or voyria): ataxia/016 ataxia_sleizakHit. The one reader of this line since v4.7.797: trigger 232 read it too
+-- for our longsword, gave the nausea first, and this one then took it for voyria. This wording is in no log of ours (v4.7.847: none in
+-- kb/raw/logs, the fight logs or the wade records); trigger 194 reads the line that our own log has.
+ataxia_sleizakHit()

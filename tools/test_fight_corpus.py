@@ -158,6 +158,12 @@ class Layer2Annotation(unittest.TestCase):
         cov = L["coverage"]["all"]
         self.assertEqual(cov["lines"] - cov["known"], L["unknown_queue"]["rows"])
 
+    def test_a_stall_row_of_our_recorder_is_no_unknown_line(self):
+        # ours/2026-12-21_135420_Titonus.log holds the first five `S` rows of a filed fight ("S 142 pass").
+        rows = [(row.kind, a["cat"]) for log, f, _, anns in state()["loaded"] if f["id"] == "ours/135420_Titonus" for a, row in zip(anns, log)]
+        self.assertEqual([cat for kind, cat in rows if kind == "S"], ["echo"] * 5)
+        self.assertEqual({cat for kind, cat in rows if kind == "L"}, {"echo"})
+
     def test_line_stamped_log_is_timed(self):
         f = next(f for _, f, _, _ in state()["loaded"] if f["id"] == "soldier-osterrych-death")
         self.assertEqual(f["family"], "linestamp")

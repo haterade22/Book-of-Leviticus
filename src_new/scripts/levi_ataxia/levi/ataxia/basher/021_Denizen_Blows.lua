@@ -25,7 +25,8 @@ packageName: ''
 --   types    { ["cold"] = { blow =, big =, share = 0..1 } }: names as the game prints them, "physical cutting" too
 --   every    seconds between two attacks of ONE of them at this ripple (the beat of all of them when its own is not
 --            measured, or nobody's at this speed: then everyKnown is false). Denizens go from one attack in 2.0 s to one in
---            1.5 s at ripple 50 (Season 3; it was ripple 40); below ripple 20 the beat of all is not measured
+--            1.5 s at ripple 50 (Season 3; it was ripple 40); 2.5 s at ripples 10 to 24 and 3.0 s at 5 to 9. A FAST kind (`q`
+--            in its row, v4.7.847: most bosses, some strong ones) does not slow down there: 2.0 s, or its own faster number, at every ripple below 50
 --   room     the typical damage of its blow for the whole room, or nil when no line of it says so
 --   affs     { "asthma", ... }: what its attacks give often, its OWN only (see THE ONGOING EFFECTS)
 --   effects  what the ongoing effects of the ripple add NOW: { { name = "Blazing", blow = 819, kind = "fire", every = 5.0 },
@@ -33,7 +34,9 @@ packageName: ''
 --   x        its blow against the usual blow of a denizen (nil for a rough row); n = blows measured; rough = true: the
 --            numbers come from the totals of ripples, part of them can be another denizen's
 --   sure     true when the numbers are scaled to THIS player (below)
--- It sends nothing and decides nothing. The escape rules read it: S._roomRound, S._roomDeadly and S._standsIn (mnemosyne/009).
+-- It sends nothing and decides nothing. Who reads it: S._roomDeadly (mnemosyne/009), ataxiaBasher_roomRatePct (the runes and the Serpent's short
+-- swings) and the Bard's dance (basher/002), P.threat (basher/023). NOT S._roomRound, S._standsIn or S._tumbleInWhy: they price the blows
+-- that we took this ripple (mnemosyne/018 K.knownBlow).
 --
 -- THE ONGOING EFFECTS. The maintainer, 2026-12-15: "You need to also account for the wade ongoing effects because they
 -- denizens may just be afflicting us due to those". Under Meldscorned every denizen gives depression. So `affs` and `types`
@@ -163,6 +166,7 @@ function B.expect(name, atRipple)
   if not row then return nil end
   local level, on = B.level(atRipple or ripple()), active()
   local beat, measured = B.beat(atRipple or ripple())
+  if row.q then beat = math.min(beat, (B.beat(30))) end -- v4.7.847: a fast kind keeps its 2.0 s where the others slow down
   local out = { types = {}, every = (row.e or (B.beat(30))) * beat / (B.beat(30)), everyKnown = row.e ~= nil and measured, affs = row.a or {}, n = row.n, x = row.x,
                 rough = row.rough == true, sure = true, effects = {} }
   for _, e in ipairs(on) do

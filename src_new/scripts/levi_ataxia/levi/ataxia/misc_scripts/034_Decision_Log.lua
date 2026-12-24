@@ -1074,6 +1074,17 @@ function ataxia_decision(system, action, why, opts)
 end
 W.decision = ataxia_decision
 
+-- One `#` row in the file, for what is no decision: the game's words around one (v4.7.847, gowade's wade step). Not in the tab.
+function W.note(text)
+  if not W.on() then return end
+  local w = st()
+  local ok, err = pcall(function()
+    local t = now()
+    row(w, stampOf(t, true) .. " # " .. clean(text):sub(1, W.ERR_WIDTH), t)
+  end)
+  if not ok then fault(w, err) end
+end
+
 -- ---------------------------------------------------------------------------
 -- The `why` command (aliases/.../configs/038_Why.lua)
 -- ---------------------------------------------------------------------------

@@ -216,30 +216,54 @@ local ok, err = pcall(function()
     end)
   end)
 
-  describe("our runes: the attune, the effect (AB RUNELORE, 2026-12-21)", function()
+  describe("our runes: the attune, the hit (AB RUNELORE, 2026-12-21; our fight log of 2026-12-22)", function()
     local SWORD = "Valafar, a crimson-tinged hellforged longsword"
-    it("an attune proves what the target has, and gives and calls nothing", function()
+    -- OURS, fightlogs/2026-12-22_175548_Minkai.log 17:56:00.072 to 17:56:02.182: the attune, the empower, the hit.
+    local HIT = "The sleizak rune upon " .. SWORD .. " flashes as you strike Titonus."
+    it("the attune and the empower lines give and call nothing", function()
       reset()
-      expect(fire("194_Sleizak.lua", "The sleizak rune upon " .. SWORD .. " flashes as you strike Titonus.")).toBeTrue()
-      fire("194_Sleizak.lua", "The inguz rune upon " .. SWORD .. " flashes as you strike Titonus.")
-      fire("runie_dom/015_TERT_CHARGE.lua", "The sleizak rune upon " .. SWORD .. " flashes as you strike Titonus.")
+      for _, l in ipairs({ SWORD .. " grows warm in your hand as you feel yourself become attuned to the sleizak rune sketched upon it.",
+        "The sleizak rune flashes upon " .. SWORD .. " as you channel energy into it.", "The empowerment of the sleizak rune fades." }) do
+        for _, f in ipairs({ "194_Sleizak.lua", "double_slash/012_SLEIZAK_RELEASE.lua", "runie_dom/015_TERT_CHARGE.lua" }) do fire(f, l) end
+      end
       flush()
-      expect(table.concat(given, ",")).toBe("weariness,paralysis")
+      expect(#given).toBe(0)
       expect(#sent).toBe(0)
-      given = {}
-      fire("194_Sleizak.lua", "The sleizak rune upon " .. SWORD .. " flashes as you strike Layta.")
-      expect(#given).toBe(0)
     end)
-    it("a lethargic target attunes sleizak too: no weariness is claimed", function()
-      reset(); tAffs.lethargy = true
-      fire("194_Sleizak.lua", "The sleizak rune upon " .. SWORD .. " flashes as you strike Titonus.")
-      expect(#given).toBe(0)
-    end)
-    it("sleizak gives nausea, and voyria only on a nausea that was there", function()
+    it("the strike line is the HIT: nausea, called once, and no weariness", function()
       reset()
-      fire("double_slash/012_SLEIZAK_RELEASE.lua", "The sleizak rune glitters bright upon " .. SWORD .. ".")
+      expect(fire("194_Sleizak.lua", HIT)).toBeTrue()
+      fire("runie_dom/015_TERT_CHARGE.lua", HIT)
+      flush()
       expect(table.concat(given, ",")).toBe("nausea")
-      fire("double_slash/012_SLEIZAK_RELEASE.lua", "The sleizak rune glitters bright upon " .. SWORD .. ".")
+      expect(all()).toBe("pt Titonus: nausea")
+    end)
+    it("with nausea there it is voyria; on somebody else it is nothing", function()
+      reset(); tAffs.nausea = true
+      fire("194_Sleizak.lua", HIT); flush()
+      expect(table.concat(given, ",")).toBe("voyria")
+      expect(all()).toBe("pt Titonus: voyria")
+      reset()
+      fire("194_Sleizak.lua", (HIT:gsub("Titonus", "Layta"))); flush()
+      expect(#given).toBe(0)
+      expect(#sent).toBe(0)
+    end)
+    it("no guess from the inguz line: its effect has a line of its own (233)", function()
+      reset()
+      fire("194_Sleizak.lua", "The inguz rune upon " .. SWORD .. " flashes as you strike Titonus.")
+      expect(#given).toBe(0)
+    end)
+    it("both sleizak lines within 0.5 s are one hit; the next hit is voyria", function()
+      reset()
+      local BRIGHT = "The sleizak rune glitters bright upon " .. SWORD .. "."
+      fire("194_Sleizak.lua", HIT)
+      now = now + 0.4
+      expect(fire("double_slash/012_SLEIZAK_RELEASE.lua", BRIGHT)).toBeTrue()
+      expect(table.concat(given, ",")).toBe("nausea")
+      now = now + 3
+      fire("double_slash/012_SLEIZAK_RELEASE.lua", BRIGHT)
+      now = now + 0.1
+      fire("194_Sleizak.lua", HIT)
       expect(table.concat(given, ",")).toBe("nausea,voyria")
     end)
     it("inguz gives a cracked rib, for any sword", function()

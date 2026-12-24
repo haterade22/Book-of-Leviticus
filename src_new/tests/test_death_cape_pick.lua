@@ -913,7 +913,7 @@ describe("a late edge, a death in a window, and Bodybuilder (the review of the f
     reset({ "Bodybuilder" })
     M.run.active = false
     M.history.climb = { run = M.history.run, ripple = 5 }
-    expect(C.bodybuilder()).toBe(3)
+    expect(C.bodybuilder()).toBe(2)
     M.history.climb.paused = true
     M.run.active = true
     expect(C.bodybuilder()).toBe(0)
@@ -922,17 +922,17 @@ describe("a late edge, a death in a window, and Bodybuilder (the review of the f
   it("Bodybuilder's maximum health per kill moves the standard: the reset still falls onto it", function()
     reset({ "Bodybuilder" })
     vitals(10000)
-    for i = 1, 30 do                  -- +3 a kill (Bodybuilder) and +1% of that standard (the cape)
+    for i = 1, 30 do                  -- +2 a kill (Bodybuilder) and +1% of that standard (the cape)
       clock = clock + 2
-      kill((10000 + 3 * i) * (1 + i / 100))
+      kill((10000 + 2 * i) * (1 + i / 100))
     end
-    expect(ataxiaTemp.cape.standard).toBe(10090)
+    expect(ataxiaTemp.cape.standard).toBe(10060)
     expect(pct(C.stackPct())).toBe(30)
     local last = clock
     clock = last + 148
-    vitals(13117)
+    vitals(13078)
     clock = last + 150
-    vitals(10090)                     -- the cape resets; Bodybuilder's 90 stay
+    vitals(10060)                     -- the cape resets; Bodybuilder's 60 stay
     pendingDone()
     expect(ataxiaTemp.cape.count).toBe(0)
     expect(samples()).toBe(1)

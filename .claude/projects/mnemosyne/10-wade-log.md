@@ -151,6 +151,9 @@ a new file beside `.wades/raw/<name>.gz`, reads it back, compares the bytes, put
 is applied also after a disk error. `wade_raw.py store` by hand takes the lock of the scheduled run. It refuses a folder inside a git work tree, and
 `tools/fightlog_import.py` refuses a wade record, so no tool puts one into `kb/raw`. `python -B tools/wade_raw.py list | show <name> --from --to --kinds | lag <name> | sips <name>`. `sips` (2026-12-22) gives the server's sip line and the seconds under 80% health with the sip free, also before each death: read it for each wade.
 
+**One list for every reader (2026-12-24).** `wade_raw.every_record(profile, stores)` gives each raw record that this computer can read, one entry a name: the client's own file, else the stored one, else the other
+computer's (`wades-shared/`). `supply_use.py`, `food_use.py`, `live_proof.py`, `mob_db.py` and `minmax_db.py` use it. Before that only `minmax_db.py` read the other computer's, and `supply_use.py` did not see the client's folder.
+
 **The other computer.** `tools/shared_store.py push` copies the closed records (these stored files too) to OneDrive, and `get wades` there unpacks them into `wades-shared/`, never into `wades-raw/` (`docs/plans/shared-store.md`).
 
 ### Lag
@@ -227,7 +230,8 @@ The maintainer, 2026-12-15: LEVI keeps up with the game's news by itself. `tools
 (no login): `https://api.achaea.com/news.json` (each section's total) and `https://api.achaea.com/news/<section>/<id>.json` for **announce**, **changes** and **classleads**.
 
 **Politeness.** A generic User-Agent, a 15 s timeout, 0.5 s between calls, at most 40 posts a run, and at most one call set an hour from the 15-minute task (`state.json` `call_at`, stamped before the first call, so a
-failing run is not repeated at the next 15 minutes). `update --force` ignores the hour.
+failing run is not repeated at the next 15 minutes). `update --force` ignores the hour. When the 40 posts end first, `state.json` `unread` holds how many posts of each section are not read yet, also of a
+section that the run never reached (2026-12-24). `status`, `news.md` and `auto.log` say it, and `tools/class_fresh.py` says STALE while one stands. It is no error, and `ok_at` is set as before.
 
 **The place.** `.wades/news/posts/<section>_<id>.json`: one post, written once, atomically (a temp file in the same folder, then a rename). The disk is the place: the next id is the highest held plus one (the first run starts at
 announce 5852, changes 441, classleads 176), so a lost `state.json` loses no post. A network error stops that section for the run and is stated (`errors` in `state.json`, one line in `auto.log`); the next run asks for the same id.
@@ -588,7 +592,7 @@ stays (`merged`: measured before rough, then more blows). `--replace` writes thi
 | What does it keep? | `mobs.db`: one row for each attack, with the effects of its ripple (`fx`) and the effects whose own line stood beside it (`marks`); `hazards` (damage with no denizen's line); `loose` (afflictions with no denizen's line, or with two attackers). They stay when the file is gone. Everything else is made new |
 | Whose damage? | The line right before `Health lost:`. A hazard (the inferno, thorns, the ceiling, a corpse) has its own line and is never a denizen's |
 | Whose affliction? | The one attacker of the block, and then only with the effects out. **own**: 3 times and one attack in five with no effect that can explain it (no such effect in the ripple, or its line is not there). **effect**: only with it. **not known**: we never saw enough attacks without it. The page shows each count |
-| How often? | Attacks while ONE of that name stands in the room. A death log does not know who stands there, so it gives no rhythm. The beat goes in steps with the speed row: 2.0 s from +5 to +9, 1.5 s from +10 (ripple 50); below ripple 20 not measured. In Season 2 the 1.5 s began at ripple 40, so records of ripples 40-49 from before 2026-12-19 are left out (`old_beat`) |
+| How often? | Attacks while ONE of that name stands in the room. A death log does not know who stands there, so it gives no rhythm. The beat goes in steps with the speed row: 2.0 s from +5 to +9, 1.5 s from +10 (ripple 50), 2.5 s from +2 to +4 and 3.0 s at +1. In Season 2 the 1.5 s began at ripple 40, so records of ripples 40-49 from before 2026-12-19 are left out (`old_beat`). A FAST kind (`fast`, v4.7.847) keeps 2.0 s below +5: 8 lone gaps or more at +1 to +4, their middle at 2.25 s or under, two fast ones for each ordinary one. Its gaps there are not scaled, and its row has `"fast": true` (Lua `q=true`). In the merge the beat and the mark stay together; a row with no `fast` is from before v4.7.847 |
 | Which cells of `hits`? | Not the type of a hazard of that ripple (`HAZARD_TYPE`: Blazing and Volcanic fire, Agoraphobic electricity, Claustrophobic blunt, Last Word unblockable, Suffering of Abbadon cutting): the wade log credits a tick of the inferno to the only denizen in the room ("elite mhun keeper", 13 fire hits of 871 under Blazing; the inferno's were 873). A ripple from 5 on whose effects nobody wrote down counts as having all of them |
 | How good is the level? | `.wades/mobs/README.md`, "How a blow grows with the level": about +0.4% of the level-0 blow for each level for the types that are not physical; for cutting and blunt UNVERIFIED (0.0004 from totals, 0.0034 from the attacks of one wade), so the table uses none |
 | The blow that killed us | Left out: it shows the health that was left, not its size |

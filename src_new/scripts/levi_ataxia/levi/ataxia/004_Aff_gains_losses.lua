@@ -602,6 +602,7 @@ function lostAff()
 
 	if aff[1] == "aeon" and ataxiaTemp then ataxiaTemp.aeonGiven = nil end
 	ataxiaTemp = ataxiaTemp or {}
+	if aff[1]:lower() == "indifference" then ataxiaTemp.brIndiffAt = nil end -- a hidden one cured: battlerage works again (basher/001)
 	ataxiaTemp.lostAt = ataxiaTemp.lostAt or {}
 	ataxiaTemp.lostAt[base or aff[1]:lower()] = getEpoch() -- a mangled leg that heals to damaged (003_Kill_Alarms, legBrokeAt)
 	if aff[1] == "guilt" then

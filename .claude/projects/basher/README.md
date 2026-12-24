@@ -145,8 +145,14 @@ The maintainer: "create a database of each mob and what they afflict and typical
   (13/15 is 0.87). Uruz with 3 or more denizens (65 sketches): 0.54 stops 13 before, 15 now. So both limits stay, and a new table moves these two little because `ataxiaMobs.onHit` learns the player's own factor.
 - **The two whole-sum limits moved more** (OURS, one derivation, UNCHECKED, the raw records of 2026-12-21 to 23): over the 10% line of the bite 34 of 996 Serpent room states before,
   60 now; over the 6.5% line of BISECT 212 of 2,279 Runewarden room states before, 305 now. Both go the careful way (the shorter swing, no BISECT with a step out waiting). Live check 891.
-- Below ripple 30 the beat of all denizens is not measured (no raw record yet): `every` is 2.0 s there and says "about". `mnem mob off` stops it (`ataxiaBasher.mobWarn`, saved).
-- It sends nothing. The escape rules read it: `S._roomRound`, `S._roomDeadly`, `S._standsIn` (`mnemosyne/009`).
+- The beat of all denizens is measured at speeds +1 to +14 (ripples 5 to 74): 3.0 s at +1, 2.5 s at +2 to +4, then as above. A Serpent's own lone denizens gave less below ripple 20 (2.1 to 2.5 s, OURS, UNCHECKED), so a price takes 2 s at most (`S.roundSec`, `mnemosyne/009`). `mnem mob off` stops it (`ataxiaBasher.mobWarn`, saved).
+- **A fast kind (`q=true` in its row, v4.7.847)** attacks every 2.0 s also below ripple 25 (the royal guard of Zanzibaar 1.5, the piranha 1.0): most ripple bosses and some strong kinds, 20 of them. Until
+  then its gaps there were scaled as if it slowed down (Duke Semiro: 1.4 s in the table, 2.03 s in 35 of our gaps), so from ripple 25 the table said 19 to 30% too much damage a second for most of them. Who is marked:
+  `tools/mob_db.py` `fast` (8 lone gaps or more, their middle at 2.25 s or under, two fast gaps for each ordinary one). The numbers did get SMALLER for a kind that killed us: the Unsidhe wretch
+  (ripple 32, 2026-12-14; 1.6 to 2.0 s). Its own death log shows 2.0 s for one wretch until a second came in. With two of them the known-blow part of `S._roomDeadly` now says about 14.6%
+  of 13,277 health a second and not 18%, so it no longer calls that room deadly before the first blows (the line is 15%); the part that counts the damage taken (13%) held there about 2 s after the second one came.
+- It sends nothing. Who reads it: `S._roomDeadly` (`mnemosyne/009`), `ataxiaBasher_roomRatePct` (Uruz, Dagaz, BISECT, the Serpent's short swing) and the Bard's dance (`basher/002`), the target
+  priority (`basher/023`). NOT `S._roomRound`, `S._standsIn`, `S._hitRunWhy` or `S._tumbleInWhy`: they price the blows that we took in this ripple (`K.knownBlow`); only the seconds of a round (`S.roundSec`) are the table's.
 - Tests: `src_new/tests/test_denizen_blows.lua`, `tools/test_mob_db.py`.
 
 ## Card and talisman rules (basher/019, 2026-12-07)
@@ -355,9 +361,11 @@ the recovery waited for a DIAGNOSE that its own hold kept back, 36 and 53 s at 1
   `rageAfford`, `cullAfford`, the battlerage raze of a shield, and the four rotations that hold a pick
   (`ataxiaBasher_brHold`, which also gives back the cooldown stamp of a pick that had not fired: BULWARK counted a
   refused cast as used). The stamp comes back only for the abilities whose fire line we read (all four of the
-  Runewarden, `curse`, `deaden`, `psidaze`, `overwhelm`); any other pick may have fired unseen. Only the affliction that the game reports counts. The refusal "You feel so indifferent to
-  the rages of battle that you cannot use that ability." has no handler: all 7 in
-  `kb/raw/logs/2026-12-07_soldier-osterrych-death.txt` came with indifference on our list. No REAP replay was built.
+  Runewarden, `curse`, `deaden`, `psidaze`, `overwhelm`); any other pick may have fired unseen. Never a guess from a ripple's name. **When the game hides it (v4.7.847):** OURS, 2026-12-21 and 22, 25 refusals in 8 episodes with no indifference in GMCP, the longest 12 in 12.8 s. The refusal "You feel so indifferent to
+  the rages of battle that you cannot use that ability." (trigger 841, `ataxiaBasher_brIndifferent`) stamps `ataxiaTemp.brIndiffAt`: `brBlocked` holds for 5 s, each
+  refusal renews it, the GMCP removal ends it (`lostAff`), and the refused pick's cooldown stamp and free charge come back at the line: here for every ability,
+  because the game itself says that it did not run. The Magi, the Blademaster and the Bard hold no pick, so there the newest stamp under 3 s old is taken back (`BR_STAMPS`, `brUnstampNewest`). It is short because it
+  holds BULWARK too. It saves commands, not damage: the game refuses while the affliction stands. No `curing predict indifference` is sent: whether the server knows that word is not checked. No REAP replay was built.
 - **Cooldown timers.** A timer of an earlier cast that is left running ends the newer cooldown. The Culling blade did
   that (the ready line cleared only the handle), and the four slot triggers 330-333 overwrote a live handle. All arm
   sites now kill the old timer (`ataxiaBasher_brArm`, trigger 342, `basher/011`).
@@ -438,6 +446,17 @@ else `whistle mount <id>`. The one user is the Cavalry rule (`mnemosyne/024` `U.
 After the call the walk waits up to 4 s for the server's VAULT, because on foot the mount does not follow. Two calls that do not put us in the saddle (`ataxiaTemp.mountCallOpen` still set after 5 s) stop it until we ride again.
 A loss is stamped only for a mount that we saw, or when the game said that we are on foot: an unknown mount under us is no loss.
 The registry got three fields for it: `uses` ("bal": the cost line and the check read balance), `queue` (which queue), `settle` (what the walk still waits for). Facts: `kb/mechanics/mnemosyne-boons.md`, "Cavalry".
+
+## A kept round is asked again before it is sent (`ataxiaBasher_refreshHit`, basher/001, v4.7.847)
+
+A round that is sent as a kept TEXT skips every gate of the rotation that built it. `ataxiaBasher_refreshHit(hit, sentAt)` returns the text without the pieces that
+are on their cooldown or that our rage does not pay for, and what it left out; or nil and why, when no attack is left. It changes no state. It reads the same
+stamps as the rotations (its third value: the stamps to set for the abilities whose fire line we do not read; `ataxiaBasher_hitRan` sets them when the hit is seen
+inside, not at the send, because a lost entry goes again): `ataxiaTemp.bladeCooldown`, the pets' ready flags, `ataxiaBasher_brRows` (the owned rows of Runewarden, Psion, Depthswalker and Golden
+Dragon, basher/002) and the shared slots' timers. A stamp of an ability whose fire line we read (`BR_FIRE_READ`), made by a send whose line never came, is no cooldown.
+**The Avatar's piece is chosen again** (`lycPiece`, the order of `ataxiaBasher_lycanRound`): DEVOUR at `LYC_SLAY` % or less, else a ready FRENZY, else CLAW; under Haemophiliac a CLAW
+never becomes FRENZY, because the count of the room next door is not that room's. **A new owned battlerage row goes into `ataxiaBasher_brRows` too.** Its one user is the hit-and-run entry
+([mnemosyne/07](../mnemosyne/07-explorer.md), "The hit goes in without what is on its cooldown"). Tests: `src_new/tests/test_hit_and_run_2026_12_01.lua`.
 
 ## The Hunter's Avatar round (basher/001, v4.7.786)
 

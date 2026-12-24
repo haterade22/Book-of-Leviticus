@@ -74,6 +74,37 @@ def folder(out):
     return os.path.join(out, "raw")
 
 
+def shared_folder():
+    """Where `shared_store.py get wades` puts the other computer's records: <folder>/<computer>/<profile, or "stored">/<name>.log.
+    LEVI_WADE_SHARED wins (tests)."""
+    if os.environ.get("LEVI_WADE_SHARED"):
+        return os.environ["LEVI_WADE_SHARED"]
+    base = os.environ.get("LOCALAPPDATA")
+    return os.path.join(base, "LEVI", "wades-shared") if base else None
+
+
+def every_record(profile=None, stores=(), shared=True, extra=(), closed_only=False, now=None):
+    """{name: path} of every raw record this computer can read, in the order of time; the name has no .gz. One entry a name, so that no record
+    counts twice: the client's own file (it can still grow), else the stored one, else the other computer's. `stores`: folders with a raw/ (.wades).
+    `extra`: more folders of records, the weakest. `closed_only`: without a file that the client still writes."""
+    found = {}
+
+    def take_in(pattern, good=lambda p: True):
+        for p in glob.glob(os.path.join(pattern, "*.log")) + glob.glob(os.path.join(pattern, "*.log.gz")):
+            name = os.path.basename(p)
+            if good(p):
+                found[name[:-3] if name.endswith(".gz") else name] = p
+    for f in extra:
+        take_in(glob.escape(f))
+    if shared and shared_folder():
+        take_in(os.path.join(glob.escape(shared_folder()), "*", "*"))
+    for s in stores:
+        take_in(glob.escape(folder(s)))
+    if profile:
+        take_in(glob.escape(client_folder(profile)), (lambda p: closed(p, now or time.time())) if closed_only else (lambda p: True))
+    return {n: found[n] for n in sorted(found, key=key)}
+
+
 def in_git(path):
     """Is this folder inside a git work tree? (.wades is beside the worktrees; a link is followed)"""
     at = os.path.realpath(path)

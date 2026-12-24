@@ -697,24 +697,38 @@ local function talkHead(piece)
   return nil
 end
 
--- A command, or an alias body, or what the game repeats of one: cut at its first talk. A `;` or a `/` in the words is not known
+-- The next mark between two commands: Mudlet's `;`, the `/` of a server alias, `|`, or the separator that the player set in the game
+-- (v4.7.847: "G BODY|PT words" was read as one command, and the words stayed). A separator with a letter or a space in it is no mark.
+local function nextMark(text, at)
+  local from, to = text:find("[;/|]", at)
+  local sep = ataxia and ataxia.settings and ataxia.settings.separator
+  if type(sep) == "string" and sep:find("^[^%w%s]+$") then
+    local a, b = text:find(sep, at, true)
+    if a and (not from or a <= from) then from, to = a, b end
+  end
+  return from, to
+end
+
+-- A command, or an alias body, or what the game repeats of one: cut at its first talk. A mark in the words is not known
 -- from one between commands, so everything after the first talk goes too.
 local function scrub(cmd)
   local at = 1
   while true do
-    local cut = cmd:find("[;/]", at)
+    local cut, last = nextMark(cmd, at)
     local kept = talkHead(cmd:sub(at, cut and cut - 1 or nil))
     if kept then return cmd:sub(1, at - 1) .. kept .. (kept == "" and "" or " ") .. "(text left out)", true end
     if not cut then return cmd, false end
-    at = cut + 1
+    at = last + 1
   end
 end
 W._scrub = scrub
 
 -- Does a command, or one of the commands in it, print old talk? `w.lists` knows the aliases that we set with one in it.
 local function listsIn(w, cmd)
-  for piece in cmd:lower():gmatch("[^;/]+") do
-    local _, rest = unwrap(piece)
+  local low, at = cmd:lower(), 1
+  while true do
+    local cut, last = nextMark(low, at)
+    local _, rest = unwrap(low:sub(at, cut and cut - 1 or nil))
     if w.lists[rest:match("^%S+") or ""] then return true end
     local n, first = 0, nil
     for word in rest:gmatch("%a+") do
@@ -722,8 +736,9 @@ local function listsIn(w, cmd)
       first = first or word
       if (n == 1 and LISTS[word]) or (n > 1 and n <= 4 and OF_ORG[first] and OLD[word]) then return true end
     end
+    if not cut then return false end
+    at = last + 1
   end
-  return false
 end
 
 local function cut(w, channel)
@@ -818,6 +833,28 @@ local function talkOf(w, text, prompt)
   local row, talk = repeated(text)
   if talk then return "?" end
   return nil, row
+end
+
+-- THE SAME LOOK FOR ANOTHER SCRIPT that keeps a few of the game's lines (v4.7.847, mnemosyne/019). `talk(text)`: this line is talk.
+-- The second value is the row as this log writes it: a line in which the game repeats a command of ours can hold what we say ("Added tell X ... to
+-- your eqbal queue"), so keep that one, not the text. `heard(rows)`: on gmcp Comm.Channel.Text; it takes the message's lines out of rows ({ text = }) that came before it.
+function F.talkReader()
+  local s = { msgs = {}, lists = {}, listRows = 0, openList = function() end }
+  local R = {}
+  function R.talk(text)
+    local channel, fixed = talkOf(s, text)
+    s.lastRowCut = channel ~= nil or nil
+    return s.lastRowCut == true, fixed or text
+  end
+  function R.heard(rows)
+    local m = gmcp and gmcp.Comm and gmcp.Comm.Channel and gmcp.Comm.Channel.Text
+    if type(m) ~= "table" or type(m.text) ~= "string" then return end
+    local msg = { t = F.now(), channel = "?", all = bare(m.text), body = bare(m.text:match("\"(.*)\"") or m.text:match("\"(.*)$") or "") }
+    if msg.all == "" then return end
+    s.msgs[#s.msgs + 1] = msg
+    for i = #rows, 1, -1 do if belongs(msg, bare(rows[i].text)) then table.remove(rows, i) end end
+  end
+  return R
 end
 
 -- THE FIGHT LOG'S SHARE MARK. Does this row belong to a message of gmcp Comm.Channel.Text? Returns the channel, and the caller writes a

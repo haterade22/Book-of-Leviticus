@@ -231,6 +231,127 @@ describe("Bard: charm has a cooldown of its own", function()
   end)
 end)
 
+-- OURS, 2026-12-21 and 22: 25 refusals in 8 episodes while GMCP showed no indifference (12 in 12.8 s from 09:27:47.910).
+describe("indifference that the game hides: the refusal holds the battlerage for 5 s", function()
+  local TL = dofile("src_new/tests/trigger_lib.lua")
+  local FILE = "src_new/triggers/levi_ataxia/for_levi/leviticus/841_Battlerage_Indifferent.lua"
+  local function refused()
+    expect(TL.isLive(FILE)).toBeTrue()
+    expect(TL.captures(TL.patterns(FILE), "You feel so indifferent to the rages of battle that you cannot use that ability.") ~= nil).toBeTrue()
+    trigger("841_Battlerage_Indifferent.lua")
+  end
+
+  it("Runewarden: no battlerage after a refusal, BULWARK comes back after 5 s with its cooldown not used", function()
+    reset("Runewarden")
+    expect(ataxiaBasher_rwBattlerage(";")).toBe("bulwark;")
+    now = now + 2.9; refused()
+    now = now + 0.3 -- past the 3 s of the held pick: the stamp was given back at the line
+    expect(ataxiaBasher_rwBattlerage(";")).toBe("")
+    now = now + 4.5
+    expect(ataxiaBasher_rwBattlerage(";")).toBe("")
+    now = now + 0.3
+    expect(ataxiaBasher_rwBattlerage(";")).toBe("bulwark;")
+  end)
+  it("each refusal renews it, and it ends 5 s after the last one", function()
+    reset(); refused()
+    now = now + 4; refused()
+    now = now + 4.9
+    expect(ataxiaBasher_cullAfford(100, 36)).toBeFalse()
+    expect(ataxiaBasher_rageAfford(100, 14)).toBeFalse()
+    now = now + 0.1
+    expect(ataxiaBasher_cullAfford(100, 36)).toBeTrue()
+    expect(ataxiaBasher_rageAfford(100, 14)).toBeTrue()
+  end)
+  it("a BULWARK that fired keeps its cooldown", function()
+    reset("Runewarden")
+    ataxiaBasher_rwBattlerage(";"); ataxiaBasher_rwConfirm("bulwark")
+    now = now + 1; refused()
+    now = now + 5.1
+    expect(ataxiaBasher_rwBattlerage(";") ~= "bulwark;").toBeTrue()
+  end)
+  it("the refused ability comes back for every class, also with no fire line, and it alone (v4.7.847)", function()
+    for _, c in ipairs({ { "Psion", "psi devastate 1;", ataxiaBasher_psionBattlerage }, { "Magi", "cast dilation at 1;" }, { "Bard", "play charm at 2;" } }) do
+      reset(c[1])
+      ataxiaBasher.inMnemosyne = c[1] == "Magi"
+      if c[1] == "Bard" then
+        ataxiaBasher_validTargets = function() return 2 end
+        stormhammerTargets = { 1, 2 }
+      end
+      local round = function() if c[3] then return c[3](";") end return ataxiaBasher_assembleBattlerage() end
+      for _ = 1, 3 do
+        expect(round()).toBe(c[2])
+        now = now + 0.4; refused()
+        expect(round()).toBe("")
+        now = now + 5.1
+      end
+    end
+    -- one that fired 4 s before the refusal keeps its cooldown
+    reset("Magi"); ataxiaTemp.magiStormboltReadyAt, ataxiaTemp.magiWindlashReadyAt = now - 4 + 27, now - 1 + 16
+    refused()
+    expect(ataxiaTemp.magiStormboltReadyAt).toBe(now + 23)
+    expect(ataxiaTemp.magiWindlashReadyAt).toBe(nil)
+  end)
+  it("and after a hit and run's trip, which holds no pick (v4.7.847)", function()
+    for _, c in ipairs({ { "Psion", "psionBrAt", "devastate", "overwhelm" }, { "Depthswalker", "dwBrAt", "lash", "curse" },
+                         { "Golden Dragon", "gdragonBrAt", "psiblast", "deaden" } }) do
+      reset(c[1])
+      ataxiaTemp[c[2]] = { [c[4]] = now, older = now - 4 }          -- its fire line was read: it ran
+      ataxiaBasher_hitRan({ { c[2], c[3] } })
+      expect(ataxiaTemp[c[2]][c[3]]).toBe(now)
+      now = now + 0.2; refused()
+      expect(ataxiaTemp[c[2]][c[3]]).toBe(nil)
+      expect(ataxiaTemp[c[2]][c[4]]).toBe(now - 0.2)
+      expect(ataxiaTemp[c[2]].older).toBe(now - 4.2)
+    end
+    -- a pick was held: the refusal is of that pick, and what ran a second before it keeps its clock
+    reset("Psion"); ataxiaTemp.psionBrAt = { devastate = now - 1, whirlwind = now }
+    ataxiaTemp.psionBrPending = { verb = "whirlwind", at = now }
+    refused()
+    expect(ataxiaTemp.psionBrAt.whirlwind).toBe(nil); expect(ataxiaTemp.psionBrAt.devastate).toBe(now - 1)
+    -- the Bard's charm waits for the balance: a refusal ends the wait, and so does the trip that took the charm in
+    reset("Bard"); ataxiaTemp.bardCharmAt, ataxiaTemp.bardCharmWaits = now - 1, true
+    refused()
+    expect(ataxiaTemp.bardCharmAt).toBe(nil); expect(ataxiaTemp.bardCharmWaits).toBe(nil)
+    ataxiaTemp.bardCharmWaits = true
+    ataxiaBasher_hitRan({ { "bardCharmAt", 0 } })
+    expect(ataxiaTemp.bardCharmAt).toBe(now); expect(ataxiaTemp.bardCharmWaits).toBe(nil)
+  end)
+  it("a refused free cast gives the charge back", function()
+    reset(); ataxiaTemp.brFreeCharge = true
+    expect(ataxiaBasher_assembleBattlerage() ~= "").toBeTrue()
+    expect(ataxiaTemp.brFreeCharge).toBe(nil)
+    now = now + 1; refused()
+    expect(ataxiaTemp.brFreeCharge).toBeTrue()
+    expect(ataxiaBasher_assembleBattlerage()).toBe("")
+  end)
+  it("the GMCP removal ends it at once (the real lostAff)", function()
+    local G0 = {}
+    for k, v in pairs(_G) do G0[k] = v end
+    dofile("src_new/scripts/levi_ataxia/levi/ataxia/004_Aff_gains_losses.lua")
+    local lost = lostAff
+    reset(); refused()
+    expect(ataxiaBasher_brBlocked()).toBeTrue()
+    ataxia_hiddenRemoved, ataxia_prioDeferredCured, zgui = nil, nil, nil
+    Algedonic = { Stack_My_Affs = function() end, RestoreSwaps = function() end, Prioritize = function() end }
+    raiseEvent = function() end
+    local contains = table.contains
+    table.contains = function(t, v) for _, x in pairs(t) do if x == v then return true end end return false end
+    gmcp.Char.Afflictions = { Remove = { "asthma" } }
+    local ok1, err1 = pcall(lost)
+    local still = ataxiaBasher_brBlocked()
+    gmcp.Char.Afflictions = { Remove = { "indifference" } }
+    local ok2, err2 = pcall(lost)
+    local after = ataxiaBasher_brBlocked()
+    gmcp.Char.Afflictions, table.contains = nil, contains
+    for k in pairs(_G) do if G0[k] == nil then _G[k] = nil end end
+    for k, v in pairs(G0) do if rawget(_G, k) ~= v then _G[k] = v end end
+    if not ok1 then error(err1, 0) end
+    if not ok2 then error(err2, 0) end
+    expect(still).toBeTrue()
+    expect(after).toBeFalse()
+  end)
+end)
+
 describe("indifference: no battlerage is sent", function()
   it("the shared path and the culling blade send nothing, also with a free charge; gone, they send again", function()
     reset(); ataxia.afflictions.indifference, ataxia.defences.freerage = true, true

@@ -1,0 +1,722 @@
+{
+ "actors": [
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 28,
+    "MEDIUM": 0,
+    "UNKNOWN": 18
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Footwork",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_footwork_3164.txt:1",
+      "row": 3314
+     }
+    ],
+    "votes": {
+     "Apostate": 0.83,
+     "Bard": 7.0,
+     "Blademaster": 1.08,
+     "Infernal": 0.75,
+     "Paladin": 0.83,
+     "Runewarden": 0.75
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 46,
+   "name": "Grounde",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 21,
+    "MEDIUM": 0,
+    "UNKNOWN": 22
+   },
+   "inferred": {
+    "class": "Paladin",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Doom",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/aeonics_doom_2413.txt:1",
+      "row": 56
+     },
+     {
+      "ability": "Whirl",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaponmastery_whirl_2096.txt:1",
+      "row": 1889
+     },
+     {
+      "ability": "Engage",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/discipline_engage_556.txt:1",
+      "row": 1896
+     }
+    ],
+    "votes": {
+     "Bard": 1.0,
+     "Blademaster": 0.55,
+     "Infernal": 1.8,
+     "Paladin": 2.05,
+     "Runewarden": 1.8,
+     "Unnamable": 1.8
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 43,
+   "name": "Antoninus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 24,
+    "MEDIUM": 0,
+    "UNKNOWN": 12
+   },
+   "inferred": {
+    "class": "Bard",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Symphony",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/composition_symphony_3181.txt:1",
+      "row": 1190
+     },
+     {
+      "ability": "Footwork",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/bladedance_footwork_3164.txt:1",
+      "row": 1780
+     },
+     {
+      "ability": "Paean",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/composition_paean_3170@2026-12-16.txt:1",
+      "row": 1868
+     }
+    ],
+    "votes": {
+     "Bard": 10.0,
+     "Depthswalker": 1.5,
+     "Psion": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 36,
+   "name": "Ruvixa",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 14,
+    "MEDIUM": 0,
+    "UNKNOWN": 20
+   },
+   "inferred": {
+    "class": "Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lightning",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_lightning_2041.txt:1",
+      "row": 1905
+     },
+     {
+      "ability": "Backhand",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/weaving_backhand_2373.txt:1",
+      "row": 2769
+     },
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 3852
+     }
+    ],
+    "votes": {
+     "Blademaster": 0.5,
+     "Druid": 1.63,
+     "Infernal": 0.5,
+     "Magi": 1.13,
+     "Paladin": 0.5,
+     "Sylvan": 1.13
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 34,
+   "name": "Titonus",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 4,
+    "MEDIUM": 0,
+    "UNKNOWN": 18
+   },
+   "inferred": {
+    "class": "Apostate|Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Baalzadeen",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/apostasy_baalzadeen_166.txt:1",
+      "row": 1854
+     }
+    ],
+    "votes": {
+     "Apostate": 0.5,
+     "Dragon": 0.12,
+     "Druid": 0.12,
+     "Magi": 0.5,
+     "Priest": 0.5,
+     "Sentinel": 0.12
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 22,
+   "name": "Sprucebruce",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 10,
+    "MEDIUM": 0,
+    "UNKNOWN": 4
+   },
+   "inferred": {
+    "class": "Dragon",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Mouth",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/physiology_mouth_33.txt:1",
+      "row": 1881
+     },
+     {
+      "ability": "Swipe",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/dragoncraft_swipe_2051.txt:1",
+      "row": 1982
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.5,
+     "Dragon": 2.5,
+     "Druid": 0.67,
+     "Magi": 0.5,
+     "Psion": 0.17,
+     "Sentinel": 0.67
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 14,
+   "name": "Tsurrok",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 6,
+    "MEDIUM": 0,
+    "UNKNOWN": 5
+   },
+   "inferred": {
+    "class": "Depthswalker|Druid",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Lash",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/reclamation_lash_2145.txt:1",
+      "row": 1931
+     }
+    ],
+    "votes": {
+     "Bard": 0.5,
+     "Depthswalker": 1.0,
+     "Druid": 1.0,
+     "Unnamable": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 11,
+   "name": "Layta",
+   "on_us": 1
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 2,
+    "MEDIUM": 0,
+    "UNKNOWN": 6
+   },
+   "inferred": {
+    "class": "Magi|Sylvan",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Breath",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_breath_2056.txt:1",
+      "row": 1962
+     }
+    ],
+    "votes": {
+     "Magi": 0.5,
+     "Sylvan": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 8,
+   "name": "Dol",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Druid|Pariah",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Embrace",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/charnel_embrace_2926.txt:1",
+      "row": 2724
+     }
+    ],
+    "votes": {
+     "Druid": 0.25,
+     "Pariah": 0.25
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Khalayx",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 0,
+    "MEDIUM": 0,
+    "UNKNOWN": 2
+   },
+   "inferred": {
+    "class": null,
+    "confidence": "UNKNOWN",
+    "decisive": [],
+    "votes": {},
+    "why": "no graded line"
+   },
+   "lines": 2,
+   "name": "Northern",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Magi",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Efreeti",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/artificing_efreeti_736.txt:1",
+      "row": 2654
+     }
+    ],
+    "votes": {
+     "Magi": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Razeen",
+   "on_us": 0
+  },
+  {
+   "claims": [],
+   "counts": {
+    "HIGH": 0,
+    "LOW": 1,
+    "MEDIUM": 0,
+    "UNKNOWN": 1
+   },
+   "inferred": {
+    "class": "Alchemist",
+    "confidence": "LOW",
+    "decisive": [
+     {
+      "ability": "Field",
+      "grade": "LOW",
+      "origin": "kb/raw/abadmin/formulation_field_2803.txt:1",
+      "row": 934
+     }
+    ],
+    "votes": {
+     "Alchemist": 0.5
+    },
+    "why": "only LOW (name or wiki) matches"
+   },
+   "lines": 2,
+   "name": "Road",
+   "on_us": 0
+  }
+ ],
+ "counts": {
+  "HIGH": 0,
+  "LOW": 112,
+  "MEDIUM": 0,
+  "UNKNOWN": 110,
+  "chat": 0,
+  "generic": 263
+ },
+ "generator": "tools/kb_attack_map.py",
+ "log": "2026-12-21_135420_Titonus.log",
+ "logger": null,
+ "logger_check": null,
+ "main_attacker": "Layta",
+ "sha1": "f5d034064dcca5521f386efbf52796f0c4833c91",
+ "stated": {},
+ "top_unknown": [
+  {
+   "count": 16,
+   "rows": [
+    1917,
+    1920,
+    1990,
+    1991,
+    3101,
+    3104
+   ]
+  },
+  {
+   "count": 9,
+   "rows": [
+    1772,
+    1778,
+    1786,
+    1800,
+    1807,
+    1814
+   ]
+  },
+  {
+   "count": 5,
+   "rows": [
+    1971,
+    2131,
+    2580,
+    3755,
+    3841
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    1869,
+    2429,
+    3072,
+    3551
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    1906,
+    2581,
+    3048,
+    3218
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    1978,
+    2133,
+    2443,
+    3756
+   ]
+  },
+  {
+   "count": 4,
+   "rows": [
+    2442,
+    2647,
+    3216,
+    3262
+   ]
+  },
+  {
+   "count": 3,
+   "rows": [
+    1059,
+    1088,
+    1091
+   ]
+  }
+ ],
+ "lines": [
+  [56, "Antoninus", "LOW", ["NAME Depthswalker/Doom", "NAME Paladin/Faith"]],
+  [453, "Northern", "UNKNOWN", []],
+  [459, "Northern", "UNKNOWN", []],
+  [743, "Road", "UNKNOWN", []],
+  [934, "Road", "LOW", ["NAME Alchemist/Field"]],
+  [1054, "Antoninus", "LOW", ["NAME Depthswalker/Divine", "NAME Monk/Divine"]],
+  [1059, "Antoninus", "UNKNOWN", []],
+  [1061, "Antoninus", "UNKNOWN", []],
+  [1079, "Antoninus", "LOW", ["NAME Priest/Care"]],
+  [1088, "Ruvixa", "UNKNOWN", []],
+  [1091, "Razeen", "UNKNOWN", []],
+  [1148, "Ruvixa", "LOW", ["NAME Psion/Prepare"]],
+  [1190, "Ruvixa", "LOW", ["NAME Bard/Symphony"]],
+  [1659, "Layta", "UNKNOWN", []],
+  [1672, "Layta", "UNKNOWN", []],
+  [1676, "Tsurrok", "UNKNOWN", []],
+  [1757, "Layta", "UNKNOWN", []],
+  [1772, "Antoninus", "UNKNOWN", []],
+  [1778, "Antoninus", "UNKNOWN", []],
+  [1780, "Ruvixa", "LOW", ["NAME Bard/Footwork"]],
+  [1786, "Antoninus", "UNKNOWN", []],
+  [1788, "Layta", "LOW", ["NAME Bard/Tune"]],
+  [1800, "Antoninus", "UNKNOWN", []],
+  [1807, "Antoninus", "UNKNOWN", []],
+  [1814, "Antoninus", "UNKNOWN", []],
+  [1854, "Sprucebruce", "LOW", ["NAME Apostate/Baalzadeen", "NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [1862, "Antoninus", "UNKNOWN", []],
+  [1867, "Ruvixa", "UNKNOWN", []],
+  [1868, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [1869, "Ruvixa", "UNKNOWN", []],
+  [1881, "Tsurrok", "LOW", ["NAME Alchemist/Mouth", "NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [1889, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1891, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [1896, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1905, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [1906, "Titonus", "UNKNOWN", []],
+  [1909, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [1917, "Sprucebruce", "UNKNOWN", []],
+  [1919, "Khalayx", "UNKNOWN", []],
+  [1920, "Sprucebruce", "UNKNOWN", []],
+  [1926, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [1928, "Layta", "UNKNOWN", []],
+  [1930, "Layta", "LOW", ["NAME Unnamable/Hunger"]],
+  [1931, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [1946, "Grounde", "UNKNOWN", []],
+  [1947, "Antoninus", "UNKNOWN", []],
+  [1958, "Dol", "UNKNOWN", []],
+  [1960, "Dol", "UNKNOWN", []],
+  [1962, "Dol", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [1965, "Antoninus", "UNKNOWN", []],
+  [1971, "Titonus", "UNKNOWN", []],
+  [1978, "Titonus", "UNKNOWN", []],
+  [1982, "Tsurrok", "LOW", ["NAME Dragon/Swipe"]],
+  [1985, "Grounde", "UNKNOWN", []],
+  [1990, "Sprucebruce", "UNKNOWN", []],
+  [1991, "Sprucebruce", "UNKNOWN", []],
+  [2015, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [2016, "Ruvixa", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [2022, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2028, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2053, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [2104, "Antoninus", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [2114, "Tsurrok", "UNKNOWN", []],
+  [2120, "Antoninus", "UNKNOWN", []],
+  [2121, "Tsurrok", "UNKNOWN", []],
+  [2123, "Sprucebruce", "UNKNOWN", []],
+  [2125, "Dol", "UNKNOWN", []],
+  [2127, "Dol", "UNKNOWN", []],
+  [2129, "Dol", "LOW", ["NAME Magi/Breath", "NAME Sylvan/Gale"]],
+  [2131, "Titonus", "UNKNOWN", []],
+  [2133, "Titonus", "UNKNOWN", []],
+  [2141, "Sprucebruce", "LOW", ["NAME Unnamable/Frenzy", "NAME Druid+Sentinel/Frenzy", "NAME Dragon/Trample"]],
+  [2158, "Antoninus", "UNKNOWN", []],
+  [2181, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [2183, "Ruvixa", "UNKNOWN", []],
+  [2235, "Antoninus", "LOW", ["NAME Bard/Footwork"]],
+  [2322, "Antoninus", "LOW", ["NAME Bard/Footwork"]],
+  [2427, "Ruvixa", "UNKNOWN", []],
+  [2428, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [2429, "Ruvixa", "UNKNOWN", []],
+  [2442, "Titonus", "UNKNOWN", []],
+  [2443, "Titonus", "UNKNOWN", []],
+  [2446, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2448, "Tsurrok", "LOW", ["NAME Alchemist/Mouth", "NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [2452, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2453, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2455, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [2484, "Dol", "UNKNOWN", []],
+  [2510, "Grounde", "UNKNOWN", []],
+  [2572, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [2580, "Titonus", "UNKNOWN", []],
+  [2581, "Titonus", "UNKNOWN", []],
+  [2628, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2629, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [2647, "Titonus", "UNKNOWN", []],
+  [2648, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2654, "Razeen", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [2703, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [2704, "Ruvixa", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [2721, "Tsurrok", "LOW", ["NAME Dragon/Swipe"]],
+  [2724, "Khalayx", "LOW", ["NAME Pariah/Embrace", "NAME Druid/Embrace"]],
+  [2736, "Dol", "UNKNOWN", []],
+  [2756, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [2769, "Titonus", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [2780, "Sprucebruce", "UNKNOWN", []],
+  [2975, "Antoninus", "UNKNOWN", []],
+  [2988, "Sprucebruce", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3047, "Titonus", "UNKNOWN", []],
+  [3048, "Titonus", "UNKNOWN", []],
+  [3051, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [3057, "Tsurrok", "LOW", ["NAME Alchemist/Mouth", "NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [3068, "Ruvixa", "UNKNOWN", []],
+  [3070, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [3071, "Grounde", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [3072, "Ruvixa", "UNKNOWN", []],
+  [3076, "Grounde", "UNKNOWN", []],
+  [3085, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [3087, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [3089, "Antoninus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [3101, "Sprucebruce", "UNKNOWN", []],
+  [3103, "Grounde", "UNKNOWN", []],
+  [3104, "Sprucebruce", "UNKNOWN", []],
+  [3105, "Grounde", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [3216, "Titonus", "UNKNOWN", []],
+  [3218, "Titonus", "UNKNOWN", []],
+  [3221, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [3234, "Sprucebruce", "UNKNOWN", []],
+  [3235, "Sprucebruce", "UNKNOWN", []],
+  [3237, "Grounde", "UNKNOWN", []],
+  [3247, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [3248, "Antoninus", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Whirl"]],
+  [3255, "Tsurrok", "LOW", ["NAME Dragon/Swipe"]],
+  [3257, "Grounde", "UNKNOWN", []],
+  [3260, "Grounde", "LOW", ["NAME Psion/Flurry", "NAME Blademaster/Perfection"]],
+  [3262, "Titonus", "UNKNOWN", []],
+  [3270, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [3295, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [3296, "Grounde", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [3297, "Ruvixa", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [3314, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3315, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3327, "Titonus", "LOW", ["NAME Blademaster/Raze", "NAME Infernal+Paladin+Runewarden+Unnamable/Raze"]],
+  [3328, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [3346, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [3347, "Grounde", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [3348, "Ruvixa", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [3350, "Ruvixa", "UNKNOWN", []],
+  [3364, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3421, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3430, "Sprucebruce", "UNKNOWN", []],
+  [3431, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3437, "Titonus", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [3438, "Grounde", "UNKNOWN", []],
+  [3439, "Titonus", "UNKNOWN", []],
+  [3447, "Grounde", "LOW", ["NAME Dragon/Leaping", "NAME Blademaster/Leaping"]],
+  [3454, "Grounde", "LOW", ["NAME Blademaster/Knees"]],
+  [3467, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3469, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3471, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3475, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3476, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3478, "Grounde", "LOW", ["NAME Serpent/Monkshood"]],
+  [3488, "Grounde", "UNKNOWN", []],
+  [3491, "Grounde", "UNKNOWN", []],
+  [3493, "Grounde", "UNKNOWN", []],
+  [3550, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [3551, "Ruvixa", "UNKNOWN", []],
+  [3556, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3559, "Sprucebruce", "UNKNOWN", []],
+  [3560, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3566, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3573, "Titonus", "LOW", ["NAME Psion/Backhand", "NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [3574, "Titonus", "UNKNOWN", []],
+  [3583, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [3589, "Grounde", "LOW", ["NAME Bard/Footwork"]],
+  [3599, "Grounde", "UNKNOWN", []],
+  [3641, "Grounde", "UNKNOWN", []],
+  [3643, "Sprucebruce", "UNKNOWN", []],
+  [3644, "Sprucebruce", "UNKNOWN", []],
+  [3645, "Grounde", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [3667, "Tsurrok", "LOW", ["NAME Dragon/Swipe"]],
+  [3668, "Grounde", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [3671, "Grounde", "UNKNOWN", []],
+  [3677, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [3678, "Ruvixa", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [3682, "Antoninus", "UNKNOWN", []],
+  [3684, "Antoninus", "UNKNOWN", []],
+  [3735, "Sprucebruce", "UNKNOWN", []],
+  [3736, "Sprucebruce", "UNKNOWN", []],
+  [3755, "Titonus", "UNKNOWN", []],
+  [3756, "Titonus", "UNKNOWN", []],
+  [3766, "Ruvixa", "LOW", ["NAME Bard/Paean"]],
+  [3767, "Grounde", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [3768, "Ruvixa", "LOW", ["NAME Bard/Flourish", "NAME Depthswalker/Step"]],
+  [3769, "Ruvixa", "UNKNOWN", []],
+  [3778, "Tsurrok", "LOW", ["NAME Alchemist/Mouth", "NAME Dragon/Roar", "NAME Druid+Sentinel/Roar"]],
+  [3781, "Grounde", "UNKNOWN", []],
+  [3783, "Grounde", "UNKNOWN", []],
+  [3784, "Sprucebruce", "UNKNOWN", []],
+  [3785, "Sprucebruce", "UNKNOWN", []],
+  [3787, "Grounde", "UNKNOWN", []],
+  [3794, "Antoninus", "UNKNOWN", []],
+  [3795, "Antoninus", "UNKNOWN", []],
+  [3796, "Grounde", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [3807, "Grounde", "UNKNOWN", []],
+  [3832, "Layta", "LOW", ["NAME Druid/Lash", "NAME Depthswalker/Reap"]],
+  [3841, "Titonus", "UNKNOWN", []],
+  [3842, "Titonus", "LOW", ["NAME Magi/Lightning", "NAME Druid+Sylvan/Lightning"]],
+  [3843, "Grounde", "LOW", ["NAME Infernal+Paladin+Runewarden+Unnamable/Drive", "NAME Shaman/Paralysis", "NAME Apostate/Paralysis"]],
+  [3844, "Titonus", "LOW", ["NAME Runewarden/Engage", "NAME Unnamable/Engage", "NAME Infernal/Engage"]],
+  [3852, "Titonus", "LOW", ["NAME Druid/Lash"]],
+  [3853, "Grounde", "LOW", ["NAME Druid+Sentinel/Eagle", "NAME Monk/Eagle", "NAME Paladin/Eagle"]],
+  [3879, "Layta", "UNKNOWN", []],
+  [3938, "Sprucebruce", "LOW", ["NAME Apostate/Baalzadeen", "NAME Apostate/Beckon", "NAME Priest/Beckon"]],
+  [3946, "Antoninus", "UNKNOWN", []],
+  [3948, "Tsurrok", "LOW", ["NAME Magi/Efreeti", "NAME Magi/Spin"]],
+  [3968, "Antoninus", "UNKNOWN", []],
+  [3972, "Tsurrok", "LOW", ["NAME Psion/Perception", "NAME Sentinel/Returning", "NAME Druid+Sentinel/View"]],
+  [3974, "Tsurrok", "UNKNOWN", []],
+  [4008, "Antoninus", "UNKNOWN", []],
+  [4063, "Antoninus", "UNKNOWN", []],
+  [4065, "Ruvixa", "UNKNOWN", []]
+ ]
+}

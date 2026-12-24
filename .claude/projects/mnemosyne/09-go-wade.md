@@ -64,8 +64,20 @@ the truth.
 ## CONFIRM (v4.7.829, Changes 469)
 
 A wade with a mode needs `CONFIRM` behind the command. With a saved mode gowade sends `wade mnemosyne ascension confirm` at once; without one it sends
-`wade mnemosyne`. The prompt's text is not captured, so three things make it safe: trigger `mnemosyne/169` (any line with `CONFIRM` within 5 s of our own
-wade command, and only then) sends the command again with it and costs no try; with no start line in 5 s the next try uses the other form; `G.WADE_TRIES` ends it.
+`wade mnemosyne`. The prompt with a mode (OURS, 2026-12-23 14:19:50): "You are about to wade the Mnemosyne with the following modes: ascension 0." / "Enter
+WADE MNEMOSYNE ASCENSION CONFIRM to proceed." Whether a wade without a mode asks is open. Three things make it safe: trigger `mnemosyne/169` (any line with
+`CONFIRM` within 5 s of our own wade command, and only then) sends the command again with it and costs no try; with no start line in 5 s the next try uses the
+other form, but once the game asked (`r.asked`, v4.7.847) each later try keeps the word; `G.WADE_TRIES` ends it.
+
+**The stop of 2026-12-23 14:20:00.** PROVED from our decision log: 14:19:44.657 with `confirm`, no start; 14:19:49.663 without; 14:19:50.079 the game asked and
+got it with `confirm`, no start; 14:19:55.171 without AGAIN (our fault: the form was turned round after the game had named it), 14:19:55.259 asked again, no start;
+14:20:00.676 stopped. INFERRED: what refused the three commands with the word was Divine Grace after an embraced death (`ataxiaGoWade_onGrace`, v4.7.833); its line is
+in no record of that evening. The 5 s limit was not the fault: the prompt came 0.1 to 0.4 s after the command, and the first wade of that day began 0.06 s after it.
+
+**The record (v4.7.847, `wadeRec` / `wadeRecEnd`).** From the first wade command until the wade begins or the run ends, the game's lines and our commands (`> ...`) go
+into the decision log as `# gowade <time> <line>`, at most 40 in one run (`REC_ROWS`), then `# gowade: <how it ended>`. Prompts, blank rows and talk stay out: the talk
+test is the fight log's own (`misc_scripts/026`, `ataxiaFight.talkReader`), and without it nothing is kept. A row in which the game repeats a command of ours is kept as the fight log writes it: "tell (text left out)". The rows are written 1 s after the end, so the row's own
+stamp is later than the time in its text. Look for them with `grep "# gowade"`.
 A climb that was stilled at a shrine opens on the shrine's offer: `M.onShrineLine` (`mnemosyne/004`) then tells gowade that we are in, so curing goes on again.
 Live check 855.
 

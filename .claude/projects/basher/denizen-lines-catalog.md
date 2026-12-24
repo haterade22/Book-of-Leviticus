@@ -42,7 +42,7 @@ The first 10 rows are the battlerage afflictions in the data-driven `ataxiaBashe
 | **charm** | 7s (HELP 9.61) | Wayward Heir proc / BR | swap (keep alive) | `Your foe's eyes glaze over as they stay their hand against you, their wrath slowly shifting toward others nearby.` | `With a snarl, <mob> forces clarity back into their mind and turns their wrath upon you once more.` |
 | **recklessness** | 15s | Haskor's Bravado / BR | **Headstrike** | `Your foe puffs up their chest and rushes headlong into danger.` (current target) | `Caution returns to <mob>.` |
 | feared | 8s | BR | **Headstrike** | TODO-line | TODO-line |
-| sensitivity | 8s | BR | **burst** | TODO-line | TODO-line |
+| sensitivity | 8s | BR | **burst** | `A bolt of lightning roars out from your hands as you cast a powerful spell at <d>, inciting sensitive nerves across <her> skin.` (Stormbolt; no trigger) | `The lightning cracking around <d>'s sensitive skin fades away.` (no trigger) |
 | **inhibit** | 9s | Ripplestrike (Monk BR) / BR | burst | `You quickly strike <mob> with the tips of your fingers, targeting specific nerves.` (our Ripplestrike → current target, `023`) | TODO-line |
 | **aeon** | 6s | Temporal Anomaly proc / BR | — (mitigation) | `Your foe blurs and begins to move slower in time.` (current target) | `<mob> returns to normal speed.` |
 | weakness | 7s | Nerveslash / BR | — (mitigation) | `You lightly stab <mob> in several key locations with your blade, causing <them> to slump weakly.` (our Nerveslash cast → current target) | `<mob> stands up straight, having overcome the weakness that afflicted <him>.` |
@@ -171,7 +171,7 @@ the curing profile, not per-line tracking.
 - **Stage 1 (done, v4.7.62):** `008_Denizen_State.lua` module + tests; lifecycle sync in `update_stuff/003`; HP feed in `010`; **charm** apply/end triggers (`011,012`). `ataxiaBasher_dsStatus()` dumps live state.
 - **Stage 2 (done):** `ataxiaBasher_blademasterBattlerage` — Blademaster owns its battlerage (excluded from the shared culling check), spends rage by priority so it never idles (fixes the 100+-rage-unused bug), and cashes in a reckless/feared target with **Headstrike** for bonus damage. **recklessness** + **aeon** capture triggers (`013-016`). Isolated to Blademaster (no other class touched). Tests `test_basher_battlerage.lua`.
 - **Stage 2.1 (done, v4.7.65):** in-game verification confirmed Daze (Stun) already fires ~every 33s (its cooldown ceiling) under the Mnemosyne priority, so the rotation is unchanged. Added visibility: `ataxiaBasher_dsAlert(msg,colour)` highlights the triggering line + echoes a `(BR):` tag (toggle `ataxiaBasher.brAlerts`, default on), wired into charm/recklessness/aeon/weakness/stun applies. Captured **weakness** apply (`017`, Nerveslash cast) + end (`018`) and **stun** apply (`019`, Daze cast) + end (`020`).
-- Stage 3: charm-swap targeting (remaining). **Stage 4 DONE (v4.7.109–111)**: first-hit auto-parry — see "Parry intel" above. Remaining aff lines (feared/sensitivity/clumsy/inhibit/amnesia/…) still TODO-line.
+- Stage 3: charm-swap targeting (remaining). **Stage 4 DONE (v4.7.109–111)**: first-hit auto-parry — see "Parry intel" above. The one affliction with no line captured is feared; sensitivity is captured and has no trigger, because no rotation reads it (`battlerage-pve.md`, "Capture status").
 
 ## Our own pets (2026-07-31)
 

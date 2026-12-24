@@ -27,7 +27,7 @@ gmcp = { Char = { Items = {} } }
 dofile(DIR .. "020_Denizen_Blows_Data.lua")
 dofile(DIR .. "021_Denizen_Blows.lua")
 local B = ataxiaMobs
-local realData, realEffects = B.data, B.effects
+local realData, realEffects, realRhythm = B.data, B.effects, B.RHYTHM
 
 local function reset(ripple)
   said, timers = {}, {}
@@ -118,6 +118,24 @@ describe("ataxiaMobs.expect", function()
     expect(B.expect("imp").everyKnown).toBeFalse()
     expect(B.expect("lesser water elemental", 36).everyKnown).toBeTrue()
     expect(B.expect("lesser water elemental", 25).everyKnown).toBeFalse()     -- below ripple 30 nobody's beat is measured
+  end)
+
+  it("v4.7.847: a fast kind does not slow down at the low ripples, and speeds up at 50 with the others", function()
+    reset()
+    local rhythm = B.RHYTHM
+    B.RHYTHM = { [1] = 3, [2] = 2.5, [6] = 2, [10] = 1.5 }
+    B.data["lesser water elemental"].e = 2
+    local at = function(r) return B.expect("lesser water elemental", r).every end
+    expect(at(7)).toBe(3)
+    B.data["lesser water elemental"].q = true
+    expect(at(7)).toBe(2)
+    expect(at(12)).toBe(2)
+    expect(at(33)).toBe(2)
+    expect(at(55)).toBe(1.5)
+    -- the shipped table: Duke Semiro attacks every 2.0 s at ripple 5 to 9 (35 lone gaps, OURS) and at 30 (it said 1.4)
+    B.data, B.effects, B.RHYTHM = realData, realEffects, realRhythm
+    for _, r in ipairs({ 7, 33 }) do expect(math.abs(B.expect("Duke Semiro", r).every - 2) < 0.1).toBeTrue() end
+    B.RHYTHM = rhythm
   end)
 
   it("puts Deluge on the cold only, and only while it is on", function()

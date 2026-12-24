@@ -91,6 +91,8 @@ A log splits at its first sent `setalias lv...` row, because `aconfig rounds ali
 | ours/135613_Armali | raw | Serpent | 4.7.753 | 99.2 | 1.70 | 49 | 0 of 4 | 0.0% | 0 | 0 | 0 | 27.7 |
 | ours/135810_Dunn | raw | Serpent | 4.7.753 | 165.9 | 0.90 | 29 | 0 of 3 | 0.0% | 0 | 0 | 0 | 19.2 |
 | ours/140057_Belaziel | raw | Serpent | 4.7.753 | 57.7 | 0.33 | 1 | 0 of 0 | - | 0 | 0 | - | 0.0 |
+| ours/135420_Titonus | alias | Runewarden | 4.7.784 | 529.5 | 0.44 | 16 | 0 of 0 | 0.0% | 0 | 0 | 8 | 25.2 |
+| ours/175548_Minkai | alias | Runewarden | 4.7.822 | 123.6 | 0.14 | 5 | 0 of 0 | 0.0% | 0 | 0 | 0 | 26.0 |
 
 ## How each number is counted
 
@@ -1259,3 +1261,42 @@ Serpent, v4.7.753, 2026-12-18. Rows 0-534, 57.7 s.
 | Alias complaints | 0 | none | - |
 | Attacks naming a target other than the last set | not measured: no `st` or `settarget` known when an attack ran | none | - |
 | Rounds per minute in attack bursts | 0.0 (0 recoveries, 6.0 s active) | - | - |
+
+### 2026-12-21_135420_Titonus.log, alias rounds
+
+Runewarden, v4.7.784, 2026-12-21. Rows 0-4232, 529.5 s.
+
+| Measure | Value | Bar | Verdict |
+|---|---|---|---|
+| Refusals per recovery | 0.44 (16 / 36) | <= 0.1 per recovery | FAIL |
+| `was added to your` rows | 16 | <= 2 | FAIL |
+| Setup before spender, per flush | 0 of 0 | every round | - |
+| Superseded attacks that ran | 0.0% (0 / 31) | <= 5% | PASS |
+| Echoed rewrites whose new text fired | 0 new, 0 old, 0 not shown (0 sent, 0 echoed) | >= 5 fire new text | FAIL |
+| Alias complaints | 0 | none | PASS |
+| Attacks naming a target other than the last set | 8 of 28 checked | none | FAIL |
+| Rounds per minute in attack bursts | 25.2 (28 recoveries, 66.6 s active) | - | - |
+
+- No run line names a round alias, so the fire-time measures saw no alias round. Find the real wording in this log's `[System]: Running queued` rows before reading them.
+- 103 queue lines in this part did not name an alias. The shim passes some through on purpose, and `aconfig rounds raw` looks the same.
+- Raw attack rows in this alias part, which do not count toward the setup bar: 30, 92, 155, 976, 988, 991, 997, 1013, 1025, 1028, 1034, 2073, 2206, 2278, 2307, 2340, 2403, 2549, 2688, 2818, 2854, 2890, 2926, 2969, 3152, 3286, 3385, 3462, 3545, 3623.
+- Wrong target rows: 976, 988, 991, 997, 1013, 1025, 1028, 1034.
+
+### 2026-12-22_175548_Minkai.log, alias rounds
+
+Runewarden, v4.7.822, 2026-12-22. Rows 0-4318, 123.6 s.
+
+| Measure | Value | Bar | Verdict |
+|---|---|---|---|
+| Refusals per recovery | 0.14 (5 / 37) | <= 0.1 per recovery | FAIL |
+| `was added to your` rows | 5 | <= 2 | FAIL |
+| Setup before spender, per flush | 0 of 0 | every round | - |
+| Superseded attacks that ran | 0.0% (0 / 27) | <= 5% | PASS |
+| Echoed rewrites whose new text fired | 0 new, 0 old, 0 not shown (0 sent, 0 echoed) | >= 5 fire new text | FAIL |
+| Alias complaints | 0 | none | PASS |
+| Attacks naming a target other than the last set | 0 of 26 checked | none | PASS |
+| Rounds per minute in attack bursts | 26.0 (36 recoveries, 83.1 s active) | - | - |
+
+- No run line names a round alias, so the fire-time measures saw no alias round. Find the real wording in this log's `[System]: Running queued` rows before reading them.
+- 127 queue lines in this part did not name an alias. The shim passes some through on purpose, and `aconfig rounds raw` looks the same.
+- Raw attack rows in this alias part, which do not count toward the setup bar: 30, 210, 294, 391, 520, 726, 862, 1184, 1369, 1455, 1540, 1715, 1829, 1945, 2130, 2249, 2501, 2788, 3064, 3244, 3418, 3554, 3582, 3608, 3807, 4019, 4126.

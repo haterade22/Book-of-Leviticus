@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Tests of the decisions of tools/check_processes.py: each judge gets made-up evidence and must give the status a person expects."""
 import ast
+import io
 import os
 import sys
 import tempfile
 import time
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import check_processes as cp  # noqa: E402
@@ -71,6 +73,46 @@ class Judges(unittest.TestCase):
         late = cp.judge_raw({"a.log": NOW - 2 * 3600}, 3, NOW)
         self.assertEqual(late[0], "LATE")
         self.assertIn("a.log", late[1])
+
+    def test_the_fight_log_row_counts_what_is_not_filed(self):
+        # 2026-12-24: two fights were not filed, and the row said UNVERIFIED for weeks.
+        logs = ["p/2026-12-19_1_A.log", "p/2026-12-21_135420_Titonus.log", "p/2026-12-22_175548_Minkai.log"]
+        self.assertEqual(cp.judge_fightlogs([], [])[0], "UNVERIFIED")
+        self.assertEqual(cp.judge_fightlogs(logs, []), ("OK", "3 logs, 0 logs not filed; newest 2026-12-22"))
+        late = cp.judge_fightlogs(logs, logs[1:])
+        self.assertEqual(late[0], "LATE")
+        self.assertIn("2 logs not filed: 2026-12-21_135420_Titonus.log, 2026-12-22_175548_Minkai.log", late[1])
+
+    def test_the_row_reads_the_profile_through_the_importer(self):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "fightlogs"))
+            with open(os.path.join(d, "fightlogs", "2026-12-22_1_B.log"), "w", encoding="utf-8") as f:
+                f.write("# LEVI fight log | version 4.7.822\n")
+            nothing = lambda *a, **k: (None, "not run in a test")
+            with mock.patch.object(cp, "PROFILE", d), mock.patch.object(cp, "WADES", os.path.join(d, "w")), mock.patch.object(cp, "run", nothing), \
+                    mock.patch.object(cp.wade_raw, "client_folder", return_value=os.path.join(d, "raw")):
+                row = next(r for r in cp.rows() if r["id"] == "game-fightlog")
+            self.assertEqual(row["status"], "LATE")
+            self.assertIn("1 log not filed: 2026-12-22_1_B.log", row["evidence"])
+
+    def test_one_fight_log_that_cannot_be_read_stops_no_other_row_and_a_copy_is_no_fight(self):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "fightlogs"))
+            for name in ("2026-12-22_1_B.log", "2026-12-22_1_B-HOME_PC.log"):
+                with open(os.path.join(d, "fightlogs", name), "w", encoding="utf-8") as f:
+                    f.write("# LEVI fight log | version 4.7.822\n")
+            nothing = lambda *a, **k: (None, "not run in a test")
+            seen = []
+            def locked(paths):
+                seen.extend(os.path.basename(p) for p in paths)
+                raise PermissionError(13, "Permission denied", paths[0])
+            with mock.patch.object(cp, "PROFILE", d), mock.patch.object(cp, "WADES", os.path.join(d, "w")), mock.patch.object(cp, "run", nothing), \
+                    mock.patch.object(cp.wade_raw, "client_folder", return_value=os.path.join(d, "raw")), \
+                    mock.patch.object(cp.fightlog_import, "not_filed", locked), mock.patch.object(cp.sys, "stderr", io.StringIO()):
+                rows = {r["id"]: r for r in cp.rows()}
+            self.assertEqual(seen, ["2026-12-22_1_B.log"])
+            self.assertEqual((rows["game-fightlog"]["status"], rows["game-fightlog"]["evidence"]), ("UNVERIFIED", "a fight log could not be read: 2026-12-22_1_B.log"))
+            self.assertIn("timer-bard", rows)                       # a row that stands after it
 
     def test_live_proof_and_strategy_rows(self):
         ok = {"at": NOW - 3600, "rows": {"101": {"status": "PROVEN", "posted": {"ok": True, "tries": 1}}}}

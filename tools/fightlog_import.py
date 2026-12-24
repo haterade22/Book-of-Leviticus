@@ -23,6 +23,7 @@ import re
 import sys
 
 import chat_filter
+import decision_import
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEST = os.path.join(ROOT, "kb", "raw", "logs", "ours")
@@ -32,7 +33,7 @@ HEADER = re.compile(r"\| opponent (\S+) \| our class (.+?) \| (.+)$")
 
 
 def find_logs(profiles):
-    return sorted(glob.glob(os.path.join(profiles, "*", "fightlogs", "*.log")))
+    return decision_import.without_copies(glob.glob(os.path.join(profiles, "*", "fightlogs", "*.log")))
 
 
 QUEUE = re.compile(r"^queue (?:add\S*|insert|prepend) \S+ (.*)$", re.I)
@@ -116,6 +117,21 @@ def filed_text(src):
     return new, removed
 
 
+def is_wade_record(src):
+    with open(src, encoding="utf-8", errors="replace") as fh:
+        return fh.readline().startswith("# LEVI wade record")
+
+
+def is_filed(src, text):
+    dst = os.path.join(DEST, os.path.basename(src))
+    return os.path.abspath(src) == os.path.abspath(dst) or (os.path.exists(dst) and chat_filter.read(dst) == text)
+
+
+def not_filed(logs):
+    """The logs that an import would copy: what --dry-run counts (tools/check_processes.py, row game-fightlog)."""
+    return [src for src in logs if not is_wade_record(src) and not is_filed(src, filed_text(src)[0])]
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -131,12 +147,11 @@ def main():
         sys.exit(f"No fight logs under {args.profiles}. In Mudlet: `fightlog status` shows the folder.")
     copied = skipped = chat_removed = 0
     for src in logs:
-        with open(src, encoding="utf-8", errors="replace") as fh:
-            if fh.readline().startswith("# LEVI wade record"):
-                sys.exit(f"{src} is a raw wade record: it stays on this machine (tools/wade_raw.py) and never goes into kb/raw.")
+        if is_wade_record(src):
+            sys.exit(f"{src} is a raw wade record: it stays on this machine (tools/wade_raw.py) and never goes into kb/raw.")
         dst = os.path.join(DEST, os.path.basename(src))
         text, removed = filed_text(src)
-        if os.path.abspath(src) == os.path.abspath(dst) or (os.path.exists(dst) and chat_filter.read(dst) == text):
+        if is_filed(src, text):
             skipped += 1
         elif not args.dry_run:
             os.makedirs(DEST, exist_ok=True)
@@ -153,9 +168,9 @@ def main():
     if chat_removed:
         print(f"Chat rows left out of the filed copies: {chat_removed} (counted in each header, `# chat rows removed: N`).")
     if copied:
-        # CI's `--check` steps compare the generated pages with every filed log, so a new log needs both of these.
-        print("Logs changed: run python tools/kb_timing.py and python tools/kb_replay.py to update kb/mechanics/clocks.md, "
-              "scoreboard.md and replay.md.")
+        # CI's `--check` steps compare the generated pages with every filed log, so a new log needs all of these.
+        print("Logs changed: run tools/kb_timing.py, tools/kb_replay.py, kb_attack_map.py, kb_rules.py, fight_corpus.py and kb_sim.py, in this order, "
+              "then tools/check_sim_sources.py (kb/README.md).")
 
 
 if __name__ == "__main__":

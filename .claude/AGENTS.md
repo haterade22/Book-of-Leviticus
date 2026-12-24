@@ -2835,3 +2835,54 @@ when the game's client answers with an error, teach the mock that error first. A
 
 The ride home was put first in `S.onVitals`. The basher's danger level and the tick reach the tumble by another door (`S.panicFirst`, `S._maybePanic`), so in a probe at 20% health the tumble went and the ride stayed unused; and four
 places that clear the queue could delete a ride that waited in it. **The rule:** for a new escape, list the callers of the old one and every `cq all` that can run while the new one is queued. (`docs/reviews/rca-wade-846-2026-12-24.md`.)
+
+### A name in capitals under `ataxia` is ours: the save must not win (2026-12-24, v4.7.847)
+
+`ataxia` is saved with every table on it, also the ones that are code (`M.BOON_SEED`, `M.BOON_WEIGHTS`, `S.HIT_RUN_WAIT_MAX`: 126 names), and the merge at login put the saved copy over the new one. A profile that got a release before
+its login went back to the old texts, weights and seconds, and saved them again. The tests saw nothing: they load a script and never a settings file. The first fix protected three tables one by one and named the others as "still exposed".
+
+**The rule:** `oursStays` (001) keeps what the code has under a name in capitals. Give a constant of ours such a name and a player's setting never one. **And when a fix is a list of names, look for the rule behind the list.**
+
+### A shared clock can hide what else it held (2026-12-24, v4.7.847)
+
+The 2 s emergency clock also started after a refusal. Giving that stamp back was right, but the stamp had two silent uses: it made the tick heal in a quiet funnel room (`cooling`), and it kept rows from being written on every prompt. Before you
+remove a stamp, grep each reader of it and ask what it does when the stamp is absent. The same holds for an ownership flag: "clear it at the landing" was the obvious fix and sent us out of a quiet room, because the flag also silenced
+alarms that were still about the room we had left. Build the obvious fix as a break-back too: it showed the fault in one run.
+
+### A refusal has more than one asker (2026-12-24, v4.7.847)
+
+`Too much fury in a day is unhealthy!` came 11 times in 8 minutes. The round's keeper had a 30 s hold, but the descent check (`M._furyCheck`, mnemosyne/008) sent the same `fury on` with no hold at all. When the game refuses a command, grep
+every sender of that command and let all of them read ONE hold function.
+
+### A factor that is right for the group is wrong for a member that does not follow it (2026-12-24, v4.7.847)
+
+The gaps of every denizen were scaled by the beat of all of them (3.0 s at ripple 5, 2.0 s at 30), but 20 kinds attack every 2.0 s or faster at both. Duke Semiro, measured at 2.03 s, stood in the table as 1.4 s. Before a group factor is applied, look for
+members whose own numbers do not move with it; take the median of each kind first and look for two peaks. When a corrected number gets smaller for something that killed us, look in that death's own log and at each line that was
+fitted to the old numbers: the 15% of `S._roomDeadly` would have let go of the very room that killed us at ripple 32 (it is 14.5% now).
+
+### A boon text captured live is only as new as its date (2026-12-24, v4.7.847)
+
+Spirit Rend was captured on 2026-09-02 and its cooldown was halved on 2026-09-18 (Changes 427): the code kept 60 s for three months. Bodybuilder's 3 health a kill stood in the code four months after it became 2. A later offer screen corrects
+only the library, never a constant (`SPIRIT_REND_CD`, `C.BODYBUILDER`). Write the date of the text beside such a constant, and grep the constants when a news line names the boon.
+
+### A folder that two computers sync has one reader function (2026-12-24, v4.7.847)
+
+Two computers that write one file leave `<name>-<computer>.log` beside it, and every `glob` over the folder reads it as a second session: 6,076 decision rows of wade 216 were counted twice, and a count of stays was wrong the day before.
+Seven sites each had their own glob. Take the list from `decision_import.logs_in` (decision logs) or `wade_raw.every_record` (raw records). Gate: `tools/test_decision_import.py`, `test_every_reader_takes_its_list_from_the_helper`.
+
+### A row moved in docs/live-checks.md makes the class dossiers stale (2026-12-24)
+
+`kb/classes/dossiers.json` cites rows of docs/live-checks.md by line number, so closing, adding or moving a row there (or a changed line count in `.claude/classes`) fails the CI steps `kb-dossiers` and `kb-dossiers-test`. Run
+`tools/kb_dossiers.py` after the last such edit and commit its two files with it.
+
+### A kept command text skips every gate of the rotation that built it (2026-12-24, v4.7.847)
+
+The hit and run's way in replayed the last cycle's hit, so REAP, battlerage and FRENZY went out again on their cooldowns although every stamp was right: 84 of 483 entries carried an ability that the game refused, and 36 of the 38 with FRENZY did no
+damage at all. When a text is replayed, ask its cooldowns and its rage again at the replay (`ataxiaBasher_refreshHit`). When a stamp looks wrong, first ask who built the round. The same shape in gowade: a blind "try the other form" must
+stop once the game has named the form that it wants. Two more of the same text, found by its review: a choice by the target's health (DEVOUR at 15%) is stale in it too, and an ability whose fire line we do not read needs its stamp from the
+replay itself, set when the hit is seen to run, not at the send (a lost entry goes again).
+
+### A test that hands back a cleaned value needs its callers to take it (2026-12-24, v4.7.847)
+
+`talkOf` answers with two values: "this is talk", and for a row that repeats our own command the row without the words. The new reader for gowade kept only the first, so "Added tell X ... to your eqbal queue" went into its record whole, under a note
+that said "no chat". When you wrap a function that returns more than one value, pass each one on, and test the wrapper with the rows that need the second.

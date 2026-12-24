@@ -1381,7 +1381,7 @@ mnemosyne_boons:
       Yields on shielded rounds (break the shield first).
 
   fury_of_ages:
-    text: "You can now use your fury ability for 45 minutes out of every hour, and it grants an additional 8 strength and 20% faster balance recovery, but endurance costs are quadrupled under its effect."
+    text: "You can now use your fury ability for 45 minutes out of every hour, and it grants an additional 4 strength and 20% faster balance recovery, but endurance costs are quadrupled under its effect."
     flag: infFuryOfAges   # trigger mnemosyne/043 + BOON CLAIM intercept
     basher: |
       Base FURY (+2 str, 500 willpower after the first daily use, 4 uses/Achaean day) is

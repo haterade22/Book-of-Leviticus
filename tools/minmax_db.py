@@ -131,17 +131,7 @@ def key(row):
 # --------------------------------------------------------------------------- the raw records
 def raw_files(profile, extra=()):
     """Every raw wade record that this computer can read, one a name (the client's own copy wins)."""
-    folders = list(extra) + [os.path.join(glob.escape(os.path.dirname(ROOT)), ".wades", "raw")]
-    if os.environ.get("LOCALAPPDATA"):
-        folders.append(os.path.join(glob.escape(os.path.join(os.environ["LOCALAPPDATA"], "LEVI", "wades-shared")), "*", "*"))
-    if profile:
-        folders.append(glob.escape(wade_raw.client_folder(profile)))
-    found = {}
-    for folder in folders:                      # later folders replace earlier ones
-        for path in glob.glob(os.path.join(folder, "*.log")) + glob.glob(os.path.join(folder, "*.log.gz")):
-            name = os.path.basename(path)
-            found[name[:-3] if name.endswith(".gz") else name] = path
-    return [found[n] for n in sorted(found, key=wade_raw.key)]
+    return list(wade_raw.every_record(profile, [wade_db.OUT], extra=extra).values())
 
 
 def parse_record(rows):

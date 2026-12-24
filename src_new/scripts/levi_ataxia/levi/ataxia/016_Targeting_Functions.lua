@@ -793,6 +793,21 @@ function ataxia_partyAffsDrop(who, word)
 	return true
 end
 
+-- SLEIZAK hit our target: "delivers nausea. If they are already afflicted with nausea, delivers voyria instead" (AB RUNELORE SLEIZAK,
+-- 2026-12-21). Two lines can say it, triggers 194 and double_slash/012: within SLEIZAK_ONE_HIT s they are one hit, or the nausea of the
+-- first would make the second a voyria that nobody gave.
+local SLEIZAK_ONE_HIT = 0.5
+function ataxia_sleizakHit()
+	ataxiaTemp = ataxiaTemp or {}
+	local now, at = getEpoch(), tonumber(ataxiaTemp.sleizakHitAt)
+	if at and now - at >= 0 and now - at < SLEIZAK_ONE_HIT then return false end
+	ataxiaTemp.sleizakHitAt = now
+	local gave = tAffs.nausea and "voyria" or "nausea"
+	tarAffed(gave)
+	if partyrelay and ataxia_partyCallAllowed(target) then ataxia_partyAffs(target, gave) end
+	return true
+end
+
 -- We killed them (trigger 401): what the last hit gave is no news.
 function ataxia_partyAffsForget(who)
 	if ataxiaTemp and ataxiaTemp.partyCalls then ataxiaTemp.partyCalls[tostring(who):lower()] = nil end

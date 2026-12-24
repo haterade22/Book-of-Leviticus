@@ -135,6 +135,7 @@ CORE = {"017_Affliction_Management.lua", "007_Branching_State_Tracker.lua", "008
 # A give from a script: where its call comes from. Each one is a game line (so it runs the link), a guess, or a belief
 # that no attack carries. A new one fails --check until it is decided here.
 SCRIPT_GIVES = {
+    ("ataxia/016_Targeting_Functions.lua", "tarAffed"): "ataxia_sleizakHit, from the sleizak hit lines (194, double_slash/012): link",
     ("levi_scripts/apostate/015_CC_Apostate.lua", "tarAffed"):
         "the trample's own limb line (trigger apostate/029): link; SHRIVEL's cost line (curing_bals/014): not when a block line came since its run line (ataxia_blockedSince)",
     ("ataxia/ataxia/005_Affliction_Relapses_for_Two-handed.lua", "tarAffedGuess"): "guess (a relapse timer): no link",

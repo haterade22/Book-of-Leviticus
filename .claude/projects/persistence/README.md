@@ -42,6 +42,13 @@ re-use rather than a lockout. Never serialize a `tempTimer` **id** either -- aft
 names whatever timer inherited that integer, and `killTimer` cancels a stranger's. CONFIG
 (thresholds, durations, ids) does belong on `ataxia`; only the transient half moves.
 
+**A NAME IN CAPITALS UNDER `ataxia` IS OURS, AND THE SAVE DOES NOT TOUCH IT (v4.7.847).** The settings file also holds a copy of each table and number of
+our code that stands on a saved namespace (126 names in the maintainer's file of 2026-12-23: `M.BOON_SEED`, `M.BOON_WEIGHTS`, `S.HIT_RUN_WAIT_MAX`). Until v4.7.847 that
+copy won at login: a profile that got the package before its login (an import at the login screen, or a client that stopped before the next save) went back to the
+old texts, weights and seconds, and saved them again. Now `oursStays` in `mergeData` (`001_Save_Load_Settings.lua`) keeps what the code has under such a name, and a row that
+a release took out stays out. An empty table of the code is the player's place (`M.BOON_CLASS_WEIGHTS`): the save fills it. So: a constant of ours gets a name in
+capitals, a setting of the player never does. Test: `test_boon_seed_2026_12_24.lua`, "the settings file and the tables of our code".
+
 **A NAMESPACE UNDER `ataxia` IS PERSISTED WHETHER OR NOT YOU MEANT IT (v4.7.299).**
 `ataxia_saveSettings` does `table.save(file, sanitizeForSave(ataxia))` -- WHOLESALE -- and
 `sanitizeForSave` strips only FUNCTIONS, METATABLED objects and GUI snapshots. A table of ordinary
@@ -133,9 +140,9 @@ last entries of a longer default came back at each load (`ataxiaBasher.ldeckRule
 profile when its own file `armourconfig` is lost), and a row became a mix of two rules. The rules: an emptied list stays
 empty; a saved row of the wrong kind (a number in a list of records, a record in a list of words) is left out, and a list
 with no sound row keeps the default; named keys still merge, so a default row taken out of a MAP (`shieldTimers`, the armour
-profiles by name) does come back. Two kinds of list still merge by index: a list under an ALL-CAPS key
-(`M.BOON_CLASS_SYNERGY`, `HUNGER_LINES`: our code, which the save also holds, so a row that a release adds must arrive) and
-a list that holds functions or live objects. **A new row in a default list of the player needs a one-shot migration**
+profiles by name) does come back. Two kinds of list still merge by index: the lists of our code
+with a lower-case name (`CODE_LISTS`: a row that a release adds must arrive) and a list that holds functions or live objects. A list under a name in
+capitals is not merged at all (v4.7.847, above). **A new row in a default list of the player needs a one-shot migration**
 (`.claude/AGENTS.md`, "Changing a config DEFAULT needs a one-shot migration"); no release up to v4.7.750 relied on the old
 tail merge for one (`controlMobs` has its own flag, `controlMobsSeeded`). The paths, the name database and the
 extraction zones are data with no functions: they are still copied whole. Test: `test_settings_damaged_file.lua`, "a

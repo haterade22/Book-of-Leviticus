@@ -7198,6 +7198,26 @@ describe("v4.7.514 -- a lethal hit or a refused weapon lifts the spent retreat",
     end)
   end)
 
+  it("the two unsidhe wretches that killed us at ripple 32 make a deadly room, by the shipped table", function()
+    deadly(function()
+      local keep, ripple = ataxiaMobs, M.run.ripple
+      local ok, err = pcall(function()
+        ataxiaTemp.mnemRoomHits = nil
+        ataxiaMobs = {}
+        dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/020_Denizen_Blows_Data.lua")
+        dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/021_Denizen_Blows.lua")
+        gmcp.Char.Vitals.maxhp = "13277"; M.run.ripple = 32
+        ataxia.denizensHere = { ["1"] = "an unsidhe wretch", ["2"] = "an unsidhe wretch" }
+        local yes, why = S._roomDeadly()
+        expect(yes).toBeTrue(); expect(why:find("about 14%d%% of our health in 10 s") ~= nil).toBeTrue()
+        ataxia.denizensHere = { ["1"] = "an unsidhe wretch" }
+        expect(S._roomDeadly()).toBeFalse()
+      end)
+      ataxiaMobs, M.run.ripple = keep, ripple
+      if not ok then error(err, 0) end
+    end)
+  end)
+
   it("known blows: 14% a second is not deadly, 15% is (the 150% in 10 s of our records)", function()
     deadly(function()
       ataxiaTemp.mnemRoomHits = nil

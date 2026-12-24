@@ -1241,27 +1241,30 @@
     },
     {
      "filed": [
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-21"
      ],
      "logger": "Ours, recorder (Runewarden)",
      "logs": {
-      "ours/101957_Desitru": 4
+      "ours/101957_Desitru": 4,
+      "ours/135420_Titonus": 1
      },
      "method": "line",
      "stats": {
-      "max": 2.454,
-      "median": 2.398,
+      "max": 2.485,
+      "median": 2.437,
       "min": 2.327,
-      "n": 4,
-      "p10": 2.337,
-      "p90": 2.449,
-      "spread": 0.112
+      "n": 5,
+      "p10": 2.34,
+      "p90": 2.473,
+      "spread": 0.133
      },
      "usable": false,
      "versions": [
-      "4.7.647"
+      "4.7.647",
+      "4.7.784"
      ],
-     "why_not": "n=4 is under 10"
+     "why_not": "n=5 is under 10"
     },
     {
      "filed": [
@@ -1360,38 +1363,38 @@
     }
    ],
    "methods": {
-    "line": 106,
+    "line": 107,
     "printed": 137
    },
    "spread_without": {
     "Claes": 0.218,
-    "Earth Lord (unnamed)": 0.207,
-    "Elmer": 0.209,
-    "Leviticus": 0.202,
-    "Mystor": 0.209,
+    "Earth Lord (unnamed)": 0.206,
+    "Elmer": 0.208,
+    "Leviticus": 0.201,
+    "Mystor": 0.207,
     "Nikita": 0.18,
-    "Ours, client log": 0.205,
+    "Ours, client log": 0.204,
     "Ours, recorder (Apostate)": 0.207,
-    "Ours, recorder (Infernal)": 0.205,
-    "Ours, recorder (Magi)": 0.204,
-    "Ours, recorder (Monk)": 0.18,
+    "Ours, recorder (Infernal)": 0.204,
+    "Ours, recorder (Magi)": 0.202,
+    "Ours, recorder (Monk)": 0.179,
     "Ours, recorder (Runewarden)": 0.204,
-    "Ours, recorder (Serpent)": 0.19,
-    "Shikudo attacker (unnamed)": 0.204
+    "Ours, recorder (Serpent)": 0.189,
+    "Shikudo attacker (unnamed)": 0.202
    },
    "stats": {
     "max": 4.992,
     "median": 2.428,
     "min": 2.044,
-    "n": 243,
+    "n": 244,
     "p10": 2.334,
-    "p90": 2.536,
-    "spread": 0.202
+    "p90": 2.535,
+    "spread": 0.201
    },
    "title": "Focus",
    "unpaired": 3,
    "usable": false,
-   "why_not": "p90-p10 is 0.202, over 0.2"
+   "why_not": "p90-p10 is 0.201, over 0.2"
   },
   "humour": {
    "by_logger": [
@@ -2245,29 +2248,35 @@
     {
      "filed": [
       "2026-10-28",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "logger": "Ours, recorder (Runewarden)",
      "logs": {
       "ours/073547_Tabethys": 1,
-      "ours/101957_Desitru": 19
+      "ours/101957_Desitru": 19,
+      "ours/135420_Titonus": 12,
+      "ours/175548_Minkai": 28
      },
      "method": "line",
      "stats": {
-      "max": 8.547,
-      "median": 8.478,
+      "max": 8.559,
+      "median": 8.481,
       "min": 0.215,
-      "n": 20,
-      "p10": 0.57,
-      "p90": 8.537,
-      "spread": 7.967
+      "n": 60,
+      "p10": 8.41,
+      "p90": 8.54,
+      "spread": 0.13
      },
-     "usable": false,
+     "usable": true,
      "versions": [
       "4.7.462",
-      "4.7.647"
+      "4.7.647",
+      "4.7.784",
+      "4.7.822"
      ],
-     "why_not": "p90-p10 is 7.967, over 0.2"
+     "why_not": ""
     },
     {
      "filed": [
@@ -2345,32 +2354,32 @@
     }
    ],
    "methods": {
-    "line": 1221,
+    "line": 1261,
     "line_1s": 39
    },
    "spread_without": {
-    "Claes": 0.193,
-    "Elmer": 0.204,
-    "Ours, recorder (Alchemist)": 0.203,
-    "Ours, recorder (Infernal)": 0.333,
-    "Ours, recorder (Magi)": 0.2,
-    "Ours, recorder (Monk)": 2.541,
+    "Claes": 0.178,
+    "Elmer": 0.192,
+    "Ours, recorder (Alchemist)": 0.192,
+    "Ours, recorder (Infernal)": 0.203,
+    "Ours, recorder (Magi)": 0.184,
+    "Ours, recorder (Monk)": 0.989,
     "Ours, recorder (Runewarden)": 0.243,
-    "Ours, recorder (Serpent)": 0.172
+    "Ours, recorder (Serpent)": 0.164
    },
    "stats": {
     "max": 307.989,
-    "median": 8.494,
+    "median": 8.493,
     "min": 0.002,
-    "n": 1221,
+    "n": 1261,
     "p10": 8.417,
-    "p90": 8.621,
-    "spread": 0.204
+    "p90": 8.611,
+    "spread": 0.194
    },
    "title": "Rebounding after a smoke, third person",
    "unpaired": 0,
-   "usable": false,
-   "why_not": "p90-p10 is 0.204, over 0.2"
+   "usable": true,
+   "why_not": ""
   },
   "restoration": {
    "by_logger": [
@@ -3058,6 +3067,33 @@
     },
     {
      "filed": [
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "logger": "Ours, recorder (Runewarden)",
+     "logs": {
+      "ours/135420_Titonus": 1,
+      "ours/175548_Minkai": 1
+     },
+     "method": "line",
+     "stats": {
+      "max": 0.963,
+      "median": 0.928,
+      "min": 0.894,
+      "n": 2,
+      "p10": 0.901,
+      "p90": 0.956,
+      "spread": 0.055
+     },
+     "usable": false,
+     "versions": [
+      "4.7.784",
+      "4.7.822"
+     ],
+     "why_not": "n=2 is under 10"
+    },
+    {
+     "filed": [
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
@@ -3150,29 +3186,30 @@
     }
    ],
    "methods": {
-    "line": 80,
+    "line": 82,
     "printed": 154
    },
    "spread_without": {
-    "Claes": 0.202,
-    "Earth Lord (unnamed)": 0.188,
-    "Mystor": 0.234,
-    "Nikita": 0.187,
-    "Ours, recorder (Apostate)": 0.193,
-    "Ours, recorder (Infernal)": 0.193,
+    "Claes": 0.2,
+    "Earth Lord (unnamed)": 0.186,
+    "Mystor": 0.23,
+    "Nikita": 0.186,
+    "Ours, recorder (Apostate)": 0.192,
+    "Ours, recorder (Infernal)": 0.192,
     "Ours, recorder (Magi)": 0.17,
     "Ours, recorder (Monk)": 0.193,
+    "Ours, recorder (Runewarden)": 0.193,
     "Ours, recorder (Serpent)": 0.199,
-    "Shikudo attacker (unnamed)": 0.195
+    "Shikudo attacker (unnamed)": 0.194
    },
    "stats": {
     "max": 1.574,
     "median": 0.915,
     "min": 0.65,
-    "n": 234,
-    "p10": 0.822,
+    "n": 236,
+    "p10": 0.823,
     "p90": 1.014,
-    "spread": 0.193
+    "spread": 0.191
    },
    "title": "Salve, short",
    "unpaired": 0,
@@ -5122,8 +5159,8 @@
   "ours": {
    "fixed": 0,
    "held": 0,
-   "logs": 69,
-   "prompts": 63978,
+   "logs": 71,
+   "prompts": 66250,
    "wrapped": 0
   },
   "sentinel": {
@@ -5135,7 +5172,7 @@
   }
  },
  "generated_by": "tools/kb_timing.py",
- "latest_filed": "2026-12-19",
+ "latest_filed": "2026-12-22",
  "logs": [
   {
    "family": "sentinel",
@@ -7334,6 +7371,34 @@
    "unstamped_prompts": 0,
    "version": "4.7.753",
    "wrapped": 0
+  },
+  {
+   "family": "ours",
+   "file": "2026-12-21_135420_Titonus.log",
+   "filed": "2026-12-21",
+   "fixed_stamps": 0,
+   "held_stamps": 0,
+   "id": "ours/135420_Titonus",
+   "in_pools": true,
+   "logger": "Ours, recorder (Runewarden)",
+   "prompts": 1000,
+   "unstamped_prompts": 0,
+   "version": "4.7.784",
+   "wrapped": 0
+  },
+  {
+   "family": "ours",
+   "file": "2026-12-22_175548_Minkai.log",
+   "filed": "2026-12-22",
+   "fixed_stamps": 0,
+   "held_stamps": 0,
+   "id": "ours/175548_Minkai",
+   "in_pools": true,
+   "logger": "Ours, recorder (Runewarden)",
+   "prompts": 1272,
+   "unstamped_prompts": 0,
+   "version": "4.7.822",
+   "wrapped": 0
   }
  ],
  "modifiers": [
@@ -7359,8 +7424,8 @@
     "max": 2.905,
     "median": 2.428,
     "min": 2.044,
-    "n": 234,
-    "p10": 2.331,
+    "n": 235,
+    "p10": 2.332,
     "p90": 2.513,
     "spread": 0.181
    }
@@ -8904,6 +8969,30 @@
        "p90": 1.7,
        "spread": 0.0
       }
+     },
+     {
+      "filed": [
+       "2026-12-21",
+       "2026-12-22"
+      ],
+      "logger": "Ours, recorder (Runewarden)",
+      "logs": {
+       "ours/135420_Titonus": 6,
+       "ours/175548_Minkai": 11
+      },
+      "printed": {
+       "1.7": 17
+      },
+      "ratio": 0.68,
+      "stats": {
+       "max": 1.7,
+       "median": 1.7,
+       "min": 1.7,
+       "n": 17,
+       "p10": 1.7,
+       "p90": 1.7,
+       "spread": 0.0
+      }
      }
     ],
     "channel": "equilibrium",
@@ -9378,6 +9467,6 @@
    }
   ],
   "own_ambiguous_packets": {},
-  "own_printed_rows": 3161
+  "own_printed_rows": 3244
  }
 }

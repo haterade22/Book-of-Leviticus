@@ -406,6 +406,65 @@ describe("Fury of Ages -- hold FURY while endurance allows", function()
     expect(ataxiaBasher_infFury(";")).toBe("")
   end)
 
+  -- OURS, 2026-12-22 (raw wade record): lost at 09:51:04, 11 refusals from 09:51:38 to 09:59:07, accepted at 09:59:59.
+  describe("the limit of the day: the game refuses FURY", function()
+    local TL = dofile("src_new/tests/trigger_lib.lua")
+    local DIR = "src_new/triggers/levi_ataxia/for_levi/leviticus/highlighting/"
+    local said
+    local function refused()
+      local path = DIR .. "090_Fury_Refused.lua"
+      expect(TL.isLive(path)).toBeTrue()
+      expect(TL.captures(TL.patterns(path), "Too much fury in a day is unhealthy!") ~= nil).toBeTrue()
+      local keep = leviEcho
+      leviEcho = function(tag, text) said[#said + 1] = tag .. ": " .. text end
+      local okT, errT = pcall(dofile, path)
+      leviEcho = keep
+      if not okT then error(errT, 0) end
+    end
+    local function start(minute)
+      reset(); infFuryOfAges = true; ep(80); said = {}
+      clock = 3600 * 500 + minute * 60
+      expect(ataxiaBasher_infFury(";")).toBe("fury on;")
+    end
+
+    it("asks every 5 minutes, not every 30 s, and says why once", function()
+      start(5); refused()
+      expect(ataxiaTemp.infFuryOn).toBe(nil)
+      local asked = 0
+      for _ = 1, 99 do                                     -- 9.9 minutes of rounds, 6 s apart
+        clock = clock + 6
+        if ataxiaBasher_infFury(";") == "fury on;" then asked = asked + 1; refused() end
+      end
+      expect(asked).toBe(1)
+      expect(#said).toBe(1)
+      expect(said[1]).toContain("too much of it in one day")
+    end)
+    it("asks at the turn of the real hour", function()
+      start(58); refused()
+      clock = clock + 100
+      expect(ataxiaBasher_infFury(";")).toBe("")
+      clock = clock + 20
+      expect(ataxiaBasher_infFury(";")).toBe("fury on;")
+    end)
+    it("a raise ends the hold, and a later refusal is told again", function()
+      start(5); refused()
+      ataxiaBasher_furyConfirmed("raised")
+      expect(ataxiaBasher_furyHeld()).toBe(nil)
+      refused()
+      expect(#said).toBe(2)
+    end)
+    it("the hold never keeps `fury off` back", function()
+      start(5); refused()
+      ataxia.defences = { fury = true }
+      clock = clock + 31; ep(20)
+      expect(ataxiaBasher_infFury(";")).toBe("fury off;")
+    end)
+    it("without the boon the refusal says nothing", function()
+      reset(); said = {}; refused()
+      expect(#said).toBe(0)
+    end)
+  end)
+
   it("rides the round alongside the swing", function()
     reset(); infFuryOfAges = true; ep(80)
     expect(has(ataxiaBasher_infernalBashing(), "fury on")).toBeTrue()

@@ -2,6 +2,38 @@
 
 ---
 
+## 2026-12-24 - v4.7.847: all our data checked against the game: escapes that act at once, boon texts of today, and the true speed of fast enemies
+
+**Getting out alive**
+- **A decision to stay no longer blocks the next alarm.** When LEVI decides not to leave a room in the tower, that refusal started a 2-second pause, and a much more dangerous moment inside it was ignored. Now the next alarm acts at once.
+- **An enemy that follows your escape.** LEVI can decide again after 2 seconds, and it does not sit down to heal where an enemy stands: the ride home goes on the next prompt. Before, it could say "the escape already under way has it" for up to 8 seconds in a room where nothing was under way.
+- **A quiet room at low health:** LEVI starts to heal there on its first look.
+- **After a recovery in the air** that ended at full health, LEVI stays down. Sometimes it flew up again at once, for about 4 seconds of nothing.
+- **Fast enemies.** Twenty kinds (most ripple bosses, and strong ones such as the fomori, the unsidhe wretch and the wyrm lord) attack every 2 seconds or faster at every ripple below 50; LEVI thought that they were slower early and faster late. From ripple 50 on it also counts an attack every 1.5 seconds when it decides if a way back in by a tumble is worth its price.
+
+**Attacks**
+- **Hit and run no longer repeats what is not ready.** The round that goes in, hits and comes out sent the last round's text again, also abilities on their cooldown (REAP of the Culling blade, battlerage, pet orders). With the Lupus avatar that text was often FRENZY alone: 36 of 38 such rounds went in and out and did no damage. Now each ability is asked again, and the Lupus attack is chosen again for each trip: DEVOUR at 15% health or less, else FRENZY when it is ready, else CLAW.
+- **Monk with Spirit Rend:** KAI ENFEEBLE every 30 seconds, not every 60. The game changed this on 2026-09-18.
+- **Runewarden:** when your sleizak rune hits, LEVI now tracks and calls nausea (or voyria if the target already has nausea). Before, it took that line for weariness and called nothing.
+- **Indifference that you cannot see:** when the game refuses a battlerage attack because of it, LEVI holds battlerage for 5 seconds and does not send it again and again. The refused ability does not count as used, for any class.
+- **Fury of Ages:** when the game says "Too much fury in a day is unhealthy!", LEVI says once why fury is down and asks again every 5 minutes and at the full hour, not every 30 seconds.
+
+**Boons**
+- **The boon list that comes with LEVI is of today.** More than 25 effects and 14 rarities were out of date (Spirit Rend, Warmarch, Fury of Ages, Epidemic, Bodybuilder and others), 24 boons that had only a name have their text, and Bounty of the Sea, Mayhem, Pacifist, the four Enchained boons, Lucky Dice and Thunderspark are new. Your own list gets the corrections once; what you read in the game yourself stays.
+- **Old numbers no longer come back.** If a new LEVI came in before you logged in, your saved settings put the old boon texts, boon points and fight timings back over the new ones. They no longer do.
+- **Ultimate Wounding at a shrine:** autopick waits for you, and one line says why: your health will not show the danger, and wounds are cured by health applied to the torso.
+- **A boon that takes some points of constitution, strength, intelligence or dexterity** now loses points for it.
+- **A second Furious Speed** counts for the 30% damage that it adds, not again for the resistance that you have.
+- **Your death cape with Bodybuilder:** the stack was read a little too low, because the boon gives 2 health a kill and not 3.
+
+**Wade start, refresh and reports**
+- **gowade** keeps the word CONFIRM once the game has asked for it, and writes the game's answers at the statue into the decision log (at most 40 lines; chat and what you say yourself are cut by the same filter as in a wade record), so a wade that does not start can be explained. That filter now also cuts talk behind a `|` or behind your own command separator.
+- **The nightly refresh** asks the reports that are still open first, no longer stops when you pick up gold, and goes on where it stopped (at most 3 starts a day). `kbcapture stop` still ends it for the day.
+- **The daily wade report** lists the Lua errors of the last two days or more, and says when an old statement ("most deaths at ripples 40 to 43") is not true of this season. The wade numbers no longer count a session twice when OneDrive keeps a second copy, and they can use the records of both computers.
+- **The decision log** gives a verdict for rooms with one or two enemies also from wade 40 on and on your last life, and says why LEVI did not stay and fight.
+
+**How:** `oursStays` (`001`: a name in capitals under `ataxia` is ours). `mnemosyne/009`: `S.onVitals`, `S.onTick`, `S._rowDue`, `S.roundSec`, `S._recoverEndHolds`, `S._landedInCompany`, `S._standShadow`, `S._roomDeadly` (14.5%), `S._hitRunEntry`; `ataxiaBasher_refreshHit`, `ataxiaBasher_hitRan`, `ataxiaBasher_furyHeld`, `ataxiaBasher_brIndifferent` (`basher/001`, `002`); triggers `194`, `841_Battlerage_Indifferent`, `highlighting/090_Fury_Refused`; `mnemosyne/010`, `004` `M._shrineWarn`, `014` `M._costLosses`, `021`; `019`, `misc_scripts/052`, `026`, `034`; `basher/020` and `tools/mob_db.py` `fast()`; `tools/decision_import.py` `logs_in`, `tools/wade_raw.py` `every_record`, `tools/news_watch.py`, `tools/wade_db.py` `lua_errors`. How the review was done: seven readers over all sources, three that tried to refute them, then seven builders, each fix taken out again to see its test fail. 12 live checks closed from our records; new rows 896 to 903. Two more Runewarden fights in the knowledge base. Tests: `test_escape_clock_2026_12_24.lua` and `test_boon_seed_2026_12_24.lua` (new), `test_hit_and_run_2026_12_01.lua`, `test_go_wade.lua`, `test_nightly_refresh.lua`, `test_br_indifference_2026_12_21.lua`, `test_basher_infernal.lua`, `test_party_one_line.lua`, `test_denizen_blows.lua`, `test_swarm_tactics.lua`. Not covered: the live game.
+
 ## 2026-12-24 - v4.7.846: what the last wades taught us: ways out that go at once, the ride home, spawned enemies first, and boon scores from our own numbers
 
 **Getting out alive**

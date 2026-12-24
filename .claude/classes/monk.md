@@ -1788,7 +1788,8 @@ exactly one stance during ordinary bashing, so truthy `stance` alone is the whol
 ## Spirit Rend (Mnemosyne boon) -- KAI ENFEEBLE on denizens (v4.7.292)
 
 > "Your kaido enfeeble ability costs no kai and can target denizens, halving the target's current
-> health. You can only use this ability against denizens every 60 seconds."
+> health. You can only use this ability against denizens every 30 seconds." (60 until Changes 427, 2026-09-18,
+> `kb/raw/announcements/old_changes_2026.txt:1221`; our code held 60 until v4.7.847)
 
 **AB Enfeeble (Kaido, ID 901)** -- `KAI ENFEEBLE <target>`, **3.00 seconds of EQUILIBRIUM**, 61 kai,
 "Works on/against: Adventurers". Halves current health *and mana*; against an adventurer who is not
@@ -1801,7 +1802,7 @@ prone that is reduced to 25%.
 |---|---|---|
 | Costs no kai | boon | no kai gate at all -- the AB's 61 is exactly what is removed |
 | Targets denizens | boon | `type(target) == "number"`; inert in PvP, where it is a normal 61-kai ability |
-| 60s cooldown | boon | timed from the CONFIRMED fire line, not from send |
+| 30s cooldown | boon | timed from the CONFIRMED fire line, not from send |
 | Halves current health | boon | fires only above `ataxiaBasher.spiritRendAt` (**50**) -- halving 90% removes nearly half the mob, halving 40% removes a fifth |
 | "reduced to 25% if not prone" | AB | **NOT applied.** That clause is in the adventurer ability; the boon restates the denizen effect with no prone condition. Revisit only if a live capture shows a reduced effect on a standing denizen. |
 | 3.00s equilibrium | AB | goes in front of the balance combo, like Kai Choke and NUMB. NOT FREE (v4.7.553): the combo waits for it (`kb/mechanics/balance-and-queueing.md`, "An equilibrium rider is not free") |

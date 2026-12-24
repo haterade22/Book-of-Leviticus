@@ -2638,12 +2638,12 @@ function ataxiaBasher_gravehandsUp()
 end
 
 -- Fury of Ages (Mnemosyne boon): "You can now use your fury ability for 45 minutes out of
--- every hour, and it grants an additional 8 strength and 20% faster balance recovery, but
+-- every hour, and it grants an additional 4 strength (8 in Season 2) and 20% faster balance recovery, but
 -- endurance costs are quadrupled under its effect."
 --
 -- Base FURY is +2 strength, 500 willpower after the first daily use, capped at 4 uses per
 -- Achaean day -- which is why it is deliberately NOT automated normally. The boon changes
--- the economics completely: 45 minutes of every hour, +8 more strength and 20% faster
+-- the economics completely: 45 minutes of every hour, +4 more strength and 20% faster
 -- balance. That is a bashing buff worth holding up almost permanently.
 --
 -- The catch is QUADRUPLED ENDURANCE. Endurance is what runs out on a long grind, so this
@@ -2679,6 +2679,32 @@ end
 -- flag, so the next round raises it again (accepted 82 s after the lapse). A `fury on` that never ran (a later round deleted it) is asked
 -- again after the 30 s hold when GMCP shows no `fury`. A raise costs 1.36 s and 1.42 s of equilibrium (OURS); with it a COMBINATION takes
 -- 1.2 s and without it 1.6 s.
+--
+-- THE LIMIT (v4.7.847): "Too much fury in a day is unhealthy!" (highlighting/090) refuses a raise. OURS, 2026-12-22: 11 refusals from
+-- 09:51:38 to 09:59:07, accepted at 09:59:59. The rule is UNKNOWN (.claude/classes/runewarden.md, "The limit of FURY"). So after a refusal we ask again
+-- every 5 minutes and at the turn of the real hour, not every 30 s.
+ataxiaBasher_FURY_ASK = 300
+function ataxiaBasher_furyHeld()
+	local at = ataxiaTemp and tonumber(ataxiaTemp.infFuryRefusedAt)
+	if not at then return nil end
+	local nowT = getEpoch()
+	local left = ataxiaBasher_FURY_ASK - (nowT - at)
+	if nowT < at or left <= 0 or math.floor(nowT / 3600) ~= math.floor(at / 3600) then return nil end
+	return left
+end
+
+function ataxiaBasher_furyRefused()
+	ataxiaTemp = ataxiaTemp or {}
+	ataxiaTemp.infFuryOn, ataxiaTemp.infFuryOurs, ataxiaTemp.infFurySentAt = nil, nil, nil
+	ataxiaTemp.infFuryRefusedAt = getEpoch()
+	if infFuryOfAges and not ataxiaTemp.infFuryRefusedSaid then
+		ataxiaTemp.infFuryRefusedSaid = true
+		if leviEcho then
+			leviEcho("bash", "<goldenrod>FURY is down<reset> -- the game says too much of it in one day. LEVI asks again every 5 minutes and at the full hour.")
+		end
+	end
+end
+
 function ataxiaBasher_infFury(sp)
 	if not ataxiaBasher_towerBoon(infFuryOfAges) then return wStr("fury", ataxiaBasher_boonWhy(infFuryOfAges, "no Fury of Ages boon")) end
 	local gv = (gmcp.Char and gmcp.Char.Vitals) or {}
@@ -2695,6 +2721,8 @@ function ataxiaBasher_infFury(sp)
 		ataxiaTemp.infFuryOn = nil
 	end
 	if not ataxiaTemp.infFuryOn and pct >= onAt then
+		local held = ataxiaBasher_furyHeld()
+		if held then return wStr("fury", "the game refused it (too much fury in a day): asked again in %.0f s or at the full hour", held) end
 		ataxiaTemp.infFuryOn, ataxiaTemp.infFuryAt = true, nowT
 		ataxiaTemp.infFurySentAt = nowT -- ours if the game's raise line follows (ataxiaBasher_furyConfirmed)
 		return "fury on"..sp
@@ -2724,6 +2752,7 @@ function ataxiaBasher_furyConfirmed(how)
 	local nowT = (getEpoch and getEpoch()) or os.time()
 	ataxiaTemp.infFuryOn = true
 	ataxiaTemp.infFuryAt = nowT
+	ataxiaTemp.infFuryRefusedAt, ataxiaTemp.infFuryRefusedSaid = nil, nil
 	if how == "raised" then
 		local sent = tonumber(ataxiaTemp.infFurySentAt)
 		ataxiaTemp.infFuryOurs = (sent ~= nil and nowT - sent >= 0 and nowT - sent <= 10) or nil
@@ -4111,8 +4140,9 @@ end
 --
 -- IT RIDES, IT DOES NOT REPLACE. It goes in front of the combo, as Kai Choke and NUMB do. NOT FREE
 -- (v4.7.553): the combo needs equilibrium up, so it waits for the enfeeble's (kb/mechanics/balance-and-queueing.md, "An equilibrium rider is not free");
--- kept: once a minute, the user's boon.
-local SPIRIT_REND_CD = 60     -- the boon's own denizen cooldown, timed from the CONFIRMED line
+-- kept: at most twice a minute, the user's boon.
+-- 30 s since Changes 427 (2026-09-18, BASE, kb/raw/announcements/old_changes_2026.txt:1221: "now 30 seconds instead of 60"); 60 here until v4.7.847.
+local SPIRIT_REND_CD = 30     -- the boon's own denizen cooldown, timed from the CONFIRMED line
 local SPIRIT_REND_RETRY = 6   -- an eaten/refused send retries this often rather than locking out
 
 -- TEKURA OR SHIKUDO-RAIN (user-directed, 2026-09-03) -- shared by all three Kaido eq riders
@@ -5502,6 +5532,11 @@ local RW_BR = {
   { key = "onslaught", cmd = "onslaught",     rage = 36, cd = 23 },
   { key = "collide",   cmd = "collide",       rage = 14, cd = 16 },
 }
+-- The classes that own their battlerage: their rows and the table of their stamps, for ataxiaBasher_refreshHit (basher/001).
+ataxiaBasher_brRows = {
+  Runewarden = { at = "rwBrAt", rows = RW_BR }, Psion = { at = "psionBrAt", rows = PSION_BR },
+  Depthswalker = { at = "dwBrAt", rows = DW_BR }, ["Golden Dragon"] = { at = "gdragonBrAt", rows = GDRAGON_BR },
+}
 
 -- Fire-line confirmation (trigger 332 already matches the bulwark line for Runewarden):
 -- restart the cooldown from the LANDED moment and release the in-flight hold.
@@ -6223,7 +6258,7 @@ end
 -- garrote goes in a room whose denizens deal more than ataxiaBasher.biteRate % (10, ASSUMED) of our full health a second by our records (that room: 21%),
 -- as the first swing and as the hit of a pull. The hit of a pull in an easier room stays the bite: 644 damage for each second in there, the garrote 479
 -- (OURS), so the garrote would need about twice the trips. While an escape waits no round goes at all (basher/001 attackRound).
--- A PULL'S HIT ASKS OUR OWN RECORD OF THE BLOWS TOO (v4.7.846): one round of all of them (S._roomRound) in S.HIT_RUN_ROUND_SEC s. After the first
+-- A PULL'S HIT ASKS OUR OWN RECORD OF THE BLOWS TOO (v4.7.846): one round of all of them (S._roomRound) in S.roundSec() s. After the first
 -- blow, or for a kind with no record, the rate above is low; the same decision had just priced one round at 9,516 or 10,624 (15 and 17% a second)
 -- and the bite went: 78 to 40%, 66 to 43% and 71 to 50% health behind its 2.8 s (OURS, wade 2026-12-23, 17:11:03, 17:15:28, 17:35:11).
 local function knownRoundPct()
@@ -6232,7 +6267,7 @@ local function knownRoundPct()
    if max <= 0 or not (S and S._roomRound) then return 0 end
    local ok, round = pcall(S._roomRound)
    round = ok and tonumber(round) or 0
-   return round / (tonumber(S.HIT_RUN_ROUND_SEC) or 2) * 100 / max, round
+   return round / (S.roundSec and S.roundSec() or 2) * 100 / max, round
 end
 
 -- THE FIRST SWING IS THE FIRST ONE THAT WENT, not a swing of the first 1.5 s (v4.7.846). OURS, 2026-12-23 16:35:44: the bloodshield went first,

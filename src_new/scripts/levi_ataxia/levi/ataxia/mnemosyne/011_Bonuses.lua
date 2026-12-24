@@ -127,7 +127,7 @@ end
 -- `bonusTotals` folded its description in once per row. The result was the base value multiplied
 -- by the claim count, which is right only when a boon's echo happens to be an exact multiple of
 -- its base. `Reckless Rage` is base 10% / echo 15%: claimed twice it reported +20% instead of
--- +15%. `Furious Speed` is worse -- its echo text DROPS the "20% resistance to all damage" clause
+-- +15%. `Furious Speed` was worse -- the echo text that we had until v4.7.847 DROPPED the "20% resistance to all damage" clause
 -- entirely, so the second claim was adding a resistance the upgraded form no longer grants.
 -- The echo count is kept, because it selects the echo WORDING below.
 function M._claimedBoons()
@@ -160,7 +160,7 @@ end
 -- fallback is load-bearing there for the same reason, so it is not belt-and-braces here either.
 function M._bonusDesc(name, echoes)
   -- AN ECHOED BOON HAS ITS OWN SENTENCE. 38 seed entries carry `echo`, and it is not a multiplier
-  -- of the base: `Reckless Rage` goes 10% -> 15%, and `Furious Speed`'s echo drops a whole clause.
+  -- of the base: `Reckless Rage` goes 10% -> 15%, and `Furious Speed`'s doubles the damage and keeps the resistance.
   -- So when we hold two or more, that wording IS the description -- and where we have no echo text
   -- the base is used ONCE and nothing is scaled, because a multiplier we invented would be exactly
   -- the fabricated number this module exists to avoid.
@@ -363,7 +363,7 @@ end
 --     They are listed with their condition and left out of the arithmetic.
 --
 --   ABILITY-SPECIFIC -- "Your STERNUM STRIKES deal an additional 300% damage" (Blossom of Pain),
---     "Your PAEAN REFRAIN ... increased by 200%" (Warmarch), "Your DRACONIC BLAST ability does 25%
+--     "Your PAEAN REFRAIN ... increased by 100%" (Warmarch), "Your DRACONIC BLAST ability does 25%
 --     more damage". Same distinction `_procFrom` already draws, and for the same reason: these
 --     fire on one ability, not on every swing. They do not match the patterns below at all,
 --     because every pattern requires the subject to be YOU and the object to be BARE "damage".

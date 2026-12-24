@@ -14,12 +14,12 @@ This page compares the victim's decisions on real boards, 20 s forward, against 
 ## Result
 
 **Sanity: PASS.**
-- **One shield now, against holding equilibrium: CONDITIONAL.** Closure rate: the first choice is better in 28 of 60 and worse in 1 (-0.236 to +0.034 of the rate). Worse with: shield allowed while paralysed. Softlock seconds, CONDITIONAL: the first choice is better in 1 of 64 and worse in 4 (-0.507 to +1.424 s). Worse with: gap 1.545 (min), no noise; gap 1.73 (p10); strongest: gap 1.545, impatience at +2 and every 9.31.
-- **A shield whenever equilibrium is up, against holding equilibrium: ROBUST.** Closure rate: the first choice is better in 35 of 61 comparisons, and worse in none (-0.374 to -0.000 of the rate). Softlock seconds, CONDITIONAL: the first choice is better in 48 of 64 and worse in 2 (-4.515 to +0.628 s). Worse with: strongest: gap 1.545, impatience at +2 and every 9.31.
-- **Tree held for a softlock, against tree at once: UNSETTLED.** Closure rate: no clear result: better in 0 of 91, worse in 44 (-0.010 to +0.125 of the rate). Softlock seconds, UNSETTLED: no clear result: better in 0 of 96, worse in 0 (-0.256 to +0.067 s).
-- **Asthma at the top of the eat order, against the default order: ROBUST.** Closure rate: the first choice is better in 90 of 96 comparisons, and worse in none (-0.408 to +0.011 of the rate). Softlock seconds, CONDITIONAL: the first choice is better in 63 of 96 and worse in 2 (-3.015 to +1.005 s). Worse with: no timed impatience.
-- **Asthma at the top, against the package's Serpent rules, asthma wins the tie: ROBUST.** Closure rate: the first choice is better in 89 of 96 comparisons, and worse in none (-0.346 to -0.007 of the rate). Softlock seconds, CONDITIONAL: the first choice is better in 63 of 96 and worse in 2 (-1.990 to +0.676 s). Worse with: no timed impatience.
-- **Asthma at the top, against the package's Serpent rules, paralysis wins the tie: ROBUST.** Closure rate: the first choice is better in 89 of 96 comparisons, and worse in none (-0.385 to +0.013 of the rate). Softlock seconds, CONDITIONAL: the first choice is better in 65 of 96 and worse in 2 (-2.845 to +0.917 s). Worse with: no timed impatience.
+- **One shield now, against holding equilibrium: CONDITIONAL.** Closure rate: the first choice is better in 28 of 60 and worse in 1 (-0.236 to +0.034 of the rate). Worse with: shield allowed while paralysed. Softlock seconds, CONDITIONAL: the first choice is better in 1 of 64 and worse in 4 (-0.507 to +1.423 s). Worse with: gap 1.545 (min), no noise; gap 1.73 (p10); strongest: gap 1.545, impatience at +2 and every 9.31.
+- **A shield whenever equilibrium is up, against holding equilibrium: ROBUST.** Closure rate: the first choice is better in 35 of 61 comparisons, and worse in none (-0.374 to -0.000 of the rate). Softlock seconds, CONDITIONAL: the first choice is better in 48 of 64 and worse in 2 (-4.516 to +0.628 s). Worse with: strongest: gap 1.545, impatience at +2 and every 9.31.
+- **Tree held for a softlock, against tree at once: UNSETTLED.** Closure rate: no clear result: better in 0 of 91, worse in 44 (-0.010 to +0.125 of the rate). Softlock seconds, UNSETTLED: no clear result: better in 0 of 96, worse in 0 (-0.258 to +0.066 s).
+- **Asthma at the top of the eat order, against the default order: ROBUST.** Closure rate: the first choice is better in 90 of 96 comparisons, and worse in none (-0.408 to +0.011 of the rate). Softlock seconds, CONDITIONAL: the first choice is better in 63 of 96 and worse in 2 (-3.015 to +1.006 s). Worse with: no timed impatience.
+- **Asthma at the top, against the package's Serpent rules, asthma wins the tie: ROBUST.** Closure rate: the first choice is better in 89 of 96 comparisons, and worse in none (-0.346 to -0.007 of the rate). Softlock seconds, CONDITIONAL: the first choice is better in 63 of 96 and worse in 2 (-1.990 to +0.677 s). Worse with: no timed impatience.
+- **Asthma at the top, against the package's Serpent rules, paralysis wins the tie: ROBUST.** Closure rate: the first choice is better in 89 of 96 comparisons, and worse in none (-0.385 to +0.013 of the rate). Softlock seconds, CONDITIONAL: the first choice is better in 65 of 96 and worse in 2 (-2.844 to +0.918 s). Worse with: no timed impatience.
 
 A negative number means the first choice is safer. Each comparison uses the same seeds for both choices.
 
@@ -89,11 +89,11 @@ A sim number above the log is expected: this attacker never misses and never sto
 | always | now | package | 65% | 1.63 | 59% |
 | always | now | packageLate | 66% | 1.43 | 5% |
 | hold | hold | asthma | 66% | 2.11 | 97% |
-| always | now | default | 68% | 1.41 | 2% |
+| always | now | default | 68% | 1.42 | 2% |
 | always | hold | package | 68% | 1.60 | 59% |
 | always | hold | packageLate | 68% | 1.45 | 3% |
 | once | now | package | 69% | 2.88 | 59% |
-| once | now | default | 69% | 4.21 | 3% |
+| once | now | default | 69% | 4.20 | 3% |
 | once | now | packageLate | 69% | 3.46 | 5% |
 | hold | now | default | 69% | 3.94 | 2% |
 | hold | now | packageLate | 70% | 3.89 | 3% |
@@ -154,14 +154,14 @@ The mean difference over the 10 fitness boards, first choice minus second. The r
 | gap 2.33 (median + 0.5) | -0.143 to -0.080 | -0.374 to -0.152 | -0.010 to +0.065 | -0.408 to -0.133 | -0.346 to -0.163 | -0.385 to -0.095 |
 | gap 3.10 (p90) | -0.236 to -0.007 | -0.275 to -0.009 | -0.006 to +0.000 | -0.255 to +0.011 | -0.187 to -0.014 | -0.249 to +0.013 |
 | no timed impatience | -0.056 to -0.002 | -0.100 to -0.002 | +0.017 to +0.061 | -0.131 to -0.034 | -0.104 to -0.034 | -0.115 to -0.034 |
-| impatience every 9.31 | -0.053 to +0.000 | -0.181 to -0.006 | +0.003 to +0.094 | -0.306 to -0.132 | -0.228 to -0.132 | -0.293 to -0.132 |
+| impatience every 9.31 | -0.053 to +0.000 | -0.181 to -0.006 | +0.003 to +0.095 | -0.306 to -0.131 | -0.228 to -0.131 | -0.293 to -0.131 |
 | strongest: gap 1.545, impatience at +2 and every 9.31 | -0.038 to +0.000 | -0.050 to +0.000 | +0.000 to +0.041 | -0.145 to -0.069 | -0.142 to -0.069 | -0.145 to -0.069 |
-| phi 0.33 (random inside the herb) | -0.070 to +0.000 | -0.184 to -0.000 | +0.005 to +0.082 | -0.241 to -0.046 | -0.223 to -0.046 | -0.223 to -0.046 |
+| phi 0.33 (random inside the herb) | -0.070 to +0.000 | -0.185 to -0.000 | +0.005 to +0.082 | -0.241 to -0.046 | -0.223 to -0.046 | -0.223 to -0.046 |
 | phi 1.0 (priority always wins) | -0.068 to +0.000 | -0.108 to +0.000 | +0.010 to +0.125 | -0.112 to -0.007 | -0.117 to -0.007 | -0.126 to -0.007 |
-| shield cost 2.89 (ours) | -0.069 to +0.000 | -0.132 to -0.016 | +0.007 to +0.091 | -0.165 to -0.038 | -0.167 to -0.038 | -0.171 to -0.038 |
-| shield cost 4.00 (Claes) | -0.076 to -0.000 | -0.143 to -0.001 | +0.006 to +0.089 | -0.205 to -0.041 | -0.177 to -0.041 | -0.190 to -0.041 |
+| shield cost 2.89 (ours) | -0.069 to +0.000 | -0.132 to -0.016 | +0.007 to +0.091 | -0.166 to -0.039 | -0.167 to -0.039 | -0.171 to -0.039 |
+| shield cost 4.00 (Claes) | -0.076 to -0.000 | -0.143 to -0.001 | +0.006 to +0.089 | -0.205 to -0.041 | -0.178 to -0.041 | -0.190 to -0.041 |
 | lockout 9.06 | -0.074 to +0.000 | -0.142 to -0.001 | +0.006 to +0.087 | -0.196 to -0.038 | -0.176 to -0.038 | -0.180 to -0.038 |
-| lockout 9.97 | -0.070 to +0.000 | -0.135 to -0.000 | +0.005 to +0.081 | -0.197 to -0.042 | -0.167 to -0.042 | -0.183 to -0.042 |
+| lockout 9.97 | -0.071 to +0.000 | -0.135 to -0.000 | +0.005 to +0.081 | -0.198 to -0.042 | -0.168 to -0.042 | -0.184 to -0.042 |
 | shield allowed while paralysed | -0.005 to +0.034 | -0.285 to -0.000 | +0.001 to +0.064 | -0.326 to -0.037 | -0.147 to -0.026 | -0.299 to -0.035 |
 | FLAY gap 1.64 (median) | -0.050 to +0.000 | -0.097 to +0.000 | +0.007 to +0.081 | -0.173 to -0.039 | -0.161 to -0.039 | -0.172 to -0.039 |
 

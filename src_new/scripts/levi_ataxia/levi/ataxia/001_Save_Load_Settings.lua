@@ -349,14 +349,20 @@ local function mergeData(loaded, target)
 	-- A LIST (2026-12-18): the saved one takes the place of the default one, whole. Merged by index, the tail of a
 	-- longer default list came back at each load (a card rule or a trait that the player had taken out), and a row
 	-- became a mix of two rules. Named keys still merge, so a new setting arrives. Two limits:
-	--   * a list under an ALL-CAPS key (`M.BOON_CLASS_SYNERGY`, `HUNGER_LINES`) is a table of our CODE that the save
-	--     also holds: it merges as before, or a row that a release adds would never reach an old save. CODE_LISTS names
-	--     the ones with a lower-case name (the balances we read, the chat tabs, the main stats of a class);
+	--   * a list of our CODE that the save also holds merges by index, or a row that a release adds would never reach an old
+	--     save. CODE_LISTS names them (the balances we read, the chat tabs, the main stats of a class);
 	--   * a list that holds functions or live objects is not data: it merges as before.
 	-- A new row in a default list of the PLAYER therefore needs a one-shot migration (.claude/AGENTS.md).
+	--
+	-- AN ALL-CAPS NAME IS OURS (v4.7.847): a table of texts or weights (`M.BOON_SEED`, `M.BOON_WEIGHTS`) or a number of the tower's
+	-- tactics (`S.HIT_RUN_WAIT_MAX`). The save holds a copy of each (126 names in the maintainer's file of 2026-12-23), and until now the copy won: a
+	-- profile that got the package before its login went back to the old texts, weights and seconds, and saved them again. What our code has
+	-- under such a name stays as the code has it, and a row that a release took out does not come back. An EMPTY table of the code is the place
+	-- for a player's own values (`M.BOON_CLASS_WEIGHTS`): the save fills it.
 	local CODE_LISTS = { bals = true, tabs = true, classPrimaryStat = true }
-	local function isCodeName(k)
-		return type(k) == "string" and (CODE_LISTS[k] or k:find("^%u[%u%d_][%u%d_]+$") ~= nil)
+	local function oursStays(k, live)
+		if type(k) ~= "string" or live == nil or not k:find("^%u[%u%d_][%u%d_]+$") then return false end
+		return type(live) ~= "table" or next(live) ~= nil
 	end
 	local function rowKeys(t)
 		local keys = {}
@@ -406,10 +412,12 @@ local function mergeData(loaded, target)
 		for k, v in pairs(src) do
 			if listDone and type(k) == "number" then
 				-- the list part is in place already
+			elseif oursStays(k, dst[k]) then
+				-- a name of our code: see above
 			elseif type(v) == "table" then
 				if type(dst[k]) == "table" then
 					if not isRuntimeObject(dst[k]) then
-						deepMerge(v, dst[k], seen, code or isCodeName(k))
+						deepMerge(v, dst[k], seen, code or CODE_LISTS[k])
 					end
 					-- else: keep the live GUI/runtime object untouched
 				elseif dst[k] == nil and not looksLikeSerializedGui(v) then

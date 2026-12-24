@@ -34,6 +34,7 @@ The numbers and their two traps: tools/wade_stats.py. The joins: tools/wade_db.p
 Docs: .claude/projects/mnemosyne/10-wade-log.md
 """
 import argparse
+import contextlib
 import datetime
 import glob
 import html
@@ -42,6 +43,8 @@ import json
 import os
 import re
 import shutil
+import sqlite3
+import statistics
 import subprocess
 import sys
 import time
@@ -135,8 +138,15 @@ CONFOUNDED = ("Confounded by our progression: as we get stronger the wades get s
 
 
 def advice(a):
-    """[{strength, head, text}], strongest first. Every rule states its own counts and has a minimum."""
+    """[{strength, head, text}], strongest first. Every rule states its own counts and has a minimum.
+
+    A FACT OF ALL SEASONS SAYS WHAT THIS SEASON SHOWS (2026-12-24). The page called the ripples 40 to 43 "the wall" by 56 wades, most of them from
+    before the season changed; of the 3 wades of this season that reached ripple 40, none ended there. So the wall, a killer and the better class name
+    this season's own numbers, and one that this season does not show is no strong fact."""
     out = []
+    cur = (a.get("season") or {}).get("current")
+    this = [w for w in a["data"]["wades"] if wade_stats.season_of(w) == cur]
+    this_ids = {w["id"] for w in this}
 
     def add(strength, head, text):
         out.append({"strength": strength, "head": head, "text": text})
@@ -147,21 +157,32 @@ def advice(a):
         best = next((c for c in classes if c["n"] >= MIN_CLASS), None)
         if now and best and best["class"] != now["class"] and best["fair"] - now["fair"] >= 3:
             sure = best["lo"] > now["hi"]
-            add("strong" if sure else "some", "%s goes deeper for you than %s" % (best["class"], now["class"]),
+            ends = [[w["last_ripple"] for w in this if w["class"] == c and wade_stats.closed(w)] for c in (best["class"], now["class"])]
+            other = min(map(len, ends)) >= 3 and statistics.median(ends[0]) < statistics.median(ends[1])
+            lately = "; ".join("%s %s" % (c, ", ".join(map(str, e)) or "none") for c, e in zip((best["class"], now["class"]), ends))
+            add("strong" if sure and not other else "some", "%s goes deeper for you than %s" % (best["class"], now["class"]),
                 "%s: about ripple %d (%d wades, best %d). %s: about ripple %d (%d wades, best %d). Both are corrected for the "
-                "trend over time.%s" % (best["class"], best["fair"], best["n"], best["best"], now["class"], now["fair"],
-                                        now["n"], now["best"], "" if sure else " The ranges overlap: not certain."))
+                "trend over time.%s The finished wades of this season ended at ripple: %s.%s" % (
+                    best["class"], best["fair"], best["n"], best["best"], now["class"], now["fair"],
+                    now["n"], now["best"], "" if sure else " The ranges overlap: not certain.", lately,
+                    " So this season says the opposite." if other else ""))
     w = wall(a["risk"])
     if w and w["share"] >= 0.4:
-        add("strong", "The wall is at ripples %d to %d" % (w["from"], w["to"]),
-            "Of %d wades that reached ripple %d, %d ended before ripple %d (%s)." % (
-                w["faced"], w["from"], w["ended"], w["to"] + 1, pct(w["share"])))
+        faced = sum(wade_stats.stood(x, w["from"]) for x in this)
+        ended = sum(wade_stats.lost(x, r) for x in this for r in range(w["from"], w["to"] + 1))
+        gone = faced >= 3 and ended / faced < w["share"] / 2
+        add("some" if gone else "strong", ("The wall was at ripples %d to %d; this season does not show it" if gone else "The wall is at ripples %d to %d")
+            % (w["from"], w["to"]),
+            "Of %d wades that reached ripple %d, %d ended before ripple %d (%s). This season: %d of %d." % (
+                w["faced"], w["from"], w["ended"], w["to"] + 1, pct(w["share"]), ended, faced))
     dead = a["fights"]["recorded"]["deaths"]
     for k in a["killers"][:3]:
         if k["n"] >= 2:
-            add("strong" if k["n"] >= 3 else "some", "%s killed you %d times" % (k["killer"][:1].upper() + k["killer"][1:], k["n"]),
-                "%d of %d recorded deaths, at ripple %s. The damage before it was mostly %s." % (
-                    k["n"], dead, places(k["ripples"]), " and ".join(k["kinds"][:2]) or "not typed"))
+            here = any(i in this_ids for i in k["wades"])
+            add("strong" if k["n"] >= 3 and here else "some", "%s killed you %d times" % (k["killer"][:1].upper() + k["killer"][1:], k["n"]),
+                "%d of %d recorded deaths, at ripple %s, the last on %s%s. The damage before it was mostly %s." % (
+                    k["n"], dead, places(k["ripples"]), time.strftime("%Y-%m-%d", time.localtime(k["last"])), "" if here else " (not this season)",
+                    " and ".join(k["kinds"][:2]) or "not typed"))
     for group, word in (("affix", "The affix"), ("boss", "The boss"), ("wave", "The wave")):
         rec = a["fights"]["recorded"]
         base = (rec["deaths"] + rec["close"]) / rec["ripples"] if rec["ripples"] else 0
@@ -842,6 +863,40 @@ def band_trial_section(a):
                                                                                   "screens that differ", "override"], rows)))
 
 
+FIRST_LUA = 7 * 86400       # the first report has no report before it: the errors of a week
+LUA_BACK = 2 * 86400        # and never less than two days: a death makes a report too, and the log of the other computer can come after one (review of v4.7.847)
+
+
+def lua_errors(path, since):
+    """{"since", "rows": [(text, the first time, how many)]} of the "# lua error" rows of the decision logs after `since`, the newest text first.
+    The first time is that of the text in all logs: an error that came back shows how old it is.
+    The client writes the same text once a login (034 W.luaError), so the count is of logins, not of errors."""
+    with contextlib.closing(sqlite3.connect("file:%s?mode=ro" % path.replace("\\", "/"), uri=True)) as db:
+        return {"since": since, "rows": db.execute("select text, (select min(t) from lua_errors b where b.text = a.text) as first, count(*) from lua_errors a where t > ? group by text order by first desc", (since,)).fetchall()}
+
+
+def lua_head(e):
+    return "Lua errors since %s: %s" % (when(e["since"]), "%d different" % len(e["rows"]) if e["rows"] else "none")
+
+
+def lua_text(e):
+    """The same for the run's own output (auto.log)."""
+    return "\n".join([lua_head(e)] + ["  %s | first %s | in %s" % (t, when(at), logins(n)) for t, at, n in e["rows"]])
+
+
+def logins(n):
+    return "%d login%s" % (n, "" if n == 1 else "s")
+
+
+def lua_section(e):
+    if not e:
+        return ""
+    if not e["rows"]:
+        return '<section><p class="sub">%s.</p></section>' % esc(lua_head(e))
+    return '<section><h2>%s</h2><p class="sub">From the decision logs. The client writes the same text once a login. Each one is a fault of ours to fix.</p>%s</section>' % (
+        esc(lua_head(e)), table(["error", "first", "seen in"], [(t, when(at), logins(n)) for t, at, n in e["rows"]]))
+
+
 def page(a, adv, review, made, explained=None):
     wades, fit, rec = a["data"]["wades"], a["fit"], a["fights"]["recorded"]
     done = [w for w in wades if w["end_reason"] != "open"]
@@ -861,6 +916,7 @@ def page(a, adv, review, made, explained=None):
     out.append('<section><h2>What to change</h2><ul class="adv">%s</ul></section>' % "".join(
         '<li><strong>%s</strong><span class="tag">%s</span><br><span class="sub">%s</span></li>' % (
             esc(x["head"]), {"strong": "strong evidence", "some": "some evidence", "note": "note"}[x["strength"]], esc(x["text"])) for x in adv))
+    out.append(lua_section(a.get("lua")))
     out.append("<section><h2>Why we died, and how we improve</h2>%s</section>" % death_list(explained or {}))
     if review:
         out.append('<section><h2>Review against our code</h2><p class="sub">Written by Claude on %s from these numbers and the repository. '
@@ -1157,6 +1213,8 @@ def publish(profile, out, a, adv, now, fresh=False, again=False):
     text = json.dumps(no_null(ins), indent=1)
     write_file(path, text)
     write_file(os.path.join(target, NEW_NAME), text)
+    if a.get("lua") and not fresh:
+        state_set(out, lua_since=a["lua"]["since"])
     state_set(out, **{"fresh_at" if fresh else "report_at": now, "left_alone": theirs or None})   # check_processes.py judge_wade_report reads left_alone
     return os.path.join(target, "report.html")
 
@@ -1184,6 +1242,12 @@ def run(profile, out, review=False, auto=False, deaths=False, offline=False, fre
         wade_raw.log(out, "class metrics: failed: %s: %s" % (type(e).__name__, e))
     a = wade_stats.analyse(path)
     a["mobs"] = mobs
+    try:                                        # read before this run stamps report_at. New numbers between two reports keep the list of the last report
+        seen = state_load(out)
+        a["lua"] = lua_errors(path, (seen.get("lua_since") if fresh else None) or min(seen.get("report_at") or now - FIRST_LUA, now - LUA_BACK))
+        print(lua_text(a["lua"]))
+    except Exception as e:
+        print("lua errors: failed: %s" % e)
     adv = advice(a)
     if faults:                                  # the detectors, the flags, the hand-off, the weekly check: they never stop the report
         wade_faults.after_import(profile, out, path, now)

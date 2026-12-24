@@ -6,6 +6,7 @@ import contextlib
 import importlib.util
 import io
 import os
+import re
 import tempfile
 import unittest
 
@@ -153,6 +154,66 @@ class EchoRows(unittest.TestCase):
 
     def test_parse_counts_the_malformed_repeat_row(self):
         self.assertEqual(di.parse(self.path)["malformed"], 1)
+
+
+class ConflictCopies(unittest.TestCase):
+    """OneDrive keeps a second copy of a file that two computers wrote: "<name>-<computer>.log" (2026-12-23, "..._Serpent-HOME_PC.log")."""
+    def names(self, *files):
+        with tempfile.TemporaryDirectory() as d:
+            for n in files:
+                write(d, n, LOG)
+            di._told.clear()
+            said = io.StringIO()
+            with contextlib.redirect_stderr(said):
+                got = [os.path.basename(p) for p in di.logs_in(d)]
+                di.logs_in(d)
+        return got, said.getvalue().splitlines()
+
+    def test_a_copy_beside_its_file_is_skipped_and_named_once(self):
+        got, said = self.names("2026-12-23_141900_Serpent.log", "2026-12-23_141900_Serpent-HOME_PC.log", "2026-12-23_141900_Serpent_part2.log",
+                               "2026-12-23_141900_Serpent_part2-WORK-PC-2.log")
+        self.assertEqual(got, ["2026-12-23_141900_Serpent.log", "2026-12-23_141900_Serpent_part2.log"])
+        self.assertEqual(len(said), 2, said)
+        self.assertIn("2026-12-23_141900_Serpent-HOME_PC.log is a OneDrive conflict copy of", said[0])
+        self.assertNotIn("LONGER", said[0])
+
+    def test_a_copy_that_is_longer_says_so(self):
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "a.log", LOG)
+            write(d, "a-HOME_PC.log", LOG + "12345")
+            di._told.clear()
+            with contextlib.redirect_stderr(io.StringIO()) as said:
+                self.assertEqual([os.path.basename(p) for p in di.logs_in(d)], ["a.log"])
+        self.assertIn("THE COPY IS LONGER by 5 bytes", said.getvalue())
+
+    def test_a_name_we_did_not_foresee_stays(self):
+        got, said = self.names("2026-12-23_141900_Serpent-HOME_PC.log", "2026-12-23_150000_Two-Handed.log", "notes.log")
+        self.assertEqual((len(got), said), (3, []), "its file is not there: it may be the only one")
+
+    def test_main_reads_the_session_once(self):
+        with tempfile.TemporaryDirectory() as d:
+            folder = os.path.join(d, "profiles", "P", "decisions")
+            os.makedirs(folder)
+            write(folder, "2026-11-28_140200_Magi.log", LOG)
+            write(folder, "2026-11-28_140200_Magi-Other_PC.log", LOG)
+            said = io.StringIO()
+            with contextlib.redirect_stdout(said), contextlib.redirect_stderr(io.StringIO()):
+                di.main(["--profiles", os.path.join(d, "profiles"), "--dest", os.path.join(d, "dest")])
+            self.assertIn("1 log(s): copied 1", said.getvalue())
+            self.assertEqual(os.listdir(os.path.join(d, "dest")), ["2026-11-28_140200_Magi.log"])
+
+    def test_every_reader_takes_its_list_from_the_helper(self):
+        """A glob of its own over decisions/*.log is the fault again. Readers on 2026-12-24: wade_db (2), live_proof, wade_faults, death_replay, check_processes, this one."""
+        own, users = [], []
+        for name in sorted(os.listdir(HERE)):
+            if name.endswith(".py") and not name.startswith("test_"):
+                with open(os.path.join(HERE, name), encoding="utf-8") as fh:
+                    text = fh.read()
+                if name != "decision_import.py" and re.search(r"(?:glob|newest|listdir)\([^\n]*decisions", text):
+                    own.append(name)
+                users += [name] * len(re.findall(r"\b(?:di|decision_import)\.logs_in\(", text))
+        self.assertEqual(own, [])
+        self.assertEqual(users, ["check_processes.py", "death_replay.py", "live_proof.py", "wade_db.py", "wade_db.py", "wade_faults.py"])
 
 
 class Main(unittest.TestCase):

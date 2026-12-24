@@ -120,6 +120,8 @@ create table decisions(wade int, ripple int, t real, sys text, kind text, what t
 create table skips(wade int, ripple int, sys text, name text, why text, n int);
 -- echoes: one row per E row (a line that we echoed in the main window); n and sec from its e run.
 create table echoes(wade int, ripple int, t real, text text, n int, sec real);
+-- lua_errors: the "# lua error" rows, in a wade or not. The client writes the same text once a login, so a row is a login that had it.
+create table lua_errors(t real, text text);
 -- OUR HITS (020, `out` on a rip row; the wades of a client from 2026-12-04 on). One row per wade and ripple. An attack is the damage rows
 -- and a crit line up to a cost line ("Equilibrium used: 1.56s."). atk: attacks; eq, bal: the attacks that a cost line of equilibrium /
 -- balance ended; dmg: their damage; crit: attacks with a crit line; cdmg, pdmg: the damage of those and of the others; t2 .. t128: crit
@@ -278,8 +280,8 @@ def copy_sources(profile, out):
     os.makedirs(os.path.join(out, "journal"), exist_ok=True)
     os.makedirs(os.path.join(out, "decisions"), exist_ok=True)
     pairs = [(p, os.path.join(out, "journal", os.path.basename(p)))
-             for p in glob.glob(os.path.join(profile, "wades", "*.jsonl"))]
-    pairs += [(p, os.path.join(out, "decisions", os.path.basename(p))) for p in glob.glob(os.path.join(profile, "decisions", "*.log"))]
+             for p in di.without_copies(glob.glob(os.path.join(profile, "wades", "*.jsonl")))]
+    pairs += [(p, os.path.join(out, "decisions", os.path.basename(p))) for p in di.logs_in(os.path.join(profile, "decisions"))]
     pairs += [(os.path.join(profile, n), os.path.join(out, n)) for n in ("mnemosyne_history.lua", "Database_expdb.db")]
     pairs += [(p, os.path.join(out, os.path.basename(p))) for p in glob.glob(os.path.join(profile, "mnemosyne_archive_s*.jsonl"))]
     for src, dst in pairs:
@@ -514,7 +516,7 @@ def history_wades(hist, export, cut=None):
 
 def read_journal(folder):
     rows, bad = [], 0
-    for path in sorted(glob.glob(os.path.join(folder, "*.jsonl"))):
+    for path in di.without_copies(glob.glob(os.path.join(folder, "*.jsonl"))):     # an older run can have taken a copy
         with open(path, encoding="utf-8", errors="replace") as f:
             for line in f:
                 try:
@@ -829,6 +831,10 @@ def split_reason(field):
     return text.rstrip(":"), ""
 
 
+# 034 W.luaError: the client writes a text once a login, and one row when the login had too many different ones.
+LUA_ERROR = re.compile(r"(?:lua error |more than \d+ different lua errors)")
+
+
 def read_decisions(folder):
     """Every decision file in `folder` -> {"d": [D rows], "e": [E rows]}, each with an epoch time `t`.
     The date is the day in the header ("started YYYY-MM-DD HH:MM:SS", local time, as getEpoch() is on this machine); a row
@@ -836,9 +842,9 @@ def read_decisions(folder):
     A row BEFORE the header is a row of the previous day (an old file: 034 wrote the old day's buffer into the new file, before its header):
     its time of day is later than the header's, so it goes on the day before the file's date. `unplaced` counts the D and E rows of a file
     with no header (no date): they are in no table.
-    A D row: sys, kind, what, why, n, sec, skips [(name, why)]. An E row: text, n, sec."""
-    out = {"d": [], "e": [], "unplaced": 0}
-    for group in di.group_sessions(glob.glob(os.path.join(folder, "*.log"))):
+    A D row: sys, kind, what, why, n, sec, skips [(name, why)]. An E row: text, n, sec. `lua`: the "# lua error" rows, (epoch, text)."""
+    out = {"d": [], "e": [], "lua": [], "unplaced": 0}
+    for group in di.group_sessions(di.logs_in(folder)):
         base, prev, days = None, None, 0
         by_id, last_echo = {}, None
         for path in group:
@@ -866,10 +872,12 @@ def read_decisions(folder):
                     days += 1
                 if not early:
                     prev = row["t"]
-                if kind in ("D", "E"):
+                if kind in ("D", "E", "#"):
                     whole = int(row["t"])
                     row["epoch"] = time.mktime((base.tm_year, base.tm_mon, base.tm_mday + days - (back if early else 0), whole // 3600, whole % 3600 // 60,
                                                 whole % 60, 0, 0, -1)) + (row["t"] - whole)
+                if kind == "#" and LUA_ERROR.match(row["text"]):
+                    out["lua"].append((row["epoch"], row["text"]))
                 if kind == "D":
                     pick = (row["pick"], row["pickWhy"]) if row["pick"] else None
                     hold = split_reason(row["hold"]) if row["hold"] else None
@@ -992,6 +1000,7 @@ def write_db(path, wades, library, visit_rows, meta, decision_rows=None):
         db.executemany("insert into decisions values(?,?,?,?,?,?,?,?,?,?)", decisions)
         db.executemany("insert into skips values(?,?,?,?,?,?)", skips)
         db.executemany("insert into echoes values(?,?,?,?,?,?)", echoes)
+        db.executemany("insert into lua_errors values(?,?)", decision_rows.get("lua", []))
         meta = dict(meta, decision_rows=len(decision_rows["d"]), decision_joined=len(decisions), echo_rows=len(decision_rows["e"]),
                     echo_joined=len(echoes), decision_unplaced=decision_rows.get("unplaced", 0))
     db.executemany("insert into meta values(?,?)", [(k, str(v)) for k, v in sorted(meta.items())])

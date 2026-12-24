@@ -30,6 +30,7 @@ THE INTERVAL is the time between two attacks while ONE denizen of that name stan
 kept apart (`every_k`). Death logs do not know who stands in the room, so they give no interval.
 THE RHYTHM goes in steps with "Denizen speed increased by" (= ripple div 5): about 2.0 s from +5 to +9, about 1.5 s from +10 (Season 3; in Season 2 1.5 s came at +8: `old_beat`) (`rhythm`, the middle of the denizens that stood
 alone). So a gap is scaled to the speed of reference before the gaps of two speeds go together.
+A FAST KIND (v4.7.847, `fast`: most bosses, and some strong kinds) does not slow down below +5 as the others do: 2.0 s there too. Its gaps are not scaled there, and its row says so.
 THE LEVEL is WADE STATUS, "Denizen levels increased by". It is the same for each wade at one ripple, so a death log gets it from its ripple.
 
 THE NUMBERS ARE DAMAGE TO US: after our armour, our resistances and our boons. For another player they are wrong by a factor that his own hits give
@@ -548,15 +549,8 @@ def file_sig(path):
 
 
 def raw_files(profile, stores):
-    """{record name: path}. stores: the folders with a raw/ (.wades; a trial run with --out also reads the one beside its wades.db). The stored copy wins over the client's (it is the same bytes, and it stays)."""
-    found = {}
-    if profile:
-        for p in sorted(glob.glob(os.path.join(glob.escape(wade_raw.client_folder(profile)), "*.log"))):
-            found[os.path.basename(p)] = p
-    for store_ in stores:
-        for p in sorted(glob.glob(os.path.join(glob.escape(wade_raw.folder(store_)), "*.log.gz"))):
-            found[os.path.basename(p)[:-3]] = p
-    return found
+    """{record name: path}. stores: the folders with a raw/ (.wades; a trial run with --out also reads the one beside its wades.db). The other computer's records too (wade_raw.every_record)."""
+    return wade_raw.every_record(profile, stores)
 
 
 def speed_odd(src):
@@ -921,6 +915,24 @@ def at_speed(beat, speed):
     return near(REF_SPEED) / near(speed)
 
 
+FAST, ORDINARY = 2.25, 3.75      # s, at speeds +1 to +4: the gaps of a kind lie at 2.0 or at 2.5 to 3.5 (2026-12-24, 74 kinds: no median between 2.13 and 2.39)
+
+
+def fast(rows):
+    """Does this denizen attack about every 2 s (or faster) also at speeds +1 to +4, where the others need 2.5 to 3.5 s? rows as for `intervals`.
+    ENOUGH lone gaps there, their middle at FAST or under, and two fast ones for each ordinary one: with an ordinary kind of which one gap in three
+    is short, 8 gaps pass by chance in 2 of 100. A gap over ORDINARY is a line that we did not count (2 x 2.0) and speaks for neither."""
+    gaps = [b[1] - a[1] for a, b in zip(rows, rows[1:])
+            if a[0] == b[0] and a[2] == b[2] == 1 and a[2:] == b[2:] and len(a) > 3 and a[3] in (1, 2, 3, 4) and GAP[0] < b[1] - a[1] < GAP[1]]
+    short = sum(g <= FAST for g in gaps)
+    return len(gaps) >= ENOUGH and statistics.median(gaps) <= FAST and short >= 2 * sum(FAST < g <= ORDINARY for g in gaps)
+
+
+def fast_beat(beat):
+    """The beat of a fast kind: never slower than at the reference speed."""
+    return {s: (v * min(1.0, at_speed(beat, s)), n) for s, (v, n) in beat.items()} if beat else beat
+
+
 def intervals(rows, beat=None):
     """rows: [(src, t, alive, speed, id)] of one denizen, in order (id: the one that stands there; a walk to the next one is no rhythm); a gap is scaled to REF_SPEED with `beat` (rhythm). Returns (every, n, how): 'alone' = the median gap with one in the room; 'several' = with k in the
     room each of them attacks once in the time between an attack and the k-th after it; or (None, the gaps alone that there are, None)."""
@@ -1031,7 +1043,10 @@ def aggregate(db, src, now):
                           "room": room_wide(rs[0]["text"], name), "affs": verdicts(rs),
                           "fx": collections.Counter("+".join(r["fx"]) or "none" if r["fx"] is not None else "not known" for r in rs).most_common(8)})
         lines.sort(key=lambda x: (-(x["blow"].get("median") or 0) * x["blow"]["n"], x["sig"]))
-        every, every_n, how = intervals([(r["src"], r["t"], r["alive"], r["speed"], r["who"]) for r in mine if r["how"] == "named"], beat)
+        steps = [(r["src"], r["t"], r["alive"], r["speed"], r["who"]) for r in mine if r["how"] == "named"]
+        quick = fast(steps)
+        own_beat = fast_beat(beat) if quick else beat
+        every, every_n, how = intervals(steps, own_beat)
         tr, h = traits.get(name, collections.Counter()), hits.get(name, {})
         rip = sorted({r for _, r in places.get(name, ())} | {r["ripple"] for r in mine if r["ripple"]})
         total = sum(v[1] for v in h.values())
@@ -1041,8 +1056,8 @@ def aggregate(db, src, now):
             "blow": dict(stats([r["total"] for r in blows]), ref=round(statistics.median(r["ref"] for r in blows)) if blows else None,
                          ref_max=round(max(r["ref"] for r in blows)) if blows else None),
             "types": types, "lines": lines,
-            "every": every, "every_n": every_n, "every_how": how,
-            "every_at": {s: round(every / at_speed(beat, s), 1) for s in sorted({r["speed"] for r in mine if r["speed"] is not None})} if every else {},
+            "every": every, "every_n": every_n, "every_how": how, "fast": quick,
+            "every_at": {s: round(every / at_speed(own_beat, s), 1) for s in sorted({r["speed"] for r in mine if r["speed"] is not None})} if every else {},
             "follow": [tr["followed"], tr["left"], tr["followed_prey"], tr["left_prey"]], "heal": [tr["heals"], tr["targets"], tr["heal_max"], tr["away"]],
             "shield": [tr["shields"], tr["seen"]], "killed": killed[name], "killed_under": killed_under.get(name, []), "at_death": at_death[name], "deaths": deaths,
             "total": total, "share": round(total / all_damage, 4) if all_damage else 0.0,
@@ -1382,6 +1397,8 @@ def export_rows(records, meta):
                 "affs": sorted({a for x in r["lines"] for a in given(x)}),
                 "attacks": [{"line": x["sig"], "n": x["n"], "blow": x["ref"], "types": x["types"], "room": x["room"], "gives": given(x)}
                             for x in r["lines"] if x["n"] >= 3 and (x["blow"]["n"] or given(x)) and not NOT_PUBLIC.search(x["sig"])][:8]}
+            if rows[r["name"]]["every"]:
+                rows[r["name"]]["fast"] = r["fast"]
             continue
         kinds = {k: v for k, v in r["hits"].items() if v["share"] >= 0.15 and v["n"] >= ENOUGH}
         if sum(v["share"] for v in kinds.values()) >= 0.7 and sum(v["n"] for v in kinds.values()) >= ROUGH and r["ripples"] >= 2:
@@ -1420,6 +1437,12 @@ def merged(new, old):
         beat = next((r for r in both if r.get("every")), None)
         if beat and not rows[name].get("every") and not rows[name].get("rough"):
             rows[name].update(every=beat["every"], every_n=beat.get("every_n"))
+            rows[name].update({"fast": beat["fast"]} if "fast" in beat else {})
+        elif len(both) == 2 and all(r.get("every") for r in both) and bool(both[0].get("fast")) != bool(both[1].get("fast")):
+            # `every` and `fast` belong together. A row with no `fast` is from before v4.7.847, when nobody asked: the one that was asked is taken,
+            # and of two that were asked the one with more gaps.
+            beat = max(both, key=lambda r: ("fast" in r, r.get("every_n") or 0))
+            rows[name].update(every=beat["every"], every_n=beat.get("every_n"), fast=beat["fast"])
         if not rows[name].get("rough") and base["usual"]:
             rows[name]["x"] = round(rows[name]["blow"] / base["usual"], 2)
     out["denizens"] = dict(sorted(rows.items()))
@@ -1448,7 +1471,7 @@ packageName: ''
 -- GENERATED by `python tools/mob_db.py export` from kb/mechanics/denizen-blows.json. Do not edit: CI compares it (tools/mob_db.py --check).
 -- Read it through ataxiaMobs.expect(name) (021_Denizen_Blows.lua), which scales it to the ripple and to the player.
 -- One denizen a row, at levels +REF: n = blows measured, b = typical and m = biggest blow of one attack, x = b against the usual blow of a denizen,
--- e = seconds between two attacks of one at denizen speed +6 (RHYTHM: the beat of all of them by speed), r = its typical blow for the whole room, mk and rk = the main type of m and of r, t = { type = { typical, biggest or false, share in % } },
+-- e = seconds between two attacks of one at denizen speed +6 (RHYTHM: the beat of all of them by speed), q = a fast one: it does not slow down below +5, r = its typical blow for the whole room, mk and rk = the main type of m and of r, t = { type = { typical, biggest or false, share in % } },
 -- a = the afflictions that are its OWN (no ongoing effect of the ripple explains them), rough = from the totals of ripples (its attack line is not recorded).
 -- effects: p = part of the hits on us with which it fires, a = what it gives then, b = its own blow, t = the type, e = seconds between two of them, f = the factor of a denizen's blow of a type.
 """
@@ -1474,7 +1497,7 @@ def lua(data):
         f = ["n=%d" % r["n"], "b=%d" % r["blow"]]
         f += ["rough=true"] if r.get("rough") else ["m=%d" % r["biggest"], 'mk="%s"' % SHORT.get(r["biggest_type"], r["biggest_type"]), "x=%s" % r["x"]]
         if r.get("every"):
-            f.append("e=%s" % r["every"])
+            f.append("e=%s" % r["every"] + (",q=true" if r.get("fast") else ""))
         if r.get("room"):
             f += ["r=%d" % r["room"], 'rk="%s"' % SHORT.get(r["room_type"], r["room_type"])]
         f.append("t={%s}" % ",".join("%s={%d,%s,%d}" % (key(SHORT.get(k, k)), v["typical"], v.get("biggest", "false"), v["share"]) for k, v in r["types"].items()))
@@ -1494,7 +1517,7 @@ def kb_page(data):
          "asphyxiation; b = %s for cutting and blunt. That of cutting and blunt is UNVERIFIED: the totals of ripples give %s, single attacks of raw records %s. "
          "0 = no growth is used." % (data["growth"]["other"], data["growth"]["physical"], data["growth_seen"]["physical"]["hits"], data["growth_seen"]["physical"]["attacks"]), "",
          "**The speed row and the rhythm.** `Denizen speed increased by` is ripple div 5 (OURS: all 471 rows that have it). One denizen attacks every %s (OURS, raw record, "
-         "one denizen in the room, the middle of 5 denizens or more at each speed). So from ripple 50 on the same denizen hits about a third more often. **CONFIRMED (OURS, Season 3, records of 2026-12-21 and 2026-12-22): 2.0 s in ripples 40-49 (20 medians of one denizen), 1.5 s from ripple 50.** In Season 2 the 1.5 s began at ripple 40; the game slowed the denizens of ripples 40-49 (classleads 179 (2026-12-19), BASE)." % ", ".join(
+         "one denizen in the room, the middle of 5 denizens or more at each speed). So from ripple 50 on the same denizen hits about a third more often. **CONFIRMED (OURS, Season 3, records of 2026-12-21 and 2026-12-22): 2.0 s in ripples 40-49 (20 medians of one denizen), 1.5 s from ripple 50.** In Season 2 the 1.5 s began at ripple 40; the game slowed the denizens of ripples 40-49 (classleads 179 (2026-12-19), BASE). **A fast one** (`(fast)` in the tables; most ripple bosses and some strong kinds) does not slow down below ripple 25: it attacks every 2.0 s or faster there too, where the others need 2.5 to 3.5 s (OURS, 2026-12-24, 8 lone gaps or more of each)." % ", ".join(
              "%.1f s at +%s" % (v, s) for s, v in data["rhythm"].items()), ""]
     L += ["## The ongoing effects", "", "The maintainer, 2026-12-15: \"You need to also account for the wade ongoing effects because they denizens may just be afflicting us due to "
           "those\". So \"gives\" below is what a denizen gives with no such effect to explain it. An effect has its own line; the afflictions that came with that line (OURS):", "",
@@ -1510,7 +1533,7 @@ def kb_page(data):
         L += ["## " + f, "", "| denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |", "|---|---|---|---|---|---|---|---|---|"]
         for name, r in sorted(rows, key=lambda x: (bool(x[1].get("rough")), -x[1]["blow"])):
             L.append("| %s%s | %d | %s | %s | %s | %s | %s | %s | %s |" % (
-                name, " (rough)" if r.get("rough") else "", r["n"], r["blow"], r.get("biggest") or "-", r.get("x") or "-", r.get("every") or "-", r.get("room") or "",
+                name, " (rough)" if r.get("rough") else "", r["n"], r["blow"], r.get("biggest") or "-", r.get("x") or "-", "%s%s" % (r.get("every") or "-", " (fast)" if r.get("fast") else ""), r.get("room") or "",
                 ", ".join("%s %d%%" % (k, v["share"]) for k, v in r["types"].items()), ", ".join(r.get("affs") or [])))
         L.append("")
         lines = ["- **%s**: " % name + " / ".join('"%s" (n %d%s%s)' % (

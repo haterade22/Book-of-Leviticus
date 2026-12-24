@@ -320,7 +320,7 @@ describe("nightly refresh: player or automatic", function()
     expect(sent[1]).toBe("classlead list")
     expect(marks[1]).toBe("kbcapture")
     answer({ "Skill       Amt" })
-    expect(sent[2]).toBe("classlead show 1")
+    expect(sent[2]).toBe("classlead show 520")
     expect(marks[2]).toBe("kbcapture")
     expect(ataxiaTemp.sendMark).toBeNil()
     expect(ataxiaTemp.kbcap.stopping).toBeFalse()
@@ -445,7 +445,9 @@ describe("nightly refresh: the run", function()
     fresh(FRIDAY); ataxiaNightly.cfg().lastSweepDate = "2026-12-17"
     local c = ataxiaNightly.commands("classleads")
     expect(c[1]).toBe("classlead list")
-    expect(c[#c]).toBe("classlead show 520")
+    expect(#c).toBe(521)
+    expect(c[2]).toBe("classlead show 520")
+    expect(c[#c]).toBe("classlead show 1")
     local f = ataxiaNightly.commands("full")
     expect(f[522]).toBe("abadmin show 1")
     expect(f[#f]).toBe("abadmin show 4000")
@@ -636,14 +638,14 @@ describe("nightly refresh: it stops while it runs", function()
     ataxiaNightly.tick()                                           -- the pcall of the tick: no error out
     expect(ataxiaTemp.nightly.running).toBeFalse()
   end)
-  it("a stopped run says so, is not tried again today, and is due again the next day", function()
+  it("a stopped run says so, waits for the next idle time, and is due again the next day", function()
     fresh(); ataxiaNightly.run()
     ataxiaNightly.onSend("sysDataSendRequest", "north")
     answer({ "Skill       Amt" })
     expect(ataxiaTemp.nightly.running).toBeFalse()
     expect(ataxiaTemp.nightly.lastResult).toBe("stopped")
-    ataxiaTemp.kbcap = nil
-    reasonIs("today's run is done")
+    expect(said[#said]).toContain("It goes on here after 20 idle minutes (start 1 of 3 today is done)")
+    reasonIs("the run was stopped 0 min ago")
     ataxiaNightly.dateFn = function() return { year = 2026, month = 12, day = 21, wday = 2, hour = 5 } end
     now = now + 86400
     local _, kind = ataxiaNightly.gate()
@@ -660,6 +662,204 @@ describe("nightly refresh: it stops while it runs", function()
     fresh(); ataxiaBasher.enabled = true
     ataxiaNightly.tick()
     expect(ataxiaTemp.nightly.lastReason).toContain("basher")
+  end)
+end)
+
+-- OURS, 2026-12-22: the run asked 1 to 104, was stopped by our own `get gold`, and did not run again that day.
+describe("nightly refresh: the order, the memory of the statuses and the run that goes on (v4.7.847)", function()
+  local function shows(from, to)
+    local out = {}
+    for i = from, to do out[#out + 1] = sent[i] and sent[i]:match("%d+$") or "nil" end
+    return table.concat(out, " ")
+  end
+  local function report(n, status)
+    return { "Report #" .. n, "-----", "Submitted by: Anonymous      Status      : " .. status, "Skill       : Subterfuge     Ability     : Evade" }
+  end
+  -- Answer the question that was just asked with a report of this status.
+  local function answerShow(status) answer(report(ataxiaTemp.kbcap.cmd:match("%d+$"), status)) end
+  local function friday() fresh(FRIDAY); ataxiaNightly.cfg().lastSweepDate = "2026-12-17" end
+
+  it("the starting list is the 52 Submitted reports of kb/raw/classleads/reports", function()
+    fresh()
+    expect(#ataxiaNightly.OPEN_START).toBe(52)
+    for _, n in ipairs(ataxiaNightly.OPEN_START) do
+      local f = assert(io.open("kb/raw/classleads/reports/" .. n .. ".txt", "r"))
+      local text = f:read("*a"); f:close()
+      expect(text:find("Status      : Submitted", 1, true) ~= nil).toBeTrue()
+    end
+  end)
+  it("asks the new numbers and the open reports first, newest first, then the rest, each once", function()
+    friday(); ataxiaNightly.run()
+    answer({ "Skill       Amt" })
+    for _ = 1, 73 do answer({ "Report #0" }) end
+    expect(shows(2, 4)).toBe("520 519 518")
+    expect(shows(21, 24)).toBe("501 499 497 494")
+    expect(shows(72, 75)).toBe("199 132 500 498")               -- 1 list + 20 new + 52 open, then the rest
+    local seen, n = {}, 0
+    for _, v in ipairs(ataxiaNightly.classleadOrder()) do if not seen[v] then seen[v] = true; n = n + 1 end end
+    expect(n).toBe(520)
+  end)
+  it("an answer moves its report: a decided one goes to the rest, an approved one before it, a draft to the front", function()
+    friday(); ataxiaNightly.run()
+    answer({ "Skill       Amt" })
+    while sent[#sent] ~= "classlead show 499" do answerShow("Submitted") end
+    answerShow("Finalised                Archived")            -- 499
+    answerShow("Approved in Principle")                        -- 497
+    answerShow("Rejected")                                     -- 494
+    local st = ataxia.settings.nightlyRefresh.status
+    expect(st["499"]).toBe("Finalised")
+    expect(st["497"]).toBe("Approved in Principle")
+    expect(st["520"]).toBe("Submitted")
+    ataxiaNightly.onAnswer("classlead show 5", report(5, "Unsubmitted"))
+    local at = {}
+    for i, n in ipairs(ataxiaNightly.classleadOrder()) do at[n] = i end
+    expect(at[490] < at[132]).toBeTrue()
+    expect(at[132] < at[5]).toBeTrue()                         -- the oldest open one is still before the approved one
+    expect(at[5] < at[497]).toBeTrue()
+    expect(at[497] < at[499]).toBeTrue()
+    expect(at[499] < at[494]).toBeTrue()
+  end)
+  local GOLD = "src_new/triggers/levi_ataxia/for_levi/leviticus/009_GET_GOLD.lua"
+  it("our own gold pickup neither stops the run nor resets the idle clock: the spill trigger and the queued one", function()
+    local OWN = "src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/038_Own_Items.lua"
+    fresh(FRIDAY)
+    dofile(OWN)
+    ataxia_isMaintainer = function() return false end
+    ataxiaNightly.run()
+    local before = ataxiaTemp.nightly.lastSend
+    line = "A small pile of sovereigns spills from the corpse."
+    dofile(GOLD)
+    expect(sent[#sent]).toContain("get gold")
+    expect(marks[#marks]).toBe("gold pickup")
+    expect(ataxia_queueGold("get gold")).toBeTrue()
+    expect(sent[#sent]).toBe("queue add eqbal get gold")
+    expect(marks[#marks]).toBe("gold pickup")
+    expect(ataxiaTemp.kbcap.stopping).toBeFalse()
+    expect(ataxiaTemp.nightly.lastSend).toBe(before)
+    send("get gold")                                           -- typed: the player
+    expect(ataxiaTemp.kbcap.stopping).toBeTrue()
+  end)
+
+  -- Stop the running capture as a player's command does, let the current answer come, and idle for the time given.
+  local function stopAndIdle(minutes)
+    send("north")
+    answerShow("Submitted")
+    expect(ataxiaTemp.nightly.running).toBeFalse()
+    now = now + minutes * 60
+  end
+  it("a stopped run goes on at the next question after 20 idle minutes, and not before", function()
+    friday(); ataxiaNightly.run()
+    answer({ "Skill       Amt" })
+    for _ = 1, 5 do answerShow("Submitted") end
+    expect(sent[#sent]).toBe("classlead show 515")
+    stopAndIdle(19)
+    ataxiaNightly.tick()
+    expect(ataxiaTemp.nightly.running).toBeFalse()
+    now = now + 60
+    ataxiaNightly.tick()
+    expect(ataxiaTemp.nightly.running).toBeTrue()
+    expect(sent[#sent]).toBe("classlead show 514")             -- 515 was answered; no second list
+    expect(said[#said]).toContain("goes on where it stopped (514 questions left, start 2 of 3 today")
+  end)
+  it("a stop that no send caused waits for the idle time too", function()
+    friday(); ataxiaNightly.run()
+    ataxiaTemp.wadeRec = {}
+    answer({ "Skill       Amt" })
+    ataxiaTemp.wadeRec = nil
+    reasonIs("the run was stopped 0 min ago")
+    now = now + 1200
+    expect(ataxiaNightly.gate()).toBeNil()
+  end)
+  it("three starts a day, then the next day begins anew", function()
+    friday(); ataxiaNightly.run()
+    answer({ "Skill       Amt" })
+    stopAndIdle(20)
+    expect(ataxiaNightly.run()).toBeTrue(); stopAndIdle(20)
+    expect(ataxiaNightly.run()).toBeTrue(); stopAndIdle(20)
+    expect(said[#said]).toContain("Not tried again today")
+    reasonIs("no more starts today")
+    ataxiaNightly.dateFn = function() return { year = 2026, month = 12, day = 19, wday = 7, hour = 5 } end
+    expect(ataxiaNightly.run()).toBeTrue()
+    expect(sent[#sent]).toBe("classlead list")
+    expect(ataxia.settings.nightlyRefresh.starts).toBe(1)
+  end)
+  it("a run that ended done is not started again", function()
+    friday()
+    ataxiaNightly.cfg().classleadTop = 1; ataxiaNightly.CLASSLEAD_AHEAD = 1
+    ataxiaNightly.run()
+    answer({ "Skill       Amt" }); stopAndIdle(20)
+    expect(ataxiaNightly.run()).toBeTrue()
+    expect(sent[#sent]).toBe("classlead show 1")
+    answerShow("Submitted")
+    expect(said[#said]).toContain("REFRESH DONE")
+    now = now + 7200
+    reasonIs("today's run is done")
+    expect(ataxia.settings.nightlyRefresh.left).toBeNil()
+  end)
+  it("the sweep goes on at its next id, also on the next day, and the last line names the day of its first part", function()
+    fresh()
+    ataxiaNightly.classleadOrder = function() return { 7 } end
+    ataxiaKB.ABILITY_LAST = 5
+    ataxiaNightly.run()
+    answer({ "Skill       Amt" }); answerShow("Submitted")
+    answer({ "Ability: X (Record #1)" })
+    expect(sent[#sent]).toBe("abadmin show 2")
+    send("north"); answer({ "Ability: X (Record #2)" })
+    ataxiaNightly.dateFn = function() return { year = 2026, month = 12, day = 21, wday = 2, hour = 5 } end
+    now = now + 86400
+    ataxiaTemp.nightly = { lastSend = now - 3600 }             -- a new session: only the saved setting is left
+    expect(ataxiaNightly.run()).toBeTrue()
+    answer({ "Skill       Amt" })
+    expect(sent[#sent]).toBe("classlead show 7")
+    answerShow("Submitted")
+    expect(sent[#sent]).toBe("abadmin show 3")
+    for i = 3, 5 do answer({ "Ability: X (Record #" .. i .. ")" }) end
+    expect(said[#said]).toContain("REFRESH DONE")
+    expect(said[#said]).toContain("The first part of this sweep is of 2026-12-20")
+  end)
+  it("a sweep that was stopped more than 7 days ago starts at its first id", function()
+    fresh()
+    ataxia.settings.nightlyRefresh.left = { date = "2026-12-13", began = "2026-12-13", kind = "full", abadmin = 900, shows = "" }
+    expect(ataxiaNightly.sweepFrom()).toBe(900)
+    ataxia.settings.nightlyRefresh.left.began = "2026-12-12"
+    expect(ataxiaNightly.sweepFrom()).toBe(1)
+  end)
+  it("answers that timed out before the stop are asked again (the link may have been gone)", function()
+    friday()
+    ataxiaNightly.classleadOrder = function() return { 3, 2, 1 } end
+    ataxiaNightly.run()
+    answer({ "Skill       Amt" }); answerShow("Submitted")      -- the list and 3
+    expect(sent[#sent]).toBe("classlead show 2")
+    ataxiaPrioSets.offline = true
+    expect(fireTimer(ataxiaKB.CAPTURE_TIMEOUT)).toBeTrue()
+    fireTimer(ataxiaKB.GAP)
+    expect(ataxiaTemp.nightly.running).toBeFalse()
+    ataxiaPrioSets.offline = nil
+    now = now + 1200
+    expect(ataxiaNightly.run()).toBeTrue()
+    expect(sent[#sent]).toBe("classlead show 2")
+  end)
+  it("kbcapture stop and levi refresh nightly off are the player's word: not today again", function()
+    friday(); ataxiaNightly.run()
+    ataxiaKB.stop(); answer({ "Skill       Amt" })
+    expect(said[#said]).toContain("Not tried again today")
+    now = now + 7200
+    reasonIs("no more starts today")
+    friday(); ataxiaNightly.run()
+    ataxiaNightly.command("off"); answer({ "Skill       Amt" })
+    expect(said[#said]).toContain("Not tried again today")
+    reasonIs("switch is off")
+  end)
+  it("what is saved is plain: strings, numbers and booleans, with string keys", function()
+    friday(); ataxiaNightly.run()
+    answer({ "Skill       Amt" }); answerShow("Submitted"); stopAndIdle(1)
+    local c = ataxia.settings.nightlyRefresh
+    for _, t in ipairs({ c, c.left, c.status }) do
+      for k, v in pairs(t) do
+        expect(type(k)).toBe("string")
+        expect(type(v) == "string" or type(v) == "number" or type(v) == "boolean" or v == c.left or v == c.status).toBeTrue()
+      end
+    end
   end)
 end)
 

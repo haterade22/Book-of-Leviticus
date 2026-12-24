@@ -25,7 +25,8 @@ calls, at most 40 posts a run (the backfill: 1000), and at most one call set an 
 
 THE PLACE  `<dir>/posts/<section>_<id>.json` is one post, written once and atomically (a temp file in the same folder, then a rename). The disk is the
 place: an ordinary run asks for every id from the first judged post (announce 5852, changes 441, classleads 176) that is not held, so a lost state.json loses
-no post. `<dir>/state.json` keeps the time of the last call set, the errors, the holes, the ids that never existed (`gone`, only below the first judged post)
+no post. `<dir>/state.json` keeps the time of the last call set, the errors, `unread` (the posts of each section that are not read yet, when the
+budget of a run ended first: tools/class_fresh.py says STALE while one stands), the holes, the ids that never existed (`gone`, only below the first judged post)
 and the verdicts. A network error or an answer that is not a post is stated, the section stops there and the next run asks for the same id. A hole (the API says
 "That article does not exist." for an id at or below the total, from the first judged post on) is stated and asked for again at each run (at most 5 a section).
 
@@ -320,6 +321,7 @@ def update(out, now=None, fetcher=None, sleep=time.sleep, force=False, max_posts
     budget = max_posts
     calls = 0
     over = False
+    totals = {}
     try:
         try:
             totals = totals_of(fetcher(API + "/news.json"))
@@ -392,7 +394,21 @@ def update(out, now=None, fetcher=None, sleep=time.sleep, force=False, max_posts
     except Exception as e:                          # whatever a fetcher raises: stated, never thrown at the caller
         res["errors"].append("unexpected: %s: %s" % (type(e).__name__, e))
 
+    # What is not read yet, for each section, also one that this run never reached. It is no error: the next run goes on.
+    unread = {}
+    for sec in SECTIONS:
+        total = totals.get(sec)
+        if isinstance(total, bool) or not isinstance(total, int) or not 1 <= total <= MAX_TOTAL:
+            total = safe_int(prev_totals.get(sec))
+        if total >= FIRST[sec]:
+            have = held(out, sec)
+            n = sum(1 for i in range(FIRST[sec], total + 1) if i not in have and str(i) not in holes.get(sec, {}))
+            if n:
+                unread[sec] = n
+    res["unread"] = unread
+
     def fin(st):
+        st["unread"] = unread
         st["holes"] = {k: v for k, v in holes.items() if v}
         st["gone"] = {k: sorted(v) for k, v in gone.items() if v}
         st["errors"] = res["errors"]
@@ -663,6 +679,12 @@ def golive_labels(items):
     return "; ".join(kc.went_live_label(w) for w in items)
 
 
+def unread_text(state):
+    """"15 posts of changes not read yet, ..." from state.json, or "" when every post is read."""
+    rows = state.get("unread") if isinstance(state, dict) else None
+    return ", ".join("%d post%s of %s not read yet" % (n, "" if n == 1 else "s", s) for s, n in sorted(rows.items()) if n) if isinstance(rows, dict) else ""
+
+
 def render(out, now=None, vocab=None):
     """Write <out>/news.md. Returns the number of posts owed work."""
     now = time.time() if now is None else now
@@ -689,6 +711,8 @@ def render(out, now=None, vocab=None):
             len(old), ", ".join("%s 1-%d" % (s, FIRST[s] - 1) for s in LINE_BOARDS)), ""]
     if state.get("errors"):
         lines += ["Last run, stated errors (the next run asks again): " + "; ".join(oneline(e, 200) for e in state["errors"][:6]), ""]
+    if unread_text(state):
+        lines += ["**%s** (the next run goes on)." % unread_text(state), ""]
     if state.get("holes"):
         lines += ["Holes (ids the API says do not exist, asked again each run): " + ", ".join(
             "%s %s (x%d)" % (s, i, n) for s, h in sorted(state["holes"].items()) for i, n in sorted(h.items())), ""]
@@ -922,10 +946,10 @@ def status_line(out):
     owed = sum(post_settled(out, s, i, p)[1] for s, i, p in todo if s in LINE_BOARDS)
     ok = state.get("ok_at")
     live = golive_items(out)
-    return "news: %s; %d posts owed (%d change lines without a verdict); %d old not judged; last good run %s; errors: %s; holes: %s; WENT LIVE, not shipped: %s" % (
+    return "news: %s; %d posts owed (%d change lines without a verdict); %d old not judged; last good run %s; %serrors: %s; holes: %s; WENT LIVE, not shipped: %s" % (
         ", ".join("%s %s" % (s, ("to %d (%d held)" % (max(v), len(v))) if v else "none") for s, v in have.items()), len(todo), owed, len(unsettled(out, old=True)),
         time.strftime("%Y-%m-%d %H:%M", time.localtime(ok)) if ok else "never",
-        "; ".join(state.get("errors") or []) or "none", sum(len(v) for v in (state.get("holes") or {}).values()),
+        unread_text(state) + "; " if unread_text(state) else "", "; ".join(state.get("errors") or []) or "none", sum(len(v) for v in (state.get("holes") or {}).values()),
         "UNKNOWN" if live is None else ("%d (%s)" % (len(live), golive_labels(live)) if live else "0"))
 
 
@@ -961,7 +985,8 @@ def after_import(out_root, now=None, fetcher=None, sleep=time.sleep):
         r = update(os.path.join(out_root, "news"), now=now, fetcher=fetcher, sleep=sleep, deadline=HOOK_SECONDS)
         if r["ran"]:
             log(out_root, "%d new posts%s%s%s" % (len(r["new"]), ("; holes " + ", ".join(r["holes"])) if r["holes"] else "",
-                                                   ("; errors " + "; ".join(r["errors"][:3])) if r["errors"] else "", ""))
+                                                   ("; errors " + "; ".join(r["errors"][:3])) if r["errors"] else "",
+                                                   "; " + unread_text(r) if unread_text(r) else ""))
         return r
     except Exception:
         import traceback

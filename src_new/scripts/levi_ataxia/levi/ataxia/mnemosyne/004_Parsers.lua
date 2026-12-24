@@ -336,7 +336,7 @@ function M.onRunEnd()
   if ataxiaTemp then
     ataxiaTemp.kaiUnleashedAt = nil -- the burst cooldown stamp dies with it
     ataxiaTemp.kaiChokePendingAt = nil -- ...and the unconfirmed-choke retry guard
-    ataxiaTemp.spiritRendAt = nil -- Spirit Rend's 60s clock is run-scoped like the burst's
+    ataxiaTemp.spiritRendAt = nil -- Spirit Rend's 30s clock is run-scoped like the burst's
     ataxiaTemp.spiritRendPendingAt = nil
     ataxiaTemp.spiritRendNoHpWarned = nil -- re-arm the once-per-run unreadable-target warning
     ataxiaTemp.corpseAteAt = nil -- the corpse-eat throttle is run-scoped like the rest
@@ -2317,7 +2317,7 @@ local DRAWBACK_AFFS = {
   -- The truly generic ones stay out; these are nouns Achaea uses as affliction names.
   "generosity", "disloyalty", "justice", "guilt", "itching",
   -- v4.7.237, from a live offer screen: "Corrupted Cold: ...but you suffer permanent
-  -- dehydration and tenderskin." `dehydration` was in neither this list nor the canonical
+  -- dehydration and tenderskin." (indifference since Changes 427) `dehydration` was in neither this list nor the canonical
   -- curing table it was derived from -- so the cost was only ever half-reported.
   "dehydration",
   -- v4.7.238, live: "Inflammable: ...but suffer permanent shivering." `shivering` was held out
@@ -3019,8 +3019,11 @@ end
 -- useless to us (a conflict, a missing spirit) is no reason against the other two. A permanent harm (014 M.harmOf) is one, as for every
 -- automatic claim. Nothing is sent here. Returns the boon and why; a boon that the advisor could not judge is a reason too (v4.7.834: autopick
 -- sends on this answer, so an error must not pass for "no danger").
+-- A boon that turns our damage into wounds (014 woundsForHealth) is a third case (v4.7.847): not proved bad, so no red line, but the player
+-- chooses. It is said last: a danger in the same shrine comes first.
 function M._shrineWarn(list)
   if not M.scoreBoon then return "the boon advisor is not loaded" end
+  local wounds
   for _, b in ipairs(list) do
     local ok, r = pcall(M.scoreBoon, b.name, nil, nil, b.description)
     if not ok or type(r) ~= "table" then return "the advisor could not judge " .. b.name end
@@ -3034,6 +3037,12 @@ function M._shrineWarn(list)
       M.echo("<red>DO NOT SANCTIFY<reset> this shrine: <gold>" .. b.name .. "<reset> -- " .. why .. ". SHRINE REBUKE asks for another offer.")
       return b.name .. " -- " .. why
     end
+    if r.woundsForHealth then wounds = wounds or b.name end
+  end
+  if wounds then
+    M.echo("<gold>" .. wounds .. "<reset>: your health will not show the danger; wounds are cured by health applied to the torso. "
+      .. "Choose by hand: SHRINE SANCTIFY or SHRINE REBUKE.")
+    return wounds .. " -- your health will not show the danger"
   end
 end
 

@@ -1350,6 +1350,107 @@ describe("gowade here, and the wade mode (2026-12-21)", function()
     ataxiaGoWade_command("stop")
   end)
 
+  -- v4.7.847, OURS 2026-12-23 14:19:50 to 14:20:00: the game asked, got the word, and the third try dropped it again.
+  it("once the game asked for CONFIRM, each later try keeps the word", function()
+    atStatue(); W.noWade = true
+    ataxiaGoWade_command("mode ascension"); ataxiaGoWade_command("here")
+    while #wadeSends() < 2 do advance(1) end               -- the first form got no answer: the second goes without the word
+    row("You are about to wade the Mnemosyne with the following modes: ascension 0.")
+    row("Enter WADE MNEMOSYNE ASCENSION CONFIRM to proceed.")
+    advance(60)
+    expect(table.concat(wadeSends(), "|")).toBe("wade mnemosyne ascension confirm|wade mnemosyne ascension|"
+      .. "wade mnemosyne ascension confirm|wade mnemosyne ascension confirm")
+    ataxiaGoWade_command("mode off")
+  end)
+
+  -- The game's words from the first try to the start or the end go into the decision log, with the REAL talk test of 026.
+  -- (ataxiaWhy is a stub here; the file row of W.note is pinned in test_decision_log.)
+  describe("the record of the wade step (v4.7.847)", function()
+    local MISC = "src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/"
+    local notes
+    local function real()
+      local fight = ataxiaFight
+      ataxiaFight = nil; dofile(MISC .. "026_Fight_Log.lua")
+      notes = {}; ataxiaWhy.note = function(t) notes[#notes + 1] = t end
+      return function() ataxiaWhy.note, ataxiaFight = nil, fight end
+    end
+    local function chat(from, text)
+      gmcp.Comm = { Channel = { Text = { channel = "party", talker = from, text = text } } }
+      for _, h in pairs(handlers) do if h.ev == "gmcp.Comm.Channel.Text" and type(h.fn) == "function" then h.fn() end end
+    end
+    local function trigs() local n = 0 for _ in pairs(W.trigs) do n = n + 1 end return n end
+    local function chatHandlers() local n = 0 for _, h in pairs(handlers) do if h.ev == "gmcp.Comm.Channel.Text" then n = n + 1 end end return n end
+
+    it("keeps the game's lines and our commands, no talk and no prompt, until the tries end", function()
+      atStatue(); W.noWade = true
+      local back = real()
+      local t0, h0 = trigs(), chatHandlers()
+      row("A line before the first try.")
+      ataxiaGoWade_command("mode ascension"); ataxiaGoWade_command("here")
+      while #wadeSends() < 1 do advance(1) end
+      expect(trigs()).toBe(t0 + 1)
+      row("The waters refuse you for a reason that we do not know.")
+      row("(Party): Someone says, \"Where are you?\"")
+      row("Someone tells you, \"Wait for me.\"")
+      -- the game repeats our own command: what we say is not kept, and the rest of the row is
+      row("[System]: Added tell bob zzsecret one to your eqbal queue.")
+      row("[System]: Running queued eqbal command: tell bob zzsecret two")
+      row("[System]: Added G BODY|PT zzsecret to your freestand queue.")
+      row("I cannot fathom the meaning of \"tlel bob zzsecret three\"")
+      row("I'm sorry, I don't know what \"tlel bob zzsecret four\" does.")
+      row("Alias \"x\" will now execute: \"tell bob zzsecret five\"")
+      row("A message whose gmcp comes late.")
+      chat("Someone", "A message whose gmcp comes late.")
+      isPrompt = function() return true end; row("4000h, 4000m ex-"); isPrompt = function() return false end
+      row("")
+      advance(60)
+      local all = table.concat(notes, "\n")
+      expect(has(notes, "> wade mnemosyne ascension confirm")).toBe(true)
+      expect(has(notes, "> wade mnemosyne ascension")).toBe(true)
+      expect(has(notes, "The waters refuse you for a reason that we do not know.")).toBe(true)
+      expect(notes[1]:match("^gowade %d%d:%d%d:%d%d%.%d%d%d > wade mnemosyne ascension confirm$") ~= nil).toBe(true)
+      expect(has(notes, "I cannot fathom the meaning of")).toBe(true)
+      for _, bad in ipairs({ "zzsecret", "before the first try", "Where are you", "Wait for me", "comes late", "4000h" }) do
+        expect(all:find(bad, 1, true)).toBe(nil)
+      end
+      expect(notes[#notes]:find("^gowade: the run ended at 'wade'") ~= nil).toBe(true)
+      expect(trigs()).toBe(t0); expect(chatHandlers()).toBe(h0)
+      ataxiaGoWade_command("mode off"); back()
+    end)
+
+    it("ends when the wade begins", function()
+      atStatue()
+      local back = real()
+      ataxiaGoWade_command("here")
+      while #wadeSends() < 1 do advance(1) end
+      advance(5)
+      row("A line of the wade itself."); advance(2)
+      expect(notes[#notes]).toBe("gowade: the wade began")
+      expect(has(notes, "A line of the wade itself")).toBe(false)
+      ataxiaGoWade_command("stop"); back()
+    end)
+
+    it("one run keeps 40 rows at most over all its tries", function()
+      atStatue(); W.noWade = true
+      local back = real()
+      ataxiaGoWade_command("here")
+      while #wadeSends() < 1 do advance(1) end
+      for i = 1, 60 do row("Line " .. string.rep("x", i)) end
+      advance(60)
+      expect(#notes).toBe(41)                               -- 40 rows and the last one
+      expect(notes[41]).toBe("gowade: the run ended at 'wade'; 23 more lines not kept")
+      back()
+    end)
+
+    it("without the fight log's talk test nothing is kept: talk must not get in", function()
+      atStatue(); W.noWade = true
+      local back = real(); ataxiaFight = nil
+      ataxiaGoWade_command("here"); advance(60)
+      expect(#notes).toBe(0); expect(#wadeSends()).toBe(3)
+      back()
+    end)
+  end)
+
   it("a stopped `gowade here` says how to try again", function()
     atStatue()
     ataxiaGoWade_command("here")

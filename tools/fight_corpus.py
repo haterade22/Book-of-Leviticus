@@ -552,6 +552,8 @@ def annotate(log, events, fight):
             ann.update(cat="command", side="V", view="sent")
         elif row.kind in GMCP_KINDS:
             ann.update(cat="defence" if "def" in row.kind else "tracker", view="gmcp")
+        elif row.kind not in ("line", "prompt"):
+            ann["cat"] = "echo"      # another row of our recorder (L, S, R, !tar): our client's, never a line of the game to learn
         else:
             ann["cat"] = fallback_category(row.text or "")
             if ann["cat"] == "prompt" and row.kind == "line" and log.family not in (None, "linestamp"):

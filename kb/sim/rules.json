@@ -4,10 +4,10 @@
  "inputs": {
   ".claude/databases/venoms.yaml": "da9f100670a46530",
   "kb/afflictions/afflictions.json": "e22a7bc306aec149",
-  "kb/mechanics/clocks.json": "2337504969e9a567",
+  "kb/mechanics/clocks.json": "58f9acaa4653b923",
   "kb/sim/rules_hand.json": "0e4c9c9f95c79fe2",
   "src_new/scripts/levi_ataxia/levi/ataxia/affliction_tracking_core/008_V3_Integration.lua": "b673a7231daaccca",
-  "src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Default_Curing_Prios.lua": "ac5d8442a498d51f",
+  "src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Default_Curing_Prios.lua": "2dc1469b6740bbc6",
   "src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Miscellaneous_Aff_Tracking_Methods.lua": "2bac9c9f9a15da46",
   "src_new/scripts/levi_ataxia/levi/ataxia/can(x)/003_Lock_breakers.lua": "0f20b36b4550286d",
   "tools/sim/gates_whole.json": "faacb19e4aee1fd6"
@@ -686,10 +686,10 @@
    "alt": [
     2.334,
     2.428,
-    2.536
+    2.535
    ],
-   "n": 243,
-   "note": "not usable (p90-p10 is 0.202, over 0.2): swept p10..p90",
+   "n": 244,
+   "note": "not usable (p90-p10 is 0.201, over 0.2): swept p10..p90",
    "source": "kb/mechanics/clocks.json clocks.focus",
    "tag": "MEASURED",
    "usable": false,
@@ -698,8 +698,8 @@
     "median": 2.428,
     "min": 2.044,
     "p10": 2.334,
-    "p90": 2.536,
-    "sd": 0.079
+    "p90": 2.535,
+    "sd": 0.078
    }
   },
   "clock.humour": {
@@ -751,23 +751,17 @@
    }
   },
   "clock.rebounding": {
-   "alt": [
-    8.417,
-    8.494,
-    8.621
-   ],
-   "n": 1221,
-   "note": "not usable (p90-p10 is 0.204, over 0.2): swept p10..p90",
+   "n": 1261,
    "source": "kb/mechanics/clocks.json clocks.rebounding",
    "tag": "MEASURED",
-   "usable": false,
+   "usable": true,
    "value": {
     "max": 307.989,
-    "median": 8.494,
+    "median": 8.493,
     "min": 0.002,
     "p10": 8.417,
-    "p90": 8.621,
-    "sd": 0.08
+    "p90": 8.611,
+    "sd": 0.076
    }
   },
   "clock.restoration": {
@@ -805,7 +799,7 @@
    }
   },
   "clock.salve_short": {
-   "n": 234,
+   "n": 236,
    "source": "kb/mechanics/clocks.json clocks.salve_short",
    "tag": "MEASURED",
    "usable": true,
@@ -813,7 +807,7 @@
     "max": 1.574,
     "median": 0.915,
     "min": 0.65,
-    "p10": 0.822,
+    "p10": 0.823,
     "p90": 1.014,
     "sd": 0.075
    }
@@ -4049,7 +4043,7 @@
    }
   },
   "defence.rebounding.delay": {
-   "n": 1221,
+   "n": 1261,
    "note": "the aura comes up this long after the smoke, and the smoke spends the lungs clock. n is the clock's",
    "source": "kb/mechanics/clocks.json, clocks.rebounding (n=528; kb/mechanics/foundations.md:148 gives the older n=67)",
    "tag": "MEASURED",

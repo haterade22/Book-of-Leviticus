@@ -23,6 +23,7 @@ import unittest
 from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+os.environ["LEVI_WADE_SHARED"] = os.path.join(tempfile.gettempdir(), "no-shared-records-lv")     # wade_raw.shared_folder: never the real one
 import wade_db as db
 import wade_death as death
 import wade_report as report
@@ -392,6 +393,37 @@ class Analysis(unittest.TestCase):
         c = {x["class"]: x for x in self.a["classes"]}
         self.assertGreater(c["Runewarden"]["lo"], c["Magi"]["hi"])
         self.assertIn("Runewarden goes deeper for you than Magi", [x["head"] for x in self.adv])
+
+    def test_a_fact_of_older_seasons_says_what_this_season_shows(self):
+        # OURS, 2026-12-24: "The wall is at ripples 40 to 43" stood as a strong fact by 56 wades; none of this season's 3 that reached 40 ended there.
+        def said(new_wades, killer_wades, rune=()):
+            a = dict(self.a)
+            old = [dict(w, season=2) for w in self.a["data"]["wades"]]
+            new = [dict(old[0], id=9000 + i, season=3, first_ripple=1, last_ripple=n, last_end=end, **{"class": "Magi"}) for i, (n, end) in enumerate(new_wades)]
+            extra = [dict(old[0], id=9100 + i, season=3, first_ripple=1, last_ripple=n, last_end="lost", **{"class": "Runewarden"}) for i, n in enumerate(rune)]
+            a["data"] = dict(self.a["data"], wades=old + extra + new)
+            a["season"] = dict(self.a["season"], current=3)
+            a["risk"] = [{"ripple": n, "faced": 56, "ended": 9, "rate": .16} for n in range(40, 44)]
+            a["killers"] = [{"killer": "a wyrm", "n": 4, "ripples": [40] * 4, "kinds": ["fire"], "last": 1797250000, "wades": killer_wades}]
+            return {x["head"]: x for x in report.advice(a)}
+        old_id = self.a["data"]["wades"][0]["id"]
+        got = said([(54, "beaten"), (76, "lost"), (53, "lost"), (30, "lost")], [old_id])
+        wall = got["The wall was at ripples 40 to 43; this season does not show it"]
+        self.assertEqual(wall["strength"], "some")
+        self.assertIn("This season: 0 of 3.", wall["text"])
+        self.assertEqual(got["A wyrm killed you 4 times"]["strength"], "some")
+        self.assertIn("the last on 2026-12-14 (not this season)", got["A wyrm killed you 4 times"]["text"])
+        self.assertIn("ended at ripple: Runewarden none; Magi 54, 76, 53, 30", got["Runewarden goes deeper for you than Magi"]["text"])
+        self.assertEqual(got["Runewarden goes deeper for you than Magi"]["strength"], "strong")          # one class has no wade of this season
+        # Three finished wades of each class, and the other one goes deeper: no strong fact. Two of one class say nothing.
+        for n, strength in ((3, "some"), (2, "strong")):
+            row = said([(54, "lost"), (76, "lost"), (53, "lost")], [old_id], rune=[20] * n)["Runewarden goes deeper for you than Magi"]
+            self.assertEqual((row["strength"], "this season says the opposite" in row["text"]), (strength, n == 3))
+        self.assertEqual(said([(20, "lost")] * 3, [old_id], rune=[54, 76, 53])["Runewarden goes deeper for you than Magi"]["strength"], "strong")
+        # This season shows it too, or has too few wades there to say no: it stays strong.
+        for new in ([(41, "lost"), (42, "lost"), (60, "lost")], [(60, "lost"), (61, "lost")]):
+            self.assertEqual(said(new, [9000])["The wall is at ripples 40 to 43"]["strength"], "strong")
+        self.assertEqual(said([(60, "lost")], [old_id, 9000])["A wyrm killed you 4 times"]["strength"], "strong")
 
     def test_a_class_with_one_great_wade_is_pulled_back(self):
         rows = many(per=20) + [{"t": 10 ** 6, "e": "start"}] + [status(10 ** 6 + n, n, who=dict(WHO, **{"class": "Bard"})) for n in range(1, 90)]
@@ -1089,6 +1121,45 @@ class TrialRun(unittest.TestCase):
             self.assertIn(b"bstat", self.get(self.out, "insights.json"))
             self.assertIn(b"<!DOCTYPE html>", self.get(self.out, "report.html"))
             self.assertEqual(said.count("the profile was left alone"), 1, said)
+
+    def test_the_report_lists_the_lua_errors_since_the_last_one(self):
+        """The tattoo error stood in three decision logs from 2026-12-22 on, and nobody read the rows (verdicts of 2026-12-24)."""
+        send = "lua error in a handler of gmcp.Char.Afflictions.Add: send: bad argument #2 type (showOnScreen as boolean is optional, got nil!)"
+        now = time.time()
+        day = lambda ago: time.strftime("%Y-%m-%d", time.localtime(now - ago * 86400))
+        os.makedirs(os.path.join(self.prof, "decisions"))
+        for ago, rows in ((5, "09:34:14.237 # lua error in a handler of x: an old one\n"), (3, "09:34:14.237 # %s\n" % send),
+                          (1, "10:00:00.000 # reloaded, version 4.7.812\n23:59:00.000 # %s\n00:30:00.000 # lua error in a handler of gmcp.Room.Info: <nil>\n" % send)):
+            with open(os.path.join(self.prof, "decisions", day(ago) + "_090000_Serpent.log"), "w", encoding="utf-8") as f:
+                f.write("# LEVI decision log | version 4.7.812 | started %s 09:00:00 | class Serpent\n%s" % (day(ago), rows))
+        os.makedirs(self.out)
+        report.state_set(self.out, report_at=now - 4 * 86400)
+        _, said = self.tool("report", self.out)
+        page = self.get(self.out, "report.html").decode("utf-8")
+        for text in (said, page):
+            self.assertIn(": 2 different", text)
+            self.assertIn("got nil!)", text)
+            self.assertNotIn("an old one", text)
+            self.assertNotIn("reloaded", text)
+        first = time.strftime("%m-%d", time.localtime(now - 3 * 86400)) + " 09:34"
+        self.assertIn("got nil!) | first %s | in 2 logins" % first, said)
+        self.assertIn("gmcp.Room.Info: <nil> | first %s 00:30 | in 1 login" % time.strftime("%m-%d", time.localtime(now)), said, "after midnight")
+        self.assertIn("<td>%s</td>" % first, page)
+        self.assertIn("&lt;nil&gt;", page)
+        # new numbers between two reports write the page again: the list of the last report stays on it
+        with mock.patch.object(report.news_watch, "after_import"), contextlib.redirect_stdout(io.StringIO()):
+            report.run(self.prof, self.out, offline=True, fresh=True)
+        self.assertIn(": 2 different", self.get(self.out, "report.html").decode("utf-8"))
+        # a report that a death started one minute ago does not take them away from the next one, nor does a log that comes late
+        for stamp in (now - 60, now - 86400 * 1.5):
+            report.state_set(self.out, report_at=stamp)
+            said = self.tool("report", self.out)[1]
+            self.assertIn("got nil!) | first %s | in 1 login" % first, said, "one that came back shows its first time of all")
+        with mock.patch.object(report.time, "time", return_value=now + 3 * 86400):
+            report.state_set(self.out, report_at=now + 2.9 * 86400)
+            _, said = self.tool("report", self.out)
+        self.assertRegex(said, r"Lua errors since \S+ \S+: none")
+        self.assertRegex(self.get(self.out, "report.html").decode("utf-8"), r"Lua errors since [^:]+:\d\d: none\.")
 
     def test_another_out_takes_no_raw_record(self):
         for out, taken in ((self.out, None), (self.live, self.live)):
@@ -1962,7 +2033,45 @@ class DecisionJoin(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
             db.write_db(os.path.join(d, "wades.db"), decision_wades(), {}, [], {})     # an old caller: no decision argument
             self.assertEqual(self.sql(os.path.join(d, "wades.db"), "select count(*) from decisions"), [(0,)])
-        self.assertEqual(db.read_decisions(os.path.join(tempfile.gettempdir(), "no-such-decision-folder-lv")), {"d": [], "e": [], "unplaced": 0})
+        self.assertEqual(db.read_decisions(os.path.join(tempfile.gettempdir(), "no-such-decision-folder-lv")), {"d": [], "e": [], "lua": [], "unplaced": 0})
+
+    def test_a_conflict_copy_of_a_journal_counts_no_hit_twice(self):
+        # The wade journal stands in the same synced folder (review of v4.7.847): a copy doubled each hit and each boon.
+        with tempfile.TemporaryDirectory() as d, contextlib.redirect_stderr(io.StringIO()):
+            prof, out = os.path.join(d, "prof"), os.path.join(d, "out")
+            for folder in (os.path.join(prof, "wades"), os.path.join(out, "journal")):   # also one that an older run has already taken
+                os.makedirs(folder)
+                for name in ("2026-12-22_090406.jsonl", "2026-12-22_090406-HOME_PC.jsonl"):
+                    with open(os.path.join(folder, name), "w", encoding="utf-8") as f:
+                        f.write('{"e": "wade", "t": 1}\n{"e": "hit", "t": 2}\n')
+            db.copy_sources(prof, out)
+            self.assertEqual(len(db.read_journal(os.path.join(out, "journal"))[0]), 2)
+            os.remove(os.path.join(out, "journal", "2026-12-22_090406-HOME_PC.jsonl"))
+            db.copy_sources(prof, out)
+            self.assertEqual(os.listdir(os.path.join(out, "journal")), ["2026-12-22_090406.jsonl"], "a copy is not taken again")
+
+    def test_a_conflict_copy_of_a_log_counts_no_row_twice(self):
+        # 2026-12-23: the copy "..._Serpent-HOME_PC.log" doubled 6,074 rows of wade 216. Through the build, as the report does it.
+        text = LOG_HEAD + LOG_ROWS
+        rows = []
+        for copy in (False, True):
+            with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                prof, out = os.path.join(d, "prof"), os.path.join(d, "out")
+                os.makedirs(os.path.join(prof, "decisions"))
+                os.makedirs(os.path.join(out, "decisions"))
+                for folder in (prof, out) if copy else ():       # also a copy that an older run has already taken
+                    with open(os.path.join(folder, "decisions", "2026-12-03_235730_Magi-HOME_PC.log"), "w", encoding="utf-8") as f:
+                        f.write(text)
+                with open(os.path.join(prof, "decisions", "2026-12-03_235730_Magi.log"), "w", encoding="utf-8") as f:
+                    f.write(text)
+                path, _, _ = db.build(prof, out, offline=True)
+                rows.append(self.sql(path, "select key, value from meta where key in ('decision_rows', 'echo_rows')"))
+                if copy:
+                    os.remove(os.path.join(out, "decisions", "2026-12-03_235730_Magi-HOME_PC.log"))
+                    db.build(prof, out, offline=True)
+                    self.assertEqual(os.listdir(os.path.join(out, "decisions")), ["2026-12-03_235730_Magi.log"], "a copy is not taken again")
+        self.assertEqual(rows[0], rows[1])
+        self.assertNotEqual(rows[0][0][1], "0")
 
     def test_a_small_step_back_is_no_new_day_and_a_big_one_is(self):
         text = LOG_HEAD.replace("23:57:30", "10:00:00") + "10:00:05.000 D 1 a | hold h: w\n10:00:04.000 D 2 a | hold h: w\n20:00:00.000 D 3 a | hold h: w\n01:00:00.000 D 4 a | hold h: w\n"
@@ -3095,7 +3204,7 @@ class StatPoolClaims(unittest.TestCase):
         self.assertEqual(c["Indomitable"]["pools"], {"maxhp": {"per_point": 670, "claims": 1}})
 
     def test_all_positive_stat_boons_in_the_seed_have_points_without_invented_health(self):
-        expected = {"Earthen Weights", "Elder Wisdom", "Fury of Ages", "Good Jera", "Heroic Strength", "Indomitable",
+        expected = {"Elder Wisdom", "Fury of Ages", "Good Jera", "Heroic Strength", "Indomitable",
                     "Meathead", "Offspring's Error", "Poindexter", "Providence", "Rose of Pain", "Serpentine",
                     "Snowflake", "Strength of Lessers", "Sprightly", "Elusive Foolery", "Wisdom of Aeloratha"}
         catalogue = stats.stat_boons()

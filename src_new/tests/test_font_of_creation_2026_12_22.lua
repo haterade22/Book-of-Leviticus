@@ -54,15 +54,17 @@ end
 local function joined() local t = table.concat(sent, "|"); sent = {}; return t end
 
 describe("the five boons in the advisor (v4.7.819)", function()
-  it("each is in the catalogue with the pasted rarity and category", function()
-    for name, want in pairs({ ["Pure Harmony"] = "legendary Defence", ["Arbiter of Justice"] = "legendary Offence", ["Soulbleed"] = "divine Offence",
+  it("each is in the catalogue with the rarity (Arbiter: the tracker, the paste said legendary) and category", function()
+    for name, want in pairs({ ["Pure Harmony"] = "legendary Defence", ["Arbiter of Justice"] = "divine Offence", ["Soulbleed"] = "divine Offence",
       ["Font of Creation"] = "divine Defence", ["Sin Eater"] = "divine Offence" }) do
       local r = M.BOON_SEED[name]
       expect(r.rarity .. " " .. r.category).toBe(want); expect(r.maxEchoes).toBe(0)
     end
   end)
   it("divine counts as legendary: the same points and the same band", function()
+    M.history.boonLibrary["Arbiter of Justice"].rarity = "legendary" -- as the paste had it
     local soul, arbiter = M.scoreBoon("Soulbleed", ctx(), W), M.scoreBoon("Arbiter of Justice", ctx(), W)
+    M.history.boonLibrary["Arbiter of Justice"].rarity = "divine"
     expect(soul.score).toBe(arbiter.score)
     local b1, i1 = M.bandOf(soul, ctx(), W); local b2, i2 = M.bandOf(arbiter, ctx(), W)
     expect(b1).toBe(4); expect(b2).toBe(4); expect(i1).toBe(i2)

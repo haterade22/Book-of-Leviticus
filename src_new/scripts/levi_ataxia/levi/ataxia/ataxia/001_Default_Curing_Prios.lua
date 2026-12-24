@@ -295,7 +295,7 @@ function ataxia_defaultCuringPrios()
     ["weariness"] = 6,        -- Blocks Fitness (the lock-breaker). Kelp. (was 7)
     ["asthma"] = 7,           -- Softlock core. #1 kelp priority. astWear swap boosts to 3 vs Serpent.
     ["sensitivity"] = 7,      -- Damage amplifier. Kelp.
-    ["clumsiness"] = 7,       -- 33% miss chance! Kelp. (was 14)
+    ["clumsiness"] = 7,       -- 25% miss chance (33% until classleads 169, 2026-04-12). Kelp. (was 14)
     ["parasite"] = 7,         -- Kelp.
     ["rebbies"] = 7,          -- Pariah mechanic. Ginseng.
     ["brokenrightleg"] = 7,   -- Mending.

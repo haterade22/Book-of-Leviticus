@@ -4743,10 +4743,16 @@ function ataxiaBasher_brFree()
 end
 
 -- INDIFFERENCE (the Apathetic ripple, or the ordinary affliction cured by bellwort/cuprum): "you will be unable to use
--- any battlerage attacks or generate any battlerage" (AFFLICTION SHOW). Only the affliction the game reports: never a
--- guess from a ripple's name, because a wrong one would also hold BULWARK when we are dying.
+-- any battlerage attacks or generate any battlerage" (AFFLICTION SHOW). Only what the game says: never a guess from a
+-- ripple's name, because a wrong one would also hold BULWARK when we are dying. Two sources: the GMCP affliction, and the
+-- game's refusal when it hides the affliction (OURS, 2026-12-21 and 22: 25 refusals in 8 episodes with none in GMCP). The
+-- refusal counts for BR_INDIFF_FOR s only; the next try is refused again, or it works.
+local BR_INDIFF_FOR = 5
 function ataxiaBasher_brBlocked()
-  return (ataxia and ataxia.afflictions and ataxia.afflictions.indifference) and true or false
+  if ataxia and ataxia.afflictions and ataxia.afflictions.indifference then return true end
+  local at = ataxiaTemp and tonumber(ataxiaTemp.brIndiffAt)
+  local age = at and (getEpoch() - at)
+  return (age and age >= 0 and age < BR_INDIFF_FOR) and true or false
 end
 
 -- The same gate for the four rotations that hold a pick. A pick still held (under 3 s, no fire line) did not fire, so
@@ -4754,14 +4760,63 @@ end
 -- gdragonConfirm): any other one may have fired unseen, and its cooldown stays counted.
 local BR_FIRE_READ = { bulwark = true, etch = true, onslaught = true, collide = true, curse = true, deaden = true,
   psidaze = true, overwhelm = true }
-function ataxiaBasher_brHold(pendKey, atKey)
-  if not ataxiaBasher_brBlocked() then return false end
+local function brGiveBack(pendKey, atKey, refused)
   local pend = ataxiaTemp[pendKey]
-  if pend and BR_FIRE_READ[pend.verb] and (getEpoch() - (tonumber(pend.at) or 0)) < 3 and ataxiaTemp[atKey] then
+  if pend and (refused or BR_FIRE_READ[pend.verb]) and (getEpoch() - (tonumber(pend.at) or 0)) < 3 and ataxiaTemp[atKey] then
     ataxiaTemp[atKey][pend.verb] = nil
   end
   ataxiaTemp[pendKey] = nil
+end
+function ataxiaBasher_brHold(pendKey, atKey)
+  if not ataxiaBasher_brBlocked() then return false end
+  brGiveBack(pendKey, atKey)
   return true
+end
+
+-- Trigger 841: "You feel so indifferent to the rages of battle that you cannot use that ability." The refused ability never
+-- ran: the pick's cooldown stamp comes back here, at the line (the next round can be past the 3 s of the hold), and so does
+-- a Rage-Fuelled charge. For each ability, also one whose fire line we do not read: here the game itself says that it did not run. The Magi, the
+-- Blademaster and the Bard hold no pick, and a hit and run's trip holds none for any class, so there it is the newest stamp, when it is under 3 s old. (Without it a Psion lost devastate, whirlwind
+-- and barbedblade in three tries, and a Magi Dilation and Stormbolt.)
+local BR_STAMPS = { -- the slots whose clock is an epoch stamp ("ready at"), and their cooldown; every other slot has its battleRage_Timers
+  Magi = { small = { "magiWindlashReadyAt", 16 }, special = { "magiDilationReadyAt", 35 }, specialuse = { "magiFirefallReadyAt", 23 },
+    specialafflict = { "magiStormboltReadyAt", 27 } },
+  Blademaster = { specialuse = { "bmHeadstrikeReadyAt", 23 }, specialafflict = { "bmNerveslashReadyAt", 31 } },
+  Monk = { specialafflict = { "monkRipplestrikeReadyAt" } }, -- its fire line sets it (trigger 023): no cooldown here
+}
+local function bardCycloneCd() return ataxiaBasher_brCd(tonumber(ataxiaBasher.bardCycloneCd) or 23) end
+local function brUnstampNewest(held)
+  local class = gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class
+  local T, best, key = ataxiaTemp, getEpoch() - 3, nil
+  local function look(k, cd)
+    local at = tonumber(T[k])
+    if at and cd and at - cd > best then best, key = at - cd, k end
+  end
+  for _, s in pairs(BR_STAMPS[class] or {}) do look(s[1], s[2]) end
+  if class == "Bard" then look("bardCharmAt", 0); look("bardCycloneAt", bardCycloneCd()) end
+  -- A class with its own table, after a trip: it holds no pick then. Only an ability with no fire line can be the trip's own stamp.
+  local own
+  for _, c in pairs(not held and ataxiaBasher_brRows or {}) do
+    for ability, at in pairs(type(T[c.at]) == "table" and T[c.at] or {}) do
+      if not BR_FIRE_READ[ability] and (tonumber(at) or 0) > best then best, key, own = tonumber(at), ability, T[c.at] end
+    end
+  end
+  if not key then return end
+  if own then own[key] = nil return end
+  T[key] = nil
+  if key == "bardCharmAt" then T.bardCharmWaits = nil end
+end
+function ataxiaBasher_brIndifferent()
+  ataxiaTemp = ataxiaTemp or {}
+  ataxiaTemp.brIndiffAt = getEpoch()
+  local held = false
+  for _, c in ipairs({ "rw", "dw", "psion", "gdragon" }) do
+    held = held or ataxiaTemp[c .. "BrPending"] ~= nil
+    brGiveBack(c .. "BrPending", c .. "BrAt", true)
+  end
+  brUnstampNewest(held)
+  ataxiaTemp.brFreePick = nil
+  ataxiaBasher_brRefused()
 end
 
 -- A FREE PICK STAYS IN THE ROUND (2026-12-21), for the rotations of assembleBattlerage, which hold no pick. The round is
@@ -4904,6 +4959,117 @@ function ataxiaBasher_rageAfford(rage, cost)
   if floor > 0 and ataxiaBasher.rageFloorTower and not ataxiaBasher.rageFloorSavedForBerserkersEdge
      and not ataxiaBasher.inMnemosyne then floor = 0 end
   return (tonumber(rage) or 0) >= ((tonumber(cost) or 0) + floor)
+end
+
+-- A KEPT HIT GOES IN AGAIN WITHOUT WHAT IS SPENT (v4.7.847). The hit and run carries the text of the last cycle's hit into the room (mnemosyne/009
+-- S._hitRunEntry); no rotation builds that round, so nothing asked a cooldown, and the abilities it had just used went out again. OURS, the raw
+-- records of 2026-12-21 to 23: "You cannot use that ability again so soon." for REAP, ONSLAUGHT, COLLIDE, BULWARK and THRASH. Such a refusal takes no
+-- rage and no balance. A refused FRENZY is worse: it was the attack of that round, so we went in and out, or tumbled out, with no hit at all.
+-- Each piece is asked as the class round asks it, by the clocks that the GAME'S lines set: the fire line starts them, the ready line ends them.
+-- `sentAt`: when that round was built. An ability whose fire line we read and that has no landing since then did not fire: it stays.
+-- An ability with no fire line that we read (all of the Magi but squeeze, all of the Psion, Headstrike, the Depthswalker's but curse, psiblast, the
+-- Bard's charm and cyclone) gets its clock from the stamps in the third value: ataxiaBasher_hitRan sets them when the hit really went in.
+-- THE AVATAR'S PIECE IS CHOSEN AGAIN, by the rule of ataxiaBasher_lycanRound: DEVOUR at LYC_SLAY % or less, else a FRENZY that is ready, else CLAW. One trip
+-- has one hit, so a CLAW kept from before went in again below 15%, and in place of a ready FRENZY. Not under Haemophiliac: the count of the room
+-- decides there, and we stand next door. A FRENZY that the game refuses starts its 30 s (trigger mnemosyne/166). A spent FRENZY with neither of
+-- the others leaves the kept round without an attack: nil, and the way in is the old one.
+-- `id`: the denizen of the trip. The basher can have another target by the time a lost entry is sent again; the trip's own is then of unknown health.
+-- Side-effect-free. Returns the hit, what was left out or changed (or nil) and the stamps, or nil and why.
+local function lycPiece(piece, id)
+  id = tonumber(piece:match("%d+")) or tonumber(id) or tonumber(target)
+  local hp, fangs = id == tonumber(target) and ataxiaBasher_infoHp() or nil, ataxiaBasher_towerBoon(mnemLycFangs)
+  if piece:find("^devour ") and not (fangs and hp) then return piece end -- a class's own DEVOUR, or a health that we do not know
+  if fangs and hp and hp <= LYC_SLAY then return "devour " .. tostring(id or "") end
+  local ready = getEpoch() - (tonumber(ataxiaTemp.lycFrenzyAt) or -math.huge) >= LYC_FRENZY_CD
+  if piece == "frenzy" and ready then return piece end
+  if ready and ataxiaBasher_towerBoon(mnemLycFury) and mnemHaemophiliac ~= true then return "frenzy" end
+  if ataxiaBasher_towerBoon(mnemLycClaws) then return "claw " .. tostring(id or "") end
+  if piece:find("^claw ") then return piece end
+  if piece == "frenzy" then return nil, "the kept hit is FRENZY, and it is on its 30 s" end
+  return nil, "the kept hit is DEVOUR, and the target is at " .. hp .. "%"
+end
+-- Why a piece stays out (or nil), and the stamp to set when it went in (or nil).
+local function brPieceSpent(piece, class, sentAt)
+  local T, nowT = ataxiaTemp or {}, getEpoch()
+  local rage = tonumber(ataxia.vitals and ataxia.vitals.rage) or 0
+  local low = piece:lower()
+  if low:find("^reap ") then
+    return T.bladeCooldown and "on its cooldown" or not ataxiaBasher_cullAfford(rage, 36) and "not affordable" or nil
+  end
+  if low:find("^falcon rake ") then return ataxiaBasher.falconRakeReady == false and "on its cooldown" or nil end
+  if low:find("^hyena maul ") then return ataxiaBasher.hyenaMaulReady == false and "on its cooldown" or nil end
+  local own = ataxiaBasher_brRows and ataxiaBasher_brRows[class]
+  if own then
+    for _, ab in ipairs(own.rows) do
+      if low == ab.cmd or low:sub(1, #ab.cmd + 1) == ab.cmd .. " " then
+        local at = tonumber(T[own.at] and T[own.at][ab.key])
+        local ran = at and nowT - at < ab.cd and not (BR_FIRE_READ[ab.key] and at <= sentAt)
+        return ran and "on its cooldown" or not ataxiaBasher_rageAfford(rage, ab.rage) and "not affordable" or nil,
+          not BR_FIRE_READ[ab.key] and { own.at, ab.key } or nil
+      end
+    end
+    return nil
+  end
+  if class == "Bard" and low:find("^play charm ") then
+    local at = tonumber(T.bardCharmAt)
+    return at and nowT - at < ataxiaBasher_brCd(43) and "on its cooldown" or nil, { "bardCharmAt", 0 }
+  end
+  if class == "Bard" and low:find((ataxiaBasher.bardCycloneCmd or "cyclone"):lower() .. " ", 1, true) == 1 then
+    return nowT < (tonumber(T.bardCycloneAt) or 0) and "on its cooldown" or nil, { "bardCycloneAt", bardCycloneCd() }
+  end
+  local slots = ataxiaBasher.battlerage and ataxiaBasher.battlerage[class]
+  local verb = low:gsub("%s*%d+.*$", "")
+  for _, slot in ipairs({ "small", "large", "special", "specialafflict", "specialuse" }) do -- in this order: two slots can hold one command
+    local cmd = type(slots) == "table" and slots[slot]
+    if type(cmd) == "string" and cmd:lower():match("^%s*(.-)%s*$"):gsub("%s*%d+.*$", "") == verb then
+      local stamp = BR_STAMPS[class] and BR_STAMPS[class][slot]
+      local spent
+      if stamp then spent = nowT < (tonumber(T[stamp[1]]) or 0) else spent = battleRage_Timers and battleRage_Timers[slot] end
+      local cost = slot == "small" and 14 or slot == "large" and 36 or slot == "special" and ataxiaBasher_specialRageThresholds[class] or 0
+      return spent and "on its cooldown" or not ataxiaBasher_rageAfford(rage, cost) and "not affordable" or nil, stamp and stamp[2] and stamp or nil
+    end
+  end
+  return nil
+end
+-- The hit with these stamps went in (mnemosyne/009 S._hitRunArrived): { key, seconds } is "ready at", { table, ability } is "used at".
+function ataxiaBasher_hitRan(stamps)
+  ataxiaTemp = ataxiaTemp or {}
+  for _, s in ipairs(stamps) do
+    if type(s[2]) == "number" then
+      ataxiaTemp[s[1]] = getEpoch() + s[2]
+      if s[1] == "bardCharmAt" then ataxiaTemp.bardCharmWaits = nil end
+    else
+      ataxiaTemp[s[1]] = ataxiaTemp[s[1]] or {}
+      ataxiaTemp[s[1]][s[2]] = getEpoch()
+    end
+  end
+end
+
+function ataxiaBasher_refreshHit(hit, sentAt, id)
+  if type(hit) ~= "string" then return nil, "no hit was recorded" end
+  local status = gmcp and gmcp.Char and gmcp.Char.Status or {}
+  local class = tostring(status.class or ""):title():gsub(" Lady", ""):gsub(" Lord", "")
+  local sep = ataxia.settings.separator or ";"
+  local out, left, stamps, at = {}, {}, {}, 1
+  sentAt = tonumber(sentAt) or 0
+  while at <= #hit do
+    local from, to = hit:find(sep, at, true)
+    local piece = hit:sub(at, (from or #hit + 1) - 1):match("^%s*(.-)%s*$")
+    at = (to or #hit) + 1
+    if piece ~= "" then
+      if piece == "frenzy" or piece:find("^claw %d") or piece:find("^devour %d") then
+        local now, no = lycPiece(piece, id)
+        if not now then return nil, no end
+        if now ~= piece then left[#left + 1] = piece .. " (now " .. now .. ")" end
+        out[#out + 1] = now
+      else
+        local why, stamp = brPieceSpent(piece, class, sentAt)
+        if why then left[#left + 1] = piece .. " (" .. why .. ")" else out[#out + 1], stamps[#stamps + 1] = piece, stamp end
+      end
+    end
+  end
+  if #out == 0 then return nil, "nothing of the kept hit is ready: " .. table.concat(left, ", ") end
+  return table.concat(out, sep), #left > 0 and table.concat(left, ", ") or nil, stamps
 end
 
 -- BERSERKER'S EDGE (Mnemosyne boon, v4.7.296, user-directed): "Your attacks deal 1% extra damage

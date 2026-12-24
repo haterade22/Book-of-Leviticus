@@ -161,7 +161,7 @@ Each function guards on `M._hasToken()` and enqueues. Payload shapes:
   something irreplaceable with something disposable means one bad write loses both.
   Loading **merges** -- same semantics as `_learnBoon`, so an import can only ever ADD and
   re-importing is idempotent. `mnem boondb [filter|export|import]`; the filter matches name AND
-  effect text. **294 boons ship as a seed** (`M.BOON_SEED`) (`mnemosyne/010_Boon_Seed.lua`, sourced from
+  effect text. **425 boons ship as a seed (v4.7.847, each with a text)** (`M.BOON_SEED`) (`mnemosyne/010_Boon_Seed.lua`, sourced from
   <https://mediaresachaea.github.io/mnemosyne-boons/> and credited there), merged the same way
   so observed data always wins.
   **The audit method matters more than the data:** five consecutive releases each fixed a

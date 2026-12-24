@@ -298,17 +298,25 @@ tash'la, buckawns), 66% the malagmas; CONSIDER shows it (`denizen-chase.md`).
 "Parrying a limb will now parry all limbs at once." The maintainer, 2026-12-21: "I can parry head and it parries ALL limbs, so I dont need to
 change our parry." With the boon held our parry stays on the head (`self_limb_tracking/003`, `ataxia_parryCheck`; mode `manual` is left alone).
 
-## Restoral: sleep heals to full, and nothing wakes us at once
+## Restoral: the text promises a full heal in sleep; our three sleeps ended at once
 
 - **The game's text** (Season 3, read from our own catalogue and from the run tracker's list, 2026-12-21; the two agree): "You can no longer
   wake instantly, but when you are put to sleep, the Lady of Dreams will restore you to full health." Rare, no echo, no conflict.
-- **What it means. CONFIRMED (the maintainer, 2026-12-21):** "this means that kola and insomnia will not wake you up automatically and
-  instantly, but you will have full health." So a denizen's sleep becomes a full heal, and its price is the time asleep.
+- **What it means. TOLD (the maintainer, 2026-12-21), in CONFLICT with our records (`../CONFLICTS.md` row 121):** "this means
+  that kola and insomnia will not wake you up automatically and instantly, but you will have full health." Then a denizen's sleep would be a
+  full heal, and its price the time asleep.
+- **What our records show (OURS, n=3, the boon held since 2026-12-21 10:33:57).** Each sleep was over in 0 to 74 ms, and no heal was seen:
+  - 2026-12-21 10:44:57.620 "You feel incredibly tired, and fall asleep immediately.", 10:44:57.623 `[Curing]: WAKE` and "You open your eyes and
+    yawn mightily." (raw wade record 2026-12-21_094634_Runewarden.log:112379-112383).
+  - 2026-12-22 09:18:33.828 asleep, and in the same ms "You are jerked awake by the pain." (2026-12-22_090406_Runewarden.log:16160-16161).
+  - 2026-12-22 09:18:37.170 "You close your eyes, curl up in a ball, and fall asleep.", WAKE at 09:18:37.243 (the same file, from :16378).
+  So a WAKE command and damage both end the sleep at once. His words name kola and insomnia, which these three do not test. A sleep that stands
+  is not tested either: do not count on the heal in a fight.
 - Without the boon the server wakes us in 0.04 to 0.13 s (`../defences/README.md`, "Insomnia and sleep under server-side curing").
 - The server's curing "will no longer spam cures while asleep. Particularly, this should improve when under the effect of the Restoral
-  boon" (`kb/raw/announcements/old_changes_2026.txt`:1101). So no cure goes out until we wake.
-- **UNKNOWN** (live check 775): how long we stay asleep; whether insomnia still stops the sleep itself, and with it the heal; whether our own
-  SLEEP command counts as "put to sleep" (if so, a full heal in a clear room). LEVI does not send SLEEP by itself.
+  boon" (`kb/raw/announcements/old_changes_2026.txt`:1101). That is about cures: WAKE did go out, twice.
+- **UNKNOWN** (live check 775): whether a sleep that stands heals us at all, and when; whether insomnia still stops the sleep
+  itself, and with it the heal; whether our own SLEEP command counts as "put to sleep" (if so, a full heal in a clear room). LEVI does not send SLEEP by itself.
 
 ## The masteries
 
@@ -353,7 +361,7 @@ The seed gives these effects. These are source texts, not measured refill result
 |---|---|---|
 | Tireless | Defeating a denizen restores 2% willpower and 2% endurance | `src_new/scripts/levi_ataxia/levi/ataxia/mnemosyne/010_Boon_Seed.lua:342` |
 | Thirst for Power | Deal 10% more damage above 90% mana. It states no refill | `010_Boon_Seed.lua:336` |
-| Sharp Mind | Critical strikes restore 5% mana; the echo text says 15% | `010_Boon_Seed.lua:298` |
+| Sharp Mind | Critical strikes restore 5% mana; the echo text says 10% | `010_Boon_Seed.lua:298` |
 | Indomitable | Gain 1 constitution; the echo text says 2 | `010_Boon_Seed.lua:191` |
 | Elder Wisdom | Gain 1 intelligence; the echo text says 2 | `010_Boon_Seed.lua:127` |
 | Strength of Lessers | Gain 5 constitution in lesserform, excluding Dragon and Elemental Lord | `010_Boon_Seed.lua:322` |
@@ -525,8 +533,8 @@ All counts below are **OURS**: the three raw records of the Runewarden wades of 
 
 | Boon | Rarity | What it means for us |
 |---|---|---|
-| Pure Harmony | legendary | Master of Harmony has the same words plus "It cannot proc again for 10 seconds."; Pure Harmony names no such pause. 525 of our 871 kills came within 10 s of the one before. What the bubble of serenity does is NOT known: no capture |
-| Arbiter of Justice | legendary | Works by itself, once in 5 s. The size of its damage is not known |
+| Pure Harmony | legendary | Master of Harmony gives the same bubble for 5 seconds and says "This can only occur once every 10 seconds."; Pure Harmony gives 10 seconds and names no such pause. 525 of our 871 kills came within 10 s of the one before. What the bubble of serenity does is NOT known: no capture |
+| Arbiter of Justice | divine (the paste said legendary; the tracker, 2026-12) | Works by itself, once in 5 s. The size of its damage is not known |
 | Soulbleed | divine | Fires on each kill, so it needs 2 or more denizens in the room. Its damage, and if a denizen that it kills erupts too, are not known. Under Haemophiliac each kill gives us about 4,100 bleeding (`mnemosyne-affixes.md`), so a chain of kills is dangerous there |
 | Font of Creation | divine | **Do not take it.** Our mana becomes our life, and FOCUS, clotting and attacks spend it. In the tower we had 11,893 maximum mana against about 27,000 maximum health, and our mana fell to 338 and to 612. INFERRED from its text: damage that is not a denizen's (bleeding, the ceiling) still takes health |
 | Sin Eater | divine | 1.97 afflictions at each of 3,533 attacks, so +20%; 0.72 without insomnia, deafness and blindness, so +7%. UNVERIFIED if the boon counts those three |
@@ -534,6 +542,11 @@ All counts below are **OURS**: the three raw records of the Runewarden wades of 
 Code (v4.7.819): the advisor blocks Font of Creation by its text (`mnemosyne/014`), and a shrine whose preview shows a boon that endangers us (mana is life, no more walking, an equilibrium lock) gets a warning (`mnemosyne/004` `M._shrineWarn`), because SHRINE SANCTIFY takes all its boons
 (INFERRED, live check 774). Held all the same, `ataxia_manaIsLife` (`basher/016`) gives every escape and wait the lower of our two shares (a rule that heals health reads health only), and `ataxia_fontLines` (`misc_scripts/004`)
 puts mana first and the mana line at 90. Its limits: the dying-fast alarm measures falls of health, so it can be blind to damage on mana; after a restart in the tower nothing of this works until the BOONS list; one blow is still compared with that share of our maximum HEALTH, which is too kind when the mana pool is the smaller one; and FOCUS and clotting are not held back.
+
+**Ultimate Wounding (a shrine to Apollyon, "divine"), v4.7.847.** "When you would take damage, you will instead receive a grievous wound. Your constitution is reduced by 7." (OURS, the preview of
+2026-12-23 17:06:01 at ripple 51; it was rebuked. The tracker author's paste of 2026-12-21 says 5 and "legendary".) Our health then does not show the danger: every escape and the panic floor read health. The cure is health applied to the torso
+(`kb/raw/live/affliction_show/grievouswounds.txt`: "even the most stalwart adventurer will succumb to enough of them"). NOT KNOWN: how many wounds kill, and if the salve keeps up; so nothing proves the boon bad.
+Code: no TAKE line and no DO NOT SANCTIFY; one plain line says why, and autopick waits for the player (`mnemosyne/004` `M._shrineWarn`, `mnemosyne/014` `woundsForHealth`). No escape counts wounds yet (13-boon-use, GAP).
 
 **"divine" scores as legendary.** The maintainer's paste shows the word in the boon's own text, while the preview of the Lupus shrine said "legendary" for boons that the BOONS list calls "divine".
 

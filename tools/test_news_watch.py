@@ -407,6 +407,33 @@ class Hardening(Base):
             self.fetch(body=b"not json")
         self.assertEqual(self.fetch(body=b'{"post": {"message": "m"}}')["post"]["message"], "m")
 
+    def test_a_budget_that_ends_early_says_what_is_not_read_yet(self):
+        """2026-12-24: the first run took 26 Announce and 14 Changes posts. 15 Changes and 4 Classleads were never read, with no error and ok_at set."""
+        fake = Fake({"announce": 5852 + 25, "changes": 469, "classleads": 179})
+        r = self.run_update(fake)
+        st = nw.load_state(self.out)
+        self.assertEqual((len(r["new"]), r["errors"], st["ok_at"]), (40, [], T0))
+        self.assertEqual(st["unread"], {"changes": 15, "classleads": 4}, "also a section that was never reached")
+        text = "15 posts of changes not read yet, 4 posts of classleads not read yet"
+        self.assertEqual(nw.unread_text(st), text)
+        self.assertIn(text, nw.status_line(self.out))
+        with open(os.path.join(self.out, "news.md"), encoding="utf-8") as f:
+            self.assertIn(text, f.read())
+        self.run_update(fake, now=T0 + nw.INTERVAL + 1)
+        self.assertEqual(nw.load_state(self.out)["unread"], {})
+        self.assertNotIn("not read yet", nw.status_line(self.out))
+
+    def test_a_run_with_no_totals_keeps_what_is_not_read_and_a_hole_is_no_unread_post(self):
+        fake = Fake({"announce": 5852, "changes": 441 + 45, "classleads": 176})
+        fake.holes = {("changes", 441)}
+        self.run_update(fake)
+        self.assertEqual(nw.load_state(self.out)["unread"], {"changes": 7, "classleads": 1})
+
+        def down(url):
+            raise nw.NetError("no net")
+        nw.update(self.out, now=T0 + nw.INTERVAL + 1, fetcher=down, sleep=lambda s: None)
+        self.assertEqual(nw.load_state(self.out)["unread"]["changes"], 7)
+
     def test_every_request_spends_the_budget_also_a_miss(self):
         fake = Fake({"announce": 5852 + 500, "changes": 441, "classleads": 176})
         fake.holes = {("announce", i) for i in range(5852, 5852 + 501)}

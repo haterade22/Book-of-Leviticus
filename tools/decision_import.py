@@ -41,8 +41,40 @@ LABELS = ("pick", "hold", "skip", "sent", "dropped", "facts")
 DAY = 86400.0
 
 
+_told = set()                                            # one line for each skipped file, once in a run
+
+
+def without_copies(paths):
+    """`paths` without OneDrive's conflict copies. A copy has the name of another file of its folder plus "-<something>" before the
+    extension, AND that other file is there: the rule of shared_store.conflicts(), with any computer's name. A log with an unknown form of name stays.
+    2026-12-23: "..._Serpent-HOME_PC.log" was read as a second session, and 6,074 rows of wade 216 counted twice."""
+    paths = sorted(paths)
+    low = {os.path.normcase(p) for p in paths}
+    out = []
+    for p in paths:
+        folder, name = os.path.split(p)
+        stem, ext = os.path.splitext(name)
+        real = next((stem[:m.start()] + ext for m in re.finditer("-", stem) if os.path.normcase(os.path.join(folder, stem[:m.start()] + ext)) in low), None)
+        if real is None:
+            out.append(p)
+        elif p not in _told:
+            _told.add(p)
+            try:                                         # so far each copy was the shorter start of its file; one that is longer holds rows of its own
+                more = os.path.getsize(p) - os.path.getsize(os.path.join(folder, real))
+            except OSError:
+                more = 0
+            print("skipped: %s is a OneDrive conflict copy of %s%s" % (p, real, " -- THE COPY IS LONGER by %d bytes: look at both by hand" % more if more > 0 else ""),
+                  file=sys.stderr)
+    return out
+
+
+def logs_in(folder):
+    """The decision logs of one folder, sorted. EVERY reader of decisions/*.log takes its list from here."""
+    return without_copies(glob.glob(os.path.join(glob.escape(folder), "*.log")))
+
+
 def find_logs(profiles):
-    return sorted(glob.glob(os.path.join(profiles, "*", "decisions", "*.log")))
+    return without_copies(glob.glob(os.path.join(profiles, "*", "decisions", "*.log")))
 
 
 def seconds(h, mi, s, ms):
@@ -128,6 +160,7 @@ def parse(path):
                     out["malformed"] += 1
             elif kind == "#":
                 out["notes"].append(text)
+                out["seq"].append(("#", {"t": t, "text": text}))
     return out
 
 

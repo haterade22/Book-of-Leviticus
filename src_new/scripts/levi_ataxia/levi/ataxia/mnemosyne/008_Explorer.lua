@@ -4644,7 +4644,7 @@ end
 -- FURY ON AT EVERY DESCENT (v4.7.285, user: "every time we enter the wade (go down into the main
 -- rooms) we should ensure we do FURY ON").
 --
--- Fury of Ages makes FURY worth holding almost permanently -- 45 minutes of every hour, +8
+-- Fury of Ages makes FURY worth holding almost permanently -- 45 minutes of every hour, +4
 -- strength and 20% faster balance -- and the wade entry is the natural moment to assert it: the
 -- boon screen is a gap in which it can lapse, exactly like the armour and the Bard's performance
 -- that this sits beside.
@@ -4665,6 +4665,7 @@ function M._furyCheck()
     return
   end
   ataxiaTemp = ataxiaTemp or {}
+  if ataxiaBasher_furyHeld and ataxiaBasher_furyHeld() then return end -- the game refused it: basher/002 "THE LIMIT"
   ataxiaTemp.infFurySentAt = getEpoch() -- ours if the game's raise line follows (basher/002 ataxiaBasher_furyConfirmed)
   send("fury on", false)
 end

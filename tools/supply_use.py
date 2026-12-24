@@ -1,10 +1,10 @@
 """How many curing supplies our wades use: per wade, per hour, and for one long wade.
 
-    python -B tools/supply_use.py                 # the table, from the stored raw wade records
+    python -B tools/supply_use.py                 # the table, from every closed raw wade record (the client's, the stored, the other computer's)
     python -B tools/supply_use.py --lua           # also the Lua table for SUP.NEED in mnemosyne/025_Supplies.lua
     python -B tools/supply_use.py --out DIR --last 10
 
-THE SOURCE. The raw wade records (tools/wade_raw.py, <repo>/../.wades/raw/*.gz) hold every game line of a wade, and SSC prints a
+THE SOURCE. The raw wade records (tools/wade_raw.py, every_record) hold every game line of a wade, and SSC prints a
 row for each cure it sends: `[Curing]: RIFTEAT AURUM`, `[Curing]: SIP HEALTH`, `[Curing]: OUTR QUICKSILVER` ... (kb/curing/
 server-side-curing.md, "Where SSC eats from"). This tool counts those rows. The parts of one record (`_part2`) are one wade.
 
@@ -25,7 +25,6 @@ check does not know which class the next wade is in. mnemosyne/025_Supplies.lua 
 Reads only. Writes nothing.
 """
 import argparse
-import glob
 import math
 import os
 import re
@@ -79,9 +78,12 @@ def use_of(item, verbs):
     return g("RIFTEAT", 0) + max(out, g("EAT", 0) + g("APPLY", 0))
 
 
-def records(out):
+def records(out, profile=None):
+    """(record, its parts). The default folder means every CLOSED record this computer can read (the client's folder and the other computer's too);
+    with another --out only the records in it, and those of `profile` when it is given."""
+    live = os.path.normcase(os.path.realpath(out)) == os.path.normcase(os.path.realpath(wade_db.OUT))
     groups = {}
-    for p in glob.glob(os.path.join(wade_raw.folder(out), "*.gz")):
+    for p in wade_raw.every_record(profile or (wade_db.find_profile() if live else None), [out], shared=live, closed_only=True).values():
         groups.setdefault(wade_raw.key(p)[0], []).append(p)
     for name in sorted(groups):
         yield name, sorted(groups[name], key=wade_raw.key)
@@ -123,7 +125,7 @@ def main(argv=None):
         c, secs = counts_of(paths)
         per.append((name, secs, {i: use_of(i, v) for i, v in c.items() if use_of(i, v) > 0}))
     if not per:
-        print("no raw wade records in %s" % wade_raw.folder(a.out))
+        print("no closed raw wade record in %s, and none in the client's or the shared folder" % wade_raw.folder(a.out))
         return 1
     hours, wid, what, skipped = long_wade(a.out, a.last)
 

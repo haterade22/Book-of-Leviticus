@@ -33,7 +33,7 @@ patterns:
 ]]--
 
 -- A row in the BOONS list confirms Fury of Ages is active: "You can now use your fury
--- ability for 45 minutes out of every hour, and it grants an additional 8 strength and 20%
+-- ability for 45 minutes out of every hour, and it grants an additional 4 strength and 20%
 -- faster balance recovery, but endurance costs are quadrupled under its effect."
 --
 -- Base FURY (+2 str, 500 willpower after the first daily use, 4 uses/Achaean day) is

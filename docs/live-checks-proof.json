@@ -613,6 +613,14 @@
     {"id": 878, "why": "person: a wade that starts with Defence stones held; the casts are read from the decision log"},
     {"id": 877, "why": "person: a wade as Serpent with Searing Light; the casts for each room are counted in the raw record"},
     {"id": 876, "why": "person: a boon screen that offers Forgeweaver to a class without full plate"},
-    {"id": 875, "why": "person: a climb that holds Self-Preservation and is offered Careless Whisperer; the screen and the answer to the claim"}
+    {"id": 875, "why": "person: a climb that holds Self-Preservation and is offered Careless Whisperer; the screen and the answer to the claim"},
+    {"id": 896, "why": "person: a wade with a refused way out; the decision log"},
+    {"id": 897, "why": "person: a wade outdoors with a class that flies; the decision log"},
+    {"id": 898, "why": "person: a wade in which a denizen follows an escape; the decision log"},
+    {"id": 899, "why": "person: a wade at ripple 50 or deeper; the decision log"},
+    {"id": 900, "why": "person: one night or `levi refresh` with Mudlet open; the capture file"},
+    {"id": 901, "why": "person: a Monk wade that holds Spirit Rend"},
+    {"id": 902, "why": "person: a shrine that offers Ultimate Wounding"},
+    {"id": 903, "why": "person: a Bard outside a fight, two commands"}
   ]
 }

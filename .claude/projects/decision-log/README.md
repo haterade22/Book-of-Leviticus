@@ -44,6 +44,9 @@ W.useLadder("basher.Magi", LADDER)        -- optional: the rungs in priority ord
 W.close()                                 -- or leave it: one tempTimer(0) closes every frame at the end of the Mudlet pass
 ```
 
+`W.note(text)` (v4.7.847) writes one `#` row, for what is no decision: the game's words around one. It is not in the Why tab. First user: gowade's wade step
+(`# gowade <time> <line>`, [mnemosyne/09](../mnemosyne/09-go-wade.md), "CONFIRM").
+
 One line, for a decision that is not a ladder (`034:718`): `ataxia_decision("kite", "hold", "not kiting: Prey")`;
 `ataxia_decision("reflect", "start", "health 30%", { skip = { {"stop", "..."} }, facts = { k = v } })`. Callers test
 `ataxiaWhy.live()` (`034:626`: a frame is open) before they build a costly reason.
@@ -117,6 +120,13 @@ the danger check), and a `W.skip` there would land in the basher's record.
 when a handler raises (5.1.2, `Other.lua`); `installErrorTap` wraps it like the echoes: the original first, then in `pcall` one row for each DISTINCT event and message, at most 50
 (`W.ERR_ROWS`) in one login. The repeats are counted in `why status`. **No row proves nothing about triggers, aliases, timers and keys:** their errors do not pass there, and only that Mudlet
 setting shows them.
+**The wade report reads the rows (2026-12-24).** `tools/wade_db.py` puts them into the table `lua_errors(t, text)`, and `tools/wade_report.py` prints and shows "Lua errors since <time>: N different"
+(since the last report, and at least of the last two days: a death makes a report too, and a log of the other computer can come late),
+each with its text, the first time and the number of logins that had it, or "none". The tattoo error of v4.7.773 stood in three logs from 2026-12-22 on, and only a review by hand found it.
+
+**OneDrive's conflict copies are no logs (2026-12-24).** Two computers that write one file leave `<name>-<computer>.log` beside `<name>.log`. `decision_import.logs_in(folder)` leaves such a file out (its name is
+another file's name plus `-<something>`, and that file is there) and prints one line. Every reader of `decisions/*.log` takes its list from it (gate: `test_decision_import.py`, `test_every_reader_takes_its_list_from_the_helper`).
+Before that, 6,076 decision rows of wade 216 counted twice (16,273 against 10,197; OURS, `wades.db` built both ways).
 
 The second header row names the kinds: `# rows: D record, R repeat run, E echo, e echo repeat run, # note. ...`.
 

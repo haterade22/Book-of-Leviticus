@@ -15,6 +15,7 @@ import time
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+os.environ["LEVI_WADE_SHARED"] = os.path.join(tempfile.gettempdir(), "no-shared-records-lv")     # wade_raw.shared_folder: never the real one
 import live_proof as lp
 import wade_death
 
@@ -413,6 +414,12 @@ class Steps(StepsBase):
         self.record([(1, "|", "one"), (2, "|", "You must regain balance first."), (3, "|", "one"), (4, "|", "two")])
         self.assertEqual(self.status(*steps), "PROVEN", "a later start can still be the proof")
 
+    def test_a_onedrive_copy_of_a_fight_log_is_no_second_record(self):
+        rows = [(1, "|", "one"), (9, "|", "x")]
+        self.record(rows)
+        self.record(rows, name="2026-12-14_100000_Agathon-HOME_PC.log")
+        self.assertEqual([os.path.basename(p) for p, _ in lp.records(self.profile, None)], ["2026-12-14_100000_Agathon.log"])
+
     def test_the_decision_log_of_the_same_time_is_in_the_stream(self):
         steps = ({"re": "glance \\w+: LAVA", "k": "E"}, {"re": "^You splash into boiling lava", "within": 30})
         self.log("2026-12-14_100000_Serpent.log", "4.7.670", [(10, "E", "(MNEM): [explore] glance w: LAVA -- entering and passing through by nw.")])
@@ -526,6 +533,14 @@ class Steps(StepsBase):
             with self.assertRaises(ValueError):
                 self.write_spec([{"id": 101, "release": "4.7.664", "steps": steps}])
                 lp.load_spec(self.spec)
+
+
+class ConflictCopy(Fixture):
+    def test_a_conflict_copy_of_a_decision_log_is_no_source(self):
+        for name in ("2026-12-14_100000_Serpent.log", "2026-12-14_100000_Serpent-HOME_PC.log"):
+            with open(os.path.join(self.profile, "decisions", name), "w", encoding="utf-8") as f:
+                f.write(header("4.7.665"))
+        self.assertEqual([os.path.basename(p) for p, k in lp.source_files(self.profile) if k == "decision"], ["2026-12-14_100000_Serpent.log"])
 
 
 class BetterRecord(StepsBase):
