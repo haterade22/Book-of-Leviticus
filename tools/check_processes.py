@@ -137,6 +137,8 @@ def judge_wade_report(state, now):
         return UNVERIFIED, "no .wades/state.json"
     at = state.get("report_at")
     text = "report made %s" % age(at, now)
+    if state.get("left_alone"):
+        return LATE, text + "; the profile's analysis is by newer tools (%s) and was left alone: git pull in the main checkout" % state["left_alone"]
     return (OK if at and now - at < 26 * HOUR else LATE), text
 
 

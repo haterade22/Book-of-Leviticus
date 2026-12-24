@@ -1579,11 +1579,15 @@ function R.insights()
   local c = R._ins
   if c.data and now() - c.at < 300 then return c.data end
   c.at, c.data, c.src = now(), {}, nil
-  local text = readText(R.dir() .. "/insights.json")
-  local own = text and parsed(text)
-  if own and next(own) ~= nil then
-    c.data, c.src = own, "own"
-    return c.data
+  -- insights-2.json first (v4.7.845): an older copy of the tools on the maintainer's other computer replaces only insights.json, and its numbers
+  -- lacked what the scores of v4.7.809 to v4.7.840 read (tools/wade_report.py NEW_NAME).
+  for _, name in ipairs({ "insights-2.json", "insights.json" }) do
+    local text = readText(R.dir() .. "/" .. name)
+    local own = text and parsed(text)
+    if own and next(own) ~= nil then
+      c.data, c.src = own, "own"
+      return c.data
+    end
   end
   local t = R.teamStats()
   if t then c.data, c.src = t, "shipped" end

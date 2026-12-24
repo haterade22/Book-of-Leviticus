@@ -45,9 +45,12 @@ player's wades -> levi share (cleaned, only after a yes) -> receiver -> import +
 |---|---|---|
 | A. An issue with the file attached (today) | a GitHub account and four clicks for each file | none; few will do it |
 | **B. A small upload service (Cloudflare Worker + R2)** | nothing after the yes | free at our size; the maintainer needs a Cloudflare account; limits on size, rate and format against junk |
-| C. A Discord webhook or a form | nothing | refused: the address is a secret in a public package, and the files are too big |
+| C. A Discord webhook or a form | nothing | refused: the address is a secret in a public package, and anybody could write to it |
+| **D. A Discord server of ours with one channel for the files** (the maintainer's idea, 2026-12-24) | two clicks and a drag for each file, with an account that most players have | free, no program to run and no secret in the package: LEVI holds only the invite link. Our file is 3 MB at most (`D.MAX_BYTES`), a free account may send 20 MB (WEB, 2026-08). By hand at first: the maintainer saves the files and runs `tools/player_import.py add`; later a bot on the maintainer's computer can fetch them, its token stays there |
 
-Recommendation: B, with A as the way that always works. B needs the maintainer: the account is theirs.
+The maintainer, 2026-12-24: "I have a cloudflare account., I'll look into it more. Maybe a discord or something." Open: which one.
+Recommendation: D first, because it needs an invite link and one changed line in `misc_scripts/061`, and players can ask questions in the same place. B when more than a
+few players send: it is the only way with nothing to do after the yes (free limits, WEB 2026-12-24: 100,000 requests a day, 10 GB stored). A stays as the way that always works.
 
 ### 4. Merge
 
@@ -65,4 +68,4 @@ Recommendation: B, with A as the way that always works. B needs the maintainer: 
 1. Down: done (v4.7.843).
 2. The ask, and `levi share on|off`, with way A behind it.
 3. The import, tested with our own share files.
-4. The receiver, when the maintainer has chosen it.
+4. The receiver, when the maintainer has chosen it (D or B above).

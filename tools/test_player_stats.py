@@ -91,6 +91,19 @@ class Stats(unittest.TestCase):
                 f.write(P.dump(dict(good, **extra)))
             self.assertEqual(self.run_tool(None, "--check", "--out", self.out)[0], 1, list(extra))
 
+    def test_the_source_is_the_file_that_older_tools_never_write(self):
+        wades = os.path.join(self.tmp.name, "prof", "wades")
+        os.makedirs(wades)
+        with self.assertRaises(P.Refused):
+            P.newest_source(self.tmp.name)
+        for name in ("insights-2.json", "insights.json"):          # the older name is the newer file
+            with open(os.path.join(wades, name), "w") as f:
+                f.write("{}")
+        os.utime(os.path.join(wades, "insights-2.json"), (1000, 1000))
+        self.assertEqual(os.path.basename(P.newest_source(self.tmp.name)), "insights-2.json")
+        os.remove(os.path.join(wades, "insights-2.json"))
+        self.assertEqual(os.path.basename(P.newest_source(self.tmp.name)), "insights.json")
+
     def test_the_file_in_the_tree_is_clean(self):
         self.assertEqual(P.check(os.path.join(P.ROOT, P.OUT), NAMES), [])
 

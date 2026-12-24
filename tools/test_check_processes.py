@@ -37,6 +37,10 @@ class Judges(unittest.TestCase):
     def test_wade_rows(self):
         self.assertEqual(cp.judge_wade_report({"report_at": NOW - 3600}, NOW)[0], "OK")
         self.assertEqual(cp.judge_wade_report({"report_at": NOW - 30 * 3600}, NOW)[0], "LATE")
+        behind = cp.judge_wade_report({"report_at": NOW - 3600, "left_alone": "99.1.0"}, NOW)
+        self.assertEqual(behind[0], "LATE")
+        self.assertIn("99.1.0", behind[1])
+        self.assertEqual(cp.judge_wade_report({"report_at": NOW - 3600, "left_alone": None}, NOW)[0], "OK")
         self.assertEqual(cp.judge_deaths({"a": NOW - 7200, "b": NOW - 60}, {"a"}, NOW), ("OK", "2 deaths written, 1 explained"),
                          "b is a minute old: the task has an hour")
         self.assertEqual(cp.judge_deaths({"a": NOW - 7200}, set(), NOW)[0], "LATE")

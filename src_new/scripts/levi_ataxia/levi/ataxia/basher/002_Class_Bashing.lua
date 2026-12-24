@@ -6027,13 +6027,12 @@ end
 -- on/against: Adventurers and room", **4.00 seconds of EQUILIBRIUM**, 45 mana. It goes FIRST in the
 -- chain because the user said first. NOT FREE (v4.7.553): the garrote needs equilibrium up, so it
 -- waits for the wall's (kb/mechanics/balance-and-queueing.md, "An equilibrium rider is not free"); kept: once per room per
--- ripple, the user's rule. (The "2 or more" in the original request was
--- withdrawn in v4.7.309 -- see the gate list below.)
+-- ripple, the user's rule.
 --
---   * NO CROWD GATE (user, v4.7.309: "we should conjure lightwall regardless of denizen as it does
---     fire damage one time"). v4.7.307 shipped a 2+ gate on the reasoning that the AoE was the
---     point; the user's read is that one hit of fire on one mob is still worth 45 mana and 4s of
---     idle equilibrium, and it is their mana. The count is no longer read.
+--   * TWO DENIZENS OR MORE (the maintainer's yes, 2026-12-24; it was "regardless of denizen" from v4.7.309 on, because the cast was taken
+--     for free). OURS, 2026-12-23, ripples 36-50, no criticals: about 3,400 fire to each denizen for 3.40 s of equilibrium = 1,000 a second
+--     against one, 2,000 against two; the bite that waits for it does 1,440 a second. Alone in a room a denizen gets the bite only. The room
+--     is not done then: the cast goes when a second one comes. A cast that is still queued when only one is left is taken back.
 --   * MANA FLOOR (`LIGHTWALL_MANA`, 250): a 45-mana ability, and the Kai Choke floor for the same
 --     reason -- never scrape a dry pool for a rider.
 --   * ONCE PER ROOM PER RIPPLE, FULL STOP (user, v4.7.310: "only do the lightwall attack one time
@@ -6059,6 +6058,7 @@ end
 -- clear is the fix and the explorer's room-clear hook is where it goes.
 local LIGHTWALL_HOLD = 4
 local LIGHTWALL_MANA = 250
+local LIGHTWALL_CROWD = 2 -- denizens in the room, ours not counted
 
 local function lightwallRippleKey()
   local M = ataxia and ataxia.mnemosyne
@@ -6088,9 +6088,18 @@ function ataxiaBasher_searingLightwall(sp)
 
   local room = (MAP and MAP.current) or (gmcp and gmcp.Room and gmcp.Room.Info and gmcp.Room.Info.num) or 0
   if ataxiaTemp.lightwallRoom ~= room then
+    -- Left before the cast (a hit and run): that room is not done. No wait of ours is open once the cast's line came.
+    if ataxiaTemp.lightwallPendingAt and ataxiaTemp.lightwallRoom ~= nil then ataxiaTemp.lightwallRooms[ataxiaTemp.lightwallRoom] = nil end
     ataxiaTemp.lightwallRoom = room
     ataxiaTemp.lightwallPendingAt, ataxiaTemp.lightwallDir = nil, nil
     ataxiaTemp.lightwallBlocked = {}
+  end
+
+  local here = M and M._denizenCount and tonumber(M._denizenCount()) or 0
+  if here < LIGHTWALL_CROWD then
+    -- Queued and not cast: the room is not done. When it was cast after all, its line marks the room (ataxiaBasher_searingLightConfirm).
+    if ataxiaTemp.lightwallPendingAt then ataxiaTemp.lightwallRooms[room], ataxiaTemp.lightwallPendingAt = nil, nil end
+    return wStr("lightwall", "%s denizen%s here: the attack that waits for the cast does more", here, here == 1 and "" or "s")
   end
 
   local pend = tonumber(ataxiaTemp.lightwallPendingAt)
@@ -6142,10 +6151,11 @@ end
 
 -- The conjure LANDED (trigger mnemosyne/088). `proc` is true for the boon's own detonation line,
 -- which is self-proving and re-latches the flag; the plain conjure line is not (a lightwall is a
--- base Serpent ability). Both release the replay; the room was marked done at the send.
+-- base Serpent ability). Both release the replay and mark the room done: the send's own mark is taken back when only one denizen is left.
 function ataxiaBasher_searingLightConfirm(proc)
   ataxiaTemp = ataxiaTemp or {}
   if proc then mnemSearingLight = true end
+  if ataxiaTemp.lightwallRooms and ataxiaTemp.lightwallRoom ~= nil then ataxiaTemp.lightwallRooms[ataxiaTemp.lightwallRoom] = true end
   ataxiaTemp.lightwallPendingAt = nil
 end
 

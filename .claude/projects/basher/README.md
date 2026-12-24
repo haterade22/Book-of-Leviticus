@@ -85,7 +85,7 @@ records a skip for each rider, and the swing goes alone with the pull's step out
 | Priest | angel power behind the smite | 2.75 s eq (WIKI) |
 | Psion | enact wrath, psi transcend, the emulation keepers, upheaval | 1.30 / 3.00 / eq / 2.30 s eq (AB) |
 | Runewarden | uruz, dagaz, fury, sowulu | 5.00 s balance, 5.00 s balance, 2.00 s eq, 2.00 s balance (BASE); OURS uruz 1.5 s, sowulu 0.6 s (`kb/mechanics/ground-runes.md`) |
-| Serpent | the Searing Light lightwall (the backstab round and the garrote round) | 4.00 s eq (AB) |
+| Serpent | the Searing Light lightwall, against two denizens or more (the backstab round and the garrote round) | 4.00 s eq (AB) |
 
 Not gated: pet orders (hyena maul, falcon rake), battlerage, the Two Handed SPEED (since 2026-12-07 the
 last word of SLAUGHTER / CARVE / SPLINTER, `slaughter <t> speed`, no separate `battlefury focus`: these have no

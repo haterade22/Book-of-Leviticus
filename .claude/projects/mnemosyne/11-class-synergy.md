@@ -275,7 +275,7 @@ Boons that are worth the same to every class (resistances, immunities, flat dama
 | Serpent's Maw | strong | With the boon the basher swaps garrote for purge, secrete camus, bite | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:5410 "command = command..\"purge\"..sp..\"secrete camus\"..sp..\"bite \"..target" | yes |
 | Toxicologist | strong | Same venom bite round as Serpent's Maw; venoms relapse for a second hit | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:5408 "if mnemSerpentsMaw or mnemToxicologist then" | yes |
 | Darkwalker | some | Rehides after each kill, feeding the Assassin's Blade backstab cycle | .claude/classes/serpent.md:1517 "backstab once to open, kill, Darkwalker rehides us, backstab again" | yes |
-| Searing Light | some | Lightwall is Serpent Subterfuge; basher conjures it once per room as a fire hit | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:5241 "return \"conjure lightwall \"..short..sp" | yes |
+| Searing Light | some | Serpent Subterfuge: one lightwall per room of two denizens or more, as a fire hit | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:5241 "return \"conjure lightwall \"..short..sp" | yes |
 | Serpent's Grace | some | Weaving (mana drain) is a Serpent defence kept up by his keepup list | src_new/scripts/levi_ataxia/levi/ataxia/deffing/004_Defence_Sorting_-_Cleaner.lua:219 "weaving = \"weaving\""; the keepup list `serp` in the saved profile holds weaving (read by the PM 2026-12-18; the maintainer 2026-12-07: "By scripts or aliases or triggers yes") | yes |
 
 ### shaman

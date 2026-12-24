@@ -2,6 +2,15 @@
 
 ---
 
+## 2026-12-24 - v4.7.845: Roll Hide first, no lightwall at a lone denizen, and an older analysis no longer replaces a newer one
+
+- **Roll Hide stands above Forgeweaver** on the boon screen, for every class and at every depth, and so above each boon under Forgeweaver. The maintainer's choice: it is the more impactful of the two.
+- **No lightwall at a lone denizen.** With Searing Light a Serpent conjured one lightwall in each room. Against one denizen that costs more than it gives: about 1,000 damage a second against 1,440 for the bite that waits for it. It now takes two denizens or more. When a second one comes in, the lightwall goes then; when the first dies before the cast, LEVI takes the cast back.
+- **The boon scores have their numbers again.** Two computers share one profile folder, and the one with older tools replaced the wade analysis each day. The scores of Negotiator, Shattered Glass and some others then had no measured numbers. LEVI now reads a second copy that older tools do not write.
+- **The numbers that ship with LEVI are of today**: 215 wades, 824 ripples. They are for players without an analysis of their own.
+
+**How:** `W.shedPick`, `W.shedOver` (`mnemosyne/014`); `LIGHTWALL_CROWD` in `ataxiaBasher_searingLightwall` (`basher/002`); `insights-2.json` (`tools/wade_report.py` `NEW_NAME`, `newer_tools`, `self_update`; read by `R.insights`, `mnemosyne/020`). Why, and what a second computer must do once: `.claude/projects/mnemosyne/10-wade-log.md`, "Two computers, one profile folder". Tests: `test_boon_damage_cut_2026_12_23.lua`, `test_boon_maintainer.lua`, `test_searing_light.lua`, `test_shipped_stats_2026_12_23.lua`, `tools/test_wade_analysis.py`, `tools/test_player_stats.py`. Live checks 876, 877, 884. Not covered: the live game; the scheduled task on the other computer.
+
 ## 2026-12-23 - v4.7.844: no more waiting at full health after an escape
 
 - **The wait is gone.** After an escape in a wade LEVI could stand at 100% health and mana for up to a minute ("healing: 100%/95%, waiting on unknown(6)"). It wanted one DIAGNOSE to see if hidden afflictions were left, and held that DIAGNOSE back because of its own rule that keeps attacks off while we heal. Now the DIAGNOSE goes within about two seconds of full health, balance and equilibrium, and the wade goes on a few seconds after the answer.

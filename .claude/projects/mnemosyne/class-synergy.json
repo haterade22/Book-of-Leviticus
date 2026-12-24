@@ -1091,7 +1091,7 @@
   "boon": "Searing Light",
   "class": "serpent",
   "level": "some",
-  "why": "Lightwall is Serpent Subterfuge; basher conjures it once per room as a fire hit",
+  "why": "Serpent Subterfuge: one lightwall per room of two denizens or more, as a fire hit",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:5241 \"return \\\"conjure lightwall \\\"..short..sp\"",
   "verified": true
  },

@@ -106,6 +106,31 @@ describe("boons that stop damage (v4.7.838)", function()
     expect(part(score("Forgeweaver"), "Magical weakness") < 0).toBeTrue()
   end)
 
+  -- v4.7.845, the maintainer, asked which of the two LEVI takes first: "Roll hide, its overall more impactful".
+  it("Roll Hide stands above Forgeweaver, for each class, ripple and order, also when the plate stops more", function()
+    local function first(class, ripple, bands, have)
+      held = {}
+      for _, n in ipairs(have or {}) do held[n] = true end
+      gmcp.Char.Status.class = class
+      M.run = { active = true, ripple = ripple, pendingMonsters = {}, lastOffered = {} }
+      return M.rankOffer({ "Forgeweaver", "Roll Hide", "Power Up" }, M._advisorContext(), W, bands)[1].name
+    end
+    data()
+    ataxia.armour.classArmourType.Magi = "cloth"
+    ins.armour.Magi = { group(1, 116, true, { 0, -.31 }) }           -- more than any class of ours: 279 points
+    for _, class in ipairs({ "Serpent", "Runewarden", "Bard", "Magi", "Monk" }) do
+      for _, ripple in ipairs({ 1, 20, 47 }) do
+        for _, bands in ipairs({ true, false }) do expect(first(class, ripple, bands)).toBe("Roll Hide") end
+      end
+    end
+    expect(part(score("Roll Hide"), "sheds every follower")).toBe(126)               -- 106 for our plate from ripple 31, and 20 above it
+    expect(part(score("Roll Hide", "Runewarden"), "sheds every follower")).toBe(120) -- plate is worn already
+    expect(part(score("Roll Hide", nil, 47, { "Roll Hide" }), "sheds every follower")).toBeNil()
+    expect(first("Serpent", 47, true, { "Roll Hide" })).toBe("Forgeweaver")          -- we hold it: the plate is next
+    ataxiaWades = nil
+    expect(first("Serpent", 47, true)).toBe("Roll Hide")
+  end)
+
   it("no cut for full plate wearers, for no data, and none twice", function()
     data()
     expect(M.forgeweaverCut("Runewarden", 47)).toBeNil()

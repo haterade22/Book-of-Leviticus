@@ -52,6 +52,15 @@ has the counts of the running wade, and the advice is not said again. The report
 last one is two days old AND the log has three more finished wades. What a run did is in `.wades/auto.log`; the reviews are in
 `.wades/reviews/`, the last one also in the report. One run at a time (`.wades/lock`).
 
+**Two computers, one profile folder (v4.7.845).** The Mudlet profiles are in OneDrive, so both computers write the same analysis. Found 2026-12-24: the
+desktop's task ran tools from before v4.7.809 and replaced the laptop's file each day at 07:45 (and after each new wade), so the scores of Negotiator, Shattered Glass
+and others had no numbers. Now: (1) the analysis goes out twice, as `insights.json` and as `insights-2.json` (`NEW_NAME`), which older tools never touch;
+`020` and `player_stats.py` read the second first. (2) It names its `tools` version, and a run with older tools leaves the profile alone and says so in
+`auto.log` (`newer_tools`). (3) `auto` takes the newest `main` before the report of the day, only as a fast-forward of a clean `main` (`self_update`),
+and starts itself again with the new tools. A computer whose tools are older than v4.7.845 needs one `git pull` by hand.
+While a run leaves the profile alone, `state.json` holds `left_alone` and `tools/check_processes.py` says LATE. Two limits: tools changes without a new
+version look the same to it, and `insights-2.json` stays in front whatever its age, so who goes back to older tools for good deletes that file.
+
 **Where the two files go** (`wade_report.is_live` / `publish`). Only a run with the default `--out` (`.wades` beside the worktrees)
 writes `report.html` and `insights.json` into `<profile>/wades/`. Before `insights.json` there is replaced, the file from before
 the run is kept as `insights.json.bak` (one copy; a file without `bstat` never replaces a copy that has it). A run with any other `--out` is a TRIAL: both files go into that folder, one

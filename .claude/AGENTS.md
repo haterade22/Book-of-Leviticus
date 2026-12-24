@@ -2808,6 +2808,14 @@ followed in 18%, and 3 of 6 deaths in the hard rooms were under that rule or its
 **The rule:** a guard that forbids a way out names its evidence and its number. When the records can answer, count what happened with and without it, with a control group (what the next seconds cost when we stayed), and
 test the theory that you like before you build it: two of mine fell in the same hour. **And what the guard also held back comes free when you lift it:** the same latch had kept the panic tumble out of a two-room loop and off the door to the rest of the swarm. List each reader of a latch, and what each protects, before you lift it. (`docs/reviews/rca-deaths-below-50-2026-12-23.md`.)
 
+### Two computers write one synced folder: the older program wins by the clock (2026-12-24, v4.7.845, the wade analysis)
+
+The Mudlet profile lies in OneDrive. The desktop's scheduled task ran tools from before v4.7.809 (two days old, 35 releases) and wrote `insights.json` each morning over the laptop's newer one. Nothing failed: the file was
+valid, only the fields that newer scores read were missing, and each score that lacks its number falls back without a word. It looked like a weak boon score, not like a lost file.
+
+**The rule:** a file that more than one computer or version writes names the VERSION that made it, and a writer that finds a newer one leaves it alone. A guard in the new version cannot stop an old one, so
+the first release that adds the guard also writes under a new name. A scheduled program brings itself up to date, or it is a second, older author.
+
 ### A test that sets the state by hand can pass while no real path ever sets it (2026-12-23, v4.7.833)
 
 Two fixes of the deadly-room rule passed their tests and were open in the game: the tests wrote `S._fled` and `mnemWalkedOut` themselves, and the panic tumble never sets the first, a walk without Roll Hide

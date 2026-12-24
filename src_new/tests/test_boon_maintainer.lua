@@ -110,7 +110,7 @@ describe("014 maintainer rules", function()
     for name, why in pairs({ ["Legacy of the Scrula"] = "a parry covers every limb", ["Rage-Fuelled"] = "a free battlerage after each kill",
       ["Inevitable End"] = "critical hits on bosses", ["Roll Hide"] = "a tumble sheds every follower" }) do
       local r = score(name)
-      expect(part(r, why)).toBe(W.strongPick)
+      expect(part(r, why)).toBe(name == "Roll Hide" and W.shedPick or W.strongPick)
       expect((M.bandOf(r, ctx(), W))).toBe(3)
       expect(r.score > score("Iron Throat").score).toBeTrue()
       expect(part(score(name, "Serpent", { [name] = true }), why)).toBe(0)

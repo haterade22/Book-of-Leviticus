@@ -8,6 +8,7 @@ The line shapes are the real ones of the decision log
 """
 import os as _os
 _os.environ["LEVI_NEWS_OFF"] = "1"      # tools/news_watch.py: these tests run wade_report.main("auto"), which must never call the game's API
+_os.environ["LEVI_TOOLS_UPDATED"] = "1"  # wade_report.self_update: nor may they fetch and fast-forward the checkout that they run in
 import os
 import sqlite3
 import sys

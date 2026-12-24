@@ -161,7 +161,9 @@ def check(path, names):
 
 
 def newest_source(profiles=PROFILES):
-    found = glob.glob(os.path.join(glob.escape(profiles), "*", "wades", "insights.json"))
+    found = []
+    for name in ("insights-2.json", "insights.json"):   # the first is never written by tools older than v4.7.845 (wade_report.py NEW_NAME)
+        found = found or glob.glob(os.path.join(glob.escape(profiles), "*", "wades", name))
     if not found:
         raise Refused("no insights.json under the Mudlet profiles; give --from")
     return max(found, key=os.path.getmtime)

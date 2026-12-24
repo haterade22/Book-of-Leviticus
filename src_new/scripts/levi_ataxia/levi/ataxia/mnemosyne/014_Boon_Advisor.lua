@@ -132,6 +132,10 @@ M.BOON_WEIGHTS = {
   escapeWall = 50,          -- Maklak's Promise while we do not hold it and we hold Bracers of Frost
   -- A BOON THAT THE MAINTAINER CALLS STRONG (STRONG_PICKS below): the size of an escape wall, and band 3 at least.
   strongPick = 50,          -- while we do not hold it
+  -- ROLL HIDE (the maintainer, 2026-12-24, asked if Forgeweaver or Roll Hide comes first: "Roll hide, its overall more impactful"). The most that
+  -- full plate stops for a class whose armour we know is 14.3% (Serpent, ripple 1: 129 points), and Roll Hide stands `shedOver` above our class's own.
+  shedPick = 120,
+  shedOver = 20,
   -- NEGOTIATOR, "Every fifth boon you select will grant you Prospero's Fortune, allowing you to choose a second one." (the maintainer, 2026-12-23: "should
   -- be weighed higher as it allows us to select more boons overall"). OURS, the wade journals: a second pick after each fifth claim, 15 of 15, in two wades
   -- (5 more boons from ripple 12 to 31, 10 more from 14 to 47). One is worth the second-best option of a screen: 43 points in the mean of our 226 one-pick screens.
@@ -381,7 +385,7 @@ M.BOON_CLASS_SYNERGY = {
   ["Roaring Laughter"] = { jester = { "strong", "Badjoke hits again and stuns the room; builds on the Tough Crowd badjoke" } },
   ["Roth"] = { psion = { "some", "Enact wrath heal goes from 120 s below 50% to 30 s below 75% health" } },
   ["Rust"] = { alchemist = { "some", "Educe iron is the default attack; boon adds fire damage and sensitivity" } },
-  ["Searing Light"] = { serpent = { "some", "Lightwall is Serpent Subterfuge; basher conjures it once per room as a fire hit" } },
+  ["Searing Light"] = { serpent = { "some", "Serpent Subterfuge: one lightwall per room of two denizens or more, as a fire hit" } },
   ["Seclusion"] = { jester = { "some", "Hermit tarot return gives a 200% heal and full cure once per ripple" }, occultist = { "some", "Occultist has the hermit tarot; the Seclusion code is not class-gated" } },
   ["Senseless Flurry"] = { monk = { "strong", "Balance 30% faster under numbness; basher keeps numb up with the boon" } },
   ["Serpent's Grace"] = { serpent = { "some", "Weaving (mana drain) is a Serpent defence kept up by his keepup list" } },
@@ -1247,7 +1251,14 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
     end
   end
 
-  if STRONG_PICKS[name] and not ctx.held[name] then add(r, W.strongPick, STRONG_PICKS[name]) end
+  if STRONG_PICKS[name] and not ctx.held[name] then
+    local pts = W.strongPick
+    if name == "Roll Hide" then
+      local plate = M.forgeweaverCut(ctx.class, ctx.ripple, W)
+      pts = math.max(W.shedPick, plate and plate * 100 * W.resistAllPerPct * W.resistTop + W.shedOver or 0)
+    end
+    add(r, pts, STRONG_PICKS[name])
+  end
   if name == "Negotiator" and not ctx.held[name] and type(topDesc) == "string" and topDesc:find("fifth boon", 1, true) then add(r, M.negotiatorValue(ctx, W)) end
   -- An escape wall (W.escapeWall) -- by name. The game calls it Utility; for us it is a defence.
   if name == "Maklak's Promise" and not ctx.held[name] then

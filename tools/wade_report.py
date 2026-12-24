@@ -17,6 +17,11 @@ wades.db, review.md (the last review), reviews/ (all of them), deaths/ (one text
 Before insights.json in the profile is replaced, the old one is kept as insights.json.bak (one copy, from before
 the run; a file without boon statistics never replaces a copy that has them).
 
+TWO COMPUTERS SHARE ONE PROFILE FOLDER (2026-12-24: the desktop's task ran tools from before v4.7.809 and replaced the laptop's analysis each
+day, so the boon scores of v4.7.809 to v4.7.840 had no numbers). So the file goes out twice, as insights.json and as insights-2.json (NEW_NAME),
+which older tools never touch and the client reads first; it names its `tools` version; a run with older tools than the file's leaves the profile
+alone and says so; and `auto` takes the newest main before the report of the day (self_update).
+
 A RUN WITH ANOTHER --out IS A TRIAL: report.html and insights.json go into that folder, the profile's two files stay as they
 are, no death log of the profile is pruned, no raw wade record is taken from the client's folder and no fix (a death/ branch and a
 worktree) is made or dropped. It is NOT free of effects: `deaths`, `review` and `auto` can still ask Claude, and `auto` can post to
@@ -56,6 +61,8 @@ import wade_stats
 from wade_death import plain, state_load, state_set, write_file
 
 TASK = "LEVI wade analysis"
+NEW_NAME = "insights-2.json"                    # mnemosyne/020 R.insights reads it before insights.json
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REVIEW_DAYS = 2
 REVIEW_WADES = 3
 EVERY = 15             # minutes between two looks of the timer
@@ -1053,6 +1060,55 @@ def has_bstat(path):
         return False
 
 
+def tools_version():
+    with open(os.path.join(ROOT, "version.txt"), encoding="utf-8") as f:
+        return f.read().strip()
+
+
+def version_key(text):
+    return tuple(int(n) for n in re.findall(r"\d+", text)) if isinstance(text, str) else ()
+
+
+def newer_tools(profile):
+    """The version of the tools that made the profile's analysis, when it is above ours; else None."""
+    try:
+        with open(os.path.join(profile, "wades", NEW_NAME), encoding="utf-8") as f:
+            theirs = json.load(f).get("tools")
+    except (OSError, ValueError, AttributeError):
+        return None
+    return theirs if version_key(theirs) > version_key(tools_version()) else None
+
+
+def self_update(out, root=ROOT):
+    """Take the newest main into this checkout before the report of the day. True when it moved. Only a fast-forward of a clean `main`; anything
+    else goes on with the tools that are here, and the log says why."""
+    # No question for a password (the time limit does not end the window of a credential helper), and no limit for the merge: a killed one leaves half a tree.
+    env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GCM_INTERACTIVE="never")
+
+    def git(*args):
+        r = subprocess.run(["git", "-C", root] + list(args), stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", env=env, timeout=None if args[0] == "merge" else 90, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        if r.returncode:
+            raise RuntimeError("git %s: %s" % (args[0], (r.stderr or r.stdout).strip()[:200]))
+        return r.stdout.strip()
+    try:
+        branch = git("rev-parse", "--abbrev-ref", "HEAD")
+        if branch != "main":
+            raise RuntimeError("the checkout is on %s, not on main" % branch)
+        if git("status", "--porcelain", "--untracked-files=no"):
+            raise RuntimeError("the checkout has changes that are not committed")
+        old = git("rev-parse", "HEAD")
+        git("fetch", "-q", "origin", "main")
+        git("merge", "--ff-only", "-q", "origin/main")
+        new = git("rev-parse", "HEAD")
+    except (RuntimeError, OSError, subprocess.SubprocessError) as e:
+        wade_raw.log(out, "tools not updated (%s): %s" % (tools_version(), e))
+        return False
+    if new != old:
+        wade_raw.log(out, "tools updated: %s to %s" % (old[:9], new[:9]))
+    return new != old
+
+
 def publish(profile, out, a, adv, now, fresh=False, again=False):
     """Write the page and what the client reads. `fresh`: new numbers between two reports; the client says its advice once per report (`made`).
     `again`: the second write of one run, so that the .bak keeps the file from before the run."""
@@ -1067,13 +1123,21 @@ def publish(profile, out, a, adv, now, fresh=False, again=False):
             with open(path, encoding="utf-8") as f:
                 row["text"] = f.read()
     live = bool(profile) and is_live(out)
+    theirs = live and newer_tools(profile)
+    if theirs:
+        live = False
+        line = "the profile's analysis was made by newer tools (%s, these are %s): left alone. Update this checkout: git pull" % (theirs, tools_version())
+        print(line)
+        if not again:
+            wade_raw.log(out, line)
     target = os.path.join(profile, "wades") if live else out
     os.makedirs(target, exist_ok=True)
-    if profile and not live and not again:
+    if profile and not live and not theirs and not again:
         print("the profile was left alone: --out is not the default, so report.html and insights.json are in " + os.path.abspath(out))
     write_file(os.path.join(target, "report.html"), page(a, adv, rev, now, explained))
     ins = insights(a, adv, top_lines(rev["text"]) if rev else [], now)
     ins["news"] = wade_death.news(state)
+    ins["tools"] = tools_version()
     if fresh:
         ins["made"] = int(state.get("report_at", now))
     path = os.path.join(target, "insights.json")
@@ -1089,8 +1153,10 @@ def publish(profile, out, a, adv, now, fresh=False, again=False):
         print(line)
         if fresh:                              # a run for new numbers alone prints to nowhere, so the log gets it
             wade_raw.log(out, line)
-    write_file(path, json.dumps(no_null(ins), indent=1))
-    state_set(out, **{"fresh_at" if fresh else "report_at": now})
+    text = json.dumps(no_null(ins), indent=1)
+    write_file(path, text)
+    write_file(os.path.join(target, NEW_NAME), text)
+    state_set(out, **{"fresh_at" if fresh else "report_at": now, "left_alone": theirs or None})   # check_processes.py judge_wade_report reads left_alone
     return os.path.join(target, "report.html")
 
 
@@ -1300,6 +1366,13 @@ def main(argv=None):
         if not a.offline:            # the news check belongs to EVERY run of the 15-minute task, also when no wade is due (it asks the API at most once an hour)
             news_watch.after_import(a.out, now)
         return 0                     # the usual case, every EVERY minutes: nothing to do and nothing to say
+    moved = False
+    if (whole or newer_tools(profile)) and is_live(a.out) and not a.offline and not os.environ.get("LEVI_TOOLS_UPDATED"):
+        with Lock(a.out):            # a run by hand must not see its files change
+            moved = self_update(a.out)
+    if moved:
+        return subprocess.call([sys.executable, "-B", os.path.abspath(__file__)] + list(sys.argv[1:] if argv is None else argv), stdin=subprocess.DEVNULL,
+                               env=dict(os.environ, LEVI_TOOLS_UPDATED="1"), creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     # pythonw has no console: everything the run says goes to a log, also a traceback. New counts alone say nothing.
     with Lock(a.out), open(os.path.join(a.out, "auto.log"), "a", encoding="utf-8") as log:
         sys.stdout = sys.stderr = log if whole else io.StringIO()

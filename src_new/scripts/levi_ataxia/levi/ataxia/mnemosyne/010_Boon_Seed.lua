@@ -287,7 +287,7 @@ M.BOON_SEED = {
   ["Revel in Slaughter"] = { description = "When you slay a denizen, a random affliction will be cured.", rarity = "common" },
   ["Righteous Brand"] = { description = "Your devotion penitence ability deals additional fire damage when it condemns a denizen.", rarity = "rare" },
   ["Robust Restoration"] = { description = "Your restoration ability also cures a random affliction and heals you for 15% of your maximum health.", rarity = "common" },
-  ["Roll Hide"] = { description = "Tumbling out of a room will cause you to lose all pursuing denizens.", rarity = "rare" },
+  ["Roll Hide"] = { description = "Tumbling out of a room will cause you to lose all pursuing denizens.", rarity = "rare", category = "Defence" },
   ["Rose of Pain"] = { description = "Your intelligence is increased by 3, and your equilibrium recovers 15% faster, but you suffer from permanent hallucinations, and your fire resistance is reduced by 20%.", rarity = "legendary" },
   ["Rust"] = { description = "Educe Iron now deals fire damage and afflicts your foe with sensitivity.", rarity = "rare" },
   ["Sapwise"] = { description = "Your Tsol'aa heritage grants you immunity to the voyria affliction and 10% resistance to poison damage.", rarity = "common" },

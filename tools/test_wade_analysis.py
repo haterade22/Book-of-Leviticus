@@ -5,6 +5,7 @@ Run: python -B tools/test_wade_analysis.py
 """
 import os as _os
 _os.environ["LEVI_NEWS_OFF"] = "1"      # tools/news_watch.py: these tests run wade_report.main("auto"), which must never call the game's API
+_os.environ["LEVI_TOOLS_UPDATED"] = "1"  # wade_report.self_update: nor may they fetch and fast-forward the checkout that they run in
 import contextlib
 import io
 import copy
@@ -978,6 +979,62 @@ class Timer(unittest.TestCase):
                 self.assertEqual(f.read(), before)
 
 
+class SelfUpdate(unittest.TestCase):
+    """wade_report.self_update on real repositories: only a clean main moves, and only forward."""
+
+    def git(self, where, *args):
+        r = subprocess.run(["git", "-C", where, "-c", "user.name=t", "-c", "user.email=t@example.invalid", "-c", "commit.gpgsign=false"] + list(args),
+                           stdin=subprocess.DEVNULL, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        return r.stdout.strip()
+
+    def commit(self, where, text):
+        with open(os.path.join(where, "f.txt"), "w") as f:
+            f.write(text)
+        self.git(where, "add", "f.txt")
+        self.git(where, "commit", "-q", "-m", text)
+
+    def test_git_asks_no_question_and_a_merge_has_no_time_limit(self):
+        done = subprocess.CompletedProcess([], 0, stdout="main", stderr="")
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(report.subprocess, "run", return_value=done) as run:
+            report.self_update(d, d)
+        said = {c[0][0][3]: c[1] for c in run.call_args_list}
+        self.assertEqual({k["env"]["GIT_TERMINAL_PROMPT"] + k["env"]["GCM_INTERACTIVE"] for k in said.values()}, {"0never"})
+        self.assertEqual(said["status"]["timeout"], 90)
+
+    def test_only_a_clean_main_moves(self):
+        with tempfile.TemporaryDirectory() as d:
+            up, here, out = (os.path.join(d, n) for n in ("up", "here", "out"))
+            os.makedirs(up), os.makedirs(out)
+            self.git(up, "init", "-q", "-b", "main")
+            self.commit(up, "one")
+            self.git(d, "clone", "-q", up, here)
+            head = lambda: self.git(here, "rev-parse", "HEAD")
+            self.assertFalse(report.self_update(out, here), "nothing new")
+            self.commit(up, "two")
+            old = head()
+            with open(os.path.join(here, "f.txt"), "w") as f:
+                f.write("work of a session")
+            self.assertFalse(report.self_update(out, here))
+            self.git(here, "checkout", "-q", "--", "f.txt")
+            self.git(here, "checkout", "-q", "-b", "other")
+            self.assertFalse(report.self_update(out, here))
+            self.git(here, "checkout", "-q", "main")
+            self.assertEqual(head(), old, "neither moved it")
+            self.assertTrue(report.self_update(out, here))
+            self.assertEqual(head(), self.git(up, "rev-parse", "HEAD"))
+            self.commit(here, "ours")
+            self.commit(up, "three")
+            ours = head()
+            self.assertFalse(report.self_update(out, here), "two histories: no merge")
+            self.assertEqual(head(), ours)
+            self.assertFalse(report.self_update(out, os.path.join(d, "no such folder")))
+            with open(os.path.join(out, "auto.log"), encoding="utf-8") as f:
+                log = f.read()
+            for part in ("not committed", "is on other, not on main", "tools updated: %s" % old[:9], "git merge"):
+                self.assertIn(part, log)
+
+
 class TrialRun(unittest.TestCase):
     """A run with another --out writes nothing into the profile (2026-12-21); the live file keeps one .bak."""
 
@@ -1070,6 +1127,62 @@ class TrialRun(unittest.TestCase):
         self.put("insights.json.bak", full)
         self.assertEqual(self.tool("report", self.live)[0], 0)
         self.assertEqual(self.get(self.wades, "insights.json.bak"), full.encode())
+
+    def test_older_tools_never_replace_a_newer_analysis(self):
+        newer = '{"tools": "99.1.0", "bstat": {"Acrobat": []}}'
+        for name in (report.NEW_NAME, "insights.json"):
+            self.put(name, newer)
+        self.put("report.html", "the live page")
+        code, said = self.tool("report", self.live)
+        self.assertEqual(code, 0, said)
+        self.assertEqual(said.count("made by newer tools (99.1.0"), 1, said)
+        self.assertNotIn("--out is not the default", said)
+        for name, text in ((report.NEW_NAME, newer), ("insights.json", newer), ("report.html", "the live page")):
+            self.assertEqual(self.get(self.wades, name), text.encode())
+        self.assertIn(b"git pull", self.get(self.live, "auto.log"))
+        self.assertIn(b"<!DOCTYPE html>", self.get(self.live, "report.html"), "the run's own copy is in the data folder")
+        self.assertEqual(report.state_load(self.live)["left_alone"], "99.1.0", "the process check says so")
+        os.remove(os.path.join(self.wades, report.NEW_NAME))
+        self.tool("report", self.live)
+        self.assertIsNone(report.state_load(self.live)["left_alone"])
+
+    def test_the_analysis_goes_out_under_the_name_that_older_tools_never_touch(self):
+        for before in ("4.7.9", report.tools_version(), None, 5):   # older, the same, no version, a number: all are replaced (4.7.9 is under 4.7.845)
+            self.put(report.NEW_NAME, json.dumps({"tools": before, "old": 1}))
+            self.assertEqual(self.tool("report", self.live)[0], 0)
+            ins = json.loads(self.get(self.wades, report.NEW_NAME))
+            self.assertEqual((ins["tools"], "old" in ins), (report.tools_version(), False))
+            self.assertEqual(self.get(self.wades, "insights.json"), self.get(self.wades, report.NEW_NAME))
+
+    def test_an_update_starts_the_run_again_with_the_new_tools_and_only_once(self):
+        for env, moved, calls in (("", True, 1), ("", False, 0), ("1", True, 0)):
+            with mock.patch.dict(os.environ, {"LEVI_TOOLS_UPDATED": env}), mock.patch.object(report, "self_update", return_value=moved) as up, \
+                    mock.patch.object(report.subprocess, "call", return_value=7) as call, mock.patch.object(report, "run", return_value=0) as run, \
+                    mock.patch.object(report, "report_due", return_value=True):
+                code = self.auto(self.live)
+            self.assertEqual((call.call_count, run.call_count, code), (calls, 1 - calls, 7 if calls else 0), (env, moved))
+            self.assertEqual(up.call_count, 0 if env else 1)
+            if calls:
+                self.assertEqual(call.call_args[1]["env"]["LEVI_TOOLS_UPDATED"], "1")
+                self.assertEqual(call.call_args[0][0][3], "auto")
+        with mock.patch.dict(os.environ, {"LEVI_TOOLS_UPDATED": ""}), mock.patch.object(report, "self_update", return_value=False) as up, \
+                mock.patch.object(report, "run", return_value=0), mock.patch.object(report, "report_due", return_value=True):
+            self.auto(self.out)
+            self.auto(self.live, "--offline")
+        self.assertEqual(up.call_count, 0, "a trial updates nothing, nor does a run that may not use the net")
+
+    def auto(self, out, *more):
+        with contextlib.redirect_stdout(io.StringIO()):
+            return report.main(["auto", *more, "--profile", self.prof, "--out", out])
+
+    def test_new_counts_update_the_tools_too_when_a_newer_computer_was_here(self):
+        for theirs, calls in (("99.1.0", 1), ("4.7.9", 0)):
+            self.put(report.NEW_NAME, json.dumps({"tools": theirs}))
+            with mock.patch.dict(os.environ, {"LEVI_TOOLS_UPDATED": ""}), mock.patch.object(report, "self_update", return_value=False) as up, \
+                    mock.patch.object(report, "run", return_value=0), mock.patch.object(report, "report_due", return_value=False), \
+                    mock.patch.object(death, "due", return_value=False), mock.patch.object(report, "fresh_due", return_value=True):
+                self.assertEqual(self.auto(self.live), 0)
+            self.assertEqual(up.call_count, calls, theirs)
 
     def test_an_out_inside_the_profile_is_refused(self):
         self.put("report.html", "the live page")

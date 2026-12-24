@@ -1,8 +1,8 @@
 --- test_searing_light.lua -- Searing Light: CONJURE LIGHTWALL first, at 2+ denizens (Serpent)
+-- (2+ again since v4.7.845, the maintainer's yes of 2026-12-24; from v4.7.309 to v4.7.844 a lone denizen got one too)
 --
 -- Boon (captured 2026-09-16): "Conjuring a lightwall now deals fire damage to all denizens in
--- your location." User: "the first thing we need to do is conjure lightwall in any direction" --
--- and, v4.7.309, "regardless of denizen as it does fire damage one time". AB Lightwall: 4.00s of
+-- your location." User: "the first thing we need to do is conjure lightwall in any direction". AB Lightwall: 4.00s of
 -- EQUILIBRIUM, 45 mana -- so it rides beside the balance garrote, first in the chain, behind a mana
 -- floor; once per room on the first free planar exit, and a refused direction rotates to the next.
 --
@@ -66,7 +66,7 @@ local function reset(opts)
   }
 end
 
-describe("Searing Light -- CONJURE LIGHTWALL first, whatever the room holds", function()
+describe("Searing Light -- CONJURE LIGHTWALL first, against two denizens or more", function()
   it("is inert without the boon", function()
     reset({ boon = false })
     local cmd = ataxiaBasher_serpentBashing()
@@ -82,15 +82,57 @@ describe("Searing Light -- CONJURE LIGHTWALL first, whatever the room holds", fu
     expect(has(cmd, "BRAGE;")).toBeTrue()
   end)
 
-  -- "regardless of denizen as it does fire damage one time" (user, v4.7.309): the count is
-  -- never read -- one mob, fifty, or a lagging zero.
-  it("fires alone, in a crowd, and on a lagging count of zero", function()
-    reset({ denizens = 1 })
-    expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall n;")).toBeTrue()
+  -- The maintainer, 2026-12-24, "yes" to: skip the lightwall when only one denizen is in the room (1,000 a second against the bite's 1,440).
+  it("not at a lone denizen, nor on a list that is not in yet; the wall goes when the second one is here", function()
+    for _, n in ipairs({ 1, 0 }) do
+      reset({ denizens = n })
+      local cmd = ataxiaBasher_serpentBashing()
+      expect(has(cmd, "conjure lightwall")).toBeFalse()
+      expect(has(cmd, "garrote 7")).toBeTrue()
+      expect(ataxiaTemp.lightwallRooms[50]).toBeNil() -- the room is not done
+      ataxia.mnemosyne._denizenCount = function() return 2 end
+      expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall n;")).toBeTrue()
+    end
     reset({ denizens = 50 })
     expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall n;")).toBeTrue()
-    reset({ denizens = 0 })
-    expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall n;")).toBeTrue()
+  end)
+  it("one of two dies while the cast is queued: it is taken back, and the room is done only when it was cast after all", function()
+    for _, cast in ipairs({ false, true }) do
+      reset()
+      expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall n;")).toBeTrue()
+      clock = clock + 1
+      ataxia.mnemosyne._denizenCount = function() return 1 end
+      expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall")).toBeFalse()
+      if cast then ataxiaBasher_searingLightConfirm(true) end -- it was on its way: the line comes
+      ataxia.mnemosyne._denizenCount = function() return 2 end
+      clock = clock + 6 -- past the replay's 4 s
+      expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall")).toBe(not cast)
+    end
+  end)
+  it("we leave before the cast (a hit and run): the room gets its wall when we come back, but never a second one", function()
+    for _, cast in ipairs({ false, true }) do
+      reset()
+      expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall n;")).toBeTrue()
+      if cast then ataxiaBasher_searingLightConfirm(true) end
+      local map = ataxia.mnemosyne.map
+      map.rooms[51] = { exits = { south = 0 } }
+      map.current = 51
+      ataxia.mnemosyne._denizenCount = function() return 1 end
+      ataxiaBasher_serpentBashing()
+      map.current = 50
+      ataxia.mnemosyne._denizenCount = function() return 2 end
+      clock = clock + 6
+      expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall")).toBe(not cast)
+    end
+  end)
+  it("a room that is done stays done when one denizen is left and a second comes", function()
+    reset()
+    ataxiaBasher_serpentBashing()
+    ataxiaBasher_searingLightConfirm(false)
+    ataxia.mnemosyne._denizenCount = function() return 1 end
+    ataxiaBasher_serpentBashing()
+    ataxia.mnemosyne._denizenCount = function() return 3 end
+    expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall")).toBeFalse()
   end)
 
   it("needs a denizen target, the tower, and a mana pool worth spending", function()
@@ -127,6 +169,7 @@ describe("Searing Light -- CONJURE LIGHTWALL first, whatever the room holds", fu
   it("a new room is a new wall, and coming BACK to the first room is not", function()
     reset()
     ataxiaBasher_serpentBashing()
+    ataxiaBasher_searingLightConfirm(false) -- "You form a ball of light in your palm": the cast went
     clock = clock + 10
     ataxia.mnemosyne.map.current = 51
     ataxia.mnemosyne.map.rooms[51] = { exits = { east = 0 } }

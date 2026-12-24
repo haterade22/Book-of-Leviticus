@@ -98,6 +98,19 @@ describe("shipped stats: which file R.insights reads", function()
     expect(R.insights().wades).toBeNil() -- nothing is merged
     expect(R.insightsSource()).toBe("own")
   end)
+  -- 2026-12-24: the other computer's older tools replaced insights.json each day; they never touch insights-2.json (tools/wade_report.py).
+  it("our analysis under its new name goes before the old name, and a broken one does not hide it", function()
+    local NEW = "/home/levi/wades/insights-2.json"
+    local R = world()
+    put(OWN, "own", { affn = 12 }); put(NEW, "new", { affn = 13 }); put(SHIPPED, "pack", packaged())
+    expect(R.insights().affn).toBe(13)
+    expect(R.insightsSource()).toBe("own")
+    for _, text in ipairs({ "{broken", "empty" }) do
+      R = world()
+      put(OWN, "own", { affn = 12 }); files[NEW], docs.empty = text, {}
+      expect(R.insights().affn).toBe(12)
+    end
+  end)
   it("the packaged file is read when there is none of our own, and the cache holds for 300 s", function()
     local R = world()
     put(SHIPPED, "pack", packaged())
