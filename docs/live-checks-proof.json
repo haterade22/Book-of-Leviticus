@@ -606,6 +606,7 @@
     {"id": 873, "why": "person: a wade that holds Cataclysm; the look of the line, and the times from the raw record"},
     {"id": 880, "why": "person: another player's wade that the game ends; the maintainer is never asked, so it needs their word"},
     {"id": 879, "why": "person: a wade in which Shattered Glass is held; the count is read from the wade's ripple rows"},
+    {"id": 881, "why": "person: a wade past ripple 30; the stays, the tumbles and the lowest health are counted in the raw record and the decision log"},
     {"id": 878, "why": "person: a wade that starts with Defence stones held; the casts are read from the decision log"},
     {"id": 877, "why": "person: a wade as Serpent with Searing Light; the casts for each room are counted in the raw record"},
     {"id": 876, "why": "person: a boon screen that offers Forgeweaver to a class without full plate"},

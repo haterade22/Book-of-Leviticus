@@ -33,7 +33,16 @@ Health was at 90% or more for about 71% of the time. No death.
    **Decided 2026-12-23: the pull stays at 3 and 4 denizens, no stand rule.** The shadow rows of 2026-12-22 and 23 (OURS): 105 visits, 48 with a number.
    Standing was safe by the sum in 16 of the 48: in 1 of 14 at ripples 20-29, 3 of 10 at 30-39, 2 of 4 at 40-49, 10 of 20 at 50 and over. One round of
    all of them is 30 to 48% of our health (medians), against the 2.5 rounds that the sum asks for. It would seldom act, and where it acts it adds risk.
-   Rooms of 1 and 2 are still open: 135 of 209 rows with a number allowed standing, but whether the step out costs time there is not measured.
+   **Rooms of 1 and 2, decided 2026-12-23 and built in v4.7.842: stay and fight while the sum allows it** (`S._standsIn`). OURS, the Serpent wade of 2026-12-23 (54 ripples, 8,782 s
+   from GO to the end, about 30,000 health, Roll Hide and Acrobat held):
+   - 160 tumbles at 8.3 s of balance (median), about 1,300 s. 83 of them came within 10 s after a cycle was planned in the room: 43 against one denizen, 31 against two; health at the plan 92% and 85% (medians).
+   - The reason of 118 of 145 choices: "we leave to heal", and the denizen is known to follow.
+   - One denizen took 8% of our health in 2.8 s (one attack) at ripples 41 to 49 (median of 91; worst tenth 17%, worst 28%), and 13% at 50 and over (79; 32%, 46%).
+   - In rounds of the sum, over the 5 s after such a moment: one denizen 0.87 (median of 74), 2.4 (worst twentieth), 2.7 (worst); two 0.74, 2.2 and 4.4 (42). From the decision to the landing: 5.1 s (median),
+     6.7 s (worst tenth), so 3 rounds for one, 4 for two. The room's own rate counts when it is more than the blows.
+   - What it saves by the same rows: 46 of 116 would now stay (45 beside one denizen), 21 of those ended in a tumble, so about 174 s, 2% of the wade. An estimate: the next wade decides (live check 881).
+   - **These rows do not prove that a stay is safe.** We left after one attack, so part of the "5 s after" is a quiet room next door. The 46 rows began at 74% health or more and fell to 68% at the lowest; none shows a stay down to the new leaving point.
+   - The first count of 2026-12-23 took one stretch twice (a file `<log>-<computer name>.log` is OneDrive's conflict copy of the start of the same log) and said 158 rows, 89 stays and 270 s. **Leave files with a computer's name in them out of each count.**
    **Hit and run: the wait next door is balance, not a needless sip (REFUTED as a gain, 2026-12-23).** OURS, the Serpent wade of 2026-12-23 to ripple 55: of 576 s in 76 waits that ended with "one sip
    clock with no sip", 15 s came after balance, equilibrium and 95% health were all back; in the 68 waits with a sip, 4 of 550 s.
 4. **The delays with no choice in them:** findings 3, 4, 6 and 8. 6 and 8: v4.7.793; 3 and 4: built on branch feat/faster-sweep (`.claude/projects/mnemosyne/07-explorer.md`, "The List comes first, and a faster sweep").

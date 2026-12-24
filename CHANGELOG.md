@@ -2,6 +2,14 @@
 
 ---
 
+## 2026-12-23 - v4.7.842: stay and fight one or two hard hitters while our health covers their blows
+
+- **Fewer hit and runs.** In a wade, one attack of 4,000 health made LEVI fight the room as hit and run: one attack, out, back in. At 30,000 health that is only 13%. Against one or two denizens LEVI now stays and fights while your health covers their next blows, and starts the hit and run when it no longer does. It says `STAY AND FIGHT` with the numbers, once a room.
+- **Why:** in a Serpent wade of 54 ripples, 74 of 83 of these trips were against one or two denizens. LEVI decided to leave at about 90% health, and with Roll Hide and Acrobat each tumble out cost 8.3 seconds without an attack. Expected gain: about 2% of such a wade.
+- **Nothing changes** for three or more denizens, two greater elementals, bosses, your last life, hidden health, Prey, a lock that forms, or when you die fast. The escape line and the panic work as before.
+
+**How:** `S._standsIn` (`mnemosyne/009`), asked by `S._hitRunWhy` and `S._hitRunStill`. One round is the biggest blow of each denizen this ripple, or 2 seconds at the room's own rate when that is more; it asks for 3 rounds over the escape line for one denizen, 4 for two, and 2 more when the way out is a tumble without Acrobat. Measured: `docs/plans/wade-adaptive-waits.md`. The way back in is a plain one only at 85% and cured, and never after DYING FAST; each new cycle gives the pull budget back when the last one made progress. Review: `docs/reviews/rca-stay-and-fight-2026-12-23.md`. Tests: `test_stay_and_fight_2026_12_23.lua`. Live check 881. Not covered: the live game.
+
 ## 2026-12-23 - v4.7.841: after a wade LEVI asks if it may learn from it
 
 - **A question after a finished wade** (ripple 5 or deeper): may LEVI learn from your wades? Three links: Yes, No, Show me the file. It asks three times at most, and a No is final.

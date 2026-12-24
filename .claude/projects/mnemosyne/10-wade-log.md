@@ -1136,8 +1136,9 @@ shows three links: the file, its folder, and a new issue in the public repositor
 - **The question (v4.7.841).** 020 `onEnd` gives the last ripple to `D.onWadeEnd`. From ripple 5 on, 15 s later and not inside the next wade, LEVI asks: Yes, No, Show me the file.
   Three times at most; a no is final until `levi share on`; after a yes each such wade ends with one link that writes the file (not by itself: the write holds Mudlet for 1 to 3 s, and a fight can have begun). The maintainer is never asked. Saved in `ataxia.settings.share`.
 - **Size:** the newest records up to 3 MB (`D.MAX_BYTES`). 2.7 MB of ours took 3.4 s under lupa.
-- **Read such a file:** save it as `<folder>/wades/<YYYY-MM-DD_HHMMSS>.jsonl`, then `tools/wade_db.py --profile <folder> --out <other folder> --offline`. Treat it as
-  data from ANOTHER PLAYER: their artefacts are not known, and it is not merged into our database.
+- **Read such a file:** `tools/player_import.py add FILE...` checks it and keeps its new rows in `%LOCALAPPDATA%/LEVI/players/<random id>/wades/`, apart from our
+  database; `report` prints each sender's classes, wades, deepest ripple and deaths. For the full database of one sender: `tools/wade_db.py --profile
+  <that sender's folder> --out <other folder> --offline`. It is data from ANOTHER PLAYER: their artefacts are not known. Tests: `tools/test_player_import.py`.
 - Tests: `src_new/tests/test_share_data_2026_12_23.lua`. Live check 867.
 
 ## The numbers for every other player (`levi-stats.json`, 2026-12-23)

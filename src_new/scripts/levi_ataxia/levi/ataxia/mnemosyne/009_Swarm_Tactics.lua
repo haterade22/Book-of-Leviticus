@@ -2644,8 +2644,20 @@ function S._maybeHitRun(hp, opts)
     if crowd then S._countTank(crowdN, nav) end
     return false
   end
-  local applies, why, big, bar = S._hitRunWhy() -- 2026-12-04: the big hit, the room rate, or the player's press
-  if not applies then return false end
+  local applies, why, big, bar = S._hitRunWhy(opts.alarm) -- 2026-12-04: the big hit, the room rate, or the player's press
+  if not applies then
+    if big == "stands" then
+      ataxiaTemp = ataxiaTemp or {}
+      local key = tostring(M.map and M.map.current) .. ":" .. tostring(M.run and M.run.ripple)
+      if ataxiaTemp.mnemStoodSaid ~= key then -- one echo a room and ripple; the decision log gets each
+        ataxiaTemp.mnemStoodSaid = key
+        S._decide("stay and fight", "<green>STAY AND FIGHT<reset> -- " .. why .. ".", "hit and run")
+      else
+        S._why("stay and fight", why, "hit and run")
+      end
+    end
+    return false
+  end
   hp = tonumber(hp) or hpp()
   local head = "<indian_red>HIT AND RUN<reset> -- " .. why .. ", " .. hp .. "%"
   local function no(key, why)
@@ -2706,6 +2718,7 @@ function S._maybeHitRun(hp, opts)
   S._hitRun = { room = cur, big = big, bar = bar, why = why, at = now(), outFirst = outFirst,
                 shedBy = S._hitRunShedBy(noNewWall), count = n, kinds = S._kindsHere(),
                 countOnly = (crowd and why == crowdWhy) or nil }
+  S._pullProgress(cur, n, S._greaterCount()) -- after a plain way in (S._standsIn) no S._hitRunArrived gave the budget back
   if not S._beginPull(shortBack, longBack, shortFwd, n, mode) then
     S._hitRun = nil
     return false
@@ -3413,7 +3426,7 @@ function S._roomRateHard(room)
     local age = now() - (tonumber(e.at) or 0)
     local mem = tonumber(S.HIT_RUN_MEMORY) or 30
     if age >= 0 and age < mem then
-      return true, "this room took " .. tostring(e.pct) .. "% of our health in " .. W .. " s"
+      return true, "this room took " .. tostring(e.pct) .. "% of our health in " .. W .. " s", tonumber(e.pct)
     end
     why = "the room's hard " .. W .. " s are " .. string.format("%.0f", age) .. " s old"
   end
@@ -3608,10 +3621,55 @@ function S._countTank(n, why)
   return true
 end
 
+-- ONE OR TWO HARD HITTERS THAT OUR HEALTH COVERS: STAY AND FIGHT (v4.7.842). The bar of a hard hit is 4000 health, set when we had about 12,000;
+-- with 30,000 it is 13%. OURS, the Serpent wade of 2026-12-23 (54 ripples): 74 of the 83 tumbles that ended a cycle planned in the room were
+-- against one or two, planned at 92% and 85% health (medians), and a Roll Hide tumble took 8.3 s of balance. So while our health is over the
+-- escape line by the blows of the time we need to get out, no cycle starts; asked again at each prompt, so it starts when that ends.
+--   * STAND_IN rounds for one, a round more for a second one. A round is the biggest blow of each this ripple (S._roomRound), or 2 s at the
+--     rate of this room (S._roomRateHard) when that is more. OURS, in the 5 s after 74 such moments beside one: 0.87 rounds (median), 2.4 (worst
+--     twentieth), 2.7 at most; 42 beside two: 0.74, 2.2 and 4.4. From the decision to the landing took 5.1 s (median), 6.7 s (worst tenth).
+--   * SLOW_OUT rounds more when the way out is a tumble without Acrobat: 4 s in the room (S.TUMBLE_SEC) at a blow each 2 s.
+-- NEVER: a blow not known by its own, the boss, our last life or lives not known, Bravado or hidden health, a lock forming, dying fast, Prey.
+-- Three and more keep the count rule. `kinds`, `count`: the room next door (S._hitRun); nil: this room.
+local STAND_IN, SLOW_OUT = 3, 2
+function S._standsIn(kinds, count)
+  local nextDoor = kinds ~= nil
+  kinds = kinds or S._kindsHere()
+  local n = math.max(#kinds, tonumber(count) or 0)
+  if n < 1 or n > 2 then return false, n .. " in there" end
+  -- Two greater elementals, a threshold or a count rule of 2: a crowd to the rules that come after this (S._crowded, S._hitRunCountHard).
+  local greaters, cbar = 0, S._hitRunCountBar()
+  for _, k in ipairs(kinds) do if S._isGreater(k) then greaters = greaters + 1 end end
+  if greaters >= 2 or n >= S.threshold() or (cbar > 0 and n >= cbar and rippleNow() >= S.hitRunCountFrom()) then return false, "a crowd" end
+  if mnemBravado == true or (ataxia_healthHidden and ataxia_healthHidden()) then return false, "our health is not known" end
+  local lives = tonumber(M.run and M.run.lives)
+  if not lives or lives <= 1 then return false, "our last life" end
+  if S._bossHere() then return false, "the boss" end
+  for _, k in ipairs(kinds) do if S._isBoss(k) then return false, "the boss" end end
+  if S.dyingFastRecent() then return false, "dying fast" end
+  local stage, label = S._lockStage()
+  if stage >= 1 then return false, label end
+  if S._preyAffix() then return false, "Prey" end
+  local round, rn, known = S._roomRound(kinds, n, nextDoor)
+  if not round or known < rn then return false, "a blow in there is not known" end
+  local hp, max = hpAndMax()
+  if not (hp and max and max > 0) then return false, "our health is not known" end
+  local rounds = STAND_IN + (rn - 1)
+  local room = nextDoor and S.swarmRoom or (M.map and M.map.current)
+  local hard, _, pct = S._roomRateHard(room) -- what the room really took from us counts when it is more than the blows say
+  if hard and pct then round = math.max(round, math.floor(pct * max / 100 * 2 / HIT_RUN_RATE_WINDOW)) end
+  local tumbles = mnemRollHide == true or S._legsOut() or S._icyHere(room)
+  if tumbles and not acrobatHeld() then rounds = rounds + SLOW_OUT end
+  local after = math.floor((hp - rounds * round) * 100 / max)
+  local text = string.format("%d in there, ~%d a round: %.1f rounds leave %d%%, the escape line is %d%%", rn, round, rounds, after, S.escapeLine())
+  return after > S.escapeLine(), text
+end
+
 -- WHY THIS ROOM IS FOUGHT HIT AND RUN: true and the sentence (the big hit also gives its size and bar),
 -- or false and the context. The press first, then the big hit (S._hitRunApplies, unchanged: the
 -- basher's bloodshield reads it alone), then the room rate, then the count rule (2026-12-14). Side-effect-free.
-function S._hitRunWhy()
+-- Not while we can stay (S._standsIn): false, why, and "stands". `alarm`: the damage watchdog fires now, so nobody stays.
+function S._hitRunWhy(alarm)
   local here = M._roomHasDenizens and M._roomHasDenizens()
   local forced = S.hitRunForced()
   if forced then
@@ -3620,11 +3678,17 @@ function S._hitRunWhy()
   end
   local ok, big, bar, bwhy = S._hitRunApplies()
   -- Under Bravado with no hit that big, S._hitRunApplies gives its own reason (the 10 s clock in this room).
+  local on = S._cfg().hitRun ~= false and here
+  local rate, rwhy
+  if on and not ok then rate, rwhy = S._roomRateHard() end
+  local crowd, cwhy
+  if on then crowd, cwhy = S._hitRunCountHard() end -- 2026-12-14: the count rule
+  if (ok or rate) and not alarm then
+    local stands, swhy = S._standsIn()
+    if stands then return false, swhy, "stands" end
+  end
   if ok then return true, bwhy or ("one attack here took " .. tostring(big) .. " (bar " .. tostring(bar) .. ")"), big, bar end
-  if S._cfg().hitRun == false or not here then return false, big end
-  local rate, rwhy = S._roomRateHard()
   if rate then return true, rwhy end
-  local crowd, cwhy = S._hitRunCountHard() -- 2026-12-14: the count rule
   if crowd then return true, cwhy end
   return false, big
 end
@@ -3632,6 +3696,13 @@ end
 -- NEXT DOOR: do the hits in `room` still call for the cycle? Read by S._hitRunGoIn.
 function S._hitRunStill(room)
   if S.hitRunForced(room) then return true, "the player's hit and run" end
+  local last = S._hitRun
+  if last and last.room == room and type(last.kinds) == "table" and #last.kinds > 0 then
+    -- v4.7.842. A plain way in is a new fight, so it asks for what each new fight asks (85% and cured; the bleeding is checked before,
+    -- and S._mayReturn could send a DIAGNOSE that the way in would wait for); never into the room we left DYING FAST.
+    local stands, why = S._standsIn(last.kinds, last.count)
+    if stands and not last.outFirst and S._fitToEscape() then return false, "we stay and fight: " .. why end
+  end
   local rate, rwhy = S._roomRateHard(room)
   if rate then return true, rwhy end
   local mem = tonumber(S.HIT_RUN_MEMORY) or 30

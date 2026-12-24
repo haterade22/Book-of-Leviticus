@@ -484,7 +484,7 @@ Four things happen by themselves:
 
 1. At 35% health, or when it falls very fast, you leave the room. You heal and cure next door, and go back in to fight. As a rule it runs only ONE time from the same fight: the denizens follow, and running costs more than it gives. A lock that comes near, or a cure that shows how low you are, allows one more.
 
-2. In a room that hits hard it fights as HIT AND RUN: one round, step out, one sip, back in. Hard is one attack of 4000 health from wade 30 on, or, at any wade, the denizens there taking 30% of your health in 6 seconds. From wade 20 on, a room with 3 or more denizens is hit and run from the first round. When it cannot be, it says why.
+2. In a room that hits hard it fights as HIT AND RUN: one round, step out, one sip, back in. Hard is one attack of 4000 health from wade 30 on, or, at any wade, the denizens there taking 30% of your health in 6 seconds. From wade 20 on, a room with 3 or more denizens is hit and run from the first round. When it cannot be, it says why. Against one or two denizens it stays and fights while your health covers their next blows.
 
 3. When no way out is left, it makes a LAST STAND: it shields, holds every attack and heals to 70%. Do not attack by hand in that time. An attack drops the shield.
 

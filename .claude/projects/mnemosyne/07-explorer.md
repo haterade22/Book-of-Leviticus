@@ -1799,6 +1799,13 @@ Tests: `test_swarm_tactics.lua`, "the low-HP ladder asks for a shield-safe stand
 
 ### Hit and run where the denizens hit hard (2026-12-01)
 
+**Stay and fight comes first (v4.7.842, `S._standsIn`).** Against one or two denizens no cycle starts while our health is over the escape line after the blows of the time that we
+need to get out: 3 rounds for one, 4 for two, and 2 more when the way out is a tumble without Acrobat (4 s in the room). A round is the biggest blow of each this ripple
+(`S._roomRound`), or 2 s at the room's own rate when that is more (`S._roomRateHard`), and each blow must be known by its own. Asked at each prompt, and next door before the way back in (`S._hitRunStill`: then the way in is a plain one, only at 85% and cured, never into a room left DYING FAST).
+After a plain way in no `S._hitRunArrived` runs, so `S._maybeHitRun` itself asks `S._pullProgress` before each new cycle: else three cycles that make progress end hit and run in that room. Never in a crowd (`S._crowded`: also two greaters), with the boss,
+on the last life, under Bravado or hidden health, with a lock forming, dying fast or Prey; the player's press and the damage alarm go before it; three or more keep the count rule.
+Why, and the numbers: `docs/plans/wade-adaptive-waits.md`, "Rooms of 1 and 2, decided". Tests: `test_stay_and_fight_2026_12_23.lua`. Live check 881.
+
 > "Starting around level 30 (wades), the denizens start hitting very hard depending on your boons, when we see that it is better to do hit and run tactics. Hit, run, heal quickly, go back in hit, run, heal. Time for one sip and go back in." — user, 2026-12-01. The bar: "I mean 4K a hit here."
 
 The screenshot behind the bar (OURS, 2026-12-01, `kb/raw/live/fire_elemental_hit_2026-12-01.txt`): "As a lesser fire elemental flares brightly, the area is blanketed with a thick cloud of ash and smoke, making it hard to breathe and causing your eyes to water." then `Health lost: 2364 (fire).` and `Health lost: 2631 (asphyxiation).`: one attack of 4995. Our maximum health is about 9-11K (OURS: the lava log of 2026-08-11 read 10,939, the Tsol'dasi death of 2026-11-30 read 9,400; not a figure the maintainer gave), so 4000 is about 35-45% of it, OURS.

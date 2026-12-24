@@ -235,6 +235,9 @@ jobs:
       - name: Test the player stats tool
         run: python3 -B tools/test_player_stats.py
 
+      - name: Test the import of other players' wade files
+        run: python3 -B tools/test_player_import.py
+
       - name: Test the publisher of the public repository
         run: python3 -B tools/test_publish_public.py
 

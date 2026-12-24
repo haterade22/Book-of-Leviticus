@@ -5,7 +5,8 @@ and analysis while asking them for it automatically? the whole pipeline".
 
 **Step 1, state on 2026-12-23:** built without the download half: `tools/player_stats.py`, `data/levi-stats.json` in the package, the loader
 and its line on the boon screen (`.claude/projects/mnemosyne/10-wade-log.md`, "The numbers for every other player"). Open: the download from
-the public repository and `levi stats off`. Step 2 (the question, `levi share on|off`) is built in v4.7.841 with way A behind it: after a yes each wade ends with a link that writes the file, and the player sends it by hand. Steps 3 and 4 are not started. The table below is the state before step 1.
+the public repository and `levi stats off`. Step 2 (the question, `levi share on|off`) is built in v4.7.841 with way A behind it: after a yes each wade ends with a link that writes the file, and the player sends it by hand. Step 3 (the import) is
+built in its first half: `tools/player_import.py`, see "4. Merge". Step 4 (the receiver) is not started. The table below is the state before step 1.
 
 ## The state on 2026-12-23
 
@@ -51,7 +52,11 @@ Recommendation: B, with A as the way that always works. B needs the maintainer: 
 
 ### 4. Merge
 
-- A planned tool, `player_import.py`: the format check, a limit on each number (a ripple of 1 to 100, a hit under 200% of the health), a duplicate check by content, a random id for each sender in place of a name.
+- **Built (2026-12-23): `tools/player_import.py add FILE...` and `report`.** It takes only the rows and fields that `levi share` writes (it reads the lists KINDS and WHO from
+  `misc_scripts/061`, so there is one list), checks type, size and depth of each value, the time, the ripple (0 to 200) and the class, and refuses a file with more than 2% bad rows.
+  A sender gets a random id. The next file of a sender is known by a `start` row that we have, and only its new rows are taken. The store is `%LOCALAPPDATA%/LEVI/players`, outside git
+  and apart from our database. Tried with one file of our own: 6,252 rows, 21 wades, 0 dropped; the same file a second time added 0 rows. No file of another player has been read yet.
+- **Open:** a limit on each single number (a hit under 200% of the health), the statistics over all senders, and the two rules below. They need real files of at least three senders.
 - Each row keeps its source: OURS or ANOTHER PLAYER (rule 5 of the knowledge base: their artefacts are not known). One sender counts for at most 25% of a number, and a number is
   published only from three senders or from ours.
 - Then the statistics are made again, and step 1 sends them out with the next release and into the public repository.

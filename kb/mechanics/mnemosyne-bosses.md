@@ -43,6 +43,16 @@ OURS, `2026-12-23_125429_Serpent.log`, ripple 25, two fights and two deaths. Our
 - He heals about 0.2% a second while we are away (54% to 79% in 125 s).
 - So: enter at full health, spend rage and cards at the start, attack to the end, and do not leap from room to room. Cold and fire resistance are worth more here than anywhere.
 
+## Three tactics, measured
+
+OURS, the raw records of 2026-12-21 to 23 (Runewarden and Serpent). A blow that we parried shows no damage, so it is counted apart.
+
+- **The Wyrm Lord, one fight: 15 blows, 9,860 damage, one blow each 4.06 s (median), so about 160 a second.** Fire on the whole room 57% (10 blows, 567 each), claws 42% (5 blows, 836 each).
+  The shield tattoo costs 3.4 s of equilibrium (OURS), and our own next attack ends it. It would save one blow of about 660 for 3.4 s without an attack: not built. Two deaths in his ripples were fire wyrms.
+- **Duke Semiro, three fights: 44 blows that hurt, one each 2.05 s.** Head 8 (2,003 each, none parried), torso 10 (1,247 each) and 4 parried, legs 13 (1,096 each) and 5 parried, a strike from behind 13 (1,195 each, limb not named).
+  With the parried blows at the same size: torso about 17,500, head about 16,000, one leg about 9,900. Torso or head, not a leg; the two are too close to order. LEVI sent 11 torso, 5 leg and 2 head parries.
+- **Ironbeard, three fights: 75 blows, 90,759 damage.** His clothesline "as you leave" is 9 of them (1,114 each): each step out of his room can cost a blow, so stay in it. The axe over his head is the big one (18 blows, 1,692 each).
+
 ## The claims
 
 | Claim (PLAYER) | Verdict | Why |
@@ -51,9 +61,9 @@ OURS, `2026-12-23_125429_Serpent.log`, ripple 25, two fights and two deaths. Our
 | The Imp Lord is the easiest: low damage | supported | biggest blow 11%, the lowest of all 17, in 16 fights |
 | ...and six or more torn tendons against him cost several restoration cures | OPEN | no torn tendons in any of our 16 rows with him |
 | Seasone, Celepharn, the Duke and Terias are the hardest | mixed | Celepharn: supported (5 deaths in 10 fights; he and Wavel are the only bosses that killed us themselves). Terias: 2 deaths, by followers. Seasone: 0 in 11 (one death before these rows, 2026-11-23). The Duke: 0 in 11 |
-| Parry the torso against the Duke | OPEN, plausible | 31 of his blows in two fights: torso 10, head 8, right leg 7, left leg 6. Torso all the time would have met 10, our rule (the most-hit limb of the last six) 7. Too few to tell them apart; not built |
+| Parry the torso against the Duke | agrees with LEVI, no change | see "Three tactics, measured": torso and head cost about the same, and our rule already chose the torso in 11 of 18 orders |
 | Hycanthus' holocaust can be tanked | true at full health only | 34% of full health in one blow at ripple 5 |
-| The Wyrm Lord loses two thirds of his offence to a shield tattoo | OPEN | not measured: we have no fight with him behind a shield on record |
+| The Wyrm Lord loses two thirds of his offence to a shield tattoo | OPEN as a fact, REFUTED as a gain for us | see "Three tactics, measured": he deals about 160 a second, and the tattoo costs 3.4 s of attacks |
 | One immunity boon breaks Seasone's lock, or keep the tree tattoo for it | agrees with LEVI | the tree is held back for her burst (`M.reserveTreeForBoss`, `mnemosyne/004`) |
-| Beck and Ironbeard are easy if you can wall them off | OPEN | not measured |
+| Beck and Ironbeard are easy if you can wall them off | OPEN; not needed at our depth | no death in 19 fights with them. Ironbeard strikes as we leave, see "Three tactics, measured" |
 | Kill first what calls others, then by the most dangerous afflictions, the boss last | OPEN: a strategy choice | the deaths above speak for "the boss last" |
