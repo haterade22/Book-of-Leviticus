@@ -2,6 +2,15 @@
 
 ---
 
+## 2026-12-23 - v4.7.841: after a wade LEVI asks if it may learn from it
+
+- **A question after a finished wade** (ripple 5 or deeper): may LEVI learn from your wades? Three links: Yes, No, Show me the file. It asks three times at most, and a No is final.
+- **`levi share on`** writes a cleaned file, and each such wade then ends with one link that writes it again. **`levi share off`** ends that. **Nothing is sent by itself**: you send the file by hand, if you want to.
+- **The file holds all your recorded wades** (the newest 3 MB) with the time of each: class, race, level, stats, boons, damage, afflictions, defences, denizens, deaths, lives, rewards, and what LEVI chose. Not in it: your name, gold, chat and rooms. LEVI now says all of this before you answer.
+- There is one file, `levi-share/levi-wades.txt` in your profile, and a new one replaces it.
+
+**How:** `ataxiaShare.onWadeEnd`, `.answer` (`misc_scripts/061`), called by `R.onEnd` (`mnemosyne/020`); the answer is kept in `ataxia.settings.share`. The maintainer is never asked. Plan: `docs/plans/player-data-pipeline.md`, step 2. Tests: `test_share_data_2026_12_23.lua`, `test_wade_log.lua`. Live check 880. Not covered: the live game.
+
 ## 2026-12-23 - v4.7.840: Defence stones up to ripple 19, Toxicologist's damage, and Shattered Glass by the attacks it wastes
 
 - **Defence stones.** With `mnem stones on`, LEVI now throws a Defence stone for each normal boon screen up to ripple 19 that no other stone takes, as long as you hold some. In our simulation that is worth 2 to 3% more over a wade of 50 ripples. Past ripple 19 it gains almost nothing. Offence stones make a screen worse at every depth, and Utility stones do so early, so LEVI never throws them.

@@ -2642,6 +2642,17 @@ describe("Revel in Slaughter cure records", function()
   end)
 end)
 
+describe("the end of a wade", function()
+  it("gives its last ripple to the share question, once, and an error there costs nothing", function()
+    local was, got = ataxiaShare, {}
+    ataxiaShare = { onWadeEnd = function(n) got[#got + 1] = n; error("broken") end }
+    world(); ataxiaWades.onStart(false); ataxiaWades.onRipple(7); ataxiaWades.onGo("Rats!"); ataxiaWades.onEnd()
+    ataxiaShare = was
+    expect(#got).toBe(1); expect(got[1]).toBe(7)
+    expect(#rows("end")).toBe(1); expect(ataxiaTemp.wadeLog.n).toBeNil()
+  end)
+end)
+
 describe("tagged boon lines", function()
   local cases = {
     { "Master of Harmony", "133_Master_Of_Harmony", "Your victory conjures a shell of absolute serenity about your body." },

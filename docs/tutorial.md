@@ -1043,11 +1043,15 @@ The flag is for reporting problems to the maintainer team of the package. It is 
 
 Your wades can make LEVI better for your class: we have records of few classes. Type `levi share`. It writes one file with your wade records and shows three links: read it, open its folder, open the page where you can send it.
 
-Nothing is sent by itself. In the file: class, race, level, stats, boons, damage, denizens and times. Not in it: your name, gold, chat and rooms. The page is public, so read the file first. It can take a few seconds to write.
+Nothing is sent by itself. In the file: all your recorded wades, the newest 3 MB, with the time of each: class, race, level, stats, boons, damage, afflictions, defences, denizens, deaths, lives, rewards, and what LEVI chose. Not in it: your name, gold, chat and rooms. The page is public, so read the file first. Mudlet stands still for a few seconds while it is written.
+
+After a wade that ended at ripple 5 or deeper LEVI asks if it may learn from your wades. After a yes, each such wade ends with a link that writes the file. It asks three times at most, and a no is final.
 
 | Command | What it does |
 |---|---|
 | `levi share` | write the file and show the links; you send it by hand, if you want to |
+| `levi share on` | write the file, and show a link for it after each wade; you still send it by hand |
+| `levi share off` | no link after a wade, and no question |
 
 ### 10. Pillage a caravan
 

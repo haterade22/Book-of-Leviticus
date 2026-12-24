@@ -5,7 +5,7 @@ and analysis while asking them for it automatically? the whole pipeline".
 
 **Step 1, state on 2026-12-23:** built without the download half: `tools/player_stats.py`, `data/levi-stats.json` in the package, the loader
 and its line on the boon screen (`.claude/projects/mnemosyne/10-wade-log.md`, "The numbers for every other player"). Open: the download from
-the public repository and `levi stats off`. Steps 2 to 4 are not started. The table below is the state before step 1.
+the public repository and `levi stats off`. Step 2 (the question, `levi share on|off`) is built in v4.7.841 with way A behind it: after a yes each wade ends with a link that writes the file, and the player sends it by hand. Steps 3 and 4 are not started. The table below is the state before step 1.
 
 ## The state on 2026-12-23
 

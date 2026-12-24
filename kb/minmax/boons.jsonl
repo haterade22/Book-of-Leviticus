@@ -1,5 +1,5 @@
-{"applies":"not a damage boon of our list","basis":"base","boon":"Abundance","classes":["Runewarden","Serpent"],"n":2,"pct":-3,"t":"ripple_effect","tstat":-0.2}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Abundance","classes":["Runewarden","Serpent"],"n":2,"pct":8,"t":"ripple_effect","tstat":0.4}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Abundance","classes":["Runewarden","Serpent"],"n":2,"pct":-4,"t":"ripple_effect","tstat":-0.2}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Abundance","classes":["Runewarden","Serpent"],"n":2,"pct":8,"t":"ripple_effect","tstat":0.5}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Academician","classes":["Magi","Runewarden"],"n":3,"pct":7,"t":"ripple_effect","tstat":0.5}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Acrobat","classes":["Runewarden","Serpent"],"n":2,"pct":-13,"t":"ripple_effect","tstat":-0.8}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Acrobat","classes":["Bard","Runewarden","Serpent"],"n":8,"pct":13,"t":"ripple_effect","tstat":1.4}
@@ -10,72 +10,73 @@
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Algiz Protect","classes":["Runewarden"],"n":1,"pct":-26,"t":"ripple_effect","tstat":-1.3}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Ankh's Blessing","classes":["Runewarden"],"n":1,"pct":-17,"t":"ripple_effect","tstat":-0.8}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Ankh's Blessing","classes":["Magi","Runewarden","Serpent"],"n":6,"pct":-6,"t":"ripple_effect","tstat":-0.6}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Antidexterous","classes":["Runewarden"],"n":1,"pct":-23,"t":"ripple_effect","tstat":-1.1}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Antimagic Shell","classes":["Runewarden","Serpent"],"n":2,"pct":-6,"t":"ripple_effect","tstat":-0.3}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Antidexterous","classes":["Runewarden"],"n":1,"pct":-24,"t":"ripple_effect","tstat":-1.1}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Antimagic Shell","classes":["Runewarden","Serpent"],"n":2,"pct":-6,"t":"ripple_effect","tstat":-0.4}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Arcane Mastery","classes":["Serpent"],"n":1,"pct":35,"t":"ripple_effect","tstat":1.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Arcane Mastery","classes":["Bard"],"n":2,"pct":-7,"t":"ripple_effect","tstat":-0.4}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Argent Scales","classes":["Runewarden"],"n":1,"pct":7,"t":"ripple_effect","tstat":0.3}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Argent Scales","classes":["Bard","Runewarden","Serpent"],"n":7,"pct":5,"t":"ripple_effect","tstat":0.5}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Argent Scales","classes":["Runewarden","Serpent"],"n":2,"pct":1,"t":"ripple_effect","tstat":0.1}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Argent Scales","classes":["Bard","Runewarden","Serpent"],"n":7,"pct":4,"t":"ripple_effect","tstat":0.5}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Ashaxei's Mirror","classes":["Serpent"],"n":1,"pct":-3,"t":"ripple_effect","tstat":-0.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Aspect of Kkractle","classes":["Magi"],"n":1,"pct":-15,"t":"ripple_effect","tstat":-0.7}
 {"applies":"garrote","basis":"base","boon":"Asphyxiation Mastery","classes":["Runewarden"],"n":1,"pct":171,"t":"ripple_effect","tstat":4.1}
 {"applies":"garrote","basis":"carry","boon":"Asphyxiation Mastery","classes":["Bard","Magi","Runewarden","Serpent"],"n":6,"pct":1,"t":"ripple_effect","tstat":0.1}
 {"applies":"garrote","basis":"base","boon":"Assassin's Blade","classes":["Serpent"],"n":1,"pct":0,"t":"ripple_effect","tstat":-0.0}
 {"applies":"garrote","basis":"carry","boon":"Assassin's Blade","classes":["Serpent"],"n":2,"pct":-8,"t":"ripple_effect","tstat":-0.5}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Atheist","classes":["Runewarden"],"n":1,"pct":-20,"t":"ripple_effect","tstat":-0.9}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Aurum Scales","classes":["Runewarden"],"n":2,"pct":-4,"t":"ripple_effect","tstat":-0.2}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Aurum Scales","classes":["Runewarden"],"n":2,"pct":-5,"t":"ripple_effect","tstat":-0.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Aurum Scales","classes":["Bard","Magi","Runewarden","Serpent"],"n":10,"pct":-10,"t":"ripple_effect","tstat":-1.4}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Azure Scales","classes":["Runewarden","Serpent"],"n":3,"pct":2,"t":"ripple_effect","tstat":0.1}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Azure Scales","classes":["Runewarden","Serpent"],"n":4,"pct":1,"t":"ripple_effect","tstat":0.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Azure Scales","classes":["Runewarden","Serpent"],"n":2,"pct":10,"t":"ripple_effect","tstat":0.6}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Baron's Bro","classes":["Runewarden"],"n":1,"pct":5,"t":"ripple_effect","tstat":0.2}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Battle Frenzy","classes":["Bard","Runewarden","Serpent"],"n":6,"pct":30,"t":"ripple_effect","tstat":2.6}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Battle-Scarred","classes":["Runewarden","Serpent"],"n":2,"pct":3,"t":"ripple_effect","tstat":0.2}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Battle Frenzy","classes":["Bard","Runewarden","Serpent"],"n":6,"pct":29,"t":"ripple_effect","tstat":2.6}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Battle-Scarred","classes":["Runewarden","Serpent"],"n":3,"pct":5,"t":"ripple_effect","tstat":0.4}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Battle-Scarred","classes":["Bard","Magi","Runewarden","Serpent"],"n":18,"pct":-9,"t":"ripple_effect","tstat":-1.6}
 {"applies":"any attack","basis":"base","boon":"Battlemaster's Fury","classes":["Runewarden"],"n":1,"pct":-36,"t":"ripple_effect","tstat":-1.8}
 {"applies":"any attack","basis":"carry","boon":"Battlemaster's Fury","classes":["Magi","Serpent"],"n":2,"pct":-12,"t":"ripple_effect","tstat":-0.7}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Berkana Surround","classes":["Runewarden"],"n":1,"pct":12,"t":"ripple_effect","tstat":0.5}
-{"applies":"any attack","basis":"base","boon":"Berserker's Edge","classes":["Runewarden"],"n":1,"pct":-19,"t":"ripple_effect","tstat":-0.9}
-{"applies":"any attack","basis":"carry","boon":"Berserker's Edge","classes":["Serpent"],"n":2,"pct":7,"t":"ripple_effect","tstat":0.4}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Bloodquell","classes":["Bard","Runewarden"],"n":2,"pct":26,"t":"ripple_effect","tstat":1.4}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Bloodscent","classes":["Serpent"],"n":1,"pct":-26,"t":"ripple_effect","tstat":-1.2}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Bloodsworn Gods","classes":["Bard"],"n":1,"pct":16,"t":"ripple_effect","tstat":0.6}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Bodybuilder","classes":["Runewarden"],"n":1,"pct":-9,"t":"ripple_effect","tstat":-0.4}
+{"applies":"any attack","basis":"base","boon":"Berserker's Edge","classes":["Runewarden"],"n":1,"pct":-20,"t":"ripple_effect","tstat":-0.9}
+{"applies":"any attack","basis":"carry","boon":"Berserker's Edge","classes":["Serpent"],"n":2,"pct":6,"t":"ripple_effect","tstat":0.3}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Bloodquell","classes":["Bard","Runewarden"],"n":2,"pct":26,"t":"ripple_effect","tstat":1.3}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Bloodscent","classes":["Serpent"],"n":1,"pct":-26,"t":"ripple_effect","tstat":-1.3}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Bloodsworn Gods","classes":["Bard"],"n":1,"pct":15,"t":"ripple_effect","tstat":0.6}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Bodybuilder","classes":["Runewarden"],"n":1,"pct":-10,"t":"ripple_effect","tstat":-0.4}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Bodybuilder","classes":["Runewarden","Serpent"],"n":3,"pct":-17,"t":"ripple_effect","tstat":-1.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Borrowed Power","classes":["Bard","Serpent"],"n":2,"pct":-8,"t":"ripple_effect","tstat":-0.5}
-{"applies":"any attack","basis":"base","boon":"Brute Force","classes":["Serpent"],"n":1,"pct":49,"t":"ripple_effect","tstat":1.6}
+{"applies":"any attack","basis":"base","boon":"Brute Force","classes":["Serpent"],"n":1,"pct":49,"t":"ripple_effect","tstat":1.7}
 {"applies":"any attack","basis":"carry","boon":"Brute Force","classes":["Runewarden"],"n":1,"pct":52,"t":"ripple_effect","tstat":1.7}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Candour","classes":["Bard","Magi","Runewarden"],"n":5,"pct":-6,"t":"ripple_effect","tstat":-0.5}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Careless Whisperer","classes":["Runewarden"],"n":1,"pct":7,"t":"ripple_effect","tstat":0.3}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Candour","classes":["Bard","Magi","Runewarden"],"n":5,"pct":-6,"t":"ripple_effect","tstat":-0.6}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Careless Whisperer","classes":["Runewarden"],"n":1,"pct":6,"t":"ripple_effect","tstat":0.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Careless Whisperer","classes":["Magi","Runewarden","Serpent"],"n":6,"pct":-9,"t":"ripple_effect","tstat":-0.9}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Cataclysm","classes":["Serpent"],"n":1,"pct":9,"t":"ripple_effect","tstat":0.3}
-{"applies":"any attack","basis":"base","boon":"Cavalry","classes":["Runewarden"],"n":1,"pct":-3,"t":"ripple_effect","tstat":-0.1}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Ceylon's Resolve","classes":["Runewarden","Serpent"],"n":2,"pct":-4,"t":"ripple_effect","tstat":-0.3}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Cataclysm","classes":["Serpent"],"n":1,"pct":9,"t":"ripple_effect","tstat":0.4}
+{"applies":"any attack","basis":"base","boon":"Cavalry","classes":["Runewarden"],"n":1,"pct":-4,"t":"ripple_effect","tstat":-0.2}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Ceylon's Resolve","classes":["Runewarden","Serpent"],"n":3,"pct":4,"t":"ripple_effect","tstat":0.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Ceylon's Resolve","classes":["Bard","Runewarden","Serpent"],"n":5,"pct":-2,"t":"ripple_effect","tstat":-0.2}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Child of Chaos","classes":["Runewarden"],"n":2,"pct":-2,"t":"ripple_effect","tstat":-0.1}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Child of Chaos","classes":["Runewarden"],"n":2,"pct":-3,"t":"ripple_effect","tstat":-0.2}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Claws of Lycanthropy","classes":["Runewarden"],"n":1,"pct":-14,"t":"ripple_effect","tstat":-0.6}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Claws of Lycanthropy","classes":["Bard"],"n":1,"pct":1,"t":"ripple_effect","tstat":0.0}
-{"applies":"any attack","basis":"base","boon":"Cleave","classes":["Runewarden"],"n":1,"pct":36,"t":"ripple_effect","tstat":1.3}
-{"applies":"any attack","basis":"carry","boon":"Cleave","classes":["Bard","Magi","Runewarden","Serpent"],"n":9,"pct":-10,"t":"ripple_effect","tstat":-1.2}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Claws of Lycanthropy","classes":["Bard"],"n":1,"pct":0,"t":"ripple_effect","tstat":0.0}
+{"applies":"any attack","basis":"base","boon":"Cleave","classes":["Runewarden","Serpent"],"n":2,"pct":26,"t":"ripple_effect","tstat":1.4}
+{"applies":"any attack","basis":"carry","boon":"Cleave","classes":["Bard","Magi","Runewarden","Serpent"],"n":9,"pct":-10,"t":"ripple_effect","tstat":-1.3}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Coarse Flesh","classes":["Serpent"],"n":1,"pct":-1,"t":"ripple_effect","tstat":-0.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Coarse Flesh","classes":["Bard","Serpent"],"n":5,"pct":-13,"t":"ripple_effect","tstat":-1.3}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Cold Mastery","classes":["Runewarden"],"n":1,"pct":23,"t":"ripple_effect","tstat":0.8}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Cold Mastery","classes":["Runewarden"],"n":1,"pct":23,"t":"ripple_effect","tstat":0.9}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Cold Mastery","classes":["Bard","Magi","Runewarden","Serpent"],"n":5,"pct":4,"t":"ripple_effect","tstat":0.3}
 {"applies":"any attack","basis":"base","boon":"Conqueror","classes":["Runewarden","Serpent"],"n":2,"pct":12,"t":"ripple_effect","tstat":0.7}
 {"applies":"any attack","basis":"carry","boon":"Conqueror","classes":["Bard","Runewarden","Serpent"],"n":4,"pct":23,"t":"ripple_effect","tstat":1.7}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Convocation","classes":["Runewarden"],"n":1,"pct":5,"t":"ripple_effect","tstat":0.2}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Convocation","classes":["Magi","Runewarden","Serpent"],"n":4,"pct":-16,"t":"ripple_effect","tstat":-1.4}
-{"applies":"any attack","basis":"base","boon":"Creville's Legacy","classes":["Runewarden"],"n":2,"pct":-2,"t":"ripple_effect","tstat":-0.1}
-{"applies":"any attack","basis":"carry","boon":"Creville's Legacy","classes":["Bard","Magi","Runewarden","Serpent"],"n":9,"pct":1,"t":"ripple_effect","tstat":0.1}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Convocation","classes":["Magi","Runewarden","Serpent"],"n":4,"pct":-16,"t":"ripple_effect","tstat":-1.5}
+{"applies":"any attack","basis":"base","boon":"Creville's Legacy","classes":["Runewarden"],"n":2,"pct":-3,"t":"ripple_effect","tstat":-0.2}
+{"applies":"any attack","basis":"carry","boon":"Creville's Legacy","classes":["Bard","Magi","Runewarden","Serpent"],"n":9,"pct":0,"t":"ripple_effect","tstat":0.0}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Crimson Scales","classes":["Serpent"],"n":1,"pct":12,"t":"ripple_effect","tstat":0.5}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Crimson Scales","classes":["Bard","Runewarden","Serpent"],"n":13,"pct":-7,"t":"ripple_effect","tstat":-1.1}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Crystal Blue Protection","classes":["Serpent"],"n":2,"pct":7,"t":"ripple_effect","tstat":0.4}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Crystal Blue Protection","classes":["Serpent"],"n":2,"pct":12,"t":"ripple_effect","tstat":0.7}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Crystal Blue Protection","classes":["Bard","Runewarden","Serpent"],"n":4,"pct":-10,"t":"ripple_effect","tstat":-0.9}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Darkwalker","classes":["Serpent"],"n":2,"pct":31,"t":"ripple_effect","tstat":1.6}
 {"applies":"any attack","basis":"carry","boon":"Deadly Finesse","classes":["Bard","Serpent"],"n":3,"pct":8,"t":"ripple_effect","tstat":0.5}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Deadly Flourish","classes":["Bard"],"n":1,"pct":57,"t":"ripple_effect","tstat":1.8}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Deadly Flourish","classes":["Bard"],"n":1,"pct":57,"t":"ripple_effect","tstat":1.9}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Death Stare","classes":["Runewarden","Serpent"],"n":2,"pct":-12,"t":"ripple_effect","tstat":-0.7}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Death's Demise","classes":["Runewarden","Serpent"],"n":4,"pct":0,"t":"ripple_effect","tstat":-0.0}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Death's Demise","classes":["Bard","Magi","Runewarden","Serpent"],"n":16,"pct":3,"t":"ripple_effect","tstat":0.5}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Deerstalker","classes":["Serpent"],"n":1,"pct":-26,"t":"ripple_effect","tstat":-1.2}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Deerstalker","classes":["Serpent"],"n":1,"pct":-26,"t":"ripple_effect","tstat":-1.3}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Demagogue","classes":["Runewarden"],"n":1,"pct":-20,"t":"ripple_effect","tstat":-0.9}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Demagogue","classes":["Runewarden"],"n":1,"pct":-14,"t":"ripple_effect","tstat":-0.6}
 {"applies":"any attack","basis":"carry","boon":"Desperation","classes":["Runewarden"],"n":1,"pct":-15,"t":"ripple_effect","tstat":-0.7}
@@ -89,8 +90,8 @@
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Earthen Will","classes":["Bard","Runewarden","Serpent"],"n":5,"pct":26,"t":"ripple_effect","tstat":2.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Echo of Nemuritoaure","classes":["Runewarden","Serpent"],"n":2,"pct":24,"t":"ripple_effect","tstat":1.3}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Electric Mastery","classes":["Runewarden"],"n":1,"pct":-8,"t":"ripple_effect","tstat":-0.4}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Elixir Addict","classes":["Runewarden"],"n":1,"pct":-4,"t":"ripple_effect","tstat":-0.2}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Energetic","classes":["Runewarden"],"n":1,"pct":-2,"t":"ripple_effect","tstat":-0.1}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Elixir Addict","classes":["Runewarden"],"n":1,"pct":-5,"t":"ripple_effect","tstat":-0.2}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Energetic","classes":["Runewarden"],"n":1,"pct":-3,"t":"ripple_effect","tstat":-0.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Energetic","classes":["Runewarden","Serpent"],"n":3,"pct":-1,"t":"ripple_effect","tstat":-0.1}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Escape Artist","classes":["Runewarden","Serpent"],"n":2,"pct":-18,"t":"ripple_effect","tstat":-1.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Escape Artist","classes":["Runewarden"],"n":1,"pct":-7,"t":"ripple_effect","tstat":-0.3}
@@ -99,24 +100,27 @@
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Evocation of Water","classes":["Magi"],"n":1,"pct":-34,"t":"ripple_effect","tstat":-1.7}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Expansive Mind","classes":["Serpent"],"n":2,"pct":-16,"t":"ripple_effect","tstat":-1.0}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Expansive Mind","classes":["Runewarden"],"n":1,"pct":-17,"t":"ripple_effect","tstat":-0.8}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Fae-Lapse","classes":["Runewarden"],"n":1,"pct":-4,"t":"ripple_effect","tstat":-0.2}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Fae-Lapse","classes":["Runewarden","Serpent"],"n":2,"pct":-4,"t":"ripple_effect","tstat":-0.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Fae-Lapse","classes":["Runewarden","Serpent"],"n":4,"pct":9,"t":"ripple_effect","tstat":0.7}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Falconer's Tactics","classes":["Runewarden"],"n":3,"pct":39,"t":"ripple_effect","tstat":2.3}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Falconer's Tactics","classes":["Runewarden"],"n":3,"pct":38,"t":"ripple_effect","tstat":2.3}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Fangs of Lycanthropy","classes":["Runewarden"],"n":1,"pct":-14,"t":"ripple_effect","tstat":-0.6}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Fangs of Lycanthropy","classes":["Bard"],"n":1,"pct":1,"t":"ripple_effect","tstat":0.0}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Fire Mastery","classes":["Runewarden","Serpent"],"n":2,"pct":-6,"t":"ripple_effect","tstat":-0.4}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Fangs of Lycanthropy","classes":["Bard"],"n":1,"pct":0,"t":"ripple_effect","tstat":0.0}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Fire Mastery","classes":["Runewarden","Serpent"],"n":2,"pct":-7,"t":"ripple_effect","tstat":-0.4}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Fire Mastery","classes":["Bard","Runewarden","Serpent"],"n":5,"pct":0,"t":"ripple_effect","tstat":0.0}
 {"applies":"any attack","basis":"carry","boon":"Fired Up","classes":["Runewarden"],"n":1,"pct":19,"t":"ripple_effect","tstat":0.7}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Flame Soul","classes":["Bard","Serpent"],"n":2,"pct":9,"t":"ripple_effect","tstat":0.5}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Flame Soul","classes":["Serpent"],"n":1,"pct":9,"t":"ripple_effect","tstat":0.3}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Flame Soul","classes":["Bard","Serpent"],"n":2,"pct":8,"t":"ripple_effect","tstat":0.5}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Flameheart","classes":["Serpent"],"n":1,"pct":9,"t":"ripple_effect","tstat":0.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Flameheart","classes":["Bard","Magi","Runewarden","Serpent"],"n":9,"pct":-4,"t":"ripple_effect","tstat":-0.5}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Flow State","classes":["Bard"],"n":2,"pct":71,"t":"ripple_effect","tstat":3.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Font of Life","classes":["Bard","Runewarden","Serpent"],"n":5,"pct":17,"t":"ripple_effect","tstat":1.4}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Forgeweaver","classes":["Serpent"],"n":1,"pct":-3,"t":"ripple_effect","tstat":-0.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Forgeweaver","classes":["Bard","Magi","Serpent"],"n":4,"pct":-2,"t":"ripple_effect","tstat":-0.2}
 {"applies":"any attack","basis":"carry","boon":"Furious Speed","classes":["Runewarden","Serpent"],"n":3,"pct":15,"t":"ripple_effect","tstat":1.0}
 {"applies":"any attack","basis":"base","boon":"Fury of Ages","classes":["Runewarden"],"n":1,"pct":0,"t":"ripple_effect","tstat":0.0}
 {"applies":"any attack","basis":"carry","boon":"Fury of Ages","classes":["Runewarden"],"n":4,"pct":9,"t":"ripple_effect","tstat":0.7}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Fury of Lycanthropy","classes":["Runewarden"],"n":1,"pct":-14,"t":"ripple_effect","tstat":-0.6}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Fury of Lycanthropy","classes":["Bard"],"n":1,"pct":1,"t":"ripple_effect","tstat":0.0}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Fury of Lycanthropy","classes":["Bard"],"n":1,"pct":0,"t":"ripple_effect","tstat":0.0}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Gift of the Child Sorceress","classes":["Magi"],"n":1,"pct":-17,"t":"ripple_effect","tstat":-0.8}
 {"applies":"any attack","basis":"carry","boon":"Glass Cannon","classes":["Runewarden"],"n":1,"pct":7,"t":"ripple_effect","tstat":0.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Good Jera","classes":["Runewarden"],"n":4,"pct":-3,"t":"ripple_effect","tstat":-0.2}
@@ -125,20 +129,20 @@
 {"applies":"claw, combination, devour, frenzy","basis":"base","boon":"Hammer and Nail","classes":["Runewarden"],"n":2,"pct":1,"t":"ripple_effect","tstat":0.1}
 {"applies":"claw, combination, devour, frenzy","basis":"carry","boon":"Hammer and Nail","classes":["Runewarden"],"n":1,"pct":-6,"t":"ripple_effect","tstat":-0.2}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Hardened","classes":["Runewarden","Serpent"],"n":2,"pct":16,"t":"ripple_effect","tstat":0.8}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Hardened","classes":["Bard","Runewarden"],"n":2,"pct":-9,"t":"ripple_effect","tstat":-0.5}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Hardened","classes":["Bard","Runewarden"],"n":2,"pct":-9,"t":"ripple_effect","tstat":-0.6}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Hawk Eyes","classes":["Runewarden","Serpent"],"n":5,"pct":2,"t":"ripple_effect","tstat":0.2}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Healing Metabolism","classes":["Runewarden"],"n":1,"pct":-12,"t":"ripple_effect","tstat":-0.5}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Healing Metabolism","classes":["Runewarden"],"n":1,"pct":-13,"t":"ripple_effect","tstat":-0.6}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Healing Metabolism","classes":["Magi","Runewarden"],"n":2,"pct":9,"t":"ripple_effect","tstat":0.5}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Health Reserves","classes":["Runewarden"],"n":1,"pct":33,"t":"ripple_effect","tstat":1.2}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Health Reserves","classes":["Runewarden"],"n":1,"pct":31,"t":"ripple_effect","tstat":1.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Health Reserves","classes":["Runewarden"],"n":1,"pct":26,"t":"ripple_effect","tstat":1.0}
-{"applies":"any attack","basis":"carry","boon":"Heroic Strength","classes":["Runewarden"],"n":1,"pct":11,"t":"ripple_effect","tstat":0.4}
+{"applies":"any attack","basis":"carry","boon":"Heroic Strength","classes":["Runewarden"],"n":1,"pct":10,"t":"ripple_effect","tstat":0.4}
 {"applies":"any attack","basis":"carry","boon":"Hidden Gem","classes":["Bard","Runewarden","Serpent"],"n":5,"pct":7,"t":"ripple_effect","tstat":0.7}
 {"applies":"any attack","basis":"carry","boon":"Hoarder","classes":["Bard","Runewarden"],"n":5,"pct":-5,"t":"ripple_effect","tstat":-0.5}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Homebound","classes":["Runewarden"],"n":1,"pct":-42,"t":"ripple_effect","tstat":-2.2}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Homebound","classes":["Runewarden"],"n":1,"pct":20,"t":"ripple_effect","tstat":0.7}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Homebound","classes":["Runewarden"],"n":1,"pct":-42,"t":"ripple_effect","tstat":-2.3}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Homebound","classes":["Runewarden"],"n":1,"pct":20,"t":"ripple_effect","tstat":0.8}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Hot Springs","classes":["Magi"],"n":1,"pct":-22,"t":"ripple_effect","tstat":-1.0}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Hyperfixate","classes":["Magi","Runewarden","Serpent"],"n":7,"pct":5,"t":"ripple_effect","tstat":0.5}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Icosse's Favour","classes":["Runewarden"],"n":1,"pct":-6,"t":"ripple_effect","tstat":-0.2}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Icosse's Favour","classes":["Runewarden"],"n":1,"pct":-7,"t":"ripple_effect","tstat":-0.3}
 {"applies":"any attack","basis":"carry","boon":"Impetuous","classes":["Runewarden","Serpent"],"n":3,"pct":3,"t":"ripple_effect","tstat":0.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Indiscriminate","classes":["Runewarden"],"n":1,"pct":17,"t":"ripple_effect","tstat":0.7}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Indomitable","classes":["Runewarden","Serpent"],"n":5,"pct":1,"t":"ripple_effect","tstat":0.1}
@@ -154,29 +158,29 @@
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Legacy","classes":["Runewarden","Serpent"],"n":2,"pct":-15,"t":"ripple_effect","tstat":-1.0}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Legacy of Estach","classes":["Runewarden","Serpent"],"n":2,"pct":16,"t":"ripple_effect","tstat":0.9}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Legacy of Giacinto","classes":["Runewarden"],"n":1,"pct":9,"t":"ripple_effect","tstat":0.4}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Legacy of Giacinto","classes":["Bard","Runewarden","Serpent"],"n":4,"pct":-13,"t":"ripple_effect","tstat":-1.1}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Legacy of Giacinto","classes":["Bard","Runewarden","Serpent"],"n":4,"pct":-13,"t":"ripple_effect","tstat":-1.2}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Legacy of the Scrula","classes":["Runewarden","Serpent"],"n":2,"pct":-1,"t":"ripple_effect","tstat":-0.0}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Legacy of the Scrula","classes":["Bard","Runewarden","Serpent"],"n":4,"pct":-2,"t":"ripple_effect","tstat":-0.2}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Lithe","classes":["Runewarden","Serpent"],"n":2,"pct":18,"t":"ripple_effect","tstat":1.0}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Lithe","classes":["Magi","Serpent"],"n":3,"pct":10,"t":"ripple_effect","tstat":0.7}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Lithe","classes":["Magi","Serpent"],"n":3,"pct":9,"t":"ripple_effect","tstat":0.6}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Loquacious","classes":["Runewarden"],"n":1,"pct":-10,"t":"ripple_effect","tstat":-0.4}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Loquacious","classes":["Bard"],"n":1,"pct":-41,"t":"ripple_effect","tstat":-2.2}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Lucid Mind","classes":["Runewarden"],"n":1,"pct":-17,"t":"ripple_effect","tstat":-0.8}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Lucid Mind","classes":["Bard","Magi","Runewarden","Serpent"],"n":10,"pct":-2,"t":"ripple_effect","tstat":-0.3}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Luck of Spades","classes":["Runewarden"],"n":1,"pct":-14,"t":"ripple_effect","tstat":-0.6}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Maklak's Promise","classes":["Serpent"],"n":1,"pct":2,"t":"ripple_effect","tstat":0.1}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Maklak's Promise","classes":["Bard","Magi","Runewarden","Serpent"],"n":7,"pct":2,"t":"ripple_effect","tstat":0.2}
-{"applies":"any attack","basis":"base","boon":"Mana Powered","classes":["Runewarden"],"n":1,"pct":24,"t":"ripple_effect","tstat":0.9}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Maklak's Promise","classes":["Bard","Magi","Runewarden","Serpent"],"n":7,"pct":1,"t":"ripple_effect","tstat":0.2}
+{"applies":"any attack","basis":"base","boon":"Mana Powered","classes":["Runewarden","Serpent"],"n":2,"pct":18,"t":"ripple_effect","tstat":1.0}
 {"applies":"any attack","basis":"carry","boon":"Mana Powered","classes":["Bard","Serpent"],"n":4,"pct":-5,"t":"ripple_effect","tstat":-0.4}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Mana Reserves","classes":["Serpent"],"n":1,"pct":9,"t":"ripple_effect","tstat":0.3}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Mana Reserves","classes":["Serpent"],"n":1,"pct":9,"t":"ripple_effect","tstat":0.4}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Mana Reserves","classes":["Bard"],"n":1,"pct":56,"t":"ripple_effect","tstat":1.8}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Master of Harmony","classes":["Bard","Magi","Runewarden","Serpent"],"n":5,"pct":-15,"t":"ripple_effect","tstat":-1.5}
 {"applies":"any attack","basis":"carry","boon":"Meathead","classes":["Runewarden","Serpent"],"n":4,"pct":-15,"t":"ripple_effect","tstat":-1.3}
 {"applies":"any attack","basis":"base","boon":"Mental Prowess","classes":["Runewarden"],"n":1,"pct":20,"t":"ripple_effect","tstat":0.7}
 {"applies":"any attack","basis":"carry","boon":"Mental Prowess","classes":["Runewarden","Serpent"],"n":2,"pct":16,"t":"ripple_effect","tstat":0.9}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Miracle","classes":["Serpent"],"n":1,"pct":-20,"t":"ripple_effect","tstat":-0.9}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Miracle","classes":["Serpent"],"n":2,"pct":-8,"t":"ripple_effect","tstat":-0.5}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Miracle","classes":["Magi","Runewarden","Serpent"],"n":6,"pct":-8,"t":"ripple_effect","tstat":-0.8}
-{"applies":"any attack","basis":"base","boon":"Momentum","classes":["Runewarden"],"n":1,"pct":2,"t":"ripple_effect","tstat":0.1}
+{"applies":"any attack","basis":"base","boon":"Momentum","classes":["Runewarden"],"n":1,"pct":1,"t":"ripple_effect","tstat":0.0}
 {"applies":"any attack","basis":"carry","boon":"Momentum","classes":["Runewarden","Serpent"],"n":2,"pct":18,"t":"ripple_effect","tstat":1.0}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Name That Tune","classes":["Bard"],"n":3,"pct":8,"t":"ripple_effect","tstat":0.6}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Negotiator","classes":["Magi","Runewarden","Serpent"],"n":3,"pct":3,"t":"ripple_effect","tstat":0.2}
@@ -186,49 +190,50 @@
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Obligate Carnivore","classes":["Bard","Runewarden","Serpent"],"n":8,"pct":4,"t":"ripple_effect","tstat":0.4}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Ogre's Defence","classes":["Runewarden"],"n":1,"pct":5,"t":"ripple_effect","tstat":0.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Ogre's Defence","classes":["Bard","Runewarden","Serpent"],"n":5,"pct":23,"t":"ripple_effect","tstat":1.9}
-{"applies":"any attack","basis":"base","boon":"Ogre's Speed","classes":["Runewarden"],"n":1,"pct":-19,"t":"ripple_effect","tstat":-0.9}
+{"applies":"any attack","basis":"base","boon":"Ogre's Speed","classes":["Runewarden"],"n":1,"pct":-20,"t":"ripple_effect","tstat":-0.9}
 {"applies":"any attack","basis":"carry","boon":"Ogre's Speed","classes":["Runewarden","Serpent"],"n":7,"pct":8,"t":"ripple_effect","tstat":0.8}
-{"applies":"any attack","basis":"base","boon":"Ogre's Strike","classes":["Runewarden"],"n":2,"pct":59,"t":"ripple_effect","tstat":2.7}
+{"applies":"any attack","basis":"base","boon":"Ogre's Strike","classes":["Runewarden","Serpent"],"n":3,"pct":37,"t":"ripple_effect","tstat":2.2}
 {"applies":"any attack","basis":"carry","boon":"Ogre's Strike","classes":["Runewarden","Serpent"],"n":3,"pct":17,"t":"ripple_effect","tstat":1.1}
 {"applies":"not a damage boon of our list","basis":"base","boon":"One Step Ahead","classes":["Runewarden"],"n":1,"pct":-28,"t":"ripple_effect","tstat":-1.4}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"One Step Ahead","classes":["Runewarden","Serpent"],"n":4,"pct":-1,"t":"ripple_effect","tstat":-0.1}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"One Step Ahead","classes":["Runewarden","Serpent"],"n":4,"pct":-2,"t":"ripple_effect","tstat":-0.1}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Onyx Scales","classes":["Serpent"],"n":1,"pct":15,"t":"ripple_effect","tstat":0.6}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Onyx Scales","classes":["Bard","Runewarden","Serpent"],"n":10,"pct":18,"t":"ripple_effect","tstat":2.1}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Oracle","classes":["Runewarden"],"n":1,"pct":-20,"t":"ripple_effect","tstat":-0.9}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Oracle","classes":["Bard","Runewarden"],"n":5,"pct":0,"t":"ripple_effect","tstat":-0.0}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Outlaw","classes":["Runewarden"],"n":1,"pct":-31,"t":"ripple_effect","tstat":-1.5}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Outlaw","classes":["Magi","Serpent"],"n":3,"pct":8,"t":"ripple_effect","tstat":0.5}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Outlaw","classes":["Runewarden"],"n":1,"pct":-31,"t":"ripple_effect","tstat":-1.6}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Outlaw","classes":["Magi","Serpent"],"n":3,"pct":7,"t":"ripple_effect","tstat":0.5}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Oxygenated","classes":["Runewarden","Serpent"],"n":2,"pct":2,"t":"ripple_effect","tstat":0.1}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Oxygenated","classes":["Bard","Runewarden","Serpent"],"n":5,"pct":-11,"t":"ripple_effect","tstat":-1.0}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Oxygenated","classes":["Bard","Runewarden","Serpent"],"n":5,"pct":-11,"t":"ripple_effect","tstat":-1.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Paean","classes":["Magi"],"n":1,"pct":-5,"t":"ripple_effect","tstat":-0.2}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Passionate","classes":["Runewarden","Serpent"],"n":2,"pct":-8,"t":"ripple_effect","tstat":-0.5}
-{"applies":"claw, combination, devour, flick, frenzy, garrote","basis":"base","boon":"Physical Mastery","classes":["Runewarden","Serpent"],"n":2,"pct":-23,"t":"ripple_effect","tstat":-1.5}
-{"applies":"claw, combination, devour, flick, frenzy, garrote","basis":"carry","boon":"Physical Mastery","classes":["Bard","Magi","Runewarden","Serpent"],"n":8,"pct":18,"t":"ripple_effect","tstat":2.0}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Physical Stimulant","classes":["Runewarden"],"n":1,"pct":-4,"t":"ripple_effect","tstat":-0.2}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Passionate","classes":["Serpent"],"n":1,"pct":-3,"t":"ripple_effect","tstat":-0.1}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Passionate","classes":["Runewarden","Serpent"],"n":2,"pct":-9,"t":"ripple_effect","tstat":-0.5}
+{"applies":"claw, combination, devour, flick, frenzy, garrote","basis":"base","boon":"Physical Mastery","classes":["Runewarden","Serpent"],"n":3,"pct":-18,"t":"ripple_effect","tstat":-1.4}
+{"applies":"claw, combination, devour, flick, frenzy, garrote","basis":"carry","boon":"Physical Mastery","classes":["Bard","Magi","Runewarden","Serpent"],"n":8,"pct":18,"t":"ripple_effect","tstat":1.9}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Physical Stimulant","classes":["Runewarden"],"n":1,"pct":-5,"t":"ripple_effect","tstat":-0.2}
 {"applies":"any attack","basis":"carry","boon":"Pinpoint","classes":["Serpent"],"n":1,"pct":-11,"t":"ripple_effect","tstat":-0.5}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Plasmatic","classes":["Runewarden","Serpent"],"n":4,"pct":-5,"t":"ripple_effect","tstat":-0.5}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Plasmatic","classes":["Runewarden","Serpent"],"n":4,"pct":-6,"t":"ripple_effect","tstat":-0.5}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Plasmatic","classes":["Bard","Serpent"],"n":2,"pct":-14,"t":"ripple_effect","tstat":-0.9}
 {"applies":"any attack","basis":"carry","boon":"Poindexter","classes":["Runewarden"],"n":1,"pct":-39,"t":"ripple_effect","tstat":-2.0}
 {"applies":"any attack","basis":"carry","boon":"Power Up","classes":["Bard","Runewarden"],"n":7,"pct":8,"t":"ripple_effect","tstat":0.8}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Pragmatic","classes":["Runewarden","Serpent"],"n":2,"pct":-6,"t":"ripple_effect","tstat":-0.3}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Prodigy","classes":["Runewarden","Serpent"],"n":3,"pct":-3,"t":"ripple_effect","tstat":-0.2}
-{"applies":"any attack","basis":"carry","boon":"Providence","classes":["Bard","Runewarden"],"n":2,"pct":24,"t":"ripple_effect","tstat":1.3}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Psychic Mastery","classes":["Runewarden"],"n":1,"pct":-9,"t":"ripple_effect","tstat":-0.4}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Psychic Mastery","classes":["Bard"],"n":2,"pct":-21,"t":"ripple_effect","tstat":-1.3}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Rage Within","classes":["Bard","Runewarden"],"n":3,"pct":-13,"t":"ripple_effect","tstat":-0.9}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Rage-Fuelled","classes":["Runewarden"],"n":1,"pct":33,"t":"ripple_effect","tstat":1.2}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Prodigy","classes":["Runewarden","Serpent"],"n":3,"pct":-4,"t":"ripple_effect","tstat":-0.3}
+{"applies":"any attack","basis":"carry","boon":"Providence","classes":["Bard","Runewarden"],"n":2,"pct":24,"t":"ripple_effect","tstat":1.2}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Psychic Mastery","classes":["Runewarden"],"n":1,"pct":-10,"t":"ripple_effect","tstat":-0.4}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Psychic Mastery","classes":["Bard"],"n":2,"pct":-21,"t":"ripple_effect","tstat":-1.4}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Rage Within","classes":["Bard","Runewarden"],"n":3,"pct":-13,"t":"ripple_effect","tstat":-1.0}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Rage-Fuelled","classes":["Runewarden"],"n":1,"pct":31,"t":"ripple_effect","tstat":1.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Rage-Fuelled","classes":["Bard","Magi","Serpent"],"n":4,"pct":12,"t":"ripple_effect","tstat":0.9}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Razor Leaf","classes":["Magi","Runewarden","Serpent"],"n":3,"pct":-8,"t":"ripple_effect","tstat":-0.6}
 {"applies":"any attack","basis":"carry","boon":"Reckless Rage","classes":["Runewarden"],"n":1,"pct":-2,"t":"ripple_effect","tstat":-0.1}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Resilience of Lessers","classes":["Serpent"],"n":1,"pct":-2,"t":"ripple_effect","tstat":-0.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Resilience of Lessers","classes":["Bard","Magi","Runewarden","Serpent"],"n":10,"pct":7,"t":"ripple_effect","tstat":0.8}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Resourceful","classes":["Serpent"],"n":1,"pct":-25,"t":"ripple_effect","tstat":-1.2}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Restoral","classes":["Runewarden"],"n":1,"pct":14,"t":"ripple_effect","tstat":0.6}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Restoral","classes":["Runewarden"],"n":1,"pct":14,"t":"ripple_effect","tstat":0.5}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Restoral","classes":["Runewarden","Serpent"],"n":2,"pct":-13,"t":"ripple_effect","tstat":-0.8}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Revel in Slaughter","classes":["Runewarden","Serpent"],"n":2,"pct":-14,"t":"ripple_effect","tstat":-0.9}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Revel in Slaughter","classes":["Runewarden","Serpent"],"n":6,"pct":10,"t":"ripple_effect","tstat":0.9}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Robust Restoration","classes":["Bard"],"n":1,"pct":8,"t":"ripple_effect","tstat":0.3}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Roll Hide","classes":["Runewarden","Serpent"],"n":2,"pct":10,"t":"ripple_effect","tstat":0.5}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Roll Hide","classes":["Runewarden","Serpent"],"n":2,"pct":9,"t":"ripple_effect","tstat":0.5}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Roll Hide","classes":["Magi","Runewarden","Serpent"],"n":5,"pct":1,"t":"ripple_effect","tstat":0.1}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Savant","classes":["Serpent"],"n":1,"pct":38,"t":"ripple_effect","tstat":1.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Savant","classes":["Runewarden"],"n":1,"pct":-16,"t":"ripple_effect","tstat":-0.7}
@@ -237,27 +242,27 @@
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Searing Light","classes":["Serpent"],"n":2,"pct":-18,"t":"ripple_effect","tstat":-1.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Second Wind","classes":["Runewarden"],"n":1,"pct":8,"t":"ripple_effect","tstat":0.3}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Self-Preservation","classes":["Runewarden"],"n":1,"pct":-27,"t":"ripple_effect","tstat":-1.3}
-{"applies":"bite","basis":"base","boon":"Serpent's Maw","classes":["Serpent"],"n":2,"pct":30,"t":"ripple_effect","tstat":1.5}
+{"applies":"bite","basis":"base","boon":"Serpent's Maw","classes":["Serpent"],"n":2,"pct":39,"t":"ripple_effect","tstat":1.9}
 {"applies":"any attack","basis":"base","boon":"Serpentine","classes":["Serpent"],"n":1,"pct":7,"t":"ripple_effect","tstat":0.3}
-{"applies":"any attack","basis":"carry","boon":"Serpentine","classes":["Serpent"],"n":2,"pct":-3,"t":"ripple_effect","tstat":-0.2}
+{"applies":"any attack","basis":"carry","boon":"Serpentine","classes":["Serpent"],"n":2,"pct":-4,"t":"ripple_effect","tstat":-0.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Shadow Tempo","classes":["Bard"],"n":1,"pct":1,"t":"ripple_effect","tstat":0.1}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Sharp Mind","classes":["Runewarden"],"n":1,"pct":7,"t":"ripple_effect","tstat":0.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Sharp Mind","classes":["Bard","Magi","Runewarden","Serpent"],"n":8,"pct":-15,"t":"ripple_effect","tstat":-1.9}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Shattered Glass","classes":["Serpent"],"n":1,"pct":0,"t":"ripple_effect","tstat":-0.0}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Shattered Glass","classes":["Magi","Runewarden","Serpent"],"n":3,"pct":-11,"t":"ripple_effect","tstat":-0.8}
-{"applies":"any attack","basis":"base","boon":"Silvestri's Grace","classes":["Runewarden"],"n":1,"pct":2,"t":"ripple_effect","tstat":0.1}
+{"applies":"any attack","basis":"base","boon":"Silvestri's Grace","classes":["Runewarden"],"n":1,"pct":1,"t":"ripple_effect","tstat":0.0}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Singed Flesh","classes":["Runewarden"],"n":1,"pct":-19,"t":"ripple_effect","tstat":-0.9}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Singed Flesh","classes":["Serpent"],"n":1,"pct":4,"t":"ripple_effect","tstat":0.2}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Singed Flesh","classes":["Serpent"],"n":1,"pct":3,"t":"ripple_effect","tstat":0.1}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Sinuosity","classes":["Serpent"],"n":1,"pct":37,"t":"ripple_effect","tstat":1.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Sinuosity","classes":["Serpent"],"n":2,"pct":-3,"t":"ripple_effect","tstat":-0.2}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Siren's Song","classes":["Serpent"],"n":1,"pct":-7,"t":"ripple_effect","tstat":-0.3}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Sleuth","classes":["Runewarden"],"n":1,"pct":-27,"t":"ripple_effect","tstat":-1.3}
-{"applies":"any attack","basis":"base","boon":"Slow And Steady","classes":["Runewarden"],"n":1,"pct":-4,"t":"ripple_effect","tstat":-0.2}
+{"applies":"any attack","basis":"base","boon":"Slow And Steady","classes":["Runewarden"],"n":1,"pct":-5,"t":"ripple_effect","tstat":-0.2}
 {"applies":"any attack","basis":"carry","boon":"Slow And Steady","classes":["Bard","Magi","Runewarden","Serpent"],"n":5,"pct":15,"t":"ripple_effect","tstat":1.3}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Social Anxiety","classes":["Runewarden","Serpent"],"n":3,"pct":-14,"t":"ripple_effect","tstat":-1.1}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Social Anxiety","classes":["Bard","Runewarden","Serpent"],"n":6,"pct":1,"t":"ripple_effect","tstat":0.1}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Sohtanate's Suffering","classes":["Runewarden"],"n":1,"pct":10,"t":"ripple_effect","tstat":0.4}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Sohtanate's Suffering","classes":["Runewarden","Serpent"],"n":2,"pct":-12,"t":"ripple_effect","tstat":-0.7}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Social Anxiety","classes":["Bard","Runewarden","Serpent"],"n":6,"pct":0,"t":"ripple_effect","tstat":0.0}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Sohtanate's Suffering","classes":["Runewarden"],"n":1,"pct":9,"t":"ripple_effect","tstat":0.4}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Sohtanate's Suffering","classes":["Runewarden","Serpent"],"n":2,"pct":-12,"t":"ripple_effect","tstat":-0.8}
 {"applies":"any attack","basis":"carry","boon":"Songstep","classes":["Bard"],"n":1,"pct":66,"t":"ripple_effect","tstat":2.1}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Splendour","classes":["Runewarden","Serpent"],"n":2,"pct":-11,"t":"ripple_effect","tstat":-0.7}
 {"applies":"any attack","basis":"carry","boon":"Sprightly","classes":["Serpent"],"n":3,"pct":-3,"t":"ripple_effect","tstat":-0.2}
@@ -265,68 +270,72 @@
 {"applies":"not a damage boon of our list","basis":"base","boon":"Starving","classes":["Runewarden"],"n":1,"pct":-6,"t":"ripple_effect","tstat":-0.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Starving","classes":["Runewarden","Serpent"],"n":8,"pct":12,"t":"ripple_effect","tstat":1.3}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Statuesque","classes":["Magi","Runewarden"],"n":6,"pct":-7,"t":"ripple_effect","tstat":-0.7}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Steel Soul","classes":["Runewarden"],"n":1,"pct":22,"t":"ripple_effect","tstat":0.8}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Steel Soul","classes":["Runewarden"],"n":1,"pct":20,"t":"ripple_effect","tstat":0.8}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Stoneform","classes":["Bard","Magi","Runewarden","Serpent"],"n":6,"pct":-12,"t":"ripple_effect","tstat":-1.2}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Stormcleaver","classes":["Runewarden"],"n":1,"pct":-38,"t":"ripple_effect","tstat":-1.9}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Stormcleaver","classes":["Runewarden"],"n":1,"pct":-38,"t":"ripple_effect","tstat":-2.0}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Strength of Lessers","classes":["Serpent"],"n":1,"pct":10,"t":"ripple_effect","tstat":0.4}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Strength of Lessers","classes":["Bard","Runewarden","Serpent"],"n":7,"pct":3,"t":"ripple_effect","tstat":0.3}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Sure-Footed","classes":["Serpent"],"n":1,"pct":-3,"t":"ripple_effect","tstat":-0.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Sure-Footed","classes":["Bard","Magi","Runewarden","Serpent"],"n":8,"pct":6,"t":"ripple_effect","tstat":0.6}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Tainted Grail","classes":["Runewarden"],"n":1,"pct":22,"t":"ripple_effect","tstat":0.8}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Tainted Grail","classes":["Runewarden"],"n":1,"pct":21,"t":"ripple_effect","tstat":0.8}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Tainted Grail","classes":["Serpent"],"n":1,"pct":-34,"t":"ripple_effect","tstat":-1.7}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Talons of Steel","classes":["Runewarden"],"n":1,"pct":-25,"t":"ripple_effect","tstat":-1.2}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Talons of Steel","classes":["Runewarden"],"n":2,"pct":78,"t":"ripple_effect","tstat":3.3}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Tantrum","classes":["Runewarden"],"n":1,"pct":50,"t":"ripple_effect","tstat":1.6}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Talons of Steel","classes":["Runewarden"],"n":1,"pct":-26,"t":"ripple_effect","tstat":-1.3}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Talons of Steel","classes":["Runewarden"],"n":2,"pct":78,"t":"ripple_effect","tstat":3.4}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Tantrum","classes":["Runewarden"],"n":1,"pct":50,"t":"ripple_effect","tstat":1.7}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Tantrum","classes":["Magi","Runewarden"],"n":2,"pct":-31,"t":"ripple_effect","tstat":-2.1}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Temporal Anomaly","classes":["Runewarden"],"n":1,"pct":-1,"t":"ripple_effect","tstat":-0.0}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Temporal Anomaly","classes":["Runewarden"],"n":1,"pct":-2,"t":"ripple_effect","tstat":-0.1}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Temporal Anomaly","classes":["Runewarden","Serpent"],"n":3,"pct":-11,"t":"ripple_effect","tstat":-0.8}
 {"applies":"not a damage boon of our list","basis":"base","boon":"The Human Spirit","classes":["Runewarden","Serpent"],"n":2,"pct":-3,"t":"ripple_effect","tstat":-0.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"The Human Spirit","classes":["Bard","Serpent"],"n":5,"pct":0,"t":"ripple_effect","tstat":0.0}
-{"applies":"any attack","basis":"base","boon":"Thirst for Power","classes":["Runewarden"],"n":1,"pct":39,"t":"ripple_effect","tstat":1.4}
-{"applies":"any attack","basis":"carry","boon":"Thirst for Power","classes":["Runewarden"],"n":2,"pct":-23,"t":"ripple_effect","tstat":-1.5}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Thunderclap","classes":["Runewarden"],"n":2,"pct":-3,"t":"ripple_effect","tstat":-0.2}
+{"applies":"any attack","basis":"base","boon":"Thirst for Power","classes":["Runewarden"],"n":1,"pct":38,"t":"ripple_effect","tstat":1.3}
+{"applies":"any attack","basis":"carry","boon":"Thirst for Power","classes":["Runewarden"],"n":2,"pct":-23,"t":"ripple_effect","tstat":-1.6}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Thunderclap","classes":["Runewarden"],"n":2,"pct":-4,"t":"ripple_effect","tstat":-0.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Thunderclap","classes":["Runewarden"],"n":1,"pct":4,"t":"ripple_effect","tstat":0.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Tireless","classes":["Runewarden","Serpent"],"n":4,"pct":13,"t":"ripple_effect","tstat":1.0}
 {"applies":"bite","basis":"base","boon":"Toxicologist","classes":["Serpent"],"n":1,"pct":71,"t":"ripple_effect","tstat":2.2}
-{"applies":"bite","basis":"carry","boon":"Toxicologist","classes":["Serpent"],"n":3,"pct":100,"t":"ripple_effect","tstat":4.9}
+{"applies":"bite","basis":"carry","boon":"Toxicologist","classes":["Serpent"],"n":3,"pct":100,"t":"ripple_effect","tstat":5.0}
 {"applies":"any attack","basis":"base","boon":"Training Arc","classes":["Serpent"],"n":1,"pct":28,"t":"ripple_effect","tstat":1.0}
 {"applies":"any attack","basis":"carry","boon":"Training Arc","classes":["Bard","Runewarden","Serpent"],"n":5,"pct":4,"t":"ripple_effect","tstat":0.3}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Truther","classes":["Serpent"],"n":1,"pct":6,"t":"ripple_effect","tstat":0.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Unhurried","classes":["Bard","Runewarden","Serpent"],"n":3,"pct":16,"t":"ripple_effect","tstat":1.1}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Vapour Soul","classes":["Runewarden"],"n":1,"pct":24,"t":"ripple_effect","tstat":0.9}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Vapour Soul","classes":["Runewarden"],"n":1,"pct":22,"t":"ripple_effect","tstat":0.8}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Vapour Soul","classes":["Bard"],"n":1,"pct":11,"t":"ripple_effect","tstat":0.4}
 {"applies":"bite","basis":"carry","boon":"Venom Mastery","classes":["Bard","Runewarden","Serpent"],"n":10,"pct":8,"t":"ripple_effect","tstat":1.0}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Venom Soul","classes":["Runewarden"],"n":1,"pct":-10,"t":"ripple_effect","tstat":-0.4}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Venom Soul","classes":["Runewarden"],"n":1,"pct":-11,"t":"ripple_effect","tstat":-0.5}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Venom Soul","classes":["Bard"],"n":1,"pct":-22,"t":"ripple_effect","tstat":-1.0}
 {"applies":"not a damage boon of our list","basis":"base","boon":"Verdant Scales","classes":["Runewarden"],"n":1,"pct":5,"t":"ripple_effect","tstat":0.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Verdant Scales","classes":["Bard","Runewarden","Serpent"],"n":5,"pct":4,"t":"ripple_effect","tstat":0.4}
 {"applies":"any attack","basis":"base","boon":"Vigorous","classes":["Serpent"],"n":1,"pct":-1,"t":"ripple_effect","tstat":-0.0}
 {"applies":"any attack","basis":"carry","boon":"Vigorous","classes":["Runewarden","Serpent"],"n":3,"pct":4,"t":"ripple_effect","tstat":0.3}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Violent Impulse","classes":["Serpent"],"n":1,"pct":-2,"t":"ripple_effect","tstat":-0.1}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Violent Impulse","classes":["Serpent"],"n":2,"pct":-3,"t":"ripple_effect","tstat":-0.2}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Warmarch","classes":["Bard"],"n":4,"pct":-24,"t":"ripple_effect","tstat":-2.3}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Worldreaver","classes":["Runewarden"],"n":1,"pct":-23,"t":"ripple_effect","tstat":-1.1}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Worldreaver","classes":["Runewarden","Serpent"],"n":2,"pct":-6,"t":"ripple_effect","tstat":-0.4}
 {"applies":"not a damage boon of our list","basis":"carry","boon":"Worldreaver","classes":["Runewarden","Serpent"],"n":5,"pct":7,"t":"ripple_effect","tstat":0.6}
-{"applies":"not a damage boon of our list","basis":"base","boon":"Wrath and Righteousness","classes":["Runewarden"],"n":1,"pct":7,"t":"ripple_effect","tstat":0.3}
-{"applies":"not a damage boon of our list","basis":"carry","boon":"Wrath and Righteousness","classes":["Bard"],"n":1,"pct":16,"t":"ripple_effect","tstat":0.6}
+{"applies":"not a damage boon of our list","basis":"base","boon":"Wrath and Righteousness","classes":["Runewarden"],"n":1,"pct":6,"t":"ripple_effect","tstat":0.3}
+{"applies":"not a damage boon of our list","basis":"carry","boon":"Wrath and Righteousness","classes":["Bard"],"n":1,"pct":15,"t":"ripple_effect","tstat":0.6}
 {"alone":true,"attack":"combination","boon":"Battlemaster's Fury","class":"Runewarden","hit_pct":-7,"hits_after":92,"hits_before":74,"rate_pct":-7,"t":"attack_effect","uses_after":181,"uses_before":157,"wades":1}
 {"alone":true,"attack":"claw","boon":"Berserker's Edge","class":"Runewarden","hit_pct":-2,"hits_after":87,"hits_before":68,"rate_pct":1,"t":"attack_effect","uses_after":163,"uses_before":125,"wades":1}
 {"alone":true,"attack":"bite","boon":"Brute Force","class":"Serpent","hit_pct":39,"hits_after":46,"hits_before":48,"rate_pct":48,"t":"attack_effect","uses_after":84,"uses_before":107,"wades":1}
 {"alone":true,"attack":"claw","boon":"Cavalry","class":"Runewarden","hit_pct":-3,"hits_after":103,"hits_before":108,"rate_pct":-22,"t":"attack_effect","uses_after":187,"uses_before":184,"wades":1}
 {"alone":true,"attack":"frenzy","boon":"Cavalry","class":"Runewarden","hit_pct":-4,"hits_after":10,"hits_before":11,"rate_pct":-7,"t":"attack_effect","uses_after":28,"uses_before":23,"wades":1}
+{"alone":true,"attack":"bite","boon":"Cleave","class":"Serpent","hit_pct":12,"hits_after":42,"hits_before":51,"rate_pct":20,"t":"attack_effect","uses_after":68,"uses_before":84,"wades":1}
 {"alone":true,"attack":"claw","boon":"Cleave","class":"Runewarden","hit_pct":26,"hits_after":55,"hits_before":134,"rate_pct":16,"t":"attack_effect","uses_after":127,"uses_before":228,"wades":1}
-{"alone":true,"attack":"bite","boon":"Conqueror","class":"Serpent","hit_pct":20,"hits_after":33,"hits_before":50,"rate_pct":24,"t":"attack_effect","uses_after":73,"uses_before":91,"wades":1}
+{"alone":true,"attack":"bite","boon":"Conqueror","class":"Serpent","hit_pct":20,"hits_after":33,"hits_before":50,"rate_pct":25,"t":"attack_effect","uses_after":73,"uses_before":91,"wades":1}
 {"alone":true,"attack":"combination","boon":"Conqueror","class":"Runewarden","hit_pct":7,"hits_after":65,"hits_before":50,"rate_pct":22,"t":"attack_effect","uses_after":109,"uses_before":85,"wades":1}
 {"alone":true,"attack":"claw","boon":"Creville's Legacy","class":"Runewarden","hit_pct":4,"hits_after":239,"hits_before":208,"rate_pct":27,"t":"attack_effect","uses_after":401,"uses_before":360,"wades":2}
 {"alone":true,"attack":"frenzy","boon":"Creville's Legacy","class":"Runewarden","hit_pct":2,"hits_after":34,"hits_before":29,"rate_pct":0,"t":"attack_effect","uses_after":50,"uses_before":55,"wades":2}
 {"alone":true,"attack":"combination","boon":"Fury of Ages","class":"Runewarden","hit_pct":-1,"hits_after":114,"hits_before":82,"rate_pct":37,"t":"attack_effect","uses_after":206,"uses_before":178,"wades":1}
 {"alone":true,"attack":"combination","boon":"Hammer and Nail","class":"Runewarden","hit_pct":17,"hits_after":168,"hits_before":236,"rate_pct":23,"t":"attack_effect","uses_after":337,"uses_before":392,"wades":2}
+{"alone":true,"attack":"bite","boon":"Mana Powered","class":"Serpent","hit_pct":10,"hits_after":62,"hits_before":22,"rate_pct":10,"t":"attack_effect","uses_after":115,"uses_before":43,"wades":1}
 {"alone":true,"attack":"combination","boon":"Mana Powered","class":"Runewarden","hit_pct":14,"hits_after":68,"hits_before":43,"rate_pct":31,"t":"attack_effect","uses_after":117,"uses_before":63,"wades":1}
 {"alone":true,"attack":"combination","boon":"Mental Prowess","class":"Runewarden","hit_pct":101,"hits_after":69,"hits_before":140,"rate_pct":77,"t":"attack_effect","uses_after":125,"uses_before":272,"wades":1}
 {"alone":true,"attack":"claw","boon":"Momentum","class":"Runewarden","hit_pct":-2,"hits_after":152,"hits_before":116,"rate_pct":33,"t":"attack_effect","uses_after":255,"uses_before":191,"wades":1}
 {"alone":true,"attack":"frenzy","boon":"Momentum","class":"Runewarden","hit_pct":1,"hits_after":22,"hits_before":15,"rate_pct":75,"t":"attack_effect","uses_after":30,"uses_before":27,"wades":1}
 {"alone":true,"attack":"claw","boon":"Ogre's Speed","class":"Runewarden","hit_pct":-9,"hits_after":127,"hits_before":91,"rate_pct":-2,"t":"attack_effect","uses_after":218,"uses_before":153,"wades":1}
+{"alone":true,"attack":"bite","boon":"Ogre's Strike","class":"Serpent","hit_pct":11,"hits_after":18,"hits_before":15,"rate_pct":0,"t":"attack_effect","uses_after":45,"uses_before":36,"wades":1}
 {"alone":true,"attack":"combination","boon":"Ogre's Strike","class":"Runewarden","hit_pct":45,"hits_after":120,"hits_before":147,"rate_pct":27,"t":"attack_effect","uses_after":226,"uses_before":305,"wades":2}
 {"alone":true,"attack":"combination","boon":"Physical Mastery","class":"Runewarden","hit_pct":-15,"hits_after":84,"hits_before":106,"rate_pct":-15,"t":"attack_effect","uses_after":170,"uses_before":177,"wades":1}
-{"alone":true,"attack":"bite","boon":"Serpent's Maw","class":"Serpent","hit_pct":10,"hits_after":12,"hits_before":29,"rate_pct":2,"t":"attack_effect","uses_after":20,"uses_before":48,"wades":1}
+{"alone":true,"attack":"bite","boon":"Serpent's Maw","class":"Serpent","hit_pct":11,"hits_after":15,"hits_before":29,"rate_pct":1,"t":"attack_effect","uses_after":36,"uses_before":48,"wades":1}
 {"alone":true,"attack":"bite","boon":"Serpentine","class":"Serpent","hit_pct":2,"hits_after":43,"hits_before":46,"rate_pct":5,"t":"attack_effect","uses_after":77,"uses_before":84,"wades":1}
 {"alone":true,"attack":"claw","boon":"Silvestri's Grace","class":"Runewarden","hit_pct":14,"hits_after":129,"hits_before":106,"rate_pct":37,"t":"attack_effect","uses_after":230,"uses_before":184,"wades":1}
 {"alone":true,"attack":"frenzy","boon":"Silvestri's Grace","class":"Runewarden","hit_pct":12,"hits_after":14,"hits_before":19,"rate_pct":-13,"t":"attack_effect","uses_after":21,"uses_before":28,"wades":1}

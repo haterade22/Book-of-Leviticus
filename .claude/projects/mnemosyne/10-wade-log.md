@@ -1127,14 +1127,16 @@ Tests: `src_new/tests/test_flag.lua`. The live check is row "levi flag" of `docs
 ## Data from other players (`levi share`, v4.7.833)
 
 `misc_scripts/061_Share_Data.lua`, alias `218_Share_Data.lua`. The maintainer, 2026-12-23: "make an option for the players who use our system to send us
-logs and data if they want to". **Nothing is sent by the package.** The command writes one file, `<profile>/levi-share/levi-wades_<class>_<time>.txt`, and
+logs and data if they want to". **Nothing is sent by the package.** The command writes one file, `<profile>/levi-share/levi-wades.txt` (written over), and
 shows three links: the file, its folder, and a new issue in the public repository, where the player drags the file in.
 
 - **What goes is a list** (`KINDS`, `WHO`): a new field of the wade log stays out until it is named there. Out: the character's name, gold, room names, the
   game's lines, the free text of our reasons, the names of the death files. A source that our denizen table does not know and that is not a name of two to six words in small letters becomes `?`
   (one word, a possessive, a capital, or `~` and the start of a game line: 020 `onHit`); so does a claim that names no boon we know; the character's own name becomes `me`.
+- **The question (v4.7.841).** 020 `onEnd` gives the last ripple to `D.onWadeEnd`. From ripple 5 on, 15 s later and not inside the next wade, LEVI asks: Yes, No, Show me the file.
+  Three times at most; a no is final until `levi share on`; after a yes each such wade ends with one link that writes the file (not by itself: the write holds Mudlet for 1 to 3 s, and a fight can have begun). The maintainer is never asked. Saved in `ataxia.settings.share`.
 - **Size:** the newest records up to 3 MB (`D.MAX_BYTES`). 2.7 MB of ours took 3.4 s under lupa.
-- **Read such a file:** save it as `<folder>/wades/<YYYY-MM-DD_HHMMSS>.jsonl`, then `tools/wade_db.py build --profile <folder> --out <other folder> --offline`. Treat it as
+- **Read such a file:** save it as `<folder>/wades/<YYYY-MM-DD_HHMMSS>.jsonl`, then `tools/wade_db.py --profile <folder> --out <other folder> --offline`. Treat it as
   data from ANOTHER PLAYER: their artefacts are not known, and it is not merged into our database.
 - Tests: `src_new/tests/test_share_data_2026_12_23.lua`. Live check 867.
 

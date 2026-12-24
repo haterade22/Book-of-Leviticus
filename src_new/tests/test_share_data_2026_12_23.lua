@@ -89,15 +89,89 @@ end)
 describe("levi share: nothing is sent", function()
   it("it writes one file in its own folder, says so, and offers three links", function()
     make({ { e = "start", t = 2, who = WHO }, DEATH })
-    expect(#wrote).toBe(1); expect(wrote[1].p).toContain("P/levi-share/levi-wades_Serpent_")
+    expect(#wrote).toBe(1); expect(wrote[1].p).toBe("P/levi-share/levi-wades.txt")
     expect(table.concat(shown, " ")).toContain("Nothing was sent.")
     expect(#links).toBe(3)
     local src = realIo.open("src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/061_Share_Data.lua"):read("*a")
     for _, no in ipairs({ "postHTTP", "putHTTP", "getHTTP", "downloadFile", "webhook" }) do expect(src:find(no, 1, true)).toBeNil() end
   end)
+  it("it says that all recorded wades go in, with their times and the kinds of rows", function()
+    make({ { e = "start", t = 2, who = WHO }, DEATH })
+    local s = table.concat(shown, " ")
+    for _, yes in ipairs({ "all your recorded wades", "the time of each", "afflictions", "defences", "deaths", "rewards", "what LEVI chose", "The page is public" }) do
+      expect(s).toContain(yes)
+    end
+  end)
   it("no record yet: it says so and writes nothing", function()
     make({}, "notes.txt")
     expect(#wrote).toBe(0); expect(shown[1]).toContain("no wade is recorded yet")
+  end)
+end)
+
+describe("the question after a wade", function()
+  local timers, saves, me, opts
+  tempTimer = function(s, f) timers[#timers + 1] = { s = s, f = f }; return #timers end
+  ataxia_saveSettings = function(_, o) saves = saves + 1; opts = o end
+  ataxia_isMaintainer = function() return me end
+  local function fresh(share)
+    timers, saves, me, opts = {}, 0, false, nil
+    ataxia.settings = { share = share }
+    gmcp = { Char = { Status = { name = "Agathon (male human)" } } }
+    ataxiaBasher = { inMnemosyne = false }
+    files["P/wades/2026-12-23_094326.jsonl"] = enc(DEATH)
+    listing = { "2026-12-23_094326.jsonl" }
+    wrote, shown, links = {}, {}, {}
+  end
+  local function ends(n) timers = {}; local a, why = D.onWadeEnd(n); if timers[1] then timers[1].f() end; return a, why end
+  local function press(t) for _, l in ipairs(links) do if l.t:find(t, 1, true) then return assert(loadstring(l.code))() end end error("no link " .. t) end
+
+  it("asks three times at most, writes nothing without a yes, and never asks the maintainer", function()
+    fresh()
+    for i = 1, 3 do links = {}; expect(ends(12)).toBeTrue(); expect(#links).toBe(3); expect(ataxia.settings.share.asked).toBe(i) end
+    links = {}
+    local a, why = ends(12)
+    expect(a).toBeNil(); expect(why).toBe("asked 3 times"); expect(#links).toBe(0); expect(#wrote).toBe(0); expect(saves).toBe(3)
+    expect(opts.keepNdb).toBeTrue()
+    fresh(); me = true; expect(ends(40)).toBeNil(); expect(#shown).toBe(0)
+    fresh(); expect(ends(4)).toBeNil(); expect(ends(nil)).toBeNil(); expect(#shown).toBe(0)
+  end)
+  it("the question says what goes before the player answers, 15 s after the end", function()
+    fresh(); D.onWadeEnd(12); expect(timers[1].s).toBe(15); expect(#shown).toBe(0)
+    timers[1].f()
+    for _, yes in ipairs({ "all your recorded wades", "public" }) do expect(table.concat(shown, " ")).toContain(yes) end
+  end)
+  it("a no inside the 15 seconds: no question", function()
+    fresh(); D.onWadeEnd(12); D.answer("no"); shown = {}
+    timers[1].f(); expect(#links).toBe(0); expect(#shown).toBe(0)
+  end)
+  it("whose wade it is is not known: no question", function()
+    fresh(); gmcp = {}
+    local a, why = ends(12)
+    expect(a).toBeNil(); expect(why).toBe("no name yet"); expect(#links).toBe(0)
+  end)
+  it("settings not loaded: it says that the answer is not kept", function()
+    fresh(); ataxia.settings = nil; D.answer("no")
+    expect(#shown).toBe(1); expect(shown[1]).toContain("not loaded yet"); expect(saves).toBe(0)
+    shown = {}; D.answer("yes"); expect(#shown).toBe(1); expect(#wrote).toBe(0)
+  end)
+  it("yes with the wade log off: it says that no link will come", function()
+    fresh(); ataxia.settings.wadelog = { on = false }; D.answer("yes")
+    expect(table.concat(shown, " ")).toContain("wade log is off")
+    fresh(); D.answer("yes"); expect(table.concat(shown, " "):find("wade log is off", 1, true)).toBeNil()
+  end)
+  it("no is final until levi share on; after a yes each wade shows a link, and only the click writes", function()
+    fresh(); ends(12); saves = 0; press("No")
+    expect(ataxia.settings.share.answer).toBe("no"); expect(saves).toBe(1); shown = {}
+    expect(ends(30)).toBeNil(); expect(#shown).toBe(0); expect(#wrote).toBe(0)
+    D.command("on"); expect(#wrote).toBe(1)
+    links = {}; ends(30); expect(#wrote).toBe(1); expect(#links).toBe(1); press("Write the file"); expect(#wrote).toBe(2)
+    D.command("off"); links = {}; ends(30); expect(#wrote).toBe(2); expect(#links).toBe(0)
+    fresh(); ends(12); saves = 0; press("Yes"); expect(ataxia.settings.share.answer).toBe("yes"); expect(saves).toBe(1); expect(#wrote).toBe(1)
+    fresh(); ends(12); press("Show me the file"); expect(#wrote).toBe(1); expect(ataxia.settings.share.answer).toBeNil()
+  end)
+  it("not inside the next wade, and that is no question asked", function()
+    fresh(); ataxiaBasher.inMnemosyne = true
+    ends(12); expect(#shown).toBe(0); expect((ataxia.settings.share or {}).asked).toBeNil()
   end)
 end)
 

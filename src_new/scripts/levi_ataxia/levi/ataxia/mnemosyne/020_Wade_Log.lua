@@ -654,6 +654,7 @@ entry("onEnd", function(s)
   clearClaimState(s, "wade ended before next vitals")
   s.knight = nil
   write(s, "end", { n = s.n, threads = s.threads, who = who() })
+  if ataxiaShare and ataxiaShare.onWadeEnd then pcall(ataxiaShare.onWadeEnd, s.n) end
   s.mixRows = {}
   s.n, s.offer, s.pending, s.between, s.threads = nil, nil, nil, nil, nil
 end)

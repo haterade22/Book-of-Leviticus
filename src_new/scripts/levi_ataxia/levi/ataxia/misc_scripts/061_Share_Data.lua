@@ -46,6 +46,9 @@ local KINDS = {
 local function say(text)
   if leviEcho then leviEcho("share", text) elseif ataxiaEcho then ataxiaEcho(text) end
 end
+-- What the file holds, for each place that says it. KINDS and WHO above are the truth: a field that goes in there is named here.
+local IN_IT = "In it: <white>all your recorded wades<reset>, the newest 3 MB, with the time of each: class, race, level, stats, boons, damage, afflictions, "
+  .. "defences, denizens, deaths, lives, rewards, and what LEVI chose. Not in it: your name, gold, chat, rooms."
 local function link(text, code, tip)
   if cechoLink then cechoLink("<cyan>[" .. text .. "]<reset> ", code, tip, true) end
 end
@@ -162,7 +165,7 @@ function D.make()
   local codec = ataxiaFightShare
   if not (codec and codec.enc and codec.dec) then return nil, "misc_scripts/053 is not loaded" end
   local dec = yajl and yajl.to_value or codec.dec
-  local rows, bytes, used, info = {}, 0, 0, { starts = 0, deaths = 0, deepest = 0, class = nil }
+  local rows, bytes, used, info = {}, 0, 0, { starts = 0, deaths = 0, deepest = 0 }
   local mine = names()
   for _, f in ipairs(D.files()) do
     if bytes >= D.MAX_BYTES then break end
@@ -180,7 +183,6 @@ function D.make()
             part[#part + 1] = codec.enc(D.hideNames(c, mine))
             if c.e == "start" then info.starts = info.starts + 1 elseif c.e == "death" then info.deaths = info.deaths + 1 end
             info.deepest = math.max(info.deepest, tonumber(c.n) or 0)
-            info.class = info.class or (c.who and c.who.class)
           end
         end
       end
@@ -191,7 +193,7 @@ function D.make()
   if #rows == 0 or info.deepest == 0 then return nil, "no wade is recorded yet (<profile>/wades)" end
   local text = codec.enc({ e = "share", v = 1, ver = tostring(ataxiaVersion), files = used }) .. "\n" .. table.concat(rows, "\n") .. "\n"
   if lfs and lfs.mkdir then pcall(lfs.mkdir, D.outDir()) end
-  local path = string.format("%s/levi-wades_%s_%s.txt", D.outDir(), tostring(info.class or "unknown"):gsub("%W", ""), os.date("%Y-%m-%d_%H%M%S"))
+  local path = D.outDir() .. "/levi-wades.txt" -- written over: the new one holds what the old one held, up to MAX_BYTES
   local h = io.open(path, "wb")
   local ok = h and h:write(text)
   if h then h:close() end
@@ -200,15 +202,81 @@ function D.make()
   return path, info
 end
 
-function D.command()
+function D.command(arg)
+  if arg == "on" then return D.answer("yes") elseif arg == "off" then return D.answer("no") end
   local ok, path, info = pcall(D.make)
   if not ok or not path then return say("<indian_red>FAILED<reset> -- " .. tostring(ok and info or path)) end
   say(string.format("<green>READY<reset> -- your wade records in one file: %d starts, deepest ripple %d, %d deaths, %d KB. <white>Nothing was sent.<reset>",
     info.starts, info.deepest, info.deaths, math.ceil(info.bytes / 1024)))
-  say("In it: class, race, level, stats, boons, damage, denizens, times. Not in it: your name, gold, chat, rooms.")
+  say(IN_IT)
   say("To send it: read it, open the page, drag the file in. <yellow>The page is public<reset>; you can also give the file to Leviticus.")
   link("Read it", string.format("openUrl(%q)", "file:///" .. path), "open the file")
   link("Open its folder", string.format("openUrl(%q)", "file:///" .. D.outDir()), D.outDir())
   link("Open the page", string.format("openUrl(%q)", D.PAGE), "a new issue in LEVI's public repository (needs a GitHub account)")
   if cecho then cecho("\n") end
+end
+
+-- THE QUESTION AFTER A WADE (v4.7.841; docs/plans/player-data-pipeline.md, "The ask"). A wade that the game ended (020 onEnd) at ripple D.ASK_FROM or
+-- deeper is followed by one question, three times at most. A no is final until `levi share on`. After a yes each such wade is followed by one link
+-- that writes the file. LEVI does not write it by itself: Mudlet stands still for 1 to 3 s meanwhile, and the player can be in a fight by then.
+-- Nothing is sent. The maintainer is never asked: those wades are copied by the tools.
+-- `ataxia.settings.share = { answer = "yes" | "no" | nil, asked = n }`, saved.
+D.ASK_FROM, D.ASK_MOST, D.ASK_WAIT = 5, 3, 15 -- the wait in seconds: the lines of the wade's end come first
+
+local function cfg()
+  if not (ataxia and type(ataxia.settings) == "table") then return {} end
+  if type(ataxia.settings.share) ~= "table" then ataxia.settings.share = {} end
+  return ataxia.settings.share
+end
+local function save() if ataxia_saveSettings then pcall(ataxia_saveSettings, false, { keepNdb = true }) end end
+
+local function ask(n)
+  local c = cfg()
+  c.asked = (tonumber(c.asked) or 0) + 1
+  save()
+  say(string.format("your wade ended at ripple %d. May LEVI learn from your wades? They make it better for your class.", n))
+  say("A yes writes one cleaned file now, and after each wade I show a link that writes it again. You send it by hand, to a <yellow>public<reset> page.")
+  say(IN_IT)
+  link("Yes", 'ataxiaShare.answer("yes")', "write the file, and a link for it after each wade: levi share on")
+  link("No", 'ataxiaShare.answer("no")', "never ask again: levi share off")
+  link("Show me the file", "ataxiaShare.command()", "write it now and look: levi share")
+  if cecho then cecho("\n") end
+end
+
+function D.answer(a)
+  if not (ataxia and type(ataxia.settings) == "table") then
+    return say("<indian_red>not kept<reset> -- your settings are not loaded yet. Type it again after the login.")
+  end
+  cfg().answer = a
+  save()
+  if a == "yes" then
+    say("<green>ON<reset> -- a link for the file after each wade from ripple " .. D.ASK_FROM .. " on. Nothing is sent by itself. <white>levi share off<reset> ends it.")
+    if type(ataxia.settings.wadelog) == "table" and ataxia.settings.wadelog.on == false then
+      say("<yellow>Your wade log is off<reset>, so no new wade is recorded and no link comes. <white>wadelog on<reset> starts it.")
+    end
+    return D.command()
+  end
+  say("<indian_red>off<reset> -- no file, and I do not ask again. <white>levi share on<reset> changes it.")
+end
+
+-- 020 onEnd, with the last ripple. True when something was planned, else nil and why.
+function D.onWadeEnd(n)
+  n = tonumber(n)
+  if not n or n < D.ASK_FROM then return nil, "too short a wade" end
+  if #names() == 0 then return nil, "no name yet" end -- the next line cannot tell whose wade it is
+  if ataxia_isMaintainer and ataxia_isMaintainer() then return nil, "the maintainer" end
+  local c = cfg()
+  if c.answer == "no" then return nil, "answered no" end
+  if c.answer ~= "yes" and (tonumber(c.asked) or 0) >= D.ASK_MOST then return nil, "asked " .. D.ASK_MOST .. " times" end
+  if not tempTimer then return nil, "no timer" end
+  tempTimer(D.ASK_WAIT, function()
+    if ataxiaBasher and ataxiaBasher.inMnemosyne then return end -- the next wade has begun: after that one
+    local a = cfg().answer
+    if a == "yes" then
+      say(string.format("your wade ended at ripple %d. The file with it is one click away; Mudlet stands still for a few seconds.", n))
+      link("Write the file", "ataxiaShare.command()", "write it now: levi share. Nothing is sent. levi share off ends this")
+      if cecho then cecho("\n") end
+    elseif a ~= "no" then ask(n) end
+  end)
+  return true
 end
