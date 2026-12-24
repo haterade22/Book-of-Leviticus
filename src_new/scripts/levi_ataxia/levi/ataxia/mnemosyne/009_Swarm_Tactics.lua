@@ -3974,6 +3974,16 @@ function S._hiddenOwner()
   return ataxiaBasher ~= nil and ataxiaBasher.enabled == true and ataxiaBasher.inMnemosyne == true
 end
 
+-- THE RECOVERY'S HOLD IS NO QUEUED CHAIN (v4.7.844). S._armRecoverHold keeps ataxiaTemp.swarmHold up on every recovery tick, to
+-- keep attacks off; the queue rule read that flag as "a pull chain is queued" and held the DIAGNOSE that the recovery itself
+-- waited for. OURS, 2026-12-23: 17:13:35 and 17:17:08, 100% health and mana, 36 and 53 s until an import and RECOVER_MAX (60 s)
+-- ended them; 12 waits of 17 s or more in the decision logs since 2026-12-19, 8 ended by the cap. True: we recover, no move of ours waits in the queue (its
+-- watch), and a hover is up (its `fly` waits in the queue until then).
+function S._recoverHoldOnly()
+  if S.state ~= "recovering" or S._moveWatch then return false end
+  return not S.flying or (S.flightConfirmed or S._gmcpFlying()) and true or false
+end
+
 -- One DIAGNOSE when the hidden count alone holds `decision` (health measured against `bar`). True when it sent;
 -- else false and why not (nil when the hidden count is not the only hold). Its stamps are session state (ataxiaTemp):
 -- ataxia.mnemosyne.swarm is saved.
@@ -3991,7 +4001,7 @@ function S._askHidden(decision, bar)
   if S.moveLocked() then why = "a tumble is in flight"
   elseif M.roomLava and M.roomLava() then why = "lava owns the queue"
   else
-    why = ataxiaBasher_queueOwnedWhy and ataxiaBasher_queueOwnedWhy()
+    why = ataxiaBasher_queueOwnedWhy and ataxiaBasher_queueOwnedWhy(S._recoverHoldOnly())
     if not why then
       local a = ataxia and ataxia.afflictions or {}
       local v = ataxia and ataxia.vitals or {}

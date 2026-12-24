@@ -442,6 +442,44 @@ local ok, err = pcall(function()
       expect(diags()).toBe(1)
       S.recoverStarted, S._rp, S.recoverTarget = nil, nil, nil
     end)
+
+    -- 2026-12-23 17:13:35 and 17:17:08: 100% health, and the recovery's own hold kept its DIAGNOSE back for 36 and 53 s.
+    local function recovering(set)
+      fresh({ unknown = 6 }, 100)
+      S.state, S.recoverGround, S.recoverStarted, S._rp, S.recoverTarget = "recovering", true, clock, nil, 95
+      S.flying, S.flightConfirmed, S._moveWatch = nil, nil, nil
+      ataxiaTemp.swarmHold = true
+      if set then set() end
+      S._recoverWatch(cfg.swarm)
+      local n = diags()
+      S.state, S.recoverGround, S.recoverStarted, S._rp, S.recoverTarget = "idle", nil, nil, nil, nil
+      S.flying, S.flightConfirmed, S._moveWatch = nil, nil, nil
+      return n
+    end
+
+    it("the recovery's own hold on attacks does not hold its DIAGNOSE", function()
+      expect(recovering()).toBe(1)
+      expect(lastRow("diagnose sent diagnose: only 6 hidden afflictions hold the end of the recovery: the answer decides it") ~= nil).toBeTrue()
+      expect(recovering(function() S.recoverGround, S.flying, S.flightConfirmed = nil, true, true end)).toBe(1) -- a hover that is up
+      local real = S._gmcpFlying
+      S._gmcpFlying = function() return true end -- up by GMCP alone, with no flight line
+      local n = recovering(function() S.recoverGround, S.flying = nil, true end)
+      S._gmcpFlying = real
+      expect(n).toBe(1)
+    end)
+
+    it("a real chain, a move of ours in the queue, a fly not up yet, a queued shield: still held", function()
+      expect(recovering(function() S.state = "pulling" end)).toBe(0)
+      expect(lastRow("but a pull chain is queued") ~= nil).toBeTrue()
+      expect(recovering(function() S._moveWatch = { dir = "s", room = 200 } end)).toBe(0)
+      expect(lastRow("but a pull chain is queued") ~= nil).toBeTrue()
+      expect(recovering(function() S.recoverGround, S.flying = nil, true end)).toBe(0)
+      expect(lastRow("but a pull chain is queued") ~= nil).toBeTrue()
+      expect(recovering(function() ataxiaTemp.shieldQueuedAt = clock end)).toBe(0)
+      expect(lastRow("but a shield is queued") ~= nil).toBeTrue()
+      expect(recovering(function() ataxiaTemp.phialHold = true end)).toBe(0)
+      expect(lastRow("but the phial tree and shield are queued") ~= nil).toBeTrue()
+    end)
   end)
 end)
 

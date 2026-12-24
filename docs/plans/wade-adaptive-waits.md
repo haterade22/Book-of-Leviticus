@@ -54,3 +54,16 @@ Health was at 90% or more for about 71% of the time. No death.
    ones that chase away from the others and kill them alone. **Measured and built (branch feat/chase-record):** the table, the learner (`ataxiaBasher.chaseRecord`, `S.chases`) and the one gate (a hit and run's funnel wait is 0.5 s when every kind there is known to stay) are in `kb/mechanics/denizen-chase.md`. Open, a choice for the maintainer: a pull or hit and run into a room of kinds that stay, and a pull that picks the chasers first.
 6. **Battlerage without waste** (same source): what stays unused in a wade, measured first.
 7. Later: SQUINT shows several rooms in a line with their denizens (`kb/mechanics/elementals-and-glance.md`); its cost is not known.
+
+## The short gaps, measured (2026-12-23; OURS, the Serpent wade of 54 ripples)
+
+Balance and equilibrium up, nothing sent, from GO to the end of each ripple.
+
+| Part | Version | Gaps | Idle s | Middle gap before a glance or a move |
+|---|---|---|---|---|
+| Ripples 1 to 28 | 4.7.829 | 983 | 788 | 0.57 s |
+| Ripples 28 to 54 | 4.7.834 and later | 1,088 | 632 | 0.22 s |
+
+- The explorer's fixed 0.5 s after a look (686 glances) is gone since v4.7.831 (`M._lookHere`): 0.15 s now, the time a denizen list needs.
+- What is left is in few long gaps: 28 of more than 3 s hold 252 of the 632 s. The two longest (86 s) were the recovery that waited for its own DIAGNOSE: fixed in v4.7.844.
+- Read line by line of the rest: two (13 and 11 s, ripples 44 and 34) are the patrol of a swept grid, not a wait of ours; one (10.6 s, ripple 49) is equilibrium that stayed down after a DIAGNOSE of 0.85 s. That is one event: of 5,527 equilibrium costs in all raw records, one other came back more than 1.5 s late. The others are not read yet.

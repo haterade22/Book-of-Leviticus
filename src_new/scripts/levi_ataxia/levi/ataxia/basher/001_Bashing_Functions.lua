@@ -1544,7 +1544,9 @@ end
 ataxiaBasher_ESCAPE_ERROR_HOLD = 30  -- seconds an erroring escape check holds, then the sender goes
 ataxiaBasher_ESCAPE_ERROR_GAP = 30   -- seconds between two errors that still count as one run of errors
 ataxiaBasher_SHIELD_QUEUED_HOLD = 4  -- seconds a standing queued shield holds (it waits for equilibrium)
-function ataxiaBasher_queueOwnedWhy()
+-- `attacksOnly`: the caller knows that the swarm hold only keeps attacks off, with nothing of ours in the queue
+-- (mnemosyne/009 S._recoverHoldOnly, 2026-12-23). Every other reason still holds.
+function ataxiaBasher_queueOwnedWhy(attacksOnly)
   ataxiaTemp = ataxiaTemp or {}
   local T = ataxiaTemp
   local nowT = (getEpoch and getEpoch()) or os.time()
@@ -1595,7 +1597,7 @@ function ataxiaBasher_queueOwnedWhy()
   if qAt and not shielded and nowT - qAt >= 0 and nowT - qAt < ataxiaBasher_SHIELD_QUEUED_HOLD then
     return "a shield is queued"
   end
-  if T.swarmHold then return "a pull chain is queued"
+  if T.swarmHold and not attacksOnly then return "a pull chain is queued"
   elseif T.phialHold then return "the phial tree and shield are queued"
   elseif T.dissectHold then return "a dissect is queued"
   elseif T.magiKiteHold then return "the Magi kite's step is queued"

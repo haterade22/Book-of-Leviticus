@@ -324,7 +324,9 @@ The prompt shows it as `N?` in OPEN `gold`, the `?` after the value (`ataxia/005
 quiet room, the end of a recovery, the U-turn escapes) send one DIAGNOSE when the count is their only hold
 (`mnemosyne/009` `S._askHidden`: only while the explorer's swarm or the basher runs in the tower
 (`S._hiddenOwner`; played by hand it never sends), balance, equilibrium, not paralysed, `ataxiaBasher_queueOwnedWhy`, one per
-`S.HIDDEN_DIAG_GAP` = 10 s, a decision row per send and per new hold; its stamps on `ataxiaTemp`). Tests:
+`S.HIDDEN_DIAG_GAP` = 10 s, a decision row per send and per new hold; its stamps on `ataxiaTemp`). The recovery's own attack hold
+(`S._armRecoverHold` keeps `swarmHold` up on every tick) does not count as a queued pull chain there (`S._recoverHoldOnly`, v4.7.844):
+the recovery waited for a DIAGNOSE that its own hold kept back, 36 and 53 s at 100% health (OURS, 2026-12-23). Tests:
 `src_new/tests/test_hidden_afflictions.lua`.
 
 ## Battlerage: the game's own charge, indifference, and the cooldown timers (2026-12-21)

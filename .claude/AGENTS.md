@@ -2657,6 +2657,14 @@ added one, the first logout saved 6 times (2.2 s, OURS), all of them removed the
 that a script registers when it loads is given by NAME with no third argument; a one-shot belongs inside a function that waits for one event, with its id kept.
 Test such a thing with Mudlet's own rules (`src_new/tests/mudlet_events.lua`): the mock keeps every handler and knows no one-shot, so it showed nothing.
 
+### A hold that waits for what it holds back (2026-12-23, v4.7.844, the recovery's DIAGNOSE)
+
+`ataxiaTemp.swarmHold` has two meanings: "a chain is queued, do not wipe it" and "we recover, do not attack". The recovery set it on every
+tick and waited for a DIAGNOSE; the DIAGNOSE asked the queue rule, which read the flag in its first meaning and refused. Mostly only the
+60 s cap ended it (8 of 12 waits of 17 s or more in five days of decision logs), each with a correct-looking row ("hold ... but a pull chain is queued").
+**Rule:** when A waits for B, read each gate of B and ask if A itself sets it. **Find it in the logs:** full health, balance and
+equilibrium up, no denizen, and the same `hold` row more than twice.
+
 ### A command that does nothing can hold a place (2026-12-21, v4.7.800, the idle commands)
 
 `g body;g gold;stand;` in front of each round was refused about three times a round, so it looked free to drop. It also took the ONE queued place of a raw `;` chain: without it

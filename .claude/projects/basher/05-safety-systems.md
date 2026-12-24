@@ -271,6 +271,9 @@ with the swarm off. Every equilibrium sender found, and how it is gated (2026-11
   not let a later one fail open at once. A shorter gap (5 s) let a fault with calls 6 s apart start a new run each
   time, and the hold had no end. Errors more than 30 s apart hold each call, and each sender echoes its hold. An escape in flight lasts seconds; a code fault
   errors on every call, and the hold had no end.
+- **The swarm hold** (`ataxiaTemp.swarmHold`, "a pull chain is queued"), but not for a caller that passes `attacksOnly`: in a recovery
+  with nothing of ours in the queue the flag only keeps attacks off (`S._recoverHoldOnly`, `mnemosyne/009`, v4.7.844). Only
+  `S._askHidden` passes it; it sends a plain `diagnose`, which clears no queue. The senders with a `cq all` do not.
 - **The prone-shield hold** (`ataxia_proneShieldHolding`, `ataxia/003`): prone, the SLC auto-shield or the spike guard queued
   freestand `stand` + `touch shield` with no last stand. A `cq all` deleted both, and the rounds then waited up to the hold's
   9 s prone with no shield. The call ends a hold that is over (its bound, the shield up, standing), with its reason.

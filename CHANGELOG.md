@@ -2,6 +2,14 @@
 
 ---
 
+## 2026-12-23 - v4.7.844: no more waiting at full health after an escape
+
+- **The wait is gone.** After an escape in a wade LEVI could stand at 100% health and mana for up to a minute ("healing: 100%/95%, waiting on unknown(6)"). It wanted one DIAGNOSE to see if hidden afflictions were left, and held that DIAGNOSE back because of its own rule that keeps attacks off while we heal. Now the DIAGNOSE goes within about two seconds of full health, balance and equilibrium, and the wade goes on a few seconds after the answer.
+- **What it cost:** 36 and 53 seconds in ripple 50 of the Serpent wade of 2026-12-23, and about a dozen waits of 17 seconds or more in five days of logs.
+- **Nothing changes** while an escape, a pull, a shield or a flight up is still queued: the DIAGNOSE waits for those as before.
+
+**How:** `S._recoverHoldOnly` (`mnemosyne/009`) and the argument `attacksOnly` of `ataxiaBasher_queueOwnedWhy` (`basher/001`), asked by `S._askHidden` only. Tests: `test_hidden_afflictions.lua`, two new cases. Live check 883. Not covered: the live game.
+
 ## 2026-12-23 - v4.7.843: newer numbers from the LEVI team once a day, and share files that belong together
 
 - **Newer numbers without a new package.** The boon screen of a player with no analysis of their own uses numbers that the LEVI team measured. LEVI now looks for newer ones on its public GitHub page, at most once a day when Mudlet starts, checks them, and says when it has them. It sends nothing about you; GitHub sees your internet address, as each web page does. The first time LEVI says so and waits a minute. `levi stats` says whose numbers you use and of which day, `levi stats now` looks at once, `levi stats off` ends it.
