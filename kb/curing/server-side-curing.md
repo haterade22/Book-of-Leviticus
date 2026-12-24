@@ -90,7 +90,7 @@ So:
 
 `CURINGSET NEW / LIST / SWITCH / DELETE / RENAME / CLONE <from>`, and `CURINGSET EXPAND`
 (25 credits, non-refundable). Each set holds its own affliction and defence priorities.
-**There is a hard cap.** A live capture showed 22 of 22 in use, so `CURINGSET NEW` can fail
+**A switch works under aeon and asleep:** "CURESET and other variants of CURINGSET will now bypass aeon, sleep, and other restrictions" (BASE, Changes 29, 2021-01-03). **There is a hard cap.** A live capture showed 22 of 22 in use, so `CURINGSET NEW` can fail
 silently. `ataxia/009_Curingset_State.lua` reads `CURINGSET LIST` before creating anything.
 The list ends with `You are using a total of N of your allowed 22 curing sets.` 22 of 22 are in use (SOURCE, ours: `kb/raw/live/2026-12-16_curingset-list-and-stale-defences.txt`:28, 22 names listed at :6-27; 21 of 22 on 2026-10-10, `kb/raw/live/curingset-list_2026-10-10.txt`).
 **`CURINGSET SWITCH <name>` with a name that is not a set answers `You have no such set.`** and changes nothing (CONFIRMED live: `kb/raw/live/2026-12-16_curing-and-diagnose-answers.txt`, `zzznoset`). A trigger that waits for a switch confirmation must treat this line as a refusal.
@@ -267,7 +267,7 @@ epidermal first, and one ate the right herb.
 Sources: `kb/raw/live/curing-status_2026-10-10.txt`, `curingset-list_2026-10-10.txt`,
 `curing-priority-list_normal_2026-10-10.txt`, `curing-priority-defence-list_normal_2026-10-10.txt`.
 
-**CURING STATUS** shows several settings HELP 13.7.8 does not document (CONFIRMED live):
+**CURING STATUS** shows several settings HELP 13.7.8 does not document (CONFIRMED live). The command list that the game prints for `CURING` alone is fuller than that page (`kb/raw/live/curing_command_2026-12-24.txt`):
 
 | Setting | Value | Notes |
 |---|---|---|
@@ -278,11 +278,13 @@ Sources: `kb/raw/live/curing-status_2026-10-10.txt`, `curingset-list_2026-10-10.
 | Eat moss below health / mana | 70% / 70% | Moss and potash have their own clock, not the eat's (kb/CONFLICTS.md Resolved 2026-11-07, was #11) |
 | Use focus / Focus over herbs | Yes / Yes | FOCUS is tried before herbs for mental afflictions |
 | Use tree / Use clot | Yes / Yes | |
-| Clot at / Clot to | 100 bleeding / 0 bleeding | `CLOT TO` is not in HELP 13.7.8. Asked three times (2026-10-10, 2026-12-04, 2026-12-15): always 100 |
+| Clot at / Clot to | 100 bleeding / 0 bleeding | `CURING CLOTAT <n>`, `CURING CLOTTO <n>` (the command list of 2026-12-24; not in HELP 13.7.8). Asked three times (2026-10-10, 2026-12-04, 2026-12-15): always 100 |
 | Use insomnia | Yes | Keeps insomnia up |
 | **Will cure fractures above** | 70% health | Below 70% it skips fracture cures. Set with `CURING HEALTHAFFSABOVE <n>` (HELP 13.7.8). Each application takes off ONE fracture and uses the elixir balance (log `2026-11-01_claes_runewarden-vs-runewarden_loss_CxxKSMq`, rows 334 to 338) |
-| **Will use mana above** | 45% mana | Not in HELP |
-| **Will clot health until** | 20% health | Not in HELP |
+| **Will use mana above** | 45% mana | Set with `CURING MANATHRESHOLD <percent>`: "the mana threshold below which you will not use mana-consuming curing abilities" (command list of 2026-12-24). OURS: the server's CLOT stopped at exactly 45.0% (5351 of 11893), and its FOCUS went from 48.6% and more. The price is not looked at: with the boon Savant (10% a FOCUS) one from 46% leaves 35%. LEVI raises it where corrupted priests come (`mnemosyne/032`) |
+| **Will clot health until** | 20% health | `CURING CLOTHEALTH <percent>`: "the health threshold below which you will not use corrupted clot" |
+| FOCUS with guilt, with fulminated | | `CURING FOCUS WITH\|WITHOUTGUILT`, `CURING FOCUS WITH\|WITHOUTFULMINATED` |
+| Aeon as a retardation | | `CURING AEONLIKERET ON\|OFF` |
 | Batch actions | Yes | |
 | Use Kaido Transmute | No | |
 

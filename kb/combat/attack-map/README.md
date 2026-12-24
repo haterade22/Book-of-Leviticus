@@ -17,7 +17,7 @@ The maintainer, 2026-12-16: map each attack to what we believe the class ability
 
 **No message text exists today.** The fields of the 3091 records in `kb/raw/abadmin/` are: Ability (3091), Associated skill (3091), Syntax (2901), Abfile (2894), Ability range (2894), Aggression type (2894), Blurb (2894), Pre checks (2894), Requires arms (2894), Requires legs (2894), Skillpoints required (2894), Useable entangled (2894). None holds the message an attacker, a target or the room sees, so a game LINE is never HIGH. HIGH comes from MIND SAPIENCE commands and the citizens table. The tool reads a field named like `Attacker message:` when one appears.
 
-Skipped trigger patterns: skipped (not actor-on-us) 590.
+Skipped trigger patterns: skipped (not actor-on-us) 592.
 
 **Demoted class patterns** (they match a line that does not prove the class; their lines are LOW, class only):
 

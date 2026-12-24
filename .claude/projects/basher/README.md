@@ -454,6 +454,7 @@ are on their cooldown or that our rage does not pay for, and what it left out; o
 stamps as the rotations (its third value: the stamps to set for the abilities whose fire line we do not read; `ataxiaBasher_hitRan` sets them when the hit is seen
 inside, not at the send, because a lost entry goes again): `ataxiaTemp.bladeCooldown`, the pets' ready flags, `ataxiaBasher_brRows` (the owned rows of Runewarden, Psion, Depthswalker and Golden
 Dragon, basher/002) and the shared slots' timers. A stamp of an ability whose fire line we read (`BR_FIRE_READ`), made by a send whose line never came, is no cooldown.
+**Mana and breath are asked again too (v4.7.849)** while a corrupted priest can come: `noManaFor`, and for a Dragon `ataxiaBasher_dragonKept` (basher/002), which makes the blast again with the summons that it needs now, else GUT. A TRANSMUTE of an older moment never goes.
 **The Avatar's piece is chosen again** (`lycPiece`, the order of `ataxiaBasher_lycanRound`): DEVOUR at `LYC_SLAY` % or less, else a ready FRENZY, else CLAW; under Haemophiliac a CLAW
 never becomes FRENZY, because the count of the room next door is not that room's. **A new owned battlerage row goes into `ataxiaBasher_brRows` too.** Its one user is the hit-and-run entry
 ([mnemosyne/07](../mnemosyne/07-explorer.md), "The hit goes in without what is on its cooldown"). Tests: `src_new/tests/test_hit_and_run_2026_12_01.lua`.

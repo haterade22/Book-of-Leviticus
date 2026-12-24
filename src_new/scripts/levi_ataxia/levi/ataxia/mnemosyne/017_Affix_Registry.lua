@@ -70,7 +70,8 @@ M.AFFIX_BRIEF = {
   ["Famine"] = { "healing -20%, hunger", "we eat on kills" },
   ["Feeble Spirit"] = { "diminished, physical damage +40%" },     -- the game's sentence (OURS, 2026-12-21, ripple 51)
   ["Haemophiliac"] = { "each kill makes you bleed", "we clot, go on at 90% health" },
-  ["Heretical"] = { "a kill can call a priest", "we kill it first" },
+  ["Heretical"] = { "a priest kills us under half mana", "we kill him first, keep mana up" },
+  ["Iconoclast"] = { "a priest kills us under half mana", "we kill him first, keep mana up" },     -- ripple 100+
   ["Iceblood"] = { "hits freeze you" },
   ["Impasse"] = { "denizens block the exits" },
   ["Khentimen's Enmity"] = { "hits add plagues" },
@@ -184,8 +185,12 @@ M.AFFIX_REGISTRY = {
     does = "an elite Quisalis assassin is attacked before normal denizens (017 M.spawnHere); explorer waits for 90% HP after a room (017 M._spawnHold)" },
   ["Deathbound"] = { spawnsOnKill = true, spawnName = "elite quisalis assassin",
     does = "an elite Quisalis assassin is attacked before normal denizens (017 M.spawnHere); explorer waits for 90% HP after a room (017 M._spawnHold)" },
+  -- Under half mana his blow kills at any health (OURS, two deaths of 2026-12-24): 032_Priest_Mana. Iconoclast replaces Heretical at ripple 100
+  -- (old_changes_2026.txt:729, :745 "the priests being spawned"); its sentence is not captured.
   ["Heretical"] = { spawnsOnKill = true, spawnName = "corrupted priest",
-    does = "a corrupted priest is attacked before normal denizens (017 M.spawnHere); explorer waits for 90% HP after a room (017 M._spawnHold)" },
+    does = "a corrupted priest is attacked before normal denizens (017 M.spawnHere); mana is kept over half, under it he kills at once (032); explorer waits for 90% HP and 60% mana after a room (017 M._spawnHold)" },
+  ["Iconoclast"] = { since = 100, spawnsOnKill = true, spawnName = "corrupted priest",
+    does = "a corrupted priest is attacked before normal denizens (017 M.spawnHere); mana is kept over half, under it he kills at once (032); explorer waits for 90% HP and 60% mana after a room (017 M._spawnHold)" },
   ["Thunderous"] = { since = 70, spawnsOnKill = true, spawnName = "armoured stormshaper",
     does = "an armoured Stormshaper is attacked before normal denizens (017 M.spawnHere); explorer waits for 90% HP after a room (017 M._spawnHold)" },
   -- A thornwall stops no move and cuts for about 5% of our health; gravehands stop a move at about 4 of 10
@@ -306,7 +311,14 @@ function M._spawnHold()
   if not inTower() then return false end
   local name = M.runSpawnAffix()
   if not name then return false end
-  if M._hpHoldWaits then return (M._hpHoldWaits(SPAWN_HOLD_HP)), name end
+  if M._hpHoldWaits then
+    if M._hpHoldWaits(SPAWN_HOLD_HP) then return true, name end
+    if M.priest and M.priest.waits then -- a corrupted priest kills at once under half mana (032): third and fourth, our mana and the bar
+      local waits, mana, bar = M.priest.waits()
+      if waits then return true, name, mana, bar end
+    end
+    return false, name
+  end
   local hp = ((ataxiaBasher_safeHpp and ataxiaBasher_safeHpp()) or tonumber(ataxia and ataxia.vitals and ataxia.vitals.hpp)) or 100 -- the estimate while health is hidden (basher/018)
   local need = (ataxia_hiddenHealBar and ataxia_hiddenHealBar(SPAWN_HOLD_HP)) or SPAWN_HOLD_HP
   return hp < need, name

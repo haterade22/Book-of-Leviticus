@@ -1,0 +1,21 @@
+# Source: the game's news board announce, post 5813, public API https://api.achaea.com/news/announce/5813.json (fetched 2026-12-24).
+# From: Ictinus, the Architect | To: Everyone | Posted: 2026-06-22 13:31 UTC | Subject: Meropis Skies
+# Below the blank line: the message field, unedited.
+
+Hi folks!
+
+With much more activity taking place on Meropis in the modern day, I've made some changes and additions to the wings exits to make travel more convenient.
+
+North: Sirocco Fortress
+Northeast: Orilla
+East: Vasnari Mountains
+Southeast: Daoric Plains near Chaghut
+South: Luman
+Southwest: Mourning Pass
+West: The Mnemosyne Whirlpool
+Northwest: The Asterian Peninsula outside Aster Town
+Down: Central Vasnari Mountains
+
+Enjoy!
+
+Penned by My hand on the 6th of Glacian, in the year 1007 AF.

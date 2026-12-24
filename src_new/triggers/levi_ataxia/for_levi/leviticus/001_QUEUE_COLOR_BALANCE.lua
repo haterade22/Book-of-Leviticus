@@ -38,4 +38,6 @@ patterns:
 ]]--
 
 if ataxia_roundHeld then ataxia_roundHeld(matches[2]) end
+local swarm = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.swarm
+if swarm and swarm.onHitWaits then swarm.onHitWaits(matches[2]) end -- the hit and run's own hit waits (mnemosyne/009)
 deleteFull()

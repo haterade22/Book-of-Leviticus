@@ -580,10 +580,10 @@ end)
 -- alias sends 30, and a player can type any value. The game's CURING STATUS states it
 -- (kb/raw/live/2026-12-04_curing-status.txt), and every `curing siphealth N` sent is recorded.
 describe("hidden health: the sip line", function()
-  it("the captured CURING STATUS block: the real trigger fires on its five rows and records 80, mana 75, Sipping Yes and the clot line 100", function()
+  it("the captured CURING STATUS block: the real trigger fires on its six rows and records 80, mana 75, Sipping Yes, the mana line 45 and the clot line 100", function()
     fresh()
     local fired = statusBlock()
-    expect(fired).toBe(5)                                   -- "Curing Status:", "Sipping:", "Sip health at:", "Sip mana at:", "Clot at:"
+    expect(fired).toBe(6)                                   -- "Curing Status:", "Sipping:", "Sip health at:", "Sip mana at:", "Will use mana above:", "Clot at:"
     local n, src = ataxia_clotLine()
     expect(n).toBe(100)                                     -- "Clot at:                   100 bleeding"
     expect(src).toBe("CURING STATUS")

@@ -56,6 +56,13 @@ also for trigger 334): the word "rending" is 128, which fits both spellings; 2x 
 is `?`, in the crit rate and in no mean. The older rows cannot be taken apart: `wade_stats.offence` shows the "2x" of a Worldreaver ripple of
 such a client (its rows have no `tv`) as "tier not known", 307 crits on 2026-12-15.
 
+## Denizens that resist critical hits
+
+- **BASE, CONFIRMED (announcement):** in the Mnemosyne, denizens "become resistant to critical hits at ripples 150+" (Changes 409, 2026-08-10).
+- What "resistant" does is written once, for the guards of the elemental planes (Changes 190, 2024-02-20): "hits will be reduced by one level of crit, with lowest level crits
+  becoming standard hits." **INFERRED** that the tower means the same. Then Inevitable End, which holds our critical hits to the lowest level, leaves none from ripple 150.
+- `AUDIT CRITRATE` shows the parts of our critical hit rate, `AUDIT CRITICAL` the bonus to the damage (Changes 425, 2026-09-15). Not captured.
+
 ## The line
 
 "You have scored a CRUSHING CRITICAL hit!" (trigger `334_Crits.lua`: "You have scored" with the word CRITICAL or RENDING). It comes BEFORE the damage rows

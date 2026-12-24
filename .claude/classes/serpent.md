@@ -1187,7 +1187,7 @@ garrote:
   balance: "varies with weapon speed"
   effect: "With a whip, slip behind the target and choke; armour is useless; always hits a helpless target (paralysed, tied up, frozen, fallen, sleeping, unconscious)"
   syntax: "GARROTE <target>"
-  notes: "No hiding requirement in the wiki text (this page said 'Requires hidden, behind target'). Our PvE basher attack only"
+  notes: "No hiding requirement in the wiki text (this page said 'Requires hidden, behind target'). Our PvE basher attack only. Dexterity over 19 adds less and less (BASE, Changes 61, 2021-04-12)"
 
 execute:
   skill: Subterfuge
@@ -1657,7 +1657,11 @@ short_swing: |
 measured_wade: |
   OURS, wade of 2026-12-23 to ripple 8 (raw record, base damage without critical hits): bite 1,803 per 2.8 s = 644/s, garrote 815 per
   1.7 s = 479/s. We stood idle in a fight for 1.5% of the time. Ending a denizen at 10% health or less with a garrote would save
-  under 1%: not built. Rage: income 1,294, nearly all spent (25 reaps, 18 thrashes); reap goes at 76 = the floor of 40 + its 36.
+  under 1%: not built.
+  OURS, wade of 2026-12-24 at ripples 55 to 60 (medians, no critical hits, not checked by a second counter): bite 4,355 per 2.8 s and about
+  0.7 toxic relapses of 4,085 after it (Toxicologist), garrote 2,935 per 1.2 s. So the garrote is 1.6 s shorter there, not 1.1 s, and the bite does more
+  per second. Whether the one swing of a trip against one denizen should be the bite: ledger T115.
+  Rage (2026-12-23): income 1,294, nearly all spent (25 reaps, 18 thrashes); reap goes at 76 = the floor of 40 + its 36.
 battlerage: |
   Table (_groups.yaml ataxiaBasher.battlerage.Serpent): small = thrash, large = throatrip,
   special = obliviate, raze = excoriate. Serpent runs the SHARED path (ataxiaBasher_standardBattlerage,

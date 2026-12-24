@@ -183,6 +183,7 @@ M.BOON_WEIGHTS = {
   -- effective but you gain no health or mana from moss or potash" -- it tied Healing Metabolism at
   -- 36 because the cost was invisible to the parser. Charged whenever a boon says "gain no health".
   herbHealingLost = 30,
+  focusManaLost = 25,       -- Savant (v4.7.849): FOCUS became a third to a half of the mana that we lost, and it led to two deaths
   -- A BOON THAT FEEDS ONE WE HOLD (v4.7.368, user: "if we have the boon where we can eat corpses it
   -- makes healing metabolism a higher pick by a lot"). See M.BOON_SYNERGY (empty since v4.7.454).
   synergyHeld = 40,
@@ -1182,6 +1183,19 @@ function M.scoreBoon(offerName, ctx, W, screenDesc)
     local mp, hp = tonumber(v.maxmp), tonumber(v.maxhp)
     r.flags[#r.flags + 1] = "DO NOT TAKE: denizens would hit your mana, and 0 mana is death"
       .. (mp and hp and string.format(" (you have %d maximum mana, %d maximum health)", mp, hp) or "")
+  end
+
+  -- EACH FOCUS WOULD COST A TENTH OF OUR MANA (v4.7.849). Savant: "Focusing your mind has no cooldown but costs 10% of your maximum mana." OURS, the Serpent
+  -- records of 2026-12-23 and -24: FOCUS took 33 to 56% of all the mana we lost (1 to 4% without it), and in both deaths to a corrupted priest a FOCUS took
+  -- us under half, where his blow kills (032). A charge and a warning, no block: FOCUS without a cooldown cures more.
+  if type(topDesc) == "string" and topDesc:lower():find("costs 10% of your maximum mana", 1, true) and not ctx.held[name] then
+    add(r, -W.focusManaLost, "each FOCUS costs 10% of your mana")
+    r.flags[#r.flags + 1] = "each FOCUS costs 10% of your mana, and under half mana a corrupted priest (ripple 60+) kills at once"
+  end
+
+  -- Pure Mana: "Your staffcasts cost 5% of your mana on use", and the staffcast is the attack of a Magi that is left when mana is low. Strong; so only a warning.
+  if type(topDesc) == "string" and topDesc:lower():find("staffcasts cost 5% of your mana", 1, true) and ctx.class == "magi" and not ctx.held[name] then
+    r.flags[#r.flags + 1] = "each staffcast costs 5% of your mana, and under half mana a corrupted priest (ripple 60+) kills at once"
   end
 
   -- DAMAGE WOULD BECOME WOUNDS (v4.7.847). Ultimate Wounding: "When you would take damage, you will instead receive a grievous wound." Our

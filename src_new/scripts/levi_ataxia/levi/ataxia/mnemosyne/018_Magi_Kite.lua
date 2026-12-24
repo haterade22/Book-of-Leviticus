@@ -476,6 +476,22 @@ local function bleedWaits(k, where)
 end
 K._bleedWaits = bleedWaits -- for the tests
 
+-- THE MANA BEFORE A CORRUPTED PRIEST (v4.7.849, mnemosyne/032 P.waits, with its own bound): next door and in the air our "life" reads health alone, so
+-- the kite went back in beside him at 47% mana, where his next blow kills.
+local function manaWaits(k, where)
+  local P = M.priest
+  if not (P and P.waits) then return false end
+  local waits, mana, bar = P.waits()
+  if not waits then return false end
+  local key = "mana:" .. where
+  if k.waitSaid ~= key then
+    k.waitSaid = key
+    echo("<goldenrod>MANA<reset> " .. mana .. "%: under half a corrupted priest kills at once, to " .. bar .. "% first: " .. where .. ".")
+    decide("hold", "not going back in yet: mana " .. mana .. "% of " .. bar .. "%, a corrupted priest can be there (" .. where .. ")")
+  end
+  return true
+end
+
 -- Keep the fight room's verdict on the kite (k.hot: the sentence, or nil; k.hotSum: its known blows).
 -- Read next door and in the air, where the fight room's denizens are out of sight. A list with no
 -- denizen in it (the room's list not in yet, or the sky's) keeps the last verdict.
@@ -1254,7 +1270,7 @@ function K.step(hp)
       end
     end
     -- The bleed clots before we go back in (bleedWaits): wait here, in a room without a denizen.
-    if bleedWaits(k, "waiting next door") then return true end
+    if bleedWaits(k, "waiting next door") or manaWaits(k, "waiting next door") then return true end
     -- HEAL UP BEFORE A ONE-CAST ROOM (2026-12-04; the maintainer: "run to safe room. Heal up. Use skill
     -- again as hit and run"). In the death we stepped back in at 79% the moment equilibrium was up, and
     -- two clouds took 5922 of our 5872 before the cast went. Wait here, in a room without a denizen,
@@ -1428,6 +1444,13 @@ function K.step(hp)
     if bleedWaits(k, "staying up") then
       if upFor > K.AIR_MAX and ladderLive() then
         K.stop("still bleeding after " .. K.AIR_MAX .. "s up", { hover = true })
+        return false
+      end
+      return true
+    end
+    if manaWaits(k, "staying up") then
+      if upFor > K.AIR_MAX and ladderLive() then
+        K.stop("mana still under the bar after " .. K.AIR_MAX .. "s up", { hover = true })
         return false
       end
       return true

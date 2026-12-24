@@ -414,7 +414,7 @@ describe("4. the pull remembers the target its swing really hit", function()
     hps = {}
     target = 999
     S.onVitals()
-    expect(S.entrySnap[200].id).toBe(999)
+    expect(S.entrySnap[200].id).toBeNil()               -- 999 is not in here (v4.7.849)
     target = 477001                                     -- the basher picks behind the prompt
     swing()
     expect(S.entrySnap[200].id).toBe(477001); expect(S.entrySnap[200].hp).toBe(100)
@@ -755,6 +755,33 @@ describe("7. the review of v4.7.848, and the step before the tumble from a boss 
     expect(boss({ set = function() S.wallRaised, MAP.rooms[200].exits = { [200] = "east" }, { east = 100 } end })).toBe("stand/tumble e") -- a step does not cross it
     over()
   end)
+  -- The last look at v4.7.848: the step had spent the one retreat, and beside him again nothing went for the rest of the 20 s.
+  it("he summons us back after the step: the tumble that the step did not use goes, whatever the retreat says", function()
+    local function back(o)
+      o = o or {}
+      expect(boss({ breaks = o.breaks })).toBe("stand/e")
+      clock = clock + 0.3; at(100); ataxia.denizensHere = {}; S.onVitals()     -- landed: the retreat is spent
+      expect(S.retreatSpentAt ~= nil).toBeTrue()
+      clock = clock + 2; ataxiaTemp.mnemSummoner = nil
+      if o.name ~= false then S.onSummoned(o.name or W) end
+      if o.old then ataxiaTemp.mnemWalkedOut.at = clock + 1 end
+      at(200); ataxia.denizensHere = { [477001] = W }
+      ataxiaTemp.denizensRoom, ataxiaTemp.denizensRoomAt = 200, clock
+      if o.hp then health(o.hp, 11390) end
+      sent = {}; clock = clock + 0.5; S.onTick(); clock = clock + 2; S.onVitals(); clock = clock + 2; S.onTick(); S.onVitals()
+      return moved()
+    end
+    expect(back({ breaks = true })).toBe("stand/tumble e")
+    for _, o in ipairs({
+      { breaks = false },                                   -- the last stand's shield holds him: no 4 s for a tumble that he may call us back from
+      { breaks = true, name = false },                      -- we walked back in: the one retreat stays spent, as before
+      { breaks = true, hp = 6800 },                         -- 59%: not the last stand's health yet, so no 4 s beside him
+      { breaks = true, old = true },                        -- a summon from before the step says nothing of it
+    }) do
+      expect(back(o) ~= "stand/tumble e").toBeTrue(); expect(S._tumbleUnused()).toBeFalse()
+    end
+    over()
+  end)
   -- The re-checks of the first cut: 4.7.847 tumbled in each of these, and that cut sent nothing.
   it("a boss alone at 29% health: something goes in every state in which 4.7.847 tumbled", function()
     local follows = function() ataxiaTemp.mnemBossFollows = { ripple = 25, id = "477001" } end
@@ -768,6 +795,15 @@ describe("7. the review of v4.7.848, and the step before the tumble from a boss 
       expect(boss({ breaks = breaks, set = function() cfg.swarm.escape = false end })).toBe("stand/e")
       expect(boss({ breaks = breaks, first = true, set = function() M.explore.on = false end })).toBe("stand/e")
     end
+    over()
+  end)
+  it("an old walk into the room where a boss stands now is not his coming along: the step goes first (the fourth review of v4.7.849)", function()
+    local function old(ids) return function()
+      ataxiaTemp.mnemWalkedOut = { room = 200, from = 100, at = clock - 200, left = {}, ripple = 25 }
+      ataxiaTemp.mnemLeftRooms = { ripple = 25, rooms = { [100] = { ids = ids, at = clock - 200 } } }
+    end end
+    expect(boss({ set = old({ ["477009"] = "barrow bat" }) })).toBe("stand/e")
+    expect(boss({ set = old({ ["477001"] = "giant spider" }) })).toBe("stand/tumble e")
     over()
   end)
   it("he comes along after the step: then the tumble goes, for the panic's step and for the ladder's leap", function()
@@ -864,6 +900,174 @@ describe("7. the review of v4.7.848, and the step before the tumble from a boss 
     S._hitRun = nil
     over()
   end)
+end)
+
+-- 2026-12-24 15:22:32 and 15:27:57, ripple 60 (OURS): dead at 88% and at 84% health, with 44% and 48% mana. The strikes and the mana before each are the
+-- raw record's; test_priest_mana_2026_12_24.lua has the rule itself.
+describe("8. a corrupted priest and our mana near half (v4.7.849)", function()
+  local PRIEST, MAXMP = "a corrupted priest", 15212
+  local real016 = {}
+  for _, k in ipairs({ "ataxia_effHp", "ataxia_effHpp", "ataxia_manaIsLife", "ataxia_fontMana", "ataxia_numbDebt" }) do real016[k] = _G[k] or false end
+  load(SCR .. "basher/016_Numb_Debt.lua")
+  load(SCR .. "mnemosyne/032_Priest_Mana.lua")
+  local P = M.priest
+  local function moves()
+    local out = {}
+    for _, c in ipairs(sent) do
+      local m = c:match("^setalias lvmove (.+)$")
+      if m then out[#out + 1] = m end
+    end
+    return table.concat(out, " | ")
+  end
+  -- He is here (with `with`), at `mp` mana and 88% health; one prompt.
+  local function priest(mp, o)
+    o = o or {}
+    arrive({ PRIEST, o.with }, 60, { hp = o.hp or 27100, max = 30765 })
+    clock = clock + 3 -- not the arrival's prompt
+    ataxiaTemp.denizensRoomAt = clock
+    M.runHasAffix = function(a) return a == (o.affix or "Heretical") or (o.prey and a == "Prey") end
+    M._heldBoons = function() return o.acrobat and { Acrobat = true } or {} end
+    mnemRollHide = o.roll ~= false
+    gmcp.Char.Vitals.mp, gmcp.Char.Vitals.maxmp, ataxia.vitals.mp, ataxia.vitals.maxmp = mp, MAXMP, mp, MAXMP
+    if o.set then o.set() end
+    if o.first then S.panicFirst(ataxiaBasher_safeHpp()) else S.onVitals() end
+    return moves()
+  end
+  local function over() M._heldBoons, mnemRollHide, M.runHasAffix = nil, false, function() return false end end
+
+  it("the mana of the two deaths and of the last strike before them: we leave at once, by a step, at 88% health", function()
+    for _, mp in ipairs({ 8063, 7875, 7315, 6754 }) do
+      expect(mp .. " " .. priest(mp)).toBe(mp .. " stand/e")
+      expect(rowsOf("panic", "a corrupted priest kills at half mana: step e is out at once")).toBe(1)
+      expect(rowsOf("panic", "that is our MANA")).toBe(1)
+    end
+    expect(priest(7315, { first = true })).toBe("stand/e") -- the basher asks before the swarm's prompt
+    over()
+  end)
+  it("with 60% mana and more, or another denizen, we fight on", function()
+    expect(priest(9200)).toBe("")
+    expect(priest(7315, { affix = "Impasse", set = function() ataxia.denizensHere = { [477001] = "a lava wyrm" } end })).toBe("")
+    over()
+  end)
+  it("with Acrobat the tumble leaves as fast and sheds him; Prey tumbles; ice and a wall on the only door too", function()
+    expect(priest(7315, { acrobat = true })).toBe("stand/tumble e")
+    expect(priest(7315, { prey = true })).toBe("stand/tumble e")
+    expect(priest(7315, { set = function() S.icyRooms = { [200] = true } end })).toBe("stand/tumble e")
+    expect(priest(7315, { set = function() S.wallRaised, MAP.rooms[200].exits = { [200] = "east" }, { east = 100 } end })).toBe("stand/tumble e")
+    over()
+  end)
+  it("not alone: the others do not keep us there; when our health is the reason the tumble sheds them, as before", function()
+    expect(priest(7315, { with = "a lava wyrm" })).toBe("stand/e")
+    expect(priest(8250, { with = "a lava wyrm", hp = 6000 })).toBe("stand/tumble e") -- 54% mana, 19% health
+    over()
+  end)
+  -- The second review of v4.7.849: at 55% mana it was a step out of a crowd that was killing us, and the crowd follows a step.
+  it("in a crowd that kills us the tumble sheds them while his next blow does not kill yet; under 53% mana the step", function()
+    local function dying(mp, with)
+      return priest(mp, { with = with, hp = 20000, set = function() S._dyingFastAt = clock; S.dyingFastRecent = function() return true, 0 end end })
+    end
+    local real = S.dyingFastRecent
+    expect(P.near ~= nil).toBeTrue()
+    expect(dying(8350, "a lava wyrm")).toBe("stand/tumble e"); expect(P.near()).toBeTrue()
+    expect(dying(8000, "a lava wyrm")).toBe("stand/e")
+    expect(dying(8350)).toBe("stand/e")                                          -- alone with him: the step, as before
+    S.dyingFastRecent, S._dyingFastAt = real, nil
+    over()
+  end)
+  -- The third review: at 52.5% mana and 33% health it stepped to and fro with the whole crowd behind us, 14 steps and dead; the tumble shed them.
+  it("a crowd that came along after the step: from 51 to 53% mana the next way out is the tumble; at 51% and less he goes first", function()
+    local function chased(mp)
+      expect(priest(mp, { with = "a lava wyrm" })).toBe("stand/e")
+      clock = clock + 0.3; at(100); ataxia.denizensHere = {}; S.onVitals()
+      clock = clock + 0.8; ataxia.denizensHere = { [477001] = PRIEST, [477002] = "a lava wyrm" }; ataxiaTemp.denizensRoom, ataxiaTemp.denizensRoomAt = 100, clock
+      return S._priestStepFirst(), S._rollTumbles()
+    end
+    local step, tumble = chased(8000); expect(step).toBeFalse(); expect(tumble).toBeTrue()   -- 52.6%
+    step, tumble = chased(7700); expect(step).toBeTrue(); expect(tumble).toBeFalse()         -- 50.6%: his next blow kills
+    chased(8000); ataxia.denizensHere[477002] = nil; expect(S._priestStepFirst()).toBeTrue() -- he alone came
+    priest(8000, { with = "a lava wyrm" }); clock = clock + 0.3; at(100)                      -- they are beside us before our own prompt
+    ataxia.denizensHere = { [477001] = PRIEST, [477002] = "a lava wyrm" }; ataxiaTemp.denizensRoom, ataxiaTemp.denizensRoomAt = 100, clock
+    if S._retreat then S._retreat.landedAt = nil; ataxiaTemp.mnemWalkedOut = nil end
+    expect(S._priestStepFirst()).toBeFalse()
+    chased(8000); ataxiaTemp.mnemWalkedOut.ripple = 59; expect(S._priestStepFirst()).toBeTrue() -- a walk of an older ripple says nothing
+    over()
+  end)
+  -- The fourth review: the record of a walk stands for the whole ripple. An old pull into this room made the FIRST way out from him the 4 s tumble.
+  it("an old walk into this room is no step away from him: the first way out is the step", function()
+    local function born(w, ids, mp)
+      return priest(mp or 8000, { with = "a lava wyrm", set = function()
+        w.room, w.ripple, w.at = 200, 60, clock - w.age
+        ataxiaTemp.mnemWalkedOut, ataxiaTemp.mnemLeftRooms = w, { ripple = 60, rooms = { [100] = { ids = ids, at = clock } } }
+      end })
+    end
+    local WYRM = { ["477002"] = "lava wyrm" }
+    expect(born({ from = 100, age = 200 }, WYRM)).toBe("stand/e")                 -- a pull, minutes ago
+    expect(born({ from = 100, age = 1 }, WYRM)).toBe("stand/e")                   -- a pull a second ago: not from him
+    expect(born({ from = 100, age = 1, priest = true }, WYRM)).toBe("stand/tumble e") -- away from him, and the wyrm came with it
+    expect(born({ from = 100, age = 1, priest = true }, nil)).toBe("stand/tumble e")  -- not known who stood there: whoever is here counts
+    expect(born({ from = 100, age = 1, priest = true }, { ["477001"] = "corrupted priest", ["477009"] = "lava wyrm" })).toBe("stand/e") -- he came, that wyrm stayed
+    expect(born({ from = 100, age = 16, priest = true }, WYRM)).toBe("stand/e")   -- too long ago
+    over()
+  end)
+  it("two of his blows fit into a tumble: up to 51.5% mana it is the step, also with the crowd behind us", function()
+    local walk = function() ataxiaTemp.mnemWalkedOut = { room = 200, from = 100, at = clock, priest = true, ripple = 60 } end
+    expect(priest(7830, { with = "a lava wyrm", set = walk })).toBe("stand/e")           -- 51.47%
+    expect(priest(7840, { with = "a lava wyrm", set = walk })).toBe("stand/tumble e")    -- 51.54%
+    over()
+  end)
+  -- The planned way out of a cycle (S._outTumbles) and the note of a retreat ask the same rule; and each only in the room where he is.
+  it("the hit and run's way out: a walk beside him, whatever else asks for a tumble; from next door his room decides nothing here", function()
+    local room = S.swarmRoom
+    priest(7315, { with = "a lava wyrm" }); S.reset("test"); S.swarmRoom = 200
+    local real = S.dyingFastRecent
+    S.dyingFastRecent = function() return true, 0 end
+    local tumble, why = S._outTumbles(); expect(tumble).toBeFalse(); expect(has(why, "a corrupted priest is here and our mana is near half")).toBeTrue()
+    expect(S._rollTumbles()).toBeFalse(); expect(S._rollTumbles({ "lava wyrm" })).toBeTrue()
+    S._retreat = nil; S._noteRetreat(200); expect(S._retreat.bossStep).toBe(true)
+    S.swarmRoom = 100; local out = S._outTumbles(); expect(out).toBeTrue()           -- "next door" of that room
+    gmcp.Char.Vitals.mp, ataxia.vitals.mp = 12000, 12000
+    S.swarmRoom = 200; expect((S._outTumbles())).toBeTrue(); expect(S._rollTumbles()).toBeTrue()
+    S._retreat = nil; S._noteRetreat(200); expect(S._retreat.bossStep).toBeNil()
+    mnemRollHide = false; gmcp.Char.Vitals.mp, ataxia.vitals.mp = 7315, 7315
+    expect(S._priestStepFirst()).toBeFalse(); S._retreat = nil; S._noteRetreat(200); expect(S._retreat.bossStep).toBeNil() -- no Roll Hide: no tumble to replace
+    S.dyingFastRecent, S._retreat, S.swarmRoom = real, nil, room
+    over()
+  end)
+  it("one or two hard hitters that our health covers: not beside him with low mana (row 881, both deaths of 2026-12-24)", function()
+    local real = { S._roomRound, S._roomRateHard }
+    S._roomRound, S._roomRateHard = function(_, n) return 2000, n, n end, function() return nil end
+    priest(12000); expect((S._standsIn())).toBeTrue()
+    priest(8900); expect((S._standsIn())).toBeTrue()                                 -- 58.5%: 85, and five rounds of 6.5% leave more than the escape line
+    priest(8600); expect((S._standsIn())).toBeFalse()                                -- 56.5%: 65
+    S._roomRound, S._roomRateHard = real[1], real[2]
+    over()
+  end)
+  it("without Roll Hide the ladder leaves", function()
+    expect(priest(7315, { roll = false }) ~= "").toBeTrue()
+    local said = false
+    for _, r in ipairs(rows) do said = said or r.act ~= "escape mode" and has(r.why, "(that is our MANA, 48%: under half") end
+    expect(said).toBeTrue()                              -- "LOW HP -- 1%" alone would mislead at 88% health
+    priest(7315, { roll = false, set = function() ataxia.afflictions = { paralysis = true } end })
+    expect(rowsOf("hold", "(that is our MANA, 48%: under half")).toBe(1) -- and the row that says why we do not leave yet
+    ataxia.afflictions = {}
+    over()
+  end)
+  it("the one retreat is spent: his blow is a lethal hit, so we leave all the same", function()
+    expect(priest(7315, { set = function() S.retreatSpentAt = clock - 5 end })).toBe("stand/e")
+    expect(priest(7315, { roll = false, set = function() S.retreatSpentAt = clock - 5 end }) ~= "").toBeTrue()
+    over()
+  end)
+  it("he comes along after the step: we leave again, and not by a tumble of 4 s", function()
+    expect(priest(7315)).toBe("stand/e")
+    MAP.rooms[100].exits = { west = 200, south = 500 }; MAP.rooms[500] = { visited = true, exits = { north = 100 } }
+    clock = clock + 0.3; at(100); ataxia.denizensHere = {}; S.onVitals()
+    clock = clock + 0.8; ataxia.denizensHere = { [477001] = PRIEST }; ataxiaTemp.denizensRoom, ataxiaTemp.denizensRoomAt = 100, clock
+    sent = {}; S.onVitals(); clock = clock + 2; S.onTick(); S.onVitals()
+    expect(moves() ~= "").toBeTrue(); expect(moves():find("tumble", 1, true)).toBeNil()
+    over()
+  end)
+  for k, v in pairs(real016) do _G[k] = v or nil end
+  M.priest = nil
 end)
 
 end)

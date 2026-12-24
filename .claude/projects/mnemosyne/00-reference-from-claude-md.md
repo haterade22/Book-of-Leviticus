@@ -1088,8 +1088,8 @@ deterministically is not practical, not claimed as a clean break-back it did not
 on a screen gone a second later, so the catalogue cannot be rebuilt and a hole stays a hole until
 something asks. `boonFill` used to read `ataxiaTemp.boonsOwned` alone -- the smaller half, since the
 holes are precisely the boons we have NEVER been offered (25 declared in `M.BOON_UNDESCRIBED` after
-the 2026-09-01 rebalance, plus four we automate with no text at all: Kai Unleashed, Daemon Jaws,
-Necrotic Aura, Icy Heart). `BOON CONTEMPLATE <name>` answers for any name, held or not, so
+the 2026-09-01 rebalance, plus four we automate with no text at all then: Kai Unleashed, Daemon Jaws,
+Necrotic Aura, Icy Heart; the texts that the shipped list still lacks: `kb/mechanics/mnemosyne-boon-texts.md`). `BOON CONTEMPLATE <name>` answers for any name, held or not, so
 `M.boonGaps()` unions the SEED (carrying every declared hole), the LIBRARY and `boonsOwned`,
 dedupes, and SORTS so a batch is deterministic rather than `pairs()`-ordered. **It filled itself (until 2026-12-17: the game answers only for the open offer, and the trickle, `_boonFillTrickle`, is deleted),
 one gap per boon screen** -- and the MOMENT is the design: the boon screen is the only long quiet

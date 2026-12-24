@@ -522,7 +522,7 @@ Two of the things above you can order yourself, with the buttons under the littl
 
 ESCAPE stops the attacks and leaves for the room that the map marks SAFE (the room you came from when you cleared it, or another cleared room next door), by the move of any escape: a leap, a tumble with a broken leg or on ice, and under Prey an icewall in the door before the leap (Maklak's Promise). Outdoors with wings it flies up instead. It heals you to 85% and cured, then goes back in. The rule of one retreat does not limit it. When you are bound it holds the attacks and leaves the moment it can, for up to 10 seconds.
 
-HIT AND RUN fights the room you stand in as hit and run, at any wade and whatever hits you took, until you leave the room.
+HIT AND RUN fights the room you stand in as hit and run, at any wade and whatever hits you took, until you leave the room. It hits once on each way in. When the way out is a tumble and your health is 80% or more, it hits up to three more times first; for that the game must print its balance times (`aconfig seebalances on`).
 
 When either cannot start, it prints why: no SAFE room, Prey, swarm tactics off, no denizen here.
 
@@ -530,6 +530,7 @@ When either cannot start, it prints why: no SAFE room, Prey, swarm tactics off, 
 |---|---|
 | `mnem out` | the ESCAPE button; again cancels it |
 | `mnem swarm hitrun now` | the HIT AND RUN button: this room; again ends it |
+| `mnem swarm hitrun again [n]` | how many more hits before a tumble out (3); 0 = always one |
 
 ### 10. Affixes
 

@@ -274,6 +274,28 @@ describe("Robust Restoration in a wait: the equilibrium idles", function()
     expect(U.wait("x")).toBe(false)               -- 4650 < 200 + 4500
   end)
 
+  it("v4.7.849: where a corrupted priest can come the reserve is the raised line of the curing, 56%", function()
+    local has = M.runHasAffix
+    load(SCR .. "mnemosyne/032_Priest_Mana.lua")
+    world(60); ataxia.vitals.maxmp = 10000; ataxia.vitals.mp = 5600
+    expect(U.wait("x")).toBe(true)                -- no such affix: 45% as before
+    M.runHasAffix = function(a) return a == "Heretical" end
+    world(60); ataxia.vitals.maxmp = 10000; ataxia.vitals.mp = 5600
+    expect(U.wait("x")).toBe(false)               -- 5600 < 100 + 5600
+    expect(row("the reserve of 56%") ~= nil).toBe(true)
+    world(60); ataxia.vitals.maxmp = 10000; ataxia.vitals.mp = 5750
+    expect(U.wait("x")).toBe(true)
+    -- The affixes of this ripple not known yet: as the line that stands in the game.
+    local may, up = M.priest.may, ataxia.priestFloor
+    M.priest.may = function() return nil end
+    for _, c in ipairs({ { 56, false }, { false, true } }) do
+      world(60); ataxia.vitals.maxmp, ataxia.vitals.mp, ataxia.priestFloor = 10000, 5600, c[1] or nil
+      expect(U.wait("x")).toBe(c[2])
+    end
+    M.priest.may, ataxia.priestFloor = may, up
+    M.runHasAffix, M.priest = has, nil
+  end)
+
   it("not while the basher holds for a phial lock, a dissect or the Magi kite (tier 1 review)", function()
     for _, k in ipairs({ "phialHold", "dissectHold", "magiKiteHold" }) do
       world(60); ataxiaTemp[k] = true

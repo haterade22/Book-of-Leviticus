@@ -1,0 +1,49 @@
+# Source: the game's news board announce, post 5828, public API https://api.achaea.com/news/announce/5828.json (fetched 2026-12-24).
+# From: Ictinus, the Architect | To: Everyone | Posted: 2026-09-01 00:00 UTC | Subject: September in Achaea!
+# Below the blank line: the message field, unedited.
+
+Hi folks!
+
+September has arrived and that means it's birthday month! While the Iron Carnival continues, later in the month you can expect the usual birthday celebrations, including a daily quest, a Great Hunt, and some updates focused on character customisation/personalisation.
+
+Shortly after this post, Edra will also be putting live a slew of updates to the Mnemosyne Trials focused on quality of life, some highly requested features related to boons, updates to existing boons, and a batch of brand new boons.
+
+This will occur alongside our first seasonal reset of the Mnemosyne rankings which will take place about an hour after this post!
+
+For birthday month, we have a three-pronged promotion for you:
+
+First up is a 40% credit sale - all credit purchases on the Achaea website will award 40% bonus credits, stacking with Iron Elite for a massive 50% bonus!
+
+Second up is the return of the artefact cart to the Achaea website and, in place of rolling discount categories throughout the month, we will be applying the 10% extra discount to ALL categories for the whole month!
+
+And finally we welcome back polymegahedral dice, which as always can be obtained from www.achaea.com/credits !
+
+Dice purchases also award House and City credits, and, for Iron Elite members, every 10 you purchase grants you an extra one!
+
+You can roll up to five dice at one time.
+
+DICE ROLL [number of dice to roll (defaults to 1 if unspecified)]
+
+For each two dice rolled in combination in this way you will receive 1 racetrack ticket (so 1 ticket if you roll 2 or 3 in combination, 2 tickets if you roll 4). There is a bonus for rolling all 5 together, so you will receive 3 racetrack tickets if you roll 5 dice together.
+
+Dice currently have six sides. The prizes for each side are as follows (and yes, these dice are weighted).
+
+1: Credits (between 30 and 50).
+
+2: Interlocked caches that open for the Scholars, Eldergods, and Marks sets.
+
+3: Legend Deck card sleeves which open for all suits.
+
+4: 1 or 2 Mayan crowns
+
+5: Shining teardrops for use in the FAESHOP, see HELP FAESHOP for details!
+   * You will always receive between 10 and 15 of these, and they trade in for 3 bound credits per tear (FAESHOP TRADEIN <#>).
+   * These can also now be traded with FAESHOP GIVE <# of tears> TO <person>)
+
+6: One of: a silver giftbox, a golden giftbox, a bronze giftbox, or 100 credits.
+
+Another busy months looms with perhaps a few unexpected additions!
+
+Keep your eyes peeled for all the updates to come, and have a great September!
+
+Penned by My hand on the 19th of Ero, in the year 1013 AF.

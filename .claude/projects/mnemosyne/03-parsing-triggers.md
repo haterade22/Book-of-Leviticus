@@ -437,7 +437,8 @@ affix of a ripple, what our code does about it or that it has no response. An af
 | 50+ | Deathmarked | 90+ | Lone Hunter |
 | 65+ | Deathbound | 95+ | Starborn |
 | 90+ | Sorcerous (was 100+; classleads 179 (2026-12-19), BASE) | 105+ | Pack Hunter |
-| 115+ | Reckoning | | |
+| 115+ | Reckoning | 150+ | Exsanguinate (Changes 399, 2026-07-09; 408 writes Exsanguinated): a bleed; its sentence is not captured |
+| 100+ | Iconoclast (Changes 398) | 80+ | Suppression, Prey on the Weak (Season 3) |
 
 **Removed:** `Dreamwracked`, `Dream of Tavarius`. Nothing referenced either by name, so there is
 no code to delete — but a local `history.library` keeps them, which is correct: that table is a
@@ -446,7 +447,7 @@ record of what this character has *seen*, not a list of what currently exists.
 ### Two mutual-exclusion facts, which bound the worst case
 
 - `Meldscorned`, `Mindworm` and `Khentimen's Enmity` are mutually exclusive with one another. Since Season 3 `Venomous` joins them (classleads 179 (2026-12-19), BASE).
-- **Season 3 affix changes (classleads 179 (2026-12-19), BASE):** `Splinterbark` removed (trigger 017 and `onSplinterbarkSeen` stay, idle, for old logs); `Bravado` 65+; `Prey on the Weak` 80+ (crits up to double damage, -25% damage resistance); new `Volcanic` 50+ (fire as under Blazing, falls hurt) and `Feeble Spirit` 50+ (diminished): both captured, `kb/mechanics/mnemosyne-affixes.md`; `Suppression` 80+ (effect unknown, capture the game's line). Registry: `017_Affix_Registry.lua`.
+- **Season 3 affix changes (classleads 179 (2026-12-19), BASE):** `Splinterbark` removed (trigger 017 and `onSplinterbarkSeen` stay, idle, for old logs); `Bravado` 65+; `Prey on the Weak` 80+ (crits up to double damage, -25% damage resistance); new `Volcanic` 50+ (fire as under Blazing, falls hurt) and `Feeble Spirit` 50+ (diminished): both captured, `kb/mechanics/mnemosyne-affixes.md`; `Suppression` 80+ (effect unknown, capture the game's line; searched on 2026-12-24, not found: `kb/changes/2026-12-24_old-news-for-the-tower.md`). Registry: `017_Affix_Registry.lua`.
 - **All affixes that spawn new enemies on killing a denizen are mutually exclusive with one
   another.** This one matters to the sweep: `_roomHasDenizens` is trusted to mean "this room is
   finished", and `Necromantic` ("denizens may revive as mindless thralls") is the affix that makes

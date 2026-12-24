@@ -12666,7 +12666,7 @@ describe("Airborne and refused escape legs (2026-12-10)", function()
         m.map.current = 100
         s.state, s.mode = "pulling", mode
         s.swarmRoom, s.funnelRoom, s.fwdShort, s.backShort, s.backLong = 200, 100, "n", "s", "south"
-        s._hitRun = { inHit = true, hit = "garrote 123" }
+        s._hitRun = { inHit = true, hit = "garrote 123", hitTarget = 123, seen = { [123] = true } }
         ataxiaTemp.denizenState = {}
         mnemRollHide = mode == "pull"
         if mode == "wall" then s.wallRaised[200] = "south" end

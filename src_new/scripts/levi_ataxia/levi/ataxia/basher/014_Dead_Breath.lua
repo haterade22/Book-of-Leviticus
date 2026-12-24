@@ -86,8 +86,10 @@ local function affordable()
   if floor > 0 and maxmp and maxmp > 0 then
     if ((mp - drain) / maxmp) * 100 < floor then return false end
   end
-  return true
+  -- 50% is his kill line: where a corrupted priest can come it left us at 50.2% (v4.7.849, mnemosyne/032).
+  return not ataxia_manaMaySpend or (ataxia_manaMaySpend(drain))
 end
+ataxiaBasher_belchAffordable = affordable -- the kept hit of a hit and run asks it too (basher/001 ataxiaBasher_refreshHit)
 
 -- How long a belch round is replayed before we give up on its line. The round is the belch alone
 -- (v4.7.553, basher/001 ataxiaBasher_riderRound), and every 0.3 s rebuild sends it again with

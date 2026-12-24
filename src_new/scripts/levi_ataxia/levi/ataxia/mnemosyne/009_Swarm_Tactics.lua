@@ -991,7 +991,7 @@ function S._noteLanding()
       end
     end
     ataxiaTemp.mnemPullIds = nil
-    ataxiaTemp.mnemWalkedOut = rolled and not tumbled and (not S._escaping or r.bossStep) and { room = cur, from = r.from, left = left, boss = r.bossStep, ripple = (M.run and tonumber(M.run.ripple)) or 0 } or nil
+    ataxiaTemp.mnemWalkedOut = rolled and not tumbled and (not S._escaping or r.bossStep) and { room = cur, from = r.from, at = now(), left = left, boss = r.bossStep, priest = r.priestStep, ripple = (M.run and tonumber(M.run.ripple)) or 0 } or nil
   end
   local tried = tonumber(ataxiaTemp and ataxiaTemp.mnemBleedTryAt)
   if tried and now() - tried <= 15 then ataxiaTemp.mnemBleedLeftAt = now() end
@@ -1011,7 +1011,13 @@ end
 function S._tumbleUnused(dir)
   if mnemRollHide ~= true or S._terrorSheds() then return false end
   local w, cur = ataxiaTemp and ataxiaTemp.mnemWalkedOut, M.map and M.map.current
-  if type(w) ~= "table" or cur == nil or w.room ~= cur or w.ripple ~= ((M.run and tonumber(M.run.ripple)) or 0) then return false end
+  if type(w) ~= "table" or cur == nil or w.ripple ~= ((M.run and tonumber(M.run.ripple)) or 0) then return false end
+  -- SUMMONED BACK into the room we walked out of (the last look at v4.7.848): the walk did not hold, the tumble is still ours. Only at the last stand's
+  -- health and where no stand holds him: his summons may beat a tumble too, and a shield is better than a second one. No record shows a boss that summons.
+  local sm = ataxiaTemp.mnemSummoner
+  local back = w.from == cur and type(sm) == "table" and sm.ripple == w.ripple and w.at and (tonumber(sm.at) or 0) >= w.at
+    and ataxiaBasher_lastStandCannot and ataxiaBasher_lastStandCritical(hpp()) and ataxiaBasher_lastStandCannot(hpp()) ~= nil
+  if w.room ~= cur and not back then return false end
   if not (M._roomHasDenizens and M._roomHasDenizens()) then return false end
   if dir then
     local rest = S._doorToTheRest(dir)
@@ -1036,7 +1042,8 @@ function S._noteRetreat(from)
   -- never happened, and the final escape (all four followed it inside 0.35s) went unblocked.
   -- _checkPursuit clears the record within PURSUIT_WINDOW of landing either way.
   if S._retreat and S._retreat.landedAt then return end
-  S._retreat = { from = from, at = now(), chaseIds = chaseIdsHere(from), bossStep = S._bossStepFirst() or nil }
+  local priestStep = S._priestStepFirst() or nil
+  S._retreat = { from = from, at = now(), chaseIds = chaseIdsHere(from), bossStep = S._bossStepFirst() or priestStep, priestStep = priestStep }
   -- Its ripple too (Gemini round 3): an unlanded retreat of an earlier ripple is given back at the next one
   -- (S._handLatchCheck), not read as a landing in a later room.
   ataxiaTemp = ataxiaTemp or {}
@@ -1362,6 +1369,11 @@ end
 -- (basher/001), fed by trigger "Health Lost By Type". Returns true and the reason, or false and why not.
 S.LETHAL_HIT_MEMORY = S.LETHAL_HIT_MEMORY or 30
 function S._lethalHit()
+  local P = M.priest -- under half mana a corrupted priest's blow kills at any health (032, v4.7.849)
+  if P and P.kills then
+    local kills, why = P.kills()
+    if kills then return true, why end
+  end
   if not ataxiaBasher_biggestHitHere then return false, "no hit record loaded" end
   local big, age = ataxiaBasher_biggestHitHere(tonumber(S.LETHAL_HIT_MEMORY) or 30)
   if not big then return false, age end
@@ -1741,8 +1753,15 @@ S.LEFT_UNREAD = "denizens, no target reading" -- the placeholder leftId (S._expe
 
 -- An escape's retreat record: the pursuit check and the latch (S._noteRetreat), and the escape bound's
 -- judged return (S._expectReturn). A pull and a hit and run's step out call S._noteRetreat alone (C4).
+local gaveBack = nil -- what the escape under way took from the room's record, for S._undoPanic: { room, pulls, again }
 function S._noteEscape(from)
   if not from then return end
+  gaveBack = nil
+  if S.noTactics[from] then -- v4.7.849: we stood there and had to flee: its cycles come back (S._budgetSpent)
+    gaveBack = { room = from, pulls = S.pulls[from], again = S._spentAgain[from] }
+    S.noTactics[from], S.pulls[from], S._spentAgain[from] = nil, 0, nil
+    S._why("note", "room " .. tostring(from) .. ": we fought it in place and had to flee -- hit and run is allowed there again", "fight in place")
+  end
   S._expectReturn(from)
   S._noteRetreat(from)
 end
@@ -2087,7 +2106,7 @@ function S._lockGoBack()
     return false
   end
   if not S._mayReturn() then
-    return drop(hpp() .. "%" .. (S._afflicted() and " and still afflicted" or "") .. S._bleedWords()
+    return drop(hpp() .. "%" .. (S._afflicted() and " and still afflicted" or "") .. S._bleedWords() .. S._manaWords()
       .. " (going back in needs " .. (tonumber(S._cfg().returnAt) or 85) .. "% and cured)")
   end
   local dir = S._doorTo(r.from)
@@ -2242,6 +2261,15 @@ function S._kindsHere()
   return out
 end
 
+-- The same hostile denizens: id (a number) -> name.
+function S._namesHere()
+  local own, out = ataxiaBasher_isOwnDenizen, {}
+  for id, name in pairs((ataxia and ataxia.denizensHere) or {}) do
+    if tonumber(id) and type(name) == "string" and not (own and own(name)) and not (ataxiaBasher_isMount and ataxiaBasher_isMount(id)) then out[tonumber(id)] = name end
+  end
+  return out
+end
+
 -- IS THE DENIZEN LIST THIS ROOM'S? (Gemini review of the count rule, 2026-12-14.) The List stamps its room
 -- (update_stuff/003, ataxiaTemp.denizensRoom); without a stamp the explorer's settle window decides.
 -- THE LIST COMES FIRST (2026-12-21). The 2026-12-14 comment here said Room.Info lands before the List; the wade of
@@ -2353,6 +2381,12 @@ function S._hitRunNoteRoom()
   if cur == nil or cur ~= hr.room or not S._roomListFresh() then return false end
   hr.count = (M._denizenCount and M._denizenCount()) or hr.count
   hr.kinds = S._kindsHere()
+  hr.seen, hr.names = S._idsHere(), S._namesHere() -- whom the next way in can aim at (S._hitRunAim)
+  -- "Cannot see him" (S.onTargetMissing) is over when a later list of this room names him: that line comes also when a refused step ran the hit next door.
+  local listAt = tonumber(ataxiaTemp and ataxiaTemp.denizensRoomAt)
+  for id, at in pairs(type(hr.gone) == "table" and hr.gone or {}) do
+    if hr.seen[id] and listAt and listAt > (tonumber(at) or 0) then hr.gone[id] = nil end
+  end
   return true
 end
 
@@ -2910,7 +2944,7 @@ function S._maybeHitRun(hp, opts)
   -- countOnly: the count rule is the only reason (S._funnelWindow keeps the pull's wall window then). A crowd that is known to be deadly counts
   -- as one too (review of v4.7.848): until then it was the pull's or the count's, it walked out and waited 8 s behind our wall.
   S._hitRun = { room = cur, big = big, bar = bar, why = why, at = now(), outFirst = outFirst,
-                shedBy = S._hitRunShedBy(noNewWall), count = n, kinds = S._kindsHere(),
+                shedBy = S._hitRunShedBy(noNewWall), count = n, kinds = S._kindsHere(), seen = S._idsHere(), names = S._namesHere(),
                 countOnly = ((crowd and why == crowdWhy) or (big == "known" and (crowd or S._crowded(n)))) or nil }
   if big == "known" then S._hitRun.big = nil end
   S._pullProgress(cur, n, S._greaterCount()) -- after a plain way in (S._standsIn) no S._hitRunArrived gave the budget back
@@ -3016,7 +3050,8 @@ end
 -- "Balance used: 3.5s." The first one within 0.5 s of our tumble's start line is the tumble's.
 function S.onBalanceUsed(sec)
   local at = ataxiaTemp and tonumber(ataxiaTemp.tumbleBeganAt)
-  if not at then return end
+  if ataxiaTemp then ataxiaTemp.balanceLineSeen = true end -- the game prints it: CONFIG SEEBALANCES is on, whoever sent it
+  if not at then S._againArm(sec) return end -- a hit's: may one more follow it (v4.7.849)
   ataxiaTemp.tumbleBeganAt = nil
   sec = tonumber(sec)
   if not sec or sec <= 0 or now() - at > 0.5 then return end
@@ -3080,6 +3115,10 @@ function S._hitRunReady()
   local bleedHold, bleed = false, 0
   if M._bleedHold then bleedHold, bleed = M._bleedHold(S._echo) end -- next door, a quiet room: going back in
   if bleedHold then return false, "clot the bleed first (bleeding " .. bleed .. ")", true end
+  if M.priest and M.priest.waits then -- v4.7.849, 032; no reason to end the cycle: the mana comes with the next sip
+    local waits, mana, bar = M.priest.waits()
+    if waits then return false, "mana " .. mana .. "% of " .. bar .. "%: under half a corrupted priest in there kills at once" end
+  end
   local t = now()
   local landed = tonumber(hr.landedAt) or tonumber(S.funnelAt) or t
   local ladder = S._hitRunLadderWhy(hpp())
@@ -3234,20 +3273,71 @@ function S._pullProgress(cur, n, g)
   local snap = cur and S.entrySnap[cur]
   if not (snap and (S.pulls[cur] or 0) > 0) then return false end
   local id, hp = S._targetHp()
+  if snap.id and snap.id ~= id then -- the hit went to another than the basher's target: his health as we last saw it
+    local left = ataxiaTargetPrio and ataxiaTargetPrio.left and tonumber(ataxiaTargetPrio.left(snap.id))
+    if left and left < 1 then id, hp = snap.id, math.floor(left * 100 + 0.5) end
+  end
   local chipped = id and hp and snap.id == id and snap.hp and hp < snap.hp
   -- A greater that died or wandered off is progress too, even if a lesser took its place.
   local fewerGreaters = snap.g and g < snap.g
-  if n < snap.n or chipped or fewerGreaters then
-    S.pulls[cur] = 0
+  -- So is the last target that is gone while another stands in its place (v4.7.849): under Deathmarked, Dreambound and the like a kill brings a new one.
+  local gone = snap.id and n > 0 and S._roomListFresh() and not S._idsHere()[tonumber(snap.id) or 0]
+  if n < snap.n or chipped or fewerGreaters or gone then
+    S.pulls[cur], S._spentAgain[cur] = 0, nil
     S._escapeBoundProgress(cur, "the hit and run made progress") -- 2026-12-07 review (S2): its progress is ours
     S._decide("hit-and-run continues", "progress since last pull ("
       .. (n < snap.n and (snap.n .. "->" .. n .. " denizens")
         or (fewerGreaters and (snap.g .. "->" .. g .. " greaters"))
-        or ("target " .. snap.hp .. "%->" .. hp .. "%"))
+        or chipped and ("target " .. snap.hp .. "%->" .. hp .. "%")
+        or "the last target is gone")
       .. ") -- <green>hit-and-run continues<reset>.")
     return true
   end
   return false
+end
+
+-- MAX_PULLS CYCLES WITHOUT PROGRESS ARE NO REASON TO STAND WHERE WE CANNOT STAND (v4.7.849). OURS, the death of 2026-12-24 14:58:43 (ripple 55): three
+-- cycles against an elite Quisalis assassin of about 131,000 health took 1%, 2% and 2% off him; "3 hit-and-run cycles made no progress -- back in to fight that
+-- room in place", one round of the three there was 20,000 of our 30,765 health. The next 8 ways in were 8 panics, and the last one the death.
+-- So the budget asks what S._standsIn asks: do STAND_IN rounds (one more for each further denizen, SLOW_OUT more when the way out is a slow tumble) leave us above
+-- the escape line, by the blows we know of them? When they do, or a blow is not known, the room is fought in place as before. When they do not, the cycles go
+-- on; after SPENT_AGAIN budgets more the sweep takes every other door first (S._leaveRoomToSweep), and the room gets new budgets when it is the last one.
+-- Never "in place" there: the first version did that after the fourth budget, the same death a minute later (its review).
+-- And a room that we fought in place and had to flee is no room to stand in: S._noteEscape gives it its cycles back.
+local SPENT_AGAIN = 3
+S._spentAgain = S._spentAgain or {} -- [room] = budgets given again this ripple; a session's
+function S._budgetSpent(room, kinds, count, nextDoor)
+  local n, what = math.max(#(kinds or {}), tonumber(count) or 0), nil
+  local again = tonumber(S._spentAgain[room]) or 0
+  if n > 0 and S._cannotStand then
+    local ok, no, why = pcall(S._cannotStand, kinds or {}, n, nextDoor)
+    if ok and no then what = why end
+  end
+  if not what then
+    S.noTactics[room] = true
+    return true
+  end
+  if again >= SPENT_AGAIN then
+    if nextDoor then
+      S._spentAgain[room], S.pulls[room] = nil, 0
+      return true, MAX_PULLS * (SPENT_AGAIN + 1) .. " cycles made no progress, and we cannot stand in there (" .. what .. ")"
+    end
+    again = SPENT_AGAIN -- in the room itself: this step takes us out, and next door leaves the room to the sweep (S._spentLeave)
+  end
+  S._spentAgain[room], S.pulls[room] = again + 1, 1
+  S._decide("hit-and-run continues", MAX_PULLS .. " cycles made no progress, but we cannot stand in there (" .. what .. ") -- <green>hit-and-run continues<reset> ("
+    .. (again < SPENT_AGAIN and (again + 1) .. "/" .. SPENT_AGAIN or "out once more, then another room first") .. ").", "fight in place")
+  return false
+end
+
+-- Next door, on the ORDINARY way back in (no hit and run, or one that hands over): an ordinary pull starts in the room, so it never asked S._budgetSpent
+-- from here, and its budgets had no end (the second review of v4.7.849: 40 of 40 pulls went in). True when the sweep has the room now.
+function S._spentLeave()
+  local room = S.swarmRoom
+  if not room or (tonumber(S._spentAgain[room]) or 0) <= SPENT_AGAIN or room == (M.map and M.map.current) then return false end
+  S._spentAgain[room], S.pulls[room] = nil, 0
+  S._leaveRoomToSweep(MAX_PULLS * (SPENT_AGAIN + 1) .. " cycles made no progress, and we cannot stand in there")
+  return true
 end
 
 local function armSwarmHold()
@@ -3261,11 +3351,113 @@ end
 
 -- The hit that goes in NOW (v4.7.847): the kept one without what is on its cooldown (basher/001 ataxiaBasher_refreshHit). hr.hit stays as it was,
 -- so the blade is in it again when it is ready. The second value: what was left out, or why there is no hit.
+-- WHOM IT GOES TO (v4.7.849): S._hitRunAim. The fourth value is that denizen's id, then the text before anything was left out, and when it was made.
 function S._hitRunHit()
   local hr = S._hitRun
-  if not (hr and hr.hit) then return nil, "no hit was recorded" end
-  if not ataxiaBasher_refreshHit then return hr.hit end
-  return ataxiaBasher_refreshHit(hr.hit, hr.hitAt, hr.hitTarget)
+  local id, text, at, swing = S._hitRunAim()
+  if not id then return nil, text end
+  if not ataxiaBasher_refreshHit then return text, nil, nil, id, text, at, swing end
+  local hit, left, stamps = ataxiaBasher_refreshHit(text, at, id)
+  if hit and id ~= tonumber(hr.hitTarget) then left = "at " .. tostring((type(hr.names) == "table" and hr.names[id]) or id) .. " now" .. (left and ", " .. left or "") end
+  return hit, left, stamps, id, text, at, swing
+end
+
+-- THE KEPT HIT AT ANOTHER DENIZEN (v4.7.849). The way in carried the last cycle's hit only at the last cycle's target. When that one was dead, or the basher had
+-- turned to another, we went in with nothing queued and the assess in there planned the next hit. OURS, decision logs 2026-12-21 to 24: 253 of 760 ways in, 176 of
+-- them for this reason. In 60 such visits we stood 5 to 6 s in the room (median) and lost 13 to 24% of our health at the lowest point, 63% at the worst; in 122
+-- with the hit in the entry 1.7 s and 6 to 8%. So the hit goes to one we saw in there (hr.seen, renewed on each prompt in the room): the basher's own target;
+-- else the last one; else the choice of basher/023, a spawn before the others (genrunning/002). With no hit of this cycle, the last swing of LAST_HIT s serves.
+-- NOT AT ANOTHER ONE: what is for this one only. A killing blow (its health), a shield strip (its shield: hr.hitStrip, the round was built against one), a
+-- text that names a third denizen (a number of a weapon or an amount is none). Then the last ordinary swing goes, and with none the way in is the old one:
+-- never the battlerage or the pet order of such a round alone.
+-- THE LAST SWING (ataxiaTemp.mnemLastHit, basher/001 ataxiaBasher_swingOf): the bare swing of the last round that had one. A round of a plain fight
+-- carries riders (a lightwall, a rune) whose cost would hold the hit and the step out in there. The same swing goes in when the kept hit was a strip and no
+-- shield is up any more.
+local LAST_HIT = 120
+local function reaim(hit, from, to, hr)
+  if from == to then return hit end
+  local sep = (ataxia.settings and ataxia.settings.separator) or ";"
+  local out, hits, at = {}, false, 1
+  while at <= #hit do
+    local a, b = hit:find(sep, at, true)
+    local piece = hit:sub(at, (a or #hit + 1) - 1):match("^%s*(.-)%s*$")
+    at = (b or #hit) + 1
+    if piece ~= "" then
+      if ataxiaBasher_forOneDenizen and ataxiaBasher_forOneDenizen(piece:match("^%a+")) then return nil end
+      local other = false
+      piece = piece:gsub("%f[%w]%d+%f[%W]", function(d)
+        local n = tonumber(d)
+        if n == from then hits = true return tostring(to) end
+        if (type(hr.seen) == "table" and hr.seen[n]) or (type(hr.names) == "table" and hr.names[n]) then other = true end
+      end)
+      if other then return nil end
+      hits = hits or (ataxiaBasher_roomAttack and ataxiaBasher_roomAttack(piece)) or false
+      out[#out + 1] = piece
+    end
+  end
+  return hits and table.concat(out, sep) or nil
+end
+local function classNow() return gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class end
+local function lastSwing()
+  local last = ataxiaTemp and ataxiaTemp.mnemLastHit
+  if type(last) ~= "table" or not tonumber(last.target) or last.class ~= classNow() then return nil end
+  return now() - (tonumber(last.at) or -math.huge) <= LAST_HIT and last or nil
+end
+-- Would the basher attack this one? The area's own list, as genrunning/002 listedHere; a spawn always. Without a list: yes.
+local function onTheList(name)
+  if M.spawnAffixOf and M.spawnAffixOf(name) then return true end
+  local low = tostring(name):lower()
+  for _, no in pairs(type(ataxiaBasher.mobIgnore) == "table" and ataxiaBasher.mobIgnore or {}) do
+    if type(no) == "string" and no:lower() == low then return false end
+  end
+  local list = type(ataxiaBasher.targetList) == "table" and ataxiaBasher_areaKey and ataxiaBasher.targetList[ataxiaBasher_areaKey()]
+  if type(list) ~= "table" or next(list) == nil then return true end
+  for k, npc in pairs(list) do if k ~= "keyword" and type(npc) == "string" and npc:lower() == low then return true end end
+  return false
+end
+
+-- The id, the hit's text, when it was made, and true when it is the last swing; or nil and why not. Side-effect-free.
+function S._hitRunAim()
+  local hr = S._hitRun
+  if type(hr) ~= "table" then return nil, "no hit was recorded" end
+  local last = lastSwing()
+  local own = hr.hit ~= nil and tonumber(hr.hitTarget) ~= nil
+  local kept = own and tonumber(hr.hitTarget) or not own and last and tonumber(last.target) or nil
+  if not kept then return nil, "no hit was recorded (the last cycle left without one)" end
+  local seen, gone, names = type(hr.seen) == "table" and hr.seen or {}, hr.gone or {}, type(hr.names) == "table" and hr.names or {}
+  local mine = tonumber(target)
+  local function there(id) return id and seen[id] and not gone[id] end
+  local id = there(mine) and mine or there(kept) and kept or nil
+  if not id then
+    local all, spawns = {}, {}
+    for i, name in pairs(names) do
+      if there(i) and onTheList(name) then
+        local c = { id = i, name = name, rank = 1 }
+        all[#all + 1] = c
+        if M.spawnAffixOf and M.spawnAffixOf(name) then spawns[#spawns + 1] = c end
+      end
+    end
+    if #spawns > 0 then all = spawns end
+    table.sort(all, function(a, b) return a.id < b.id end)
+    local best = all[1]
+    if ataxiaTargetPrio and ataxiaTargetPrio.pick then
+      local ok, pick = pcall(ataxiaTargetPrio.pick, all)
+      if ok and pick then best = pick end
+    end
+    id = best and best.id
+  end
+  if not id then return nil, "the last hit's target (" .. tostring(kept) .. ") was not in the room when we left, and we saw no other" end
+  local strips = hr.hitStrip and not (id == kept and ataxiaBasher.shielded) -- the shield that it was for is not there
+  if own and not strips then
+    local text = reaim(hr.hit, kept, id, hr)
+    if text then return id, text, hr.hitAt end
+  end
+  if last then
+    local text = reaim(last.hit, tonumber(last.target), id, hr)
+    if text then return id, text, last.at, true end
+  end
+  if own and id == kept then return id, hr.hit, hr.hitAt end
+  return nil, "the kept hit is for " .. tostring(kept) .. " only, and the target is " .. tostring(id) .. " now"
 end
 
 -- The entry's text, or nil and why not. `jump`: a re-send, which leaps in (a jump clears any wall).
@@ -3274,9 +3466,10 @@ function S._hitRunEntry(jump)
   local MAP = M.map
   local cur = MAP and MAP.current
   local sr = S.swarmRoom
-  local hit, hitWhy, stamps = S._hitRunHit()
+  local hit, hitWhy, stamps, aim, kept, keptAt, swing = S._hitRunHit()
   if not hit then return nil, hitWhy end
-  hr.leftOut, hr.stamps = hitWhy, stamps
+  hr.leftOut, hr.stamps, hr.aim = hitWhy, stamps, aim
+  if swing then hr.hit, hr.hitTarget, hr.hitAt, hr.hitStrip = kept, aim, keptAt, nil end -- the last swing is this cycle's hit now
   local listed, noDoor = S._doorListed(S.fwdShort) -- 2026-12-14: never an entry through a door this room does not have
   if not listed then return nil, noDoor end
   local walledIn = sr and S.wallRaised and S.wallRaised[sr]
@@ -3357,7 +3550,7 @@ function S._hitRunResend()
 end
 
 -- NEXT DOOR, READY: go back in with the hit and the step out queued. True when the entry went; false
--- (and why, recorded) for the old way in.
+-- (and why, recorded) for the old way in; false and "left" when the sweep takes another room first.
 function S._hitRunGoIn()
   local hr = S._hitRun
   if not hr then return false end
@@ -3371,15 +3564,9 @@ function S._hitRunGoIn()
   if not (sr and S.fwdShort and S.backShort and cur ~= nil and cur == S.funnelRoom) then
     return old("no route recorded")
   end
-  if not hr.hit then return old("no hit was recorded (the last cycle left without one)") end
   if (tonumber(hr.inHitLost) or 0) >= 2 then return old("the queued entry was lost twice") end
-  local hit, hitWhy = S._hitRunHit()
+  local hit, hitWhy = S._hitRunHit() -- v4.7.849: at another one when the last target is gone or the basher's changed
   if not hit then return old(hitWhy) end
-  local tid = hr.hitTarget
-  if not (tid and type(hr.seen) == "table" and hr.seen[tid]) then
-    return old("the last hit's target (" .. tostring(tid) .. ") was not in the room when we left")
-  end
-  if tonumber(target) ~= tid then return old("the basher's target changed (" .. tostring(target) .. ")") end
   local still, swhy = S._hitRunStill(sr) -- 2026-12-04: the press and the room rate keep it too
   if not still then return old(swhy) end
   local summons, sumWhy = S._summonerHere(hr.kinds) -- 2026-12-14: the summoner waits in the room we go into
@@ -3387,8 +3574,10 @@ function S._hitRunGoIn()
   if S._pursued() and not S._hitRunShedBy(false) then return old("the swarm follows every retreat") end
   -- The budget is the pull's: MAX_PULLS cycles with no progress (S._hitRunArrived refunds on progress).
   S.pulls[sr] = (S.pulls[sr] or 0) + 1
-  if S.pulls[sr] > MAX_PULLS then
-    S.noTactics[sr] = true
+  local spent, leave
+  if S.pulls[sr] > MAX_PULLS then spent, leave = S._budgetSpent(sr, hr.kinds, hr.count, true) end
+  if leave then S._leaveRoomToSweep(leave) return false, "left" end
+  if spent then
     S._hitRun = nil
     S._decide("hold", "<indian_red>" .. MAX_PULLS .. " hit-and-run cycles made no progress<reset> -- back in to fight that room in place.",
       "in, hit, out")
@@ -3398,12 +3587,13 @@ function S._hitRunGoIn()
   S.state = "pulling"
   S._escaping = nil
   S.peakFollowers, S.announcedFollow = 0, false -- the next landing counts its own followers (S._shedHere)
-  hr.inHit, hr.inHitAt, hr.arrivedIn, hr.swapped = true, now(), nil, nil
+  local outFirst = hr.outFirst
+  hr.inHit, hr.inHitAt, hr.arrivedIn, hr.swapped, hr.outFirst = true, now(), nil, nil, nil -- "we leave with no hit" was the last trip's
   local ok, set, shield, inCmd, outs = S._hitRunSendInHit(false)
   if not ok then
     S.pulls[sr] = S.pulls[sr] - 1
     S.state = "funnel"
-    hr.inHit = nil
+    hr.inHit, hr.outFirst = nil, outFirst
     return old(set)
   end
   S._decide("in, hit, out", "<indian_red>HIT AND RUN<reset> -- in, hit, out as one queue entry: <cyan>" .. tostring(inCmd)
@@ -3429,9 +3619,15 @@ function S._hitRunArrived()
   S._pullProgress(cur, n, g)
   do
     local id, thp = S._targetHp()
+    if hr.aim and hr.aim ~= id then -- the queued hit goes to another one: his health as we last saw it (basher/023), 100% when we never did
+      id, thp = hr.aim, math.floor(((ataxiaTargetPrio and ataxiaTargetPrio.left and ataxiaTargetPrio.left(hr.aim)) or 1) * 100 + 0.5)
+    end
     S.entrySnap[cur] = { n = n, id = id, hp = thp, g = g }
   end
-  hr.seen = S._idsHere()
+  hr.seen, hr.names = S._idsHere(), S._namesHere()
+  local early = hr.usedEarly -- the hit's balance line came before the room's message
+  hr.usedEarly = nil
+  if type(early) == "table" and now() - early.at < 0.5 then S._againArm(early.sec, now() - early.at) end
   S.escapeOn() -- this room's escape mode: attacks held until the step out lands
   armSwarmHold()
   if M._tacticalArm then M._tacticalArm(S.backShort, HOLD_TIMEOUT) end
@@ -3450,9 +3646,12 @@ function S.onTargetMissing()
   if type(hr) ~= "table" or S.state ~= "pulling" then return false end
   if not hr.inHit and (M.map and M.map.current) ~= S.swarmRoom then return false end -- a round that was held and ran next door
   if hr.inHit and not hr.arrivedIn and w then w.missingAt = now() end
-  if not hr.hit then return false end
-  hr.hit = nil
-  S._why("note", "the game does not see the hit's target (" .. tostring(hr.hitTarget) .. ") in there: no more hit goes in for it", "in, hit, out")
+  hr.againAt = nil -- the further swing ran, at nobody: not one that waits (S._againLate)
+  local id = tonumber(hr.aim) or tonumber(hr.hitTarget)
+  if not id or (hr.gone and hr.gone[id]) then return false end
+  hr.gone = hr.gone or {}
+  hr.gone[id] = now()
+  S._why("note", "the game does not see the hit's target (" .. tostring(id) .. ") in there: no more hit goes in for it", "in, hit, out")
   return true
 end
 
@@ -3924,6 +4123,31 @@ end
 -- NEVER: a blow not known by its own, the boss, our last life or lives not known, Bravado or hidden health, a lock forming, dying fast, Prey.
 -- Three and more keep the count rule. `kinds`, `count`: the room next door (S._hitRun); nil: this room.
 local STAND_IN, SLOW_OUT = 3, 2
+-- What `rounds` rounds of the `n` denizens leave of our health, in %, and one round; nil and why not when a blow or our health is not known. What the
+-- room really took from us counts when it is more than the blows say.
+local function roundsLeave(kinds, n, nextDoor, rounds)
+  local round, rn, known = S._roomRound(kinds, n, nextDoor)
+  if not round or known < rn then return nil, "a blow in there is not known" end
+  local hp, max = hpAndMax()
+  if not (hp and max and max > 0) then return nil, "our health is not known" end
+  local hard, _, pct = S._roomRateHard(nextDoor and S.swarmRoom or (M.map and M.map.current))
+  if hard and pct then round = math.max(round, math.floor(pct * max / 100 * 2 / HIT_RUN_RATE_WINDOW)) end
+  return math.floor((hp - rounds * round) * 100 / max), round
+end
+-- The rounds we have to live through to fight `n` of them in place, the slow way out included.
+local function standRounds(kinds, n, nextDoor)
+  local rounds = STAND_IN + (n - 1)
+  local tumbles = S._rollTumbles(kinds) or S._legsOut() or S._icyHere(nextDoor and S.swarmRoom or (M.map and M.map.current))
+  return (tumbles and not acrobatHeld()) and rounds + SLOW_OUT or rounds
+end
+-- Do those rounds put us under the escape line? True and the sentence; false; nil when a blow or our health is not known. (S._budgetSpent)
+function S._cannotStand(kinds, n, nextDoor)
+  local rounds = standRounds(kinds, n, nextDoor)
+  local after, round = roundsLeave(kinds, n, nextDoor, rounds)
+  if not after then return nil end
+  if after > S.escapeLine() then return false end
+  return true, string.format("%d in there, ~%d a round: %.1f rounds leave %d%%, the escape line is %d%%", n, round, rounds, after, S.escapeLine())
+end
 function S._standsIn(kinds, count)
   local nextDoor = kinds ~= nil
   kinds = kinds or S._kindsHere()
@@ -3942,19 +4166,150 @@ function S._standsIn(kinds, count)
   local stage, label = S._lockStage()
   if stage >= 1 then return false, label end
   if S._preyAffix() then return false, "Prey" end
-  local round, rn, known = S._roomRound(kinds, n, nextDoor)
-  if not round or known < rn then return false, "a blow in there is not known" end
-  local hp, max = hpAndMax()
-  if not (hp and max and max > 0) then return false, "our health is not known" end
-  local rounds = STAND_IN + (rn - 1)
-  local room = nextDoor and S.swarmRoom or (M.map and M.map.current)
-  local hard, _, pct = S._roomRateHard(room) -- what the room really took from us counts when it is more than the blows say
-  if hard and pct then round = math.max(round, math.floor(pct * max / 100 * 2 / HIT_RUN_RATE_WINDOW)) end
-  local tumbles = S._rollTumbles(kinds) or S._legsOut() or S._icyHere(room)
-  if tumbles and not acrobatHeld() then rounds = rounds + SLOW_OUT end
-  local after = math.floor((hp - rounds * round) * 100 / max)
-  local text = string.format("%d in there, ~%d a round: %.1f rounds leave %d%%, the escape line is %d%%", rn, round, rounds, after, S.escapeLine())
+  local rounds = standRounds(kinds, n, nextDoor)
+  local after, round = roundsLeave(kinds, n, nextDoor, rounds)
+  if not after then return false, round end
+  local text = string.format("%d in there, ~%d a round: %.1f rounds leave %d%%, the escape line is %d%%", n, round, rounds, after, S.escapeLine())
   return after > S.escapeLine(), text
+end
+
+-- ONE MORE SWING BEFORE THE TUMBLE OUT (v4.7.849). A hit and run gave one hit for each way in, whatever our health was. With Roll Hide and Acrobat the
+-- tumble out takes 8.3 s of balance, so a garrote of 1.1 s cost 10.3 s. OURS, 224 such trips (decision logs, 2026-12-21 to 24): 146 came out with 90%
+-- and more, and a trip that comes out with 70% and more is back at 100% when that balance returns: there was nothing to heal in the time.
+-- And the way in has a price that one more swing has not: the opening blows. OURS, 2,676 rooms with denizens (raw records, the same days): the first half
+-- second takes as much as 2.5 s of the fight after it. In 605 rooms where we stayed, 1.1 s more cost 2.3% beside one, 5.1% beside two, 8% beside three and
+-- more (means), 34% at most; a whole visit of one hit costs 7 to 13%. So a second swing costs no more health than a second visit, and 9 s less.
+-- HOW. The game says what the hit costs ("Balance used: 1.1s."), and holds the tumble until that balance is back. AGAIN.lead s before it (our balance is
+-- back up to 0.26 s early, and a queue line takes 0.16 s, 0.34 s in the worst hundredth) we look at the health that the opening blows left, and put the
+-- same entry in place of the tumble, without the step in: the hit, then the tumble. When it comes too late the tumble has begun, and S._againLate takes the
+-- entry out of the queue again. Asked again after each swing, AGAIN.most more swings at the most.
+-- WHEN. The step that waits is a tumble that costs more than two swings; AGAIN.hp % of health and more; and the rounds until we are out (the lead and the
+-- swing, by S.roundSec) leave us above the escape line, by the biggest blow of each denizen in there. NEVER: the player's ESCAPE or another escape under
+-- way, the basher off or paused, the boss, our last life, Bravado, hidden or unknown health, a blow not known, dying fast, a lock forming, Prey, a room
+-- known to be deadly, a next blow that kills, the way out without a hit, or when something else than our balance holds us. A step out by foot costs no
+-- balance: there the followers are the plan.
+-- THE LINE IS OUR HIT'S. With CONFIG SEEBALANCES off there is no such line and no second swing (the command says so). The swing before the pull can print its
+-- line after our round went out (38 of 231 such rounds, OURS): then the game says that our round waits, and the look is taken back (S.onHitWaits). On the
+-- way in the line can come before the room's message (20 of 455): S._hitRunArrived starts the look then.
+-- `mnem swarm hitrun again <n>`, 0 = the one hit of before.
+local AGAIN = { hp = 80, lead = 0.5, min = 0.25, most = 3 }
+S._againT = nil -- reload-safe
+function S._hitRunAgainMax() return math.max(0, tonumber(S._cfg().hitRunAgain) or AGAIN.most) end
+
+-- May the hit that has just cost `sec` be followed by one more? True and the sentence, or false and why not. Side-effect-free.
+function S._againWhy(sec)
+  local hr, w, cur = S._hitRun, S._moveWatch, M.map and M.map.current
+  if not hr or S.state ~= "pulling" or cur == nil or cur ~= S.swarmRoom then return false, "no hit and run in this room" end
+  if S.outActive() then return false, "the player's ESCAPE" end
+  if S._escaping then return false, "an escape is under way" end
+  if not (ataxiaBasher and ataxiaBasher.enabled) or ataxiaBasher.paused or (ataxia_paused and ataxia_paused()) then return false, "the basher is off or paused" end
+  if hr.outFirst or hr.swapped then return false, "we leave with no hit" end
+  if not hr.hit then return false, "no hit was recorded" end
+  local most, had = S._hitRunAgainMax(), tonumber(hr.again) or 0
+  if had >= most then return false, most == 0 and "it is off (mnem swarm hitrun again)" or (had + 1) .. " hits are enough for one way in" end
+  if not w or w.room ~= cur or w.lost or w.dir ~= S.backShort or w.verb ~= "tumble" then return false, "the step out is no tumble that waits" end
+  if S.tumbleBalance() < 2 * sec then return false, string.format("the tumble costs %.1f s, the hit %.1f", S.tumbleBalance(), sec) end
+  local able, holds = S._moveAble()
+  if S.moveLocked() or able or holds ~= "off balance" then return false, able and "the step goes now" or tostring(holds or "the step is on its way") end
+  local bound, by = S._bound() -- S._moveAble names the balance first
+  if bound or (ataxia.afflictions or {}).stun then return false, "held (" .. tostring(bound and by or "stunned") .. ")" end
+  if M.roomLava and M.roomLava() then return false, "standing in lava" end
+  if mnemBravado == true or (ataxia_healthHidden and ataxia_healthHidden()) then return false, "our health is not known" end
+  local lives = tonumber(M.run and M.run.lives)
+  if not lives or lives <= 1 then return false, "our last life" end
+  if S._bossHere() then return false, "the boss" end
+  if S.dyingFastRecent() then return false, "dying fast" end
+  local stage, label = S._lockStage()
+  if stage >= 1 then return false, label end
+  if S._preyAffix() then return false, "Prey" end
+  local kinds = S._kindsHere()
+  local n = math.max(#kinds, (M._denizenCount and tonumber(M._denizenCount())) or 0)
+  if n < 1 then return false, "nobody is left in here" end
+  local deadly, dwhy = S._knownDeadly(kinds)
+  if deadly then return false, dwhy end
+  local lethal, lwhy = S._lethalHit()
+  if lethal then return false, lwhy end
+  local pct = hpp()
+  if pct < AGAIN.hp then return false, pct .. "%, under " .. AGAIN.hp .. "%: we leave to heal" end
+  local rounds = math.ceil((AGAIN.lead + sec) / S.roundSec()) + (acrobatHeld() and 0 or SLOW_OUT)
+  local after, round = roundsLeave(kinds, n, false, rounds)
+  if not after then return false, round end
+  local text = string.format("%d%%; %d in here, ~%d a round: %d round(s) leave %d%%, the escape line is %d%%", pct, n, round, rounds, after, S.escapeLine())
+  return after > S.escapeLine(), text
+end
+
+-- The hit's price is known: look again just before the balance is back. (S.onBalanceUsed; one timer, killed with the tactic in S.reset.) `ago`: s since the line.
+function S._againArm(sec, ago)
+  if S._againT then pcall(killTimer, S._againT); S._againT = nil end
+  local hr, wait = S._hitRun, (tonumber(sec) or 0) - (tonumber(ago) or 0) - AGAIN.lead
+  if not hr or S.state ~= "pulling" then return false end
+  hr.againAt = nil -- a further swing that went in has run (S._againLate)
+  if (M.map and M.map.current) ~= S.swarmRoom then
+    if hr.inHit and not hr.arrivedIn then hr.usedEarly = { sec = sec, at = now() } end
+    return false
+  end
+  if hr.againStamps and ataxiaBasher_hitRan then ataxiaBasher_hitRan(hr.againStamps) end -- that swing has run: its cooldowns count from here
+  hr.againStamps = nil
+  if wait < AGAIN.min then return false end
+  S._againT = tempTimer(wait, function()
+    S._againT = nil
+    if S._hitRun == hr then S._againNow(tonumber(sec)) end
+  end)
+  return true
+end
+
+-- "claw 9001 was added to your balance queue." (trigger 001): our round still waits, so the balance line that we counted from was the swing's before it.
+function S.onHitWaits(what)
+  local hr = S._hitRun
+  if not (S._againT and hr and hr.hit and type(what) == "string" and what ~= "" and S.state == "pulling") then return false end
+  if not hr.hit:lower():find(what:lower(), 1, true) then return false end
+  pcall(killTimer, S._againT)
+  S._againT = nil
+  return true
+end
+
+function S._againNow(sec)
+  local ok, why = S._againWhy(sec)
+  local hr = S._hitRun
+  local hit, hitWhy, stamps, aim
+  if ok then
+    hit, hitWhy, stamps, aim = S._hitRunHit()
+    if not hit then ok, why = false, hitWhy end
+  end
+  if ok and not ataxia_setChainAlias then ok, why = false, "no chain alias helper loaded (ataxia/003)" end
+  if not ok then
+    if hr and S.state == "pulling" and S._hitRunAgainMax() > 0 then S._why("hold", "no second hit: " .. tostring(why), "hit again") end
+    return false
+  end
+  local set, aliasWhy = ataxia_setChainAlias("lvmove", "stand;" .. hit .. ";stand;tumble " .. S.backShort)
+  if not set then S._why("hold", "no second hit: it cannot be one alias (" .. tostring(aliasWhy) .. ")", "hit again"); return false end
+  sendNoted("cq all", "one more hit before the tumble")
+  sendNoted("queue addclear free lvmove", "one more hit before the tumble")
+  hr.again, hr.againAt, hr.againStamps, hr.aim = (tonumber(hr.again) or 0) + 1, now(), stamps, aim
+  local snap = S.entrySnap and S.entrySnap[S.swarmRoom]
+  if type(snap) == "table" and aim and snap.id ~= aim then -- the progress of this trip is measured on the one that is hit
+    snap.id, snap.hp = aim, math.floor(((ataxiaTargetPrio and ataxiaTargetPrio.left and ataxiaTargetPrio.left(aim)) or 1) * 100 + 0.5)
+  end
+  S._noteTumbleSent("tumble ")
+  local r = S._retreat
+  if r and not r.landedAt and r.from == S.swarmRoom then r.at = now() end -- it waits for one more swing
+  armSwarmHold()
+  if M._tacticalArm then M._tacticalArm(S.backShort, HOLD_TIMEOUT) end
+  S._watchMove(S.backShort, function() return S._tacticalGo(S.backShort) end, "tumble")
+  S._decide("hit again", "<indian_red>HIT AND RUN<reset> -- one more swing, then the tumble " .. S.backShort .. " (" .. why .. ")"
+    .. (hitWhy and "; " .. tostring(hitWhy) or "") .. ".", "tumble out now")
+  return true
+end
+
+-- THE TUMBLE BEGAN BEFORE OUR SECOND ENTRY RAN: that entry now waits for the tumble's balance, 8 s, and would swing at nobody and step on from next door.
+-- Ran = its own balance line came (S._againArm), or the game did not see the target. Not the queue's "Running queued ... LVMOVE": the old step out has it too.
+function S._againLate()
+  local hr = S._hitRun
+  if not (hr and hr.againAt) or now() - hr.againAt > 2 then return false end
+  hr.again, hr.againAt, hr.againStamps = (tonumber(hr.again) or 1) - 1, nil, nil
+  sendNoted("cq all", "the second hit came too late: the tumble had begun")
+  S._why("note", "the second hit came too late: the tumble had begun", "hit again")
+  return true
 end
 
 -- WHY THIS ROOM IS FOUGHT HIT AND RUN: true and the sentence (the big hit also gives its size and bar),
@@ -4007,6 +4362,14 @@ function S._hitRunStill(room)
   local bar = tonumber(S._cfg().hitRunHit) or 4000
   local big = ataxiaBasher_biggestHitHere and tonumber((ataxiaBasher_biggestHitHere(mem, true)))
   if big and big >= bar then return true, "an attack of " .. big end
+  -- One of them in there has hit us that hard this ripple (v4.7.849). Our cycles take 10 s and the visits 1.7 s, and a bloodshield takes a blow whole, so 30 s
+  -- without a hard hit say little: the death of 2026-12-24 went in so among three, one round of them 18,458.
+  local K, own = M.magiKite, S._hitRun
+  for _, k in ipairs(own and own.room == room and type(own.kinds) == "table" and own.kinds or {}) do
+    local b, at = nil, nil
+    if K and K.knownBlow then b, at = K.knownBlow(k) end
+    if tonumber(b) and tonumber(at) == rippleNow() and b >= bar then return true, k .. " in there has hit us for " .. b end
+  end
   -- Bravado hides every hit (no `Health lost:` line), so "no longer hard" cannot be read: the room that the explorer fought
   -- in stays a cycle (the death of 2026-12-04, wade 45). MAX_PULLS with no progress still ends it.
   if mnemBravado and M.explore and M.explore.fightingRoom == room then return true, "Bravado: health unknown" end
@@ -4253,7 +4616,8 @@ function S._mayReturn()
   local bleedHold = M._bleedHold and M._bleedHold(S._echo)
   local fit = S._fitToEscape()
   if not fit and not bleedHold then S._askHidden("going back in or moving on", tonumber(S._cfg().returnAt) or 85) end
-  return fit and not bleedHold
+  if not fit or bleedHold then return false end
+  return not S._manaWaits("the way back in") -- v4.7.849
 end
 
 -- S._fitToEscape at a U-turn refusal: the same answer, and a DIAGNOSE when the hidden count alone refuses it.
@@ -4368,8 +4732,27 @@ end
 function S._recoverHealed()
   local s = S._cfg()
   local bleedHold = M._bleedHold and M._bleedHold(S._echo)
-  return hpp() >= healBar(tonumber(S.recoverTarget) or tonumber(s.recoverAt) or 95)
-    and not S._afflicted() and not bleedHold
+  if not (hpp() >= healBar(tonumber(S.recoverTarget) or tonumber(s.recoverAt) or 95) and not S._afflicted() and not bleedHold) then return false end
+  -- v4.7.849: and the mana that S._mayReturn wants. A hover that began at 47% mana beside a corrupted priest landed beside him with 47% (health was full),
+  -- and a way back in was dropped because that gate said no in the same tick. With the bound of 032, and RECOVER_MAX.
+  if S._manaWaits("the recovery") then return false end
+  return true
+end
+-- Do we wait for mana before we go where a corrupted priest can be (032 P.waits)? Says it once.
+function S._manaWaits(what)
+  local P = M.priest
+  if not (P and P.waits) then return false end
+  local waits, mana, bar = P.waits()
+  if not waits then return false end
+  S._sayOnce("priestmana", "<grey>not yet<reset> (" .. what .. ") -- mana " .. mana .. "%, and under half a corrupted priest kills at once: to " .. bar .. "% first.", "hold", "back in")
+  return true
+end
+-- " and mana 54% of 60%", for a refusal that only the mana gave.
+function S._manaWords()
+  local P = M.priest
+  if not (P and P.waits) then return "" end
+  local waits, mana, bar = P.waits(true)
+  return waits and " and mana " .. mana .. "% of " .. bar .. "%" or ""
 end
 
 -- The game's number of the room we stand in. The map's key is another one under dementia ("dr:2,1"), and the hit
@@ -5689,8 +6072,7 @@ function S._beginPull(shortBack, longBack, shortFwd, count, mode, behind)
   local cur = MAP and MAP.current
   if not cur then return false end
   S.pulls[cur] = (S.pulls[cur] or 0) + 1
-  if S.pulls[cur] > MAX_PULLS then
-    S.noTactics[cur] = true
+  if S.pulls[cur] > MAX_PULLS and S._budgetSpent(cur, S._kindsHere(), count, false) then
     S._decide("hold", "<indian_red>" .. MAX_PULLS .. " pulls spent here<reset> -- fighting this room in place.", "pull")
     S.state = "idle"
     return false
@@ -5704,6 +6086,7 @@ function S._beginPull(shortBack, longBack, shortFwd, count, mode, behind)
   -- pre-swing count + focused target hp (both improve when the cycle achieves anything).
   do
     local id, hp = S._targetHp()
+    if id and not S._idsHere()[id] then id, hp = nil, nil end -- the last room's target: S.decorate names the one that the hit goes to
     S.entrySnap[cur] = { n = count, id = id, hp = hp, g = S._greaterCount(), kinds = S._kindsHere() }
   end
   S.state = "pulling"
@@ -5822,6 +6205,11 @@ end
 -- `hit` (2026-12-01): the class's own part of the round (basher/001 passes it), kept by a hit and run
 -- so its next way back in can carry the same hit (S._hitRunGoIn: in, hit, out in one entry).
 function S.decorate(command, sep, hit)
+  local strip = ataxiaBasher and ataxiaBasher.shielded and true or nil
+  if not strip and tonumber(target) and ataxiaTemp and ataxiaBasher_swingOf then -- the last swing, for a way in with no hit of its own (S._hitRunAim)
+    local swing = ataxiaBasher_swingOf(hit, target)
+    if swing then ataxiaTemp.mnemLastHit = { hit = swing, target = tonumber(target), at = now(), class = classNow() } end
+  end
   if ataxiaTemp.swarmPullDir and S.state == "pulling"
      and M.map and M.map.current == S.swarmRoom then -- a forced move mid-arm would make the backdir bogus
     ataxiaTemp.swarmPullDir = nil
@@ -5836,8 +6224,8 @@ function S.decorate(command, sep, hit)
     local hr = S._hitRun
     if hr and hr.room == S.swarmRoom then
       hr.hit = (type(hit) == "string" and hit:match("%S")) and hit or nil
-      hr.hitTarget, hr.hitAt = tonumber(target), now()
-      hr.seen = S._idsHere()
+      hr.hitTarget, hr.hitAt, hr.aim, hr.hitStrip = tonumber(target), now(), nil, strip
+      hr.seen, hr.names = S._idsHere(), S._namesHere()
     end
     -- ONE ENTRY AFTER THE ATTACK (v4.7.515, see S._escapeCmds). The alias goes out now; the queue
     -- line rides the attack's chain as its last piece, so it is sent after the attack's own
@@ -6077,6 +6465,7 @@ function S._enterFunnel()
   if S._hitRun then
     S._hitRun.landedAt = S.funnelAt
     S._hitRun.inHit, S._hitRun.arrivedIn, S._hitRun.inHitLost = nil, nil, nil -- a cycle landed
+    S._hitRun.again, S._hitRun.againAt, S._hitRun.againStamps, S._hitRun.usedEarly = nil, nil, nil, nil
   end
   local _, windowWhy = S._funnelWindow()
   S._funnelSayWhole(window)
@@ -6116,7 +6505,7 @@ end
 -- Heal on the ground, here, to returnAt and cured (v4.7.378). The same recovery the funnel's
 -- not-ready re-entry uses: attacks held while the room is quiet, company hands back to the basher,
 -- and the sweep resumes only once we are fit.
--- A room whose way in costs more than our maximum (S._tumbleInWhy): no way back in, the room is held for the
+-- A room whose way in costs more than our maximum (S._tumbleInWhy), or whose budgets are spent (S._budgetSpent): no way back in, the room is held for the
 -- sweep like a room that panicked us twice (ataxiaTemp.mnemPanicRooms, 008 M._panicHeld: every other door
 -- first), and the tactic ends. Returns false (the move was not sent).
 function S._leaveRoomToSweep(why)
@@ -6132,7 +6521,7 @@ function S._leaveRoomToSweep(why)
   -- Idle FIRST: S.reset sends `cq all` for an active tactic, and that would take the queued shields and cures
   -- with it (Gemini round 5). Nothing of this tactic is queued: the tumble was never sent.
   S.state = "idle"
-  S.reset("not going back in: the tumble in costs more than our maximum")
+  S.reset("not going back in")
   -- Wake the explorer (Gemini round 5): a refusal from the move watch or a free-queue resend has no tick behind it.
   if M._scheduleTick then M._scheduleTick() end
   return false
@@ -6213,7 +6602,11 @@ function S._beginReenter()
     end
   end
   -- IN, HIT, OUT (2026-12-01): the way back in carries the hit and the step out, one queue entry.
-  if hrGo and S._hitRunGoIn() then return true end
+  if hrGo then
+    local went, left = S._hitRunGoIn()
+    if went or left then return true end
+  end
+  if S._spentLeave() then return true end
   -- THE ROOM'S ROUND HOLDS HERE TOO (Gemini review of v4.7.669): the hit and run's 12 s wait handed over to this gate
   -- (85% and cured), and that went back in at 87% into a room whose round needed 96%. The need of that room
   -- (ataxiaTemp.mnemRoundNeed, S._hitRunReady) is the recovery's target, through the hidden-health bar as
@@ -6318,12 +6711,24 @@ end
 -- Where a step of ours ended he is beside us again, soon or late: the tumble. Read from the landing itself, for the basher asks before S._checkPursuit has
 -- judged it, and with the explorer off nothing judges it.
 -- `kinds`: another room's (S._outTumbles next door).
+-- AND HE MUST HAVE COME WITH US: the record of a walk stands for the whole ripple, so an old pull into this room, minutes before, made the first way out from one
+-- who was born here the 4 s tumble (the fourth review of v4.7.849). Did any of those who stood in the room that we walked out of (`w`) come along? `others`: a
+-- priest does not count. Who stood there is not known: anybody here counts.
+function S._followedUs(w, others)
+  local T, P, own = ataxiaTemp.mnemLeftRooms, M.priest, ataxiaBasher_isOwnDenizen
+  local rec = type(T) == "table" and T.ripple == w.ripple and T.rooms and T.rooms[w.from]
+  local ids = rec and rec.ids
+  for id, name in pairs((ataxia and ataxia.denizensHere) or {}) do
+    if (not ids or ids[tostring(id)]) and not (own and own(name)) and not (others and P and P.isHim and P.isHim(name)) then return true end
+  end
+  return false
+end
 function S._bossStepFirst(kinds)
   if mnemRollHide ~= true or S._acrobatHeld() then return false end
   if not kinds then
     S._noteLanding()
     local w = ataxiaTemp and ataxiaTemp.mnemWalkedOut
-    if type(w) == "table" and w.room == (M.map and M.map.current) and w.ripple == rippleNo() then return false end
+    if type(w) == "table" and w.room == (M.map and M.map.current) and w.ripple == rippleNo() and S._followedUs(w) then return false end
     kinds = S._kindsHere()
   end
   if #kinds ~= 1 or not S._isBoss(kinds[1]) or S._preyAffix() then return false end
@@ -6333,8 +6738,26 @@ function S._bossStepFirst(kinds)
   if type(sm) == "table" and sm.ripple == rippleNo() and sm.key == kinds[1] then return false end
   return S.chases(kinds[1]) ~= true
 end
+-- A CORRUPTED PRIEST AND OUR MANA NEAR HALF (v4.7.849, 032): his next blow kills at any health, and he strikes every 1.5 s. Without Acrobat a tumble
+-- stays 4 s beside him, two or three blows; a step is out at once. If he comes along, the next step is as good. Prey: the tumble, as for the boss.
+-- With others here only when his next blow does kill (P.kills): at 55% mana the crowd that is killing us would follow the step, and the tumble sheds it.
+-- And from 51.5 to 53% mana, where one more blow does not kill yet, ONCE: a crowd that came along after our step follows the next one too. At 33% health we
+-- stepped to and fro with all of them behind us, 14 steps and dead, where the tumble shed them (simulated, the third review of v4.7.849). Once means: that
+-- step was one away from HIM, at most 15 s ago, and one of the others came with it. 1.5 points: two of his blows (0.66% each at the most)
+-- fall into the 4 s of a tumble; with 1 point the third met us under half (simulated, the fourth review).
+function S._priestStepFirst(kinds)
+  if kinds or mnemRollHide ~= true or S._acrobatHeld() or S._preyAffix() then return false end
+  local P = M.priest
+  if not (P and P.near and P.near() == true) then return false end
+  if ((M._denizenCount and tonumber((M._denizenCount()))) or 1) <= 1 or (P.kills(1.5)) then return true end
+  if not (P.kills()) then return false end
+  S._noteLanding() -- as S._bossStepFirst: the landing of our last step can be unread yet
+  local w = ataxiaTemp and ataxiaTemp.mnemWalkedOut
+  return not (type(w) == "table" and w.priest and w.room == (M.map and M.map.current) and w.ripple == rippleNo()
+    and now() - (tonumber(w.at) or 0) <= 15 and S._followedUs(w, true))
+end
 function S._rollTumbles(kinds)
-  return mnemRollHide == true and not S._bossStepFirst(kinds)
+  return mnemRollHide == true and not S._bossStepFirst(kinds) and not S._priestStepFirst(kinds)
 end
 
 -- MAKLAK'S PROMISE (2026-12-01): "Non-boss denizens can now be impeded by icewalls." (the boon's text,
@@ -6378,6 +6801,7 @@ function S._outTumbles()
   end
   -- Before every reason to get away: this tumble would stay 4 s beside him.
   if S._bossStepFirst(kinds) then return false, "the boss is alone in there: a walk is out at once, a tumble stays 4 s, and he rarely follows a first step" end
+  if not nextDoor and S._priestStepFirst() then return false, "a corrupted priest is here and our mana is near half, where his blow kills: a walk is out at once, a tumble stays 4 s" end
   if hr and hr.outFirst then return true, "we leave with no hit (" .. tostring(hr.outFirst) .. ")" end
   if S.dyingFastRecent() then return true, "dying fast" end
   local stage, label = S._lockStage()
@@ -6474,7 +6898,7 @@ function S._shedCmd(dir)
   local cur = M.map and M.map.current
   local icy = S._icyHere(cur)
   -- Both legs out: a plain step is refused, so tumble (v4.7.513).
-  if (S._terrorSheds() or (S._bossStepFirst() and not S._wallOnDoor(dir))) and not icy and not S._legsOut() then return dir end
+  if (S._terrorSheds() or ((S._bossStepFirst() or S._priestStepFirst()) and not S._wallOnDoor(dir))) and not icy and not S._legsOut() then return dir end
   return "tumble " .. dir
 end
 
@@ -6733,7 +7157,7 @@ end
 -- Fire it if it is worth firing. `hp` is a percentage. Returns true when sent.
 function S._maybeTincture(hp)
   if not S._tinctureReady() then return false end
-  hp = tonumber(hp) or hpp()
+  hp = ataxiaBasher_safeHpp and tonumber((ataxiaBasher_safeHpp("blows"))) or tonumber(hp) or hpp() -- it heals health: not for mana near half (v4.7.849)
   local s = S._cfg()
   -- At or below the ESCAPE threshold: the same line that says "this fight is going badly".
   -- Not the panic floor -- by then we are leaving anyway and a heal we could have had ten
@@ -6933,6 +7357,9 @@ end
 -- too: we did not leave a denizen alive there, and no return is to be judged (S._expectReturn).
 function S._undoPanic(room, lastPanicAt, panicFrom)
   S._forgetUnlandedRetreat()
+  if gaveBack and gaveBack.room == room then -- we did not flee: the room is fought in place as before (S._noteEscape)
+    S.noTactics[room], S.pulls[room], S._spentAgain[room], gaveBack = true, gaveBack.pulls, gaveBack.again, nil
+  end
   local rec = S._escapeBoundState().rooms[room]
   if rec then rec.armed, rec.away, rec.leftId, rec.leftHp, rec.leftCount, rec.leftAt = false, false, nil, nil, nil, nil end
   local t = ataxiaTemp.mnemPanicRooms
@@ -6990,6 +7417,7 @@ function S._maybePanic(hpNow, dyingFast)
     if worth and S._rowDue("panic") then S._why("hold", notWhy, "panic") end
     return false
   end
+  local priestWords = M.priest and M.priest.words and M.priest.words() or ""
   local words = S._transfixWords() -- before the panic is stamped: the alarm asks whether a tumble may go
   -- S._panicTakeBack: only a rate alarm's tumble with the one retreat still ours can be taken back.
   local before = { lastPanicAt = S._lastPanicAt, panicFrom = ataxiaTemp.mnemPanicFrom, reckless = ataxiaTemp.recklessCuredAt,
@@ -7007,6 +7435,7 @@ function S._maybePanic(hpNow, dyingFast)
   local cmd = S._shedCmd(dir)
   local tumbling = cmd:sub(1, 7) == "tumble "
   local bossStep = not tumbling and not S._terrorSheds() -- S._bossStepFirst; asked now: S.reset and the notes below change what it reads
+  local priestStep = bossStep and S._priestStepFirst()
   ataxiaTemp.mnemPanicFrom.step = bossStep or nil -- S._afterPanicStep
   -- Land for the Terror step too: the recovery that follows is a GROUND recovery (recoverGround),
   -- and reset() would not leave us airborne anyway.
@@ -7055,10 +7484,11 @@ function S._maybePanic(hpNow, dyingFast)
   -- because unlike the hover this one is standing on the floor and is NOT untouchable.
   S._beginPanicRecovery()
   local head = (dyingFast and not S._panicHpHit(hp)) and ("DYING FAST (" .. hp .. "% hp" .. words .. ")")
-    or ("PANIC (" .. hp .. "% hp)")
+    or ("PANIC (" .. hp .. "% hp" .. priestWords .. ")")
   S._decide("panic", "<indian_red>" .. head .. "<reset> -- "
-    .. (tumbling and "Roll Hide tumble" or bossStep and "the boss is alone with us: step" or "Terror of the Skies: leaving") .. " <cyan>" .. dir
-    .. "<reset> " .. (bossStep and "is out at once, and a boss rarely follows a first step" or "sheds all pursuers") .. "; healing to " .. s.recoverAt .. "% before going back in" .. backIn .. ".")
+    .. (tumbling and "Roll Hide tumble" or priestStep and "a corrupted priest kills at half mana: step" or bossStep and "the boss is alone with us: step"
+      or "Terror of the Skies: leaving") .. " <cyan>" .. dir
+    .. "<reset> " .. (priestStep and "is out at once, and a tumble stays 4 s beside him" or bossStep and "is out at once, and a boss rarely follows a first step" or "sheds all pursuers") .. "; healing to " .. s.recoverAt .. "% before going back in" .. backIn .. ".")
   return true
 end
 
@@ -7568,7 +7998,7 @@ function S._rideNotTumble(hp)
   local w = S._moveWatch
   -- Run a moment ago: the "You begin to tumble" line is on its way. Not a run that the game held for a recovery, nor one that a stun ate.
   if w and w.ranAt and not w.held and now() - w.ranAt < 0.5 then return false, "the queue ran it" end
-  if not (hp > 0 and S._panicHpHit(hp)) or not S._seclusionReady() then return false, "no ride for this" end
+  if not (hp > 0 and S._panicHpHit(hp) and S._rideWorth()) or not S._seclusionReady() then return false, "no ride for this" end
   local b = w and w.before
   if b then
     S._undoPanic(M.map and M.map.current, b.lastPanicAt, b.panicFrom)
@@ -7578,12 +8008,22 @@ function S._rideNotTumble(hp)
   return S._maybeSeclusion(hp)
 end
 
+-- THE RIDE HEALS HEALTH, once a ripple (v4.7.849). Our "life" can be low by our mana alone because a corrupted priest COULD come: no ride for that, we only
+-- leave. With him here it stays a way out. True when health (and Font's mana) is at the panic line, or he is here.
+function S._rideWorth()
+  local P = M.priest
+  if not (P and P.life and P.life()) or P.here() then return true end
+  local blows = ataxiaBasher_safeHpp and tonumber((ataxiaBasher_safeHpp("blows")))
+  if not blows or blows <= S.panicLine() then return true end
+  local raw, floor = ataxia_effHp and tonumber((ataxia_effHp("blows"))), S.panicFloor()
+  return floor > 0 and raw ~= nil and raw > 0 and raw <= floor
+end
 function S._maybeSeclusion(hpNow)
   local MAP = M.map
   local ready, kind = S._seclusionReady()
   if not ready then return false end
   local hp = tonumber(hpNow) or hpp()
-  if not S._panicHpHit(hp) then return false end
+  if not S._panicHpHit(hp) or not S._rideWorth() then return false end
   ataxiaTemp = ataxiaTemp or {}
   if kind == "raido" then ataxiaTemp.raidoUsed = true else ataxiaTemp.seclusionUsed = true end
   ataxiaTemp.seclusionKind = kind
@@ -7822,6 +8262,7 @@ function S.onTumbleStart(dir)
   ataxiaTemp.tumbleDir = dir
   ataxiaTemp.tumbleFrom = MAP and MAP.current
   ataxiaTemp.tumbleBeganAt = now() -- its "Balance used" is the next one (S.onBalanceUsed)
+  S._againLate()
   -- The panic's tumble is sent without M._tacticalArm: count it from the game's own line (dementia, v4.7.803).
   if MAP and MAP.drArm and MAP.drActive and MAP.drActive() then MAP.drArm(dir) end
   S._tumbleLeft = nil -- it began: S.moveLocked carries the tactic from here
@@ -8452,7 +8893,7 @@ function S._beginEscape(why)
   -- `why` is passed by the caller now: this function is reached from the HP ladder AND from
   -- S.disengage, and reporting "LOW HP (97%)" on a tactical disengage made the log unreadable
   -- (97 was the mana column, and HP was nowhere near the escape threshold).
-  local reason = why or ("<indian_red>LOW HP (" .. hpp() .. "%)<reset> -- retreating to recover")
+  local reason = why or ("<indian_red>LOW HP (" .. hpp() .. "%)<reset>" .. (M.priest and M.priest.words and M.priest.words() or "") .. " -- retreating to recover")
   if lastResort then
     -- Say it plainly. A deliberate rule-break that looks identical to a normal retreat is
     -- indistinguishable from a bug the next time this log is read (v4.7.314). And say which kind
@@ -8867,7 +9308,7 @@ function S._outGoBack()
   if cur == o.from then return outEnd(o, "back in the room we left (" .. hpp() .. "%) -- fighting on", "green") end
   if not S._mayReturn() then
     return outEnd(o, "not going back in: " .. hpp() .. "%" .. (S._afflicted() and " and still afflicted" or "")
-      .. S._bleedWords() .. " (going back in needs " .. (tonumber(S._cfg().returnAt) or 85) .. "% and cured)")
+      .. S._bleedWords() .. S._manaWords() .. " (going back in needs " .. (tonumber(S._cfg().returnAt) or 85) .. "% and cured)")
   end
   local dir = S._doorTo(o.from)
   if not dir then return outEnd(o, "not going back in: no known door from here into the room we left") end
@@ -9594,7 +10035,7 @@ function S.onTick()
     end
     -- Still in the swarm room, chain pending: keep who is here for the next way back in (S._hitRunGoIn).
     if hr then
-      hr.seen = S._idsHere()
+      hr.seen, hr.names = S._idsHere(), S._namesHere()
       S._hitRunNoteRoom() -- 2026-12-14: the count rule next door (the live count, this room's list only)
     end
     S._endUncarried() -- nothing carries the chain: the tactic ends, and its own tick decides
@@ -10246,7 +10687,8 @@ function S.onVitals()
   -- THE LINE SAYS WHAT WE DO (v4.7.370). "DYING FAST ... leaving." printed five times in the death
   -- log on prompts where nothing left: entangled or paralysed, or an escape already under way.
   -- It is now printed only when an escape actually starts, and otherwise says why not.
-  local head = "<indian_red>" .. (byBleed and "BLEEDING " .. byBleed or (byRate and "DYING FAST" or "LOW HP")) .. "<reset> -- " .. hp .. "%"
+  local mana = not byRate and not byBleed and M.priest and M.priest.words and M.priest.words() or "" -- "LOW HP 1%" at 88% health: say it is mana
+  local head = "<indian_red>" .. (byBleed and "BLEEDING " .. byBleed or (byRate and "DYING FAST" or "LOW HP")) .. "<reset> -- " .. hp .. "%" .. mana
     .. ((byRate and byMemory) and (" (the watchdog fired " .. string.format("%.1f", byMemory) .. "s ago; one heal does not end it)")
       or (byRate and (" and ~" .. string.format("%.1f",
       (ataxiaBasher_secondsToLive and ataxiaBasher_secondsToLive()) or 0) .. "s to live at this rate" .. S._transfixWords())) or "")
@@ -10381,7 +10823,7 @@ function S.onVitals()
   -- (`hpp()`) and always said LOW HP -- the death log has "LOW HP (100%) -- retreating to recover",
   -- which was the damage-rate watchdog firing at full health.
   local okB, went = pcall(S._beginEscape, "<indian_red>" .. (byBleed and "BLEEDING " .. byBleed or (byRate and "DYING FAST" or "LOW HP")) .. " (" .. hp
-      .. "%)<reset> -- retreating to recover")
+      .. "%)<reset>" .. mana .. " -- retreating to recover")
   bleedLeaving = nil
   if not okB then error(went, 0) end
   if bleeding and not went then S._bleedStand(bleeding, S._escapeNo or "no route out") end
@@ -10674,6 +11116,7 @@ function S.reset(reason)
     pcall(M.magiKite.stop, "swarm reset" .. (reason and (": " .. reason) or ""))
   end
   if S._pullFallbackT then pcall(killTimer, S._pullFallbackT); S._pullFallbackT = nil end
+  if S._againT then pcall(killTimer, S._againT); S._againT = nil end
   S._clearFunnelTimer()
   S._clearHold()
   ataxiaTemp.swarmPullDir = nil
@@ -10739,7 +11182,7 @@ end
 -- melt whiff, both harmless.
 function S.onRipple()
   S.pulls = {}
-  S.noTactics = {}
+  S.noTactics, S._spentAgain = {}, {}
   S.entrySnap = {}
   -- v4.7.370: a new ripple is a new swarm and new floors
   S.icyRooms = {}
@@ -10958,7 +11401,7 @@ ataxiaTemp.mnemSwarmLoadH = registerAnonymousEventHandler("sysLoadEvent", functi
   -- Review 2026-12-07: the saved file merges back on this event, after the clear at load (line 143), so a cycle of the last
   -- session came back and the side panel said "HIT AND RUN" for the rest of the session.
   S._hitRun, S._hitRunLeaving = nil, nil
-  S.pulls, S.noTactics = {}, {}
+  S.pulls, S.noTactics, S._spentAgain = {}, {}, {}
   S._restoreRetreat() -- v4.7.482: `ataxia` is saved, and a stale latch would outlive the fight
   ataxiaTemp.swarmHold = nil
   ataxiaTemp.swarmPullDir = nil

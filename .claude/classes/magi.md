@@ -457,7 +457,7 @@ line, trigger `magi_offense_tracking/043` ("Turning your attention to a(n) <vibe
 resonance", and the refusal "There is no such vibe at this location for you to destabilise.", both in Tabethys's log,
 ANOTHER PLAYER, SINGLE), not on the send (F7).
 
-**Both our arms out** (the review's commands F1/F2): every piece cast but FREEZE and EMANATION needs an arm, and so do the
+**Both our arms out** (OPEN: Changes 227 says that the new skills need one arm, the records of EMANATION and GLACIATE say 0; `kb/CONFLICTS.md` 124) (the review's commands F1/F2): every piece cast but FREEZE and EMANATION needs an arm, and so do the
 frozen chain's HYPOTHERMIA (2044) and the damage round's magma, dehydrate and shalestorm (3145, 2050, 3142). `sr` skips them
 as `xx` does (`ARMS_ONE`): the frozen chain waits, the damage round casts an emanation of a full plane or FIRELASH, and the
 plan line says what was skipped once. The shield strip's kill reason in group mode is the 25% stormhammer too (commands F3).

@@ -54,17 +54,18 @@ describe("matrix", function() it("runs", function()
 end) end)
 
 -- THE NEXT DECISIONS: the same boss with a clock, a queue, a balance and an explorer's tick, for LEN seconds. He comes along `lag` s after a
--- step (nil: never) and after a tumble only with `tumblefollow`; a tumble without Acrobat stays 4 s. One row for every state:
+-- step (nil: never) and after a tumble only with `tumblefollow`; `summons`: he does not come, he calls us back into his room 2 s after a step. A
+-- tumble without Acrobat stays 4 s. One row for every state:
 --   ~state names|29|moves|seconds beside him with no shield that holds him|error
 describe("sequences", function() it("runs", function()
   local LEN, STEP = 20, 0.1
   local flags = { "twodoors", "xoff", "noesc", "nopanic", "breaks", "tickfirst", "tumblefollow", "ladder" }
-  for _, follow in ipairs({ "never", "soon", "late" }) do
+  for _, follow in ipairs({ "never", "soon", "late", "summons" }) do
   for bits = 0, 2 ^ #flags - 1 do
     local o, b, key = {}, bits, { follow }
     for _, k in ipairs(flags) do o[k] = b % 2 == 1; b = math.floor(b / 2); if o[k] then key[#key + 1] = k end end
     if not (follow == "never" and o.tumblefollow) then
-    local lag = follow == "soon" and 0.3 or follow == "late" and 2 or nil
+    local lag = follow == "soon" and 0.3 or follow ~= "never" and 2 or nil
     arrive({ W }, 25, { hp = 3300 }); mnemRollHide = true
     M._heldBoons = function() return {} end
     M.run.boss = W
@@ -104,7 +105,16 @@ describe("sequences", function() it("runs", function()
       if S.escapeCheckRoom then try(S.escapeCheckRoom) end
       if how == "tumble" then try(S.onTumbleDone) end
       if lag and (how ~= "tumble" or o.tumblefollow) and bossAt == from then
-        tempTimer(lag, function() if MAP.current == to then bossAt = to; list(); say("the boss comes along") end end)
+        tempTimer(lag, function()
+          if MAP.current ~= to then return end
+          if follow ~= "summons" then bossAt = to; list(); say("the boss comes along"); return end
+          say("the boss summons us back")
+          try(S.onSummoned, W)
+          MAP.current, gmcp.Room.Info.num = from, from
+          list(); try(S.onRoomInfo)
+          if S.escapeCheckRoom then try(S.escapeCheckRoom) end
+          M._scheduleTick(0.45)
+        end)
       end
       M._scheduleTick(0.45)
     end

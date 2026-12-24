@@ -248,7 +248,8 @@ end
 
 local function hpp()
   -- The health the safeties read: the estimate while recklessness hides it (basher/018, 2026-12-04).
-  local v = (ataxiaBasher_safeHpp and ataxiaBasher_safeHpp()) or (ataxia and ataxia.vitals and tonumber(ataxia.vitals.hpp)) or 0
+  -- "blows": the cards give health or stop blows, so mana near half by a corrupted priest's affix draws none (basher/016, v4.7.849).
+  local v = (ataxiaBasher_safeHpp and ataxiaBasher_safeHpp("blows")) or (ataxia and ataxia.vitals and tonumber(ataxia.vitals.hpp)) or 0
   -- 0 is the blackout/unknown reading the rest of the basher also distrusts.
   if v <= 0 then return nil end
   return v

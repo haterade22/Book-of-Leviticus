@@ -160,8 +160,44 @@ function ataxiaBasher_piecesNoteSent(line, who)
 end
 
 -- The dragon round's rungs in order: the shielded ones first, then the unshielded chain.
+local SUMMON_MANA = 300 -- BASE (kb/raw/abadmin/dragoncraft_summon_1543.txt)
+local INCANT_MANA = 250 -- BASE (kb/raw/abadmin/dragoncraft_incantation_1568.txt)
 local DRAGON_LADDER = { "raze (rage)", "shield blast", "replay", "breathstorm", "incantation (spark)",
   "tailsweep", "trample", "blast", "attack" }
+
+-- The blast at `id` with its summons, and why not when they would take us under a corrupted priest's floor (then it comes without the last one).
+-- Each SUMMON costs mana too (BASE 300, 2% of ours): there a blast whose summons do not fit is no round (gut, rend, jab or whip is), and a shield round
+-- leaves out the one behind it (v4.7.849).
+function ataxiaBasher_dragonBlastCmd(id)
+  local sp, ele = ataxia.settings.separator, getDragonBreath()
+  local cmd, summons = "blast " ..id, 0
+  if ele and not (ataxia.defences and ataxia.defences.dragonbreath) then cmd, summons = "summon " ..ele.. sp ..cmd, 1 end
+  if ele and not ataxiaBasher_towerBoon(dragonMightSycaerunax) then
+    local may, noMana = ataxia_manaMaySpend((summons + 1) * SUMMON_MANA)
+    if not may then return cmd, noMana end
+    cmd = cmd.. sp .. "summon " ..ele
+  elseif summons > 0 then
+    local may, noMana = ataxia_manaMaySpend(SUMMON_MANA)
+    if not may then return cmd, noMana end
+  end
+  return cmd
+end
+-- A PIECE OF A KEPT HIT (basher/001 ataxiaBasher_refreshHit), WITH THE BREATH AND THE MANA OF NOW (v4.7.849). The text was made at another moment: a shield
+-- round without the summon behind it is `blast 9001` alone, and the next trips blasted with no breath, which the game refuses; and a `summon` of 80% mana went
+-- out at 52%. So the blast brings its own summons, else it is GUT. Nil: no such piece; "" : nothing goes in its place.
+function ataxiaBasher_dragonKept(piece, id)
+  local ele = getDragonBreath and getDragonBreath()
+  id = tonumber(id) or tonumber(piece:match("%d+"))
+  if ele and piece == "summon " ..ele then return "" end
+  local cmd, noMana
+  if piece:find("^blast %d") then cmd, noMana = ataxiaBasher_dragonBlastCmd(id)
+  elseif piece:find("^incantation %d") then
+    local may, why = ataxia_manaMaySpend(INCANT_MANA)
+    cmd, noMana = piece, not may and why or nil
+  end
+  if noMana then return "gut " ..id, noMana end
+  return cmd
+end
 
 function ataxiaBasher_dragonBashing()
   local command, sp = "", ataxia.settings.separator
@@ -206,9 +242,9 @@ function ataxiaBasher_dragonBashing()
   local function balAttack()
     local wpp = ataxia.vitals.wpp
     local lowWp = wpp and wpp <= 5
-    if ataxiaBasher.dragonIncant and not lowWp then
+    if ataxiaBasher.dragonIncant and not lowWp and (ataxia_manaMaySpend(INCANT_MANA)) then
       return "incantation " ..target
-    elseif ataxiaBasher.jabBash or ataxiaBasher.dragonIncant then
+    elseif ataxiaBasher.jabBash or ataxiaBasher.dragonIncant and lowWp then
       return jab
     elseif ataxiaBasher.wotBash then
       return "whip " ..target
@@ -226,13 +262,6 @@ function ataxiaBasher_dragonBashing()
   -- a downed breath is summoned and BLASTED in the same round: `summon;blast;summon` (no
   -- trailing re-summon under Might, which keeps the breath). The breath-down round used to
   -- be `summon;<swing>`, a round with no blast.
-  local function blastCmd()
-    local cmd = "blast " ..target
-    if ele and not ataxia.defences.dragonbreath then cmd = "summon " ..ele.. sp ..cmd end
-    if ele and not ataxiaBasher_towerBoon(dragonMightSycaerunax) then cmd = cmd.. sp .. "summon " ..ele end
-    return cmd
-  end
-
   local function blastRound()
     local weave = ataxiaBasher.dragonBlast or ataxiaBasher_towerBoon(dragonMightSycaerunax)
     local weaveable = ataxiaBasher_towerBoon(dragonMightSycaerunax)
@@ -242,7 +271,9 @@ function ataxiaBasher_dragonBashing()
         or not weaveable and "a jab or whip setup is on"
         or "no breath element for this colour")
     end
-    return blastCmd()
+    local cmd, noMana = ataxiaBasher_dragonBlastCmd(target)
+    if noMana then return wNil("blast", "%s", noMana) end
+    return cmd
   end
 
   if ataxiaBasher.shielded then
@@ -256,7 +287,7 @@ function ataxiaBasher_dragonBashing()
         W.skip("raze (rage)", "%s", ataxiaBasher.rageraze and ("rage " .. tostring(ataxia.vitals.rage) .. " is under 17, or we are indifferent") or "the rageraze setting is off")
         W.pick("shield blast", "a denizen shield is up: blast breaks it (shield rounds skip tailsweep and trample)")
       end
-      command = command..sp..blastCmd()..sp..brage()
+      command = command..sp..(ataxiaBasher_dragonBlastCmd(target))..sp..brage()
     end
   else
     -- SPARK EXTANT (Mnemosyne boon, user v4.7.440): incantation hits EVERY enemy denizen in
@@ -389,6 +420,24 @@ function ataxiaBasher_dragonStormMark(refused)
   if refused then ataxiaTemp.dragonStormAt = nowT end
 end
 
+-- THE MANA THAT OUR OWN ATTACKS LEAVE (v4.7.849). The server's curing stops at its line, but one TRANSMUTE of a Monk took us from 80% to the `manause` floor of
+-- 30%, and 1,200 for a stormhammer from 57% to 49%. While a corrupted priest can come the floor is 032's. `pct`: the floor of the caller, else `manause`.
+-- Returns the number of mana to keep, and the percent.
+function ataxia_manaKeep(pct)
+  local sip = ataxia and ataxia.settings and ataxia.settings.sipping
+  pct = tonumber(pct) or tonumber(sip and sip.manause) or 30
+  local P = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.priest
+  if P and P.holds and P.holds() then pct = math.max(pct, P.floor()) end
+  return (tonumber(ataxia and ataxia.vitals and ataxia.vitals.maxmp) or 0) * pct / 100, pct
+end
+-- May we spend `cost` mana on a nicety? Only the priest's floor asks: without him the caller's own test stands.
+function ataxia_manaMaySpend(cost)
+  local keep, pct = ataxia_manaKeep(0)
+  local mp = tonumber(ataxia and ataxia.vitals and ataxia.vitals.mp)
+  if pct <= 0 or not mp or mp - cost >= keep then return true end
+  return false, "mana " .. mp .. " - " .. cost .. " would go under " .. pct .. "%: a corrupted priest can come"
+end
+
 function ataxiaBasher_dragonStormPick()
   if not ataxiaBasher_towerBoon(dragonKrenindalan) then return wFalse("breathstorm", ataxiaBasher_boonWhy(dragonKrenindalan, "no Krenindalan Storm boon")) end
   if not getDragonBreath() then return wFalse("breathstorm", "no breath element for this colour") end
@@ -398,6 +447,8 @@ function ataxiaBasher_dragonStormPick()
   if pend and (nowT - pend) < STORM_HOLD then return true end -- replay the queued cast
   ataxiaTemp.dragonStormPendingAt = nil
   if (tonumber(ataxia.vitals and ataxia.vitals.mp) or 0) < STORM_MANA then return wFalse("breathstorm", "mana %s is under %s", ataxia.vitals and ataxia.vitals.mp, STORM_MANA) end
+  local may, noMana = ataxia_manaMaySpend(STORM_MANA + (ataxia.defences and ataxia.defences.dragonbreath and 0 or SUMMON_MANA)) -- no breath: `summon` goes first
+  if not may then return wFalse("breathstorm", "%s", noMana) end
   local room = (gmcp.Room and gmcp.Room.Info and gmcp.Room.Info.num) or "unknown"
   if ataxiaTemp.dragonStormRoom == room then return wFalse("breathstorm", "this room has had its storm") end
   if (nowT - (tonumber(ataxiaTemp.dragonStormAt) or 0)) < STORM_FLOOR then
@@ -416,6 +467,8 @@ function ataxiaBasher_dragonSparkPick()
   local M = ataxia.mnemosyne
   local n = (M and M._denizenCount and M._denizenCount()) or 0
   if n < 2 then return wFalse("incantation (spark)", "%s denizen(s) here, the line is 2", n) end
+  local may, noMana = ataxia_manaMaySpend(INCANT_MANA)
+  if not may then return wFalse("incantation (spark)", "%s", noMana) end
   return true
 end
 
@@ -2584,6 +2637,8 @@ function ataxiaBasher_infGravehands(sp)
 		local maxmp = tonumber(gmcp.Char and gmcp.Char.Vitals and gmcp.Char.Vitals.maxmp)
 		if mp then
 			if mp < 350 then return wStr("gravehands", "mana %s is under 350", mp) end
+			local may, noMana = ataxia_manaMaySpend(350)
+			if not may then return wStr("gravehands", "%s", noMana) end
 			-- The floor drops with GRAVEBORN (v4.7.348). Skipping a room used to cost one
 			-- AoE hit; with the engine up it costs every proc that room would have fired,
 			-- which is the whole point of the boon. Still a floor, not a waiver -- mana is
@@ -2780,6 +2835,8 @@ function ataxiaBasher_infDeathaura(sp)
 	ataxiaTemp = ataxiaTemp or {}
 	-- It costs equilibrium for the Infernal too, and the defence comes with the cast (OURS,
 	-- kb/raw/logs/ours/2026-10-27_135412_Tabethys.log:13074-13080), so the replay ends there (v4.7.809).
+	local may, noMana = ataxia_manaMaySpend(300) -- BASE (kb/raw/abadmin/necromancy_deathaura_138.txt)
+	if not may then return wStr("deathaura", "%s", noMana) end
 	local go, stamp = pieceDue("deathaura", ataxiaTemp.infDeathauraAt, 10, "eq")
 	if not go then return wStr("deathaura", "tried %.0f s ago, the hold is 10 s", nowT - (tonumber(ataxiaTemp.infDeathauraAt) or 0)) end
 	ataxiaTemp.infDeathauraAt = stamp
@@ -3357,6 +3414,8 @@ function ataxiaBasher_winterDeepfreeze(sp)
   if n < (tonumber(ataxiaBasher.deepfreezeAt) or 2) then
     return refuse("deepfreeze", "%s denizen(s) here, the line is %s", n, tonumber(ataxiaBasher.deepfreezeAt) or 2)
   end
+  local may, noMana = ataxia_manaMaySpend(500) -- BASE (kb/raw/abadmin/elementalism_deepfreeze_723.txt), each round of a crowd
+  if not may then return refuse("deepfreeze", "%s", noMana) end
   return "cast deepfreeze"..sp
 end
 
@@ -3453,6 +3512,8 @@ function ataxiaBasher_magiHellfumes(sp)
   if castAt > procAt and nowT - castAt < 10 then
     return refuse("hellfumes", "no-proc hold: the last cast gave no proc, %.0f s left", 10 - (nowT - castAt))
   end
+  local may, noMana = ataxia_manaMaySpend(200) -- BASE (kb/raw/abadmin/elementalism_hellfumes_724.txt)
+  if not may then return refuse("hellfumes", "%s", noMana) end
   return "cast hellfumes"..sp
 end
 
@@ -3473,8 +3534,8 @@ function ataxiaBasher_magiMasterOfFour(sp)
   local nowT = (getEpoch and getEpoch()) or os.time()
   local castAt = tonumber((ataxiaTemp or {}).simultaneityCastAt) or 0
   if nowT - castAt < 30 then return refuse("masteroffour", "on its 30 s cooldown: %.0f s left", 30 - (nowT - castAt)) end
-  local mp, maxmp = tonumber(ataxia.vitals.mp) or 0, tonumber(ataxia.vitals.maxmp) or 0
-  local floor = maxmp * (((ataxia.settings.sipping or {}).manause or 30) / 100)
+  local mp = tonumber(ataxia.vitals.mp) or 0
+  local floor = ataxia_manaKeep()
   if mp - 1000 < floor then return refuse("masteroffour", "mana %s - 1000 would cross the manause floor %.0f", mp, floor) end
   return "simultaneity"..sp
 end
@@ -3502,6 +3563,8 @@ function ataxiaBasher_magiQuake(sp)
   if castAt > procAt and nowT - castAt < 10 then
     return refuse("quake", "no-proc hold: the last cast gave no proc, %.0f s left", 10 - (nowT - castAt))
   end
+  local may, noMana = ataxia_manaMaySpend(250) -- BASE (kb/raw/abadmin/elementalism_quake_2039.txt)
+  if not may then return refuse("quake", "%s", noMana) end
   return "cast quake"..sp
 end
 
@@ -3533,6 +3596,8 @@ function ataxiaBasher_magiFlood(sp)
   if castAt > procAt and nowT - castAt < 10 then
     return refuse("flood", "no-proc hold: the last cast gave no proc, %.0f s left", 10 - (nowT - castAt))
   end
+  local may, noMana = ataxia_manaMaySpend(250) -- BASE (kb/raw/abadmin/elementalism_flood_726.txt); before the first pick is stamped
+  if not may then return refuse("flood", "%s", noMana) end
   local firstAt = tonumber(t.floodFirstPickAt)
   if not firstAt or nowT - firstAt >= 30 then
     firstAt = nowT
@@ -3615,10 +3680,7 @@ end
 
 -- 1200 mana for stormhammer, never past the `manause` floor (the pattern of ataxiaBasher_monkMindCrush).
 function ataxiaBasher_magiStormMana()
-  local ataxiaVitals = ataxia.vitals or {}
-  local mp, maxmp = tonumber(ataxiaVitals.mp) or 0, tonumber(ataxiaVitals.maxmp) or 0
-  local floor = maxmp * (((ataxia.settings.sipping or {}).manause or 30) / 100)
-  return mp - 1200 >= floor
+  return (tonumber(ataxia.vitals and ataxia.vitals.mp) or 0) - 1200 >= (ataxia_manaKeep())
 end
 
 local function stormAt(ids)
@@ -3918,6 +3980,7 @@ function ataxiaBasher_magiBashing()
       elseif surgeRefused then W.skip("elemental surge", "the game refused ELEMENTAL: no ashbeast summoned") end
       if not ataxiaBasher.stormhammer then W.skip("stormhammer", "abshuse is off")
       elseif #(stormhammerTargets or {}) < 3 then W.skip("stormhammer", "fewer than 3 targets listed for this area")
+      elseif ataxiaBasher_validTargets() > 2 and not ataxiaBasher_magiStormMana() then W.skip("stormhammer", "its 1200 mana would cross the floor")
       else W.skip("stormhammer", "fewer than 3 valid targets here") end
    end
 
@@ -4023,7 +4086,7 @@ function ataxiaBasher_magiBashing()
       -- takes every round and this branch is reached only without that boon (or while the surge rests).
       if W then W.pick("tower stormhammer", "in the tower with %s denizens here, mana allows", magiCount()) end
       command = brage..sp..ataxiaBasher_magiTowerStormhammer("")
-   elseif ataxiaBasher.stormhammer and ataxiaBasher_validTargets() > 2 and #stormhammerTargets >= 3 then
+   elseif ataxiaBasher.stormhammer and ataxiaBasher_validTargets() > 2 and #stormhammerTargets >= 3 and ataxiaBasher_magiStormMana() then
       if W then W.pick("stormhammer", "abshuse is on and 3 listed targets are here") end
       command = brage..sp.."cast stormhammer at "..stormhammerTargets[1].. " and " ..stormhammerTargets[2].. " and " ..stormhammerTargets[3]
    else
@@ -4340,8 +4403,8 @@ end
 function ataxiaBasher_monkMindCrush(useShieldbreak)
   if useShieldbreak then return wNil("mind crush", "a shielded round: shatter or rhk break the shield first") end
   if not ataxiaBasher_monkIntSpec() then return wNil("mind crush", "not an int monk") end
-  local mp, maxmp = tonumber(ataxia.vitals.mp) or 0, tonumber(ataxia.vitals.maxmp) or 0
-  local floor = maxmp * (((ataxia.settings.sipping or {}).manause or 30) / 100)
+  local mp = tonumber(ataxia.vitals.mp) or 0
+  local floor = ataxia_manaKeep()
   if mp - MIND_CRUSH_MANA < floor then return wNil("mind crush", "mana %s - %s would cross the manause floor %.0f", mp, MIND_CRUSH_MANA, floor) end
   return "mind crush "..target.."; "
 end
@@ -4457,7 +4520,7 @@ function ataxiaBasher_monkBashing2()
   -- the round actually fires -- once per swing, never on every 0.3s rebuild (the v4.7.270
   -- shin-augment trap) -- and it costs the combo nothing.
   local sip = ataxia.settings.sipping or {}
-  local maxhp, maxmp = ataxia.vitals.maxhp or 0, ataxia.vitals.maxmp or 0
+  local maxhp = ataxia.vitals.maxhp or 0
   local sharpMind = ataxiaBasher_towerBoon(mnemSharpMind) and ataxiaBasher.inMnemosyne and true or false
   local xmuteAt = sharpMind and (sip.sharpmindat or 90) or (sip.transmuteat or 70)
   -- The health the safeties read: the estimate while recklessness hides it (basher/018, 2026-12-04).
@@ -4471,7 +4534,7 @@ function ataxiaBasher_monkBashing2()
   elseif (sharpMind or ataxia.vitals.sipbal == false) and maxhp > 0
      and (xhp / maxhp * 100) <= xmuteAt then
     local xmute = math.ceil(maxhp * ((sip.transmuteto or 99) / 100))
-    local mpl = ataxia.vitals.mp - (maxmp * ((sip.manause or 30) / 100))
+    local mpl = ataxia.vitals.mp - (ataxia_manaKeep())
     local hpl = xmute - xhp
     if hpl > 1 then
       -- floor(): the mana floor is fractional, so the min can be too, and `transmute 1234.5`
@@ -4500,6 +4563,9 @@ function ataxiaBasher_monkBashing2()
     command = command..brage..sp
   end
 
+  -- Under a corrupted priest's floor the mind crush (150 BASE) waits, and the combo of the spec goes. With no spec to be read it is all we have.
+  local crush, noCrush = ataxia.settings.crushbash, nil
+  if crush and (tekura or shikudo) then crush, noCrush = ataxia_manaMaySpend(MIND_CRUSH_MANA) end
   local intRound = (not ataxia.settings.crushbash) and (tekura or shikudo)
     and ataxiaBasher_monkIntSpec() and ataxiaBasher_monkIntRound(tekura, useShieldbreak) or nil
   if W and not intRound and not ataxia.settings.crushbash then
@@ -4507,7 +4573,8 @@ function ataxiaBasher_monkBashing2()
     elseif not ataxiaBasher_monkIntSpec() then W.skip("int round", "not an int monk") end
   end
 
-  if ataxia.settings.crushbash then
+  if W and noCrush then W.skip("crushbash", "%s", noCrush) end
+  if crush then
     if W then W.pick("crushbash", "the crushbash setting is on: mind crush every round") end
     command = command.."mind crush "..target.."; "
   elseif intRound then
@@ -6109,6 +6176,8 @@ function ataxiaBasher_searingLightwall(sp)
   if (tonumber(ataxia.vitals and ataxia.vitals.mp) or 9999) < LIGHTWALL_MANA then
     return wStr("lightwall", "mana %s is under %s", ataxia.vitals and ataxia.vitals.mp, LIGHTWALL_MANA)
   end
+  local may, noMana = ataxia_manaMaySpend(LIGHTWALL_MANA)
+  if not may then return wStr("lightwall", "%s", noMana) end
   local M = ataxia.mnemosyne
   local MAP = M and M.map
   ataxiaTemp = ataxiaTemp or {}

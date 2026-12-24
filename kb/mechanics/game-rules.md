@@ -143,7 +143,7 @@ Bard, 0.81 h: each timing there is OURS, one sample) and [2026-12-16_wares-tapro
 | Dead, our mana drains; at 0 we must embrace death. So there is a time limit on a resurrection | 5.5 | **not used** |
 | A resurrection loses no experience; EMBRACE DEATH does | 5.6, 5.7 | **not used** |
 | After EMBRACE DEATH we are in grace: we can hurt nobody, until RENOUNCE GRACE or about 15 minutes. WADE MNEMOSYNE is refused too: "You currently walk in Divine Grace and may neither be harmed nor harm another." (OURS, 2026-12-23); the renunciation costs 5.05 s of equilibrium | 6.14, 1.8 | `gowade` renounces it once (`mnemosyne/019` `ataxiaGoWade_onGrace`, v4.7.833) |
-| On death and on quitting, plants on the ground or in the hands are lost; the rift is safe | 7.9, 7.14 | SSC eats from the rift: [server-side-curing.md](../curing/server-side-curing.md), "Where SSC eats from" |
+| On quitting, plants on the ground or in the hands are lost; the rift is safe. On death HELP says the same, but Changes 45 (2021-02-25) says that every riftable goes into the rift as far as there is room: [CONFLICTS](../CONFLICTS.md) 123 | 7.9, 7.14 | SSC eats from the rift: [server-side-curing.md](../curing/server-side-curing.md), "Where SSC eats from" |
 
 ## The Mnemosyne
 
@@ -154,12 +154,19 @@ Bard, 0.81 h: each timing there is OURS, one sample) and [2026-12-16_wares-tapro
 | An Ascension run's clear time stops only while the wade is stilled, not at a boon screen or in the hub | 14.12 | **not used**: the player decides |
 | A run blocks the next one for 10 minutes from its START | 14.12 | **not used** (it matters only when a run ends in its first 10 minutes) |
 | Three lives. A death puts us at the place where we began the ripple. Starburst does not save a life in a ripple; "soulcage or similar" does | 14.12 | `M.onLivesLeft` (`mnemosyne/004_Parsers.lua`:807) stores the number and shows it. No decision reads it |
-| One affix from ripple 5, two from 10, three from 15, new in each ripple | 14.12; [mnemosyne-affixes.md](mnemosyne-affixes.md) | `M.affixesOver` (`mnemosyne/004`:449) |
+| One affix from ripple 5, two from 10, three from 15, new in each ripple. Four from 100, five from 200, six from 300 (Changes 398, 409, 434) | 14.12; [mnemosyne-affixes.md](mnemosyne-affixes.md) | `M.affixesOver` (`mnemosyne/004`:449) |
 | **One boon reroll for every five ripples done, at most three in the bank** | 14.12 | Used since v4.7.832: `M.rerollAdvice` (`mnemosyne/014`), and `mnem autopick` sends it. The numbers: [mnemosyne-boons.md](mnemosyne-boons.md), "Boon rerolls" |
 | After the last claim, five seconds to the next ripple | 14.12 | 13-14 s to GO! in our log, and that wins: [CONFLICTS](../CONFLICTS.md) #106 |
 | A combo boon comes by itself when we hold all its parts, in any order | 14.12; [mnemosyne-boons.md](mnemosyne-boons.md) | `M.comboProgress` (`mnemosyne/015_Boon_Combos.lua`:117) |
 | Wade stones: what each tailors and how often | 14.12; [wade-stones.md](wade-stones.md) | `St.LIMIT` (`mnemosyne/022_Wade_Stones.lua`:61) |
 | WADE STILL: 48 hours in all, full again at each fifth ripple; at a boon screen or a shrine's offer (Changes 469) | 14.12 | `M.onStilledTime` (`mnemosyne/004`:890) |
+| With depth: denizens track and move faster (Changes 397); from 150 they resist critical hits and their attack speed has a higher cap (409); from 350 they block some magical travel and tumbling (434) | news | **not used** |
+| No Endless Wrath in a boss ripple. Stun, fear and charm work on denizens at every depth (Changes 405) | news | **not used** |
+| We are fully healed when we come to the hub for the next ripple (Changes 400) | news | **not used** |
+| Balance and equilibrium boons multiply with each other: 30%, 20% and 20% give about 55%, not 70% (Changes 404) | news | not checked in `011_Bonuses.lua` |
+| A parasite from a denizen stops our natural health and mana regeneration (Changes 424) | news | **not used** |
+| A disconnect returns us to the same depths, if they have not collapsed (Changes 425) | news | **not used** |
+| Gold from denizens stops rising at about ripple 25 (Changes 437) | news | **not used** |
 | **An invasion:** another player can enter. Denizens are invincible and do not track or wander; each 10 s everybody is pulled out of phase; the invaders are removed when the ripple owner dies to another adventurer; an invader that dies by any means is forced to embrace death; the invasion persists when the owner dies to a denizen; if neither is dead after fifteen minutes it times out (`kb/raw/help/14.12_the-trials-of-mnemosyne.txt:134-139`); LEAVE takes "significantly longer" | 14.12 | **not used**: no match for `invasion` or `invade` in `src_new`. The basher would go on hitting invincible denizens |
 
 ## Gear

@@ -32,7 +32,7 @@ The first sentence stands in the room's prose and also in a GLANCE. **Confidence
 - **They walk out by themselves.** 12 of 14 were found outside the lava later, at least 11 of these in a room next to it. The time until we
   met them again is an upper bound: 0.6 to 5 s for four, then 5.6, 21.6, 34.3, 59.4, 126.9, 170.8, 245 and 257 s. For the other two we have
   no later record. None had to be killed in the lava.
-- **They mostly do not follow us out at once.** Under the affix Prey on the Weak 3 of 3 came after us in 0.6 to 2.5 s; without it 1 came in 5 s
+- **They mostly do not follow us out at once.** Under the affix Prey 3 of 3 came after us in 0.6 to 2.5 s; without it 1 came in 5 s
   and the others did not in the seconds we stayed next door (0.6 to 7.7 s).
 - One stood in it for at least 51 s (an accursed skeleton, 2026-12-21, 11:35:20 to 11:36:11), and lava did not kill it.
 - **Confidence:** CONFIRMED that they leave it; the times are upper bounds from a small sample.

@@ -119,6 +119,7 @@ function M.help()
     { "mnem swarm chases [reset]", "Which denizen kinds follow us when we step out (seen in this install, with the built-in start); reset clears what was seen" },
     { "mnem swarm hitrun [on|off|from <wade>|hit <health>|rate <pct>]", "Hard hitters (wade 30+, one attack of 4000+; or any wade, the room's denizens took 30% of our health in 6 s): hit, step out, one heal, back in" },
     { "mnem swarm hitrun count <n>|off|from <wade>", "Crowded rooms: from wade 20, 3+ denizens are fought hit and run from the first round" },
+    { "mnem swarm hitrun again <n>|off", "With health to spare, up to n more swings on each way in before the tumble out (default 3; 0 = one hit; needs aconfig seebalances on)" },
     { "mnem swarm hitrun now", "Hit and run THIS room, by hand (the map's HIT AND RUN button); again = off" },
     { "mnem out", "ESCAPE (the map's button): stop attacking, run to the SAFE room, heal to 85% and cured, go back in; again = cancel" },
     { "mnem swarm greater [on|off|list|add <name>|remove <name>]", "Fight one greater elemental at a time (isolate 2+; glance skips their room)" },
@@ -556,13 +557,16 @@ function M.command(rest)
           else
             M.echo("Usage: mnem swarm hitrun count <n>|off|from <wade>  (n >= 2)")
           end
+        elseif verb == "again" and ((val or ""):lower() == "off" or (n and n >= 0 and n <= 10)) then
+          sc.hitRunAgain = math.floor(n or 0) -- v4.7.849: more swings before the tumble out (S._againWhy)
+          ataxia_saveSettings(false)
         elseif verb == "now" then
           -- 2026-12-04: the HIT AND RUN button of the ripple map, typed: this room, again = off.
           if S.hitRunToggle then S.hitRunToggle() end
           if M.map and M.map.refreshButtons then M.map.refreshButtons() end
           return
         elseif verb ~= "" then
-          M.echo("Usage: mnem swarm hitrun [on|off|now|from <wade>|hit <health>|rate <pct>|count <n>|count off|count from <wade>]  (hit >= 500, rate 0-100, 0 = off)")
+          M.echo("Usage: mnem swarm hitrun [on|off|now|from <wade>|hit <health>|rate <pct>|count <n>|count off|count from <wade>|again <n>]  (hit >= 500, rate 0-100, again 0-10, 0 = off)")
         end
         local hc = S._cfg()
         local rate = (S._hitRunRateBar and S._hitRunRateBar()) or 0
@@ -575,6 +579,9 @@ function M.command(rest)
           .. (cnt > 0 and ("from wade <cyan>" .. tostring(S.hitRunCountFrom and S.hitRunCountFrom() or hc.hitRunCountFrom) .. "<reset>, in a room with <cyan>" .. cnt
             .. "<reset> or more denizens") or "the count rule <cyan>(off)<reset>")
           .. ": hit, step out, one heal, back in."
+          .. ((S._hitRunAgainMax and S._hitRunAgainMax() > 0) and ((ataxia.settings.seebalances == true or (ataxiaTemp or {}).balanceLineSeen)
+            and " With 80% health and more, up to <cyan>" .. S._hitRunAgainMax() .. "<reset> more swings before a tumble out."
+            or " More swings before a tumble out need the game's balance times: <yellow>aconfig seebalances on<reset>.") or "")
           .. " <grey>mnem swarm hitrun now<reset> = this room, by hand.")
       elseif sub == "recoverat" then
         local n = tonumber(rest2)

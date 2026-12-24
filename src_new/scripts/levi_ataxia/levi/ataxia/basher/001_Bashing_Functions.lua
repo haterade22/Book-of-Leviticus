@@ -2324,6 +2324,14 @@ end
 -- what it did, or false and why not; the caller's retreat runs unchanged on false.
 function ataxiaBasher_safeStandBegin(hpp, cause)
   ataxiaTemp = ataxiaTemp or {}
+  -- A CORRUPTED PRIEST AND OUR MANA NEAR HALF (v4.7.849): his next blow kills at any health, and whether a shield stops it is not known (live check 914).
+  -- So no stand takes the place of the step out.
+  local P = ataxia.mnemosyne and ataxia.mnemosyne.priest
+  if P and P.near and (P.near() or (P.kills())) then
+    local why = "a corrupted priest is here and our mana is near half: a shield is not proved to stop his prayer"
+    if tonumber(ataxiaTemp.lastStandAt) and ataxiaTemp.lastStandSafe then lastStandEnd(why) end
+    return false, why
+  end
   if tonumber(ataxiaTemp.lastStandAt) then
     if ataxiaTemp.lastStandSafe or ataxiaBasher_standSafeHold() then
       -- v4.7.521: a stand whose shield is not up, while we lie on a bad leg, can never raise it.
@@ -2379,6 +2387,8 @@ end
 -- starts one. Returns "shield", "wait" or nil (carry on with the old checks).
 function ataxiaBasher_safeStand(hpp)
   ataxiaTemp = ataxiaTemp or {}
+  local P = ataxia.mnemosyne and ataxia.mnemosyne.priest
+  if P and P.near and (P.near() or (P.kills())) then ataxiaBasher_safeStandBegin(hpp) return nil end -- it refuses, and ends one that holds
   if tonumber(ataxiaTemp.lastStandAt) then
     if ataxiaTemp.lastStandSafe or ataxiaBasher_standSafeHold() then return ataxiaBasher_lastStand(hpp) end
     return nil
@@ -3480,7 +3490,8 @@ end
 -- Why this round raises it, or nil; and why a wanted one waits. `n` denizens here, `targets` of them on the hunting list, `boss`, `big` (the
 -- big blow of ataxiaBasher_bloodshieldWanted).
 function ataxiaBasher_bloodshieldFight(n, targets, boss, big)
-  local v = (ataxiaBasher_safeHpp and ataxiaBasher_safeHpp()) or (ataxia.vitals and tonumber(ataxia.vitals.hpp)) or 0
+  -- "blows": it stops a blow, so low mana by a corrupted priest's affix raises none (basher/016).
+  local v = (ataxiaBasher_safeHpp and ataxiaBasher_safeHpp("blows")) or (ataxia.vitals and tonumber(ataxia.vitals.hpp)) or 0
   local few = n <= 2
   local why = boss and "a boss is here" or (targets >= 4 and (targets .. " target denizens")) or big or nil
   if not why and few and targets > 0 and v > 0 and v < BLOODSHIELD_LOW then
@@ -3867,7 +3878,8 @@ function ataxiaBasher_assembleAttack()
   ataxiaTemp = ataxiaTemp or {}
   -- The wand and Maran read the health the safeties read (basher/016, /018): the estimate while
   -- recklessness hides our health (2026-12-04), minus a numbness debt. 0 still means unknown.
-  local hpNow = ataxiaBasher_safeHpp() or tonumber(ataxia.vitals.hpp) or 0
+  -- "blows": both stop blows, so low mana by a corrupted priest's affix does not spend the wand's hour at full health (v4.7.849).
+  local hpNow = ataxiaBasher_safeHpp("blows") or tonumber(ataxia.vitals.hpp) or 0
   -- Wand of Reflection emergency check (requires toggle + wand ID)
   if ataxiaBasher.wandReflection then
     if not ataxia.wandReflectionThreshold then ataxia.wandReflectionThreshold = 10 end
@@ -5097,6 +5109,25 @@ function ataxiaBasher_hitRan(stamps)
   end
 end
 
+-- THE MANA OF A KEPT HIT IS ASKED WHEN IT GOES (v4.7.849): the round was made at another mana, and the way in to a corrupted priest starts at 60%.
+-- BASE costs. Returns why the piece may not go, and what goes in its place.
+-- Not a Monk's mind crush: 150 (1% of ours) is his whole hit, and a way in with nothing costs more. A Dragon's pieces: basher/002 ataxiaBasher_dragonKept.
+local HIT_MANA = { { "^cast stormhammer ", 1200 }, { "^simultaneity", 1000 }, { "^cast deepfreeze$", 500 }, { "^summon hands of the grave$", 350 } }
+local function noManaFor(piece, id)
+  if piece == "belch" then
+    if ataxiaBasher_belchAffordable and not ataxiaBasher_belchAffordable() then return "no mana for it" end
+    return nil
+  end
+  for _, c in ipairs(HIT_MANA) do
+    if piece:find(c[1]) then
+      local may, why = true, nil
+      if ataxia_manaMaySpend then may, why = ataxia_manaMaySpend(c[2]) end
+      if may then return nil end
+      return why, c[2] == 1200 and tonumber(id) and "staff cast horripilation at " .. id or nil
+    end
+  end
+end
+
 function ataxiaBasher_refreshHit(hit, sentAt, id)
   if type(hit) ~= "string" then return nil, "no hit was recorded" end
   local status = gmcp and gmcp.Char and gmcp.Char.Status or {}
@@ -5109,7 +5140,17 @@ function ataxiaBasher_refreshHit(hit, sentAt, id)
     local piece = hit:sub(at, (from or #hit + 1) - 1):match("^%s*(.-)%s*$")
     at = (to or #hit) + 1
     if piece ~= "" then
-      if piece == "frenzy" or piece:find("^claw %d") or piece:find("^devour %d") then
+      if piece:find("^transmute %d") then -- its amount belongs to the health and the mana of the moment when it was made (v4.7.849)
+        left[#left + 1] = piece .. " (made for another moment)"
+      elseif class:find("Dragon", 1, true) and ataxiaBasher_dragonKept and ataxiaBasher_dragonKept(piece, id) then
+        local now, no = ataxiaBasher_dragonKept(piece, id)
+        if no then left[#left + 1] = piece .. " (" .. no .. ")" end
+        if now ~= "" then out[#out + 1] = now end
+      elseif noManaFor(piece:lower(), id) then
+        local no, instead = noManaFor(piece:lower(), id)
+        left[#left + 1] = piece .. " (" .. no .. ")"
+        out[#out + 1] = instead
+      elseif piece == "frenzy" or piece:find("^claw %d") or piece:find("^devour %d") then
         local now, no = lycPiece(piece, id)
         if not now then return nil, no end
         if now ~= piece then left[#left + 1] = piece .. " (now " .. now .. ")" end
@@ -5122,6 +5163,67 @@ function ataxiaBasher_refreshHit(hit, sentAt, id)
   end
   if #out == 0 then return nil, "nothing of the kept hit is ready: " .. table.concat(left, ", ") end
   return table.concat(out, sep), #left > 0 and table.concat(left, ", ") or nil, stamps
+end
+
+-- THE SWING OF A ROUND, ALONE (v4.7.849): the attack and what it needs in the hand or on the fang (`purge;secrete camus;bite 9001`). For a way in with no
+-- hit of its own cycle (mnemosyne/009 S._hitRunAim), kept from a round of a plain fight. Such a round carries riders that a pull's round leaves out
+-- (ataxiaBasher_classRiderHeld): a lightwall costs 4.00 s of equilibrium BASE, a rune 1.5 s of balance OURS, and the hit and the step out would wait for it
+-- in the room that we left as deadly. So: from the back, the first piece that is no rider, no battlerage and no pet order. It must name the target (or be an
+-- attack on the room), and it is none of the attacks for one moment of one denizen: a killing blow, a shield strip. Nil and why not else.
+local RIDER_VERBS = { angel = true, badjoke = true, chrono = true, conjure = true, deathaura = true, enact = true, fury = true, kai = true, numb = true,
+  psi = true, quash = true, shin = true, sketch = true, summon = true, transmute = true, wrack = true }
+local PET_ORDERS = { falcon = true, hyena = true, order = true }
+local HAND_VERBS = { purge = true, secrete = true, unwield = true, wield = true }
+local ONE_DENIZEN = { bisect = true, devour = true, flay = true, raze = true, razeslash = true }
+local ROOM_ATTACKS = { arc = true, frenzy = true }
+-- BISECT is the ordinary swing under Thunderclap (ataxiaBasher_rwBisect), else the execute of Stormcleaver.
+function ataxiaBasher_forOneDenizen(verb)
+  verb = tostring(verb or ""):lower()
+  return ONE_DENIZEN[verb] == true and not (verb == "bisect" and ataxiaBasher_towerBoon(mnemThunderclap))
+end
+function ataxiaBasher_roomAttack(piece) return ROOM_ATTACKS[tostring(piece or ""):lower()] == true end
+local function isBattlerage(low, verb, class)
+  if verb == "reap" then return true end
+  local own = ataxiaBasher_brRows and ataxiaBasher_brRows[class]
+  if own then
+    for _, ab in ipairs(own.rows) do if low == ab.cmd or low:sub(1, #ab.cmd + 1) == ab.cmd .. " " then return true end end
+  end
+  local slots = ataxiaBasher.battlerage and ataxiaBasher.battlerage[class]
+  local bare = low:gsub("%s*%d+.*$", "")
+  for _, cmd in pairs(type(slots) == "table" and slots or {}) do
+    if type(cmd) == "string" and cmd ~= "" and cmd:lower():match("^%s*(.-)%s*$"):gsub("%s*%d+.*$", "") == bare then return true end
+  end
+  return false
+end
+function ataxiaBasher_swingOf(hit, id)
+  if type(hit) ~= "string" or not tonumber(id) then return nil, "no round" end
+  local class = tostring(gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class or ""):title():gsub(" Lady", ""):gsub(" Lord", "")
+  local sep, pieces, at = ataxia.settings.separator or ";", {}, 1
+  while at <= #hit do
+    local from, to = hit:find(sep, at, true)
+    local piece = hit:sub(at, (from or #hit + 1) - 1):match("^%s*(.-)%s*$")
+    at = (to or #hit) + 1
+    if piece ~= "" then pieces[#pieces + 1] = piece end
+  end
+  local i, verb = #pieces, nil
+  while i > 0 do
+    local low = pieces[i]:lower()
+    verb = low:match("^%a+") or ""
+    if not (RIDER_VERBS[verb] or PET_ORDERS[verb] or isBattlerage(low, verb, class)) then break end
+    i = i - 1
+  end
+  if i == 0 then return nil, "no swing in the round" end
+  local swing = pieces[i]
+  if ataxiaBasher_forOneDenizen(verb) then return nil, verb .. " is for one denizen" end
+  if not ataxiaBasher_roomAttack(swing) and not (" " .. swing .. " "):find("%f[%w]" .. tonumber(id) .. "%f[%W]") then return nil, "the swing names no target" end
+  local out = { swing }
+  while i > 1 and HAND_VERBS[pieces[i - 1]:lower():match("^%a+") or ""] do
+    i = i - 1
+    table.insert(out, 1, pieces[i])
+  end
+  -- A Dragon's blast spends the breath, and his round ends with the summon of the next one.
+  if verb == "blast" and pieces[#pieces]:lower():find("^summon ") then out[#out + 1] = pieces[#pieces] end
+  return table.concat(out, sep)
 end
 
 -- BERSERKER'S EDGE (Mnemosyne boon, v4.7.296, user-directed): "Your attacks deal 1% extra damage

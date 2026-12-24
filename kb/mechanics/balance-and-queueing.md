@@ -388,6 +388,9 @@ not wait for a stun. `free` waits for balance, equilibrium, unbound, not paralys
 **A held move piece runs into a stun or a web and is lost (OURS, 2026-12-23, the Serpent wade of 54 ripples, 11 times).** The entry LVMOVE left the free queue, the game held its
 refused `stand` and direction on the BALANCE queue, that queue ran the direction, and the next line was "You are too stunned to be able to do anything." (10) or "Your legs are tangled in a
 mass of rope and you cannot move." (1). Nothing goes again by itself. LEVI sends it again on "You are no longer stunned." or "You have writhed free of your ..." (v4.7.846).
+**Stupidity eats a step in the same way** (OURS, 2026-12-21 to 24, about 30 times in 14 h): the act ("You drop to one knee.") stands where the step should be, and nothing is queued any more. What it costs:
+[denizen-behaviours.md](denizen-behaviours.md), "A denizen that holds us in the room".
+**A transfixion eats it too** (OURS, 2026-12-24 15:09:37.885): "You are transfixed and cannot do that. You must writhe to escape." LEVI does not count that line yet (ledger T114).
 
 **Two refusals of a step (OURS, the same wade).** "Now now, don't be so hasty!": the step RAN and was refused, each time the 4th step within 0.86 to 0.98 s (10 of 10; about 77 other runs of 4
 steps in a second went through, so the limit is near there). "[System]: Your queue is full.": the entry was never added (5 times).
@@ -473,6 +476,7 @@ queue, not the tumble that a lost move gets (`.claude/projects/mnemosyne/08-magi
 | LEAP (`leap <dir>`) | `You bunch your powerful muscles and launch yourself in a majestic leap ...` | `Balance used: 1.0s.` | OURS, the same log :2189 (one sample) |
 | MOUNTJUMP (`mountjump <dir>`) | `You pull back the reins on your mount and jump off to the <dir>.` | `Balance used: 1.0s.` | OURS, five samples: `raw/live/fire_elementals_kite_death_2026-12-04.txt` (two), `raw/live/dyissan_swarm_death_2026-11-30.txt`, `raw/live/vampire_death_2026-12-03.txt`, `raw/live/wall_mountjump_2026-12-02.txt`; and 105 of 105 in the raw wade record of 2026-12-21 (outside git) |
 | TUMBLE (`tumble <dir>`) | `You begin to tumble agilely to the <dir>.` ... `You tumble out of the room.` about 4 s later | 5.0 s, 6.3 s, 9.0 s (three samples) | OURS: the tumble section below; `raw/live/fire_elementals_kite_death_2026-12-04.txt`; `raw/logs/2026-12-04_bravado-blazing-deaths.txt`:503 |
+| TUMBLE as a Serpent with Acrobat (the boon: out at once) | the two lines about 0.1 s apart | 8.3 s (81 of 82), 9.0 s (1) | OURS, the raw wade record of 2026-12-24 (outside git) |
 
 Every move needs equilibrium ("You are recovering equilibrium and cannot move yet.", above). A cast needs balance and
 equilibrium, so a jump INTO a fight room holds the first cast for its 1.0 s, and a walk does not. The Magi kite walks back

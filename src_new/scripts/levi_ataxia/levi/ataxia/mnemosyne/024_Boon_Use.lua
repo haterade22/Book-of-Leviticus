@@ -543,8 +543,10 @@ function U.ready(name, kind)
   local mp, mmax = tonumber(v.mp) or 0, tonumber(v.maxmp) or 0
   local broken = 0
   for _, k in ipairs(LIMBS) do if affs[k] then broken = broken + 1 end end
-  local floor = rule.mana + (rule.perLimb or 0) * broken + math.floor(mmax * rule.reserve / 100)
-  if mp < floor then return false, "mana " .. mp .. " is under " .. floor .. " (the reserve of " .. rule.reserve .. "%)" end
+  local reserve, P = rule.reserve, ataxia.mnemosyne and ataxia.mnemosyne.priest
+  if P and P.holds and P.holds() then reserve = math.max(reserve, P.floor()) end -- under half mana a corrupted priest kills at once (032)
+  local floor = rule.mana + (rule.perLimb or 0) * broken + math.floor(mmax * reserve / 100)
+  if mp < floor then return false, "mana " .. mp .. " is under " .. floor .. " (the reserve of " .. reserve .. "%)" end
   -- Nothing spends the equilibrium while an escape, a tumble, a pull or a retreat waits (009).
   if ataxia_escapeOwnsEq then
     local ok, owns, why, which = pcall(ataxia_escapeOwnsEq)
@@ -867,7 +869,7 @@ U.CENSUS = {
   ["Reckless Rage"] = "H", ["Renegotiate"] = "P", ["Resilience of Lessers"] = "P", ["Resourceful"] = "H", ["Restoral"] = "P", ["Restoration"] = "P",
   ["Revel in Slaughter"] = "P", ["Righteous Brand"] = "G", ["Rivers of Blood"] = "H", ["Roaring Laughter"] = "G", ["Robust Restoration"] = "H",
   ["Rockform"] = "g", ["Roll Hide"] = "H", ["Rose of Pain"] = "H", ["Roth"] = "H", ["Ruin"] = "g", ["Rust"] = "H", ["Sapwise"] = "P",
-  ["Savant"] = "g", ["Scaleflesh"] = "P", ["Scar of Creation"] = "G", ["Scout's Honour"] = "g", ["Sea and Sky"] = "P", ["Searing Light"] = "H",
+  ["Savant"] = "H", ["Scaleflesh"] = "P", ["Scar of Creation"] = "G", ["Scout's Honour"] = "g", ["Sea and Sky"] = "P", ["Searing Light"] = "H",
   ["Seclusion"] = "H", ["Second Wind"] = "P", ["Self-Preservation"] = "P", ["Senseless Flurry"] = "H", ["Serendipity"] = "P",
   ["Serpent's Grace"] = "g", ["Serpent's Maw"] = "H", ["Serpentine"] = "P", ["Served Cold"] = "g", ["Shadow Tempo"] = "H", ["Sharp Mind"] = "H",
   ["Shattered Glass"] = "P", ["Shimite's Blessing"] = "g", ["Shin Enhanced"] = "g", ["Silvestri's Grace"] = "P", ["Sin Eater"] = "P",
@@ -974,7 +976,6 @@ U.GAP = {
   ["Roaring Laughter"] = "BADJOKE in a crowd without Tough Crowd",
   ["Rockform"] = "keep strata up (STRATA)",
   ["Ruin"] = "CHAOSRAYS: a lucky dip, it can stun us",
-  ["Savant"] = "a mana floor for FOCUS (each one costs 10%)",
   ["Scar of Creation"] = "SCREAM at a denizen",
   ["Scout's Honour"] = "HYPERSIGHT in the holding room before DOWN",
   ["Serpent's Grace"] = "keep weaving up (WEAVING)",

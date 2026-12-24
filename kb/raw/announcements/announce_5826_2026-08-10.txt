@@ -1,0 +1,57 @@
+# Source: the game's news board announce, post 5826, public API https://api.achaea.com/news/announce/5826.json (fetched 2026-12-24).
+# From: Ictinus, the Architect | To: Everyone | Posted: 2026-08-10 16:20 UTC | Subject: Remaining 2026 Roadmap
+# Below the blank line: the message field, unedited.
+
+Hello everyone!
+
+With much of 2026 already behind us and with it having been such a massive year of content already, I wanted to put together a bit of a roadmap for the remainder of the year so you all know what you can expect from us on the Garden side of things. Please note that this is, as always, subject to change, but as we look ahead, here's the rough calendar for the rest of Q3 and Q4:
+
+August
+-------
+
+- The Iron Carnival will be ongoing with new areas opening and everything coming online over a period of a few weeks.
+
+- More classleads will be implemented and other combat balance tuning.
+
+- On the God side, our volunteers have a few things they've been cooking up, so look out for those.
+
+September
+---------
+
+- For birthday month we'll be doing the traditional daily quest alongside the ongoing Iron Carnival.
+
+- We'll also be making the first of what we plan to be regular seasonal resets of the Mnemosyne ladder.
+
+- This will include a full audit of boons and affixes, new archetypes, some additions to the reward shop, and some game-system tweaks to make the experience better.
+
+- Going forward we plan to reset the rankings every quarter and cycle in and out boons and affixes in the process.
+
+- The top 3 rankings holders will each receive an honours line, and we'll be looking into making an ALLTIME rankings for Mnemosyne to preserve the historical highest level runs.
+
+- For this coming first seasonal reset, we will also be retiring the REAPER boon for a few months to see how things unfold without this ultimate effect being in the mix.
+
+- To celebrate Achaea's birthday, we'll also be making some updates to the customisation system, and expanded options for the other various new personalisation options we've added through 2026.
+
+October
+--------
+
+- To commemorate Mayaween, we'll be hosting a macabre bazaar throughout October. Look out for the dates on UPCOMING closer to the time!
+
+- ????
+
+November
+--------
+
+- ????
+
+December
+--------
+
+- "Mnemosyne 2.0" - this will be what I consider to be the first major update / patch to the system, and will include a slew of new affixes, boons, as well as some new dimensions to gameplay that may or may not feature the Gods in some way!
+
+- The probable return of cross-multiverse Ironbeard alongside the usual Logosmas festivities.
+
+~ ~ ~
+
+
+Penned by My hand on the 8th of Chronos, in the year 1011 AF.

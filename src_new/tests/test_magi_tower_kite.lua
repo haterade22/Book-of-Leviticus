@@ -676,6 +676,45 @@ end)
 -- ("away") and the landing ("air") wait for the bleed hold every wade uses; the mid-fight end does not
 -- touch it (finding 4). The REAL hold: mnemosyne/008 is loaded on a scratch module (it is not loaded
 -- in this file) and its four bleed members are lent to M for these tests only.
+-- The second review of v4.7.849 (HIGH): next door our "life" is health alone, so the kite went back in beside a corrupted priest at 47% mana. The wait is
+-- mnemosyne/032 P.waits (test_priest_mana_2026_12_24.lua has its bounds); here its answer is given.
+describe("the mana: the kite does not go back where a corrupted priest can be with it near half (v4.7.849)", function()
+  local mana
+  local function lend(fn)
+    M.priest = { waits = function() if mana and mana < 60 then return true, mana, 60 end return false end }
+    local okP, errP = pcall(fn)
+    M.priest, mana = nil, nil
+    if not okP then error(errP, 0) end
+  end
+  it("next door: 47% holds the way back in, said once; 60% goes", function() lend(function()
+    world(3, 30); S.onVitals()
+    deliver(STORM_FILE, STORM_LINE)
+    sent, mana = {}, 47
+    land(100, 0)
+    S.onVitals()
+    clock = clock + 1.6; K.step()
+    expect(ataxiaTemp.magiKite.phase).toBe("away"); expect(sentHas("lvmove")).toBe(false)
+    expect(echoed("MANA<reset> 47%: under half a corrupted priest kills at once, to 60% first: waiting next door.")).toBe(true)
+    local said = #echoes
+    clock = clock + 0.5; K.step(); expect(#echoes).toBe(said)
+    mana = 60; K.step()
+    expect(ataxiaTemp.magiKite.phase).toBe("back"); expect(sentHas("setalias lvmove stand/n")).toBe(true)
+  end) end)
+  it("in the air: it stays up, and after AIR_MAX s the recovery hover has the flight, no landing", function() lend(function()
+    local function up()
+      world(3, 30); outdoors(); S.onVitals()
+      deliver(STORM_FILE, STORM_LINE)
+      goUp(); K.step()
+      expect(ataxiaTemp.magiKite.phase).toBe("air")
+      sent, mana, clock = {}, 47, clock + 5
+      K.step(); expect(sentExact("land")).toBe(false); expect(ataxiaTemp.magiKite.phase).toBe("air")
+    end
+    up(); mana = 60; K.step(); expect(sentExact("land")).toBe(true); expect(ataxiaTemp.magiKite.phase).toBe("down")
+    up(); clock = clock + K.AIR_MAX; K.step(); expect(sentExact("land")).toBe(false); expect(ataxiaTemp.magiKite).toBeNil()
+    expect(echoed("mana still under the bar after 20s up")).toBe(true)
+  end) end)
+end)
+
 describe("the bleed: the kite clots before it goes back in (2026-12-11)", function()
   local B
   do

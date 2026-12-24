@@ -10,7 +10,7 @@ health. The tests passed: they held the states that the author had thought of. T
 It runs the real scripts of both versions (tools/run_lua_tests.py) through tools/escape_matrix.lua:
   - 21,504 states, the FIRST decision: a boss, with or without company; followed, shield breaker, no way back, retreat
     used, explorer off, legs broken, health and so on;
-  - 640 sequences of 20 s with a clock, a queue and a boss who comes along or not, the NEXT decisions: how long we stand
+  - 896 sequences of 20 s with a clock, a queue and a boss who comes along or not, the NEXT decisions: how long we stand
     beside him without a shield that holds him. The seconds are the simulator's, for a comparison only.
 It prints each kind of difference with examples. It takes 5 to 40 s, by the load of the machine.
 
@@ -40,7 +40,7 @@ WORLD = os.path.join(ROOT, "src_new", "tests", "test_first_swing_2026_12_24.lua"
 BODY = os.path.join(HERE, "escape_matrix.lua")
 WORLD_ENDS = "local ok, err = pcall(function()"
 LIMIT = 170  # seconds for one version
-STATES, SEQUENCES = 21504, 640  # what tools/escape_matrix.lua writes
+STATES, SEQUENCES = 21504, 896  # what tools/escape_matrix.lua writes
 MOVING = 5000  # with fewer states that move, the world no longer works and equal answers mean nothing (18,944 today)
 SLOWER = 7.0  # a second tumble costs 4 s and the way to it: more than this is waiting, not leaving
 

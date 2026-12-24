@@ -38,6 +38,9 @@ local _realDsSetAff = ataxiaBasher_dsSetAff
 function ataxiaBasher_dsSetAff(_, aff) setAffs[aff] = true end
 function ataxiaBasher_dsAlert() end
 
+local lowOf -- the health that the escapes read: it can be our mana (basher/016); nil: the real one
+local _realSafeHpp = ataxiaBasher_safeHpp -- put back at the end, as dsSetAff
+function ataxiaBasher_safeHpp(kind) return kind ~= "blows" and lowOf or ataxia.vitals.hpp end
 local denizens = 0
 ataxia.mnemosyne._denizenCount = function() return denizens end
 
@@ -89,6 +92,12 @@ describe("threshold cards -- maran / seasone / morimbuul", function()
   it("draws nothing at full health in an empty room", function()
     reset()
     expect(pick()).toBe(nil)
+  end)
+
+  it("no health card for mana near half by a corrupted priest (v4.7.849): the escapes read 1%, our health is 88%", function()
+    reset(); ataxia.vitals.hpp, lowOf = 88, 1
+    expect(pick()).toBe(nil)
+    lowOf = nil
   end)
 
   it("SEASONE at 35% and MARAN at 20% -- maran outranks it when both apply", function()
@@ -601,3 +610,4 @@ ldm = nil
 
 -- Put the real denizen-model setter back for every suite that loads after this file.
 ataxiaBasher_dsSetAff = _realDsSetAff
+ataxiaBasher_safeHpp = _realSafeHpp

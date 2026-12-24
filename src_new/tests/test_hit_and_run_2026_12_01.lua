@@ -191,7 +191,7 @@ local function world(opts)
     [200] = { visited = true, exits = { south = 100 } },
   }
   at(200)
-  M.run.ripple = opts.ripple or 30
+  M.run.ripple, M.run.lives, M._heldBoons = opts.ripple or 30, nil, nil
   M.explore.on, M.explore.moving, M.explore.settling = true, nil, nil
   M.explore.fromRoom, M.explore.fromDir = 100, "n"
   M.explore.lavaRooms = {}
@@ -803,6 +803,190 @@ describe("Roll Hide: a pull walks out, an escape tumbles (v4.7.814)", function()
     out(); expect(sentHas("setalias lvmove stand/s")).toBe(true); expect(sentHas("tumble")).toBe(false)
     hard(3200); expect(echoed("Roll Hide sheds them")).toBe(true)
     out(); expect(sentHas("setalias lvmove stand/tumble s")).toBe(true)
+  end)
+  -- ONE MORE SWING BEFORE THE TUMBLE (v4.7.849, S._againNow). The real "Balance used" trigger gives the hit's price; `fire` is its timer.
+  local fire, fireAt
+  local function used(sec) matches = { "Balance used: " .. sec .. "s.", tostring(sec) }; dofile(TRIG .. "825_Balance_Used.lua") end
+  -- In the room, the hit is out, the tumble waits for the balance; `big` is the blow that we know of each denizen in here.
+  local function hitOut(o)
+    o = o or {}
+    fire, fireAt = nil, nil
+    world({ n = o.n }); cfg.swarm.hitRunHit = 1000
+    mnemRollHide, M.run.lives = true, 5
+    M._heldBoons = function() return o.acrobat ~= false and { Acrobat = true } or {} end
+    for id in pairs(ataxia.denizensHere) do healthLost("Health lost: " .. (o.big or 3200) .. " (fire).") clock = clock + 1 end
+    clock = clock + 7
+    setRaw(9400); S.onVitals()
+    expect(S.state).toBe("pulling")
+    S.decorate("attack", ";", "kill 9001")
+    expect(S._moveWatch.verb == "tumble").toBe(not o.walks)
+    gmcp.Char.Vitals.bal = "0"
+    local realTimer = tempTimer
+    tempTimer = function(sec, f) if type(f) == "function" and sec < 0.76 and sec > 0.26 then fire, fireAt = f, sec end return realTimer() end
+    clock = clock + 0.1
+    used(o.sec or 1.1)
+    tempTimer = realTimer
+    setRaw(o.hp or 9000)
+    if o.set then o.set() end
+    sent, rows, echoes = {}, {}, {}
+    clock = clock + 0.6
+    if fire then fire() end
+    return sentHas("setalias lvmove stand/kill 9001/stand/tumble s")
+  end
+  local function why() for _, r in ipairs(rows) do if r.act == "hold" and has(r.why, "no second hit: ") then return r.why end end return "no row" end
+
+  it("the opening blows left us well: one more swing goes in front of the tumble, before the balance is back", function()
+    expect(hitOut()).toBe(true)
+    expect(fireAt > 0.59 and fireAt < 0.61).toBe(true)
+    local at = {}
+    for i, c in ipairs(sent) do at[c:match("^%S+ %S+")] = i end
+    expect(at["setalias lvmove"] < at["cq all"] and at["cq all"] < at["queue addclear"]).toBe(true)
+    expect(sent[#sent]).toBe("queue addclear free lvmove")
+    expect(row("swarm", "hit again", "one more swing, then the tumble s (95%; 1 in here, ~3200 a round: 1 round(s) leave 61%") ~= nil).toBe(true)
+    expect(S.state).toBe("pulling"); expect(S._moveWatch.verb).toBe("tumble"); expect(S._moveWatch.sentAt).toBe(clock)
+    expect(S._retreat.at).toBe(clock); expect(ataxiaTemp.swarmHold).toBe(true)
+  end)
+  it("asked again after each swing, three more at the most; the landing begins a new count", function()
+    expect(hitOut()).toBe(true)
+    for i = 2, 4 do
+      S._moveWatch.ranAt = clock
+      local realTimer = tempTimer
+      tempTimer = function(sec, f) if type(f) == "function" and sec < 0.76 then fire = f end return realTimer() end
+      clock = clock + 0.5; used(1.1); tempTimer = realTimer
+      sent, rows = {}, {}; clock = clock + 0.6; fire()
+      expect(sentHas("queue addclear free lvmove")).toBe(i < 4)
+    end
+    expect(why()).toContain("4 hits are enough for one way in")
+    at(100); S.state = "pulling"; S._enterFunnel()
+    expect(S._hitRun.again).toBeNil()
+  end)
+  it("what a further swing carried counts as used from the balance line of that swing, once", function()
+    expect(hitOut()).toBe(true)
+    local ran, real = {}, ataxiaBasher_hitRan
+    ataxiaBasher_hitRan = function(stamps) ran[#ran + 1] = stamps end
+    local stamps = { { "reapAt", 20 } }
+    S._hitRun.againStamps = stamps
+    local realTimer = tempTimer
+    tempTimer = function() return 1 end
+    used(1.1); used(1.1)
+    tempTimer, ataxiaBasher_hitRan = realTimer, real
+    expect(#ran).toBe(1); expect(ran[1]).toBe(stamps); expect(S._hitRun.againStamps).toBeNil()
+  end)
+  it("no second swing when we have to heal, when one round would reach the escape line, or when the way out is no tumble", function()
+    expect(hitOut({ hp = 7400 })).toBe(false); expect(why()).toContain("78%, under 80%: we leave to heal"); expect(#sent).toBe(0)
+    expect(hitOut({ hp = 7600, big = 4400 })).toBe(false); expect(why()).toContain("1 round(s) leave 34%")
+    expect(hitOut({ big = 2100, walks = true })).toBe(false); expect(why()).toContain("the step out is no tumble that waits")
+    expect(hitOut({ sec = 0.7 })).toBe(false); expect(fire).toBeNil() -- no time to look
+    expect(hitOut({ sec = 4.2, set = function() ataxiaTemp.tumbleBal = nil end })).toBe(false) -- a slow hit: its timer is longer than this test's
+  end)
+  it("each reason to be careful keeps the one hit", function()
+    local lock, dying, prey, deadly, lethal, bound, lava = S._lockStage, S.dyingFastRecent, M.runHasAffix, S._knownDeadly, S._lethalHit, S._bound, M.roomLava
+    for _, c in ipairs({
+      { "our last life", function() M.run.lives = 1 end }, { "our last life", function() M.run.lives = nil end },
+      { "the boss", function() M.run.boss = "a lesser fire elemental" end },
+      { "a lock", function() S._lockStage = function() return 1, "a lock" end end },
+      { "dying fast", function() S.dyingFastRecent = function() return true end end },
+      { "Prey", function() M.runHasAffix = function(a) return a == "Prey" or a == "Prey on the Weak" end end },
+      { "about 200%", function() S._knownDeadly = function() return true, "about 200%" end end },
+      { "one attack", function() S._lethalHit = function() return true, "one attack" end end },
+      { "our health is not known", function() mnemBravado = true end },
+      { "the player's ESCAPE", function() ataxiaTemp.mnemOut = { at = clock, ripple = M.run.ripple, room = 200 } end },
+      { "an escape is under way", function() S._escaping = true end },
+      { "the basher is off or paused", function() ataxiaBasher.paused = true end },
+      { "the basher is off or paused", function() ataxiaBasher.enabled = false end },
+      { "nobody is left", function() ataxia.denizensHere = {} end },
+      { "a blow in there is not known", function() ataxia.denizensHere["9009"] = "a stone giant" end },
+      { "the step goes now", function() gmcp.Char.Vitals.bal = "1" end },
+      { "held (webbed)", function() S._bound = function() return true, "webbed" end end },
+      { "held (paralysis)", function() ataxia.afflictions.paralysis = true end },
+      { "held (stunned)", function() ataxia.afflictions.stun = true end },
+      { "standing in lava", function() M.roomLava = function() return true end end },
+      { "we leave with no hit", function() S._hitRun.outFirst = "DYING FAST" end },
+      { "no hit was recorded", function() S._hitRun.hit = nil end },
+      { "the step out is no tumble", function() S._moveWatch.lost = "a wall" end },
+      { "the tumble costs 2.0 s", function() ataxiaTemp.tumbleBal = { sec = 2, acro = true, last = { 2, 2, 2 } } end },
+    }) do
+      local went, said, n = hitOut({ set = c[2] }), tostring(why()), #sent
+      S._lockStage, S.dyingFastRecent, M.runHasAffix, S._knownDeadly, S._lethalHit, S._bound, M.roomLava = lock, dying, prey, deadly, lethal, bound, lava
+      mnemBravado, M.run.boss = nil, nil
+      ataxiaTemp.mnemOut, S._escaping, ataxiaBasher.paused, ataxiaBasher.enabled = nil, nil, nil, true
+      expect(c[1] .. ": " .. tostring(went) .. " " .. n).toBe(c[1] .. ": false 0"); expect(said).toContain(c[1])
+    end
+    expect(hitOut({ set = function() cfg.swarm.hitRunAgain = 0 end })).toBe(false); expect(#rows).toBe(0) -- switched off: nothing, no row
+    expect(hitOut({ set = function() at(100) end })).toBe(false); expect(#sent).toBe(0)
+    expect(hitOut({ set = function() S._hitRun = { room = 200, hit = "kill 9001" } end })).toBe(false); expect(#sent).toBe(0) -- another cycle's timer
+  end)
+  it("without Acrobat the tumble's own 4 s count", function()
+    expect(hitOut({ acrobat = false })).toBe(false); expect(why()).toContain("3 round(s) leave")
+  end)
+  it("the first swing killed its target: the second goes to the next one in here", function()
+    hitOut({ n = 2, set = function() ataxia.denizensHere = { [9002] = "a lesser fire elemental" }; target = 9002; K.noteBlow("lesser fire elemental", 1600, "fire", clock); S._hitRunNoteRoom() end })
+    expect(sentHas("setalias lvmove stand/kill 9002/stand/tumble s")).toBe(true)
+    expect(S._hitRun.aim).toBe(9002)
+  end)
+  it("too late, the tumble had begun: the entry comes out of the queue again, and an entry that ran stays", function()
+    expect(hitOut()).toBe(true)
+    sent = {}; clock = clock + 0.4; S.onTumbleStart("s")
+    expect(sentHas("cq all")).toBe(true); expect(S._hitRun.againAt).toBeNil()
+    expect(hitOut()).toBe(true)                      -- the old step out has the same queue line: it says nothing about our entry
+    sent = {}; clock = clock + 0.4; S.onMoveLine("[System]: Running queued free command: LVMOVE"); S.onTumbleStart("s")
+    expect(sentHas("cq all")).toBe(true)
+    expect(hitOut()).toBe(true)                      -- the swing's own balance line: it ran
+    clock = clock + 0.5; used(1.1)
+    sent = {}; clock = clock + 1; S.onTumbleStart("s")
+    expect(sentHas("cq all")).toBe(false)
+    expect(hitOut()).toBe(true)                      -- it ran, and the game did not see the target: no balance line
+    clock = clock + 0.5; S.onTargetMissing()
+    sent = {}; S.onTumbleStart("s")
+    expect(sentHas("cq all")).toBe(false)
+    S.reset("test")
+  end)
+  -- The review of v4.7.849.
+  it("the balance line of the swing BEFORE our round starts no second swing: the game says that our round waits", function()
+    local QUEUED = TRIG .. "001_QUEUE_COLOR_BALANCE.lua"
+    local realHeld, realDel = ataxia_roundHeld, deleteFull
+    ataxia_roundHeld, deleteFull = function() end, function() end
+    local function waits(what) matches = { what .. " was added to your balance queue.", what }; dofile(QUEUED) end
+    local killed, realKill = {}, killTimer
+    killTimer = function(id) killed[#killed + 1] = id end
+    hitOut({ set = function() S._againT = 77 end })
+    S._againT = 77; waits("diagnose"); expect(S._againT).toBe(77)            -- another command
+    waits("kill 9001"); expect(S._againT).toBeNil(); expect(killed[#killed]).toBe(77)
+    S._againT = 78; S.state = "funnel"; waits("kill 9001"); expect(S._againT).toBe(78)
+    S._againT = nil; S.state = "pulling"
+    killTimer, ataxia_roundHeld, deleteFull = realKill, realHeld, realDel
+  end)
+  it("on the way in the hit's balance line can come before the room's message: the look starts on arrival, with the time that is left", function()
+    hitOut({ set = function() S._hitRun.hit = nil end })
+    local hr, armedAt = S._hitRun, nil
+    hr.hit, hr.inHit, hr.arrivedIn = "kill 9001", true, nil
+    local realTimer = tempTimer
+    tempTimer = function(sec, f) if type(f) == "function" and sec > 0.555 and sec < 0.61 then armedAt = sec end return realTimer() end
+    MAP.current = 100; used(1.1)
+    expect(armedAt).toBeNil(); expect(hr.usedEarly.sec).toBe("1.1")
+    clock = clock + 0.04; MAP.current = 200
+    expect(S._hitRunArrived()).toBe(true)
+    expect(armedAt ~= nil and armedAt < 0.565).toBe(true); expect(hr.usedEarly).toBeNil() -- 1.1 - 0.04 - 0.5
+    armedAt, hr.arrivedIn, hr.inHit, S.state = nil, nil, true, "pulling"
+    hr.usedEarly = { sec = 1.1, at = clock - 5 }; expect(S._hitRunArrived()).toBe(true); expect(armedAt).toBeNil() -- an old one
+    tempTimer = realTimer
+  end)
+  it("the further swing goes to another one: the progress of the trip is measured on him", function()
+    hitOut({ n = 2, set = function() ataxia.denizensHere = { [9002] = "a lesser fire elemental" }; target = 9002; K.noteBlow("lesser fire elemental", 1600, "fire", clock); S._hitRunNoteRoom() end })
+    expect(S.entrySnap[200].id).toBe(9002); expect(S.entrySnap[200].hp).toBe(100)
+  end)
+  it("the command names the condition: no balance line from the game, no second swing", function()
+    local said, realEcho, seen, set = nil, M.echo, ataxiaTemp.balanceLineSeen, ataxia.settings.seebalances
+    dofile(SCR .. "mnemosyne/003_Commands.lua")
+    M.echo = function(m) said = tostring(m) end
+    local save = ataxia_saveSettings
+    ataxia_saveSettings = function() end
+    cfg.swarm.hitRunAgain, ataxiaTemp.balanceLineSeen, ataxia.settings.seebalances = 3, nil, false
+    M.command("swarm hitrun"); local without = said
+    ataxiaTemp.balanceLineSeen = true; M.command("swarm hitrun"); local with = said
+    ataxiaTemp.balanceLineSeen, ataxia.settings.seebalances = nil, true; M.command("swarm hitrun"); local set2 = said
+    M.echo, ataxia_saveSettings, ataxiaTemp.balanceLineSeen, ataxia.settings.seebalances = realEcho, save, seen, set
+    expect(without).toContain("aconfig seebalances on"); expect(with).toContain("more swings before a tumble out."); expect(set2).toBe(with)
   end)
   it("a hit and run under the return line leaves to heal: a tumble", function()
     hard(1500, 7900)                                 -- 84%
@@ -1486,7 +1670,7 @@ describe("hit and run: in, hit, out as one queue entry", function()
     end
   end)
 
-  it("the old way when the target died before we left (said)", function()
+  it("v4.7.849: the target died before we left: the hit goes to the one that came", function()
     hardRoom()
     S.onVitals()
     S.decorate("attack", ";", "kill 9001")
@@ -1500,9 +1684,21 @@ describe("hit and run: in, hit, out as one queue entry", function()
     setRaw(7000)
     sent = {}
     S.onTick()
+    expect(S.state).toBe("pulling")
+    expect(sentHas("setalias lvmove stand/n/kill 9002/stand/s")).toBe(true)
+    expect(S._hitRun.aim).toBe(9002); expect(S._hitRun.hit).toBe("kill 9001")
+    expect(row("swarm", "in, hit, out", "left out: at a lesser fire elemental now") ~= nil).toBe(true)
+  end)
+
+  it("the old way when nobody that we saw in there is left to hit (said)", function()
+    cycleToSip()
+    S._hitRun.gone = { [9001] = true }
+    S._hitRun.seen = { [9001] = true }
+    sent = {}
+    S.onTick()
     expect(S.state).toBe("reenter")
     expect(sentHas("setalias lvmove stand/n")).toBe(true) -- a walk, no wall on the door (S._reentryWalks, 2026-12-21)
-    expect(row("swarm", "hold", "was not in the room when we left") ~= nil).toBe(true)
+    expect(row("swarm", "hold", "was not in the room when we left, and we saw no other") ~= nil).toBe(true)
   end)
 
   it("the old way when a failed step in would send the step out into an unexplored room", function()
@@ -1516,9 +1712,358 @@ describe("hit and run: in, hit, out as one queue entry", function()
   it("the old way when the hits are no longer hard (no attack of the bar in 30 s)", function()
     cycleToSip()
     clock = clock + 30
+    local blows = ataxiaTemp.magiKiteBlows
+    ataxiaTemp.magiKiteBlows = nil                   -- and no blow of its own on record this ripple
     S.onTick()
+    ataxiaTemp.magiKiteBlows = blows
     expect(S.state ~= "pulling").toBe(true)
     expect(row("swarm", "hold", "the hits are no longer hard") ~= nil).toBe(true)
+  end)
+end)
+
+-- ---------------------------------------------------------------------------------------------
+-- v4.7.849: the death of 2026-12-24 14:58:43, ripple 55 (OURS): three cycles took 1%, 2% and 2% off a denizen of about 131,000 health, "3 hit-and-run
+-- cycles made no progress -- back in to fight that room in place", and the next 8 ways in were 8 panics.
+describe("the budget, the aim and the hard blows of the way back in (v4.7.849)", function()
+  local FIRE = "lesser fire elemental"
+  local function blow(n, key) K.noteBlow(key or FIRE, n, "fire", clock) end
+  -- One cycle done, next door, healed; `n` of them in there.
+  local function nextDoor(o)
+    o = o or {}
+    hardRoom({ n = o.n })
+    M.run.lives = 5
+    if o.big ~= false then blow(o.big or 4995) end
+    S.onVitals()
+    expect(S.state).toBe("pulling")
+    S.decorate("attack", ";", o.hit or "kill 9001")
+    S.onVitals()
+    if o.leave then o.leave() S.onVitals() end
+    at(100); ataxia.denizensHere = {}
+    S.onTick()
+    expect(S.state).toBe("funnel")
+    clock = clock + 2.5
+    sip(); setRaw(9400)
+    sent, rows, echoes = {}, {}, {}
+  end
+  local function entry() for _, c in ipairs(sent) do local m = c:match("^setalias lvmove (.+)$") if m then return m end end return "nothing" end
+
+  it("spent, and three rounds of them put us under the escape line: the cycles go on, three budgets more at the most", function()
+    for again = 1, 3 do
+      nextDoor()
+      S.pulls[200], S._spentAgain[200] = 3, again > 1 and again - 1 or nil
+      S.onTick()
+      expect(S.state).toBe("pulling"); expect(entry()).toBe("stand/n/kill 9001/stand/s")
+      expect(S.noTactics[200]).toBeNil(); expect(S.pulls[200]).toBe(1); expect(S._spentAgain[200]).toBe(again)
+      expect(row("swarm", "hit-and-run continues", "we cannot stand in there (1 in there, ~4995 a round: 3.0 rounds leave -60%, the escape line is 35%)") ~= nil).toBe(true)
+    end
+    -- Then the sweep takes every other door first: never "in place" where we cannot stand (its review).
+    nextDoor()
+    S.pulls[200], S._spentAgain[200] = 3, 3
+    S.onTick()
+    expect(S.noTactics[200]).toBeNil(); expect(S.state).toBe("idle"); expect(entry()).toBe("nothing")
+    expect(ataxiaTemp.mnemPanicRooms[200]).toBe(2); expect(S.pulls[200]).toBe(0); expect(S._spentAgain[200]).toBeNil()
+    local said; for _, r in ipairs(rows) do if has(r.why, "NOT going back in") then said = r.why end end
+    expect(said).toContain("12 cycles made no progress, and we cannot stand in there")
+    ataxiaTemp.mnemPanicRooms = nil
+    -- In the room itself: one step out more, and next door gives the room to the sweep, also without a hit and run.
+    hardRoom(); blow(4995); M.run.lives = 5
+    S.pulls[200], S._spentAgain[200] = 4, 3
+    expect((S._budgetSpent(200, { FIRE }, 1, false))).toBe(false)
+    expect(S._spentAgain[200]).toBe(4); expect(S.pulls[200]).toBe(1); expect(S.noTactics[200]).toBeNil()
+  end)
+  -- An ordinary pull starts in the room, so only the room itself asks for its budget (the second review of v4.7.849: 40 of 40 pulls went in).
+  it("an ordinary pull without progress ends too: after its fourth budget the way back in gives the room to the sweep", function()
+    nextDoor()
+    S.pulls[200], S._spentAgain[200], S._hitRun = nil, nil, nil
+    local trips, left = 0, nil
+    while trips < 40 and not left do
+      trips = trips + 1
+      S.pulls[200] = (S.pulls[200] or 0) + 1
+      if S.pulls[200] > 3 then expect(S._budgetSpent(200, { FIRE }, 1, false)).toBe(false) end
+      S.state, S.swarmRoom = "funnel", 200
+      setRaw(9400); rows = {}
+      expect(S._beginReenter()).toBe(true)
+      left = S.state == "idle"
+    end
+    expect(trips).toBe(13); expect(left).toBe(true)
+    expect(ataxiaTemp.mnemPanicRooms[200]).toBe(2); expect(S.pulls[200]).toBe(0); expect(S._spentAgain[200]).toBeNil(); expect(S.noTactics[200]).toBeNil()
+    ataxiaTemp.mnemPanicRooms = nil
+    S.swarmRoom, S._spentAgain[200] = 200, 4
+    MAP.current = 200; expect(S._spentLeave()).toBe(false); MAP.current = 100 -- not from inside it
+    S._spentAgain[200] = nil
+  end)
+  it("spent, we can stand: in place, as before", function()
+    nextDoor({ big = 4995 })
+    S.pulls[200] = 3; ataxiaTemp.magiKiteBlows = nil  -- a blow that we do not know
+    S.onTick()
+    expect(S.noTactics[200]).toBe(true); expect(S.state).toBe("reenter")
+    expect(row("swarm", "hold", "3 hit-and-run cycles made no progress") ~= nil).toBe(true)
+  end)
+  it("a panic tumble that we took back is no flight: the room is fought in place as before", function()
+    hardRoom()
+    S.noTactics[200], S.pulls[200], S._spentAgain[200] = true, 4, 2
+    S._noteEscape(200); expect(S.noTactics[200]).toBeNil()
+    S._undoPanic(200, nil, nil)
+    expect(S.noTactics[200]).toBe(true); expect(S.pulls[200]).toBe(4); expect(S._spentAgain[200]).toBe(2)
+    S.noTactics[200] = nil; S._undoPanic(200, nil, nil); expect(S.noTactics[200]).toBeNil() -- once
+    S.noTactics[200] = true; S._noteEscape(200); S._noteEscape(100); S._undoPanic(200, nil, nil); expect(S.noTactics[200]).toBeNil()
+    S._spentAgain[200] = nil
+  end)
+
+  it("spent, and we can stand, or a blow is not known: the room is fought in place, as before; the same for the pull", function()
+    nextDoor()
+    expect(S._budgetSpent(200, { FIRE }, 1, true)).toBe(false)
+    S.noTactics[200], S._spentAgain[200] = nil, nil
+    expect(S._budgetSpent(200, { "unheard of" }, 1, true)).toBe(true); expect(S.noTactics[200]).toBe(true)
+    S.noTactics[200] = nil
+    expect(S._budgetSpent(200, {}, 0, true)).toBe(true); S.noTactics[200] = nil
+    blow(1500, "small thing"); S._spentAgain[200] = nil
+    expect(S._budgetSpent(200, { "small thing" }, 1, true)).toBe(true)  -- 3 x 1,500 of 9,400: we stand
+    S.noTactics[200] = nil
+    expect(S._budgetSpent(200, { "small thing" }, 5, true)).toBe(true)  -- four that we do not know
+    hardRoom({ n = 3 }); blow(4995); M.run.lives = 5
+    S.pulls[200] = 3
+    expect(S._beginPull("s", "south", "n", 3, "pull")).toBe(true); expect(S.noTactics[200]).toBeNil(); expect(S.pulls[200]).toBe(1)
+    hardRoom({ n = 3 }); S.pulls[200] = 3; ataxiaTemp.magiKiteBlows = nil
+    expect(S._beginPull("s", "south", "n", 3, "pull")).toBe(false); expect(S.noTactics[200]).toBe(true)
+  end)
+
+  it("a room that we fought in place and had to flee gets its cycles back", function()
+    hardRoom()
+    S.noTactics[200], S.pulls[200], S._spentAgain[200] = true, 4, 3
+    expect(has(S._hitRunRefusal(95), "no tactics in this room")).toBe(true)
+    S._noteEscape(200)
+    expect(S.noTactics[200]).toBeNil(); expect(S.pulls[200]).toBe(0); expect(S._spentAgain[200]).toBeNil()
+    expect(has(S._hitRunRefusal(95), "no tactics in this room")).toBe(false)
+    expect(row("swarm", "note", "we fought it in place and had to flee") ~= nil).toBe(true)
+    S._noteEscape(100)                                  -- a room with its tactics: nothing said
+    expect(#rows).toBe(1)
+    S.noTactics[200], S._spentAgain[200] = true, 2
+    S.onRipple()
+    expect(S.noTactics[200]).toBeNil(); expect(S._spentAgain[200]).toBeNil()
+  end)
+
+  it("progress: the last target is gone and another stands in its place; not while it stands, and not with no target on record", function()
+    local function judged(snap, here)
+      hardRoom()
+      ataxia.denizensHere, S.pulls[200], S._spentAgain[200] = here, 2, 1
+      S.entrySnap[200] = snap
+      target = 9002
+      return S._pullProgress(200, 2, 0)
+    end
+    local two = { [9002] = "an assassin", [9003] = "an assassin" }
+    expect(judged({ n = 2, id = 9001, hp = 60 }, two)).toBe(true)
+    expect(S.pulls[200]).toBe(0); expect(S._spentAgain[200]).toBeNil()
+    expect(row("swarm", "hit-and-run continues", "the last target is gone") ~= nil).toBe(true)
+    expect(judged({ n = 2, id = 9001, hp = 60 }, { [9001] = "an assassin", [9002] = "an assassin" })).toBe(false)
+    expect(judged({ n = 2 }, two)).toBe(false)
+  end)
+
+  it("a pull decided with a target of the last room remembers nobody, so his absence is no progress", function()
+    hardRoom(); target = 4711
+    S.onVitals()
+    expect(S.entrySnap[200].id).toBeNil()
+    S.decorate("attack", ";", "kill 9001")
+    target = 9001
+    S.decorate("attack", ";", "kill 9001")              -- no pull is armed any more: the record stays
+    expect(S._hitRun.hitTarget).toBe(4711)
+  end)
+
+  it("the basher turned to another one: the hit goes to that one; to the last one when the new one is not in there", function()
+    nextDoor({ n = 2 }); target = 9002
+    S.onTick()
+    expect(entry()).toBe("stand/n/kill 9002/stand/s")
+    expect(S._hitRun.hitTarget).toBe(9001); expect(S._hitRun.aim).toBe(9002)
+    expect(row("swarm", "in, hit, out", "left out: at a lesser fire elemental now") ~= nil).toBe(true)
+    at(200); ataxia.denizensHere = { [9001] = "a lesser fire elemental", [9002] = "a lesser fire elemental" }; target = 9001
+    S.onVitals()
+    expect(S.entrySnap[200].id).toBe(9002)              -- progress is measured on the one that the hit goes to
+    nextDoor({ n = 2 }); target = 4711
+    S.onTick()
+    expect(entry()).toBe("stand/n/kill 9001/stand/s")
+  end)
+
+  it("both are gone: the best of those we saw in there, a spawn before the others", function()
+    local left = { [9005] = "a barrow bat", [9004] = "a manifested nightmare", [9003] = "a barrow bat" }
+    local function gone() ataxia.denizensHere = left end
+    nextDoor({ leave = gone }); S.onTick()
+    expect(entry()).toBe("stand/n/kill 9003/stand/s")   -- nothing known: the first by number
+    local affix, prio = M.spawnAffixOf, ataxiaTargetPrio
+    M.spawnAffixOf = function(name) return has(name, "nightmare") and "Dreambound" or nil end
+    nextDoor({ leave = gone }); S.onTick()
+    M.spawnAffixOf = affix
+    expect(entry()).toBe("stand/n/kill 9004/stand/s")
+    ataxiaTargetPrio = { pick = function(c) return c[#c] end }
+    nextDoor({ leave = gone }); S.onTick()
+    ataxiaTargetPrio = prio
+    expect(entry()).toBe("stand/n/kill 9005/stand/s")
+  end)
+
+  it("what is for one denizen only does not go to another: a killing blow, a shield strip, a text with a third one", function()
+    local function aimed(hit, kept, mine)
+      hardRoom(); target = mine or 9002
+      S._hitRun = { room = 200, hit = hit, hitTarget = kept or 9001, hitAt = clock, seen = { [9001] = true, [9002] = true }, names = {} }
+      ataxiaTemp.mnemLastHit = nil
+      local id, text = S._hitRunAim()
+      return id and text or "no: " .. tostring(text)
+    end
+    expect(aimed("purge;secrete camus;garrote 9001")).toBe("purge;secrete camus;garrote 9002")
+    expect(aimed("reap 9001;falcon rake 9001;combination 9001 slice smash")).toBe("reap 9002;falcon rake 9002;combination 9002 slice smash")
+    expect(aimed("wield left staff569815;wield right shield45368;staff cast horripilation at 9001")).toBe("wield left staff569815;wield right shield45368;staff cast horripilation at 9002")
+    expect(aimed("wield bastard123456;slaughter 9001 speed")).toBe("wield bastard123456;slaughter 9002 speed")
+    expect(aimed("garrote 77", 77)).toBe("garrote 9002") -- a short id
+    expect(aimed("spend 1500 at 9001 for 3")).toBe("spend 1500 at 9002 for 3") -- a number that is no denizen of the room (synthetic text)
+    expect(aimed("arc")).toBe("arc"); expect(aimed("frenzy")).toBe("frenzy")
+    for _, one in ipairs({ "bisect 9001", "devour 9001", "flay 9001 shield", "razeslash 9001", "raze 9001", "cast stormhammer at 9001 and 9002", "purge;secrete camus",
+      "thrash 9001;bisect 9001", "falcon rake 9001;devour 9001", "thrash 9001;flay 9001 shield" }) do -- never the battlerage or the pet order alone
+      expect(aimed(one)).toBe("no: the kept hit is for 9001 only, and the target is 9002 now")
+      expect(aimed(one, 9001, 9001)).toBe(one)          -- at the same one it goes in as it is
+    end
+    mnemThunderclap = true                              -- BISECT is the ordinary swing then
+    local thunder = aimed("falcon rake 9001;bisect 9001"); mnemThunderclap = nil
+    expect(thunder).toBe("falcon rake 9002;bisect 9002")
+  end)
+
+  it("a strip or a killing blow is for one: the last ordinary swing goes in its place", function()
+    local function aimed(o)
+      hardRoom(); target = o.mine or 9001; ataxiaBasher.shielded = o.shielded
+      S._hitRun = { room = 200, hit = o.hit, hitTarget = 9001, hitAt = clock, hitStrip = o.strip, seen = { [9001] = true, [9002] = true }, names = {} }
+      ataxiaTemp.mnemLastHit = { hit = "purge;secrete camus;bite 9001", target = 9001, at = clock - 5, class = gmcp.Char.Status.class }
+      local id, text, _, swing = S._hitRunAim()
+      ataxiaBasher.shielded = nil
+      return id .. " " .. text, swing
+    end
+    expect(aimed({ hit = "carve 9001 speed", strip = true, mine = 9002 })).toBe("9002 purge;secrete camus;bite 9002") -- any class's strip, by the round
+    expect(aimed({ hit = "falcon rake 9001;devour 9001", mine = 9002 })).toBe("9002 purge;secrete camus;bite 9002")
+    local text, swing = aimed({ hit = "carve 9001 speed", strip = true })
+    expect(text).toBe("9001 purge;secrete camus;bite 9001"); expect(swing).toBe(true)   -- the shield is down
+    expect(aimed({ hit = "carve 9001 speed", strip = true, shielded = true })).toBe("9001 carve 9001 speed") -- it is up: strip again
+    expect(aimed({ hit = "bite 9001" })).toBe("9001 bite 9001")
+    nextDoor({ hit = "carve 9001 speed" })              -- the whole way: it is this cycle's hit from here on
+    S._hitRun.hitStrip = true; ataxiaTemp.mnemLastHit = { hit = "bite 9001", target = 9001, at = clock, class = gmcp.Char.Status.class }
+    S.onTick()
+    expect(entry()).toBe("stand/n/bite 9001/stand/s"); expect(S._hitRun.hit).toBe("bite 9001"); expect(S._hitRun.hitStrip).toBeNil()
+  end)
+
+  it("the last swing is the bare swing: no rider that costs equilibrium or balance, no battlerage, no strip, no killing blow", function()
+    ataxiaBasher.battlerage = ataxiaBasher.battlerage or {}
+    local slots = ataxiaBasher.battlerage.Serpent
+    ataxiaBasher.battlerage.Serpent = { small = "thrash", large = "excoriate" }
+    local class = gmcp.Char.Status.class
+    gmcp.Char.Status.class = "Serpent"
+    local function swing(hit) return (ataxiaBasher_swingOf(hit, 9001)) or "none" end
+    local got = {}
+    for i, hit in ipairs({ "conjure lightwall s;purge;secrete camus;bite 9001", "conjure lightwall s;;garrote 9001", "sketch uruz on ground;;combination 9001 slice smash",
+      "reap 9001;falcon rake 9001;combination 9001 slice smash;thrash 9001", "educe iron 9001;wrack 9001 paralysis", "kai choke 9001; unwield all;combo 9001 sdk ucp ucp; ",
+      "psi transcend;weave cleave 9001", "wield left staff569815;staff cast horripilation at 9001", "sketch uruz on ground;frenzy",
+      "bisect 9001", "falcon rake 9001;devour 9001", "flay 9001 shield", "falcon rake 9001", "conjure lightwall s", "bite 9002", "" }) do got[i] = swing(hit) end
+    mnemThunderclap = true; got[#got + 1] = swing("falcon rake 9001;bisect 9001"); mnemThunderclap = nil
+    -- a Dragon's blast spends the breath and his round ends with the next one's summon: both stay; a summon alone is no swing (v4.7.849)
+    got[#got + 1] = swing("overwhelm 9001;blast 9001;summon acid"); got[#got + 1] = swing("gut 9001;summon acid"); got[#got + 1] = swing("summon acid")
+    ataxiaBasher.battlerage.Serpent, gmcp.Char.Status.class = slots, class
+    expect(table.concat(got, " | ")).toBe(table.concat({ "purge;secrete camus;bite 9001", "garrote 9001", "combination 9001 slice smash", "combination 9001 slice smash",
+      "educe iron 9001", "unwield all;combo 9001 sdk ucp ucp", "weave cleave 9001", "wield left staff569815;staff cast horripilation at 9001", "frenzy",
+      "none", "none", "none", "none", "none", "none", "none", "bisect 9001", "blast 9001;summon acid", "gut 9001", "none" }, " | "))
+  end)
+
+  it("the real round of a crowded room, then DYING FAST: the way in carries the swing without the rune", function()
+    world({ n = 3, off = true })
+    mnemMightOfTheRunes, ataxia.vitals.knight = true, "SwordandShield"
+    local uruz, rage = ataxiaBasher_rwUruz, ataxiaBasher.battlerage
+    ataxiaBasher.battlerage = { Runewarden = { small = "collide", large = "onslaught", raze = "fragment" } }
+    ataxiaBasher_rwUruz = function(sp) return "sketch uruz on ground" .. sp end
+    ataxiaBasher_assembleAttack()
+    ataxiaBasher_rwUruz, ataxiaBasher.battlerage = uruz, rage
+    local round
+    for _, c in ipairs(sent) do if has(c, "sketch uruz") then round = c end end
+    expect(round ~= nil).toBe(true)                     -- the rune was in the round
+    expect(has(ataxiaTemp.mnemLastHit.hit, "sketch")).toBe(false)
+    expect(has(ataxiaTemp.mnemLastHit.hit, "9001")).toBe(true); expect(ataxiaTemp.mnemLastHit.class).toBe("Runewarden")
+    local kept = ataxiaTemp.mnemLastHit
+    ataxiaBasher.shielded = true; S.decorate("attack", ";", "combination 9001 raze smash"); ataxiaBasher.shielded = nil
+    expect(ataxiaTemp.mnemLastHit).toBe(kept)           -- a round against a shield is not kept
+  end)
+
+  it("he 'cannot be seen' only until a later list of the room names him", function()
+    nextDoor({ n = 2 }); S._hitRun.inHit, S.state = true, "pulling"
+    S.onTargetMissing(); expect(S._hitRun.gone[9001]).toBe(clock)
+    S.state, S._hitRun.inHit = "funnel", nil
+    expect((S._hitRunAim())).toBe(9002)
+    at(200); ataxia.denizensHere = { [9001] = "a lesser fire elemental", [9002] = "a lesser fire elemental" }
+    ataxiaTemp.denizensRoomAt = clock; S._hitRunNoteRoom(); expect(S._hitRun.gone[9001]).toBe(clock) -- the list of that moment
+    clock = clock + 2; ataxiaTemp.denizensRoomAt = clock; S._hitRunNoteRoom()
+    expect(S._hitRun.gone[9001]).toBeNil(); expect((S._hitRunAim())).toBe(9001)
+    ataxiaTemp.denizensRoomAt = nil
+  end)
+
+  it("a trip that left with no hit is over with the way in that carries one", function()
+    nextDoor(); S._hitRun.outFirst = "DYING FAST"
+    S.onTick()
+    expect(entry()).toBe("stand/n/kill 9001/stand/s"); expect(S._hitRun.outFirst).toBeNil()
+    nextDoor(); S._hitRun.outFirst = "DYING FAST"
+    local send_ = S._hitRunSendInHit
+    S._hitRunSendInHit = function() return false, "a fault" end
+    S.onTick(); S._hitRunSendInHit = send_
+    if S._hitRun then expect(S._hitRun.outFirst).toBe("DYING FAST") end -- not sent: as it was
+  end)
+
+  it("progress is read on the one that was hit, also when the basher has another target", function()
+    hardRoom()
+    S.entrySnap[200], S.pulls[200] = { n = 2, id = 9002, hp = 100 }, 2
+    ataxia.denizensHere = { [9001] = "an assassin", [9002] = "an assassin" }; target = 9001
+    local prio, left = ataxiaTargetPrio, 1
+    ataxiaTargetPrio = { left = function(id) return id == 9002 and left or 1 end }
+    local before_ = S._pullProgress(200, 2, 0); left = 0.93
+    local after = S._pullProgress(200, 2, 0)
+    ataxiaTargetPrio = prio
+    expect(before_).toBe(false); expect(after).toBe(true)
+  end)
+
+  it("another denizen is hit only when the basher would attack him: the area's list, a spawn, not the ignored", function()
+    local list, ignore, key = ataxiaBasher.targetList, ataxiaBasher.mobIgnore, ataxiaBasher_areaKey
+    local function pick(targets, no)
+      hardRoom(); target = 4711
+      ataxiaBasher_areaKey = function() return "" end
+      ataxiaBasher.targetList, ataxiaBasher.mobIgnore = targets and { [""] = targets }, no
+      S._hitRun = { room = 200, hit = "kill 9001", hitTarget = 9001, hitAt = clock, seen = { [9007] = true, [9008] = true }, names = { [9007] = "a friendly old hermit", [9008] = "a barrow bat" } }
+      ataxiaTemp.mnemLastHit = nil
+      local id = S._hitRunAim()
+      ataxiaBasher.targetList, ataxiaBasher.mobIgnore, ataxiaBasher_areaKey = list, ignore, key
+      return tostring(id)
+    end
+    expect(pick({ "a barrow bat", keyword = "x" })).toBe("9008")
+    expect(pick({ "a wyrm" })).toBe("nil")
+    expect(pick(nil)).toBe("9007")
+    expect(pick(nil, { "A friendly old hermit" })).toBe("9008")
+  end)
+
+  it("a cycle that left with no hit of its own: the last swing serves for 120 s, but no strip and no killing blow", function()
+    local function go(last, age, class)
+      nextDoor()
+      S._hitRun.hit, S._hitRun.hitTarget = nil, nil
+      ataxiaTemp.mnemLastHit = last and { hit = last, target = 9001, at = clock - (age or 20), class = class or gmcp.Char.Status.class } or nil
+      S.onTick()
+      return entry()
+    end
+    expect(go("kill 9001")).toBe("stand/n/kill 9001/stand/s")
+    expect(S._hitRun.hit).toBe("kill 9001"); expect(S._hitRun.hitTarget).toBe(9001) -- it is this cycle's hit now
+    expect(go("kill 9001", 121)).toBe("stand/n"); expect(row("swarm", "hold", "no hit was recorded") ~= nil).toBe(true)
+    expect(go(nil)).toBe("stand/n")
+    expect(go("kill 9001", 5, "Blue Dragon")).toBe("stand/n") -- a swing of the class that we were
+    hardRoom(); S.decorate("attack", ";", "kill 9001")  -- a round of a plain fight is kept too
+    expect(ataxiaTemp.mnemLastHit.hit).toBe("kill 9001"); expect(ataxiaTemp.mnemLastHit.target).toBe(9001)
+  end)
+
+  it("30 s without a hard hit, but one in there has hit us that hard this ripple: the room is still hard", function()
+    nextDoor(); clock = clock + 30
+    local still, why = S._hitRunStill(200)
+    expect(still).toBe(true); expect(why).toBe("lesser fire elemental in there has hit us for 4995")
+    expect((S._hitRunStill(100))).toBe(false)           -- another room's
+    S._hitRun.kinds = { "barrow bat" }
+    expect((S._hitRunStill(200))).toBe(false)
+    S._hitRun.kinds = { FIRE }
+    M.run.ripple = 31
+    expect((S._hitRunStill(200))).toBe(false)           -- a blow of the last ripple
   end)
 end)
 

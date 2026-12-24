@@ -728,7 +728,7 @@ end
 -- SIPPING
 -- ═══════════════════════════════════════════════════════════════════════
 -- The keys that are lines of the GAME's own curing: they are sent (v4.7.804; before, the panel said "set to" and nothing went out).
-local SERVER_SIP = { siphealth = true, sipmana = true, mosshealth = true, mossmana = true }
+local SERVER_SIP = { siphealth = true, sipmana = true, mosshealth = true, mossmana = true, manathreshold = true }
 -- The other keys a reader has (basher/002, the Monk's transmute). aeonhealth, aeonmana and usemoss had none and are gone.
 local OWN_SIP = { manause = true, transmuteat = true, transmuteto = true, sharpmindat = true }
 function leviSetup.setupSipping(rest)
@@ -754,7 +754,10 @@ function leviSetup.setupSipping(rest)
         sip.chosen = sip.chosen or {} -- the player's own lines: setNormalSip and the install send these, not our literals
         sip.chosen[key] = n
         held = ataxia.retardation == true
+        ataxiaTemp = ataxiaTemp or {}
+        ataxiaTemp.statusSendingOurs = key == "manathreshold" or nil -- the choice is written down above; what goes out can be LEVI's raised line (mnemosyne/032)
         if not held then send("curing " .. key .. " " .. ((ataxia_sipLine and ataxia_sipLine(key)) or n), false) end -- Font of Creation keeps 90 for mana
+        ataxiaTemp.statusSendingOurs = nil
       end
       save()
       ataxiaEcho("Sipping " .. W .. key .. V .. " set to: " .. W .. n .. (held and (V .. " (sent when we are no longer slowed)") or ""))
@@ -773,6 +776,7 @@ function leviSetup.setupSipping(rest)
   row("sipmana", ataxia_sipLine("sipmana") .. "%", "sip mana below this")
   row("mosshealth", ataxia_sipLine("mosshealth") .. "%", "eat moss below this HP%")
   row("mossmana", ataxia_sipLine("mossmana") .. "%", "eat moss below this mana%")
+  row("manathreshold", ataxia_sipLine("manathreshold") .. "%", "no CLOT, no FOCUS below this mana%")
   row("manause", (sip.manause or 30) .. "%", "transmute mana floor")
   row("transmuteat", (sip.transmuteat or 70) .. "%", "transmute below this HP% (off sip bal)")
   row("transmuteto", (sip.transmuteto or 99) .. "%", "transmute until HP%")

@@ -293,12 +293,13 @@ describe("one or two hard hitters that our health covers", function()
   end)
   -- Out at 60%, healed next door, plainly back in: each time the target is lower. The third cycle must not end hit and run here.
   it("a cycle that gets the target lower gives the pull budget back", function()
-    local function cycles(step)
+    local function cycles(step, trips)
+      S.pulls[200], S.noTactics[200], S._spentAgain[200], S.entrySnap[200] = nil, nil, nil, nil
       room(1, 60)
       local info = { id = "472161", hpperc = "90%" }
       gmcp.IRE = { Target = { Info = info } }
       local most = 0
-      for i = 0, 5 do
+      for i = 0, (trips or 6) - 1 do
         info.hpperc = (90 - step * i) .. "%"
         health(60); K.noteBlow(ataxiaBasher_mobKey(WYRM), 4500, "blunt", clock)
         ataxiaTemp.attackHits = { { at = clock, last = clock, sum = 4500, room = 200 } }
@@ -312,8 +313,10 @@ describe("one or two hard hitters that our health covers", function()
     end
     local most, off = cycles(10)
     expect(most).toBe(1); expect(off).toBeNil()
-    most, off = cycles(0)                        -- a real stalemate still ends it
-    expect(most > 3).toBeTrue(); expect(off).toBeTrue()
+    most, off = cycles(0)                        -- no progress, but one round of him is too much to stand here (v4.7.849): the trips go on
+    expect(most).toBe(3); expect(off).toBeNil()
+    most, off = cycles(0, 13)                    -- a real stalemate: never "in place" where we cannot stand; next door gives the room to the sweep
+    expect(most).toBe(3); expect(off).toBeNil(); expect(S._spentAgain[200]).toBe(4)
   end)
   it("the player's press and the damage alarm go before it", function()
     room(1, 100)

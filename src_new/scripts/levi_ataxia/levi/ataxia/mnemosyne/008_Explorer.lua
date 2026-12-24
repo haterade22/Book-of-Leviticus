@@ -3788,7 +3788,7 @@ end
 -- (M._manaHoldWaits). `healthOnly`: the Haemophiliac hold has its own mana wait.
 function M._hpHoldWaits(bar, healthOnly)
   local waits, why = M._healthHoldWaits(bar)
-  if waits or healthOnly or not (ataxia_manaIsLife and ataxia_manaIsLife()) then return waits, why end
+  if waits or healthOnly or not (ataxia_fontMana and ataxia_fontMana()) then return waits, why end
   return M._manaHoldWaits(bar)
 end
 
@@ -4077,8 +4077,11 @@ function M._engageHold(site)
     return "lastword", "Last Word: denizens explode on death; heal to " .. M._hpHoldBar()
       .. "% first (health " .. holdHp() .. "%)"
   end
-  local spawnHold, spawnAffix = false, nil
-  if M._spawnHold then spawnHold, spawnAffix = M._spawnHold() end
+  local spawnHold, spawnAffix, manaNow, manaBar = false, nil, nil, nil
+  if M._spawnHold then spawnHold, spawnAffix, manaNow, manaBar = M._spawnHold() end
+  if spawnHold and manaNow then
+    return "spawn", tostring(spawnAffix) .. ": under half mana a corrupted priest kills at once; mana to " .. manaBar .. "% first (mana " .. manaNow .. "%)", spawnAffix
+  end
   if spawnHold then
     return "spawn", tostring(spawnAffix) .. ": a kill can spawn an enemy; heal to " .. M._hpHoldBar()
       .. "% first (health " .. holdHp() .. "%)", spawnAffix
@@ -4116,6 +4119,7 @@ function M._holdMet(hold)
   if hold == "bleed" then return true end
   if hold ~= "haemo" and hold ~= "lastword" and hold ~= "spawn" then return false end
   if holdHp() < M._hpHoldBar() then return false end
+  if hold == "spawn" and M.priest and M.priest.waits and M.priest.waits(true) then return false end
   return hold ~= "haemo" or (manaPct() or 100) >= HAEMO_MOVE_MANA
 end
 

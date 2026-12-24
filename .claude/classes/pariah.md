@@ -418,7 +418,7 @@ attack_skill: Charnel (epitaph advance); swarm devour; trace fissure
 battlerage: "ataxiaBasher_assembleBattlerage(); its raze is ataxiaBasher.battlerage.Pariah.raze"
 ```
 
-
+**The shield logograph** (`TRACE SHIELD ME`, 1.50 s of balance, one arm; `kb/raw/abadmin/memorium_shield_2862.txt`): less damage taken, more with intelligence, and "additional benefit vs the relevant damage types when fighting denizens" (BASE, Changes 39, 2021-02-02). "No longer strippable" (classleads, 2025). No code of ours sends it: `src_new` has only its name in a table.
 
 ## Against a Pariah (our defence)
 - **Built 2026-12-18:** the set `pariahDefence` and the voyria window (see "Phase 4", "Our defence", at the end of

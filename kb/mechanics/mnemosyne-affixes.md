@@ -19,7 +19,7 @@ last_verified: 2026-12-03
 
 **An affix belongs to ONE ripple, not to the wade** (CONFIRMED, OURS: 34 ripples of two wades, 2026-12-03,
 `kb/raw/live/affixes_each_ripple_2026-12-03.txt`). Each ripple draws its own list: one affix at the ripples 5 to 9, two at 10 to 14, three from
-15 on. In one wade Prey came at 13, 20, 21, 24 and 28, and at none between them. WADE STATUS after `GO!` shows the whole list of the
+15 on, and BASE (Changes 398, 409, 434) one more from 100, from 200 and from 300: four, five and six. In one wade Prey came at 13, 20, 21, 24 and 28, and at none between them. WADE STATUS after `GO!` shows the whole list of the
 ripple. At the boon screen before it, the list is empty.
 
 This ripple's affixes are in `ataxiaTemp.mnemAffixes` with telemetry on or off (the affix
@@ -40,13 +40,13 @@ SINGLE until a WADE STATUS sentence is filed):
 | Volcanic | NEW, from ripple 50. Captured (OURS, 2026-12-22, ripples 54 and 63): `All rooms are on fire and falling prone will deal damage to you.` The fire prints Blazing's line and burns every 5 s for about 6% of our live maximum health (72 ticks, a Runewarden). What a fall costs is not measured | -- | since v4.7.846 its tick counts as Blazing's does (`mnemosyne/009` `S._infernoTick`: the way back into a room we fled, a tumble that we take back); `tools/mob_db.py` keeps its ticks apart from Blazing's and from the denizens; nothing acts on a fall |
 | Feeble Spirit | NEW, from ripple 50. Captured (OURS, 2026-12-21, ripple 51): `You are permanently diminished and you take 40% more physical damage.` | -- | diminished holds no recovery and no cure (below, "Permanent afflictions") |
 | Apathetic | `You are plagued with indifference and your apathy reduces your critical hit damage by 33%.` (OURS, 2026-12-21, ripple 50) | "reduces damage dealt by 20%" | the same, for indifference |
-| Suppression | NEW, from ripple 80 | -- | the same, floor 80 |
+| Suppression | NEW, from ripple 80. Sentence and effect NOT FOUND (searched 2026-12-24: `kb/changes/2026-12-24_old-news-for-the-tower.md`, "Affixes without a sentence") | -- | the same, floor 80 |
 | Splinterbark | REMOVED | tree tattoo tainted | trigger 017 and `onSplinterbarkSeen` stay, idle; the registry row says removed |
 | Venomous | no longer lowers poison resistance; widens the pool of afflictions that loki procs give; mutually exclusive with Meldscorned, Mindworm and Khentimen's Enmity | poison resistance -25% | brief, `tools/mob_db.py` advice |
 | Bravado | ripples 65+ | earlier | registry `since = 65` |
 | Crushing | 4 s internal cooldown before it delivers fractures again | none | brief only |
 | Ricketts | breaks 1 limb at a time | 2 | brief; trigger 344 stays (successive procs can still break both arms) |
-| Prey on the Weak | ripples 80+; mobs crit for up to double damage; our resistance to damage -25%; no permanent sensitivity | crits and a permanent sensitivity, ripples 100+ (`raw/announcements/old_changes_2026.txt:845`) | a registry row, no response. It is NOT `Prey` (trackers) |
+| Prey on the Weak | ripples 80+; mobs crit for up to double damage; our resistance to damage -25%; no permanent sensitivity. Its Season 3 sentence is NOT FOUND, and we never met it | crits and a permanent sensitivity, ripples 100+ (`raw/announcements/old_changes_2026.txt:845`): "Denizens are now able to critically strike you and you suffer permanent sensitivity." (SINGLE, `raw/guides/mnemosyne-boons-catalogue_2026-12-24.txt`) | a registry row, no response. It is NOT `Prey` (trackers) |
 | Sorcerous | from ripple 90 | 100 | the table in `.claude/projects/mnemosyne/03-parsing-triggers.md` |
 | every affix-summoned denizen | its health pool is reduced (no number) | -- | the registry names the spawns ("A kill can call a spawn", below); their health is not coded |
 
@@ -75,7 +75,7 @@ due to those". So before an affliction is called a denizen's, look for the line 
 - **CONFIRMED** for the lines (each stands in the logs of its ripples only). The counts are made new by `tools/mob_db.py` at each run (`.wades/mobs/effects.md`).
 - **Tundral has no line of its own and gives no affliction that we can show**: 483 hits of other denizens under it gave no shivering and no freezing. The one that shivered us under it
   is the wave of a lesser water elemental (29 of 33), so that is probably the wave's own. Its ice is below.
-- **Deluge changes the blow itself** (MEASURED, no line of the game says it): a denizen's cold blow is x1.4 with it (99.8% interval 1.17 to 1.67, 13 ripples and denizens,
+- **Deluge changes the blow itself** (MEASURED; the game says for being under water "-20% cold resistance and +30% fire resistance", BASE, Changes 408, 2026-08-06, half of what it was): a denizen's cold blow is x1.4 with it (99.8% interval 1.17 to 1.67, 13 ripples and denizens,
   9 wades), with the denizen, the level and the wade taken out. Every effect was compared for every type of damage that we had in 5 ripples or more; this is the only one
   that passed. A first count also gave fire x0.7: it was made by ticks of Blazing's inferno that the wade log credits to the only denizen in the room. Without the ripples where
   a hazard deals that type (`HAZARD_TYPE`), fire under Deluge is x0.78 (0.60 to 1.01): no change shown. For most effects and types there is not enough data to say.
@@ -167,7 +167,34 @@ the kill of any denizen that is not such a spawn:
 - An armoured Stormshaper and an elite Quisalis assassin break a magical shield (4 and 2 raw lines): both are in `SHIELD_BREAKERS` (`basher/001`).
 - **Our code (v4.7.846):** every spawn above goes before the normal denizens; of two spawns the most wounded one goes first; a normal denizen at 25% health or less is
   finished first. `.claude/projects/basher/README.md`, "The spawn first".
-- Iconoclast (ripple 100, it replaces Heretical: `kb/raw/announcements/old_changes_2026.txt:729`, `:745`) also calls priests; it has no registry row yet.
+- Iconoclast (ripple 100, it replaces Heretical: `kb/raw/announcements/old_changes_2026.txt:729`, `:745`) also calls priests. Its sentence is not captured.
+
+### The corrupted priest kills at once while our mana is under half (2026-12-24)
+
+Both deaths of the Serpent wade of 2026-12-24 at ripple 60 (15:22:32 and 15:27:57) came at 88% and 84% health, from one blow:
+`A terrible flash and an instant of soul searing agony herald the prayer's end. A corrupted priest's body fractures into blazing radiance streaked with something wrong, and you are wiped from Creation.`
+
+OURS, two raw wade records (Runewarden, ripples 65, 71 and 73; Serpent, ripple 60), 229 blows of his, counted by one reader and recounted blind by a second one:
+
+| Our mana just before his blow | Blows that we lived through | Blows that killed |
+|---|---|---|
+| 44.4% (6,754 of 15,212) and 48.0% (7,315 of 15,224) | 0 | 2 |
+| 51.7% (7,875), the lowest one that we lived through | 1 | 0 |
+| 55 to 80% | 20 | 0 |
+| 80% and more | 206 | 0 |
+
+- **"Low mana" is very likely, "half" is likely.** Any limit between 48.0 and 51.7% fits. What speaks for half: the Priest's ABSOLVE kills when the victim is "on less than half of his maximum mana" (BASE, `kb/raw/abadmin/spirituality_absolve_1039.txt`), and denizens copy
+  player abilities. Two kills, one wade, one class: ripple, class and boons are not separated from it.
+- It is not our health (84 and 88%), not prone or bound (neither was on us), not how long he had been there (8.7 s and 174 s).
+- **His ordinary blow** takes 2,435 health (median of 211; the largest 3,093), 50 to 100 mana, and gives paralysis or stupidity. A blow comes about every 1.5 to 2 s; the first one within 0.3 s of his line.
+- **He came along on 8 of 49 exits,** 0.01 to 5.8 s after our arrival (median 1.7 s), and twice he called us back: `You've been summoned by the power of a corrupted priest.`, with a blow 0.08 and 0.23 s later.
+- **OPEN:** whether a magical shield stops the killing blow (no blow of his ever met one; a bloodshield did not lower the ordinary ones). Live check 914.
+
+**What takes our mana** (OURS, six raw records of 2026-12-21 to -24, ripples 45 and deeper, falls of 1% or more, one script, UNCHECKED): the server's CLOT 79%, FOCUS 14%, a salve on burned skin 3%, an undead knight's `Your will to keep fighting drains away` 1% (6% of our mana each time).
+CLOT costs 40 to 48 mana each. A FOCUS costs 250 BASE, about 166 to us; with the boon **Savant** ("costs 10% of your maximum mana") about 1,690, and then FOCUS is 33 to 56% of all the mana that we lose.
+In both deaths a FOCUS of 1,690 took us from over half to under it. One sip of mana gives back 22% (median), a potash 7 to 8%.
+
+**Our code (v4.7.849, `mnemosyne/032`):** while his affix is on, or he was seen in this ripple, the server spends no mana under 56% (65% with Savant), and our own attacks leave the same (two exceptions: a Magi's staffcast with Pure Mana, 5% each, which the boon screen only warns about, and the small costs of 1% or less, such as a Magi's gust and a Monk's mind crush in the hit of a hit and run); mana is sipped first under 60%; the way back in, the end of a recovery and the next room wait for 60%; near half we step out. `.claude/projects/mnemosyne/07-explorer.md`, "The corrupted priest and our mana".
 
 ### Suffering of Abbadon: a kill can spawn a thornwall or gravehands
 - Sentence: "Slaying a denizen has a chance to evoke a memory of the Suffering God and spawn either a
@@ -356,7 +383,7 @@ the kill of any denizen that is not such a spawn:
 
 ### Haemophiliac: "Defeating a denizen causes you to bleed significantly"
 - The full text (live, 2026-12-21, `kb/raw/live/2026-12-21_haemophiliac_death.txt`): "... (unless you are bleeding for more than 25% of your maximum health
-  already) and clotting no longer consumes willpower." **Confidence:** CONFIRMED.
+  already) and clotting no longer consumes willpower." **Confidence:** CONFIRMED. The older sentence (`raw/live/2026-11-23_mnemosyne-affix-library.txt`: mana and willpower costs +20%) is out of date.
 - One kill adds about 4,100 bleeding: median 4,097 of 49 kills, 1,377 to 8,380, about 15% of our maximum of 27,165 (MEASURED, OURS, the raw record of
   2026-12-21). The line: "Blood runs freely from your pores as your attack connects."
 - The bleeding hits us every 5.5 s for its whole sum ("Health lost: N (raw)."), through a shield. In that wade: 53 such hits over 300, 124,545 health in all.

@@ -260,6 +260,24 @@ describe("levi setup sipping reaches the game", function()
     sent = {}; setNormalSip()
     expect(table.concat(sent, "|")).toBe("curing siphealth 80|curing sipmana 65|curing mosshealth 70|curing mossmana 70")
   end)
+  it("v4.7.849: the mana line of CLOT and FOCUS is sent; with a priest's line up the higher of the two", function()
+    setup(); leviSetup.setupSipping("manathreshold 30")
+    expect(count("curing manathreshold 30")).toBe(1); expect(ataxia.settings.sipping.chosen.manathreshold).toBe(30)
+    local M = ataxia.mnemosyne; local was = M and M.priest
+    ataxia.mnemosyne = M or {}
+    dofile(SCR .. "mnemosyne/032_Priest_Mana.lua")
+    expect(ataxia_sipLine("manathreshold")).toBe(30)
+    ataxia.mnemosyne.priest.may = function() return true end
+    sent = {}; leviSetup.setupSipping("manathreshold 40"); expect(table.concat(sent, "|")).toBe("curing manathreshold 56")
+    sent = {}; leviSetup.setupSipping("manathreshold 80"); expect(table.concat(sent, "|")).toBe("curing manathreshold 80")
+    -- What goes out is marked as ours (basher/018 reads each command that is sent): 56 is not the player's own number.
+    local real, marks = send, {}
+    send = function(c) marks[#marks + 1] = c .. " " .. tostring(ataxiaTemp.statusSendingOurs) end
+    leviSetup.setupSipping("manathreshold 40"); expect(ataxiaTemp.statusSendingOurs).toBeNil()
+    leviSetup.setupSipping("siphealth 85"); send = real
+    expect(table.concat(marks, "|")).toBe("curing manathreshold 56 true|curing siphealth 85 nil")
+    if M then M.priest = was else ataxia.mnemosyne = nil end
+  end)
   it("nobody chose: the literals as before, not the saved defaults 70 and 60", function()
     setup(); setNormalSip()
     expect(table.concat(sent, "|")).toBe("curing siphealth 80|curing sipmana 75|curing mosshealth 70|curing mossmana 70")

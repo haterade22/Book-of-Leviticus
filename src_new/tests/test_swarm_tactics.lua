@@ -4953,8 +4953,9 @@ describe("v4.7.378 -- after an escape, and when the legs give out", function()
         S.state, S.swarmRoom, S.funnelRoom, S.fwdShort, S.backShort, S.mode = "funnel", 200, 100, "n", "s", "pull"
         MAP.current, mobs = 100, 0
         S.entrySnap = { [200] = { n = 2 } }
-        S._hitRun = { room = 200, kinds = {}, count = 2, landedAt = clock - 10, at = clock - 12, hit = "kill 9001" }
-        ataxiaTemp.mnemPanicRooms = nil
+        S._hitRun = { room = 200, kinds = {}, count = 2, landedAt = clock - 10, at = clock - 12, hit = "kill 9001", hitTarget = 9001, seen = { [9001] = true } }
+        MAP.rooms[100].exits.south = 300 -- never seen: a failed step in would send the step out there, so the entry is refused
+        ataxiaTemp.mnemPanicRooms, ataxiaTemp.mnemLastHit = nil, nil
         sent = {}
       end
       local function tumbled()
@@ -4962,7 +4963,7 @@ describe("v4.7.378 -- after an escape, and when the legs give out", function()
         return false
       end
       -- (a) LEAP off, not icy: the entry would walk, so the hit and run's price is one round and it goes;
-      -- its entry is refused (no target recorded), and the fallback is S._tacticalGo's tumble: priced, refused.
+      -- its entry is refused (room 300), and the fallback is S._tacticalGo's tumble: priced, refused.
       cfg.swarm.leap = false
       setup()
       expect(S._hitRunInVerb()).toBe("walk")
@@ -5298,7 +5299,8 @@ describe("v4.7.378 -- after an escape, and when the legs give out", function()
       cfg.swarm.leap = false                     -- S.moveVerb answers "tumble"
       MAP.current, S.swarmRoom, S.fwdShort = 100, 200, "n"
       expect(S.moveVerb("n")).toBe("tumble")
-      S._hitRun = { room = 200, kinds = {}, count = 2, landedAt = clock - 10, at = clock - 12, hit = "kill 9001" }
+      ataxiaTemp.mnemLastHit = nil
+      S._hitRun = { room = 200, kinds = {}, count = 2, landedAt = clock - 10, at = clock - 12, hit = "kill 9001", hitTarget = 9001, seen = { [9001] = true } }
       expect(S._hitRunInVerb()).toBe("walk")
       expect((S._hitRunReady())).toBeTrue()      -- the entry walks in: one round, not four
       S._hitRun.hit = nil                        -- no hit: the plain move, a tumble

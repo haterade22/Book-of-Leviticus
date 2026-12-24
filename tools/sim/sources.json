@@ -1573,9 +1573,9 @@
    "site": "tools/sim/magi/params.json",
    "anchor": "\"insulation_upkeep\": {\"value\": 1",
    "sources": [
-    "kb/curing/server-side-curing.md:324"
+    "kb/curing/server-side-curing.md:326"
    ],
-   "note": "BASE: SSC defence upkeep ('normal') holds insulation among its 27 defences (kb/curing/server-side-curing.md:322-325): the victim applies caloric for it whenever the salve balance has no affliction to cure. Scenario S5 also starts with it up"
+   "note": "BASE: SSC defence upkeep ('normal') holds insulation among its 27 defences (kb/curing/server-side-curing.md:324-327): the victim applies caloric for it whenever the salve balance has no affliction to cure. Scenario S5 also starts with it up"
   },
   {
    "id": "magi_sim.cure_commits_at_start",
@@ -4055,9 +4055,9 @@
    "by": "magiwave (Claude, read artificing_glacial_2043 and elementalism_holocaust_743 2026-12-17)"
   },
   "magi_sim.insulation_upkeep": {
-   "sha": "b743b891136c8f35",
-   "reviewed": "2026-12-22",
-   "by": "lv-potash (Claude, re-read kb/curing/server-side-curing.md:324 2026-12-22: insulation still in the upkeep list; the line moved by 7)"
+   "sha": "7c477ba2f7f6e6a5",
+   "reviewed": "2026-12-24",
+   "by": "claude (re-read kb/curing/server-side-curing.md:326 2026-12-24: insulation still in the upkeep list; the lines moved by 2)"
   },
   "magi_sim.leech_tick": {
    "sha": "9ede00c50e0ba07c",

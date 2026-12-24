@@ -1,0 +1,19 @@
+# Source: the game's news board announce, post 5836, public API https://api.achaea.com/news/announce/5836.json (fetched 2026-12-24).
+# From: Herald Edra, the Mycorizael Swarm | To: Everyone | Posted: 2026-09-18 19:12 UTC | Subject: Mnemosyne: Combo Boons
+# Below the blank line: the message field, unedited.
+
+As hinted at in Announce #5829, we had one more expansion to the Mnemosyne boon system for September! I'm pleased to introduce Combo Boons!
+
+Some boons are not drawn from the usual pools at all - they are combo rewards, granted automatically the moment you've claimed every boon in a specific set. Collect the right combination, in any order, and the bonus boon is yours the instant the last piece falls into place.
+
+- Combo boons never appear as a choice during boon selection. You cannot roll or pick them directly.
+- The moment you claim the final boon in a required combination, the combo boon is granted immediately and automatically, with no further action needed.
+- It doesn't matter what order you claim the component boons in, only that you end up holding all of them in the same dungeon run.
+- BOON CONTEMPLATE will show you whether a boon contributes to a combo, but not what combo that might be or what other pieces are needed! You'll need to find these out on your own!
+
+There are just under 50 combo boons in the system at this time, including one for each class drawn from their class-specific boons! Some of these provide minor bonuses, while others can be much more significant!
+
+Enjoy!
+
+
+Penned by My hand on the 21st of Glacian, in the year 1014 AF.

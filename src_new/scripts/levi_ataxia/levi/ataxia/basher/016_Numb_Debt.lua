@@ -319,7 +319,7 @@ end
 -- hit come from falls of health, so they can be blind here (what the game prints for such a hit is not captured); and the absolute number is that share of our maximum HEALTH (else a wait for "full" never ends with a mana pool that is
 -- smaller), so a test of one blow against it is too kind by health / mana. The advisor blocks the boon (014).
 -- Returns mana in percent, or nil (not held, not in the tower, mana unknown).
-function ataxia_manaIsLife()
+function ataxia_fontMana()
   if not (mnemFontOfCreation == true and ataxiaBasher_towerBoon and ataxiaBasher_towerBoon(mnemFontOfCreation)) then return nil end
   -- The game's own payload first: ataxia.vitals can be one prompt old on the emergency path (mnemosyne/009 hppFresh).
   local v, g = ataxia and ataxia.vitals, gmcp and gmcp.Char and gmcp.Char.Vitals
@@ -327,16 +327,27 @@ function ataxia_manaIsLife()
   if not mp or not max or max <= 0 then return nil end
   return math.max(1, math.min(100, math.floor(mp / max * 100)))
 end
+-- The share of our life that our mana says, or nil: Font of Creation, or a corrupted priest, whose blow kills at once while our mana is under half
+-- (v4.7.849, mnemosyne/032 P.life). The lower of the two. `kind` = "blows": Font's alone, for what helps against BLOWS (a health barrier, a ride that
+-- heals): at half mana by a priest's affix it was all spent at full health.
+function ataxia_manaIsLife(kind)
+  local font = ataxia_fontMana()
+  if kind == "blows" then return font end
+  local P = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.priest
+  local priest = P and P.life and P.life() or nil
+  if font and priest then return math.min(font, priest) end
+  return font or priest
+end
 
 local healthLeft, healthLeftPct -- the two readings without the boon
 function ataxia_effHp(kind)
-  local hp, mana = healthLeft(), kind ~= "health" and ataxia_manaIsLife() or nil
+  local hp, mana = healthLeft(), kind ~= "health" and ataxia_manaIsLife(kind) or nil
   local max = tonumber(ataxia and ataxia.vitals and ataxia.vitals.maxhp)
   if not mana or not hp or hp <= 0 or not max or max <= 0 then return hp end
   return math.min(hp, math.max(1, math.floor(max * mana / 100)))
 end
 function ataxia_effHpp(kind)
-  local hpp, mana = healthLeftPct(), kind ~= "health" and ataxia_manaIsLife() or nil
+  local hpp, mana = healthLeftPct(), kind ~= "health" and ataxia_manaIsLife(kind) or nil
   if not mana or not hpp or hpp <= 0 then return hpp end
   return math.min(hpp, mana)
 end

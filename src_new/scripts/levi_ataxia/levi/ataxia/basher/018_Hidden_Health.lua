@@ -610,7 +610,8 @@ end
 function ataxia_curingStatusWanted()
   local T = temp()
   local held = T.clotHeld
-  if T.sipLine and (T.clotLine or held) and not (held and held.done) then return false, "both lines are known" end
+  local P = ataxia.mnemosyne and ataxia.mnemosyne.priest
+  if T.sipLine and (T.clotLine or held) and not (held and held.done) and not (P and P.known and not P.known()) then return false, "the lines are known" end
   return ataxia_askCuringStatus(ASK_AGAIN)
 end
 
@@ -871,6 +872,12 @@ function ataxia_hiddenHpSent(cmd)
     if mana <= 100 then temp().sipManaLine = { pct = mana, src = "sent: curing sipmana " .. mana, at = now() } end
     return
   end
+  local spend = tonumber(c:match("^%s*curing%s+manathreshold%s+(%d+)%s*$"))
+  if spend then
+    local P = ataxia.mnemosyne and ataxia.mnemosyne.priest
+    if P and P.typed then P.typed(spend, nextSeq()) end
+    return
+  end
   local onoff = c:match("^%s*curing%s+sipping%s+(%a+)%s*$")
   if onoff == "on" or onoff == "off" then
     temp().sipping = { on = onoff == "on", src = "sent: curing sipping " .. onoff, at = now() }
@@ -898,6 +905,12 @@ function ataxia_curingStatusRow(text)
   local mana = tonumber(text:match("^Sip mana at:%s+(%d+)%%"))
   if mana then
     T.sipManaLine = { pct = mana, src = "CURING STATUS", at = t } -- read by the sip in the wait (mnemosyne/030)
+    return
+  end
+  local spend = tonumber(text:match("^Will use mana above:%s+(%d+)%%")) -- the line under which it spends no mana (mnemosyne/032)
+  if spend then
+    local P = ataxia.mnemosyne and ataxia.mnemosyne.priest
+    if P and P.statusRow then P.statusRow(spend, T.statusBlock and T.statusBlock.seq) end
     return
   end
   local clot = text:match("^Clot at:%s+([%d,]+) bleeding")

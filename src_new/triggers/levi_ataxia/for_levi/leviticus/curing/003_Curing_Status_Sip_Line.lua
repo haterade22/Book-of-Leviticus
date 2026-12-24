@@ -41,6 +41,8 @@ patterns:
   type: 1
 - pattern: ^Clot at:\s+([\d,]+) bleeding\s*$
   type: 1
+- pattern: ^Will use mana above:\s+(\d+)% mana\s*$
+  type: 1
 - pattern: ^Focus with fulminated:\s+(Yes|No)\s*$
   type: 1
 ]]--
@@ -51,6 +53,7 @@ patterns:
 -- hidden-health sip floor (basher/018 floorLine) reads both; "Sip mana at:" is read by mnemosyne/030. "Clot at:                   100 bleeding" is the
 -- bleeding from which it clots (ataxia_clotLine: the waits of the tower, the end of corruption); "Curing Status:" opens the gag of the
 -- block when it answers the one CURING STATUS that 018 sends itself (ataxia_curingStatusRow).
+-- "Will use mana above:       45% mana": the player's own line for CLOT and FOCUS, which mnemosyne/032 puts back (v4.7.849).
 if ataxia_curingStatusRow then pcall(ataxia_curingStatusRow, line) end
 -- "Focus with fulminated:     No" (2026-12-17): the Magi focus rule's flag follows the game (Algedonic.magiFocusStatus).
 local fw = line:match("^Focus with fulminated:%s+(%a+)")

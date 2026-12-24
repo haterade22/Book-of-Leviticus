@@ -29,6 +29,12 @@ How our audit reads and scores gear: `.claude/projects/gear-audit/README.md`.
 - **Ephemera**: scrapping gives it, by the months left; at most 999. Since the news it gives a third less. **CONFIRMED (live, 2026-12-21): the worth of a piece is its months left x 2/3, rounded down** (9 -> 6, 13 -> 8, 26 -> 17; three of three rows).
 - **Restore** (`GEAR RESTORE <gear>`, Armoursmithing; the maintainer knows it): adds the full maximum months **on top of what is left**, only below the maximum, three times for a piece, and "charges for all the months it adds" (HELP). 3.50 s of balance (AB, a BASE figure); it needs balance, equilibrium and that you stand (ABADMIN 3255). **The price of a month is NOT known.** Restoring and then scrapping cannot make a profit (HELP), so a month should cost 2/3 ephemera or more (CALCULATED). **Transform**: a new effect in the same slot, or `INTO <slot>` in the same set; once for a piece, not for trinkets; 1% common to rare, 0.1% rare to remnant. `GEAR REVERT <gear>` undoes it within 60 seconds.
 - `GEAR GIVE <gear> TO <person>` needs no trade; the piece must not be equipped.
+- **From the news of 2025 and 2026 (CONFIRMED (announcement), BASE):**
+  - `GEAR AUDIT [HERE] [AGAINST <target>]` shows the bonuses of our gear, in this area or against this target (Changes 324, 2025-08-04). Its answer is not captured.
+  - Cooldowns of the effects: chain lightning (multistrike) 1 s, heal on a critical hit 1 s (Changes 327 and 328). The critical bleed ("temporal atrophy") ticks 4 times and has 4 s
+    (`raw/announcements/old_changes_2026.txt:541`; it was 1 s). It uses no charge of the maya figurine (Changes 332).
+  - A worn piece that decays gives a message (Changes 347, 2025-10-14). The words are not captured, so nothing of ours reads it.
+  - The Dungeoneer set gives 20% resistance penetration, only in the Mnemosyne (Changes 400, 401), and its pieces do not drop there by themselves any more (437, 2026-10-17).
 
 ## The answers
 

@@ -320,17 +320,16 @@ change our parry." With the boon held our parry stays on the head (`self_limb_tr
 
 ## The masteries
 
+The texts of the boons that our shipped list does not have: [mnemosyne-boon-texts.md](mnemosyne-boon-texts.md).
+
 Eight boons, one for each damage type, each with two halves: more damage that WE DEAL of that type, and resistance to it.
 
 | Boon | Text | Source |
 |---|---|---|
-| Arcane Mastery | "Your magic damage is increased by 15% and you gain 10% magic resistance." Utility, common, a combo part (Season 3: 15% resistance, classleads 179 (2026-12-19), BASE) | **CONFIRMED**, the maintainer's paste, 2026-12-04 (`raw/live/2026-12-04_boon-library_arcane-mastery.txt`) |
-| Fire Mastery | "Your fire damage dealt is increased by 15% and you gain 10% fire resistance." (Season 3: 15%, classleads 179 (2026-12-19), BASE) | **SECOND-HAND** (the seed, `010_Boon_Seed.lua`) |
-| Venom Mastery | "Your poison damage dealt is increased by 15% and you gain 10% poison resistance." (Season 3: 15%) | **SECOND-HAND** |
-| Asphyxiation Mastery | "Your asphyxiation damage dealt is increased by 15% and you gain 10% asphyxiation resistance." (Season 3: 15%) | **SECOND-HAND** |
-| Physical, Cold, Electric, Psychic Mastery | not captured (`M.BOON_UNDESCRIBED`); the same shape is **not** assumed. Season 3 says: 15% resistance to their type for every mastery boon (classleads 179 (2026-12-19), BASE) | -- |
+| Arcane, Asphyxiation, Cold, Electric, Fire, Physical, Psychic, Venom Mastery | "Your <type> damage is increased by 15% and you gain 15% <type> resistance." The type word is the boon's name, but `magic` for Arcane and `poison` for Venom | **CONFIRMED (live)**, all eight read by us in Season 3, 2026-12-19 to -21 (`raw/live/2026-12-24_boon-library_texts-not-in-seed.txt`) |
+| In Season 2 | 10% resistance, not 15% (classleads 179 (2026-12-19), BASE). Fire, Venom and Asphyxiation said "damage dealt is increased" | Arcane: `raw/live/2026-12-04_boon-library_arcane-mastery.txt`; the other three: the old shipped list |
 
-Arcane's text differs from the others: no "dealt", and "magic" where its name says "arcane". The parser (`_dmgBoostFrom`, 011) reads both
+In Season 2 Arcane's text differed from the others: no "dealt", and "magic" where its name says "arcane". In Season 3 none has "dealt". The parser (`_dmgBoostFrom`, 011) reads both
 forms since 2026-12-04; before that the boon screen read only its resistance half (v4.7.606: "+10% Magical resist", score 28).
 
 **The words of the texts, and the types that the game prints on our hits** ("Damage dealt: N (<type>)"; every type seen in `kb/raw`:

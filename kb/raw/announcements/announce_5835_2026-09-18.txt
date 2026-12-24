@@ -1,0 +1,45 @@
+# Source: the game's news board announce, post 5835, public API https://api.achaea.com/news/announce/5835.json (fetched 2026-12-24).
+# From: Herald Edra, the Mycorizael Swarm | To: Everyone | Posted: 2026-09-18 18:33 UTC | Subject: The Great Hunt Looms... over the Mnemosyne
+# Below the blank line: the message field, unedited.
+
+In a few hours (see UPCOMING for details!), the horns will sound, signalling the beginning of the Great Hunt!
+
+For those who are not familiar, a Great Hunt is a 24 hour hunting contest with various credit prizes!
+
+Prize tiers are split into three levels: below level 80, below level 99, and "open" which is anything above 99 and onwards!
+
+The Mnemosyne will be accessible during this Great Hunt. Denizens slain within the Mnemosyne will be worth a different amount of points than their real-world equivalents, with point values increasing the deeper you wade into later ripples. For those who prefer to compete in the style of a traditional Great Hunt, you can still earn points through typical hunting.
+
+As is customary, we will have:
+
+* Double experience
+
+* Credits will be awarded to everyone who reaches different point thresholds.
+     5cr at 100 points, 10cr at 1000, and 15cr at 2500 points.
+
+* Credit prizes for the top ten winners in each tier.
+     500cr for first through to 50cr for 10th.
+
+On top of that:
+
+* All of the Great Hunt caves will be opening, offering bonus XP and gold for all the boss kills.
+
+* The more difficult foray bosses (Horald, Vulkuz, and all Reckoning forays) have massively increased XP and gold rewards.
+
+* The forces of the Underworld will be deployed to the battlefield on a more frequent basis.
+
+* Invasions will be breaking out on the Elemental Planes, also offering boosted XP for kills of hostile elementals.
+
+* The Gnolls of Manara Burrow will be spreading their influence to the Granite Hills in great number for lower level players to enjoy!
+
+* The Sidhe and Unsidhe will clash in the forests of Annwyn, bringing greater numbers and new forces to be fought.
+
+* The outriders of Istarion will be regularly deployed in larger numbers into the Istar Jungle.
+
+* Additionally, for the duration of the Great Hunt there will be a chance to loot rare, honour-mob trinkets from any killed denizen in addition to normal gear drops!
+
+See HELP GREAT HUNT for the rest!
+
+Good luck!
+
+Penned by My hand on the 20th of Glacian, in the year 1014 AF.

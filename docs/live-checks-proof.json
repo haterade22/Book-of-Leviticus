@@ -79,7 +79,7 @@
     {"id": 107, "release": "4.7.668", "steps": [{"re": "glance \\w+: LAVA", "k": "E"}, {"re": "\\[explore\\] (LAVA -- crossing|LAVA -- the crossing|not crossing)", "k": "E", "within": 60, "not": "^You splash into boiling lava"}], "human": "`mnem explore why` names the lava edge after a refusal"},
     {"id": 108, "release": "4.7.668", "steps": [{"re": "^You splash into boiling lava!"}, {"re": "^You continue to struggle in the boiling grasp of the lava", "within": 30}, {"re": "^You continue to struggle in the boiling grasp of the lava", "within": 30}], "human": "the time between two ticks, and whether the V row comes before its `Health lost` row: file the lines"},
     {"id": 109, "release": "4.7.669", "all": ["\\[swarm\\] HIT AND RUN -- ([3-9]|[1-9]\\d+) denizens here \\(the count rule: 3 or more from wade 20\\)"], "human": "the outcome: it steps out, takes one heal and goes back in (the lines after the announcement)"},
-    {"id": 110, "release": "4.7.669", "all": ["no wall: it costs 2\\.45 s of equilibrium", "one round of the \\d+ in there \\(.*\\) must leave us above the escape line [\\d.]+%: we need \\S+ and have \\S+", "the retreat takes the cleared room"], "human": "(d) a room thinned below 3 ends the count's cycle; the map shows no phantom edge"},
+    {"id": 110, "release": "4.7.669", "all": ["no (new )?wall: it costs 2\\.(45|97) s of equilibrium", "one round of the \\d+ in there \\(.*\\) must leave us above the escape line [\\d.]+%: we need \\S+ and have \\S+", "the retreat takes the cleared room"], "human": "(d) a room thinned below 3 ends the count's cycle; the map shows no phantom edge"},
     {"id": 190, "release": "4.7.691", "all": ["Death's Demise: \\+\\d+% for good\\. Your cape: \\+\\d+%, 0 after a death\\."], "human": "the number is the one of the `cape:` line on the same screen"},
     {"id": 191, "release": "4.7.691", "all": ["You died (once|\\d+ times): your cape \\(\\+\\d+%\\) needs \\d+ kills to pass \\+\\d+%"], "human": "the count of deaths is right, also after a pause and a restart"},
     {"id": 192, "release": "4.7.691", "all": ["RECOMMEND Star of Winter"], "human": "no other option was above it, and the cape claims it"},
@@ -614,6 +614,14 @@
     {"id": 877, "why": "person: a wade as Serpent with Searing Light; the casts for each room are counted in the raw record"},
     {"id": 876, "why": "person: a boon screen that offers Forgeweaver to a class without full plate"},
     {"id": 875, "why": "person: a climb that holds Self-Preservation and is offered Careless Whisperer; the screen and the answer to the claim"},
+    {"id": 885, "why": "person: a wade with hit and run; the row, the next move in the raw record, and the kill before it"},
+    {"id": 886, "why": "person: the refusal line and our next `queue addclear free lvmove` in the raw record, with the times"},
+    {"id": 887, "why": "person: a wade with Roll Hide and Acrobat; the decision row and the tumble in the raw record"},
+    {"id": 889, "why": "person: the line that frees us and the time of our next LVMOVE in the raw record"},
+    {"id": 892, "why": "person: a wade with hit and run; the reasons in the decision log are counted by hand"},
+    {"id": 893, "why": "person: which denizen was hit, and at what health, against the denizens in the room"},
+    {"id": 894, "why": "person: a wade start with reporting on, and `mnem boondb regal robe` by hand"},
+    {"id": 895, "why": "person: a blackout, a phial lock or a Kill Alarm; our touch and the game's answer in the raw record"},
     {"id": 896, "why": "person: a wade with a refused way out; the decision log"},
     {"id": 897, "why": "person: a wade outdoors with a class that flies; the decision log"},
     {"id": 898, "why": "person: a wade in which a denizen follows an escape; the decision log"},
@@ -628,6 +636,10 @@
     {"id": 907, "why": "person: a refused FLY in a wade; the decision log"},
     {"id": 908, "why": "person: needs Roll Hide and a boss who follows; two tumbles by hand"},
     {"id": 909, "why": "person: needs Death Stare in a wade; the raw record shows the round and the kill line"},
-    {"id": 910, "why": "person: needs a Pariah with a shield in hand"}
+    {"id": 910, "why": "person: needs a Pariah with a shield in hand"},
+    {"id": 911, "why": "person: a wade with Roll Hide and Acrobat; the decision row `hit again` and the balance lines of the raw record"},
+    {"id": 912, "why": "person: a wade with hit and run; the decision log, and the line of the hit in the raw record"},
+    {"id": 913, "why": "person: a room that takes no damage from three cycles; the decision log"},
+    {"id": 914, "why": "person: a ripple with Heretical; the raw record (the game's answer to the command, his blows, our mana) and the decision log"}
   ]
 }

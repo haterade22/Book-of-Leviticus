@@ -1074,23 +1074,23 @@ putrefaction:
   notes: "Always have this up"
 
 weathering:
-  skill: Chivalry
+  skill: Malignity
   effect: "Adds one point of CON"
   syntax: "WEATHERING"
 
 resistance:
-  skill: Chivalry
+  skill: Malignity
   effect: "Resistance to magical damage"
   syntax: "RESISTANCE"
 
 gripping:
-  skill: Chivalry
+  skill: Malignity
   effect: "Hold weapons tightly"
   syntax: "GRIPPING"
   notes: "Also attach fist sigils for safety"
 
 swiftmount:
-  skill: Chivalry
+  skill: Malignity
   effect: "VAULT without using balance"
   syntax: "VAULT <mount>"
   notes: "Access to MOUNTJUMP and FLY with legendary mounts"

@@ -1,0 +1,120 @@
+# Source: the public catalogue "Mnemosyne boons", https://mediaresachaea.github.io/mnemosyne-boons/ (its file data.js, generated 2026-12-24 16:26 UTC, fetched 2026-12-24).
+# It is a player's site: the texts are what players' clients caught in the tower. `lastSeen` is the site's date for the last capture. SINGLE source, not our reading.
+# Which rows: the boons with no text in our shipped list, the old names of renamed or removed boons, one affix, and the site's list of affixes with the
+# earliest ripple it has for each. The rows are unedited (JSON, as on the site). The site has 531 boons and 41 affixes.
+
+== BOONS WITH NO TEXT IN OUR SHIPPED LIST
+{"name": "Autumn Equinox", "rarity": "divine", "description": "When it is evening, you will deal additional asphyxiation damage with your attacks. This effect has a cooldown of 2 seconds.", "quote": "The rustling of leaves against the ground is herald to the coming frost, when life takes her rest in preparation for the new cycle waiting to be spun on Gaia's wheel.", "echoDescription": "", "lastSeen": "2026-12-23"}
+{"name": "Azmodian Frenzy", "rarity": "uncommon", "description": "Your hyena deals an additional 400% damage when mauling denizens.", "quote": "Few among the Inferno can match the malignity of the Eldest, fewer still his rage.", "echoDescription": "", "lastSeen": "2026-11-23"}
+{"name": "Basilisk's Guile", "rarity": "uncommon", "description": "While in basilisk morph, your equilibrium recovers 20% faster.", "quote": "Those who meet the basilisk's eye learn too late that stillness is not hesitation.", "echoDescription": "", "lastSeen": "2026-09-17"}
+{"name": "Bellowing Fire", "rarity": "common", "description": "Your manifest torch ability now heals you for 30% of your maximum health.", "quote": "ALL ELSE ARE FUEL FOR FIRE'S CONSUMPTION.", "echoDescription": "", "lastSeen": "2026-09-30"}
+{"name": "Crucible of Flame", "rarity": "rare", "description": "Igniting your crucible in a location deals a significant amount of fire damage to all denizens present.", "quote": "When one is silent, the other roars. When one is at peace, the other wars. Brarra rages o'er the skies, and for its fury, Brurra dies.", "echoDescription": "", "lastSeen": "2026-09-28"}
+{"name": "Cruelty", "rarity": "common", "description": "Your quash ability has a 20% chance to afflict the target with sensitivity.", "quote": "Cruelty - the application of pain - is the method by which one weeds out the weak and feeble-minded from the population.", "echoDescription": "", "lastSeen": "2026-11-24"}
+{"name": "Curse of Time", "rarity": "common", "description": "Your aeonics aeon ability can target denizens, afflicting them with the aeon battlerage affliction for 8 seconds.", "quote": "Aeon was the youngest Elder God. With His birth and first breath of Creation, Time did begin to flow.", "echoDescription": "", "lastSeen": "2026-09-01"}
+{"name": "Daemon Jaws", "rarity": "common", "description": "The cooldown for commanding your hyena to maul a denizen is reduced by 66%.", "quote": "Weakness ends when the laughter begins.", "echoDescription": "", "lastSeen": "2026-11-24"}
+{"name": "Daemonform", "rarity": "", "description": "While you possess the truestare defence, your evileye becomes daemonic, causing your bleed curse to deal randomly increased fire damage and your balance to recover 20% faster.", "quote": "", "echoDescription": "", "lastSeen": "2026-09-25"}
+{"name": "Dark Heark", "rarity": "common", "description": "Your attend ability deals 250% additional damage.", "quote": "A seeker of secrets to break the minds of mortals.", "echoDescription": "", "lastSeen": "2026-10-21"}
+{"name": "Dead Breath", "rarity": "", "description": "Your belch will now cause significant damage to all denizens in the location, but drains 10% of your mana in the process.", "quote": "", "echoDescription": "", "lastSeen": "2026-09-24"}
+{"name": "Dose of Vernalius", "rarity": "common", "description": "Your venoms have a 50% chance to afflict denizens with the weakness affliction.", "quote": "It's not worth fighting anyhow.", "echoDescription": "", "lastSeen": "2026-12-14"}
+{"name": "Dose of Voyria", "rarity": "common", "description": "Your venoms have a 2% chance to slay non-boss denizens outright.", "quote": "Oh to be as deadly as voyria...", "echoDescription": "", "lastSeen": "2026-12-01"}
+{"name": "Empyrean Grace", "rarity": "rare", "description": "Echoes of Celestia will heal you of an affliction and restore 5% of your maximum health every 10 seconds.", "quote": "The mountain of Celestia is composed of many Spheres,from Aduin at its base to Empyrean, its peak.", "echoDescription": "", "lastSeen": "2026-09-20"}
+{"name": "Entropic Unmaking", "rarity": "rare", "description": "Your occultism cleanseaura ability now additionally afflicts your target with a long lasting sensitivity when stripping a denizen's defences.", "quote": "It is not in an Occultist's nature to relent when knowledge is the reward.", "echoDescription": "", "lastSeen": "2026-10-19"}
+{"name": "Essence of Whiirh", "rarity": "legendary", "description": "Your duress buffet ability will trigger additional relapses of scour, zephyr, and choke when used against a denizen.", "quote": "Both mild breeze and rampaging hurricane in one, Whiirh is a roiling gale of all Creation's wind and Air.", "echoDescription": "", "lastSeen": "2026-11-15"}
+{"name": "Eternal Fire", "rarity": "common", "description": "Gain 20% bonus damage while in Fire Elemental Form.", "quote": "In the name of Kkractle will my sword become fire, and my shield become flame.", "echoDescription": "", "lastSeen": "2026-09-26"}
+{"name": "Eternal Spark", "rarity": "legendary", "description": "Your spark is now permanently fanned to its maximum, you deal 25% bonus fire damage and your attacks ignore 100% of your target's fire resistance.", "quote": "Every attempt to douse you instead adds more fuel to the fire. Water. Earth. Air. It all BURNS!", "echoDescription": "", "lastSeen": "2026-09-27"}
+{"name": "Firepower", "rarity": "common", "description": "Your ignition pyroflare ability is instant while you are ablaze, but also cures you of your ablaze affliction when cast.", "quote": "LIGHT THE FUSE!", "echoDescription": "", "lastSeen": "2026-09-26"}
+{"name": "Fleshy Growth", "rarity": "common", "description": "Gain 1 additional constitution while you have mutated your bulk to greater proportions.", "quote": "Growth begets more growth.", "echoDescription": "", "lastSeen": "2026-10-30"}
+{"name": "Fluvialus", "rarity": "divine", "description": "While in a watery location, clotting will restore your health and bleeding will restore your mana.", "quote": "Our ancient bond lingers.", "echoDescription": "", "lastSeen": "2026-12-23"}
+{"name": "Gaze of the Void", "rarity": "common", "description": "Your attacks ignore 75% of a denizen's resistances while you have mutated eyes upon your body.", "quote": "It is both Everything and Nothing.", "echoDescription": "", "lastSeen": "2026-10-30"}
+{"name": "Gift of the Chaos Defender", "rarity": "uncommon", "description": "Your chaos orb defence is now permanent.", "quote": "The Imperator's own Guardian, a Great Lord of the Court.", "echoDescription": "", "lastSeen": "2026-10-21"}
+{"name": "Great Ocean", "rarity": "common", "description": "Gain 20% bonus damage while in Water Elemental Form.", "quote": "In the name of Sllshya do I wield my weapons and my wills.", "echoDescription": "", "lastSeen": "2026-09-26"}
+{"name": "Greater Earth", "rarity": "legendary", "description": "You gain 4 bonus constitution and intelligence while in Earth Elemental Form. Unlocks the common boon 'Immovable Mountain' which increases your damage.", "quote": "To the Immovable Mountain do I pledge my service.", "echoDescription": "", "lastSeen": "2026-10-03"}
+{"name": "Greater Fire", "rarity": "legendary", "description": "You gain 4 bonus constitution and intelligence while in Fire Elemental Form. Unlocks the common boon 'Eternal Fire' which increases your damage.", "quote": "I pledge my life and service to the Eternal Fire.", "echoDescription": "", "lastSeen": "2026-09-26"}
+{"name": "Greater Water", "rarity": "legendary", "description": "You gain 4 bonus constitution and intelligence while in Water Elemental Form. Unlocks the common boon 'Great Ocean' which increases your damage.", "quote": "My service to the Great Ocean I do pledge.", "echoDescription": "", "lastSeen": "2026-10-02"}
+{"name": "Grim Scholar", "rarity": "common", "description": "Slaying a denizen shall restore 5% of your karmic reserves.", "quote": "Only fools tremble before the great gates.", "echoDescription": "", "lastSeen": "2026-10-21"}
+{"name": "Hadal Touch", "rarity": "legendary", "description": "Your pervasion abilities deliver additional afflictions when used against denizens (blade: sensitivity; choke: weakness; drench: clumsiness).", "quote": "The darkest reaches of Sllshya's frigid domain.", "echoDescription": "", "lastSeen": "2026-12-08"}
+{"name": "Half Shell", "rarity": "rare", "description": "While in the turtle morph, you deal 75% less damage but receive 40% less incoming damage.", "quote": "The race was won not with steady pace to victory, but the laziness of his opponent.", "echoDescription": "", "lastSeen": "2026-12-06"}
+{"name": "Heart of the Wild", "rarity": "rare", "description": "While in reclaimed ground or a natural forest location, you recover balance 20% faster.", "quote": "The lessons of Caladriendra to Ciannait, the first Druid.", "echoDescription": "", "lastSeen": "2026-12-06"}
+{"name": "Heatshield", "rarity": "uncommon", "description": "Your fireshroud defence grants an additional 10% resistance to all damage and immunity to being fully frozen.", "quote": "They will cower before the eye-searing majesty of Kkractle's inferno.", "echoDescription": "", "lastSeen": "2026-09-27"}
+{"name": "Holy Consecration", "rarity": "rare", "description": "Your excision hallowed ability deals fire damage to all denizens in your location when summoning a rite of piety.", "quote": "The pious do not fear the flame.", "echoDescription": "", "lastSeen": "2026-12-10"}
+{"name": "Immovable Mountain", "rarity": "common", "description": "Gain 20% bonus damage while in Earth Elemental Form.", "quote": "My strength is the Earth's strength, my glory is the Earth's glory.", "echoDescription": "Gain 40% bonus damage while in Earth Elemental Form.", "lastSeen": "2026-10-01"}
+{"name": "Iniquitous", "rarity": "uncommon", "description": "While channeling conqueror in your hellforged armour, slaying foe heals you for twice the amount and can overheal you to a small degree.", "quote": "We seek, through discipline and pain, to spur the advancement of nothing less than sentient life.", "echoDescription": "", "lastSeen": "2026-11-24"}
+{"name": "Insidious", "rarity": "divine", "description": "Your battlerage attacks deal 500% increased base damage.", "quote": "I am Chaos and War! I am Strife!", "echoDescription": "", "lastSeen": "2026-12-23"}
+{"name": "Jaguar's Fury", "rarity": "uncommon", "description": "While in jaguar morph, you gain 4 bonus strength.", "quote": "The jungle gives no warning when its shadow chooses blood.", "echoDescription": "", "lastSeen": "2026-11-21"}
+{"name": "Kai Unleashed", "rarity": "rare", "description": "Kai choking a denizen deals a burst of magic damage to all denizens in its location, including itself. This effect has a 30 seconds second cooldown before it can trigger again.", "quote": "Waste not a drop of energy, be it yours or your foe's.", "echoDescription": "", "lastSeen": "2026-12-11"}
+{"name": "Morbid Comedian", "rarity": "legendary", "description": "", "quote": "A jest for the hangman, a grin for the grave.", "echoDescription": "", "lastSeen": "2026-09-19"}
+{"name": "Mutilation", "rarity": "uncommon", "description": "Your occultism warp ability will greatly mutilate its target, afflicting them with clumsiness and weakness. This effect has a 30 seconds cooldown before it can trigger again.", "quote": "In like fashion to Creation's first foe.", "echoDescription": "", "lastSeen": "2026-10-21"}
+{"name": "Necrotic Aura", "rarity": "uncommon", "description": "While you are empowered by an aura of death, your attacks will infect the body of your enemy, inhibiting them from healing.", "quote": "The strong survive. The weak perish. Such is the law of Creation.", "echoDescription": "", "lastSeen": "2026-11-23"}
+{"name": "Onslaught", "rarity": "common", "description": "Your bushwhack ability deals 250% additional damage.", "quote": "Vixen's debt repaid to her Pack.", "echoDescription": "", "lastSeen": "2026-09-14"}
+{"name": "Redemption", "rarity": "divine", "description": "Gain 50% damage for each missing life.", "quote": "You have betrayed the whole of Creation with your misdeeds. You must pay!", "echoDescription": "", "lastSeen": "2026-12-23"}
+{"name": "Renegotiate", "rarity": "common", "description": "Gain 1 additional reroll instead.", "quote": "Let's discuss terms.", "echoDescription": "", "lastSeen": "2026-12-18"}
+{"name": "Ruin", "rarity": "rare", "description": "Your chaosrays ability will now choose randomly between dealing significant damage to all denizens present, curing an affliction from yourself, fully healing you, stunning you for a lengthy period, inflicting you with aeon, or causing you heavy bleeding.", "quote": "Power without consequence is merely theatre. Ruin prefers audience participation.", "echoDescription": "", "lastSeen": "2026-10-19"}
+{"name": "Skullbreaker", "rarity": "legendary", "description": "Your skirmishing skullbash ability does 400% bonus damage against denizens, and restores your endurance by 10% when successfully landed.", "quote": "They call our ways savage. They are not wrong.", "echoDescription": "", "lastSeen": "2026-09-10"}
+{"name": "Smoke On The Slaughter", "rarity": "rare", "description": "Conjuring eldritchmists will now cause significant damage to all denizens in the location, but drains 5% of your mana and karma in the process.", "quote": "Those who ran lived, while those who stayed behind were never seen again. Some say they were the lucky ones.", "echoDescription": "", "lastSeen": "2026-10-19"}
+{"name": "Spark of Kkractle", "rarity": "rare", "description": "Increase the bonus damage when invoking your ignition flamewhip ability at maximum spark to 100%.", "quote": "I beseech thee, Eternal Fire and Lord of All Flame!", "echoDescription": "", "lastSeen": "2026-09-27"}
+{"name": "Spring Equinox", "rarity": "divine", "description": "When it is morning, you will deal additional poison damage with your attacks. This effect has a cooldown of 2 seconds.", "quote": "Spring is like unto the coming of dawn, when all the promise of the day is made and nothing can yet stir to spoil it.", "echoDescription": "", "lastSeen": "2026-12-23"}
+{"name": "Summer Solstice", "rarity": "divine", "description": "When it is afternoon, you will deal additional fire damage with your attacks. This effect has a cooldown of 2 seconds.", "quote": "Summer is when all the frost of winter is forgotten and hope for renewal is at its peak. When spring has sprung and no leaves have fallen... that is summer.", "echoDescription": "", "lastSeen": "2026-12-23"}
+{"name": "Symbiotic Swarm", "rarity": "legendary", "description": "While you have the wildgrowth defence, your attacks have a 50% chance to summon a swarm of devouring insects, damaging all denizens around you. This effect can only occur once every 20 seconds.", "quote": "The end heralds the beginning, and so do we sing the first and last note of the octave.", "echoDescription": "", "lastSeen": "2026-12-06"}
+{"name": "Torrid Soul", "rarity": "uncommon", "description": "Your bond with Kkractle increases your balance recovery by 15% while you are ablaze.", "quote": "Inner peace is overrated. Inner combustion gets results.", "echoDescription": "", "lastSeen": "2026-09-29"}
+{"name": "Unholy Despair", "rarity": "rare", "description": "Your equilibrium recovers 20% faster while you are numbed by your Baalzadeen's apathy skill.", "quote": "The spirit may be made stronger by enduring hardships, both self-imposed and externally-imposed.", "echoDescription": "", "lastSeen": "2026-09-24"}
+{"name": "Vinewhip", "rarity": "uncommon", "description": "When you thornrend a denizen, you will strike out with vines, dealing minor poison damage to another denizen in your location.", "quote": "Where one thorn draws blood, a hundred more are waiting.", "echoDescription": "", "lastSeen": "2026-09-24"}
+{"name": "Wallop", "rarity": "common", "description": "Your pranks bop ability now deals 15% bonus damage.", "quote": "THWACK!", "echoDescription": "", "lastSeen": "2026-10-07"}
+{"name": "Way of The Empty Hand", "rarity": "common", "description": "While in a tekura stance, all blunt damage you deal is increased by 25%.", "quote": "The Empress took our staves, but she could not take our hands.", "echoDescription": "While in a tekura stance, all blunt damage you deal is increased by 50%.", "lastSeen": "2026-12-06"}
+{"name": "Winter Solstice", "rarity": "divine", "description": "When it is night, you will deal additional cold damage with your attacks. This effect has a cooldown of 2 seconds.", "quote": "Dusk falls on life's cycle yet never does the light go out. For beneath the icy grasp of hoarfrost, deep in the heart of winter, lies the dream of spring.", "echoDescription": "", "lastSeen": "2026-12-23"}
+{"name": "Wyvern's Ferocity", "rarity": "uncommon", "description": "While in wyvern morph, you gain 2% bonus critical hit chance.", "quote": "The ferocity of the wyvern is matched only by its white-hot flame.", "echoDescription": "", "lastSeen": "2026-12-24"}
+
+== OLD NAMES (renamed or removed)
+{"name": "Earthen Weights", "rarity": "common", "description": "Your stonefist defence grants you an additional 3 strength while active.", "quote": "One day you will shed the weight and feel as strong as Haskor!", "echoDescription": "", "lastSeen": "2026-09-23"}
+{"name": "Halfthought", "rarity": "common", "description": "While splitting your mind via the art of Kaido, your psychic resistance is increased by 25%.", "quote": "Half a thought is still more discipline than you'll ever have.", "echoDescription": "", "lastSeen": "2026-09-18"}
+{"name": "Kevadrin's Patience", "rarity": "rare", "description": "While you have mind cloak active, you are immune to the impatience affliction.", "quote": "The Grandmaster of Judgement Mountain's patience is as legendary as his tea habit.", "echoDescription": "", "lastSeen": "2026-09-17"}
+{"name": "Phaestian Fortitude", "rarity": "legendary", "description": "You deal increasingly more damage as you become more drunk.", "quote": "Drink up, lads! We've got a battle tommorrow!", "echoDescription": "", "lastSeen": "2026-12-12"}
+{"name": "Reaped", "rarity": "legendary", "description": "You lose all dexterity and strength but gain the putrefaction defence and you deal 200% additional damage.", "quote": "Our prince. Beloved by us all. His departure was our curse, his feast our famine. But we remain.", "echoDescription": "", "lastSeen": ""}
+{"name": "Reaver", "rarity": "legendary", "description": "You gain 4 dexterity and strength and the putrefaction defence, and you deal 200% bonus damage but your intelligence is reduced by 4.", "quote": "Flesh and bone and soul and more.", "echoDescription": "", "lastSeen": "2026-07-15"}
+{"name": "Thundercry", "rarity": "common", "description": "Your draconic blast attack is imbued with a Silver Dragon's breath, granting it a 33% chance to afflict your foe with fear.", "quote": "A flash of silver in the skies, and then the terror of what comes next.", "echoDescription": "", "lastSeen": "2026-09-24"}
+{"name": "Trenchfoot", "rarity": "uncommon", "description": "Your dexterity is increased by 5, but you suffer permanent hamstrung.", "quote": "Onward, through toil and trouble, through wind and shine.", "echoDescription": "", "lastSeen": "2026-07-17"}
+
+== AFFIX
+{"name": "Prey on the Weak", "description": "Denizens are now able to critically strike you and you suffer permanent sensitivity.", "earliestRipple": 51}
+
+== THE SITE'S AFFIXES, with the earliest ripple (names only; no Iconoclast, no Suppression, no Exsanguinate)
+Agoraphobic | 5
+Airborne | 8
+Alchemical | 20
+Apathetic | 42
+Blank Mind | 6
+Blazing | 10
+Bravado | 40
+Claustrophobic | 9
+Crushing | 45
+Deluge | 5
+Dreambound | 40
+Dreamwracked | 51
+Endless Wrath | 6
+Expansive Lungs | 5
+Famine | 40
+Fireproof | 5
+Grounded | 6
+Haemophiliac | 41
+Iceblood | 20
+Iceproof | 5
+Impasse | 5
+Last Word | 7
+Meldscorned | 15
+Mindworm | 15
+Mysterious | 5
+Necromantic | 15
+Null Magic | 5
+Outcast | 6
+Peaceful | 8
+Prey | 5
+Prey on the Weak | 51
+Ricketts | 40
+Rimewrought | 46
+Sanguine Restoration | 5
+Snakeblood | 5
+Splinterbark | 35
+Steel Skin | 5
+Terraforming | 5
+Torrential | 41
+Tundral | 6
+Venomous | 35

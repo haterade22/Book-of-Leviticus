@@ -505,7 +505,8 @@ describe("4. the hit's target is gone (v4.7.846)", function()
   local function gone(text) game("denizen_attacks_misc_lines/003_Target_Not_Here.lua", text or GONE) end
   local function exits(text) game("mnemosyne/063_Room_Exits_Line.lua", text or "You see exits leading northeast and northwest.") end
   -- Next door, healed, the entry (in, bite, out) queued: 16:54:45.177.
-  local function entry()
+  -- `all`: whoever we saw in there stays a target for the next way in (v4.7.849); else 477001 alone.
+  local function entry(all)
     landed()
     for _, k in ipairs({ "giant spider", "barrow bat" }) do K.noteBlow(k, 1500, "blunt", clock) end
     ataxiaTemp.healthSipAt = clock + 1
@@ -515,13 +516,15 @@ describe("4. the hit's target is gone (v4.7.846)", function()
     expect(S.state).toBe("pulling"); expect(S._hitRun.inHit).toBeTrue()
     expect(sentHas("bite 477001")).toBeTrue()
     expect(S.pulls[200]).toBe(2)
+    if not all then S._hitRun.seen = { [477001] = true } end
     clock = clock + 0.3
     sent, rows, timers = {}, {}, {}
   end
+  local function spent() return S._hitRun.gone ~= nil and S._hitRun.gone[477001] ~= nil end
   it("16:54:45: in, no target, out in one tick: next door at once, the way back decides again and carries no bite", function()
     entry()
     ran(); exits(); gone(); exits("You see exits leading north, southeast, and south.")
-    expect(S.state).toBe("funnel"); expect(S._hitRun.inHit).toBeNil(); expect(S._hitRun.hit).toBeNil()
+    expect(S.state).toBe("funnel"); expect(S._hitRun.inHit).toBeNil(); expect(spent()).toBeTrue()
     expect(S._hitRun.inHitLost).toBeNil(); expect(S.pulls[200]).toBe(1); expect(S._moveWatch).toBeNil()
     expect(ataxiaTemp.swarmHold).toBeNil(); expect(ataxiaTemp.escapeMode).toBeNil()
     expect(rowsOf("in and out", "the hit's target was gone, and we are next door again")).toBe(1)
@@ -536,7 +539,7 @@ describe("4. the hit's target is gone (v4.7.846)", function()
     local function notThrough(play)
       entry(); play()
       expect(S.state).toBe("pulling"); expect(S._hitRun.inHit).toBeTrue()
-      expect(S._hitRun.hit).toBeNil()                   -- the clearing alone
+      expect(spent()).toBeTrue()                        -- the note alone
       gmcp.Char.Vitals.bal = "1"; MAP.current, MAP.drActive = 100, nil
       S._checkMoveWatch(); clock = clock + 1.1; sent = {}
       S._checkMoveWatch()
@@ -567,17 +570,37 @@ describe("4. the hit's target is gone (v4.7.846)", function()
       entry(); ran(); at(200); S.onVitals()
       expect(S._hitRun.arrivedIn ~= nil).toBeTrue()
       gone(text); exits()
-      expect(S._hitRun.hit).toBeNil(); expect(S.state).toBe("pulling")
+      expect(spent()).toBeTrue(); expect(S.state).toBe("pulling")
+      expect(S.onTargetMissing()).toBeFalse()           -- the same one is noted once
     end
+  end)
+  it("v4.7.849: the way back in and the re-send bite another that we saw in there, never the missing one", function()
+    entry(true)
+    ran(); exits(); gone(); exits("You see exits leading north, southeast, and south.")
+    expect(S.state).toBe("funnel"); expect(spent()).toBeTrue()
+    clock = clock + 0.1
+    timers[#timers].fn()
+    expect(S.state).toBe("pulling")
+    expect(sentHas("bite 477001")).toBeFalse()
+    local who = tonumber(S._hitRun.aim)
+    expect(who ~= 477001 and S._hitRun.seen[who]).toBeTrue()
+    expect(sentHas("bite " .. who)).toBeTrue()
+    expect(rowsOf("in, hit, out", "left out: at ")).toBe(1)
+    entry(true)
+    ran(); gone(); exits(); exits()
+    gmcp.Char.Vitals.bal = "1"; MAP.current, MAP.drActive = 100, nil
+    S._checkMoveWatch(); clock = clock + 1.1; sent = {}
+    S._checkMoveWatch()
+    expect(S.state).toBe("pulling"); expect(sentHas("bite 477001")).toBeFalse(); expect(sentHas("bite " .. S._hitRun.aim)).toBeTrue()
   end)
   it("16:35:41: a round that was held and runs next door says nothing of the target in there", function()
     wade(THREE, 52, 30000, 30900)
     S.onTick(); S.decorate("attack", ";", "bite 477001")
     ataxia.denizensHere = {}; at(100)
     gone("You detect nothing here by that name.")
-    expect(S._hitRun.hit).toBe("bite 477001")
+    expect(S._hitRun.hit).toBe("bite 477001"); expect(S._hitRun.gone).toBeNil()
     MAP.current = 200; gone()
-    expect(S._hitRun.hit).toBeNil()                     -- the same line in there does
+    expect(spent()).toBeTrue()                          -- the same line in there does
   end)
   it("no cycle: both lines do nothing", function()
     wade(THREE, 52, 30000, 30900)

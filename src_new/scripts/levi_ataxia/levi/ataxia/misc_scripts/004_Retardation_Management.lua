@@ -78,6 +78,8 @@ end
 function ataxia_slowLinesAtLogin()
   ataxiaTemp = ataxiaTemp or {}
   ataxiaTemp.mossSent = nil -- what the game holds after a login is not known: the next wade line sends the tower's line again
+  local priest = ataxia.mnemosyne and ataxia.mnemosyne.priest
+  if priest and priest.atLogin then priest.atLogin() end -- the raised mana line of the ripples with corrupted priests (mnemosyne/032)
   if ataxia.retardation and retardDropDetectionTimer then return end
   if not (ataxia.slowLinesOwed or ataxia.retardation) then ataxia_mossLines() return end -- raised in a wade that a restart cut off
   ataxia.retardation, ataxia.slowLinesOwed = false, nil
@@ -97,7 +99,7 @@ end
 
 -- The line of the game's curing: the player's own (`levi setup sipping`), else ours. One table for the install, the end of a retardation
 -- and the panel (the install had sent 80 for mana, and the first retardation made it 75).
-local SIP_LINES = { siphealth = 80, sipmana = 75, mosshealth = 70, mossmana = 70 }
+local SIP_LINES = { siphealth = 80, sipmana = 75, mosshealth = 70, mossmana = 70, manathreshold = 45 }
 
 -- POTASH AND MOSS AT 90% IN THE TOWER (v4.7.818). One potash gives 8% health and 8% mana, on a balance of its own (5.9 s) that no cure needs:
 -- kb/mechanics/clocks.md. Under a line of 70% the server left it unused for most of a wade. A replay of our records (OURS): the wade of
@@ -149,6 +151,8 @@ function ataxia_sipLine(key)
   if key == "sipmana" and fontHeld() then
     return math.max(FONT_MANA, tonumber(sip and type(sip.chosen) == "table" and sip.chosen.sipmana) or 0)
   end
+  local priest = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.priest
+  if key == "manathreshold" and priest and priest.line then return (priest.line()) end -- no CLOT and no FOCUS under it (mnemosyne/032)
   return tonumber(sip and type(sip.chosen) == "table" and sip.chosen[key])
     or (key == "mosshealth" or key == "mossmana") and towerMoss() or SIP_LINES[key]
 end
@@ -185,11 +189,19 @@ ataxiaTemp.mossHandlers[2] = registerAnonymousEventHandler("mnemosyne confirmed"
 end)
 
 function setNormalSip()
+  ataxiaTemp = ataxiaTemp or {}
   send("curing siphealth " .. ataxia_sipLine("siphealth"), false)
   send("curing sipmana " .. ataxia_sipLine("sipmana"), false)
   send("curing mosshealth " .. ataxia_sipLine("mosshealth"),false)
   send("curing mossmana " .. ataxia_sipLine("mossmana"),false)
-  ataxiaTemp = ataxiaTemp or {}
+  local sip = ataxia.settings and ataxia.settings.sipping
+  if type(sip) == "table" and type(sip.chosen) == "table" and sip.chosen.manathreshold then -- chosen while we were slowed: it waited for this
+    -- Ours, not a line that the player typed (basher/018): where a corrupted priest can come this is LEVI's higher line, and
+    -- mnemosyne/032 P.typed would keep that number and drop the one he chose.
+    ataxiaTemp.statusSendingOurs = true
+    send("curing manathreshold " .. ataxia_sipLine("manathreshold"), false)
+    ataxiaTemp.statusSendingOurs = nil
+  end
   ataxiaTemp.mossSent = ataxia_sipLine("mosshealth") .. "/" .. ataxia_sipLine("mossmana")
   ataxia.mossRaised = towerMoss() and true or nil
 end

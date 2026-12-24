@@ -532,6 +532,40 @@ once (`009:2924`). The mend or the 10-second bound clears the temporary evidence
 runner cannot import `lupa` (`<scratch>/air_regressions_head (scratch log, not kept):1`). The maintainer's next
 live check is the `vNEXT (Airborne and escape legs)` row in `docs/live-checks.md`.
 
+## The wade of 2026-12-24: where the time went (Serpent, ripples 55 to 60)
+
+Raw record `2026-12-24_144354_Serpent.log`, decision log `2026-12-24_144249_Serpent.log` (both outside git), all OURS. The wade began on
+v4.7.839; v4.7.847 was loaded at 14:47:31. The verdict of each live check is in its row of `docs/live-checks.md`. "Checked" = a second counter
+got the same from the raw files without seeing our number (`tools/repeats.py`, control `rederive`).
+
+| Where the 2,644 s went | Seconds |
+|---|---|
+| Fighting | 784 |
+| Next door after a tumble | 780 |
+| From the last kill of a room to the next step of the sweep | 423 |
+| The two rests of 120 s after a death (`mnemosyne/023` `PAUSE`, on purpose) | 252 |
+| Before the first descent | 178 |
+| Boon screens and the game's own countdown | 112 |
+| Empty rooms on the way, and next door after a plain step out | 115 |
+
+**What to build from it**
+
+| Finding | Measured cost | Ledger |
+|---|---|---|
+| **The curseward (Mind Palace) holds the next step of the sweep.** 54 casts of 3.40 s of equilibrium; all 54 wards were broken by our own first attack, a median 0.17 s after we came in. Four wards repelled anything (16 afflictions, 12 of them in one visit in which we were transfixed and could not swing) | 130 s if each wait that something else also held counts as free, 205 s at most. Checked | T112 |
+| **We tumble out at good health.** 45 of 75 trips began their tumble at 90% health or more, 63 at 70% or more; each tumble is 8.3 s of balance | 407 s next door for the 45, 549 s for the 63. Checked | T102 (v4.7.849) |
+| **Two vampires held us** (noblewoman and vampiress, room 66204, ripple 57): 13.7 s and 8.1 s, one attack of ours in each visit, about 11 s and 5 s of it transfixed or stunned | 36,025 and 31,224 health; down to 6,874 and 11,927. Checked | T104: a price for the hold does not pay; T114 for the late step |
+| **The end of a recovery** waits for the 2 s tick after the DIAGNOSE has said that we are clean, or asks a second time | 21.5 s in 12 of 17 landings. Checked | T113 |
+| **A queued step out is lost** after a transfixion, and by our own queue clear | 1.09 s at 38% health, 0.67 s | T114 |
+
+**Looked at, and nothing to build**
+
+- **The lightwall of Searing Light pays:** 25 casts of 3.40 s, 2.1 targets each on average, a median of 9,990 damage a second against 3,582 for the bite (critical hits included).
+- **The reap goes at 76 rage and above** (16 times): the rage floor of 40 for the 23% damage bonus plus its cost of 36. That is the setting, not a fault.
+- **The bloodshield cannot go up earlier:** the game refuses it off balance.
+- **Volcanic inferno** took 185,393 health at ripples 59 and 60 (105 ticks, about 1,859 every 5 s in every room): only fewer seconds help.
+- **The waits of ripple 58** are the rule for Haemophiliac (mana back to 95%).
+
 ## The denizens that kill us
 
 The maintainer, 2026-12-07: *"Make a local system that captures and stores the denizens we die to and why so that we can analysis how to play

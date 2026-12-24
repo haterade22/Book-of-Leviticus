@@ -374,6 +374,12 @@ function ataxiaBasher_magiReflectHolds(hpp)
     if st then ataxiaBasher_magiReflectStop("the basher is off") end
     return false, "the basher is off"
   end
+  local P = ataxia.mnemosyne and ataxia.mnemosyne.priest
+  if P and P.near and (P.near() or (P.kills())) then -- v4.7.849: a reflection is not proved to stop his prayer, and a step out is at once
+    local why = "a corrupted priest is here and our mana is near half: we leave"
+    if st then ataxiaBasher_magiReflectStop(why) end
+    return false, why
+  end
   local hp = hpNow(hpp)
   if hp <= 0 then return st ~= nil, "health unknown" end -- a blackout reading changes nothing
   local n = denizens()

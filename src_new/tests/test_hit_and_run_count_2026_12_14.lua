@@ -321,6 +321,37 @@ describe("hit and run by the count: the setting", function()
     expect((S._hitRunCountHard())).toBe(true)
   end)
 
+  it("mnem swarm hitrun again 2, 0 and off: the number of further swings; 11 and a word are refused with the usage (v4.7.849)", function()
+    world()
+    expect(S._hitRunAgainMax()).toBe(3)                -- the default, with nothing saved
+    M.command("swarm hitrun again 2")
+    expect(cfg.swarm.hitRunAgain).toBe(2); expect(S._hitRunAgainMax()).toBe(2)
+    echoes = {}
+    for _, bad in ipairs({ "11", "-1", "often", "" }) do M.command("swarm hitrun again " .. bad) end
+    expect(cfg.swarm.hitRunAgain).toBe(2); expect(echoCount("again 0-10, 0 = off")).toBe(4)
+    M.command("swarm hitrun again off")
+    expect(cfg.swarm.hitRunAgain).toBe(0); expect(S._hitRunAgainMax()).toBe(0)
+    echoes = {}
+    M.command("swarm hitrun")
+    expect(echoCount("more swings before a tumble out")).toBe(0)
+    M.command("swarm hitrun again 3")
+    local see, seen = ataxia.settings.seebalances, ataxiaTemp.balanceLineSeen
+    ataxia.settings.seebalances, ataxiaTemp.balanceLineSeen = true, nil
+    echoes = {}
+    M.command("swarm hitrun")
+    expect(echoCount("up to <cyan>3<reset> more swings before a tumble out")).toBe(1)
+    ataxia.settings.seebalances = nil                  -- without the game's balance times there is no second swing, and the command says so
+    echoes = {}
+    M.command("swarm hitrun")
+    expect(echoCount("up to <cyan>3<reset>")).toBe(0); expect(echoCount("aconfig seebalances on")).toBe(1)
+    ataxiaTemp.balanceLineSeen = true                  -- another script switched it on: the line was seen
+    echoes = {}
+    M.command("swarm hitrun")
+    expect(echoCount("up to <cyan>3<reset> more swings before a tumble out")).toBe(1)
+    ataxia.settings.seebalances, ataxiaTemp.balanceLineSeen = see, seen
+    cfg.swarm.hitRunAgain = nil
+  end)
+
   it("the settings echoes show it (mnem swarm hitrun, mnem swarm status)", function()
     world()
     echoes = {}

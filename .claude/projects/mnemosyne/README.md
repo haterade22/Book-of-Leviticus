@@ -111,7 +111,8 @@ A boon that would stop us walking ("You can no longer move normally": Boulder) i
 RECOMMEND, as the sweep and every escape walk. A boon whose use waits only for a setting of the player's counts as used once it is set (`024`
 `SETTING`: Vitalising Tincture and `ataxia.mnemosyne.tinctureCmd`).
 
-**Stage 2 (2026-12-15).** Mind Palace is the registry's second rule: CURSEWARD in a wait or a clear room while the curseward is down,
+**Stage 2 (2026-12-15).** Mind Palace is the registry's second rule: CURSEWARD in a wait or a clear room while the curseward is down
+(our own first attack takes it down, 54 of 54 on 2026-12-24, so the cast before each step costs more than it gives: ledger T112),
 never in a fight; one gap of `WAIT_GAP` s holds every equilibrium spender in a wait (`024` `U._eqGap`). Homebound rides home at the panic
 floor through the Seclusion path of `009` (`S._seclusionReady`, `S.homeReturn`: the hermit first unless spent; the same state, holds and
 timeout; not in the raido's room; not speechless, petrified or with a lacerated or slashed throat, `S.SPEECH_BLOCKS`). Both are ON by

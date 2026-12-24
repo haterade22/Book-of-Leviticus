@@ -1,0 +1,77 @@
+The game's own list of the CURING command (typed: CURING, no arguments), captured 2026-12-24 15:31 through the Mudlet MCP (a command that only asks). Unedited.
+
+Main options:
+-------------------------------------------------------------------------------
+CURING ON|OFF               - Enables/disables the curing system
+CURING STATUS               - Shows the status of the curing system.
+CURING SETUP                - Sets up the curing system with some basic options.
+CURING REPORTING ON|OFF     - Toggle the display of what curing commands.
+
+CURING SIPPING ON|OFF       - Toggle health/mana sipping.
+CURING AFFLICTIONS ON|OFF   - Toggle affliction curing.
+CURING DEFENCES ON|OFF      - Toggle defence upkeep.
+CURING TRANSMUTATION ON|OFF - Use Transmutation cures (on) or Concoctions (off).
+
+CURING FALLBACK ON|OFF - Fall back to alternative curing methods if you do not have your selected type.
+
+Healing and Afflictions:
+------------------------------------------------------------------------------
+CURING SIPHEALTH|SIPMANA <percent>    - What percentage to sip health/mana at.
+CURING MOSSHEALTH|MOSSMANA <percent>  - What percentage to eat moss at.
+CURING PRIORITY HEALTH|MANA           - Prioritise health or mana regeneration.
+CURING FOCUS ON|OFF                   - Toggle the use of the FOCUS ability.
+CURING FOCUS WITH|WITHOUTGUILT        - Toggle whether you will focus while afflicted with the guilt affliction.
+CURING FOCUS WITH|WITHOUTFULMINATED   - Toggle whether you will focus while afflicted with the fulminated affliction.
+CURING TREE ON|OFF                    - Toggle the use of the TREE tattoo.
+CURING SCENARIO                       - Configure curing scenarios.
+CURING INSOMNIA ON|OFF                - Toggle usage of the insomnia ability.
+CURING MOUNT <mount>                  - Set a mount for serverside curing to use.
+CURING USEVAULT ON|OFF                - Toggle usage of the vault ability.
+CURING USECLOT ON|OFF                 - Toggle use of the clot ability.
+CURING CLOTAT <amount>                - Set the amount of bleeding to clot above.
+CURING CLOTTO <amount>                - Set the amount of bleeding to clot down to.
+CURING MANATHRESHOLD <percent>        - Set the mana threshold below which you will not use mana-consuming curing 
+abilities.
+
+Advanced options:
+------------------------------------------------------------------------------
+CURING PRIORITY LIST [<type>]         - List the affliction cure priority, optionally only one cure type:
+                                        EAT, SMOKE, APPLY, RESTORATION or MENDING.
+CURING PRIORITY <name> <1-25>         - Move an affliction's cure priority, or the following to batch them:
+CURING PRIORITY <name> <1-25> [<name2> <1-25>] [...]
+CURING PRIORITY INSERT <aff> <priority> [all]- Inserts a priority shifts either everything at that priority down one to 
+accommodate or moves everything equal or lower than that priority.
+CURING PRIORITY RESET                 - Reset the cure priority to the default.
+
+CURING PRIOAFF <aff>                  - Temporarily prioritise an affliction.
+CURING PRIOAFF NONE                   - Remove a temporarily prioritised affliction.
+
+CURING REJECTION ON|OFF - Toggle automatically rejecting the lust of your enemies. CURING REJECTION for more options.
+
+CURING PRIORITY DEFENCE LIST           - List the defence upkeep priority.
+CURING PRIORITY DEFENCE <name> <1-25>  - Move an defence's upkeep priority. Append PREEMPT for the system to prioritise 
+it over queueing.
+CURING PRIORITY DEFENCE <defence> RESET - Reset the defence upkeep priority.
+
+CURING QUEUE ADD <cure>               - Add a manual cure into the queue.
+CURING QUEUE LIST                     - Show what is in your queue.
+CURING QUEUE INSERT <1-20> <cure>     - Insert a manual cure in a specific place.
+CURING QUEUE REMOVE <cure>            - Remove a cure from the queue.
+CURING QUEUE RESET                    - Reset the queue.
+CURING PREDICT <aff>                  - Predict you have an affliction.
+CURING UNPREDICT <aff|ALL>            - Remove a predicted affliction.
+CURING PREDICTIONS                    - List your predicted afflictions.
+
+CURING AEONCOMMAND                    - Override your curing in aeon with a specific command.
+
+CURING AEONLIKERET ON|OFF             - Treat aeon the same as a ret vibration for serverside curing purposes.
+
+CURING BATCH ON|OFF                   - Send multiple cures at once.
+
+CURING HEALTHAFFSABOVE <value>        - Apply health elixir for curing purposes above what health threshold.
+CURING CLOTHEALTH <percent>           - Set the health threshold below which you will not use corrupted clot.
+
+CURING KAIDOTRANSMUTE                 - Manage the settings for using Kaido transmute.
+
+------------------------------------------------------------------------------
+To configure your curing with a GUI, please CLICK HERE.

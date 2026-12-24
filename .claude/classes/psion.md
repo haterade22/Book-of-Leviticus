@@ -580,6 +580,9 @@ notes: |
 ```
 
 ## Bashing (PvE) — v4.7.128 overhaul
+
+Weaving attacks scale with the better one of strength and intelligence (BASE, Changes 71, 2021-06-08).
+
 ```yaml
 attack_command: "weave deathblow <target>"
 attack_skill: Weaving

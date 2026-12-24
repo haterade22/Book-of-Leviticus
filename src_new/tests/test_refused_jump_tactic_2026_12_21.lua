@@ -176,7 +176,7 @@ describe("a refused jump with no replacement ends its tactic (2026-12-21)", func
         S.swarmRoom, S.funnelRoom, S.backShort, S.backLong, S.fwdShort, S.mode = 200, 100, "s", "south", "n", "wall"
         S.wallRaised, S.state, S.funnelAt = { [200] = "south" }, "pulling", getEpoch()
         S.pulls[200] = 1
-        S._hitRun = { room = 200, hit = "slaughter guard", hitTarget = 1, seen = {}, inHit = true, inHitAt = getEpoch(), landedAt = getEpoch() }
+        S._hitRun = { room = 200, hit = "slaughter guard", hitTarget = 1, seen = { [1] = true }, inHit = true, inHitAt = getEpoch(), landedAt = getEpoch() }
         assert(S._hitRunSendInHit(false), "the entry must go")
         fire(HAM, NO)
         got.state, got.lost, got.inHit, got.pulls, got.held = S.state, S._hitRun and S._hitRun.inHitLost, S._hitRun and S._hitRun.inHit, S.pulls[200], held()
