@@ -123,7 +123,7 @@ local function arm(name)
   -- swarm -- the swarm tactics treat it like Roll Hide, with a plain step (v4.7.447).
   if claimed:find("terror of the skies") then mnemTerrorSkies = true end
   -- Flashforward: +20% damage while the chrono blur defence is up; the Depthswalker
-  -- basher keeps CHRONO BLUR up (eq rider, age-capped) while it's claimed.
+  -- basher keeps CHRONO BLUR up (eq rider, no age cap: unboosted it costs no age) while it's claimed.
   if claimed:find("flashforward") then dwFlashforward = true end
   -- Army of the Dead: SUMMON HANDS OF THE GRAVE also damages every denizen in the room;
   -- the Infernal basher casts it at 2+ denizens.
@@ -200,5 +200,6 @@ local function arm(name)
   end
 end
 
+if ataxia.mnemosyne.claimHeld(matches[2]) then return end -- a boon that would lock or kill us asks once
 send("boon claim " .. ataxia.mnemosyne.claimText(matches[2]))
 ataxia.mnemosyne.onBoonClaim(matches[2], arm)

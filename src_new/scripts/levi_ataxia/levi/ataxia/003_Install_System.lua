@@ -106,6 +106,7 @@ function ataxia_updateApplied(_, name)
 		end
 		checkedMissingVariables = false
 		ataxiaCheckForMissing()
+		if ataxia_prioImportRead then ataxia_prioImportRead() end -- ataxia/002: our cures' order, before the first fight
 		if ataxia_precacheOnce then ataxia_precacheOnce() end -- rift/002: an import while connected has no login after it
 		system_packageName = name
 		

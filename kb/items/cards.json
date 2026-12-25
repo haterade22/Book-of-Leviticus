@@ -4669,13 +4669,12 @@
    },
    "cost": {
     "balance": {
-     "value": 2.6,
-     "source": "kb/raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt:1-4",
+     "value": 2.4,
+     "source": "kb/mechanics/balance-and-queueing.md::What a card draw costs us",
      "confidence": "MEASURED",
      "unit": "s",
-     "whose": "ANOTHER PLAYER",
-     "who": "an unnamed Earthlord (log 2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99)",
-     "note": "'Balance used: 2.6s.' after this card's draw; our balance (Nimble trait) not measured. The draw costs balance, not equilibrium (the prompt drops x)."
+     "whose": "OURS",
+     "note": "Serpent: 2.4 s, one draw. Runewarden: 1.4 to 1.9 s in 4 draws. Another player (an unnamed Earthlord): 2.6 s."
     },
     "charges_max": {
      "value": 3,
@@ -10022,6 +10021,11 @@
      "confidence": "READ"
     },
     {
+     "value": "It does not stop TRANSFIXATION (one case, 0.24 s after a draw). In 630 s of fight under it no web or rope held us; about 2 were to be expected.",
+     "source": ".claude/projects/mnemosyne/10-wade-log.md::What only the round sends when our health is low",
+     "confidence": "MEASURED"
+    },
+    {
      "value": "No 'morimbuullegend' in the game's DEF ALL list: no defence shows it.",
      "source": "kb/raw/live/def_all-defences_2026-10-10.txt:1-303",
      "confidence": "INFERRED"
@@ -10052,7 +10056,13 @@
       "whose": "CODE PATTERN"
      }
     ],
-    "cooldown": [],
+    "cooldown": [
+     {
+      "text": "^You are already under the effects of the legend of (.+)\\.$",
+      "source": "src_new/triggers/levi_ataxia/for_levi/leviticus/legenddeck_cards/011_LDeck_Already_Up.lua::already under the effects of the legend of",
+      "whose": "CODE PATTERN"
+     }
+    ],
     "expire": [
      {
       "text": "The effects of the legend of Morimbuul fade away.",
@@ -10064,7 +10074,7 @@
    "uses": {
     "bash": {
      "verdict": "auto",
-     "when": "Toggle 'aconfig morim': on 'You begin to struggle free of your entanglement.' while the basher runs, 'cq all;queue addclear free ldeck draw morimbuul'. In Annwyn (Urban) it is drawn again when it fades.",
+     "when": "Toggle 'aconfig morim': on 'You begin to struggle free of your entanglement.' while the basher runs, 'cq all;queue addclear free ldeck draw morimbuul'. In Annwyn (Urban) it is drawn again when it fades. Not in the tower while the card layer is on.",
      "status": "built",
      "why": "A binding stops every swing; one card frees 5 min of a webbing area.",
      "hook": {
@@ -10089,16 +10099,17 @@
     },
     "wade": {
      "verdict": "auto",
-     "when": "While we carry webbed, entangled, transfixation, constricted, snared or roped (mnemLdeckBindings), charges > 0, 300 s gap; sent on the free queue when the attack gate is shut.",
+     "when": "While we carry webbed, entangled, constricted, snared or roped (mnemLdeckBindings), charges > 0, 300 s gap: on the free queue when the attack gate is shut. Since v4.7.858 also in the 10 s after such a binding: with the round, or sent directly when no round goes.",
      "status": "built",
      "hook": {
       "file": "src_new/scripts/levi_ataxia/levi/ataxia/basher/010_Mnemosyne_Legend_Deck.lua",
-      "anchor": "key = \"Morimbuul\""
+      "anchor": "key = \"Morimbuul\"",
+      "what": "MNEM_CARDS row; rules in ataxiaBasher_mnemLdeckPick and ataxiaBasher_mnemLdeckRescue"
      },
      "settings": [
       {
        "name": "mnemLdeckBindings",
-       "value": "webbed, entangled, transfixation, constricted, snared, roped",
+       "value": "webbed, entangled, constricted, snared, roped",
        "first_setting": false
       },
       {
@@ -10582,13 +10593,12 @@
    },
    "cost": {
     "balance": {
-     "value": 2.6,
-     "source": "kb/raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt:16-21",
-     "confidence": "INFERRED",
+     "value": 0,
+     "source": "kb/mechanics/balance-and-queueing.md::What a card draw costs us",
+     "confidence": "MEASURED",
      "unit": "s",
-     "whose": "ANOTHER PLAYER",
-     "who": "an unnamed Earthlord (log 2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99)",
-     "note": "Measured only on Black Boar (:21) and Seasone (:4); assumed the same for this card. Our own draw cost is not captured."
+     "whose": "OURS",
+     "note": "No balance line at the draw: 2 draws (2026-12-22 Runewarden, 2026-12-23 Serpent)."
     },
     "charges_max": {
      "value": 1,
@@ -10891,13 +10901,12 @@
    },
    "cost": {
     "balance": {
-     "value": 2.6,
-     "source": "kb/raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt:16-21",
-     "confidence": "INFERRED",
+     "value": 2.8,
+     "source": "kb/mechanics/balance-and-queueing.md::What a card draw costs us",
+     "confidence": "MEASURED",
      "unit": "s",
-     "whose": "ANOTHER PLAYER",
-     "who": "an unnamed Earthlord (log 2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99)",
-     "note": "Measured only on Black Boar (:21) and Seasone (:4); assumed the same for this card. Our own draw cost is not captured."
+     "whose": "OURS",
+     "note": "Serpent: 2.8 s in 8 of 8 draws. Runewarden: 1.4 to 1.8 s in 10 draws. The value here is the Serpent one."
     },
     "charges_max": {
      "value": 3,
@@ -14653,13 +14662,12 @@
    },
    "cost": {
     "balance": {
-     "value": 2.6,
-     "source": "kb/raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt:16-21",
-     "confidence": "INFERRED",
+     "value": 0,
+     "source": "kb/mechanics/balance-and-queueing.md::What a card draw costs us",
+     "confidence": "MEASURED",
      "unit": "s",
-     "whose": "ANOTHER PLAYER",
-     "who": "an unnamed Earthlord (log 2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99)",
-     "note": "Measured only on Black Boar (:21) and Seasone (:4); assumed the same for this card. Our own draw cost is not captured."
+     "whose": "OURS",
+     "note": "No balance or equilibrium line, and our balance stayed up: 2 draws (2026-12-23 12:45:28 Runewarden, 14:14:22 Serpent)."
     },
     "charges_max": {
      "value": 2,
@@ -14720,7 +14728,13 @@
       "whose": "CODE PATTERN"
      }
     ],
-    "cooldown": [],
+    "cooldown": [
+     {
+      "text": "This location is already protected by the power of such a legend.",
+      "source": "src_new/triggers/levi_ataxia/for_levi/leviticus/legenddeck_cards/011_LDeck_Already_Up.lua::This location is already protected by the power of such a legend.",
+      "whose": "CODE PATTERN"
+     }
+    ],
     "expire": []
    },
    "uses": {
@@ -14769,7 +14783,7 @@
     },
     "wade": {
      "verdict": "auto",
-     "when": "In the tower: health <= mnemLdeck.maranAt (20%), not under Bravado, ldm charges > 0, 65 s since the last draw; its own rider round.",
+     "when": "In the tower: health <= mnemLdeck.maranAt (20%), not under Bravado, ldm charges > 0, 65 s since the last draw. Since v4.7.858 sent directly before every hold of the round, with a denizen here and no way out under way.",
      "status": "built",
      "why": "The tower is where we take the most damage; the barrier covers a room swarm.",
      "hook": {
@@ -14883,13 +14897,12 @@
    },
    "cost": {
     "balance": {
-     "value": 2.6,
-     "source": "kb/raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt:16-21",
-     "confidence": "INFERRED",
+     "value": 0,
+     "source": "kb/mechanics/balance-and-queueing.md::What a card draw costs us",
+     "confidence": "MEASURED",
      "unit": "s",
-     "whose": "ANOTHER PLAYER",
-     "who": "an unnamed Earthlord (log 2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99)",
-     "note": "Measured only on Black Boar (:21) and Seasone (:4); assumed the same for this card. Our own draw cost is not captured."
+     "whose": "OURS",
+     "note": "No balance line at the draw: 1 draw (2026-12-21, Runewarden)."
     },
     "charges_max": {
      "value": 1,
@@ -15199,7 +15212,7 @@
      "confidence": "CONFIRMED (live)",
      "unit": "s",
      "whose": "OURS",
-     "note": "Twice 1.2 s (11:42:14, 11:50:27), once 2.5 s (11:54:41, the last charge; cause UNVERIFIED)."
+     "note": "Twice 1.2 s (11:42:14, 11:50:27), once 2.5 s (11:54:41, the last charge; cause UNVERIFIED). In the raw records of 2026-12-21 to 24: Runewarden 1.1 to 1.5 s, Serpent 1.8 s (kb/mechanics/balance-and-queueing.md, \"What a card draw costs us\")."
     },
     "charges_max": {
      "value": 3,

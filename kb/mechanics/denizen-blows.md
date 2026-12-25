@@ -27,78 +27,81 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | Blazing | 5% of 629 hits | burning | 808 fire, every 5.0 s (n 521) |  |
 | Claustrophobic | 9% of 590 hits | concussion | 498 physical blunt (n 37) |  |
 | Deluge | - |  |  | fire x0.67, cold x1.47 |
+| Feeble Spirit | - |  |  | physical cutting x1.4 (the game's number), physical blunt x1.4 (the game's number) |
 | Iceblood | 99% of 380 hits | shivering, frozen |  |  |
-| Khentimen's Enmity | 100% of 628 hits | sandfever, mycalium, flushings, rebbies, pyramides |  |  |
+| Khentimen's Enmity | 100% of 732 hits | sandfever, mycalium, rebbies, flushings, pyramides |  |  |
 | Last Word | - |  | 1518 unblockable (n 206) |  |
-| Meldscorned | 89% of 1163 hits | retribution, depression, shadowmadness, parasite, hypochondria |  |  |
+| Meldscorned | 89% of 1186 hits | retribution, depression, shadowmadness, hypochondria, parasite |  |  |
 | Mindworm | 96% of 346 hits | stupidity, hallucinations, recklessness, epilepsy, dementia, claustrophobia, dizziness, lovers |  |  |
-| Suffering of Abbadon | - |  | 1127 physical cutting (n 147) |  |
-| Venomous | 100% of 1012 hits | prone, haemophilia, asthma, paralysis, clumsiness, dizziness, sensitivity, disloyalty |  |  |
-| Volcanic | - |  | 1956 fire, every 5.0 s (n 72) |  |
+| Prey on the Weak | - |  |  | physical cutting x1.25 (the game's number), physical blunt x1.25 (the game's number), fire x1.25 (the game's number), cold x1.25 (the game's number), electricity x1.25 (the game's number), magical x1.25 (the game's number), psychic x1.25 (the game's number), poison x1.25 (the game's number), asphyxiation x1.25 (the game's number) |
+| Suffering of Abbadon | - |  | 1207 physical cutting (n 162) |  |
+| Venomous | 100% of 1239 hits | haemophilia, asthma, paralysis, prone, clumsiness, dizziness, scytherus, weariness |  |  |
+| Volcanic | - |  | 1859 fire, every 5.0 s (n 173) |  |
 
 ## angel
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| terias, the observer | 14 | 2345 | 3337 | 1.92 | 3.9 |  | fire 49%, psychic 37%, physical cutting 14% | confusion, dizziness |
-| expulsor angel | 42 | 1872 | 4915 | 1.53 | 2.0 |  | physical blunt 52%, physical cutting 48% | brokenleftarm |
-| inquisitor angel | 32 | 1506 | 3268 | 1.23 | 2.0 | 2547 | magical 45%, fire 36%, physical cutting 18% | burning |
-| lithe angelic razer | 50 | 1278 | 2472 | 1.05 | 2.0 |  | psychic 60%, physical cutting 40% | brokenleftarm, stupidity |
-| muscular angelic razer | 74 | 1275 | 2551 | 1.05 | 2.0 |  | psychic 57%, physical cutting 43% | prone, stupidity |
+| terias, the observer | 14 | 2187 | 3337 | 1.81 | 3.9 |  | fire 49%, psychic 37%, physical cutting 14% | confusion, dizziness |
+| expulsor angel | 42 | 1675 | 4008 | 1.39 | 2.0 |  | physical blunt 52%, physical cutting 48% | brokenleftarm |
+| inquisitor angel | 32 | 1506 | 3268 | 1.25 | 2.0 | 2547 | magical 45%, fire 36%, physical cutting 18% | burning |
+| muscular angelic razer | 74 | 1217 | 2551 | 1.01 | 2.0 |  | psychic 57%, physical cutting 43% | prone, stupidity |
+| lithe angelic razer | 50 | 1146 | 2472 | 0.95 | 2.0 |  | psychic 60%, physical cutting 40% | brokenleftarm, stupidity |
 
-- **expulsor angel**: "a single beat of her wings carries <d> briefly aloft before she dives towards you in a silent blur, driving her javelin deep into the juncture of your neck and shoulder." (n 14, 2221 physical cutting) / "with a snap, <d>'s wings solidify into a stone-like substance. she effortlessly sweeps them forward, slamming them unrelentingly into your vulnerable form." (n 6, 3565 physical blunt) / "<d> slams her buckler into your sternum with brutal force." (n 10, 1788 physical blunt) / "gliding effortlessly through your defences, <d> smashes her buckler into your extremities with dreadful force." (n 8, 1783 physical blunt, gives brokenleftarm) / "batting away your defences, <d> drives her javelin deep into your exposed body." (n 12, 943 physical cutting)
-- **inquisitor angel**: "<d> raises her palm and sends a wave of energy to slam painfully into you." (n 15, 1536 magical) / "pivoting in a tight circle, <d> transforms her wings into a fiery blaze that sweeps relentlessly through the room, engulfing you in flames." (n 7, 2547 fire, gives burning) / "<d> tilts her head slightly to the side and immediately a multitude of bleeding wounds open up on your body." (n 17, 1144 physical cutting)
-- **lithe angelic razer**: "taking a brisk step backwards, <d> glares piercingly at you with unseeing eyes, her movements filled with contempt. without warning, pain flares in your consciousness, radiating from your cranium to fill your body with rending agony." (n 22, 1489 psychic, gives stupidity) / "advancing upon you swiftly, <d> swings her left-hand longsword in a powerful overarm arc, inflicting a withering strike that crushes your bones." (n 16, 1227 physical cutting, gives brokenleftarm) / "<d> abruptly blurs into motion, leaping through the air and slicing into you with her longswords. an instant later, her full weight crashes into you as she plants one foot on your chest and kicks off, before floating to the ground a few paces away." (n 20, 924 physical cutting)
-- **muscular angelic razer**: "taking a brisk step backwards, <d> glares piercingly at you with unseeing eyes, his movements filled with contempt. without warning, pain flares in your consciousness, radiating from your cranium to fill your body with rending agony." (n 33, 1302 psychic, gives stupidity) / "<d>'s wings flare powerfully, sending him colliding into you with his shoulder. the impact tosses you to the ground like a rag doll, and you can do naught but watch as his hands move in a blur, liberating from its sheath a bastard sword, and guiding it through the air to slice painfully into your exposed form." (n 28, 1215 physical cutting, gives prone) / "closing with you briskly, <d> punches out with his sheathed sword, winding you with a hefty blow to the stomach. stepping back unhurriedly, he pulls the sword from its scabbard and slashes at you twice in quick succession." (n 28, 1175 physical cutting)
+- **expulsor angel**: "a single beat of her wings carries <d> briefly aloft before she dives towards you in a silent blur, driving her javelin deep into the juncture of your neck and shoulder." (n 14, 1967 physical cutting) / "with a snap, <d>'s wings solidify into a stone-like substance. she effortlessly sweeps them forward, slamming them unrelentingly into your vulnerable form." (n 6, 3017 physical blunt) / "<d> slams her buckler into your sternum with brutal force." (n 10, 1417 physical blunt) / "gliding effortlessly through your defences, <d> smashes her buckler into your extremities with dreadful force." (n 8, 1274 physical blunt, gives brokenleftarm) / "batting away your defences, <d> drives her javelin deep into your exposed body." (n 12, 943 physical cutting)
+- **inquisitor angel**: "<d> raises her palm and sends a wave of energy to slam painfully into you." (n 15, 1536 magical) / "pivoting in a tight circle, <d> transforms her wings into a fiery blaze that sweeps relentlessly through the room, engulfing you in flames." (n 7, 2547 fire, gives burning) / "<d> tilts her head slightly to the side and immediately a multitude of bleeding wounds open up on your body." (n 17, 974 physical cutting)
+- **lithe angelic razer**: "taking a brisk step backwards, <d> glares piercingly at you with unseeing eyes, her movements filled with contempt. without warning, pain flares in your consciousness, radiating from your cranium to fill your body with rending agony." (n 22, 1489 psychic, gives stupidity) / "advancing upon you swiftly, <d> swings her left-hand longsword in a powerful overarm arc, inflicting a withering strike that crushes your bones." (n 16, 926 physical cutting, gives brokenleftarm) / "<d> abruptly blurs into motion, leaping through the air and slicing into you with her longswords. an instant later, her full weight crashes into you as she plants one foot on your chest and kicks off, before floating to the ground a few paces away." (n 20, 898 physical cutting)
+- **muscular angelic razer**: "taking a brisk step backwards, <d> glares piercingly at you with unseeing eyes, his movements filled with contempt. without warning, pain flares in your consciousness, radiating from your cranium to fill your body with rending agony." (n 33, 1302 psychic, gives stupidity) / "<d>'s wings flare powerfully, sending him colliding into you with his shoulder. the impact tosses you to the ground like a rag doll, and you can do naught but watch as his hands move in a blur, liberating from its sheath a bastard sword, and guiding it through the air to slice painfully into your exposed form." (n 28, 919 physical cutting, gives prone) / "closing with you briskly, <d> punches out with his sheathed sword, winding you with a hefty blow to the stomach. stepping back unhurriedly, he pulls the sword from its scabbard and slashes at you twice in quick succession." (n 28, 936 physical cutting)
 - **terias, the observer**: "grasping his spear in both hands, <d> steps away smartly and lunges, sending the blazing point biting deep into your flesh." (n 6, 2582 fire) / "<d> opens his mouth and speaks a single solemn word, his celestial voice modulated to a discrete tone that cuts at your mind and sends your thoughts into a confused spiral." (n 9, 1683 psychic, gives confusion, dizziness)
 
 ## beast
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| massive gohlbrorn | 16 | 3387 | 3989 | 2.78 | 2.6 |  | asphyxiation 52%, physical blunt 48% | asthma, brokenleftarm, brokenleftleg, brokenrightarm, concussion, crackedribs, impatience, prone, sensitivity, stupidity |
-| agitated jaguar | 36 | 2938 | 5973 | 2.41 | 2.0 |  | unblockable 47%, physical cutting 44%, physical blunt 9% | brokenleftarm, brokenrightarm, brokenrightleg, haemophilia, slashedthroat |
-| unholy praying mantis | 11 | 2546 | 4244 | 2.09 | 2.0 |  | unblockable 66%, physical cutting 22%, poison 12% | nausea |
-| imposing cockatrice | 13 | 2420 | 3153 | 1.98 | 1.9 |  | physical cutting 100% |  |
-| ravening bainligor | 26 | 2413 | 4039 | 1.98 | 2.1 |  | unblockable 50%, psychic 30%, physical cutting 21% | confusion, disrupted, dizziness, slashedthroat |
-| giant honey bee | 91 | 2260 | 4815 | 1.85 | 2.0 | 3134 | physical cutting 73%, psychic 27% | confusion, dizziness, epilepsy, slashedthroat, stupidity |
-| bulbous banovaettr | 15 | 2119 | 3564 | 1.74 | 4.5 |  | poison 100% | sensitivity |
-| scarred bull elephant | 11 | 2046 | 4963 | 1.68 | 2.0 |  | unblockable 67%, physical blunt 33% | disrupted |
-| fungal toad | 24 | 1920 | 3571 | 1.57 | 2.1 (fast) | 1761 | unblockable 58%, poison 24%, physical blunt 18% | asthma, brokenrightarm |
-| massive swamp python | 10 | 1783 | 3867 | 1.46 | 2.0 |  | physical blunt 49%, physical cutting 33%, asphyxiation 18% | brokenleftleg, brokenrightleg, prone |
-| shaggy water buffalo | 26 | 1772 | 2577 | 1.45 | 2.0 |  | physical blunt 100% | brokenleftleg, brokenrightarm, brokenrightleg, crackedribs, nausea, prone, sensitivity |
-| regal bloodhound | 63 | 1727 | 3248 | 1.42 | 2.0 |  | psychic 51%, physical blunt 33%, physical cutting 16% | brokenleftleg, brokenrightleg, prone, sensitivity |
-| jackalope | 52 | 1406 | 2704 | 1.15 | 2.0 |  | physical cutting 62%, physical blunt 38% | prone |
-| dark, lithe puma | 21 | 1272 | 1626 | 1.04 | 1.7 |  | physical cutting 100% |  |
-| giant spider | 31 | 1270 | 1821 | 1.04 | 2.1 |  | physical cutting 71%, physical blunt 29% | prone |
-| lesser brown treemite | 9 | 1257 | 1385 | 1.03 | 2.0 |  | physical blunt 72%, physical cutting 28% | addiction, paralysis |
-| shadowy basilisk | 32 | 1196 | 2697 | 0.98 | - |  | psychic 73%, poison 27% | paralysis |
-| barrow bat | 42 | 1186 | 1620 | 0.97 | 2.1 |  | physical cutting 88%, physical blunt 12% |  |
-| lesser red treemite | 8 | 1151 | 2084 | 0.94 | - |  | fire 68%, physical cutting 32% |  |
-| lesser black treemite | 9 | 1096 | 1378 | 0.9 | 2.0 |  | physical blunt 84%, physical cutting 16% |  |
-| large phocine flyer | 47 | 1053 | 1956 | 0.86 | 2.1 |  | physical blunt 75%, psychic 25% | brokenleftarm, brokenrightarm, prone |
-| whisper spider outrider | 10 | 1028 | 3280 | 0.84 | 4.0 |  | asphyxiation 70%, physical blunt 30% |  |
-| huge, ferocious manticore | 32 | 972 | 2507 | 0.8 | 2.0 (fast) |  | physical cutting 60%, physical blunt 40% |  |
-| monstrous lycopod | 9 | 938 | 1447 | 0.77 | 2.0 |  | poison 100% | nausea |
-| school of bloodthirsty piranha | 36 | 903 | 1282 | 0.74 | 1.0 (fast) |  | physical cutting 100% | haemophilia |
-| savage morsuleus | 23 | 895 | 2982 | 0.73 | 2.1 |  | poison 54%, physical cutting 36%, physical blunt 10% |  |
-| massive polar bear | 32 | 883 | 1511 | 0.72 | 2.2 |  | asphyxiation 62%, physical cutting 38% |  |
-| woolly mammoth | 49 | 883 | 1341 | 0.72 | 2.6 |  | unblockable 76%, physical blunt 24% |  |
+| massive gohlbrorn | 16 | 3387 | 3989 | 2.81 | 2.6 |  | asphyxiation 52%, physical blunt 48% | asthma, brokenleftarm, brokenleftleg, brokenrightarm, concussion, crackedribs, impatience, prone, sensitivity, stupidity |
+| unholy praying mantis | 11 | 2546 | 4244 | 2.11 | 2.0 |  | unblockable 66%, physical cutting 22%, poison 12% | nausea |
+| imposing cockatrice | 13 | 2420 | 3153 | 2.01 | 1.9 |  | physical cutting 100% |  |
+| ravening bainligor | 26 | 2413 | 4039 | 2.0 | 2.1 |  | unblockable 50%, psychic 30%, physical cutting 21% | confusion, disrupted, dizziness, slashedthroat |
+| agitated jaguar | 36 | 2382 | 5973 | 1.98 | 2.0 |  | unblockable 47%, physical cutting 44%, physical blunt 9% | brokenleftarm, brokenrightarm, brokenrightleg, haemophilia, slashedthroat |
+| giant crow | 18 | 2306 | 2606 | 1.91 | 2.0 |  | physical cutting 100% | slashedthroat |
+| giant honey bee | 91 | 2260 | 4815 | 1.87 | 2.0 | 3134 | physical cutting 73%, psychic 27% | confusion, dizziness, epilepsy, slashedthroat, stupidity |
+| bulbous banovaettr | 15 | 2119 | 3564 | 1.76 | 4.5 |  | poison 100% | sensitivity |
+| fungal toad | 24 | 1920 | 3571 | 1.59 | 2.1 (fast) | 1761 | unblockable 58%, poison 24%, physical blunt 18% | asthma, brokenrightarm |
+| scarred bull elephant | 11 | 1867 | 4963 | 1.55 | 2.0 |  | unblockable 67%, physical blunt 33% | disrupted |
+| massive swamp python | 10 | 1783 | 3867 | 1.48 | 2.0 |  | physical blunt 49%, physical cutting 33%, asphyxiation 18% | brokenleftleg, brokenrightleg, prone |
+| regal bloodhound | 63 | 1727 | 3248 | 1.43 | 2.0 |  | psychic 51%, physical blunt 33%, physical cutting 16% | brokenleftleg, brokenrightleg, prone, sensitivity |
+| grim, ebony vulture | 32 | 1518 | 1991 | 1.26 | 2.1 |  | asphyxiation 71%, physical cutting 29% | brokenleftarm, brokenrightarm, prone |
+| shaggy water buffalo | 26 | 1444 | 1841 | 1.2 | 2.0 |  | physical blunt 100% | brokenleftleg, brokenrightarm, brokenrightleg, crackedribs, nausea, prone, sensitivity |
+| jackalope | 52 | 1406 | 2704 | 1.17 | 2.0 |  | physical cutting 62%, physical blunt 38% | prone |
+| large phocine flyer | 80 | 1396 | 3659 | 1.16 | 2.0 |  | physical blunt 59%, psychic 24%, unblockable 17% | brokenleftarm, brokenrightarm, prone |
+| dark, lithe puma | 21 | 1272 | 1626 | 1.05 | 1.7 |  | physical cutting 100% |  |
+| giant spider | 31 | 1270 | 1821 | 1.05 | 2.1 |  | physical cutting 71%, physical blunt 29% | prone |
+| shadowy basilisk | 32 | 1196 | 2697 | 0.99 | - |  | psychic 73%, poison 27% | paralysis |
+| barrow bat | 42 | 1186 | 1620 | 0.98 | 2.1 |  | physical cutting 88%, physical blunt 12% |  |
+| lesser brown treemite | 9 | 1154 | 1385 | 0.96 | 2.0 |  | physical blunt 72%, physical cutting 28% | addiction, paralysis |
+| lesser red treemite | 8 | 1151 | 1848 | 0.95 | - |  | fire 68%, physical cutting 32% |  |
+| lesser black treemite | 9 | 1096 | 1378 | 0.91 | 2.0 |  | physical blunt 84%, physical cutting 16% |  |
+| whisper spider outrider | 10 | 1028 | 3280 | 0.85 | 4.0 |  | asphyxiation 70%, physical blunt 30% |  |
+| mature mountain wildcat | 35 | 983 | 2189 | 0.82 | 2.1 |  | physical cutting 100% |  |
+| huge, ferocious manticore | 32 | 972 | 2507 | 0.81 | 2.0 (fast) |  | physical cutting 60%, physical blunt 40% |  |
+| monstrous lycopod | 9 | 938 | 1447 | 0.78 | 2.0 |  | poison 100% | nausea |
+| school of bloodthirsty piranha | 36 | 903 | 1282 | 0.75 | 1.0 (fast) |  | physical cutting 100% | haemophilia |
+| savage morsuleus | 23 | 895 | 2982 | 0.74 | 2.1 |  | poison 54%, physical cutting 36%, physical blunt 10% |  |
+| massive polar bear | 32 | 883 | 1511 | 0.73 | 2.2 |  | asphyxiation 62%, physical cutting 38% |  |
+| woolly mammoth | 49 | 883 | 1341 | 0.73 | 2.6 |  | unblockable 76%, physical blunt 24% |  |
 | giant centipede | 35 | 849 | 1574 | 0.7 | 2.0 |  | physical cutting 100% |  |
-| ferocious manticore | 97 | 799 | 2249 | 0.65 | 2.0 |  | physical blunt 50%, physical cutting 50% |  |
-| sinister glubber | 28 | 750 | 830 | 0.61 | 1.5 |  | physical cutting 100% | brokenleftarm, brokenleftleg |
+| ferocious manticore | 97 | 799 | 2249 | 0.66 | 2.0 |  | physical blunt 50%, physical cutting 50% |  |
+| sinister glubber | 28 | 750 | 830 | 0.62 | 1.5 |  | physical cutting 100% | brokenleftarm, brokenleftleg |
 | lean dirangi | 96 | 704 | 1092 | 0.58 | 2.0 |  | physical cutting 79%, physical blunt 21% | prone |
 | sleek dirangi | 121 | 681 | 1115 | 0.56 | 2.1 |  | physical cutting 83%, physical blunt 17% | prone |
 | savage boar (rough) | 31 | 2137 | - | - | - |  | unblockable 72% |  |
 | diamond-back rattlesnake (rough) | 25 | 1702 | - | - | - |  | poison 62%, physical blunt 26% |  |
 | fierce black panther (rough) | 38 | 1520 | - | - | - |  | unblockable 71%, physical cutting 29% |  |
-| giant crow (rough) | 46 | 1500 | - | - | - |  | physical cutting 100% |  |
 | fearsome lion (rough) | 116 | 1427 | - | - | - |  | unblockable 43%, psychic 36%, physical cutting 21% |  |
 | crimson pyrapede (rough) | 60 | 1359 | - | - | - |  | fire 100% |  |
 | mr. quackers, the duck (rough) | 148 | 1273 | - | - | - |  | psychic 55%, physical blunt 26%, physical cutting 20% |  |
 | black-tongued lizard (rough) | 43 | 1258 | - | - | - |  | poison 55%, asphyxiation 36% |  |
 | ochre-necked oryx (rough) | 24 | 1154 | - | - | - |  | physical blunt 48%, physical cutting 29% |  |
-| grim, ebony vulture (rough) | 82 | 1120 | - | - | - |  | asphyxiation 65%, physical cutting 35% |  |
 | striped adder (rough) | 116 | 941 | - | - | - |  | poison 44%, asphyxiation 38%, physical blunt 17% |  |
 | dyissan whelp (rough) | 63 | 847 | - | - | - |  | poison 52%, physical blunt 48% |  |
 | moon bear (rough) | 26 | 840 | - | - | - |  | physical blunt 82% |  |
@@ -114,40 +117,42 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | rockhide basilisk (rough) | 43 | 633 | - | - | - |  | physical cutting 69%, psychic 31% |  |
 | monitor lizard (rough) | 34 | 627 | - | - | - |  | physical cutting 100% |  |
 | plated fernbeast (rough) | 68 | 591 | - | - | - |  | physical blunt 72%, physical cutting 28% |  |
-| mature mountain wildcat (rough) | 71 | 559 | - | - | - |  | physical cutting 100% |  |
 | wildcat servant (rough) | 95 | 554 | - | - | - |  | physical cutting 75%, physical blunt 25% |  |
 | massive jade spider (rough) | 27 | 493 | - | - | - |  | physical blunt 64%, physical cutting 36% |  |
 | giant quartz beetle (rough) | 41 | 484 | - | - | - |  | physical cutting 100% |  |
 | giant bat (rough) | 47 | 363 | - | - | - |  | physical cutting 99% |  |
 
-- **agitated jaguar**: "razor-sharp claws glint as <d> rakes your flesh." (n 12, 4147 unblockable, gives haemophilia) / "leaping to and fro, <d> pounces onto you, slashing and flaying your skin to bloody ribbons." (n 12, 2812 physical blunt + physical cutting, gives slashedthroat, brokenleftarm, brokenrightleg) / "lunging forward, <d> clamps his jaws closed on your arm, ripping it apart in a flurry of motion." (n 14, 2217 physical blunt + physical cutting, gives brokenleftarm, brokenrightarm)
+- **agitated jaguar**: "razor-sharp claws glint as <d> rakes your flesh." (n 12, 4147 unblockable, gives haemophilia) / "leaping to and fro, <d> pounces onto you, slashing and flaying your skin to bloody ribbons." (n 12, 2346 physical blunt + physical cutting, gives slashedthroat, brokenleftarm, brokenrightleg) / "lunging forward, <d> clamps his jaws closed on your arm, ripping it apart in a flurry of motion." (n 14, 2024 physical blunt + physical cutting, gives brokenleftarm, brokenrightarm)
 - **barrow bat**: "<d> draws blood as he rips his sharp claws into your flesh." (n 25, 1154 physical cutting) / "<d> flies behind you, coming to land on your neck. pain erupts in your shoulder as fangs pierce the soft skin." (n 20, 1151 physical cutting) / "<d> brings his flapping wings to bear against your head, the powerful impact leaving you stunned." (n 4, 1596 physical blunt)
 - **bulbous banovaettr**: "<d> trembles once, then detonates in an explosive burst of sizzling, acidic ichor coupled to deadly poisonous gas." (n 15, 2119 poison) / "<d> trembles once before releasing a spurt of grey sludge from its bulbs, catching you across the face." (n 14, gives sensitivity)
 - **dark, lithe puma**: "<d> pounces onto you and bites down on your neck, its poisonous saliva dripping into your blood." (n 11, 1303 physical cutting) / "<d> takes a running start and pounces on you, knocking you to the ground and tearing at you with its claws." (n 7, 1269 physical cutting) / "the eyes of <d> glow brilliantly as it leaps forward onto you and mauls you." (n 6, 1228 physical cutting)
 - **ferocious manticore**: "<d> flaps his wings and buffets you with a gust of wind." (n 30, 1907 physical blunt) / "<d> leaps at you, claws blazing." (n 80, 728 physical cutting)
 - **fungal toad**: "with a resonant croak, <d> spews a breath of nocuous spores in your direction." (n 12, 2344 unblockable, gives asthma) / "<d> shudders, coaxing the fungi upon her back to emit a cloud of umber-hued spores into the air." (n 7, 1761 poison) / "leaping with her muscled hindlegs, <d> slams her bulk into you." (n 7, 1374 physical blunt, gives brokenrightarm)
 - **giant centipede**: "rearing up on its hind legs, <d> darts forward and bites a chunk of flesh from your abdomen." (n 18, 1315 physical cutting) / "<d> suddenly leaps up at you, sinking its tiny, razor-sharp teeth into your flesh." (n 16, 1024 physical cutting) / "whipping itself around in a coil, <d> strikes at you with tiny, razor sharp teeth." (n 10, 792 physical cutting)
+- **giant crow**: "shrieking with avian rage, <d> sinks his sharp talons into your flesh, wounds opening all over your body." (n 10, 2376 physical cutting) / "<d> caws loudly and takes flight, his beak a blur as it tears across your exposed throat." (n 11, 2295 physical cutting, gives slashedthroat) / "<d> pecks furiously at your eyes. everything goes dark and blood flows freely from their empty sockets." (n 3, 2105 physical cutting)
 - **giant honey bee**: "<d> drags its stinger across your throat, sending blood spraying into the air." (n 42, 3134 physical cutting, gives slashedthroat) / "with astonishing speed, <d> flies in circles in front of your face, disorienting you with the ceaseless flapping of its wings." (n 33, 1794 psychic, gives confusion, dizziness, stupidity, epilepsy) / "buzzing angrily, <d> pricks your skin with its stinger, sending poison flooding through your system." (n 29, 1677 physical cutting)
 - **giant spider**: "<d> scuttles towards you and sinks his sharp fangs into your flesh." (n 28, 1162 physical cutting) / "<d> kicks at you hard with his eight legs, each heavy blow landing with a crunch." (n 10, 1635 physical blunt, gives prone)
+- **grim, ebony vulture**: "greasy wings flapping with menace, <d> blows a thick cloud of dust into your eyes and mouth." (n 17, 1781 asphyxiation) / "<d> brandishes his hooked bill, pecking at you angrily with a series of powerful jabs." (n 18, 1176 physical cutting) / "shrieking with hatred, <d> turns his powerful wings upon you, battering flesh and bone with each blow he lands." (n 4, gives brokenleftarm, brokenrightarm, prone)
 - **huge, ferocious manticore**: "<d> leaps at you, claws blazing." (n 28, 950 physical cutting) / "<d> flaps his wings and buffets you with a gust of wind." (n 8, 2144 physical blunt)
 - **imposing cockatrice**: "<d> leaps onto you and rakes you with its claws, viciously cutting into your exposed flesh." (n 11, 2633 physical cutting) / "locking its tail stiffly behind its back, <d> turns to the side and rapidly stabs you with its feathers." (n 6, 1378 physical cutting)
 - **jackalope**: "rearing up on his hindlegs, <d> batters you mightily with his paws and sinks his teeth into your neck." (n 33, 1929 physical blunt + physical cutting) / "<d> rushes at you, incisors flashing before they sink into your flesh." (n 20, 906 physical cutting) / "head down and antlers pointed towards you, <d> charges forward to knock you off your feet." (n 18, gives prone)
-- **large phocine flyer**: "gliding in a swift spiral, <d> slams into you, knocking you painfully to the ground." (n 21, 970 physical blunt, gives prone) / "with fluid grace, <d> scythes through the air, striking your arm with a brutal blow from his tail." (n 23, 1030 physical blunt, gives brokenrightarm, brokenleftarm) / "an ear-splitting bark erupts from <d>, sending needles of agony piercing through your skull." (n 9, 1815 psychic)
+- **large phocine flyer**: "gliding in a swift spiral, <d> slams into you, knocking you painfully to the ground." (n 37, 1336 physical blunt + unblockable, gives prone) / "with fluid grace, <d> scythes through the air, striking your arm with a brutal blow from his tail." (n 36, 1205 physical blunt, gives brokenrightarm, brokenleftarm) / "an ear-splitting bark erupts from <d>, sending needles of agony piercing through your skull." (n 15, 1764 psychic)
 - **lean dirangi**: "leaping forward, <d> savagely bites into your leg and clamps down." (n 59, 662 physical cutting) / "<d> rises up on her hind legs and viciously mauls you across the face." (n 35, 704 physical cutting) / "<d> leaps up into the air with blinding speed, bouncing nimbly off a wall before landing directly on top of you, knocking you to the floor." (n 19, 908 physical blunt, gives prone)
-- **lesser black treemite**: "<d> lifts itself into the air, wings thrumming, before cannoning into your head in an airborne charge." (n 11, 1096 physical blunt) / "charging forwards with sudden fury, <d> drives itself bodily into you, toppling you both to the ground." (n 6, 1202 physical blunt) / "<d> rears back, then drives its long, pointed horn into your body." (n 3, 777 physical cutting)
-- **lesser brown treemite**: "leaping at your torso, <d> drives itself into your abdomen, knocking the wind from your lungs." (n 12, 1302 physical blunt) / "leaping fowards to land at your feet, <d> slashes at you with its armoured forelegs before jumping away." (n 4, 1011 physical cutting) / "<d>'s feelers brush lightly across your body as you stiffen into sudden paralysis." (n 10, gives paralysis, addiction)
+- **lesser black treemite**: "<d> lifts itself into the air, wings thrumming, before cannoning into your head in an airborne charge." (n 11, 1096 physical blunt) / "charging forwards with sudden fury, <d> drives itself bodily into you, toppling you both to the ground." (n 6, 1202 physical blunt) / "<d> rears back, then drives its long, pointed horn into your body." (n 3, 555 physical cutting)
+- **lesser brown treemite**: "leaping at your torso, <d> drives itself into your abdomen, knocking the wind from your lungs." (n 12, 1283 physical blunt) / "leaping fowards to land at your feet, <d> slashes at you with its armoured forelegs before jumping away." (n 4, 851 physical cutting) / "<d>'s feelers brush lightly across your body as you stiffen into sudden paralysis." (n 10, gives paralysis, addiction)
 - **lesser red treemite**: "<d> exhales a reddish mist in your direction. encircling and clinging to your body, you have the briefest moment to gasp before bursting into flame!" (n 3, 1176 fire) / "<d> charges at your lower body, latching on with surprising strength." (n 3, 1034 fire)
 - **massive gohlbrorn**: "with an ear-splitting roar, <d> knocks you to the ground before stomping upon your chest, collapsing your lungs and shattering ribs with his titanic weight." (n 7, 3396 asphyxiation, gives asthma, crackedribs, sensitivity, prone) / "rumbling the ground with his colossal bulk, <d> tramples over you." (n 6, 3572 physical blunt, gives prone, brokenleftarm, brokenleftleg, brokenrightarm) / "swinging his club-like tail towards your head, <d> connects in a brutal impact, nearly removing your skull entirely." (n 5, 3031 physical blunt, gives concussion, impatience, stupidity)
 - **massive polar bear**: "with a guttural growl, <d> stands up tall and wraps its hairy arms around you, constricting you and allowing it to lock its strong jaws around the top of your head." (n 16, 1324 asphyxiation) / "grumbling, <d> bares its teeth and slashes you with a broad-clawed paw." (n 13, 551 physical cutting) / "<d> rears up on its hind legs, lets loose a great roar, and swipes you with a broad paw, raking its long black claws against you." (n 8, 528 physical cutting)
 - **massive swamp python**: "coiling around your leg and dragging you down, <d> crushes bone with her muscled bulk." (n 6, 1456 physical blunt, gives prone, brokenleftleg, brokenrightleg) / "<d> darts forwards and sinks her teeth into your throat, tearing them free in a spray of warm blood." (n 5, 1998 physical cutting)
+- **mature mountain wildcat**: "with a frenzied hiss, <d> viciously shreds your flesh with razor-sharp claws." (n 18, 900 physical cutting) / "bristling with rage, <d> savagely assaults you, sharp teeth and jagged claws tearing the flesh from your bones." (n 8, 1823 physical cutting) / "ululating wildly, <d> sinks his jagged fangs into your skin." (n 15, 974 physical cutting)
 - **monstrous lycopod**: "the pestilent boils upon the surface of <d> swell up as the foul stench of rot and decay fills the air, before exploding across you in a flood of acidic secretions." (n 5, 903 poison, gives nausea) / "a rotting tendril tears into you, courtesy of <d>." (n 5, 1001 poison)
 - **ravening bainligor**: "rushing wildly towards you, <d> tears apart flesh and muscle with his sharp claws." (n 10, 3414 unblockable) / "opening his maw, <d> screeches with ungodly hunger, the ear-piercing sound spiking shards of pain in your mind." (n 7, 2237 psychic, gives confusion, dizziness, disrupted) / "bloody rents open in your flesh as <d> rakes you with his sharp claws." (n 7, 1311 physical cutting) / "hellish screeches echo from <d> before he sinks his jaws into your neck, ripping out your throat in a bloody mess." (n 3, 2441 physical cutting, gives slashedthroat)
 - **regal bloodhound**: "<d> rears its head and lets loose a blood curdling howl that reverberates throughout your skull, eliciting excruciating pain at the temples." (n 28, 1739 psychic, gives sensitivity) / "<d> lunges towards you with bone shattering force, colliding into you and knocking you to the ground." (n 25, 1792 physical blunt, gives prone, brokenleftleg, brokenrightleg) / "barking furiously, <d> lunges at you with unrestrained ferocity and sinks his teeth deep into your flesh." (n 16, 1388 physical cutting)
 - **savage morsuleus**: "the deadly stinger on <d>'s tail suddenly strikes forward, jabbing into your skin and filling you with poison." (n 7, 2706 poison) / "flexing the claws on her forelegs, <d> makes two deliberate swipes at your body, painfully shredding the skin." (n 10, 796 physical cutting) / "with a strangled roar that sounds much like a hiss, <d> leaps forward, mauling you in an enraged frenzy." (n 7, 926 physical blunt + physical cutting)
-- **scarred bull elephant**: "<d> raises his scarred trunk and trumpets loudly, blasting your eardrums into deafening silence." (n 5, 4569 unblockable, gives disrupted) / "<d> stampedes forward, trampling over you with his immense bulk." (n 3, 1867 physical blunt) / "trumpeting loudly, <d> sweeps your legs out with his tusks, tossing you aside in a brutal motion." (n 3, 1840 physical blunt)
+- **scarred bull elephant**: "<d> raises his scarred trunk and trumpets loudly, blasting your eardrums into deafening silence." (n 5, 4569 unblockable, gives disrupted) / "<d> stampedes forward, trampling over you with his immense bulk." (n 3, 1461 physical blunt) / "trumpeting loudly, <d> sweeps your legs out with his tusks, tossing you aside in a brutal motion." (n 3, 1681 physical blunt)
 - **school of bloodthirsty piranha**: "your blood runs freely as a vicious piranha swims past and slices into you." (n 17, 944 physical cutting) / "leaping from the school, a vicious piranha sinks its teeth into your flesh." (n 9, 944 physical cutting) / "sharp teeth dig into your skin as a vicious piranha jumps out of the water and bites you." (n 9, 916 physical cutting) / "<d> swarms viciously around you, their teeth ripping hungrily into your flesh." (n 9, 762 physical cutting, gives haemophilia)
 - **shadowy basilisk**: "your thoughts scatter to the wind as <d> gazes into your mind." (n 11, 1451 psychic) / "your muscles begin to slowly petrify, locking in place as <d> stares into your eyes." (n 11, 1174 psychic, gives paralysis) / "<d> strikes at you with his fangs, injecting you with a strange venom." (n 10, 1163 poison)
-- **shaggy water buffalo**: "charging forward, <d> rams his horns into your gut." (n 11, 1732 physical blunt, gives nausea) / "<d> slams his bulk into you, knocking you violently to the ground before he tramples over you." (n 12, 1846 physical blunt, gives prone, brokenleftleg, brokenrightarm, brokenrightleg) / "with an irritated grunt, <d> kicks you soundly in the torso." (n 9, 1752 physical blunt, gives crackedribs, sensitivity)
+- **shaggy water buffalo**: "charging forward, <d> rams his horns into your gut." (n 11, 1444 physical blunt, gives nausea) / "<d> slams his bulk into you, knocking you violently to the ground before he tramples over you." (n 12, 1421 physical blunt, gives prone, brokenleftleg, brokenrightarm, brokenrightleg) / "with an irritated grunt, <d> kicks you soundly in the torso." (n 9, 1460 physical blunt, gives crackedribs, sensitivity)
 - **sinister glubber**: "staring intensely at you, <d> causes his scales to fly off his body and into yours, painfully piercing the skin." (n 8, 710 physical cutting) / "<d> scrapes his nails across your eyes, leaving you unable to see." (n 6, 759 physical cutting) / "<d> claws viciously at your arm, severing the joints." (n 5, 790 physical cutting, gives brokenleftarm) / "<d> slashes his nails across your skin, leaving deep lacerations as he does so." (n 7, 695 physical cutting) / "<d> claws viciously at your leg, severing the joints." (n 4, 814 physical cutting, gives brokenleftleg)
 - **sleek dirangi**: "leaping forward, <d> savagely bites into your leg and clamps down." (n 76, 670 physical cutting) / "<d> rises up on his hind legs and viciously mauls you across the face." (n 57, 656 physical cutting) / "<d> leaps up into the air with blinding speed, bouncing nimbly off a wall before landing directly on top of you, knocking you to the floor." (n 21, 954 physical blunt, gives prone)
 - **unholy praying mantis**: "the long legs of <d> rip into your body, almost bisecting you down the middle as blood fountains forth in a torrent of gore and viscera." (n 6, 2992 physical cutting + unblockable) / "with an unholy screech and a chittering squeal, <d> hurls a burst of nauseating sludge at you in a torrent of projectile vomit." (n 3, 1104 poison, gives nausea) / "the massive pincers of <d> close about you, tearing at flesh and bone alike." (n 3, 1000 physical cutting)
@@ -158,17 +163,17 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| leukaurum malagma | 20 | 2534 | 3309 | 2.08 | 2.0 |  | physical blunt 59%, physical cutting 41% | brokenleftarm |
-| tumbaga malagma | 14 | 2368 | 3459 | 1.94 | 2.0 |  | physical blunt 64%, physical cutting 36% | paralysis |
-| vile aberration | 14 | 1813 | 2648 | 1.49 | 2.0 |  | psychic 41%, poison 37%, asphyxiation 22% | asthma |
-| swarm of shards | 15 | 1543 | 4289 | 1.26 | 2.0 |  | unblockable 55%, psychic 34%, magical 11% |  |
-| chimeric specimen | 29 | 1356 | 1801 | 1.11 | 2.1 |  | physical blunt 47%, poison 34%, physical cutting 18% | hypochondria, itching, paralysis |
-| burning mutant | 34 | 1273 | 1699 | 1.04 | 2.0 | 1486 | fire 43%, physical blunt 30%, physical cutting 28% | brokenleftleg, brokenrightleg, burning, dehydrated |
-| haskrovska vine | 62 | 1250 | 2840 | 1.02 | 2.3 |  | physical cutting 44%, poison 32%, unblockable 23% | slashedthroat |
-| invar malagma | 38 | 918 | 1330 | 0.75 | 2.1 |  | physical blunt 100% | brokenleftarm, brokenleftleg, brokenrightarm, prone |
-| steel malagma | 56 | 891 | 1310 | 0.73 | 2.1 |  | physical blunt 100% | brokenleftarm, brokenleftleg, brokenrightarm, brokenrightleg, prone |
+| leukaurum malagma | 20 | 2534 | 3309 | 2.1 | 2.0 |  | physical blunt 59%, physical cutting 41% | brokenleftarm |
+| tumbaga malagma | 14 | 2368 | 3459 | 1.96 | 2.0 |  | physical blunt 64%, physical cutting 36% | paralysis |
+| vile aberration | 14 | 1813 | 2648 | 1.5 | 2.0 |  | psychic 41%, poison 37%, asphyxiation 22% | asthma |
+| swarm of shards | 15 | 1543 | 4289 | 1.28 | 2.0 |  | unblockable 55%, psychic 34%, magical 11% |  |
+| chimeric specimen | 29 | 1356 | 1801 | 1.12 | 2.1 |  | physical blunt 47%, poison 34%, physical cutting 18% | hypochondria, itching, paralysis |
+| burning mutant | 34 | 1273 | 1699 | 1.06 | 2.0 | 1486 | fire 43%, physical blunt 30%, physical cutting 28% | brokenleftleg, brokenrightleg, burning, dehydrated |
+| haskrovska vine | 62 | 1250 | 2840 | 1.04 | 2.3 |  | physical cutting 44%, poison 32%, unblockable 23% | slashedthroat |
+| invar malagma | 38 | 918 | 1330 | 0.76 | 2.1 |  | physical blunt 100% | brokenleftarm, brokenleftleg, brokenrightarm, prone |
+| steel malagma | 56 | 891 | 1310 | 0.74 | 2.1 |  | physical blunt 100% | brokenleftarm, brokenleftleg, brokenrightarm, brokenrightleg, prone |
 | golden malagma | 55 | 873 | 1517 | 0.72 | 2.1 |  | physical blunt 45%, physical cutting 35%, magical 20% | paralysis |
-| iron malagma | 104 | 768 | 1273 | 0.63 | 2.1 |  | physical blunt 73%, physical cutting 27% | brokenleftarm, brokenrightarm |
+| iron malagma | 104 | 768 | 1273 | 0.64 | 2.1 |  | physical blunt 73%, physical cutting 27% | brokenleftarm, brokenrightarm |
 | corrupted treekin (rough) | 23 | 2029 | - | - | - |  | physical cutting 51%, asphyxiation 32% |  |
 | lumbering, ambulatory tree (rough) | 30 | 1322 | - | - | - |  | unblockable 49%, physical blunt 41% |  |
 | hepatizon malagma (rough) | 29 | 926 | - | - | - |  | fire 55%, physical blunt 45% |  |
@@ -190,28 +195,28 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| spectral daemon | 10 | 2974 | 4087 | 2.44 | 2.1 |  | psychic 100% | confusion, dementia, prone, stupidity, transfixation |
-| wizened imp mage | 125 | 1784 | 2544 | 1.46 | 2.0 |  | electricity 63%, fire 20%, physical blunt 17% | burning, stupidity |
-| ideryc demon | 21 | 1753 | 2173 | 1.44 | - |  | psychic 68%, physical cutting 32% | dementia, fear, paralysis, prone |
-| towering black-skinned daemon | 16 | 1668 | 3001 | 1.37 | 2.0 |  | physical cutting 74%, physical blunt 26% | brokenleftarm, brokenrightarm, crackedribs |
-| razor-winged demon | 16 | 1607 | 2543 | 1.32 | - | 2396 | physical cutting 50%, physical blunt 50% |  |
-| crimson-skinned daemon | 9 | 1572 | 1935 | 1.29 | 2.1 |  | physical cutting 85%, physical blunt 15% | brokenrightarm |
-| flame-scarred imp | 263 | 1351 | 1553 | 1.11 | - |  | fire 100% | asthma, burning |
-| savage hellcat | 122 | 1333 | 1932 | 1.09 | 2.0 |  | physical cutting 100% | brokenleftleg, brokenrightleg, disloyalty, prone |
-| chaos orb | 29 | 1287 | 2131 | 1.05 | 2.1 |  | magical 100% | epilepsy, impatience, paralysis, stupidity |
-| conniving imp guard | 113 | 1236 | 2376 | 1.01 | 2.0 |  | physical cutting 72%, physical blunt 28% | blackout, brokenleftleg, brokenrightleg |
-| infernal hellspawn | 16 | 1063 | 2033 | 0.87 | - |  | physical cutting 40%, physical blunt 39%, unblockable 21% |  |
-| speared daemon | 10 | 1024 | 2609 | 0.84 | 2.0 |  | physical cutting 40%, psychic 38%, poison 23% |  |
+| spectral daemon | 10 | 2974 | 4087 | 2.47 | 2.1 |  | psychic 100% | confusion, dementia, prone, stupidity, transfixation |
+| wizened imp mage | 125 | 1776 | 2544 | 1.47 | 2.0 |  | electricity 63%, fire 20%, physical blunt 17% | burning, stupidity |
+| ideryc demon | 21 | 1753 | 2173 | 1.45 | - |  | psychic 68%, physical cutting 32% | dementia, fear, paralysis, prone |
+| towering black-skinned daemon | 16 | 1668 | 3001 | 1.38 | 2.0 |  | physical cutting 74%, physical blunt 26% | brokenleftarm, brokenrightarm, crackedribs |
+| razor-winged demon | 16 | 1607 | 2543 | 1.33 | - | 2396 | physical cutting 50%, physical blunt 50% |  |
+| crimson-skinned daemon | 9 | 1572 | 1935 | 1.3 | 2.1 |  | physical cutting 85%, physical blunt 15% | brokenrightarm |
+| flame-scarred imp | 263 | 1351 | 1553 | 1.12 | - |  | fire 100% | asthma, burning |
+| chaos orb | 29 | 1287 | 2131 | 1.07 | 2.1 |  | magical 100% | epilepsy, impatience, paralysis, stupidity |
+| savage hellcat | 122 | 1272 | 1932 | 1.05 | 2.0 |  | physical cutting 100% | brokenleftleg, brokenrightleg, disloyalty, prone |
+| conniving imp guard | 113 | 1199 | 2376 | 0.99 | 2.0 |  | physical cutting 72%, physical blunt 28% | blackout, brokenleftleg, brokenrightleg |
+| infernal hellspawn | 16 | 1063 | 2033 | 0.88 | - |  | physical cutting 40%, physical blunt 39%, unblockable 21% |  |
+| speared daemon | 10 | 1024 | 2609 | 0.85 | 2.0 |  | physical cutting 40%, psychic 38%, poison 23% |  |
 | pit demon | 38 | 885 | 1794 | 0.73 | 2.0 |  | physical blunt 80%, physical cutting 20% | stuttering |
 | hideous claw fiend | 30 | 800 | 1614 | 0.66 | 2.0 |  | physical cutting 75%, poison 25% | entangled |
 | slavering chaos hound | 27 | 776 | 1998 | 0.64 | 2.1 |  | physical blunt 53%, physical cutting 47% |  |
 | diminutive sarcuva demon | 9 | 653 | 773 | 0.54 | 1.5 |  | fire 67%, physical cutting 33% | burning |
-| imp lord | 44 | 564 | 669 | 0.46 | 2.0 (fast) |  | physical cutting 100% |  |
+| imp lord | 44 | 564 | 669 | 0.47 | 2.0 (fast) |  | physical cutting 100% |  |
 | rotskull demon (rough) | 54 | 1452 | - | - | - |  | poison 91% |  |
 | undead daemon jaguar (rough) | 43 | 760 | - | - | - |  | physical cutting 100% |  |
 
 - **chaos orb**: "a beam of argent energy lances forth from <d>, slamming into your chest." (n 18, 1494 magical, gives stupidity) / "strange patterns drift along the surface of <d> before radiating forth to strike you in a series of silver bursts given prismatic colouration in a bizarre, fractal light." (n 11, 1280 magical, gives paralysis, epilepsy, impatience) / "a spark of light flickers across the surface of <d> before a radiant pulse of energy bursts out and away from its incomprehensible depths." (n 6, 963 magical)
-- **conniving imp guard**: "crouching down into a fighting stance, <d> slashes viciously at your legs." (n 75, 1191 physical cutting, gives brokenleftleg, brokenrightleg) / "<d> brandishes his blade and quickly slashes it into your side." (n 65, 1248 physical cutting) / "<d> reverses his grip, driving the pommel of his sword into your temple." (n 46, 1644 physical blunt, gives blackout)
+- **conniving imp guard**: "crouching down into a fighting stance, <d> slashes viciously at your legs." (n 75, 1119 physical cutting, gives brokenleftleg, brokenrightleg) / "<d> brandishes his blade and quickly slashes it into your side." (n 65, 1234 physical cutting) / "<d> reverses his grip, driving the pommel of his sword into your temple." (n 46, 1429 physical blunt, gives blackout)
 - **crimson-skinned daemon**: "swinging his hellforged sword, <d> slices into your shoulder with ease." (n 4, 1604 physical cutting, gives brokenrightarm) / "pinning your arms to your sides, <d> rears his head back and immediately swings forward, his teeth digging into your chest as he seeks out your heart." (n 3, 1576 physical cutting) / "<d> beats his mighty wings powerfully as he hurtles towards you, finally crashing into you with bone-crunching force that sends you reeling." (n 4, 894 physical blunt)
 - **diminutive sarcuva demon**: "wreathed suddenly in fire, <d> engulfs you in a whirling vortex of flame." (n 6, 671 fire, gives burning) / "in a blur of motion, <d> whips you with his sharp tail, flaying your skin." (n 4, 428 physical cutting)
 - **flame-scarred imp**: "sweeping his wings wide as his flesh burns, <d> blows a cloud of acrid, sulphurous smoke towards you." (n 100, 1330 fire, gives asthma) / "cackling loudly, <d> claps his blistering hands in front of your face." (n 85, 1363 fire) / "with palms raised, <d> conjures a blast of hellish fire to scour your flesh." (n 80, 1351 fire, gives burning)
@@ -221,30 +226,30 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 - **infernal hellspawn**: "twisting into formation, <d> grabs ahold of your limbs and rips, tearing sinew and ripping flesh with fiendish abandon." (n 7, 1204 physical blunt) / "<d> lurches at you, its gnashing maw and needle-sharp teeth ripping apart flesh." (n 4, 974 physical cutting) / "skeletal limbs snapping and popping as they whirl, <d> impales you upon a jagged, bone-wrought appendage." (n 7, 905 physical cutting)
 - **pit demon**: "spinning with impressive flexibility, <d>'s foot shoots out and snaps into your jaw." (n 17, 948 physical blunt, gives stuttering) / "<d> punches you in the gut with its gelatinous fist, sending shockwaves of pain rolling through you." (n 16, 942 physical blunt) / "<d> bites into you, shaking its head like a mad dog and spraying blood and spit everywhere." (n 14, 728 physical cutting)
 - **razor-winged demon**: "spreading its metallic pinions wide, <d> slashes all around it as warm blood arcs through the air." (n 7, 2396 physical cutting) / "<d> holds you at the shoulders with two of its arms, while the other two rain a flurry of brutish, muscled blows into your abdomen." (n 7, 1607 physical blunt)
-- **savage hellcat**: "with a quick swipe of his paw, <d> opens a gash on your leg." (n 56, 1351 physical cutting, gives prone, brokenrightleg, brokenleftleg) / "tensing his muscles, <d> leaps high and tears his claws through the flesh and bone of your face." (n 52, 1363 physical cutting, gives disloyalty) / "<d> snarls angrily and leaps at you, sinking his saliva-coated fangs into your skin." (n 49, 1289 physical cutting)
+- **savage hellcat**: "with a quick swipe of his paw, <d> opens a gash on your leg." (n 56, 1294 physical cutting, gives prone, brokenrightleg, brokenleftleg) / "tensing his muscles, <d> leaps high and tears his claws through the flesh and bone of your face." (n 52, 1363 physical cutting, gives disloyalty) / "<d> snarls angrily and leaps at you, sinking his saliva-coated fangs into your skin." (n 49, 1062 physical cutting)
 - **slavering chaos hound**: "charging forwards in rabid fury, the full weight of <d> collides with your frame with unnatural force, sending you flying backwards." (n 15, 1603 physical blunt) / "leaping forwards with a single great bound, <d> closes its maw about your arm." (n 10, 621 physical cutting) / "charging in a flurry of tooth and claw, the slaving jaws of <d> snap and devour your flesh in a series of great, tearing chunks." (n 11, 636 physical cutting)
 - **speared daemon**: "tilting her head backward, <d> emits a deafening scream. the noise cuts through your senses, clawing at your sanity with persistent, grating agony." (n 3, 1536 psychic) / "rapidly swiping an extended limb toward you, <d> pierces your skin with its claws." (n 5, 852 physical cutting)
 - **spectral daemon**: "as <d> envelops your head, a searing pain shoots throughout your entire body, sending you to the ground." (n 19, 2974 psychic, gives prone) / "<d> emits a high pitched drone, sending your mind into an addled frenzy." (n 15, gives confusion, dementia, stupidity) / "the smoke swirling around <d> slowly accelerates, drawing your undivided attention." (n 23, gives transfixation)
 - **towering black-skinned daemon**: "<d> digs his claws into your arm and pulls sharply, causing your bones to snap and nearly separating it from your body." (n 14, 2169 physical blunt + physical cutting, gives brokenleftarm, brokenrightarm) / "blood sprays over your face as <d> rakes his claws through your flesh, separating your muscle from bone." (n 17, 1756 physical cutting) / "<d> sinks his fangs into your chest, tearing out a large chunk of skin." (n 12, 858 physical cutting, gives crackedribs)
-- **wizened imp mage**: "<d> opens a tattered leather book and begins to chant ominously before a bolt of lightning flashes above him and tears painfully through your body." (n 71, 1944 electricity) / "<d> waves his hand dramatically before him, summoning a column of fire that scorches your flesh." (n 38, 1435 fire, gives burning) / "holding his trusty book in both hands above him, <d> smashes it across the top of your skull with an intense ferocity." (n 37, 1671 physical blunt, gives stupidity)
+- **wizened imp mage**: "<d> opens a tattered leather book and begins to chant ominously before a bolt of lightning flashes above him and tears painfully through your body." (n 71, 1944 electricity) / "<d> waves his hand dramatically before him, summoning a column of fire that scorches your flesh." (n 38, 1435 fire, gives burning) / "holding his trusty book in both hands above him, <d> smashes it across the top of your skull with an intense ferocity." (n 37, 1250 physical blunt, gives stupidity)
 
 ## elemental
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| greater air elemental | 8 | 3932 | 4693 | 3.22 | 1.5 |  | physical blunt 24%, electricity 23%, magical 20%, physical cutting 18%, asphyxiation 14% | epilepsy |
-| greater earth elemental | 22 | 2733 | 3745 | 2.24 | - |  | poison 74%, physical blunt 22% | haemophilia, prone |
-| unbound magma elemental | 11 | 2467 | 2819 | 2.02 | - | 2737 | fire 100% |  |
-| errant frost elemental | 25 | 2104 | 2648 | 1.72 | - |  | cold 87%, physical blunt 13% | paralysis |
-| errant magma elemental | 34 | 1834 | 2670 | 1.5 | - |  | fire 85%, physical blunt 12% | burning |
-| greater water elemental | 15 | 1683 | 2399 | 1.38 | 2.1 |  | physical cutting 45%, cold 40%, physical blunt 15% |  |
-| lesser air elemental | 60 | 1574 | 2013 | 1.29 | 2.0 |  | asphyxiation 45%, electricity 32%, cold 23% | asthma, confusion, epilepsy, paralysis |
-| greater fire elemental | 14 | 1545 | 2679 | 1.27 | - | 1027 | fire 100% | burning |
-| lesser fire elemental | 231 | 1540 | 5201 | 1.26 | 2.0 |  | fire 60%, asphyxiation 32%, physical cutting 8% | asthma, burning |
-| errant firestorm elemental | 52 | 1495 | 3468 | 1.23 | 1.9 |  | fire 72%, asphyxiation 17%, physical blunt 11% | burning, sensitivity |
-| unbound firestorm elemental | 135 | 1468 | 1706 | 1.2 | - |  | fire 95%, physical blunt 5% |  |
-| lesser water elemental | 95 | 1374 | 2786 | 1.13 | 2.0 | 2371 | cold 60%, asphyxiation 26%, physical blunt 14% | amnesia, asthma, confusion, epilepsy |
-| lesser earth elemental | 135 | 1068 | 1350 | 0.88 | 2.0 |  | physical blunt 100% | amnesia, dizziness, prone |
+| greater air elemental | 8 | 3932 | 4693 | 3.26 | 1.5 |  | physical blunt 24%, electricity 23%, magical 20%, physical cutting 18%, asphyxiation 14% | epilepsy |
+| greater earth elemental | 22 | 2733 | 3745 | 2.27 | - |  | poison 74%, physical blunt 22% | haemophilia, prone |
+| unbound magma elemental | 11 | 2467 | 2819 | 2.05 | - | 2737 | fire 100% |  |
+| errant frost elemental | 59 | 2104 | 2761 | 1.74 | 2.0 |  | cold 86%, physical blunt 14% | paralysis |
+| errant magma elemental | 34 | 1834 | 2670 | 1.52 | - |  | fire 85%, physical blunt 12% | burning |
+| greater water elemental | 15 | 1683 | 2399 | 1.4 | 2.1 |  | physical cutting 45%, cold 40%, physical blunt 15% |  |
+| lesser air elemental | 60 | 1574 | 2013 | 1.31 | 2.0 |  | asphyxiation 45%, electricity 32%, cold 23% | asthma, confusion, epilepsy, paralysis |
+| greater fire elemental | 14 | 1545 | 2679 | 1.28 | - | 1027 | fire 100% | burning |
+| lesser fire elemental | 231 | 1540 | 5201 | 1.28 | 2.0 |  | fire 60%, asphyxiation 32%, physical cutting 8% | asthma, burning |
+| errant firestorm elemental | 52 | 1495 | 3468 | 1.24 | 1.9 |  | fire 72%, asphyxiation 17%, physical blunt 11% | burning, sensitivity |
+| unbound firestorm elemental | 135 | 1468 | 1706 | 1.22 | - |  | fire 95%, physical blunt 5% |  |
+| lesser water elemental | 95 | 1374 | 2786 | 1.14 | 2.0 | 2371 | cold 60%, asphyxiation 26%, physical blunt 14% | amnesia, asthma, confusion, epilepsy |
+| lesser earth elemental | 135 | 1068 | 1350 | 0.89 | 2.0 |  | physical blunt 100% | amnesia, dizziness, prone |
 | unbound mud elemental (rough) | 41 | 2544 | - | - | - |  | physical blunt 88% |  |
 | unbound dust elemental (rough) | 63 | 2106 | - | - | - |  | unblockable 89% |  |
 | errant mud elemental (rough) | 120 | 1528 | - | - | - |  | physical blunt 66%, cold 27% |  |
@@ -253,7 +258,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | errant dust elemental (rough) | 192 | 908 | - | - | - |  | physical blunt 62%, asphyxiation 33% |  |
 
 - **errant firestorm elemental**: "with a sudden twist, <d> envelops you in a swirl of suffocating heat." (n 11, 2985 asphyxiation + fire) / "<d> erupts skyward then crashes down upon you, flame cascading over your body." (n 12, 2829 fire, gives burning) / "flames surge from <d>, singeing your flesh until it begins to char." (n 15, 1363 fire, gives sensitivity) / "a shrill howl echoes as <d> sends a cyclonic blast straight into your chest." (n 18, 693 physical blunt)
-- **errant frost elemental**: "<d> exhales a freezing vapour that scorches your skin with biting cold." (n 11, 2174 cold) / "with a swirl of condensed mist, <d> whips a freezing tendril across your side." (n 9, 2071 cold + physical blunt) / "glacial vapour bursts from <d>, enveloping you in a freezing mist and paralyzing chill." (n 5, 1076 cold, gives paralysis)
+- **errant frost elemental**: "<d> exhales a freezing vapour that scorches your skin with biting cold." (n 20, 2226 cold) / "with a swirl of condensed mist, <d> whips a freezing tendril across your side." (n 22, 2334 cold + physical blunt) / "glacial vapour bursts from <d>, enveloping you in a freezing mist and paralyzing chill." (n 18, 1107 cold, gives paralysis)
 - **errant magma elemental**: "with a sluggish lurch, <d> tears into its molten flesh and throws a handful of searing liquid stone at you." (n 13, 2100 fire) / "dragging itself forward, <d> latches onto you, pressing its molten body against your skin as flames erupt around you." (n 6, 1897 fire, gives burning) / "<d> rakes stony claws into your flesh, tearing open wounds that sizzle and burn." (n 9, 1359 fire + physical cutting) / "with a bubbling groan, <d> hammers its molten fist into your left leg with bone-cracking force." (n 8, 1076 physical blunt)
 - **greater air elemental**: "<d> stabs its spear into your gut, sending electricity coursing through your body." (n 3, 4477 electricity + magical, gives epilepsy) / "<d> slices at you with its spear, sending a lash of hardened air slicing into you." (n 3, 3206 physical cutting)
 - **greater earth elemental**: "<d> extends one arm towards you as a mass of writhing vines surge forward, slicing into you with thorns dripping with violet toxins." (n 16, 3006 poison, gives haemophilia) / "<d> breaks a large chunk away from its rocky form and hurls it at you, the projectile connecting with stunning force." (n 13, 1840 physical blunt, gives prone)
@@ -270,18 +275,18 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| unsidhe wretch | 60 | 1811 | 3106 | 1.48 | 2.0 (fast) |  | asphyxiation 29%, psychic 26%, physical cutting 25%, poison 20% | hatred |
-| lyaeus, the travelling bard | 25 | 1559 | 2010 | 1.28 | 2.0 |  | psychic 66%, physical blunt 34% | dizziness, prone, sensitivity, stupidity |
-| fairy knight of sidhe | 31 | 1413 | 1968 | 1.16 | 2.1 (fast) |  | physical blunt 69%, physical cutting 31% |  |
-| unsidhe banshee | 77 | 1248 | 1794 | 1.02 | 2.0 (fast) |  | magical 39%, cold 38%, physical cutting 22% | paralysis |
-| fomori of unsidhe | 62 | 1157 | 2055 | 0.95 | 2.1 (fast) |  | magical 46%, physical blunt 33%, physical cutting 21% |  |
-| arcadian archer | 117 | 1119 | 2104 | 0.92 | 2.0 |  | physical blunt 61%, physical cutting 39% |  |
-| swamp nymph | 9 | 1023 | 1124 | 0.84 | 2.0 |  | physical blunt 92%, physical cutting 8% |  |
-| ramean, the arcadian gatekeeper | 38 | 1014 | 2169 | 0.83 | 2.1 (fast) |  | physical cutting 66%, physical blunt 34% | lethargy, nausea, skullfractures |
-| drunk bar patron | 75 | 987 | 1807 | 0.81 | 2.1 |  | poison 61%, physical blunt 25%, physical cutting 14% | confusion, dizziness, nausea |
-| arcadian sentry | 88 | 907 | 1486 | 0.74 | 2.1 |  | physical blunt 66%, physical cutting 34% | prone |
-| fairy minstrel of sidhe | 14 | 651 | 1157 | 0.53 | 2.0 |  | psychic 68%, physical cutting 27%, physical blunt 5% | dissonance |
-| arcadian royal guard | 49 | 576 | 1080 | 0.47 | 2.0 |  | physical cutting 68%, physical blunt 32% | lethargy, nausea, skullfractures |
+| unsidhe wretch | 60 | 1811 | 3106 | 1.5 | 2.0 (fast) |  | asphyxiation 29%, psychic 26%, physical cutting 25%, poison 20% | hatred |
+| lyaeus, the travelling bard | 25 | 1559 | 2010 | 1.29 | 2.0 |  | psychic 66%, physical blunt 34% | dizziness, prone, sensitivity, stupidity |
+| fairy knight of sidhe | 31 | 1413 | 1968 | 1.17 | 2.1 (fast) |  | physical blunt 69%, physical cutting 31% |  |
+| unsidhe banshee | 77 | 1248 | 1794 | 1.03 | 2.0 (fast) |  | magical 39%, cold 38%, physical cutting 22% | paralysis |
+| fomori of unsidhe | 62 | 1157 | 2055 | 0.96 | 2.1 (fast) |  | magical 46%, physical blunt 33%, physical cutting 21% |  |
+| arcadian archer | 117 | 1119 | 2104 | 0.93 | 2.0 |  | physical blunt 61%, physical cutting 39% |  |
+| swamp nymph | 9 | 1023 | 1124 | 0.85 | 2.0 |  | physical blunt 92%, physical cutting 8% |  |
+| ramean, the arcadian gatekeeper | 38 | 1014 | 2169 | 0.84 | 2.1 (fast) |  | physical cutting 66%, physical blunt 34% | lethargy, nausea, skullfractures |
+| drunk bar patron | 75 | 987 | 1807 | 0.82 | 2.1 |  | poison 61%, physical blunt 25%, physical cutting 14% | confusion, dizziness, nausea |
+| arcadian sentry | 88 | 907 | 1486 | 0.75 | 2.1 |  | physical blunt 66%, physical cutting 34% | prone |
+| fairy minstrel of sidhe | 14 | 651 | 1157 | 0.54 | 2.0 |  | psychic 68%, physical cutting 27%, physical blunt 5% | dissonance |
+| arcadian royal guard | 49 | 576 | 1080 | 0.48 | 2.0 |  | physical cutting 68%, physical blunt 32% | lethargy, nausea, skullfractures |
 | fairy lady of sidhe | 40 | 485 | 644 | 0.4 | 2.0 (fast) |  | fire 66%, physical cutting 21%, physical blunt 13% | entangled |
 | kelpie of the sidhe court (rough) | 42 | 1127 | - | - | - |  | physical blunt 72%, poison 28% |  |
 
@@ -303,44 +308,44 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| chief inspector wavel el-mellon cloussoi the third | 18 | 2886 | 4205 | 2.37 | 2.0 |  | cold 54%, fire 28%, physical blunt 9%, asphyxiation 7% |  |
-| ursu man | 41 | 2142 | 2975 | 1.76 | 2.0 |  | physical cutting 93%, physical blunt 7% |  |
-| theran villager | 14 | 1984 | 4517 | 1.63 | 2.1 |  | physical blunt 57%, physical cutting 42% |  |
-| elite quisalis assassin | 273 | 1688 | 6774 | 1.38 | 2.1 |  | poison 44%, asphyxiation 41%, physical cutting 15% | asthma, fratricide, haemophilia, paralysis, scytherus, slashedthroat, weariness |
-| mutated horkvali inmate | 35 | 1674 | 2860 | 1.37 | 2.1 |  | physical blunt 57%, physical cutting 43% |  |
-| avid junior detective | 39 | 1624 | 3024 | 1.33 | 2.1 |  | physical blunt 65%, physical cutting 35% | crackedribs, nausea, sensitivity |
-| hildabroom, the wicked witch | 23 | 1599 | 3962 | 1.31 | 2.1 (fast) |  | psychic 28%, electricity 24%, cold 22%, fire 19%, physical blunt 7% | burning, fear, nausea, prone, stupidity |
-| deranged assassin | 15 | 1502 | 3305 | 1.23 | 2.0 | 1496 | physical blunt 87%, physical cutting 13% | amnesia, prone |
-| tash'la interceptor | 55 | 1472 | 2435 | 1.21 | 2.0 |  | physical blunt 56%, physical cutting 44% | brokenleftleg, brokenrightleg, entangled, prone, stupidity |
-| dwarf initiate | 25 | 1438 | 1828 | 1.18 | 2.0 |  | physical blunt 80%, magical 20% | webbed |
-| ogre mage | 33 | 1324 | 1901 | 1.09 | 2.0 |  | electricity 48%, fire 32%, cold 20% | burning |
-| robed dwarf | 143 | 1308 | 6187 | 1.07 | 2.0 |  | unblockable 44%, cold 24%, fire 17%, physical cutting 12% | burning, prone, shivering |
-| zealous slave | 9 | 1296 | 1747 | 1.06 | 2.0 |  | physical blunt 100% | brokenleftarm, brokenleftleg, brokenrightleg, nausea |
-| house tsez air mage | 23 | 1255 | 2222 | 1.03 | 2.1 |  | asphyxiation 61%, magical 39% | transfixation |
-| dutiful maid | 13 | 1229 | 4161 | 1.01 | - |  | physical blunt 100% |  |
-| ogre brute | 8 | 1220 | 1439 | 1.0 | 2.0 |  | physical blunt 89%, physical cutting 11% | prone, stupidity |
-| ravenous troll inmate | 27 | 1199 | 3087 | 0.98 | 2.0 |  | physical blunt 74%, physical cutting 26% |  |
-| tsol'teth scientist | 10 | 1184 | 2079 | 0.97 | 2.0 |  | physical blunt 53%, physical cutting 30%, poison 18% |  |
-| sneering psychopathic inmate | 36 | 1142 | 1695 | 0.94 | 2.0 |  | physical cutting 54%, physical blunt 46% |  |
-| wild centaur | 25 | 1134 | 3331 | 0.93 | 1.4 |  | unblockable 56%, physical cutting 24%, physical blunt 20% | prone |
-| centaur sage | 38 | 1113 | 2629 | 0.91 | 2.0 |  | magical 83%, physical blunt 11%, physical cutting 6% | brokenleftleg, burning, disloyalty, prone, webbed |
-| dryad handmaiden | 204 | 1093 | 1618 | 0.9 | 2.0 |  | magical 53%, physical cutting 24%, asphyxiation 23% | brokenleftleg, entangled, prone |
-| blood-spattered jester | 42 | 1090 | 1527 | 0.89 | 2.1 |  | magical 78%, physical blunt 22% |  |
-| enormous two-headed ettin | 15 | 1051 | 2064 | 0.86 | 2.1 |  | physical blunt 100% | prone |
-| master assassin | 21 | 1018 | 2048 | 0.83 | 2.1 |  | physical cutting 82%, physical blunt 18% | webbed |
-| quisalis assassin | 81 | 988 | 1613 | 0.81 | 2.1 |  | physical cutting 77%, physical blunt 23% | prone, recklessness, shyness |
-| duke semiro | 44 | 986 | 3600 | 0.81 | 2.0 (fast) |  | physical blunt 100% | brokenleftleg, brokenrightleg, hamstrung, prone |
-| muscular ormyrr | 20 | 978 | 1139 | 0.8 | - |  | physical blunt 47%, fire 32%, physical cutting 21% | burning, prone |
-| trained dwarven sentry | 55 | 974 | 3290 | 0.8 | 2.0 |  | physical cutting 54%, physical blunt 36%, poison 10% | asthma, brokenleftleg, brokenrightleg, crackedribs, prone, sensitivity |
+| chief inspector wavel el-mellon cloussoi the third | 18 | 2886 | 4205 | 2.39 | 2.0 |  | cold 54%, fire 28%, physical blunt 9%, asphyxiation 7% |  |
+| ursu man | 41 | 2142 | 2975 | 1.78 | 2.0 |  | physical cutting 93%, physical blunt 7% |  |
+| elite quisalis assassin | 398 | 2139 | 6774 | 1.77 | 2.1 |  | poison 44%, asphyxiation 42%, physical cutting 14% | asthma, fratricide, haemophilia, paralysis, scytherus, slashedthroat, weariness |
+| theran villager | 14 | 1984 | 4517 | 1.65 | 2.1 |  | physical blunt 57%, physical cutting 42% |  |
+| mutated horkvali inmate | 35 | 1674 | 2860 | 1.39 | 2.1 |  | physical blunt 57%, physical cutting 43% |  |
+| avid junior detective | 39 | 1624 | 3024 | 1.35 | 2.1 |  | physical blunt 65%, physical cutting 35% | crackedribs, nausea, sensitivity |
+| hildabroom, the wicked witch | 23 | 1599 | 3962 | 1.33 | 2.1 (fast) |  | psychic 28%, electricity 24%, cold 22%, fire 19%, physical blunt 7% | burning, fear, nausea, prone, stupidity |
+| deranged assassin | 15 | 1502 | 3305 | 1.25 | 2.0 | 1496 | physical blunt 87%, physical cutting 13% | amnesia, prone |
+| tash'la interceptor | 55 | 1472 | 2435 | 1.22 | 2.0 |  | physical blunt 56%, physical cutting 44% | brokenleftleg, brokenrightleg, entangled, prone, stupidity |
+| dwarf initiate | 25 | 1438 | 1828 | 1.19 | 2.0 |  | physical blunt 80%, magical 20% | webbed |
+| ogre mage | 33 | 1324 | 1901 | 1.1 | 2.0 |  | electricity 48%, fire 32%, cold 20% | burning |
+| robed dwarf | 143 | 1308 | 6187 | 1.08 | 2.0 |  | unblockable 44%, cold 24%, fire 17%, physical cutting 12% | burning, prone, shivering |
+| zealous slave | 9 | 1296 | 1747 | 1.07 | 2.0 |  | physical blunt 100% | brokenleftarm, brokenleftleg, brokenrightleg, nausea |
+| house tsez air mage | 23 | 1255 | 2222 | 1.04 | 2.1 |  | asphyxiation 61%, magical 39% | transfixation |
+| dutiful maid | 13 | 1229 | 4161 | 1.02 | - |  | physical blunt 100% |  |
+| ogre brute | 8 | 1220 | 1439 | 1.01 | 2.0 |  | physical blunt 89%, physical cutting 11% | prone, stupidity |
+| ravenous troll inmate | 27 | 1199 | 3087 | 0.99 | 2.0 |  | physical blunt 74%, physical cutting 26% |  |
+| tsol'teth scientist | 10 | 1184 | 2079 | 0.98 | 2.0 |  | physical blunt 53%, physical cutting 30%, poison 18% |  |
+| sneering psychopathic inmate | 36 | 1142 | 1695 | 0.95 | 2.0 |  | physical cutting 54%, physical blunt 46% |  |
+| wild centaur | 25 | 1134 | 3331 | 0.94 | 1.4 |  | unblockable 56%, physical cutting 24%, physical blunt 20% | prone |
+| centaur sage | 38 | 1113 | 2629 | 0.92 | 2.0 |  | magical 83%, physical blunt 11%, physical cutting 6% | brokenleftleg, burning, disloyalty, prone, webbed |
+| dryad handmaiden | 204 | 1093 | 1618 | 0.91 | 2.0 |  | magical 53%, physical cutting 24%, asphyxiation 23% | brokenleftleg, entangled, prone |
+| blood-spattered jester | 42 | 1090 | 1527 | 0.9 | 2.1 |  | magical 78%, physical blunt 22% |  |
+| enormous two-headed ettin | 15 | 1051 | 2064 | 0.87 | 2.1 |  | physical blunt 100% | prone |
+| master assassin | 21 | 1018 | 2048 | 0.84 | 2.1 |  | physical cutting 82%, physical blunt 18% | webbed |
+| quisalis assassin | 81 | 988 | 1613 | 0.82 | 2.1 |  | physical cutting 77%, physical blunt 23% | prone, recklessness, shyness |
+| duke semiro | 44 | 986 | 3600 | 0.82 | 2.0 (fast) |  | physical blunt 100% | brokenleftleg, brokenrightleg, hamstrung, prone |
+| muscular ormyrr | 20 | 978 | 1139 | 0.81 | - |  | physical blunt 47%, fire 32%, physical cutting 21% | burning, prone |
+| trained dwarven sentry | 55 | 974 | 3290 | 0.81 | 2.0 |  | physical cutting 54%, physical blunt 36%, poison 10% | asthma, brokenleftleg, brokenrightleg, crackedribs, prone, sensitivity |
 | rajamala slaver | 19 | 958 | 1374 | 0.79 | 2.0 |  | physical blunt 52%, physical cutting 48% | brokenleftleg, brokenrightleg, prone |
-| buckawn swordsman | 265 | 871 | 1503 | 0.71 | 2.0 |  | physical cutting 100% |  |
+| buckawn swordsman | 265 | 782 | 1503 | 0.65 | 2.0 |  | physical cutting 100% |  |
 | hriddan hunter | 29 | 703 | 1541 | 0.58 | 3.0 |  | physical blunt 53%, physical cutting 47% |  |
-| elder centaur | 12 | 696 | 3422 | 0.57 | 2.0 |  | unblockable 71%, physical blunt 29% | asthma, nausea, stupidity |
-| cannibalistic lunatic | 22 | 612 | 1268 | 0.5 | 2.8 |  | physical cutting 100% |  |
-| sturdy troll woman | 49 | 579 | 926 | 0.47 | 2.1 |  | physical cutting 81%, physical blunt 19% |  |
-| massive wendigo | 118 | 561 | 797 | 0.46 | 2.1 (fast) |  | physical blunt 92%, physical cutting 8% | prone |
+| elder centaur | 12 | 696 | 3422 | 0.58 | 2.0 |  | unblockable 71%, physical blunt 29% | asthma, nausea, stupidity |
+| cannibalistic lunatic | 22 | 612 | 1268 | 0.51 | 2.8 |  | physical cutting 100% |  |
+| sturdy troll woman | 49 | 579 | 926 | 0.48 | 2.1 |  | physical cutting 81%, physical blunt 19% |  |
+| massive wendigo | 118 | 561 | 797 | 0.47 | 2.1 (fast) |  | physical blunt 92%, physical cutting 8% | prone |
 | astrologer | 54 | 519 | 2545 | 0.43 | - |  | cold 53%, physical blunt 29%, physical cutting 18% |  |
-| horkval worker | 10 | 396 | 481 | 0.32 | 5.1 |  | physical blunt 65%, physical cutting 35% |  |
+| horkval worker | 10 | 396 | 481 | 0.33 | 5.1 |  | physical blunt 65%, physical cutting 35% |  |
 | frenzied wendigo (rough) | 89 | 1871 | - | - | - |  | physical blunt 57%, physical cutting 42% |  |
 | house tsez water mage (rough) | 70 | 1603 | - | - | - |  | magical 52%, cold 48% |  |
 | athuini cabalist (rough) | 26 | 1520 | - | - | - |  | fire 58%, psychic 42% |  |
@@ -382,7 +387,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 - **astrologer**: "staring at you with icy blue eyes, <d> chants a brief incantation as you feel a sickly chill overcome your entire body." (n 14, 1770 cold) / "raising her staff high in the air, <d> brings it down fast upon your skull, smashing into your head brutally with one end." (n 37, 527 physical blunt) / "raising her slender hand in one fluid motion, <d> sends wickedly sharp shards of ice flying through the air to tear and lacerate your skin mercilessly." (n 28, 426 physical cutting)
 - **avid junior detective**: "examining you thoroughly, <d> records his findings before striking you solidly in the chest." (n 20, 1624 physical blunt, gives crackedribs, sensitivity) / "sharp pain radiates from your stomach as <d> stabs you with his quill and twists." (n 11, 2611 physical cutting, gives nausea) / "<d> slams you on the head with his journal, the stiff spine cracking painfully against your skull." (n 15, 1232 physical blunt)
 - **blood-spattered jester**: "cackling evilly, <d> incants a brief charm spell, when suddenly numerous scathing blisters break out upon your skin." (n 40, 1045 magical) / "springing back and forth wildly, <d> suddenly lunges at you, striking you in the face with a set of rigid knuckles." (n 12, 1300 physical blunt)
-- **buckawn swordsman**: "<d>, with his sword at the ready, carefully takes aim and slices into you with a quick strike." (n 412, 871 physical cutting)
+- **buckawn swordsman**: "<d>, with his sword at the ready, carefully takes aim and slices into you with a quick strike." (n 412, 782 physical cutting)
 - **cannibalistic lunatic**: "<d> licks his lips and grabs you by the shoulders, tearing at your neck with his teeth." (n 9, 616 physical cutting) / "waving his knife wildly, <d> slashes into you with reckless abandon." (n 8, 612 physical cutting) / "laughing insanely, <d> claws at your face with filthy hands." (n 7, 514 physical cutting)
 - **centaur sage**: "<d> unleashes an emerald torrent of magical strikes in your direction, each one striking true." (n 8, 2402 magical) / "<d> raises her staff and points it at you, unleashing a blast of magic that sweeps you off your feet and sets you ablaze." (n 14, 1190 magical, gives burning, prone) / "an imperious jade gleam erupts from <d>'s eyes as she levels her staff at you. there is no reaction at first, before verdant vines explode outwards to entangle you with a strangling hold." (n 13, 608 physical blunt + physical cutting, gives webbed) / "<d> canters in close and sweeps her staff at your legs, breaking one of them before taking the opportunity to bash you in the face with the butt of her weapon." (n 6, 616 physical blunt, gives disloyalty, brokenleftleg)
 - **chief inspector wavel el-mellon cloussoi the third**: "<d> traces an arcane glyph that glows with increasing intensity before it detonates in a glacial explosion." (n 8, 3817 cold) / "<d> traces an arcane glyph that glows with increasing intensity before it detonates in a fiery explosion." (n 5, 2780 fire) / "with a haughty scoff of outrage, <d> swings his cane at your head with a ruthless overhead blow." (n 4, 1171 physical blunt)
@@ -392,7 +397,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 - **dutiful maid**: "sweeping her duster in a series of broad motions, <d> abruptly stomps on your foot with her sharp, heeled shoe." (n 9, 1407 physical blunt) / "<d> wrinkles her nose and sniffs." (n 3, 962 physical blunt) / "<d> delivers a ringing, roundhouse slap to your face." (n 4, 696 physical blunt)
 - **dwarf initiate**: "swinging her warhammer with intensity, <d> thumps you with the weapon." (n 24, 1488 physical blunt) / "<d> raises her arm and unleashes a blast of magical energy into you." (n 5, 1114 magical) / "issuing a garbled chant, <d> points her warhammer at you and covers you with a sticky black film." (n 12, gives webbed)
 - **elder centaur**: "<d> thrusts her spear deep into your belly, savagely twisting as she rips through vital organs." (n 4, 3302 unblockable, gives nausea) / "reversing her grip, <d> thrusts her weapon forward, driving the haft into your temple with a crack of pain." (n 9, 644 physical blunt, gives stupidity) / "<d> spins her spear over her head, bringing it around to slash a brutal wound across your throat." (n 5, gives asthma)
-- **elite quisalis assassin**: "<d> slips behind you and garrotes you with his whip." (n 61, 3883 asphyxiation, gives asthma, weariness) / "<d> sinks his fangs into you, injecting you with a potent dose of toxins." (n 135, 1582 poison, gives paralysis, scytherus, fratricide) / "<d> ducks behind you, and you feel the cold touch of steel before he slits your throat open in a crimson spray." (n 115, 1192 physical cutting, gives haemophilia, slashedthroat)
+- **elite quisalis assassin**: "<d> sinks his fangs into you, injecting you with a potent dose of toxins." (n 194, 2185 poison, gives paralysis, scytherus, fratricide) / "<d> slips behind you and garrotes you with his whip." (n 93, 4115 asphyxiation, gives asthma, weariness) / "<d> ducks behind you, and you feel the cold touch of steel before he slits your throat open in a crimson spray." (n 161, 1292 physical cutting, gives haemophilia, slashedthroat)
 - **enormous two-headed ettin**: "throwing his arms in a wide arc coming together on your body, <d> clouts you hard on the torso." (n 9, 1890 physical blunt) / "whirling his flails in each hand, <d> swings them toward you, connecting with your head." (n 7, 834 physical blunt) / "charging towards you with one shoulder lowered, <d> knocks you to the ground." (n 4, 938 physical blunt, gives prone)
 - **hildabroom, the wicked witch**: "<d> contorts her face and opens her toothless mouth, revealing a blackened tongue, and emits a black malodorous cloud." (n 3, 3714 psychic, gives fear, nausea) / "swinging her broom above her head, <d> causes the static electricity to crackle." (n 5, 1972 electricity, gives stupidity) / "<d> stabs you with the ice-cold bristles, and a layer of frost coats your body." (n 6, 1603 cold) / "<d> stabs you with the flaming bristles, and you go up in flames." (n 7, 1373 fire, gives burning) / "<d> knocks your legs out from under you and sends you sprawling." (n 3, 1101 physical blunt, gives prone)
 - **horkval worker**: "with a powerful flex of his legs, <d> lunges at you, smashing into you with a painful thwack." (n 5, 456 physical blunt) / "<d> slashes one of his upper arms across your torso, razor-sharp, raised scales on the arm cutting you open." (n 4, 343 physical cutting) / "planting his feet, <d> slams his hardened carapace into you, throwing you to the ground." (n 3, 404 physical blunt)
@@ -422,19 +427,19 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| ormyrr priest | 33 | 1997 | 2680 | 1.64 | - |  | asphyxiation 41%, fire 38%, magical 21% | healthleech |
-| celepharn, high priest of life | 11 | 1692 | 2036 | 1.39 | 1.7 | 1241 | electricity 34%, psychic 30%, asphyxiation 22%, magical 14% | asthma, fear, paralysis |
-| corrupted priest | 154 | 1437 | 1769 | 1.18 | 2.0 |  | fire 100% | paralysis, stupidity |
-| one-eyed, convulsing priest | 31 | 1189 | 1561 | 0.97 | 2.1 |  | magical 55%, physical blunt 24%, physical cutting 21% |  |
-| dwarven priest | 9 | 1064 | 1314 | 0.87 | - |  | physical cutting 74%, fire 18%, electricity 8% |  |
-| acolyte of life | 67 | 859 | 2246 | 0.7 | 2.0 |  | fire 43%, magical 36%, physical cutting 20% | burning, prone, transfixation |
-| priestess of life | 32 | 786 | 1603 | 0.64 | - |  | physical blunt 100% | prone |
+| ormyrr priest | 33 | 1997 | 2680 | 1.66 | - |  | asphyxiation 41%, fire 38%, magical 21% | healthleech |
+| celepharn, high priest of life | 11 | 1692 | 2036 | 1.4 | 1.7 | 1241 | electricity 34%, psychic 30%, asphyxiation 22%, magical 14% | asthma, fear, paralysis |
+| corrupted priest | 211 | 1510 | 1931 | 1.25 | 2.0 |  | fire 100% | paralysis, stupidity |
+| one-eyed, convulsing priest | 31 | 1189 | 1561 | 0.99 | 2.1 |  | magical 55%, physical blunt 24%, physical cutting 21% |  |
+| dwarven priest | 9 | 1064 | 1314 | 0.88 | - |  | physical cutting 74%, fire 18%, electricity 8% |  |
+| acolyte of life | 67 | 859 | 2246 | 0.71 | 2.0 |  | fire 43%, magical 36%, physical cutting 20% | burning, prone, transfixation |
+| priestess of life | 32 | 786 | 1603 | 0.65 | - |  | physical blunt 100% | prone |
 | haruspex of life | 124 | 680 | 2809 | 0.56 | 2.1 |  | fire 48%, physical blunt 41%, physical cutting 11% | burning, spiritburn |
 | xorani priestess (rough) | 43 | 2350 | - | - | - |  | poison 95% |  |
 
 - **acolyte of life**: "muttering wildly beneath his breath, <d> summons a sword of spiritual energy into his outstretched hand, lashing out at you with it in one smooth motion." (n 29, 1288 magical + physical cutting) / "tossing his head back and chanting an incantation to the heavens, <d> summons down a pillar of holy fire from above, striking you to your knees." (n 61, 318 fire, gives burning, prone) / "music lilts with a magical quality in the air around <d> as he smiles, invitingly, at you, mesmerising you with his wild, ancient beauty." (n 60, gives transfixation)
 - **celepharn, high priest of life**: "<d> calls forth a seething black ray shot through with veins of coruscating green fire, sending it flying towards you." (n 11, 1534 electricity, gives paralysis) / "<d>'s face momentarily bloats and rots." (n 3, 1787 psychic, gives fear, paralysis) / "slowly and surely, <d> conjures the presence of three misty rings around your form, holding you in perfect stillness and preventing even your ability to breathe." (n 6, 2027 asphyxiation, gives asthma)
-- **corrupted priest**: "<d> utters a prayer and smites you with a blackened mace." (n 158, 1437 fire, gives paralysis, stupidity)
+- **corrupted priest**: "<d> utters a prayer and smites you with a blackened mace." (n 227, 1510 fire, gives paralysis, stupidity)
 - **dwarven priest**: "gripping his dagger tightly in one hand, <d> stabs you in the stomach, twisting and wrenching the blade upwards as he withdraws it." (n 6, 1058 physical cutting)
 - **haruspex of life**: "ripping the jade talisman from around his neck in desperation, <d> wallops you over the head with it." (n 96, 622 physical blunt + physical cutting) / "grasping the blade of fire by the hilt, <d> slashes into you." (n 19, 1636 fire + physical cutting, gives spiritburn, burning) / "grasping his blade of fire in both hands, <d> brings it up over his head to bear upon you, the force of the blade's fiery impact causing it to disperse into thousands of motes of light." (n 43, 748 fire + physical cutting, gives burning)
 - **one-eyed, convulsing priest**: "bursting into hysterics, <d> looks pointedly at you, chanting maniacally when suddenly your skin splits open in numerous places." (n 14, 1262 magical) / "shaking with insanity, <d> snaps his jaw rigidly around your palm, tearing your flesh." (n 11, 1118 physical cutting) / "<d> cackles madly as he takes hold of your face in his hand, thrusting two dirty fingers into your eye sockets." (n 9, 1156 physical blunt)
@@ -445,27 +450,27 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| giacinto, the golden | 39 | 1242 | 1865 | 1.02 | 2.0 (fast) |  | magical 66%, physical cutting 34% | healthleech, lethargy, paralysis, sensitivity |
-| hohoho halfling | 33 | 1192 | 1678 | 0.98 | 2.0 |  | cold 37%, psychic 33%, physical cutting 30% | disloyalty |
-| ironbeard, the magnanimous | 75 | 1101 | 2553 | 0.9 | 2.0 (fast) |  | physical blunt 63%, physical cutting 37% | brokenleftarm, brokenrightarm, clumsiness, prone, stuttering, torntendons |
-| hahaha lancer | 59 | 932 | 1086 | 0.76 | 2.0 |  | physical blunt 91%, physical cutting 9% | brokenleftarm, brokenrightarm, impaled, prone |
-| seasone the industrious | 21 | 884 | 2057 | 0.72 | 2.1 |  | poison 75%, physical cutting 25% | itching, nausea |
-| halfling semi-soldier | 29 | 727 | 2340 | 0.6 | 2.0 |  | physical cutting 56%, unblockable 44% | brokenleftleg, brokenrightleg |
+| giacinto, the golden | 39 | 1242 | 1865 | 1.03 | 2.0 (fast) |  | magical 66%, physical cutting 34% | healthleech, lethargy, paralysis, sensitivity |
+| ironbeard, the magnanimous | 94 | 1188 | 2828 | 0.99 | 2.0 (fast) |  | physical blunt 61%, physical cutting 39% | brokenleftarm, brokenrightarm, clumsiness, prone, stuttering, torntendons |
+| hohoho halfling | 96 | 1127 | 2134 | 0.93 | 2.0 |  | psychic 40%, cold 39%, physical cutting 21% | disloyalty |
+| halfling semi-soldier | 80 | 1070 | 5057 | 0.89 | 2.0 |  | physical cutting 54%, unblockable 46% | brokenleftleg, brokenrightleg |
+| hahaha lancer | 59 | 932 | 1086 | 0.77 | 2.0 |  | physical blunt 91%, physical cutting 9% | brokenleftarm, brokenrightarm, impaled, prone |
+| seasone the industrious | 21 | 884 | 2057 | 0.73 | 2.1 |  | poison 75%, physical cutting 25% | itching, nausea |
 
 - **giacinto, the golden**: "though <d>'s mouth moves in rapid animation, no sound escapes the metallic being." (n 14, 1267 magical, gives paralysis, lethargy) / "sand and dirt crumbles off giacinto's hunched form, blinding you with a golden gleam as his metallic flesh catches the light." (n 6, 1540 magical) / "<d> drives his hand through your stomach, striking your spine as his fingers break through the skin of your back." (n 8, 1230 physical cutting, gives paralysis) / "<d> slashes his hand like a blade, slicing your flesh." (n 9, 740 physical cutting, gives healthleech, sensitivity) / "sadness overtakes giacinto's face as his form shifts, discarding further layers of encrusted grime and dirt and brightening the transfixing glow of his gold-metallic form." (n 4, 1564 magical)
 - **hahaha lancer**: "hooves flail as <d>'s reindeer mount tramples into you with bone-breaking force." (n 34, 979 physical blunt, gives brokenrightarm, brokenleftarm) / "<d> whistles loudly and pivots on her mount, using the momentum to strike you upside the head with her lance." (n 26, 898 physical blunt) / "charging forward, <d> impales you solidly through the stomach with her candycane lance." (n 7, 802 physical cutting, gives impaled, prone)
-- **halfling semi-soldier**: "marching forward, <d> drives his shortblade into your stomach, impaling you." (n 6, 2177 unblockable) / "<d> draws his shortsword, pivots, and slashes into your leg." (n 13, 730 physical cutting, gives brokenrightleg, brokenleftleg) / "with a skilled pirouette, <d> flenses your skin with his gleaming blade." (n 11, 666 physical cutting)
-- **hohoho halfling**: "scooping up a handful of snow, <d> pelts you in the face with a freezing snowball." (n 12, 1218 cold) / "<d> voices rises to an ear-bleeding pitch as he sings an all-too-cheery logosmas tune." (n 9, 1549 psychic) / "glass splinters into your skin as a logosmas bauble shatters against your face, thrown by <d>." (n 13, 892 physical cutting, gives disloyalty)
-- **ironbeard, the magnanimous**: "<d> lifts his battleaxe with surprising swiftness and raises it above his head. with a downward swing, <d> smashes the blade into your shoulder, nearly taking off your arm." (n 20, 1740 physical cutting, gives brokenleftarm, brokenrightarm) / "<d> reaches back and grabs an iron-link giftbag from his satchel, swinging it around to crash into your head with a resounding clang." (n 28, 1098 physical blunt) / "producing a pewter flagon from his satchel, <d> roars at you in anger and strikes you square across the jaw." (n 18, 852 physical blunt, gives stuttering) / "sturdy as a logosmas tree, <d> clotheslines you as you leave, slamming you painfully into the ground." (n 10, 1137 physical blunt, gives prone) / "with a great cry, <d> rushes forward and rams into you with his expansive stomach." (n 5, 1131 physical blunt) / "<d> hefts his axe and slams it into your leg, driving the steel deep into your flesh." (n 4, 925 physical cutting, gives clumsiness, torntendons) / "with a great cry, <d> rushes forward and rams into you with his expansive stomach, knocking you to the ground." (n 10, gives prone)
+- **halfling semi-soldier**: "marching forward, <d> drives his shortblade into your stomach, impaling you." (n 18, 3378 unblockable) / "with a skilled pirouette, <d> flenses your skin with his gleaming blade." (n 37, 1002 physical cutting) / "<d> draws his shortsword, pivots, and slashes into your leg." (n 37, 1020 physical cutting, gives brokenrightleg, brokenleftleg)
+- **hohoho halfling**: "<d> voices rises to an ear-bleeding pitch as he sings an all-too-cheery logosmas tune." (n 26, 1671 psychic) / "scooping up a handful of snow, <d> pelts you in the face with a freezing snowball." (n 44, 1098 cold) / "glass splinters into your skin as a logosmas bauble shatters against your face, thrown by <d>." (n 34, 992 physical cutting, gives disloyalty)
+- **ironbeard, the magnanimous**: "<d> lifts his battleaxe with surprising swiftness and raises it above his head. with a downward swing, <d> smashes the blade into your shoulder, nearly taking off your arm." (n 25, 2066 physical cutting, gives brokenleftarm, brokenrightarm) / "<d> reaches back and grabs an iron-link giftbag from his satchel, swinging it around to crash into your head with a resounding clang." (n 32, 1167 physical blunt) / "producing a pewter flagon from his satchel, <d> roars at you in anger and strikes you square across the jaw." (n 23, 992 physical blunt, gives stuttering) / "sturdy as a logosmas tree, <d> clotheslines you as you leave, slamming you painfully into the ground." (n 13, 1181 physical blunt, gives prone) / "with a great cry, <d> rushes forward and rams into you with his expansive stomach." (n 7, 1142 physical blunt) / "<d> hefts his axe and slams it into your leg, driving the steel deep into your flesh." (n 6, 1231 physical cutting, gives clumsiness, torntendons) / "with a great cry, <d> rushes forward and rams into you with his expansive stomach, knocking you to the ground." (n 10, gives prone)
 - **seasone the industrious**: "barely within the range of normal hearing, <d> utters a buzz-like hum from deep within her throat." (n 6, 1826 poison) / "<d> stabs the sharpened point of her quarterstaff into your stomach." (n 12, 796 physical cutting, gives nausea) / "uncorking an oaken vial, <d> splashes you in the face with a potent venom." (n 6, 914 poison, gives itching)
 
 ## nightmare
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| manifested nightmare | 393 | 1482 | 3756 | 1.21 | 2.0 |  | psychic 46%, cold 38%, physical cutting 16% | anorexia, shivering |
-| pestilent horror | 16 | 1258 | 2714 | 1.03 | 1.9 | 1228 | poison 77%, asphyxiation 23% |  |
-| dream horror | 145 | 969 | 1874 | 0.79 | 2.0 |  | poison 27%, physical blunt 26%, psychic 19%, unblockable 15%, physical cutting 12% | fear, prone, webbed |
+| manifested nightmare | 393 | 1482 | 3756 | 1.23 | 2.0 |  | psychic 46%, cold 38%, physical cutting 16% | anorexia, shivering |
+| pestilent horror | 16 | 1258 | 2714 | 1.04 | 1.9 | 1228 | poison 77%, asphyxiation 23% |  |
+| dream horror | 145 | 969 | 1874 | 0.8 | 2.0 |  | poison 27%, physical blunt 26%, psychic 19%, unblockable 15%, physical cutting 12% | fear, prone, webbed |
 
 - **dream horror**: "<d> strains heavily, a thick noxious fog pouring from its pores and covering your skin in a burning, sticky liquid." (n 35, 903 poison, gives webbed) / "with a bellowing howl, <d> fills your mind with the images of horrific nightmares." (n 18, 1636 psychic, gives fear) / "wrapping a tentacle around your head, <d> begins to sap your life energy with a satisfied slurp." (n 24, 1026 unblockable) / "raising its bulky mass to full height, <d> unleashes a flurry of punches at you." (n 33, 796 physical blunt) / "<d> swipes at you with one of its tentacles, sending you sprawling to the ground." (n 29, 791 physical blunt, gives prone) / "focusing its eyes upon you, <d> paws at you with its diseased claws." (n 17, 1226 physical cutting)
 - **manifested nightmare**: "a dozen mouths tear open across <d> shifting form and unleash a maelstrom of shrieking voices that crashes into you." (n 158, 1906 psychic, gives anorexia) / "cold radiance flares from deep within <d>, illuminating countless malformed figures that surge outward and pass straight through you, leaving you chilled to the core." (n 155, 1403 cold + physical cutting, gives shivering) / "the nightmare convulses and a forest of grasping hands erupts from its body, clawing across your torso before dissolving into pale vapour." (n 119, 1125 physical cutting)
@@ -475,12 +480,12 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| armoured stormshaper | 43 | 2274 | 6454 | 1.86 | 2.0 |  | electricity 90%, physical blunt 8% | blackout, brokenleftarm, claustrophobia, epilepsy, fulminated, impaled, paralysis, prone, vertigo, wristfractures |
-| blade-ravaged ghoul | 17 | 1824 | 3406 | 1.5 | 2.0 |  | poison 64%, physical cutting 36% | sensitivity |
-| vampiric apparition | 24 | 1670 | 2181 | 1.37 | 2.0 (fast) |  | cold 62%, magical 38% | clumsiness, dizziness, hypothermia, manaleech |
-| dr. kortoxian | 18 | 1596 | 3667 | 1.31 | 2.1 (fast) |  | asphyxiation 39%, poison 34%, unblockable 27% | asthma, haemophilia |
-| roaming bubonis | 27 | 1164 | 2229 | 0.95 | 2.1 |  | poison 72%, physical blunt 28% |  |
-| cat wearing a hat | 42 | 1101 | 1583 | 0.9 | 2.0 |  | physical cutting 59%, physical blunt 41% | brokenleftleg, brokenrightleg |
+| armoured stormshaper | 43 | 2274 | 6454 | 1.89 | 2.0 |  | electricity 90%, physical blunt 8% | blackout, brokenleftarm, claustrophobia, epilepsy, fulminated, impaled, paralysis, prone, vertigo, wristfractures |
+| blade-ravaged ghoul | 17 | 1824 | 3406 | 1.51 | 2.0 |  | poison 64%, physical cutting 36% | sensitivity |
+| vampiric apparition | 24 | 1670 | 2181 | 1.38 | 2.0 (fast) |  | cold 62%, magical 38% | clumsiness, dizziness, hypothermia, manaleech |
+| dr. kortoxian | 18 | 1596 | 3667 | 1.32 | 2.1 (fast) |  | asphyxiation 39%, poison 34%, unblockable 27% | asthma, haemophilia |
+| roaming bubonis | 27 | 1164 | 2229 | 0.97 | 2.1 |  | poison 72%, physical blunt 28% |  |
+| cat wearing a hat | 42 | 1101 | 1583 | 0.91 | 2.0 |  | physical cutting 59%, physical blunt 41% | brokenleftleg, brokenrightleg |
 | ravager of the infernal legion (rough) | 82 | 1370 | - | - | - |  | unblockable 58%, physical cutting 24%, physical blunt 18% |  |
 | fairy mistress (rough) | 25 | 1115 | - | - | - |  | magical 55%, asphyxiation 45% |  |
 | wild kelpie (rough) | 92 | 1066 | - | - | - |  | poison 56%, physical blunt 44% |  |
@@ -499,27 +504,27 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| tash'la warrior | 27 | 2131 | 2854 | 1.75 | 2.0 |  | physical blunt 90%, physical cutting 10% | brokenleftarm, brokenleftleg |
-| elderly constable | 78 | 1707 | 3163 | 1.4 | 2.0 |  | psychic 50%, physical blunt 50% | guilt, stuttering |
-| burly ioje guard | 19 | 1564 | 2728 | 1.28 | 2.1 |  | physical cutting 100% | haemophilia, paralysis, sensitivity, slashedthroat |
-| cowled researcher | 13 | 1210 | 1732 | 0.99 | 2.0 |  | poison 87%, physical cutting 13% | asthma, darkshade, nausea, slickness |
-| buckawn royal guard | 181 | 1040 | 4444 | 0.85 | 2.0 |  | physical cutting 76%, unblockable 15%, physical blunt 9% | blackout, prone |
-| vertani guard | 36 | 988 | 1428 | 0.81 | 2.5 |  | physical cutting 58%, physical blunt 42% | prone |
-| scimitar-wielding vertani soldier | 11 | 976 | 1107 | 0.8 | - |  | physical cutting 100% |  |
-| hriddan warrior | 15 | 937 | 1379 | 0.77 | 2.0 |  | physical cutting 70%, physical blunt 30% | lethargy, wristfractures |
-| tsol'dasi warrior | 10 | 936 | 1099 | 0.77 | 4.0 |  | physical blunt 92%, physical cutting 8% |  |
+| tash'la warrior | 27 | 2131 | 2854 | 1.77 | 2.0 |  | physical blunt 90%, physical cutting 10% | brokenleftarm, brokenleftleg |
+| elderly constable | 78 | 1707 | 3163 | 1.42 | 2.0 |  | psychic 50%, physical blunt 50% | guilt, stuttering |
+| burly ioje guard | 19 | 1564 | 2728 | 1.3 | 2.1 |  | physical cutting 100% | haemophilia, paralysis, sensitivity, slashedthroat |
+| cowled researcher | 13 | 1210 | 1732 | 1.0 | 2.0 |  | poison 87%, physical cutting 13% | asthma, darkshade, nausea, slickness |
+| vertani guard | 36 | 988 | 1428 | 0.82 | 2.5 |  | physical cutting 58%, physical blunt 42% | prone |
+| scimitar-wielding vertani soldier | 11 | 976 | 1107 | 0.81 | - |  | physical cutting 100% |  |
+| hriddan warrior | 15 | 937 | 1379 | 0.78 | 2.0 |  | physical cutting 70%, physical blunt 30% | lethargy, wristfractures |
+| tsol'dasi warrior | 10 | 936 | 1099 | 0.78 | 4.0 |  | physical blunt 92%, physical cutting 8% |  |
+| buckawn royal guard | 181 | 895 | 4444 | 0.74 | 2.0 |  | physical cutting 76%, unblockable 15%, physical blunt 9% | blackout, prone |
 | xorani temple guard | 28 | 886 | 3517 | 0.73 | 2.1 |  | physical cutting 64%, fire 20%, physical blunt 16% | prone |
-| dark hulking ettin guard | 17 | 865 | 1103 | 0.71 | 2.0 |  | physical blunt 100% | concussion, crackedribs, sensitivity, stupidity |
-| knight of the siroccian order | 42 | 827 | 1951 | 0.68 | 2.4 |  | physical blunt 55%, physical cutting 45% | dizziness, prone |
+| dark hulking ettin guard | 17 | 865 | 1103 | 0.72 | 2.0 |  | physical blunt 100% | concussion, crackedribs, sensitivity, stupidity |
+| knight of the siroccian order | 42 | 827 | 1951 | 0.69 | 2.4 |  | physical blunt 55%, physical cutting 45% | dizziness, prone |
 | soldier of nemuritoaure | 15 | 814 | 1993 | 0.67 | 2.0 |  | physical cutting 75%, physical blunt 25% | blackout, paralysis, sensitivity |
-| ormyrr scout | 44 | 792 | 1880 | 0.65 | - |  | physical blunt 68%, physical cutting 32% |  |
+| ormyrr scout | 44 | 792 | 1880 | 0.66 | - |  | physical blunt 68%, physical cutting 32% |  |
 | alert dwarven guard | 12 | 727 | 823 | 0.6 | 1.7 | 756 | physical cutting 54%, physical blunt 46% | dizziness |
-| burly troll guard | 37 | 722 | 996 | 0.59 | 2.0 |  | physical cutting 85%, physical blunt 15% |  |
-| delosian guard | 166 | 720 | 940 | 0.59 | - |  | physical cutting 60%, physical blunt 40% |  |
-| stout footsoldier | 92 | 708 | 2890 | 0.58 | 2.3 |  | physical cutting 100% |  |
+| burly troll guard | 37 | 722 | 996 | 0.6 | 2.0 |  | physical cutting 85%, physical blunt 15% |  |
+| delosian guard | 166 | 720 | 940 | 0.6 | - |  | physical cutting 60%, physical blunt 40% |  |
+| stout footsoldier | 92 | 708 | 2890 | 0.59 | 2.3 |  | physical cutting 100% |  |
 | royal guard of zanzibaar | 92 | 704 | 887 | 0.58 | 1.5 (fast) |  | physical cutting 100% |  |
 | horkval guard | 15 | 522 | 627 | 0.43 | 3.0 |  | physical blunt 83%, physical cutting 17% | stupidity |
-| qurnok guard | 12 | 514 | 732 | 0.42 | - |  | physical cutting 80%, physical blunt 20% |  |
+| qurnok guard | 12 | 514 | 732 | 0.43 | - |  | physical cutting 80%, physical blunt 20% |  |
 | house hasii guard (rough) | 20 | 1520 | - | - | - |  | physical cutting 79% |  |
 | chief constable beck (rough) | 64 | 1114 | - | - | - |  | physical blunt 54%, physical cutting 46% |  |
 | merman guard (rough) | 143 | 1016 | - | - | - |  | unblockable 51%, physical blunt 47% |  |
@@ -536,7 +541,7 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 | sneering gnoll guard (rough) | 160 | 494 | - | - | - |  | physical cutting 100% |  |
 
 - **alert dwarven guard**: "<d> brings the butt of his axe down heavily upon your head, the room momentarily spinning." (n 5, 756 physical blunt, gives dizziness) / "gripping his battleaxe firmly with both hands, <d> swings his blade in a wide arc, embedding it deeply in your thigh." (n 5, 666 physical cutting) / "uttering a string of obscenities, <d> slashes his battleaxe into your stomach, severing a major artery." (n 4, 603 physical cutting)
-- **buckawn royal guard**: "<d> lowers his massive pike, and jabs the heavy weapon into your body with a quick strike, causing a deep gash in your side." (n 230, 984 physical cutting) / "<d> takes a few steps backwards and lowers his pike, then screams darkly and runs at you skewering you. you shudder with the massive weapon embedded within your body, and try to writhe as quickly as you can off the weapon. the little buckawn pulls with all his might and you slump to the floor, gushing blood." (n 31, 2134 physical cutting + unblockable, gives prone) / "<d> picks up his pike and slams the butt of it into your gut, pushing you down, slamming you into the floor, and stunning you." (n 30, 1584 physical blunt + unblockable, gives blackout, prone)
+- **buckawn royal guard**: "<d> lowers his massive pike, and jabs the heavy weapon into your body with a quick strike, causing a deep gash in your side." (n 230, 847 physical cutting) / "<d> takes a few steps backwards and lowers his pike, then screams darkly and runs at you skewering you. you shudder with the massive weapon embedded within your body, and try to writhe as quickly as you can off the weapon. the little buckawn pulls with all his might and you slump to the floor, gushing blood." (n 31, 1750 physical cutting + unblockable, gives prone) / "<d> picks up his pike and slams the butt of it into your gut, pushing you down, slamming you into the floor, and stunning you." (n 30, 1507 physical blunt + unblockable, gives blackout, prone)
 - **burly ioje guard**: "in a flash of steel, <d>'s vicious scimitars connect with your skin, blood spraying everywhere." (n 15, 1640 physical cutting) / "<d> looses a monstrous hiss before slashing his claws across your throat." (n 4, 2339 physical cutting, gives haemophilia, slashedthroat) / "unspeakable agony erupts through your body as <d> draws his blade across your back." (n 3, 859 physical cutting, gives paralysis, sensitivity)
 - **burly troll guard**: "<d> screams with rage and drives his spear deep into your chest." (n 25, 693 physical cutting) / "a look of absolute rage takes over <d> as he lunges at you, sinking his abnormally sharp teeth deep into your throat." (n 12, 730 physical cutting) / "<d> lowers his head and charges at you, slamming powerfully into your abdomen." (n 8, 743 physical blunt)
 - **cowled researcher**: "<d> glowers at you in disgust, uncorking a glass phial and hurling it in your direction." (n 6, 1223 poison, gives asthma) / "holding his hand out palm up, <d> blows a fine powder onto you, and your skin begins to burn." (n 4, 1297 poison, gives darkshade, nausea, slickness) / "<d> drags his elongated nails across your flesh, opening painful wounds." (n 5, 677 physical cutting)
@@ -561,41 +566,41 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| feral vampire | 19 | 2874 | 4552 | 2.36 | 2.1 |  | physical cutting 50%, unblockable 50% | haemophilia, healthleech |
-| flame-charred skeleton | 13 | 2261 | 3270 | 1.85 | 2.0 |  | fire 64%, physical cutting 31% | burning, clumsiness, torntendons |
-| vampire guard of cor triphyn | 39 | 2091 | 3636 | 1.71 | 2.0 |  | physical cutting 57%, unblockable 43% | clumsiness, sensitivity |
-| nascent vampire | 86 | 2061 | 3748 | 1.69 | 2.0 |  | psychic 78%, unblockable 13%, physical blunt 9% | haemophilia, impatience, paralysis, stupidity |
-| axe-wielding revenant | 8 | 1909 | 2083 | 1.56 | 3.3 |  | physical blunt 100% |  |
-| decaying zombie | 22 | 1832 | 2229 | 1.5 | 2.0 |  | asphyxiation 73%, poison 21%, psychic 6% | asthma, nausea |
-| shadowed wraithlord | 23 | 1809 | 2396 | 1.48 | 2.0 |  | cold 58%, psychic 39% | hatred |
-| undead spearman of cor kanth | 24 | 1771 | 4050 | 1.45 | 2.1 |  | physical cutting 38%, unblockable 38%, physical blunt 24% | asthma, dizziness, impaled, prone, stupidity |
-| soldier of osterrych | 80 | 1651 | 2969 | 1.35 | 2.1 |  | psychic 100% | confusion, paralysis, prone |
-| lich of nemuritoaure | 23 | 1629 | 2644 | 1.34 | - |  | psychic 46%, magical 33%, cold 21% | clumsiness, confusion, epilepsy, fear, paralysis, slickness, stupidity |
-| shade of magic | 16 | 1409 | 4311 | 1.15 | - | 3232 | magical 33%, electricity 32%, cold 14%, fire 11%, physical cutting 10% |  |
-| vampire noblewoman | 26 | 1394 | 2100 | 1.14 | 2.0 |  | psychic 56%, magical 32%, unblockable 12% | brokenleftarm, brokenrightleg, confusion, prone, stupidity |
-| disfigured ghost | 29 | 1340 | 2425 | 1.1 | 2.0 |  | psychic 65%, cold 35% | fear, masochism, nausea, recklessness, sensitivity |
-| undead colonel | 76 | 1269 | 4339 | 1.04 | 2.0 |  | unblockable 66%, physical cutting 17%, physical blunt 17% | confusion, dizziness, fear, nausea, sensitivity, stupidity |
-| monstrosity of flesh | 18 | 1212 | 1736 | 0.99 | 2.0 | 1035 | physical cutting 46%, physical blunt 30%, asphyxiation 24% | brokenleftleg, brokenrightarm, prone, slickness |
-| veteran death knight commander | 26 | 1200 | 4262 | 0.98 | 2.1 |  | physical blunt 88%, physical cutting 12% | concussion, dizziness, paralysis, prone, sensitivity |
-| steel-encased death knight | 12 | 1120 | 3065 | 0.92 | 2.0 |  | physical blunt 82%, physical cutting 18% | brokenrightarm, brokenrightleg, crackedribs, damagedhead, prone, sensitivity |
-| undead knight | 111 | 1024 | 1795 | 0.84 | 2.0 |  | physical blunt 57%, physical cutting 43% | brokenrightarm, fear |
+| feral vampire | 19 | 2874 | 4552 | 2.38 | 2.1 |  | physical cutting 50%, unblockable 50% | haemophilia, healthleech |
+| flame-charred skeleton | 13 | 2261 | 3270 | 1.87 | 2.0 |  | fire 64%, physical cutting 31% | burning, clumsiness, torntendons |
+| vampire guard of cor triphyn | 39 | 2091 | 3636 | 1.73 | 2.0 |  | physical cutting 57%, unblockable 43% | clumsiness, sensitivity |
+| nascent vampire | 86 | 2061 | 3748 | 1.71 | 2.0 |  | psychic 78%, unblockable 13%, physical blunt 9% | haemophilia, impatience, paralysis, stupidity |
+| axe-wielding revenant | 8 | 1909 | 2083 | 1.58 | 3.3 |  | physical blunt 100% |  |
+| decaying zombie | 22 | 1832 | 2229 | 1.52 | 2.0 |  | asphyxiation 73%, poison 21%, psychic 6% | asthma, nausea |
+| shadowed wraithlord | 23 | 1809 | 2396 | 1.5 | 2.0 |  | cold 58%, psychic 39% | hatred |
+| undead spearman of cor kanth | 24 | 1771 | 4050 | 1.47 | 2.1 |  | physical cutting 38%, unblockable 38%, physical blunt 24% | asthma, dizziness, impaled, prone, stupidity |
+| vampire noblewoman | 46 | 1746 | 2371 | 1.45 | 2.0 |  | psychic 57%, magical 29%, unblockable 13% | asthma, brokenleftarm, brokenrightleg, confusion, prone, stupidity |
+| soldier of osterrych | 80 | 1651 | 2969 | 1.37 | 2.1 |  | psychic 100% | confusion, paralysis, prone |
+| lich of nemuritoaure | 23 | 1629 | 2644 | 1.35 | - |  | psychic 46%, magical 33%, cold 21% | clumsiness, confusion, epilepsy, fear, paralysis, slickness, stupidity |
+| shade of magic | 16 | 1409 | 4311 | 1.17 | - | 3232 | magical 33%, electricity 32%, cold 14%, fire 11%, physical cutting 10% |  |
+| disfigured ghost | 29 | 1340 | 2425 | 1.11 | 2.0 |  | psychic 65%, cold 35% | fear, masochism, nausea, recklessness, sensitivity |
+| undead colonel | 76 | 1269 | 4339 | 1.05 | 2.0 |  | unblockable 66%, physical cutting 17%, physical blunt 17% | confusion, dizziness, fear, nausea, sensitivity, stupidity |
+| monstrosity of flesh | 18 | 1212 | 1736 | 1.0 | 2.0 | 1035 | physical cutting 46%, physical blunt 30%, asphyxiation 24% | brokenleftleg, brokenrightarm, prone, slickness |
+| veteran death knight commander | 26 | 1200 | 4262 | 1.0 | 2.1 |  | physical blunt 88%, physical cutting 12% | concussion, dizziness, paralysis, prone, sensitivity |
+| steel-encased death knight | 12 | 1120 | 3065 | 0.93 | 2.0 |  | physical blunt 82%, physical cutting 18% | brokenrightarm, brokenrightleg, crackedribs, damagedhead, prone, sensitivity |
+| undead knight | 111 | 1002 | 1335 | 0.83 | 2.0 |  | physical blunt 57%, physical cutting 43% | brokenrightarm, fear |
 | shade of nature | 16 | 946 | 2016 | 0.78 | - |  | physical cutting 56%, cold 22%, electricity 22% |  |
-| shade of might | 9 | 914 | 1146 | 0.75 | - |  | physical cutting 61%, physical blunt 39% |  |
-| accursed skeleton | 91 | 872 | 1422 | 0.71 | 2.0 |  | physical cutting 100% | fear |
-| ghostly deckhand | 16 | 758 | 1393 | 0.62 | 1.9 |  | physical blunt 94%, physical cutting 6% | blackout, nausea |
-| small zombie | 26 | 676 | 1815 | 0.55 | 2.0 |  | physical blunt 97% |  |
-| spectral shipmate | 11 | 650 | 964 | 0.53 | - |  | physical cutting 66%, physical blunt 34% |  |
-| mindless thrall | 89 | 503 | 1210 | 0.41 | 2.0 (fast) |  | physical cutting 100% | haemophilia |
+| shade of might | 9 | 914 | 1146 | 0.76 | - |  | physical cutting 61%, physical blunt 39% |  |
+| accursed skeleton | 91 | 843 | 1016 | 0.7 | 2.0 |  | physical cutting 100% | fear |
+| ghostly deckhand | 16 | 758 | 1393 | 0.63 | 1.9 |  | physical blunt 94%, physical cutting 6% | blackout, nausea |
+| small zombie | 26 | 676 | 1815 | 0.56 | 2.0 |  | physical blunt 97% |  |
+| spectral shipmate | 11 | 650 | 964 | 0.54 | - |  | physical cutting 66%, physical blunt 34% |  |
+| mindless thrall | 89 | 503 | 1210 | 0.42 | 2.0 (fast) |  | physical cutting 100% | haemophilia |
 | aristocratic vampiress (rough) | 32 | 1449 | - | - | - |  | asphyxiation 86% |  |
 | wraith (rough) | 37 | 1056 | - | - | - |  | psychic 73%, cold 26% |  |
 | ghostly troll senator (rough) | 118 | 986 | - | - | - |  | cold 100% |  |
 | vampire (rough) | 83 | 536 | - | - | - |  | physical cutting 85% |  |
 
-- **accursed skeleton**: "joints clattering as he lunges forward, <d> pierces your stomach with two rust-eaten rapiers." (n 56, 893 physical cutting) / "<d> slashes brutally with his weapon, sending pain and horror along it toward you." (n 44, 852 physical cutting, gives fear) / "putting all his bony strength in the movement, <d> stabs you through the heart with a chipped rapier." (n 46, 880 physical cutting)
+- **accursed skeleton**: "joints clattering as he lunges forward, <d> pierces your stomach with two rust-eaten rapiers." (n 56, 882 physical cutting) / "<d> slashes brutally with his weapon, sending pain and horror along it toward you." (n 44, 824 physical cutting, gives fear) / "putting all his bony strength in the movement, <d> stabs you through the heart with a chipped rapier." (n 46, 880 physical cutting)
 - **axe-wielding revenant**: "roaring aloud, an axe-wielding revenant crushes your arm against your side with his dull weapon, and you feel ribs break from the impact." (n 4, 1946 physical blunt) / "<d> hammers your torso with his blunted axe, easily shattering bone." (n 8, 1894 physical blunt)
 - **decaying zombie**: "<d> wraps his spindly fingers around your throat. you choke and splutter in a vain attempt to catch your breath." (n 16, 1813 asphyxiation, gives asthma) / "<d> coughs loudly, expelling vile chunks of black tissue into your face." (n 6, 1911 poison, gives nausea)
 - **disfigured ghost**: "you feel yourself sinking into the black, endless pits of <d>'s eyeless sockets, momentarily reliving in your own flesh the anguish of its suffering." (n 13, 1371 psychic, gives masochism, sensitivity, nausea) / "an otherwordly chill ripples up and down your spine as <d> flows into your body and attempts to take control of it." (n 6, 2332 cold + psychic, gives recklessness) / "with a startlingly icy grip, <d> latches onto you, screaming for help with nearly mindless horror as it once more relives its monstrous torture." (n 11, 848 cold, gives fear)
-- **feral vampire**: "a haze of soulbleed wreathes <d> as he rasps for breath, before he lunges forward to plunge his claws deep into your abdomen." (n 8, 2938 unblockable, gives healthleech) / "sinking his dagger-like teeth into your throat, <d> tears open your veins, and a warm deluge of blood spills down your chest." (n 7, 2926 physical cutting) / "fading into shadow, <d> disappears from sight." (n 3, 2696 physical cutting) / "descending on you a pale blur, <d> rips his claws into your flesh, bathing in the rain of blood that splatters forth." (n 4, 1352 physical cutting, gives haemophilia)
+- **feral vampire**: "a haze of soulbleed wreathes <d> as he rasps for breath, before he lunges forward to plunge his claws deep into your abdomen." (n 8, 2938 unblockable, gives healthleech) / "sinking his dagger-like teeth into your throat, <d> tears open your veins, and a warm deluge of blood spills down your chest." (n 7, 2926 physical cutting) / "fading into shadow, <d> disappears from sight." (n 3, 1926 physical cutting) / "descending on you a pale blur, <d> rips his claws into your flesh, bathing in the rain of blood that splatters forth." (n 4, 1352 physical cutting, gives haemophilia)
 - **flame-charred skeleton**: "unhinging its jaw, <d> breathes out a hellish gout of fire that wreathes about you, blackening your skin." (n 5, 2474 fire, gives burning) / "slashing into your legs with its blackened sword, <d> traces a line of burning agony deep into your flesh." (n 6, 1163 physical cutting, gives clumsiness, torntendons)
 - **ghostly deckhand**: "sharp pain erupts in your gut as <d> jabs his stiffened fingers into your stomach, doubling you over." (n 12, 702 physical blunt, gives nausea) / "<d> closes in with his arms held wide to catch you in a crushing grip before dropping you to the floor." (n 13, 727 physical blunt + physical cutting) / "lurching forward abruptly, <d> throws a wild haymaker, his bony fist impacting solidly on your jaw." (n 8, 796 physical blunt, gives blackout)
 - **lich of nemuritoaure**: "<d> turns its eyeless gaze upon you, shrieking maniacally such that all your thoughts are turned to dread horror." (n 10, 1684 psychic, gives epilepsy, fear, stupidity, confusion) / "robes billowing wide as it rises, <d> hisses a sibilant incantation and instantly your flesh warps and withers beyond recognition." (n 9, 1571 magical, gives clumsiness, paralysis, slickness) / "a sickly rattling noise drowns out all else as <d> raises a rotten hand, sending a wave of merciless cold to assault you." (n 6, 1771 cold)
@@ -611,21 +616,21 @@ The maintainer, 2026-12-15: "You need to also account for the wade ongoing effec
 - **spectral shipmate**: "lifting a ship axe high, <d> brings it crashing down into your shoulder, the ghostly weapon nearly cutting you in half." (n 6, 611 physical cutting) / "raising his fists, <d> unleashes a flurry of phantom punches that overwhelms you and sends you sprawling." (n 5, 895 physical blunt) / "<d> draws a cutlass and steps in with a trio of quick slashes, the incorporeal weapon delivering despair with every cut." (n 4, 650 physical cutting)
 - **steel-encased death knight**: "raising an armour-encased boot, <d> slams it down at an angle against the side of your knee, snapping it easily." (n 5, 1301 physical blunt, gives brokenrightleg) / "a torrent of soulbleed abruptly forms into a blade in <d>'s hands, and he violently slashes it along your throat." (n 3, 1254 physical cutting) / "rearing back and unleashing a roar, <d> slams his gauntlet into your arm, crushing the bone painfully into your ribs and sending you to the ground." (n 3, 1209 physical blunt, gives brokenrightarm, crackedribs, prone, sensitivity) / "<d> punches a fist toward you, and a concussive blast of soulbleed knocks you off your feet. within moments, he looms over you, and crushes your torso with a savage stomp." (n 3, 531 physical blunt, gives prone) / "<d> abruptly disappears in a flash of red, and a powerful grip wraps around your forehead and slams the back of your head into the ground." (n 4, 782 physical blunt, gives damagedhead, prone)
 - **undead colonel**: "combining unarmed and spear techniques, <d> swiftly alternates between jabs and kicks aimed at your weak points, using the motions of your own body against you before finally catching you off-balance and impaling you." (n 31, 3010 unblockable, gives confusion, dizziness) / "in a demonstration of breathtaking speed, <d> thrusts his spear faster than the eye can follow, cutting and slicing you numerous times before you can clear out of his reach." (n 34, 644 physical cutting, gives fear, sensitivity) / "feinting with the tip of his spear, <d> closes in on you and rams his knee against your mid-section before bringing his staff crashing down against the side of your head." (n 32, 622 physical blunt, gives stupidity, nausea)
-- **undead knight**: "swatting at you in annoyance, <d> brings the pommel of his sword crashing down on your head." (n 54, 1119 physical blunt) / "<d> slashes brutally with his weapon, sending pain and horror along it toward you." (n 51, 896 physical cutting, gives fear) / "aiming his swing towards your upper body, <d> shatters your arm with a skilled shot." (n 26, 1126 physical blunt, gives brokenrightarm) / "<d> swings his sword into your arm with terrifying force, cleaving flesh and bone in a single blow." (n 21, 923 physical cutting)
+- **undead knight**: "swatting at you in annoyance, <d> brings the pommel of his sword crashing down on your head." (n 54, 1119 physical blunt) / "<d> slashes brutally with his weapon, sending pain and horror along it toward you." (n 51, 896 physical cutting, gives fear) / "aiming his swing towards your upper body, <d> shatters your arm with a skilled shot." (n 26, 1114 physical blunt, gives brokenrightarm) / "<d> swings his sword into your arm with terrifying force, cleaving flesh and bone in a single blow." (n 21, 910 physical cutting)
 - **undead spearman of cor kanth**: "bracing his spear under his arm, <d> kicks you back with a solid thrust of his foot, before stepping forward and stabbing you clean through the lungs." (n 6, 3042 unblockable, gives asthma) / "reversing his grip, <d> slams the haft of his unholy weapon into your temple." (n 9, 1697 physical blunt, gives dizziness, stupidity) / "soulbleed ebbs and flows around <d>, obscuring his movements as he steps forward and slices cleanly through the flesh of your torso." (n 6, 1490 physical cutting) / "stepping forward and thrusting his blade in a single, fluid motion, <d> impales you deep onto the chthonic-forged metal." (n 6, 1751 physical cutting, gives impaled, prone)
 - **vampire guard of cor triphyn**: "grabbing your wrist with unnatural speed, <d> yanks you close before savagely sinking his teeth into the side of your neck, draining you of your lifeblood." (n 23, 2566 physical cutting + unblockable) / "freeing two rusty hatchets from their loops, <d> comes at you with untamed savagery, blow after blow raining with the expertise gathered from untold centuries of practice." (n 23, 2316 physical cutting, gives sensitivity) / "<d> rushes you with a weathered and dirty dagger in hand, biting and tearing at your face while repeateadly gutting you." (n 23, 1082 physical cutting, gives clumsiness)
-- **vampire noblewoman**: "<d> raises her hands and utters a hellishly terrifying chant in an ancient tongue." (n 10, 1122 magical) / "raising her hands above her head, <d> speaks a word of power that causes inky darkness to descend upon your surroundings." (n 6, 1697 psychic, gives prone, brokenleftarm, brokenrightleg) / "black shadows spin around <d>'s gaunt form in a malevolent whirlwind that abruptly lashes out to engulf you." (n 5, 1922 psychic, gives confusion, stupidity) / "<d> transfixes you with a steely glare, and you feel your life force draining rapidly into that dread gaze." (n 5, 1086 unblockable)
+- **vampire noblewoman**: "black shadows spin around <d>'s gaunt form in a malevolent whirlwind that abruptly lashes out to engulf you." (n 17, 1976 psychic, gives confusion, stupidity, asthma) / "<d> raises her hands and utters a hellishly terrifying chant in an ancient tongue." (n 15, 1346 magical) / "raising her hands above her head, <d> speaks a word of power that causes inky darkness to descend upon your surroundings." (n 6, 1697 psychic, gives prone, brokenleftarm, brokenrightleg) / "<d> transfixes you with a steely glare, and you feel your life force draining rapidly into that dread gaze." (n 9, 1352 unblockable)
 - **veteran death knight commander**: "stepping in close, <d> weaves around your defences with an agility that belies her size. missing not a moment, her gauntleted fists find their mark, each bone-crunching blow threatening to grind your innards to paste." (n 16, 1296 physical blunt, gives sensitivity) / "foregoing one of her monstrous blades, <d>'s gauntleted hand swiftly closes about your skull with a vice-like grip, holding you in place while she brutally and repeatedly skewers you, before finally hurling you away." (n 10, 600 physical blunt, gives prone, concussion) / "striding towards you with a monstrous claymore in each hand, <d> delivers an unforgiving series of devastating slashes with a consummate, inescapable swiftness." (n 9, 468 physical cutting, gives dizziness, paralysis, sensitivity)
 
 ## wyrm
 
 | denizen | n | typical blow | biggest | x | every s | whole room | types (share) | gives |
 |---|---|---|---|---|---|---|---|---|
-| earth wyrm | 22 | 1564 | 2361 | 1.28 | 2.0 |  | physical cutting 87%, physical blunt 13% | brokenleftarm, brokenleftleg, brokenrightarm, brokenrightleg, crackedribs, impaled, prone, sensitivity |
-| lava wyrm | 46 | 1331 | 2121 | 1.09 | 2.0 | 1022 | asphyxiation 43%, physical blunt 30%, physical cutting 24% |  |
-| fire wyrm | 48 | 1295 | 2780 | 1.06 | 2.1 |  | physical cutting 93%, fire 7% |  |
-| wyrm lord | 28 | 1098 | 3186 | 0.9 | 2.0 (fast) |  | fire 69%, physical cutting 22%, physical blunt 9% | burning, scalded, tenderskin |
-| wyrm whelp | 17 | 1012 | 1451 | 0.83 | 2.0 |  | physical cutting 82%, physical blunt 18% |  |
+| earth wyrm | 22 | 1564 | 2361 | 1.3 | 2.0 |  | physical cutting 87%, physical blunt 13% | brokenleftarm, brokenleftleg, brokenrightarm, brokenrightleg, crackedribs, impaled, prone, sensitivity |
+| lava wyrm | 46 | 1331 | 2121 | 1.1 | 2.0 | 1022 | asphyxiation 43%, physical blunt 30%, physical cutting 24% |  |
+| fire wyrm | 48 | 1295 | 2780 | 1.07 | 2.1 |  | physical cutting 93%, fire 7% |  |
+| wyrm lord | 28 | 1098 | 3186 | 0.91 | 2.0 (fast) |  | fire 69%, physical cutting 22%, physical blunt 9% | burning, scalded, tenderskin |
+| wyrm whelp | 17 | 1012 | 1451 | 0.84 | 2.0 |  | physical cutting 82%, physical blunt 18% |  |
 
 - **earth wyrm**: "razor-sharp fangs and claws tear apart your flesh and bone as <d> latches onto you." (n 24, 1901 physical cutting, gives brokenrightleg, brokenleftleg, brokenleftarm, brokenrightarm) / "chittering loudly, <d> rushes forward and slams his onyx-plated bulk into you." (n 10, 1084 physical blunt, gives crackedribs, sensitivity) / "stilling for a moment with his tri-horned skull raised, <d> drives forward in your direction, impaling you in the stomach." (n 5, 979 physical cutting, gives impaled, prone)
 - **fire wyrm**: "kicking his hind leg out, <d> slashes across your chest with his massive talons." (n 31, 1616 physical cutting) / "<d> clamps his jaws into you, causing a trickle of blood to ooze from the fresh wound." (n 17, 1045 physical cutting) / "<d> rears his head back and exhales as fire races from his mouth to engulf you." (n 8, 479 fire)

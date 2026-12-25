@@ -42,7 +42,9 @@ patterns:
   type: 1
 ]]--
 
-if isTargeted(matches[2]) then
+-- He parries an ALLY's blow with the same line. Our window (misc_scripts/001) holds 1.2 s, so ask whose line stands before it:
+-- OURS, 12 parries of our target after the prompt in 25 fights, 9 of them an ally's blow. The other two lines name us themselves.
+if isTargeted(matches[2]) and (ataxia_ownLine(line) or ataxia_ownLine(ataxiaTemp.prevLine)) then
   if infernalDWC and infernalDWC.onParry then
         infernalDWC.onParry()
     end

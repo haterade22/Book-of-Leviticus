@@ -33,8 +33,8 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: You begin to wield Matsuhama's morningstar in your left hand.
-  type: 3
+- pattern: ^You (?:begin|start) to wield .*morning ?star.* in your left hand\.$
+  type: 1
 ]]--
 
 wieldweapons = "morningstars"

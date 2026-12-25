@@ -36,4 +36,6 @@ patterns:
   type: 3
 ]]--
 
-ataxiaToggle("on")
+-- Nothing of ours pauses the curing for a summon any more, and another citizen's guard gives the same row: it ended a pause that the player
+-- had set. Leviticus keeps it (2026-12-24).
+if ataxia_isMaintainer() then ataxiaToggle("on") end

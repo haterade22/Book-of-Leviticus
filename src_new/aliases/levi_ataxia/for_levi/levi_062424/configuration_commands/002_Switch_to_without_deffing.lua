@@ -17,6 +17,7 @@ if not ataxia.settings or not ataxia.settings.defences then return end
 local profile = matches[2]
 if ataxia.settings.defences.defup[profile] then
 	ataxia.settings.defences.current = matches[2]
+	ataxia.settings.defences.currentOf = ataxia_myName() -- whose it is: the login raises it for that character only (login/001)
 	ataxia_Echo("Switched to the "..profile.." profile. Will not defup until instructed.")
 elseif profile == "none" then
 	systemDefup("none")

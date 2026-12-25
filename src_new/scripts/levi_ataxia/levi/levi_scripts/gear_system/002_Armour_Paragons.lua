@@ -728,6 +728,26 @@ end
 -- has 1s granularity so a 5s window is safe.
 local SWAP_TIMEOUT = 5
 
+-- THE TRAITS OF A SEEDED PROFILE ARE LEVITICUS'S CHOICE (2026-12-24). A TRAIT SELECT ... CONFIRM fills a free trait slot for good, and
+-- the Borrowed Power boon swaps by itself: a player with a free slot got eight traits that he never chose. So a list that is one of
+-- the seeded ones, and that the player did not write himself (`armour set <n> traits`), is not sent for him. It is asked at the swap,
+-- not at the seeding: the seeding runs before the first login, when nobody knows the character, and old saves hold the lists too.
+local AUTHOR_TRAITS = {
+  "quick-witted,fully fit,marksman,lucky,master contemplator,decorated,brilliance,in service",
+  "nimble,fully fit,marksman,lucky,master contemplator,decorated,improved physique,in service",
+  "nimble,fully fit,marksman,lucky,master contemplator,decorated,brilliance,in service",
+  "nimble,fully fit,marksman,lucky,master contemplator,decorated,health inspector,in service",
+  "quick-witted,fully fit,marksman,health inspector,master contemplator,decorated,brilliance,in service",
+  "nimble,fully fit,marksman,health inspector,master contemplator,decorated,improved physique,in service",
+}
+function ataxia.armour.authorTraits(profile)
+  if type(profile) ~= "table" or type(profile.traits) ~= "table" or profile.traitsSet then return false end
+  if ataxia_isMaintainer and ataxia_isMaintainer() then return false end
+  local list = table.concat(profile.traits, ",")
+  for _, seeded in ipairs(AUTHOR_TRAITS) do if list == seeded then return true end end
+  return false
+end
+
 function ataxia.armour.swap(profileName)
   local profile = ataxia.armour.config.profiles[profileName]
   if not profile then
@@ -758,7 +778,10 @@ function ataxia.armour.swap(profileName)
   -- 1. Send traits immediately (no balance cost). Not within 15 minutes of the game's "You have no free trait
   -- slots." (trigger 812, misc_scripts/031): each select is refused, 8 refusals for one swap (v4.7.665).
   local traitsSent = false
-  if profile.traits and #profile.traits > 0 and ataxia_traitSlotsFull and ataxia_traitSlotsFull() then
+  if ataxia.armour.authorTraits(profile) then
+    ataxia.armour.echo("<grey>Traits not sent: those of '" .. tostring(profileName) .. "' are the choice of the package's author."
+      .. " Yours: <white>traits plan<grey>.")
+  elseif profile.traits and #profile.traits > 0 and ataxia_traitSlotsFull and ataxia_traitSlotsFull() then
     ataxia.armour.echo("<grey>Traits not sent: the game said 'You have no free trait slots.' in the last 15 minutes"
       .. " (<white>traits<grey> reads them again and lets the swap try now).")
   elseif traitPlans and traitPlans.owns and traitPlans.owns() then
@@ -1290,6 +1313,7 @@ function ataxia.armour.borrowedPower(on)
   cfg.profiles.borrowed = {
     slots = slots,
     traits = base.traits,
+    traitsSet = base.traitsSet,
     armourType = base.armourType,
   }
   ataxia.armour.save()
@@ -1373,6 +1397,7 @@ function ataxia.armour.setTraits(name, traitStr)
     table.insert(traits, trait)
   end
   profile.traits = traits
+  profile.traitsSet = true -- the player's own word (authorTraits above)
   ataxia.armour.save()
   ataxia.armour.echo("Set " .. name .. " traits: <white>" .. table.concat(traits, ", "))
 end

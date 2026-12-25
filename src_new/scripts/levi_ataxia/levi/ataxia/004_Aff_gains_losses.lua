@@ -123,6 +123,23 @@ end
 -- Refused at the SOURCE rather than filtered at each reader: the boon means the input is
 -- wrong, so nothing downstream should have to know about it.
 local RECKLESS_PREDICT_GAP = 3 -- seconds between two sends of the predict (v4.7.766)
+-- We are reckless and the game did not say so: tell the server's curing, and stamp it (basher/018 reads the stamp as hidden health).
+-- AT MOST ONE PREDICT IN RECKLESS_PREDICT_GAP s (v4.7.766). The wade record of 2026-12-19 (OURS, part 3): 64 sends,
+-- up to 8 in one second in the round we died, and 18 times the game's "There is no need to predict that affliction
+-- - you know you have it already." Each hidden-affliction line called this; one send covers the burst. The stamp
+-- and the priority still run on every line.
+function ataxia_predictReckless(why)
+	ataxiaTemp = ataxiaTemp or {}
+	local now = getEpoch()
+	local last = tonumber(ataxiaTemp.recklessPredictSentAt)
+	if not last or now - last >= RECKLESS_PREDICT_GAP or now < last then
+		send("curing predict recklessness")
+		ataxiaTemp.recklessPredictSentAt = now
+	end
+	ataxiaTemp.recklessPredictedAt = now
+	ataxia_prioRecklessness(why)
+	if ataxia.mnemosyne and ataxia.mnemosyne._waitSipSoon then ataxia.mnemosyne._waitSipSoon() end -- the server sips nothing at a full reading (030)
+end
 function gotUnknownAff()
 	if ataxiaBasher_towerBoon(mnemTruthseeker) then
 		-- Also drop anything banked before the boon was latched (claimed mid-run, or re-latched
@@ -136,21 +153,8 @@ function gotUnknownAff()
 	-- left every hidden affliction uncounted. Count it as the branch below does.
 	local bravado = ataxiaBasher_bravado and ataxiaBasher_bravado()
 	if not bravado and ataxia.vitals.hp == ataxia.vitals.maxhp and ataxia.vitals.mp == ataxia.vitals.maxmp then
-		-- AT MOST ONE PREDICT IN RECKLESS_PREDICT_GAP s (v4.7.766). The wade record of 2026-12-19 (OURS, part 3): 64 sends,
-		-- up to 8 in one second in the round we died, and 18 times the game's "There is no need to predict that affliction
-		-- - you know you have it already." Each hidden-affliction line called this; one send covers the burst. The stamp
-		-- and the priority below still run on every line.
-		ataxiaTemp = ataxiaTemp or {}
-		local now = getEpoch()
-		local last = tonumber(ataxiaTemp.recklessPredictSentAt)
-		if not last or now - last >= RECKLESS_PREDICT_GAP or now < last then
-			send("curing predict recklessness")
-			ataxiaTemp.recklessPredictSentAt = now
-		end
-		-- The prediction is hidden health (basher/018 ataxia_healthHidden): no flag comes for it, so it is
-		-- stamped here, on the game's hidden-affliction line (trigger 715) that called us.
-		ataxiaTemp.recklessPredictedAt = now
-		ataxia_prioRecklessness("predicted from full vitals")
+		-- No flag comes for a predicted one, so it is stamped here, on the game's hidden-affliction line (trigger 715) that called us.
+		ataxia_predictReckless("predicted from full vitals")
 	elseif not ataxiaTemp.lokiCheck then
 		tempLineTrigger(1, 1, [[confirmedUnknownAff()]])
 	end

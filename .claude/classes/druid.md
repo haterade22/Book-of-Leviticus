@@ -31,9 +31,7 @@ wyvern:
 # Shared Forms (with Sentinel)
 basilisk:
   description: "Petrifying gaze serpent"
-  style: "Gaze attacks, petrification"
-  strength: "Crowd control, instant kill potential"
-  shared: true
+  sentinel_only: true  # the game's record: Skill specialisation meta_sentinel
 
 wolf:
   description: "Pack predator"
@@ -72,21 +70,9 @@ steps:
   4: "MAUL <target> for high damage finish"
 ```
 
-### Alternative Kill: Petrify (Basilisk Form)
-```yaml
-type: execute
-summary: Gaze attack to petrify target
-
-prerequisites:
-  - Must be in basilisk form
-  - Target must meet petrification conditions
-
-steps:
-  1: "Morph into basilisk"
-  2: "Use gaze attacks to build petrification"
-  3: "When conditions met, PETRIFY <target>"
-  4: "Target turns to stone (instant kill)"
-```
+**No petrify route (corrected 2026-12-24).** The basilisk, GLARE and PETRIFY are the Sentinel's: their records carry `Skill specialisation: meta_sentinel`
+(`kb/raw/abadmin/metamorphosis_petrify_2135.txt`, `..._basilisk_365.txt`, `..._glare_364.txt`), as the hydra's and the wyvern's carry `meta_druid`. The stone is temporary
+and kills nobody by itself: `sentinel.md`, "Petrify, then EXTIRPATE".
 
 ### Alternative Kill: Grove Entangle Lock
 ```yaml
@@ -131,7 +117,7 @@ morph:
   balance: eq
   effect: "Transform into a form"
   syntax: "MORPH <form>"
-  forms: [hydra, wyvern, basilisk, wolf, bear, eagle]
+  forms: [hydra, wyvern, wolf, bear, eagle]
 
 attack:
   skill: Metamorphosis
@@ -216,12 +202,10 @@ priority_cures:
   - weariness: "Restores your Fitness"
   - entanglement: "WRITHE out of vines"
   - paralysis: "Restore tree usage"
-  - petrification: "Cure before full petrify"
 
 dangerous_abilities:
   - incinerate: "Wyvern kill below 40% health, up to 60% with three burning stacks (2026-10-23): cure burning early and stay above 60% when white fire is up"
   - embrace: "Needs no vines since 2026-10-23: all four limbs at level 2 (restoration) is enough, in any room. One healthy limb stops it"
-  - petrify: "Basilisk instant kill"
   - maul: "High bear form damage"
   - vinetangle: "Entanglement"
   - hydra_attacks: "Multiple simultaneous attacks"
@@ -229,7 +213,6 @@ dangerous_abilities:
 avoid:
   - "Standing in their grove"
   - "Ignoring entanglement"
-  - "Letting petrification build"
   - "Low health against bear form"
 
 our_reaction: |  # Algedonic.AntiDruid (algedonic_defense_1.0/001), v4.7.560. Not yet seen in a fight
@@ -255,7 +238,6 @@ recommended_strategy: |
   Track which morph form they're in.
   Apply weariness to block their Fitness.
   Use selarnia venom to force them out of morph.
-  Watch for petrification buildup in basilisk form.
 ```
 
 ## Implementation Notes
@@ -269,7 +251,6 @@ The old parry trigger for the hydra is gone: its pattern had "serpentineheads", 
 Triggers to watch for:
 - "morphs into a *" - form change
 - "You are tangled" - entanglement
-- "Your body stiffens" - petrification building
 - Various form-specific attack messages
 - Grove activation messages
 
@@ -283,7 +264,6 @@ Edge cases:
 - Grove provides bonuses in that room
 - Different morphs have very different abilities
 - Hydra can attack multiple times per balance
-- Petrification has buildup before instant kill
 - Wyvern/eagle can fly
 ```
 

@@ -726,6 +726,10 @@ flag and emits a `(BR)` alert.
 
 ### Terminus buffs — one-time defences (`dw setup` + a drop-only keeper)
 
+**THI is the full heal** (health, mana, willpower, endurance; once in 8 hours; 10 s of word balance; ABADMIN 2439). Since v4.7.858 the basher intones it at 25% health in the tower and 10% elsewhere, also
+while no round goes (`ataxiaBasher_dwThiNow`, basher/024). It must be researched (Longevity): when `AB TERMINUS` came and did not show the word it is not sent, and with no list at all it is tried, five times and then
+not for 10 minutes. The hour of the last one is saved (`ataxiaBasher.dwThiSpokenAt`). Whether our Depthswalker knows it is open, and so is the line that refuses it before the 8 hours are over (live check 957).
+
 **Terminus words are almost all ONE-TIME defences**: intone once and they persist. The
 exceptions are the ones with a "Works against" field (Laiad/Hailad target denizens) —
 those are repeatable actions, not defences. So raising them is a setup chore, not
@@ -779,15 +783,16 @@ is visible in game.
 > *"You deal 20% bonus damage while you possess the chrono blur defence."*
 
 `blur` is one of the GMCP-tracked Depthswalker defences, so this is a keep-it-up job --
-but `CHRONO BLUR` is an **Aeonics** command paid in **age and equilibrium**, not the word
+but `CHRONO BLUR` is an **Aeonics** command paid in **equilibrium**, not the word
 balance, so it rides beside the balance swing and never competes with nakail or the
 Terminus buffs. It is not free: the swing waits for its equilibrium (v4.7.553, `kb/mechanics/balance-and-queueing.md`, "An equilibrium rider is not free"). It fires on shielded rounds too: the buff is on *us*, and a shield round
 still ends with a swing.
 
 `ataxiaBasher_dwFlashforward` (basher/002) re-ups only while `dwFlashforward` is set and
-`ataxia.defences.blur` is down, sent again for up to 4 s until equilibrium falls or our age changes (`pieceDue`, v4.7.809), then an 8s hold, and
-capped by `ataxiaBasher.dwAgeCap` (default **400** -- the yellow/orange boundary in
-`getAgeColour`) so bashing can never price out the chrono kit. Standard boon lifecycle:
+`ataxia.defences.blur` is down, sent again for up to 4 s until equilibrium falls or our age rises (`pieceDue`, v4.7.809), then an 8s hold.
+**No age cap since v4.7.859:** we do not boost it, and the game says that the age costs of the ability files are "specifically the cost of the ability if boosted"
+(ABADMIN 2404; a plain distortion of ANOTHER PLAYER left the age at 0, kAQnlFAW:105-109). Until then an age over 400, from two boosted distortions, held the 20% back
+for about 15 s. The boon **Alacrity of the Genesis** also needs the blur, and LEVI keeps it up only with Flashforward. Standard boon lifecycle:
 claim intercept, BOONS-row trigger `mnemosyne/038_Flashforward`, cleared on run
 start/end.
 
@@ -867,9 +872,8 @@ fired here on Depthswalker, having first been seen on Golden Dragon — so the
   tier is dead weight in PvE and should be documented as such.
 ```yaml
 deferred_not_worth_wiring:
-  chrono_deteriorate: "only Aeonics ability whose works-against names denizens, but the
-    effect is -1 INT per affliction + increased depression damage -- an INT debuff and a
-    PvP curse multiplier, neither converts to denizen kill speed. 300 age for nothing."
+  chrono_deteriorate: "WRONG since v4.7.265, kept for the reason: the -1 INT per affliction is its PvP half. A denizen with a
+    mental affliction takes significant magical damage (AB 2425): see the aeonic cash-in below."
   shadowmancy_instills: "pure affliction ladders (degeneration/depression/madness/
     retribution/leach) -- denizens ignore them"
   dictate_kill_route: "executes below 40% max MANA -- irrelevant to denizens"
@@ -916,7 +920,7 @@ Decisions worth keeping:
 * **Deteriorate is preferred** (300 age vs 700), and **amnesia sorts LAST** because `chrono erasure`
   consumes weakness/amnesia -- otherwise the two cash-ins fight over the same affliction.
 * **Never boosted** (both ABs say denizens cannot be), age-capped on `ataxiaBasher.dwAgeCap` like
-  chrono blur, PvE-only (`type(target) == "number"`).
+  the distortion, PvE-only (`type(target) == "number"`). Whether it costs any age is open (live check 966).
 * **The off switch is `ataxiaBasher.dwAeonic = false` and has NO ALIAS.** v4.7.265's own notes said
   "`bash dwaeonic off` to disable" -- there is no such command; the field is read at
   `basher/002:1214` and written by nothing. Documented as the gap it is rather than left as an
@@ -927,8 +931,18 @@ Decisions worth keeping:
 The v4.7.265 cut echoed the cash-in and then sent nothing. `queue addclearfull` **wipes the whole
 server queue every round**, so a 4s in-flight HOLD ("do not emit again") had the command deleted by
 the next rebuild while the hold kept it from being re-added. What survives that loop is a **REPLAY**
--- `ataxiaTemp.dwAeonicPending` re-emits the same command verbatim, byte-for-byte, until a fire line
-releases it, which is the same mechanism the owned battlerage rotations use.
+-- `ataxiaTemp.dwAeonicPending` re-emits the same command verbatim, byte-for-byte, for at most 3 s, until it ran.
+
+**It ran when the game's run line names it and no refusal follows, when our balance or equilibrium went down, or when our age rose (v4.7.859).** The run line (`[System]: Running queued ... command:
+CHRONO DETERIORATE <id>`, trigger `clean-up/001`) is often the only sign: before more than half of our queued swings GMCP never showed our balance up since the swing before (OURS, six raw records of a Serpent and a
+Blademaster). It is no proof alone: the game prints it for a command that it then refuses, and `<command> was added to your equilibrium queue.` follows
+(OURS, 2026-12-23 12:56:19, a LEAP); that line takes the landing back (`ataxiaBasher_dwAeonicHeld`). An equilibrium that a `chrono blur` or a plain distortion in front of it takes says nothing. Nor one that SATIATION or a DIAGNOSE beside the round took (v4.7.860): their line calls `ataxiaBasher_eqTaken`, and when a round built in the few ms before that line has ended the cash-in, the affliction is put back with its own end (`ataxiaBasher_dwAeonicNotMine`). The held cash-in belongs to its target: another target starts anew. Until then the line `Time wreaks ruin upon <t>, deteriorating before your
+eyes.` counted as its landing. That line is the **atrophy of our gear** and comes on every class (our SERPENT log `kb/raw/live/2026-12-10_airborne_leap_death.txt`;
+trigger `highlighting/029`), so a tick took the affliction out of our model and the held cash-in out of the queue. Its own line is not captured (live check 966).
+
+**A hit and run never takes it in again (v4.7.859).** The kept hit of a pull goes in on each way in, and a cash-in round has no swing: `chrono deteriorate <id>` went in
+up to 12 times with no affliction on the denizen and no blow. `ataxiaBasher_dwKept` (basher/002) sends the plain swing in its place, leaves a distortion out (once per
+room), and a word of power when the word balance is down or its defence is up. `docs/reviews/rca-ready-depthswalker-2026-12-24.md`.
 
 **The v4.7.265 test was pinning the bug** (it asserted the echo, which fired) and had to be
 rewritten. Also fixed there: the separator was stripped with `aeonic:gsub("%s*$","")`, which removes
@@ -954,6 +968,11 @@ shape: at **2+ denizens, on entrance, once per location.**
   `ataxiaBasher.dwDistortBoost` is read as `~= false` (no migration); `bash dw distortboost off` sends
   it plain. A boosted distortion spends no equilibrium, so it still goes while an escape owns the
   equilibrium; a plain one and chrono blur stand down (`.claude/projects/basher/README.md`, "Rider rounds").
+* **Sent until the game answers, for 4 s in which our rounds carry it (v4.7.859);** a pause (a denizen's shield, a web, a step out) starts the 4 s again, three times at most.
+  Each distorted room of the ripple is kept (`ataxiaTemp.dwDistortRooms`), so a step out and back sends no second one; a new ripple empties the list. The room was marked when the round was built, which is mostly off balance; a cast that the game
+  held and the next round deleted was never sent again. Now the cast line (073), the boon's own hit (`highlighting/048`) or the refusal (074) marks the room. Whether a
+  boosted cast needs balance is open (live check 965).
+* **Not under Haemophiliac** with two or more denizens (`ataxiaBasher_areaHeld`): it hits all of them. The room keeps its cast for later.
 * **The refusal is the authority.** `You have already distorted time in this location.` (trigger
   `mnemosyne/074`) is what stops a re-cast -- our own room bookkeeping cannot be trusted across a
   dementia-renumbered room, and the cast line `Bending your considerable will upon the temporal

@@ -61,18 +61,21 @@ maintainer, 2026-12-16: "stock up on food til about 300 stock to ensure we are g
 
 ## How much a wade uses (`tools/supply_use.py`, 2026-12-16)
 
-The raw records began with v4.7.686 (2026-12-15), so three records (two of wade 209, Runewarden; wade 210, Bard;
-4.9 h in all) give the rate. One long wade is the longest of the last 10 in `wades.db`: wade 209, 5.14 h, ripples
-1-51. Wade 201 is left out: a pause of 16.5 h between ripples. A pause under 1 h (`GAP`) counts as wade time: the long wade
-is then a little longer than its fighting, which is the safe error for a stock target. The need = the highest rate per hour of any record x
-5.14 h. The largest: mending 1666 sips, health 1205, ferrum 903, potash 1750, caloric 779, aurum 537, plumbum 478, mana 432.
-Caloric, mana, epidermal (104) and argentum (141) are from the record of 2026-12-21 (Runewarden, 2.22 h, ripples 17-53): up to twice the older rates. Potash was 760; it is the upper bound of the replay at the tower line of 90% (v4.7.818, `kb/curing/server-side-curing.md`), not a measured use: measure it again after a wade with that line.
+The need of one long wade = the highest rate an hour of any record x the hours of the longest of the last 10 wades. OURS, 2026-12-24:
+
+- **The records:** three of 2026-12-15 (Runewarden 1.12 h and 1.33 h, Bard 2.45 h; on the other computer), nine of 2026-12-21 to 24 (Runewarden 6, Serpent 3; 14.0 h).
+- **The long wade:** number 213, Runewarden, ripples 1 to 76, **5.74 h**. Its four pauses of more than an hour (`GAP`; 50.7 h) are not counted. Until 2026-12-24 the tool left out
+  each wade with such a pause, so it used wade 209 (5.14 h, ripples 1 to 51). A shorter pause counts as wade time: the safe error for a stock target.
+- **A rate goes down by hand only.** `--lua` keeps the shipped rate where these records show less, for the records behind it can be on the other computer.
+- **Potash** was the upper bound of a replay at the 90% line (340 an hour). Seven records with that line (v4.7.820 to 839) use 6 to 291 an hour: the need is 1,673, measured.
+
 No herb was used: we cure with minerals. A row counts a cure that SSC SENT, so a refused one counts too: a little
 high, which is the safe side. Re-run the tool when more records exist and paste `--lua` into `SUP.NEED`.
 The tool reads every CLOSED record of this computer and of the other one (`wade_raw.every_record`, 2026-12-24); with `--out <folder>` only the records in that folder.
 
-On 2026-12-16 every cure lasts one long wade. The tightest is **mending**: 2047 sips in 11 vials against 1666 for one
-long wade, and two long wades (3332) is more than 11 vials hold (2200), with none in the rift.
+**A fluid is the vials AND the rift (2026-12-24).** An empty vial refills itself from the rift: 16 times in the records of 2026-12-21 to 23 (mending 7, caloric 5, health 3,
+immunity 1). Until then the check counted the vials alone, from the time when that was not known, so `gowade` would have stopped at 1,800 sips of mending in 11 vials with 4,000 in the rift.
+With no vial for a fluid the rift counts for nothing, and a rift that was not read counts for nothing.
 
 ### The use by depth, and a wade of 100 ripples (2026-12-21, OURS: one Runewarden wade, ripples 17 to 53, 2 h 13 min)
 
@@ -84,7 +87,7 @@ Sips and applications of a ripple, from the `[Curing]:` rows of the raw record. 
 | caloric | 5 | 18 | 162 (ripple 52, an ice ripple) | 339 | 2,500 |
 | health | 5 | 10 | 28 | 243 | 2,500 |
 | mana | under 0.2 | 15 | 81 (ripple 47) | 187 | 2,000 |
-| epidermal | 1 | 1.5 | 8 | 45 | 300 |
+| epidermal | 1 | 1.5 | 8 | 45 | 600 (300 until 2026-12-24) |
 | immunity | 0.5 | 0.6 | 4 | 20 | 200 |
 | restoration | under 0.2 | 0.6 | 3 | 11 | 150 |
 | speed, frost, venom | | | 2 | 15 | 100 each |
@@ -104,20 +107,20 @@ immunity. The affixes decide more than the depth: Ricketts for mending, ice for 
 So the rate did not go up by 1.5 below ripple 53: three of the four fell. Ripple 53 itself is left out, with 143 mending in the one ripple; 53 to 76 is
 21.6 mending a ripple. The Serpent's wade 216 used 29.4 at 41 to 54. One wade each, so its affixes weigh heavily.
 
-**The need of one long wade (OURS, UNCHECKED).** The highest use an hour in the 11 records of 2026-12-21 to 23, times 5.14 h (`tools/supply_use.py --lua`):
+**By depth, all nine records of 2026-12-21 to 24 (OURS; 168 ripples; sips or applications a ripple, the mean of the band, and the worst wade with five ripples or more in it).**
 
-| Cure | `SUP.NEED` as shipped | Measured |
-|---|---|---|
-| antimony | 97 | 305 |
-| argentum | 141 | 272 |
-| epidermal | 104 | 328 |
-| mana | 432 | 751 |
-| plumbum | 478 | 828 |
-| restoration | 51 | 78 |
-| immunity | 90 | 98 |
+| Fluid | Ripples 1-20 (64) | 21-40 (54) | 41-53 (26) | 54-76 (24) |
+|---|---|---|---|---|
+| mending | 4.1, worst 6.7 | 10.2, 13.2 | 29.5, 29.8 | 17.0, 16.3 |
+| caloric | 1.1, 2.9 | 5.8, 12.0 | 15.5, 17.2 | 4.8, 4.9 |
+| health | 3.1, 3.9 | 6.3, 11.1 | 11.2, 13.6 | 11.2, 10.8 |
+| mana | 0.2, 0.6 | 0.4, 0.9 | 12.1, 20.9 | 11.5, 11.9 |
+| epidermal | 0.4, 0.9 | 1.7, 5.7 | 2.6, 2.9 | 3.5, 2.7 |
+| immunity | 0.5, 0.8 | 0.6, 1.5 | 0.9, 1.1 | 1.5, 1.3 |
+| restoration | 0.4, 0.8 | 0.3, 0.8 | 0.7, 0.8 | 0.1, 0.1 |
 
-`SUP.NEED` is still the shipped column. The next change to `mnemosyne/025_Supplies.lua` raises it to the higher of the two; `SUP.DEEP` stays. Our
-stocks were several times the new need, so the old numbers let no wade start short.
+At the worst rates a wade of 100 ripples takes about 1,600 mending, 1,000 health, 860 mana, 750 caloric and 330 epidermal, so `SUP.DEEP` covers it about twice. Only its epidermal
+went up (300 to 600): it stood under the need of one long wade (509). A test holds that for each fluid of the plan.
 
 ## The cure watch (v4.7.787, `mnemosyne/029_Cure_Watch.lua`)
 
@@ -141,8 +144,7 @@ State: `ataxiaTemp.cureStock`, `.cureAsk`, `.cureAskAt`, `.cureSaid`, `.cureSeen
   `MORE` continues the answer that we read. A check in flight (`levi supplies` asking) makes `gowade` wait a tick; the
   step has a deadline of 2 x `SUP.WAIT` + 2 = 14 s from OUR send. At it the maintainer's run stops; a force run or
   another player goes on with a message.
-- **Vials, not the rift, for a fluid.** The wade drinks from vials; the rift's reserve is shown beside it
-  (`rift 3200/8000`), because filling vials from it is the quick fix.
+- **The table shows the vials, the state counts the rift too.** `have` is what is in the vials, `rift 3200/8000` stands beside it, and "short" and MISSING are for both together.
 - **Herbs never block.** None was used; one line names the three lowest.
 - **Left out:** the rift's other items (venoms, inks, crystals, commodities, reagents ...); the table counts them.
 - Session state: `ataxiaTemp.supplies` (the asking), `ataxiaTemp.supplyDir` (a DIRECTORY listing),

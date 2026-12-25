@@ -146,6 +146,7 @@ def main():
     if not logs:
         sys.exit(f"No fight logs under {args.profiles}. In Mudlet: `fightlog status` shows the folder.")
     copied = skipped = chat_removed = 0
+    fresh = []                                        # not filed before this run: what they can answer is new
     for src in logs:
         if is_wade_record(src):
             sys.exit(f"{src} is a raw wade record: it stays on this machine (tools/wade_raw.py) and never goes into kb/raw.")
@@ -153,11 +154,13 @@ def main():
         text, removed = filed_text(src)
         if is_filed(src, text):
             skipped += 1
-        elif not args.dry_run:
-            os.makedirs(DEST, exist_ok=True)
-            chat_filter.write(dst, text)
-            copied += 1
-            chat_removed += removed
+        else:
+            fresh.append(src)
+            if not args.dry_run:
+                os.makedirs(DEST, exist_ok=True)
+                chat_filter.write(dst, text)
+                copied += 1
+                chat_removed += removed
         report(src)
         if args.score:
             import kb_timing  # only here: the plain import needs nothing from it
@@ -167,6 +170,10 @@ def main():
           f"{skipped} already filed. Folder: {os.path.relpath(DEST, ROOT)}")
     if chat_removed:
         print(f"Chat rows left out of the filed copies: {chat_removed} (counted in each header, `# chat rows removed: N`).")
+    if fresh:
+        import live_proof  # only here, as kb_timing above
+        for line in live_proof.came_back_lines(fresh):
+            print(line)
     if copied:
         # CI's `--check` steps compare the generated pages with every filed log, so a new log needs all of these.
         print("Logs changed: run tools/kb_timing.py, tools/kb_replay.py, kb_attack_map.py, kb_rules.py, fight_corpus.py and kb_sim.py, in this order, "

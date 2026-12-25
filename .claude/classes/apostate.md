@@ -346,8 +346,9 @@ soulstorm <t>                            <- its own round, once per soul (Deatht
 swing spends balance; the belch and the soulstorm spend equilibrium. They rode the same round until
 v4.7.553, but that was never free: deadeyes needs equilibrium up, so it waited for them (`kb/mechanics/balance-and-queueing.md`, "An equilibrium rider is not free").
 The storm's cost against a denizen is "greatly reduced", which is why the pair looked like one balance.
-**Gravehands takes BALANCE** (user, 2026-09-25 -- its AB block says equilibrium, and v4.7.347 believed
-it), so on its round the summon REPLACES the swing, exactly like the Infernal's Tyranny. They do
+**Gravehands blocks the swing** (user, 2026-09-25: "Gravehands takes balance"). What it spends is EQUILIBRIUM: "You have recovered equilibrium."
+2.55 s after it in three logs of another player (`kb/CONFLICTS.md`, Resolved, 2026-12-24), as its AB block says; deadeyes needs both. So on its round
+the summon REPLACES the swing, exactly like the Infernal's Tyranny. They do
 not gate each other either (user: *"belch doesnt matter, shouldnt be a criteria. They are two seperate
 attacks"*).
 
@@ -355,13 +356,12 @@ attacks"*).
 |---|---|---|
 | Dead Breath | `mnemDeadBreath` | `belch` at 2+ denizens, 5s; 200 mana + 10% max, 50% mana floor; a FOULED room ("...cough and sputter...", trigger 779) is held 15s and forgotten on leaving |
 | Deathtempest | `mnemDeathtempest` | `soulstorm <t>` ONCE PER DENIZEN (profane is a debuff on the mob); confirmed by 780, "still profanes" (781) = already done |
-| Army of the Dead | `infArmyOfDead` | `summon hands of the grave` once per room at 2+ denizens (1 with Resourceful/Graveborn); 350 mana + 40% floor (25% with Graveborn); ONE retry if the cast line (782) never confirmed; the room record is cleared at each ripple (room numbers are reused) |
+| Army of the Dead | `infArmyOfDead` | `summon hands of the grave` once per room at 2+ denizens (1 with Resourceful/Graveborn); 350 mana + 40% floor (25% with Graveborn); built off equilibrium it stays in the round until it ran (v4.7.860); ONE retry if the cast line (782) never confirmed; a kept hit of the hit and run never carries it; the room record is cleared at each ripple (room numbers are reused) |
 | Graveborn (combo: AotD + Maliceborn + Necrotic Aura) | `mnemGraveborn` | gravehands in EVERY room: the hands become a 15s engine while we stand in them; essence floor 10% (Maliceborn refunds 5% per kill) |
 | Necrotic Aura | `infNecroticAura` | keeps the `deathaura` defence up, every branch (a defence is not an attack) |
 
 **Settled (v4.7.354):** the question here was whether a belch round could also carry the summon.
-It can -- they spend different resources. The real collision was the one nobody asked about: the
-summon and `deadeyes` both spend balance, so v4.7.347-353 chained the summon ahead of the swing and the
+The real collision was the one nobody asked about: `deadeyes` waits for the summon, so v4.7.347-353 chained the summon ahead of the swing and the
 swing was refused on every gravehands round.
 
 **The lines all wrap.** The user's server wraps at 119-124 columns, and three of these lines are

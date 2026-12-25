@@ -22,6 +22,8 @@ elseif args == "stop" then
   totemChecker.stop()
 elseif args == "status" then
   totemChecker.status()
+elseif args:find("^runes") then
+  totemChecker.setRunes(args:match("^runes%s*(.*)$"))
 else
-  totemChecker.echo("Usage: totcheck [stop|status]")
+  totemChecker.echo("Usage: totcheck [stop|status|runes <slot 1> ... <slot 6>]")
 end

@@ -146,10 +146,51 @@ local function zeroEndsBy(cmd)
 	end
 end
 
--- ONE mark at a time (review of v4.7.709): a retry replaces it, and the first 815 line takes it, whatever set that line names.
-function ataxia_expectSwitch(name)
+-- EVERY switch of ours that the game has not answered yet, oldest first (2026-12-25). It was ONE mark, and the first 815 line
+-- took it. classDetect sends two switches inside one round trip (ours/2026-12-17_194826_Arcturus.log: `normal` at 19:50:18.255,
+-- `alchemist` at .309, the line for `normal` at .351), so our own first line counted as a stranger's: the defence list went out
+-- once more, and the priorities (ataxia/002 ataxia_prioSwitchSeen) followed a set that we had left. The game answers in the order
+-- of the commands: a line takes the oldest mark of its name, and the marks before that one got no answer and go too.
+local SWITCH_ROUND_TRIP = 3 -- s: an older mark without an answer is a switch that the game refused, not one on its way
+
+local function switchMarks()
 	ataxiaTemp = ataxiaTemp or {}
-	ataxiaTemp.switchExpect = { to = tostring(name or ""):lower(), at = epoch() }
+	local marks = ataxiaTemp.switchExpect
+	if type(marks) ~= "table" or marks.to then marks = {} end -- the one mark of an older package
+	while marks[1] and epoch() - marks[1].at >= ataxia_SWITCH_MARK_SECS do table.remove(marks, 1) end
+	ataxiaTemp.switchExpect = marks
+	return marks
+end
+
+function ataxia_expectSwitch(name)
+	local marks = switchMarks()
+	ataxiaTemp.switchCount = (ataxiaTemp.switchCount or 0) + 1
+	-- `batch`: the last restores that left before this switch (002). Their answers come before its line.
+	marks[#marks + 1] = { to = tostring(name or ""):lower(), at = epoch(), n = ataxiaTemp.switchCount,
+		batch = ataxiaPrioSets and ataxiaPrioSets.batchSeq or 0 }
+end
+
+-- Is a switch of ours on its way? `after`, `upTo`: only those with a number (ataxiaTemp.switchCount) in that range.
+function ataxia_switchesDue(after, upTo)
+	for _, mark in ipairs(switchMarks()) do
+		if mark.n > (after or 0) and mark.n <= (upTo or math.huge) and epoch() - mark.at < SWITCH_ROUND_TRIP then return true end
+	end
+	return false
+end
+
+-- Trigger 844, "You have no such set.": the game's other answer. It names no set, so it belongs to the oldest switch.
+function ataxia_switchRefused()
+	local mark = table.remove(switchMarks(), 1)
+	if mark and ataxia_decision then
+		ataxia_decision("curing", "refused " .. mark.to, "the game has no curing set of that name: the set before it stays")
+	end
+	return mark and mark.to or nil
+end
+
+-- The answer to a later command of ours is here, so our switches up to number `n` are over: answered, or refused.
+function ataxia_switchesOver(n)
+	local marks = switchMarks()
+	while marks[1] and marks[1].n <= (n or 0) do table.remove(marks, 1) end
 end
 
 -- The profile is `away` (the server was on another set), and now the game names the bash set: the server is on it.
@@ -161,16 +202,22 @@ local function bashSettled(name)
 	if ataxia_decision then ataxia_decision("curing", "settle " .. name, "the game names the bash set: the profile is not away") end
 end
 
--- Returns "ours" (the mark took the line), "debounced", "reapplied" or "no list".
+-- Returns "ours" (a mark took the line), "debounced", "reapplied" or "no list".
 function ataxia_switchLineSeen(name)
 	ataxiaTemp = ataxiaTemp or {}
 	name = tostring(name or ""):lower()
 	local now = epoch()
 	ataxia_defencePrioForget() -- another set, another list
 	bashSettled(name)
-	local m = ataxiaTemp.switchExpect
-	ataxiaTemp.switchExpect = nil -- used up by this line; a mark for another set is a switch that never answered
-	if m and m.to == name and now - m.at < ataxia_SWITCH_MARK_SECS then return "ours" end
+	for _, mark in ipairs(switchMarks()) do
+		if mark.to == name then
+			-- The player typed a switch to the same set just before ours: this is that one's line, because the restores that left
+			-- with ours have no answer yet. They are carried out in the new set (002 landedIn), and our line is still to come.
+			if ataxia_prioBatchDue and ataxia_prioBatchDue(mark.batch) then break end
+			ataxia_switchesOver(mark.n)
+			return "ours"
+		end
+	end
 	local last = ataxiaTemp.switchReapplied
 	if last and last.to == name and now - last.at < 1 then return "debounced" end
 	ataxiaTemp.switchReapplied = { to = name, at = now }
@@ -197,6 +244,7 @@ function ataxia_defenceSent(cmd)
 	ataxiaTemp.recentSent = r
 	for w in cmd:lower():gmatch("%a+") do r[w] = now end
 	zeroEndsBy(cmd:lower())
+	if cmd:lower():find("curingset new ", 1, true) and ataxia_curingsetMade then ataxia_curingsetMade() end
 end
 ataxiaTemp = ataxiaTemp or {}
 if ataxiaTemp.defenceSentHandler and killAnonymousEventHandler then pcall(killAnonymousEventHandler, ataxiaTemp.defenceSentHandler) end

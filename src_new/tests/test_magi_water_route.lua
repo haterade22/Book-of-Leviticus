@@ -34,6 +34,7 @@ end
 ataxia = { afflictions = {}, settings = {} }
 ataxiaTemp, tAffs, affTimers = {}, {}, {}
 target = NAME
+targetIshere = true -- in our room, where a stormhammer needs them (magi.offense.targetHere)
 partyrelay = false
 targetHealth, php = nil, nil
 gmcp = { Char = { Status = { class = "Magi" }, Vitals = { bal = "1", eq = "1", charstats = {} } } }

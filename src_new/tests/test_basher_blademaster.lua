@@ -4,6 +4,7 @@
 -- drawslash otherwise. Loads the real basher/002_Class_Bashing.lua (function defs only).
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 -- Globals the class-bashing file reads at call time.
 target = "manticore"
@@ -24,23 +25,18 @@ if not ok then error("Failed to load class-bashing file: " .. tostring(err)) end
 
 local function has(cmd, needle) return cmd:find(needle, 1, true) ~= nil end
 
--- THE ATTACK STRING CHANGED SHAPE IN v4.7.273 (game announcement #174): the infuse element is
--- WOVEN INTO the attack rather than sent as its own command, so the body part is no longer
--- adjacent to the target --
---
---   before:  infuse lightning ; drawslash <t> sternum
---   after:   drawslash <t> infuselightning sternum
---
--- Nine assertions here were pinning `<verb> <target> sternum` as a contiguous substring and all
--- nine failed, which is exactly what they were for. Expressed as a helper so the suite states the
--- shape once: pass the element when the round should carry one, nil when the shin budget
--- suppresses it.
+-- THE INFUSION IS A COMMAND OF ITS OWN AGAIN (v4.7.857): the game's queue drops the word `infuselightning` out of an attack that waits for balance.
+-- Pass the element when the round should carry one, nil when it should not.
 local function attack(verb, el)
-  return verb .. " " .. target .. (el and (" infuse" .. el) or "") .. " sternum"
+  return (el and ("infuse " .. el .. ";") or "") .. verb .. " " .. target .. " sternum"
 end
+-- MULTISLASH takes the target and nothing else (2026-12-24, ABADMIN 251).
+local MULTI = "infuse lightning;multislash " .. target
+local function empty() ataxiaTemp = {} end -- the blade holds no charge
 
 describe("ataxiaBasher_blademasterBashing — Shattered Star (multislash) boon", function()
   it("uses drawslash <t> sternum when the boon is OFF", function()
+    empty()
     bmShatteredStar = false
     ataxiaBasher.shielded = false
     local cmd = ataxiaBasher_blademasterBashing()
@@ -48,32 +44,36 @@ describe("ataxiaBasher_blademasterBashing — Shattered Star (multislash) boon",
     expect(has(cmd, "multislash")).toBeFalse()
   end)
 
-  it("swaps to multislash <t> sternum (same body part) when the boon is ON", function()
+  it("swaps to multislash <t>, with no body part, when the boon is ON", function()
+    empty()
     bmShatteredStar = true
     ataxiaBasher.shielded = false
     local cmd = ataxiaBasher_blademasterBashing()
-    expect(has(cmd, attack("multislash", "lightning"))).toBeTrue()
+    expect(has(cmd, MULTI)).toBeTrue()
     expect(has(cmd, "drawslash")).toBeFalse()
   end)
 
   it("keeps the infuse in the chain with multislash", function()
+    empty()
     bmShatteredStar = true
     ataxiaBasher.shielded = false
     local cmd = ataxiaBasher_blademasterBashing()
-    expect(has(cmd, attack("multislash", "lightning"))).toBeTrue() -- woven in, v4.7.273
+    expect(has(cmd, MULTI)).toBeTrue()
   end)
 
   it("still swaps to multislash on the rageraze+shielded path", function()
+    empty()
     bmShatteredStar = true
     ataxiaBasher.shielded = true
     ataxiaBasher.rageraze = true
     ataxia.vitals.rage = 20 -- >= 17 so the rageraze branch is taken
     local cmd = ataxiaBasher_blademasterBashing()
-    expect(has(cmd, attack("multislash", "lightning"))).toBeTrue()
+    expect(has(cmd, MULTI)).toBeTrue()
     expect(has(cmd, "drawslash")).toBeFalse()
   end)
 
   it("uses drawslash on the rageraze+shielded path when the boon is OFF", function()
+    empty()
     bmShatteredStar = false
     ataxiaBasher.shielded = true
     ataxiaBasher.rageraze = true
@@ -317,6 +317,18 @@ describe("shin storms -- one slot, two damage types", function()
     expect(ataxiaTemp.bmShinStormAt).toBe(nil) -- and stamps nothing
   end)
 
+  it("waits while Ironbeard is our guest: neither storm, nothing is stamped, and the storm goes when he has gone", function()
+    for _, c in ipairs({ { "mnemDivineThunder", "shin thunderstorm;" }, { "mnemIcyHeart", "shin blizzard;" } }) do
+      reset(); _G[c[1]] = true
+      ataxiaTemp.giftGiver = 315982
+      local held, stamp = ataxiaBasher_bmShinStorm(";"), ataxiaTemp.bmShinStormAt
+      ataxiaTemp.giftGiver = nil
+      expect(held).toBe("")
+      expect(stamp).toBe(nil)
+      expect(ataxiaBasher_bmShinStorm(";")).toBe(c[2])
+    end
+  end)
+
   it("still yields the round to SHIN AUGMENT (the v4.7.193 rule)", function()
     reset(); mnemIcyHeart = true; bmBladedReflexes = true
     local cmd = ataxiaBasher_blademasterBashing()
@@ -364,12 +376,12 @@ describe("shin budget -- infuse yields to Phoenix", function()
   -- 90 is derived: Phoenix needs 80, so infusing only above 90 leaves >80 afterwards.
   it("infuses in the tower above 90 shin", function()
     setup(95, true)
-    expect(has(ataxiaBasher_blademasterBashing(), "infuselightning")).toBeTrue()
+    expect(has(ataxiaBasher_blademasterBashing(), "infuse lightning;")).toBeTrue()
   end)
 
   it("is unrestricted OUTSIDE the tower -- nothing is being saved for", function()
     setup(5, false)
-    expect(has(ataxiaBasher_blademasterBashing(), "infuselightning")).toBeTrue()
+    expect(has(ataxiaBasher_blademasterBashing(), "infuse lightning;")).toBeTrue()
   end)
 
   it("also holds it on the shielded rage-raze round", function()
@@ -380,78 +392,142 @@ describe("shin budget -- infuse yields to Phoenix", function()
     setup(95, true)
     ataxiaBasher.shielded, ataxiaBasher.rageraze = true, true
     ataxia.vitals.rage = 50
-    expect(has(ataxiaBasher_blademasterBashing(), "infuselightning")).toBeTrue()
+    expect(has(ataxiaBasher_blademasterBashing(), "infuse lightning;")).toBeTrue()
   end)
 end)
 
 -- ---------------------------------------------------------------------------
--- INLINE INFUSE (v4.7.273, game announcement #174)
+-- THE CHARGE OF THE BLADE (v4.7.857): one infusion for each draw
 -- ---------------------------------------------------------------------------
---
---   "You can now include INFUSEELEMENT in inline blademaster attacks. For example,
---    COMPASSSLASH MAKARIOS NORTH INFUSEFIRE STERNUM."
---
--- Worth taking because `infuse` as a SEPARATE command sits in a chain `queue addclearfull`
--- rebuilds every prompt, and a command that does not wait on balance executes on every rebuild
--- rather than once per swing (v4.7.270). Woven in, it can only happen when the attack happens.
-describe("inline infuse", function()
+describe("the charge of the blade", function()
+  local DRAW = "With expert precision, you draw Blazing Flames from its scabbard and unleash a vicious slash towards a buckawn swordsman."
+  local TAP, HAS = "You tap into your reserves of Shin, channeling it into your blade.", "Your blade is already empowered with that infusion."
+  local clock, realEpoch = 1000, getEpoch
+  local trig = io.open("src_new/triggers/levi_ataxia/for_levi/leviticus/highlighting/091_Blade_Charge.lua"):read("*a")
+  local body = trig:match("%]%]%-%-(.*)$")
+  -- The line must fit a pattern of the file before its code runs. Break-back: a wrong letter in any of the three patterns.
+  local rows = dofile("src_new/tests/trigger_lib.lua").patterns("src_new/triggers/levi_ataxia/for_levi/leviticus/highlighting/091_Blade_Charge.lua")
+  local function fits(text)
+    for _, r in ipairs(rows) do
+      if r.type == 3 and r.pat == text then return true end
+      if r.type == 1 and r.pat == "you draw .+ from its (?:scabbard|sheath)" and (text:find("you draw .+ from its scabbard") or text:find("you draw .+ from its sheath")) then return true end
+    end
+    return false
+  end
+  local function says(text) expect(fits(text)).toBeTrue(); line = text; assert(loadstring(body))() end
   local function setup(shin, inTower)
+    getEpoch = function() return clock end
+    clock = clock + 100
     bmShatteredStar, bmBladedReflexes, mnemDivineThunder, mnemIcyHeart = false, false, false, false
     ataxiaBasher.shielded, ataxiaBasher.rageraze = false, false
     ataxiaBasher.inMnemosyne = inTower and true or false
-    ataxiaBasher.bmInlineInfuse = nil
+    ataxiaBasher.bmInfuseAt = nil
     ataxiaTemp = {}
     ataxia.defences = {}
     ataxia.vitals.hpp, ataxia.vitals.rage = 100, 0
     blademaster = { getShin = function() return shin end }
   end
+  local function round(dt) clock = clock + (dt or 0.3); return (ataxiaBasher_blademasterBashing():gsub("^;+", "")) end
 
-  -- THE TOKEN ORDER IS THE RISK. It is inferred from the announcement's single example
-  -- (attack, target, [direction], infuse<element>, body part), and unlike the old form a
-  -- malformed inline attack is rejected WHOLE -- we lose the swing, not just the infuse.
-  it("puts the element between the target and the body part", function()
-    setup(95, false)
-    local cmd = ataxiaBasher_blademasterBashing()
-    expect(has(cmd, "drawslash " .. target .. " infuselightning sternum")).toBeTrue()
-    -- and NOT the separate command, which is the whole point
-    expect(has(cmd, "infuse lightning")).toBeFalse()
+  -- Break-backs: the draw clears nothing -> the third swing has no infusion; the tap sets nothing -> the infusion goes again after 1 s off balance.
+  it("goes once for each draw, off balance too, and not again while the blade is charged", function()
+    setup(100, true)
+    expect(round()).toBe(attack("drawslash", "lightning"))
+    says(TAP); says(DRAW)                                        -- it ran at once: charged, drawn
+    expect(round()).toBe(attack("drawslash", "lightning"))       -- off balance: this charge is for the next draw
+    says(TAP)
+    for _ = 1, 6 do expect(round()).toBe(attack("drawslash", nil)) end -- 1.8 s of rebuilt rounds
+    says(DRAW)
+    expect(round()).toBe(attack("drawslash", "lightning"))
+    getEpoch = realEpoch
   end)
 
-  it("uses infuse<element> as one word, never the bare element name", function()
-    setup(95, false)
-    local cmd = ataxiaBasher_blademasterBashing()
-    -- The announcement is explicit about why: a bare element name "might clash with serverside
-    -- targeting against elemental based denizens".
-    expect(has(cmd, "infuselightning")).toBeTrue()
-    expect(has(cmd, target .. " lightning")).toBeFalse()
+  it("a sent infusion that the game has not answered goes again after 1 s, not with each rebuilt round", function()
+    setup(100, true)
+    expect(has(round(), "infuse")).toBeTrue()
+    expect(has(round(0.3), "infuse")).toBeFalse()
+    expect(has(round(0.3), "infuse")).toBeFalse()
+    expect(has(round(0.5), "infuse")).toBeTrue()
+    getEpoch = realEpoch
   end)
 
-  it("falls back to the two-command form when switched off", function()
-    setup(95, false)
-    ataxiaBasher.bmInlineInfuse = false
-    local cmd = ataxiaBasher_blademasterBashing()
-    expect(has(cmd, "infuse lightning")).toBeTrue()
-    expect(has(cmd, attack("drawslash", nil))).toBeTrue() -- body part adjacent again
-    expect(has(cmd, "infuselightning")).toBeFalse()
-    ataxiaBasher.bmInlineInfuse = nil
+  it("'already empowered' is a charge; and a draw that we did not read costs no more than 10 s", function()
+    setup(100, true)
+    says(HAS)
+    expect(has(round(), "infuse")).toBeFalse()
+    expect(has(round(9), "infuse")).toBeFalse()
+    expect(has(round(1), "infuse")).toBeTrue()
+    getEpoch = realEpoch
   end)
 
-  -- The shin budget still decides WHETHER, and it runs before this decides HOW. A suppressed
-  -- infuse must leave a clean attack rather than an empty token where the element goes.
-  it("leaves a clean attack when the shin budget suppresses the infuse", function()
-    setup(85, true) -- tower, below the 90 floor
-    local cmd = ataxiaBasher_blademasterBashing()
-    expect(has(cmd, attack("drawslash", nil))).toBeTrue()
-    expect(has(cmd, "infuse")).toBeFalse()
+  it("blackout hides the draw: no memory of a charge then; a retaliation strike keeps the charge", function()
+    setup(100, true)
+    ataxia.afflictions = { blackout = true }
+    expect(has(round(), "infuse")).toBeTrue()
+    says(TAP)
+    expect(has(round(), "infuse")).toBeFalse(); expect(has(round(1), "infuse")).toBeTrue() -- once a second
+    ataxia.afflictions = nil
+    says(TAP)
+    says("With a swift turn, you draw your blade from its scabbard and unleash a retaliatory strike against Grulk.")
+    expect(has(round(2), "infuse")).toBeFalse()
+    getEpoch = realEpoch
   end)
 
-  it("weaves into multislash too, and rides the shielded rage-raze round", function()
+  it("multislash, whose line nobody has captured: the memory is shorter than its balance", function()
+    setup(100, true); bmShatteredStar = true
+    says(TAP)
+    expect(has(round(2.9), "infuse")).toBeFalse()
+    expect(has(round(0.2), "infuse")).toBeTrue()
+    bmShatteredStar = false
+    getEpoch = realEpoch
+  end)
+
+  it("the round as an alias (aconfig bashround alias) keeps the infusion in its text until the game says that the blade is charged", function()
+    local real = ataxiaBasher_bashMode
+    setup(100, true)
+    ataxiaBasher_bashMode = function() return "alias" end
+    for _ = 1, 4 do expect(has(round(), "infuse lightning")).toBeTrue() end
+    says(TAP)
+    expect(has(round(), "infuse")).toBeFalse()
+    ataxiaBasher_bashMode, getEpoch = real, realEpoch
+  end)
+
+  it("says once a ripple that cutting damage is suppressed while the shin is held for phoenix, and not with a charged blade", function()
+    local savedM, savedAlert, said = ataxia.mnemosyne, ataxiaBasher_dsAlert, 0
+    ataxiaBasher_dsAlert = function(t) if t:find("cutting damage is suppressed", 1, true) then said = said + 1 end end
+    setup(95, true); ataxia.mnemosyne = { damageNulled = function(t) return t == "cutting" end }
+    says(TAP); round(); expect(said).toBe(0)
+    blademaster.getShin = function() return 85 end
+    round(); round(); expect(said).toBe(1)
+    ataxia.mnemosyne, ataxiaBasher_dsAlert, getEpoch = savedM, savedAlert, realEpoch
+  end)
+
+  it("the shin budget leaves a clean attack; a free raze is no swing and keeps the infusion for the round after it", function()
+    setup(85, true)
+    expect(round()).toBe(attack("drawslash", nil))
+    setup(100, true); ataxiaBasher.shielded = true
+    expect(has(round(), "infuse")).toBeFalse()
+    ataxiaBasher.shielded = false
+    expect(has(round(0.1), "infuse")).toBeTrue()
+    getEpoch = realEpoch
+  end)
+
+  it("goes ahead of multislash, and rides the shielded rage-raze round", function()
     setup(95, false)
     bmShatteredStar = true
     ataxiaBasher.shielded, ataxiaBasher.rageraze = true, true
     ataxia.vitals.rage = 50
-    expect(has(ataxiaBasher_blademasterBashing(), attack("multislash", "lightning"))).toBeTrue()
+    expect(has(round(), MULTI)).toBeTrue()
     bmShatteredStar = false
+    getEpoch = realEpoch
+  end)
+
+  it("the draw of a PvP slash empties the blade too", function()
+    setup(100, true)
+    says(TAP); expect(has(round(), "infuse")).toBeFalse()
+    says("Spinning to the left as you draw Blazing Flames from its sheath, you unleash a precise slash across Grulk's arms.")
+    expect(has(round(), "infuse")).toBeTrue()
+    getEpoch = realEpoch
   end)
 end)
 
@@ -470,8 +546,13 @@ describe("SHIN PHOENIX", function()
   end
 
   it("fires at 10% HP with 80 shin", function()
+    local real, n = ataxia_fullHealSent, 0
+    ataxia_fullHealSent = function() n = n + 1 end -- its full heal is no recklessness (basher/018 jumped)
     setup(80, 10)
-    expect(has(ataxiaBasher_blademasterBashing(), "shin phoenix")).toBeTrue()
+    local cmd = ataxiaBasher_blademasterBashing()
+    setup(80, 60); ataxiaBasher_blademasterBashing()
+    ataxia_fullHealSent = real
+    expect(has(cmd, "shin phoenix")).toBeTrue(); expect(n).toBe(1)
   end)
 
   it("does not fire above the threshold or below 80 shin", function()
@@ -479,6 +560,77 @@ describe("SHIN PHOENIX", function()
     expect(has(ataxiaBasher_blademasterBashing(), "shin phoenix")).toBeFalse()
     setup(79, 10)
     expect(has(ataxiaBasher_blademasterBashing(), "shin phoenix")).toBeFalse()
+  end)
+
+  it("the line is 25% in the tower and 10% elsewhere; each has its setting, and the higher of the two counts in the tower", function()
+    setup(80, 25)
+    expect(has(ataxiaBasher_blademasterBashing(), "shin phoenix")).toBeTrue()
+    setup(80, 26)
+    expect(has(ataxiaBasher_blademasterBashing(), "shin phoenix")).toBeFalse()
+    ataxiaBasher.phoenixTowerAt = 30
+    expect(has(ataxiaBasher_blademasterBashing(), "shin phoenix")).toBeTrue()
+    ataxiaBasher.phoenixTowerAt = 5
+    expect(ataxiaBasher_bmPhoenixLine()).toBe(10)
+    ataxiaBasher.phoenixAt = 40
+    expect(ataxiaBasher_bmPhoenixLine()).toBe(40)
+    ataxiaBasher.phoenixAt, ataxiaBasher.phoenixTowerAt = nil, nil
+    ataxiaBasher.inMnemosyne = false
+    expect(has(ataxiaBasher_blademasterBashing(), "shin phoenix")).toBeFalse()
+    ataxia.vitals.hpp = 10
+    expect(has(ataxiaBasher_blademasterBashing(), "shin phoenix")).toBeTrue()
+  end)
+
+  it("no infusion in the round of a phoenix, which spends all the shin; an augment does not stop it", function()
+    setup(95, 20)
+    expect(has(ataxiaBasher_blademasterBashing(), "infuse")).toBeFalse()
+    setup(95, 60)
+    expect(has(ataxiaBasher_blademasterBashing(), "infuse lightning;")).toBeTrue()
+    setup(100, 60); bmBladedReflexes = true
+    local cmd = ataxiaBasher_blademasterBashing()
+    bmBladedReflexes = false
+    expect(has(cmd, "shin augment")).toBeTrue()
+    expect(has(cmd, "infuse lightning;")).toBeTrue()
+  end)
+
+  it("a pull's hit is DRAWSLASH also with Shattered Star: the step out waits for the balance of the swing", function()
+    setup(80, 90); bmShatteredStar = true
+    local saved, pull = ataxia.mnemosyne, true
+    ataxia.mnemosyne = { swarm = { pullHitPending = function() return pull end } }
+    local hit = ataxiaBasher_blademasterBashing()
+    pull = false
+    local plain = ataxiaBasher_blademasterBashing()
+    ataxia.mnemosyne = saved; bmShatteredStar = false
+    expect(has(hit, attack("drawslash", nil))).toBeTrue()
+    expect(has(hit, "multislash")).toBeFalse()
+    expect(has(plain, "multislash " .. target)).toBeTrue()
+    expect(has(plain, "sternum")).toBeFalse()
+  end)
+
+  it("a kept hit leaves its infusion out at 90 shin or less in the tower", function()
+    setup(90, 90)
+    local savedChar = gmcp.Char
+    gmcp.Char = { Status = { class = "Blademaster" } }
+    local kept, bare = "infuse lightning;drawslash 477001 sternum", "drawslash 477001 sternum"
+    local out, why, stamps = ataxiaBasher_refreshHit(kept, 0, 477001)
+    expect(out).toBe(bare)
+    expect(why:find("infuse lightning (the shin is held for phoenix)", 1, true) ~= nil).toBeTrue()
+    expect((ataxiaBasher_refreshHit("infuse ice ;multislash 477001", 0, 477001))).toBe("multislash 477001")
+    blademaster.getShin = function() return 91 end
+    out, why, stamps = ataxiaBasher_refreshHit(kept, 0, 477001)
+    expect(out).toBe(kept); expect(why == nil).toBeTrue()
+    expect((ataxiaBasher_refreshHit(kept, 0, 477001))).toBe(kept)   -- asked twice, sent never: nothing is held back
+    ataxiaBasher_hitRan(stamps)
+    expect((ataxiaBasher_refreshHit(kept, 0, 477001))).toBe(bare)   -- it ran a moment ago
+    ataxiaBasher_bmCharge(false)
+    expect((ataxiaBasher_refreshHit(bare, 0, 477001))).toBe(kept)   -- kept from a round with a charged blade, and the blade is empty now
+    expect((ataxiaBasher_refreshHit("multislash 477001", 0, 477001))).toBe("infuse lightning;multislash 477001")
+    ataxiaBasher_bmCharge(true)
+    out, why = ataxiaBasher_refreshHit(kept, 0, 477001)
+    expect(out).toBe(bare); expect(why == nil).toBeTrue()           -- it has its charge: nothing is missing, so nothing is said
+    blademaster.getShin = function() return 40 end
+    ataxiaBasher.inMnemosyne = false; ataxiaBasher_bmCharge(false)
+    expect((ataxiaBasher_refreshHit(kept, 0, 477001))).toBe(kept)
+    gmcp.Char = savedChar
   end)
 
   -- hpp == 0 is BLACKOUT, not 10% -- the idiom ataxiaBasher_dangerLevel already uses. A bare
@@ -512,6 +664,158 @@ describe("SHIN PHOENIX", function()
     ataxiaBasher.inMnemosyne = false
     ataxia.vitals.hpp = 100
     expect(bmBladedReflexes).toBeFalse()
+  end)
+end)
+
+-- ---------------------------------------------------------------------------
+-- SHIN PHOENIX while no round goes (2026-12-24): an escape, the swarm hold, a last stand and the pauses each hold the class round
+-- ---------------------------------------------------------------------------
+describe("SHIN PHOENIX goes at once, also while an escape or a last stand owns the round", function()
+  local sent, clock, rounds, S0
+  local function setup(shin, hpp)
+    sent, clock, rounds = {}, 1000, 0
+    ataxiaBasher.enabled, ataxiaBasher.inMnemosyne, ataxiaBasher.paused = true, true, nil
+    ataxiaBasher.phoenixAt, ataxiaBasher.phoenixTowerAt = nil, nil
+    ataxiaTemp = {}
+    ataxia.afflictions, ataxia.vitals.hpp = {}, hpp
+    blademaster = { getShin = function() return shin end }
+    gmcp.Char = { Status = { class = "Blademaster" }, Vitals = { bal = "1", eq = "1" } }
+  end
+  local function start()
+    S0 = { send, getEpoch, ataxiaBasher_tryAttack, gmcp.Char, ataxiaBasher_syncLineTriggers, ataxia_fullHealSent, ataxia_decision, ataxiaBasher_dsAlert, mmp }
+    dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/024_Rescues_Now.lua") -- genrunning/004 asks it, and it asks the phoenix
+    dofile("src_new/scripts/levi_ataxia/levi/ataxia/genrunning/004_Autobashing_Functions.lua")
+    send = function(c) sent[#sent + 1] = c end
+    getEpoch = function() return clock end
+    ataxiaBasher_tryAttack = function() rounds = rounds + 1 end
+    ataxiaBasher_syncLineTriggers = nil
+    mmp = { speedWalkCounter = 0, paused = false }
+  end
+  local function finish()
+    send, getEpoch, ataxiaBasher_tryAttack, gmcp.Char, ataxiaBasher_syncLineTriggers, ataxia_fullHealSent, ataxia_decision, ataxiaBasher_dsAlert, mmp =
+      S0[1], S0[2], S0[3], S0[4], S0[5], S0[6], S0[7], S0[8], S0[9]
+    ataxiaBasher.enabled, ataxiaBasher.inMnemosyne, ataxiaBasher.paused = nil, false, nil
+    ataxia.vitals.hpp, ataxiaTemp = 100, {}
+  end
+  local function line() return table.concat(sent, "|") end
+
+  it("on the next health reading, beside the queue, in escape mode, a swarm hold, a flee and a pause", function()
+    start()
+    for _, hold in ipairs({ "escapeMode", "swarmHold", "bashFlee", "fleeReturning" }) do
+      setup(80, 25); ataxiaTemp[hold] = true
+      ataxiaBasher_gmcpDispatch()
+      expect(line()).toBe("shin phoenix")
+    end
+    setup(80, 25); ataxiaBasher.paused = true
+    ataxiaBasher_gmcpDispatch()
+    expect(line()).toBe("shin phoenix")
+    expect(rounds).toBe(0)
+    finish()
+  end)
+
+  it("on the prompt too, for the health can be written down after the reading's own handler ran", function()
+    start(); setup(80, 60)
+    ataxiaBasher_gmcpDispatch()
+    expect(line()).toBe("")
+    ataxia.vitals.hpp = 18
+    ataxiaBasher_patterns()
+    expect(line()).toBe("shin phoenix")
+    finish()
+  end)
+
+  it("not above the line, under 80 shin, in a blackout, as another class or with the basher off", function()
+    start()
+    setup(80, 26); ataxiaBasher_gmcpDispatch(); expect(line()).toBe("")
+    setup(79, 20); ataxiaBasher_gmcpDispatch(); expect(line()).toBe("")
+    setup(80, 0); ataxiaBasher_gmcpDispatch(); expect(line()).toBe("")
+    setup(80, 20); gmcp.Char.Status.class = "Serpent"; ataxiaBasher_gmcpDispatch(); expect(line()).toBe("")
+    setup(80, 20); ataxiaBasher.enabled = false; ataxiaBasher_gmcpDispatch(); expect(line()).toBe("")
+    setup(80, 20); ataxiaBasher.inMnemosyne = false; ataxiaBasher_gmcpDispatch(); expect(line()).toBe("")
+    finish()
+  end)
+
+  it("stands first when prone, for the game refuses it to a prone body", function()
+    start(); setup(80, 20); ataxia.afflictions.prone = true
+    ataxiaBasher_gmcpDispatch()
+    expect(line()).toBe("stand|shin phoenix")
+    finish()
+  end)
+
+  -- The review of v4.7.855: a stand without balance goes into the balance queue, one each 0.5 s, and ten entries fill the queues that hold the step out.
+  it("prone and off balance (or off equilibrium): nothing until it is back, then both at once", function()
+    start()
+    for _, k in ipairs({ "bal", "eq" }) do
+      setup(80, 20); ataxia.afflictions.prone = true
+      gmcp.Char.Vitals[k] = "0"
+      for _ = 1, 45 do ataxiaBasher_gmcpDispatch(); clock = clock + 0.1 end
+      expect(line()).toBe("")
+      gmcp.Char.Vitals[k] = "1"
+      ataxiaBasher_gmcpDispatch()
+      expect(line()).toBe("stand|shin phoenix")
+    end
+    finish()
+  end)
+
+  it("off balance on our feet: at once, and again only each 2 s, for the game would queue each one", function()
+    start(); setup(80, 20); gmcp.Char.Vitals.bal = "0"
+    for _ = 1, 39 do ataxiaBasher_gmcpDispatch(); clock = clock + 0.1 end
+    expect(line()).toBe("shin phoenix|shin phoenix")
+    finish()
+  end)
+
+  it("in aeon and prone the stand goes alone, and the phoenix with the next turn", function()
+    start(); setup(80, 20); ataxia.afflictions = { prone = true, aeon = true }
+    ataxiaBasher_gmcpDispatch()
+    expect(line()).toBe("stand")
+    ataxia.afflictions.prone = nil
+    clock = clock + 1; ataxiaBasher_gmcpDispatch(); expect(line()).toBe("stand")
+    clock = clock + 1; ataxiaBasher_gmcpDispatch(); expect(line()).toBe("stand|shin phoenix")
+    finish()
+  end)
+
+  it("not while the player has paused the whole system", function()
+    start(); setup(80, 20)
+    local was = ataxia_paused
+    ataxia_paused = function() return true end
+    ataxiaBasher_gmcpDispatch(); ataxiaBasher_patterns()
+    ataxia_paused = was
+    expect(line()).toBe("")
+    finish()
+  end)
+
+  it("again after 0.5 s until the shin or the low health is gone, slower after twelve and in aeon", function()
+    start(); setup(80, 20)
+    ataxiaBasher_gmcpDispatch(); ataxiaBasher_gmcpDispatch(); ataxiaBasher_patterns()
+    expect(#sent).toBe(1)
+    clock = clock + 0.4; ataxiaBasher_gmcpDispatch(); expect(#sent).toBe(1)
+    clock = clock + 0.1; ataxiaBasher_gmcpDispatch(); expect(#sent).toBe(2)
+    for _ = 1, 10 do clock = clock + 0.5; ataxiaBasher_gmcpDispatch() end
+    expect(#sent).toBe(12)
+    clock = clock + 0.5; ataxiaBasher_gmcpDispatch(); expect(#sent).toBe(12)
+    clock = clock + 1.5; ataxiaBasher_gmcpDispatch(); expect(#sent).toBe(13)
+    ataxia.vitals.hpp = 100; ataxiaBasher_gmcpDispatch()          -- it took: the count starts again
+    ataxia.vitals.hpp = 20; clock = clock + 0.5; ataxiaBasher_gmcpDispatch(); expect(#sent).toBe(14)
+    ataxia.afflictions.aeon = true
+    clock = clock + 0.5; ataxiaBasher_gmcpDispatch(); expect(#sent).toBe(14)
+    clock = clock + 1.5; ataxiaBasher_gmcpDispatch(); expect(#sent).toBe(15)
+    finish()
+  end)
+
+  it("is a full heal that is no recklessness, and it is said and recorded once", function()
+    start(); setup(80, 20)
+    local heals, said, rows = 0, {}, {}
+    ataxia_fullHealSent = function() heals = heals + 1 end
+    ataxiaBasher_dsAlert = function(m) said[#said + 1] = m end
+    ataxia_decision = function(_, action, why) rows[#rows + 1] = action .. ": " .. why end
+    ataxiaBasher_gmcpDispatch(); clock = clock + 0.5; ataxiaBasher_gmcpDispatch()
+    ataxiaBasher_blademasterBashing()                                -- the round's own copy says nothing again
+    expect(heals).toBe(3)
+    expect(#said).toBe(1); expect(#rows).toBe(1)
+    expect(rows[1]).toBe("shin phoenix: health 20% is at or under the 25% line, shin 80")
+    clock = clock + 5; ataxia.vitals.hpp = 100; ataxiaBasher_gmcpDispatch()
+    ataxia.vitals.hpp = 20; ataxiaBasher_gmcpDispatch()
+    expect(#said).toBe(2); expect(#rows).toBe(2)
+    finish()
   end)
 end)
 

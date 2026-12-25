@@ -408,7 +408,7 @@ end
 -- is REMOVED -- so there is no state to preserve and nothing to re-enable.
 
 -- AN AFFIX BELONGS TO ONE RIPPLE, NOT TO THE RUN (v4.7.597, from two deaths on 2026-12-03). Each ripple
--- from 5 on draws its own one to three affixes, and WADE STATUS lists exactly those. In run 266 the recorder saw
+-- from 5 on draws its own affixes (how many: M.affixCountAt, 017), and WADE STATUS lists exactly those. In run 266 the recorder saw
 -- Prey at the ripples 13, 20, 21, 24 and 28, and at none between them. Until now each affix that we had seen once
 -- stayed "on" until the run ended: at ripple 17, with no Prey, "Prey: every denizen tracks a retreat" refused
 -- 123 retreats and kites and we died there twice. The same was true of Deluge (no flight), Bravado and Rimewrought
@@ -677,10 +677,9 @@ end
 -- independent for the same reason as the other three -- the safety must work with
 -- reporting off.
 --
--- What reads it: the swarm low-HP escape ladder. Its outdoor branch flies up and HOVERS
--- until fully healed, which is a fine plan in a normal room and a bad one over a fire
--- we cannot out-heal. `S._canHover()` consults this so the ladder takes the grounded
--- retreat instead.
+-- What reads it: the swarm low-HP escape ladder. Its outdoor branch flies up and HOVERS until fully healed. Over ONE
+-- burning room a door is better, so `S._canHover()` refuses there. The affix Blazing burns every room, prints the same
+-- line and latches this too; there the hover goes (2026-12-24, the comment at 009 S._canHover).
 M.ABLAZE_STALE = 12 -- seconds without a burn tick -> assume we are clear of it
 
 function M.onAblazeBurn()
@@ -689,7 +688,10 @@ function M.onAblazeBurn()
   local first = not ataxiaTemp.mnemAblazeAt
   ataxiaTemp.mnemAblazeAt = getEpoch and getEpoch() or 0
   if first and not M._quiet() then
-    M.echo("<indian_red>The ground is BURNING<reset> -- hover-healing is off until we leave.")
+    local all = M.runHasAffix and M.runHasAffix("Blazing")
+    -- Of the fire only: Airborne, water, a drag or a roof can still refuse the hover, now or later (009 S._canFly).
+    M.echo("<indian_red>The ground is BURNING<reset> -- " .. (all and "every room burns, so the fire does not stop the hover-healing."
+      or "hover-healing is off until we leave."))
   end
 end
 
@@ -788,6 +790,7 @@ function M.onLivesLeft(n)
   M.run = M.run or {}
   local was = M.run.lives
   M.run.lives = n
+  if was ~= n and M.bonuses and M.bonuses.refresh then pcall(M.bonuses.refresh) end -- "damage for each missing life" (Redemption)
   -- Say it when it CHANGES, not on every wade status: a number that prints every ripple is
   -- a number nobody reads, and the moment worth noticing is the moment one is spent.
   if was and n < was then
@@ -1172,6 +1175,7 @@ function M.onObjective(text)
   -- legend-deck layer reads it: Xylthus cannot bind a boss, so a charge must
   -- never be spent trying.
   M.run.boss = target
+  if target:lower():find("^ironbeard") then ataxiaTemp.giftGiver = nil end -- his own ripple: he is no guest, also when the room's list came before this line
   -- Every boss named this RUN, not just this ripple: a boss corpse stays in the pack for the
   -- whole dive and Obligate Carnivore must never try to eat it (`ataxia_corpseInedible`). On
   -- ataxiaTemp because `M.run` is serialized; reset with the run in `_resetRun`.
@@ -1600,9 +1604,8 @@ M.BOON_FLAGS = {
   ["Robust Restoration"]   = "mnemRobustRestoration",
   -- Stage 2 of the boon use (2026-12-15). Gift of the Child Sorceress has the same text as Winter's Heart ("Your deepfreeze spell can now
   -- be used against denizens and deals cold damage to all denizens in the location"), so it arms the same flag: the Magi round casts it
-  -- (basher/002 ataxiaBasher_winterDeepfreeze). Mind Palace: CURSEWARD in a wait (024 U.RULES). Single Minded Focus: no glance (008).
+  -- (basher/002 ataxiaBasher_winterDeepfreeze). Single Minded Focus: no glance (008).
   ["Gift of the Child Sorceress"] = "mnemWintersHeart",
-  ["Mind Palace"]          = "mnemMindPalace",
   ["Cavalry"]              = "mnemCavalry",      -- v4.7.820: calls the mount that was left behind (024 U.RULES)
   ["Single Minded Focus"]  = "mnemSingleMinded", -- 2026-12-15: RESTORE as a heal and a cure, by the registry (024 U.RULES)
   ["Echo of Nemuritoaure"] = "mnemNemuritoaure",     -- v4.7.662: the escape line and the last stand at 55% in the tower (009 S.escapeLine)
@@ -1612,15 +1615,66 @@ M.BOON_FLAGS = {
   ["Fury of Lycanthropy"]  = "mnemLycFury",
   ["Fangs of Lycanthropy"] = "mnemLycFangs",
   ["Font of Creation"]     = "mnemFontOfCreation",  -- v4.7.819: our mana is our life (basher/016 ataxia_manaIsLife, misc_scripts/004)
+  ["Insidious"]            = "mnemInsidious",       -- T107: battlerage attacks hit six times as hard, so they go before a crowd ability (basher/001)
   ["Splendour"]            = "mnemSplendour",       -- v4.7.789: the class cure also heals 10% (can(x)/003, splendourWhy)
   ["Legacy of the Scrula"] = "mnemScrula",          -- v4.7.781: one parry covers all limbs, so it stays on the head (self_limb_tracking/003)
 }
 
 -- SHRINE SANCTIFY at the shrine to Lupus: "...issues the first howl of the Hunter's Avatar." The preview showed the three
 -- Lycanthropy boons; the sanctify gives the Avatar. INFERRED that it gives all three: a BOONS list that names fewer corrects
--- nothing here (the flags stay until the run ends), so the round's refusal lines are the check (live check 773).
+-- nothing here (the flags stay until the run ends or another shrine is sanctified), so the round's refusal lines are the check (live check 773).
 function M.onLupusAvatar()
-  for _, name in ipairs({ "Claws of Lycanthropy", "Fury of Lycanthropy", "Fangs of Lycanthropy" }) do M.latchBoonFlag(name) end
+  M._avatarBoons({ "Claws of Lycanthropy", "Fury of Lycanthropy", "Fangs of Lycanthropy" })
+end
+
+-- Boons that the avatar has now: they are only ADDED here, because a preview can be read in part. M._newAvatar takes the old ones off.
+function M._avatarBoons(names)
+  if #names == 0 then return end
+  local h = type(M.history) == "table" and M.history or {}
+  if type(h.avatar) ~= "table" or h.avatar.run ~= h.run then h.avatar = h.run and { run = h.run } or nil end
+  if h.avatar then
+    local boons, have = type(h.avatar.boons) == "table" and h.avatar.boons or {}, {}
+    for _, name in ipairs(boons) do have[name] = true end
+    for _, name in ipairs(names) do if not have[name] then boons[#boons + 1] = name end end
+    h.avatar.boons = boons
+    if M._historySaveSoon then M._historySaveSoon() end -- a crash must not lose what the next shrine takes off
+  end
+  for _, name in ipairs(names) do M.latchBoonFlag(name) end
+end
+
+-- The sanctify's own line: "Sanctifying a new shrine replaces your current avatar and replaces any avatar boons you previously acquired." (HELP 14.12).
+-- So the boons of the avatar before go off here, whatever we read of the new shrine: those that we noted (history.avatar.boons), and each claim row of
+-- this run that is a shrine's boon (a shrine that we did not see: the BOONS list only). Their claim rows go too, or the panel, the advisor and the count
+-- of our permanent afflictions go on with them. The next ripple asks for the BOONS list again (008 _relatchBoons): it brings the rows of the new
+-- shrine's boons, and one that we took off by mistake. A boon that we also claimed on a screen has a row that is no shrine's, and it stays.
+function M._newAvatar(god)
+  local h = type(M.history) == "table" and M.history or nil
+  if not h then return end
+  local gone, ours, rows = {}, {}, type(h.claims) == "table" and h.claims or {}
+  for _, name in ipairs(type(h.avatar) == "table" and h.avatar.run == h.run and h.avatar.boons or {}) do gone[name] = true end
+  for i = #rows, 1, -1 do
+    local c = rows[i]
+    if c.run ~= nil and c.run == h.run then
+      if M._shrineRow(c) then
+        gone[M._baseBoonName(c.name) or c.name] = true
+        table.remove(rows, i)
+      else
+        ours[M._baseBoonName(c.name) or c.name] = true
+      end
+    end
+  end
+  for name in pairs(gone) do
+    local flag = not ours[name] and M.BOON_FLAGS[name]
+    if flag and _G[flag] == true then
+      _G[flag] = false
+      if flag == "mnemFontOfCreation" and ataxia_fontLines then pcall(ataxia_fontLines) end -- health first again
+      if not M._quiet() then M.echo("Boon <gold>" .. name .. "<reset> is gone: the new shrine replaces the avatar.") end
+    end
+  end
+  h.avatar = h.run and { run = h.run, god = god } or nil
+  if ataxiaTemp then ataxiaTemp.mnemBoonsRelatched, ataxiaTemp.mnemMantle = nil, nil end -- the mantle's beat was the old avatar's (M.onMantle)
+  if M._historySave then M._historySave() end -- now: a crash before the next save would forget it
+  if next(gone) and M.bonuses and M.bonuses.refresh then pcall(M.bonuses.refresh) end
 end
 
 -- THE MANTLE OF THE HUNTER'S AVATAR (2026-12-21; the user: "should be highlighted and tracked and timed to identify the cooldown"):
@@ -2699,6 +2753,9 @@ function M._echoImmunities(list)
         line = line .. ", but costs <indian_red>"
           .. table.concat(costs, "<reset> + <indian_red>") .. "<reset>"
       end
+      -- "While protected by a curseward, you are immune to mental afflictions." (Mind Palace): the condition belongs to the news.
+      local only = b.description:match("^While ([^,]+), you are immune")
+      if only then line = line .. ", only while <white>" .. only .. "<reset>" end
       M.echo(line .. ".")
     else
       -- Tier A: a cost we already block, by name or known word form.
@@ -2956,8 +3013,8 @@ local SHRINE_RETRY = 2       -- seconds to the one second try, when another capt
 
 function M.onShrineLine(ln)
   if type(ln) ~= "string" then return end
-  if not (M._auto() or (ataxiaBasher and ataxiaBasher.inMnemosyne)) then return end
   ataxiaTemp = ataxiaTemp or {}
+  if not (M._auto() or (ataxiaBasher and ataxiaBasher.inMnemosyne) or ataxiaTemp.mnemLeaveGuess) then return end -- a guessed leave is no leave
   -- A shrine's offer is a way in too (Changes 469, 2026-12-23: WADE STILL works at any shrine offering, so a stilled climb can open on one):
   -- what a boon screen does for a stilled climb and for gowade (curing on again), and its food alarm.
   if ln:find("^SHRINE PREVIEW to see what it offers") then
@@ -2989,16 +3046,14 @@ end
 -- or the preview is still being read, `list.sanctified` makes `_flushPendingOffer` send it right behind the offer.
 -- `god` is the row's own word: a shrine whose arrival we could not read must not pass for the one before it.
 function M._onShrineSanctified(shrine, god)
+  local other = shrine and god and shrine.god and shrine.god:sub(1, #god) ~= god
+  if shrine and not other and shrine.sanctified then return M.decho("This sanctify was already counted.") end
+  M._newAvatar(not other and shrine and shrine.god or god)
   if not shrine then return M.decho("A sanctify with no shrine that we saw: not reported.") end
-  if god and shrine.god and shrine.god:sub(1, #god) ~= god then
+  if other then
     return M.decho("Sanctified a shrine to " .. god .. ", but we read the one to " .. shrine.god .. ": not reported.")
   end
-  if shrine.sanctified then return M.decho("This sanctify was already counted.") end
   shrine.sanctified = true
-  if type(M.history) == "table" then
-    M.history.avatar = { run = M.history.run, god = shrine.god or god }
-    if M._historySave then M._historySave() end -- now: a crash before the next save would forget it
-  end
   local list = shrine.list
   if not list then return M.decho("Sanctified before its boons were read: reported with them.") end
   list.sanctified = true
@@ -3011,7 +3066,7 @@ end
 -- The boons of a sanctified shrine are ours: each one that LEVI uses is armed at once, not at the next BOONS list. Only those of
 -- M.BOON_FLAGS: a boon with a trigger of its own (M.TOWER_FLAGS) still waits for the list.
 function M._latchShrine(list)
-  for _, name in ipairs(M._offerNames(list)) do M.latchBoonFlag(name) end
+  M._avatarBoons(M._offerNames(list))
 end
 
 -- SHRINE SANCTIFY takes every boon of the shrine, so one that we must not hold speaks against the shrine (v4.7.819). The advisor's own
@@ -3051,13 +3106,16 @@ function M._avatar()
   local h = M.history
   local a = type(h) == "table" and h.avatar
   if type(a) == "table" and a.run ~= nil and a.run == h.run then return a.god or "a god" end
-  -- "divine" is the word of the BOONS list for a shrine's boon, and only the claim row keeps it (trigger 013: the catalogue says "legendary").
   for _, c in ipairs(type(h) == "table" and type(h.claims) == "table" and h.claims or {}) do
-    if c.run ~= nil and c.run == h.run then
-      local rec = M.boonInfo and M.boonInfo(M._baseBoonName(c.name) or c.name)
-      if c.rarity == "divine" or (type(rec) == "table" and rec.shrineBoon) then return "a god" end
-    end
+    if c.run ~= nil and c.run == h.run and M._shrineRow(c) then return "a god" end
   end
+end
+
+-- Is this claim row a shrine's boon? "divine" is the word of the BOONS list for one, and only the claim row keeps it (trigger 013: the catalogue says
+-- "legendary").
+function M._shrineRow(c)
+  local rec = M.boonInfo and M.boonInfo(M._baseBoonName(c.name) or c.name)
+  return c.rarity == "divine" or (type(rec) == "table" and rec.shrineBoon == true)
 end
 
 -- Is this shrine proved to be the first of the climb? nil when it is, else why not. A sanctify replaces the avatar that we are, and an avatar made on the
@@ -3251,6 +3309,30 @@ function M.claimText(text)
   full = full and M._baseBoonName(full)
   if not full or full:lower() == typed:lower() then return typed end
   return full
+end
+
+-- A CLAIM THAT THE ADVISOR CALLS A DANGER ASKS ONCE (v4.7.859). OURS: Meathead was claimed by hand on 2026-12-10 14:07:45 against the advice (last of 6). Its
+-- permanent confusion locked our equilibrium in ripple 19 for 44 s and for 6,199.9 s, and both lives ended there. The red DO NOT TAKE came four days
+-- later, but a claim still went out at once. So a boon with a danger of its own (014: equilibrium locked, no more walking, our mana is our life) is held
+-- the first time, and the same claim within CLAIM_AGAIN s goes. Only for an option of this screen that the advisor can judge; the score of a boon, or a
+-- conflict, holds nothing. Returns true when the alias must not send, else false and why.
+M.CLAIM_AGAIN = 10 -- s
+function M.claimHeld(text)
+  ataxiaTemp = ataxiaTemp or {}
+  local asked = ataxiaTemp.mnemClaimAsked
+  ataxiaTemp.mnemClaimAsked = nil
+  local offered = M._resolveClaim(text, M.run and M.run.lastOffered)
+  if not offered then return false, "not one option of this screen" end
+  local name = M._baseBoonName(offered) or offered
+  local t = getEpoch()
+  if type(asked) == "table" and asked.name == name and t >= asked.at and t - asked.at <= M.CLAIM_AGAIN then return false, "asked, and typed again" end
+  local ok, r = pcall(M.scoreBoon, offered)
+  if not ok or type(r) ~= "table" then return false, "the advisor could not judge it" end
+  if not (r.blocked and (r.eqLock or r.noMove or r.manaIsLife)) then return false, "no danger" end
+  ataxiaTemp.mnemClaimAsked = { name = name, at = t }
+  M.echo("<red>NOT CLAIMED YET<reset>: <gold>" .. name .. "<reset> -- " .. r.blocked .. ". To take it all the same, type the claim again within "
+    .. M.CLAIM_AGAIN .. " s.")
+  return true
 end
 
 -- Fires from the BOON CLAIM alias, when the command is sent. `arm(name)` sets the combat flags of the

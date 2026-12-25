@@ -349,6 +349,26 @@ the explorer (`K.movable`, `mnemosyne/018`). The kite's side of it, and the stat
 `.claude/AGENTS.md`, "A yield to a path that cannot act is an attack". Test:
 `src_new/tests/test_tsoldasi_death_2026_11_30.lua`.
 
+### The stand and a ready shed tumble (OPEN, 2026-12-25, ledger T154)
+
+The danger level and `S.onVitals` ask the stand before the panic tumble (`S.panicFirst`, `S._maybePanic`), and `liveEscape` (basher/017), the stand's list of ways out, does not hold a
+ready Roll Hide tumble. So a Magi with Roll Hide tumbles away at 80% health or more ("dying fast", no stand starts there) and stands still at 54%. REPLAYED on 2026-12-25, stand on and
+stand off, for three fights of 2026-12-07 (ripples 40 and 41):
+
+| Prompt | Health | With the stand | Without it |
+|---|---|---|---|
+| 09:14:24.263 | 54% | nothing leaves, and under aeon no reflection is cast; the tumble went at 27%, 3.1 s later | the tumble |
+| 09:17:19.598 | 47% | nothing leaves (aeon); the tumble went at 23%, 1.6 s later | the tumble |
+| 10:03:26.924 | 33% | reflection for 9 s, none rose (unconscious to 28.653, then both arms broken); dead at 36.7 | the tumble, once awake: 7 to 8 s before the death |
+
+- **The rule in question:** with a tumble that can go now, no stand starts, and a stand with no reflection up ends, at 35% health or less, or at 55% or less with one more blow too many.
+  It must ask `S.panicTumbleReady` and `S._bound`, not only "Roll Hide is held": on 2026-11-30 11:09:28 the boon was held and the one retreat was spent.
+- **What it changes, OURS:** 12 of 282 stands (2026-11-29 to 12-07; counted by two readers, the difference settled in the rows). In 11 LEVI tumbled at the moment the stand ended, 0.2 to
+  9.9 s later. In one we died.
+- **Its risks, seen after the same tumble in other fights:** under aeon it took 2.9 s and two orders; it can land beside denizens while the next panic waits 10 s (2026-12-07 09:50:25); without
+  Acrobat it takes about 4 s with no reflection.
+- **Not built:** the stand is the maintainer's (2026-11-28), so the rule waits for his yes.
+
 ### Shield-safe denizens (v4.7.519)
 
 The maintainer (2026-11-24): "there are some mobs who cannot break shields... this has to be tracked
@@ -416,6 +436,12 @@ stops being safe (an unknown or unsafe denizen comes in) the old rules apply at 
 replaced a retreat ends ("... -- back to the escape ladder") when the ladder can leave, else it becomes
 an ordinary stand. A blockable hit through the shield in a stand that replaced a retreat ends it at
 once, with the cooldown and the shield-pass room, when the ladder can leave (001:984).
+
+**Not at 35% or less with balance away and two or more there? Counted, not built (2026-12-24).** The question came from the death of 2026-12-07 14:07:02 (ripple 40): a stand began at 29% with
+four denizens and balance away, 3 s before it. OURS, every stand in the decision logs of 2026-12-01 to 24 (43) against every recorded death (67): three were followed by a death within 60 s, all in
+that ripple, at 64% and 29% (dead at 14:07:02) and at 55% (dead at 14:09:12). That run held Reckless Rage (claimed at 10:40:52), with which no shield helps, and since v4.7.635 the stand is
+refused with it. Only one other stand began at 35% or less: 2026-12-01 10:11:52, at 30%, alone with one denizen, 92% again nine seconds later. So the rule would change no stand that today's
+code still makes.
 
 Limits: a hit whose attack line names no room denizen, in a room of two or more, marks no one (the
 stand still ends or loses its safe hold). The shield-up stamp is refreshed only by danger checks, block
@@ -647,6 +673,12 @@ Triggered by `"attacker class detected"` event:
    Mhaldor for everybody). A character with no city stays and is told so. The rule "a citizen in the room is no reason to
    leave" reads the same city
 
+**Who counts as an attacker (2026-12-24, `classDetect.setAttackerClass`).** Many class lines name no victim: "A translucent lash coalesces in Zed's
+hands", a bolt into Zed's own denizen. One such line of a player who hunted in the same room ended our hunt and walked us home. While the basher is on, a class
+line without "you" only stores the class, unless it holds our own name (a Shaman's doll: "a Vodun doll of <us>"), or it names our target, a listed enemy, or
+somebody who hit us in this fight. A blow that proves no class counts for 30 s (`classDetect.state.blows`, written by `classDetect.blowOnly`): the class rows of
+a Psion never say "you", only the blows do (48 blows and 30 lash rows of Ulvin, `kb/raw/logs/2026-12-17_tabethys_apostate-vs-psion_win_4SX0tqDC.txt`). Trigger `005_THIEF` never changes the target in a hunt.
+
 ### Player Flee (Per-Area)
 
 Function: `ataxiaBasher_checkPlayerFlee()` in `basher/001_Bashing_Functions.lua`
@@ -694,7 +726,8 @@ your pet stands there. Matches are excluded from:
 
 Seeded with `{"falcon", "baalzadeen", "ashbeast", "hyena", "homunculus"}`
 (`002_Check_For_Any_Missing_Variables.lua:159`; the backfill at :186 adds all five, so
-existing saves get them too). Managed via `bash mine` (see configuration doc); adding a
+existing saves get them too). Six mounts of Leviticus are added for that character only; until 2026-12-24 every
+player got them at each login (`mountNamesOut` marks a save that was cleaned). Managed via `bash mine` (see configuration doc); adding a
 keyword also purges already-learned matches from every target list via
 `ataxiaBasher_purgeOwnFromTargets()`.
 
@@ -729,6 +762,50 @@ rather than as a default (existing saves already carry the bare keyword), and ma
 considered and rejected: it only helps fresh installs, and does nothing for the next
 collision. **When adding a pet keyword, prefer the most specific form that still covers the
 variants, and expect collisions — the exemption list is the general answer.**
+
+## No attack on the whole room (`ataxiaBasher_areaHeld`)
+
+Function: `ataxiaBasher_areaHeld()` in `basher/001_Bashing_Functions.lua`. It returns true and why, in two cases:
+
+- **Ironbeard is our guest** (2026-12-24): he stands in our room in a wave ripple to give a present. He is no denizen for us (`ataxiaBasher_isGiftGiver`), so no attack
+  names him, but an attack on the whole room hits him too and he strikes back (the facts: `kb/mechanics/mnemosyne-bosses.md`, "Ironbeard as a guest").
+  `ataxiaTemp.giftGiver` holds his id: set by the room's list or his arrival, cleared by the next room list or when he goes, 20 s later. In his own boss ripple he is no guest.
+- **Haemophiliac with two or more denizens here**: each kill makes us bleed, and an area attack brings all of them near death together.
+
+**These ask it:** the Culling Blade (`reap`, also one that is held for a round), the Lycan's FRENZY, the sowulu nails, BELCH, the knights' ARC and BISECT.
+
+**These ask for the guest only** (`ataxiaTemp.giftGiver`, `GUEST_HERE` in `basher/002`), because under Haemophiliac they still go. Each asks right behind its boon, before it stamps anything:
+
+| Class | Attack (boon) |
+|---|---|
+| Serpent, each class with the boon | the lightwall (Searing Light), DEEPFREEZE (Winter's Heart) |
+| Blademaster | `shin thunderstorm`, `shin blizzard` (Divine Thunder Cataclysm, Midnight Snow's Icy Heart) |
+| Runewarden | the execute of BISECT (Stormcleaver) while Thunderclap is held too |
+| Infernal, Apostate | TYRANNY, SUMMON HANDS OF THE GRAVE (Army of the Dead) |
+| Dragon | TRAMPLE, TAILSWEEP, BREATHSTORM, and each INCANTATION while Spark Extant is held (its text says "all enemy denizens": whether he is one is not known) |
+| Magi | hellfumes, quake, flood, gust, SIMULTANEITY, ELEMENTAL SURGE (also as the hit of a pull or of the kite) |
+| Monk, Jester, Alchemist | KAI CHOKE (Kai Unleashed), BADJOKE (Tough Crowd, also as the shield strip), EDUCE SALT (Purifying Salt: iron goes instead) |
+| Bard, Depthswalker | BLADE FLOURISH while Deadly Flourish is held, CHRONO DISTORTION (Timequake) |
+| Psion | ENACT UPHEAVAL (Earthquake), PSI RADIATE (Psiwave: PSI SHATTER goes instead) |
+
+**What was made before he came:**
+
+- *The round in the server's queue.* It was built without him, and the game runs it (OURS, 2026-12-21: queued 10:07:23.397, he came at .496, the old round ran at 10:07:24.365). So his arrival
+  builds the round again at once (`ataxiaBasher_requeueNow`, `update_stuff/003`). About 0.1 s is left in which the old one can still run.
+  What an attack in that round had stamped when it was picked is given back (`ataxiaBasher_guestCame`, `basher/002`: BREATHSTORM, TRAMPLE, TAILSWEEP, the footwork flourish, flood and gust), so it goes
+  again when he has gone. TYRANNY and CHRONO DISTORTION keep their stamp: they have no replay, and each later round takes them out of the queue anyway.
+- *The kept hit of a hit and run.* It goes into his room from next door, where the room's list has taken our flag down. So the trip remembers when it saw him (`hr.guestAt`, `mnemosyne/009`
+  `S._hitRunNoteRoom`; he stays 20 s, `S.GUEST_STAYS` is 21), and `ataxiaBasher_refreshHit` leaves out what hits the whole room. When that was the swing itself,
+  or when only a weapon in the hand is left (`wield blackjack;wield shield`), we go in without a hit.
+
+**These do not ask:** a pull that is already queued when he comes (`ataxiaTemp.swarmHold` holds the dispatcher); what already lies in the room (a sowulu rune, a breathstorm, the hands of the grave with
+Graveborn); boons that hit the room by themselves (Cataclysm, Soulbleed and so on); a blow that jumps to "another denizen"
+(Motley Bop, Flayer, Cleave, Hammer and Nail, Vinewhip, Shimite's Blessing: whether it can choose him is not known, no record has such a blow beside him); a cure that hits it by a boon (TOUCH TREE with Razor Leaf); and the CRUX LET ME of a Pariah's defence routine (Rivers of Blood).
+
+**A new boon of this kind cannot be forgotten:** `test_guest_hold_2026_12_24.lua` reads the texts of `mnemosyne/010` and the census of `mnemosyne/024`, and it fails for a boon that we use, that hits all denizens, and that
+is not in its table. It also has a case for each attack of the table above and for each entry of the kept hit. The other cases: `test_wade_waits_glance_2026_12_21.lua` (his id, the round built again),
+`test_hit_and_run_2026_12_01.lua` (the trip), `test_lupus_avatar_2026_12_19.lua`, `test_searing_light.lua`, `test_basher_infernal.lua`, `test_basher_blademaster.lua`, `test_basher_runewarden.lua`,
+`test_basher_dragon.lua`, `test_basher_psion_boons.lua`, `test_magi_surge_refused.lua`. Live check 935. The review: `docs/reviews/rca-guest-hold-2026-12-24.md`.
 
 ## Attack Gate Afflictions
 
@@ -767,7 +844,7 @@ paralysis, aeon, peace, transfixation, webbed, impaled, constricted, deepsleep, 
   and held 0.78 s behind it, or wiped with the held command by the next rebuild.
 - **The rule: the bloodshield goes alone, never in front of a command.** Four senders:
   - **The quiet moments** (v4.7.815, `ataxiaBasher_bloodshieldQuiet(site, sys, ask)`): nobody here, balance and equilibrium up (`ask`, v4.7.831: would it go once the equilibrium is back? nothing is sent). Before the
-    sweep's step through a door we never walked (`M._exploreMove`; the step waits in the `free` queue), in the sweep's holds
+    sweep's step through a door we never walked, or after a death through a walked one when the look shows somebody (`M._exploreMove`; the step waits in the `free` queue), in the sweep's holds
     (`M._holdWait`), in the recovery on the ground (`S._armRecoverHold`), in the wait next door (`S._sipWait`) and before the way back in
     (`S._beginReenter`). It stays up until an attack takes it, so a sweep through empty rooms pays once. Not in a tumble, in lava, under a
     binding, retardation or a pause, nor while an escape or the Magi kite owns the equilibrium.
@@ -943,11 +1020,27 @@ and `ataxia_prioRecklessness` puts it first; our herb balance came back about ev
 nightmare log (13:08:41.856 and 13:08:43.900, the cure at 13:08:43.721). A reading still full 10 s
 later means the prediction was wrong or the cure is blocked, and each new hidden affliction at full
 vitals stamps it again. A full reading while the stamp holds is never stored as trusted: the episode
-starts from the last reading below the maximum (`ataxiaTemp.hpBelowMax`, `018:217`, `018:337`).
+starts from the last reading that was not exactly full (`ataxiaTemp.hpNotFull`, until v4.7.854 only one below the maximum).
+
+**Exactly the maximum, not "at least" (v4.7.854).** Health can stand above the maximum, and such a reading is real; recklessness shows exactly the maximum (`kb/afflictions/README.md`, "Exactly the maximum"). Until v4.7.854 the
+rule was `hp >= max`: at 2026-12-22 16:20:56.159 (OURS) we had 56,779 of 33,448, the estimate said "3245/33448 (9%)", and LEVI left the room in a panic; at 16:21:10.421 it left again with 41,306 ("LETHAL HIT ... we have 7012"). In 12 raw records health counted as hidden for 559 s; 29 s of that it was not.
 
 **Under Bravado a hidden affliction is counted, not predicted (`004:129`).** Bravado keeps the prompt
 full for the whole ripple, so "full vitals" says nothing; `gotUnknownAff` takes its normal branch
 (the confirming line trigger) instead of predicting recklessness.
+
+**Told or not (v4.7.853): who sips while our health is hidden.** The server's curing sips by itself only when the game TOLD of the recklessness (GMCP, or
+Bravado): `ataxia_recklessTold`. A predicted one leaves it with the false full health, and it sips nothing (the evidence: `kb/afflictions/README.md`, "Told or not told").
+So then LEVI sips: `M._hiddenSip` (`mnemosyne/030`), health by the estimate under the server's own line, mana once a stretch by its last real reading, mana first while a
+corrupted priest can come and mana is under 60% with an estimate of half our health or more. It goes in every state, also in a tumble or an escape, as the server's own does; a
+fracture keeps the balance while the estimate is 50% or more. The refusals are those of the sip in the wait (`whyNot`). For the same reason an idle sip balance proves a floor
+for the estimate only with a told recklessness (`floorLine`), and not under anorexia, stun, aeon, retardation or sleep.
+
+**A jump to full health and mana that nobody named (v4.7.853).** `jumped` (`basher/018`): one of the two rises by 20 points or more from one reading to the next, both at exactly their
+maximum, readings at most 5 s apart, in the tower. It looks again 0.05 s later (the text of a packet comes after its vitals); with no sip and no potash since (`potashUsedAt`, trigger
+`balances/004`) and nothing told by then it is a recklessness: `ataxia_predictReckless`, the same steps as on the hidden-affliction line. Three things that fill our health for real take the
+old reading away or stop the rule: a death and its revival; a save by Righteous Fire or Wrath and Righteousness (`ataxia_hiddenHpReset` from `S.deathHold` and `S.onRighteousFire`, `mnemosyne/009`);
+and a full heal of the class (`ataxia_fullHealSent`, 5 s: a Blademaster's SHIN PHOENIX, also where a Morph rides it).
 
 **A change of reason keeps the estimate (`018:362`).** At a Bravado ripple start the reason goes from
 recklessness to Bravado. Before the review that ended the episode and started a new one: a false
@@ -960,12 +1053,20 @@ no line had shown. Now `st.why` changes, `st.hp` stays, and the echo says
 | The inferno line (trigger `mnemosyne/049`) | The largest inferno hit measured this session, else 6.5% of max | OURS |
 | A `Health lost: N` line (trigger 351) | N exactly. Only the FIRST fire row within 0.5 s of an inferno line replaces the inferno guess and is an inferno reading (`ataxiaTemp.infernoLinkAt`, `018:452`, `018:469`); a second fire row (a fire denizen's hit) set the inferno's size until the review. `infernoLineAt` stays for the room rate in `basher/001` | the game |
 | Each second of combat (`bashStats.lastDamageAt` in the last 10 s) | The denizen damage per combat second measured while visible (at least 20 s of it, `RATE_MIN_SEC`), else 4.5% of max. A visible hit counts toward the rate only in combat and not as `raw` (`018:489`): the seconds are combat seconds, so a hit out of combat (a trap, a fall) would inflate it | OURS, ripple 44 |
-| A health sip (`balances/002`) | +12% of max; x0.8 under Famine in the tower | OURS, INFERRED, the low end |
+| A health sip (`balances/002`) | +12% of max; x0.8 under Famine in the tower | OURS, low on purpose: 662 sips, median 19.9%, but 10.9 to 12.8% with a lacerated throat (n=4) |
 | Potash (`balances/004`, the replenished line) | +7.9% of max; x0.8 under Famine in the tower | OURS |
 | The Hot Springs heal (`magi_offense_tracking/033`) | +25% of max (Famine does not touch it: a boon, not an elixir, moss or potash) | BASE, the boon's text |
-| The sip floor: sip balance up 3 s and no sip (`balances/003` stamps `ataxiaTemp.sipBalAt`), sipping on, no anorexia, curing not paused (`ataxia.settings.paused`) | At least the game's sip line (`floorLine`, `018:290`); no line known, no floor | INFERRED: SSC sips as soon as health is under CURING SIPHEALTH |
+| The sip floor: sip balance up 3 s and no sip (`balances/003` stamps `ataxiaTemp.sipBalAt`), sipping on, no anorexia, curing not paused (`ataxia.settings.paused`), and the game TOLD of the recklessness (v4.7.853) | At least the game's sip line (`floorLine`, `018:290`); no line known, no floor | INFERRED: SSC sips as soon as health is under CURING SIPHEALTH |
 
-**Famine (`018:500`).** "your healing received from elixirs, moss, and potash is reduced by 20%"
+**How good the estimate is, and what was measured and not built (v4.7.854, OURS, 12 raw records of 2026-12-21 to 24; one reader, UNCHECKED).** The real code ran over the records, and at the end of each of 189 hidden stretches the
+estimate was compared with the first true reading. Median error 0 points, mean size 8. 15 points or more too high: 3 times. 15 or more too low: 19 times, nearly all in the 15 stretches of more than 5 s (median 14 too low).
+- *The rate is too high on average.* In 15,823 s of combat with our health visible we lost 2.52% of the maximum a second; sips and potash gave back 1.46%, and everything else (regeneration, life steal, boons) 1.27%: half of the loss, and in no record less than 31%.
+  The estimate leaves that out. With 30% off the rate the mean error of the long stretches falls from 17 to 14 points, but in the replay of death 2 of 2026-12-04 the estimate crosses 50% only 2.1 s before the death, not 4.1 s. So the rate stays: too low costs a step out, too high costs the wade.
+- *A sip heals more than the 12% that we count.* 16.5% was tried: over the 13 stretches with a sip the mean error falls from 10.6 to 9.8 points, but in a burst it hides more. The log of death 2 shows no sips, and its replay has none; with one sip each 4.4 s (assumed) the estimate stands at 69 to 71% when we die with 12%, at 75 to 85% with 16.5%.
+  So 12% stays, and **a burst death under Bravado is still not seen by the estimate**.
+- *Blackout* hides health too (105 times, median 3.5 s, 372 s together). The first reading after it was 3 points lower in the median, and 20 points or more lower in 3 of 105. No estimate is kept for it.
+
+**Famine (`famine()`, `basher/018`).** "your healing received from elixirs, moss, and potash is reduced by 20%"
 (`kb/raw/live/2026-11-23_mnemosyne-affix-library.txt:20`). The flag `mnemFamine` counts only while
 `ataxiaBasher.inMnemosyne` is true, because an affix flag outlives a pause.
 
@@ -1025,7 +1126,7 @@ further: 400,000 over ten seeds were clean on 2026-12-15; the code before it los
 A death resets the estimate, the trusted readings and the prediction (`ataxiaBasher_onDeath`,
 `genrunning/001`, calls `ataxia_hiddenHpReset`); the sip line and the one ask stay. The vitals
 handler (`update_stuff/004`) ticks it on every prompt. State lives on `ataxiaTemp`: `hiddenHp`,
-`hpTrusted`, `hpBelowMax`, `recklessPredictedAt`, `hiddenRate`, `infernoHits`, `infernoLineAt`,
+`hpTrusted`, `hpNotFull`, `recklessPredictedAt`, `hiddenRate`, `infernoHits`, `infernoLineAt`,
 `infernoLinkAt`, `sipBalAt`, `sipLine`, `sipping`, `curingStatusAskedAt`, `curingStatusGag*` and
 `sipLineSendHandler`.
 
@@ -1135,3 +1236,48 @@ consumers that read the estimate (the wand, the phial tree), the guards `TRUST_A
 `RATE_MIN_SEC`, the band echo, the inferno window, the `raw` exclusion and the Hot Springs 30 s
 check, with the real triggers' patterns), `test_affix_registry.lua` (perpetually reckless, the spawn
 hold), `test_reckless_prio.lua` (the prediction stamp), `test_decision_log.lua`.
+
+## The Blademaster's full heal goes past every hold (v4.7.855)
+
+`ataxiaBasher_bmPhoenixNow` (basher/002) is asked on each vitals reading and on each prompt (`ataxiaBasher_gmcpDispatch`, `ataxiaBasher_patterns`, genrunning/004), before the flee, the pause and each
+hold of `ataxiaBasher_attack`. With 80 shin and health at the line (25% in the tower, 10% elsewhere) it sends `shin phoenix` at once, beside the queue: no `cq all`, no addclear, so a step out or a shield
+that waits there stays. Prone: `stand` first. Again each 0.5 s until the health or the shin says that it took; each 2 s off balance, after twelve tries and in aeon.
+**Off balance the game queues what it refuses** ("stand was added to your balance queue."), and ten entries fill all queues (HELP QUEUEING): so a prone body sends nothing until balance and equilibrium
+are back. In aeon the stand and the phoenix go one after the other, 2 s apart. Nothing goes while the player has paused the whole system.
+
+**Why:** the holds begin at 35% (last stand) and 25% (disengage), the phoenix line was 10%, and the only order stood in the class round, which none of them lets through. Driven with the real files
+on v4.7.854: at 8% health and 95 shin a last stand sent a shield and nothing more, a disengage only its leap. **For the next class ability that saves a life: ask where it is sent from when no round goes.**
+
+## The rescues that go while no round goes (v4.7.858)
+
+`ataxiaBasher_rescuesNow` (basher/024) is what the two dispatchers of genrunning/004 ask before every hold since v4.7.858. It asks one heal for each class, then the two rescue cards. Each goes out directly,
+beside the queue (no `cq all`, no addclear). The four rules for a new one stand at the top of that file.
+
+| Order | Function | When |
+|---|---|---|
+| `shin phoenix` (Blademaster) | `ataxiaBasher_bmPhoenixNow`, basher/002 | the section above |
+| `intone thi` (Depthswalker) | `ataxiaBasher_dwThiNow`, basher/024 | health at the phoenix's line, word balance up, body free. Not when `AB TERMINUS` came without the word. A full heal once in 8 hours (ABADMIN 2439); the hour of the last one is saved. Five tries with no answer: 10 minutes of rest |
+| `transmute <n>` (Monk) | `ataxiaBasher_monkTransmuteNow`, basher/002 | the round's own rule (`ataxiaBasher_monkTransmute`: sip balance down, `transmuteat`, `transmuteto`, `manause`; under Font of Creation only until the shares of health and mana are equal; next door to a corrupted priest it leaves the mana that the way in waits for, v4.7.859), the queue rested, not in aeon; once a second. In a fight the round carries it, also the Hunter's Avatar round (basher/001 `lycRiders`) |
+| `ldeck draw maran` | `ataxiaBasher_mnemLdeckRescue`, basher/010, tower only | health at `maranAt` (20%), a denizen here, no way out under way, 1 s after the first try of a heal of ours; the queue rested |
+| `ldeck draw morimbuul` | the same | in the 10 s after a web or rope ended, the queue rested. While rounds go, the round carries it in those 10 s |
+
+**The queue rested** (`ataxiaBasher_queueRested`): balance and equilibrium up and our body free, for 0.5 s. The game runs what waits in its queue in the moment we come free, and GMCP says "up" before that command has
+taken the balance. **A timer asks at the end of those 0.5 s**: in a quiet hold the game prints nothing, and its next line is the next blow (free at 12:38:09.369, the next line at 10.628, OURS, 2026-12-23). Both cards wait while our shield is up. A draw with no answer after 1 s is over: three tries, then 10 s of rest, and the card keeps no interval for it.
+
+**The round's own draw of these two cards** keeps no interval either when no answer comes in 4 s, only the 10 s of rest: a second draw costs no charge (OURS), and the interval shut the card for 300 s when a `cq all` had taken the draw
+(2026-12-22 09:58:40; 12 more entanglements in that time). A pick of any card that never went out keeps nothing. The round picks Maran before Morimbuul, and only a card that LDECK LIST showed. A broken arm holds neither
+order: draws went with one and with both arms broken (`kb/mechanics/balance-and-queueing.md`, "What a draw needs").
+
+**Satiation** (Healing Metabolism, misc_scripts/022) asks the same `ataxiaBasher_queueRested` and lets a due rescue go first. Replayed on two raw records: 33 casts, against 36 and 40 refused ones when it goes at the first reading with
+the balances up (one reader, UNCHECKED).
+
+**Why (OURS, 12 raw wade records of 2026-12-21 to 12-24, Runewarden and Serpent, one reader, UNCHECKED).** Our health fell to 35% or less in a fight 59 times, and in 49 of them no round went out. In 12 of the 16
+deaths there were 1.3 to 6.6 s between 35% and the end; a round went out in 2 of those 12.
+
+**Measured and not built:**
+- **Bulwark (Runewarden battlerage).** It works off balance (118 of 171 uses), but it was ready in 2 of the 39 falls to 35% (25 times no rage, 6 times on its cooldown, 6 times up already) and at no death. Keeping rage for it would cost attacks. Once
+  our shield fell 0.26 s after it (2026-12-23 12:18:06; cause not known).
+- **Maran at 35% health instead of 20%:** 14 draws, 15 times empty, against 10 and 4. The barrier takes 25% of the damage up to 5,000: median 5% of our health for a draw, 0.1 to 1.7 s before the deaths.
+- **Other heals that only a round sends:** Hot Springs (`bloodboil`), Infernal `soulshield`, Paladin rite of regeneration, Blademaster `shin healthtrans`, Shaman `invoke regeneration`. Each costs equilibrium, balance or rage, or its amount is unknown.
+
+Tests: `test_rescues_now_2026_12_24.lua` (each hold against each rescue, with the real dispatchers).

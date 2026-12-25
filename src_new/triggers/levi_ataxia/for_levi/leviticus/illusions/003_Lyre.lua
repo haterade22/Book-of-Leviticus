@@ -37,6 +37,6 @@ patterns:
 
 local lyreperson = matches[2]
 
-if ataxiaNDB_getCitizenship(lyreperson) ~= "Mhaldor" then
+if not ataxia_ownCitizen(lyreperson) and not ataxia_isFriend(lyreperson) then
 if ataxia_partyCallAllowed(lyreperson) then send("pt " ..lyreperson.. " LYRED") end
 end

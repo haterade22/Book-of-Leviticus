@@ -65,7 +65,7 @@ You are ready for the next lesson when:
 
 ### 3. Your weapons, your gold
 
-The package puts the right items in your hands before an attack, so it must know yours. The scan reads the game's `weaponlist` and offers a weapon for each use. Shields are not on that list: give yours by its number (`ii shield` shows it).
+The package puts the right items in your hands before an attack, so it must know yours. The scan reads the game's `weaponlist` and offers a weapon for each use. Shields are not on that list: give yours by its number (`ii shield` shows it). When the scan took the wrong weapon, name yours: `levi setup weapons` lists the uses.
 
 A Magi holds a staff in the left hand and a shield in the right one, in a hunt and in a fight. If you use no shield, set it to none.
 
@@ -75,8 +75,8 @@ Gold goes into "pack" until you name your own container. That is enough. Only if
 
 1. `levi setup weapons scan` - reads that list, then shows what it would use
 2. `levi setup weapons confirm` - saves what the scan offered
-3. `levi setup weapons set staff [id]` - your staff, when the scan took another one
-4. `levi setup weapons set shield [id]` - your shield, or the word none
+3. `levi setup weapons set [slot] [id]` - another weapon for one use; the slot is one of the uses, for example weapon1
+4. `levi setup weapons set shield [id]` - a Magi's shield, or the word none
 5. `levi setup basher goldpack [packID]` - the pack for your gold, with its number
 6. `levi setup save` - writes everything to disk now
 
@@ -117,13 +117,14 @@ You are ready for the next lesson when:
 
 ### 5. Curing
 
-The game cures you: SERVER-SIDE CURING eats, smokes, applies and sips. This package does not cure in its place. It changes the ORDER of the cures while you fight, by who hits you and what holds you, and it puts your own order back afterwards. So carry the cures, keep your pipes lit and filled, and do not turn `curing` off.
+The game cures you: SERVER-SIDE CURING eats, smokes, applies and sips. This package only changes the ORDER of the cures while you fight, and puts your own order back. Keep your pipes lit and filled, and `curing` on.
 
 It parries for you too, by the class that hits you: each login starts with that mode, auto. One thing stays yours. When mana is the danger (a Priest, a Mindnet), you may want to sip it first: `hh`.
 
 **Do this now**
 
 1. `curingsets` - the game's curing sets that you have, and what is wrong with them
+2. `levi curing sync apply normal` - take the package's order of cures, once. Until then the game's own stays
 
 | Command | What it does |
 |---|---|
@@ -133,8 +134,7 @@ It parries for you too, by the class that hits you: each login starts with that 
 | `reset prios` | put the package's order of cures back, when yours is a mess |
 | `levi curing sync` | bring the package's changes to your curing sets now; it runs after each login and never overwrites a value you set |
 | `levi curing sync status` | the values that are yours, and those that differ from the package |
-| `levi curing sync apply` | a preview: in each set, your value -> the package's; it writes nothing |
-| `levi curing sync apply normal` | write the package's values over the rows of that one set that differ; kept rows stay yours |
+| `levi curing sync apply [set]` | write the package's values over the rows of that one set that differ; kept rows stay yours |
 | `levi curing sync keep` | keep your values where they differ: the sync never writes them, even when the package changes them |
 | `slc` | the damage on your own limbs, and how the package answers it |
 
@@ -186,14 +186,17 @@ The basher only attacks what is on its list for the area, and a new area has an 
 
 Go to an area that is easy for you. Press `F3` and walk. It fights in each room; when the room is empty, you walk on. After a few rooms `F3` again stops it.
 
-> **Caution:** It learns every denizen that the game lets you attack, but not guards: also shopkeepers and the ones that a quest needs. Do the first hunt in an area without them, or stop the learning first: `levi setup basher autolearn off`. What you kill yourself goes on the list even then.
+> **Caution:** It learns every denizen that the game lets you attack, but not guards: also shopkeepers and the ones that a quest needs. Do the first hunt in an area without them, or stop the learning first: `levi setup basher autolearn off`, and put the ones that you want on the list with `bash add`. What you kill yourself goes on the list even then.
+
+> **Caution:** One that you do not want is on the list already? `bash room`, then [R] behind its name: it stays off in this area.
 
 **Do this now**
 
 1. `defup hunt` - your defences for hunting (Start here, page 4)
-2. `F3` - on. The answer says that the manual hunt started
-3. `bash room` - after a few rooms: the list that it learned
-4. `F3` - off
+2. `bash threshold [hp]` - the health at which it leaves the room. It starts at 1000 health: that is little when one denizen hits for 900 (see the lesson on when it leaves)
+3. `F3` - on. The answer says that the manual hunt started
+4. `bash room` - after a few rooms: the list that it learned
+5. `F3` - off
 
 You are ready for the next lesson when:
 
@@ -207,8 +210,8 @@ A denizen that shares a word with your pet or your mount is a special case. `bas
 
 | Command | What it does |
 |---|---|
-| `bash room` | the list of this area. [E] moves a denizen up, [R] removes it |
-| `bash add` | the denizens here that are not on the list: click to add |
+| `bash room` | the list of this area. [E] moves a denizen up, [R] takes it off, and it stays off here |
+| `bash add` | the denizens here that are not on the list: click to add, also one that you took off |
 | `bash ignore` | click a denizen: a room with it is skipped completely |
 | `bash unignore` | take it off that list again |
 | `bash mine add [word]` | a word in the names of your own creatures |
@@ -240,7 +243,7 @@ You are ready for the next lesson when:
 
 ### 5. When it shields, when it leaves
 
-The FLEE line is the important one. Under it, or when your health falls very fast, the basher goes back to the room it came from, waits there until you are at 100%, and returns. If you are not healed after 20 seconds, it ends the hunt: something followed you, or your curing is off.
+The FLEE line is the important one. Under it, or when your health falls very fast, the basher goes back to the room it came from, waits there until you are at 100%, and returns. If you are not healed after 20 seconds, it ends the hunt: something followed you, or your curing is off. Without the mapper it leaves by an exit, and you walk back yourself.
 
 The line starts at 1000 health, or 25% when it cannot read your maximum. 1000 is little when one denizen hits for 900. Look at what the denizens here do to you for a while, and set the line to two of the hardest hits at least.
 
@@ -273,7 +276,7 @@ Some are deadly by their own attacks. For those it can spend the battlerage on w
 
 A room with another player in it is skipped, so you do not take somebody's kills. Two kinds of people do not count: the names that you put on the list with `bsi [name]`, and citizens of your own city. It knows the city of a person only from its name book, and `qwp` fills that with everybody who is online.
 
-When a player ATTACKS you, the hunt ends at once and the mapper walks you home to your own city. Without a city it stops, stays and says so: you decide.
+When a player ATTACKS you, the hunt ends at once and the mapper walks you home to your own city. Without a city or without the mapper it stops, stays and says so: you decide.
 
 A hunt does not talk to your party. If you lead a group of hunters and want your targets called, turn that on.
 
@@ -458,6 +461,7 @@ Stay with it. The sweep is good at rooms and bad at judgement: when the line in 
 |---|---|
 | `mnem explore why` | it stands still: the reason for each exit |
 | `mnem explore glance [on\|off]` | look into a room before the step |
+| `mnem explore deadlydoor [on\|off]` | a deadly room waits for the other rooms |
 | `bash pause` | hold the attacks; the same again goes on. It also empties your queue |
 | `mnem map status` | what the little map knows |
 
@@ -474,8 +478,9 @@ Greater elementals are always taken one at a time.
 | `mnem swarm [on\|off]` | all of this, on or off |
 | `mnem swarm assess [n]` | from how many denizens on |
 | `mnem swarm deep [ripple] [n]` | another number from this ripple on |
-| `mnem swarm icewall [on\|off]` | the wall in the door (Bracers of Frost) |
+| `mnem swarm icewall [on\|off\|maklak]` | the wall in the door (Bracers of Frost); maklak = only when we hold Maklak's Promise |
 | `mnem swarm kite [on\|off]` | outdoors, with wings: fly up when the crowd follows you, land and hit |
+| `mnem swarm sky [on\|off]` | with wings: at 55% it rests in an open sky near by from a boss who follows you everywhere |
 | `mnem swarm greater add [name]` | take this denizen alone too |
 
 ### 7. Staying alive
@@ -484,7 +489,7 @@ Four things happen by themselves:
 
 1. At 35% health, or when it falls very fast, you leave the room. You heal and cure next door, and go back in to fight. As a rule it runs only ONE time from the same fight: the denizens follow, and running costs more than it gives. A lock that comes near, or a cure that shows how low you are, allows one more.
 
-2. In a room that hits hard it fights as HIT AND RUN: one round, step out, one sip, back in. Hard is one attack of 4000 health from wade 30 on, or, at any wade, the denizens there taking 30% of your health in 6 seconds. From wade 20 on, a room with 3 or more denizens is hit and run from the first round. When it cannot be, it says why. Against one or two denizens it stays and fights while your health covers their next blows.
+2. In a room that hits hard it fights as HIT AND RUN: one round, step out, one sip, back in. Hard is one attack of 4000 health from wade 30 on, or, at any wade, 30% of your health in 6 seconds. From the first round: a room known to take 145% of your health in 10 seconds, and from wade 20 on any with 3 or more denizens. Against one or two it stays and fights while your health covers their next blows.
 
 3. When no way out is left, it makes a LAST STAND: it shields, holds every attack and heals to 70%. Do not attack by hand in that time. An attack drops the shield.
 
@@ -537,6 +542,8 @@ When either cannot start, it prints why: no SAFE room, Prey, swarm tactics off, 
 An affix is an effect on the whole ripple, or on all from here on. `wade status` lists them, and the package reads that list. Where it can answer, it does: it takes another kind of damage when yours is reduced, it does not step out of a fight when every denizen tracks you (Prey), and it heals to 90% between two rooms when a kill can call more of them.
 
 `mnem affixes` lists the ones you have now, each with the answer of the package or with "no response". Those last ones are yours. Read them before you go on.
+
+One affix can kill you at full health: HERETICAL (ripple 60 and deeper) sends corrupted priests, and a blow of theirs kills at once while your MANA is under half. As long as one can come, the package holds the game's own curing at 56% mana, sips mana first, lets your costly spells wait, and leaves the room when your mana comes near half. Bring enough mana elixir.
 
 | Command | What it does |
 |---|---|
@@ -727,7 +734,7 @@ The rest is yours, and it decides more fights than the attack:
 
 * Mana: against a class that kills by mana, `hh`.
 
-* Leave. The package tells you when: a red `LEAVE` box and one sound, when his kill is one step away. `pvpleave` goes by the best way there is (wings, the sky, the way you came, a tumble), and your attacks wait for it. Held or paralysed, press it all the same: it goes the moment you are free. A direction that you type goes instead of it, and your cures still go. It never leaves without your key.
+* Leave. The package tells you when: a red `LEAVE` box when his kill is one step away. It sounds too when you put your own file Alerts/LowHealth.mp3 into the profile's folder. `pvpleave` goes by the best way there is (wings, the sky, the way you came, a tumble), and your attacks wait for it. Held or paralysed, press it all the same: it goes the moment you are free. A direction that you type goes instead of it, and your cures still go. It never leaves without your key.
 
 * Then `RECOVER`: stay out until `READY` comes (8 seconds at 80% health, no lock on you). `EASED` only means that his kill is not near now: it is no call to attack.
 

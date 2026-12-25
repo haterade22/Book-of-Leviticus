@@ -190,7 +190,7 @@ describe("1. 2026-12-11_143519: DYING FAST counts down to the transfix at 35%", 
     at = play(function() mnemRollHide = false end)
     expect(at == nil or at > 70).toBeTrue()
   end)
-  it("a leg out makes the way out a tumble: the alarm counts down to 35% without Roll Hide too", function()
+  it("a leg out and on the ground: the way out is a tumble, the alarm counts down to 35% without Roll Hide too", function()
     scene(18320, { south = 0 })
     mnemNemuritoaure = true
     -- The samples of 14:35:03.366 to 06.376, at their own times.
@@ -201,6 +201,8 @@ describe("1. 2026-12-11_143519: DYING FAST counts down to the transfix at 35%", 
     ataxia.vitals.hp = 13390
     expect((ataxiaBasher_isDamageRateExtreme())).toBeFalse()
     ataxia.afflictions.brokenrightleg = true
+    expect((ataxiaBasher_isDamageRateExtreme())).toBeFalse()  -- standing: a walk of 1 s (S._hurtWalks, v4.7.860)
+    ataxia.afflictions.prone = true
     expect((ataxiaBasher_isDamageRateExtreme())).toBeTrue()
   end)
   it("on Tundral ice every way out is a tumble: the alarm counts down there without Roll Hide (v4.7.679, S._icyHere)", function()
@@ -312,7 +314,7 @@ describe("3. 2026-12-10_133835: the leg mended, and the nightmare that summons u
     gmcp.Char.Vitals.bal = "0"
     lastHp = nil
   end
-  local function queued()                                     -- 13:38:20.925
+  local function queued()                                     -- 13:38:20.925; the state is not the ladder's "pulling" (there it walks, S._hurtWalks): a tumble is what this section needs
     dead_end()
     ataxia.afflictions.brokenrightleg = true
     S._tacticalGo("e", "DYING FAST (65%) -- retreating to recover")
@@ -353,7 +355,7 @@ describe("3. 2026-12-10_133835: the leg mended, and the nightmare that summons u
   it("our own swing took the balance of the send: the mend 1 s before the balance still makes it a leap", function()
     dead_end()
     gmcp.Char.Vitals.bal = "1"
-    ataxia.afflictions.brokenrightleg = true
+    ataxia.afflictions.brokenrightleg, ataxia.afflictions.prone = true, true -- on the ground: a tumble (S._hurtWalks)
     send("queue addclearfull freestand bite 438034 camus")     -- the basher's handler, first
     prompt(5560, nil, "1")                                     -- 32%: S.onVitals queues the escape on this prompt
     expect(moves()[1]).toBe("stand/tumble e")
@@ -385,6 +387,7 @@ describe("3. 2026-12-10_133835: the leg mended, and the nightmare that summons u
     S.onTumbleDone()
     -- In a later packet than the tumble's lines the mend changes nothing.
     queued()
+    clock = clock + 0.1                                       -- the way to the game and back
     prompt(13913, nil, "1")
     prompt(13913, nil, "0")
     fire(ANSWER, RUNS)
@@ -629,10 +632,90 @@ describe("4. 2026-12-11_095124: bound and DYING FAST, the pull goes out without 
     gmcp.Char.Status.class = class
     if not okB then error(errB, 0) end
   end)
+  -- The third review of T123 (2026-12-24): the same race where nothing binds us. The low-health escape ends the pull (S.reset, `cq all`), and its note goes.
+  local SEEN = TD .. "highlighting/001_Icewall.lua"
+  local function bardFlees(before, after)
+    local class = gmcp.Char.Status.class
+    gmcp.Char.Status.class = "Bard"
+    local okB, errB = pcall(function()
+      pulled()
+      if before then before() end
+      lastHp = 14900
+      prompt(4500, { 10400 }, "0", "1")
+      after()
+    end)
+    gmcp.Char.Status.class = class
+    if not okB then error(errB, 0) end
+  end
+  it("a low-health escape that read the vitals before the wall's line: the line puts the note back, and the backflip becomes the leap", function()
+    bardFlees(nil, function()
+      expect(has(sent, "cq all")).toBeTrue()
+      expect(moves()[1]).toBe("stand/backflip nw")
+      expect(S.wallRaised[200]).toBeNil()
+      sent = {}
+      fire(WALL, ICE)
+      expect(S.wallRaised[200]).toBe("northwest")
+      expect(moves()[1]).toBe("stand/leap nw")
+      sent = {}
+      fire(WALL, ICE)                                          -- once
+      expect(#sent).toBe(0)
+    end)
+  end)
+  it("a wall that the room has shown since the order stays noted: the leap at once", function()
+    local function seen() -- the real trigger; its colours are Mudlet's
+      local names, old = { "selectString", "setBold", "fg", "deselect", "resetFormat" }, {}
+      for _, n in ipairs(names) do old[n] = rawget(_G, n); rawset(_G, n, function() end) end
+      clock = clock - 0.1
+      local okS, errS = pcall(fire, SEEN, "An icewall is here, blocking passage to the northwest.")
+      clock = clock + 0.1
+      for _, n in ipairs(names) do rawset(_G, n, old[n]) end
+      if not okS then error(errS, 0) end
+      expect(S.wallSeenAt[200] ~= nil).toBeTrue()
+    end
+    bardFlees(seen, function()
+      expect(moves()[1]).toBe("stand/leap nw")
+      expect(S.wallRaised[200]).toBe("northwest")
+    end)
+  end)
+  it("the queue ran the order, and stupidity ate the wall: its Running line proves nothing, the note goes", function()
+    bardFlees(function() S._moveWatch.ranAt = clock end, function()
+      expect(moves()[1]).toBe("stand/backflip nw")
+      expect(S.wallRaised[200]).toBeNil()
+    end)
+  end)
+  it("our order met a wall that stands (the game's refusal, trigger 114): it is noted, and the leap goes", function()
+    bardFlees(function()
+      clock = clock - 0.1
+      fire(ANSWER, "There is already a wall present in that direction.")
+      clock = clock + 0.1
+      expect(S.wallOrder).toBeNil()
+    end, function()
+      expect(moves()[1]).toBe("stand/leap nw")
+      expect(S.wallRaised[200]).toBe("northwest")
+    end)
+    S.wallRaised = {}
+    expect(S.onWallStands()).toBeFalse() -- no order of ours: the line names no direction
+    expect(next(S.wallRaised)).toBeNil()
+  end)
+  it("the wall's line comes, but the move that waits takes another door: noted, and nothing is sent", function()
+    bardFlees(nil, function()
+      sent = {}
+      S.backShort = "n"
+      fire(WALL, ICE)
+      expect(S.wallRaised[200]).toBe("northwest")
+      expect(#sent).toBe(0)
+      expect(S.mode).toBe("pull")
+    end)
+  end)
+  it("a wall that the room showed before the order does not vouch for it", function()
+    bardFlees(function() S.wallSeenAt = { [200] = clock - 60 } end, function()
+      expect(moves()[1]).toBe("stand/backflip nw")
+    end)
+  end)
   -- v4.7.679: a tumble crosses our icewall (2026-12-07_132043, 13:18:43.376), and on a hurt leg the leap is refused.
   it("a tumble queued for a hurt leg stays when the wall rose after all; the mend makes it a leap", function()
     pulled()
-    ataxia.afflictions.brokenrightleg = true
+    ataxia.afflictions.brokenrightleg, ataxia.afflictions.prone = true, true -- on the ground: a tumble (S._hurtWalks)
     hit("1", "0")
     expect(moves()[1]).toBe("stand/tumble nw")
     sent = {}
@@ -674,6 +757,7 @@ describe("4. 2026-12-11_095124: bound and DYING FAST, the pull goes out without 
   end)
   it("a wall that already stands (a later cycle: the entry is the leap alone) is not forgotten", function()
     pulled()
+    fire(WALL, ICE) -- it rose; an order with no such line is forgotten (test_swarm_tactics)
     S.reset("cycle over")
     expect(S.wallRaised[200]).toBe("northwest")
     M.explore.fromRoom, M.explore.fromDir = 300, "se"
@@ -1063,9 +1147,13 @@ describe("6. 2026-12-19_173755: hamstrung refuses the jump, so the way out is a 
     expect(#cmds).toBe(1)
     expect(cmds[1]).toBe("s")                                  -- a walk goes ("You slowly hobble east.")
     expect(S.wallRaised[200]).toBeNil()
-    -- An escape under Maklak's Promise sends the tumble, not the wall.
+    -- An escape under Maklak's Promise walks (v4.7.860), on the ground it sends the tumble; never the wall.
     mnemMaklaksPromise = true
     S.state, S.mode, S._escaping = "pulling", "wall", true
+    S._tacticalGo("s", "LOW HP")
+    expect(moves()[1]).toBe("stand/s")
+    ataxia.afflictions.prone = true
+    sent = {}
     S._tacticalGo("s", "LOW HP")
     expect(moves()[1]).toBe("stand/tumble s")
     expect((S._escapeWall("s"))).toBeFalse()

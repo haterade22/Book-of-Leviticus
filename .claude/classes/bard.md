@@ -470,23 +470,23 @@ notes: "The PRIMARY kill route is limb-based. bard.calcPreps() marks a limb 'pre
 
 ## Bashing (PvE)
 ```yaml
-attack_command: "blade flick <target> nomos"   # default; 'blade punctuate <target> nomos' when the bashPunctuate toggle is on (psychic-resistant denizens); 'blade flick <target> paean' while the Warmarch boon is active; 'blade flourish <target>' REPLACES the swing once every 15s while the Deadly Flourish boon is held (v4.7.301, see below)
+attack_command: "blade flick <target> nomos"   # default; 'blade punctuate <target> nomos' when the bashPunctuate toggle is on (psychic-resistant denizens); 'blade flick <target> paean' while the Warmarch boon is active; a SHIELDED denizen gets one 'blade punctuate <target> nomos' (ataxiaBasher_bardSwing, 2026-12-24, 'The shield round' below); 'blade flourish <target>' REPLACES the swing once every 15s while the Deadly Flourish boon is held (v4.7.301, see below)
 attack_skill: Bladedance
-warmarch: "Mnemosyne 'Warmarch' boon makes the paean refrain hit denizens (+100% psychic). While bardWarmarch is set, flick becomes 'blade flick <target> paean'. Set on boon claim / seeing it in the BOONS list; cleared on Mnemosyne run start/end (triggers 001/009/010)."
+warmarch: "Mnemosyne 'Warmarch' boon makes the paean refrain hit denizens (+100% psychic). While bardWarmarch is set, flick becomes 'blade flick <target> paean', and since 2026-12-24 a punctuate with no shield up carries paean too (until then a ripple that taxes psychic damage turned the boon off: nomos does nothing to a denizen with no shield). Set on boon claim / seeing it in the BOONS list; cleared on Mnemosyne run start/end (triggers 001/009/010)."
 mechanic:
   position_tracking: "bardtempo (front/side/back) is set by tempo/001-003 off the game's position lines. UNTIL v4.7.313 THOSE PATTERNS TOOK `\\w+` FOR THE PARTNER'S NAME -- a player's one word, never a denizen's 'a royal guard of Zanzibaar' -- so in PvE the position was NEVER updated: Shadow Tempo's back-bonus rule (v4.7.241) never saw 'back', and the footwork flourish, seeing a 'front' that never changed, flourished on every balance in a live log (back -> side -> front -> back, no attack ever landing). Now `.+?`. The pick also latches ONCE PER VISIT TO THE FRONT, released only when the position is seen to leave it, so a stuck flag costs one balance rather than every balance."
   footwork_tempo: "The dance auto-cycles front -> side -> back -> loop as you attack. Tempo/stance sets attacks-per-position before you're carried onward: Adagio 4/4/3, Moderato 3/2/2, Allegro 2/1/1, VIVACE 1/6/3 (ABADMIN 3159), none 5/2/1. Tracked by bardtempo/bardtempostance/bardtemposequence (tempo triggers; Vivace's line captured live 2026-09-16, tempo/008)."
   back_bonus: "Bladedance attacks vs denizens deal BONUS DAMAGE from the back position (AB FOOTWORK). The bashing goal is to maximize back-position uptime."
 battlerage: "ataxiaBasher_bardBattlerage() (basher/001). Priority: culling blade (reap, off cooldown + >=36 rage; Bard is excluded from the global culling check and owns it here) > charm 2nd denizen (2+ denizens, >=32 rage, off its own 43 s cd) > trill target (2+ denizens, >=28, off ~42s cd) > howlslash (>=36) > moulinet (>=14)."
 lifecycle:
-  bash_start: "basher_engaged() (genrunning/003) sets tempo (bashTempo) and calls ataxiaBasher_bardCompose() ONCE."
-  compose: "ataxiaBasher_bardCompose() (basher/002) wields the lyre (required to perform), composes bashCompose, and arms the 15-min 'Bard Performance' timer. Compose is NOT done per attack, and only ever runs when not performing (bash start / timer expiry / 'not performing' trigger), so no 'performance end' is needed. Debounced to one compose per 2s."
+  bash_start: "basher_engaged() (genrunning/003) sets tempo (bashTempo) and calls ataxiaBasher_bardCompose(). The song is then OWED until the game says that it plays (2026-12-24)."
+  compose: "ataxiaBasher_bardCompose() (basher/002) wields the lyre (required to perform), composes bashCompose, and arms the 15-min 'Bard Performance' timer. Compose is NOT done per attack, and only ever runs when not performing (bash start / timer expiry / 'not performing' trigger / the probe of each ripple), so no 'performance end' is needed. It asks who owns the queue, and goes again until the game answers: 'The bash performance' below."
   refresh: "The performance lasts 15 min. On timer expiry the Bard Performance timer (timers/004) re-runs ataxiaBasher_bardCompose(); disengage disables the timer so it never fires while idle. If it lapses early, the 'You can hardly manipulate a grand performance...' line (performance_tracking/005) also re-composes while bashing."
 config:
   bashTempo: "ataxia.bardStuff.bashTempo (default 'vivace' since v4.7.311; a saved 'moderato' is migrated once). Sent as 'TEMPO <name>' at bash start. Alias: 'bashtempo <vivace|adagio|moderato|allegro|none>'. 'none' = unmanaged."
   footworkFlourish: "ataxia.bardStuff.footworkFlourish (default TRUE since v4.7.312, user: 'We should flourish from the front to get to the back'; a v4.7.311 save's false is migrated once). 'bashflourish on|off|always': BLADE FLOURISH at every return to FRONT (front -> back), boon or no boon. ON does it when the numbers of 'Tempo: the numbers' say that the lost balance pays (ataxiaBasher_bardDanceRates, from the GAME's tempo line and the measured back bonus; v4.7.562); ALWAYS drops the rule (every return to front, whatever the tempo); OFF leaves flourish to the boon (ataxiaBasher_bardFootworkFlourishPays, basher/002)."
   bashCompose: "ataxia.bardStuff.bashCompose (default 'paean prelude scherzo sonata maqam') = paean song + prelude/scherzo(regen)/sonata(cleanse)/maqam(crit)."
-  bashPunctuate: "ataxia.bardStuff.bashPunctuate (default false). Toggle with the 'bashpunctuate' alias; true -> attack becomes 'blade punctuate <target> nomos' for psychic-resistant denizens (002_Class_Bashing.lua:876)."
+  bashPunctuate: "ataxia.bardStuff.bashPunctuate (default false). Toggle with the 'bashpunctuate' alias; true -> attack becomes 'blade punctuate <target>' on nomos, or on paean with Warmarch (basher/002 ataxiaBasher_bardSwing)."
 tempo_choice:
   vivace: "DEFAULT since v4.7.311. 3 of every 10 hits from the back (30%) alone, 3 of every 4 balances with a flourish at each return to front. Weakness: alone, its first back hit is hit #8, so on mobs dead in <8 hits it is no better than no-tempo. First by about 1% over Moderato. See 'Tempo: the numbers'."
   moderato: "The old default (2 of every 7 hits, first back at hit #6). 1% behind Vivace; flourish pays on it from a back bonus of 88% (Shadow Tempo)."
@@ -518,9 +518,15 @@ gains more than one balance.
 - **Vivace is still first, but by about 1% over Moderato** without flourish. With 1, 6, 5 it looked like 6%.
 - **A flourish is a trade, and on Vivace it pays only from B=56%.** So the policy (`ataxiaBasher_bardFootworkFlourishPays`) calculates both
   numbers from the tempo and the bonus. Until v4.7.560 it always did it on Vivace, which cost about 2% at B=50%, and gave 15% with Shadow Tempo.
-- **The package measures B (v4.7.562):** `ataxiaBasher_bardBackHit` compares each back hit with the mean of the front and side hits on the same
-  denizen (no critical hits, no Shadow Tempo). From 20 back hits on, the measured number decides; before that the guess of 50%. Type
+- **The package measures B (v4.7.562, by the right rows since 2026-12-24):** `ataxiaBasher_bardBackHit` compares each back hit with the mean of the
+  front and side hits of the same attack on the same denizen (no critical hits, no Shadow Tempo). A hit is the FIRST damage row after the line of a
+  flick or a punctuate (`ataxiaAttackDps.firstRow`, basher/022). From 20 back hits on, the measured number decides; before that the guess of 50%. Type
   `bashflourish` to see the number and the two results. The old tempo rule for Adagio, Moderato and Allegro comes out of the same formula.
+- **The number that was saved until 2026-12-24 is false** (98% from 53 pairs, OURS). Every damage row counted, and each swing prints a second small row
+  (venom or an aura): a true 20% on punctuates came out as 139%, and a flick was never compared at all. It stood over the 56% line, so on Vivace a
+  balance went into a flourish at each return to the front, without Shadow Tempo: 15% less damage a balance by the formula, if B is 20%. A saved
+  number without the mark of the new rule (`backBonus.v`) is not read any more. B looks like 20 to 26% (one log of 2026-12-19: flicks of 682 and 715 from
+  the front or the side, 858 from the back; OURS, UNCHECKED); the new measurement will say.
 - **Lessons:** Tempo (703) gives +15% (B=50%) to +30% (B=100%) with Vivace alone. Flourish (1924) adds nothing at B=50% and 15% at B=100%.
   Tempo first.
 - **Vivace's tempo line, captured 2026-09-16:** `Your feet move in vivace perfected, speeding
@@ -613,8 +619,14 @@ Wavedance), about 212 s of balance on them; a dance stayed a median 20 s, and th
    ours that wipes the queued dance (`cq all`, `queue addclearfull`: the shield's flush, the bloodshield, the wand, Maran, a
    rider) drops it with no backoff (`ataxiaBasher_bardDanceNoteSent`, from `ataxiaBasher_diagnoseNoteSent`). The game's
    "Your state of paralysis prevents you from doing that." (clean-up/015) releases it with a 2 s wait. Prone releases it.
+   **Never as the hit of a pull (2026-12-24):** a hit and run keeps that hit for its next ways in, so a dance there was up to three trips into the room
+   with no harm done (`ataxiaBasher_bardPullHit`).
 7. **What is danced.** The last dance that LANDED. A Remove drops it (every name of the list: a death removes about 20 at
    once), and a whole defence list that names no dance clears it.
+8. **Under the Hunter's Avatar: Hawkstep only (2026-12-24).** CLAW, FRENZY and DEVOUR take the place of the blade's round, and only that round asked for
+   a dance. So from the first claw on there was none: 827 rounds of the Avatar in the wade of 2026-12-19 (OURS, UNCHECKED), up to ripple 53, and five
+   deaths, none of them in Hawkstep. Now `ataxiaBasher_lycanRound` asks for Hawkstep after DEVOUR and before FRENZY: one balance, then a quarter less
+   damage for as long as it is held. Whether Harrying's 50% and Wavedance count for a CLAW is not known (UNVERIFIED), so they do not go there.
 
 The numbers are `ataxiaBasher_BARD_DANCE` (basher/002). A key is filled only when missing, so a changed default reaches a
 running session at its next restart, not at a reload.
@@ -752,23 +764,47 @@ The defence is toggled with `acrobatics on` / `acrobatics off` (not `defence acr
 
 ## The bash performance: the attack eats the lyre (v4.7.232)
 
-`ataxiaBasher_bardCompose` sent `remove lyre;wield left lyre;compose ...` **raw**, and the
+**Rewritten on 2026-12-24** (the readiness check of a Bard's wade; RCA `docs/reviews/rca-bard-song-and-avatar-2026-12-24.md`). The rules now:
+
+1. **One server alias.** `setalias lvsong unwield shield/remove lyre/wield lyre/compose <list>`, then `queue addclearfull free lvsong`. Mudlet splits a sent
+   line at each `;`: until then only `remove lyre` was in the queue, and `wield lyre` ran at once with both hands full. OURS, 2026-12-19: "You have no free
+   hands to wield a Lasallian lyre.", then no song for 38 to 803 s.
+2. **It asks first** who owns the queue (`ataxiaBasher_queueOwnedWhy`: an escape, a pull, a tumble, a shield, a last stand), because it clears the queue. It
+   also waits while we are prone, bound, in aeon, or in danger (`ataxiaBasher_bardDanger`, point 4).
+3. **The song is owed** (`ataxiaTemp.bardSongOwed`) until a line of the game says that it plays: triggers `performance_tracking/001`, `006` and `007`. With no
+   answer, or the refusal of `008`, it goes again after 5 s: three tries in one room with denizens, then in a clear or another room, eight tries in all.
+4. **The hold** (`ataxiaTemp.bardComposeHold`, 3 s) keeps the attack back, because the attack wields the shield again. An emergency ends it
+   (`ataxiaBasher_bardComposeHolds`, basher/001): an escape that owns the equilibrium, or `ataxiaBasher_bardDanger`: health at the higher of 50% and the
+   flee line, the shield line when a shield can go, a last stand that is on or would start now (55% with Echo of Nemuritoaure; only with a denizen here
+   and no way out), or the damage alarm. The hold stands above the danger level, so until then the last stand's shield and the wand of reflection waited
+   for the song too. A new danger rule with a line of its own goes into `ataxiaBasher_bardDanger`.
+   **A song that still waits leaves the queue in the same moment** (`ataxiaBasher_bardSongDrop`: `clearqueue free`), and in front of each shield. This
+   does not wait for a round: `ataxiaBasher_tryAttack` asks above the binds, because under paralysis, a web or a stun no round goes, and `free` runs at
+   the cure, before the shield. The mark `ataxiaTemp.bardSongQueuedAt` says "our song is in `free`, and nothing else of ours is": the send wrapper
+   (misc_scripts/031, `ataxiaBasher_bardSongSeen`) ends it when a line empties `free` or puts another command into it (all but `lvbash` and `diagnose`, which
+   LEVI asks for again), so the drop never deletes a step out. The game takes a queue command during a stun (OURS: `queue addclear` 2026-11-12 13:37:16, `cq` 2026-12-02 11:04:14).
+5. **Each round wields the rapier and the shield**, also a round of the Hunter's Avatar (`lycRiders`): until then the lyre stayed in the hand of the shield
+   for the rest of the wade.
+6. **The 15 minute timer sings only while the basher is on**, as the triggers `002` and `005` do: the song clears every queue and takes the shield off.
+
+**How it was before (v4.7.232).** `ataxiaBasher_bardCompose` sent `remove lyre;wield left lyre;compose ...` **raw**, and the
 basher dispatches an attack on the next prompt -- which **re-wields the shield into the left
 hand**. The lyre was pulled out between `wield` and `compose`, so compose failed with *"How are
 you going to perform a song without your instrument wielded?"* while the echo still said
 *"composed"*. We announced a performance that never started, then bashed unbuffed for 15
 minutes.
 
-The fix needs BOTH halves, either alone still loses the race:
-
-1. **One queued line** -- `queue addclear free remove lyre;wield lyre;compose <list>` -- so the
-   three run in order and each waits for what it needs.
-2. **`ataxiaTemp.bardComposeHold` gates `ataxiaBasher_attack`** (same place as `swarmHold`,
-   because several triggers call `attack()` directly). Bounded by a timer AND released by the
-   performance-duration line, so it cannot wedge.
+The fix of that time was a queued line with `;` in it (one entry only in the comment, not in the game) and the hold.
 
 *General shape: any multi-command setup that changes what is in our HANDS races the attack
-dispatcher, because the attack re-wields. Queue it and hold the attack.*
+dispatcher, because the attack re-wields. Queue it as ONE alias, hold the attack, let an emergency end the hold, and read the game's answer.*
+
+## The shield round (2026-12-24)
+
+A denizen with a shield gets one attack: `blade punctuate <target> nomos`. Punctuate goes past a shield (ABADMIN 3158), a flick is blocked by it (3211), and
+the nomos refrain breaks a denizen's shield (3175) before the blade lands (3172). It costs BALANCE: 2.00 s BASE, 1.8 to 1.9 s OURS, so live check 75 is
+answered for that part. Until then the round was `blade punctuate <target> paean` and a flick behind it: the flick never had a balance, our next rebuild wiped
+it, and nothing broke the shield. It also stood down for an escape as if it cost equilibrium, and with Warmarch the hit of a pull was then a flick into the shield.
 
 ## Battlerage runs on the SHARED slots (v4.7.230)
 
@@ -793,6 +829,9 @@ blindspot"*, *"carries you back around to face"* -- so the back position arrives
 chosen. Doubling its bonus makes it worth **keeping**: `charm` and `trill` are the two abilities
 that reposition us, so while `mnemShadowTempo` is held AND `bardtempo == "back"` they yield to
 plain damage.
+
+Not while the Lupus claws are held and no denizen shield is up (2026-12-24): the Avatar's rounds make no bladedance, so `bardtempo` keeps the side of the
+last blade swing, and a `back` that froze there held charm and trill back.
 
 Reads `bardtempo`, which the tempo triggers (`tempo/001-004`) have maintained all along -- a
 second position flag would have been two sources of truth for one fact. Gated on the boon:
@@ -842,6 +881,13 @@ out of side within four hits (adagio), and `FLOURISH_SIDE_HOLD_MAX` (10s) caps i
 flag goes stale -- a flourish's own two-step jump may not print the position line we track. An
 unreadable position (`nil`/`false`) fires: the user's rule is every 15 seconds, and a hold on a
 fact we cannot read is a hold we cannot justify.
+
+**The replay comes first (2026-12-24).** A round goes out several times for one balance, and each send clears the queue. The footwork flourish ends its own
+reason when it is picked (once for each visit to the front), so the next round was a flick and wiped it: 85 of the 99 that went off balance on 2026-12-15 never
+landed (OURS, UNCHECKED). Now a flourish that waits is sent again for 4 s, before its reasons are asked: at the front, on the same denizen.
+
+**In a pull** a footwork flourish never goes (it does no harm), and the boon's may. A flourish that a hit and run or the last swing kept goes back in as a flick,
+unless the boon's 15 s are over (`ataxiaBasher_bardKept`).
 
 **Fire line, captured 2026-09-15** (highlighted chartreuse bold, `highlighting/062`):
 

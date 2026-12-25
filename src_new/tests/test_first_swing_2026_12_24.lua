@@ -799,8 +799,8 @@ describe("7. the review of v4.7.848, and the step before the tumble from a boss 
   end)
   it("an old walk into the room where a boss stands now is not his coming along: the step goes first (the fourth review of v4.7.849)", function()
     local function old(ids) return function()
-      ataxiaTemp.mnemWalkedOut = { room = 200, from = 100, at = clock - 200, left = {}, ripple = 25 }
-      ataxiaTemp.mnemLeftRooms = { ripple = 25, rooms = { [100] = { ids = ids, at = clock - 200 } } }
+      ataxiaTemp.mnemWalkedOut = { room = 200, from = 100, at = clock - 200, left = {}, ripple = 25, with = ids }
+      ataxiaTemp.mnemLeftRooms = nil                                 -- that room was cleared since: its note is gone
     end end
     expect(boss({ set = old({ ["477009"] = "barrow bat" }) })).toBe("stand/e")
     expect(boss({ set = old({ ["477001"] = "giant spider" }) })).toBe("stand/tumble e")
@@ -976,14 +976,18 @@ describe("8. a corrupted priest and our mana near half (v4.7.849)", function()
   end)
   -- The third review: at 52.5% mana and 33% health it stepped to and fro with the whole crowd behind us, 14 steps and dead; the tumble shed them.
   it("a crowd that came along after the step: from 51 to 53% mana the next way out is the tumble; at 51% and less he goes first", function()
-    local function chased(mp)
-      expect(priest(mp, { with = "a lava wyrm" })).toBe("stand/e")
+    local function chased(mp, set)
+      expect(priest(mp, { with = "a lava wyrm", set = set })).toBe("stand/e")
       clock = clock + 0.3; at(100); ataxia.denizensHere = {}; S.onVitals()
       clock = clock + 0.8; ataxia.denizensHere = { [477001] = PRIEST, [477002] = "a lava wyrm" }; ataxiaTemp.denizensRoom, ataxiaTemp.denizensRoomAt = 100, clock
       return S._priestStepFirst(), S._rollTumbles()
     end
     local step, tumble = chased(8000); expect(step).toBeFalse(); expect(tumble).toBeTrue()   -- 52.6%
     step, tumble = chased(7700); expect(step).toBeTrue(); expect(tumble).toBeFalse()         -- 50.6%: his next blow kills
+    -- Its kind summoned us an hour ago: it came along all the same (the last review of v4.7.849: step after step, no tumble).
+    step, tumble = chased(8000, function() ataxiaTemp.mnemSummoner = { key = "lava wyrm", ripple = 58, at = clock - 3600 } end)
+    expect(ataxiaTemp.mnemWalkedOut.with["477002"]).toBe("lava wyrm"); expect(step).toBeFalse(); expect(tumble).toBeTrue()
+    ataxiaTemp.mnemSummoner = nil
     chased(8000); ataxia.denizensHere[477002] = nil; expect(S._priestStepFirst()).toBeTrue() -- he alone came
     priest(8000, { with = "a lava wyrm" }); clock = clock + 0.3; at(100)                      -- they are beside us before our own prompt
     ataxia.denizensHere = { [477001] = PRIEST, [477002] = "a lava wyrm" }; ataxiaTemp.denizensRoom, ataxiaTemp.denizensRoomAt = 100, clock
@@ -997,7 +1001,7 @@ describe("8. a corrupted priest and our mana near half (v4.7.849)", function()
     local function born(w, ids, mp)
       return priest(mp or 8000, { with = "a lava wyrm", set = function()
         w.room, w.ripple, w.at = 200, 60, clock - w.age
-        ataxiaTemp.mnemWalkedOut, ataxiaTemp.mnemLeftRooms = w, { ripple = 60, rooms = { [100] = { ids = ids, at = clock } } }
+        w.with = ids; ataxiaTemp.mnemWalkedOut = w
       end })
     end
     local WYRM = { ["477002"] = "lava wyrm" }
@@ -1068,6 +1072,38 @@ describe("8. a corrupted priest and our mana near half (v4.7.849)", function()
   end)
   for k, v in pairs(real016) do _G[k] = v or nil end
   M.priest = nil
+end)
+
+-- A Monk's kept hit (board q34). Every fifth round or so of a Shikudo Monk ends with a transition, so the round that is kept is of the form that he has left.
+describe("9. a Shikudo Monk goes back in with the combo of the form that he is in", function()
+  it("the pull's Rain combo took him to Oak: the entry of the hit and run carries the Oak combo, twice asked", function()
+    mobs(function()
+      arrive({ "a massive swamp python", "a massive swamp python", "a fungal toad" }, 19, { hp = 11305 })
+      gmcp.Char.Status.class = "Monk"
+      ataxia.vitals.stance, ataxia.vitals.form, ataxia.vitals.kata = false, "Rain", 5
+      gmcp.Char.Vitals.charstats = { "Bleed: 0", "Rage: 0", "Kai: 0", "Form: Rain", "Kata: 5" }
+      ataxiaBasher.monkMindCrush = "off"
+      S.onVitals()
+      local round = ataxiaBasher_monkBashing2()
+      S.decorate("queue addclearfull freestand stand;" .. round, ";", round)
+      expect(S._hitRun ~= nil).toBeTrue()
+      expect(S._hitRun.hit).toContain("combo 477001 ruku torso kuro left frontkick left transition oak")
+      ataxia.vitals.form, ataxia.vitals.kata = "Oak", 0                       -- the combo ran
+      gmcp.Char.Vitals.charstats = { "Bleed: 0", "Rage: 0", "Kai: 0", "Form: Oak", "Kata: 0" }
+      clock = clock + 2; at(100); clock = clock + 2
+      expect((S._hitRunHit())).toBe("combo 477001 livestrike nervestrike risingkick head")
+      ataxia.vitals.kata = 6
+      for _ = 1, 2 do expect((S._hitRunHit())).toBe("combo 477001 livestrike nervestrike risingkick head transition willow") end
+      S.fwdShort, S.backShort = "w", "e"
+      expect(S._hitRunEntry()).toContain("combo 477001 livestrike nervestrike risingkick head transition willow")
+      -- A round that only takes a form is no hit: the last combo goes in.
+      S._hitRun.hit = "adopt rain form;"
+      at(200); S.state, ataxiaTemp.swarmPullDir = "pulling", "e"
+      S.decorate("queue addclearfull freestand stand;scs;", ";", "scs;")
+      expect(S._hitRun.hit).toBeNil()
+    end)
+    gmcp.Char.Status.class = "Serpent"
+  end)
 end)
 
 end)

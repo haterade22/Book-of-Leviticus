@@ -334,8 +334,12 @@ describe("nightly refresh: player or automatic", function()
     fresh(); ataxiaNightly.run()
     gmcp.Char.Status = { class = "Bard" }
     ataxiaBasher_bardCompose = function() send("queue addclear free remove lyre") end
-    local before = ataxiaTemp.nightly.lastSend
+    local before, n = ataxiaTemp.nightly.lastSend, #sent
     dofile(BARD_TIMER)
+    expect(#sent).toBe(n) -- the basher is off: no song (2026-12-24)
+    ataxiaBasher.enabled = true
+    dofile(BARD_TIMER)
+    ataxiaBasher.enabled = false
     expect(sent[#sent]).toBe("queue addclear free remove lyre")
     expect(marks[#marks]).toBe("bard compose timer")
     expect(ataxiaTemp.kbcap.stopping).toBeFalse()
@@ -347,7 +351,9 @@ describe("nightly refresh: player or automatic", function()
     fresh()
     gmcp.Char.Status = { class = "Bard" }
     ataxiaBasher_bardCompose = function() error("boom") end
+    ataxiaBasher.enabled = true
     local ok, err = pcall(dofile, BARD_TIMER)
+    ataxiaBasher.enabled = false
     expect(ok).toBeFalse()
     expect(tostring(err)).toContain("boom")
     expect(ataxiaTemp.sendMark).toBeNil()

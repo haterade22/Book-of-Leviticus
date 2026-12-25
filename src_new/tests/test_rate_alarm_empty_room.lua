@@ -81,6 +81,24 @@ local ok, err = pcall(function()
       expect(told("the rate is from the room we left")).toBeTrue()
     end)
 
+    -- The refusal is asked on every prompt. OURS, 2026-12-24 (Serpent, v4.7.847): 28 of the 82 refusals of one wade repeated the reason within 1 s.
+    it("the prompts of 2.7 s write three rows, not nine, and none of them leaves", function()
+      deadEnd()
+      local why, rows = S._why, 0
+      S._why = function(_, msg) if tostring(msg):find("the rate is from the room we left", 1, true) then rows = rows + 1 end end
+      local okP, errP = pcall(function()
+        for _ = 1, 9 do
+          clock = clock + 0.3
+          S._dyingFastAt = clock - 1
+          S.onVitals()
+        end
+      end)
+      S._why = why
+      if not okP then error(errP, 0) end
+      expect(rows).toBe(3)
+      expect(has("tumble")).toBeFalse()
+    end)
+
     it("the basher's ask (S.panicFirst) does not tumble either, and says why", function()
       deadEnd()
       local shed, why = S.panicFirst(72)

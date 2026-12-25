@@ -16,6 +16,7 @@ local LEVI = "src_new/scripts/levi_ataxia/levi/"
 local TRIG = "src_new/triggers/levi_ataxia/for_levi/leviticus/819_Leave_Move_Lines.lua"
 local ALIAS = "src_new/aliases/levi_ataxia/for_levi/levi_062424/215_Pvp_Leave.lua"
 local now, boxes, lines, sounds, decisions, dropped, handlers, sent
+local soundName -- the file name of the last alarm
 
 local function read(p) local f = assert(io.open(p, "r"), p); local s = f:read("*a"); f:close(); return s end
 local function body(p) return assert(loadstring(read(p):match("%]%]%-%-\r?\n(.*)$"), "=" .. p)) end
@@ -88,7 +89,8 @@ local function fresh(class, theirs)
   dofile(LEVI .. "ataxia/misc_scripts/031_Traits.lua")
   load_modules()
   ataxia_boxEcho = function(s) boxes[#boxes + 1] = s end
-  playSoundFile = function() sounds = sounds + 1 end
+  ataxia_alarmSound = function(name) sounds, soundName = sounds + 1, name end
+  ataxia_alarmFile = function() return "a file" end
   ataxia_decision = function(sys, act, why) decisions[#decisions + 1] = sys .. " " .. act .. ": " .. tostring(why) end
   ataxia_saveSettings, ataxia_sendCuringPriority, ataxia_switchCuringsetSend = function() end, function() end, function() end
   ataxia_partyCallAllowed = function() return true end
@@ -256,9 +258,26 @@ describe("one line for each change", function()
     for _ = 1, 40 do now = now + 0.5; hit(); vitals() end
     expect(#boxes).toBe(1)
     expect(sounds).toBe(1)
+    expect(soundName).toBe("LowHealth") -- the basher's own spelling: one file for both
     expect(#sent).toBe(0)
     expect(boxes[1]).toContain("LEAVE: EVADE N - LOCKED")
     expect(decisions[1]).toContain("fightstate LEAVE: LOCKED, our class cure is shut by weariness")
+  end)
+  it("pvpleave status says when the sound has no file, and where it goes", function()
+    local was, out = cecho, ""
+    local function status(file)
+      out = ""
+      ataxia_alarmFile = function(name) return name == "LowHealth" and file or nil end
+      cecho = function(s) out = out .. s end
+      local fine, err = pcall(ataxiaFightState.status)
+      cecho = was
+      expect(fine and "" or tostring(err)).toBe("")
+      return out
+    end
+    fresh()
+    expect(status(nil)).toContain("Alerts/LowHealth.mp3")
+    expect(status("a file"):find("no file", 1, true)).toBeNil()
+    expect(status("a file"):find("Alerts/", 1, true)).toBeNil()
   end)
   it("DEFEND: one line with what to do, no box, no sound", function()
     fresh(nil, "Psion"); hit(); lock(3); vitals(); vitals()

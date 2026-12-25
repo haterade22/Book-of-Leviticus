@@ -160,6 +160,7 @@ ataxiaTutorial.addChapter({
       cmds = {
         { "mnem explore why", "it stands still: the reason for each exit" },
         { "mnem explore glance <on|off>", "look into a room before the step" },
+        { "mnem explore deadlydoor <on|off>", "a deadly room waits for the other rooms" },
         { "bash pause", "hold the attacks; the same again goes on. It also empties your queue" },
         { "mnem map status", "what the little map knows" },
       },
@@ -180,8 +181,9 @@ ataxiaTutorial.addChapter({
         { "mnem swarm <on|off>", "all of this, on or off" },
         { "mnem swarm assess <n>", "from how many denizens on" },
         { "mnem swarm deep <ripple> <n>", "another number from this ripple on" },
-        { "mnem swarm icewall <on|off>", "the wall in the door (Bracers of Frost)" },
+        { "mnem swarm icewall <on|off|maklak>", "the wall in the door (Bracers of Frost); maklak = only when we hold Maklak's Promise" },
         { "mnem swarm kite <on|off>", "outdoors, with wings: fly up when the crowd follows you, land and hit" },
+        { "mnem swarm sky <on|off>", "with wings: at 55% it rests in an open sky near by from a boss who follows you everywhere" },
         { "mnem swarm greater add <name>", "take this denizen alone too" },
       },
     },
@@ -194,8 +196,9 @@ ataxiaTutorial.addChapter({
           .. "fight. As a rule it runs only ONE time from the same fight: the denizens follow, and running costs more than it "
           .. "gives. A lock that comes near, or a cure that shows how low you are, allows one more.",
         "2. In a room that hits hard it fights as HIT AND RUN: one round, step out, one sip, back in. Hard is one attack of "
-          .. "4000 health from wade 30 on, or, at any wade, the denizens there taking 30% of your health in 6 seconds. From "
-          .. "wade 20 on, a room with 3 or more denizens is hit and run from the first round. When it cannot be, it says why. Against one or two denizens it stays and fights while your health covers their next blows.",
+          .. "4000 health from wade 30 on, or, at any wade, 30% of your health in 6 seconds. From the first round: a room known to take 145% "
+          .. "of your health in 10 seconds, and from wade 20 on any with 3 or more denizens. Against one or two it stays and "
+          .. "fights while your health covers their next blows.",
         "3. When no way out is left, it makes a LAST STAND: it shields, holds every attack and heals to 70%. Do not attack by "
           .. "hand in that time. An attack drops the shield.",
         "4. With the boon Roll Hide it tumbles out when you are low, and nothing can follow a tumble then.",
@@ -260,6 +263,10 @@ ataxiaTutorial.addChapter({
           .. "call more of them.",
         "{mnem affixes} lists the ones you have now, each with the answer of the package or with \"no response\". Those last "
           .. "ones are yours. Read them before you go on.",
+        "One affix can kill you at full health: HERETICAL (ripple 60 and deeper) sends corrupted priests, and a blow of theirs "
+          .. "kills at once while your MANA is under half. As long as one can come, the package holds the game's own curing at "
+          .. "56% mana, sips mana first, lets your costly spells wait, and leaves the room when your mana comes near half. Bring "
+          .. "enough mana elixir.",
       },
       cmds = {
         { "mnem affixes", "this ripple's affixes and what the package does about each" },

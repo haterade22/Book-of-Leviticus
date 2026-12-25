@@ -292,7 +292,7 @@ describe("indifference that the game hides: the refusal holds the battlerage for
     expect(ataxiaTemp.magiWindlashReadyAt).toBe(nil)
   end)
   it("and after a hit and run's trip, which holds no pick (v4.7.847)", function()
-    for _, c in ipairs({ { "Psion", "psionBrAt", "devastate", "overwhelm" }, { "Depthswalker", "dwBrAt", "lash", "curse" },
+    for _, c in ipairs({ { "Psion", "psionBrAt", "devastate", "overwhelm" }, { "Depthswalker", "dwBrAt", "boinad", "lash" },
                          { "Golden Dragon", "gdragonBrAt", "psiblast", "deaden" } }) do
       reset(c[1])
       ataxiaTemp[c[2]] = { [c[4]] = now, older = now - 4 }          -- its fire line was read: it ran
@@ -405,7 +405,6 @@ describe("indifference: no battlerage is sent", function()
   for _, r in ipairs({
     { "Psion", "ataxiaBasher_psionBattlerage", "psi devastate 1;" },
     { "Golden Dragon", "ataxiaBasher_goldenDragonBattlerage", "psiblast 1;", "gdragonBrAt", { "deaden", "psidaze" } },
-    { "Depthswalker", "ataxiaBasher_dwBattlerage", "shadow lash 1;", "dwBrAt", { "curse" } },
   }) do
     it(r[1] .. ": an ability with no fire line keeps its cooldown through indifference", function()
       reset(r[1])
@@ -418,6 +417,23 @@ describe("indifference: no battlerage is sent", function()
       expect(cmd ~= "" and cmd ~= r[3]).toBeTrue()
     end)
   end
+
+  it("Depthswalker: the lines of lash and drain are read (v4.7.859), so a held one did not fire and comes back", function()
+    reset("Depthswalker")
+    ataxiaTemp.dwBrAt = { curse = now }
+    expect(ataxiaBasher_dwBattlerage(";")).toBe("shadow lash 1;")
+    now = now + 1.5; ataxia.afflictions.indifference = true
+    expect(ataxiaBasher_dwBattlerage(";")).toBe("")
+    now = now + 3; ataxia.afflictions.indifference = nil
+    expect(ataxiaBasher_dwBattlerage(";")).toBe("shadow lash 1;")
+    reset("Depthswalker")
+    ataxia.vitals.rage, ataxiaTemp.dwBrAt = 14, { curse = now, lash = now }
+    expect(ataxiaBasher_dwBattlerage(";")).toBe("shadow drain 1;")
+    now = now + 1.5; ataxia.afflictions.indifference = true
+    expect(ataxiaBasher_dwBattlerage(";")).toBe("")
+    now = now + 3; ataxia.afflictions.indifference = nil
+    expect(ataxiaBasher_dwBattlerage(";")).toBe("shadow drain 1;")
+  end)
 
   it("the rage raze is not used on a shield", function()
     reset("Fire Elemental"); ataxiaBasher.shielded, ataxiaBasher.rageraze = true, true

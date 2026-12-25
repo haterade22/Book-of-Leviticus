@@ -79,7 +79,7 @@ ataxiaTutorial.addChapter({
       text = {
         "The package puts the right items in your hands before an attack, so it must know yours. The scan reads the "
           .. "game's {!weaponlist} and offers a weapon for each use. Shields are not on that list: give yours by its number "
-          .. "({!ii shield} shows it).",
+          .. "({!ii shield} shows it). When the scan took the wrong weapon, name yours: {levi setup weapons} lists the uses.",
         "A Magi holds a staff in the left hand and a shield in the right one, in a hunt and in a fight. If you use no "
           .. "shield, set it to none.",
         "Gold goes into \"pack\" until you name your own container. That is enough. Only if you want something else for gold "
@@ -88,8 +88,8 @@ ataxiaTutorial.addChapter({
       steps = {
         { "levi setup weapons scan", "reads that list, then shows what it would use" },
         { "levi setup weapons confirm", "saves what the scan offered" },
-        { "levi setup weapons set staff <id>", "your staff, when the scan took another one" },
-        { "levi setup weapons set shield <id>", "your shield, or the word none" },
+        { "levi setup weapons set <slot> <id>", "another weapon for one use; the slot is one of the uses, for example weapon1" },
+        { "levi setup weapons set shield <id>", "a Magi's shield, or the word none" },
         { "levi setup basher goldpack <packID>", "the pack for your gold, with its number" },
         { "levi setup save", "writes everything to disk now" },
       },
@@ -139,15 +139,15 @@ ataxiaTutorial.addChapter({
       id = "start.curing",
       title = "Curing",
       text = {
-        "The game cures you: SERVER-SIDE CURING eats, smokes, applies and sips. This package does not cure in its "
-          .. "place. It changes the ORDER of the cures while you fight, by who hits you and what holds you, and it puts "
-          .. "your own order back afterwards. So carry the cures, keep your pipes lit and filled, and do not turn "
-          .. "{!curing} off.",
+        "The game cures you: SERVER-SIDE CURING eats, smokes, applies and sips. This package only changes the ORDER of "
+          .. "the cures while you fight, and puts your own order back. "
+          .. "Keep your pipes lit and filled, and {!curing} on.",
         "It parries for you too, by the class that hits you: each login starts with that mode, auto. One thing stays yours. "
           .. "When mana is the danger (a Priest, a Mindnet), you may want to sip it first: {hh}.",
       },
       steps = {
         { "curingsets", "the game's curing sets that you have, and what is wrong with them" },
+        { "levi curing sync apply normal", "take the package's order of cures, once. Until then the game's own stays" },
       },
       cmds = {
         { "parryy auto", "back to the automatic parry, if you changed it" },
@@ -156,8 +156,7 @@ ataxiaTutorial.addChapter({
         { "reset prios", "put the package's order of cures back, when yours is a mess" },
         { "levi curing sync", "bring the package's changes to your curing sets now; it runs after each login and never overwrites a value you set" },
         { "levi curing sync status", "the values that are yours, and those that differ from the package" },
-        { "levi curing sync apply", "a preview: in each set, your value -> the package's; it writes nothing" },
-        { "levi curing sync apply normal", "write the package's values over the rows of that one set that differ; kept rows stay yours" },
+        { "levi curing sync apply <set>", "write the package's values over the rows of that one set that differ; kept rows stay yours" },
         { "levi curing sync keep", "keep your values where they differ: the sync never writes them, even when the package changes them" },
         { "slc", "the damage on your own limbs, and how the package answers it" },
       },

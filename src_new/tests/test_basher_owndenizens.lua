@@ -258,7 +258,7 @@ describe("mount keywords: the phantom grizzly bear", function()
   it("is our own denizen; a wild grizzly bear is still a target", function()
     local f = io.open("src_new/scripts/levi_ataxia/levi/ataxia/002_Check_For_Any_Missing_Variables.lua")
     local src = f:read("*a"); f:close()
-    local block = src:match("for _, mount in ipairs%(%{(.-)%}%) do")
+    local block = src:match("local MOUNTS = %{(.-)\n\t%}")
     expect(block ~= nil).toBeTrue()
     local saved = ataxiaBasher.ownDenizens
     ataxiaBasher.ownDenizens = {}

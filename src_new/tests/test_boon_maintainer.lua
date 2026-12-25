@@ -322,14 +322,17 @@ describe("014 maintainer rules", function()
     ataxiaTemp.charStats = nil
     expect(has(lines(score("Trainwreck"))[1], "stats not known yet")).toBeTrue()
   end)
-  it("a class with no boon_usage row does not borrow the pooled damage of every class", function()
+  -- Until v4.7.857 a class with no row did not read the pool: every type weighed the same for it (test_boon_pool_2026_12_24.lua).
+  it("a class with a row of its own never reads the pooled damage of every class; one with none does", function()
     reset()
     local asked, before = 0, ataxiaWades.dmgShare
     ataxiaWades.dmgShare = function() asked = asked + 1; return "pooled", 0.6, 45, 5, 1 end
-    ins.boon_usage = { Serpent = { damage = {} } }
+    usage("Runewarden", { damage = { { from = 1, n = 40, w = 3, share = { Magical = .1, Physical = .9 } } } })
     score("Arcane Mastery", "Runewarden")
     expect(asked).toBe(0)
-    ins.boon_usage = nil -- an older insights file has no boon_usage at all: the old reader stays
+    score("Arcane Mastery", "Magi")
+    expect(asked > 0).toBeTrue()
+    asked, ins.boon_usage = 0, nil -- an older insights file has no boon_usage at all
     score("Arcane Mastery", "Runewarden")
     expect(asked > 0).toBeTrue()
     ataxiaWades.dmgShare = before

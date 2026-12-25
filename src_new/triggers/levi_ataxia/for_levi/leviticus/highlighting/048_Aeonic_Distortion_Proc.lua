@@ -36,6 +36,8 @@ patterns:
 
 -- The wade log (mnemosyne/020): one proc of the boon, counted per ripple (`out.procs`).
 if ataxiaWades and ataxiaWades.onProc then pcall(ataxiaWades.onProc, "Timequake") end
+-- It landed: this room is distorted, also when a boosted cast prints another line than trigger mnemosyne/073 reads (v4.7.859).
+if ataxiaBasher_dwDistortMark then ataxiaBasher_dwDistortMark(false) end
 
 -- TIMEQUAKE paying off (captured live 2026-08-12): the boon turns CHRONO DISTORTION into a room
 -- nuke, and this is the line that precedes the per-denizen damage -- 2,495 magical x3 in the

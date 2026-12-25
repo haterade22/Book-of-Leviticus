@@ -12,4 +12,4 @@ command: ''
 packageName: ''
 ]]--
 
-send("queue addclear free conjure illusion A nearly invisible magical shield forms around Leviticus.\\nLeviticus strums a few notes on a Lasallian lyre, and a prismatic barrier forms around him.")
+send("queue addclear free conjure illusion A nearly invisible magical shield forms around " .. ataxia_myName() .. ".\\n" .. ataxia_myName() .. " strums a few notes on a Lasallian lyre, and a prismatic barrier forms around him.")

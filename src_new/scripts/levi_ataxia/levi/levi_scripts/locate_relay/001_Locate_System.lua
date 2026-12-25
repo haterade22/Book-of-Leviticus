@@ -48,7 +48,13 @@ function ls.beginWhob()
     ls.whobNames[name:lower()] = name
   end
   ls.whobActive = true
-  send("config pagelength 250")
+  -- The page length is the player's own (2026-12-24): we answer each page (ataxia_readPages, 038). Without the "Total:" row the names that
+  -- we have read count, and FARSEE asks for the others.
+  ataxia_readPages("who b city", 10, function()
+    cecho("<cyan>[Locate] <yellow>WHO B did not come to its end: I go on with the part that I read.\n")
+    ls.whobFinish()
+  end)
+  if ataxia_isMaintainer() then send("config pagelength 250") end
   tempTimer(0.2, function()
     send("who b")
   end)
@@ -88,7 +94,8 @@ end
 function ls.whobFinish()
   if not ls.whobActive then return end
   ls.whobActive = false
-  send("config pagelength 30")
+  ataxia_pagesRead("who b city")
+  if ataxia_isMaintainer() then send("config pagelength 30") end
 
   local newQueue = {}
   for _, name in ipairs(ls.queue) do
@@ -195,6 +202,7 @@ function ls.finish()
   end
   cecho("<cyan>Total located: " .. totalLocated .. "\n")
 
+  if not ls.mayRelay() then return end
   local ptParts = {}
   table.insert(ptParts, "pt " .. header)
   for _, line in ipairs(lines) do
@@ -215,6 +223,11 @@ function ls.finish()
       send(table.concat(chunk, sep))
     end)
   end
+end
+
+-- The list goes to the party unless the player switched the relay off (`relay`) or the game says that we are in none (2026-12-24).
+function ls.mayRelay()
+  return partyrelay ~= false and not (ataxia_inParty and ataxia_inParty() == false)
 end
 
 function ls.formatNameList(names)

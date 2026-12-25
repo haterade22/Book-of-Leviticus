@@ -25,6 +25,7 @@ ataxiaTemp, tAffs, affTimers = {}, {}, {}
 tprio, apostate = nil, nil
 
 for _, f in ipairs({
+  "src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/002_System_Class_Functions.lua", -- ataxia_isClass
   "src_new/scripts/levi_ataxia/levi/ataxia/016_Targeting_Functions.lua",
   "src_new/scripts/levi_ataxia/levi/ataxia/017_Affliction_Management.lua",
   "src_new/scripts/levi_ataxia/levi/ataxia/curing/002_Wide_Groups.lua",

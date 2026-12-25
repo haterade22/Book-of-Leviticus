@@ -36,11 +36,9 @@ patterns:
   type: 1
 ]]--
 
--- "Balance used: 1.8s." ends one attack for its DPS (basher/022 ataxiaAttackDps). The game prints it after the attack's
--- damage lines (the wade record of 2026-12-19, OURS).
-if ataxiaAttackDps then ataxiaAttackDps.onBalance(matches[2]) end
 -- Blackout hides our swing's own line (serpent/026), not this one: about 30 bites of 2026-12-23 had only "Balance used" (OURS).
 if ataxia.afflictions and ataxia.afflictions.blackout and ataxiaBasher_serpentSwung then ataxiaBasher_serpentSwung() end
+if ataxiaBasher_serpentBalance then ataxiaBasher_serpentBalance(matches[2]) end -- what a garrote costs us now
 -- The price of a tumble (mnemosyne/009 S.tumbleBalance).
 local sw = ataxia.mnemosyne and ataxia.mnemosyne.swarm
 if sw and sw.onBalanceUsed then sw.onBalanceUsed(matches[2]) end

@@ -45,6 +45,7 @@ REGISTER = os.path.join(ROOT, "docs", "processes.md")
 HOME = os.path.expanduser("~")
 PROFILE = os.environ.get("LEVI_PROFILE", os.path.join(HOME, ".config", "mudlet", "profiles", "Leviticus Dom Profile"))
 WADES = os.environ.get("LEVI_WADES", os.path.join(os.path.dirname(ROOT), ".wades"))
+BOARD = os.environ.get("LEVI_BOARD", os.path.join(os.path.dirname(ROOT), ".board"))
 REFRESH_LOG = os.environ.get("LEVI_REFRESH_LOG", "E:/LEVI-Review-Refresh/refresh.log")
 HOUR, DAY = 3600, 86400
 CHECK_TASK = "LEVI daily health check"
@@ -404,7 +405,19 @@ def judge_written(t, played, what, slack=DAY, home_seen=True):
     return (OK if played - t <= slack else LATE), text
 
 
+def judge_tracker(page, chat):
+    """The status page of all sessions (tools/tracker.py), against the last line that any chat of this project wrote."""
+    if page is None:
+        return UNVERIFIED, "no status page here: no session of this computer has run tools/tracker.py"
+    return judge_written(page, chat, "the status page", slack=HOUR)
+
+
 # ----------------------------------------------------------------------------- the evidence
+def newest_chat():
+    import task_ledger
+    return max((mtime(p) or 0 for p in task_ledger.transcript_files()), default=None)
+
+
 def win_task(name):
     if os.name != "nt":
         return None
@@ -612,6 +625,7 @@ def rows(now=None):
     add("hook-python-stdin", judge_hook(settings, copy, runs, now, exists))
     add("repeats-read", judge_repeats_read(reads, now))
     add("sim-audit", judge_sim_audit(sim_audit_evidence(), now))
+    add("tracker", judge_tracker(mtime(os.path.join(BOARD, "STATUS.md")), newest_chat()))
     add("game-update", judge_update(installed_version(), local_build_version()))
     played = max((mtime(p) or 0 for p in decision_import.logs_in(os.path.join(PROFILE, "decisions"))), default=None)
     # The decision log against the other file that play writes: the saved settings (the profile saves at each change and at quit).

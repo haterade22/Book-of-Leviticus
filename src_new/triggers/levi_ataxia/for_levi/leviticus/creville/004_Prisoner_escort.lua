@@ -38,4 +38,5 @@ patterns:
 ]]--
 
 ataxia_Echo("Go back and get the sheets if you haven't already...")
-send("give 85662 to 122769",false)
+-- The numbers are those of one run of Leviticus (2026-12-24): nothing goes out for another player.
+if ataxia_ownOnly() then send("give 85662 to 122769",false) end

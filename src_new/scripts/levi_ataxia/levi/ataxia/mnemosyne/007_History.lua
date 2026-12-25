@@ -35,7 +35,8 @@ ataxia.mnemosyne = ataxia.mnemosyne or {}
 local M = ataxia.mnemosyne
 
 -- run: local run counter (bumped by startRun). claims/offers/affixes: flat
--- per-record lists tagged with `run`. library: [affixName] = description.
+-- per-record lists tagged with `run`. library: [affixName] = description; librarySeason: [affixName] = the season it was read in;
+-- libraryBefore: [affixName] = { text, season } of the sentence that it replaced.
 -- runSeasons: { [run] = season } for the runs still in this file (v4.7.599).
 M.history = M.history or { run = 0, claims = {}, offers = {}, affixes = {}, library = {}, boonLibrary = {},
                            runSeasons = {} }
@@ -535,6 +536,8 @@ function M._historyLoad()
   M.history.offers = M.history.offers or {}
   M.history.affixes = M.history.affixes or {}
   M.history.library = M.history.library or {}
+  M.history.librarySeason = type(M.history.librarySeason) == "table" and M.history.librarySeason or {}
+  M.history.libraryBefore = type(M.history.libraryBefore) == "table" and M.history.libraryBefore or {}
   M.history.boonLibrary = M.history.boonLibrary or {} -- name -> {description, rarity, maxEchoes}
   M.history.runSeasons = type(M.history.runSeasons) == "table" and M.history.runSeasons or {}
   -- ONE-TIME MIGRATION (2026-12-17). `boonUnknown` held names that a refused BOON CONTEMPLATE had
@@ -935,9 +938,24 @@ local function nameList(list)
 end
 local function listText(list) return list and table.concat(list, ", ") or "none" end
 
+-- Where our text of a boon comes from: 3 the game in this season (a contemplate, a screen), 2 the run tracker's list, which is this season's (028), 1 the
+-- game in a season before, 0 only the seed (010). The tracker's mark is asked first: the pull leaves `gameText` of the text that it replaced.
+function M._boonTextRank(rec)
+  if type(rec) ~= "table" then return 0 end
+  if rec.trackerText == true then return 2 end
+  if rec.gameText ~= true and rec.contemplatedAt == nil and rec.comboChecked == nil then return 0 end
+  return tonumber(rec.seenSeason) == M.season() and 3 or 1
+end
+
+-- A seed row that came with a season (`since`): in that season the boon is NEW, also for a player whose catalogue holds only our seed.
+local function seededIn(name, S)
+  local row = type(M.BOON_SEED) == "table" and M.BOON_SEED[name]
+  return type(row) == "table" and (tonumber(row.since) or 0) >= S
+end
+
 -- A boon of the seasons before: in the seed, or among the names that the seed does not have (010).
-local function oldBoon(name)
-  return (type(M.BOON_SEED) == "table" and M.BOON_SEED[name] ~= nil)
+local function oldBoon(name, S)
+  return (type(M.BOON_SEED) == "table" and M.BOON_SEED[name] ~= nil and not seededIn(name, S))
     or (type(M.boonOfSeason2) == "function" and M.boonOfSeason2(name))
 end
 
@@ -976,7 +994,8 @@ function M._seasonCheck(name, rec, new)
   local live = (M.season()) >= S
   -- A text stored before the climb's season came does not make a boon known (review of v4.7.602): the
   -- boon was unknown then, and it is NEW at its first sighting in the season.
-  local known = oldBoon(name) or ((rec.description ~= nil or rec.rarity ~= nil) and rec.unknownSeason ~= S)
+  local known = oldBoon(name, S) or ((rec.description ~= nil or rec.rarity ~= nil) and rec.unknownSeason ~= S
+    and not (seededIn(name, S) and M._boonTextRank(rec) == 0))
   -- A new base only when the season RISES: a release that moves a start later must not make the changed
   -- values the base (review of v4.7.599).
   if (tonumber(rec.baseSeason) or 0) < S then
@@ -1244,8 +1263,33 @@ function M.onOwnedRow(name, echoes, rarity)
   return true
 end
 
+-- The library's sentence of an affix: the newest one, with its season. The first one used to stay for good, so after a season it said what the
+-- game no longer does (OURS, our archives, 5,332 rows of 49 affixes: Haemophiliac has had three sentences, Apathetic, Ricketts and Venomous two
+-- each, and no old one ever came back). The sentence before it stays beside it.
+-- Is `a` the start of `b`, cut before its end? A capture that ended too early is no new sentence.
+local function cutOf(a, b)
+  return #a < #b and b:sub(1, #a) == a and not a:find("[%.!%?]$")
+end
+
+local function learnAffix(name, text)
+  local h = M.history
+  h.library = h.library or {}
+  h.librarySeason, h.libraryBefore = h.librarySeason or {}, h.libraryBefore or {}
+  local was = h.library[name]
+  if text == "" then h.library[name] = was or "" return end
+  if was and cutOf(text, was) then return end
+  if was ~= text then
+    if was and was ~= "" and not cutOf(was, text) then
+      h.libraryBefore[name] = { text = was, season = h.librarySeason[name] }
+      if not M._quiet() then M.echo("Affix <cyan>" .. name .. "<reset> has a new sentence: <white>" .. text) end
+    end
+    h.library[name] = text
+  end
+  h.librarySeason[name] = (M.season())
+end
+
 -- list: array of { name, description } from the "Ongoing effects:" block. New to
--- the run -> record; new ever -> add to the all-time library.
+-- the run -> record; each one -> the all-time library (learnAffix).
 function M._recordAffixes(list)
   local run = M.history.run
   for _, a in ipairs(list or {}) do
@@ -1258,9 +1302,7 @@ function M._recordAffixes(list)
         table.insert(M.history.affixes, { run = run, name = a.name, description = a.description or "", unproved = unproved() })
         if not M._quiet() then M.echo("Affix <cyan>" .. a.name) end
       end
-      if not M.history.library[a.name] then
-        M.history.library[a.name] = a.description or ""
-      end
+      learnAffix(a.name, a.description or "")
     end
   end
   M._historySave()
@@ -1321,7 +1363,11 @@ function M.reportLibrary()
   for _, name in ipairs(names) do
     cecho("\n  <cyan>" .. name)
     local d = M.history.library[name]
-    if d and d ~= "" then cecho("\n      <grey>" .. d) end
+    local season, old = (M.history.librarySeason or {})[name], (M.history.libraryBefore or {})[name]
+    if d and d ~= "" then cecho("\n      <grey>" .. d .. (season and (" (Season " .. season .. ")") or "")) end
+    if type(old) == "table" and old.text then
+      cecho("\n      <grey>before" .. (old.season and (" (Season " .. old.season .. ")") or "") .. ": " .. old.text)
+    end
   end
 end
 
@@ -1346,7 +1392,8 @@ end
 -- So the catalogue is ALSO written to its own file, and loading MERGES rather than replaces --
 -- same semantics as `_learnBoon`, where the offer screen supplies the description, the BOONS
 -- list supplies rarity and the detail screen supplies maxEchoes, and no source ever blanks a
--- field another one filled. That makes an import safe: a backup can only ever add.
+-- field another one filled. That makes an import safe: it adds, and it replaces a text only by one
+-- from a better source (M._boonTextRank).
 local function boonDbFile()
   if type(getMudletHomeDir) ~= "function" then return nil end
   return getMudletHomeDir() .. "/mnemosyne_boons.lua"
@@ -1420,6 +1467,12 @@ local function typed(f, v)
   return v
 end
 
+-- FILL ONLY, with one exception (2026-12-24): a record with a better source than ours (M._boonTextRank: the game before the tracker's list, that before
+-- the seed) brings its text, rarity and echo count with it, and its marks in place of ours. Its marks (gameText, trackerText, the seasons) never go
+-- beside another text of ours: the seed's sentence, or one of the season before, would then pass for this season's, and nothing would correct it.
+local TEXT_FIELDS = { description = true, rarity = true, maxEchoes = true, echoFloor = true }
+local TEXT_MARKS = { gameText = true, trackerText = true, seenSeason = true, newSeason = true, changedSeason = true, baseSeason = true, baseDescription = true,
+                     baseRarity = true, baseMaxEchoes = true }
 function M._boonDbMerge(src)
   if type(src) ~= "table" then return 0, 0 end
   M.history.boonLibrary = M.history.boonLibrary or {}
@@ -1434,13 +1487,25 @@ function M._boonDbMerge(src)
         added = added + 1
       else
         local touched = false
+        local theirs, ours = rec.description, cur.description
+        local other = type(theirs) == "string" and theirs ~= "" and type(ours) == "string" and ours ~= "" and theirs ~= ours
+        local better = type(theirs) == "string" and theirs ~= "" and M._boonTextRank(rec) > M._boonTextRank(cur) -- the same words too: their rarity counts
+        if better then
+          for f in pairs(TEXT_FIELDS) do
+            local v = mergeValue(typed(f, rec[f]))
+            if v ~= nil and v ~= "" then cur[f], touched = v, true elseif f == "echoFloor" and rec.maxEchoes then cur[f] = nil end
+          end
+          for f in pairs(TEXT_MARKS) do -- our values from before the season stay when theirs has none
+            if f:sub(1, 4) ~= "base" or rec.baseSeason ~= nil then cur[f] = typed(f, rec[f]) end
+          end
+        end
         for _, f in ipairs(M.BOON_DB_FIELDS) do
           local have = cur[f]
           local empty = (have == nil) or (have == "")
             or (type(have) == "table" and #have == 0)
             or (have ~= nil and typed(f, have) == nil)
           -- A boon we contemplated in this season has the game's own answer: no list means no conflict (v4.7.838). The seed must not give it back.
-          if empty and not (f == "conflictsWith" and not M._needsContemplate(cur)) then
+          if empty and not (f == "conflictsWith" and not M._needsContemplate(cur)) and not (TEXT_MARKS[f] and other and not better) then
             local v = mergeValue(typed(f, rec[f]))
             if v ~= nil and v ~= "" then
               cur[f] = v
@@ -1544,7 +1609,8 @@ function M.reportBoonDb(filter)
       cecho("\n      <cyan>combo: <grey>needs " .. table.concat(rec.unlocksFrom, ", ") .. "<reset>")
     end
     if rec.description and rec.description ~= "" then
-      cecho("\n      <grey>" .. rec.description)
+      cecho("\n      <grey>" .. rec.description
+        .. ((M.boonTextSingle and M.boonTextSingle(name)) and " <DimGrey>(text of Season 2, one source: the numbers can be old)" or "") .. "<reset>")
       -- Annotate with what we parse out of it, so the database answers the question the
       -- offer screen asks rather than just storing prose.
       local grants = M._immunitiesFrom and M._immunitiesFrom(rec.description) or {}

@@ -355,6 +355,148 @@ describe("one or two hard hitters that our health covers", function()
     S._askHidden = askHidden
     expect(asks).toBe(0)                        -- and no DIAGNOSE in front of the way in
   end)
+
+  -- THE RIPPLE'S BOSS (2026-12-24): only when the room rate is the one reason, below ripple 30 (S._bossStands). `blow`: his biggest one, % of our health.
+  local TEN = 10000
+  local function bossRoom(pct, blow, o)
+    o = o or {}
+    local max = o.max or TEN
+    world({ n = 1 })
+    mnemMaklaksPromise = false
+    ataxiaMobs = { expect = function() return { big = 1 } end }     -- a biggest blow on record that changes nothing
+    M.run.lives, held, M.run.ripple, M.run.boss = 3, {}, o.ripple or 10, "lava wyrm"
+    M._heldBoons = function() return held end
+    cfg.swarm.hitRunRate = o.bar or 30
+    if blow then blows(max * blow / 100, nil, max * blow / 100) end
+    health(pct, max)
+    ataxiaTemp.mnemRateRooms = { [200] = { at = clock, pct = o.rate or 31, ripple = M.run.ripple } }
+  end
+  local function stays() local on, _, st = S._hitRunWhy(); return on == false and st == "stands" end
+
+  it("the boss by the room rate alone: we stay while four rounds leave us above the line", function()
+    bossRoom(96, 10.7)
+    expect((S._standsIn())).toBeFalse()                    -- not asked as `rateOnly`: the boss, as before
+    expect(select(2, S._standsIn())).toBe("the boss")
+    expect(stays()).toBeTrue(); expect(starts()).toBeFalse()
+    expect(row("swarm", "stay and fight", "the boss: 1 in there, ~1070 a round: 4.0 rounds leave 53%, the escape line is 35%") ~= nil).toBeTrue()
+    expect(#sent).toBe(0)
+    bossRoom(89, 12.4); expect(stays()).toBeTrue(); expect(starts()).toBeFalse()
+    bossRoom(87, 18.1); expect(starts()).toBeTrue()
+    bossRoom(89, 18.7); expect(starts()).toBeTrue()
+    bossRoom(90, 15); expect(starts()).toBeTrue()          -- three rounds would leave 45%, four leave 30%
+    bossRoom(96, 5, { rate = 48 }); expect(stays()).toBeFalse()   -- the rate is more than his blows: 16% a round
+  end)
+  it("the boss: a slow tumble out is six rounds", function()
+    bossRoom(96, 10.7); mnemRollHide = true                -- 31%; five would leave 42%
+    expect(starts()).toBeTrue()
+    bossRoom(96, 10.7); mnemRollHide = true; held["Acrobat"] = 1
+    expect(starts()).toBeFalse()
+    mnemRollHide = false
+  end)
+  it("the boss: what sends us out as before", function()
+    local lock, prey, hidden = ataxia_lockStage, M.runHasAffix, ataxia_healthHidden
+    for name, set in pairs({
+      ["last life"] = function() M.run.lives = 1 end,
+      ["lives not known"] = function() M.run.lives = nil end,
+      ["Bravado"] = function() mnemBravado = true end,
+      ["hidden health"] = function() ataxia_healthHidden = function() return "recklessness" end end,
+      ["a lock"] = function() ataxia_lockStage = function() return 1 end end,
+      ["Prey"] = function() M.runHasAffix = function(a) return a == "Prey" end end,
+      ["dying fast"] = function() S._dyingFastAt = clock end,
+      ["a blow not known"] = function() ataxiaTemp.magiKiteBlows = nil end,
+    }) do
+      bossRoom(96, 10.7)
+      expect(stays()).toBeTrue()
+      set()
+      if S._standsIn(nil, nil, true) or stays() then error("it stays with: " .. name) end
+      ataxia_lockStage, M.runHasAffix, ataxia_healthHidden, mnemBravado, S._dyingFastAt = lock, prey, hidden, nil, nil
+    end
+    bossRoom(96, 10.7, { ripple = 29 }); expect(stays()).toBeTrue()
+    bossRoom(96, 10.7, { ripple = 30 }); expect(stays()).toBeFalse(); expect((S._hitRunWhy())).toBeTrue()
+    bossRoom(75, 5, { bar = 20, rate = 20 }); expect(stays()).toBeTrue()      -- 48%
+    bossRoom(74, 5, { bar = 20, rate = 20 }); expect(stays()).toBeFalse(); expect((S._hitRunWhy())).toBeTrue()
+    bossRoom(96, 5, { bar = 20, rate = 20 })                                  -- one more in there, a weak one
+    ataxia.denizensHere["472162"] = CENTI; blows(nil, 100)
+    expect(select(2, S._standsIn(nil, nil, true))).toBe("the boss"); expect(starts()).toBeTrue()
+  end)
+  it("the boss: a big hit, the damage alarm and the player's press are asked as before", function()
+    bossRoom(96, 10.7, { max = 40000 }); expect(stays()).toBeTrue()           -- 4280, below the ripple of the big-hit rule
+    bossRoom(96, 10.7, { max = 40000 }); cfg.swarm.hitRunFrom = 5
+    local on, why = S._hitRunWhy()
+    expect(on).toBeTrue(); expect(why).toContain("one attack here took 4280")
+    bossRoom(96, 10.7); expect((S._hitRunWhy(true))).toBeTrue()
+    local forced = S.hitRunForced
+    S.hitRunForced = function() return "the player's hit and run" end
+    on = S._hitRunWhy()
+    S.hitRunForced = forced
+    expect(on).toBeTrue()
+  end)
+  it("the boss: one of the rounds is the biggest blow on record for his kind", function()
+    local big
+    local function table1() ataxiaMobs = { expect = function(k) return k == ataxiaBasher_mobKey(WYRM) and { big = big } or nil end } end
+    bossRoom(96, 10.7); big = 2200; table1()               -- 96 - 3 x 10.7 - 22
+    local on, text = S._standsIn(nil, nil, true)
+    expect(on).toBeTrue(); expect(text).toContain("~1070 a round and one of ~2200: 4.0 rounds leave 41%")
+    bossRoom(89, 10.7); table1(); expect((S._standsIn(nil, nil, true))).toBeFalse()   -- 34%; without the record 46%
+    big = 900; expect(select(2, S._standsIn(nil, nil, true))).toContain("~1070 a round: 4.0 rounds leave 46%")
+    M.run.boss = nil; big = 9000                           -- no boss: his record is not asked
+    expect((S._standsIn(nil, nil, true))).toBeTrue()
+    -- The real table: Hildabroom at ripple 10, her psychic blow (22% on 2026-12-23) not seen yet.
+    local HILDA = "Hildabroom, the Wicked Witch"
+    local function hilda(pct)
+      bossRoom(pct, nil, { max = 10682 })
+      M.run.boss, ataxia.denizensHere["472161"] = HILDA, HILDA
+      K.noteBlow(ataxiaBasher_mobKey(HILDA), 1175, "cold", clock)
+      load(SCR .. "basher/020_Denizen_Blows_Data.lua"); load(SCR .. "basher/021_Denizen_Blows.lua")
+      return (S._standsIn(nil, nil, true))
+    end
+    expect(hilda(97)).toBeTrue(); expect(hilda(85)).toBeFalse()
+    -- No biggest blow on record: no row (Hycanthus), a rough row (Beck: only his typical blow), no table.
+    for _, name in ipairs({ "Hycanthus, the Tester", "Chief Constable Beck" }) do
+      bossRoom(97, nil)
+      M.run.boss, ataxia.denizensHere["472161"] = name, name
+      K.noteBlow(ataxiaBasher_mobKey(name), 1070, "cutting", clock)
+      load(SCR .. "basher/020_Denizen_Blows_Data.lua"); load(SCR .. "basher/021_Denizen_Blows.lua")
+      local on2, why2 = S._standsIn(nil, nil, true)
+      expect(on2).toBeFalse(); expect(why2).toBe("the boss: his biggest blow is not on record")
+    end
+    bossRoom(97, 10.7); expect((S._standsIn(nil, nil, true))).toBeTrue()
+    ataxiaMobs = nil; expect((S._standsIn(nil, nil, true))).toBeFalse()
+  end)
+  it("the boss, next door: a plain way in when the rate alone sent us out, a hit and run after a big hit", function()
+    bossRoom(96, 10.7)
+    S._hitRun = { room = 200, kinds = S._kindsHere(), count = 1 }
+    ataxia.denizensHere, MAP.current, S.swarmRoom = {}, 100, 200
+    local still, why = S._hitRunStill(200)
+    expect(still).toBeFalse(); expect(why).toContain("we stay and fight: the boss: 1 in there")
+    S._hitRun.big = 4280; expect((S._hitRunStill(200))).toBeTrue()
+    S._hitRun.big = nil
+    ataxiaMobs = { expect = function() return { big = 4500 } end }        -- 96 - 3 x 10.7 - 45: his record counts next door too
+    expect((S._hitRunStill(200))).toBeTrue()
+    ataxiaMobs = { expect = function() return { big = 1 } end }
+    local line = S.escapeLine
+    S.escapeLine = function() return 55 end                               -- Echo of Nemuritoaure: 53% is under it
+    expect((S._hitRunStill(200))).toBeTrue()
+    S.escapeLine = line
+    expect((S._hitRunStill(200))).toBeFalse()
+    S._hitRun.count = 2; expect((S._hitRunStill(200))).toBeTrue()
+    S._hitRun.count = 1
+    ataxia.denizensHere = { ["472161"] = WYRM }            -- he came after us
+    expect((S._hitRunStill(200))).toBeTrue()
+    S.swarmRoom = nil
+  end)
+  it("the boss, in the shadow record: the row says what the live rule said", function()
+    local function said(o)
+      bossRoom(89, 18.7, { ripple = 25, max = o and 40000 or TEN })
+      if o then cfg.swarm.hitRunFrom = 5 end
+      expect(starts()).toBeTrue()
+      for _, r in ipairs(rows) do if has(r.act, "small room") then return r.why end end
+      return ""
+    end
+    expect(said()).toContain("the stay rule: the boss: 1 in there, ~1870 a round: 4.0 rounds leave 14%")
+    local big = said(true)
+    expect(big).toContain("the stay rule: the boss"); expect(has(big, "the stay rule: the boss:")).toBeFalse()
+  end)
 end)
 
 end)

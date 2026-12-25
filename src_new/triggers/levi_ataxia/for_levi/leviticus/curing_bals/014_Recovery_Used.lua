@@ -36,6 +36,9 @@ patterns:
 ]]--
 
 if ataxia_noteRecovery then ataxia_noteRecovery(matches[2], matches[3]) end
+-- The cost line ends one attack for its DPS (basher/022). The game prints it after the attack's damage lines (the wade
+-- record of 2026-12-19, OURS).
+if ataxiaAttackDps and ataxiaAttackDps.onUsed then ataxiaAttackDps.onUsed(matches[2], matches[3]) end
 -- The Apostate's SHRIVEL (apostate/015): this cost line right after its run line says that it took the limb.
 if type(apostate) == "table" and apostate.costLine then apostate.costLine(matches[2], matches[3]) end
 -- The wade log (mnemosyne/020): this cost line ends one of our attacks. Its entries run in pcall.

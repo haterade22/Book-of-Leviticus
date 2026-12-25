@@ -8,6 +8,7 @@ import contextlib
 import gzip
 import io
 import os
+import sqlite3
 import shutil
 import sys
 import tempfile
@@ -310,6 +311,57 @@ class Every(Folder):
             self.assertIn("2026-12-14_100000_Runewarden 0.00 h", said.getvalue())
         with mock.patch.dict(os.environ, env), mock.patch.object(wade_db, "find_profile", side_effect=AssertionError("a trial folder reads no profile")):
             self.assertEqual([n + ".log" for n, _ in supply_use.records(self.out)], [self.STORED], "another --out: only the records in it")
+
+
+class Supply(Folder):
+    """tools/supply_use.py: the hours of a long wade, and the table that it prints for SUP.NEED."""
+    def test_a_night_between_two_ripples_is_no_time_of_the_wade_and_the_wade_still_counts(self):
+        os.makedirs(self.out, exist_ok=True)
+        c = sqlite3.connect(os.path.join(self.out, "wades.db"))
+        c.execute("create table wades(id int, class text, started real)")
+        c.execute("create table ripples(wade int, ripple int, started real, sec real)")
+        c.executemany("insert into wades values(?,?,?)", [(1, "Magi", 0), (2, "Bard", 500000)])
+        # wade 1: 1 h, half an hour of pause, 1 h, a night of 10 h, 2 h; wade 2: 3 h
+        c.executemany("insert into ripples values(?,?,?,?)", [(1, 1, 0, 3600), (1, 2, 5400, 3600), (1, 3, 45000, 7200), (2, 1, 500000, 10800)])
+        c.commit()
+        c.close()
+        hours, wid, what, left = supply_use.long_wade(self.out, 10)
+        self.assertEqual((round(hours, 3), wid, what), (4.5, 1, "Magi, ripples 1-3"))
+        self.assertEqual(left, ["1 (Magi): 1 pause(s) between ripples, 10.0 h, not counted"])
+
+    def test_the_rate_that_ships_stays_where_these_records_show_less(self):
+        rates = supply_use.shipped()
+        self.assertGreater(rates["mending"], 300)
+        lua = os.path.join(self.dir, "s.lua")
+        with open(lua, "w", encoding="utf-8") as f:
+            f.write("SUP.LONG_HOURS = 2.5   -- x\nSUP.NEED = {\n  aurum = 5, mending = 100,\n  venom = 10,\n}\nSUP.DEEP = {\n  mana = 7,\n}\n")
+        self.assertEqual(supply_use.shipped(lua), {"aurum": 2, "mending": 40, "venom": 4})
+
+    def test_the_printed_table_keeps_a_higher_shipped_rate_and_is_stable(self):
+        """One hour of a record with 30 sips of mending and 9 of mana; the wade is 2.004 h, the table says 2.00."""
+        lua = os.path.join(self.dir, "s.lua")
+        def ship(hours, **need):
+            with open(lua, "w", encoding="utf-8") as f:
+                f.write("SUP.LONG_HOURS = %.2f\nSUP.NEED = {\n  %s,\n}\n" % (hours, ", ".join("%s = %d" % kv for kv in sorted(need.items()))))
+        def printed(hours):
+            out = io.StringIO()
+            use = {"mending": {"SIP": 30}, "mana": {"SIP": 9}}
+            with mock.patch.object(supply_use, "records", lambda out: [("a", ["a"])]), mock.patch.object(supply_use, "counts_of", lambda paths: (use, 3600)), \
+                    mock.patch.object(supply_use, "long_wade", lambda out, last: (hours, 1, "Serpent", [])), \
+                    mock.patch.object(supply_use, "shipped", lambda real=supply_use.shipped: real(lua)), contextlib.redirect_stdout(out):
+                code = supply_use.main(["--out", self.out, "--lua"])
+            return code, out.getvalue()
+        ship(2, mending=80, mana=10, ash=5)
+        code, out = printed(2.004)
+        self.assertEqual(code, 0)
+        self.assertIn("SUP.LONG_HOURS = 2.00\n", out)
+        self.assertIn("  ash = 5, mana = 18, mending = 80,\n", out)
+        self.assertIn("stays: ash, mending\n", out)
+        ship(2, ash=5, mana=18, mending=80)
+        self.assertEqual(printed(2.004)[1], out, "its own output pasted in gives the same table")
+        code, out = printed(None)
+        self.assertEqual(code, 1)
+        self.assertNotIn("SUP.NEED", out)
 
 
 class Read(Folder):

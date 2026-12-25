@@ -33,8 +33,8 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: You begin to wield a Braincrusher flail in your left hand.
-  type: 3
+- pattern: ^You (?:begin|start) to wield .*flail.* in your left hand\.$
+  type: 1
 ]]--
 
 wieldweapons = "flails"

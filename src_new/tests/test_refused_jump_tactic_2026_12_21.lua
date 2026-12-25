@@ -106,6 +106,7 @@ describe("a refused jump with no replacement ends its tactic (2026-12-21)", func
       local rec = world(60, {
         { 1, function(ctx) ataxiaBasher_mountedSet(c[1]); pull(ctx, c[2]) end },
         { 1.5, function(ctx)
+          if not c[2] then ctx.S.onIcewall("south") end -- "... and summon an icewall to the south.": the `point` ran before the leap was refused
           fire(c[4], c[5])
           got.lost, got.state, got.held = ctx.S._moveWatch.lost, ctx.S.state, held()
         end },
@@ -196,6 +197,7 @@ describe("a refused jump with no replacement ends its tactic (2026-12-21)", func
         { 1, function(ctx)
           ataxiaBasher_mountedSet(false); pull(ctx, true)
           ctx.S.wallRaised = {}
+          ataxia.afflictions.prone = true                    -- standing it walks (S._hurtWalks, v4.7.860)
           fire(HAM, NO)                                      -- no wall: the tumble goes
           got.first = ctx.S._moveWatch.verb .. " " .. ctx.S.state
           ctx.S.wallRaised = { [100] = "north" }             -- learned after it
@@ -295,7 +297,7 @@ describe("the readers of a refused way back, and every wait that had no end (sec
     expect(got.dying).toBeFalse()
     expect(got.back).toBeNil()
     expect(got.swap).toBe("e")
-    expect(bodies(rec, 1.95, 2.5)).toBe("stand/tumble e")
+    expect(bodies(rec, 1.95, 2.5)).toBe("stand/e")           -- the walk on a hurt leg (S._hurtWalks, v4.7.860)
   end)
 
   it("bound for longer than the park lasts: the pull and the way back in end, and the room decides again", function()

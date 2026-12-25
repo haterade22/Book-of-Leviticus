@@ -337,6 +337,8 @@ function ataxia_curingSyncIdle()
   -- and groupFight needs two: the player-hit clock (deffing/008, stamped by every player hit through 036 D.hit) holds the
   -- sync for 60 s. It also counts the login, so the login sync waits one more poll. Review of f994aa15e, MEDIUM 2.
   if classDetect and classDetect.attackerRecent and classDetect.attackerRecent(60) then
+    local at, login = tonumber(ataxiaTemp and ataxiaTemp.playerHitAt), tonumber(ataxiaTemp and ataxiaTemp.pveLoginAt)
+    if login and (not at or at < login) then return false, "the first 60 s after a login" end
     return false, "a player hit us in the last 60 s"
   end
   for aff, v in pairs((ataxia and ataxia.afflictions) or {}) do
@@ -410,7 +412,7 @@ function ataxia_curingSyncSettled(set)
   set = set:lower()
   local bash = ataxia.settings and ataxia.settings.bashcuring
   if bash and type(bash.setname) == "string" and bash.setname:lower() == set and not bash.active then return end
-  P.unknown = nil
+  P.unknown, P.typed = nil, nil
   if classDetect and classDetect.state then classDetect.state.currentCuringset = set end
   session().unsettled = nil
 end
@@ -677,6 +679,7 @@ local function onRows(run, set)
       return nextSet(run)
     end
     run.expect, run.got, run.retried, run.writing = {}, {}, false, set
+    run.reread = set == run.origin -- a priority that you type meanwhile is seen by a new list only
     local pairsLeft = {}
     for _, d in ipairs(m.write) do run.expect[d.aff] = d.want; pairsLeft[d.aff] = d.want end
     -- UNVERIFIED that the game answers a bad name with this line: it is what AFFLICTION SHOW answers
@@ -702,6 +705,7 @@ function ataxia_curingSyncLine(aff, num)
     local s = ataxia_curingSyncSettings()
     s.base[set] = s.base[set] or {}
     s.base[set][aff] = num
+    if ataxia_prioOwnWritten then ataxia_prioOwnWritten(set, aff, num) end -- each row at once: a run can stop between two
     if run.only == aff and s.pinned[set] then s.pinned[set][aff] = nil end
     for name in pairs(run.expect) do
       if not run.got[name] then return end
@@ -724,6 +728,20 @@ function ataxia_curingSyncRefused(kind)
   if not ok then fail(run, err) end
 end
 
+-- Trigger 815 names a set, and no switch of ours is on its way: the player typed it during the run (2026-12-25). Each command
+-- after it would write this set's rows into that one, so the run ends here and sends nothing; 002 then follows the switch.
+function ataxia_curingSyncForeign(name)
+  local run = session().run
+  if not run or run.over or run.at == nil or run.at == name then return false end
+  local ok, err = pcall(function()
+    stopSet(run, run.current or run.at, "you switched the curing set to " .. tostring(name) .. " meanwhile")
+    run.interrupted, run.reread = true, name == run.origin
+    finish(run, true)
+  end)
+  if not ok then fail(run, err) end
+  return ok
+end
+
 local function readSet(run, set, retry)
   run.current = set
   local switch = run.at ~= set
@@ -738,6 +756,7 @@ local function readSet(run, set, retry)
     local s = ataxia_curingSyncSettings()
     if set ~= run.origin then s.visiting = { set = set, origin = run.origin } end
     save()
+    if ataxia_expectSwitch then ataxia_expectSwitch(set) end -- ours: trigger 815 must not write the defence list once more
     send("curingset switch " .. set .. ";curing priority list", false)
     run.at = set
     -- Every switch ends with our defence list (AGENTS.md, "A curingset switch brings back that set's own defence list").
@@ -778,7 +797,7 @@ goHome = function(run)
   run.writing = nil
   if run.at == run.origin then return finish(run, true) end
   if ataxiaPrioSets and ataxiaPrioSets.offline then return abort(run, "the link dropped") end
-  run.current = run.origin
+  run.current, run.reread = run.origin, nil -- the way home reads the list
   local home = run.origin
   ataxia_prioReadFor(home, protected(run, function(_, listed)
     if session().run ~= run or run.over or listed ~= home then return end
@@ -787,6 +806,7 @@ goHome = function(run)
   ataxiaPrioGen = (ataxiaPrioGen or 0) + 1
   run.gen = ataxiaPrioGen
   budget(1)
+  if ataxia_expectSwitch then ataxia_expectSwitch(home) end
   send("curingset switch " .. home .. ";curing priority list", false)
   run.at = home
   if ataxia_reapplyDefencePriorities then pcall(ataxia_reapplyDefencePriorities, false) end
@@ -843,12 +863,14 @@ finish = function(run, home)
   if home then s.visiting = nil end
   local P = ataxiaPrioSets
   if P and (ataxiaPrioGen or 0) == run.gen then
-    P.quietUntil = math.max(tonumber(P.quietUntil) or 0, now() + 3)
+    -- The list on the way back is the last answer, so no line of another set comes after it. With no such list one can.
+    if not home then P.quietUntil = math.max(tonumber(P.quietUntil) or 0, now() + 3) end
     if home then
       -- The game's header named the set: the server's set is known now.
       local bash = ataxia.settings and ataxia.settings.bashcuring
       local onBash = bash and type(bash.setname) == "string" and bash.setname:lower() == run.origin
       if onBash then P.unknown = run.prevUnknown else ataxia_curingSyncSettled(run.origin) end
+      if run.reread and ataxia_prioReadNow then ataxia_prioReadNow() end
     elseif run.at == nil then
       P.unknown = run.prevUnknown -- it never moved the server
     else

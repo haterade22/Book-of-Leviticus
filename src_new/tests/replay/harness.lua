@@ -33,20 +33,30 @@ H.SCR = "src_new/scripts/levi_ataxia/levi/ataxia/"
 H.LOAD = {
   "misc_scripts/038_Own_Items.lua", -- "whose item is this?": every profile has these (test_runner.lua loads it too)
   "misc_scripts/002_System_Class_Functions.lua",
+  "misc_scripts/005_Tower_Boons.lua",
   "ataxia/003_Queueing_Related.lua",
   "ataxia/008_Bash_Curing_Profile.lua",
   "basher/001_Bashing_Functions.lua",
   "basher/002_Class_Bashing.lua",
   "basher/003_Bash_Stats_Functions.lua",
   "basher/008_Denizen_State.lua",
+  "basher/016_Numb_Debt.lua", -- ataxia_effHp/effHpp: what every safety reads as our life (2026-12-24)
+  "basher/018_Hidden_Health.lua", -- the estimate while recklessness hides our health (2026-12-24)
   "basher/020_Denizen_Blows_Data.lua", -- what each kind deals (S._knownDeadly, S._roomRound), v4.7.848
   "basher/021_Denizen_Blows.lua",
+  "basher/024_Rescues_Now.lua", -- what genrunning/004 asks before every hold (2026-12-24)
+  "genrunning/002_search_targets.lua", -- its helpers (the stormhammer list); the pick itself stays the timeline's (promptLine)
   "genrunning/004_Autobashing_Functions.lua",
   "mnemosyne/005_Ripple_Map.lua",
   "mnemosyne/008_Explorer.lua",
   "mnemosyne/009_Swarm_Tactics.lua",
   "mnemosyne/017_Affix_Registry.lua",
   "mnemosyne/018_Magi_Kite.lua",
+  "mnemosyne/030_Wait_Sip.lua",
+  "mnemosyne/032_Priest_Mana.lua", -- the corrupted priest: our mana is our life beside him (v4.7.849)
+  "mnemosyne/033_Basilisk_Gaze.lua", -- the shadowy basilisk (S._gazeStepFirst), 2026-12-24
+  "mnemosyne/034_Sky_Rest.lua", -- a boss who follows: the rest in the air, who dragged us, the held landing (v4.7.854)
+  "update_stuff/003_ataxia_RoomContents_Update.lua", -- the room's list (`items`): its own order and its claim by Room.Info
 }
 
 -- The real triggers a `line` event runs (src_new/triggers): the body of each file is run with `matches` and
@@ -62,11 +72,15 @@ H.TRIGGERS = {
     lua = { "^You cease your tumbling%.$" } },
   { file = TRG .. "mnemosyne/022_Flight_Lines.lua", pcre = [[^The ring of shining metal carries you up into the skies\.]],
     lua = { "^The ring of shining metal carries you up into the skies%.", "^You land easily, back on the ground again%." } },
+  { file = TRG .. "mnemosyne/050_Dragged_From_Sky.lua", pcre = "^A tentacle shoots up from the ground, wraps itself around you",
+    lua = { "^A tentacle shoots up from the ground, wraps itself around you, and drags you back to earth%.$" } },
   { file = TRG .. "mnemosyne/011_Ice_Slip.lua", pcre = "^You slip and fall on the ice",
     lua = { "^You slip and fall on the ice" } },
   { file = TRG .. "mnemosyne/114_Escape_Move_Answer.lua", pcre = "You must regain balance first.",
     lua = { "^You must regain balance first%.$", "^You must regain equilibrium first%.$",
-            "^You are recovering equilibrium and cannot move yet%.$" } },
+            "^You are recovering equilibrium and cannot move yet%.$", "^%[System%]: Running queued %w+ command: LVMOVE",
+            "^%[System%]: Added (.+) to your ([%w! ]+) queue%.", "^%[System%]: Prepended (.+) to your ([%w! ]+) queue%.",
+            "^You are too stunned to be able to do anything%.$", "^You are no longer stunned%.$", "^Now now, don't be so hasty!$" } },
   { file = TRG .. "mnemosyne/143_Nightmare_Forms.lua", pcre = "^A twisted nightmare forms in the wake of fresh death",
     lua = { "^A twisted nightmare forms in the wake of fresh death",
             "^Pale vapour spills across the ground as a manifested nightmare drifts silently into view" } },
@@ -79,7 +93,61 @@ H.TRIGGERS = {
     lua = { "^Flames lick around you %- you are on fire!$" } },
   { file = TRG .. "mnemosyne/150_Burning_Salved.lua", pcre = "The fires consuming you diminish somewhat.",
     lua = { "^The fires consuming you diminish somewhat%.$", "^The raging fire about your skin goes out%.$" } },
+  -- 2026-12-24 (the raw wade records): what a swing costs, a hit that waits, the end of a tumble, what heals while our health is hidden, the priest.
+  { file = TRG .. "825_Balance_Used.lua", pcre = [[^Balance used: ([\d.]+)s\.$]], lua = { "^Balance used: ([%d.]+)s%.$" } },
+  { file = TRG .. "001_QUEUE_COLOR_BALANCE.lua", pcre = [[^(.*) was added to your balance queue\.$]],
+    lua = { "^(.*) was added to your balance queue%.$" } },
+  { file = TRG .. "misc_alerts/005_Tumble_Complete.lua", pcre = [[^You tumble out of the room\.$]], lua = { "^You tumble out of the room%.$" } },
+  { file = TRG .. "mnemosyne/162_Roll_Hide_Shed.lua", pcre = "^Your inelegant departure sends your pursuers",
+    lua = { "^Your inelegant departure sends your pursuers" } },
+  { file = TRG .. "balances/002_Sip_Used.lua", pcre = "The elixir heals and soothes you.",
+    lua = { "^You take a drink from .+ vial%.$", "^The elixir heals and soothes you%.$", "^Your mind feels stronger and more alert%.$" } },
+  { file = TRG .. "balances/004_Potash_Moss_Used.lua", pcre = "You feel your health and mana replenished.",
+    lua = { "^You feel your health and mana replenished%.$" } },
+  { file = TRG .. "mnemosyne/049_Ablaze_Burn.lua", pcre = [[^The roaring inferno engulfs you as you fight to find a way out\.$]],
+    lua = { "^The roaring inferno engulfs you as you fight to find a way out%.$" } },
+  { file = TRG .. "mnemosyne/176_Corrupted_Priest_Comes.lua", pcre = "^Blinding light flashes across your vision, the sacred flames",
+    lua = { "^Blinding light flashes across your vision, the sacred flames" } },
+  { file = TRG .. "mnemosyne/177_Corrupted_Priest_Kills.lua",
+    pcre = [[^A terrible flash and an instant of soul searing agony herald the prayer's end\.]],
+    lua = { "^A terrible flash and an instant of soul searing agony herald the prayer's end%." } },
 }
+-- { [boon name] = its global }, read from the shipped files: 004's table, and each trigger mnemosyne/NNN that sets one flag.
+local boonFlags
+function H.boonFlags()
+  if boonFlags then return boonFlags end
+  boonFlags = {}
+  local fh = assert(io.open(H.SCR .. "mnemosyne/004_Parsers.lua", "r"))
+  local src = fh:read("*a"):match("M%.BOON_FLAGS = {(.-)\n}")
+  fh:close()
+  for name, flag in src:gmatch('%["([^\n]-)"%]%s*=%s*"(%w+)"') do boonFlags[name] = flag end
+  for name, spec in pairs({ ["Roll Hide"] = "021_Roll_Hide:mnemRollHide", ["Death Stare"] = "085_Death_Stare:mnemDeathStare",
+                            ["Hammer and Anvil"] = "018_Hammer_And_Anvil:mnemHammerAnvil", ["Resourceful"] = "045_Resourceful:mnemResourceful",
+                            ["Bloodscent"] = "027_Bloodscent:mnemBloodscent", ["Searing Light"] = "087_Searing_Light:mnemSearingLight",
+                            ["Obligate Carnivore"] = "081_Obligate_Carnivore:mnemObligateCarnivore",
+                            ["Berserker's Edge"] = "083_Berserkers_Edge:mnemBerserkersEdge", ["Borrowed Power"] = "058_Borrowed_Power:mnemBorrowedPower",
+                            ["Songstep"] = "057_Songstep:mnemSongstep", ["Icy Heart"] = "055_Icy_Heart:mnemIcyHeart",
+                            ["Falconer's Tactics"] = "046_Falconers_Tactics:mnemFalconersTactics" }) do
+    local file, flag = spec:match("^(.-):(.+)$")
+    local th = assert(io.open(TRG .. "mnemosyne/" .. file .. ".lua", "r"), "no trigger " .. file)
+    local sets = th:read("*a"):find(flag .. " = true", 1, true)
+    th:close()
+    if not sets then error("the trigger " .. file .. " sets " .. flag .. " no more: correct H.boonFlags", 0) end
+    boonFlags[name] = flag
+  end
+  return boonFlags
+end
+-- The shipped sip functions (Algedonic.sipMana, Algedonic.sipWanted and what they stand on), run as they are.
+function H.sipDoor()
+  local path = "src_new/scripts/levi_ataxia/levi/levi_scripts/algedonic_defense_1.0/001_Anti_Priorities.lua"
+  local fh = assert(io.open(path, "r"), "no " .. path)
+  local src = fh:read("*a"):gsub("\r\n", "\n")
+  fh:close()
+  local head = src:match("\n(local SIP_ANSWER.-)\n%-%- The order of a class rule")
+  local want = src:match("\n(function Algedonic%.sipWanted.-\nend)")
+  if not (head and want) then error("the sip functions moved in " .. path .. ": correct H.sipDoor", 0) end
+  assert(loadstring(head .. "\n" .. want, "@sip door"))()
+end
 local function triggerBody(path)
   local fh = io.open(path, "r")
   if not fh then error("no trigger file " .. path, 0) end
@@ -263,6 +331,7 @@ function H._run(scn, rec)
   sendGMCP = function() end
   local function say(t) rec.echoes[#rec.echoes + 1] = { t = clock, text = tostring(t) } end
   cecho, decho, hecho, echo, ataxiaEcho, debugc = say, say, say, say, say, function() end
+  deleteFull, bashConsoleLine, leviHighlight = function() end, say, function() end
   leviEcho = function(tag, t) say((tag and ("[" .. tostring(tag) .. "] ") or "") .. tostring(t)) end
   -- The decision log: frame rows (the basher's round) and frame-free rows (ataxia_decision).
   local frames = {}
@@ -287,9 +356,9 @@ function H._run(scn, rec)
       local f = table.remove(frames)
       if not f then return end
       if f.pick then
-        rec.rows[#rec.rows + 1] = { t = clock, sys = f.sys, act = tostring(f.pick[1]), why = f.pick[2] }
+        rec.rows[#rec.rows + 1] = { t = clock, sys = f.sys, act = tostring(f.pick[1]), why = f.pick[2], skips = f.skips }
       elseif f.hold then
-        rec.rows[#rec.rows + 1] = { t = clock, sys = f.sys, act = "hold", why = f.hold }
+        rec.rows[#rec.rows + 1] = { t = clock, sys = f.sys, act = "hold", why = f.hold, skips = f.skips }
       end
     end,
   }, { __index = function() return function() end end })
@@ -299,7 +368,7 @@ function H._run(scn, rec)
   local maxhp = tonumber(init.maxhp) or 10000
   local maxmp = tonumber(init.maxmp) or 10000
   gmcp = {
-    Room = { Info = { num = init.room, name = "", area = "the Mnemosyne", exits = {},
+    Room = { Info = { num = init.room, name = "", area = "the Mnemosyne", exits = {}, environment = init.env,
                       details = init.indoors and { "indoors" } or {} } },
     Char = { Status = { class = init.class or "Serpent", level = "99" },
              Vitals = { hp = maxhp, maxhp = maxhp, mp = maxmp, maxmp = maxmp, bal = "1", eq = "1" },
@@ -314,12 +383,15 @@ function H._run(scn, rec)
   ataxiaTables = {}
   -- The saved basher settings the round reads; `battlerage` is per class and empty here (no rage abilities).
   ataxiaBasher = { enabled = true, manual = true, inMnemosyne = true, fleeThresholdPct = 25, shieldThresholdPct = 40,
-                   battlerage = {} }
+                   battlerage = {}, autoLearn = true, targetList = { [""] = {} } } -- the tower's hunting list learns each name it meets
+  -- The Runewarden's round reads its slot with no guard (basher/002): no rage ability, its raze is an empty string.
+  if init.class == "Runewarden" then ataxiaBasher.battlerage.Runewarden = { raze = "" } end
   for k, v in pairs(init.basher or {}) do ataxiaBasher[k] = v end
   bashStats = {}
   target, found_target = nil, false
   mmp = { paused = false, pause = function() end }
   ataxia_isMaintainer = function() return true end
+  if init.flight then ataxia_artefact = function(power) return power == "flying" end end -- we own a ring of flying (S._flightKnown)
   ataxia_paused = function() return false end
   affed = function(what)
     local v = ataxia.afflictions[tostring(what):lower()]
@@ -342,6 +414,13 @@ function H._run(scn, rec)
     local ok, err = pcall(dofile, H.SCR .. path)
     if not ok then error("failed to load " .. path .. ": " .. tostring(err), 0) end
   end
+  -- The one door for "mana first": the shipped functions themselves, cut out of algedonic_defense/001 (the rest of it is 2,500 lines of
+  -- curing and is not loaded). Their one send is recorded; the game never answers it here.
+  Algedonic = {}
+  ataxia_sendCuringPriority = function(cmd) send(cmd) end
+  H.sipDoor()
+  -- The pick of a target is the timeline's (its live row), and the room's text window is not drawn.
+  search_targets, ataxia_Update_RoomContents = function() end, function() end
   -- The deaths are the maintainer's: his items (misc_scripts/038), as the runner's test files say it.
   ataxia_isMaintainer = function() return true end
   local M = ataxia.mnemosyne
@@ -367,6 +446,17 @@ function H._run(scn, rec)
     for _, n in ipairs(init.affixes) do list[#list + 1] = { name = n, description = "" } end
     M.onAffixesSeen(list)
   end
+  -- THE BOONS HELD (`init.boons`, a list of names from the wade log's "held" row): each sets the global that the shipped code
+  -- gives it (004 M.BOON_FLAGS, or the trigger of its own that names it), and M._heldBoons (004, not loaded) answers with them.
+  if init.boons then
+    local flags, held = H.boonFlags(), {}
+    for _, n in ipairs(init.boons) do
+      held[n] = true
+      if flags[n] then _G[flags[n]] = true end
+    end
+    M._heldBoons = function() return copyShallow(held) end
+  end
+  for k, v in pairs(init.run or {}) do M.run[k] = v end -- lives, boss: WADE STATUS gave them before the window
   if MAP and MAP.reset then MAP.reset() end
   MAP._wasInMnem = true
   -- The map the window starts with: the rooms walked before it, fed to the real map in order (005 MAP.onRoom and
@@ -380,6 +470,13 @@ function H._run(scn, rec)
       MAP.onRoom(num, nil, {}, dir and longDir(dir) or nil)
       if exits then MAP.onExitsLine(exitsLine(exits)) end
     end
+  end
+  -- The rooms of this ripple with an open sky that we saw before the window (init.sky), through the real reader (034 S._noteSky).
+  for _, num in ipairs(init.sky or {}) do
+    local was = gmcp.Room.Info
+    gmcp.Room.Info = { num = num, name = "", exits = {}, environment = "Urban", details = {} }
+    S._noteSky()
+    gmcp.Room.Info = was
   end
   -- Stubs the scenario names for a function this load does not have (a class helper, an artefact
   -- reader). Recorded, so a reader of the result sees each one.
@@ -399,7 +496,7 @@ function H._run(scn, rec)
     local walks = {}
     for _, e in ipairs(scn.timeline) do if e.walk then walks[#walks + 1] = { t = BASE + H.secs(e.at), dir = e.walk } end end
     table.sort(walks, function(a, b) return a.t < b.t end)
-    M._nextExploreStep = function()
+    local function logStep()
       local best
       for _, w in ipairs(walks) do
         if w.t >= clock - H.WALK_BEFORE and w.t <= clock + H.WALK_AHEAD then
@@ -408,6 +505,7 @@ function H._run(scn, rec)
       end
       return best and best.dir or nil
     end
+    M._nextExploreStep = logStep
     rec.pins[#rec.pins + 1] = "stub M._nextExploreStep: the route of the log (" .. #walks .. " walks)"
   end
 
@@ -419,7 +517,9 @@ function H._run(scn, rec)
     ataxia.vitals.hp, ataxia.vitals.maxhp = hp, maxhp
     ataxia.vitals.hpp = math.floor(hp * 100 / maxhp)
     gmcp.Char.Vitals.hp, gmcp.Char.Vitals.maxhp = tostring(hp), tostring(maxhp)
+    if v.maxmp then maxmp = v.maxmp; ataxia.vitals.maxmp, gmcp.Char.Vitals.maxmp = maxmp, tostring(maxmp) end
     if v.mp then ataxia.vitals.mp, gmcp.Char.Vitals.mp = v.mp, tostring(v.mp) end
+    ataxia.vitals.mpp = math.floor((tonumber(ataxia.vitals.mp) or maxmp) * 100 / maxmp)
     if v.bal ~= nil then
       ataxia.vitals.bal = v.bal == 1 or v.bal == true
       gmcp.Char.Vitals.bal = ataxia.vitals.bal and "1" or "0"
@@ -436,7 +536,7 @@ function H._run(scn, rec)
   local function arrive(e)
     local num = e.room
     if e.dir then MAP._lastMoveDir = longDir(e.dir) end
-    gmcp.Room.Info = { num = num, name = "", area = "the Mnemosyne", exits = {},
+    gmcp.Room.Info = { num = num, name = "", area = "the Mnemosyne", exits = {}, environment = e.env,
                        details = e.indoors and { "indoors" } or {} }
     raiseEvent("gmcp.Room.Info")
     raiseEvent("gmcp.Room")
@@ -451,9 +551,32 @@ function H._run(scn, rec)
     local here = {}
     for id, name in pairs(list) do here[tostring(id)] = name end
     ataxia.denizensHere = here
+    for _, name in pairs(here) do
+      if not table.contains(ataxiaBasher.targetList[""], name) then table.insert(ataxiaBasher.targetList[""], name) end
+    end
     ataxiaTemp.denizensRoom = gmcp.Room.Info.num
     ataxiaTemp.denizensRoomAt = clock
     raiseEvent("targets updated")
+  end
+
+  -- The room's list as the game sends it (gmcp Char.Items.List, Add, Remove of "room"), through the real handler
+  -- (update_stuff/003): `items = { op = "List", list = { { id, name, attrib }, ... } }`, `{ op = "Add", id, name, attrib }`. On a
+  -- move the List comes BEFORE its Room.Info: place it there, and the real claim gives it to the new room.
+  local function items(e)
+    local function item(i) return { id = tostring(i[1]), name = i[2], attrib = i[3] or "m" } end
+    gmcp.Char.Items = gmcp.Char.Items or {}
+    if e.op == "List" then
+      local list = {}
+      for _, i in ipairs(e.list or {}) do list[#list + 1] = item(i) end
+      gmcp.Char.Items.List = { location = "room", items = list }
+    else
+      gmcp.Char.Items.List = gmcp.Char.Items.List or { location = "room", items = {} }
+      gmcp.Char.Items[e.op] = { location = "room", item = item(e) }
+    end
+    local ev = "gmcp.Char.Items." .. e.op
+    local ok, err = pcall(ataxia_RoomContents_Update, ev)
+    if not ok then note("items", err) end
+    raiseEvent(ev)
   end
 
   local function setTarget(t)
@@ -520,6 +643,10 @@ function H._run(scn, rec)
     if type(target) == "number" and ataxiaBasher_dsSetHp and info and info.hpperc and tonumber(info.id) == target then
       pcall(ataxiaBasher_dsSetHp, target, (tostring(info.hpperc):gsub("%%", "")))
     end
+    -- With the room's own list (`items`) the prompt knows if the log's target stands here, as search_targets does.
+    if gmcp.Char.Items and type(target) == "number" then
+      found_target = ataxia.denizensHere[target] ~= nil or ataxia.denizensHere[tostring(target)] ~= nil
+    end
     if ataxiaBasher_patterns then
       local ok, err = pcall(ataxiaBasher_patterns)
       if not ok then note("prompt round", err) end
@@ -528,10 +655,17 @@ function H._run(scn, rec)
 
   local function apply(e)
     rec.events = rec.events + 1
+    if e.items then
+      items(e.items)
+      if type(target) == "number" then found_target = ataxia.denizensHere[target] ~= nil or ataxia.denizensHere[tostring(target)] ~= nil end
+    end
     if e.room then arrive(e) end
     if e.den then denizens(e.den) end
     if e.target ~= nil then setTarget(e.target) end
     if e.aff then for k, v in pairs(e.aff) do ataxia.afflictions[k] = v or nil end end
+    if e.def then for k, v in pairs(e.def) do ataxia.defences[k] = v or nil end end
+    -- Our tracker's own word (004_Aff_gains_losses, not loaded): `curing predict recklessness` went out, so health is hidden from here.
+    if e.predict == "recklessness" then ataxiaTemp.recklessPredictedAt = clock end
     if e.explore ~= nil then M.explore.on = e.explore end
     if e.basher then for k, v in pairs(e.basher) do ataxiaBasher[k] = v end end
     if e.hit then gameLine("Health lost: " .. tostring(e.hit[1]) .. " (" .. tostring(e.hit[2]) .. ").") end
@@ -541,11 +675,19 @@ function H._run(scn, rec)
     -- resume", a re-entry) proves a tick at that time. The tick's clock is a timer chain whose phase the log does not
     -- carry, so a scenario may put the tick where the live one was: the pending tick timer is dropped and the real
     -- tick (008 M._exploreTick, which hands the recovery to 009 S.onTick) runs now. Recorded as a pin.
-    if e.tick then
-      rec.pins[#rec.pins + 1] = H.stamp(clock) .. " tick: " .. tostring(e.why or "the live log shows a tick here")
+    -- A `walk` proves one too (only the tick says "room clear -> moving"): when ours has not taken that step yet, it runs now.
+    local walkTick = e.walk and init.walk == "log" and M.explore.on and not M.explore.moving
+    if e.tick or walkTick then
+      rec.pins[#rec.pins + 1] = H.stamp(clock) .. " tick: " .. tostring(e.why or (walkTick and "the log's step " .. e.walk) or "the live log shows a tick here")
       if M._explTickT then killTimer(M._explTickT); M._explTickT = nil end
       local ok, err = pcall(M._exploreTick)
       if not ok then note("tick", err) end
+      -- The tick that waits (for its own glance) does not step, and the log's room comes all the same: the move is armed as the live one was,
+      -- or the replay does not know how it came in and refuses every way back.
+      if walkTick and not M.explore.moving and M._tacticalArm then
+        rec.pins[#rec.pins + 1] = H.stamp(clock) .. " step armed: the log went " .. e.walk .. ", our tick waited"
+        M._tacticalArm(longDir(e.walk))
+      end
     end
     if e.vit then setVitals(e.vit) end
     if e.pin then

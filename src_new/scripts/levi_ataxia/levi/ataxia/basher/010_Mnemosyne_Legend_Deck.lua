@@ -25,8 +25,10 @@ packageName: ''
 --                                                                           --
 --  The rules (user-specified):                                              --
 --    Maran     -- hp <= 20%   (5000hp barrier on the room, 60s)             --
---    Seasone   -- hp <= 35%   (FOR ELIXIR: +10% health elixir, 5 min)       --
+--    Seasone   -- hp <= 35%   (FOR ELIXIR: +10% health elixir, 5 min);      --
+--                 and next door to a crowd, before we step in (v4.7.856)    --
 --    Morimbuul -- while bound (shrug off denizen ropes/bindings, 5 min)     --
+--    (Maran and Morimbuul also while no round goes: ..mnemLdeckRescue)      --
 --    Matic     -- 3+ denizens (next attack is a guaranteed high-end crit)   --
 --    Covenant  -- when we can AFFORD the battlerage that cashes in the      --
 --                 RECKLESSNESS it plants (Blademaster Headstrike / Magi     --
@@ -87,8 +89,9 @@ end
 -- "denizen ropes or bindings" generally and every one of these stops the basher
 -- dead (they are all in the attack gate), so the whole family is in by default.
 -- Narrow it by editing this table if a charge ever feels wasted.
+-- Not TRANSFIXATION (2026-12-24, OURS: transfixed 0.24 s after a draw); an old save loses it once (ataxia/002).
 ataxiaBasher.mnemLdeckBindings = ataxiaBasher.mnemLdeckBindings or {
-  "webbed", "entangled", "transfixation", "constricted", "snared", "roped",
+  "webbed", "entangled", "constricted", "snared", "roped",
 }
 
 local function now()
@@ -121,9 +124,12 @@ local CARD_EXPLOIT = {
 -- gap      = minimum seconds between draws of this card (>= the effect duration,
 --            so a redraw only ever RENEWS something that has lapsed)
 -- perRoom  = additionally at most once per room
+-- again    = a second draw while the card works costs no charge (OURS: Maran 2026-12-23 12:45:28.262, Morimbuul 14:26:08.559). So a draw with no
+--            answer (a `cq all` took it, a second web refused it) shuts this card for RESCUE_REST s and not for its gap
+-- The first row that is due goes: Maran before Morimbuul, for it stops the blows of now.
 local MNEM_CARDS = {
-  { key = "Morimbuul", cmd = "ldeck draw morimbuul",          gap = 300 },
-  { key = "Maran",     cmd = "ldeck draw maran",              gap = 65  },
+  { key = "Maran",     cmd = "ldeck draw maran",              gap = 65,  again = true },
+  { key = "Morimbuul", cmd = "ldeck draw morimbuul",          gap = 300, again = true },
   -- NOTE on the Seasone command shape: the variant is a BARE argument. The card's own
   -- help text reads "DRAW FOR ELIXIR or FOR POISON", which reads like syntax but is not --
   -- "ldeck draw seasone for elixir" is rejected with "You must draw that card for either
@@ -146,6 +152,34 @@ local PENDING_WINDOW = 4 -- seconds a queued-but-unconfirmed draw is replayed
 -- ONE DRAW, THEN ITS ANSWER (v4.7.789, the review). The replay went at each prompt: four sends in 0.41 s, and a second Xylthus ran 0.15 s
 -- after the first, two charges for one bind (OURS, 2026-12-21 11:48:38 and 11:47:51). The answers came 0.01 to 0.46 s after the send.
 local DRAW_ANSWER = 1 -- seconds: no round goes behind a draw that was sent, for this long or until its answer
+local RESCUE_MEMORY = 10 -- seconds after a web or rope ended in which Morimbuul is still wanted (the round, and ataxiaBasher_mnemLdeckRescue)
+local RESCUE_TRIES, RESCUE_REST = 3, 10 -- direct draws with no answer in a row, and the seconds of rest after them
+
+-- The unanswered draws of this card in a row, 0 after the rest.
+local function rescueTries(key, t)
+  local r = (ataxiaTemp.rescueTries or {})[key]
+  return r and t - r.at < RESCUE_REST and r.n or 0
+end
+
+-- In a blackout no answer can be seen: one try.
+local function resting(key, t)
+  return rescueTries(key, t) >= ((ataxia.afflictions or {}).blackout and 1 or RESCUE_TRIES)
+end
+
+-- After a list: only a card that it showed. ldm.initDeck seeds a card that the player does not own at its max.
+local function inDeck(key)
+  local listed = ataxiaTemp.ldeckListAt and ataxiaTemp.ldeckListed
+  return not listed or listed[key] == true
+end
+
+
+-- The draw under way, or nil. A rescue draw (`direct`) with no answer after DRAW_ANSWER s is over: refused, or eaten. It holds nothing up then, and
+-- the card keeps no interval for it (review, 2026-12-24: one refused draw shut Morimbuul for 300 s).
+local function pendingDraw(t)
+  local p = ataxiaTemp.mnemLdeckPending
+  if p and p.direct and t - p.sentAt >= DRAW_ANSWER then p, ataxiaTemp.mnemLdeckPending = nil, nil end
+  return p
+end
 
 local function charges(key)
   -- 0 when the deck module isn't loaded: unknown charges must never authorise a draw.
@@ -200,6 +234,40 @@ function ataxiaBasher_ldeckAsk(tries)
   return true
 end
 
+-- Does our deck hold Maran, for the emergency barrier outside the tower (basher/001)? Leviticus: yes, as before. Another player's round
+-- below 25% health wiped the queue, drew a card that they may never have owned and gave the attack up, every 65 s (2026-12-24). Now only a
+-- Maran that LDECK LIST or a line of her own showed this session; before a list the round goes on and the game is asked, hidden: LDECK_ASKS
+-- times at most, LDECK_RETRY s apart (a stun can swallow one), then one line says that nothing is known.
+function ataxiaBasher_holdsMaran()
+  if ataxia_isMaintainer == nil or ataxia_isMaintainer() or ataxiaTemp.maranSeen then return true end
+  local listed = ataxiaTemp.ldeckListed
+  if type(listed) == "table" or ataxiaTemp.ldeckListAt then return type(listed) == "table" and listed.Maran == true end
+  local affs = (ataxia and ataxia.afflictions) or {}
+  if affs.aeon or affs.retardation or affs.stun or not (ldm and ldm.state) then return false end
+  if ataxiaTemp.cureAsk or ataxiaTemp.supplies then return false end -- another hidden answer comes in (ataxiaBasher_ldeckAsk)
+  local ask = ataxiaTemp.maranAsk or { n = 0, at = -math.huge }
+  if now() - ask.at < LDECK_RETRY then return false end
+  if ask.n >= LDECK_ASKS then
+    if not ask.said and ataxiaEcho then
+      ataxiaEcho("LDECK LIST gave no answer, so I do not know whether your legend deck holds Maran, and I do not draw her below "
+        .. tostring(ataxia.maranThreshold) .. "% health. Type <green>ldeck list<NavajoWhite> once.")
+    end
+    ask.said = true
+    return false
+  end
+  ask.n, ask.at = ask.n + 1, now()
+  ataxiaTemp.maranAsk = ask
+  ldm.state.quietAt, ldm.state.asking = now(), true
+  send("ldeck list", false)
+  ldm.state.asking = nil
+  return false
+end
+
+-- Another character of the same Mudlet profile has another deck (login/001).
+function ataxiaBasher_deckForget()
+  for _, k in ipairs({ "ldeckListed", "ldeckListAt", "ldeckAskAt", "ldeckAsks", "maranSeen", "maranAsk", "maranAt" }) do ataxiaTemp[k] = nil end
+end
+
 -- The list came (legend_deck/003 ldm.deckStop). `quiet`: our own ask.
 function ataxiaBasher_ldeckListed(quiet)
   ataxiaTemp.ldeckListAt, ataxiaTemp.ldeckAsks = now(), nil
@@ -212,31 +280,53 @@ function ataxiaBasher_ldeckListed(quiet)
   if #out > 0 then ataxiaBasher_dsAlert("legend deck: " .. table.concat(out, ", "), "NavajoWhite") end
 end
 
--- MATIC BEFORE THE DOOR (v4.7.789; the user, 2026-12-21, who drew it by hand next door: "I just used matic to clear a room faster with
+-- A CARD BEFORE THE DOOR: MATIC (v4.7.789; the user, 2026-12-21, who drew it by hand next door: "I just used matic to clear a room faster with
 -- 4 denizens"). The draw costs balance (1.2 s twice and 2.5 s once, OURS that day), and in the room we pay it under their attacks. The
 -- defence `maticlegend` waits 60 s for our next attack (9 s later there: one CLAW, 56,706 damage, dead). So when the explorer's glance
 -- says that a crowd stands behind the door, the card goes first. `n`: the glance's count (mnemosyne/008 M.denizensAhead).
--- True while the step waits for the card, DOOR_CARD_WAIT s at most: with no answer the step goes, and the card keeps its 45 s.
--- Only a Matic that LDECK LIST showed this session: ldm.initDeck seeds a card that the player does not own at its max.
+-- True while the step waits for the card, DOOR_CARD_WAIT s at most: with no answer the step goes, and the card keeps its interval.
+-- Only a card that LDECK LIST showed this session: ldm.initDeck seeds a card that the player does not own at its max.
+-- SEASONE GOES FIRST (2026-12-24). Its elixir gives 10% more for 5 minutes, and until now it was drawn only at 35% health, in the fight:
+-- 5 draws took 1.4 to 2.4 s of balance each, 2 of them in the last seconds of a death, while its charges lay full all wade (OURS, the raw
+-- records of 2026-12-21 to -24). The same records replayed with a draw here: 34 draws, 311 of 1,150 health sips under it, and it was up
+-- already at 4 of the 10 orders of those emergencies. The rule at 35% (the maintainer's own) stays behind it, while a charge is left.
+-- THE BLOODSHIELD GOES BEFORE THE CARD (the review, 2026-12-24). The draw takes our balance, and the shield before a new door (mnemosyne/008)
+-- needs it: at 14:49:32 a Matic went, the step left 0.3 s later without the shield, and the first blows in there hit us (OURS). The draw waits
+-- in the freestand queue for the shield's equilibrium.
+-- A DOOR'S DRAW WITHOUT AN ANSWER stops the door rule only (ataxiaTemp.ldeckDoorLapse): not the draw at 35%, and no round repeats it.
 local DOOR_CARD_WAIT = 3
+local DOOR_CARDS = {
+  { key = "Seasone", cmd = "ldeck draw seasone elixir", gap = 300, def = "seasonelegend" },
+  { key = "Matic", cmd = "ldeck draw matic", gap = 45, def = "maticlegend" },
+}
 function ataxiaBasher_ldeckBeforeDoor(n)
   local cfg = ataxiaBasher.mnemLdeck or {}
   if not cfg.enabled or not ataxiaBasher.inMnemosyne then return false end
-  if ataxia.defences and ataxia.defences.maticlegend then return false end
-  local t, p = now(), ataxiaTemp.mnemLdeckPending
+  local t = now()
+  local p = pendingDraw(t)
   if p and t - (tonumber(p.at) or 0) >= PENDING_WINDOW then -- no round ran to end it (an empty room): it must not stop this card
     ataxiaBasher_mnemLdeckLapse(p.key)
     p = nil
   end
   if p then return p.door == true and t - (tonumber(p.at) or 0) < DOOR_CARD_WAIT end
-  if (tonumber(n) or 0) < (tonumber(cfg.maticAt) or 3) or charges("Matic") <= 0 then return false end
-  if not (ataxiaTemp.ldeckListed and ataxiaTemp.ldeckListed.Matic) then return false end
-  if t - (tonumber((ataxiaTemp.mnemLdeckAt or {}).Matic) or -math.huge) < 45 then return false end
-  -- `sent`: the round's replay (4 s) and the confirmation read the record as one that went out.
-  ataxiaTemp.mnemLdeckPending = { key = "Matic", cmd = "ldeck draw matic", at = t, sent = true, sentAt = t, freeSent = true, door = true }
-  if ataxiaBasher_dsAlert then ataxiaBasher_dsAlert("ldeck draw Matic: " .. n .. " denizens behind the door", "gold") end
-  send("queue add freestand ldeck draw matic")
-  return true
+  if (tonumber(n) or 0) < (tonumber(cfg.maticAt) or 3) then return false end
+  if ataxiaBasher_riderGate and not ataxiaBasher_riderGate() then return false end -- prone, bound, a flee: the freestand queue would not run it
+  local lapsed = ataxiaTemp.ldeckDoorLapse or {}
+  for _, c in ipairs(DOOR_CARDS) do
+    local last = math.max(tonumber((ataxiaTemp.mnemLdeckAt or {})[c.key]) or -math.huge, tonumber(lapsed[c.key]) or -math.huge)
+    if charges(c.key) > 0 and ataxiaTemp.ldeckListed and ataxiaTemp.ldeckListed[c.key]
+      and not (ataxia.defences and ataxia.defences[c.def]) -- up already (Matic's waits for our next attack)
+      and not (c.key == "Seasone" and ataxiaBasher.seasone == false) -- `aconfig seasone`
+      and t - last >= c.gap then
+      if ataxiaBasher_bloodshieldQuiet then pcall(ataxiaBasher_bloodshieldQuiet, "before a card at the door", "explore") end
+      -- `sent`: the round's replay (4 s) and the confirmation read the record as one that went out.
+      ataxiaTemp.mnemLdeckPending = { key = c.key, cmd = c.cmd, at = t, sent = true, sentAt = t, freeSent = true, door = true }
+      if ataxiaBasher_dsAlert then ataxiaBasher_dsAlert("ldeck draw " .. c.key .. ": " .. n .. " denizens behind the door", "gold") end
+      send("queue add freestand " .. c.cmd)
+      return true
+    end
+  end
+  return false
 end
 
 -- ICOSSE's switch: `bash cards icosse on|off`. Never set: on for the maintainer (the ask of 2026-12-21, above), off for everybody else.
@@ -334,6 +424,16 @@ local function targetNearlyDead()
   return mobhp <= floor
 end
 
+-- MARAN: our health is at its line, and a prismatic barrier works for us.
+-- BRAVADO ("unable to benefit from ... prismatic barriers", v4.7.206) makes Maran's
+-- 5000hp barrier do nothing. These charges regenerate ONE PER HOUR, so this is the
+-- single most wasteful draw the layer could make under that affix.
+-- The Reckless Rage boon names prismatic barriers too (v4.7.635, basher/001 ataxiaBasher_recklessRage).
+local function maranWanted(cfg, hp)
+  local reckless = ataxiaBasher_recklessRage and ataxiaBasher_recklessRage()
+  return not mnemBravado and not reckless and hp ~= nil and hp <= (tonumber(cfg.maranAt) or 20)
+end
+
 -- Pure-ish decision: the ONE card to draw right now, or nil. `stamps` is the
 -- per-card last-draw epoch table (injectable for tests).
 -- `only` (a set of card keys, or nil): no other card may go now (basher/001, the death room's hold).
@@ -374,18 +474,14 @@ function ataxiaBasher_mnemLdeckPick(t, stamps, only)
         want = big ~= nil and not up
       end
     elseif card.key == "Morimbuul" then
-      want = bound
+      want = bound or t - (tonumber(ataxiaTemp.mnemBoundAt) or -math.huge) <= RESCUE_MEMORY
     elseif card.key == "Maran" then
-      -- BRAVADO ("unable to benefit from ... prismatic barriers", v4.7.206) makes Maran's
-      -- 5000hp barrier do nothing. These charges regenerate ONE PER HOUR, so this is the
-      -- single most wasteful draw the layer could make under that affix.
-      -- The Reckless Rage boon names prismatic barriers too (v4.7.635, basher/001 ataxiaBasher_recklessRage).
-      local reckless = ataxiaBasher_recklessRage and ataxiaBasher_recklessRage()
-      want = not mnemBravado and not reckless and hp ~= nil and hp <= (tonumber(cfg.maranAt) or 20)
+      want = maranWanted(cfg, hp)
     elseif card.key == "Seasone" then
       -- `aconfig seasone` (configs/011) is the player's switch for this draw. It was stored and
       -- never read until 2026-12-07; nil (never set) counts as on, the install default.
       want = ataxiaBasher.seasone ~= false and hp ~= nil and hp <= (tonumber(cfg.seasoneAt) or 35)
+        and not (ataxia.defences and ataxia.defences.seasonelegend) -- up already: a draw would cost the balance for nothing
     elseif card.key == "Matic" then
       want = mobs >= (tonumber(cfg.maticAt) or 3) and not targetNearlyDead()
         and not (ataxia.defences and ataxia.defences.maticlegend) -- drawn already and not used yet
@@ -404,6 +500,7 @@ function ataxiaBasher_mnemLdeckPick(t, stamps, only)
       if want and card.key == "Xylthus" and targetIsBoss() then want = false end
     end
 
+    if want and (resting(card.key, t) or not inDeck(card.key)) then want = false end
     if want and charges(card.key) > 0 then
       local last = tonumber(stamps[card.key]) or -math.huge
       local ready = (t - last) >= card.gap
@@ -434,10 +531,77 @@ function ataxiaBasher_mnemLdeckAwait()
   local p = ataxiaTemp and ataxiaTemp.mnemLdeckPending
   local age = p and tonumber(p.sentAt) and now() - p.sentAt
   if not age or age < 0 or age >= DRAW_ANSWER then return nil end
+  if p.direct then return nil end -- a rescue card costs no balance and went beside the queue: the round need not wait
   if p.targeted and target ~= p.target then return nil end
   local S = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.swarm
   if S and S.pullHitPending and S.pullHitPending() then return nil end
   return string.format("the draw of %s was sent %.1f s ago: its answer comes first", p.key, age)
+end
+
+-- MORIMBUUL AND MARAN WHILE NO ROUND GOES (2026-12-24, board q31; asked by basher/024 on each vitals reading and prompt). OURS, 12 raw records of
+-- 2026-12-21 to -24, one reader, UNCHECKED: 101 webs and ropes took 1,585% of our health while they held us, and the card was drawn 3 times. The round's
+-- own order waits in the free queue, and each move of the swarm begins with `cq all`; under a hold nothing asked at all. Replayed with a draw after the
+-- first web: 14 draws, and 68 of the 101 (1,001% of our health) fall under a card. That is what they cost, not what we save: the blows go on without a web.
+-- A DRAW NEEDS BALANCE, EQUILIBRIUM AND FREE ARMS AND TAKES NONE (Morimbuul 11:42:19, Maran 12:45:28; "You must regain equilibrium first"). BROKEN arms do
+-- not hold it here: Xylthus went with one broken (2026-12-23 11:45:35.040) and Alcibiades with both (12-21 11:54:44.467), only Icosse was refused with both
+-- (12-22 09:07:06.814), and such a refusal costs nothing and is not queued. So Morimbuul goes when the binding has ENDED, in the next RESCUE_MEMORY s, against the next ones;
+-- also from the room that we stepped out to, for it lasts 5 minutes. Maran stands in the room, so only with a denizen here and no way out under way,
+-- and not in the second after a heal of ours went out (basher/024), which can lift our health over its line. Maran first: it stops the blows of now.
+-- Not behind our shield: nothing hits us there, and whether a draw leaves the shield up is not measured.
+-- WHILE ROUNDS GO, THE ROUND CARRIES THE CARD. It waits in the game's queue and runs in the moment our balance is back; a draw of ours in that moment is
+-- refused, or is a second one. So this one goes only when the queue has rested (ataxiaBasher_queueRested): then nothing waits there.
+-- NO ANSWER (refused, or eaten by stupidity): RESCUE_TRIES, DRAW_ANSWER s apart, then RESCUE_REST s of rest.
+local function rescueCard(key, t)
+  if resting(key, t) or not inDeck(key) then return nil end
+  for _, card in ipairs(MNEM_CARDS) do
+    if card.key == key then
+      return charges(key) > 0 and t - (tonumber((ataxiaTemp.mnemLdeckAt or {})[key]) or -math.huge) >= card.gap and card or nil
+    end
+  end
+end
+
+-- We are on our way out of this room, or not in the fight: "stand" and "dying" are the answers of a body that stays.
+local function leaving()
+  if ataxiaTemp.bashFlee or ataxiaTemp.fleeReturning then return true end
+  local ok, owns, _, kind = pcall(ataxia_escapeOwnsEq or function() end)
+  return ok and owns and kind ~= "stand" and kind ~= "dying" or false
+end
+
+function ataxiaBasher_mnemLdeckRescue()
+  local cfg, T, t = ataxiaBasher.mnemLdeck or {}, ataxiaTemp, now()
+  if not cfg.enabled or not ataxiaBasher.inMnemosyne then return false, "the card layer is off here" end
+  if isBound() then T.mnemBoundAt = t end
+  local card = maranWanted(cfg, hpp()) and denizenCount() > 0 and t - (tonumber(T.rescueHealAt) or -math.huge) >= DRAW_ANSWER and not leaving()
+      and rescueCard("Maran", t)
+    or t - (tonumber(T.mnemBoundAt) or -math.huge) <= RESCUE_MEMORY and rescueCard("Morimbuul", t) or nil
+  if not card then return false, "no rescue card is due" end
+
+  local a = ataxia.afflictions or {}
+  local rested, held = ataxiaBasher_queueRested()
+  if rested then held = a.aeon and "aeon" or a.retardation and "retardation" end
+  if held then return false, held end
+  if ataxia.defences and ataxia.defences.shield then return false, "our shield is up" end
+
+  local p = pendingDraw(t)
+  -- Any card's draw: its answer comes within DRAW_ANSWER s. Later nothing waits for it in the queue any more: a `cq all` took it.
+  if p and p.sentAt and t - p.sentAt < DRAW_ANSWER then return false, "the answer to " .. p.key .. " comes first" end
+  if p and p.key ~= "Maran" and p.key ~= "Morimbuul" then ataxiaBasher_mnemLdeckLapse(p.key) end -- those two may be drawn again: no rest for the other one
+  local tries = rescueTries(card.key, t)
+  T.rescueTries = T.rescueTries or {}
+  T.rescueTries[card.key] = { n = tries + 1, at = t }
+  T.mnemLdeckPending = { key = card.key, cmd = card.cmd, at = t, sent = true, sentAt = t, freeSent = true, direct = true }
+  if tries == 0 then
+    local why = card.key == "Maran" and "our health is at its line" or "a web or rope has just held us"
+    if ataxiaBasher_dsAlert then ataxiaBasher_dsAlert("ldeck draw " .. card.key .. ": " .. why .. " (" .. charges(card.key) .. " charge(s) left)", "gold") end
+    if ataxia_decision then ataxia_decision("basher", card.cmd, why .. ", beside the queue") end
+  end
+  send(card.cmd, false)
+  return true
+end
+
+-- The card's work is over ("The effects of the legend of Morimbuul fade away.", trigger 366): the next web may draw it again.
+function ataxiaBasher_mnemLdeckFaded(key)
+  if ataxiaTemp.mnemLdeckAt then ataxiaTemp.mnemLdeckAt[key] = nil end
 end
 
 -- Basher glue: returns "" or "<draw command><sep>" to ride the assembled round.
@@ -450,7 +614,8 @@ function ataxiaBasher_mnemLdeck(sp, only)
 
   local t = now()
   if ataxiaTemp.ldeckListAt == nil then ataxiaBasher_ldeckAsk() end -- no list this session: our counts are the last save's
-  local p = ataxiaTemp.mnemLdeckPending
+  local p = pendingDraw(t)
+  if p and p.direct then return "" end -- a rescue card went beside the queue a moment ago: its answer comes first
   if p and only and not only[p.key] then
     -- A card picked before the hold (review 2026-12-14). It stays pending while no rescue is wanted, and a draw that never
     -- went out does not age in the hold: it goes after it. A rescue sets it aside; only a draw that was SENT keeps its
@@ -459,12 +624,12 @@ function ataxiaBasher_mnemLdeck(sp, only)
       if not p.sent and t - (p.at or 0) < PENDING_WINDOW then p.at = t end
       return ""
     end
-    if p.sent then
-      ataxiaBasher_mnemLdeckLapse(p.key)
-    else
-      ataxiaTemp.mnemLdeckPending = nil
-      ataxiaTemp.mnemLdeckRoom[p.key] = nil -- the once-a-room mark of a draw that did not happen
-    end
+    ataxiaBasher_mnemLdeckLapse(p.key)
+    p = nil
+  end
+  if p and p.door and t - (tonumber(p.sentAt) or 0) >= DRAW_ANSWER then
+    -- Drawn next door with no answer, and now we fight: the round's `queue addclearfull` deletes it. The room's own rules pick (Maran at 15%).
+    ataxiaBasher_mnemLdeckLapse(p.key)
     p = nil
   end
   if p then
@@ -512,10 +677,15 @@ function ataxiaBasher_mnemLdeck(sp, only)
     ataxiaTemp.mnemLdeckRoom[key] = room
   end
 
-  if ataxiaBasher_dsAlert then
-    ataxiaBasher_dsAlert("ldeck draw " .. key .. " (" .. charges(key) .. " charge(s) left)", "gold")
-  end
   return cmd .. sp
+end
+
+-- The pick goes out: the player is told once, now, and not at the pick, which can wait behind a shut rider gate and be made again each 4 s.
+local function markSent(p)
+  if not p.sent and ataxiaBasher_dsAlert then
+    ataxiaBasher_dsAlert("ldeck draw " .. p.key .. " (" .. charges(p.key) .. " charge(s) left)", "gold")
+  end
+  p.sent, p.sentAt = true, now()
 end
 
 -- The bare draw command for a round the ATTACK GATE blocked (webbed, entangled,
@@ -528,7 +698,7 @@ function ataxiaBasher_mnemLdeckFree()
   local p = ataxiaTemp.mnemLdeckPending
   if not p or p.freeSent then return nil end
   p.freeSent = true
-  p.sent, p.sentAt = true, now()
+  markSent(p)
   return p.cmd
 end
 
@@ -537,7 +707,7 @@ end
 -- waits unsent, and that wait must not stop the joker for the session (second review of 2026-12-07).
 function ataxiaBasher_mnemLdeckSent()
   local p = ataxiaTemp and ataxiaTemp.mnemLdeckPending
-  if p then p.sent, p.sentAt = true, now() end
+  if p then markSent(p) end
 end
 
 -- CONFIRMATION. Fed by both draw-success lines: `ldm.onDraw` (legenddeck_cards/006, "You
@@ -569,7 +739,7 @@ function ataxiaBasher_mnemLdeckConfirm(key)
   -- A Maran barrier stands, whoever drew it (this layer, the area card rules, a hand draw): the
   -- emergency Maran (basher/001) waits its 65 s from here. One fact, stamped in this one place
   -- (review of 2026-12-07, R6: the area Maran left ataxiaTemp.maranAt unset).
-  if key == "Maran" then ataxiaTemp.maranAt = now() end
+  if key == "Maran" then ataxiaTemp.maranAt, ataxiaTemp.maranSeen = now(), true end -- maranSeen: ataxiaBasher_holdsMaran
 end
 
 -- LAPSE. The pending replay window ran out and no confirmation line ever arrived --
@@ -583,11 +753,24 @@ function ataxiaBasher_mnemLdeckLapse(key)
   local p = ataxiaTemp.mnemLdeckPending
   if p and p.key == key then
     ataxiaTemp.mnemLdeckPending = nil
-    if p.refills then
-      -- A tower joker that never went out (the rider gate stayed shut): drop it, stamp nothing, so the next
-      -- round can pick it again. Only a SENT draw with no answer stops the joker.
-      if not p.sent then return end
-      if ataxiaBasher_towerJokerDone then pcall(ataxiaBasher_towerJokerDone, key, p.refills, "lapsed") end
+    -- A pick that never went out (the rider gate stayed shut, or a rescue card took its place): nothing can have landed, so nothing is kept, not even
+    -- the once-a-room mark, and the next round can pick it again. Until 2026-12-24 only a tower joker was let go: a Seasone was shut for 300 s.
+    if not p.sent then
+      if ataxiaTemp.mnemLdeckRoom then ataxiaTemp.mnemLdeckRoom[key] = nil end
+      return
+    end
+    if p.refills and ataxiaBasher_towerJokerDone then pcall(ataxiaBasher_towerJokerDone, key, p.refills, "lapsed") end
+    if p.door then -- the door rule alone waits out the interval: the draw at 35% health must not wait 300 s for it
+      ataxiaTemp.ldeckDoorLapse = ataxiaTemp.ldeckDoorLapse or {}
+      ataxiaTemp.ldeckDoorLapse[key] = now()
+      return
+    end
+  end
+  for _, card in ipairs(MNEM_CARDS) do
+    if card.key == key and card.again then
+      ataxiaTemp.rescueTries = ataxiaTemp.rescueTries or {}
+      ataxiaTemp.rescueTries[key] = { n = RESCUE_TRIES, at = now() }
+      return
     end
   end
   ataxiaTemp.mnemLdeckAt[key] = now()
@@ -605,6 +788,7 @@ function ataxiaBasher_mnemLdeckRejected(key)
   -- The refusal's time, for the tries of basher/019 (a joker, Telar): a refusal, not an answer.
   ataxiaTemp.cardRejectedAt = ataxiaTemp.cardRejectedAt or {}
   ataxiaTemp.cardRejectedAt[key] = now()
+  if key == "Maran" then ataxiaTemp.maranSeen = true end -- an empty card is a card that we hold
   if ldm and ldm.deck and ldm.deck[key] then
     ldm.deck[key].charges = 0
     if ldm.save then pcall(ldm.save) end

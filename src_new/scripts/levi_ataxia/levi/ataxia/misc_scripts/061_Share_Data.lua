@@ -55,23 +55,46 @@ end
 
 -- The recorder writes a source in lower case and without its article (basher/001 ataxiaBasher_mobKey). When it knows no source it writes "~" and the
 -- start of the GAME'S LINE (020 onHit), which can name anyone. So: known to our denizen table, or a name of two to six words in small letters
--- without a possessive ("agathon's falcon"). A killer keeps its article ("a fire wyrm").
-function D.source(name, boss)
+-- without a possessive ("agathon's falcon") that the records themselves hold as a denizen (`seen`, D.denizens). Until 2026-12-24 the small letters
+-- were enough, and another player's full name with a title is small letters too ("agathon smith, the bold"). What it costs: 3 of 8,360 entries of
+-- our own records become "?" (OURS, 21 files). A killer keeps its article ("a fire wyrm").
+local ARTICLE = { a = "", an = "", the = "" }
+local function bare(name) return (name:gsub("^(%a+) ", function(w) return ARTICLE[w:lower()] end)) end -- no article, as the recorder writes it
+function D.source(name, boss, seen)
   if type(name) ~= "string" then return nil end
   if name == boss then return name end
   if name:find("^~") then return "?" end
   if ataxiaMobs and ataxiaMobs.expect and ataxiaMobs.expect(name) then return name end
-  local key = name:gsub("^[Aa]n? ", "")
+  local key = bare(name)
   local _, gaps = key:gsub(" ", "")
-  if key:find("^%l[%l ,%-']*$") and gaps >= 1 and gaps <= 5 and not key:find("s?'s? ") then return name end
+  if seen and seen[key:lower()] and key:find("^%l[%l ,%-']*$") and gaps >= 1 and gaps <= 5 and not key:find("s?'s? ") then return name end
   return "?"
 end
 
+-- The denizens of these rows, added to `seen`: the room's own list at a death (den), what we killed, and the bosses. A player is in none of them:
+-- the list is the game's item list, and a slain player is one word, which D.source holds back. But a denizen can be named after a player ("an effigy of
+-- Agathon"): one with a capital that neither our table knows nor is the boss vouches for nothing. It cost 0 of 18,668 names in our 21 files (OURS).
+function D.denizens(rows, seen)
+  local function add(name, boss)
+    if type(name) ~= "string" then return end
+    local key = bare(name)
+    if key:find("%u") and not boss and not (ataxiaMobs and ataxiaMobs.expect and ataxiaMobs.expect(name)) then return end
+    seen[key:lower()] = true
+  end
+  for _, row in ipairs(rows) do
+    for _, k in ipairs({ "den", "kills" }) do
+      if type(row[k]) == "table" then for name in pairs(row[k]) do add(name, name == row.boss) end end
+    end
+    add(row.boss, true)
+  end
+  return seen
+end
+
 -- { [name] = count } with each name cleaned.
-local function sources(map, boss)
+local function sources(map, boss, seen)
   local out = {}
   for name, count in pairs(map) do
-    local k = D.source(name, boss) or "?"
+    local k = D.source(name, boss, seen) or "?"
     out[k] = (out[k] or 0) + (tonumber(count) or 1)
   end
   return out
@@ -89,24 +112,24 @@ local function whoOf(w)
   return out
 end
 
--- One row as it may go, or nil.
-function D.clean(row)
+-- One row as it may go, or nil. `seen`: the denizens of all rows (D.denizens); without it only our own table knows a denizen.
+function D.clean(row, seen)
   local may = type(row) == "table" and KINDS[row.e]
   if not may then return nil end
   local out = { t = row.t, e = row.e }
   for k in pairs(may) do out[k] = row[k] end
   if out.who then out.who = whoOf(out.who) end
-  if out.killer then out.killer = D.source(out.killer, row.boss) end
+  if out.killer then out.killer = D.source(out.killer, row.boss, seen) end
   if type(row.hits) == "table" then -- { seconds, amount, type, who, the line }: the line stays here
     out.hits = {}
-    for i, h in ipairs(row.hits) do out.hits[i] = { h[1], h[2], h[3], D.source(h[4], row.boss) or "?" } end
+    for i, h in ipairs(row.hits) do out.hits[i] = { h[1], h[2], h[3], D.source(h[4], row.boss, seen) or "?" } end
   end
   if type(row.hit) == "table" then
     out.hit = {}
     for i, h in ipairs(row.hit) do
       if type(h) == "table" then
         local c = {}
-        for j, v in ipairs(h) do c[j] = type(v) == "string" and (j == 2 and (v:match("^[%l ]+$") or "?") or D.source(v, row.boss)) or v end -- 2 = the kind of damage
+        for j, v in ipairs(h) do c[j] = type(v) == "string" and (j == 2 and (v:match("^[%l ]+$") or "?") or D.source(v, row.boss, seen)) or v end -- 2 = the kind of damage
         out.hit[i] = c
       end
     end
@@ -116,7 +139,7 @@ function D.clean(row)
     for i, h in ipairs(row.tac) do out.tac[i] = { h[1], h[2] } end
   end
   for _, k in ipairs({ "den", "kills" }) do
-    if may[k] and type(row[k]) == "table" then out[k] = sources(row[k], row.boss) end
+    if may[k] and type(row[k]) == "table" then out[k] = sources(row[k], row.boss, seen) end
   end
   if (row.e == "claim" or row.e == "claim_pools") and row.b ~= nil then out.b = boon(row.b) end
   return out
@@ -188,27 +211,31 @@ function D.make()
   if not (codec and codec.enc and codec.dec) then return nil, "misc_scripts/053 is not loaded" end
   local dec = yajl and yajl.to_value or codec.dec
   local rows, bytes, used, info = {}, 0, 0, { starts = 0, deaths = 0, deepest = 0 }
-  local mine = names()
+  local mine, seen = names(), {}
   for _, f in ipairs(D.files()) do
     if bytes >= D.MAX_BYTES then break end
     local h = io.open(dir() .. "/" .. f, "rb")
     if h then
       used = used + 1
-      local part = {}
+      local part, all = {}, {}
       for l in h:lines() do
         bytes = bytes + #l
         local ok, row = pcall(dec, (l:gsub("\r$", "")))
         if ok and type(row) == "table" then
           if row.e == "open" and type(row.name) == "string" and #row.name >= 3 then mine[#mine + 1] = row.name:lower() end
-          local c = D.clean(row)
-          if c then
-            part[#part + 1] = codec.enc(D.hideNames(c, mine))
-            if c.e == "start" then info.starts = info.starts + 1 elseif c.e == "death" then info.deaths = info.deaths + 1 end
-            info.deepest = math.max(info.deepest, tonumber(c.n) or 0)
-          end
+          all[#all + 1] = row
         end
       end
       h:close()
+      D.denizens(all, seen)
+      for _, row in ipairs(all) do
+        local c = D.clean(row, seen)
+        if c then
+          part[#part + 1] = codec.enc(D.hideNames(c, mine))
+          if c.e == "start" then info.starts = info.starts + 1 elseif c.e == "death" then info.deaths = info.deaths + 1 end
+          info.deepest = math.max(info.deepest, tonumber(c.n) or 0)
+        end
+      end
       rows[#rows + 1] = table.concat(part, "\n")
     end
   end

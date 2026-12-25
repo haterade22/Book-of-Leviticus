@@ -1151,6 +1151,26 @@ describe("after a death the sweep comes back, the rooms of the death last (mnem 
     expect(ataxia_afterDeathWaits()).toBeNil()
   end)
 
+  it("without the swarm an affliction holds the start, and the wait names it", function()
+    local SW = ataxia.mnemosyne.swarm
+    ataxia.mnemosyne.swarm = nil
+    local waits, before, after
+    local okW, errW = pcall(function()
+      pausing(0)
+      ataxia.afflictions.asthma = true
+      advance(1130)
+      waits, before = ataxia_afterDeathWaits() or "", opened
+      ataxia.afflictions.asthma = nil
+      advance(1140)
+      after = opened
+    end)
+    ataxia.afflictions.asthma, ataxia.mnemosyne.swarm = nil, SW
+    if not okW then error(errW, 0) end
+    expect(before).toBe(0)
+    expect(waits:find("not cured: asthma", 1, true) ~= nil).toBeTrue()
+    expect(after).toBe(1)
+  end)
+
   it("the pause runs beside the healing, not after it, and the healing still has its 180 s after the pause", function()
     pausing(0)
     vit(60); advance(1200)

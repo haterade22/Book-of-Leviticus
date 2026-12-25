@@ -1,6 +1,6 @@
 --[[mudlet
 type: trigger
-name: Hiraku (ano/stutt)
+name: Ruku arm (clumsiness/healthleech)
 hierarchy:
 - Levi_Ataxia
 - For Levi
@@ -33,14 +33,11 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^The staff smashes into the face of (\w+) with a sickening crunch.$
+- pattern: ^The staff connects to the (left|right) arm of (\w+) with a resounding crack, the limb flopping uselessly\.$
   type: 1
 ]]--
-
-if isTargeted(matches[2]) then
-  if not ignoreThirdPerson then
-    tarAffed("anorexia", "stuttering")
-  else
-    ignoreThirdPerson = nil
-  end
+-- An ally's ruku to the arm. Our own prints the line with no name ("...to the right arm with a resounding crack"), and goes
+-- through the strike ledger (shikudo/010, trigger 789), so this line is never ours. As ours: clumsiness, then healthleech.
+if isTargeted(matches[3]) then
+  tarAffed(haveAff("clumsiness") and "healthleech" or "clumsiness")
 end

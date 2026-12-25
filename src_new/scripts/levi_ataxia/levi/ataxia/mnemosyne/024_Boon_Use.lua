@@ -94,7 +94,7 @@ end
 -- (kb/raw/abadmin/survival_restoration_1401.txt). OURS is base x ataxia_eqFactor, 2.55 s with the diadem (calculated).
 --
 -- WHERE IT PAYS (kb/mechanics/mnemosyne-boons.md, "Robust Restoration: when RESTORE pays"). In a WAIT our equilibrium idles, so it is
--- free: the recovery, the funnel, a last stand behind our shield, a clear room. 386 recoveries in our recorded wades, and 143 of them were
+-- free: the recovery, the funnel, a clear room. 386 recoveries in our recorded wades, and 143 of them were
 -- healed and waited for an affliction. In a FIGHT it costs an attack in every class (an equilibrium action and a balance attack
 -- cost the sum of their times, kb/mechanics/balance-and-queueing.md), and the enemy lives that much longer. So there it must heal more
 -- than the room takes from us in that time, and only when health nears the line at which we leave.
@@ -181,18 +181,10 @@ local function restoreDue(rule, kind)
   return true, string.format("%s: it heals %d, the room takes %d in its %.1f s", head, gain, loss, secs)
 end
 
--- ---------------------------------------------------------------------------------------------------
--- MIND PALACE (stage 2, 2026-12-15)
--- ---------------------------------------------------------------------------------------------------
--- "While protected by a curseward, you are immune to mental afflictions." CURSEWARD: 4.50 s of equilibrium and 250 mana BASE, not entangled,
--- not paralysed, non-aggressive (kb/raw/abadmin/survival_curseward_1405.txt). Raised where our equilibrium idles, never in a fight (4.5 s of
--- it there would hold an attack or an escape). While it is up the boon works and the screen says nothing. What takes the curseward down
--- in the tower is not known (live check 204).
-local function cursewardDue(rule, kind)
-  if ataxia and ataxia.defences and ataxia.defences.curseward then return false, "the curseward is up", true end
-  if kind == "round" then return false, "not in a fight: 4.5 s of equilibrium", true end
-  return true, "the curseward is down: up, it makes us immune to mental afflictions"
-end
+-- MIND PALACE HAS NO RULE HERE, on purpose (2026-12-24; it had one from v4.7.696 on). "While protected by a curseward, you are immune to
+-- mental afflictions.", but our own first attack ends the curseward: "The ward against curses surrounding you fractures as you disrupt it.",
+-- 54 of 54 (OURS, the Serpent wade of 2026-12-24), 0.17 s after we came in (median). Each CURSEWARD held the sweep's next step or the way back in for its
+-- 3.4 s of equilibrium: 130 to 205 s of a wade of 2,644 s, for 16 mental afflictions repelled. The advisor counts it as little use (014 LITTLE_USE).
 
 -- ---------------------------------------------------------------------------------------------------
 -- BROKEN LIMBS THAT NO SALVE MENDS (2026-12-21, OURS: the wade of that day, ripple 52)
@@ -439,14 +431,6 @@ U.RULES = {
                "unconsciousness", "deepsleep", "asleep", "sleeping" },
     due = limbsDue,
   },
-  ["Mind Palace"] = {
-    boon = "Mind Palace", flag = "mnemMindPalace", command = "curseward",
-    eq = 4.50, mana = 250, reserve = 45, perLimb = 0, -- BASE (ABADMIN 1405); the server curing's 45% floor, as RESTORE's
-    def = "curseward",                                -- up, the boon works whoever raised it (also with `mnem use off`)
-    blocks = { "paralysis", "entangled", "webbed", "transfixation", "impaled", "constricted", "bound", "snared", "stun", "aeon",
-               "unconsciousness", "deepsleep", "asleep", "sleeping" },
-    due = cursewardDue,
-  },
   ["Robust Restoration"] = {
     boon = "Robust Restoration", flag = "mnemRobustRestoration", command = "restore",
     heal = 15, eq = 3.00,                 -- BASE (ABADMIN 1401)
@@ -600,7 +584,7 @@ local function cast(rule, site, kind)
   return true, why
 end
 
--- THE WAITS (009: the recovery, the funnel, the hit and run's wait; basher/001: a last stand behind our shield). Not while something moves us.
+-- THE WAITS (009, S._boonWait: the recovery, the funnel, the hit and run's wait, the wait for a tumble's balance). A last stand behind our shield has none. Not while something moves us.
 local function waitPass(site, last)
   for _, rule in pairs(U.RULES) do
     if (rule.last or false) == last and held(rule) then
@@ -800,98 +784,100 @@ U.CENSUS_SEASON = 2
 U.CENSUS = {
   ["Aarashi Tactics"] = "G", ["Aberrant"] = "P", ["Abundance"] = "P", ["Academician"] = "P", ["Accursed Blood"] = "g", ["Acidbreath"] = "H",
   ["Acrobat"] = "H", ["Adroit"] = "P", ["Aeonic Wisdom"] = "g", ["Aftershock"] = "P", ["Alacritous"] = "P", ["Alacrity of the Genesis"] = "g",
-  ["Algiz Protect"] = "H", ["Aloofness"] = "P", ["An unbreakable stone"] = "T", ["Ancient Will"] = "P", ["Ankh's Blessing"] = "P",
-  ["Antidexterous"] = "P", ["Antimagic Shell"] = "P", ["Apostatic"] = "H", ["Arbiter of Justice"] = "P", ["Arcane Mastery"] = "P",
-  ["Arcane Soul"] = "P", ["Arcane Will"] = "P", ["Argent Scales"] = "P", ["Army of the Dead"] = "H", ["Ascetic"] = "P", ["Ashaxei's Mirror"] = "P",
-  ["Aspect of Kkractle"] = "H", ["Asphyxiation Mastery"] = "P", ["Assassin's Blade"] = "H", ["Astronomical"] = "P", ["Atheist"] = "P",
-  ["Aurum Scales"] = "P", ["Azmodian Frenzy"] = "P", ["Azure Scales"] = "P", ["Baron's Bro"] = "P", ["Basilisk's Guile"] = "g",
-  ["Battle Frenzy"] = "P", ["Battle-Scarred"] = "P", ["Battlemaster's Fury"] = "P", ["Beeline"] = "g", ["Bellowing Fire"] = "G",
-  ["Berkana Surround"] = "H", ["Berserker's Edge"] = "H", ["Blade of Celestia"] = "P", ["Bladed Reflexes"] = "H", ["Blood Feast"] = "g",
-  ["Blood Omen"] = "P", ["Blood Pact"] = "g", ["Blood Prince"] = "P", ["Bloodletter's Fury"] = "H", ["Bloodquell"] = "P", ["Bloodscent"] = "P",
-  ["Bloodsworn Gods"] = "P", ["Blossom of Pain"] = "P", ["Bodybuilder"] = "P", ["Boon of the Lord Dragon"] = "G", ["Borrowed Power"] = "H",
-  ["Boulder"] = "G", ["Bounty of the Sea"] = "P", ["Brawler"] = "G", ["Brute Force"] = "P", ["Candour"] = "P", ["Careless Whisperer"] = "P",
-  ["Cataclysm"] = "P", ["Catastrophic Mixture"] = "G", ["Catlike Reflexes"] = "P", ["Cavalry"] = "H", ["Celestial"] = "g", ["Ceylon's Resolve"] = "P",
-  ["Child of Chaos"] = "P", ["Child of the Sky"] = "P", ["Chiliad"] = "g", ["Claws of Lycanthropy"] = "H", ["Cleave"] = "P", ["Coarse Flesh"] = "P",
-  ["Coda"] = "g", ["Cold Mastery"] = "P", ["Conductivity"] = "P", ["Conqueror"] = "P", ["Convocation"] = "H", ["Corrupted Blood"] = "H",
-  ["Corrupted Breath"] = "H", ["Corrupted Cold"] = "H", ["Corrupted Current"] = "H", ["Corrupted Flesh"] = "H", ["Corrupted Lineage"] = "P",
-  ["Corrupted Mind"] = "H", ["Corruption"] = "P", ["Crazy Horses"] = "g", ["Creville's Legacy"] = "H", ["Crimson Scales"] = "P",
-  ["Crucible of Flame"] = "G", ["Cruelty"] = "H", ["Crusader"] = "g", ["Crystal Blue Protection"] = "P", ["Curse of Time"] = "G",
-  ["Daemon Jaws"] = "H", ["Daemonform"] = "g", ["Dala'myrr Claws"] = "P", ["Dark Heark"] = "G", ["Darkwalker"] = "P", ["Dawnbreaker"] = "P",
-  ["Dead Breath"] = "H", ["Deadly Finesse"] = "P", ["Deadly Flourish"] = "H", ["Death Stare"] = "H", ["Death's Demise"] = "H", ["Deathmage"] = "P",
-  ["Deathstream"] = "G", ["Deathtempest"] = "H", ["Deerstalker"] = "P", ["Deliquesce"] = "P", ["Demagogue"] = "P", ["Desert Viper"] = "P",
-  ["Desperation"] = "P", ["Diagnostician"] = "P", ["Disciple of Celestia"] = "P", ["Disembowel"] = "P", ["Divine Thunder Cataclysm"] = "H",
-  ["Doom Inescapable"] = "g", ["Dose of Prefarar"] = "H", ["Dose of Slike"] = "H", ["Dose of Vernalius"] = "H", ["Dose of Voyria"] = "H",
-  ["Draconic Rampage"] = "H", ["Draconic Sweep"] = "H", ["Dragonfire"] = "H", ["Dragonsoul"] = "P", ["Drunken Stamina"] = "P", ["Dulkurio-ma"] = "P",
-  ["Dulled Senses"] = "P", ["Dungeoneer"] = "P", ["Earthen Will"] = "P", ["Earthquake"] = "H", ["Echo of Nemuritoaure"] = "H",
-  ["Echoing Hydra"] = "g", ["Elder Wisdom"] = "P", ["Electric Mastery"] = "P", ["Elementalist"] = "P", ["Elixir Addict"] = "P",
-  ["Elusive Foolery"] = "H", ["Empyrean Grace"] = "P", ["Endless Hunger"] = "P", ["Energetic"] = "P", ["Entropic Unmaking"] = "G", ["Epidemic"] = "P",
-  ["Escape Artist"] = "P", ["Essence of Whiirh"] = "P", ["Eternal Fire"] = "P", ["Eternal Spark"] = "P", ["Eternity"] = "g", ["Etherwalk"] = "g",
-  ["Evocation of Air"] = "H", ["Evocation of Earth"] = "H", ["Evocation of Fire"] = "H", ["Evocation of Water"] = "H", ["Excellence"] = "P",
-  ["Expansive Mind"] = "P", ["Fae-Lapse"] = "P", ["Falconer's Tactics"] = "H", ["Falling Star"] = "G", ["Fangs of Lycanthropy"] = "H",
-  ["Feline Grace"] = "P", ["Feral Awakening"] = "G", ["Fiendslayer"] = "P", ["Fire Mastery"] = "P", ["Fired Up"] = "H", ["Firepower"] = "G",
-  ["Flame Soul"] = "P", ["Flame of Sycaerunax"] = "H", ["Flameheart"] = "P", ["Flashforward"] = "H", ["Flawless Sculpture"] = "P", ["Flayer"] = "P",
-  ["Fleshy Growth"] = "g", ["Flow State"] = "g", ["Fluid Form"] = "g", ["Font of Creation"] = "H", ["Font of Life"] = "H", ["Forgeweaver"] = "H",
-  ["Frost Soul"] = "P", ["Frostbite"] = "H", ["Fulcrum's Legacy"] = "P", ["Full Mettle Alchemist"] = "g", ["Furious Maul"] = "G",
-  ["Furious Speed"] = "P", ["Fury of Ages"] = "H", ["Fury of Lycanthropy"] = "H", ["Garash Enchained"] = "P", ["Garash's Grief"] = "G",
-  ["Gaze of the Void"] = "g", ["Giantkin"] = "P", ["Gift of the Chaos Defender"] = "P", ["Gift of the Child Sorceress"] = "H", ["Glacial Tide"] = "G",
-  ["Glass Cannon"] = "H", ["Goat Legs"] = "P", ["Good Jera"] = "H", ["Grace"] = "P", ["Graveborn"] = "H", ["Gravedigger"] = "H",
-  ["Great Ocean"] = "P", ["Greater Air"] = "P", ["Greater Earth"] = "P", ["Greater Fire"] = "P", ["Greater Water"] = "P", ["Grim Scholar"] = "P",
-  ["Gruul's Resilience"] = "P", ["Hadal Touch"] = "P", ["Half Shell"] = "G", ["Hammer and Anvil"] = "H", ["Hammer and Nail"] = "H",
-  ["Hardened"] = "P", ["Haskor's Bravado"] = "P", ["Hawk Eyes"] = "P", ["Healing Metabolism"] = "H", ["Health Reserves"] = "P",
-  ["Heart of the Wild"] = "g", ["Heatshield"] = "g", ["Heavy Carapace"] = "P", ["Heelbreaker"] = "G", ["Herald of Infirmity"] = "H",
-  ["Heroic Strength"] = "P", ["Hexweaver"] = "P", ["Hidden Gem"] = "P", ["Hoarder"] = "P", ["Holy Consecration"] = "G", ["Homebound"] = "H",
-  ["Horror's Embrace"] = "G", ["Hot Mess"] = "H", ["Hot Springs"] = "H", ["Hydra's Fury"] = "H", ["Hyperfixate"] = "P", ["Icosse's Favour"] = "G",
-  ["Immovable Mountain"] = "P", ["Impetuous"] = "P", ["Implacable"] = "P", ["Indiscriminate"] = "H", ["Indomitable"] = "P", ["Inevitable End"] = "P",
-  ["Inflammable"] = "H", ["Inhibitor"] = "P", ["Iniquitous"] = "H", ["Inner Spiritfire Detonation"] = "G", ["Insect Swarm"] = "H",
-  ["Iron Throat"] = "P", ["It All Ogre Now"] = "P", ["Ivory Scales"] = "P", ["Jaguar's Fury"] = "H", ["Kai Unleashed"] = "H", ["Kinslayer"] = "P",
-  ["Kkractle Enchained"] = "P", ["Knight's Resolve"] = "g", ["Krenindalan Storm"] = "H", ["Lady Luck's Legacy"] = "P", ["Landslide"] = "G",
-  ["Last Light"] = "G", ["Laurel and Stave"] = "g", ["Legacy"] = "P", ["Legacy of Estach"] = "P", ["Legacy of Giacinto"] = "P",
-  ["Legacy of the Scrula"] = "H", ["Legacy of the Vigil"] = "G", ["Legacy of the Warrior-Poet"] = "G", ["Legend of Man and Blade"] = "g",
-  ["Legion"] = "G", ["Lifebloom"] = "P", ["Lifeseeker"] = "g", ["Lighter Than Air"] = "g", ["Lightning Soul"] = "P", ["Lily Pad"] = "P",
-  ["Lion's Wisdom"] = "P", ["Liquidinous"] = "P", ["Lithe"] = "P", ["Loquacious"] = "P", ["Lord of Flies"] = "G", ["Lucid Mind"] = "P",
-  ["Luck of Spades"] = "P", ["Lucky Dice"] = "P", ["Lycanthan Frenzy"] = "G", ["Maklak's Promise"] = "H", ["Maliceborn"] = "P",
-  ["Mana Powered"] = "P", ["Mana Reserves"] = "P", ["Master of Body"] = "P", ["Master of Four"] = "H", ["Master of Harmony"] = "P",
-  ["Master of Mind"] = "P", ["Master of Soul"] = "P", ["Matter Over Mind"] = "H", ["Mayhem"] = "T", ["Meathead"] = "H", ["Mental Prowess"] = "P",
-  ["Mental Stimulant"] = "g", ["Midnight Snow's Icy Heart"] = "H", ["Might of Minia"] = "P", ["Might of Sycaerunax"] = "H", ["Mind Palace"] = "H",
-  ["Mindbreak"] = "P", ["Miracle"] = "P", ["Mirror Calm"] = "P", ["Model Child"] = "P", ["Molten Eruption"] = "G", ["Momentum"] = "P",
-  ["Morbid Comedian"] = "T", ["Morudai"] = "g", ["Motley Bop"] = "H", ["Murderous"] = "P", ["Mutated Jaws"] = "G", ["Mutilation"] = "P",
-  ["Name That Tune"] = "g", ["Necrotic Aura"] = "H", ["Negotiator"] = "P", ["Nightwalker"] = "P", ["Oakskin"] = "g", ["Obligate Carnivore"] = "H",
-  ["Offspring's Error"] = "P", ["Ogre's Defence"] = "P", ["Ogre's Speed"] = "P", ["Ogre's Strike"] = "P", ["Old as Humanity"] = "g",
-  ["One Step Ahead"] = "P", ["Onslaught"] = "G", ["Onyx Scales"] = "P", ["Oracle"] = "P", ["Organ Piercer"] = "H", ["Ormyrr Claws"] = "g",
-  ["Outlaw"] = "P", ["Oxygenated"] = "P", ["Pacifist"] = "g", ["Paean"] = "P", ["Pain Procrastinator"] = "T", ["Panoply"] = "H",
-  ["Paramount of Air"] = "g", ["Paramount of Earth"] = "P", ["Paramount of Fire"] = "P", ["Paramount of Water"] = "P", ["Passionate"] = "P",
-  ["Patience of Mind"] = "g", ["Pavonian"] = "H", ["Phaestean Fortitude"] = "T", ["Phalangite"] = "P", ["Philosopher's Focus"] = "G",
-  ["Physical Mastery"] = "P", ["Physical Stimulant"] = "H", ["Pinpoint"] = "P", ["Plaguewalker"] = "P", ["Plasmatic"] = "P", ["Poindexter"] = "H",
-  ["Power Up"] = "P", ["Pragmatic"] = "P", ["Predator"] = "P", ["Preyseeker"] = "g", ["Primordial Will"] = "P", ["Prodigy"] = "P",
-  ["Prophet of Creation"] = "H", ["Providence"] = "P", ["Psiblast"] = "H", ["Psiwave"] = "H", ["Psychic Mastery"] = "P", ["Psychic Soul"] = "P",
-  ["Pure Harmony"] = "P", ["Pure Mana"] = "g", ["Purifying Salt"] = "H", ["Pustules"] = "G", ["Pyrrhic Victory"] = "g", ["Rage Within"] = "P",
-  ["Rage-Fuelled"] = "H", ["Ragestrike"] = "G", ["Rat Catcher"] = "P", ["Razor Clarity"] = "H", ["Razor Leaf"] = "g", ["Reaper"] = "P",
-  ["Reckless Rage"] = "H", ["Renegotiate"] = "P", ["Resilience of Lessers"] = "P", ["Resourceful"] = "H", ["Restoral"] = "P", ["Restoration"] = "P",
-  ["Revel in Slaughter"] = "P", ["Righteous Brand"] = "G", ["Rivers of Blood"] = "H", ["Roaring Laughter"] = "G", ["Robust Restoration"] = "H",
-  ["Rockform"] = "g", ["Roll Hide"] = "H", ["Rose of Pain"] = "H", ["Roth"] = "H", ["Ruin"] = "g", ["Rust"] = "H", ["Sapwise"] = "P",
-  ["Savant"] = "H", ["Scaleflesh"] = "P", ["Scar of Creation"] = "G", ["Scout's Honour"] = "g", ["Sea and Sky"] = "P", ["Searing Light"] = "H",
-  ["Seclusion"] = "H", ["Second Wind"] = "P", ["Self-Preservation"] = "P", ["Senseless Flurry"] = "H", ["Serendipity"] = "P",
-  ["Serpent's Grace"] = "g", ["Serpent's Maw"] = "H", ["Serpentine"] = "P", ["Served Cold"] = "g", ["Shadow Tempo"] = "H", ["Sharp Mind"] = "H",
-  ["Shattered Glass"] = "P", ["Shimite's Blessing"] = "g", ["Shin Enhanced"] = "g", ["Silvestri's Grace"] = "P", ["Sin Eater"] = "P",
-  ["Singed Flesh"] = "P", ["Single Minded Focus"] = "H", ["Sinuosity"] = "g", ["Siren's Song"] = "P", ["Skullbreaker"] = "G", ["Sleuth"] = "H",
-  ["Sllshya Enchained"] = "P", ["Slow And Steady"] = "P", ["Smoke On The Slaughter"] = "G", ["Snowflake"] = "H", ["Social Anxiety"] = "P",
-  ["Sohtanate's Suffering"] = "P", ["Songstep"] = "H", ["Soulbleed"] = "P", ["Sow"] = "H", ["Spark Extant"] = "H", ["Spark of Kkractle"] = "P",
-  ["Spirit Rend"] = "H", ["Spirit and Soul"] = "G", ["Spirit of the Forest"] = "P", ["Spiritborn"] = "P", ["Spiritguard"] = "g", ["Splendour"] = "H",
-  ["Sprightly"] = "H", ["Star of Winter"] = "P", ["Starving"] = "P", ["Statuesque"] = "P", ["Steel Soul"] = "P", ["Steel Uppercut"] = "G",
+  ["Algiz Protect"] = "H", ["Aloofness"] = "P", ["Ancient Will"] = "P", ["Ankh's Blessing"] = "P", ["Antidexterous"] = "P", ["Antimagic Shell"] = "P",
+  ["Apostatic"] = "H", ["Arbiter of Justice"] = "P", ["Arcane Mastery"] = "H", ["Arcane Soul"] = "P", ["Arcane Will"] = "P", ["Argent Scales"] = "P",
+  ["Army of the Dead"] = "H", ["Ascetic"] = "P", ["Ashaxei's Mirror"] = "P", ["Aspect of Kkractle"] = "H", ["Asphyxiation Mastery"] = "P",
+  ["Assassin's Blade"] = "H", ["Astronomical"] = "P", ["Atheist"] = "P", ["Aurum Scales"] = "P", ["Autumn Equinox"] = "P", ["Azmodian Frenzy"] = "P",
+  ["Azure Scales"] = "P", ["Baron's Bro"] = "P", ["Basilisk's Guile"] = "g", ["Battle Frenzy"] = "P", ["Battle-Scarred"] = "P",
+  ["Battlemaster's Fury"] = "P", ["Beeline"] = "g", ["Bellowing Fire"] = "G", ["Berkana Surround"] = "H", ["Berserker's Edge"] = "H",
+  ["Blade of Celestia"] = "P", ["Bladed Reflexes"] = "H", ["Blood Feast"] = "g", ["Blood Omen"] = "P", ["Blood Pact"] = "g", ["Blood Prince"] = "P",
+  ["Bloodletter's Fury"] = "H", ["Bloodquell"] = "P", ["Bloodscent"] = "P", ["Bloodsworn Gods"] = "P", ["Blossom of Pain"] = "P",
+  ["Bodybuilder"] = "P", ["Boon of the Lord Dragon"] = "G", ["Borrowed Power"] = "H", ["Boulder"] = "G", ["Bounty of the Sea"] = "P",
+  ["Brawler"] = "G", ["Brute Force"] = "P", ["Candour"] = "P", ["Careless Whisperer"] = "P", ["Cataclysm"] = "P", ["Catastrophic Mixture"] = "G",
+  ["Catlike Reflexes"] = "P", ["Cavalry"] = "H", ["Celestial"] = "g", ["Ceylon's Resolve"] = "P", ["Child of Chaos"] = "P",
+  ["Child of the Sky"] = "P", ["Chiliad"] = "G", ["Claws of Lycanthropy"] = "H", ["Cleave"] = "P", ["Coarse Flesh"] = "P", ["Coda"] = "g",
+  ["Cold Mastery"] = "H", ["Conductivity"] = "P", ["Conqueror"] = "P", ["Convocation"] = "H", ["Corrupted Blood"] = "H", ["Corrupted Breath"] = "H",
+  ["Corrupted Cold"] = "H", ["Corrupted Current"] = "H", ["Corrupted Flesh"] = "H", ["Corrupted Lineage"] = "P", ["Corrupted Mind"] = "H",
+  ["Corruption"] = "P", ["Crazy Horses"] = "g", ["Creville's Legacy"] = "H", ["Crimson Scales"] = "P", ["Crucible of Flame"] = "G", ["Cruelty"] = "H",
+  ["Crusader"] = "g", ["Crystal Blue Protection"] = "P", ["Curse of Time"] = "G", ["Daemon Jaws"] = "H", ["Daemonform"] = "g",
+  ["Dala'myrr Claws"] = "P", ["Dark Heark"] = "G", ["Darkwalker"] = "P", ["Dawnbreaker"] = "P", ["Dead Breath"] = "H", ["Deadly Finesse"] = "P",
+  ["Deadly Flourish"] = "H", ["Death Stare"] = "H", ["Death's Demise"] = "H", ["Deathmage"] = "P", ["Deathstream"] = "G", ["Deathtempest"] = "H",
+  ["Deerstalker"] = "P", ["Deliquesce"] = "P", ["Demagogue"] = "P", ["Desert Viper"] = "P", ["Desperation"] = "P", ["Diagnostician"] = "P",
+  ["Disciple of Celestia"] = "P", ["Disembowel"] = "P", ["Divine Thunder Cataclysm"] = "H", ["Doom Inescapable"] = "g", ["Dose of Prefarar"] = "H",
+  ["Dose of Slike"] = "H", ["Dose of Vernalius"] = "H", ["Dose of Voyria"] = "H", ["Draconic Rampage"] = "H", ["Draconic Sweep"] = "H",
+  ["Dragonfire"] = "H", ["Dragonsoul"] = "P", ["Drunken Stamina"] = "P", ["Dulkurio-ma"] = "P", ["Dulled Senses"] = "P", ["Dungeoneer"] = "P",
+  ["Earthen Will"] = "P", ["Earthquake"] = "H", ["Echo of Nemuritoaure"] = "H", ["Echoing Hydra"] = "g", ["Elder Wisdom"] = "P",
+  ["Electric Mastery"] = "H", ["Elementalist"] = "P", ["Elixir Addict"] = "P", ["Elusive Foolery"] = "H", ["Empyrean Grace"] = "P",
+  ["Endless Hunger"] = "P", ["Energetic"] = "P", ["Entropic Unmaking"] = "G", ["Epidemic"] = "P", ["Escape Artist"] = "P",
+  ["Essence of Whiirh"] = "P", ["Eternal Fire"] = "P", ["Eternal Spark"] = "P", ["Eternity"] = "g", ["Etherwalk"] = "g", ["Evocation of Air"] = "H",
+  ["Evocation of Earth"] = "H", ["Evocation of Fire"] = "H", ["Evocation of Water"] = "H", ["Excellence"] = "P", ["Expansive Mind"] = "P",
+  ["Fae-Lapse"] = "P", ["Falconer's Tactics"] = "H", ["Falling Star"] = "G", ["Fangs of Lycanthropy"] = "H", ["Feline Grace"] = "P",
+  ["Feral Awakening"] = "G", ["Fiendslayer"] = "P", ["Fire Mastery"] = "H", ["Fired Up"] = "H", ["Firepower"] = "G", ["Flame Soul"] = "P",
+  ["Flame of Sycaerunax"] = "H", ["Flameheart"] = "P", ["Flashforward"] = "H", ["Flawless Sculpture"] = "P", ["Flayer"] = "P",
+  ["Fleshy Growth"] = "g", ["Flow State"] = "g", ["Fluid Form"] = "g", ["Fluvialus"] = "g", ["Font of Creation"] = "H", ["Font of Life"] = "H",
+  ["Forgeweaver"] = "H", ["Frost Soul"] = "P", ["Frostbite"] = "H", ["Fulcrum's Legacy"] = "P", ["Full Mettle Alchemist"] = "g",
+  ["Furious Maul"] = "G", ["Furious Speed"] = "P", ["Fury of Ages"] = "H", ["Fury of Lycanthropy"] = "H", ["Garash Enchained"] = "P",
+  ["Garash's Grief"] = "G", ["Gaze of the Void"] = "g", ["Giantkin"] = "P", ["Gift of the Chaos Defender"] = "P",
+  ["Gift of the Child Sorceress"] = "H", ["Glacial Tide"] = "G", ["Glass Cannon"] = "H", ["Goat Legs"] = "P", ["Good Jera"] = "H", ["Grace"] = "P",
+  ["Graveborn"] = "H", ["Gravedigger"] = "H", ["Great Ocean"] = "P", ["Greater Air"] = "P", ["Greater Earth"] = "P", ["Greater Fire"] = "P",
+  ["Greater Water"] = "P", ["Grim Scholar"] = "P", ["Gruul's Resilience"] = "P", ["Hadal Touch"] = "P", ["Half Shell"] = "G",
+  ["Hammer and Anvil"] = "H", ["Hammer and Nail"] = "H", ["Hardened"] = "P", ["Haskor's Bravado"] = "P", ["Hawk Eyes"] = "P",
+  ["Healing Metabolism"] = "H", ["Health Reserves"] = "P", ["Heart of the Wild"] = "g", ["Heatshield"] = "g", ["Heavy Carapace"] = "P",
+  ["Heelbreaker"] = "G", ["Herald of Infirmity"] = "H", ["Heroic Strength"] = "P", ["Hexweaver"] = "P", ["Hidden Gem"] = "P", ["Hoarder"] = "P",
+  ["Holy Consecration"] = "G", ["Homebound"] = "H", ["Horror's Embrace"] = "G", ["Hot Mess"] = "H", ["Hot Springs"] = "H", ["Hydra's Fury"] = "H",
+  ["Hyperfixate"] = "P", ["Icosse's Favour"] = "G", ["Immovable Mountain"] = "P", ["Impetuous"] = "P", ["Implacable"] = "P", ["Indiscriminate"] = "H",
+  ["Indomitable"] = "P", ["Inevitable End"] = "P", ["Inflammable"] = "H", ["Inhibitor"] = "P", ["Iniquitous"] = "H",
+  ["Inner Spiritfire Detonation"] = "G", ["Insect Swarm"] = "H", ["Insidious"] = "H", ["Iron Throat"] = "P", ["It All Ogre Now"] = "P",
+  ["Ivory Scales"] = "P", ["Jaguar's Fury"] = "H", ["Kai Unleashed"] = "H", ["Kinslayer"] = "P", ["Kkractle Enchained"] = "P",
+  ["Knight's Resolve"] = "g", ["Krenindalan Storm"] = "H", ["Lady Luck's Legacy"] = "P", ["Landslide"] = "G", ["Last Light"] = "G",
+  ["Laurel and Stave"] = "g", ["Legacy"] = "P", ["Legacy of Estach"] = "P", ["Legacy of Giacinto"] = "P", ["Legacy of the Scrula"] = "H",
+  ["Legacy of the Vigil"] = "G", ["Legacy of the Warrior-Poet"] = "G", ["Legend of Man and Blade"] = "g", ["Legion"] = "G", ["Lifebloom"] = "P",
+  ["Lifeseeker"] = "g", ["Lighter Than Air"] = "g", ["Lightning Soul"] = "P", ["Lily Pad"] = "P", ["Lion's Wisdom"] = "P", ["Liquidinous"] = "P",
+  ["Lithe"] = "P", ["Loquacious"] = "P", ["Lord of Flies"] = "G", ["Lucid Mind"] = "P", ["Luck of Spades"] = "P", ["Lucky Dice"] = "P",
+  ["Lycanthan Frenzy"] = "G", ["Maklak's Promise"] = "H", ["Maliceborn"] = "P", ["Mana Powered"] = "P", ["Mana Reserves"] = "P",
+  ["Master of Body"] = "P", ["Master of Four"] = "H", ["Master of Harmony"] = "P", ["Master of Mind"] = "P", ["Master of Soul"] = "P",
+  ["Matter Over Mind"] = "H", ["Mayhem"] = "T", ["Meathead"] = "H", ["Mental Prowess"] = "P", ["Mental Stimulant"] = "g",
+  ["Midnight Snow's Icy Heart"] = "H", ["Might of Minia"] = "P", ["Might of Sycaerunax"] = "H", ["Mind Palace"] = "G", ["Mindbreak"] = "P",
+  ["Miracle"] = "P", ["Mirror Calm"] = "P", ["Model Child"] = "P", ["Molten Eruption"] = "G", ["Momentum"] = "P", ["Morbid Comedian"] = "T",
+  ["Morudai"] = "g", ["Motley Bop"] = "H", ["Murderous"] = "P", ["Mutated Jaws"] = "G", ["Mutilation"] = "P", ["Name That Tune"] = "g",
+  ["Necrotic Aura"] = "H", ["Negotiator"] = "P", ["Nightwalker"] = "P", ["Oakskin"] = "g", ["Obligate Carnivore"] = "H", ["Offspring's Error"] = "P",
+  ["Ogre's Defence"] = "P", ["Ogre's Speed"] = "P", ["Ogre's Strike"] = "P", ["Old as Humanity"] = "g", ["One Step Ahead"] = "P", ["Onslaught"] = "G",
+  ["Onyx Scales"] = "P", ["Oracle"] = "P", ["Organ Piercer"] = "H", ["Ormyrr Claws"] = "g", ["Outlaw"] = "P", ["Oxygenated"] = "P",
+  ["Pacifist"] = "g", ["Paean"] = "P", ["Pain Procrastinator"] = "T", ["Panoply"] = "H", ["Paramount of Air"] = "g", ["Paramount of Earth"] = "P",
+  ["Paramount of Fire"] = "P", ["Paramount of Water"] = "P", ["Passionate"] = "P", ["Patience of Mind"] = "g", ["Pavonian"] = "H",
+  ["Phaestean Fortitude"] = "T", ["Phalangite"] = "P", ["Philosopher's Focus"] = "G", ["Physical Mastery"] = "P", ["Physical Stimulant"] = "H",
+  ["Pinpoint"] = "P", ["Plaguewalker"] = "P", ["Plasmatic"] = "P", ["Poindexter"] = "H", ["Power Up"] = "P", ["Pragmatic"] = "P", ["Predator"] = "P",
+  ["Preyseeker"] = "g", ["Primordial Will"] = "P", ["Prodigy"] = "P", ["Prophet of Creation"] = "H", ["Providence"] = "P", ["Psiblast"] = "H",
+  ["Psiwave"] = "H", ["Psychic Mastery"] = "P", ["Psychic Soul"] = "P", ["Pure Harmony"] = "P", ["Pure Mana"] = "g", ["Purifying Salt"] = "H",
+  ["Pustules"] = "G", ["Pyrrhic Victory"] = "g", ["Rage Within"] = "P", ["Rage-Fuelled"] = "H", ["Ragestrike"] = "G", ["Rat Catcher"] = "P",
+  ["Razor Clarity"] = "H", ["Razor Leaf"] = "g", ["Reaper"] = "P", ["Reckless Rage"] = "H", ["Redemption"] = "P", ["Renegotiate"] = "P",
+  ["Resilience of Lessers"] = "P", ["Resourceful"] = "H", ["Restoral"] = "P", ["Restoration"] = "P", ["Revel in Slaughter"] = "P",
+  ["Righteous Brand"] = "G", ["Rivers of Blood"] = "H", ["Roaring Laughter"] = "G", ["Robust Restoration"] = "H", ["Rockform"] = "g",
+  ["Roll Hide"] = "H", ["Rose of Pain"] = "H", ["Roth"] = "H", ["Ruin"] = "g", ["Rust"] = "H", ["Sapwise"] = "P", ["Savant"] = "H",
+  ["Scaleflesh"] = "P", ["Scar of Creation"] = "G", ["Scout's Honour"] = "g", ["Sea and Sky"] = "P", ["Searing Light"] = "H", ["Seclusion"] = "H",
+  ["Second Wind"] = "P", ["Self-Preservation"] = "P", ["Senseless Flurry"] = "H", ["Serendipity"] = "P", ["Serpent's Grace"] = "g",
+  ["Serpent's Maw"] = "H", ["Serpentine"] = "P", ["Served Cold"] = "g", ["Shadow Tempo"] = "H", ["Sharp Mind"] = "H", ["Shattered Glass"] = "P",
+  ["Shimite's Blessing"] = "g", ["Shin Enhanced"] = "g", ["Silvestri's Grace"] = "P", ["Sin Eater"] = "P", ["Singed Flesh"] = "P",
+  ["Single Minded Focus"] = "H", ["Sinuosity"] = "g", ["Siren's Song"] = "P", ["Skullbreaker"] = "G", ["Sleuth"] = "H", ["Sllshya Enchained"] = "P",
+  ["Slow And Steady"] = "P", ["Smoke On The Slaughter"] = "G", ["Snowflake"] = "H", ["Social Anxiety"] = "P", ["Sohtanate's Suffering"] = "P",
+  ["Songstep"] = "H", ["Soulbleed"] = "P", ["Sow"] = "H", ["Spark Extant"] = "H", ["Spark of Kkractle"] = "P", ["Spirit Rend"] = "H",
+  ["Spirit and Soul"] = "G", ["Spirit of the Forest"] = "P", ["Spiritborn"] = "P", ["Spiritguard"] = "g", ["Splendour"] = "H", ["Sprightly"] = "H",
+  ["Spring Equinox"] = "P", ["Star of Winter"] = "P", ["Starving"] = "P", ["Statuesque"] = "P", ["Steel Soul"] = "P", ["Steel Uppercut"] = "G",
   ["Stone Stomach"] = "g", ["Stoneform"] = "P", ["Storm Anvil"] = "G", ["Stormcleaver"] = "H", ["Stormkeeper"] = "P", ["Stout"] = "P",
-  ["Strength of Lessers"] = "P", ["Strength of the Megalith"] = "g", ["Sun Sacrifice"] = "P", ["Sure-Footed"] = "P", ["Sword of Creation"] = "P",
-  ["Symbiotic Swarm"] = "g", ["Symbol of the Moon"] = "g", ["Symbol of the Sun"] = "g", ["Tainted Grail"] = "P", ["Talons of Gold"] = "G",
-  ["Talons of Steel"] = "P", ["Tantrum"] = "H", ["Temporal Anomaly"] = "P", ["Terror of the Skies"] = "H", ["The Abyssal Edge of Eternity"] = "G",
-  ["The Frozen North"] = "G", ["The Human Spirit"] = "P", ["The Justice That Is"] = "G", ["Thick Skull"] = "G", ["Third Skin"] = "P",
-  ["Thirst for Power"] = "P", ["Thorn of the Ithmia"] = "G", ["Thrice Cursed"] = "H", ["Thunderclap"] = "H", ["Thunderspark"] = "H",
-  ["Timeless Speed"] = "P", ["Timequake"] = "H", ["Tireless"] = "P", ["Torrid Soul"] = "g", ["Tough Crowd"] = "H", ["Toxicologist"] = "H",
-  ["Training Arc"] = "P", ["Trainwreck"] = "H", ["Truther"] = "P", ["Truthseeker"] = "H", ["Tsol'teth Heart"] = "P", ["Ultimate Wounding"] = "g",
-  ["Unholy Despair"] = "G", ["Unhurried"] = "P", ["Vapour Soul"] = "P", ["Vengeance of Starhome"] = "G", ["Venom Mastery"] = "P",
-  ["Venom Soul"] = "P", ["Verdant Scales"] = "P", ["Vigorous"] = "g", ["Vinewhip"] = "G", ["Violent Impulse"] = "P", ["Viridian Balm"] = "g",
-  ["Visions of Hell"] = "G", ["Vitalising Tincture"] = "G", ["Wallop"] = "P", ["Warmarch"] = "H", ["Way of The Empty Hand"] = "P",
-  ["Way of The Long Staff"] = "P", ["Western Wind"] = "P", ["Whiirh Enchained"] = "P", ["White Heaven's Shattered Star"] = "H", ["Wild Magic"] = "P",
-  ["Winter Woe"] = "G", ["Winter's Heart"] = "H", ["Wisdom of Aeloratha"] = "g", ["Wisdom of the Ox"] = "g", ["Worldreaver"] = "P",
-  ["Wrath and Righteousness"] = "H", ["Wyrmvenom"] = "H", ["Wyvern's Ferocity"] = "g", ["Yggdrasian Reserves"] = "P",
+  ["Strength of Lessers"] = "P", ["Strength of the Megalith"] = "g", ["Summer Solstice"] = "P", ["Sun Sacrifice"] = "P", ["Sure-Footed"] = "P",
+  ["Sword of Creation"] = "P", ["Symbiotic Swarm"] = "g", ["Symbol of the Moon"] = "g", ["Symbol of the Sun"] = "g", ["Tainted Grail"] = "P",
+  ["Talons of Gold"] = "G", ["Talons of Steel"] = "P", ["Tantrum"] = "H", ["Temporal Anomaly"] = "P", ["Terror of the Skies"] = "H",
+  ["The Abyssal Edge of Eternity"] = "G", ["The Frozen North"] = "G", ["The Human Spirit"] = "P", ["The Justice That Is"] = "G",
+  ["Thick Skull"] = "G", ["Third Skin"] = "P", ["Thirst for Power"] = "P", ["Thorn of the Ithmia"] = "G", ["Thrice Cursed"] = "H",
+  ["Thunderclap"] = "H", ["Thunderspark"] = "H", ["Timeless Speed"] = "P", ["Timequake"] = "H", ["Tireless"] = "P", ["Torrid Soul"] = "g",
+  ["Tough Crowd"] = "H", ["Toxicologist"] = "H", ["Training Arc"] = "P", ["Trainwreck"] = "H", ["Truther"] = "P", ["Truthseeker"] = "H",
+  ["Tsol'teth Heart"] = "P", ["Ultimate Wounding"] = "g", ["Unholy Despair"] = "G", ["Unhurried"] = "P", ["Vapour Soul"] = "P",
+  ["Vengeance of Starhome"] = "G", ["Venom Mastery"] = "P", ["Venom Soul"] = "P", ["Verdant Scales"] = "P", ["Vigorous"] = "g", ["Vinewhip"] = "G",
+  ["Violent Impulse"] = "P", ["Viridian Balm"] = "g", ["Visions of Hell"] = "G", ["Vitalising Tincture"] = "G", ["Wallop"] = "P", ["Warmarch"] = "H",
+  ["Way of The Empty Hand"] = "P", ["Way of The Long Staff"] = "P", ["Western Wind"] = "P", ["Whiirh Enchained"] = "P",
+  ["White Heaven's Shattered Star"] = "H", ["Wild Magic"] = "P", ["Winter Solstice"] = "P", ["Winter Woe"] = "G", ["Winter's Heart"] = "H",
+  ["Wisdom of Aeloratha"] = "g", ["Wisdom of the Ox"] = "g", ["Worldreaver"] = "P", ["Wrath and Righteousness"] = "H", ["Wyrmvenom"] = "H",
+  ["Wyvern's Ferocity"] = "g", ["Yggdrasian Reserves"] = "P",
 }
 U.GAP = {
   ["Aarashi Tactics"] = "EAGLE RAKE as it comes back",
@@ -928,6 +914,7 @@ U.GAP = {
   ["Fleshy Growth"] = "keep bulk up (MUTATE BULK)",
   ["Flow State"] = "keep acrobatics up (ACROBATICS ON)",
   ["Fluid Form"] = "keep cohesion up (COHESION)",
+  ["Fluvialus"] = "CLOT in a watery room",
   ["Full Mettle Alchemist"] = "attune to Aspar",
   ["Furious Maul"] = "MAUL in a morph",
   ["Garash's Grief"] = "TERRAN DEMOLITION at 2+ denizens",
@@ -954,6 +941,7 @@ U.GAP = {
   ["Lord of Flies"] = "SWARM STING after a chain",
   ["Lycanthan Frenzy"] = "HOUND MAUL as it comes back",
   ["Mental Stimulant"] = "sip mana to cure a mental affliction",
+  ["Mind Palace"] = "CURSEWARD by hand, but our first attack ends it",
   ["Molten Eruption"] = "TERRAN ERUPTION at 2+ denizens",
   ["Morudai"] = "intone morudai above, then go fulcrum yourself",
   ["Mutated Jaws"] = "HOUND MAUL as it comes back",
@@ -1025,6 +1013,7 @@ U.DEF = {
   ["Gaze of the Void"] = "eyes",
   ["Heatshield"] = "fireshroud",
   ["Lighter Than Air"] = "tempest",
+  ["Mind Palace"] = "curseward",
   ["Name That Tune"] = "tune",
   ["Oakskin"] = "barkskin",
   ["Rockform"] = "strata",
@@ -1073,8 +1062,6 @@ function U.say(name, rec, desc)
       return "no automatic return: mnem use " .. (name == "Homebound" and "homebound" or "seclusion") .. " is " .. (v and "sketch" or "off"), "g"
     end
   end
-  local rule0 = U.RULES[name]
-  if rule0 and rule0.def and ataxia and ataxia.defences and ataxia.defences[rule0.def] then return nil, code end
   local def = U.DEF[name]
   if def and ataxia and ataxia.defences and ataxia.defences[def] then return nil, code == "G" and "H" or code end -- it is up: the boon works
   -- "While attuned to Garon": attuned, it works (review, Gemini). 004 M._attuned says true, false or nil (cannot tell).

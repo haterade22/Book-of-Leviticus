@@ -3,6 +3,7 @@
 --   2. everyone who could follow us died next door: no more waiting, and no way back into an empty room; the reason of a whole 8 s window is a row;
 --   3. the DIAGNOSE at the landing only when an affliction is tracked;
 --   4. the hit's target is gone: no re-send carries that hit, and "in and out in one tick" is no lost move.
+--   5. who stayed at an earlier step out is not waited for again: 0.9 s (board q38, the decision logs of December).
 -- REAL code: ataxia/003, basher/001, 002, 003, 017, mnemosyne/003, 009, 018 (the harness of test_stay_and_fight_2026_12_23.lua), and the lines of
 -- the record through the real patterns and bodies of the triggers 340, 351, mnemosyne/063 and /114, denizen_attacks_misc_lines/003, serpent/026.
 local mock = require("mock_mudlet")
@@ -277,6 +278,46 @@ describe("1. the short swing by the blows we know (v4.7.846)", function()
     game("serpent/026_Bash_Swing_Gone.lua", "You sink your fangs into a manifested nightmare, injecting just the proper amount of camus.")
     expect(ataxiaBasher_serpentBashing()).toBe(BITE)
   end)
+  it("2026-12-24 14:58:01: the garrote costs 1.2 s in this run: the second swing among three assassins and a lancer (17% a second) is the garrote too", function()
+    local ASSASSINS = { ASSASSIN, ASSASSIN, "a HaHaHa lancer", ASSASSIN }
+    -- One visit: the first swing goes with `bal` s of balance (rows 18633 and 18643 of the record), then what the next one is.
+    local function visit(bal, swing, blow)
+      wade(ASSASSINS, 55, 30765, 30765)
+      ataxiaTemp.serpentGarroteBal = nil
+      S.noTactics[200] = true                           -- a round of the sweep: no pull
+      clock = clock + 6
+      local keep = ataxiaMobs
+      ataxiaMobs = { expect = function(n) return { blow = blow or 1470, every = n:lower():find("assassin", 1, true) and 1 or 1.8 } end }
+      at(100); at(200)
+      expect(S.pullHitPending()).toBeFalse()
+      local pct, first = ataxiaBasher_roomRatePct(1), ataxiaBasher_serpentBashing()
+      clock = clock + 0.1
+      game("serpent/026_Bash_Swing_Gone.lua", swing or "You slip behind an elite Quisalis assassin and garrote him with your whip.")
+      game("825_Balance_Used.lua", "Balance used: " .. bal .. "s.")
+      clock = clock + 1.3
+      local second, _, why = ataxiaBasher_serpentBashing(), ataxiaBasher_serpentShortSwing()
+      ataxiaMobs = keep
+      return first, second, why, pct
+    end
+    local first, second, why, pct = visit("1.2")
+    expect(math.floor(pct + 0.5)).toBe(17)
+    expect(first).toBe(GAR); expect(second).toBe(GAR); expect(why).toContain("a later swing, with a quick garrote, where we take about 17%")
+    first, second = visit("1.7")                        -- its usual price: 58% less damage a second than the bite
+    expect(first).toBe(GAR); expect(second).toBe(BITE)
+    first, second = visit("1.2", nil, 800)              -- 9% a second: under the line
+    expect(first).toBe(BITE); expect(second).toBe(BITE)
+    _, second = visit("1.2", "You sink your fangs into an elite Quisalis assassin, injecting just the proper amount of camus.")
+    expect(second).toBe(BITE)                           -- the price of another swing says nothing of the garrote
+  end)
+  it("a balance line that is not the garrote's own (a tumble's, 1 s later) does not price it", function()
+    wade({ ASSASSIN }, 51, 30000, 30765)
+    ataxiaTemp.serpentGarroteBal = 1.7
+    game("serpent/026_Bash_Swing_Gone.lua", "You slip behind an elite Quisalis assassin and garrote him with your whip.")
+    clock = clock + 1
+    game("825_Balance_Used.lua", "Balance used: 1.0s.")
+    expect(ataxiaTemp.serpentGarroteBal).toBe(1.7)
+    ataxiaTemp.serpentGarroteBal = nil
+  end)
   it("in blackout the swing's own line does not come: its balance line ends the first swing (OURS, 2026-12-23 13:18:15)", function()
     wade({ ASSASSIN }, 51, 30000, 30765)
     local rate = ataxiaBasher_roomRatePct
@@ -369,8 +410,14 @@ describe("2. everyone who could follow us died next door (v4.7.846)", function()
   it("a kill in another room, and the kills of the last trip, do not count", function()
     local there = landed()
     S.mode = "wall"
-    S.onSlain(477001, "a giant spider", true); S.onSlain(477002, "a giant spider", true); S.onSlain(477003, "a barrow bat", true)
-    expect((S._funnelWindow())).toBe(8)
+    S.onSlain(477001, "a giant spider", true); S.onSlain(477002, "a giant spider", true)
+    expect(next(ataxiaTemp.mnemFunnelDead)).toBeNil()   -- they did not follow us and die here
+    expect((S._funnelWindow())).toBe(8)                 -- the bat still lives in there
+    S.onSlain(477003, "a barrow bat", true)
+    local w, why = S._funnelWindow()
+    expect(w).toBe(0); expect(why).toBe("nobody was left in there") -- T142: all three died in there
+    there = landed()
+    S.mode = "wall"
     follow(there)
     kill(477002, "a giant spider"); kill(477001, "a giant spider")
     S._enterFunnel(); S.mode = "wall"                   -- the next landing
@@ -437,6 +484,7 @@ describe("2. everyone who could follow us died next door (v4.7.846)", function()
     wade(THREE, 52, 30000, 30900)
     M.runHasAffix = function(n) return n == "Dreambound" end
     S.onTick(); S.decorate("attack", ";"); S.onVitals(); S.mode = "wall"
+    if S.wallOrder then S.onIcewall(S.wallOrder.dir) end -- the game's line: with no line no wall stands, and nobody waits 8 s behind it
     ataxia.denizensHere = {}; at(100); S.onTick()
     expect(rowsOf("hold", "the whole 8 s next door: a nightmare can form and follow")).toBe(1)
     landed(); S.mode = "wall"
@@ -541,7 +589,8 @@ describe("4. the hit's target is gone (v4.7.846)", function()
       expect(S.state).toBe("pulling"); expect(S._hitRun.inHit).toBeTrue()
       expect(spent()).toBeTrue()                        -- the note alone
       gmcp.Char.Vitals.bal = "1"; MAP.current, MAP.drActive = 100, nil
-      S._checkMoveWatch(); clock = clock + 1.1; sent = {}
+      sent = {}                                         -- a step whose run is 0.35 s old goes again at the first check (v4.7.854), the others at the second
+      S._checkMoveWatch(); clock = clock + 1.1
       S._checkMoveWatch()
       expect(sentHas("bite")).toBeFalse()
       expect(S.state).toBe("reenter"); expect(sentHas("setalias lvmove stand/")).toBeTrue()
@@ -605,6 +654,315 @@ describe("4. the hit's target is gone (v4.7.846)", function()
   it("no cycle: both lines do nothing", function()
     wade(THREE, 52, 30000, 30900)
     expect(S.onTargetMissing()).toBeFalse(); expect(S.onEntryExits()).toBeFalse()
+  end)
+end)
+
+describe("5. who stayed at an earlier step out is not waited for again (2026-12-24)", function()
+  local AGAIN = "healthy, and each of them in there stayed at an earlier step out"
+  local function list() ataxiaTemp.denizensRoom, ataxiaTemp.denizensRoomAt = MAP.current, clock end -- the game's list of this room came
+  local function ids(names)
+    local t = {}
+    for i, n in ipairs(names) do t[477000 + i] = n end
+    return t
+  end
+  -- In room 200 with `there`: the last prompt in there, then the landing next door with nobody.
+  local noWall = false                                  -- the count rule orders a wall for the crowd; true: none was ordered
+  local function stepOut()
+    S.onVitals()
+    if noWall then S.wallRaised, S.wallOrder = {}, nil end
+    ataxia.denizensHere = {}
+    clock = clock + 0.3
+    at(100); list(); S.onVitals()
+    timers, rows = {}, {}
+    S.onTick()
+    expect(S.state).toBe("funnel")
+  end
+  -- The first step out of the room, by the count rule. `hp` stays at 97%.
+  local function first(names)
+    wade(names or THREE, 52, 30000, 30900)
+    list()
+    for _, k in ipairs({ "giant spider", "barrow bat" }) do K.noteBlow(k, 1500, "blunt", clock) end
+    S.onTick()
+    expect(S.state).toBe("pulling")
+    S.decorate("attack", ";", "purge;secrete camus;bite 477001")
+    stepOut()
+  end
+  -- The wait ends (`s` later, one sip taken): in, hit; who stands in there now is `there`.
+  local function backIn(there, s)
+    ataxiaTemp.healthSipAt = clock + 0.1
+    clock = clock + (s or 1.6)
+    S.onTick()
+    expect(S.state).toBe("pulling")
+    clock = clock + 0.2
+    at(200); ataxia.denizensHere = there or ids(THREE); list()
+    S.onVitals()
+    clock = clock + 1
+  end
+
+  it("nobody followed: the first wait is 1.5 s, the second 0.9 s, and then we are on our way in", function()
+    first()
+    local w = S._funnelWindow()
+    expect(w).toBe(1.5); expect(timers[#timers].sec).toBe(1.6)
+    backIn(); stepOut()
+    local w2, why = S._funnelWindow()
+    expect(w2).toBe(0.9); expect(why).toBe(AGAIN)
+    expect(timers[#timers].sec).toBe(1)
+    expect(rowsOf("funnel", "window 0.9s: " .. AGAIN)).toBe(1)
+    ataxiaTemp.healthSipAt = clock + 0.1
+    clock = clock + 1
+    timers[#timers].fn()
+    expect(S.state).toBe("pulling")
+    at(200); ataxia.denizensHere = ids(THREE); list(); stepOut()
+    expect((S._funnelWindow())).toBe(0.9)               -- and so on: the third
+  end)
+  it("the short wait ends without the balance: we look again each 0.1 s, at most until 2 s", function()
+    first(); backIn(); stepOut()
+    ataxiaTemp.healthSipAt = clock + 0.1
+    local up = M._balEqUp
+    M._balEqUp = function() return false, "balance" end
+    clock = clock + 1
+    S.onTick()
+    expect(S.state).toBe("funnel"); expect(timers[#timers].sec).toBe(0.2)
+    M._balEqUp = function() return true end
+    clock = clock + 0.2
+    S.onTick()
+    expect(S.state).toBe("pulling")
+    clock = clock + 0.2
+    at(200); ataxia.denizensHere = ids(THREE); list(); S.onVitals(); clock = clock + 1; stepOut()
+    ataxiaTemp.healthSipAt = clock + 0.1
+    M._balEqUp = function() return false, "balance" end -- it never comes: the usual window is the end
+    clock = clock + 2
+    S.onTick()
+    M._balEqUp = up
+    expect(S.state).toBe("pulling")
+  end)
+  it("a kind that is known to stay (1.5 s until now) too", function()
+    local stay = S._allStay
+    S._allStay = function() return true, "x" end
+    first(); local w = S._funnelWindow()
+    backIn(); stepOut(); local w2 = S._funnelWindow()
+    S._allStay = stay
+    expect(w).toBe(1.5); expect(w2).toBe(0.9)
+  end)
+  it("one of them died in there: the rest stayed; a new one came: the whole wait", function()
+    local four = { "a giant spider", "a giant spider", "a barrow bat", "a barrow bat" }
+    first(four); backIn(ids(THREE)); stepOut()
+    expect((S._funnelWindow())).toBe(0.9)
+    local new = ids(THREE); new[478000] = "a barrow bat"
+    backIn(new); stepOut()
+    expect((S._funnelWindow())).toBe(1.5)
+  end)
+  it("one that came out at a later step out is waited for again, also when he went home", function()
+    first(); backIn(); stepOut()
+    clock = clock + 0.6
+    ataxia.denizensHere = { [477003] = "a barrow bat" }; S.onVitals(); S.onTick()
+    expect(S.peakFollowers).toBe(1)
+    ataxia.denizensHere = {}; clock = clock + 0.4; S.onVitals()
+    expect((S._funnelWindow())).toBe(1.5)
+    expect(ataxiaTemp.mnemLeftRooms.stayed[200]["477003"]).toBeNil()
+    expect(ataxiaTemp.mnemLeftRooms.stayed[200]["477001"]).toBeTrue()
+    backIn(); stepOut()                                 -- one of them came: that wait says nothing of him
+    expect((S._funnelWindow())).toBe(1.5)
+    backIn(); stepOut()
+    expect((S._funnelWindow())).toBe(0.9)
+  end)
+  it("one whom we saw last in another room has not stayed", function()
+    first()
+    ataxiaTemp.mnemLeftRooms.seen["477002"] = 300
+    backIn(); stepOut()
+    expect((S._funnelWindow())).toBe(1.5)
+  end)
+  it("what is no proof: a wait under 0.9 s, Roll Hide's shed, a list that is not this room's", function()
+    first(); clock = clock + 0.5
+    expect(S._noteStayed()).toBeFalse()
+    clock = clock + 0.5
+    ataxiaTemp.mnemShedAt = S.funnelAt
+    expect(S._noteStayed()).toBeFalse()
+    ataxiaTemp.mnemShedAt = nil
+    ataxiaTemp.denizensRoom = 200
+    expect(S._noteStayed()).toBeFalse()
+    list(); S.peakFollowers = 1
+    expect(S._noteStayed()).toBeFalse()
+    expect(ataxiaTemp.mnemLeftRooms.stayed).toBeNil()
+    S.peakFollowers = 0
+    expect(S._noteStayed()).toBeTrue()
+    expect(S._allStayed()).toBeTrue()
+  end)
+  it("who stayed behind our wall has shown it only behind a wall", function()
+    local wall = S._wallBehindUs
+    local walled = true
+    S._wallBehindUs = function() return walled end
+    local okW, eW = pcall(function()
+      first(); backIn(nil, 2.5); stepOut()
+      expect(S._allStayed()).toBeTrue()
+      walled, S.mode = false, "pull"
+      expect(S._allStayed()).toBeFalse(); expect((S._funnelWindow())).toBe(1.5)
+      backIn(); stepOut()                               -- the wall stood at that landing: still behind a wall only
+      expect(S._allStayed()).toBeFalse()
+      backIn(); stepOut()                               -- this wait had no wall
+      expect(S._allStayed()).toBeTrue(); expect((S._funnelWindow())).toBe(0.9)
+      walled = true; backIn(nil, 2.5); stepOut(); walled = false -- and a wall later takes nothing of it back
+      expect(S._allStayed()).toBeTrue()
+    end)
+    S._wallBehindUs = wall
+    if not okW then error(eW, 0) end
+  end)
+  it("a wall that stood at our landing and melted in the wait, or that rose in the wait, is a wall (the review)", function()
+    local wall = S._wallBehindUs
+    local walled = true
+    S._wallBehindUs = function() return walled end
+    local okW, eW = pcall(function()
+      first()
+      clock = clock + 1; walled = false
+      backIn(nil, 1.5)
+      expect(ataxiaTemp.mnemLeftRooms.stayed[200]["477001"]).toBe("wall")
+      stepOut()                                         -- no wall at this landing
+      expect((S._funnelWindow())).toBe(1.5)
+      backIn()
+      expect(ataxiaTemp.mnemLeftRooms.stayed[200]["477001"]).toBeTrue()
+      first(); walled = true; backIn(nil, 2.5)          -- its line came after the landing
+      expect(ataxiaTemp.mnemLeftRooms.stayed[200]["477001"]).toBe("wall")
+    end)
+    S._wallBehindUs = wall
+    if not okW then error(eW, 0) end
+  end)
+  it("an affliction that we still carry keeps the first wait: the cures get their time (the review)", function()
+    first(); backIn(); stepOut()
+    ataxia.afflictions = { clumsiness = true }
+    expect((S._funnelWindow())).toBe(1.5)
+    ataxiaTemp.healthSipAt = clock + 0.1
+    clock = clock + 1; S.onTick()
+    expect(S.state).toBe("funnel")
+    ataxia.afflictions = {}
+    expect((S._funnelWindow())).toBe(0.9)
+    S.onTick()
+    expect(S.state).toBe("pulling")
+  end)
+  it("the chase record counts the short waits too, each once; one who comes later corrects it (the review)", function()
+    noWall = true
+    local ready = S._hitRunReady
+    local function rec(k) local r = (ataxiaBasher.chaseRecord or {})[k] or {}; return (r.left or 0) .. "/" .. (r.followed or 0) end
+    local okC, eC = pcall(function()
+      first(); clock = clock + 1; S.onTick()
+      expect(rec("barrow bat")).toBe("0/0")             -- the first wait is judged at 1.5 s
+      backIn(nil, 0.6); expect(rec("barrow bat")).toBe("1/0"); expect(rec("giant spider")).toBe("1/0")
+      for i = 2, 4 do
+        stepOut(); backIn(nil, 1)
+        expect(rec("barrow bat")).toBe(i .. "/0"); expect(rec("giant spider")).toBe(i .. "/0")
+      end
+      stepOut()
+      S._hitRunReady = function() return false, "waiting for one heal" end -- the wait goes on after its 0.9 s
+      clock = clock + 0.8; S.onTick()
+      expect(rec("barrow bat")).toBe("4/0")
+      clock = clock + 0.2; S.onTick()
+      expect(S.state).toBe("funnel"); expect(rec("barrow bat")).toBe("5/0")
+      clock = clock + 0.7; S.onTick()
+      expect(rec("barrow bat")).toBe("5/0")
+      ataxia.denizensHere = { [477003] = "a barrow bat" }; clock = clock + 0.1; S.onVitals()
+      expect(rec("barrow bat")).toBe("5/1"); expect(rec("giant spider")).toBe("5/0")
+    end)
+    noWall, S._hitRunReady = false, ready
+    if not okC then error(eC, 0) end
+  end)
+  it("a nightmare that formed in there, or a room of which we do not know who stands in it: the whole wait", function()
+    first(); backIn(); stepOut()
+    ataxiaTemp.mnemLeftRooms.rooms[200].spawned = true
+    expect(S._allStayed()).toBeFalse(); expect((S._funnelWindow())).toBe(1.5)
+    ataxiaTemp.mnemLeftRooms.rooms[200].spawned = nil
+    expect(S._allStayed()).toBeTrue()
+    ataxiaTemp.mnemLeftRooms.rooms[200].ids = nil
+    expect(S._allStayed()).toBeFalse()
+    ataxiaTemp.mnemLeftRooms.rooms[200].ids = {}
+    expect(S._allStayed()).toBeFalse()
+  end)
+  it("our target dies in there while we wait: the rest stayed; under an affix whose kills call a priest or an assassin, the whole wait until we look", function()
+    local old = M.killCallsUncounted
+    local four = { "a giant spider", "a giant spider", "a barrow bat", "a barrow bat" }
+    local function out() first(four); backIn(ids(four)); stepOut(); expect((S._funnelWindow())).toBe(0.9) end
+    local okK, eK = pcall(function()
+      out()
+      M.killCallsUncounted = function() return nil end
+      S.onSlain(477001, "a giant spider", true)
+      expect(S._hitRun.count).toBe(3); expect((S._funnelWindow())).toBe(0.9)
+      out()
+      M.killCallsUncounted = function() return "Quisalis Contract" end
+      S.onSlain(477001, "a giant spider", true)
+      expect(S._hitRun.count).toBe(4); expect((S._funnelWindow())).toBe(1.5)
+      backIn({ [477002] = "a giant spider", [477003] = "a barrow bat", [477004] = "a barrow bat" }); stepOut()
+      expect((S._funnelWindow())).toBe(0.9)             -- we looked: nobody came
+    end)
+    M.killCallsUncounted = old
+    if not okK then error(eK, 0) end
+  end)
+  it("the same after a plain pull, which has no hit and run cycle (the review of 4.7.859)", function()
+    local old = M.killCallsUncounted
+    local four = { "a giant spider", "a giant spider", "a barrow bat", "a barrow bat" }
+    local function out()                                -- the second step out is the real pull's: it notes the kinds itself (S.entrySnap)
+      first(four); backIn(ids(four))
+      S._hitRun = nil
+      S._beginPull(S.backShort, S.backLong, S.fwdShort, 4, "pull", S.funnelRoom)
+      stepOut()
+      expect(S._hitRun).toBeNil(); expect(S.mode).toBe("pull"); expect((S._funnelWindow())).toBe(0.9)
+    end
+    local okK, eK = pcall(function()
+      M.killCallsUncounted = function() return "Quisalis Contract" end
+      out()
+      S.onSlain(477001, "a giant spider", true)
+      expect(S._allStayed()).toBeFalse(); expect((S._funnelWindow())).toBe(1.5)
+      out()
+      S.onSlain(999, "a giant spider", true)            -- one who did not stand in there
+      expect(S._allStayed()).toBeTrue()
+      S.onSlain(477002, "a giant spider")               -- he came along and died beside us: what his kill calls is here
+      expect(S._allStayed()).toBeTrue(); expect((S._funnelWindow())).toBe(0.9)
+      M.killCallsUncounted = function() return nil end  -- no such affix
+      S.onSlain(477001, "a giant spider", true)
+      expect(S._allStayed()).toBeTrue(); expect((S._funnelWindow())).toBe(0.9)
+    end)
+    M.killCallsUncounted = old
+    if not okK then error(eK, 0) end
+  end)
+  it("the record is the ripple's, and the room's", function()
+    first(); backIn(); stepOut()
+    M.run.ripple = 53
+    expect(S._allStayed()).toBeFalse()
+    M.run.ripple = 52
+    expect(S._allStayed()).toBeTrue()
+    S.swarmRoom = 300
+    expect(S._allStayed()).toBeFalse()
+  end)
+  it("each reason for a longer wait stays one", function()
+    first(); backIn(); stepOut()
+    local none = M.runHasAffix
+    local function with(set, undo) set(); local w = S._funnelWindow(); undo(); return w end
+    expect(with(function() health(25000, 30900) end, function() health(30000, 30900) end)).toBe(2)
+    expect(with(function() M.run.lives = 1 end, function() M.run.lives = 3 end)).toBe(2)
+    expect(with(function() S.pursuedAt = clock end, function() S.pursuedAt = nil end)).toBe(2)
+    expect(with(function() mnemHaemophiliac = true end, function() mnemHaemophiliac = false end)).toBe(2)
+    expect(with(function() M.runHasAffix = function(n) return n == "Dreambound" end end, function() M.runHasAffix = none end)).toBe(2)
+    expect((S._funnelWindow())).toBe(0.9)
+  end)
+  it("behind our wall: a cycle of hard hits waits 0.9 s; a pull keeps its 8 s, and the early way back in looks from 0.9 s on, not from 2 s", function()
+    first()
+    S.mode = "wall"; S._hitRun.countOnly = nil
+    expect((S._funnelWindow())).toBe(2)
+    S._hitRun.countOnly = true
+    expect((S._funnelWindow())).toBe(8); expect(S._funnelLook(8)).toBe(2)
+    clock = clock + 1
+    expect(select(2, S._funnelEarly())).toBe("a follower may still come")
+    clock = clock - 1
+    S.mode = "pull"; backIn(); stepOut()
+    S.mode = "wall"; S._hitRun.countOnly = nil
+    expect((S._funnelWindow())).toBe(0.9)
+    S._hitRun.countOnly = true
+    expect((S._funnelWindow())).toBe(8); expect(S._funnelLook(8)).toBe(0.9)
+    clock = clock + 0.8
+    expect(select(2, S._funnelEarly())).toBe("a follower may still come")
+    clock = clock + 0.2
+    expect((S._funnelEarly())).toBe("go")
+    gmcp.Char.Vitals.bal = "0"                          -- its other gates stay
+    M._balEqUp = function() return false, "balance" end
+    expect((S._funnelEarly())).toBeNil()
+    M._balEqUp = nil
   end)
 end)
 

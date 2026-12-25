@@ -104,21 +104,37 @@ local ok, err = pcall(function()
       expect(table.concat(said):find("NO VALIDATED ROUTE", 1, true)).toBeNil()
     end)
 
-    it("the same with a broken leg: no leap, and a tumble does not cross the wall, so the other door (as before)", function()
+    it("the same with a broken leg: no leap, and a walk does not cross the wall, so the other door (as before)", function()
       swarmRoom(); pullWaits("wall")
+      S.onIcewall("south") -- "... and summon an icewall to the south.": the wall is up
       ataxia.afflictions.brokenleftleg = true
       expect(S._backDir()).toBeNil()
       health(68); extreme = true
       S.onVitals()
-      expect(has("tumble w")).toBeTrue()
+      expect(has("stand/w")).toBeTrue()                        -- v4.7.860: the hurt leg walks (S._hurtWalks)
     end)
 
-    it("a broken leg and no wall: the checked door, by a tumble", function()
-      swarmRoom(); pullWaits()
+    it("a broken leg while the wall's order still waits: our cq all deletes it, so the checked door is open to a walk", function()
+      swarmRoom(); pullWaits("wall")
       ataxia.afflictions.brokenleftleg = true
       health(68); extreme = true
       S.onVitals()
-      expect(has("tumble s")).toBeTrue()
+      expect(has("cq all")).toBeTrue()
+      expect(has("stand/s")).toBeTrue()
+      expect(has("stand/w")).toBeFalse()
+      expect(has("tumble")).toBeFalse()
+      expect(S.wallRaised[200]).toBeNil()
+    end)
+
+    it("a broken leg and no wall: the checked door, on foot; by a tumble when we are on the ground", function()
+      for _, prone in ipairs({ false, true }) do
+        swarmRoom(); pullWaits()
+        ataxia.afflictions.brokenleftleg, ataxia.afflictions.prone = true, prone or nil
+        health(68); extreme = true
+        S.onVitals()
+        expect(has(prone and "stand/tumble s" or "stand/s")).toBeTrue()
+        expect(has("tumble")).toBe(prone)
+      end
     end)
 
     it("not back into the room that we just fled: the U-turn rule refuses it, with its reason (as before)", function()
@@ -165,12 +181,12 @@ local ok, err = pcall(function()
       expect(S.wallRaised[200]).toBe("south")
     end)
 
-    it("an escape that chose the wall, with a leg out when it is sent again: a tumble, no wall", function()
+    it("an escape that chose the wall, with a leg out when it is sent again: a walk, no wall", function()
       swarmRoom()
       S.state, S.mode, S._escaping, S.swarmRoom, S.backShort, S.backLong = "pulling", "wall", true, 200, "s", "south"
       ataxia.afflictions.brokenrightleg = true
       S._tacticalGo("s")
-      expect(has("stand/tumble s")).toBeTrue()
+      expect(has("stand/s")).toBeTrue()
       expect(has("point")).toBeFalse()
     end)
 

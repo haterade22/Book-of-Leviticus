@@ -35,7 +35,7 @@ jaguar:
 basilisk:
   description: "Petrifying gaze serpent"
   style: "Gaze attacks, petrification"
-  strength: "Crowd control, instant kill potential"
+  strength: "Crowd control; the stone is temporary, EXTIRPATE kills it"
   shared: true
   notes: "Sentinel specializes in this differently than Druid"
 
@@ -292,7 +292,7 @@ ability, an order of magnitude apart in cost. See `.claude/classes/blademaster.m
 
    **One Sentinel can do it alone.** The paralysis of 11:04:30.22 was Ada's own thrown axe: axe, impale 1.49 s later, wrench 2.24 s later. The one
    of 10:49:49.62 was Ryssa's, and Grounde used it 2.28 s later.
-4. **EXTIRPATE** -- shatter a petrified enemy (basilisk form). Not attempted.
+4. **EXTIRPATE** -- shatter an enemy that PETRIFY (basilisk form) turned to stone. Not attempted.
 5. **Affliction lock** -- soft/hard/venom/true, delivered by venoms riding every attack.
 6. **RIFT LOCK** -- both arms out so you cannot outrift, plus anorexia so you cannot eat.
 
@@ -406,20 +406,21 @@ required_limbs:
   left_arm: 2
 ```
 
-### Alternative Kill: Petrify (Basilisk Form)
+### Alternative Kill: Petrify, then EXTIRPATE (Basilisk Form)
 ```yaml
 type: execute
-summary: Gaze attack to petrify target
+summary: PETRIFY makes a living statue for a time; EXTIRPATE shatters the statue, and that is the kill
+source: "SOURCE: kb/raw/abadmin/metamorphosis_petrify_2135.txt, skirmishing_extirpate_2133.txt. No log of ours holds either"
 
 prerequisites:
-  - Must be in basilisk form
-  - Target must meet petrification conditions
+  - Basilisk form (a Sentinel's form only: meta_sentinel)
+  - The target lacks the blindness defence
+  - "The target has FIVE of these seven: hallucinations, dizziness, recklessness, confusion, paranoia, epilepsy, impatience (the wiki says four: older)"
 
 steps:
-  1: "Morph into basilisk"
-  2: "Use gaze attacks to build petrification"
-  3: "When conditions met, PETRIFY <target>"
-  4: "Target turns to stone (instant kill)"
+  1: "Five of the seven. GLARE <target> IMPATIENCE gives one (2.00 s eq, 200 mana, BASE)"
+  2: "PETRIFY <target> (3.00 s eq, 300 mana, BASE): the target can do nothing, but the stone is TEMPORARY; the game gives no time"
+  3: "EXTIRPATE <target> (3.20 s balance, BASE), while the target is stone"
 ```
 
 ### Alternative Kill: Animal Companion Pressure
@@ -574,12 +575,12 @@ priority_cures:
   - weariness: "Restores your Fitness"
   - broken_limbs: "Prevent eviscerate setup"
   - entanglement: "WRITHE out of traps"
-  - petrification: "Cure before full petrify"
+  - petrify_set: "PETRIFY needs five of hallucinations, dizziness, recklessness, confusion, paranoia, epilepsy, impatience: stay at three or fewer. Nothing cures the stone but time"
   - venoms: "Spear can apply venoms"
 
 dangerous_abilities:
   - eviscerate: "Instant kill when limbs broken"
-  - petrify: "Basilisk instant kill"
+  - petrify: "A temporary statue that can do nothing, not a kill. EXTIRPATE on the statue kills. The blindness defence stops it"
   - companion: "Additional attacks"
   - traps: "Room-based hazards"
 
@@ -587,7 +588,7 @@ avoid:
   - "Getting limbs broken for eviscerate"
   - "Standing on traps"
   - "Ignoring companion"
-  - "Letting petrification build (basilisk)"
+  - "Four or five of the petrify set with the blindness defence down (basilisk)"
 
 recommended_strategy: |
   Parry the limb he is CURRENTLY on -- he runs 4-7 hits per limb before switching.
@@ -644,7 +645,6 @@ Triggers to watch for:
 - "orders * to attack" - companion attacking
 - "Your * is damaged/broken" - limb tracking
 - "eviscerates you" - instant kill attempt
-- "Your body stiffens" - petrification building
 - Trap activation messages
 
 GMCP considerations:
@@ -657,7 +657,7 @@ Edge cases:
 - Companion orders are FREE balance
 - Traps persist until triggered
 - Different morphs have very different abilities
-- Petrification has buildup before instant kill
+- Petrify has no build-up of its own: it asks for five of seven afflictions at once
 - Jaguar can enter stealth
 ```
 

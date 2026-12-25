@@ -15,7 +15,7 @@ packageName: ''
     ============================================================================
     MNEMOSYNE BOON SEED CATALOGUE
     ============================================================================
-    294 boons, seeded so the database is useful on day one instead of only for
+    More than 400 boons, seeded so the database is useful on day one instead of only for
     boons this character has personally been offered.
 
     SOURCE: the community catalogue at
@@ -62,7 +62,7 @@ M.BOON_SEED = {
   ["Army of the Dead"] = { description = "When summoning the hands of the grave, you will deal damage to all denizens in the location.", rarity = "rare" },
   ["Ascetic"] = { description = "You are immune to the addiction affliction.", rarity = "common" },
   ["Ashaxei's Mirror"] = { description = "When taking elemental damage greater than 20% of your health, gain 1 reflections.", rarity = "uncommon" },
-  ["Aspect of Kkractle"] = { description = "Commanding a summoned ashbeast to surge now deals fire damage to all denizens in your location.", rarity = "rare" },
+  ["Aspect of Kkractle"] = { description = "Commanding a summoned ashbeast to surge now deals fire damage to all denizens in your location.", rarity = "rare", category = "Offence" },
   ["Assassin's Blade"] = { description = "When hidden from sight, your backstab will resolve instantly without a need to channel.", rarity = "uncommon" },
   ["Atheist"] = { description = "You are immune to the hellsight affliction.", rarity = "common" },
   ["Aurum Scales"] = { description = "Gain 25% resistance to psychic damage.", rarity = "common", echo = "Gain 50% resistance to psychic damage." },
@@ -80,7 +80,7 @@ M.BOON_SEED = {
   ["Bloodscent"] = { description = "You sense out your prey upon entering a ripple.", rarity = "common" },
   ["Blossom of Pain"] = { description = "Your sternum strikes deal an additional 300% damage.", rarity = "common" },
   ["Bodybuilder"] = { description = "Each kill on a denizen grants you 2 additional maximum health.", rarity = "rare", maxEchoes = 0 },
-  ["Boon of the Lord Dragon"] = { description = "Your firelash deals 100% increased damage against denizens.", rarity = "common", echo = "Your firelash deals 200% increased damage against denizens." },
+  ["Boon of the Lord Dragon"] = { description = "Your firelash deals 100% increased damage against denizens.", rarity = "common", category = "Offence", echo = "Your firelash deals 200% increased damage against denizens." },
   ["Borrowed Power"] = { description = "Your critical hits can now reach plane-razing level without requiring paragons or the Psion class. This does not stack with those effects, however.", rarity = "rare" },
   ["Boulder"] = { description = "You can no longer move normally, but when tumbling into a room, you will deal significant damage to all denizens present.", rarity = "rare" },
   ["Brawler"] = { description = "Your basic punches, kicks, and headslams deal 1000% more damage.", rarity = "rare" },
@@ -94,7 +94,7 @@ M.BOON_SEED = {
   ["Child of Chaos"] = { description = "The Wayward Heir lends your attacks a 10% chance to deliver a random battlerage affliction to your target.", rarity = "rare" },
   ["Child of the Sky"] = { description = "Your atavian heritage allows you to fly without consuming, but still requiring, balance.", rarity = "common" },
   ["Cleave"] = { description = "Your attacks deal a small amount of splash damage to another random denizen in the location.", rarity = "rare", echo = "Your attacks deal a small amount of splash damage to another random denizen in the location." },
-  ["Coarse Flesh"] = { description = "You are immune to slickness.", rarity = "rare" },
+  ["Coarse Flesh"] = { description = "You are immune to the slickness affliction.", rarity = "rare" },
   ["Conductivity"] = { description = "When you take electric damage, your aqueous form will conduct the electricity to strike all denizens present.", rarity = "rare" },
   ["Conqueror"] = { description = "The unflinching will of Malevolence causes you to deal 15% more damage to enemies whose health percent is lower than yours.", rarity = "rare", maxEchoes = 3 },
   ["Convocation"] = { description = "You may now use brazier tattoos on non-boss denizens, but your brazier tattoo incurs a 1 minutes cooldown.", rarity = "rare" },
@@ -111,7 +111,7 @@ M.BOON_SEED = {
   ["Crusader"] = { description = "Empowered by your faith, your excision fervour defence grants you an additional 10% damage.", rarity = "common" },
   ["Crystal Blue Protection"] = { description = "Upon killing a denizen, you have a 10% chance of gaining the prismatic defence for 5 seconds.", rarity = "common" },
   ["Darkwalker"] = { description = "Defeating a denizen will render you hidden.", rarity = "common" },
-  ["Death's Demise"] = { description = "Your health is increased to 133% of its normal maximum, but you can no longer benefit from the life-stealing effect of a death cape.", rarity = "common", maxEchoes = 3, echo = "Your health is increased to 166% of its normal maximum, but you can no longer benefit from the life-stealing effect of a death cape." }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text is pending; +33% per echo (133, 166, 199, 232), 3 echoes (was 4; the old echoes read 155, 177)
+  ["Death's Demise"] = { description = "Your maximum health is increased by 33%, but you can no longer benefit from the life-stealing effect of a death cape.", rarity = "common", maxEchoes = 3, echo = "Your health is increased to 166% of its normal maximum, but you can no longer benefit from the life-stealing effect of a death cape." }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text (Season 3); +33% per echo (133, 166, 199, 232), 3 echoes (was 4; the old echoes read 155, 177)
   ["Deathmage"] = { description = "Your epitaph is permanently at the maximum speed.", rarity = "uncommon" },
   ["Deathstream"] = { description = "Your pervasion lifestream ability now deals poison damage to denizens instead of healing them." },
   ["Deathtempest"] = { description = "Your necromancy soulstorm ability deals additional cold damage when it profanes a denizen.", rarity = "rare" },
@@ -129,7 +129,7 @@ M.BOON_SEED = {
   ["Dragonfire"] = { description = "Your draconic blast attack is imbued with a Red Dragon's breath, granting it a 33% chance to afflict your foe with inhibit.", rarity = "common" },
   ["Dragonsoul"] = { description = "Your dragon soul ignites, veiling you in draconic armour even when not a dragon.", rarity = "rare" },
   ["Dulkurio-ma"] = { description = "When you defeat a denizen, you have a 25% chance to immediately gain the favour of Matic Ridley, making your next attack guaranteed to be a high level critical hit.", rarity = "legendary" },
-  ["Dulled Senses"] = { description = "The first instance of damage you suffer in a ripple will deal no damage so long as it would have done at least 25% of your health.", rarity = "uncommon" },
+  ["Dulled Senses"] = { description = "Ignore the first instance of damage in a ripple that would deal more than 25% of your health.", rarity = "uncommon" },
   ["Dungeoneer"] = { description = "Your damage dealt is increased by 5% and your balance and equilibrium recover 5% faster.", rarity = "common" },
   ["Earthen Will"] = { description = "Gain 15% physical resistance, but lose 10% magical resistance.", rarity = "uncommon" },
   ["Earthquake"] = { description = "Your emulation upheaval ability deals significant blunt damage to all denizens in the location when it summons rubble.", rarity = "rare" },
@@ -165,7 +165,7 @@ M.BOON_SEED = {
   -- The four SIBLING masteries the same announcement names and we have not read (Physical, Cold,
   -- Electric, Psychic) are seeded BELOW with no description at all: extrapolating "15% damage / 10%
   -- resistance" from these rows is exactly the inventing this catalogue exists to avoid.
-  ["Fire Mastery"] = { description = "Your fire damage dealt is increased by 15% and you gain 15% fire resistance.", rarity = "common" }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text is pending; mastery resistance 15% (was 10%)
+  ["Fire Mastery"] = { description = "Your fire damage is increased by 15% and you gain 15% fire resistance.", rarity = "common" }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text (Season 3); mastery resistance 15% (was 10%)
   ["Furious Maul"] = { description = "Your metamorphosis maul ability costs 20% less balance.", rarity = "common", category = "Offence" },
   ["Garash's Grief"] = { description = "Your sculpting demolition ability will cause blunt damage to all denizens in the location.", rarity = "rare", category = "Offence" },
   ["Giantkin"] = { description = "Your trollish heritage lends your attacks a 5% chance to stun the opponent, but your mana is permanently reduced by 50%.", rarity = "common", category = "Utility" },
@@ -190,8 +190,8 @@ M.BOON_SEED = {
   ["Symbol of the Sun"] = { description = "While bolstered by the alchemy sulphur defence, your health elixirs are 10% more effective.", rarity = "common", category = "Defence" },
   ["Third Skin"] = { description = "While your second skin is active, a third layer of protection will lend you an additional 12% resistance to all damage.", rarity = "common", category = "Defence" },
   ["Vengeance of Starhome"] = { description = "Your xorani heritage causes your fire breath to deal 1000% more damage and cost 33% reduced balance.", rarity = "rare", category = "Offence" },
-  ["Venom Mastery"] = { description = "Your poison damage dealt is increased by 15% and you gain 15% poison resistance.", rarity = "common" }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text is pending; mastery resistance 15% (was 10%)
-  ["Asphyxiation Mastery"] = { description = "Your asphyxiation damage dealt is increased by 15% and you gain 15% asphyxiation resistance.", rarity = "common" }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text is pending; mastery resistance 15% (was 10%)
+  ["Venom Mastery"] = { description = "Your poison damage is increased by 15% and you gain 15% poison resistance.", rarity = "common" }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text (Season 3); mastery resistance 15% (was 10%)
+  ["Asphyxiation Mastery"] = { description = "Your asphyxiation damage is increased by 15% and you gain 15% asphyxiation resistance.", rarity = "common" }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text (Season 3); mastery resistance 15% (was 10%)
   -- READ IN THE GAME (the maintainer's paste of its boon text, 2026-12-04, kb/raw/live/2026-12-04_boon-library_arcane-mastery.txt;
   -- the screen showed "Utility common combo"). No "dealt", and "magic", not "arcane": 011 `_dmgBoostFrom` reads both.
   ["Arcane Mastery"] = { description = "Your magic damage is increased by 15% and you gain 15% magic resistance.", rarity = "common", category = "Utility" }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text is pending; mastery resistance 15% (was 10%)
@@ -201,7 +201,7 @@ M.BOON_SEED = {
   ["Full Mettle Alchemist"] = { description = "While attuned to Aspar, critical strikes will restore 2% health and 2% mana.", rarity = "rare" },
   ["Furious Speed"] = { description = "The fury of the Skylord infuses you for 60 seconds at the start of each new ripple, granting you 30% increased damage, 5 additional celerity, and 20% resistance to all damage.", rarity = "legendary", echo = "The fury of the Skylord infuses you for 60 seconds at the start of each new ripple, granting you 60% increased damage, 5 additional celerity, and 20% resistance to all damage." },
   ["Fury of Ages"] = { description = "You can now use your fury ability for 45 minutes out of every hour, and it grants an additional 4 strength and 20% faster balance recovery, but endurance costs are quadrupled under its effect.", rarity = "legendary" },
-  ["Gift of the Child Sorceress"] = { description = "Your deepfreeze spell can now be used against denizens and deals cold damage to all denizens in the location.", rarity = "uncommon" },
+  ["Gift of the Child Sorceress"] = { description = "Your deepfreeze spell can now be used against denizens and deals cold damage to all denizens in the location.", rarity = "uncommon", category = "Offence" },
   ["Glacial Tide"] = { description = "Your pervasion saturation ability now conjures a freezing rush of water, dealing cold damage to all denizens around you.", rarity = "rare" },
   ["Good Jera"] = { description = "Jera increases your strength and constitution by an additional 1.", rarity = "common" },
   ["Grace"] = { description = "Your Tsol'aa heritage grants immunity to entanglement and webbing.", rarity = "rare" },
@@ -224,7 +224,7 @@ M.BOON_SEED = {
   ["Hoarder"] = { description = "All scaling gear effects are magnified by 15%.", rarity = "uncommon", echo = "All scaling gear effects are magnified by 30%." },
   ["Homebound"] = { description = "Returning to your raido cures you of all afflictions and restores you to 200% of your maximum health. Not effective in the same location. This effect can only occur once per ripple.", rarity = "uncommon" },
   ["Horror's Embrace"] = { description = "Flailing your tentacles deals damage to all denizens in your location and afflicts them with weakness. This effect has a 30 seconds cooldown before it can trigger again.", rarity = "uncommon" },
-  ["Hot Springs"] = { description = "Casting bloodboil heals you for 25% of your maximum health and restore 5% of your willpower. This effect has a 30 seconds cooldown before it can trigger again.", rarity = "common" },
+  ["Hot Springs"] = { description = "Casting bloodboil heals you for 25% of your maximum health and restore 5% of your willpower. This effect has a 30 seconds cooldown before it can trigger again.", rarity = "common", category = "Defence" },
   ["Hyperfixate"] = { description = "You are immune to the confusion affliction.", rarity = "common" },
   ["Icosse's Favour"] = { description = "Begin each ripple with 8 reflections.", rarity = "uncommon" },
   ["Impetuous"] = { description = "For 60 seconds after commencing a new ripple, the Sea God will grant you 25% reduced balance and equilibrium recovery, 25% increased healing from elixirs, and 5 additional celerity.", rarity = "legendary" },
@@ -276,7 +276,7 @@ M.BOON_SEED = {
   ["Mindbreak"] = { description = "Your psionics shatter ability deals 500% increased damage.", rarity = "common" },
   ["Psiwave"] = { description = "Your psionics radiate ability now deals magic damage to all denizens in your location.", rarity = "uncommon" },
   ["Maliceborn"] = { description = "Slaying a denizen will now restore 5% of your life essence.", rarity = "common" },
-  ["Master of Four"] = { description = "Casting simultaneity deals four elemental bursts of damage to all denizens in your location as fire, cold, electric, and blunt damage. There is a 30 seconds cooldown before this effect can occur again.", rarity = "legendary" },
+  ["Master of Four"] = { description = "Casting simultaneity deals four elemental bursts of damage to all denizens in your location as fire, cold, electric, and blunt damage. There is a 30 seconds cooldown before this effect can occur again.", rarity = "legendary", category = "Offence" },
   ["Master of Harmony"] = { description = "When you defeat a denizen, you will gain a bubble of serenity for 5 seconds. This can only occur once every 10 seconds.", rarity = "legendary" },
   ["Matter Over Mind"] = { description = "Gain 15% increased damage but you are plagued with uncurable stupidity.", rarity = "uncommon" },
   ["Meathead"] = { description = "Your strength is increased by 5, but you suffer permanent confusion.", rarity = "common" },
@@ -318,7 +318,7 @@ M.BOON_SEED = {
   ["Prophet of Creation"] = { description = "Your foresight ability now works against denizens and causes the next attack against you to miss.", rarity = "legendary" },
   ["Providence"] = { description = "Your strength, dexterity, constitution, and intelligence are each increased by 4.", rarity = "legendary" },
   ["Psiblast"] = { description = "Your draconic blast attack is imbued with a Gold Dragon's breath, granting it a 33% chance to afflict your foe with clumsiness.", rarity = "common" },
-  ["Pure Mana"] = { description = "Your staffcasts cost 5% of your mana on use, dealing bonus damage equal to the amount drained.", rarity = "legendary" },
+  ["Pure Mana"] = { description = "Your staffcasts cost 5% of your mana on use, dealing bonus damage equal to the amount drained.", rarity = "legendary", category = "Offence" },
   ["Purifying Salt"] = { description = "Your alchemy salt ability deals magic damage to all denizens in your location.", rarity = "rare" },
   ["Pustules"] = { description = "Your swarm sting ability now has a 50% chance to deal additional poison damage to all denizens in your location.", rarity = "uncommon" },
   ["Pyrrhic Victory"] = { description = "Your attacks against non-boss enemies always critically strike but you are now susceptible to being critically struck by denizens.", rarity = "rare" },
@@ -333,11 +333,11 @@ M.BOON_SEED = {
   ["Restoration"] = { description = "Restore your resources instead.", rarity = "common" },
   ["Revel in Slaughter"] = { description = "When you slay a denizen, a random affliction will be cured.", rarity = "common" },
   ["Righteous Brand"] = { description = "Your devotion penitence ability deals additional fire damage when it condemns a denizen.", rarity = "rare" },
-  ["Robust Restoration"] = { description = "Your restoration ability also cures a random affliction and heals you for 15% of your maximum health.", rarity = "common" },
+  ["Robust Restoration"] = { description = "Your survival restoration ability restores 15% of your health and cures you of a random affliction.", rarity = "common" },
   ["Roll Hide"] = { description = "Tumbling out of a room will cause you to lose all pursuing denizens.", rarity = "rare", category = "Defence" },
   ["Rose of Pain"] = { description = "Your intelligence is increased by 3, and your equilibrium recovers 15% faster, but you suffer from permanent hallucinations, and your fire resistance is reduced by 20%.", rarity = "legendary" },
   ["Rust"] = { description = "Educe Iron now deals fire damage and afflicts your foe with sensitivity.", rarity = "rare" },
-  ["Sapwise"] = { description = "Your Tsol'aa heritage grants you immunity to the voyria affliction and 10% resistance to poison damage.", rarity = "common" },
+  ["Sapwise"] = { description = "Your Tsol'aa heritage grants you immunity to the voyria affliction and 10% bonus poison resistance.", rarity = "common" },
   ["Savant"] = { description = "Focusing your mind has no cooldown but costs 10% of your maximum mana.", rarity = "uncommon" },
   ["Scar of Creation"] = { description = "Your scream ability has a 20% chance to afflict the target with sensitivity.", rarity = "common" },
   ["Scout's Honour"] = { description = "Activating hypersight while in a ripple hub will reveal all denizens in the current ripple to you.", rarity = "common" },
@@ -352,7 +352,7 @@ M.BOON_SEED = {
   ["Shattered Glass"] = { description = "Defeating a denizen surrounds you in a magical shield for three seconds.", rarity = "uncommon" },
   ["Shimite's Blessing"] = { description = "While you have mutated tentacles, your attacks will cause them to strike at another denizen in the location, dealing blunt damage.", rarity = "rare" },
   ["Shin Enhanced"] = { description = "While in the Shin trance you gain an additional 10% resistance to fire, cold, electric, and magic damage.", rarity = "common" },
-  ["Silvestri's Grace"] = { description = "You deal 25% more damage but lose 1 constitution.", rarity = "uncommon" },
+  ["Silvestri's Grace"] = { description = "You gain 25% more damage but you lose 1 constitution.", rarity = "uncommon" },
   ["Singed Flesh"] = { description = "Your attacks have a 5% chance to afflict the target with sensitivity. This may only occur every 5 seconds.", rarity = "rare", echo = "Your attacks have a 10% chance to afflict the target with sensitivity. This may only occur every 5 seconds." },
   ["Single Minded Focus"] = { description = "Gain 4% critical strike chance but you can no longer squint, glance, or observe.", rarity = "rare" }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text is pending; rare (was uncommon), 4% (was 5%); the post spells it "Singled Minded Focus": capture the name
   ["Sinuosity"] = { description = "Your scales reduce physical damage by an additional 15%, but your ability to resist cold is reduced by 10%.", rarity = "uncommon" },
@@ -360,17 +360,17 @@ M.BOON_SEED = {
   ["Sleuth"] = { description = "Your fullsense ability will reveal all denizens in your ripple.", rarity = "uncommon" },
   ["Snowflake"] = { description = "Your constitution is increased by 5, but you suffer permanent sensitivity.", rarity = "uncommon" },
   ["Social Anxiety"] = { description = "You are immune to shyness and loneliness.", rarity = "common" },
-  ["Sohtanate's Suffering"] = { description = "Focusing your mind cures an additional mental affliction, but all stupidity you labour under shall be muddled further.", rarity = "uncommon" },
+  ["Sohtanate's Suffering"] = { description = "Focusing your mind cures two mental afflictions, but all stupidity you labour under shall be muddled further.", rarity = "uncommon" },
   ["Songstep"] = { description = "Your dances gain additional bonuses. Hawkstep: Gain 25% resistance to damage. Wavedance: Ignore 75% of a denizen's resistance. Harrying: Deal 50% bonus damage.", rarity = "legendary" },
   ["Sow"] = { description = "Hatred's shadow empowers your scythe and arm, causing you to strike 1 additional times with reap and cull.", rarity = "legendary" },
   ["Spark Extant"] = { description = "Your incantation now hits all enemy denizens in the location and costs 33% less willpower.", rarity = "rare" },
-  ["Star of Winter"] = { description = "Star of Winter grants you 3 additional lives, which can exceed the normal maximum.", rarity = "legendary" }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text is pending; +3 lives, may pass the life cap; whether it fires once on the claim or at each new ripple is NOT in the post (UNVERIFIED); the old text was one life at each new ripple, up to the maximum
+  ["Star of Winter"] = { description = "Upon claiming this boon, a memory of Lifegiver will grant you 3 additional lives, even beyond your usual maximum.", rarity = "legendary" }, -- S3: classleads 179 (2026-12-19), BASE; the game's own text (Season 3); +3 lives once, on the claim, past the life cap; the old text was one life at each new ripple, up to the maximum
   ["Starving"] = { description = "You are immune to the anorexia affliction.", rarity = "rare" },
   ["Statuesque"] = { description = "You are immune to the epilepsy affliction.", rarity = "rare" },
   ["Stone Stomach"] = { description = "Your tash'la heritage increases the effects of potash (not moss) by 200% and potash has a 50% reduced cooldown, but you can no longer drink health or mana.", rarity = "uncommon" },
   ["Storm Anvil"] = { description = "Your skyhammer ability is now instant and deals a large amount of electric damage to all denizens in the location.", rarity = "rare" },
   ["Stormcleaver"] = { description = "Your bisect attack now executes denizens with less than 20% of their maximum health.", rarity = "legendary" },
-  ["Stormkeeper"] = { description = "Your buffet ability now causes a bolt of lightning to strike a second nearby enemy.", rarity = "rare" },
+  ["Stormkeeper"] = { description = "Your duress buffet ability now causes a bolt of lightning to strike a second nearby enemy.", rarity = "rare" },
   ["Stout"] = { description = "Your dwarven heritage grants you an additional 10% magic, fire, cold, and poison resistance.", rarity = "common" },
   ["Strength of Lessers"] = { description = "While you are in lesserform (not a Dragon or Elemental Lord) your constitution is increased by 5.", rarity = "common" },
   ["Strength of the Megalith"] = { description = "Your megalith tattoo will now additionally reduce endurance costs by 15%.", rarity = "uncommon" },
@@ -394,7 +394,7 @@ M.BOON_SEED = {
   ["Timequake"] = { description = "Your aeonics distortion ability now deals magic damage to all denizens when distorting a location.", rarity = "rare" },
   ["Tireless"] = { description = "Defeating a denizen will restore 2% of your willpower and 2% of your endurance.", rarity = "common" },
   -- v4.7.381, from the user's boon screen. Rarity not shown there, so not recorded.
-  ["Serpent's Maw"] = { description = "Your venoms now deal unblockable damage against denizens and their base damage is increased by 50%. Unlocks additional common boons that increase the potency of your venoms.", rarity = "legendary" },
+  ["Serpent's Maw"] = { description = "Your venoms now deal unblockable damage against denizens and deal 50% more damage. Unlocks additional common boons that increase the potency of your venoms.", rarity = "legendary" },
   -- v4.7.386, from the user's boon screen. Rarity not shown there, so not recorded.
   ["Thrice Cursed"] = { description = "Your swiftcurses now build jinx charges, and your jinxes deal one extra bleed curse when used.", rarity = "legendary" },
   ["Toxicologist"] = { description = "Your venoms now relapse against denizens, dealing damage again after a delay.", rarity = "rare" },
@@ -443,9 +443,9 @@ M.BOON_SEED = {
   ["Way of The Long Staff"] = { description = "While in a shikudo form, all blunt damage you deal is increased by 25%.", rarity = "common", category = "Offence" },
   ["Western Wind"] = { description = "Gain 20% bonus damage while in Air Elemental Form.", rarity = "common", category = "Offence" },
   ["White Heaven's Shattered Star"] = { description = "Your multislash shall become a thing of legend, striking 3 extra times.", rarity = "legendary" },
-  ["Wild Magic"] = { description = "You deal 12% increased damage, but the spells invoked by your staffcast will now be out of your control.", rarity = "uncommon" },
+  ["Wild Magic"] = { description = "You deal 12% increased damage, but the spells invoked by your staffcast will now be out of your control.", rarity = "uncommon", category = "Offence" },
   ["Winter Woe"] = { description = "Summoning a blizzard through your groves snowstorm ability will deal cold damage to all denizens in your location.", rarity = "rare" },
-  ["Winter's Heart"] = { description = "Your deepfreeze spell can now be used against denizens and deals cold damage to all denizens in the location.", rarity = "common" },
+  ["Winter's Heart"] = { description = "Your deepfreeze spell can now be used against denizens and deals cold damage to all denizens in the location.", rarity = "common", category = "Offence" },
   ["Wisdom of Aeloratha"] = { description = "Your Viridian Form grants an additional 2 constitution and intelligence, but you take 20% more fire damage.", rarity = "rare" },
   ["Wisdom of the Ox"] = { description = "Your ox tattoo will now additionally reduce willpower costs by 15%.", rarity = "uncommon" },
   ["Worldreaver"] = { description = "Your plane-razing critical hits will now rend creation, dealing 128 x damage.", rarity = "legendary" },
@@ -485,7 +485,68 @@ M.BOON_SEED = {
   ["Sllshya Enchained"] = { description = "Cold damage you deal afflicts denizens with the aeon affliction for 5 seconds.", rarity = "legendary", category = "Utility", maxEchoes = 0, shrineBoon = true },
   ["Whiirh Enchained"] = { description = "Electric damage you deal afflicts denizens with the sensitivity affliction for 5 seconds.", rarity = "legendary", category = "Utility", maxEchoes = 0, shrineBoon = true },
   -- An ordinary boon of Season 3; the run tracker's text.
-  ["Lucky Dice"] = { description = "Gain 5 additional boon rerolls, which can exceed your usual maximum.", rarity = "legendary", category = "Utility", maxEchoes = 0 },
+  ["Lucky Dice"] = { description = "Gain 5 additional boon rerolls, which can exceed your usual maximum.", rarity = "legendary", category = "Utility", maxEchoes = 0, since = 3 },
+  -- FIFTY-SEVEN MORE (T107, 2026-12-24): the names that our code, the news or the tower knew and that had no row here. Every source and the two that nobody
+  -- has a text for (Morbid Comedian, Mycorizael Toxin): kb/mechanics/mnemosyne-boon-texts.md. First: read by us in the tower, all but Dose of Voyria in Season 2.
+  ["Daemonform"] = { description = "While you possess the truestare defence, your evileye becomes daemonic, causing your bleed curse to deal randomly increased fire damage and your balance to recover 20% faster.", rarity = "legendary", category = "Offence", maxEchoes = 0 },
+  ["Dead Breath"] = { description = "Your belch will now cause significant damage to all denizens in the location, but drains 10% of your mana in the process.", rarity = "rare", category = "Offence", maxEchoes = 0 },
+  ["Dose of Vernalius"] = { description = "Your venoms have a 50% chance to afflict denizens with the weakness affliction.", rarity = "common", category = "Offence", maxEchoes = 0 },
+  ["Dose of Voyria"] = { description = "Your venoms have a 2% chance to slay non-boss denizens outright.", rarity = "common", category = "Offence", maxEchoes = 0 },
+  ["Kai Unleashed"] = { description = "Kai choking a denizen deals a burst of magic damage to all denizens in its location, including itself. This effect has a 30 seconds second cooldown before it can trigger again.", rarity = "rare", category = "Offence", maxEchoes = 0 },
+  ["Necrotic Aura"] = { description = "While you are empowered by an aura of death, your attacks will infect the body of your enemy, inhibiting them from healing.", rarity = "uncommon", category = "Utility", maxEchoes = 0 },
+  ["Renegotiate"] = { description = "Gain 1 additional reroll instead.", rarity = "common", category = "Utility", maxEchoes = 0 },
+  ["Unholy Despair"] = { description = "Your equilibrium recovers 20% faster while you are numbed by your Baalzadeen's apathy skill.", rarity = "rare", category = "Offence", maxEchoes = 0 },
+  ["Wallop"] = { description = "Your pranks bop ability now deals 15% bonus damage.", rarity = "common", category = "Offence", maxEchoes = 0 },
+  ["Way of The Empty Hand"] = { description = "While in a tekura stance, all blunt damage you deal is increased by 25%.", rarity = "common", category = "Offence", maxEchoes = 4, echo = "While in a tekura stance, all blunt damage you deal is increased by 50%." },
+  -- From the run tracker's list of Season 3, another wader's capture. The seven divine ones come from a shrine.
+  ["Autumn Equinox"] = { description = "When it is evening, you will deal additional asphyxiation damage with your attacks. This effect has a cooldown of 2 seconds.", rarity = "divine", category = "Offence", shrineBoon = true, since = 3 },
+  ["Fluvialus"] = { description = "While in a watery location, clotting will restore your health and bleeding will restore your mana.", rarity = "divine", category = "Defence", shrineBoon = true, since = 3 },
+  ["Insidious"] = { description = "Your battlerage attacks deal 500% increased base damage.", rarity = "divine", category = "Offence", maxEchoes = 0, shrineBoon = true, since = 3 },
+  ["Redemption"] = { description = "Gain 50% damage for each missing life.", rarity = "divine", category = "Offence", shrineBoon = true, since = 3 },
+  ["Spring Equinox"] = { description = "When it is morning, you will deal additional poison damage with your attacks. This effect has a cooldown of 2 seconds.", rarity = "divine", category = "Offence", shrineBoon = true, since = 3 },
+  ["Summer Solstice"] = { description = "When it is afternoon, you will deal additional fire damage with your attacks. This effect has a cooldown of 2 seconds.", rarity = "divine", category = "Offence", shrineBoon = true, since = 3 },
+  ["Winter Solstice"] = { description = "When it is night, you will deal additional cold damage with your attacks. This effect has a cooldown of 2 seconds.", rarity = "divine", category = "Offence", shrineBoon = true, since = 3 },
+  ["Wyvern's Ferocity"] = { description = "While in wyvern morph, you gain 2% bonus critical hit chance.", rarity = "uncommon", category = "Offence", since = 3 },
+  -- `single`: Season 2, one source, never read by us (M.boonTextSingle below). The words are the game's, the numbers can be old: the offer screen is right.
+  ["Azmodian Frenzy"] = { description = "Your hyena deals an additional 400% damage when mauling denizens.", rarity = "uncommon", single = true },
+  ["Basilisk's Guile"] = { description = "While in basilisk morph, your equilibrium recovers 20% faster.", rarity = "uncommon", single = true },
+  ["Bellowing Fire"] = { description = "Your manifest torch ability now heals you for 30% of your maximum health.", rarity = "common", single = true },
+  ["Crucible of Flame"] = { description = "Igniting your crucible in a location deals a significant amount of fire damage to all denizens present.", rarity = "rare", single = true },
+  ["Cruelty"] = { description = "Your quash ability has a 20% chance to afflict the target with sensitivity.", rarity = "common", single = true },
+  ["Curse of Time"] = { description = "Your aeonics aeon ability can target denizens, afflicting them with the aeon battlerage affliction for 8 seconds.", rarity = "common", single = true },
+  ["Daemon Jaws"] = { description = "The cooldown for commanding your hyena to maul a denizen is reduced by 66%.", rarity = "common", single = true },
+  ["Dark Heark"] = { description = "Your attend ability deals 250% additional damage.", rarity = "common", single = true },
+  ["Empyrean Grace"] = { description = "Echoes of Celestia will heal you of an affliction and restore 5% of your maximum health every 10 seconds.", rarity = "rare", single = true },
+  ["Entropic Unmaking"] = { description = "Your occultism cleanseaura ability now additionally afflicts your target with a long lasting sensitivity when stripping a denizen's defences.", rarity = "rare", single = true },
+  ["Essence of Whiirh"] = { description = "Your duress buffet ability will trigger additional relapses of scour, zephyr, and choke when used against a denizen.", rarity = "legendary", single = true },
+  ["Eternal Fire"] = { description = "Gain 20% bonus damage while in Fire Elemental Form.", rarity = "common", single = true },
+  ["Eternal Spark"] = { description = "Your spark is now permanently fanned to its maximum, you deal 25% bonus fire damage and your attacks ignore 100% of your target's fire resistance.", rarity = "legendary", single = true },
+  ["Firepower"] = { description = "Your ignition pyroflare ability is instant while you are ablaze, but also cures you of your ablaze affliction when cast.", rarity = "common", single = true },
+  ["Fleshy Growth"] = { description = "Gain 1 additional constitution while you have mutated your bulk to greater proportions.", rarity = "common", single = true },
+  ["Gaze of the Void"] = { description = "Your attacks ignore 75% of a denizen's resistances while you have mutated eyes upon your body.", rarity = "common", single = true },
+  ["Gift of the Chaos Defender"] = { description = "Your chaos orb defence is now permanent.", rarity = "uncommon", single = true },
+  ["Great Ocean"] = { description = "Gain 20% bonus damage while in Water Elemental Form.", rarity = "common", single = true },
+  ["Greater Earth"] = { description = "You gain 4 bonus constitution and intelligence while in Earth Elemental Form. Unlocks the common boon 'Immovable Mountain' which increases your damage.", rarity = "legendary", single = true },
+  ["Greater Fire"] = { description = "You gain 4 bonus constitution and intelligence while in Fire Elemental Form. Unlocks the common boon 'Eternal Fire' which increases your damage.", rarity = "legendary", single = true },
+  ["Greater Water"] = { description = "You gain 4 bonus constitution and intelligence while in Water Elemental Form. Unlocks the common boon 'Great Ocean' which increases your damage.", rarity = "legendary", single = true },
+  ["Grim Scholar"] = { description = "Slaying a denizen shall restore 5% of your karmic reserves.", rarity = "common", single = true },
+  ["Hadal Touch"] = { description = "Your pervasion abilities deliver additional afflictions when used against denizens (blade: sensitivity; choke: weakness; drench: clumsiness).", rarity = "legendary", single = true },
+  ["Half Shell"] = { description = "While in the turtle morph, you deal 75% less damage but receive 40% less incoming damage.", rarity = "rare", single = true },
+  ["Heart of the Wild"] = { description = "While in reclaimed ground or a natural forest location, you recover balance 20% faster.", rarity = "rare", single = true },
+  ["Heatshield"] = { description = "Your fireshroud defence grants an additional 10% resistance to all damage and immunity to being fully frozen.", rarity = "uncommon", single = true },
+  ["Holy Consecration"] = { description = "Your excision hallowed ability deals fire damage to all denizens in your location when summoning a rite of piety.", rarity = "rare", single = true },
+  ["Immovable Mountain"] = { description = "Gain 20% bonus damage while in Earth Elemental Form.", rarity = "common", echo = "Gain 40% bonus damage while in Earth Elemental Form.", single = true },
+  ["Iniquitous"] = { description = "While channeling conqueror in your hellforged armour, slaying foe heals you for twice the amount and can overheal you to a small degree.", rarity = "uncommon", single = true },
+  ["Jaguar's Fury"] = { description = "While in jaguar morph, you gain 4 bonus strength.", rarity = "uncommon", single = true },
+  ["Mutilation"] = { description = "Your occultism warp ability will greatly mutilate its target, afflicting them with clumsiness and weakness. This effect has a 30 seconds cooldown before it can trigger again.", rarity = "uncommon", single = true },
+  ["Onslaught"] = { description = "Your bushwhack ability deals 250% additional damage.", rarity = "common", single = true },
+  ["Ruin"] = { description = "Your chaosrays ability will now choose randomly between dealing significant damage to all denizens present, curing an affliction from yourself, fully healing you, stunning you for a lengthy period, inflicting you with aeon, or causing you heavy bleeding.", rarity = "rare", single = true },
+  ["Skullbreaker"] = { description = "Your skirmishing skullbash ability does 400% bonus damage against denizens, and restores your endurance by 10% when successfully landed.", rarity = "legendary", single = true },
+  ["Smoke On The Slaughter"] = { description = "Conjuring eldritchmists will now cause significant damage to all denizens in the location, but drains 5% of your mana and karma in the process.", rarity = "rare", single = true },
+  ["Spark of Kkractle"] = { description = "Increase the bonus damage when invoking your ignition flamewhip ability at maximum spark to 100%.", rarity = "rare", single = true },
+  ["Symbiotic Swarm"] = { description = "While you have the wildgrowth defence, your attacks have a 50% chance to summon a swarm of devouring insects, damaging all denizens around you. This effect can only occur once every 20 seconds.", rarity = "legendary", single = true },
+  ["Torrid Soul"] = { description = "Your bond with Kkractle increases your balance recovery by 15% while you are ablaze.", rarity = "uncommon", single = true },
+  ["Vinewhip"] = { description = "When you thornrend a denizen, you will strike out with vines, dealing minor poison damage to another denizen in your location.", rarity = "uncommon", single = true },
 }
 
 -- ─────────────────────────────────────────────────────────────────────────────────────────────
@@ -583,21 +644,21 @@ function M.boonRemoved(name) return REMOVED_S3[name] == true end
 -- `contemplatedAt`, or `comboChecked` from before that field) or the tracker's list of this season (`trackerText`, 028) is newer than
 -- this file or as new, so only a record that still holds an old seed's text is corrected. The seed's gaps correct nothing: a row with
 -- no `maxEchoes` once wiped a learned count.
-M.BOON_SEED_EPOCH = "2026-12-24"
+M.BOON_SEED_EPOCH = "2026-12-24b" -- the plain date was v4.7.847
 
 -- Rows of this file that said something else in an earlier release (text, rarity, echo count or recipe), found by loading each committed
 -- version of it. When you correct a row, add its name here and raise the epoch. A row that only GETS a text needs neither: the merge fills it.
 M.BOON_RETCONNED = {
-  "Acidbreath", "Antidexterous", "Arbiter of Justice", "Arcane Mastery", "Asphyxiation Mastery", "Assassin's Blade",
+  "Acidbreath", "Ancient Will", "Antidexterous", "Arbiter of Justice", "Arcane Mastery", "Asphyxiation Mastery", "Assassin's Blade", "Astronomical",
   "Battlemaster's Fury", "Blood Prince", "Bodybuilder", "Cataclysm", "Cavalry", "Ceylon's Resolve", "Coarse Flesh",
-  "Conqueror", "Corrupted Cold", "Crazy Horses", "Disembowel", "Draconic Rampage", "Dragonfire", "Elixir Addict",
+  "Conqueror", "Corrupted Cold", "Crazy Horses", "Death's Demise", "Disembowel", "Draconic Rampage", "Dragonfire", "Dulled Senses", "Elixir Addict",
   "Endless Hunger", "Epidemic", "Expansive Mind", "Fae-Lapse", "Fire Mastery", "Flame of Sycaerunax", "Frostbite",
   "Fury of Ages", "Gravedigger", "Hawk Eyes", "Herald of Infirmity", "Homebound", "Horror's Embrace", "It All Ogre Now",
   "Lady Luck's Legacy", "Legacy", "Master of Harmony", "Meathead", "Might of Sycaerunax", "Morudai", "Motley Bop",
-  "Name That Tune", "Negotiator", "Offspring's Error", "Old as Humanity", "Psiblast", "Rat Catcher", "Reaper",
-  "Robust Restoration", "Sapwise", "Shattered Glass", "Shimite's Blessing", "Silvestri's Grace", "Single Minded Focus", "Siren's Song",
-  "Sohtanate's Suffering", "Spirit Rend", "Spirit of the Forest", "Sprightly", "Star of Winter", "Thirst for Power",
-  "Thunderclap", "Ultimate Wounding", "Venom Mastery", "Warmarch", "Wyrmvenom",
+  "Name That Tune", "Negotiator", "Offspring's Error", "Old as Humanity", "Paramount of Air", "Psiblast", "Rat Catcher", "Reaper",
+  "Robust Restoration", "Sapwise", "Serpent's Maw", "Shattered Glass", "Shimite's Blessing", "Silvestri's Grace", "Single Minded Focus", "Siren's Song",
+  "Sohtanate's Suffering", "Spirit Rend", "Spirit of the Forest", "Sprightly", "Star of Winter", "Stormkeeper", "Thirst for Power",
+  "Thunderclap", "Ultimate Wounding", "Venom Mastery", "Warmarch", "Wyrmvenom", "Yggdrasian Reserves",
 }
 
 -- Gone from the game. A catalogue of what EXISTS should not list what does not -- and "Trenchfoot"
@@ -628,8 +689,25 @@ for _, n in ipairs({
   "Yggdrasian Reserves",
 }) do SEASON2_NAMES[n] = true end
 
-local function learned(rec)
-  return rec.gameText == true or rec.contemplatedAt ~= nil or rec.comboChecked ~= nil or rec.trackerText == true
+local function learned(rec) return M._boonTextRank(rec) > 0 end -- the game's text, or the tracker's list
+
+-- All we have of this boon's text is a row of Season 2 with one source (`single` above): true until the game, or the tracker's list of this season, gave a text.
+-- So a number in it is not a fact yet. The catalogue (`mnem boondb`) says so beside the text.
+function M.boonTextSingle(name)
+  local seed = M.BOON_SEED[name]
+  if type(seed) ~= "table" or seed.single ~= true then return false end
+  local lib = type(M.history) == "table" and M.history.boonLibrary
+  local rec = type(lib) == "table" and lib[name]
+  return not (type(rec) == "table" and learned(rec))
+end
+
+-- Such a row, as long as only the screen gave us words of the boon: the screen names no rarity and no echo count, so those are still the row's. nil once a
+-- contemplate, a shrine's preview or the tracker's list gave them (002 _enrichOffer).
+function M.boonSeedGuess(name)
+  local seed, rec = M.BOON_SEED[name], M.boonInfo and M.boonInfo(name)
+  if type(seed) ~= "table" or seed.single ~= true then return nil end
+  if type(rec) == "table" and (rec.contemplatedAt ~= nil or rec.trackerText == true) then return nil end
+  return seed
 end
 
 function M._boonSeedRetcon()
@@ -874,7 +952,7 @@ M.BOON_COMBO_RECIPES = {
     category = "Utility",
     maxEchoes = 0,
     unlocksFrom = { "Arcane Will", "Earthen Will" },
-    description = "Your willpower reserves are increased to 150% of their maximum.",
+    description = "Your maximum willpower is increased by 50%.",
     quote = "The endless hatred and will of Parni deSangre both terrifying and pitiable. Such is the burden of his curse.",
   },
   ["Luck of Spades"] = {
@@ -1087,14 +1165,14 @@ M.BOON_COMBO_RECIPES = {
     rarity = "legendary",  -- class air_elemental, race elemental
     category = "Defence",
     unlocksFrom = { "Greater Air", "Lighter Than Air", "Western Wind" },
-    description = "Your maximum health is increased to 120% of its maximum and your attacks bypass denizen shields while in Air Lord Form.",
+    description = "Your maximum health is increased by 20% and your attacks bypass denizen shields while in Air Lord Form.",
     quote = "Behold the terrifying storm of Whiirh's greatest pawn.",
   },
   ["Astronomical"] = {
     rarity = "rare",  -- class alchemist, race siren
     category = "Defence",
     unlocksFrom = { "Pavonian", "Symbol of the Moon", "Symbol of the Sun" },
-    description = "Enhanced by astronomical energies, your health and mana are increased to 110% of their maximum.",
+    description = "Enhanced by astronomical energies, your maximum health and mana are increased by 10%.",
     quote = "Now, all that remained of the star was a desolate comet - the hard, burning core of a once-magnificent sun.",
   },
   ["The Abyssal Edge of Eternity"] = {
@@ -1188,7 +1266,7 @@ M.BOON_COMBO_RECIPES = {
     rarity = "rare",  -- class runewarden
     category = "Utility",
     unlocksFrom = { "Algiz Protect", "Berkana Surround", "Good Jera" },
-    description = "Your endurance and willpower are increased to 120% of their maximum.",
+    description = "Your maximum endurance and willpower are increased by 20%.",
     quote = "Inheritors of an ancient discipline, the practitioners of Runelore draw their strength from the original symbols etched upon Yggdrasil, the World Tree, by Ayar Himself.",
   },
   ["Desert Viper"] = {

@@ -953,8 +953,14 @@ end
 -- it would compete with every equilibrium rider (belch, deepfreeze, quash) for nothing.
 --
 -- `satiation` is SENT DIRECTLY (a queued command can be deleted by `queue addclear`, the v4.7.304
--- rule above). Gates: the boon, the defence absent, equilibrium free, mana >= 100 +
--- `satiationManaFloor` % of max (default 30), no paralysis/stun/unconsciousness/asleep.
+-- rule above). Gates: the boon, the defence absent, balance and equilibrium rested, mana >= 100 +
+-- `satiationManaFloor` % of max (default 30), no paralysis/stun/unconsciousness/asleep, no escape.
+--
+-- NOT OFF BALANCE AND NOT DURING AN ESCAPE (v4.7.858). Off balance the game refuses it and keeps it ("satiation was added to your
+-- balance queue", OURS, 2026-12-22 10:01:31.175). 29 of 49 ran from there, later than we wanted, and in 6 cases a step or a tumble
+-- that was ordered already then waited 2.2 to 3.6 s for the equilibrium (raw records of 2026-12-21 to 24). The first reading with our balance up is the
+-- moment in which the game runs the queued round, so it asks ataxiaBasher_queueRested (basher/024), whose timer calls it again: replayed on two records, 33 casts, against 36 and 40
+-- refused ones when it goes at that first reading (one reader, UNCHECKED). A rescue goes first.
 --
 -- GMCP IS THE PROOF. A Defences.Add of `satiation` confirms; no Add within SATIATION_CONFIRM
 -- seconds counts a failure, and SATIATION_MAX_FAILS failures in a row stop the attempts for
@@ -1008,6 +1014,7 @@ end
 function ataxia_satiationActivated()
   ataxiaTemp = ataxiaTemp or {}
   ataxiaTemp.satiationActivatedAt = getEpoch()
+  if ataxiaBasher_eqTaken then ataxiaBasher_eqTaken() end -- no piece of the class's round took it (basher/002 pieceDue)
 end
 
 -- No Defences.Add arrived for the attempt stamped at `attemptAt`.
@@ -1025,7 +1032,7 @@ function ataxia_satiationUnconfirmed(attemptAt)
       ataxiaEcho("<red>Healing Metabolism: SATIATION did not raise the defence "
         .. SATIATION_MAX_FAILS .. " times<reset> -- stopping for " .. SATIATION_BACKOFF .. "s. "
         .. (activated and "The skill activated, but GMCP did not report the defence."
-          or "The skill never activated: check mana and equilibrium."))
+          or "The skill never activated: check mana, balance and equilibrium."))
     end
   end
   return true
@@ -1035,9 +1042,10 @@ end
 function ataxia_satiationTick()
   if not ataxiaBasher_towerBoon(mnemHealingMetabolism) then return false end
   ataxiaTemp = ataxiaTemp or {}
+  local rested = ataxiaBasher_queueRested() -- before every other gate: its clock needs each reading
   if ataxia.defences and ataxia.defences.satiation then return false end
   local v = gmcp and gmcp.Char and gmcp.Char.Vitals
-  if type(v) ~= "table" or tostring(v.eq) ~= "1" then return false end
+  if type(v) ~= "table" or not rested then return false end
   local nowT = getEpoch()
   if nowT < (tonumber(ataxiaTemp.satiationBackoffUntil) or 0) then return false end
   -- One attempt at a time: the confirm timer releases it. The +2 is a backstop for a timer a
@@ -1047,6 +1055,11 @@ function ataxia_satiationTick()
   if not satiationHpLow(v) then return false end
   if not satiationManaOk(v) then return false end
   if satiationBlocked() then return false end
+  if ataxia_escapeOwnsEq then -- mnemosyne/009: the way out needs the equilibrium first
+    local ok, owns = pcall(ataxia_escapeOwnsEq)
+    if ok and owns then return false end
+  end
+  if ataxiaBasher.enabled and ataxiaBasher_rescuesNow() then return false end -- it needs the balances too: the next reading is ours
 
   send(SATIATION_CMD, false)
   ataxiaTemp.satiationPendingAt = nowT

@@ -35,6 +35,8 @@ checkFleeRecovery() [called every prompt]
      ├─ Set fleeReturning=true
      ├─ expandAlias("goto " .. fleeOriginRoom)
      └─ Start 15s return timeout timer
+     (no mapper package, `ataxia_noMapper()`: no walk and no wait; the basher goes on in this room and says so.
+      The flee itself then takes an exit, also when the area has a safe room: `goto` is an alias of the mapper)
   │
   ▼ Room changes during navigation
 ataxia_Room_Update()

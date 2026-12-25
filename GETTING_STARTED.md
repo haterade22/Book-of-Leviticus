@@ -2,26 +2,18 @@
 
 ## Quick Start
 
-### 1. Build and Install
+### 1. Install
 
-See [README.md](README.md) for full build instructions. The short version:
+1. Download **[Book_of_Leviticus.mpackage](https://github.com/haterade22/Book-of-Leviticus/releases/latest/download/Book_of_Leviticus.mpackage)**. You do not have to build anything.
+2. In Mudlet: **Package Manager** (toolbox icon) > **Install** > select the file.
+3. Connect to Achaea. Your settings load by themselves, also after an update.
 
-```bash
-# One-command build (recommended)
-./build.sh
+The area hunt (`F1`), `goto` and the walk home from danger need the Mudlet **mapper**, a package of its own. The Package Manager lists it as `mudlet-mapper` when your profile has it; if it does
+not, see [IRE mapping script](https://wiki.mudlet.org/w/IRE_mapping_script) on the Mudlet wiki. `F3`, the fights and the tower work without it.
 
-# Or step by step:
-python tools/convert_to_muddler.py --src ./src_new --output ./muddler_project
-set JAVA_HOME=C:\Path\To\Java
-cd muddler_project
-/path/to/muddler/bin/muddle.bat
-```
+**Optional:** tick the variable `_ataxia_backup` (type: table) in Mudlet's Variables panel for a third copy of your settings. Without it there are two: each settings file and its `.bak`, both in the profile folder.
 
-**VS Code**: Press `Ctrl+Shift+B` to build. **Claude Code**: Type `/build`.
-
-Output: `muddler_project/build/Book_of_Leviticus.mpackage`
-
-Install in Mudlet via Package Manager. **Optional:** tick the variable `_ataxia_backup` (type: table) in Mudlet's Variables panel for a third copy of your settings. Without it there are two: each settings file and its `.bak`, both in the profile folder. Installing loads your settings automatically; reconnect to Achaea for GMCP.
+To build the package yourself from this repository instead: [README.md, "Building from Source"](README.md#building-from-source). The short version is `./build.sh`, and the result is `muddler_project/build/Book_of_Leviticus.mpackage`.
 
 ### 2. Verify GMCP is Enabled
 
@@ -85,7 +77,20 @@ levi setup guide ndb       -- Players: city colours, enemy format, notes, whois
 
 ```
 levi setup status          -- One-page overview of all current values
+levi curing sync apply normal -- Take LEVI's order of cures, once. It replaces the values in your `normal` curing set
 ```
+
+Have you tuned your `normal` curing set yourself? Then leave that command out: your order stays. LEVI raises single afflictions in a fight and puts your own value back after it.
+
+#### Step 5: Your first hunt
+
+1. **Your weapons.** `levi setup weapons scan` reads the game's `weaponlist` and shows what it would use, and `levi setup weapons confirm` saves that. A Magi names the shield too, which is not on that list: `levi setup weapons set shield [id]` with its number (`ii shield` shows it), or `none`.
+2. **When it leaves.** At 1000 health the basher leaves the room, waits until you are at full health, and goes back (without the mapper you walk back yourself). When that takes longer than 20 seconds, it ends the hunt: press F3 again when you are healed. 1000 is little when one denizen hits for 900: set the line to two of the hardest hits at least, with `levi setup basher fleepct [percent]`.
+3. **Where.** Go to an area that is easy for you. LEVI attacks and learns every denizen there that the game lets you attack, except guards: also shopkeepers and the ones that a quest needs. Choose an area without them. Or type `levi setup basher autolearn off` first; then it attacks only what is on the list: what you add with `bash add`, and what you have killed yourself.
+4. Press **F3** and walk. It fights in each room; when the room is empty, you walk on.
+5. `bash room` shows what it learned. [R] there takes a denizen off the list, and it stays off in that area until you put it back with `bash add`. **F3** again stops the hunt.
+
+The rest is in the tutorial: `atut hunt`, or [the same lessons as a page](docs/tutorial.md#hunting-with-the-basher).
 
 ### 4. Updating the System
 
@@ -93,18 +98,15 @@ Nothing updates by itself. Type `sysupdate` for the link to the newest package (
 
 **A reimport replaces every edit you made inside `Book_of_Leviticus`.** It cannot keep a changed trigger, alias or script. See [Keeping Your Own Changes](#keeping-your-own-changes).
 
-### 5. Test Basic Functionality
+### 5. Is It Working?
 
-```lua
--- Test mapper
-mconfig
-
--- Check that the core is loaded
-display(ataxia)
-
--- Create GUI
-ataxiagui_Create()
 ```
+levi setup status            -- the settings are there
+why                          -- what LEVI chose last, and why it waits
+mconfig                      -- the settings of the mapper, when you have it
+```
+
+The `lua` blocks below are for your own scripts. To try one line in the game, put `lua` before it: `lua display(ataxia.defences)`.
 
 ---
 
@@ -114,9 +116,13 @@ ataxiagui_Create()
 
 Navigation and pathfinding with speedwalking, fast travel, and balance-aware movement.
 
-```lua
+```
 mconfig                      -- Configure mapper
-mmp.gotoRoom(12345)          -- Speedwalk to room
+goto 12345                   -- Speedwalk to room
+```
+
+```lua
+mmp.gotoRoom(12345)          -- The same from a script
 mmp.gotoArea("Ashtan")       -- Go to area entrance
 ```
 
@@ -129,7 +135,7 @@ The engine (in Lua: the table `ataxia`): affliction tracking, curing, defense ma
 ```lua
 display(ataxia.afflictions)  -- View current afflictions
 display(ataxia.defences)     -- View active defenses
-ataxia.target                -- Current combat target
+target                       -- Current combat target (a global; `t [name]` sets it)
 ```
 
 ### Class Offense Modules
@@ -180,7 +186,7 @@ ataxiaBasher.ldeckRules = {
 
 Audit your gear inventory and find Best-in-Slot items for PvE.
 
-```lua
+```
 gearaudit            -- Scan all gear (GEAR LIST ALL + GEAR PROBE)
 gearaudit show       -- Full table of every item and what it does
 gearaudit detail 1667 -- Every raw effect line for one item
@@ -275,15 +281,10 @@ Each item type has a `_groups.yaml` defining the folder tree in Mudlet. The conv
 **For developers releasing a new version**:
 1. Bump version: `/version-bump <new_version>` in Claude Code, or manually update `version.txt`, `muddler_project/mfile`, and `ataxiaVersion` in `_groups.yaml`
 2. Build: `./build.sh` or press `Ctrl+Shift+B` in VS Code
-3. Commit, tag, and push: `git tag v<version>` → `git push && git push origin v<version>`
-4. CI/CD creates a GitHub Release with the `.mpackage` (a record only: the repository is private and nothing in the game downloads it)
+3. Run `python -B tools/ci_local.py`, commit and push. The workflows on GitHub are switched off, so nothing is built there and no tag is needed
+4. The maintainer copies the files and the built package to the public repository with `tools/publish_public.py`
 
-> **Run `git config core.hooksPath .githooks` once** (see [CONTRIBUTING.md](CONTRIBUTING.md), "One-time setup"): the pre-push hook then refuses the mistakes below.
->
-> **Push the one tag by name — never `git push --tags`.** It pushes every stale local tag too,
-> and each one fires the release workflow against *that tag's old source*. GitHub picks
-> "Latest" by publish time rather than version number, so a stale release published last
-> hijacks `releases/latest/download/Book_of_Leviticus.mpackage`.
+> **Run `git config core.hooksPath .githooks` once** (see [CONTRIBUTING.md](CONTRIBUTING.md), "One-time setup"): the pre-push hook then refuses a rewrite of `main` and a wrong tag.
 
 ### Rebuild After Editing
 
@@ -358,9 +359,9 @@ To get an edit back:
 ### Custom Aliases
 
 ```lua
--- Alias: ^target (.+)$
-ataxia.target = matches[2]
-echo("Target set to: " .. ataxia.target)
+-- Alias: ^foe (.+)$
+expandAlias("t " .. matches[2])       -- the package's own target command
+echo("Target set to: " .. target .. "\n")
 ```
 
 ### Event Handlers
@@ -406,14 +407,14 @@ grep -r "functionName" src_new/
 | `.vscode/tasks.json` | VS Code build/test tasks (`Ctrl+Shift+B`) |
 | `.luacheckrc` | Lua 5.1 linter config (run with `luacheck src_new/`) |
 | `stylua.toml` | Lua formatter config (run with `stylua src_new/path/to/file.lua`) |
-| `.github/workflows/build.yml` | CI/CD: syntax check, version check, tests, release builds |
+| `.github/workflows/build.yml` | Syntax check, version check, tests, release builds (switched off: `tools/ci_local.py` does it here) |
 | `.claude/skills/` | Slash commands for Claude Code (`/build`, `/version-bump`, `/verify`, `/kb-ingest` and others) |
 | `.claude/agents/` | Custom subagents for offense development, builds, and team work |
 | `.claude/hooks/` | Hook scripts for Claude Code (they do not run today; see below) |
 
 ## Claude Code Hooks
 
-Eight hook scripts live in `.claude/hooks/` and are registered in `.claude/settings.local.json`. **None of them runs today.** Claude Code reads settings only from the folder a session starts in, and sessions start in the parent folder. Three of them (`block-git-bypass.sh`, `lint-before-commit.sh`, `protect-config.sh`) also read `$TOOL_INPUT`, while hook input arrives on stdin, so they could not block. The facts and their sources are in `docs/reference/harness-facts.md`. Do not rely on a hook. The gates that work are `tools/ci_local.py` before a push and CI after it.
+Eight hook scripts live in `.claude/hooks/` and are registered in `.claude/settings.local.json`. **None of them runs today.** Claude Code reads settings only from the folder a session starts in, and sessions start in the parent folder. Three of them (`block-git-bypass.sh`, `lint-before-commit.sh`, `protect-config.sh`) also read `$TOOL_INPUT`, while hook input arrives on stdin, so they could not block. The facts and their sources are in `docs/reference/harness-facts.md`. Do not rely on a hook. The gate that works is `tools/ci_local.py` before a push.
 
 ## Further Documentation
 

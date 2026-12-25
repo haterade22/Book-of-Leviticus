@@ -518,6 +518,11 @@ describe("the group retarget sends no party target call", function()
       expect(ptTarget()).toBe(0)
       expandAlias("t Belaziel")
       expect(table.concat(sent, "|"):find("ct target: Belaziel", 1, true) ~= nil).toBeTrue()
+      -- The city call is Leviticus's practice; another Undead tells the party and not a whole city (2026-12-24).
+      gmcp.Char.Status.name, sent = "Somebody", {}
+      expandAlias("t Belaziel")
+      expect(table.concat(sent, "|"):find("ct ", 1, true)).toBeNil()
+      expect(table.concat(sent, "|"):find("pt target: Belaziel", 1, true) ~= nil).toBeTrue()
     end)
   end)
 

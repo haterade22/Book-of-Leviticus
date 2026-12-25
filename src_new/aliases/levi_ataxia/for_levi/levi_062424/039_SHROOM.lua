@@ -12,4 +12,5 @@ command: ''
 packageName: ''
 ]]--
 
+if not ataxia_ownOnly("a mushroom in the kitbag") then return end
 send("cq all;g mushroom from kitbag;attach mushroom to monolith")

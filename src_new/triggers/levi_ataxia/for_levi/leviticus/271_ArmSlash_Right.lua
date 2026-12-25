@@ -32,7 +32,7 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^Spinning to the right as you draw Blazing Flames from its sheath, you unleash a precise slash across (\w+)'s arms\.$
+- pattern: ^Spinning to the right as you draw .+ from its sheath, you unleash a precise slash across (\w+)'s arms\.$
   type: 1
 - pattern: '1'
   type: 5

@@ -50,6 +50,8 @@ def problems(rows, names):
             out.append("%s: no boon of that name in 010_Boon_Seed.lua" % where)
         if r.get("boon") == "Forgeweaver":
             out.append("%s: Forgeweaver is scored by the class's armour (014 M.forgeweaverSynergy), not by a row" % where)
+        if r.get("boon") in ("Way of The Empty Hand", "Way of The Long Staff"):
+            out.append("%s: a Monk's Way is scored by his school (014 M.waySynergy), not by a row" % where)
         if r.get("class") not in CLASSES:
             out.append("%s: unknown class key" % where)
         if r.get("level") not in LEVELS:
@@ -101,6 +103,8 @@ def doc(rows, lua):
            "a row whose mechanic our code does not use (verified: no) moves no score until the code uses it.", "",
            "**Forgeweaver** has no row here: it is scored by the armour of the class (`M.forgeweaverSynergy`, from `classArmourType`):",
            "cloth strong, leather some, full plate bad. The numbers behind it: `10-wade-log.md`, \"Forgeweaver and full plate\".", "",
+           "**Way of The Empty Hand** and **Way of The Long Staff** have no row either: 25% on the whole combo of a Monk, but only in a Tekura",
+           "stance or in a Shikudo form, so the school decides (`M.waySynergy`): the own one strong, the other one bad, not known some.", "",
            "**How the rows were found** (2026-12-07): a census of every boon in `010_Boon_Seed.lua` against the class documents",
            "(`.claude/classes/`, `kb/classes/`) and the basher, by two agents; each row names the line that shows the mechanic. Most",
            "verified rows cite basher code that already changes the round for that boon (`mnem<Boon>` flags in `basher/002`).",

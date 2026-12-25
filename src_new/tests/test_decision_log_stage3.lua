@@ -8,6 +8,7 @@
 -- (what ataxiaBasher_attack does). One shared Lua state: every global created or replaced is restored.
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 local before = {}
 for k, v in pairs(_G) do before[k] = v end
@@ -132,7 +133,7 @@ describe("stage 3: Monk", function()
     expect(s["kai choke"]).toBe("no Kai Unleashed boon")
     expect(s.numb).toBe("no Senseless Flurry boon")
     expect(s.crushbash).toBe("the crushbash setting is off")
-    expect(s["tekura combo"]).toBe("no Stance in charstats: not Tekura")
+    expect(s["tekura combo"]).toBe("no Stance in charstats, and the skill list does not say Tekura")
     expect(s["int round"]).toBe("not an int monk")
     tab("Monk", rec)
   end)

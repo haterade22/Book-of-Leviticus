@@ -87,6 +87,16 @@ always: what the player has set, then (for Leviticus only) the constant from bef
 | `ataxia_goldPack()` | `levi setup basher goldpack <id>` | `pack` |
 | `ataxia_goldGrab()`, `ataxia_goldCommand()`: gold outside a round | `aconfig goldgrab <commands>`. The text that every new profile gets there counts as "not set" | `get gold`, then into `ataxia_goldPack()` |
 | `ataxia_homeCity()`: the flee from a player, the "citizen here" rule | the game (`gmcp.Char.Status.city`) | none: stay, and say so |
+| The skywatch pull (trigger 280): who is taken out of the air. Leviticus: everybody of another city whom the database knows | `t <name>`, the game's enemy list | the target and listed enemies, never a friend (`ataxia_isFriend`) |
+| `totemChecker.pattern()`: the runes that `totcheck` sketches | `totcheck runes <slot 1> ... <slot 6>` | it does not start, and says so |
+| `ataxiaBasher_holdsMaran()` (`basher/010`): the emergency Maran below 25% health outside the tower | the game (`LDECK LIST`, a line of the card) | the round goes on; the list is asked for, three times at most, then one line says so |
+| `ataxia_ownCitizen(name)`: the skywatch pull, the lyre call, INCAPACITATE instead of DISPATCH (Shikudo) | our city, and the city of `name` in the player database | false |
+| `ataxia_inHomeCity(area)`: the alert for an enemy of the city (`telepathy/001_Mindnet`) | our city | false |
+| `ataxia_myName()`: the name in an illusion or a hallucination | the game | `Someone` |
+| `ataxia_dragonHands()`: what a Dragon wields when a hunt starts, all six colours | Leviticus: his dirk and the shield | `wield right shield` |
+| `ataxia_loginProfile(name)` (`login/001`): the defence profile at the login. The names in `levilogin` are those of Leviticus's profiles; a class with no branch there asks at the end of the login | a profile with Leviticus's name for the class (`bard`, `serp`, `bm` and so on) if the player has one, else the profile last raised as this class, else the one that was on, unless it is another class's | nothing, and one line that says what to type |
+| `ataxia_readPages(name, secs, late)`: the "[Type MORE" rows of an answer to our own question. The page length is the player's | the game (`config pagelength`) | each page gets one `more`; with no last row `late` runs |
+| `ataxia_ownOnly(what, instead)`: a command or an answer that is his alone (his items, clans, tutor) | cannot be set | false; a typed command says why |
 | `ataxia_wings()`: `sd`, the group danger box | the mapper (`mconfig duanathar on`, `mconfig duanatharan on`) | `sd` says `duanathar`; the box says LEAVE THE ROOM |
 | `ataxia_bracers("frost"\|"flame")`: the swarm's icewall | the artefact list (`aconfig artefact scan`) | no wall |
 
@@ -110,8 +120,31 @@ the code can see them: `.claude/projects/mnemosyne/05-commands.md`.
 word. The Dual Blunt and two-handed rounds of the Infernal had two more questions of that kind. Nothing called those rounds, so v4.7.591 deleted them
 with the old Shikudo scripts. An Infernal with two hammers or a two-handed weapon has no attack of ours.
 
-**Known leftovers, all in things that a player types or that nothing calls:** the aliases `levi_062424/081_Icewall`, `083_Firelash`, `094_Reflections` and `095_Portal`
-(the maintainer's bracers and wands).
+**The second walk (2026-12-24).** Login, setup, install, the first hunt and each page of `atut` were run with an empty profile in 25 classes and specs
+under the mock client. No Lua error in the hunt after both installs, but each login and each hunt still sent things of Leviticus: his defence
+profiles, `swarms` for every class, `config pagelength` and `config mapshow`, his dirk after "you need a weapon". Ten triggers
+answered a line of the game for him (`ok`, `spin wheel`, 70 lessons from his tutor, his clans), and seventeen typed
+commands sent his item ids. `test_new_player_2026_12_24.lua` holds each of them, and two gates in that file fail on a new one: an item id in a
+trigger or alias that is not on the list there with its count, and a decision by the name of one city.
+
+**What the walk could not show (the review of the same day).** Rows that other players cause, texts and gags: anybody's "Locate X" was answered with a
+FARSEE and a tell; two party lines held the author's insults; the city channel of Ashtan was deleted; the skywatch pull took allies out of the air; an
+Undead called each target to the city; a Magi's transfix went at an ally; six mounts of Leviticus stood on every player's list of own
+denizens (they leave the save once, `ataxiaBasher.mountNamesOut`); the Dual Blunt and the scythe trackers knew one named weapon. For Leviticus all of
+this is as before, except the transfix, which now needs a friend as the caster (as `general/010` did already), and the trackers, which read more names.
+
+**A third reader, the same evening,** went through every trigger that a second player can set off. A snap of the fingers made that player the target; any
+party member's "Name: transfixed" made a Magi attack the one named, in a hunt too; an ally's Lust got a REJECT and an ENEMY; a stranger who fought a
+denizen in our room ended our hunt ("ATTACKED by ... while bashing"); the parry of a Blademaster's target was read only for one sword, and that of a
+Sword and Shield knight's for another. For another player a call or a snap now moves nothing unless the name is the target or a listed enemy.
+
+**What a player has not got is asked for a bounded number of times.** A falcon or hyena that does not answer for 30 s stays out of the rounds for five
+minutes (`ataxiaBasher_petAsk`); DEAF or BLIND without the skill goes down to one try in ten minutes after three that nothing held (`deffing/007`); a
+player who never dropped a glass lily is not asked again that day (`misc_scripts/024`).
+
+**Known leftovers:** `empower priority set ...` at each login of a Runewarden (the offence is built on that order, and it replaces a player's own);
+`avoid physical` and `metabolise` at a login without the skill (refused, no cost seen); the party relay and the limb callouts are
+ON by default; the examples in the wizard show real ids of Leviticus.
 
 ## Not seen live
 

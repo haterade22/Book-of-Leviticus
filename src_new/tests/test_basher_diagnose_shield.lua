@@ -367,7 +367,9 @@ local ok, err = pcall(function()
       ataxiaTemp.lastStandAt, ataxiaTemp.lastStandSentAt = clock - 1, clock - 1
       ataxiaTemp.shieldQueuedAt = clock - 1
       ataxiaBasher.enabled = false
+      ataxiaTemp.hellforge = { conqueror = true } -- an Infernal's channels are asked for again after a death (basher/005)
       ataxiaBasher_onDeath(true)
+      expect(ataxiaTemp.hellforge).toBeNil()
       expect(ataxiaTemp.lastStandAt).toBeNil()
       expect(ataxiaTemp.shieldQueuedAt).toBeNil()
       expect(ataxiaBasher_queueOwnedWhy()).toBeNil()

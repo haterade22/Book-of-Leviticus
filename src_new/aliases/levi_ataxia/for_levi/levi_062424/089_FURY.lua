@@ -13,4 +13,4 @@ packageName: ''
 ]]--
 
 send("perform battlesong")
-send("pt FURY! INCREASE BAL AND EQ")
+if partyrelay ~= false then send("pt FURY! INCREASE BAL AND EQ") end

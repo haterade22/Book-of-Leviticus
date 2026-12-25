@@ -78,9 +78,13 @@ local function waitNow(t)
 end
 
 -- Why no sip may go now, or nil. The second value: true when it is no news (a clock that runs). `fight`: denizens may be here.
-local function refusal(t, fight)
-  local S, T, a = M.swarm, ataxiaTemp, ataxia.afflictions or {}
+-- `hidden`: our estimate in %, for the sip that the server cannot know of (M._hiddenSip): it goes in every state, also in a tumble or an escape, as
+-- the server's own does; and a fracture takes the balance only while the estimate is half our health or more.
+local whyNot -- the part that is about drinking
+local function refusal(t, fight, hidden)
+  local S, T = M.swarm, ataxiaTemp
   if not (ataxiaBasher and ataxiaBasher.inMnemosyne) then return "not in the tower" end
+  if hidden then return whyNot(t, hidden) end
   if not fight and M._roomHasDenizens and M._roomHasDenizens() then return "a denizen is here" end
   if M.roomLava and M.roomLava() then return "the lava burns us" end
   if M.explore and M.explore.moving then return "a move is on its way" end
@@ -97,6 +101,10 @@ local function refusal(t, fight)
   end
   local out = ataxia_playerOutWaits and ataxia_playerOutWaits()
   if out then return "the player's ESCAPE waits: " .. tostring(out) end
+  return whyNot(t)
+end
+function whyNot(t, hidden)
+  local T, a = ataxiaTemp, ataxia.afflictions or {}
   if ataxia.settings and ataxia.settings.paused then return "curing is paused" end
   if T.sipping and T.sipping.on == false then return "sipping is off (" .. tostring(T.sipping.src) .. ")" end
   for _, k in ipairs({ "anorexia", "aeon", "retardation", "stun", "stunned", "sleeping", "unconsciousness" }) do
@@ -109,9 +117,9 @@ local function refusal(t, fight)
   end
   local n, list = 0, nil
   if M._fractureStacks then n, list = M._fractureStacks() end
-  if n > 0 then return "the fractures need the elixir balance (" .. tostring(list) .. ")" end
-  local hidden = ataxia_healthHidden and ataxia_healthHidden()
-  if hidden then return "our health is hidden (" .. tostring(hidden) .. ")" end
+  if n > 0 and not (hidden and hidden < 50) then return "the fractures need the elixir balance (" .. tostring(list) .. ")" end
+  local why = not hidden and ataxia_healthHidden and ataxia_healthHidden()
+  if why then return "our health is hidden (" .. tostring(why) .. ")" end
   local v = ataxia.vitals or {}
   if v.sipbal == false then
     -- "You take a drink" of an immunity elixir takes the flag down too, and no balance line follows it (balances/002).
@@ -129,6 +137,15 @@ local function refusal(t, fight)
     return LOST_MAX .. " sips had no answer from the game"
   end
   return nil
+end
+
+-- `sip <what>` goes out. A send that no balance line answered is counted (LOST_MAX above).
+local function drink(what, t)
+  local T, lost = ataxiaTemp, 0
+  local last = T.mnemWaitSip
+  if last and not ((tonumber(T.sipUsedAt) or -math.huge) >= last.at) then lost = last.lost >= LOST_MAX and 1 or last.lost + 1 end
+  T.mnemWaitSip = { at = t, lost = lost }
+  send("sip " .. what, false)
 end
 
 -- One sip toward the bar of the wait that is on. True when it went, else false and why.
@@ -163,18 +180,51 @@ function M._waitSip()
     end
     return false, why
   end
-  -- Answered: the balance came back after the last send. Else that sip never was.
-  local last = T.mnemWaitSip
-  local lost = 0
-  if last and not ((tonumber(T.sipUsedAt) or -math.huge) >= last.at) then
-    lost = last.lost >= LOST_MAX and 1 or last.lost + 1
-  end
-  T.mnemWaitSip = { at = t, lost = lost }
   T.mnemWaitSipSaid = nil
   if ataxia_decision then
     ataxia_decision(sys, "sip " .. what, string.format("%s: %s %d%%, the bar is %d%%", site, what, math.floor(have), bar))
   end
-  send("sip " .. what, false)
+  drink(what, t)
+  return true
+end
+
+-- HEALTH THAT THE SERVER CANNOT SEE (v4.7.853; the evidence: basher/018 ataxia_recklessTold). While a recklessness that the game did not tell shows us at
+-- full, the server sips nothing. So we do, by our estimate (018) under the server's own line. Mana once a stretch, by its last real reading: first while a
+-- corrupted priest can come and it is under his bar, unless our health is under half (032). A wrong prediction costs one sip balance (4.4 s): before 47
+-- of the 49 wrong ones our health had been 84% or more, so nothing goes (OURS).
+local PRIEST_BAR, HALF = 60, 50
+function M._hiddenSip()
+  ataxiaTemp = ataxiaTemp or {}
+  local T, t = ataxiaTemp, now()
+  if not (ataxia_healthHidden and ataxia_healthHidden() == "recklessness") then return false, "our health is not hidden" end
+  if ataxia_recklessTold and ataxia_recklessTold() then return false, "the server knows of it and sips at each balance" end
+  local est = ataxia_hiddenHpp and tonumber((ataxia_hiddenHpp()))
+  if not est then return false, "no estimate" end
+  local r, st, P = T.mpBelowMax, T.hiddenHp or {}, M.priest
+  local mana = r and T.hiddenManaSip ~= st.since and t - r.at <= 60 and r.mp * 100 / r.max or nil
+  local priest = P and P.holds and P.holds()
+  local W = ataxiaCureWatch
+  local function out(f) return W and W.out and W.out(f) == true end
+  local manaLow = mana and mana < math.max(lineOf(T.sipManaLine, "sipmana", SERVER_MANA_LINE), priest and PRIEST_BAR or 0) and not out("mana")
+  local what
+  if manaLow and priest and mana < PRIEST_BAR and est >= HALF then what = "mana"
+  elseif est < lineOf(T.sipLine, "siphealth", SERVER_LINE) and not out("health") then what = "health"
+  elseif manaLow then what = "mana" end
+  if not what then return false, "nothing to sip for" end
+  local why, quiet = refusal(t, true, est)
+  if why then
+    if not quiet and st.sipSaid ~= why then
+      st.sipSaid = why
+      if ataxia_decision then ataxia_decision("curing", "hold", "no sip for our hidden health: " .. why, { skip = { { "sip " .. what, why } } }) end
+    end
+    return false, why
+  end
+  if what == "mana" then T.hiddenManaSip = st.since end
+  if ataxia_decision then
+    ataxia_decision("curing", "sip " .. what, string.format("a recklessness that the server does not know hides our health: the estimate is %d%%%s", est,
+      mana and string.format(", mana was %d%%", math.floor(mana)) or ""))
+  end
+  drink(what, t)
   return true
 end
 
@@ -206,13 +256,11 @@ function M._stimSip()
   if mp and mp < lineOf(T.sipManaLine, "sipmana", SERVER_MANA_LINE) then return false, "under its line the server sips mana itself" end
   local why = refusal(t, true)
   if why then return false, why end
-  local last, lost = T.mnemWaitSip, 0
-  if last and not ((tonumber(T.sipUsedAt) or -math.huge) >= last.at) then lost = last.lost >= LOST_MAX and 1 or last.lost + 1 end
-  T.mnemWaitSip, T.mnemStimTry = { at = t, lost = lost }, t
+  T.mnemStimTry = t
   if ataxia_decision then
     ataxia_decision("curing", "sip health", string.format("%s: it cures one of our %d affliction(s) (health %d%%)", STIM, n, math.floor(hp)))
   end
-  send("sip health", false)
+  drink("health", t)
   return true
 end
 function M.onStimCure() ataxiaTemp = ataxiaTemp or {}; ataxiaTemp.mnemStimAt = now() end
@@ -269,10 +317,11 @@ if ataxiaTemp.mnemWaitSipT then pcall(killTimer, ataxiaTemp.mnemWaitSipT); ataxi
 function M._waitSipSoon()
   local at = tonumber(ataxiaTemp.mnemStimAt) -- the boon is held and its 10 s are over, or no wait is on: nothing to ask
   local stim = ataxiaBasher and ataxiaBasher.inMnemosyne and (not at or now() - at >= STIM_EVERY)
-  if ataxiaTemp.mnemWaitSipT or not (stim or waitNow(now())) then return end
+  local hidden = ataxia_healthHidden and ataxia_healthHidden() == "recklessness"
+  if ataxiaTemp.mnemWaitSipT or not (stim or hidden or waitNow(now())) then return end
   ataxiaTemp.mnemWaitSipT = tempTimer(0.05, function()
     ataxiaTemp.mnemWaitSipT = nil
-    if not M._waitSip() then M._stimSip() end
+    if not (M._hiddenSip() or M._waitSip()) then M._stimSip() end
   end)
 end
 ataxiaTemp.mnemWaitSipH = registerAnonymousEventHandler("gmcp.Char.Vitals", function()

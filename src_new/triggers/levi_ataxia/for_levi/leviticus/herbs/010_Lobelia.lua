@@ -51,10 +51,15 @@ if isTargeted(multimatches[1][2]) then
 	end
   if passiveFailsafe then restorePassiveCure() end
 	
+	-- The next line names what this eat took: that one only.
+	local function took(aff)
+		if ataxia_noteCureV3 then ataxia_noteCureV3({ aff }, "anorexia") end   -- for a late party call (ataxia/001)
+		erAff(aff)
+	end
 	if tostring(multimatches[3][1]):match("^" .. name .. " straightens, as if some great burden had been lifted from %a+ shoulders%.$") then
-			erAff("guilt")
+			took("guilt")
   elseif tostring(multimatches[3][1]):match("^" .. name .. " ceases %a+ violent trembling%.$") then
-    erAff("whisperingmadness")
+    took("whisperingmadness")
   elseif multimatches[3][1] == "The orange sparks playing across the skin of "..name.." go out."
     or multimatches[3][1] == "The orange sparks playing across the skin of "..name.." begin to gutter out." then
     -- This eat took horror, and other_things_fading/008 lowers the count on the same line. Only an Unnamable

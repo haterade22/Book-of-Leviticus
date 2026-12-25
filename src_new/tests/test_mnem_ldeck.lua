@@ -9,6 +9,7 @@
 -- loop from stamping a draw away unsent) are all first-class assertions here.
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 target = 7
 secondTarget = "a lean dirangi"
@@ -120,11 +121,11 @@ describe("threshold cards -- maran / seasone / morimbuul", function()
     expect(pick()).toBe(nil)
   end)
 
-  it("MORIMBUUL while bound, and it outranks even the barrier", function()
+  it("MORIMBUUL while bound, but the barrier first: both go when the web ends, and it stops the blows of now", function()
     reset(); ataxia.afflictions.webbed = true
     expect(pick()).toBe("Morimbuul")
     reset(); ataxia.afflictions.entangled = true; ataxia.vitals.hpp = 15
-    expect(pick()).toBe("Morimbuul")
+    expect(pick()).toBe("Maran")
   end)
 end)
 
@@ -257,12 +258,16 @@ describe("economics -- charges, intervals, one card per round", function()
     expect(ataxiaTemp.mnemLdeckAt.Maran).toBe(nil)  -- nothing stamped until confirmed
   end)
 
-  it("stops replaying once the window lapses, and stamps so it cannot loop", function()
+  -- A second Maran while the first stands costs no charge, so no answer means 10 s of rest and not its 65 s (2026-12-24).
+  it("stops replaying once the window lapses, and rests so it cannot loop", function()
     reset(); ataxia.vitals.hpp = 15; ldm.deck.Seasone.charges = 0
     expect(ataxiaBasher_mnemLdeck(";")).toBe("ldeck draw maran;")
+    ataxiaBasher_mnemLdeckSent()
     clock = clock + 5 -- past the 4s pending window, no confirmation ever came
     expect(ataxiaBasher_mnemLdeck(";")).toBe("")
-    expect(ataxiaTemp.mnemLdeckAt.Maran).toBe(clock)
+    expect(ataxiaTemp.mnemLdeckAt.Maran).toBe(nil)
+    clock = clock + 9; expect(ataxiaBasher_mnemLdeck(";")).toBe("")
+    clock = clock + 1; expect(ataxiaBasher_mnemLdeck(";")).toBe("ldeck draw maran;")
   end)
 
   it("hands the gated-round free-queue command out exactly ONCE per pick", function()
@@ -303,6 +308,7 @@ describe("v4.7.167 -- lapse is not confirmation, and dying mobs are not worth a 
   it("a LAPSED draw stamps NOTHING -- it is not a confirmation", function()
     reset(); ataxia.vitals.rage = 60
     expect(ataxiaBasher_mnemLdeck(";")).toBe("ldeck draw xylthus 7;")
+    ataxiaBasher_mnemLdeckSent()                   -- as basher/001 does when the round went out
     clock = clock + 5                              -- past the 4s pending window
     expect(ataxiaBasher_mnemLdeck(";")).toBe("")   -- replay released
     expect(setAffs.stun).toBe(nil)                 -- and NO phantom stun for Etch to buy
@@ -337,6 +343,7 @@ describe("a malformed draw must not replay for the whole pending window", functi
   it("lapsing the pick releases the replay WITHOUT touching charges", function()
     reset(); ataxia.vitals.hpp = 30
     expect(ataxiaBasher_mnemLdeck(";")).toBe("ldeck draw seasone elixir;")
+    ataxiaBasher_mnemLdeckSent()
     -- What trigger 009 does on "You must draw that card for either ELIXIR or POISON."
     ataxiaBasher_mnemLdeckLapse(ataxiaTemp.mnemLdeckPending.key)
     expect(ataxiaTemp.mnemLdeckPending).toBe(nil)   -- not re-sent every rebuild
@@ -369,10 +376,18 @@ describe("in-flight replay is dropped when the target changes", function()
 
   it("holds the card's interval when it drops -- the first send may have landed", function()
     reset(); ataxia.vitals.rage = 60
-    ataxiaBasher_mnemLdeck(";")
+    ataxiaBasher_mnemLdeck(";"); ataxiaBasher_mnemLdeckSent()
     target = 9
     ataxiaBasher_mnemLdeck(";")
     expect(ataxiaTemp.mnemLdeckAt.Xylthus).toBe(clock) -- Lapse held it, as on a timeout
+  end)
+
+  it("a pick that never went out holds nothing: the next round draws at the new target", function()
+    reset(); ataxia.vitals.rage = 60
+    ataxiaBasher_mnemLdeck(";")
+    target = 9
+    expect(ataxiaBasher_mnemLdeck(";")).toBe("ldeck draw xylthus 9;")
+    clock = clock + 5; expect(ataxiaBasher_mnemLdeck(";")).toBe("ldeck draw xylthus 9;") -- nor when the window ends
   end)
 
   it("stamps NO affliction on the drop -- an unacknowledged draw is a phantom", function()
@@ -576,6 +591,64 @@ describe("Matic before a door with a crowd behind it", function()
     ataxiaTemp.mnemLdeckPending.at = clock - 5
     expect(ataxiaBasher_ldeckBeforeDoor(4)).toBe(true)
     expect(table.concat(sent, "|")).toBe(DRAW)
+  end)
+
+  -- 2026-12-24: Seasone was drawn only at 35% health, in the fight (1.4 to 2.4 s of balance each, 2 of 5 draws in a death).
+  it("Seasone goes first, next door; its answer lets Matic go; then the step", function()
+    fresh(); ataxiaTemp.ldeckListed.Seasone = true
+    expect(ataxiaBasher_ldeckBeforeDoor(2)).toBe(false)
+    expect(ataxiaBasher_ldeckBeforeDoor(3)).toBe(true)
+    expect(ataxiaBasher_ldeckBeforeDoor(3)).toBe(true) -- on its way: no second order
+    ataxiaBasher_mnemLdeckConfirm("Seasone"); ataxia.defences.seasonelegend = true
+    expect(ataxiaBasher_ldeckBeforeDoor(3)).toBe(true)
+    ataxiaBasher_mnemLdeckConfirm("Matic"); ataxia.defences.maticlegend = true
+    expect(ataxiaBasher_ldeckBeforeDoor(3)).toBe(false)
+    expect(table.concat(sent, "|")).toBe("queue add freestand ldeck draw seasone elixir|" .. DRAW)
+  end)
+  it("Seasone also while Matic is still up, and again only after 300 s and when it is gone", function()
+    fresh(); ataxiaTemp.ldeckListed.Seasone = true; ataxia.defences.maticlegend = true
+    expect(ataxiaBasher_ldeckBeforeDoor(3)).toBe(true)
+    ataxiaBasher_mnemLdeckConfirm("Seasone")
+    clock = clock + 299; expect(ataxiaBasher_ldeckBeforeDoor(3)).toBe(false)
+    clock = clock + 2; ataxia.defences.seasonelegend = true; expect(ataxiaBasher_ldeckBeforeDoor(3)).toBe(false)
+    ataxia.defences.seasonelegend = nil; expect(ataxiaBasher_ldeckBeforeDoor(3)).toBe(true)
+    expect(#sent).toBe(2)
+  end)
+  it("no Seasone at the door with `aconfig seasone` off, with 0 charges, or for a deck that does not hold it", function()
+    local savedSwitch = ataxiaBasher.seasone
+    for _, case in ipairs({ "off", "empty", "unlisted" }) do
+      fresh(); ataxiaTemp.ldeckListed = { Seasone = case ~= "unlisted" }
+      ataxiaBasher.seasone = case ~= "off"
+      if case == "empty" then ldm.deck.Seasone.charges = 0 end
+      expect(ataxiaBasher_ldeckBeforeDoor(4)).toBe(false)
+      expect(#sent).toBe(0)
+    end
+    ataxiaBasher.seasone = savedSwitch
+  end)
+  -- The review of 2026-12-24. The real shield and gate of basher/001: test_bloodshield_2026_12_22.lua.
+  it("no answer at the door: the door waits its 300 s, the draw at 35% does not, and no round repeats it", function()
+    fresh(); ataxiaTemp.ldeckListed = { Seasone = true }; denizens = 0
+    expect(ataxiaBasher_ldeckBeforeDoor(4)).toBe(true)
+    clock = clock + 1.2; ataxia.vitals.hpp = 100
+    expect(ataxiaBasher_mnemLdeck(";")).toBe("") -- a denizen walked in: the fight's round deletes the draw and does not send it again
+    expect(ataxiaTemp.mnemLdeckPending).toBe(nil)
+    clock = clock + 5
+    expect(ataxiaBasher_ldeckBeforeDoor(4)).toBe(false)
+    ataxia.vitals.hpp = 30
+    expect(pick()).toBe("Seasone")
+  end)
+  it("a draw at the door on its way does not go before Maran at 15% health", function()
+    fresh(); ataxiaTemp.ldeckListed = { Seasone = true }
+    expect(ataxiaBasher_ldeckBeforeDoor(4)).toBe(true)
+    clock = clock + 1.2; ataxia.vitals.hpp = 15
+    expect(ataxiaBasher_mnemLdeck(";")).toBe("ldeck draw maran;")
+  end)
+  it("at 35% health it is not drawn again while it is up", function()
+    fresh(); ataxia.vitals.hpp = 30
+    expect(pick()).toBe("Seasone")
+    ataxia.defences.seasonelegend = true
+    expect(pick()).toBe(nil)
+    ataxia.defences.seasonelegend = nil
   end)
 
   -- The LAST charge: the game answers "All of the potential ..." in the place of "may be used N more times", and Matic's own draw

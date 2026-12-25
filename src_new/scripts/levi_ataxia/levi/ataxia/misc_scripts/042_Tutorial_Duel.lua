@@ -188,7 +188,8 @@ ataxiaTutorial.addChapter({
           .. "not attack then: your own attack ends it.",
         "* {ep} is EPITOMISE (the skill Avoidance): for 9 seconds many weapon attacks miss. You can use it every 50 seconds.",
         "* Mana: against a class that kills by mana, {hh}.",
-        "* Leave. The package tells you when: a red {!LEAVE} box and one sound, when his kill is one step away. "
+        "* Leave. The package tells you when: a red {!LEAVE} box when his kill is one step away. It sounds too when you put "
+          .. "your own file Alerts/LowHealth.mp3 into the profile's folder. "
           .. "{pvpleave} goes by the best way there is (wings, the sky, the way you came, a tumble), and your "
           .. "attacks wait for it. Held or paralysed, press it all the same: it goes the moment you are free. A direction "
           .. "that you type goes instead of it, and your cures still go. It never leaves without your key.",

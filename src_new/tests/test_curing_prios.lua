@@ -39,6 +39,7 @@ assert(pcall(dofile, "src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Default
   "Failed to load default curing prios")
 assert(pcall(dofile, "src_new/scripts/levi_ataxia/levi/ataxia/ataxia/002_Prio_Management.lua"),
   "Failed to load prio management")
+ataxiaPrioSets.baseline.normal = {} -- the login read `normal`; no row in it differs from the package (2026-12-24)
 assert(pcall(dofile, "src_new/scripts/levi_ataxia/levi/ataxia/004_Aff_gains_losses.lua"),
   "Failed to load aff gains/losses")
 

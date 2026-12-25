@@ -107,6 +107,7 @@ local T = ataxia.mnemosyne.tender
 local PARK = "curing priority burning 26 burning2 26 burning3 26 burning4 26 burning5 26"
 local BACK = "curing priority burning 9 burning2 9 burning3 9 burning4 9 burning5 9"
 local function reset()
+  ataxiaPrioSets.baseline.normal = {} -- the login read `normal`; no row in it differs from the package (2026-12-24)
   sent, rows, lines = {}, {}, {}
   ataxiaTemp.tenderSalve = nil
   ataxia.settings.bashcuring.swaps = {}
@@ -396,7 +397,8 @@ describe("the waits and the guards", function()
     prompt(16467, false)
     pump()
     ataxia_bashProfileOff()
-    expect(lastSent()).toBe(BACK .. ";curingset switch normal")
+    expect(sent[#sent - 1]).toBe(BACK .. ";curingset switch normal")
+    expect(lastSent()).toBe("curing priority list") -- the release reads the set it goes to (2026-12-25)
     pump()
     expect(game.sets.bash.burning).toBe(9)
     expect(game.current).toBe("normal")

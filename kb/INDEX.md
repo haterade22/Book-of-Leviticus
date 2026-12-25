@@ -58,7 +58,8 @@ One line per page. Kept up to date by `/kb-ingest`.
 - [mechanics/mnemosyne-boons.md](mechanics/mnemosyne-boons.md): which combo boons the game GIVES and which it only opens for a later offer, counted from 27,286 offers; what a paused climb keeps; the masteries (texts, which boon word is which dealt damage type, magic = `magical` INFERRED) and how the advisor weighs their damage half
 - [mechanics/launched-into-sky.md](mechanics/launched-into-sky.md): the piercing note that launches us into the sky, its lines, and the LAND we send (v4.7.491)
 - [mechanics/wings-escape.md](mechanics/wings-escape.md): SAY DUANATHARAN (`sd`): instant, no balance, and it works while we are paralysed
-- [mechanics/deadly-rooms.md](mechanics/deadly-rooms.md): what the sum of the known blows of a room tells (below ripple 50: 5 deaths in 17 rooms at 145% in 10 s, 1 in 53 at 100 to 145%), what happens in the first second of an arrival, and why we do not step out without a hit
+- [mechanics/denizen-instant-kills.md](mechanics/denizen-instant-kills.md): denizens that kill at any health: the corrupted priest (mana under half) and the shadowy basilisk (one death at 87%, the rule not known, what fits and what is refuted)
+- [mechanics/deadly-rooms.md](mechanics/deadly-rooms.md): what the sum of the known blows of a room tells (below ripple 50: 5 deaths in 26 rooms at 145% in 10 s, none in 61 under it; two readers), what happens in the first second of an arrival, and why we do not step out without a hit
 - [mechanics/walls-and-jumps.md](mechanics/walls-and-jumps.md): the wall line, LEAP refused from the saddle, MOUNTJUMP over a wall of stone (1.0 s of balance), and a river current that prints the same wall line (v4.7.558)
 - [mechanics/mindnet.md](mechanics/mindnet.md): MINDNET's lines, who we call to the party and why, and what `Comm.Channel.List` says about party and city
 - [mechanics/caravans.md](mechanics/caravans.md): caravans, a new game system that means PvP: the departure, border and preparation lines, and our ALERT highlight and banner (v4.7.621)
@@ -281,6 +282,8 @@ One line per page. Kept up to date by `/kb-ingest`.
 | raw/guides/active-and-passive-cures-with-fire-lines.txt | Community guide: what each class cure looks like | 2026-10-10 |
 | raw/guides/mnemosyne-boons-catalogue_2026-12-24.txt | The public catalogue of tower boons (a player's site): its rows for the boons that we lack, one affix, and its list of 41 affixes. Read in [mechanics/mnemosyne-boon-texts.md](mechanics/mnemosyne-boon-texts.md) | 2026-12-24 |
 | raw/guides/shikudo-strategies_2026-01-09.txt | Shikudo strategy guide, author not known. Mostly our own `monk.md` of 2026-01-08 in other words, so it is no independent source. Its errors and its new ideas: [combat/shikudo.md](combat/shikudo.md), "A strategy guide of 2026-01-09" | 2026-12-02 |
+| raw/live/2026-12-24_ab-answers_venomlist.txt | AB of REFRAIN, PUNCTURE, BLASPHEMY and DEATHSTRIKE, HELP DEATHSTRIKE (none), our VENOMLIST, the end of TALISMAN PIECES (OURS) | 2026-12-24 |
+| raw/live/talisman_info_2026-12-24.txt | TALISMAN INFO of aeyr, brainjar, golemgateway, thoth: two of them have no "Description:" line (OURS) | 2026-12-24 |
 | raw/live/2026-12-23_dpstest.txt | DPSTEST LIST and RESULTS PRIMARY: an admin's damage test, one attack a class (columns 12B, 16B, 19B and (art); meaning and unit not stated; both cut at the page break) | 2026-12-23 |
 
 **The min-max database** (what each attack, boon and class did for us, from our wades): [minmax/README.md](minmax/README.md), built by `tools/minmax_db.py`.

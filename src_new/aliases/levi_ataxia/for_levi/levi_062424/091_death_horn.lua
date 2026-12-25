@@ -12,4 +12,5 @@ command: ''
 packageName: ''
 ]]--
 
+if not ataxia_ownOnly("a horn", "Yours: BLOW <item>.") then return end
 send("blow 170111")

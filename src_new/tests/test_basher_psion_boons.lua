@@ -19,6 +19,7 @@
 -- and it turned out the pattern watching it could never have matched.
 
 local mock = require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 function ataxiaEcho() end
 ataxia = ataxia or {}
@@ -607,6 +608,23 @@ describe("Psiwave: psi radiate instead of shatter, at full transcendence", funct
     local cmd = ataxiaBasher_psionBashing()
     expect(cmd:find("psi radiate", 1, true) ~= nil).toBeTrue()
     expect(cmd:find("psi shatter", 1, true)).toBeNil()
+  end)
+
+  it("with Ironbeard as our guest: shatter instead of radiate, no upheaval, and the weave goes (2026-12-24)", function()
+    reset()
+    psionPsiwave, psionEarthquake, denizens = true, true, 3
+    ataxiaTemp.transcendence, ataxiaTemp.giftGiver = 100, 315982
+    local why, picked = ataxiaWhy, nil
+    ataxiaWhy = { live = function() return true end, useLadder = function() end, skip = function() end,
+      pick = function(_, f, ...) picked = string.format(f, ...) end }
+    local okR, cmd = pcall(ataxiaBasher_psionBashing)
+    ataxiaWhy, ataxiaTemp.giftGiver = why, nil
+    if not okR then error(cmd, 0) end
+    expect(cmd:find("psi shatter 44001", 1, true)).toBe(1)
+    expect(cmd:find("psi radiate", 1, true)).toBeNil()
+    expect(cmd:find("enact upheaval", 1, true)).toBeNil()
+    expect(cmd:find("weave deathblow 44001", 1, true) ~= nil).toBeTrue()
+    expect(picked:find("free psi shatter", 1, true) ~= nil).toBeTrue() -- the log names what goes
   end)
 
   it("without the boon, shatter", function()

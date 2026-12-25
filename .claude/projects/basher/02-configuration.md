@@ -39,6 +39,7 @@ ataxiaBasher.targetList = {
 | Key | Type | Default | Purpose |
 |-----|------|---------|---------|
 | `autoLearn` | bool | true | Auto-add room denizens to the current area's `targetList` on entry |
+| `keptOff` | table | nil | `keptOff[area][name in small letters] = true`: what the player took off with `bash room` [R]. The hunt lets go of it (`ataxiaBasher_letGo`), and neither the learning nor a kill puts it back; `bash add` does. Never under the key `""` (the Mnemosyne) |
 | `ownDenizens` | table | `{"falcon","baalzadeen","ashbeast","hyena"}` | Case-insensitive substring keywords for pets/allies to never auto-add or target |
 | `notOwnDenizens` | table | `{"a slope-backed hyena"}` (backfilled) | Real denizens exempted from the above — checked FIRST, wins over the pet keywords |
 
@@ -121,7 +122,7 @@ Free pet hits prepended to the bash when off cooldown, tracked via message trigg
 | Class | Command | Ready flag | Cooldown |
 |-------|---------|-----------|----------|
 | Infernal | `hyena maul <target>` | `hyenaMaulReady` | ~30s (message-driven, triggers 367–369) |
-| Runewarden | `falcon rake <target>` | `falconRakeReady` | `falconRakeCooldownSec` (default 30s), message-driven via triggers 370–371 with a timer fallback |
+| Runewarden | `falcon rake <target>` | `falconRakeReady` | `falconRakeCooldownSec` (default 30s), message-driven via triggers 370–371 with a timer fallback; out for 300 s after 30 s with no answer (`ataxiaBasher_petAsk`) |
 
 ## Safety Options
 
@@ -135,7 +136,7 @@ Free pet hits prepended to the bash when off cooldown, tracked via message trigg
 | `wandReflection` | bool | false | Use wand of reflection emergency |
 | `wandId` | string | "wand" | Wand item ID |
 | `bloodMaiden` | bool | false | Blood maiden cloak |
-| `bloodMaidenBosses` | table | {} | Boss mobs for cloak trigger |
+| `bloodMaidenBosses` | table | three names (Rhuzios, Underlord Seroth, Underlord Dreyvos) | The bosses OUTSIDE the tower: a bloodshield at any health, and the horn and Xylthus cards. No tower boss belongs here: `kb/mechanics/mnemosyne-bosses.md`, "The bloodshield and a boss" |
 
 ## Shield Timers
 
@@ -191,10 +192,10 @@ Gated to `ataxiaBasher.inMnemosyne`; at most one card per round.
 |-----|------|---------|---------|
 | `mnemLdeck.enabled` | bool | true | Master switch for the card layer |
 | `mnemLdeck.maranAt` | number | 20 | HP % that draws Maran (5000hp room barrier, 60s) |
-| `mnemLdeck.seasoneAt` | number | 35 | HP % that draws Seasone `FOR ELIXIR` (+10% health elixir, 5 min) |
+| `mnemLdeck.seasoneAt` | number | 35 | HP % that draws Seasone `FOR ELIXIR` (+10% health elixir, 5 min) in a fight. Next door to a crowd (`mnemLdeck.maticAt` denizens behind the door) it is drawn at any health since v4.7.856 |
 | `mnemLdeck.maticAt` | number | 3 | Denizens in the room that draw Matic (guaranteed high-end crit) |
 | `mnemLdeck.conserveAt` | number | 25 | Mob-HP floor for the OFFENSIVE cards only (Matic/Covenant/Xylthus) |
-| `mnemLdeckBindings` | table | `{"webbed","entangled","transfixation","constricted","snared","roped"}` | Afflictions that draw Morimbuul |
+| `mnemLdeckBindings` | table | `{"webbed","entangled","constricted","snared","roped"}` | Afflictions that draw Morimbuul. No transfixation since v4.7.858: the card does not stop it (an old save loses it once, `mnemLdeckBindingsRev`) |
 | `seasone` (on `ataxiaBasher`, not `mnemLdeck`) | bool | true | `aconfig seasone`: false = the layer never draws Seasone (read since 2026-12-07; `mnem cards` shows "off") |
 
 Morimbuul, Covenant and Xylthus have no threshold to tune: Morimbuul fires while any
@@ -234,7 +235,6 @@ gate. Narrow it by editing the table if a charge ever feels wasted.
 | `mnem cards [on\|off\|maran <hp%>\|seasone <hp%>\|matic <n>]` | Mnemosyne legend-deck auto-draw; bare form prints charges, intervals and whether this class has a Covenant/Xylthus payoff |
 | `bash shinprobe [report\|on\|off\|dump <n>\|clear\|status]` | Measured SHIN AUGMENT duration curve (basher/012); bare form prints per-spend mean/min/max and seconds-per-shin |
 | `bash augment <n>` | Shin to spend on `SHIN AUGMENT`; bare form prints the current value |
-| `bash inlineinfuse [on\|off\|status]` | Weave the infuse element into the attack vs sending it separately |
 | `bsi <name>` / `bsi all` | Manage the player `ignore` list (allow in room) |
 | `levi setup basher` | Setup wizard |
 | `levi setup basher autolearn <on\|off>` | Toggle auto-learning denizens |
@@ -253,11 +253,11 @@ missing, so treat the code (`basher/001`, `basher/002`) as authoritative and thi
 
 | Key | Type | Default | Meaning |
 |-----|------|---------|---------|
-| `bmInfusePrefs` | table | `{"lightning","fire","ice","void"}` | Infuse element preference; lightning-first since v4.7.269 (was fire, and that was only ever for byte-compatibility with the hardcoded `infuse fire`) |
+| `bmInfusePrefs` | table | *(unset)* | Your own order of infusions, e.g. `{"ice","fire"}`. Unset: the element of a Mastery boon that you hold (tower only, v4.7.857), then `{"lightning","fire","ice","void"}` |
 | `bmInfuseAt` | number | 90 | **Tower only.** Minimum shin to spend on an infuse. DERIVED: Phoenix needs 80, so 90 leaves >80 afterwards -- an infuse can never be the action that takes Phoenix off the table |
 | `phoenixAt` | number | 10 | HP % that fires `SHIN PHOENIX` (80 shin, consumes ALL of it, cleanses + **full heal**). `hpp > 0` is also required, since 0 means BLACKOUT rather than nearly-dead |
+| `phoenixTowerAt` | number | *(unset = 25)* | The same line in the tower (v4.7.855); the higher of the two counts there. The measurement is above `ataxiaBasher_bmPhoenixLine` (basher/002) |
 | `bmAugmentAmount` | number | 20 | Shin spent on `SHIN AUGMENT` (Bladed Reflexes boon). Provisional middle, not an optimum -- the duration curve is unknown and `bash shinprobe` measures it |
-| `bmInlineInfuse` | bool | *(unset = on)* | Weave the element into the attack (`drawslash <t> infuselightning sternum`, announcement #174) instead of sending `infuse <el>` as its own command. On because a separate instant executes on every `addclearfull` rebuild rather than once per swing; `false` restores the two-command form if the inline syntax is ever refused |
 | `shinProbe` | table | `{on=true, samples={}}` | Accumulated (spend -> measured duration) samples, capped at 200. On the SAVED namespace deliberately: a curve needs collecting across sessions |
 
 **Priority within a round is hardcoded POSITION, not a planner:** Phoenix (whole pool) > augment >
@@ -269,4 +269,4 @@ breaking change -- see AGENTS.md.
 | Key | Type | Default | Meaning |
 |-----|------|---------|---------|
 | `dwAeonic` | bool | *(unset = on)* | Set `false` to stop the deteriorate/degenerate cash-in. **No alias exists** -- v4.7.265 documented `bash dwaeonic off`, which was never a real command |
-| `dwAgeCap` | number | 400 | Age floor below which age-spending bashing abilities stand down, so bashing cannot price out the chrono kit |
+| `dwAgeCap` | number | 400 | Above this age the boosted Timequake distortion and the cash-in stand down, so bashing cannot price out the chrono kit. Not `chrono blur`: unboosted, it costs no age (v4.7.859) |

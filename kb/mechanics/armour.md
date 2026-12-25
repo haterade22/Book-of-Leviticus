@@ -43,13 +43,13 @@ Classes that wield a shield in our code or docs (a class not in this list is UNV
 | Monk (Shikudo, the telepathy round) | `.claude/classes/monk.md:1134`: "[wield <shikudo.tele.shield>;]mind" |
 | Infernal | `.claude/classes/infernal.md:989`: "our Shield of Absorption" took two hits |
 | Pariah | `src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:4097`: `"wield shield"..sp..brage.."epitaph advance "` |
+| Serpent (GARROTE and BITE) | OURS, the raw wade record of 2026-12-23: 12:55:29.374 "You begin to wield a Shield of Absorption in your right hand.", then `wield shield whip` 108 times with "You are already wielding a Shield of Absorption."; again 2026-12-24 15:24:35.729 |
 | Runewarden, Paladin, Unnamable (Sword and Board) | `.claude/classes/runewarden.md:28` (and the same line in paladin.md, unnamable.md): "SnB (Sword and Board)"; `.claude/AGENTS.md:416`: "You must be wielding both a sword and a shield" |
 
-Two-handed and dual-wielding forms (Blademaster, Runewarden 2H and DWC, Serpent's dirk and whip) have no hand for it: INFERRED from
-the weapon forms, not checked in the game.
-The Forgeweaver model keeps the Magi shield and assumes no Serpent shield on either side of the swap. This is not an equipment
-capture. The Serpent backstab opener actually sends `wield shield dirk` (`.claude/classes/serpent.md`, `assassins_blade`); the shield
-state throughout GARROTE and BITE remains UNVERIFIED. Wearing full plate alone does not prove a shield was added.
+Two-handed and dual-wielding forms (Blademaster, Runewarden 2H and DWC) have no hand for it: INFERRED from the weapon forms, not checked in the game.
+The Forgeweaver model keeps the Magi shield and assumes no Serpent shield on either side of the swap. The Serpent does hold it (the row above), beside the whip
+and beside the dirk of the backstab opener (`wield shield dirk`, `.claude/classes/serpent.md`, `assassins_blade`). It stands on both sides, so the share that the
+swap saves is the same if the layers multiply (UNVERIFIED).
 
 ## The armour that we wear without the boon
 

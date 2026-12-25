@@ -51,6 +51,7 @@ local ok, err = pcall(function()
     [41454] = { northeast = 64786 }, [64895] = { northwest = 64786 },
   }
   local LAVA = 65961
+  local LAVA2 = 68776 -- only in the world of section 7
   local LONG = { n = "north", s = "south", e = "east", w = "west", ne = "northeast", nw = "northwest", se = "southeast", sw = "southwest" }
   local mob, mute, glances, visits, alias, dry, mobProse -- mobProse: a function, what the glance says of the mob (nil: the skeleton); dry: the same rooms, and 65961 is an ordinary one
   M._roomHasDenizens = function() return mob ~= nil and mob == MAP.current end
@@ -67,11 +68,14 @@ local ok, err = pcall(function()
     dofile("src_new/triggers/levi_ataxia/for_levi/leviticus/" .. path)
     line, matches = l, m
   end
+  local noNumber = {} -- [room] = { direction = true }: a door that only the prose names, so its room has no number (section 7)
   local function arrive(num, dir)
-    MAP.onRoom(num, "Room " .. num .. ".", ROOMS[num], dir)
+    local exits = {}
+    for d, to in pairs(ROOMS[num]) do exits[d] = (noNumber[num] or {})[d] and 0 or to end
+    MAP.onRoom(num, "Room " .. num .. ".", exits, dir)
     visits[#visits + 1] = { at = clock, room = num }
     M._onExploreRoom()
-    if num == LAVA and not dry then
+    if (num == LAVA or num == LAVA2) and not dry then
       trigger("mnemosyne/064_Lava.lua", "You splash into boiling lava!") -- seen live 2026-12-21 11:35:19.896
       ataxia.vitals.hpp = 65
       tempTimer(1, function() ataxia.vitals.hpp = 100 end) -- the sip and the potash (11:35:20.057)
@@ -93,9 +97,10 @@ local ok, err = pcall(function()
         MAP.onGlance(g)
         M.onGlanceLine("Glancing to the " .. g .. ", you see:")
         M.onGlanceLine("Dark stretch of corridor. (indoors)")
-        local prose = (to == LAVA and not dry and "Molten lava bubbles and churns." or "") .. (mob == to and (" " .. (mobProse and mobProse() or SKELETON)) or "")
+        local molten = (to == LAVA or to == LAVA2) and not dry
+        local prose = (molten and "Molten lava bubbles and churns." or "") .. (mob == to and (" " .. (mobProse and mobProse() or SKELETON)) or "")
         if prose ~= "" then M.onGlanceLine(prose) end
-        if to == LAVA and not dry then M.onLavaSeen() end
+        if molten then M.onLavaSeen() end
         local ex = {}
         for d in pairs(ROOMS[to]) do ex[d] = true end
         M._onGlanceExits(g, ex)
@@ -121,7 +126,9 @@ local ok, err = pcall(function()
     error("the world does not come to rest: a loop with no time in it")
   end
   -- Every room was walked once, the lava too; we stand in 64895 with the grid swept.
-  local function swept(mobAt, noLava)
+  local WALK = { { 69193 }, { 65912, "west" }, { 69193, "east" }, { 65961, "south" }, { 64939, "southwest" }, { 64783, "southwest" },
+                 { 41619, "northwest" }, { 64786, "east" }, { 41454, "southwest" }, { 64786, "northeast" }, { 64895, "southeast" } }
+  local function swept(mobAt, noLava, walk)
     dry, mobProse = noLava, nil
     onSend = nil
     S.onRipple(); MAP.reset(); M.onRippleReset()
@@ -131,8 +138,7 @@ local ok, err = pcall(function()
     ataxia.afflictions, ataxia.defences, ataxia.settings.reporting = {}, {}, {}
     gmcp.Char.Vitals.bal, gmcp.Char.Vitals.eq = "1", "1"
     M.explore.on = false
-    for _, w in ipairs({ { 69193 }, { 65912, "west" }, { 69193, "east" }, { 65961, "south" }, { 64939, "southwest" }, { 64783, "southwest" },
-                         { 41619, "northwest" }, { 64786, "east" }, { 41454, "southwest" }, { 64786, "northeast" }, { 64895, "southeast" } }) do
+    for _, w in ipairs(walk or WALK) do
       arrive(w[1], w[2]); clock = clock + 1
     end
     for i in pairs(timers) do timers[i] = nil end
@@ -453,6 +459,76 @@ local ok, err = pcall(function()
       run(400)
       expect(saidCount("Not stepping in")).toBe(1)
       expect(saidCount("the same as after the wait")).toBeGreaterThan(0)
+    end)
+  end)
+
+  -- A real ripple starts in the room of the rebirth, which has only a way down: no cell of the grid can be counted from it, so the map counts from the room that we
+  -- stand in. Until v4.7.859 a lava room was named by its cell, so its name changed with each step. The worlds above start in a room of the grid and never showed it.
+  describe("7. a ripple that starts in the holding room (v4.7.860)", function()
+    local function fromAbove(second)
+      ROOMS[72000] = { down = 69193 }
+      ROOMS[64895] = { northwest = 64786, east = second and LAVA2 or nil }
+      ROOMS[LAVA2] = second and { west = 64895 } or nil
+      local w = { { 72000 } }
+      for i, s in ipairs(WALK) do w[#w + 1] = { s[1], i == 1 and "down" or s[2] } end
+      if second then w[#w + 1] = { LAVA2, "east" }; w[#w + 1] = { 64895, "west" } end
+      swept(nil, nil, w)
+    end
+    local function below() ROOMS[72000], ROOMS[LAVA2], ROOMS[64895], noNumber = nil, nil, { northwest = 64786 }, {} end
+    it("the way to one lava room is said once, not at each step (live 2026-12-23 12:18:27)", function()
+      fromAbove(false)
+      M._exploreTick()
+      expect(run(20, function() return #glances > 0 end)).toBeTrue()
+      expect(#visits).toBe(4)
+      expect(saidCount("to look into lava room 65961")).toBe(1)
+      below()
+    end)
+    it("two lava rooms: one look into each, then the other rooms", function()
+      fromAbove(true)
+      M._exploreTick()
+      expect(run(30, function() return #glances > 1 end)).toBeTrue()
+      expect(glances[1].from).toBe(64895)
+      expect(glances[2].from).toBe(64939)
+      run(0.5)
+      local n = #visits
+      expect(run(30, function() return visits[#visits].room == 41454 end)).toBeTrue()
+      expect(#glances).toBe(2)
+      expect(#visits - n < 9).toBeTrue()
+      expect(run(400, function() return M.explore.sweptPause ~= nil end)).toBeTrue() -- the hunt ends, as in a ripple with one
+      below()
+    end)
+    it("a door with no number behind it: named by the door, and each is looked through once", function()
+      fromAbove(true)
+      for _, d in ipairs({ { 64895, "east" }, { 64939, "northeast" }, { 69193, "south" } }) do
+        local r = MAP.rooms[d[1]]
+        r.exits[d[2]], r.edges[d[2]] = 0, nil
+        noNumber[d[1]] = { [d[2]] = true }
+      end
+      MAP.rooms[LAVA], MAP.rooms[LAVA2] = nil, nil
+      ataxiaTemp.mnemLavaCross = { n = 2, glanced = { a = { via = 64895, dir = "east" }, b = { via = 64939, dir = "northeast" } } }
+      M._exploreTick()
+      expect(run(30, function() return saidCount("is empty") > 1 end)).toBeTrue() -- the patrol's first step clears `looked`
+      expect(M._lavaLookState().looked["64895:east"]).toBeTrue()
+      expect(M._lavaLookState().looked["64939:northeast"]).toBeTrue()
+      expect(run(40, function() return visits[#visits].room == 41454 end)).toBeTrue()
+      expect(#glances).toBe(2)
+      below()
+    end)
+    it("the name does not depend on where we stand, also when the map is in two parts and only one of them shows the lava", function()
+      fromAbove(false)
+      for _, d in ipairs({ { 64939, "northeast" }, { 64939, "southwest" }, { 64783, "northeast" } }) do -- the way between the parts, and the door into the lava
+        MAP.rooms[d[1]].exits[d[2]], MAP.rooms[d[1]].edges[d[2]] = 0, nil
+      end
+      ataxiaTemp.mnemLavaLook = nil
+      for _, here in ipairs({ 64895, 64939, 69193 }) do
+        MAP.current = here
+        MAP.relayout()
+        M._lavaSeen(64939, "northeast", 1, { "a skeleton" })
+      end
+      local names = {}
+      for id in pairs(M._lavaLookState().seen) do names[#names + 1] = id end
+      expect(table.concat(names, " ")).toBe("64939:northeast")
+      below()
     end)
   end)
 end)

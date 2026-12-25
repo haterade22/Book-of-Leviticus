@@ -1,15 +1,12 @@
 --[[mudlet
 type: trigger
-name: Hiru (dizzy)
+name: Song Refused
 hierarchy:
 - Levi_Ataxia
 - For Levi
 - leviticus
 - Ataxia
-- Combat/Aff Tracking
-- Add Afflictions
-- Third Person
-- 3rd Person Shikudo
+- Performance Tracking
 attributes:
   isActive: 'yes'
   isFolder: 'no'
@@ -33,15 +30,10 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^The staff connects to the side of (\w+)'s head with a resounding crack.$
-  type: 1
+- pattern: How are you going to perform a song without your instrument wielded?
+  type: 3
 ]]--
 
-if isTargeted(matches[2]) then
-  if not ignoreThirdPerson then
-    tarAffed("dizziness")
-    if haveAff("prone") then tarAffed("confusion") end  -- wiki: confusion too if prone (v4.7.413)
-  else
-    ignoreThirdPerson = nil
-  end
-end
+-- Our COMPOSE was refused: the lyre is not in our hand (OURS, raw record 2026-12-19 16:46:23.048). The swing goes on at once, and the
+-- song stays owed: ataxiaBasher_bardSongTry (basher/002) sends it again.
+if ataxiaBasher_bardComposeFree then ataxiaBasher_bardComposeFree() end

@@ -40,26 +40,28 @@ patterns:
 
 if ataxiaBasher_bloodshieldKill then pcall(ataxiaBasher_bloodshieldKill) end -- a kill keeps the Blood Maiden's cloak full (basher/001)
 if ataxiaWades then ataxiaWades.onKill(matches[2]) end  -- the wade log (mnemosyne/020)
-if ataxiaTargetPrio and matches[2] then pcall(ataxiaTargetPrio.onSlain, matches[2]) end  -- its kill damage (basher/023)
+local dead = ataxia_corpseId and ataxia_corpseId(matches[2]) or nil -- the dead one's own id (update_stuff/003); nil = our target stands in for it
+if ataxiaTargetPrio and matches[2] then pcall(ataxiaTargetPrio.onSlain, matches[2], dead) end  -- its kill damage (basher/023)
 
 -- 2026-12-14: a room an escape left this denizen in ranks as cleared again (mnemosyne/009 S.onSlain).
 do
 	local SW = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.swarm
-	if SW and SW.onSlain and target ~= nil then pcall(SW.onSlain, target, matches[2]) end
+	if SW and SW.onSlain and (dead or target) ~= nil then pcall(SW.onSlain, dead or target, matches[2], nil, dead ~= nil) end
 end
 
 if type(target) == "number" and ataxiaBasher.enabled then
-	bashConsoleEcho("target", target.." slain!")
+	local ours = dead == nil or dead == target -- another one died: our target's shield and health stay as they are
+	bashConsoleEcho("target", (dead or target).." slain!")
 	if not ataxiaBasher.manual then
 		deleteFull()
 	end
 	bashStats.slain = bashStats.slain + 1
-  ataxiaBasher.shielded = false
+	if ours then ataxiaBasher.shielded = false end
 	if ataxiaTemp.canJinx then
 		ataxiaTemp.canJinx = false
 	end
 	
-	ataxiaTemp.mobhealth = 0
+	if ours then ataxiaTemp.mobhealth = 0 end
 
 	-- Rage-Fuelled is armed by its own captured line (mnemosyne/137), not inferred from a kill.
 
@@ -86,7 +88,8 @@ if ataxiaBasher.enabled and matches[2] then
 		ataxiaBasher.targetList[area] = {}
 	end
 	if not table.contains(ataxiaBasher.targetList[area], matches[2])
-	   and not ataxiaBasher_isOwnDenizen(matches[2]) then
+	   and not ataxiaBasher_isOwnDenizen(matches[2])
+	   and not (ataxiaBasher_keptOff and ataxiaBasher_keptOff(matches[2])) then -- [R] in `bash room` (basher/001)
 		ataxiaBasher_addmob(matches[2])
 	end
 end

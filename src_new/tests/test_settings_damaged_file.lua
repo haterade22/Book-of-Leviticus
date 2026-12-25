@@ -41,7 +41,7 @@ local SEP = HOME:sub(1, 1) == "/" and "/" or "\\" -- the script's own rule
 local NAMES = { "ataxia", "basher", "basherpaths", "andb", "extractLocations", "slcconfig", "armourconfig" }
 local function clean()
   for _, n in ipairs(NAMES) do
-    for _, ext in ipairs({ "", ".bak", ".damaged", ".bak.bak", ".damaged.bak" }) do os.remove(path(n .. ext)) end
+    for _, ext in ipairs({ "", ".bak", ".damaged", ".bak.bak", ".damaged.bak", ".bak.damaged", ".damaged.2", ".bak.damaged.2" }) do os.remove(path(n .. ext)) end
   end
 end
 
@@ -189,6 +189,27 @@ describe("a settings file that exists but does not load", function()
     expect(disk("ataxia.bak").settings.defences.defup.magi[1]).toBe("x")
   end)
 
+  it("both copies cut: no first start, no advice to type atinstall; the way to the kept file is named", function()
+    clean(); dofile(SCRIPT); goodProfile()
+    cut("ataxia"); cut("ataxia.bak")
+    local bad = read("ataxia")
+    start()
+    expect(heard("first start")).toBeFalse()
+    expect(heard("neither the file nor its .bak loads")).toBeTrue()
+    expect(heard("ataxia.damaged")).toBeTrue(); expect(heard("Do not type atinstall")).toBeTrue()
+    expect(read("ataxia.damaged")).toBe(bad)
+    expect(heard("ataxia.bak.damaged")).toBeTrue(); expect(read("ataxia.bak.damaged") ~= nil).toBeTrue()
+    -- The file is gone and its .bak is cut: the text names the copy that is really there, and it outlives the next saves.
+    clean(); dofile(SCRIPT); goodProfile(); cut("ataxia.bak"); os.remove(path("ataxia"))
+    bad = read("ataxia.bak"); start()
+    expect(heard("Kept: <green>" .. HOME .. SEP .. "ataxia.bak.damaged<")).toBeTrue()
+    expect(heard("ataxia.damaged")).toBeFalse(); expect(read("ataxia.damaged")).toBeNil()
+    ataxia_saveSettings(false); ataxia_saveSettings(false)
+    expect(read("ataxia.bak.damaged")).toBe(bad)
+    clean(); start() -- no file at all
+    expect(heard("this is your first start")).toBeTrue(); expect(heard("does not load")).toBeFalse()
+  end)
+
   it("a whole load takes out what a deleted command left: the word of `cbkey` in a target list, an old weapon scan", function()
     clean(); dofile(SCRIPT); goodProfile()
     ataxiaBasher.targetList = { Moghedu = { "a mhun guard", keyword = "mhun" } }
@@ -255,6 +276,22 @@ describe("a settings file that exists but does not load", function()
     end
   end)
 
+  it("a second damaged start does not write over the copy of the first; an empty file is no copy", function()
+    clean(); dofile(SCRIPT); goodProfile()
+    cut("ataxia"); os.remove(path("ataxia.bak"))
+    local first = read("ataxia")
+    start()
+    expect(read("ataxia.damaged")).toBe(first)
+    local function again(bytes)
+      local f = realOpen(path("ataxia"), "wb"); f:write(bytes); f:close(); os.remove(path("ataxia.bak"))
+      start()
+    end
+    again("return {{[\"x\"]=")
+    expect(read("ataxia.damaged")).toBe(first); expect(read("ataxia.damaged.2")).toBe("return {{[\"x\"]=")
+    expect(heard("ataxia.damaged.2<")).toBeTrue()
+    again("")
+    expect(read("ataxia.damaged")).toBe(first); expect(read("ataxia.damaged.2")).toBe("return {{[\"x\"]=")
+  end)
   it("a cut file with no .bak: kept as .damaged, and the save writes what the session has", function()
     clean(); dofile(SCRIPT); goodProfile()
     cut("ataxia")

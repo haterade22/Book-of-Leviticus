@@ -31,7 +31,7 @@ packageName: ''
 -- ONE ROUND = ONE `queue addclear free` entry. `free` waits for balance and equilibrium, which is
 -- what each of these attacks needs. The first that applies:
 --   1. DISPATCH when 006 says it is ready (prone, damaged head, crushed throat; Shikudo.wiki:369). Any
---      form. A Mhaldorian gets INCAPACITATE, as in 006.
+--      form. A citizen of our own city gets INCAPACITATE, as in 006.
 --   2. CRESCENT alone, only if we are already in Maelstrom and she is prone at half health or less.
 --      The user said yes to this kill on 2026-10-27. This route never moves to Maelstrom.
 --   3. Not in Rain: `adopt rain form`, alone. It needs no kata, and it spends balance (about 4.1 s), so a
@@ -150,7 +150,7 @@ function shikudoDmg.buildRound()
   local form = formNow()
 
   if shikudo.checkDispatchReady and shikudo.checkDispatchReady() then
-    if shikudo.targetIsMhaldorian() then
+    if shikudo.targetIsOwnCitizen() then
       return wield .. "incapacitate " .. target, "incapacitate"
     end
     return wield .. "dispatch " .. target, "dispatch"
@@ -181,7 +181,7 @@ function shikudoDmg.whyRound(kind)
   local form = formNow()
   if kind == "dispatch" or kind == "incapacitate" then
     SK.whyPick(D, kind, "the kill: prone, a damaged head and a crushed windpipe (%s)%s", SK.whyLimbs(),
-      kind == "incapacitate" and "; a Mhaldorian (NDB): INCAPACITATE" or "")
+      kind == "incapacitate" and "; of our own city (NDB): INCAPACITATE" or "")
     return
   end
   SK.whySkip("dispatch", "%s", tostring(SK.whyKillWaits()))

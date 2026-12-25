@@ -30,7 +30,7 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: Remaining lives:\s*(\d+)
+- pattern: ^Remaining lives:\s*(\d+)
   type: 1
 ]]--
 -- WADE STATUS: `Remaining lives:  <n>` -- how many deaths this RUN can still absorb.

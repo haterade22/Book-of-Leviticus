@@ -80,16 +80,29 @@ local function saveTable(path, t)
 end
 
 -- The bad file is kept beside the good ones, so nothing is lost.
+-- An older copy is not written over: it can be the one with the player's settings, and the file that is damaged now only a set of defaults
+-- (2026-12-24). The second different one goes to `.damaged.2`, which later ones replace. An empty file leaves an older copy alone.
+-- Returns the name of the copy, or nil when nothing was kept.
 local function keepDamaged(path, why, data)
-	local f = io.open(path .. ".damaged", "wb")
-	if not f then
-		ataxia_Echo("Save file " .. path .. " does not load (" .. why .. "), and it could not be copied to " .. path .. ".damaged.")
-		return false
+	data = data or ""
+	local to = path .. ".damaged"
+	local f = io.open(to, "rb")
+	local older = f and f:read("*a") or ""
+	if f then f:close() end
+	if older ~= "" and data == "" then
+		ataxia_Echo("Save file " .. path .. " does not load (" .. why .. "). The older copy " .. to .. " stays.")
+		return to
 	end
-	f:write(data or "")
-	f:close()
-	ataxia_Echo("Save file " .. path .. " does not load (" .. why .. "). It is kept as " .. path .. ".damaged.")
-	return true
+	if older ~= "" and older ~= data then to = to .. ".2" end
+	f = io.open(to, "wb")
+	local wrote = f and f:write(data)
+	if f and not f:close() then wrote = nil end
+	if not wrote then
+		ataxia_Echo("Save file " .. path .. " does not load (" .. why .. "), and it could not be copied to " .. to .. ".")
+		return nil
+	end
+	ataxia_Echo("Save file " .. path .. " does not load (" .. why .. "). It is kept as " .. to .. ".")
+	return to
 end
 
 -- Load: the primary file if it loads, else its `.bak` if that loads, else nil (the caller then takes the
@@ -522,8 +535,20 @@ function ataxia_loadSettings()
 					ataxia_Echo("The restore stopped; the old backup is kept as _ataxia_backup.ataxia_unrestored.")
 					error(errMerge, 0)
 				end
+			elseif diskBad then
+				-- Not a first start: `atinstall` would reset what the player can still get back from that file.
+				-- Both are copied now: the save at the end of this load writes over the file, and the next one over its .bak.
+				local kept = {}
+				for _, path in ipairs({ file_loc, file_loc .. ".bak" }) do
+					local state, why, data = checkSaveFile(path)
+					kept[#kept + 1] = state == "damaged" and keepDamaged(path, why, data) or nil
+				end
+				ataxiaEcho("Your saved settings are there, but neither the file nor its .bak loads. I run on the defaults now. "
+					.. (#kept > 0 and "Kept: <green>" .. table.concat(kept, "<NavajoWhite> and <green>") .. "<NavajoWhite>. Do not type atinstall before you have looked at them."
+					or "I could not copy it: save <green>" .. tostring(file_loc) .. "<NavajoWhite> yourself before you type anything. Do not type atinstall."))
 			else
-				ataxia_Echo("I don't believe I recognise you. If you want my abilities, fix that.")
+				ataxiaEcho("No saved settings here, so this is your first start. Connect to Achaea, then type <green>atinstall<NavajoWhite> "
+					.. "(twice) and <green>abinstall<NavajoWhite>. The guide: <green>atut<NavajoWhite>. The settings: <green>levi setup<NavajoWhite>.")
 			end
 		else
 			mergeLoad(ataxia_file, ataxia)

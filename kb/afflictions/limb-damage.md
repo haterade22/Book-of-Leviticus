@@ -92,7 +92,7 @@ is TUMBLE, and it needs no cure first. The Mnemosyne swarm tumbles on any bad le
 | Stupidity (the prompt tag `stu`) | `kb/raw/logs/2026-08-19_leviticus_blademaster-vs-sentinel_loss_Sentinel.txt`:2600-2720 |
 
 Not captured: whether a queue clear (`clearqueue free`, `cq all`) stops a running tumble of ours. INFERRED no: the clear empties queues (HELP 4.6.1), and
-AB Tumbling names only an attempt to move.
+AB Tumbling names only an attempt to move (one case of ours: the end of this page).
 
 **GMCP steps a leg down by two messages:** `-aff damagedrightleg`, then `+aff brokenrightleg`, then "Your right leg feels stronger and healthier."
 (OURS, `kb/raw/logs/ours/2026-11-25_094536_Ficus.log`:1250-1252; the last stage is `-aff brokenrightleg`, "The bones in your right leg mend.",
@@ -136,3 +136,7 @@ Evidence: `kb/raw/live/2026-12-21_mending-out_restore.txt`.
 **With both arms broken** the game refuses each attack ("You cannot do that because both of your arms must be whole and unbound.", 204 times), and the server
 curing ate no mineral from the rift, so every other affliction stayed. **With one whole arm** the Avatar's CLAW lands (38 times). What our code does:
 `.claude/projects/mnemosyne/README.md`, "Broken limbs".
+
+**What stops a tumble of ours: only a second move order.** In our 13 raw wade records of 2026-12-21 to 24, 556 tumbles landed and one stopped ("You cease your
+tumbling."): our own second tumble order, sent in the moment of the landing (OURS, 2026-12-23 16:51:51.977). Not captured: an ability without a move, such
+as the Blademaster's SHIN PHOENIX, inside the 4 s; INFERRED that it does not stop the tumble. At 25% health the full heal is worth more than the step.

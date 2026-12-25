@@ -34,6 +34,20 @@ except ImportError:
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+TEMP_PREFIX = "levi-tests-"      # the name of a folder of own_temp starts so
+
+# The runner lists the test files with io.popen. With ONLY_TEST_FILE set it finds that one.
+ONLY_ONE = r"""
+local real = io.popen
+io.popen = function(cmd, ...)
+  if cmd:find("test_*.lua", 1, true) then
+    local left = ONLY_TEST_FILE
+    return { lines = function() return function() local f = left; left = nil; return f end end, close = function() return true end }
+  end
+  return real(cmd, ...)
+end
+"""
+
 
 def shell_output(command):
     """What io.popen(command) would let Lua read: the command's standard output, as bytes.
@@ -66,14 +80,15 @@ def make_runtime(force_shim=False):
 
 
 def own_temp():
-    """Point this process to a new temporary folder. Returns the function that deletes it."""
-    folder = tempfile.mkdtemp(prefix="levi-tests-")
+    """Point this process to a new temporary folder. Returns the function that deletes it; its `folder` is the path."""
+    folder = tempfile.mkdtemp(prefix=TEMP_PREFIX)
     for name in ("TEMP", "TMP", "TMPDIR"):
         os.environ[name] = folder
 
     def clean():
         shutil.rmtree(folder, ignore_errors=True)
     atexit.register(clean)
+    clean.folder = folder
     return clean
 
 
@@ -84,15 +99,7 @@ def main(argv):
     lua.eval("function(clean) local real = os.exit; os.exit = function(...) clean(); return real(...) end end")(own_temp())
     if len(argv) > 1:
         lua.globals().ONLY_TEST_FILE = argv[1].replace("\\", "/")
-        lua.execute(r"""
-          local real = io.popen
-          io.popen = function(cmd, ...)
-            if cmd:find("test_*.lua", 1, true) then
-              local f = io.tmpfile(); f:write(ONLY_TEST_FILE .. "\n"); f:seek("set"); return f
-            end
-            return real(cmd, ...)
-          end
-        """)
+        lua.execute(ONLY_ONE)
     lua.execute('dofile("src_new/tests/test_runner.lua")')   # the runner calls os.exit itself
 
 

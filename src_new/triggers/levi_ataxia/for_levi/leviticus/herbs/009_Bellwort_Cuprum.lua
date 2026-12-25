@@ -51,12 +51,18 @@ tdeliverance = false
 	end
   if passiveFailsafe then restorePassiveCure() end
 	
+	-- The next line names what this eat took: that one only, and the eat proves no anorexia (008) as any other does.
+	local function took(aff)
+		if targetAteProofV3 then targetAteProofV3() else erAff("anorexia") end
+		if ataxia_noteCureV3 then ataxia_noteCureV3({ aff }, "anorexia") end   -- for a late party call (ataxia/001)
+		erAff(aff)
+	end
 	if multimatches[3][1] == name .. " gives a sigh of relief." then
-		erAff("retribution")
+		took("retribution")
 		-- (earworm is NOT a bellwort cure -- it is smoked, elm; WHATCURES, v4.7.372)
 		-- V3: Definite cure (we know exactly what was cured)
 	elseif tostring(multimatches[3][1]):match("^" .. name .. " shakes %a+ head and a look of clarity returns to %a+ eyes%.$") then
-			erAff("lovers")
+			took("lovers")
 			-- V3: Definite cure (we know exactly what was cured)
 	else
 		targetAteWrapper("bellwort")

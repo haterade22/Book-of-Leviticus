@@ -76,7 +76,7 @@ From Changes 441 on: [2026-12-15_news-since-october.md](2026-12-15_news-since-oc
 | 327, 328 (2025-08-05, -06), Changes 2026 | Cooldowns of gear effects: chain lightning 1 s, heal on a critical hit 1 s, the critical bleed 4 s (it was 1 s) and 4 ticks | on no page | [gear.md](../items/gear.md) |
 | 332 (2025-08-11) | The critical bleed of gear uses no charge of the maya figurine | on no page | [gear.md](../items/gear.md) |
 | 347 (2025-10-14) | A worn piece that decays gives a message | on no page, and no line of ours | [gear.md](../items/gear.md) |
-| 217 (2024-08-14) | ASSESS and CONTEMPLATE "now show the percentage as well as the raw amount" | trigger 645 ends its pattern right after the raw amount | OPEN: a ledger task. 0 matches of the line in `kb/raw` and in the logs of the Mudlet profile, so its real form is not known |
+| 217 (2024-08-14) | ASSESS and CONTEMPLATE "now show the percentage as well as the raw amount" | trigger 645 ended its pattern right after the raw amount | DONE in 4.7.852 (T110): the pattern has no end now, so it takes both forms. ASSESS prints `N/N [N%].` (177 rows, OURS); that CONTEMPLATE does the same is INFERRED, 0 rows of it in `kb/raw` and in the logs of the Mudlet profile (live check 919) |
 
 One line stays here only: random cures do not cure a Fire lord's ablaze (post 56, 2021-03-28; not checked for a later change).
 
@@ -102,11 +102,11 @@ Not looked at: Discord, and the game's wiki (its search refused us). Live check 
 
 ## Code
 
-Nothing in the shipped Lua is changed by this review. For the ledger:
+What this review found in v4.7.848, and what became of it (ledger tasks T107, T108 and T109, all in one release after v4.7.849):
 
-1. **A stored affix sentence is never renewed.** `M._recordAffixes` (`mnemosyne/007`:1261) writes a sentence only for an affix that the library does not have. So the library still says for
-   Haemophiliac "your mana and willpower costs are increased by 20%", and the game printed another sentence on 2026-12-21. Every affix that a season changes keeps its old text.
-2. **The estimate of a room's damage does not know two affixes.** `ataxiaMobs.expect` (`basher/021`) changes a blow only by the factors in `ataxiaMobs.effects`, and only Deluge has one. Feeble Spirit
-   (40% more physical damage, ripple 50+) and Prey on the Weak (resistance -25%, critical hits, ripple 80+) have none, so `S._knownRate` (`mnemosyne/009`) is too low under them.
-3. The registry has no row for Exsanguinate, and its rows know no fourth, fifth or sixth affix by depth.
-4. The found boon texts are not in the shipped list: [mnemosyne-boon-texts.md](../mechanics/mnemosyne-boon-texts.md).
+1. **A stored affix sentence was never renewed.** So the library still said for Haemophiliac "your mana and willpower costs are increased by 20%", and the game printed another sentence on 2026-12-21.
+   FIXED: `learnAffix` (`mnemosyne/007`) keeps the newest sentence with its season, and the one before it beside it.
+2. **The estimate of a room's damage did not know two affixes,** Feeble Spirit and Prey on the Weak. FIXED: `STATED` in `tools/mob_db.py`, read by `ataxiaMobs.expect` (`basher/021`). It did not make more
+   rooms deadly: [mnemosyne-affixes.md](../mechanics/mnemosyne-affixes.md), "What two affixes do to the estimate".
+3. The registry had no row for Exsanguinate, and knew no fourth, fifth or sixth affix by depth. FIXED: `M.affixCountAt` (`mnemosyne/017`).
+4. The found boon texts were not in the shipped list. FIXED: [mnemosyne-boon-texts.md](../mechanics/mnemosyne-boon-texts.md).

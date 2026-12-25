@@ -133,4 +133,8 @@ patterns:
   type: 1
 ]]--
 
+-- (Ashtan): and (Consortium): are two channels that Leviticus does not read. For a citizen of Ashtan the first is their own city channel,
+-- and every row of it was gone (2026-12-24).
+local channel = line:match("^%((%a+)%):")
+if (channel == "Ashtan" or channel == "Consortium") and not ataxia_isMaintainer() then return end
 deleteFull()

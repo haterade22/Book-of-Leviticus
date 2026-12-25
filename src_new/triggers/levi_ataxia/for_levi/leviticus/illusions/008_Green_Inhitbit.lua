@@ -35,6 +35,13 @@ patterns:
   type: 1
 ]]--
 
-if ataxia_partyCallAllowed(matches[2]) then send("pt Inhibt delivered to the fat slut " ..matches[2]..  " It will not heal!") end
+-- The words are Leviticus's; the party of another player reads what happened (2026-12-24).
+if ataxia_partyCallAllowed(matches[2]) then
+  if ataxia_isMaintainer() then
+    send("pt Inhibt delivered to the fat slut " ..matches[2]..  " It will not heal!")
+  else
+    send("pt " .. matches[2] .. ": inhibited, no healing")
+  end
+end
 
 

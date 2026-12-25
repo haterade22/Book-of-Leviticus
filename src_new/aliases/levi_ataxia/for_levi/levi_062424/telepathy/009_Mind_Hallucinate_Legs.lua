@@ -14,4 +14,4 @@ command: ''
 packageName: ''
 ]]--
 
-send("mind hallucinate " ..target.. " Leviticus takes some balm from a vial and rubs it on his legs.")
+send("mind hallucinate " ..target.. " " .. ataxia_myName() .. " takes some balm from a vial and rubs it on his legs.")

@@ -95,12 +95,15 @@ function P.onDealt(amount)
   s.hit[id] = h
 end
 
--- trigger 340: the target in hand is slain; what we put into it is a sample of its name's kill damage.
-function P.onSlain(name)
+-- trigger 340: the target in hand is slain; what we put into it is a sample of its name's kill damage. `dead` = the id of the corpse, when the
+-- game named it: another one than the target (a splash, our damage over time) is no sample, and what we put into the target stays its own.
+function P.onSlain(name, dead)
   local id = tonumber(target)
   local s = st()
+  dead = tonumber(dead)
+  if dead and dead ~= id then s.hit[dead] = nil; return end
   local h = id and s.hit[id]
-  if id then s.hit[id] = nil end -- its health row stays: the line has no id, and a splash kill of another one is not our target's death
+  if id then s.hit[id] = nil end -- its health row stays: with no id from the game, the dead one may be another
   if not (h and h.dmg > 0 and key(name)) then return end
   local k = ehpKey(name)
   local list = s.ehp[k] or {}

@@ -12,4 +12,9 @@ command: ''
 packageName: ''
 ]]--
 
-send("g pouch33977 from kitbag;g gold from pouch33977")
+-- His pouch in the kitbag; for every other player the container of `levi setup basher goldpack` (2026-12-24).
+if ataxia_isMaintainer() then
+  send("g pouch33977 from kitbag;g gold from pouch33977")
+else
+  send("get gold from " .. ataxia_goldPack())
+end

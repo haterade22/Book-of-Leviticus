@@ -46,4 +46,4 @@ patterns:
 --   You sink your fangs into a manifested nightmare, injecting just the proper amount of camus.
 --   You slip behind a lesser water elemental and garrote it with your whip.
 -- (OURS, the wade record of 2026-12-23.)
-if ataxiaBasher_serpentSwung then ataxiaBasher_serpentSwung() end
+if ataxiaBasher_serpentSwung then ataxiaBasher_serpentSwung(line) end

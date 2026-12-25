@@ -404,4 +404,13 @@ if towerGateFile then towerGateFile:close(); dofile(towerGate) end
 local partyLib = io.open("src_new/tests/party_lib.lua", "r")
 if partyLib then partyLib:close(); dofile("src_new/tests/party_lib.lua") end
 
+-- Mudlet's table.contains: a key or a value, in nested tables too.
+function table.contains(t, value)
+  for k, v in pairs(t) do
+    if v == value or k == value then return true end
+    if type(v) == "table" and table.contains(v, value) then return true end
+  end
+  return false
+end
+
 return M

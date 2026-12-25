@@ -140,12 +140,24 @@ hellforge:
 | Channel | Effect | Usage |
 |---------|--------|-------|
 | **Relentless** | Immunity to fear effects (affliction received but ineffective) | Always on for bashing |
-| **Conqueror** | Regain balance/health on adventurer kills | Recommended for bashing |
+| **Conqueror** | Balance and a surge of health at each adventurer we slay; health, and no balance, at each DENIZEN (ABADMIN 2837) | Always on for bashing |
 | **Bloodlust** | Kills restore health/mana and cure afflictions | PvP sustain |
 | **Pitiless** | Strike enemies upon your death; victims go to Halls of Finality | PvP revenge |
 | **Anguish** | Causes periodic suffering to enemies; faster respawn via Halls | PvP pressure |
 
 **Recommended Bashing Config**: Relentless + Conqueror
+
+**Who sends them (v4.7.860):** the login (20 s later), and the start of a hunt when the game's two lines have not come since the last class change or
+death (`ataxiaBasher_channelTry`, basher/005; trigger 843 reads `Your relentless drive for the dominion of the one true Lord consumes you.` and
+`The weak shall serve beneath the whip and all shall bend the knee.`). It waits for a quiet room: a channel costs 3.00 s of balance (BASE). **It does not ask for
+balance**, against ABADMIN 2837 ("Pre checks: balance, equilibrium"): PITILESS ran behind six ARCs that got "You must regain balance first." (ANOTHER PLAYER, the log
+below, 3530-3545). It is not sent at
+the class change: it is an aggressive act, and the game refuses a class switch for 8 minutes after one (HELP 4.4.6). DEF does not list a channel. One
+queued chain raised both at one balance cost (ANOTHER PLAYER, `kb/raw/logs/2026-12-17_tabethys_infernal-vs-priest_loss_cbL3jC.txt:2423-2429`).
+Only two can be active, and **a third one takes the place of one**: with both up, HELLFORGE CHANNEL PITILESS gave "Your relentless drive regresses to less extreme
+levels." and "The pitiless fury of Evil descends upon you." (the same log, 3544-3545). Trigger 843 reads both, and the next hunt sends the two again. The line that
+ends Conqueror is not captured. Whether a death, a class change or Dragonform ends one is not known (live check 985). For the maintainer only: which two is
+each player's own choice.
 
 ### Weapon Investments
 See [Venoms & Hellforge Investments](#venoms--hellforge-investments) section for full details.
@@ -176,6 +188,18 @@ agony:                     # ABADMIN 2844; needs the hellforged weapon in hand
   against_one: "cure healthleech early; his cure line is in kb/afflictions/class-cures.md, Passive cures (trigger 030)"
   type: passive
 ```
+
+### Hands and blades in a hunt (v4.7.860, the readiness check q37)
+
+- **Dual Cutting needs two ids.** `wield left scimitar;wield right scimitar` names one blade twice, and the second is refused ("You are already wielding
+  that."): one hand empty, half of the blows, each RAZESLASH refused (OURS, `kb/raw/logs/ours/2026-11-06_120238_Aegoth.log:1104-1138`).
+  `ataxia.getWeapon` (misc_scripts/022) gives the saved slot, else two different ids from the inventory in GMCP, else from the last `levi setup weapons scan`.
+- **A lost blade comes back.** Trigger 842 reads the two refusals ("You must be wielding two scimitars or battleaxes to use this ability.", "You have no
+  scimitars or battleaxes in your hands!"); `ataxiaBasher_knightDisarmed` (basher/002) empties both hands, wields both and sends GRIP, on a hunt only, with both arms
+  whole and balance and equilibrium up, once in 5 s. The other specs had theirs before: triggers 213, 377 and basher/015.
+- **MASTERY is an ability of Dual Cutting** (ABADMIN 553): the login sends `mastery on` for that spec. `blademastery` in the defence profile is better: the game
+  then raises it again by itself.
+- **The hyena** stays where she was at a class switch. The start of the next hunt calls her in a quiet room (`ataxiaBasher_infernalStart`, basher/005).
 
 ## Hyena Companion System (Malignity)
 
@@ -224,6 +248,9 @@ to every branch.
 The single exception is a **shielded** denizen: the maul would splash off the shield and
 burn the full 30s cooldown for nothing, so it holds the ~3s until the shield lapses --
 skipping there is what *maximises* landed mauls.
+
+**No hyena (2026-12-24)**: no answer for 30 s of rounds (12 or more) -> the order stays out for 300 s and we say so once (`ataxiaBasher_petAsk`,
+`basher/001`; the Runewarden's FALCON RAKE the same). "Too far away" or one answer clears the count.
 
 **Out of range**: `Your hyena is too far away for you to command like that.` -> trigger
 `373_Hyena_Too_Far` recalls her when the fight is over (`basher/005`, `ataxiaBasher_petStrayed`: the falcon's recall took 2.97 s of
@@ -1333,11 +1360,18 @@ mnemosyne_boons:
       ... every 15 seconds") -- does the same from the other direction and applies to this
       TYRANNY path too: need 1, essence floor 10% (Maliceborn is in the recipe). The helper
       `ataxiaBasher_infGravehands` is shared with the Apostate, where the summon ALSO
-      replaces the swing -- it takes balance (user, v4.7.354; its AB block says equilibrium,
-      and v4.7.347-353 had it riding) -- and costs 350 mana; the mana gate and the one-shot
-      unconfirmed-summon retry are Apostate-only -- Tyranny's own cast line was never
-      captured, so "unconfirmed" would be its permanent state. The per-room record is
+      replaces the swing (it takes the equilibrium that the swing needs) and costs 350 mana;
+      the mana gate and the one-shot unconfirmed-summon retry are Apostate-only. The per-room record is
       cleared at each ripple (v4.7.351): the tower reuses room numbers.
+      **ITS LINES (OURS, kb/raw/logs/ours/2026-10-27_135412_Tabethys.log)**: `Raising <weapon> above your
+      head, you channel the Lord's wrath through it before driving it down into the ground at your feet.`,
+      then `Grisly skeletal hands thrust upwards ...` (another player's cast prints this one too). Where the
+      hands stand already: `Undead hands already claw at the living in this location.`, and no balance is
+      spent. It runs with the equilibrium down. Trigger 782 reads the first and the last.
+      **v4.7.860 (the readiness check, q37)**: built off balance it stays in the round until our balance fell or
+      one of the two lines came (`pieceDue`, 6 s); before, the next rebuild wiped it 0.3 s later and the
+      room never got its hands. In a pull it goes only when its 3 s leave us above the escape line. A kept
+      hit of the hit and run never carries it: the spec's swing goes (`ataxiaBasher_areaKept`).
       Cadence, corrected again in v4.7.161: **ONCE PER ROOM**. The gravehands belong to the
       room they were summoned in, so every new room can have its own -- neither once per
       session (the v4.7.149 cut used a 600s timer and skipped rooms) nor per-cooldown. The
@@ -1376,6 +1410,12 @@ mnemosyne_boons:
       than 2 please use arc instead").
       NOT AN INFERNAL ABILITY: Arc is Weaponmastery, so this helper is called from all
       four knight bashing functions (Infernal, Paladin, Runewarden, generic/Unnamable).
+      WHAT IT COSTS IN THE TOWER (OURS, 29 arcs of our Runewarden, wades of 2026-12-22 and 23): 4.40 s (7) and
+      3.50 s (22, with a boon for speed), where his ordinary swing took 2.0 and 1.6 s: 2.2 swings. It dealt
+      13,500 to 14,500 a use to the whole room, criticals divided back: 2.6 to 3.4 times the DPS of the swing.
+      So it stays the round of a crowd, but NOT the hit of a pull or a trip that cannot pay for it (v4.7.860):
+      the step out waits for its balance, in a deadly room that was 89% of our health. The rule is the one of the
+      room riders, `S.hitMayCost`; on a trip the known blows of who was seen in there are asked.
       It was Infernal-only from v4.7.145 to v4.7.243 purely because Infernal was the class
       in the tower when the boon was captured -- three knights held a dead boon.
       Yields on shielded rounds (break the shield first).

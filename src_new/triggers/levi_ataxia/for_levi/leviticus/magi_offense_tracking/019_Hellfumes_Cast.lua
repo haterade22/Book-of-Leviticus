@@ -40,6 +40,8 @@ patterns:
 -- basher/002 ataxiaBasher_magiHellfumes holds 10 s when this is newer than the proc stamp.
 ataxiaTemp = ataxiaTemp or {}
 ataxiaTemp.hellfumesCastAt = getEpoch()
+-- Its damage follows its cost line: keep it out of the DPS rounds (basher/022).
+if ataxiaAttackDps and ataxiaAttackDps.onCostFirst then ataxiaAttackDps.onCostFirst() end
 -- THE MAGI KITE'S ONE CAST (2026-12-04): any AoE in the kite's cast phase steps us out (mnemosyne/018 K.onCast).
 if ataxia and ataxia.mnemosyne and ataxia.mnemosyne.magiKite and ataxia.mnemosyne.magiKite.onCast then
   pcall(ataxia.mnemosyne.magiKite.onCast, "hellfumes")

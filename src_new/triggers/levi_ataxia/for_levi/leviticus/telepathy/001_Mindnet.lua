@@ -68,9 +68,10 @@ end
 -- Check if raid mode is enabled
 if ataxia.settings.raid and ataxia.settings.raid.enabled then
   ataxiaBasher_alert("Normal")
--- Only alert for city enemies in Mhaldor
-elseif area == "Mhaldor" and table.contains(ataxiaNDB.cityEnemies, matches[2]) then
-  send("clt6 "..matches[2].." "..(matches[3] == "entered" and "has entered" or "has left").." "..area)
+-- Only alert for city enemies in our own city
+elseif ataxia_inHomeCity(area) and table.contains(ataxiaNDB.cityEnemies, matches[2]) then
+  -- The sixth clan is a clan of Leviticus (2026-12-24); the alert is for every player.
+  if ataxia_ownOnly() then send("clt6 "..matches[2].." "..(matches[3] == "entered" and "has entered" or "has left").." "..area) end
   ataxiaBasher_alert("Normal")
   ataxia_boxEcho("Enemy has entered the area", "green")
 elseif area == "Annwyn" then

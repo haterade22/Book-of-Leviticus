@@ -244,6 +244,12 @@ class Judges(unittest.TestCase):
         self.assertEqual(cp.judge_written(None, NOW, "x")[0], "FAIL")
         self.assertEqual(cp.judge_written(NOW, None, "x")[0], "UNVERIFIED")
 
+    def test_the_status_page_of_all_sessions_is_an_hour_behind_the_newest_chat_at_most(self):
+        self.assertEqual(cp.judge_tracker(NOW - 1800, NOW)[0], "OK")
+        self.assertEqual(cp.judge_tracker(NOW - 2 * 3600, NOW)[0], "LATE")
+        self.assertEqual(cp.judge_tracker(NOW - 9 * 3600, NOW - 9 * 3600)[0], "OK", "nobody works: nobody writes the page")
+        self.assertEqual(cp.judge_tracker(None, NOW)[0], "UNVERIFIED")
+
     def test_write_register_changes_only_the_last_two_cells(self):
         page = ("# t\n\n| Id | a | Status, last checked | Evidence |\n|---|---|---|---|\n"
                 "| `gh-build` | the build | OK 2026-12-01 | old |\n| `other` | keep | OK 2026-12-01 | keep |\n")

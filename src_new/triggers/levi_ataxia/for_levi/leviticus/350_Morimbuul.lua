@@ -36,6 +36,8 @@ patterns:
   type: 3
 ]]--
 
-if ataxiaBasher.morimbuul == true and ataxiaBasher.enabled then
+-- Not in the tower while the card layer is on (basher/010): it draws the card itself, and this `cq all` would delete a queued step out or shield.
+local layer = ataxiaBasher.inMnemosyne and ataxiaBasher.mnemLdeck and ataxiaBasher.mnemLdeck.enabled
+if ataxiaBasher.morimbuul == true and ataxiaBasher.enabled and not layer then
 send("cq all;queue addclear free ldeck draw morimbuul")
 end

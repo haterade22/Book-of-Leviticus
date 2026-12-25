@@ -39,8 +39,17 @@ LAND (since v4.7.491).
 - It stays up during the SLC both-arms flee (`selfLimbDamage.bothArmsFlee`), which flies on purpose,
   and during a Mnemosyne flight (`ataxia.mnemosyne.swarm.flying`).
 
+## Does LAND need balance?
+
+**Yes, balance and equilibrium (OURS, 12 raw wade records of 2026-12-21 to -24).** Off balance the game answers "You must regain balance
+first.", without equilibrium "You must regain equilibrium first.", and then "land was added to your equilibrium queue.": a refused LAND is queued by
+the game itself and runs the moment it is back ("[System]: Running queued equilibrium command: LAND", then "You begin to descend, the wind
+whistling past you as the earth draws ever closer. You land easily, back on the ground again."). All 55 refused of our 77 LANDs were queued this way
+(counted blind [checked: r-20261224170109-ba7afe10]); 27 ran from the queue within 4 s, and 28 were deleted before that by a line of ours that clears the queue. LAND itself showed no
+balance line in the rows we read.
+
 ## Open
 
-- The game's refusal lines for LAND (balance, paralysis) and whether LAND needs balance. None is in a log.
+- The game's refusal line for LAND under paralysis. None is in a log.
 - Whether other launch effects (the Alchemist gravity overdraw, "throw a random person in the room
   into the sky") print the same line. If not, add their line to trigger 801.

@@ -32,7 +32,7 @@ local D, enc = ataxiaShare, ataxiaFightShare.enc
 
 local WHO = { class = "Serpent", race = "Human", lvl = 134.2, mhp = 11305, gold = 4735534 }
 local DEATH = { e = "death", t = 100, n = 19, who = WHO, killer = "a fungal toad", room = "West Sabine Boulevard", log = "deaths/x.txt", lives = 3,
-  den = { ["massive swamp python"] = 2, agathon = 1, ["agathon's falcon"] = 1, wisp = 3 }, -- the recorder's shape (020 denAff)
+  den = { ["massive swamp python"] = 2, ["fungal toad"] = 1, agathon = 1, ["agathon's falcon"] = 1, wisp = 3 }, -- the recorder's shape (020 denAff)
   hits = { { -2, 2268, "unblockable", "fungal toad", "Agathon says, \"hello\"" }, { -1, 500, "physical cutting", "agathon", "x" } },
   tac = { { -25, "hit and run|", "HIT AND RUN -- Agathon is here", -25 } } }
 
@@ -65,12 +65,40 @@ describe("levi share: what is in the file", function()
   it("a boss of one word stays, another single name does not", function()
     expect(D.source("Ramean", "Ramean")).toBe("Ramean"); expect(D.source("agathon", "Ramean")).toBe("?")
     expect(D.source("Terias, the Observer", "Terias, the Observer")).toBe("Terias, the Observer")
-    expect(D.source("a fire wyrm")).toBe("a fire wyrm"); expect(D.source("Agathon Smith")).toBe("?")
-    expect(D.source("darius' falcon")).toBe("?"); expect(D.source("will-o'-the-wisp of fire")).toBe("will-o'-the-wisp of fire")
+    local seen = D.denizens({ { den = { ["fire wyrm"] = 1, ["darius' falcon"] = 1, ["will-o'-the-wisp of fire"] = 2 } } }, {})
+    expect(D.source("a fire wyrm", nil, seen)).toBe("a fire wyrm"); expect(D.source("Agathon Smith", nil, seen)).toBe("?")
+    expect(D.source("darius' falcon", nil, seen)).toBe("?"); expect(D.source("will-o'-the-wisp of fire", nil, seen)).toBe("will-o'-the-wisp of fire")
+  end)
+  -- 2026-12-24: small letters were enough, and the recorder writes every source in small letters.
+  it("another player's name of several words in small letters does not go; a denizen of another row or file does", function()
+    local s = make({ { e = "death", t = 1, n = 6, killer = "agathon smith, the bold", hits = { { -1, 5, "cold", "agathon smith", "x" }, { -1, 6, "cold", "lava wyrm", "x" },
+        { -1, 7, "cold", "chief inspector wavel", "x" } } },
+      { e = "rip", t = 5, n = 6, boss = "Chief Inspector Wavel", hit = { { "smith agathon", "cold", 1, 5, 5 } }, kills = { ["lava wyrm"] = 1 } } })
+    for _, no in ipairs({ "gathon", "smith", "bold" }) do expect(s:find(no, 1, true)).toBeNil() end
+    for _, yes in ipairs({ '6,"cold","lava wyrm"', '"chief inspector wavel"', '5,"cold","?"' }) do expect(s).toContain(yes) end
+    listing = { "2026-12-22_094326.jsonl", "2026-12-23_094326.jsonl" }
+    files["P/wades/2026-12-23_094326.jsonl"] = enc({ e = "rip", t = 9, n = 6, kills = { ["ash wyrm"] = 1 } })
+    files["P/wades/2026-12-22_094326.jsonl"] = enc({ e = "death", t = 1, n = 6, killer = "an ash wyrm" })
+    wrote = {}; D.command(); files["P/wades/2026-12-22_094326.jsonl"] = nil
+    expect(wrote[1].s).toContain('"killer":"an ash wyrm"')
+  end)
+  it("a denizen named after a player goes out in no field; a boss with 'the' keeps his hits", function()
+    local s = make({ { e = "death", t = 1, n = 6, killer = "an effigy of Agathon", den = { ["an effigy of Agathon"] = 1, ["a soldier of Osterrych"] = 1 },
+        hits = { { -1, 5, "cold", "effigy of agathon", "x" }, { -1, 6, "cold", "soldier of osterrych", "x" } } },
+      { e = "death", t = 2, n = 7, boss = "the Great Mhunna", killer = "the Great Mhunna", den = { ["the Great Mhunna"] = 1 },
+        hits = { { -1, 7, "cold", "great mhunna", "x" } } } })
+    expect(s:find("gathon", 1, true)).toBeNil()
+    expect(s:find("soldier", 1, true)).toBeNil() -- not in this test's table
+    for _, yes in ipairs({ '7,"cold","great mhunna"', '"killer":"the Great Mhunna"' }) do expect(s).toContain(yes) end
+    local was = ataxiaMobs.expect
+    ataxiaMobs.expect = function(n) return n == "a soldier of Osterrych" and {} or nil end
+    local seen = D.denizens({ { den = { ["a soldier of Osterrych"] = 1, ["The Fire Wyrm"] = 1 } } }, {})
+    ataxiaMobs.expect = was
+    expect(D.source("soldier of osterrych", nil, seen)).toBe("soldier of osterrych"); expect(D.source("fire wyrm", nil, seen)).toBe("?")
   end)
   it("a row without a known source holds the start of the game's line: it does not go out", function()
     local s = make({ { e = "rip", t = 5, n = 6, hit = { { "~Agathon slashes into you with a fine", "physical cutting", 3, 900, 400 }, { "lava wyrm", "asphyxiation", 1, 50, 50 } },
-        kills = { ["~The wind of West Sabine"] = 1 } },
+        kills = { ["~The wind of West Sabine"] = 1, ["lava wyrm"] = 1 } },
       { e = "death", t = 6, n = 6, killer = "~agathon looks at you", hits = { { -1, 5, "cold", "~agathon looks at you", "x" } } } })
     for _, no in ipairs({ "~", "gathon", "Sabine" }) do expect(s:find(no, 1, true)).toBeNil() end
     for _, yes in ipairs({ '"physical cutting"', '"asphyxiation"', '"lava wyrm"' }) do expect(s).toContain(yes) end

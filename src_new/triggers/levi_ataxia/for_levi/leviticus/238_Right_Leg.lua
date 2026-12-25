@@ -34,7 +34,7 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^You slice into the right leg of (\w+) with Valafar, a crimson-tinged hellforged longsword.$
+- pattern: ^You slice into the right leg of (\w+) with .+\.$
   type: 1
 - pattern: '1'
   type: 5

@@ -21,6 +21,7 @@ local saved = {
   bardtempostance = bardtempostance, mnemShadowTempo = mnemShadowTempo,
   mnemSongstep = mnemSongstep, bardWarmarch = bardWarmarch, getEpoch = getEpoch,
   ataxiaEcho = ataxiaEcho, ataxiaBasher_assembleBattlerage = ataxiaBasher_assembleBattlerage,
+  ataxiaAttackDps = ataxiaAttackDps,
 }
 
 target = 7
@@ -40,6 +41,7 @@ if not ok1 then error("Failed to load basher/001: " .. tostring(err1)) end
 local ok, err = pcall(dofile, "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua")
 if not ok then error("Failed to load class-bashing file: " .. tostring(err)) end
 function ataxiaBasher_assembleBattlerage() return "BRAGE;" end -- re-assert after the load
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/022_Attack_DPS.lua") -- which of our attacks is in flight
 
 local clock = 500000
 getEpoch = function() return clock end
@@ -116,12 +118,27 @@ describe("Deadly Flourish -- BLADE FLOURISH as the Bard's balance swing", functi
     expect(ataxiaTemp.bardFlourishAt).toBeNil()
   end)
 
-  it("skips a shielded round so the punctuate breaks the shield first", function()
-    reset(); ataxiaBasher.shielded = true
-    local cmd = ataxiaBasher_bardBashing()
-    expect(has(cmd, "blade punctuate 7 paean")).toBeTrue()
-    expect(has(cmd, "blade flourish")).toBeFalse()
-    expect(ataxiaTemp.bardFlourishAt).toBeNil()
+  -- ONE attack (2026-12-24): punctuate goes past the shield and nomos breaks it, for one balance. Until then the round was
+  -- `punctuate paean` and a flick behind it, and the flick never had its balance.
+  it("a denizen shield: one punctuate on nomos, no flourish, no flick behind it", function()
+    for _, warmarch in ipairs({ false, true }) do
+      reset(); ataxiaBasher.shielded, bardWarmarch = true, warmarch
+      expect(ataxiaBasher_bardBashing()).toBe("BRAGE;wield right rapier;wield left shield;blade punctuate 7 nomos")
+      expect(ataxiaTemp.bardFlourishAt).toBeNil()
+    end
+  end)
+
+  -- The refrain rides both swings: with Warmarch the paean hits a denizen, and nomos does nothing to one with no shield.
+  it("Warmarch sings paean on the punctuate too", function()
+    reset({ boon = false }); bardWarmarch = true
+    expect(has(ataxiaBasher_bardBashing(), "blade flick 7 paean")).toBeTrue()
+    ataxia.bardStuff.bashPunctuate = true
+    expect(has(ataxiaBasher_bardBashing(), "blade punctuate 7 paean")).toBeTrue()
+    ataxia.bardStuff.bashPunctuate = false
+    ataxia.mnemosyne.damageNulled = function(t) return t == "psychic" end
+    expect(has(ataxiaBasher_bardBashing(), "blade punctuate 7 paean")).toBeTrue()
+    bardWarmarch = false
+    expect(has(ataxiaBasher_bardBashing(), "blade punctuate 7 nomos")).toBeTrue()
   end)
 
   -- Both are BALANCE, so only one can happen in a round. The dance is the rarer window and a
@@ -196,7 +213,7 @@ describe("footwork flourish -- flourish at every return to front, boon or no boo
     ataxia.bardStuff.footworkFlourish = (opts.on ~= false)
     bardtempostance = opts.stance
     mnemShadowTempo = opts.shadow or false
-    ataxia.bardStuff.backBonus = opts.back and { sum = opts.back * 20, n = 20 } or nil
+    ataxia.bardStuff.backBonus = opts.back and { sum = opts.back * 20, n = 20, v = opts.rule or 2 } or nil
   end
 
   -- The game's numbers (ABADMIN 3159): Vivace is 1, 6, 3, so a flourish pays only from a back bonus of 56% on.
@@ -229,48 +246,89 @@ describe("footwork flourish -- flourish at every return to front, boon or no boo
     expect(ataxiaBasher_bardFootworkFlourishPays()).toBeFalse()
   end)
 
-  it("measures the bonus from the game's damage rows, against the same denizen", function()
+  -- The saved 0.977 of 53 pairs (OURS) held not one of our flicks: every damage row counted. It is not read any more, and the next pair starts anew.
+  it("a bonus that the old rule saved is measured again", function()
+    fw({ stance = "Vivace", back = 0.977, rule = false })
+    ataxia.bardStuff.backBonus.v = nil
+    expect(ataxiaBasher_bardFootworkFlourishPays()).toBeFalse()
+    expect(has(ataxiaBasher_bardBashing(), "blade flourish")).toBeFalse()
+  end)
+
+  -- The game's lines and rows, through the same calls as triggers 824, 350 and 825.
+  local LINE = { flick = "You flick out with the point of a Soulpiercer, song blessed steel singing a keening note towards a maid.",
+    punctuate = "Your blade's song punctuates every jab as your movements become a flurry of blows aimed at a maid.",
+    paean = "Your paean slams into a maid with all the weight of history's greatest triumphs." }
+  local function row(amount, dtype, crit)
+    ataxiaAttackDps.onDamage(amount, crit)
+    ataxiaBasher_bardBackHit(tostring(amount), dtype, crit)
+  end
+  local function swing(pos, amount, opts)
+    opts = opts or {}
+    if bardtempo ~= pos then bardtempo, ataxiaTemp.bardPosAt = pos, clock end
+    clock = clock + (opts.dt or 2)
+    if opts.paean then ataxiaAttackDps.onAttack(LINE.paean); row(opts.paean, "psychic"); row(7, "poison") end
+    ataxiaAttackDps.onAttack(LINE[opts.name or "flick"])
+    row(amount, opts.name == "punctuate" and "physical cutting" or "psychic", opts.crit)
+    row(60, opts.second or "physical cutting") -- the venom or the aura behind the blade's own hit
+    ataxiaAttackDps.onBalance("2.0")
+    row(49, "psychic")                         -- a tick between two swings
+    ataxiaAttackDps.onBalance("0")
+  end
+  local function measured() return ataxia.bardStuff.backBonus end
+
+  it("measures the bonus from the blade's own hits, against the same denizen and the same attack", function()
     local saved = { ataxia_isClass, target }
     ataxia_isClass = function(c) return c == "bard" end
     fw({ stance = "Vivace" })
     ataxiaTemp.bardBase, ataxiaTemp.bardPosAt = nil, nil
     target = 7
-    local function hit(pos, amount, crit, dtype, dt)
-      if bardtempo ~= pos then bardtempo, ataxiaTemp.bardPosAt = pos, clock end
-      clock = clock + (dt or 2)
-      ataxiaBasher_bardBackHit(tostring(amount), dtype or "psychic", crit)
-    end
-    local m = function() return ataxia.bardStuff.backBonus end
-    hit("back", 1600)                    -- no front hit on this one yet
-    expect(m()).toBeNil()
-    hit("front", 1000)
-    hit("side", 1100)
-    hit("side", 9000, true)              -- a critical hit
-    hit("side", 300, false, "cutting")   -- another attack: it starts its own base
-    hit("side", 1000)
-    hit("side", 9000, true)              -- and one inside the base that counts
-    hit("side", 1100)
-    hit("back", 3000, false, nil, 0.1)   -- in the same moment as the move: not clear which side it was
-    expect(m()).toBeNil()
-    hit("back", 1680)
-    hit("back", 1680)
-    expect(m().n).toBe(2)
-    expect(math.abs(m().sum - 1.2) < 1e-6).toBeTrue()
-    hit("back", 99999)                   -- not a swing of the same kind
-    expect(m().n).toBe(2)
+    swing("back", 1600)                    -- no front hit on this one yet
+    expect(measured()).toBeNil()
+    swing("front", 1000)
+    swing("side", 1100, { paean = 500 })   -- the paean's rows are not the blade's
+    swing("side", 9000, { crit = true })
+    swing("side", 1000)
+    swing("side", 1100)
+    swing("back", 3000, { dt = 0.1 })      -- in the same moment as the move: not clear which side it was
+    expect(measured()).toBeNil()
+    swing("back", 1680)
+    swing("back", 1680, { second = "psychic" })
+    expect(measured().n).toBe(2)
+    expect(math.abs(measured().sum - 1.2) < 1e-6).toBeTrue()
+    swing("back", 99999)                   -- not a swing of the same kind
+    expect(measured().n).toBe(2)
     target = 8
-    hit("back", 1680)                    -- a new denizen has its own base
-    expect(m().n).toBe(2)
+    swing("back", 1680)                    -- a new denizen has its own base
+    expect(measured().n).toBe(2)
     target = 7
     mnemShadowTempo = true
-    hit("front", 1000)
-    hit("back", 2000)
-    expect(m().n).toBe(2)
+    swing("front", 1000)
+    swing("back", 2000)
+    expect(measured().n).toBe(2)
     mnemShadowTempo = false
     ataxia_isClass = function() return false end
-    hit("front", 1000)
-    hit("back", 2000)
-    expect(m().n).toBe(2)
+    swing("front", 1000)
+    swing("back", 2000)
+    expect(measured().n).toBe(2)
+    ataxia_isClass, target = saved[1], saved[2]
+  end)
+
+  -- A true 20%, with the second row that each of our swings prints: the old rule measured nothing on the flicks and 139% on the punctuates.
+  it("a true bonus of 20% is measured as 20%, for the flick and for the punctuate", function()
+    local saved = { ataxia_isClass, target }
+    ataxia_isClass, target = function() return true end, 7
+    for _, name in ipairs({ "flick", "punctuate" }) do
+      fw({ stance = "Vivace" })
+      ataxiaTemp.bardBase, ataxiaTemp.bardPosAt = nil, nil
+      for _ = 1, 30 do
+        for _ = 1, 3 do swing("side", 1000, { name = name }) end
+        swing("back", 1200, { name = name })
+      end
+      expect(measured().n).toBe(30)
+      expect(math.abs(measured().sum / measured().n - 0.2) < 1e-6).toBeTrue()
+    end
+    swing("back", 1200, { name = "flick" }) -- a base for each attack: the punctuates are no measure of a flick
+    expect(measured().n).toBe(30)
     ataxia_isClass, target = saved[1], saved[2]
   end)
 
@@ -278,10 +336,10 @@ describe("footwork flourish -- flourish at every return to front, boon or no boo
     local saved = { ataxia_isClass, target }
     ataxia_isClass, target = function() return true end, 7
     fw({ stance = "Vivace" })
-    ataxia.bardStuff.backBonus = { sum = 100, n = 200 }
-    ataxiaTemp.bardBase = { id = 7, dtype = "psychic", sum = 1000, n = 1 }
+    ataxia.bardStuff.backBonus = { sum = 100, n = 200, v = 2 }
+    ataxiaTemp.bardBase = { id = 7, by = { flick = { sum = 1000, n = 1 } } }
     bardtempo, ataxiaTemp.bardPosAt = "back", nil
-    ataxiaBasher_bardBackHit(2000, "psychic", false)
+    swing("back", 2000)
     expect(ataxia.bardStuff.backBonus.n).toBe(101)
     expect(ataxia.bardStuff.backBonus.sum).toBe(51)
     ataxia_isClass, target = saved[1], saved[2]
@@ -312,6 +370,28 @@ describe("footwork flourish -- flourish at every return to front, boon or no boo
     clock = clock + 5
     bardtempo = "front"                            -- ...and come back: a fresh visit
     expect(has(ataxiaBasher_bardBashing(), "blade flourish 7")).toBeTrue()
+  end)
+
+  -- A round goes out several times for one balance, and each `queue addclearfull` wipes the one before. The pick ends its own reason (once for
+  -- each visit), so the next round was a flick: 85 of the 99 flourishes that went off balance on 2026-12-15 never landed (OURS).
+  it("a footwork flourish stays in the queue until its balance, at the front and on the same denizen", function()
+    fw({ shadow = true, stance = "Vivace" })
+    expect(has(ataxiaBasher_bardBashing(), "blade flourish 7")).toBeTrue()
+    for _ = 1, 3 do
+      clock = clock + 0.5
+      expect(has(ataxiaBasher_bardBashing(), "blade flourish 7")).toBeTrue()
+    end
+    ataxiaBasher_bardFlourishConfirm() -- its line: it landed
+    clock = clock + 0.5
+    expect(has(ataxiaBasher_bardBashing(), "blade flick 7 nomos")).toBeTrue()
+    fw({ shadow = true, stance = "Vivace" })
+    ataxiaBasher_bardBashing()
+    clock, target = clock + 0.5, 8 -- another denizen: the visit is spent, no second flourish
+    expect(has(ataxiaBasher_bardBashing(), "blade flick 8 nomos")).toBeTrue()
+    fw({ shadow = true, stance = "Vivace" })
+    ataxiaBasher_bardBashing()
+    clock, bardtempo = clock + 0.5, "side" -- the dance moved on: from the side a flourish goes back to the front
+    expect(has(ataxiaBasher_bardBashing(), "blade flick 7 nomos")).toBeTrue()
   end)
 
   it("has no 15s clock of its own -- the dance is the clock", function()
@@ -445,6 +525,49 @@ describe("Deadly Flourish -- the boon path needs a crowd", function()
   end)
 end)
 
+-- THE HIT OF A PULL IS A SWING (2026-12-24). The way back in repeats the kept hit, up to three times, so a dance or a footwork flourish there was a
+-- trip into the room with no harm at all. The boon's flourish does harm: it may go, once in its 15 s.
+describe("a pull's hit is a swing", function()
+  local pulling
+  local function pull(opts)
+    reset(opts)
+    pulling = true
+    ataxia.mnemosyne.swarm = { pullHitPending = function() return pulling end }
+  end
+
+  it("no dance and no footwork flourish; both go in the next round of a plain fight", function()
+    pull({ boon = false })
+    mnemSongstep = true
+    expect(has(ataxiaBasher_bardBashing(), "blade flick 7 nomos")).toBeTrue()
+    expect(ataxiaTemp.bardDancePending).toBeNil()
+    pulling = false
+    expect(has(ataxiaBasher_bardBashing(), "dance harrying")).toBeTrue()
+    pull({ boon = false, tempo = "front" })
+    ataxia.bardStuff.footworkFlourish = "always"
+    expect(has(ataxiaBasher_bardBashing(), "blade flick 7 nomos")).toBeTrue()
+    expect(ataxiaTemp.bardFlourishFrontUsed).toBeNil() -- the visit is not spent
+    pulling = false
+    expect(has(ataxiaBasher_bardBashing(), "blade flourish 7")).toBeTrue()
+    pulling = true -- a pull begins while it waits in the queue
+    clock = clock + 0.5
+    expect(has(ataxiaBasher_bardBashing(), "blade flick 7 nomos")).toBeTrue()
+  end)
+
+  it("the boon's flourish may be the hit, and the way back in swings until the 15 s are over", function()
+    pull({ denizens = 3 })
+    expect(has(ataxiaBasher_bardBashing(), "blade flourish 7")).toBeTrue()
+    local kept = "wield right rapier;wield left shield;blade flourish 7"
+    clock = clock + 3
+    expect((ataxiaBasher_refreshHit(kept, clock, 7))).toBe("wield right rapier;wield left shield;blade flick 7 nomos")
+    expect(ataxiaBasher_swingOf(kept, 7)).toBe("wield right rapier;wield left shield;blade flick 7 nomos")
+    clock = clock + 13
+    expect((ataxiaBasher_refreshHit(kept, clock, 7))).toBe(kept)
+    mnemDeadlyFlourish = false -- no boon: it never does harm
+    expect((ataxiaBasher_refreshHit(kept, clock, 7))).toBe("wield right rapier;wield left shield;blade flick 7 nomos")
+    expect((ataxiaBasher_refreshHit("wield right rapier;blade flick 7 nomos", clock, 7))).toBe("wield right rapier;blade flick 7 nomos")
+  end)
+end)
+
 -- Restore shared state for whoever runs after us (files share one Lua state).
 target = saved.target
 ataxia = saved.ataxia
@@ -459,3 +582,4 @@ bardWarmarch = saved.bardWarmarch
 getEpoch = saved.getEpoch
 ataxiaEcho = saved.ataxiaEcho
 ataxiaBasher_assembleBattlerage = saved.ataxiaBasher_assembleBattlerage
+ataxiaAttackDps = saved.ataxiaAttackDps

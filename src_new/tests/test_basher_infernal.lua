@@ -5,6 +5,7 @@
 -- her passive) live in triggers/config and are covered by test_basher_owndenizens.lua.
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 target = 42
 ataxia = { settings = { separator = ";" }, vitals = { rage = 0, knight = "Dual Cutting" }, defences = {} }
@@ -113,6 +114,11 @@ describe("hyena maul rides EVERY round (it costs us nothing)", function()
 
   it("HOLDS on a shielded denizen -- a mauled shield burns the whole cooldown", function()
     reset(); ataxiaBasher.shielded = true
+    expect(has(ataxiaBasher_infernalBashing(), "hyena maul")).toBeFalse()
+  end)
+
+  it("stays out while the hyena does not answer (ataxiaBasher_petAsk)", function()
+    reset(); ataxiaTemp.petAsk = { hyena = { out = getEpoch() + 100 } }
     expect(has(ataxiaBasher_infernalBashing(), "hyena maul")).toBeFalse()
   end)
 end)
@@ -252,6 +258,23 @@ describe("Winter's Heart -- DEEPFREEZE as a room-wide cold AoE", function()
     reset(); mnemWintersHeart = true; denizens = 3
     ataxiaBasher.shielded = true
     expect(ataxiaBasher_winterDeepfreeze(";")).toBe("")
+  end)
+
+  it("waits while Ironbeard is our guest, the replay of a sent one too; Haemophiliac does not hold it", function()
+    reset(); mnemWintersHeart = true; denizens = 3
+    local sHaem, sIn, sEq = mnemHaemophiliac, ataxiaBasher.inMnemosyne, ataxia.vitals.eq
+    ataxia.vitals.eq = true
+    local okG, errG = pcall(function()
+      expect(has(ataxiaBasher_deepfreezeRider(";", "Infernal"), "cast deepfreeze")).toBeTrue() -- it waits in the queue
+      ataxiaTemp.giftGiver = 315982
+      expect(ataxiaBasher_deepfreezeRider(";", "Infernal")).toBe("")
+      expect(ataxiaTemp.deepfreezePendingAt).toBeNil()
+      expect(ataxiaBasher_winterDeepfreeze(";")).toBe("")
+      ataxiaTemp.giftGiver, mnemHaemophiliac, ataxiaBasher.inMnemosyne = nil, true, true
+      expect(ataxiaBasher_winterDeepfreeze(";")).toBe("cast deepfreeze;")
+    end)
+    ataxiaTemp.giftGiver, mnemHaemophiliac, ataxiaBasher.inMnemosyne, ataxia.vitals.eq = nil, sHaem, sIn, sEq
+    if not okG then error(errG, 0) end
   end)
 
   it("honours a custom threshold", function()
@@ -526,6 +549,18 @@ describe("Indiscriminate -- ARC as a denizen AoE", function()
   it("swings the UNTARGETED room form, not the single-target one", function()
     reset(); infIndiscriminate = true; denizens = 3
     expect(ataxiaBasher_knightArc()).toBe("arc") -- naming a target would hit only them
+  end)
+
+  it("waits while an attack on the whole room is held (basher/001 ataxiaBasher_areaHeld), and says why", function()
+    reset(); infIndiscriminate = true; denizens = 3
+    local sHeld, sWhy, skipped = ataxiaBasher_areaHeld, ataxiaWhy, nil
+    ataxiaBasher_areaHeld = function() return true, "Ironbeard is our guest" end
+    ataxiaWhy = { skip = function(name, why, ...) skipped = name .. ": " .. string.format(why, ...) end }
+    local cmd = ataxiaBasher_knightArc()
+    ataxiaBasher_areaHeld, ataxiaWhy = sHeld, sWhy
+    expect(cmd).toBe("")
+    expect(skipped).toBe("arc: Ironbeard is our guest")
+    expect(ataxiaBasher_knightArc()).toBe("arc")
   end)
 
   it("REPLACES the single-target swing in the assembled command", function()

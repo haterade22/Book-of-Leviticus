@@ -434,7 +434,10 @@ describe("second review of v4.7.706: the short list lives only in the bash set",
       if ev == "attacker class detected" then ataxia_pveAttacked() end
     end
     sent = {}
+    local was = line
+    line = "Arcturus slashes into you with a Scimitar of Eagles!" -- a blow names us; in a hunt a class line that does not is no attack (2026-12-24)
     classDetect.setAttackerClass("Arcturus", "Runewarden")
+    line = was
     expect(events[#events]).toBe("attacker class detected")
     expect(anyFull()).toBeTrue()
     expect(has("metabolise paralysis")).toBeTrue()
@@ -674,7 +677,10 @@ describe("fourth review of v4.7.706: the bash set comes back only on a safe sign
     reset("basher")
     ataxia.settings.bashcuring.active = false
     loadDetect()
+    local was = line
+    line = "Arcturus slashes into you with a Scimitar of Eagles!"
     classDetect.setAttackerClass("Arcturus", "Runewarden")
+    line = was
     NOW = NOW + 5
     sent = {}
     ataxia_bashProfileOn() -- basher on, mid-fight

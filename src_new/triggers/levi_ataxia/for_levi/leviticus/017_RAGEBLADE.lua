@@ -35,4 +35,5 @@ patterns:
   type: 0
 ]]--
 
-send("get rageblade")
+-- Leviticus's own blade (2026-12-24).
+if ataxia_ownOnly() then send("get rageblade") end

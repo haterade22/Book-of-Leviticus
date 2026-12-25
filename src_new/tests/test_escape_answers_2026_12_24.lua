@@ -119,6 +119,7 @@ local function stepping(verb)
   S._watchMove("s", function() return S._tacticalGo("s") end, verb)
 end
 local function held() -- what the game answers when the entry runs behind the hit (OURS, 17:11:51.200)
+  clock = clock + 0.1 -- never in the instant of our send (009 RUN_STALE)
   game("[System]: Running queued free command: LVMOVE")
   game("You must regain balance first.")
   game("stand was added to your balance queue.")

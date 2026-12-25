@@ -51,7 +51,7 @@ Version lives in **3 places** that must always match:
 | `muddler_project/mfile` | `"version": "4.7.22"` |
 | `src_new/scripts/_groups.yaml` init script | `ataxiaVersion = "4.7.22"` |
 
-CI will fail if they diverge. Use the `/version-bump` Claude Code skill to update all three atomically.
+`tools/ci_local.py` fails if they diverge. Use the `/version-bump` Claude Code skill to update all three atomically.
 
 ## Naming conventions
 
@@ -75,6 +75,7 @@ Test files live in `src_new/tests/` and are named `test_*.lua`. The runner disco
 ```bash
 python tools/run_lua_tests.py                              # the whole suite
 python tools/run_lua_tests.py src_new/tests/test_x.lua     # one file
+python tools/lua_tests_alone.py [test_x.lua ...]           # each file alone; all of them take 3 to 4 minutes
 ```
 
 Use a Python that has `lupa` (`pip install lupa`). The runner exits 0 when all tests pass, 1 when a
@@ -89,7 +90,8 @@ Conventions the suite relies on (each learned from a real bug):
   Restore every global you replace (`send`, `tempTimer`, `getEpoch`, `ataxiaEcho`, module stubs),
   ideally under `pcall` so a failing assertion cannot skip the restore. Do not depend on a flag an
   earlier file left set -- one row-latch test passed only because an earlier test left
-  `inMnemosyne` true.
+  `inMnemosyne` true. Load each script that your file needs, and stub the rest: the gate
+  `tools/lua_tests_alone.py` runs every file in a state of its own (2026-12-24: 28 of 421 failed).
 - **A test profile is a stranger, not the maintainer.** A file that needs Leviticus's own items (the Magi's
   staff and shield, the bracers, the wings, the gold pack) sets `ataxia_isMaintainer = function() return true end`
   at its top. `test_runner.lua` loads `misc_scripts/038_Own_Items.lua` again before each file, so it does
@@ -120,9 +122,8 @@ causing the second definition to silently shadow the first.
 
 ## CI
 
-GitHub Actions (`.github/workflows/build.yml`) runs the `validate` job on every push to `main`, every
-`v*` tag and every pull request. `main` takes direct pushes, so CI runs AFTER the push: run the same
-steps before it.
+The checks are the steps of the `validate` job in `.github/workflows/build.yml`. GitHub does not run them: the
+workflows are switched off since 2026-12-21. Run them here before each push.
 
 ```bash
 python -B tools/ci_local.py          # every validate step; push only on "Ready to push: YES"
@@ -138,7 +139,7 @@ fails when a step of the `validate` job has no row there or a row has no step, a
 
 `Ready to push: YES` needs a full run, every step PASS, and a working tree equal to `HEAD`: the run
 tests the files on disk, and a push carries only what is committed. The run does not cover Linux
-path behaviour, CI's own Python and Lua binaries, the live game, or the CI run on `main` itself.
+path behaviour or the live game.
 
 The row `Review: ...` at the end names the review that the change owes before its push. An AI session runs it with the skill
 `deep-review`; a person can read the same checklists in `.claude/skills/deep-review/lenses/`.

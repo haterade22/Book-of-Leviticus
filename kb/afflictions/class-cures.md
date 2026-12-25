@@ -240,7 +240,7 @@ gives it (the number is the record). When we are that class, the line comes and 
 | constricted, reeling, snared, enmeshed (the game's key: enmesh) | Reclamation CONSTRICT (2152), Bard FINALE (3189), Woodlore SNARE (1178, INFERRED), Dragon ENMESH (1537, INFERRED) | time: 30, 20, 20, 6 s | The clock |
 | hatred | legend card Parni | time: 20 s (the card) | The clock |
 | inquisition | Priest | guilt and spiritburn gone, and not prone | 20 s, OURS |
-| petrified, mindravaged, coldfate, degenerate | Druid or Sentinel (2135), Psion BLAST (2720), Water Lord (2596), Depthswalker (2423) | time; the game gives none | 60 s, a BACKSTOP of ours: no log holds one from start to end |
+| petrified, mindravaged, coldfate, degenerate | Sentinel (2135, `meta_sentinel`), Psion BLAST (2720), Water Lord (2596), Depthswalker (2423) | time; the game gives none | 60 s, a BACKSTOP of ours: no log holds one from start to end |
 | kkractlebrand, latched | Fire Lord (2564), Water Lord (2602) | sip health | 60 s, the same backstop: the sip line does not name the elixir |
 
 **The one conflagration in our logs** (`kb/raw/logs/ours/2026-10-12_201153_Tabethys.log:236-276`; we were an Alchemist, before the

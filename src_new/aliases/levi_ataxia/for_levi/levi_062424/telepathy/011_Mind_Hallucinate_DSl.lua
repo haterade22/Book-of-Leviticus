@@ -14,4 +14,4 @@ command: ''
 packageName: ''
 ]]--
 
-send("mind hallucinate " ..target.. " Lightning-quick, you jab Leviticus's right leg with an ornate steel rapier.\\nLightning-quick, you jab Leviticus's right leg with an ornate steel rapier.")
+send("mind hallucinate " ..target.. " Lightning-quick, you jab " .. ataxia_myName() .. "'s right leg with an ornate steel rapier.\\nLightning-quick, you jab " .. ataxia_myName() .. "'s right leg with an ornate steel rapier.")

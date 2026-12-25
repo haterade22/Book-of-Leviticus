@@ -585,8 +585,15 @@ client's ASSESS bar):
 
 ## What our triggers record (CONFIRMED-in-code, test_shikudo_tracking.lua, test_shikudo_dispatch.lua)
 
-Our queued attacks open the "Affs Post Queue - Gated" and "3rd Person Shikudo" trigger groups
-until the next prompt (`misc_scripts/001_Queue_Scanning.lua`, `318_Prompt_Trigger.lua`).
+Our queued attacks open the "Affs Post Queue - Gated" trigger group (`misc_scripts/001_Queue_Scanning.lua`, `318_Prompt_Trigger.lua`)
+for 1.2 s after the run line, over the prompts (`ataxia_WINDOW_HOLD`, v4.7.858). The "3rd Person Shikudo" group (the effect lines) is
+open at all times and for every class: its lines name the victim and not the striker, so an ally's staff on our target counts too.
+Until 2026-12-24 it was open only behind a Monk's run line, up to the next prompt. OURS, 71 logs: 25 lines of an ally on our target were
+lost that way (16 kuro, 7 nervestrike, a livestrike, a ruku to the torso; we a Monk 8 times, a Runewarden 17). 13 more had no trigger at
+all: his ruku to the arm names the victim, ours does not ("The staff connects to the left arm of <T> with a resounding crack", 7), and
+his front kick (`The foot of <A> smashes into the vulnerable cluster of nerves beneath the arm of <T>, sending him spinning to the
+ground.`, 6). `3rd_person_shikudo/009` and `010` read them. The same kick "sends him tumbling from the back of his steed" (2): not read,
+because we do not know if he then lies on the ground.
 
 - **Strike triggers (563-585)** pair a strike line with the damage line one or two rows later and
   record the affliction. The strike line is matched by its **start** (v4.7.413), because a full
@@ -612,14 +619,19 @@ until the next prompt (`misc_scripts/001_Queue_Scanning.lua`, `318_Prompt_Trigge
   lines, and every shatter round of the basher cleared the PvP target's shield through `erAff`. 168,
   which answers the game's refusal to adopt a form without a staff (its pattern; no capture in
   kb/raw), wields `shikudo.staffRef()`: the `skstaff` setting, else the bare keyword `staff`.
-- **Effect-line triggers** (`3rd_person_shikudo/`, `calls/`) record from the effect line, which
+- **Effect-line triggers** (`3rd_person_shikudo/`: livestrike, ruku to the torso, kuro, nervestrike, and an ally's ruku to the arm and front kick; `calls/`: hiraku, hiru,
+  jinzuku, needle) record from the effect line, which
   prints whenever the affliction lands. They are the only record of livestrike and hiru as a later
   strike, and of light and absorbed blows other than ruku to the arm (the strike ledger, below).
   v4.7.419 deleted two duplicates: 586, a copy of `3rd_person_shikudo/004` that recorded slickness
   a second time after every ruku to the torso, and the switched-off `calls/004`, an arm-line
   recorder with no target check.
 - **Dedupe:** a strike trigger sets `ignoreThirdPerson`, and the effect-line trigger for the same
-  hit skips once and clears it, so kuro does not step from weariness to lethargy twice. **587
+  hit skips once and clears it, so kuro does not step from weariness to lethargy twice. Since v4.7.860 only
+  the strikes with such a trigger set it (563, 568, 569, 572, 573, 576, and 578 and 584 for the ledger): the flag of a
+  kick, a dart, a thrust, a hiraku, a hiru, a jinzuku, a needle or a Dual Blunt whirl had no taker, and an ally's next
+  line in the same block was skipped for it. Hiraku, hiru, jinzuku and the needle are recorded from the damage line
+  and again by `calls/009` to `013`, which changes nothing: none of them escalates. The prompt clears the flag (318). **587
   clears the flag at every strike line** (v4.7.414); before that, a strike with no effect-line
   partner (nervestrike, frontkick, risingkick, spinkick, ruku to the arm) left it set, and the
   next absorbed or light blow's effect line was skipped. Log 1 has the case at 12:14: a combo

@@ -22,7 +22,11 @@ Also in this repo: **[Dementia Mapper](#dementia-mapper-standalone-package)** �
 2. In Mudlet, go to **Package Manager** (toolbox icon)
 3. Click **Install** and select the downloaded `.mpackage` file
 4. Connect to Achaea — the system will load automatically
-5. Type **`atut`** — the in-game tutorial: setup, hunting, the Mnemosyne, duels and group fights, one short lesson at a time. The same lessons as a page: **[docs/tutorial.md](docs/tutorial.md)**
+5. The first time only: type **`atinstall`** twice within 5 seconds, let its two scans (artefacts and earrings) finish, then type **`abinstall`**
+6. Type **`atut`** — the in-game tutorial: setup, hunting, the Mnemosyne, duels and group fights, one short lesson at a time. The same lessons as a page: **[docs/tutorial.md](docs/tutorial.md)**
+
+The area hunt (`F1`), `goto` and the walk home from danger need the Mudlet **mapper**, a package of its own. The Package Manager lists it as `mudlet-mapper` when your profile has it; if it does
+not, see [IRE mapping script](https://wiki.mudlet.org/w/IRE_mapping_script) on the Mudlet wiki. `F3`, the fights and the tower work without it.
 
 ### Updates
 
@@ -50,7 +54,7 @@ It stands on earlier works:
 | **Limb Tracking** | Self limb counter (SLC) with percentage-based damage, auto-parry, threshold alerts, party callouts |
 | **Launched? Land** | When an enemy launches you into the sky ("A violent force suddenly takes hold of you and launches you high into the sky."), LAND goes out at once and again every 0.5 s for up to 6 s while you are still up. It stays up during the SLC both-arms flee and a Mnemosyne hover |
 | **Target Affliction Tracking** | V3 probability engine with branching cure prediction, lock detection at configurable confidence thresholds; enemy salve applications count as one cure each; timed afflictions (hamstring, dazzle, hellsight, ...) expire on the game's own duration |
-| **Curing Priority Sync** | The curing priority table re-sends itself to your `normal` curingset after it changes (at login, as about 8 multi-set commands to stay under the server's 5-a-second limit) |
+| **Curing Priority Sync** | `levi curing sync apply` shows what would change; `levi curing sync apply normal` writes LEVI's order of cures over the one in your `normal` curing set, your own values too. After that, a value that a new version changes is sent after a login, and a value that you changed since stays yours. |
 
 ### Class Offense Modules (18+ Classes)
 
@@ -284,7 +288,7 @@ Defaults: health, mana, and cape enabled; willpower and endurance off. Drag bars
 
 ### Package-Name Migration (no remote update)
 
-There is no remote update since v4.7.729: the GitHub repository is private (2026-12-16), so the version check and the download had nothing to read. The package is imported from the local build. What stays: with both `Levi_Ataxia` and `Book_of_Leviticus` installed, the old name is removed at load and after an import by hand.
+Nothing updates by itself since v4.7.729: the package neither looks for a new version nor downloads one. You import each new version by hand (see [Updating](#updating)). What stays: with both `Levi_Ataxia` and `Book_of_Leviticus` installed, the old name is removed at load and after an import by hand.
 
 ### Configuration & Setup
 
@@ -678,11 +682,21 @@ crosses the threshold. The standalone Dementia Mapper mirrors the pull/funnel co
 | `mnem boons` / `mnem affixes` / `mnem library` | Run history reports (see above) |
 | `mnem explore [on\|off\|status]` | Start/stop/inspect the auto-sweep |
 | `mnem explore glance [on\|off]` | Glance into never-walked rooms before stepping (lava pass-through; default on) |
+| `mnem explore deadlydoor [on\|off]` | A room that would deal 145% of your health in 10 s, seen by that glance, waits for the other rooms; after a death of yours the glance goes through the doors walked before, too (below ripple 50; default on) |
 | `mnem swarm` | Swarm-tactics status (state, thresholds, branch toggles, recon) |
 | `mnem swarm assess <n>` / `deep <r> <n>` | Pull threshold (default 3) / depth-scaled threshold |
-| `mnem swarm icewall\|kite\|panic\|escape on\|off` | Per-branch toggles |
+| `mnem swarm icewall\|kite\|panic\|escape on\|off` | Per-branch toggles (`icewall maklak`: a new wall only with Maklak's Promise) |
 | `mnem swarm leap\|fly on\|off` | Tell it what you lack: `leap off` if you have neither the LEAP skill nor chitin greaves (it tumbles), `fly off` if you have no wings or ring (no escape into the air). The icewall needs your own Bracers of Frost, read from your artefact list |
 | `mnem swarm panicat\|escapeat\|recoverat <hp%>` | Panic (35) / escape (35) / recovery-land (95) thresholds |
+| `mnem swarm hitrun [on\|off\|from <wade>\|hit <health>\|rate <pct>]` | Hit and run: one attack, out, back in, in a room that hits hard |
+| `mnem swarm hitrun count <n>\|off` / `again <n>\|off` | Also in a room with `n` (3) or more denizens, from wade 20 / up to `n` (3) more attacks before a tumble out at 80% health or more |
+| `mnem swarm hitrun now` / `mnem out` | The HIT AND RUN and ESCAPE buttons under the map, for this room; again ends it |
+| `mnem room [on\|off]` | The Room window: who is here, how hard they hit, what a glance saw next door, what is ready |
+| `mnem use [on\|off]` | The boons you hold: which ones the package uses by itself |
+| `mnem autopick [on\|off]` | Claims the advisor's pick on each boon screen, uses the rerolls and takes the first shrine (off by default) |
+| `mnem stones [on\|off]` | Wade stones: when each one is due; `on` lets WADE SKIP go out by itself |
+| `gowade` | The whole way to the tower in one command; `gowade here` is the last step only (see `atut wade` first) |
+| `levi supplies` / `levi restock` | Your vials and rift against one long wade / the plan of what to buy. Neither buys anything |
 | `mnem sense` | Manual fullsense recon (Sleuth boon reveals all denizens) |
 | `mnem contemplate` | Toggle boon-description enrichment (`BOON CONTEMPLATE`) |
 | `mnem quiet [on\|off]` | Silence automatic boon/affix echoes (still records) |
@@ -806,10 +820,12 @@ Two commands initialise the subsystems. The player database makes itself on the 
 
 | Step | Command | What it does |
 |------|---------|-------------|
-| 1 | `atinstall` | Configures server-side curing (priorities, sipping, batching), prompt, and loads defaults. Type it twice within 5s to confirm. Run it once: it resets settings you made |
+| 1 | `atinstall` | Sets the game's options that LEVI needs (server-side curing, sipping, the command separator `;`), the prompt and the default settings. Type it twice within 5s to confirm. Run it once: it resets settings you made |
 | 2 | `abinstall` | Initialises the basher (target lists, flee thresholds, shield timers). It keeps your own values |
 
 Or use `levi setup install` for a guided walkthrough.
+
+The install does not write curing priorities. `levi curing sync apply normal` writes LEVI's order of cures into your `normal` curing set, over your own values if you have some. Without it your order stays: LEVI raises single afflictions in a fight and puts your own value back after it.
 
 ### Configuration Guide
 
@@ -838,6 +854,12 @@ After installing, `levi setup guide` shows every configurable option across all 
 | `levi setup status` | Overview of all current settings |
 | `levi setup save` | Write your settings to disk now |
 | `levi setup tutorial` | The tutorial, the same as `atut` |
+| `levi curing sync apply normal` | Takes LEVI's order of cures, once. It replaces your own values in that curing set |
+| `totcheck runes <6 runes>` | Which rune belongs in each of the six slots of your totems. Then `totcheck` walks the area and draws the missing ones (it needs the mapper) |
+| `traits` / `traits plan` | Reads your traits / shows the ones for hunting and for PvP (`traits go hunt` and `traits go pvp` change them with a Grimoire of Adaptation) |
+| `levi layout` | Window places for each screen size (`levi layout save`) |
+| `levi stats` | Whose numbers the boon screen uses, and of which day (`levi stats now`, `levi stats off`) |
+| `levi share` | Writes one file with your wade records and shows three links. Nothing is sent by itself |
 
 ---
 
@@ -1021,7 +1043,7 @@ LEVI-Achaea/
 │   ├── classes/                # 26 class mechanic files + lock_types.md
 │   ├── projects/               # Per-system deep-dive docs (mnemosyne, basher, ...)
 │   └── skills/                 # Slash commands (/build, /version-bump, /kb-ingest)
-├── .github/workflows/          # CI/CD (syntax check, tests, tagged release builds)
+├── .github/workflows/          # Build and validate (switched off: tools/ci_local.py does it here)
 ├── .vscode/tasks.json          # VS Code build/test tasks (Ctrl+Shift+B)
 ├── build.sh                    # One-command build script
 ├── dmap_build.sh               # Dementia Mapper build script

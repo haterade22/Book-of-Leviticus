@@ -7,6 +7,7 @@
 -- and the separator hygiene the old two-line function got wrong.
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 target = 7
 ataxia = {
@@ -283,11 +284,9 @@ describe("Flashforward boon -- keep chrono blur up", function()
     expect(ataxiaBasher_dwFlashforward(";")).toBe("chrono blur;")
   end)
 
-  it("respects the age cap -- bashing must not price out the chrono kit", function()
+  it("no age cap: an unboosted chrono costs no age (v4.7.859, ABADMIN 2404)", function()
     reset(); dwFlashforward = true
-    ataxiaTables.depthswalker.age = 401
-    expect(ataxiaBasher_dwFlashforward(";")).toBe("")
-    ataxiaTables.depthswalker.age = 400
+    ataxiaTables.depthswalker.age = 700
     expect(ataxiaBasher_dwFlashforward(";")).toBe("chrono blur;")
   end)
 

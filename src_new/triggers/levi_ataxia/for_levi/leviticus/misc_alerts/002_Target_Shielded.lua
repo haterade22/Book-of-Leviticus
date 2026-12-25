@@ -56,7 +56,7 @@ if type(target) == "string" and isTargeted(matches[2]) then
 	if blademaster and blademaster.onTargetDefenceUp then
 		blademaster.onTargetDefenceUp("Shield")
 	end
-  if target == "Kshavatra" then
+  if target == "Kshavatra" and ataxia_isMaintainer() then -- his rule for one opponent; everybody else razes that shield too
   erAff("shield")
   else
 	tarAffed("shield")

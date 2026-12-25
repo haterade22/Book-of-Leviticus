@@ -39,5 +39,6 @@ patterns:
 -- 2026-10-11, seven times, after the v4.7.397 login re-send. Nothing parsed it, so the table was
 -- recorded as sent with writes missing. ataxia/001 forgets the recorded send and retries once.
 if ataxia_prioSpamRejected then ataxia_prioSpamRejected() end
+if ataxia_prioWriteRefused then ataxia_prioWriteRefused() end -- ataxia/002: a switch behind it may still be ours
 -- 2026-12-16: a curing sync that is writing stops and goes back (ataxia/010).
 if ataxia_curingSyncRefused then pcall(ataxia_curingSyncRefused, "the spam threshold") end

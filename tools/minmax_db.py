@@ -40,18 +40,44 @@ PAGE = os.path.join(LOCAL, "LEVI", "reports", "min-max.html")
 
 CARRY_FREE = (4, 7, 832)          # from this version the client's own base damage leaves the figurine's carry out
 QUALITY = {None: 0, "carry": 1, "client": 2, "raw": 3}
+WEAVE = "You weave your blade through the air in a dazzling display"                  # a flourish, as `whole_lines` gives it
 BANDS = ["1 to 10", "11 to 20", "21 to 30", "31 to 40", "41 and deeper"]
 LUPUS = ("Claws of Lycanthropy", "Fury of Lycanthropy", "Fangs of Lycanthropy")
 KIT = ("claw", "frenzy", "devour")
 
-# Our attack lines in the raw record. An attack is everything from its line to the next prompt: its damage rows and its balance.
+# Our attack lines in the raw record. An attack is everything from its line to the next prompt: its damage rows and its balance. (name, how the line starts[, what
+# else it holds])
 ATTACKS = (("claw", "You rake your claws across "), ("bite", "You sink your fangs into "), ("garrote", "You slip behind "),
            ("frenzy", "With a bestial howl you surrender"), ("devour", "You roar mightily and sink your teeth"),
-           ("combination", "You slice into "), ("combination", "You brutally smash your shield into "), ("flick", "You flick out with the point of "))
+           ("punctuate", "Your blade's song punctuates every jab"), ("flourish", WEAVE),
+           ("paean", "Your paean slams into "),
+           ("combination", "You slice into "), ("combination", "You brutally smash your shield into "), ("flick", "You flick out with the point of "),
+           ("drawslash", "With expert precision, you draw "),
+           # The knights (q37): DSL opens each blow in one of three ways, the culling blade also begins "You swing the ". SLAUGHTER and QUASH: no line of ours yet.
+           ("dsl", "You slash into "), ("dsl", "Lightning-quick, you jab "), ("dsl", "You swing ", " with all your might."),
+           ("whirl", "You skilfully whirl "), ("arc", "You swing your weapon in a wide arc"),
+           ("tyranny", "Raising ", " above your head, you channel the Lord's wrath"), ("raze", "You raze "),
+           ("reap", "You unleash a vicious reaping blow at "),   # not yet the cull: its own line is not captured (live check 73)
+           # The Monk (basher/002): a combo is named by its first strike, which is the strike of one form in our rounds. RUKU and HIRU have another line when they
+           # come later in a combo (kb/combat/shikudo.md; HIRU's first line is ASSUMED there), and NERVESTRIKE starts like RUKU.
+           ("tekura combo", "You pump out at "), ("shikudo rain", "You whip ", " in a controlled arc, "), ("shikudo oak", "Lunging forward, you drive the end of "),
+           ("shikudo willow", "Whirling ", " in a tight arc, "), ("mind crush", "You reach out with your mind, tightening its grip around "),
+           # The Magi. The cast lines of GUST and FLOOD are not captured: they are no attack here.
+           ("horripilation", "You point ", " staff"), ("scintilla", "As you point ", " staff"),
+           ("stormhammer", "The sky above grows dark as you call upon powerful magics"), ("elemental surge", "A blazing ashbeast lets out a terrible howl"),
+           ("quake", "Calling upon Garash, you summon a quake"), ("hellfumes", "You coax an absolutely foul-smelling cloud"),
+           ("master of four", "The elements converge around you"))
+# A line that goes on with the open attack: the second blow of two. COMBINATION RAZE SMASH counts as a combination (as before), a RAZESLASH as a raze.
+GOES_ON = {("combination", "combination"), ("dsl", "dsl"), ("whirl", "whirl"), ("raze", "dsl"), ("raze", "combination")}
+COST_FIRST = ("mind crush",)      # the game prints "Equilibrium used" before the line of these
+# These cost equilibrium, printed after their line: it is their cost while they have none. A "Balance used" (a tumble) is not.
+EQ_COST = ("horripilation", "scintilla", "stormhammer", "elemental surge", "quake", "hellfumes", "master of four")
+INFUSED = "You tap into your reserves of Shin, channeling it into your blade."        # the line before an infused draw: another damage type
 CRIT_WORDS = (("rending", 128), ("plane", 64), ("shattering", 32), ("annihilating", 16), ("obliterating", 8), ("crushing", 4))
 CARRIED = "The coalescence of power suffusing you empowers your blow."
 RELAPSE = "screams out in agony, struck by the effects of a vicious venom"
 PETS = re.compile(r"falcon|hyena|death adder")
+FLOURISH = re.compile(r"You weave an? .+? through the air in a dazzling display")       # the weapon's name is inside the line: `whole_lines`
 
 # THE BOONS THAT CHANGE OUR DAMAGE OR SPEED. A hit counts as "no boon" only when none of these is held (crit boons are not here: the
 # crits are divided out). Read from the boon texts by hand; a new damage boon goes into this list.
@@ -66,14 +92,40 @@ BY_ATTACK = {
     "frenzy": {"Physical Mastery", "Hammer and Nail"},
     "devour": {"Physical Mastery", "Hammer and Nail"},
     "combination": {"Physical Mastery", "Hammer and Nail"},
-    "flick": {"Physical Mastery"},
+    "dsl": {"Physical Mastery", "Hammer and Nail"},
+    "whirl": {"Physical Mastery", "Hammer and Nail"},
+    "raze": {"Physical Mastery", "Hammer and Nail"},
+    "arc": {"Physical Mastery", "Hammer and Nail"},     # it needs Indiscriminate to hit a denizen at all, so that boon changes nothing
+    "tyranny": set(),                                   # it does damage only with Army of the Dead; the damage type is not known
+    "flick": {"Physical Mastery", "Psychic Mastery", "Patience of Mind", "Shadow Tempo", "Coda", "Warmarch"},
+    "punctuate": {"Physical Mastery", "Shadow Tempo", "Coda", "Warmarch"},      # Warmarch: the paean's rows are in the row of its swing
+    "flourish": {"Physical Mastery", "Shadow Tempo", "Coda", "Deadly Flourish", "Warmarch"},
+    "paean": {"Psychic Mastery", "Patience of Mind", "Warmarch"},
+    "drawslash": {"Physical Mastery"},
+    "reap": {"Sow", "Psychic Mastery", "Flashforward", "Alacrity of the Genesis", "Chiliad"},
+    "drawslash infused": {"Physical Mastery"},          # the slash is lightning, fire or ice then; the strike behind it stays physical
+    "tekura combo": {"Physical Mastery", "Hammer and Nail", "Senseless Flurry", "Way of The Empty Hand"},
+    "shikudo rain": {"Physical Mastery", "Hammer and Nail", "Senseless Flurry", "Way of The Long Staff"},
+    "shikudo oak": {"Physical Mastery", "Hammer and Nail", "Senseless Flurry", "Way of The Long Staff"},
+    "shikudo willow": {"Physical Mastery", "Hammer and Nail", "Senseless Flurry", "Way of The Long Staff"},
+    "mind crush": {"Psychic Mastery", "Patience of Mind"},                              # psychic: HELP 13.1
+    "horripilation": {"Cold Mastery", "Pure Mana", "Elementalist"},                     # Wild Magic is in ANY_ATTACK
+    "scintilla": {"Fire Mastery", "Pure Mana", "Elementalist"},
+    "stormhammer": {"Electric Mastery", "Elementalist"},
+    "elemental surge": {"Fire Mastery", "Aspect of Kkractle", "Elementalist"},
+    "quake": {"Physical Mastery", "Evocation of Earth", "Elementalist"},
+    "hellfumes": {"Fire Mastery", "Evocation of Fire", "Elementalist"},
+    "master of four": {"Master of Four", "Fire Mastery", "Cold Mastery", "Electric Mastery", "Physical Mastery", "Elementalist"},
 }
 
 # THE ADMIN'S TEST (DPSTEST): the class that a test name belongs to, and our own attack that it is nearest to (None: we have no figure).
 TESTS = {"SerpentLash": ("Serpent", "garrote"), "SerpentWhip": ("Serpent", "garrote"), "SerpentCamus": ("Serpent", "bite"),
          "SNBLong": ("Runewarden", "combination"), "SNBBroad": ("Runewarden", None), "RunieBisect": ("Runewarden", None),
-         "BardJab": ("Bard", None), "2HBastardSpeed": ("Runewarden", None), "DWReap": ("Depthswalker", None), "MagiStaff": ("Magi", None)}
-OURS_CLASSES = ("Serpent", "Runewarden", "Bard", "Magi")
+         "BardJab": ("Bard", None), "2HBastardSpeed": ("Runewarden", None), "DWReap": ("Depthswalker", "reap"), "MagiStaff": ("Magi", None),
+         "BMSword": ("Blademaster", "drawslash"), "MonkTekura": ("Monk", "tekura combo"), "MonkCrush": ("Monk", "mind crush"), "MonkShikudo": ("Monk", None),
+         # The two weapon pairs belong to every knight; the Infernal is the one who plays them here.
+         "InfernalQuash": ("Infernal", None), "DWCScim": ("Infernal", "dsl"), "DWBStar": ("Infernal", "whirl")}
+OURS_CLASSES = ("Serpent", "Runewarden", "Bard", "Magi", "Blademaster", "Monk", "Depthswalker", "Infernal")
 
 
 NAMES_FILE = os.path.join(ROOT, ".claude", "projects", "mnemosyne", "boon-use.json")        # every boon of the game, by its own name
@@ -134,28 +186,57 @@ def raw_files(profile, extra=()):
     return list(wade_raw.every_record(profile, [wade_db.OUT], extra=extra).values())
 
 
+def whole_lines(rows):
+    """The rows, with each flourish as ATTACKS starts it: "your blade" for the weapon's name, and in one row where the game wrapped the line at a width
+    (behind the weapon's name, for one). Another line that starts with "You weave a" stays as it is."""
+    held = None
+    for row in rows:
+        if held:
+            line = held[3].rstrip() + " " + row[3]
+            if row[2] == "|" and not row[3].startswith("You weave a") and FLOURISH.match(line):
+                row = held[:3] + (line,)
+            else:
+                yield held
+            held = None
+        if row[2] == "|" and row[3].startswith("You weave a"):
+            if not FLOURISH.match(row[3]):
+                held = row
+                continue
+            row = row[:3] + (FLOURISH.sub(WEAVE, row[3], count=1),)
+        yield row
+    if held:
+        yield held
+
+
 def parse_record(rows):
     """One raw record -> (damage rows, attacks, span). `rows`: (epoch, line number, kind, text).
     damage: (t, divided damage, tier, carried, relapse, source). attacks: {t, attack, bal, dmg: [(divided, tier, carried, source)],
     targets, ramp}. `source`: the damage type and the start of the line that the row came from (it is used to match rows, never stored)."""
     damage, attacks, room = [], [], {}
     said = ""
-    cur, crit, carried, relapse = None, 1, False, False
+    cur, crit, carried, relapse, infused, eq = None, 1, False, False, False, 0.0
     first = last = None
     claws, claw_t = 0, None
+    paean = []
 
-    def close():
-        nonlocal cur
+    def close(swing=None):
+        """End the attack; `swing`: the one that begins now. With Warmarch the game prints the paean's hit BEFORE the line of its swing, in the same block
+        and with no balance of its own: those rows go to the swing, behind its own rows, so its first row stays its own hit. A paean that kills has no
+        swing after it: then the balance is its own, and it stays an attack with the name `paean`."""
+        nonlocal cur, paean
         if cur and cur["bal"]:
+            cur["dmg"] += paean
             attacks.append(cur)
+        paean = cur["dmg"] if swing and cur and cur["attack"] == "paean" and not cur["bal"] else []
         cur = None
 
-    for t, _, kind, text in rows:
+    for t, _, kind, text in whole_lines(rows):
         if kind == "head":
             continue
         first, last = first or t, t
         if kind == "P":
             close()
+            infused, eq = False, 0.0
         elif kind == "I":
             what, _, body = text.partition(" ")
             try:
@@ -169,9 +250,16 @@ def parse_record(rows):
             elif what == "remove":
                 room.pop(data.get("id"), None)
         elif kind == "|":
-            attack = next((a for a, start in ATTACKS if text.startswith(start)), None)
-            if attack and not (cur and cur["attack"] == attack == "combination"):
-                close()
+            attack = next((a for a, start, *more in ATTACKS if text.startswith(start) and all(m in text for m in more)), None)
+            if text.startswith(INFUSED):
+                infused = True
+            elif attack == "drawslash" and infused:
+                attack, infused = "drawslash infused", False
+            goes_on = cur is not None and (cur["attack"], attack) in GOES_ON
+            if goes_on and attack == "combination":
+                cur["attack"] = attack
+            if attack and not goes_on:
+                close(attack)
                 alive = [i for i in room.values() if "m" in i.get("attrib", "") and "d" not in i.get("attrib", "")
                          and "x" not in i.get("attrib", "") and not PETS.search(i.get("name", ""))]
                 ramp = ""
@@ -180,7 +268,8 @@ def parse_record(rows):
                     claw_t = t
                     ramp = "full" if claws >= 5 else "ramp"
                 said = text
-                cur = {"t": t, "attack": attack, "bal": 0.0, "dmg": [], "ramp": ramp, "targets": "several" if len(alive) > 1 else "one"}
+                cur = {"t": t, "attack": attack, "bal": eq if attack in COST_FIRST else 0.0, "dmg": [], "ramp": ramp,
+                       "targets": "several" if len(alive) > 1 else "one"}
                 crit, carried = 1, False
                 continue
             if text.startswith("You have scored"):
@@ -198,9 +287,14 @@ def parse_record(rows):
                     if cur and not relapse:
                         cur["dmg"].append((value, crit, carried, source))
                 crit, carried, relapse = 1, False, False
-            elif text.startswith("Balance used:") and cur:
+            elif text.startswith("Balance used:") and cur and cur["attack"] not in EQ_COST:
                 m = re.match(r"Balance used: (\d+(?:\.\d+)?)", text)
                 cur["bal"] = float(m.group(1)) if m else 0.0
+            elif text.startswith("Equilibrium used:"):
+                m = re.match(r"Equilibrium used: (\d+(?:\.\d+)?)", text)
+                eq = float(m.group(1)) if m else 0.0
+                if cur and cur["attack"] in EQ_COST and not cur["bal"]:
+                    cur["bal"] = eq
             # the line that a damage row belongs to: not the critical, and not the passives that print between
             if not text.startswith(("You have scored", "Your deadly prowess", "Your mind is bolstered", "Damage dealt:", CARRIED)):
                 said = text
@@ -243,10 +337,12 @@ def _round(x):
     return None if x is None else round(x, 1)
 
 
-def rows_of_wade(w, data, raw, opens):
-    """The store rows of one wade of the database (`data` = the rows of this wade by table)."""
+def rows_of_wade(w, data, raw, opens, wid=None):
+    """The store rows of one wade of the database (`data` = the rows of this wade by table). `wid`: the id that the store has for it (`stored_id`). A new
+    wade is named after the class that it began with: the class of the wade is its last one, and it changes when we go on as another."""
     damage, attacks, spans = raw
-    wid = wade_id(w["started"], w["class"])
+    fought = {r["ripple"]: r.get("class") or w["class"] for r in data["ripples"]}
+    wid = wid or wade_id(w["started"], fought[min(fought)] if fought else w["class"])
     claimed = sorted((b["ripple"] or 1, b["boon"]) for b in data["boons"])
     lupus = lambda names: "Lupus" if any(b in LUPUS for b in names) else None
     out = [{"t": "wade", "wade": wid, "season": w["season"], "class": w["class"], "spec": w.get("spec"), "shrine": lupus(fold(b for _, b in claimed)),
@@ -258,7 +354,9 @@ def rows_of_wade(w, data, raw, opens):
     for r in sorted(data["ripples"], key=lambda x: x["ripple"]):
         n = r["ripple"]
         held = fold(b for at, b in claimed if at <= n)
-        row = {"t": "ripple", "wade": wid, "ripple": n, "class": w["class"], "spec": r.get("spec") or w.get("spec"), "season": w["season"],
+        cls = fought[n]
+        spec = r.get("spec") or (w.get("spec") if cls == w["class"] else None)
+        row = {"t": "ripple", "wade": wid, "ripple": n, "class": cls, "spec": spec, "season": w["season"],
                "shrine": lupus(held), "sec": _round(r["sec"]), "combat": _round(r["combat"]), "base": None, "how": None, "din": r["din"],
                "minhp": r["minhp"], "deaths": r["deaths"], "kills": r["kills"], "partial": r["partial"] or 0, "boss": bool(r["boss"]), "boons": held}
         a, b = r["started"], (r["started"] or 0) + (r["sec"] or 0)
@@ -332,6 +430,13 @@ def attack_rows(wid, ripple, rip, attacks, hits, held, pool):
 # --------------------------------------------------------------------------- the store
 def wade_file(store, wid):
     return os.path.join(store, "wades", wid + ".jsonl")
+
+
+def stored_id(store, started):
+    """The id that the store has for the wade of this start, or None. One wade is one file, whatever class it goes on as: a file from before a change of
+    class, or from an older version of this tool (it named the file after the last class), keeps its name and gets the rows."""
+    found = sorted(glob.glob(os.path.join(glob.escape(store), "wades", wade_id(started, "*") + ".jsonl")))
+    return os.path.basename(found[0])[:-len(".jsonl")] if found else None
 
 
 def read_rows(path):
@@ -419,7 +524,7 @@ def update(profile, store=STORE, build=BUILD, raw_dirs=()):
     for w in data["wades"]:
         if w["source"] != "log" or not w["started"] or not w["class"]:
             continue
-        wid, rows = rows_of_wade(w, by[w["id"]], raw, opens)
+        wid, rows = rows_of_wade(w, by[w["id"]], raw, opens, stored_id(store, w["started"]))
         target = wade_file(store, wid)
         changed += write_rows(target, merge(read_rows(target), rows))
     changed += write_rows(os.path.join(store, "boons.jsonl"), boon_rows(load_store(store)))
@@ -490,10 +595,9 @@ def claims(rips):
 
 
 def boon_rows(s):
-    wades = collections.defaultdict(dict)
+    wades = collections.defaultdict(dict)       # (wade, class): the ripples of one class only, or a change of class would read as the effect of a boon
     for r in s["ripples"]:
-        wades[r["wade"]][r["ripple"]] = r
-    cls = {w["wade"]: w["class"] for w in s["wades"]}
+        wades[(r["wade"], r["class"])][r["ripple"]] = r
     # what a ripple's damage grows in four ripples at this depth, whatever we took: the expectation
     grow = collections.defaultdict(list)
     for basis in ("base", "carry"):
@@ -513,7 +617,7 @@ def boon_rows(s):
                 if a is None or b is None:
                     continue
                 for boon in boons:
-                    effects[(boon, basis)].append((b - a - expect.get(band(n), 0), cls.get(wid)))
+                    effects[(boon, basis)].append((b - a - expect.get(band(n), 0), wid[1]))
     out = []
     for (boon, basis), v in sorted(effects.items()):
         mean, n = st.mean(x for x, _ in v), len(v)
@@ -534,7 +638,7 @@ def attack_effects(s, wades):
     """The same wade, the same attack, three ripples before a claim against three after: the direct hit and the damage a balance second."""
     by = collections.defaultdict(list)
     for r in s["attacks"]:
-        by[(r["wade"], r["attack"])].append(r)
+        by[((r["wade"], r["class"]), r["attack"])].append(r)
     found = collections.defaultdict(list)
     for (wid, attack), rows in sorted(by.items()):
         for n, boons in sorted(claims(wades[wid]).items()):
@@ -581,7 +685,7 @@ def attack_table(attacks, base_only=False, by=("class", "attack")):
 
 def name_of(r):
     who = r["class"]
-    if r["class"] == "Runewarden" and r.get("spec"):
+    if r.get("spec"):                       # only a knight has one (mnemosyne/020 knightSpec)
         who += ", " + r["spec"]
     return "%s, season %s" % (who, r["season"])
 
@@ -740,7 +844,7 @@ def page(s):
     add = out.append
     best = {}
     for w in s["wades"]:
-        who = w["class"] + (", " + w["spec"] if w["class"] == "Runewarden" and w.get("spec") else "")
+        who = w["class"] + (", " + w["spec"] if w.get("spec") else "")
         best[who] = max(best.get(who, 0), w["last_ripple"] or 0)
     order = sorted(best.items(), key=lambda kv: (-kv[1], kv[0]))
     vs = versus(s)
@@ -833,7 +937,6 @@ def page(s):
                ["Depthswalker", "Flashforward, a common boon: +20% damage; battlerage", "No wade recorded"],
                ["Serpent", "Battlerage, passives, the bloodshield, the pet", "Its own bite is its main attack, and CLAW takes its place"]]))
     add("<h2>Still needed, in this order</h2><ol><li><b>Serpent with the Lupus shrine,</b> ten ripples: it settles claws against the bite.</li>"
-        "<li><b>Serpent deeper in season 3,</b> with Toxicologist and Serpent's Maw.</li>"
         "<li><b>The first ripples of a new wade with the raw record on:</b> they give the clean figures.</li>"
         "<li><b>One wade each with Depthswalker, Blademaster and Monk.</b></li>"
         "<li><b>The other computer's wades:</b> run the update there too.</li></ol>")

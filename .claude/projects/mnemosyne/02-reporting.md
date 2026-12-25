@@ -161,9 +161,11 @@ Each function guards on `M._hasToken()` and enqueues. Payload shapes:
   something irreplaceable with something disposable means one bad write loses both.
   Loading **merges** -- same semantics as `_learnBoon`, so an import can only ever ADD and
   re-importing is idempotent. `mnem boondb [filter|export|import]`; the filter matches name AND
-  effect text. **425 boons ship as a seed (v4.7.847, each with a text)** (`M.BOON_SEED`) (`mnemosyne/010_Boon_Seed.lua`, sourced from
+  effect text. **522 boons ship as a seed, each with a text** (`M.BOON_SEED`; 57 texts and the Season 3 wording of 17 others since T107, 2026-12-24) (`mnemosyne/010_Boon_Seed.lua`, sourced from
   <https://mediaresachaea.github.io/mnemosyne-boons/> and credited there), merged the same way
   so observed data always wins.
+  **The seed lacks a category for most of its boons** (counted 2026-12-24: 349 of 522, and our recorded library knows 274 of them). The advisor counts an unknown
+  category 10 points, a Defence 30, an Offence 15: a heal without its category stood under an attack boon (Hot Springs, v4.7.860; the eight Magi boons have theirs now).
   **The audit method matters more than the data:** five consecutive releases each fixed a
   boon-parsing gap found when an offer screen happened to show an unanticipated shape. Running
   the real parser over all 294 descriptions at once found everything remaining in ONE pass --

@@ -6,6 +6,7 @@
 -- transcend/secondskin keepers. Loads the real basher/002_Class_Bashing.lua.
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 -- Globals the Psion bashing path reads at call time.
 target = "manticore"

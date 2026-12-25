@@ -90,6 +90,12 @@ describe("the Room window: the text (v4.7.824)", function()
     end
     expect(table.concat(P.traits(name), ", ")).toBe("chases, blocks the door, no crits, hard to crit, enrages, heals itself, flies, resists 66%: fire, resists 33%: blunt cutting")
     expect(#P.traits("a thing we never asked about")).toBe(0)
+    -- Under Prey the game says "It will track foes who flee." of every denizen (OURS, 9 of 9 blocks): not kept, the other lines are.
+    local has = M.runHasAffix
+    M.runHasAffix = function(n) return n == "Prey" end
+    ataxiaBasher_considerOther("a barrow bat", "It will track foes who flee."); ataxiaBasher_considerOther("a barrow bat", "It can fly.")
+    M.runHasAffix = has
+    expect(table.concat(P.traits("a barrow bat"), ", ")).toBe("flies")
   end)
   it("a row never passes the window's width", function()
     world(); ataxiaBasher_considerOther("a muscular angelic razer", "It will track foes who flee.")

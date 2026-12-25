@@ -46,7 +46,7 @@ on every 0.3 s rebuild until its own line lands or its bound passes; then the sw
 
 | Order | Rider | Cost | Why it is worth the swing it delays | Replay until | Bound |
 |---|---|---|---|---|---|
-| 1 | Legend deck card (basher/010) | BALANCE: Matic 1.2 s OURS, Xylthus and Morimbuul none OURS (`kb/items/cards.json`); others 2.6 s ANOTHER PLAYER | every pick is a user rule (Maran 20%, Seasone 35% unless `aconfig seasone` is off, Morimbuul bound, Matic crowd, Covenant/Xylthus) | the draw line (`legenddeck_cards/006`, `ldm.onDraw`), the charge line (`/001`) or the line of the last charge (`/002`) | `PENDING_WINDOW` |
+| 1 | Legend deck card (basher/010) | BALANCE, by card and class, OURS: Maran, Xylthus, Morimbuul none; Matic 1.1 to 1.8 s, Seasone 1.4 to 2.4 s, Icosse 1.4 to 2.8 s (`kb/mechanics/balance-and-queueing.md`, "What a card draw costs us") | every pick is a user rule (Maran 20%, Seasone 35% unless `aconfig seasone` is off, Morimbuul bound, Matic crowd, Covenant/Xylthus); since v4.7.858 Morimbuul and Maran also go beside the queue, before the holds (`ataxiaBasher_mnemLdeckRescue`) | the draw line (`legenddeck_cards/006`, `ldm.onDraw`), the charge line (`/001`) or the line of the last charge (`/002`) | `PENDING_WINDOW` |
 | 2 | Nicator card (`nicator` toggle) | BALANCE, as above | the user's toggle | the `nicatorlegend` defence | 4 s, then 30 s rest |
 | 2a | Horn of the Hunt (basher/019; ON for the maintainer only) | not captured | a boss or a mob of the danger list while we lead a group: +5% group damage to its type, once an hour | none: sent ONCE as a direct `send` with balance and equilibrium up, the hour stamped at the send; the swing goes on in the same round | no replay (a queued entry would be wiped by the round's `addclearfull`) |
 | -- | Class cure (3 afflictions; with Splendour held 1, at 60% health or less, `kb/afflictions/class-cures.md`) | the cure's | unchanged; the card no longer rides it | its use line | -- |
@@ -76,7 +76,6 @@ records a skip for each rider, and the swing goes alone with the pull's step out
 |---|---|---|
 | Alchemist | wrack behind the educe | 2.00 s balance (AB) |
 | Apostate | deathaura | 3.50 s eq (AB) |
-| Bard | the shield punctuate in front of the flick | 2.00 s eq (WIKI) |
 | Blademaster | shin augment; shin storm | 4 s to activate (user); 4.00 s eq (AB) |
 | Depthswalker | chrono blur; a PLAIN distortion (`dwDistortBoost` off) | eq (AB); eq (AB) |
 | Infernal | deathaura and fury; quash (shielded rounds) | 3.50 s eq; 2.00 s eq (WIKI); 4.00 s eq (AB) |
@@ -93,7 +92,8 @@ limb word, like the game's example; it costs battlefury balance only), a BOOSTED
 transmute (requires balance, does not spend it), the Pariah's swarm devour (its own 40 s cooldown), and
 abilities that ARE the round (Tyranny, arc, bisect, the int monk's round, the Magi casts, the shield
 breakers that replace the swing). Not gated because the cost is not recorded: Shin Phoenix (and it is
-the full heal at 10% health), the Jester's slippery, the infuse in its two-command form, the monk's DRS.
+the full heal; since v4.7.855 it also goes outside the round, at once), the Jester's slippery, the monk's DRS. The infusion needs no balance (v4.7.857,
+`.claude/classes/blademaster.md`, "The charge of the blade").
 Tests: `src_new/tests/test_class_riders_2026_12_01.lua`.
 
 ## Which denizen next (basher/023, v4.7.763)
@@ -101,7 +101,7 @@ Tests: `src_new/tests/test_class_riders_2026_12_01.lua`.
 The maintainer, 2026-12-19: "who to target as a priority, either highest threat to us (afflictions, damages, etc) or easiest to kill". `search_targets` (genrunning/002)
 gathers every listed denizen in the room in list order and asks `ataxiaTargetPrio.pick`. The score is threat per kill: `ataxiaMobs.expect` blow over its beat, times
 1 + 0.25 per own affliction (the 0.25 is ASSUMED), over the damage one of that name took us to kill (learned this session: our hits on the target, trigger 350, closed
-by its slain line, trigger 340; median of the last 5, per name and ripple). Killing in that order takes the least damage over the room. Missing values take the room's
+by its slain line, trigger 340, when the corpse has the target's id; median of the last 5, per name and ripple). Killing in that order takes the least damage over the room. Missing values take the room's
 middle; with no data at all the list's order stays. Rules that stay above it: the spawn first (which asks it for the best of several spawns) and the diamond's elemental; a target of the player
 or of a leader's call is never dropped.
 **Wounds (v4.7.816, the maintainer 2026-12-22: "our targeting list which is static. Can we make it dyanmic?").** The kill damage counts by the health that is left (`P.left`: GMCP `IRE.Target.Info`, kept by id for
@@ -126,12 +126,17 @@ The maintainer: "create a database of each mob and what they afflict and typical
 | `every`, `everyKnown` | seconds between two attacks of one of them; the beat of all denizens at that speed and false when its own is not measured (2.0 s, and 1.5 s from ripple 50; it was 40 before Season 3) |
 | `room` | the typical damage of its blow for the whole room, or nil |
 | `affs` | the afflictions that are its OWN: no ongoing effect of the ripple explains them |
-| `effects` | what the ongoing effects that are on NOW add beside it: `{ name, affs, rate, blow, kind, every }` |
+| `effects` | what the ongoing effects that are on NOW add beside it: `{ name, affs, rate, blow, kind, every }`. An effect that changes a denizen's own blow (`f` in 020) is already in `types`, `blow` and `big` |
 | `x`, `n`, `rough` | the blow against a usual one; blows measured; true when only the totals of ripples are known |
 | `sure` | true when the numbers are scaled to THIS player |
 
 - **Whose numbers.** The table is damage to the maintainer's characters. `ataxiaMobs.onHit` (trigger 351) compares each hit whose line names the denizen with it; the middle of
   the last 40 is this player's factor, one for cutting and blunt, one for the rest. Before 12 hits `sure` is false, and the line gives the type and `x`, no number.
+- **An affix that makes blows harder (T109, 2026-12-24).** `f` in `ataxiaMobs.effects` is a factor by damage type. Our wades prove it (10 ripples of 3 wades: Deluge), or it is the
+  game's own number until they do (`STATED` in `tools/mob_db.py`, marked in the page): Feeble Spirit x1.4 on cutting and blunt, Prey on the Weak x1.25 on all but unblockable, its critical
+  hits not included. The same factors are taken OUT of a blow that we measured under them, so 15 blows fell (agitated jaguar 2,938 to 2,382). Replayed over the raw records of 2026-12-21 to
+  2026-12-24 (OURS, 4,732 visits to a room with denizens), `S._knownRate` is over its line in 85 visits; with the table before it was 95: 1 visit more, 11 fewer. So the room warning did not
+  become more frequent; it is now right for an affix that is on, and no longer too high for a denizen that we had met mostly under Feeble Spirit.
 - **The DANGER line** is ONE line for a room (`B.room`, `B.danger`): it comes when one blow of a denizen there is 30% of our maximum health, or when everybody in the room
   and the ticks of the active effects (counted once) take 100% of it in 10 s (`B.ONE`, `B.TEN`). It names the one with the biggest blow, or the one that does the most, and `(+n)` for the
   others. It comes again in the ripple only for a room that is not a part of one already said. Until 2026-12-15 it added up each name alone, and 18 of 30 recorded rooms that took all our
@@ -152,7 +157,7 @@ The maintainer: "create a database of each mob and what they afflict and typical
   (ripple 32, 2026-12-14; 1.6 to 2.0 s). Its own death log shows 2.0 s for one wretch until a second came in. With two of them the known-blow part of `S._roomDeadly` now says about 14.6%
   of 13,277 health a second and not 18%, so it no longer calls that room deadly before the first blows (the line is 15%); the part that counts the damage taken (13%) held there about 2 s after the second one came.
 - It sends nothing. Who reads it: `S._roomDeadly` (`mnemosyne/009`), `ataxiaBasher_roomRatePct` (Uruz, Dagaz, BISECT, the Serpent's short swing) and the Bard's dance (`basher/002`), the target
-  priority (`basher/023`). NOT `S._roomRound`, `S._standsIn`, `S._hitRunWhy` or `S._tumbleInWhy`: they price the blows that we took in this ripple (`K.knownBlow`); only the seconds of a round (`S.roundSec`) are the table's.
+  priority (`basher/023`). NOT `S._roomRound`, `S._standsIn`, `S._hitRunWhy` or `S._tumbleInWhy`: they price the blows that we took in this ripple (`K.knownBlow`); only the seconds of a round (`S.roundSec`) are the table's, and for the ripple's boss `S._standsIn` prices one round with his `big` (2026-12-24).
 - Tests: `src_new/tests/test_denizen_blows.lua`, `tools/test_mob_db.py`.
 
 ## Card and talisman rules (basher/019, 2026-12-07)
@@ -332,6 +337,7 @@ same line. What lowers it, all in `ataxia/022_Hidden_Afflictions.lua` (the analy
   `kb/afflictions/afflictions.json`; the 12 texts with a number or name in them, such as "suffering from 2 cracked
   ribs.", by a pattern) and sets the count to the named afflictions we neither hold nor
   predicted: 0 when the full gmcp list came first. A full `Char.Afflictions.List` still resets it (`afflictionList`).
+  An answer that finds nothing is the one line `You are in perfect health.` (280 of 1,307 answers, OURS): trigger `unknown_checks/008`, since 2026-12-24.
 - The hobble and disloyal-coward lines (`unknown_checks/001`, `003`, through `ataxia_hiddenShown`): one off, once
   while it lasts. The name is then EXCUSED (`ataxiaTemp.hiddenExcused`) until its own Remove or the next answer,
   so that Remove does not lower the count again (a predict excuses only `ataxia_PREDICT_MAX` s). An answer excuses
@@ -456,7 +462,10 @@ inside, not at the send, because a lost entry goes again): `ataxiaTemp.bladeCool
 Dragon, basher/002) and the shared slots' timers. A stamp of an ability whose fire line we read (`BR_FIRE_READ`), made by a send whose line never came, is no cooldown.
 **Mana and breath are asked again too (v4.7.849)** while a corrupted priest can come: `noManaFor`, and for a Dragon `ataxiaBasher_dragonKept` (basher/002), which makes the blast again with the summons that it needs now, else GUT. A TRANSMUTE of an older moment never goes.
 **The Avatar's piece is chosen again** (`lycPiece`, the order of `ataxiaBasher_lycanRound`): DEVOUR at `LYC_SLAY` % or less, else a ready FRENZY, else CLAW; under Haemophiliac a CLAW
-never becomes FRENZY, because the count of the room next door is not that room's. **A new owned battlerage row goes into `ataxiaBasher_brRows` too.** Its one user is the hit-and-run entry
+never becomes FRENZY, because the count of the room next door is not that room's. **A Shikudo Monk's combo is built again** for the form and the kata of now (`ataxiaBasher_monkKept`,
+basher/002, 2026-12-24): a combo of another form is refused; a round that only takes a form or a stance is never kept (`ataxiaBasher_monkNoHit`). **A new owned battlerage row goes into `ataxiaBasher_brRows` too.** **A knight's room attacks are priced again** (`ataxiaBasher_areaKept`, v4.7.860): TYRANNY and an Apostate's hands stand once in a room, so the spec's swing goes
+in their place (an Apostate's `deadeyes`); ARC goes only when three are still in there and their blows leave us above the escape line for its 4.4 s, a denizen with no
+record priced as the usual one of the ripple (`M._roomSum`), and not when the trips began for one big blow or for the measured rate of that room. Its one user is the hit-and-run entry
 ([mnemosyne/07](../mnemosyne/07-explorer.md), "The hit goes in without what is on its cooldown"). Tests: `src_new/tests/test_hit_and_run_2026_12_01.lua`.
 
 ## The Hunter's Avatar round (basher/001, v4.7.786)
@@ -478,16 +487,16 @@ v4.7.780 the measured DPS of the last 20 uses chose between claw, devour and the
 | Runewarden | own battlerage with the Culling Blade, FURY, uruz, dagaz and sowulu (not under `noArms`, not while an escape holds), FALCON RAKE (v4.7.786) | hugalaz, bisect, slaughter: balance (the class round keeps them) |
 | Infernal | battlerage, FURY, HYENA MAUL | deathaura (3.50 s eq, AB), quash (eq), gravehands/tyranny and arc (balance, they REPLACE the swing) |
 | Paladin, Unnamable (knights) | battlerage, FURY | arc (balance); FURY itself is 2.00 s eq (WIKI), kept by the maintainer's order |
-| Blademaster | battlerage, **SHIN PHOENIX** at 10 % health or less with 80 shin (new; `shindo_phoenix_321`: no cost line is recorded, so free is UNVERIFIED; arms 0; one gate with the class round, `ataxiaBasher_bmPhoenixDue`) | shin augment (4 s to activate), divine thunder storm (4.00 s eq), infuse (woven into the slash) |
+| Blademaster | battlerage, **SHIN PHOENIX** at 10 % health or less (25 % in the tower) with 80 shin (`shindo_phoenix_321`: no cost line is recorded, so free is UNVERIFIED; arms 0; one gate with the class round, `ataxiaBasher_bmPhoenixDue`) | shin augment (4 s to activate), divine thunder storm (4.00 s eq), infuse (woven into the slash) |
 | Psion | own battlerage, **PSI FORESIGHT** with Prophet of Creation (new; `psionics_foresight_2726`: no cost line, "Pre checks: equilibrium", arms 0; its cooldown is the game's line) | enact wrath, psi transcend, emulation keepers, upheaval (eq). DOUBTFUL, left out: the free shatter or radiate at 100 transcendence (it "requires eq and balance", the user; whether it takes balance is not recorded) |
-| Depthswalker | own battlerage, the **Terminus keepers** trusad, tsuura, mainaas when GMCP shows the defence down (new; `terminus_trusad_2431`, `_mainaas_2447`: word balance only, arms 0; the battlerage is told that the word balance is spent) | chrono blur (eq). DOUBTFUL, left out: the boosted chrono distortion (no eq cost, but whether it needs eq up is not captured), aeonic cash-in (replaces the swing) |
+| Depthswalker | own battlerage, the **Terminus keepers** trusad, tsuura, mainaas when GMCP shows the defence down (new; `terminus_trusad_2431`, `_mainaas_2447`: word balance only, arms 0; the battlerage is told that the word balance is spent). `intone thi`, the full heal, goes from the dispatchers (`ataxiaBasher_dwThiNow`, v4.7.858) | chrono blur (eq). DOUBTFUL, left out: the boosted chrono distortion (no eq cost, but whether it needs eq up is not captured), aeonic cash-in (replaces the swing) |
 | Golden Dragon | its **own** aeon/amnesia control battlerage (new: it got the shared assembler, which has none of it) | the other dragons: battlerage only; `summon <breath>` is off equilibrium but serves the BLAST, which the Avatar never sends |
 | Jester | battlerage | badjoke (eq), priestess card (balance); DOUBTFUL, left out: SLIPPERY (a defence raise, cost in no kb page), `wield blackjack;wield shield` (hands) |
 | Alchemist | battlerage | wrack (2.00 s balance), `wield shield` (hands) |
 | Apostate | battlerage | deathaura (eq), gravehands (balance) |
-| Bard | battlerage | punctuate (eq), dance and flourish (balance), `wield right rapier` (hands) |
+| Bard | `wield right rapier;wield left shield` (2026-12-24: a song leaves the lyre in the hand of the shield; not under `noArms`), battlerage; Songstep's Hawkstep in the attack's place (one balance, then 25% less damage) | flourish, Harrying and Wavedance: balance, and what they do for a CLAW is not known |
 | Magi | battlerage | every cast (eq); `elemental call` (no eq, WIKI) only serves the surge, which the Avatar never sends |
-| Monk | battlerage | kai choke, enfeeble, numb (eq) |
+| Monk | battlerage; `transmute` goes from the dispatchers (`ataxiaBasher_monkTransmuteNow`, v4.7.858) | kai choke, enfeeble, numb (eq) |
 | Priest | battlerage | angel power (2.75 s eq, WIKI) |
 | Serpent | battlerage | lightwall (4.00 s eq), wield, purge and secrete (hands, venom) |
 | Shaman | battlerage | the curses and jinxes (balance), `stand;wield shield` |

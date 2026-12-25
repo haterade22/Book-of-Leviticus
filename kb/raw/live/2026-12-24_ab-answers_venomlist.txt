@@ -1,0 +1,128 @@
+Answers of the live game on 2026-12-24, 19:07 to 19:09 (4.7.854, Serpent, out of a fight). The prompt lines are left out.
+
+## AB COMPOSITION REFRAIN
+Refrain (Composition)  ABADMIN ID: 3172       Known: No (254 lessons required)
+-------------------------------------------------------------------------------
+Syntax:            BLADE <attack> <song to refrain>
+Details:
+Melding song and steel in a perfection that only a true composer could
+appreciate, you may now strike with a song alongside a bladedance
+technique as well(*).
+
+* The refrain hits before the bladedance attack.
+
+Song effects when used as the refrain:
+Paean: Paralysis
+Bhajan: Dizziness
+Nomos: Breaks shield and lyre if either are present. If neither, breaks
+rebounding
+Gusheh: Addiction
+Ode: Asthma
+Ghazal: Slickness
+Elegy: Lethargy
+-------------------------------------------------------------------------------
+
+## AB APOSTASY PUNCTURE
+Puncture (Apostasy)  ABADMIN ID: 202          Known: No (1662 lessons required)
+-------------------------------------------------------------------------------
+Syntax:            DAEGGER PUNCTURE <target>
+Works on/against:  Adventurers
+Cooldown:          2.15 seconds of balance
+Details:
+By letting your daegger guide your hand, you may pierce the skin of an
+opponent, delivering a venom from the daemon's tip. Your daegger is able
+to identify and navigate your target's defences, allowing this attack to
+bypass any aura of rebounding surrounding him.
+-------------------------------------------------------------------------------
+
+## AB MEMORIUM BLASPHEMY
+Blasphemy (Memorium)  ABADMIN ID: 3256        Known: No (2123 lessons required)
+-------------------------------------------------------------------------------
+Syntax:            BLASPHEME <target> <logograph> <pestilence attack> <swarm>
+                   BLASPHEME <target> <pestilence attack> <swarm> <logograph>
+Details:
+You may now flawlessly weave your tracing with your wielding of the dark
+arts of pestilence.
+
+* This essentially lets you perform both actions in one command.
+-------------------------------------------------------------------------------
+
+## AB STRIKING DEATHSTRIKE
+Deathstrike (Striking)  ABADMIN ID: 283       Known: No (5003 lessons required)
+-------------------------------------------------------------------------------
+Syntax:            DEATHSTRIKE <target>
+Works on/against:  Adventurers
+Cooldown:          2.00 seconds of balance
+Details:
+With absolute knowledge of your victim's anatomy, unleashing a fatal combination of strikes to vulnerable points is but
+a matter of timing.
+-------------------------------------------------------------------------------
+
+## HELP DEATHSTRIKE
+No match found for "deathstrike", trying a search...
+Search results for "deathstrike":
+   No matches found.
+
+## VENOMLIST
+Vial                    Venom                          Doses    Months
+-------------------------------------------------------------------------------
+Obfuscated vial23374    the venom colocasia            240      ---
+Stone vial158007        the venom prefarar             13       ---
+Stone vial164128        the venom prefarar             200      ---
+Stone vial316569        the venom xentio               63       ---
+Stone vial336391        the venom euphorbia            82       ---
+Amethyst vial419970     the venom kalmia               50       ---
+Obfuscated vial421446   the venom aconite              240      ---
+Stone vial465001        the venom curare               136      ---
+Sapphire vial465681     the venom prefarar             200      ---
+Runic vial493175        the venom darkshade            88       ---
+Runic vial493214        the venom darkshade            100      ---
+Runic vial493234        the venom prefarar             200      ---
+Runic vial493319        the venom prefarar             59       ---
+Runic vial493525        the venom epseth               110      ---
+Onyx vial505145         the venom curare               200      ---
+Peridot vial512982      the venom xentio               200      ---
+Tourmaline vial514403   the venom prefarar             200      ---
+Jade vial514554         the venom darkshade            200      ---
+Amethyst vial514634     the venom kalmia               200      ---
+Peridot vial514658      the venom xentio               200      ---
+Ruby vial514758         the venom prefarar             200      ---
+Sapphire vial514825     the venom aconite              200      ---
+Sapphire vial514827     the venom gecko                103      ---
+Emerald vial515011      the venom slike                47       ---
+Emerald vial515013      the venom delphinium           47       ---
+Emerald vial515036      the venom euphorbia            200      ---
+Diamond vial515087      the venom digitalis            189      ---
+Jade vial515102         the venom aconite              200      ---
+Moonstone vial515120    the venom vernalius            66       ---
+Moonstone vial515129    the venom vernalius            200      ---
+Moonstone vial515134    the venom epseth               200      ---
+Quartz vial515231       the venom larkspur             168      ---
+Quartz vial515243       the venom vardrax              105      ---
+Glass vial515260        the venom epteth               155      ---
+Glass vial515304        the venom vernalius            200      ---
+Glass vial515338        the venom eurypteria           83       ---
+Quartz vial515377       the venom digitalis            200      ---
+Quartz vial515425       the venom larkspur             200      ---
+Diamond vial515698      the venom larkspur             200      ---
+Diamond vial515769      the venom aconite              200      ---
+Ruby vial515821         the venom vardrax              200      ---
+Ruby vial515854         the venom curare               200      ---
+Peridot vial529288      the venom eurypteria           200      ---
+Diamond vial573023      the venom voyria               184      ---
+Peridot vial574121      the venom voyria               200      ---
+Quartz vial574180       the venom gecko                200      ---
+Glass vial574310        the venom curare               200      ---
+Jade vial574399         the venom slike                200      ---
+Obfuscated vial620013   the venom vernalius            240      ---
+Obfuscated vial620039   the venom epteth               240      ---
+Obfuscated vial620044   the venom colocasia            240      ---
+Obfuscated vial620472   the venom xentio               240      ---
+-------------------------------------------------------------------------------
+
+## TALISMAN PIECES (its last lines: the answer ends with the rule, and no other line follows)
+P 1   the ink for a crumpled map        1     fallenelde crumpledmapink
+P 1   the compass rose for a crumpled m 1     fallenelde crumpledmapcompass
+      raclawicepieces
+P 1   the rim for a faceless coin       1     fallenelde facelesscoinrim
+----------------------------------------------------------------------------------

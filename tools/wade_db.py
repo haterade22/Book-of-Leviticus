@@ -78,7 +78,7 @@ create table wades(id integer primary key, source text, class text, class_src te
 -- wrote it, v4.7.684), derived (from what the basher sent: SPEC_VERBS), log + derived (some ripples each), null = not known or no knight.
 create table ripples(wade int, ripple int, started real, sec real, done int, partial int, waves int, spawn text,
   boss text, kills int, din int, dout int, combat real, minhp int, deaths int, lives int, dlevel int, dspeed int,
-  auto int, hidden int, dodge int, focus int, focusx int, revel_lines int, revel_cured int, revel_none int, spec text, dbase int,
+  auto int, hidden int, dodge int, focus int, focusx int, revel_lines int, revel_cured int, revel_none int, spec text, dbase int, class text,
   primary key(wade, ripple));   -- hidden: venoms with no name; null = afflictions were not counted yet
 -- dout: the damage we dealt, criticals and all. dbase: the same with each critical taken back to its plain hit (020 `dbase`, v4.7.830);
 -- null = a client before that wrote (a part of) the ripple.
@@ -86,6 +86,7 @@ create table ripples(wade int, ripple int, started real, sec real, done int, par
 -- focus: our FOCUS cures. focusx: the "lifts another malady" lines of Sohtanate's Suffering (020 `focus`, `focusx`). NOT the extra cures:
 -- the game prints that line with every FOCUS while the boon is held (OURS, 100 of 100, 2026-12-21), so nothing reads it as a share.
 -- null = not counted then
+-- class: the class that fought the ripple (classes_of below): a wade can be paused as one class and go on as another. wades.class is its last class.
 -- offers.ripple: the ripple that was beaten before the screen (1 also for the screen at the start of a wade: two screens with one number, so count by
 -- `screen`, never by ripple. A count by ripple said "two picks at ripple 1" for two weeks; there is one, v4.7.808). `screen` numbers the screens
 -- of one wade in their order: the wade log from 1, the part from the old history up to the last of its screens (0 and below where the log goes on).
@@ -160,6 +161,24 @@ SPEC_LEAST = 5               # rounds of one ripple that say the same
 SPEC_SHARE = 0.9             # and the share of its rounds
 
 
+def migrate_class(db):
+    """Add the nullable class of a ripple in place. A rebuild fills it; until then a reader takes the class of the wade."""
+    have = {r[1] for r in db.execute("pragma table_info(ripples)")}
+    if have and "class" not in have:
+        db.execute("alter table ripples add column class text")
+
+
+def classes_of(w):
+    """{ripple: class}, the class that fought each ripple. A `status` row has the class (`who`), and the LAST one of a ripple counts, not the first: at the
+    boon screen the status already names the next ripple, so a wade that is paused there as a Bard and goes on as a Runewarden has a Bard's row of the
+    ripple that the Runewarden fights (2026-12-19 and 12-20, ripple 15). A ripple with no such row has the class of the one before it."""
+    said = w.get("classes") or {}
+    last, out = said[min(said)] if said else w["class"], {}
+    for n in sorted(w["ripples"]):
+        last = out[n] = said.get(n, last)
+    return out
+
+
 def migrate_spec(db):
     """Add the nullable spec columns in place. A rebuild fills them."""
     for table, names in (("wades", ("spec", "spec_src")), ("ripples", ("spec",))):
@@ -171,25 +190,24 @@ def migrate_spec(db):
 
 def specs_of(w, rounds):
     """({ripple: spec}, the wade's spec, its source). `rounds` = {(ripple, spec): n} of the decision log. What the client wrote wins."""
-    if w["class"] not in KNIGHTS:
-        return {}, None, None
-    said, out, src = w.get("specs", {}), {}, set()
+    classes = classes_of(w)
+    said, out, src = w.get("specs", {}), {}, {}
     for n, r in sorted(w["ripples"].items()):
+        if classes[n] not in KNIGHTS:
+            continue
         if n in said:
-            out[n] = said[n]
-            src.add("log")
+            out[n], src[n] = said[n], "log"
             continue
         mine = collections.Counter({s: c for (rip, s), c in rounds.items() if rip == n and (s != "Sword and Shield" or (r.get("kills") or 0) > 0)})
         top = mine.most_common(1)
         if top and top[0][1] >= SPEC_LEAST and top[0][1] >= SPEC_SHARE * sum(mine.values()):
-            out[n] = top[0][0]
-            src.add("derived")
-    order = []
-    for n in sorted(out):
+            out[n], src[n] = top[0][0], "derived"
+    order, own = [], [n for n in sorted(out) if classes[n] == w["class"]]       # the spec of the wade is that of its own class
+    for n in own:
         for s in out[n].split(" + "):
             if s not in order:
                 order.append(s)
-    return out, " + ".join(order) or None, " + ".join(sorted(src, reverse=True)) or None
+    return out, " + ".join(order) or None, " + ".join(sorted({src[n] for n in own}, reverse=True)) or None
 
 
 def spec_rounds(decisions):
@@ -413,7 +431,7 @@ def new_wade(source):
             "affixes": set(), "kills": collections.Counter(), "hits": {}, "tactics": collections.Counter(), "limbs": collections.Counter(),
             "affs": {}, "out": {}, "picks": {}, "revel": collections.Counter(),
             "deaths": [], "held": None, "screen": 0, "closed": False, "season": DEFAULT_SEASON,
-            "band": None, "band_how": None, "bands": {}, "claimed": 0, "specs": {}}
+            "band": None, "band_how": None, "bands": {}, "claimed": 0, "specs": {}, "classes": {}}
 
 
 def touch(w, n):
@@ -540,6 +558,10 @@ def apply_row(w, r):
         w["who"] = who
         if who.get("class"):
             w["class"], w["class_src"] = who["class"], "log"
+            if n:
+                if w["classes"].get(n, who["class"]) != who["class"]:
+                    w["specs"].pop(n, None)             # the spec of the knight who did not fight it
+                w["classes"][n] = who["class"]
         w["race"] = who.get("race") or w["race"]
     knight = who.get("knight") or (r.get("knight") if e == "spec" else None)
     if knight and n:
@@ -719,6 +741,28 @@ def add_out(w, n, o):
             p = w["picks"].setdefault((n, str(pick)), [0, 0, 0])
             for i in range(3):
                 p[i] += num(three[i])
+
+
+SAVED = re.compile(r"RIGHTEOUS FIRE -- saved from death \(the fire line\)")
+SAVED_WITHIN = 2.0                      # seconds from "You have been slain" to the game's fire line (OURS: 0.48 and 0.28; the client waits 1.5)
+
+
+def without_saves(rows, echoes):
+    """A death that Wrath and Righteousness took back is none. Until 2026-12-21 the client wrote it all the same when it took our hour for spent: 2026-12-19
+    12:49:49 and 16:46:14. The proof is the client's own line at the GAME'S fire line; a jump of the health is only a reading (recklessness hides it).
+    Returns (the rows without those deaths, the deaths taken out). The ripple's row counts its deaths too: write that count down with `unsaved`."""
+    saves = [e["t"] for e in echoes if SAVED.search(e["text"])]
+    gone = [r for r in rows if r["e"] == "death" and any(0 <= s - r["t"] <= SAVED_WITHIN for s in saves)]
+    return [r for r in rows if not any(r is g for g in gone)], gone
+
+
+def unsaved(wades, gone):
+    """Take the deaths of `without_saves` out of the count of their ripple."""
+    for g in gone:
+        for w in wades:
+            r = w["ripples"].get(g.get("n")) if (w.get("started") or 0) <= g["t"] <= (w.get("ended") or 0) else None
+            if r and r.get("deaths"):
+                r["deaths"] -= 1
 
 
 def journal_wades(rows):
@@ -942,6 +986,7 @@ def write_db(path, wades, library, visit_rows, meta, decision_rows=None):
     rounds = spec_rounds(joined[0]) if joined else {}
     for i, w in enumerate(wades, 1):
         specs, spec, spec_src = specs_of(w, rounds.get(i, {}))
+        classes = classes_of(w)
         a, b, s = w["who0"], w["who"], w["stat"]
         xp = b["lvl"] - a["lvl"] if a.get("lvl") and b.get("lvl") else None
         gold = b["gold"] - a["gold"] if a.get("gold") is not None and b.get("gold") is not None else None
@@ -953,11 +998,11 @@ def write_db(path, wades, library, visit_rows, meta, decision_rows=None):
             spec, spec_src))
         db.executemany("insert into band_screens values(?,?,?,?,?,?,?)", [(i,) + x for _, x in sorted(w.get("bands", {}).items())])
         for n, r in sorted(w["ripples"].items()):
-            db.execute("insert into ripples values(%s)" % ",".join("?" * 28), (
+            db.execute("insert into ripples values(%s)" % ",".join("?" * 29), (
                 i, n, r.get("started"), r.get("sec"), r.get("done", 0), r.get("partial"), r.get("waves"), r.get("spawn"),
                 r.get("boss"), r.get("kills"), r.get("din"), r.get("dout"), r.get("combat"), r.get("minhp"),
                 r.get("deaths"), r.get("lives"), r.get("dlevel"), r.get("dspeed"), r.get("auto"), r.get("hidden"), r.get("dodge"), r.get("focus"), r.get("focusx"))
-                + tuple(None if r.get("revel_missing") else r.get("revel_" + k) for k in ("lines", "cured", "none")) + (specs.get(n), r.get("dbase")))
+                + tuple(None if r.get("revel_missing") else r.get("revel_" + k) for k in ("lines", "cured", "none")) + (specs.get(n), r.get("dbase"), classes[n]))
             for pool, p in sorted(r.get("resources", {}).items()):
                 # No row for wholly old coverage. A mixed row stays visible with complete=0.
                 if p["minpct"] is not None:
@@ -1020,6 +1065,8 @@ def build(profile, out=OUT, offline=False):
     if profile:
         copy_sources(profile, out)
     rows, bad = read_journal(os.path.join(out, "journal"))
+    decided = read_decisions(os.path.join(out, "decisions"))
+    rows, saved = without_saves(rows, decided["e"])
     hist_path = os.path.join(out, "mnemosyne_history.lua")
     live = load_table(hist_path) if os.path.exists(hist_path) else {}
     notes = []
@@ -1031,11 +1078,12 @@ def build(profile, out=OUT, offline=False):
     if old and not rows:
         old[-1]["reason"] = "open"           # the log has not started yet: nothing says that this one is over
     wades = join_history(old, journal_wades(rows))
+    unsaved(wades, saved)
     set_seasons(wades, hist["runSeasons"])
     path = os.path.join(out, "wades.db")
     meta = {"rows": len(rows), "bad_rows": bad, "profile": profile or "", "archive_notes": len(notes)}
     write_db(path, wades, hist.get("boonLibrary") or {}, visits(os.path.join(out, "Database_expdb.db")), meta,
-             read_decisions(os.path.join(out, "decisions")))
+             decided)
     return path, wades, meta
 
 
@@ -1048,12 +1096,14 @@ def migrate(out):
             migrate_resources(db)
             migrate_offence(db)
             migrate_spec(db)
+            migrate_class(db)
     finally:
         db.close()
     print("Revel schema ready; old counters remain unknown.")
     print("Crit schema ready; the 128x and unknown tiers of old rows remain unknown.")
     print("Resource schema ready; old pools and claim measurements remain unknown.")
     print("Spec columns ready; a rebuild (no argument) fills them, also for old wades where the decision log proves the spec.")
+    print("Class column of a ripple ready; a rebuild fills it. Until then each ripple counts for the class of its wade.")
     return 0
 
 

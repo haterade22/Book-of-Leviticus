@@ -39,7 +39,10 @@ patterns:
 -- in kb/raw/logs/2026-08-19_leviticus_blademaster-vs-sentinel_loss_Sentinel.txt:1108 and :1395). The bash profile's
 -- release waits for it, and it settles an unknown set (ataxia/008 ataxia_bashSwitchSeen, v4.7.706).
 if ataxia_bashSwitchSeen then ataxia_bashSwitchSeen(matches[2]) end
+if ataxia_curingsetSeen then ataxia_curingsetSeen(matches[2]) end
 
 -- A set carries its own defence list (v4.7.709). A line our own switchers did not mark is a hand-typed or foreign
 -- switch: re-apply our list once (deffing/001 ataxia_switchLineSeen).
-if ataxia_switchLineSeen then ataxia_switchLineSeen(matches[2]) end
+-- The priorities follow a switch of that kind too (2026-12-24, ataxia/002 ataxia_prioSwitchSeen).
+local whose = ataxia_switchLineSeen and ataxia_switchLineSeen(matches[2])
+if ataxia_prioSwitchSeen then ataxia_prioSwitchSeen(matches[2], whose == "ours") end

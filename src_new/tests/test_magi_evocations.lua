@@ -43,6 +43,7 @@ send = function(c) sent[#sent + 1] = c end
 function ataxiaBasher_assembleBattlerage() return "BRAGE" end
 
 local loadErr
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/ataxia/003_Queueing_Related.lua") -- ataxiaBasher_onFloodCast and onGustCast
 local okLoad, errLoad = pcall(dofile, "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua")
 if not okLoad then loadErr = tostring(errLoad) end
 ataxiaBasher_stormhammer = function() end

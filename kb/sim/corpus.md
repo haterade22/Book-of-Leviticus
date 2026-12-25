@@ -5,7 +5,7 @@ never edit by hand (checked in CI, step `fight-corpus-test`). The data is `corpu
 `.claude/projects/fight-corpus/README.md`. OURS = our recorder or our own client log; ANOTHER PLAYER = a log
 another player made: evidence of what happened to them, not a rule.
 
-159 fights (ANOTHER PLAYER 80, OURS 79), 109 with stamps, 166319 events (prompts not counted).
+159 fights (ANOTHER PLAYER 80, OURS 79), 109 with stamps, 166326 events (prompts not counted).
 
 ## Coverage
 
@@ -14,8 +14,8 @@ A line row is categorised when a rule names it (layer 2); the rest are UNKNOWN, 
 | Grade | Line rows | Categorised | Coverage |
 |---|---|---|---|
 | ANOTHER PLAYER | 323018 | 239210 | 74.1% |
-| OURS | 162065 | 103176 | 63.7% |
-| all | 485083 | 342386 | 70.6% |
+| OURS | 162065 | 103183 | 63.7% |
+| all | 485083 | 342393 | 70.6% |
 
 ## Fights
 
@@ -53,7 +53,7 @@ A line row is categorised when a rule names it (layer 2); the rest are UNKNOWN, 
 | JDvzR7j7 | ANOTHER PLAYER | ? | Earthlord | Vothaec (Sentinel, 98) | loss | 115.4 | 1193 | 79.4% | 513 |
 | uW_VbgR | ANOTHER PLAYER | ? | Earthlord | Vothaec (Sentinel, 19) | noresult | 24.3 | 214 | 82.7% | 77 |
 | shikudo-group-alias-2 (copy) | OURS | us | Monk | Akri (Depthswalker, 7), Antoninus (Runewarden, 5), Argyle (?, 0), Crixos (Runewarden, 3), Dol (?, 0), Kaden (?, 0), Kutcher (Depthswalker, 4), Vrox (?, 1) | loss | 285.4 | 2031 | 57.6% | 2269 |
-| shikudo-group-alias (copy) | OURS | us | Monk | Harkon (Pariah, 24), Lauryyn (?, 0), Tabethys (Magi, 17), Vasyly (Runewarden, 14), Xylarys (?, 0) | win | 1559.5 | 3655 | 60.3% | 3696 |
+| shikudo-group-alias (copy) | OURS | us | Monk | Eoka (Bard, 4), Harkon (Pariah, 24), Lauryyn (?, 0), Tabethys (Magi, 17), Vasyly (Runewarden, 14), Xylarys (?, 0) | win | 1559.5 | 3657 | 60.4% | 3694 |
 | serpent-spar-saibel (copy) | OURS | us | ? | - | unknown | 88.4 | 494 | 89.1% | 100 |
 | mtfwoA4F | ANOTHER PLAYER | Zax | Shaman | - | unknown | 20.8 | 168 | 85.8% | 87 |
 | mnemosyne-nightmare-death | OURS | us | ? | - | loss | 18.9 | 93 | 50.8% | 130 |
@@ -124,9 +124,9 @@ A line row is categorised when a rule names it (layer 2); the rest are UNKNOWN, 
 | ours/142952_Mystor | OURS | us | Monk | Mystor (Shaman, 0) | noresult | 16.8 | 3 | 30.0% | 7 |
 | ours/080944_Lauryyn | OURS | us | Monk | Lauryyn (?, 0), Tabethys (Magi, 3), Vasyly (Runewarden, 3) | win | 23.8 | 447 | 58.0% | 374 |
 | ours/081009_Froedine | OURS | us | Monk | Froedine (?, 0), Vasyly (Runewarden, 6) | noresult | 270.7 | 1237 | 66.2% | 1043 |
-| ours/081532_Tabethys | OURS | us | Monk | Harkon (Pariah, 24), Lauryyn (?, 0), Tabethys (Magi, 13), Vasyly (Runewarden, 5), Xylarys (?, 0) | noresult | 847.2 | 1988 | 62.4% | 2298 |
+| ours/081532_Tabethys | OURS | us | Monk | Eoka (?, 3), Harkon (Pariah, 24), Lauryyn (?, 0), Tabethys (Magi, 13), Vasyly (Runewarden, 5), Xylarys (?, 0) | noresult | 847.2 | 1991 | 62.5% | 2295 |
 | ours/102138_Tabethys | OURS | us | Monk | Akri (Depthswalker, 7), Antoninus (Runewarden, 5), Argyle (?, 0), Crixos (Runewarden, 3), Dol (?, 0), Kaden (?, 0), Kutcher (Depthswalker, 3), Tabethys (Magi, 2), Vrox (?, 1) | loss | 165.6 | 2382 | 59.0% | 2013 |
-| ours/102828_Harkon | OURS | us | Monk | Dunn (Magi, 4), Harkon (Pariah, 9), Tabethys (Magi, 6) | noresult | 315.6 | 1442 | 67.3% | 1234 |
+| ours/102828_Harkon | OURS | us | Monk | Dunn (Magi, 4), Harkon (Pariah, 9), Tabethys (Magi, 6) | noresult | 315.6 | 1443 | 67.4% | 1233 |
 | ours/120238_Aegoth | OURS | us | Infernal | Aegoth (Magi, 1), Lauryyn (Druid, 8) | noresult | 155.6 | 483 | 66.5% | 365 |
 | ours/164635_Saibel | OURS | us | Serpent | Saibel (?, 0) | noresult | 119.1 | 559 | 74.3% | 224 |
 | ours/150356_Proficy | OURS | us | Serpent | Proficy (Infernal, 7) | noresult | 65.0 | 126 | 77.1% | 46 |
@@ -154,7 +154,7 @@ A line row is categorised when a rule names it (layer 2); the rest are UNKNOWN, 
 | ours/133739_Tharonus | OURS | us | Serpent | Tharonus (?, 0) | noresult | 29.8 | 167 | 66.1% | 81 |
 | ours/134020_Aegoth | OURS | us | Serpent | Aegoth (Magi, 4) | noresult | 75.9 | 2332 | 95.4% | 125 |
 | ours/134154_Tharonus | OURS | us | Serpent | Aegoth (Magi, 4), Tharonus (?, 0) | noresult | 152.6 | 289 | 51.4% | 287 |
-| ours/114014_Tharonus | OURS | us | Serpent | Dunn (?, 5), Tabethys (Magi, 4), Tharonus (?, 0) | noresult | 240.7 | 668 | 58.7% | 746 |
+| ours/114014_Tharonus | OURS | us | Serpent | Dunn (?, 5), Tabethys (Magi, 4), Tharonus (?, 0) | noresult | 240.7 | 669 | 58.8% | 745 |
 | ours/094536_Ficus | OURS | us | Serpent | Ficus (?, 0), Jakiro (Druid, 12) | noresult | 78.9 | 594 | 50.9% | 569 |
 | ours/094806_Ilsevar | OURS | us | Serpent | Ilsevar (?, 0) | win | 10.0 | 122 | 53.0% | 86 |
 | ours/095316_Crixos | OURS | us | Serpent | Crixos (?, 0) | noresult | 81.1 | 342 | 41.5% | 471 |
@@ -181,7 +181,7 @@ A line row is categorised when a rule names it (layer 2); the rest are UNKNOWN, 
 | ours/135420_Titonus | OURS | us | Runewarden | Titonus (?, 0) | noresult | 529.5 | 569 | 49.0% | 1094 |
 | ours/175548_Minkai | OURS | us | Runewarden | Gavai (Runewarden, 7), Minkai (?, 0) | noresult | 123.6 | 917 | 44.6% | 1154 |
 
-## The UNKNOWN queue (top 30 of 22842 shapes, 142697 rows)
+## The UNKNOWN queue (top 30 of 22841 shapes, 142690 rows)
 
 Rows no rule knows, by shape (names X, numbers N), most frequent first. Each one is a new game line to file
 (a rule here, a kb fact) or a client's noise to name. `--audit` prints the top 20.
@@ -643,78 +643,78 @@ all are in corpus.json.
 | ANOTHER PLAYER | self | tree | paralysis | n=23 p10 0.22 median 0.71 p90 1.25 mean 0.80 | n=80 p10 0.01 median 0.19 p90 7.82 | +0.52 |  |
 | ANOTHER PLAYER | self | tree | slickness | n=9 p10 0.08 median 0.19 p90 0.69 mean 0.32 | n=94 p10 0.03 median 0.26 p90 5.86 | -0.07 |  |
 | ANOTHER PLAYER | self | tree | weariness | n=34 p10 0.04 median 0.19 p90 0.95 mean 0.45 | n=69 p10 0.02 median 0.56 p90 8.34 | -0.37 |  |
-| OURS | opponent | attack | Nausea | n=46 p10 1.79 median 2.23 p90 5.34 mean 3.08 | n=761 p10 1.79 median 2.04 p90 3.83 | +0.19 |  |
-| OURS | opponent | attack | Weariness | n=46 p10 1.79 median 2.23 p90 5.34 mean 3.08 | n=761 p10 1.79 median 2.04 p90 3.83 | +0.19 |  |
-| OURS | opponent | attack | addiction | n=66 p10 1.73 median 2.13 p90 5.34 mean 2.89 | n=741 p10 1.79 median 2.05 p90 3.88 | +0.08 |  |
-| OURS | opponent | attack | aeon | n=3 p10 1.75 median 1.83 p90 1.86 mean 1.81 | n=804 p10 1.79 median 2.06 p90 4.08 | -0.22 | thin |
-| OURS | opponent | attack | anorexia | n=4 p10 1.77 median 2.08 p90 2.10 mean 1.98 | n=803 p10 1.79 median 2.05 p90 4.09 | +0.03 | thin |
-| OURS | opponent | attack | asthma | n=321 p10 1.79 median 2.01 p90 3.76 mean 2.47 | n=486 p10 1.79 median 2.07 p90 4.18 | -0.06 |  |
-| OURS | opponent | attack | blindness | n=135 p10 1.73 median 2.04 p90 5.25 mean 2.67 | n=672 p10 1.79 median 2.06 p90 3.71 | -0.02 |  |
-| OURS | opponent | attack | blistered | n=66 p10 1.63 median 1.84 p90 4.84 mean 2.49 | n=741 p10 1.81 median 2.06 p90 4.05 | -0.23 |  |
-| OURS | opponent | attack | brokenleftarm | n=18 p10 1.69 median 1.81 p90 3.97 mean 2.43 | n=789 p10 1.79 median 2.06 p90 4.07 | -0.25 |  |
-| OURS | opponent | attack | brokenleftleg | n=17 p10 1.86 median 2.05 p90 3.48 mean 2.47 | n=790 p10 1.79 median 2.06 p90 4.06 | -0.01 |  |
-| OURS | opponent | attack | brokenrightarm | n=5 p10 1.89 median 2.83 p90 5.97 mean 3.55 | n=802 p10 1.79 median 2.05 p90 4.06 | +0.78 |  |
-| OURS | opponent | attack | brokenrightleg | n=5 p10 1.84 median 1.89 p90 3.27 mean 2.33 | n=802 p10 1.79 median 2.06 p90 4.06 | -0.16 |  |
-| OURS | opponent | attack | burning | n=76 p10 1.63 median 1.86 p90 4.01 mean 2.47 | n=731 p10 1.81 median 2.06 p90 4.06 | -0.20 |  |
-| OURS | opponent | attack | clumsiness | n=667 p10 1.79 median 2.04 p90 3.77 mean 2.50 | n=140 p10 1.74 median 2.10 p90 5.01 | -0.06 |  |
-| OURS | opponent | attack | confusion | n=339 p10 1.81 median 2.08 p90 4.21 mean 2.60 | n=468 p10 1.78 median 1.99 p90 3.74 | +0.10 |  |
-| OURS | opponent | attack | crackedribs | n=44 p10 1.73 median 1.88 p90 3.83 mean 2.47 | n=763 p10 1.79 median 2.06 p90 4.09 | -0.18 |  |
-| OURS | opponent | attack | darkshade | n=52 p10 1.94 median 2.08 p90 4.08 mean 2.52 | n=755 p10 1.78 median 2.04 p90 4.06 | +0.03 |  |
-| OURS | opponent | attack | deadening | n=3 p10 1.90 median 1.99 p90 2.03 mean 1.97 | n=804 p10 1.79 median 2.06 p90 4.08 | -0.06 | thin |
-| OURS | opponent | attack | deafness | n=131 p10 1.74 median 1.97 p90 5.34 mean 2.79 | n=676 p10 1.79 median 2.06 p90 3.69 | -0.09 |  |
-| OURS | opponent | attack | depression | n=11 p10 1.71 median 1.85 p90 3.83 mean 2.53 | n=796 p10 1.79 median 2.06 p90 4.08 | -0.21 |  |
-| OURS | opponent | attack | disloyalty | n=105 p10 1.81 median 2.04 p90 3.81 mean 2.44 | n=702 p10 1.78 median 2.06 p90 4.09 | -0.01 |  |
-| OURS | opponent | attack | disrupted | n=23 p10 1.92 median 2.09 p90 5.81 mean 3.00 | n=784 p10 1.79 median 2.05 p90 3.83 | +0.05 |  |
-| OURS | opponent | attack | dizziness | n=208 p10 1.81 median 1.95 p90 3.20 mean 2.31 | n=599 p10 1.78 median 2.08 p90 4.20 | -0.12 |  |
-| OURS | opponent | attack | epilepsy | n=25 p10 1.83 median 2.59 p90 5.30 mean 3.02 | n=782 p10 1.79 median 2.05 p90 4.04 | +0.55 |  |
-| OURS | opponent | attack | fangbarrier | n=238 p10 1.84 median 2.07 p90 3.56 mean 2.43 | n=569 p10 1.77 median 2.03 p90 4.21 | +0.04 |  |
-| OURS | opponent | attack | fratricide | n=295 p10 1.88 median 2.10 p90 4.15 mean 2.56 | n=512 p10 1.75 median 1.97 p90 3.83 | +0.13 |  |
-| OURS | opponent | attack | frostbite | n=72 p10 1.62 median 1.84 p90 4.14 mean 2.49 | n=735 p10 1.81 median 2.06 p90 4.06 | -0.22 |  |
-| OURS | opponent | attack | generosity | n=15 p10 1.89 median 1.98 p90 2.57 mean 2.12 | n=792 p10 1.79 median 2.06 p90 4.12 | -0.07 |  |
-| OURS | opponent | attack | haemophilia | n=70 p10 1.73 median 2.18 p90 5.68 mean 2.91 | n=737 p10 1.79 median 2.04 p90 3.83 | +0.13 |  |
-| OURS | opponent | attack | hamstring | n=68 p10 1.69 median 1.90 p90 4.61 mean 2.57 | n=739 p10 1.79 median 2.06 p90 4.05 | -0.16 |  |
-| OURS | opponent | attack | healthleech | n=165 p10 1.74 median 2.04 p90 5.55 mean 2.83 | n=642 p10 1.81 median 2.06 p90 3.60 | -0.01 |  |
-| OURS | opponent | attack | horripilation | n=19 p10 1.75 median 1.89 p90 2.49 mean 2.26 | n=788 p10 1.79 median 2.06 p90 4.10 | -0.16 |  |
-| OURS | opponent | attack | hypnoseal | n=14 p10 1.95 median 2.10 p90 3.08 mean 2.35 | n=793 p10 1.79 median 2.05 p90 4.12 | +0.05 |  |
-| OURS | opponent | attack | hypnotised | n=115 p10 1.95 median 2.09 p90 3.08 mean 2.42 | n=692 p10 1.78 median 2.04 p90 4.17 | +0.05 |  |
-| OURS | opponent | attack | hypnotising | n=140 p10 1.95 median 2.09 p90 3.12 mean 2.46 | n=667 p10 1.78 median 2.03 p90 4.17 | +0.06 |  |
-| OURS | opponent | attack | hypochondria | n=225 p10 1.89 median 2.08 p90 3.48 mean 2.46 | n=582 p10 1.76 median 2.01 p90 4.19 | +0.07 |  |
-| OURS | opponent | attack | impatience | n=372 p10 1.79 median 1.99 p90 4.16 mean 2.52 | n=435 p10 1.79 median 2.07 p90 3.98 | -0.08 |  |
-| OURS | opponent | attack | itching | n=20 p10 2.06 median 2.25 p90 6.06 mean 3.09 | n=787 p10 1.79 median 2.04 p90 3.85 | +0.20 |  |
-| OURS | opponent | attack | justice | n=21 p10 1.72 median 1.93 p90 5.50 mean 3.03 | n=786 p10 1.79 median 2.06 p90 3.96 | -0.12 |  |
-| OURS | opponent | attack | lethargy | n=91 p10 1.72 median 2.01 p90 5.99 mean 2.78 | n=716 p10 1.79 median 2.06 p90 3.71 | -0.05 |  |
-| OURS | opponent | attack | manaleech | n=239 p10 1.81 median 1.95 p90 3.20 mean 2.31 | n=568 p10 1.78 median 2.08 p90 4.29 | -0.12 |  |
-| OURS | opponent | attack | masochism | n=124 p10 1.85 median 2.06 p90 3.81 mean 2.46 | n=683 p10 1.78 median 2.04 p90 4.09 | +0.02 |  |
-| OURS | opponent | attack | nausea | n=243 p10 1.72 median 2.01 p90 5.32 mean 2.72 | n=564 p10 1.82 median 2.07 p90 3.60 | -0.05 |  |
-| OURS | opponent | attack | nocaloric | n=25 p10 1.70 median 1.81 p90 4.63 mean 2.65 | n=782 p10 1.79 median 2.06 p90 4.06 | -0.24 |  |
-| OURS | opponent | attack | nodeaf | n=108 p10 1.73 median 2.08 p90 6.46 mean 3.06 | n=699 p10 1.79 median 2.05 p90 3.61 | +0.03 |  |
-| OURS | opponent | attack | nospeed | n=27 p10 1.74 median 2.17 p90 3.15 mean 2.36 | n=780 p10 1.79 median 2.05 p90 4.13 | +0.12 |  |
-| OURS | opponent | attack | notemperance | n=13 p10 1.86 median 1.93 p90 6.42 mean 3.08 | n=794 p10 1.79 median 2.06 p90 4.00 | -0.12 |  |
-| OURS | opponent | attack | paralysis | n=119 p10 1.74 median 2.06 p90 6.52 mean 2.93 | n=688 p10 1.79 median 2.05 p90 3.68 | +0.01 |  |
-| OURS | opponent | attack | paranoia | n=43 p10 1.73 median 2.07 p90 6.26 mean 3.11 | n=764 p10 1.79 median 2.05 p90 3.72 | +0.02 |  |
-| OURS | opponent | attack | parasite | n=60 p10 1.71 median 2.24 p90 6.50 mean 3.23 | n=747 p10 1.79 median 2.05 p90 3.70 | +0.19 |  |
-| OURS | opponent | attack | prone | n=48 p10 1.73 median 2.15 p90 5.19 mean 2.79 | n=759 p10 1.79 median 2.05 p90 3.91 | +0.10 |  |
-| OURS | opponent | attack | rebounding | n=49 p10 1.79 median 2.01 p90 3.77 mean 2.52 | n=758 p10 1.79 median 2.06 p90 4.10 | -0.05 |  |
-| OURS | opponent | attack | recklessness | n=27 p10 1.97 median 2.10 p90 6.35 mean 3.13 | n=780 p10 1.79 median 2.04 p90 3.82 | +0.06 |  |
-| OURS | opponent | attack | retribution | n=21 p10 1.72 median 1.93 p90 5.50 mean 3.03 | n=786 p10 1.79 median 2.06 p90 3.96 | -0.12 |  |
-| OURS | opponent | attack | sandfever | n=9 p10 1.77 median 2.39 p90 2.99 mean 2.41 | n=798 p10 1.79 median 2.05 p90 4.10 | +0.34 |  |
-| OURS | opponent | attack | scalded | n=59 p10 1.70 median 1.88 p90 3.83 mean 2.39 | n=748 p10 1.79 median 2.06 p90 4.10 | -0.18 |  |
-| OURS | opponent | attack | scytherus | n=39 p10 1.73 median 2.11 p90 4.10 mean 2.67 | n=768 p10 1.79 median 2.05 p90 4.07 | +0.06 |  |
-| OURS | opponent | attack | selarnia | n=22 p10 2.05 median 2.10 p90 5.88 mean 3.05 | n=785 p10 1.79 median 2.04 p90 3.83 | +0.05 |  |
-| OURS | opponent | attack | sensitivity | n=76 p10 1.72 median 2.03 p90 5.43 mean 2.83 | n=731 p10 1.79 median 2.06 p90 3.73 | -0.02 |  |
-| OURS | opponent | attack | shadowmadness | n=18 p10 1.72 median 2.11 p90 5.78 mean 3.24 | n=789 p10 1.79 median 2.06 p90 3.83 | +0.06 |  |
-| OURS | opponent | attack | shield | n=24 p10 1.75 median 1.90 p90 3.33 mean 2.43 | n=783 p10 1.79 median 2.06 p90 4.09 | -0.15 |  |
-| OURS | opponent | attack | sileris | n=238 p10 1.84 median 2.07 p90 3.56 mean 2.43 | n=569 p10 1.77 median 2.03 p90 4.21 | +0.04 |  |
-| OURS | opponent | attack | slickness | n=73 p10 1.79 median 2.04 p90 3.68 mean 2.43 | n=734 p10 1.79 median 2.06 p90 4.12 | -0.02 |  |
-| OURS | opponent | attack | snapped | n=21 p10 1.90 median 2.12 p90 3.45 mean 2.41 | n=786 p10 1.79 median 2.05 p90 4.11 | +0.07 |  |
-| OURS | opponent | attack | stun | n=7 p10 1.79 median 3.82 p90 7.45 mean 4.08 | n=800 p10 1.79 median 2.05 p90 3.89 | +1.77 |  |
-| OURS | opponent | attack | stupidity | n=320 p10 1.79 median 1.98 p90 3.47 mean 2.41 | n=487 p10 1.79 median 2.07 p90 4.28 | -0.09 |  |
-| OURS | opponent | attack | stuttering | n=44 p10 1.58 median 1.83 p90 2.56 mean 2.35 | n=763 p10 1.80 median 2.06 p90 4.09 | -0.22 |  |
-| OURS | opponent | attack | timeloop | n=84 p10 1.75 median 2.05 p90 6.43 mean 3.11 | n=723 p10 1.79 median 2.06 p90 3.58 | -0.00 |  |
-| OURS | opponent | attack | vertigo | n=189 p10 1.81 median 1.96 p90 3.20 mean 2.30 | n=618 p10 1.78 median 2.07 p90 4.21 | -0.12 |  |
-| OURS | opponent | attack | voyria | n=28 p10 2.04 median 2.11 p90 5.45 mean 2.86 | n=779 p10 1.79 median 2.04 p90 3.84 | +0.07 |  |
-| OURS | opponent | attack | waterbond | n=18 p10 1.72 median 1.89 p90 2.64 mean 2.27 | n=789 p10 1.79 median 2.06 p90 4.10 | -0.16 |  |
-| OURS | opponent | attack | weariness | n=480 p10 1.78 median 2.04 p90 3.71 mean 2.47 | n=327 p10 1.81 median 2.07 p90 4.18 | -0.04 |  |
+| OURS | opponent | attack | Nausea | n=46 p10 1.79 median 2.23 p90 5.34 mean 3.08 | n=762 p10 1.79 median 2.04 p90 4.03 | +0.19 |  |
+| OURS | opponent | attack | Weariness | n=46 p10 1.79 median 2.23 p90 5.34 mean 3.08 | n=762 p10 1.79 median 2.04 p90 4.03 | +0.19 |  |
+| OURS | opponent | attack | addiction | n=67 p10 1.73 median 2.13 p90 6.06 mean 2.99 | n=741 p10 1.79 median 2.05 p90 3.88 | +0.09 |  |
+| OURS | opponent | attack | aeon | n=3 p10 1.75 median 1.83 p90 1.86 mean 1.81 | n=805 p10 1.79 median 2.06 p90 4.11 | -0.22 | thin |
+| OURS | opponent | attack | anorexia | n=4 p10 1.77 median 2.08 p90 2.10 mean 1.98 | n=804 p10 1.79 median 2.05 p90 4.12 | +0.03 | thin |
+| OURS | opponent | attack | asthma | n=321 p10 1.79 median 2.01 p90 3.76 mean 2.47 | n=487 p10 1.79 median 2.07 p90 4.21 | -0.06 |  |
+| OURS | opponent | attack | blindness | n=135 p10 1.73 median 2.04 p90 5.25 mean 2.67 | n=673 p10 1.79 median 2.06 p90 3.72 | -0.02 |  |
+| OURS | opponent | attack | blistered | n=66 p10 1.63 median 1.84 p90 4.84 mean 2.49 | n=742 p10 1.81 median 2.06 p90 4.06 | -0.23 |  |
+| OURS | opponent | attack | brokenleftarm | n=18 p10 1.69 median 1.81 p90 3.97 mean 2.43 | n=790 p10 1.79 median 2.06 p90 4.10 | -0.25 |  |
+| OURS | opponent | attack | brokenleftleg | n=17 p10 1.86 median 2.05 p90 3.48 mean 2.47 | n=791 p10 1.79 median 2.06 p90 4.09 | -0.01 |  |
+| OURS | opponent | attack | brokenrightarm | n=5 p10 1.89 median 2.83 p90 5.97 mean 3.55 | n=803 p10 1.79 median 2.05 p90 4.09 | +0.78 |  |
+| OURS | opponent | attack | brokenrightleg | n=5 p10 1.84 median 1.89 p90 3.27 mean 2.33 | n=803 p10 1.79 median 2.06 p90 4.09 | -0.16 |  |
+| OURS | opponent | attack | burning | n=76 p10 1.63 median 1.86 p90 4.01 mean 2.47 | n=732 p10 1.81 median 2.06 p90 4.09 | -0.20 |  |
+| OURS | opponent | attack | clumsiness | n=668 p10 1.79 median 2.04 p90 3.80 mean 2.50 | n=140 p10 1.74 median 2.10 p90 5.01 | -0.06 |  |
+| OURS | opponent | attack | confusion | n=339 p10 1.81 median 2.08 p90 4.21 mean 2.60 | n=469 p10 1.78 median 1.99 p90 3.79 | +0.10 |  |
+| OURS | opponent | attack | crackedribs | n=44 p10 1.73 median 1.88 p90 3.83 mean 2.47 | n=764 p10 1.79 median 2.06 p90 4.12 | -0.18 |  |
+| OURS | opponent | attack | darkshade | n=52 p10 1.94 median 2.08 p90 4.08 mean 2.52 | n=756 p10 1.78 median 2.04 p90 4.08 | +0.03 |  |
+| OURS | opponent | attack | deadening | n=3 p10 1.90 median 1.99 p90 2.03 mean 1.97 | n=805 p10 1.79 median 2.06 p90 4.11 | -0.06 | thin |
+| OURS | opponent | attack | deafness | n=131 p10 1.74 median 1.97 p90 5.34 mean 2.79 | n=677 p10 1.79 median 2.06 p90 3.70 | -0.09 |  |
+| OURS | opponent | attack | depression | n=11 p10 1.71 median 1.85 p90 3.83 mean 2.53 | n=797 p10 1.79 median 2.06 p90 4.11 | -0.21 |  |
+| OURS | opponent | attack | disloyalty | n=105 p10 1.81 median 2.04 p90 3.81 mean 2.44 | n=703 p10 1.78 median 2.06 p90 4.12 | -0.01 |  |
+| OURS | opponent | attack | disrupted | n=23 p10 1.92 median 2.09 p90 5.81 mean 3.00 | n=785 p10 1.79 median 2.05 p90 3.86 | +0.05 |  |
+| OURS | opponent | attack | dizziness | n=208 p10 1.81 median 1.95 p90 3.20 mean 2.31 | n=600 p10 1.78 median 2.08 p90 4.21 | -0.13 |  |
+| OURS | opponent | attack | epilepsy | n=25 p10 1.83 median 2.59 p90 5.30 mean 3.02 | n=783 p10 1.79 median 2.05 p90 4.06 | +0.55 |  |
+| OURS | opponent | attack | fangbarrier | n=238 p10 1.84 median 2.07 p90 3.56 mean 2.43 | n=570 p10 1.77 median 2.03 p90 4.30 | +0.04 |  |
+| OURS | opponent | attack | fratricide | n=295 p10 1.88 median 2.10 p90 4.15 mean 2.56 | n=513 p10 1.75 median 1.97 p90 3.87 | +0.13 |  |
+| OURS | opponent | attack | frostbite | n=72 p10 1.62 median 1.84 p90 4.14 mean 2.49 | n=736 p10 1.81 median 2.06 p90 4.08 | -0.22 |  |
+| OURS | opponent | attack | generosity | n=15 p10 1.89 median 1.98 p90 2.57 mean 2.12 | n=793 p10 1.79 median 2.06 p90 4.16 | -0.07 |  |
+| OURS | opponent | attack | haemophilia | n=70 p10 1.73 median 2.18 p90 5.68 mean 2.91 | n=738 p10 1.79 median 2.05 p90 3.90 | +0.13 |  |
+| OURS | opponent | attack | hamstring | n=68 p10 1.69 median 1.90 p90 4.61 mean 2.57 | n=740 p10 1.79 median 2.06 p90 4.06 | -0.16 |  |
+| OURS | opponent | attack | healthleech | n=166 p10 1.74 median 2.04 p90 5.79 mean 2.87 | n=642 p10 1.81 median 2.06 p90 3.60 | -0.01 |  |
+| OURS | opponent | attack | horripilation | n=19 p10 1.75 median 1.89 p90 2.49 mean 2.26 | n=789 p10 1.79 median 2.06 p90 4.13 | -0.16 |  |
+| OURS | opponent | attack | hypnoseal | n=14 p10 1.95 median 2.10 p90 3.08 mean 2.35 | n=794 p10 1.79 median 2.05 p90 4.16 | +0.05 |  |
+| OURS | opponent | attack | hypnotised | n=115 p10 1.95 median 2.09 p90 3.08 mean 2.42 | n=693 p10 1.78 median 2.04 p90 4.18 | +0.05 |  |
+| OURS | opponent | attack | hypnotising | n=140 p10 1.95 median 2.09 p90 3.12 mean 2.46 | n=668 p10 1.78 median 2.03 p90 4.19 | +0.06 |  |
+| OURS | opponent | attack | hypochondria | n=225 p10 1.89 median 2.08 p90 3.48 mean 2.46 | n=583 p10 1.76 median 2.01 p90 4.27 | +0.07 |  |
+| OURS | opponent | attack | impatience | n=372 p10 1.79 median 1.99 p90 4.16 mean 2.52 | n=436 p10 1.79 median 2.07 p90 4.07 | -0.08 |  |
+| OURS | opponent | attack | itching | n=20 p10 2.06 median 2.25 p90 6.06 mean 3.09 | n=788 p10 1.79 median 2.05 p90 3.93 | +0.20 |  |
+| OURS | opponent | attack | justice | n=21 p10 1.72 median 1.93 p90 5.50 mean 3.03 | n=787 p10 1.79 median 2.06 p90 4.05 | -0.13 |  |
+| OURS | opponent | attack | lethargy | n=91 p10 1.72 median 2.01 p90 5.99 mean 2.78 | n=717 p10 1.79 median 2.06 p90 3.73 | -0.05 |  |
+| OURS | opponent | attack | manaleech | n=239 p10 1.81 median 1.95 p90 3.20 mean 2.31 | n=569 p10 1.78 median 2.08 p90 4.30 | -0.12 |  |
+| OURS | opponent | attack | masochism | n=124 p10 1.85 median 2.06 p90 3.81 mean 2.46 | n=684 p10 1.78 median 2.04 p90 4.12 | +0.02 |  |
+| OURS | opponent | attack | nausea | n=244 p10 1.72 median 2.01 p90 5.35 mean 2.75 | n=564 p10 1.82 median 2.07 p90 3.60 | -0.05 |  |
+| OURS | opponent | attack | nocaloric | n=25 p10 1.70 median 1.81 p90 4.63 mean 2.65 | n=783 p10 1.79 median 2.06 p90 4.09 | -0.24 |  |
+| OURS | opponent | attack | nodeaf | n=109 p10 1.73 median 2.11 p90 6.54 mean 3.12 | n=699 p10 1.79 median 2.05 p90 3.61 | +0.05 |  |
+| OURS | opponent | attack | nospeed | n=27 p10 1.74 median 2.17 p90 3.15 mean 2.36 | n=781 p10 1.79 median 2.05 p90 4.17 | +0.12 |  |
+| OURS | opponent | attack | notemperance | n=13 p10 1.86 median 1.93 p90 6.42 mean 3.08 | n=795 p10 1.79 median 2.06 p90 4.06 | -0.13 |  |
+| OURS | opponent | attack | paralysis | n=119 p10 1.74 median 2.06 p90 6.52 mean 2.93 | n=689 p10 1.79 median 2.06 p90 3.70 | +0.01 |  |
+| OURS | opponent | attack | paranoia | n=43 p10 1.73 median 2.07 p90 6.26 mean 3.11 | n=765 p10 1.79 median 2.06 p90 3.75 | +0.02 |  |
+| OURS | opponent | attack | parasite | n=61 p10 1.71 median 2.24 p90 7.11 mean 3.33 | n=747 p10 1.79 median 2.05 p90 3.70 | +0.20 |  |
+| OURS | opponent | attack | prone | n=48 p10 1.73 median 2.15 p90 5.19 mean 2.79 | n=760 p10 1.79 median 2.05 p90 4.05 | +0.10 |  |
+| OURS | opponent | attack | rebounding | n=49 p10 1.79 median 2.01 p90 3.77 mean 2.52 | n=759 p10 1.79 median 2.06 p90 4.13 | -0.05 |  |
+| OURS | opponent | attack | recklessness | n=27 p10 1.97 median 2.10 p90 6.35 mean 3.13 | n=781 p10 1.79 median 2.04 p90 3.83 | +0.06 |  |
+| OURS | opponent | attack | retribution | n=21 p10 1.72 median 1.93 p90 5.50 mean 3.03 | n=787 p10 1.79 median 2.06 p90 4.05 | -0.13 |  |
+| OURS | opponent | attack | sandfever | n=9 p10 1.77 median 2.39 p90 2.99 mean 2.41 | n=799 p10 1.79 median 2.05 p90 4.13 | +0.34 |  |
+| OURS | opponent | attack | scalded | n=59 p10 1.70 median 1.88 p90 3.83 mean 2.39 | n=749 p10 1.79 median 2.06 p90 4.13 | -0.18 |  |
+| OURS | opponent | attack | scytherus | n=39 p10 1.73 median 2.11 p90 4.10 mean 2.67 | n=769 p10 1.79 median 2.05 p90 4.10 | +0.06 |  |
+| OURS | opponent | attack | selarnia | n=22 p10 2.05 median 2.10 p90 5.88 mean 3.05 | n=786 p10 1.79 median 2.05 p90 3.85 | +0.05 |  |
+| OURS | opponent | attack | sensitivity | n=76 p10 1.72 median 2.03 p90 5.43 mean 2.83 | n=732 p10 1.79 median 2.06 p90 3.76 | -0.02 |  |
+| OURS | opponent | attack | shadowmadness | n=18 p10 1.72 median 2.11 p90 5.78 mean 3.24 | n=790 p10 1.79 median 2.06 p90 3.89 | +0.06 |  |
+| OURS | opponent | attack | shield | n=24 p10 1.75 median 1.90 p90 3.33 mean 2.43 | n=784 p10 1.79 median 2.06 p90 4.12 | -0.15 |  |
+| OURS | opponent | attack | sileris | n=238 p10 1.84 median 2.07 p90 3.56 mean 2.43 | n=570 p10 1.77 median 2.03 p90 4.30 | +0.04 |  |
+| OURS | opponent | attack | slickness | n=73 p10 1.79 median 2.04 p90 3.68 mean 2.43 | n=735 p10 1.79 median 2.06 p90 4.15 | -0.02 |  |
+| OURS | opponent | attack | snapped | n=21 p10 1.90 median 2.12 p90 3.45 mean 2.41 | n=787 p10 1.79 median 2.05 p90 4.14 | +0.07 |  |
+| OURS | opponent | attack | stun | n=7 p10 1.79 median 3.82 p90 7.45 mean 4.08 | n=801 p10 1.79 median 2.06 p90 4.05 | +1.77 |  |
+| OURS | opponent | attack | stupidity | n=321 p10 1.79 median 1.98 p90 3.49 mean 2.43 | n=487 p10 1.79 median 2.07 p90 4.28 | -0.09 |  |
+| OURS | opponent | attack | stuttering | n=44 p10 1.58 median 1.83 p90 2.56 mean 2.35 | n=764 p10 1.80 median 2.06 p90 4.12 | -0.22 |  |
+| OURS | opponent | attack | timeloop | n=84 p10 1.75 median 2.05 p90 6.43 mean 3.11 | n=724 p10 1.79 median 2.06 p90 3.60 | -0.00 |  |
+| OURS | opponent | attack | vertigo | n=189 p10 1.81 median 1.96 p90 3.20 mean 2.30 | n=619 p10 1.78 median 2.07 p90 4.23 | -0.12 |  |
+| OURS | opponent | attack | voyria | n=28 p10 2.04 median 2.11 p90 5.45 mean 2.86 | n=780 p10 1.79 median 2.04 p90 3.89 | +0.07 |  |
+| OURS | opponent | attack | waterbond | n=18 p10 1.72 median 1.89 p90 2.64 mean 2.27 | n=790 p10 1.79 median 2.06 p90 4.13 | -0.16 |  |
+| OURS | opponent | attack | weariness | n=480 p10 1.78 median 2.04 p90 3.71 mean 2.47 | n=328 p10 1.81 median 2.07 p90 4.22 | -0.04 |  |
 | OURS | self | bal | addiction | n=14 p10 0.02 median 0.14 p90 2.29 mean 0.82 | n=727 p10 0.01 median 0.12 p90 2.72 | +0.02 |  |
 | OURS | self | bal | asthma | n=52 p10 0.01 median 0.16 p90 4.64 mean 1.16 | n=689 p10 0.02 median 0.12 p90 2.59 | +0.04 |  |
 | OURS | self | bal | blindness | n=141 p10 0.01 median 0.13 p90 3.00 mean 0.85 | n=600 p10 0.02 median 0.12 p90 2.72 | +0.01 |  |

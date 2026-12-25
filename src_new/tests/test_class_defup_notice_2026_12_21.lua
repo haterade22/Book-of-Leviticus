@@ -100,6 +100,13 @@ describe("after a class change, one line names the profile; nothing is sent", fu
     traitPlans = nil
   end)
 
+  it("the hyena stays behind and the channels are not known (basher/005); not at a login, which calls her itself", function()
+    reset(); ataxiaTemp.hellforge = { conqueror = true }
+    vitals(); expect(ataxiaTemp.hyenaAway).toBeNil(); expect(ataxiaTemp.hellforge.conqueror).toBeTrue()
+    switch("Infernal"); expect(ataxiaTemp.hyenaAway).toBeTrue(); expect(ataxiaTemp.hellforge).toBeNil(); expect(#sent).toBe(0)
+    ataxiaTemp.class, ataxiaTemp.hyenaAway = nil, nil; vitals(); expect(ataxiaTemp.hyenaAway).toBeNil()
+  end)
+
   it("with no memory: the profile of the class's name; none known gives nothing", function()
     reset()
     switch("Bard"); advance(NOW + 4)

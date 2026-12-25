@@ -34,8 +34,16 @@ colorTriggerBgColor: '#000000'
 patterns:
 - pattern: ^You mutter words of death and decay, and suddenly the ground breaks open
   type: 1
+- pattern: ^Raising .+ above your head, you channel
+  type: 1
+- pattern: Undead hands already claw at the living in this location.
+  type: 3
 ]]--
 
+-- 2 and 3 are the Infernal's TYRANNY (q37), OURS: kb/raw/logs/ours/2026-10-27_135412_Tabethys.log:1516 "Raising Severance, a vorpal sanguine scimitar above your
+-- head, you channel the Lord's wrath through it before driving it down into the ground at your feet.", and :4878, the refusal when they stand already (it takes
+-- no balance). Another's cast begins with a name, so neither is his.
+--
 -- THE HANDS ARE UP (v4.7.347, user, live: "You mutter words of death and decay, and suddenly the
 -- ground breaks open all around as hands of rotting flesh and white bone push out of the ground.")
 --

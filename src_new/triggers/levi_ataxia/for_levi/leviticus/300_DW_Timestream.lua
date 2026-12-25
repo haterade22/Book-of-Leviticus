@@ -30,8 +30,8 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: Agith'maal's ire has not had its timestream corrupted.
-  type: 3
+- pattern: ^.+ has not had its timestream corrupted\.$
+  type: 1
 ]]--
 
 send("shadow instill scythe with degeneration")

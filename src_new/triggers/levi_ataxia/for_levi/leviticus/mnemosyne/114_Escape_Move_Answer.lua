@@ -52,9 +52,23 @@ patterns:
   type: 3
 - pattern: '^You have writhed free of your (?:entanglement by|state of) \w+\.$'
   type: 1
+- pattern: You find no firm ground from which to launch.
+  type: 3
+- pattern: You move sluggishly into action.
+  type: 3
+- pattern: '^You slowly hobble '
+  type: 1
+- pattern: '^You limp slowly '
+  type: 1
+- pattern: '^You begin moving your frozen body slowly '
+  type: 1
+- pattern: '^You struggle to move, the very air rebelling'
+  type: 1
 - pattern: Now now, don't be so hasty!
   type: 3
 - pattern: '[System]: Your queue is full.'
+  type: 3
+- pattern: There is already a wall present in that direction.
   type: 3
 ]]--
 
@@ -74,7 +88,7 @@ if line:find("[System]: Added ", 1, true) == 1 or line:find("[System]: Prepended
   end
 end
 -- The sweep's own step (mnemosyne/008, M._stepPoll, 2026-12-14): Added and Running lines of LVMOVE tell a step
--- that waits from one that a queue clear took; the last two patterns are the game's refusals of it (v4.7.846).
+-- that waits from one that a queue clear took; "don't be so hasty" and "Your queue is full" are the game's refusals of it (v4.7.846).
 if ataxia.mnemosyne and ataxia.mnemosyne._stepQueueLine then ataxia.mnemosyne._stepQueueLine(line) end
 if ataxia.mnemosyne and ataxia.mnemosyne.swarm and ataxia.mnemosyne.swarm.onMoveLine then
   ataxia.mnemosyne.swarm.onMoveLine(line)

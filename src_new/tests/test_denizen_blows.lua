@@ -147,6 +147,30 @@ describe("ataxiaMobs.expect", function()
     expect(near(wet.types.asphyxiation.blow, dry.types.asphyxiation.blow)).toBeTrue()
   end)
 
+  -- T109: both were in no blow, so a room of ripple 50 to 100 looked safer than it was.
+  it("counts Feeble Spirit on the physical blows and Prey on the Weak on all but the unblockable, from the shipped table", function()
+    reset()
+    B.effects = realEffects
+    B.data["lesser water elemental"].t.unblockable = { 700, 700, 1 }
+    local function blows(affixes)
+      ataxiaTemp.mnemAffixes = affixes
+      return B.expect("lesser water elemental").types
+    end
+    local none = blows({})
+    local feeble, prey = blows({ ["Feeble Spirit"] = "" }), blows({ ["Prey on the Weak"] = "" })
+    expect(near(feeble["physical blunt"].blow, none["physical blunt"].blow * 1.4)).toBeTrue()
+    expect(near(feeble.cold.blow, none.cold.blow)).toBeTrue()
+    expect(near(prey["physical blunt"].blow, none["physical blunt"].blow * 1.25)).toBeTrue()
+    expect(near(prey.cold.blow, none.cold.blow * 1.25)).toBeTrue()
+    expect(near(prey.unblockable.blow, none.unblockable.blow)).toBeTrue()
+    expect(near(blows({ Prey = "" }).cold.blow, none.cold.blow)).toBeTrue()       -- another affix: the denizens follow
+    ataxiaBasher.inMnemosyne = false                                              -- out of the tower by a way that nothing read
+    expect(near(blows({ ["Prey on the Weak"] = "" }).cold.blow, none.cold.blow)).toBeTrue()
+    ataxiaTemp.mnemLeaveGuess = 5                                                 -- three silent SURVEYs under a stun: we are still in there
+    expect(near(blows({ ["Prey on the Weak"] = "" }).cold.blow, none.cold.blow * 1.25)).toBeTrue()
+    ataxiaTemp.mnemLeaveGuess = nil
+  end)
+
   it("keeps the denizen's own afflictions apart from what the effects add now", function()
     reset()
     expect(#B.expect("imp").effects).toBe(0)

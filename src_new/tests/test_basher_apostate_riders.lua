@@ -16,6 +16,7 @@
 -- shouldnt be a criteria. They are two seperate attacks"): each is asked on its own.
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 target = 77001
 ataxia = { settings = { separator = ";" }, vitals = { rage = 0, mp = 5000 }, defences = {} }
@@ -366,7 +367,7 @@ describe("the gravehands lines", function()
     local file = "src_new/triggers/levi_ataxia/for_levi/leviticus/782_Gravehands_Up.lua"
     local t = slurp(file)
     local pats = TL.patterns(file)
-    expect(#pats).toBe(1)
+    expect(#pats).toBe(3) -- the Apostate's line, and the Infernal's cast and refusal (test_ready_infernal_2026_12_24)
     expect(pats[1].pat:sub(1, 37)).toBe("^You mutter words of death and decay,")
     expect(t:find("if ataxiaBasher_gravehandsUp then", 1, true) ~= nil).toBeTrue()
     -- the base ability prints it with or without the boon; a wrong latch is paid for every room

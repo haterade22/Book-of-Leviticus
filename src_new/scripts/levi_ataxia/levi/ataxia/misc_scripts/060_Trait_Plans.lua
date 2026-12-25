@@ -406,7 +406,7 @@ function T.show()
     local want, why = T.want(cls, act)
     local gone = want and T.missing(want) or {}
     say((act == "pvp" and "PvP" or "hunting") .. "<grey>: <white>" .. (want and table.concat(want, ", ") or "?") .. "<grey> (" .. why .. ") -- "
-      .. (want and #gone == 0 and "<green>HAVE" or "<goldenrod>needs " .. table.concat(gone, ", ")))
+      .. (not want and "<goldenrod>HOLD<grey>, type <cyan>traits" or #gone == 0 and "<green>HAVE" or "<goldenrod>needs " .. table.concat(gone, ", ")))
   end
   local left = T.grimoireLeft()
   local on, why = T.autoOn()

@@ -258,16 +258,37 @@ describe("review of v4.7.709", function()
     expect(burst({ "groundwatch", "selfishness", "scales" })).toBeTrue()
   end)
 
-  it("LOW b: one mark; a retry replaces it; a line for another set takes it; an unanswered mark does not hide a later hand switch", function()
+  -- Until 2026-12-25 there was ONE mark and the first line took it. Two of our switches inside one round trip
+  -- (ours/2026-12-17_194826_Arcturus.log:4279-4378) then made the first line a stranger's.
+  it("LOW b: a mark for each switch of ours; the lines come in their order; one that the game refused goes with a later answer", function()
     reset()
-    ataxia_expectSwitch("bash")
-    ataxia_expectSwitch("normal") -- the retry
-    expect(ataxia_switchLineSeen("bash")).toBe("reapplied") -- the first mark is gone
+    ataxia_expectSwitch("normal")
+    NOW = NOW + 0.054
+    ataxia_expectSwitch("alchemist")
+    expect(ataxia_switchLineSeen("normal")).toBe("ours")
+    expect(ataxia_switchesDue()).toBeTrue()
+    expect(ataxia_switchLineSeen("alchemist")).toBe("ours")
+    expect(ataxia_switchesDue()).toBeFalse()
+    expect(#sent).toBe(0)
     reset()
     ataxia_expectSwitch("infernal") -- refused: no line comes
-    expect(ataxia_switchLineSeen("normal")).toBe("reapplied") -- a line for another set takes the mark
-    NOW = NOW + 3
-    expect(ataxia_switchLineSeen("infernal")).toBe("reapplied") -- and it is not hidden by it
+    ataxia_expectSwitch("normal")
+    expect(ataxia_switchLineSeen("normal")).toBe("ours") -- the older mark goes with it
+    expect(ataxia_switchLineSeen("infernal")).toBe("reapplied") -- so it hides no later hand switch
+    reset()
+    ataxia_expectSwitch("infernal") -- refused, and the reply to a list that we sent after it comes (002 ataxia_prioListHeader)
+    local n = ataxiaTemp.switchCount
+    expect(ataxia_switchesDue(n)).toBeFalse(); expect(ataxia_switchesDue(n - 1)).toBeTrue()
+    ataxia_expectSwitch("normal")
+    ataxia_switchesOver(n)
+    expect(ataxia_switchLineSeen("infernal")).toBe("reapplied")
+    expect(ataxia_switchLineSeen("normal")).toBe("ours")
+    reset()
+    ataxia_expectSwitch("infernal")
+    NOW = NOW + 4
+    expect(ataxia_switchesDue()).toBeFalse() -- no answer in 3 s: refused, not on its way
+    ataxiaTemp.switchExpect = { to = "normal", at = NOW } -- the one mark of the package before this one
+    expect(ataxia_switchLineSeen("normal")).toBe("reapplied")
     reset()
     ataxia_expectSwitch("normal")
     expect(ataxia_switchLineSeen("normal")).toBe("ours")

@@ -546,6 +546,8 @@ function applyAffV3(aff)
     for _, state in ipairs(afflictionStatesV3) do
         state.affs[aff] = true
     end
+    local cures = ataxiaTemp and ataxiaTemp.tarCuresV3
+    if cures then cures[#cures].since[aff] = true end   -- it landed after his last cure (ataxia_lateCallV3, ataxia/001)
 
     -- Update last-confirmed timestamp
     affLastConfirmedV3[aff] = getEpoch()
@@ -685,6 +687,7 @@ function onHerbCureV3(herb)
     end
     -- His last eat (above): stamped before the eat changes any branch; a fault in it never reaches the cure.
     pcall(ataxia_noteTargetEat, herb)
+    if ataxia_noteCureV3 then ataxia_noteCureV3(curableAffs, "anorexia") end   -- for a late party call (ataxia/001)
 
     local newStates = {}
     local branchCount = 0
@@ -767,6 +770,7 @@ function onSmokeCureV3()
         v3Echo("smoked - no smoke cure table found")
         return
     end
+    if ataxia_noteCureV3 then ataxia_noteCureV3(curableAffs, "asthma", smokeWeightsV3) end
 
     local newStates = {}
     local branchCount = 0
@@ -1287,6 +1291,7 @@ function resetStatesV3()
     resetAffTimestampsV3()
     resetTargetDefensesV3()
     resetPassiveCooldownsV3()
+    if ataxiaTemp then ataxiaTemp.tarCuresV3, ataxiaTemp.lastRandomCure = nil, nil end   -- his last cures (ataxia/001)
     if resetCureBalancesV3 then resetCureBalancesV3() end
     if killNegativeConfirmV3 then killNegativeConfirmV3() end
     -- Forget what tAffs was told rather than clear it (v4.7.420). The callers write their own
@@ -1814,6 +1819,7 @@ end
 -- numRandom: number of additional random afflictions cured (default 0)
 function onClassCureV3(specificAffs, numRandom)
     if not specificAffs and not numRandom then return end
+    if ataxiaTemp then ataxiaTemp.lastRandomCure = nil end   -- a line that names a cure can now mean this one (ataxia/001)
 
     -- Remove specific afflictions deterministically
     -- erAff() handles: tAffs table + removeAffV3() + events + display

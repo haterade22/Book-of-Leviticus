@@ -1573,7 +1573,7 @@
    "site": "tools/sim/magi/params.json",
    "anchor": "\"insulation_upkeep\": {\"value\": 1",
    "sources": [
-    "kb/curing/server-side-curing.md:326"
+    "kb/curing/server-side-curing.md:323"
    ],
    "note": "BASE: SSC defence upkeep ('normal') holds insulation among its 27 defences (kb/curing/server-side-curing.md:324-327): the victim applies caloric for it whenever the salve balance has no affliction to cure. Scenario S5 also starts with it up"
   },
@@ -4055,9 +4055,9 @@
    "by": "magiwave (Claude, read artificing_glacial_2043 and elementalism_holocaust_743 2026-12-17)"
   },
   "magi_sim.insulation_upkeep": {
-   "sha": "7c477ba2f7f6e6a5",
-   "reviewed": "2026-12-24",
-   "by": "claude (re-read kb/curing/server-side-curing.md:326 2026-12-24: insulation still in the upkeep list; the lines moved by 2)"
+   "sha": "903cb637fa08fddc",
+   "reviewed": "2026-12-25",
+   "by": "claude (re-read kb/curing/server-side-curing.md:323 2026-12-25: insulation still in the upkeep list; the lines moved by 3)"
   },
   "magi_sim.leech_tick": {
    "sha": "9ede00c50e0ba07c",
@@ -4835,9 +4835,9 @@
    "by": "chat-strip 2026-12-17 (cited numbers remapped after ADR-003; value and anchor unchanged)"
   },
   "rule:attack.give": {
-   "sha": "678abf280a5ca959",
-   "reviewed": "2026-12-16",
-   "by": "simsync agent (2026-12-16 audit)"
+   "sha": "a3b85da125a41945",
+   "reviewed": "2026-12-24",
+   "by": "tracker-accuracy (2026-12-24): only the words about the order of suggestions changed"
   },
   "rule:attack.impulse": {
    "sha": "0eed966a5fe90737",
@@ -5060,9 +5060,9 @@
    "by": "simsync agent (2026-12-16 audit)"
   },
   "rule:ssc.order": {
-   "sha": "36ae1619f538c921",
-   "reviewed": "2026-12-24",
-   "by": "main"
+   "sha": "dd8e5a09384b9c9e",
+   "reviewed": "2026-12-25",
+   "by": "claude (2026-12-25: the diff of ataxia/001 adds a call after a sync; no priority value changed)"
   },
   "rule:ssc.phi": {
    "sha": "b9d138a3c2a8cb7f",

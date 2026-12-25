@@ -187,7 +187,7 @@ reworking some mechanics of the class in December"; classleads #117, #149 and #2
 | truelock, then BROKENSTAR | the truelock held (paralysis, asthma, slickness, anorexia, impatience; weariness against FITNESS), then the bleed route while the target cannot salve, smoke, eat or focus | every piece by a strike (NECK, THROAT, UNDERARM, STOMACH; SHOULDER for weariness) on POMMELSTRIKE (1.50 s BASE); impatience only by CHEST's hypochondria, about 9.3 s later | a lobelia eat ends the hypochondria (classlead #12); FITNESS cures asthma until weariness holds; the tree until paralysis holds | records 243, 259-282; `kb/mechanics/foundations.md` "Timed effects" | **built for the group**: `sr` gives the engine's piece, then the finisher (wave B2, below). **Solo: not built** (`bmgroup` has a fixed pommelstrike order and no key; the reason is under "Solo", below) |
 | damage (mangle) | the target's health to 0: not a certain kill | the double break, then legslash right to 200% (two restorations to heal), ice and sternum | healing, parry (AIRFIST bypasses), restoration | the route text below | **built**: `bmd`, `bmdq`; the damage round of `sr`. Not a kill route by R7 (no certain kill) |
 | retardation or aeon bleed | prone or paralysed target, IMPALE, SHEATHE, about three BLADETWISTs to 700, BROKENSTAR | as the bleed route | escape from the slowed room | the route text below (no record, no log of ours) | **not built**: no code reads the target's retardation for this |
-| DEATHSTRIKE | not known: the record (283) names no condition ("is but a matter of timing"); classlead #348 (a player) says it is channelled | - | - | `kb/raw/abadmin/striking_deathstrike_283.txt` | **not a route yet**: live check 383 asks the game |
+| DEATHSTRIKE | none that a text or log names: the game gives only its syntax and 2.00 s of balance (AB, 2026-12-24; no HELP file). It is a channel of three stages, about 10 s: ready, 5.0 s later a blow to the chest, 4 to 5 s after that the kill at any health ("Deathstrike, stage by stage" below) | nothing to prepare; the target must stay with us for 10 s | leaving or killing us (INFERRED: the channel ended 5.0 s after its target was dead) | record 283; ANOTHER PLAYER's win (`kb/raw/logs/2026-11-01_unknown_blademaster-vs-monk_win_KtdftABt.txt`), our fight log 2026-11-11_102750 | **not built**: which hits or afflictions stop it is not known |
 | darkshade (universal) | darkshade held about 60 s outdoors by day, 22 s with a lightwall (ANOTHER PLAYER, `kb/afflictions/locks.md`) | the key: NO ability of ours gives darkshade (`kb/classes/venom-gaps.md`: "only by the weapon venom"); the ginseng buffer we DO give: addiction (KIDNEYS), and nausea and lethargy from the hypochondria chain | ginseng or ferrum, indoors, night (live check 296) | `kb/afflictions/locks.md`, "Universal kill routes" | **not built**: the engine offers a route only with the key (`handaxe = false`; whether a Blademaster throws a handaxe is live check 297) |
 | voyria (universal) | voyria with the sip blocked | a gap (weapon venom) | SIP IMMUNITY | `kb/afflictions/locks.md` | **not built**: no sip blocker is known |
 
@@ -535,15 +535,17 @@ strategy: |
 ```yaml
 attack_command: "SLASH <target>" or stance-appropriate attacks
 attack_skill: TwoArts
-# Basher melee (ataxiaBasher_blademasterBashing, basher/002): "drawslash <t> infuselightning
-# sternum" -- the element is INLINE since v4.7.273 (announcement #174), previously
-# "infuse lightning ; drawslash <t> sternum" -- LIGHTNING-first since v4.7.269 (BM_INFUSE_ORDER, user-directed); it was fire only so
+# Basher melee (ataxiaBasher_blademasterBashing, basher/002): "infuse lightning" once for each draw, then
+# "drawslash <t> sternum" (v4.7.857). From v4.7.273 to v4.7.856 the element stood in the attack ("drawslash <t> infuselightning
+# sternum", announcement #174), and the game's queue dropped it: see "The charge of the blade" under Shin Mechanics.
+# LIGHTNING-first since v4.7.269 (BM_INFUSE_ORDER, user-directed), the element of a held Mastery boon before it (v4.7.857); it was fire only so
 # that introducing ataxiaBasher_bmInfuse behaved identically to the hardcoded `infuse fire` it
 # replaced, while the class's own PvP offense (blademaster/003_BrokenStar) had always used lightning.
 # IN THE TOWER the infuse is SKIPPED below ataxiaBasher.bmInfuseAt (90) shin -- see the shin budget
 # (razes first on a shielded mob). Mnemosyne "White Heaven's Shattered Star" boon buffs multislash
 # (+3 strikes = 6 total); while bmShatteredStar is set the basher swaps the verb to
-# "multislash <t> sternum". Flag set on boon claim / the BOONS-list row (trigger mnemosyne/012),
+# "multislash <t>" with the infusion as a command before it (v4.7.855: ABADMIN 251, "MULTISLASH <target>", "not permit an
+# accompanying strike"), and to DRAWSLASH for the hit of a pull (2.50 s against 4.50 s BASE before the step out). Flag set on boon claim / the BOONS-list row (trigger mnemosyne/012),
 # cleared on Mnemosyne run start + confirmed run-end -- mirrors the Bard Warmarch boon (bardWarmarch).
 # Shindo AUGMENT (AB verified 2026-07-24): "SHIN AUGMENT <ALL|amount>", resource Shin energy --
 # channels shin into augmented reflexes (deflect limb blows even when prone; conjunction with
@@ -619,6 +621,22 @@ see_also: |
   .claude/projects/basher/battlerage-pve.md and .claude/projects/basher/denizen-lines-catalog.md.
 ```
 
+### Deathstrike, stage by stage (2026-12-24, from two logs)
+
+| Time | The Blademaster sees | The victim sees |
+|---|---|---|
+| 0 s | "Gathering your energy as you ready yourself for a deadly assault, you size up your Human opponent." (1.8 s of balance, ANOTHER PLAYER) | "Fists clenched, <name> focuses on you with a deadly look in <his> eyes." |
+| 5.0 s | "Leaping forwards with lightning speed, you strike <target> in the chest with a single, precise blow." | "Leaping forwards with lightning speed, <name> strikes you in the chest with a single, powerful blow. ... your heartbeat begins to fluctuate erratically" |
+| 9 to 10 s | "Completing your fatal assault, you thrust at a vulnerable point of <target>'s jugular ..." and the target is dead | not captured |
+| stopped | not captured | "<name> returns to a relaxed position, ceasing <his> attack." |
+
+- OURS, fight log 2026-11-11_102750: ready 10:27:51.604, blow :56.594 (4.99 s); ready :59.558, blow 10:28:04.558 (5.00 s); ready :05.313, we died to another player
+  at :07.574, and the "ceasing" line came at :10.318, 5.0 s after the ready line. The first two never reached the third stage. Why is not in the log: the
+  Blademaster began again 3.0 s and 0.8 s after the blow.
+- ANOTHER PLAYER, the win over a Monk: ready 22:50:34, blow :39, kill after the prompt of :43. His target attacked him all the time.
+- So the victim has two warnings and about 10 s. Our triggers warn at both (`leviticus/652`, `669`, `670`), and nothing of ours acts on them.
+- The classlead #348 asked for a shorter channel for each damaged arm; it was rejected (it points to announce 5863, the rework).
+
 ## Fighting Against This Class
 ```yaml
 priority_cures:
@@ -631,6 +649,7 @@ priority_cures:
 
 dangerous_abilities:
   - brokenstar: "Instant kill at 700+ bleeding"
+  - deathstrike: "Kill after a channel of about 10 s; the warnings are 'Fists clenched' and, 5 s later, the blow to the chest"
   - impaleslash: "Makes clotting expensive"
   - bladetwist: "~175-200 bleeding per twist"
   - airfist: "100% parry bypass"
@@ -952,10 +971,19 @@ legslash; there is no centreslash-up parry-bypass fallback in the double-prep pa
 
 ### Shin Mechanics
 - **Generation**: 8 per strike normally, 12 in Sanya stance
-- **Infuse cost**: 5 shin -- **UNVERIFIED.** This figure appears only here, with no AB capture
-  behind it; the sole code enforcing the arithmetic is the PvP airfist gate (`25 = 20 + 5`) as an
-  opaque total, and no AB text for INFUSE exists anywhere in the tree. The PvE shin budget
-  (v4.7.269) deliberately does NOT compute its threshold from this number.
+- **Infuse cost**: 5 shin (BASE, ABADMIN 242, 247, 250, 253). The PvE shin budget (v4.7.269) does NOT compute its threshold from this number.
+- **The charge of the blade**: INFUSE charges the blade for its next draw (ABADMIN 247), one element at a time. It needs no balance and stays until the
+  draw (OURS, `kb/raw/logs/2026-08-19_leviticus_blademaster-vs-sentinel_loss_Sentinel.txt`: slash at row 302, infusion at row 309, balance back at row
+  338, and the next slash at row 398 struck as lightning). A second one is refused: "Your blade is already empowered with that infusion."
+  A retaliation strike ("With a swift turn, you draw your blade from its scabbard ...") keeps the charge (the same log: rows 25, 193, 231, then 306).
+- **The game's queue drops the word `infuse<element>` out of an attack** (OURS 2026-12-24, a wade of 13 ripples): "drawslash 1 infuselightning sternum"
+  sent off balance came back as "drawslash 1 sternum was added to your balance queue.": 1,940 such answers, none with the infusion. 203 of the 930
+  swings were infused, those that ran at once. So LEVI sends `infuse <element>` as its own command, once for each draw.
+- **What a swing does** (OURS 2026-12-24, base damage without crits, its ripples 1 to 9, UNCHECKED by a second wade): the whole DRAWSLASH round 1,074
+  plain and 1,247 infused (+16%); STERNUM is 8.4% of our base damage; a swing in Sanya gives 3 or 4 shin back; balance 2.0 s.
+- **Our first recorded Blademaster wade** (OURS 2026-12-24, v4.7.854, race and boons of that day, one wade): ripples 1 to 13 without a death, lowest
+  health 61%, on average 210 s for a ripple, 15 kills and 450 base damage a second in the fights. The slowest was ripple 10 (533 s, a boss and a
+  hit-and-run of two minutes against four malagmas); 22 of the 74 minutes went by on boon screens (`mnem autopick`, mended in v4.7.857).
 - **Augment** (user-confirmed 2026-08-12, none of it in AB 316): duration **SCALES** with the shin
   spent, ~10s to ~1.5min, and is **NOT** 1 shin per second -- the curve is UNKNOWN and `bash
   shinprobe` measures it. Takes **4 seconds to activate** in all cases, and on ending goes on
@@ -974,9 +1002,12 @@ legslash; there is no centreslash-up parry-bypass fallback in the double-prep pa
   the ablative hypothesis the probe can now test.
 - **SHIN PHOENIX** (AB 321): requires 80 shin, **consumes ALL of it**, cleanses almost every
   affliction **and restores full health** (the heal is user-confirmed and NOT in the AB text). The
-  strongest button in the kit, and what the PvE infuse budget exists to protect. Auto-fires at
-  `ataxiaBasher.phoenixAt` (10% HP) with 80+ shin. Our own cast line is uncaptured -- the only
-  phoenix trigger in the tree is the opponent-side line.
+  strongest button in the kit, and what the PvE infuse budget exists to protect. LEVI sends it itself
+  with 80+ shin at 10% health (`ataxiaBasher.phoenixAt`), in the tower at **25%** (`ataxiaBasher.phoenixTowerAt`,
+  since v4.7.855), and since v4.7.855 at once, outside the round (`ataxiaBasher_bmPhoenixNow`, basher/002): before
+  that only the class round held the order, so an escape, the swarm hold or a last stand shut it out. Prone stops it, so
+  a `stand` goes first. That it costs no balance is UNVERIFIED (live check 951). Our own cast line is uncaptured -- the
+  only phoenix trigger in the tree is the opponent-side line.
 - **Airfist cost**: 20 shin
 - **Total for Airfist**: 25 shin (20 + 5 for infuse)
 - **Airfist cooldown**: NONE (only shin requirement)
@@ -1348,9 +1379,7 @@ basher/002.
 
 **`INFUSE` was the unpriced one until v4.7.269** -- the only shin spender in that function with no
 cost check, no hold, no cooldown and no place in the one-spender rule, and the only one that fired
-on EVERY round, which makes it plausibly the largest sustained draw in the pool. The note here used
-to say it was "cheap enough to ride alongside"; that was never measured, and its cost is still
-unverified (see the Shin Costs section). In the tower it now requires
+on EVERY round. Its cost is 5 shin (see Shin Mechanics). In the tower it requires
 `shin > ataxiaBasher.bmInfuseAt` (**90**), a threshold DERIVED rather than tuned: SHIN PHOENIX needs
 80, so infusing only above 90 leaves more than 80 afterwards, and an infuse can never be the action
 that takes Phoenix off the table.
@@ -1445,6 +1474,9 @@ again on the attempt echo so a **manually typed** DEAF is not answered with a du
 whether the defence is up (`ataxia.defences.deafness` / `.blindness`); the client only owns whether
 an attempt is in flight. See CLAUDE.md's Defense Systems section for the four rules this produced.
 
+
+**A character without the skill (2026-12-24).** Three tries with no answer of the game give one line, then one try in ten minutes (`deffing/007`, `senseAnswered`). The
+attempt echo, the landed line, the refusal or the defence itself, once a session, switches this off.
 
 ### Why the skill route matters: HERB BALANCE
 

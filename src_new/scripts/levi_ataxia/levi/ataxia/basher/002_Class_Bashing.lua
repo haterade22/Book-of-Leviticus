@@ -41,6 +41,8 @@ local function wNil(name, why, ...)
   if W then W.skip(name, why, ...) end
   return nil
 end
+-- Every attack of ours on the whole room asks for him right behind its boon (the list: .claude/projects/basher/05-safety-systems.md, "No attack on the whole room").
+local GUEST_HERE = "Ironbeard is our guest: it hits the whole room, and he strikes back" -- ataxiaTemp.giftGiver, update_stuff/003
 local function wStr(name, why, ...)
   local W = ataxiaWhy
   if W then W.skip(name, why, ...) end
@@ -68,6 +70,30 @@ local function riderHeld(...)
     wSkip(select(i, ...), "held: %s (a pull's step out rides the swing)", why)
   end
   return true
+end
+
+-- Would `secs` more among these `kinds` bring us under the escape line? A denizen with no record is not harmless: S.hitMayCost counts it as nothing, so it is asked again with the usual denizen of this ripple in its place
+-- (mnemosyne/008 M._roomSum, the price of a room behind a door).
+local function tooDear(kinds, secs)
+  local M = ataxia.mnemosyne
+  local S = M and M.swarm
+  if not (S and S._knownRate and S.escapeLine) then return false end
+  local hp = tonumber(ataxiaBasher_safeHp and ataxiaBasher_safeHp() or ataxia.vitals.hp)
+  local max = tonumber(ataxia.vitals.maxhp) or 0
+  if type(kinds) ~= "table" or not hp or max <= 0 or (ataxia_healthHidden and ataxia_healthHidden()) then return true end
+  local sum = M._roomSum and M._roomSum(kinds) -- % of our health in 10 s
+  return hp * 100 / max - (sum and sum / 10 or S._knownRate(kinds)) * secs <= S.escapeLine()
+end
+
+-- AN ATTACK ON THE WHOLE ROOM IN FRONT OF A STEP OUT (q37, 2026-12-24): the step waits for its balance, among all of them. So with a step out behind the
+-- round it goes only when those seconds leave us above the escape line (mnemosyne/009 S.hitMayCost, the rule of the room riders in basher/001
+-- ataxiaBasher_pullHitRider). Nil: it may go; else why not.
+local ARC_SECS, TYRANNY_SECS = 4.4, 3 -- OURS (kb/raw/logs/ours/2026-11-06_120238_Aegoth.log, twice) and BASE (kb/raw/abadmin/oppression_tyranny_2831.txt)
+local function tooLongForStepOut(secs)
+  if not (ataxiaBasher_classRiderHeld and ataxiaBasher_classRiderHeld()) then return nil end
+  local S = ataxia.mnemosyne and ataxia.mnemosyne.swarm
+  if not (S and S.hitMayCost) or (S.hitMayCost(secs) and not (S._kindsHere and tooDear(S._kindsHere(), secs))) then return nil end
+  return string.format("a step out waits for its %.1f s of balance, and who stands here would bring us under the escape line by then", secs)
 end
 
 -- Is our "eq" or "bal" up? true, false, or nil when GMCP has not said.
@@ -102,6 +128,16 @@ end
 --     (ENACT WRATH inside its own 3 minutes), so it is not sent again and the riders behind it go.
 -- `once` (the last argument): a second one is a real loss and nothing else stops it (the priestess card). Then it is due again only when we
 -- saw its balance up and not spent; a balance that came back and went between two builds is not seen.
+--
+-- ANOTHER ORDER TOOK THE EQUILIBRIUM (v4.7.859). SATIATION (misc_scripts/022) and a DIAGNOSE go beside the round. When the game runs one of them first, the
+-- equilibrium that falls is not the piece's: read as "it ran", the piece was left out of the next rebuild and stayed away for its lockout (6 s for Spirit
+-- Rend and the Kai choke, 2 minutes for a Psion's ENACT WRATH). The game's own line of that order calls ataxiaBasher_eqTaken, and a COUNT says whether the
+-- piece can have run before: it spends the equilibrium, so then the equilibrium came back once more than the piece had to wait for (`waits`). Not a time
+-- since our last look: while a DIAGNOSE is on its way no round is built for up to 4 s. GMCP tells the fall some ms BEFORE the line (kb/mechanics/
+-- balance-and-queueing.md), and a round can be built in between, so a piece that "ran" stays in the table (`ended`) and the line takes that back.
+-- NOT SEEN: a piece built with the equilibrium down that ran at a return which GMCP did not show. It goes once more; what stops it is its defence, its
+-- confirm line or the game's own cooldown (a Psion's wrath: one refused command).
+-- A drawn card needs none of this: it has a round of its own, and the two that go beside the round (basher/010) cost no balance.
 local REPLAY_WINDOW, ANSWER_SECS = 4, 1
 local PIECE_BLOCKERS = { "prone", "paralysis", "webbed", "bound", "transfixed", "impaled", "stun", "stunned", "unconscious", "sleeping" }
 local function pieceFree()
@@ -109,6 +145,38 @@ local function pieceFree()
   local a = ataxia and ataxia.afflictions or {}
   for _, k in ipairs(PIECE_BLOCKERS) do if a[k] then return false end end
   return true
+end
+-- How often our equilibrium has come back, and whether it is up. Told on each vitals reading, before a round is built (basher/024 ataxiaBasher_queueRested).
+function ataxiaBasher_eqBacks()
+  ataxiaTemp = ataxiaTemp or {}
+  local T, up = ataxiaTemp, channelUp("eq")
+  if up and T.eqWas == false then T.eqBacks = (T.eqBacks or 0) + 1 end
+  if up == false and T.eqWas ~= false then T.eqFellAt = (getEpoch and getEpoch()) or os.time() end
+  if up ~= nil then T.eqWas = up end
+  return T.eqBacks or 0, up
+end
+-- The game's line of an order beside the round that spends equilibrium: it ran NOW. Each piece that cannot have run before it is due again.
+-- The equilibrium has been down for longer than its own fall takes: it came back and was gone before GMCP said "up" (122 of 1,378 lines, OURS), one return more.
+local OWN_FALL = 0.3
+function ataxiaBasher_eqTaken()
+  local n, up = ataxiaBasher_eqBacks()
+  local T, nowT = ataxiaTemp, (getEpoch and getEpoch()) or os.time()
+  local fell = tonumber(T.eqFellAt) or nowT
+  if up == false and nowT - fell >= OWN_FALL then
+    n = n + 1
+    T.eqBacks, T.eqFellAt = n, nowT
+  end
+  for _, try in pairs(T.pieceTry or {}) do
+    local refused = try.freeAt and fell - try.freeAt >= ANSWER_SECS -- THE GAME ANSWERED, above: also when no round asked in that second
+    if try.waits and n <= try.waits and not refused then try.again = true end
+  end
+  if ataxiaBasher_dwAeonicNotMine then ataxiaBasher_dwAeonicNotMine(nowT) end -- a Depthswalker's cash-in keeps its own book
+end
+-- The count at which a piece built now runs: this one, or with the equilibrium down the next one. nil: another balance.
+local function waitsFor(channel)
+  if channel ~= "eq" then return nil end
+  local n, up = ataxiaBasher_eqBacks()
+  return up and n or n + 1
 end
 local function pieceDue(key, at, hold, channel, window, once)
   ataxiaTemp = ataxiaTemp or {}
@@ -118,12 +186,16 @@ local function pieceDue(key, at, hold, channel, window, once)
   at = tonumber(at) or 0
   local try = tries[key]
   if nowT - at >= hold or (try and try.at == at and try.again and up ~= nil) then
-    tries[key] = { at = nowT, up = up, channel = channel, window = window or REPLAY_WINDOW, freeAt = pieceFree() and nowT or nil, once = once, rides = true }
+    tries[key] = { at = nowT, up = up, waits = waitsFor(channel), channel = channel, window = window or REPLAY_WINDOW, freeAt = pieceFree() and nowT or nil, once = once, rides = true }
     return true, nowT
   end
-  if not try or try.at ~= at or up == nil or nowT - at >= try.window then return false, at end
-  if (try.up and not up) or (up and try.freeAt and nowT - try.freeAt >= ANSWER_SECS) then
-    tries[key] = nil -- it ran, or the game refused it
+  if not try or try.ended or try.at ~= at or up == nil or nowT - at >= try.window then return false, at end
+  if try.up and not up then
+    try.ended = true -- it ran, unless the next line says that another order did
+    return false, at
+  end
+  if up and try.freeAt and nowT - try.freeAt >= ANSWER_SECS then
+    tries[key] = nil -- the game refused it
     return false, at
   end
   try.up, try.rides = up, true
@@ -136,9 +208,9 @@ end
 -- again (pieceDue).
 local function piecesLeftOut(built)
   local nowT = (getEpoch and getEpoch()) or os.time()
-  for k, try in pairs(ataxiaTemp and ataxiaTemp.pieceTry or {}) do
-    if not (built and try.rides) and nowT - try.at < try.window then
-      if try.up and channelUp(try.channel) == false then ataxiaTemp.pieceTry[k] = nil
+  for _, try in pairs(ataxiaTemp and ataxiaTemp.pieceTry or {}) do
+    if not (built and try.rides) and not try.ended and nowT - try.at < try.window then
+      if try.up and channelUp(try.channel) == false then try.ended = true
       elseif not try.freeAt and (try.up or not try.once) then try.again = true end
     end
     try.rides = nil
@@ -162,6 +234,7 @@ end
 -- The dragon round's rungs in order: the shielded ones first, then the unshielded chain.
 local SUMMON_MANA = 300 -- BASE (kb/raw/abadmin/dragoncraft_summon_1543.txt)
 local INCANT_MANA = 250 -- BASE (kb/raw/abadmin/dragoncraft_incantation_1568.txt)
+local STORM_MANA = 400
 local DRAGON_LADDER = { "raze (rage)", "shield blast", "replay", "breathstorm", "incantation (spark)",
   "tailsweep", "trample", "blast", "attack" }
 
@@ -184,7 +257,8 @@ function ataxiaBasher_dragonBlastCmd(id)
 end
 -- A PIECE OF A KEPT HIT (basher/001 ataxiaBasher_refreshHit), WITH THE BREATH AND THE MANA OF NOW (v4.7.849). The text was made at another moment: a shield
 -- round without the summon behind it is `blast 9001` alone, and the next trips blasted with no breath, which the game refuses; and a `summon` of 80% mana went
--- out at 52%. So the blast brings its own summons, else it is GUT. Nil: no such piece; "" : nothing goes in its place.
+-- out at 52%. So the blast brings its own summons, else it is GUT. Nil: no such piece; "" : nothing goes in its place. A kept BREATHSTORM too (v4.7.853):
+-- 4.7.849 took the summon before it away, and each way in sent a storm without a breath.
 function ataxiaBasher_dragonKept(piece, id)
   local ele = getDragonBreath and getDragonBreath()
   id = tonumber(id) or tonumber(piece:match("%d+"))
@@ -194,8 +268,12 @@ function ataxiaBasher_dragonKept(piece, id)
   elseif piece:find("^incantation %d") then
     local may, why = ataxia_manaMaySpend(INCANT_MANA)
     cmd, noMana = piece, not may and why or nil
+  elseif piece == "breathstorm" then
+    local down = ele and not (ataxia.defences and ataxia.defences.dragonbreath)
+    local may, why = ataxia_manaMaySpend(STORM_MANA + (down and SUMMON_MANA or 0))
+    cmd, noMana = down and ("summon " ..ele.. ataxia.settings.separator ..piece) or piece, not may and why or nil
   end
-  if noMana then return "gut " ..id, noMana end
+  if noMana then return id and "gut " ..id or "", noMana end
   return cmd
 end
 
@@ -242,7 +320,8 @@ function ataxiaBasher_dragonBashing()
   local function balAttack()
     local wpp = ataxia.vitals.wpp
     local lowWp = wpp and wpp <= 5
-    if ataxiaBasher.dragonIncant and not lowWp and (ataxia_manaMaySpend(INCANT_MANA)) then
+    local wide = ataxiaTemp and ataxiaTemp.giftGiver and ataxiaBasher_towerBoon(dragonSparkExtant) -- GUEST_HERE: with the boon each incantation hits the room
+    if ataxiaBasher.dragonIncant and not wide and not lowWp and (ataxia_manaMaySpend(INCANT_MANA)) then
       return "incantation " ..target
     elseif ataxiaBasher.jabBash or ataxiaBasher.dragonIncant and lowWp then
       return jab
@@ -348,6 +427,7 @@ end
 
 function ataxiaBasher_dragonRampagePick()
   if not ataxiaBasher_towerBoon(dragonRampage) then return wNil("trample", ataxiaBasher_boonWhy(dragonRampage, "no Draconic Rampage boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return wNil("trample", GUEST_HERE) end
   local nowT = (getEpoch and getEpoch()) or os.time()
   ataxiaTemp = ataxiaTemp or {}
   local pend = ataxiaTemp.dragonRampagePendingAt
@@ -380,6 +460,7 @@ end
 
 function ataxiaBasher_dragonSweepPick()
   if not ataxiaBasher_towerBoon(dragonSweep) then return wNil("tailsweep", ataxiaBasher_boonWhy(dragonSweep, "no Draconic Sweep boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return wNil("tailsweep", GUEST_HERE) end
   local nowT = (getEpoch and getEpoch()) or os.time()
   ataxiaTemp = ataxiaTemp or {}
   local pend = ataxiaTemp.dragonSweepPendingAt
@@ -407,7 +488,7 @@ end
 -- are captured (trigger highlighting/073, v4.7.443): both call ataxiaBasher_dragonStormMark. The
 -- other colours' cast lines differ and are not captured; their storms rely on the send stamp and
 -- the hold's own 3s expiry, which is all the cast line ever shortens.
-local STORM_MANA, STORM_FLOOR, STORM_HOLD = 400, 10, 3
+local STORM_FLOOR, STORM_HOLD = 10, 3
 
 -- The cast landed, or the game refused because clouds are already here: either way this room has
 -- a storm. Record the room and release the in-flight hold. A refusal restarts the floor too -- it
@@ -440,6 +521,7 @@ end
 
 function ataxiaBasher_dragonStormPick()
   if not ataxiaBasher_towerBoon(dragonKrenindalan) then return wFalse("breathstorm", ataxiaBasher_boonWhy(dragonKrenindalan, "no Krenindalan Storm boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return wFalse("breathstorm", GUEST_HERE) end
   if not getDragonBreath() then return wFalse("breathstorm", "no breath element for this colour") end
   local nowT = (getEpoch and getEpoch()) or os.time()
   ataxiaTemp = ataxiaTemp or {}
@@ -462,6 +544,7 @@ end
 -- Spark Extant: incantation is a room nuke at 2+ denizens, while willpower is above 5%.
 function ataxiaBasher_dragonSparkPick()
   if not ataxiaBasher_towerBoon(dragonSparkExtant) then return wFalse("incantation (spark)", ataxiaBasher_boonWhy(dragonSparkExtant, "no Spark Extant boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return wFalse("incantation (spark)", GUEST_HERE) end
   local wpp = ataxia.vitals and ataxia.vitals.wpp
   if wpp and wpp <= 5 then return wFalse("incantation (spark)", "willpower %s%% is 5%% or less", wpp) end
   local M = ataxia.mnemosyne
@@ -476,6 +559,7 @@ end
 function ataxiaBasher_dragonAoeHeld()
   local nowT = (getEpoch and getEpoch()) or os.time()
   ataxiaTemp = ataxiaTemp or {}
+  if ataxiaTemp.giftGiver then return nil end -- the picks say why
   local function held(key)
     local pend = ataxiaTemp[key]
     return pend and (nowT - (tonumber(pend) or 0)) < 3
@@ -723,6 +807,7 @@ end
 --     attack, so the rotation does not change; the flag only shows the boon is known.
 function ataxiaBasher_alchemistSaltCrowd()
 	if not ataxiaBasher_towerBoon(mnemPurifyingSalt) then return wFalse("educe salt", ataxiaBasher_boonWhy(mnemPurifyingSalt, "no Purifying Salt boon")) end
+	if ataxiaTemp and ataxiaTemp.giftGiver then return wFalse("educe salt", GUEST_HERE) end
 	if ataxia.afflictions and ataxia.afflictions.stupidity then return wFalse("educe salt", "stupidity stops the salt") end
 	local M = ataxia.mnemosyne
 	local n = (M and M._denizenCount and M._denizenCount())
@@ -777,7 +862,7 @@ function ataxiaBasher_alchemistBashing()
 end
 
 -- How long a gravehands summon has to show its line before we treat it as lost (v4.7.347).
--- Its cooldown is 3s (of BALANCE, v4.7.354), so this outlasts the action it guards -- the rule the
+-- Its cooldown is 3s (BASE), so this outlasts the action it guards -- the rule the
 -- tumble confirmation had to learn the hard way (a retry window shorter than the action
 -- re-sends something that was working).
 local GRAVEHANDS_CONFIRM = 6
@@ -786,9 +871,9 @@ function ataxiaBasher_apostateBashing()
 	local command, sp = "", ataxia.settings.separator 
 	local brage = ataxiaBasher_assembleBattlerage()
 	local raze = ataxiaBasher.battlerage.Apostate.raze
-	-- ARMY OF THE DEAD (v4.7.347, user: "For Apostate"). SUMMON HANDS OF THE GRAVE takes
-	-- BALANCE (user, v4.7.354: "Gravehands takes balance" -- the AB block says equilibrium),
-	-- the same resource as `deadeyes`, so on its round it REPLACES the swing, exactly like the
+	-- ARMY OF THE DEAD (v4.7.347, user: "For Apostate"). SUMMON HANDS OF THE GRAVE takes the
+	-- balance that `deadeyes` waits for (user, v4.7.354: "Gravehands takes balance"; the logs show
+	-- equilibrium, see ataxiaBasher_infGravehands), so on its round it REPLACES the swing, exactly like the
 	-- Infernal's TYRANNY. v4.7.347 had it riding beside the swing, and the swing behind it was
 	-- refused every time. The helper self-guards on `shielded`, returning "" there, so the
 	-- shielded branch below is unchanged: break the shield first is every rider's rule.
@@ -862,33 +947,74 @@ end
 -- compose landed with nothing in hand. The echo still claimed success, which is why this went
 -- unnoticed: we announced a performance that never started.
 --
--- Two changes, and both are needed -- either alone still loses the race:
---
---   1. ONE QUEUED LINE. `queue addclear free` keeps remove -> wield -> compose in order and
---      lets each wait for what it needs, instead of three raw commands racing the attack
---      dispatch. (One queued line is ONE queue entry -- the commands run in sequence.)
---   2. HOLD THE ATTACK across it (user: "this should be done before bashing attack").
---      ataxiaTemp.bardComposeHold gates ataxiaBasher_attack the same way swarmHold does, so
---      nothing re-wields the shield mid-sequence. Bounded by a timer and cleared by the
---      performance-duration line, so it can never wedge the basher: worst case is
---      BARD_COMPOSE_HOLD seconds of not swinging, which is the cost of a round we would have
---      wasted unbuffed anyway.
---
--- `wield lyre`, not `wield left lyre` (user's wording): let the game pick the free hand rather
--- than forcing the slot the shield lives in.
+-- THE SONG IS OWED UNTIL THE GAME SAYS THAT IT PLAYS (2026-12-24, the readiness check of a Bard's wade). v4.7.232 sent
+-- `queue addclear free remove lyre;wield lyre;compose ...` and held the attack for 3 s. Mudlet splits that line at `;`: only `remove lyre`
+-- waited in the queue, `wield lyre` and `compose` went out raw, and nothing read the answer. OURS (UNCHECKED, six Bard logs of 2026-12-15 to
+-- 19): 1 of 17 composes with denizens here started a song; the next one came 38 to 803 s later (no scherzo, no sonata). Now:
+--   1. ONE ALIAS. `setalias lvsong unwield shield/remove lyre/wield lyre/compose ...`, then `queue addclearfull free lvsong` (ataxia/003): all of
+--      it waits for our balance and equilibrium, and a held swing cannot take them first. `unwield shield` because `wield lyre` needs a hand:
+--      "You have no free hands to wield a Lasallian lyre." (OURS, raw record 2026-12-19 16:46:23.119). The next class round wields both again.
+--   2. IT ASKS FIRST WHO OWNS THE QUEUE (ataxiaBasher_queueOwnedWhy: an escape, a pull, a tumble, a last stand, a shield, a DIAGNOSE of the kite).
+--      It asked nothing, and deleted a step out that waited among 4 denizens (OURS, 2026-12-16 16:27:41.337: about 2 s later out of the room).
+--   3. THE GAME'S LINE ENDS IT: the song starts (performance_tracking/007), it plays already (001, 006). Without one it is asked again, `gap`
+--      seconds after the last send: `crowdTries` times in one room with denizens, then in a clear or another room, `tries` times in all.
+--   4. THE HOLD (user: "this should be done before bashing attack") stays: ataxiaTemp.bardComposeHold keeps the attack, which wields the
+--      shield, off for BARD_COMPOSE_HOLD s at most. An emergency ends it and takes the song out of the queue: ataxiaBasher_bardComposeHolds,
+--      basher/001.
 ataxiaBasher_BARD_COMPOSE_HOLD = 3
+ataxiaBasher_BARD_SONG = { gap = 5, crowdTries = 3, tries = 8, queued = 30 } -- `queued`: ataxiaBasher_bardSongDrop
 
-function ataxiaBasher_bardCompose()
-   -- Debounce: rapid "not performing" lines (repeated battlerage 'play' commands fire before the
-   -- compose lands) can call this several times; the extras are just redundant. Allow one per 2s.
-   if bardComposePending then return end
-   bardComposePending = true
-   tempTimer(2, [[bardComposePending = false]])
-   local c = (ataxia.bardStuff and ataxia.bardStuff.bashCompose) or "paean prelude scherzo sonata maqam"
-   local sep = (ataxia.settings and ataxia.settings.separator) or ";"
+-- Why the song must wait now, or nil. `n`: the denizens here.
+local function songWaits(o, n, nowT)
+   local T, C = ataxiaTemp, ataxiaBasher_BARD_SONG
+   if T.bardComposeHold then return "a compose is in flight" end
+   local since = nowT - (tonumber(T.bardSongAt) or -math.huge)
+   if since >= 0 and since < C.gap then return "the last compose is younger than " .. C.gap .. " s" end
+   if ataxiaBasher and ataxiaBasher.paused or ataxia_paused and ataxia_paused() then return "paused" end
+   local SW = ataxia.mnemosyne and ataxia.mnemosyne.swarm -- a recovery only keeps attacks off: its quiet room is a good place
+   local owned = ataxiaBasher_queueOwnedWhy and ataxiaBasher_queueOwnedWhy(SW and SW._recoverHoldOnly and SW._recoverHoldOnly())
+   if owned then return owned end
+   for _, aff in ipairs({ "prone", "aeon", "stun", "sleep", "paralysis", "webbed", "entangled", "transfixation", "impaled" }) do
+      if ataxia.afflictions and ataxia.afflictions[aff] then return "afflicted: " .. aff end
+   end
+   local danger = ataxiaBasher_bardDanger and ataxiaBasher_bardDanger() -- its 2.12 s of equilibrium (OURS) may be an escape's
+   if danger then return danger end
+   if n > 0 and o.crowd >= C.crowdTries then return "it failed " .. o.crowd .. " times with denizens here: the next clear room" end
+   return nil
+end
+
+-- One try, or the reason why not. While the song is owed this asks itself again each second, as long as a Bard bashes.
+function ataxiaBasher_bardSongTry()
+   local o = ataxiaTemp and ataxiaTemp.bardSongOwed
+   if not o then return end
+   if ataxiaBasher_bardSongT then pcall(killTimer, ataxiaBasher_bardSongT) end
+   ataxiaBasher_bardSongT = tempTimer(1, function()
+      ataxiaBasher_bardSongT = nil
+      local class = gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class
+      if class == "Bard" and ataxiaBasher and ataxiaBasher.enabled then return ataxiaBasher_bardSongTry() end
+      if ataxiaTemp then ataxiaTemp.bardSongOwed = nil end
+   end)
+   local M = ataxia and ataxia.mnemosyne
+   local n = M and M._denizenCount and M._denizenCount() or 0
+   local nowT = (getEpoch and getEpoch()) or os.time()
+   local room = gmcp and gmcp.Room and gmcp.Room.Info and gmcp.Room.Info.num
+   if o.room ~= room then o.room, o.crowd = room, 0 end -- three failures in one crowd say nothing about the next room
+   local why = songWaits(o, n, nowT)
+   if why then
+      if not o.said and ataxia_decision then ataxia_decision("basher.BardSong", "hold", "the song waits: " .. why) end
+      o.said = true
+      return why
+   end
+   if o.tries >= ataxiaBasher_BARD_SONG.tries then
+      ataxiaTemp.bardSongOwed = nil
+      ataxiaEcho("<green>Bard bash:<reset> the song did not start in " .. o.tries .. " tries. Do you have your lyre?")
+      return "given up"
+   end
+   o.tries, o.said = o.tries + 1, nil
+   if n > 0 then o.crowd = o.crowd + 1 end
+   ataxiaTemp.bardSongAt = nowT
 
    -- Hold BEFORE sending, or the dispatch this is racing can slip in first.
-   ataxiaTemp = ataxiaTemp or {}
    ataxiaTemp.bardComposeHold = true
    if ataxiaBasher_bardComposeT then pcall(killTimer, ataxiaBasher_bardComposeT) end
    ataxiaBasher_bardComposeT = tempTimer(tonumber(ataxiaBasher_BARD_COMPOSE_HOLD) or 3, function()
@@ -896,19 +1022,72 @@ function ataxiaBasher_bardCompose()
       if ataxiaTemp then ataxiaTemp.bardComposeHold = nil end
    end)
 
-   send("queue addclear free remove lyre"..sep.."wield lyre"..sep.."compose "..c)
+   local c = (ataxia.bardStuff and ataxia.bardStuff.bashCompose) or "paean prelude scherzo sonata maqam"
+   local chain = { "unwield shield", "remove lyre", "wield lyre", "compose " .. c }
+   local line = "queue addclearfull free lvsong"
+   if not (ataxia_setChainAlias and ataxia_setChainAlias("lvsong", chain)) then
+      line = "queue addclearfull free " .. table.concat(chain, (ataxia.settings and ataxia.settings.separator) or ";")
+   end
+   send(line)
+   ataxiaTemp.bardSongQueuedAt = nowT -- after the send: the line itself empties `free` (ataxiaBasher_bardSongSeen)
+   if ataxiaBasher_diagnoseNoteSent then ataxiaBasher_diagnoseNoteSent(line, "the song") end
    enableTimer("Bard Performance")
    ataxiaEcho("<green>Bard bash:<reset> composing <cyan>"..c.."<reset> (holding the swing)")
 end
 
--- The performance-duration line proves one is actually running, so release the hold early
--- rather than serving out the timer. Called from performance_tracking/001.
-function ataxiaBasher_bardComposeDone()
+-- The song is not up, or we cannot tell. Called at the bash start (basher_engaged), at the end of a performance (triggers performance_tracking
+-- 002 and 005), when the ripple's PERFORMANCE SHOW has no answer (mnemosyne/008), and by the 15 minute timer.
+function ataxiaBasher_bardCompose()
+   ataxiaTemp = ataxiaTemp or {}
+   ataxiaTemp.bardPerfProbe = nil
+   ataxiaTemp.bardSongOwed = ataxiaTemp.bardSongOwed or { tries = 0, crowd = 0 }
+   return ataxiaBasher_bardSongTry()
+end
+
+-- THE SONG WAITS IN `free`, AND NOTHING ELSE OF OURS DOES: that is what `bardSongQueuedAt` says. `free` waits for balance, equilibrium and every bind,
+-- and runs at the cure (kb/mechanics/balance-and-queueing.md, 2026-12-18), so a song sent before a paralysis at 20% health took its 2.12 s of
+-- equilibrium before the shield or the step out. The send wrapper (misc_scripts/031) shows each line that leaves: one that empties `free`, or
+-- puts another command into it, ends the mark, so the drop below never deletes a step out. `lvbash` and a DIAGNOSE may go with it: ataxia/003 and
+-- the rounds ask for them again.
+function ataxiaBasher_bardSongSeen(line)
+   if not (ataxiaTemp and ataxiaTemp.bardSongQueuedAt) or type(line) ~= "string" then return end
+   for piece in line:lower():gmatch("[^;]+") do
+      local other = piece:match("^%s*queue%s+%a+%s+free%s+(%S+)")
+      if ataxiaBasher_diagnoseLineDeletes(piece, "free") or other and other ~= "lvbash" and other ~= "diagnose" then
+         ataxiaTemp.bardSongQueuedAt = nil
+         return
+      end
+   end
+end
+
+-- Take the song out of the queue. True when a line went. The game may have run it with no answer that we know, so the mark is good for `queued` s only.
+function ataxiaBasher_bardSongDrop()
+   local at = ataxiaTemp and tonumber(ataxiaTemp.bardSongQueuedAt)
+   if not at then return false end
+   ataxiaTemp.bardSongQueuedAt = nil
+   if ((getEpoch and getEpoch()) or os.time()) - at >= ataxiaBasher_BARD_SONG.queued then return false end
+   send("clearqueue free")
+   if ataxiaBasher_diagnoseNoteSent then ataxiaBasher_diagnoseNoteSent("clearqueue free", "a queued song's drop") end
+   return true
+end
+
+-- The hold ends and the song stays owed: the game refused it (performance_tracking/008), or an emergency needs the round.
+function ataxiaBasher_bardComposeFree()
    if ataxiaBasher_bardComposeT then
       pcall(killTimer, ataxiaBasher_bardComposeT)
       ataxiaBasher_bardComposeT = nil
    end
-   if ataxiaTemp then ataxiaTemp.bardComposeHold = nil end
+   if ataxiaTemp then ataxiaTemp.bardComposeHold, ataxiaTemp.bardSongQueuedAt = nil, nil end
+end
+
+-- A performance is running, by the game's own line (performance_tracking/001, 006, 007): nothing is owed and nothing holds.
+function ataxiaBasher_bardComposeDone()
+   ataxiaBasher_bardComposeFree()
+   if ataxiaTemp then ataxiaTemp.bardSongOwed, ataxiaTemp.bardPerfProbe = nil, nil end
+   if ataxiaBasher_bardSongT then
+      pcall(killTimer, ataxiaBasher_bardSongT)
+      ataxiaBasher_bardSongT = nil
+   end
 end
 
 -- SONGSTEP (Mnemosyne legendary boon, v4.7.200): "Your dances gain additional bonuses.
@@ -1286,12 +1465,21 @@ function ataxiaBasher_bardDanceRefused(why)
   return true
 end
 
+-- Is this round the hit of a pull? (mnemosyne/009 S.pullHitPending)
+function ataxiaBasher_bardPullHit()
+  local S = ataxia.mnemosyne and ataxia.mnemosyne.swarm
+  return S and S.pullHitPending and S.pullHitPending() or false
+end
+
 -- The command to switch dance this round, or "" to swing. Every refusal is a decision-log row with its numbers.
-function ataxiaBasher_bardDance(sp)
+-- `only`: the one dance that may go (the Hunter's Avatar asks for "hawkstep", basher/001 ataxiaBasher_lycanRound).
+function ataxiaBasher_bardDance(sp, only)
   if not ataxiaBasher_towerBoon(mnemSongstep) then return wStr("dance", ataxiaBasher_boonWhy(mnemSongstep, "no Songstep boon")) end
   if ataxiaBasher.shielded then return wStr("dance", "a denizen shield is up: break it first") end -- break the shield first
   if type(target) ~= "number" then return wStr("dance", "the target is not a denizen") end
   if ataxia.afflictions and ataxia.afflictions.prone then return wStr("dance", "prone: a dance needs us standing") end
+  -- A hit and run keeps the hit for its next ways in: a dance there was a trip with no hit at all, up to three times (2026-12-24).
+  if ataxiaBasher_bardPullHit() then return wStr("dance", "a pull's hit is a swing: the dance waits for a round of a plain fight") end
   ataxiaTemp = ataxiaTemp or {}
   local C = ataxiaBasher_BARD_DANCE
   local nowT = (getEpoch and getEpoch()) or os.time()
@@ -1305,6 +1493,7 @@ function ataxiaBasher_bardDance(sp)
   local want, pays, why, num = ataxiaBasher_bardDancePick(s)
   if type(num) == "table" and num.danger then ataxiaTemp.bardDangerAt = nowT end
   if not want then return wStr("dance", "%s", tostring(why)) end
+  if only and want ~= only then return wStr("dance", "under the claws only %s goes, and the pick is %s: %s", only, want, tostring(why)) end
   if not pays then return wStr("dance", "%s", why) end
   local off = ataxiaTemp.bardDanceBackoff and ataxiaTemp.bardDanceBackoff[want]
   if type(off) == "table" and nowT < (tonumber(off.untilT) or 0) then
@@ -1414,11 +1603,15 @@ local FLOURISH_SIDE_HOLD_MAX = 10 -- longest we will wait at "side" for the danc
 -- `bashflourish always` flourishes at every return to front, whatever the numbers say.
 local DANCE = { vivace = { 1, 6, 3 }, adagio = { 4, 4, 3 }, moderato = { 3, 2, 2 }, allegro = { 2, 1, 1 } }
 local BACK_GUESS, BACK_PAIRS, BACK_KEEP = 0.5, 20, 200
+-- The rule that made a saved bonus. Until 2026-12-24 every damage row counted, the venom and the ticks too, and the saved bonus was 98% from 53 pairs
+-- with none of our flicks among them (OURS): Vivace then paid a balance for a flourish at each front. A bonus of another rule is measured again.
+local BACK_RULE = 2
 
 -- The bonus of a back hit over a front or side hit (1 = twice the damage), and where the number is from.
 function ataxiaBasher_bardBackBonus()
   if (ataxiaBasher_shadowTempo and ataxiaBasher_shadowTempo()) then return 1, "Shadow Tempo" end
   local m = ataxia.bardStuff and ataxia.bardStuff.backBonus
+  if m and m.v ~= BACK_RULE then m = nil end
   if m and (m.n or 0) >= BACK_PAIRS then return m.sum / m.n, "measured, " .. m.n .. " back hits" end
   return BACK_GUESS, "a guess: " .. (m and m.n or 0) .. " of " .. BACK_PAIRS .. " back hits measured"
 end
@@ -1432,21 +1625,26 @@ function ataxiaBasher_bardDanceRates(stance, bonus)
 end
 
 -- Called for every hit that the game prints ("Damage dealt", trigger 350). It compares a back hit with the mean of
--- the front and side hits on the SAME denizen with the same damage type. Critical hits, Shadow Tempo and the first
+-- the front and side hits on the SAME denizen by the same attack: the first damage row after the line of a flick or a punctuate
+-- (basher/022 ataxiaAttackDps.firstRow), as the rows after it are the venom and the ticks. Critical hits, Shadow Tempo and the first
 -- 0.5 s after the dance moved us are left out: we do not know if the move prints before or after its own hit.
-function ataxiaBasher_bardBackHit(amount, dtype, crit)
+function ataxiaBasher_bardBackHit(amount, _, crit)
   if crit or (ataxiaBasher_shadowTempo and ataxiaBasher_shadowTempo()) or type(target) ~= "number" then return end
   if not (ataxia_isClass and ataxia_isClass("bard")) then return end
   if bardtempo ~= "front" and bardtempo ~= "side" and bardtempo ~= "back" then return end
+  local swing = ataxiaAttackDps and ataxiaAttackDps.firstRow and ataxiaAttackDps.firstRow()
+  if swing ~= "flick" and swing ~= "punctuate" then return end
   amount = tonumber(amount)
   if not amount or amount <= 0 then return end
   ataxiaTemp = ataxiaTemp or {}
   if getEpoch() - (ataxiaTemp.bardPosAt or 0) < 0.5 then return end
   local t = ataxiaTemp.bardBase
-  if not t or t.id ~= target or t.dtype ~= dtype then
-    t = { id = target, dtype = dtype, sum = 0, n = 0 }
+  if not t or t.id ~= target then
+    t = { id = target, by = {} }
     ataxiaTemp.bardBase = t
   end
+  t.by[swing] = t.by[swing] or { sum = 0, n = 0 }
+  t = t.by[swing]
   if bardtempo ~= "back" then
     t.sum, t.n = t.sum + amount, t.n + 1
     return
@@ -1455,7 +1653,8 @@ function ataxiaBasher_bardBackHit(amount, dtype, crit)
   local bonus = amount / (t.sum / t.n) - 1
   if bonus < -0.5 or bonus > 3 then return end -- another attack, or a hit that the denizen's death cut short
   ataxia.bardStuff = ataxia.bardStuff or {}
-  local m = ataxia.bardStuff.backBonus or { sum = 0, n = 0 }
+  local m = ataxia.bardStuff.backBonus
+  if not m or m.v ~= BACK_RULE then m = { sum = 0, n = 0, v = BACK_RULE } end
   if m.n >= BACK_KEEP then m.sum, m.n = m.sum / 2, m.n / 2 end -- old hits fade
   m.sum, m.n = m.sum + bonus, m.n + 1
   ataxia.bardStuff.backBonus = m
@@ -1478,19 +1677,18 @@ function ataxiaBasher_bardFlourish()
   -- CLASS of failure -- one flourish per arrival at the front, released only when the position is
   -- seen to LEAVE the front. A stuck flag now costs one balance, never every balance.
   if bardtempo ~= "front" then ataxiaTemp.bardFlourishFrontUsed = nil end
-  local footwork = bardtempo == "front" and not ataxiaTemp.bardFlourishFrontUsed
-    and ataxiaBasher_bardFootworkFlourishPays()
+  local pullHit = ataxiaBasher_bardPullHit() -- a footwork flourish does no harm: never the hit of a pull
   -- THE BOON NEEDS A CROWD (v4.7.313, user: "only use flourish with multiple denizens and the
   -- boon, or in the front stance to get to the back stance"). v4.7.302 had removed this gate at
   -- the user's request; this is the later instruction and it stands. The count is read only on
   -- the boon path -- the footwork path is about position, not company.
   local boon = false
   if ataxiaBasher_towerBoon(mnemDeadlyFlourish) then
+    if ataxiaTemp.giftGiver then return wNil("flourish", GUEST_HERE) end -- the footwork flourish too: with the boon each one hits the room
     local M = ataxia.mnemosyne
     local n = (M and M._denizenCount and M._denizenCount()) or 0
     boon = n >= 2
   end
-  if not (boon or footwork) then return wNil("flourish", "neither the boon with 2 or more denizens nor the footwork policy applies") end
   if ataxiaBasher.shielded then return wNil("flourish", "a denizen shield is up: break it first") end    -- break the shield first (the dance's rule)
   if type(target) ~= "number" then return wNil("flourish", "the target is not a denizen") end -- PvE only: the basher's targets are denizens
   local nowT = (getEpoch and getEpoch()) or os.time()
@@ -1498,9 +1696,17 @@ function ataxiaBasher_bardFlourish()
 
   -- In flight: replay verbatim until balance spends it. Stamping per rebuild would flip the
   -- queued line back to a flick before the flourish ever executed (the phantom-stamp trap).
-  local pend = tonumber(ataxiaTemp.bardFlourishPendingAt)
-  if pend and (nowT - pend) < FLOURISH_HOLD then return cmd end
-  ataxiaTemp.bardFlourishPendingAt = nil
+  -- BEFORE the footwork reason is asked (2026-12-24): the pick itself ends that reason (the latch above), so the next rebuild sent a
+  -- flick, and its `queue addclearfull` wiped the flourish: 85 of the 99 that went off balance on 2026-12-15 (OURS).
+  -- A footwork flourish is replayed at the front only, and on the same denizen.
+  local pend, step = tonumber(ataxiaTemp.bardFlourishPendingAt), ataxiaTemp.bardFlourishStepFor -- step: the denizen of a footwork one
+  if pend and (nowT - pend) < FLOURISH_HOLD
+     and (step == nil and boon or step ~= nil and step == target and bardtempo == "front" and not pullHit) then return cmd end
+  ataxiaTemp.bardFlourishPendingAt, ataxiaTemp.bardFlourishStepFor = nil, nil
+
+  local footwork = bardtempo == "front" and not ataxiaTemp.bardFlourishFrontUsed and not pullHit
+    and ataxiaBasher_bardFootworkFlourishPays()
+  if not (boon or footwork) then return wNil("flourish", "neither the boon with 2 or more denizens nor the footwork policy applies") end
 
   -- The 15s clock is the BOON's (its AoE proc cooldown); the footwork policy has no clock but the
   -- dance itself -- it fires once per return to front, however often that comes.
@@ -1517,6 +1723,8 @@ function ataxiaBasher_bardFlourish()
   ataxiaTemp.bardFlourishSideSince = nil
 
   if footwork then ataxiaTemp.bardFlourishFrontUsed = true end -- this front visit is spent
+  local proc = boon and (nowT - (tonumber(ataxiaTemp.bardFlourishAt) or 0)) >= FLOURISH_CD -- this one does harm
+  ataxiaTemp.bardFlourishStepFor = not proc and target or nil
   ataxiaTemp.bardFlourishAt = nowT
   ataxiaTemp.bardFlourishPendingAt = nowT
   return cmd
@@ -1529,10 +1737,40 @@ end
 function ataxiaBasher_bardFlourishConfirm()
   ataxiaTemp = ataxiaTemp or {}
   ataxiaTemp.bardFlourishAt = (getEpoch and getEpoch()) or os.time()
-  ataxiaTemp.bardFlourishPendingAt = nil
+  ataxiaTemp.bardFlourishPendingAt, ataxiaTemp.bardFlourishStepFor = nil, nil
 end
 
--- The Bard round's rungs in order (a shielded round adds a punctuate before the swing).
+-- THE SWING, for the denizen `id`: the command, and why it is a punctuate (nil for the flick).
+--   * A DENIZEN SHIELD IS UP: `blade punctuate <id> nomos`, one attack (2026-12-24). Punctuate goes past the shield (ABADMIN 3158), a flick is
+--     blocked by it (3211), and the nomos refrain breaks it (3175) before the blade lands (3172). It costs BALANCE (3158: 2.00 s; OURS: 1.8 to
+--     1.9 s), so the flick that followed it in the same round until then never ran: our next rebuild wiped it.
+--   * PSYCHIC IS TAXED: the `bashpunctuate` toggle, a ripple that suppresses psychic damage (Blank Mind: 33% less, v4.7.187), or a denizen
+--     that CONSIDER has shown to resist it (v4.7.306). Punctuate is cutting, a flick is psychic.
+--   * The refrain with no shield up: `paean` with the Warmarch boon (it then hits a denizen, +100% psychic), on the punctuate too: the
+--     refrain costs nothing more, and nomos does nothing to a denizen with no shield. Else nomos.
+function ataxiaBasher_bardSwing(id)
+  if ataxiaBasher.shielded then
+    return "blade punctuate " .. id .. " nomos", "a denizen shield is up: punctuate goes past it, and nomos breaks it"
+  end
+  local M = ataxia and ataxia.mnemosyne
+  local why
+  if ataxia.bardStuff and ataxia.bardStuff.bashPunctuate then why = "the bashPunctuate toggle is on"
+  elseif M and M.damageNulled and M.damageNulled("psychic") then why = "a ripple suppresses psychic damage"
+  elseif ataxiaBasher_targetResists and ataxiaBasher_targetResists("psychic") then why = "the denizen resists psychic" end
+  return "blade " .. (why and "punctuate " or "flick ") .. id .. (ataxiaBasher_towerBoon(bardWarmarch) and " paean" or " nomos"), why
+end
+
+-- A FLOURISH THAT A PULL OR THE LAST SWING KEPT (basher/001 ataxiaBasher_refreshHit, ataxiaBasher_swingOf; 2026-12-24). It does harm once in
+-- 15 s and with Deadly Flourish only, so the next way in swings, unless the boon is ready again.
+function ataxiaBasher_bardKept(piece)
+  local id = piece:match("^blade flourish (%d+)$")
+  if not id then return piece end
+  local nowT = (getEpoch and getEpoch()) or os.time()
+  if ataxiaBasher_towerBoon(mnemDeadlyFlourish) and nowT - (tonumber(ataxiaTemp and ataxiaTemp.bardFlourishAt) or 0) >= FLOURISH_CD then return piece end
+  return (ataxiaBasher_bardSwing(id))
+end
+
+-- The Bard round's rungs in order: one attack a round, each costs balance (the battlerage rides in front of all of them).
 local BARD_LADDER = { "dance", "flourish", "punctuate", "flick" }
 
 function ataxiaBasher_bardBashing()
@@ -1543,43 +1781,8 @@ function ataxiaBasher_bardBashing()
       bardNeedRapierWield = false
       command = command.."wield right rapier;wield left shield"..ataxia.settings.separator
    end
-   -- The shield punctuate (2.00 s of equilibrium, kb/classes/bard.md) goes in front of the swing; not
-   -- while an escape owns the equilibrium (ataxiaBasher_classRiderHeld): the swing goes alone.
-   local shieldPunct = ataxiaBasher.shielded and not riderHeld("punctuate (shield)")
-   if shieldPunct then
-      command = command.."wield right rapier;wield left shield;blade punctuate "..target.. " paean;"
-   end
     command = command..ataxiaBasher_assembleBattlerage()
 
-    -- Attack: flick (psychic) by default; punctuate for psychic-resistant denizens
-    -- (manual 'bashpunctuate' toggle). Compose/tempo are handled at bash start + timer.
-    --
-    -- v4.7.187: a Mnemosyne ripple can suppress a whole damage type --
-    --     Blank Mind:  All psychic damage you deal is reduced by 33%.
-    -- and FLICK is psychic while PUNCTUATE is not, so the branch that already existed for
-    -- psychic-resistant denizens is exactly the right response to the affix too. This is the
-    -- Bard twin of the Blademaster infuse picker: same query
-    -- (ataxia.mnemosyne.damageNulled), same idea -- most affixes are things to survive, a
-    -- damage-type suppression is a thing to route around.
-    --
-    -- Placed in the FIRST branch on purpose, so it also overrides the Warmarch flick below:
-    -- that boon's value is +100% PSYCHIC on the paean refrain, which is precisely what a
-    -- psychic-nulling ripple is taxing. The manual toggle stays authoritative by sitting
-    -- alongside it -- a user who asked for punctuate gets punctuate regardless.
-    local M = ataxia and ataxia.mnemosyne
-    local psychicNulled = (M and M.damageNulled and M.damageNulled("psychic")) and true or false
-    -- ...and a denizen CONSIDER has shown to RESIST psychic is the same fact per mob rather than
-    -- per ripple (v4.7.306, the resistance database in basher/001) -- the psychic-resistant
-    -- denizen the manual toggle was written for, now known without the toggle.
-    local psychicResisted = ataxiaBasher_targetResists and ataxiaBasher_targetResists("psychic") or false
-    local atk
-    if (ataxia.bardStuff and ataxia.bardStuff.bashPunctuate) or psychicNulled or psychicResisted then
-       atk = "blade punctuate "..target.." nomos"
-    elseif ataxiaBasher_towerBoon(bardWarmarch) then
-       atk = "blade flick "..target.." paean"  -- Warmarch boon: paean refrain now hits denizens (+100% psychic)
-    else
-       atk = "blade flick "..target.. " nomos"
-    end
     -- Songstep: a dance costs a BALANCE (2.3 s OURS), so on a switching round it REPLACES the swing
     -- (the battlerage above still rides -- that is rage, not balance). Returns "" on every
     -- other round, which is almost all of them: the dance is a state we hold, not a rider.
@@ -1599,15 +1802,14 @@ function ataxiaBasher_bardBashing()
        return command.."wield right rapier;wield left shield;"..flourish
     end
 
+    -- The swing (ataxiaBasher_bardSwing). Compose and tempo are handled at bash start and by the timer.
+    local atk, punct = ataxiaBasher_bardSwing(target)
     if W then
-       if atk:find("punctuate", 1, true) then
-          W.pick("punctuate", "%s%s", (ataxia.bardStuff and ataxia.bardStuff.bashPunctuate) and "the bashPunctuate toggle is on"
-             or psychicNulled and "a ripple suppresses psychic damage" or "the denizen resists psychic",
-             shieldPunct and "; a shield punctuate rides first" or "")
+       if punct then
+          W.pick("punctuate", "%s", punct)
        else
-          W.skip("punctuate", "no toggle, no psychic suppression, no psychic resistance")
-          W.pick("flick", "%s%s", ataxiaBasher_towerBoon(bardWarmarch) and "the Warmarch boon: flick on the paean refrain" or "the default swing: flick on nomos",
-             shieldPunct and "; a shield punctuate rides first" or "")
+          W.skip("punctuate", "no shield, no toggle, no psychic suppression, no psychic resistance")
+          W.pick("flick", "%s", ataxiaBasher_towerBoon(bardWarmarch) and "the Warmarch boon: flick on the paean refrain" or "the default swing: flick on nomos")
        end
     end
     command = command.."wield right rapier;wield left shield;"..atk
@@ -1633,17 +1835,16 @@ function ataxiaBasher_blademasterBashing()
 	-- The augment (4 s to activate, user 2026-08-12) and the storm (4.00 s eq) cost the swing their
 	-- time, and so the step out that rides it: neither goes while an escape owns the equilibrium
 	-- (ataxiaBasher_classRiderHeld). PHOENIX is not held: ABADMIN 321 has no cost line (UNVERIFIED free), and it is the
-	-- full heal at 10% health.
+	-- full heal at low health.
 	local eqHeld = riderHeld("shin augment", "shin storm")
 
 	-- White Heaven's Shattered Star boon (Mnemosyne): multislash strikes 3 EXTRA times
 	-- (6 total), so it out-damages the single drawslash -- swap to it while the boon is up.
-	-- Straight verb swap (same "sternum" target part): bmShatteredStar is set by the BOONS-list
-	-- trigger / boon-claim alias and reset each run (mirrors bardWarmarch); nil/false -> drawslash.
-	--
-	-- Held as the VERB rather than the finished command since v4.7.273, because the infuse element
-	-- is now woven INTO it (announcement #174) and that is not decided until the shin budget below.
-	local slashVerb = ataxiaBasher_towerBoon(bmShatteredStar) and "multislash" or "drawslash"
+	-- bmShatteredStar is set by the BOONS-list trigger / boon-claim alias and reset each run (mirrors bardWarmarch); nil/false -> drawslash.
+	-- Not for the hit of a pull (2026-12-24): the step out waits for the swing's balance, 4.50 s against 2.50 s (ABADMIN, BASE).
+	local SW = ataxia.mnemosyne and ataxia.mnemosyne.swarm
+	local pullHit = SW and SW.pullHitPending and SW.pullHitPending() or false
+	local slashVerb = ataxiaBasher_towerBoon(bmShatteredStar) and not pullHit and "multislash" or "drawslash"
 
 	-- SHIN PHOENIX -- the emergency reset, and it outranks every other shin spender (v4.7.269).
 	--
@@ -1662,23 +1863,25 @@ function ataxiaBasher_blademasterBashing()
 	-- -- which ataxiaBasher_dangerLevel already encodes as `if hpp == 0 then return "wait" end`. A
 	-- bare `hpp <= 10` would empty the shin pool every time we lose sight of our own health.
 	--
+	-- NOT THE ONLY ORDER since 2026-12-24: ataxiaBasher_bmPhoenixNow (the end of this file, asked by basher/024) sends it at once, also while no
+	-- round goes. The copy in this round stays for a game in which it does need balance (UNVERIFIED).
+	--
 	-- No cooldown stamp and no confirm line: consuming ALL shin means the `>= 80` gate is its own
 	-- re-fire guard, and our own cast line is uncaptured (the only phoenix trigger in the tree,
 	-- passive_active/010, is the OPPONENT-side line for an enemy Blademaster).
+	local phoenixGoes = false
 	if not shinSpent then
 		-- The gate is ataxiaBasher_bmPhoenixDue (the end of this file; the Avatar's riders ask it too): the estimate while health is hidden (basher/018)
 		local phoenixDue, hpp = ataxiaBasher_bmPhoenixDue()
 		if phoenixDue then
 			command = command.."shin phoenix"..sp
-			shinSpent = true
+			if ataxia_fullHealSent then ataxia_fullHealSent() end
+			shinSpent, phoenixGoes = true, true
 			if riders then riders[#riders + 1] = "shin phoenix" end
-			if ataxiaBasher_dsAlert then
-				ataxiaBasher_dsAlert("<indian_red>" .. hpp .. "% HP<reset> -- <cyan>SHIN PHOENIX<reset>"
-					.. " (full heal + cleanse, spends all shin).")
-			end
+			ataxiaBasher_bmPhoenixSay(hpp)
 		elseif W then
 			W.skip("shin phoenix", "%s", hpp == 0 and "health reads 0 (blackout), not nearly dead"
-				or hpp > (tonumber(ataxiaBasher.phoenixAt) or 10) and ("health " .. hpp .. "% is above the " .. (tonumber(ataxiaBasher.phoenixAt) or 10) .. "% line")
+				or hpp > ataxiaBasher_bmPhoenixLine() and ("health " .. hpp .. "% is above the " .. ataxiaBasher_bmPhoenixLine() .. "% line")
 				or ("shin " .. ataxiaBasher_shinNow() .. " is under 80"))
 		end
 	end
@@ -1802,26 +2005,29 @@ function ataxiaBasher_blademasterBashing()
 	-- paying for one infuse we still hold more than 80. An infuse can therefore never be the action
 	-- that takes Phoenix off the table. Keep that relationship in mind before tuning either number.
 	--
-	-- The cost of an infuse is NOT verified. `.claude/classes/blademaster.md` states 5 shin with no
-	-- AB capture behind it, and the only code that enforces the arithmetic is the PvP airfist gate
-	-- (25 = 20 + 5) as an opaque total. 90 clears 80 with headroom whether the real figure is 5 or
-	-- 10, which is why this is a tunable with its derivation written down rather than 80 + a
-	-- constant we would be inventing.
+	-- The cost is 5 shin (ABADMIN 242, 247, 250, 253). OURS 2026-12-24: a swing in Sanya gave 3 or 4 back, so an infused swing is about 1 down.
 	--
-	-- TOWER-SCOPED, matching the "while wading" framing: outside Mnemosyne nothing is being saved
-	-- for, so general bashing keeps infusing every round and the blast radius stays in the tower.
+	-- Only in the tower: elsewhere nothing is saved for, and every draw is infused.
 	--
-	-- The gate lives HERE rather than inside ataxiaBasher_bmInfuse on purpose: that function is a
-	-- pure element-chooser with its own suite, and giving it a shin/area dependency would force
-	-- every one of those tests to mock both.
-	local infuse, infuseEl = "", nil
-	if W and ataxiaBasher.inMnemosyne and ataxiaBasher_shinNow() <= (tonumber(ataxiaBasher.bmInfuseAt) or 90) then
-		W.skip("infuse", "shin %s is not above the %s line: held for phoenix", ataxiaBasher_shinNow(), tonumber(ataxiaBasher.bmInfuseAt) or 90)
+	-- ONE CHARGE FOR EACH DRAW, AS A COMMAND OF ITS OWN (v4.7.857; ataxiaBasher_bmInfuseDue below holds the gate and the facts, ataxiaBasher_bmInfuse
+	-- only chooses the element). The free raze is no swing.
+	local freeRaze = ataxiaBasher.shielded and not (ataxiaBasher.rageraze and ataxia.vitals.rage >= 17 and not ataxiaBasher_brBlocked())
+	local infuse = ""
+	local due, notDue, shinHeld = ataxiaBasher_bmInfuseDue(slashVerb == "multislash")
+	if phoenixGoes then
+		if W then W.skip("infuse", "the phoenix of this round spends all the shin") end
+	elseif freeRaze then
+		if W then W.skip("infuse", "this round is the free raze, no swing") end
+	elseif due then
+		local element = ataxiaBasher_bmInfuse()
+		infuse = "infuse " .. element .. sp
+		-- `aconfig bashround alias`: this text is the body of an alias and runs when the queue reaches it, so it keeps the infusion until the charge line.
+		if not (ataxiaBasher_bashMode and ataxiaBasher_bashMode() == "alias") then ataxiaTemp.bmInfuseSentAt = getEpoch() end
+		if riders then riders[#riders + 1] = "infuse " .. element end
+	elseif W then
+		W.skip("infuse", "%s", notDue)
 	end
-	if not ataxiaBasher.inMnemosyne or ataxiaBasher_shinNow() > (tonumber(ataxiaBasher.bmInfuseAt) or 90) then
-		infuseEl = ataxiaBasher_bmInfuse()
-		if riders then riders[#riders + 1] = "infuse " .. tostring(infuseEl) end
-	elseif ataxia.mnemosyne and ataxia.mnemosyne.damageNulled
+	if not phoenixGoes and shinHeld and ataxia.mnemosyne and ataxia.mnemosyne.damageNulled
 		 and ataxia.mnemosyne.damageNulled("cutting") and not ataxiaTemp.bmCuttingWarned then
 		-- SAY IT OUT LOUD, once per ripple. Our base bashing damage IS physical cutting, so under a
 		-- ripple that suppresses it the infuse stops being a bonus and becomes the only real damage
@@ -1836,40 +2042,12 @@ function ataxiaBasher_blademasterBashing()
 		end
 	end
 
-	-- INLINE INFUSE (announcement #174, 2026-08-17):
-	--
-	--   "You can now include INFUSEELEMENT in inline blademaster attacks. For example,
-	--    COMPASSSLASH MAKARIOS NORTH INFUSEFIRE STERNUM. You must specify infuse<element> rather
-	--    than just element name -- this is to avoid various permutations of the syntax that might
-	--    clash with serverside targeting against elemental based denizens otherwise."
-	--
-	-- WHY THIS IS WORTH TAKING, and it is not tidiness. `infuse` is a SEPARATE command in a chain
-	-- that `queue addclearfull` rebuilds every prompt, and this package has already learned twice
-	-- what that costs: a command in the round that does not wait on balance executes on EVERY
-	-- re-queue rather than once per swing (v4.7.270 -- `shin augment` observed refused five times
-	-- in 0.45s for exactly that reason). Woven into the attack, the infuse can only happen when the
-	-- attack does -- once per balance, by construction.
-	--
-	-- TOKEN ORDER IS INFERRED FROM THE ONE EXAMPLE: attack, target, [direction], infuse<element>,
-	-- body part. Our verbs take no direction, so `drawslash <t> infuselightning sternum`. That is a
-	-- single data point and the announcement states no grammar -- see v4.7.272, one example is not
-	-- a sample.
-	--
-	-- AND THE FAILURE MODE IS WORSE THAN THE OLD FORM'S, which is why the toggle exists: a
-	-- malformed `infuse X` costs the infuse and the swing still lands, while a malformed inline
-	-- attack is rejected WHOLE and the swing is lost. `bash inlineinfuse off` restores the
-	-- two-command form.
-	local slash
-	if infuseEl and ataxiaBasher.bmInlineInfuse ~= false then
-		slash = slashVerb.." "..target.." infuse"..infuseEl.." sternum"
-	else
-		slash = slashVerb.." "..target.." sternum"
-		if infuseEl then infuse = "infuse "..infuseEl.." "..sp.." " end
-	end
+	-- MULTISLASH IS `MULTISLASH <target>` AND NOTHING ELSE (2026-12-24): ABADMIN 251 gives that syntax and "does not permit an accompanying strike".
+	local slash = slashVerb.." "..target..(slashVerb == "multislash" and "" or " sternum")
 
 	local riderText = riders and (#riders > 0 and table.concat(riders, ", ") or "none") or ""
 	if ataxiaBasher.shielded then
-		if ataxiaBasher.rageraze and ataxia.vitals.rage >= 17 and not ataxiaBasher_brBlocked() then
+		if not freeRaze then
 			if W then W.pick("raze (rage)", "a denizen shield is up, rageraze is on and rage %s is 17 or more; riders: %s", ataxia.vitals.rage, riderText) end
 			command = command..raze..sp..infuse..slash
 		else
@@ -1947,10 +2125,55 @@ end
 -- was the odd one out.
 local BM_INFUSE_ORDER = { "lightning", "fire", "ice", "void" }
 
+-- A MASTERY THAT WE HOLD GOES FIRST (v4.7.857): "Your cold damage is increased by 15%" and so on (010_Boon_Seed). OURS 2026-12-24: Cold Mastery was held
+-- and all 73 infusions up to the Iceproof ripple were lightning. Below a known weakness of the denizen, and never into a damage type that is suppressed or resisted.
+local BM_MASTERY = { lightning = "electric mastery", fire = "fire mastery", ice = "cold mastery", void = "arcane mastery" }
+local function masteryFirst(M)
+  local held = M and M._heldBoons and M._heldBoons()
+  if not held or not next(held) then return BM_INFUSE_ORDER end
+  local have, order = {}, {}
+  for name in pairs(held) do have[tostring(name):lower()] = true end -- a claim typed by hand keeps its own capitals ("cold Mastery")
+  for _, element in ipairs(BM_INFUSE_ORDER) do if have[BM_MASTERY[element]] then order[#order + 1] = element end end
+  for _, element in ipairs(BM_INFUSE_ORDER) do if not have[BM_MASTERY[element]] then order[#order + 1] = element end end
+  return order
+end
+
+-- ONE CHARGE FOR EACH DRAW (v4.7.857). ABADMIN 247: "A weapon so empowered will strike as lightning the next time it is drawn", 5 shin.
+--   * THE CHARGE STAYS IN THE BLADE AND NEEDS NO BALANCE (OURS, kb/raw/logs/2026-08-19_leviticus_blademaster-vs-sentinel_loss_Sentinel.txt): a slash at row
+--     302, the infusion at row 309, balance back at row 338, and the next slash (row 398) struck as lightning (row 401).
+--   * THE WORD IN THE ATTACK (`drawslash 1 infuselightning sternum`, announcement 174; our form from v4.7.273 to v4.7.856) IS LOST IN THE GAME'S QUEUE: a swing
+--     sent off balance came back as "drawslash 1 sternum was added to your balance queue." OURS 2026-12-24: 1,940 such answers in one wade,
+--     none with it; 203 of the 930 swings had it, those that ran at once. A plain round was 1,074 base damage, an infused one 1,247.
+-- So `infuse <element>` goes as its own command, once for each draw: not while the blade is charged. The game's lines say it (trigger Blade Charge):
+-- charged at "You tap into your reserves of Shin, ..." and at "Your blade is already empowered with that infusion.", empty at our next draw. Without that
+-- memory the command would go with each round that we rebuild (three a second), which is why v4.7.273 had left this form.
+-- A RETALIATION STRIKE ("With a swift turn, you draw your blade from its scabbard ...") KEEPS THE CHARGE (the same log: rows 25, 193, 231, then 306).
+-- Where the draw's line does not reach us, the memory is short; a needless infusion costs one command, for the game refuses it:
+--   * BLACKOUT hides the line of the draw and shows the one of the infusion (OURS, record of 2026-12-24 19:50:39): no memory, we ask once a second;
+--   * MULTISLASH: its line was never captured (live check 952), and its balance is 4.50 s BASE: 3 s;
+--   * anything else: 10 s.
+local CHARGE_STALE, CHARGE_MULTI, CHARGE_GAP = 10, 3, 1
+function ataxiaBasher_bmCharge(charged)
+  ataxiaTemp = ataxiaTemp or {}
+  if charged and ataxia and ataxia.afflictions and ataxia.afflictions.blackout then return end
+  ataxiaTemp.bmChargedAt = charged and getEpoch() or nil
+  ataxiaTemp.bmInfuseSentAt = nil
+end
+-- Does an infusion go now? `multi`: the swing is a multislash. False with the reason; the third value: the shin is held for phoenix.
+function ataxiaBasher_bmInfuseDue(multi)
+  local now, line = getEpoch(), tonumber(ataxiaBasher.bmInfuseAt) or 90
+  if ataxiaBasher.inMnemosyne and ataxiaBasher_shinNow() <= line then
+    return false, ("shin %s is not above the %s line: held for phoenix"):format(ataxiaBasher_shinNow(), line), true
+  end
+  if now - (tonumber(ataxiaTemp.bmChargedAt) or -99) < (multi and CHARGE_MULTI or CHARGE_STALE) then return false, "the blade is charged" end
+  if now - (tonumber(ataxiaTemp.bmInfuseSentAt) or -99) < CHARGE_GAP then return false, "the infusion was sent less than 1 s ago" end
+  return true
+end
+
 function ataxiaBasher_bmInfuse()
   local M = ataxia and ataxia.mnemosyne
   local nulled = M and M.damageNulled
-  local order = ataxiaBasher.bmInfusePrefs or BM_INFUSE_ORDER
+  local order = ataxiaBasher.bmInfusePrefs or (ataxiaBasher.inMnemosyne and masteryFirst(M)) or BM_INFUSE_ORDER
   local first
   -- THE MOB'S OWN RESISTANCES ROUTE THE ELEMENT TOO (v4.7.306): a WEAKNESS the database knows
   -- outranks the preference order outright, and an element the mob RESISTS is skipped exactly as
@@ -2176,24 +2399,23 @@ end
 
 -- Flashforward (Mnemosyne boon): "You deal 20% bonus damage while you possess the chrono
 -- blur defence." `blur` is GMCP-tracked, so this is a straight keep-it-up job -- but
--- CHRONO BLUR is an Aeonics command paid in AGE and equilibrium, NOT the word balance, so
+-- CHRONO BLUR is an Aeonics command paid in equilibrium, NOT the word balance, so
 -- it rides beside the balance swing instead of competing with nakail and the Terminus
 -- buffs. It fires on shielded rounds too: the buff is on US, and a shield round still
 -- ends with a swing.
 --
--- Age is the class's PvP currency, so the re-up is capped (`ataxiaBasher.dwAgeCap`,
--- default 400 = the yellow/orange boundary in getAgeColour) -- bashing must not price out
--- the chrono kit. The 8s attempt-hold covers the lag before the defence line lands.
+-- NO AGE CAP (v4.7.859): this blur is not boosted, and the game says that the age costs of the ability files are "specifically
+-- the cost of the ability if boosted" (ABADMIN 2404, Regression). Until then an age over 400 from two boosted distortions kept the
+-- 20% away for about 15 s. The 8s attempt-hold covers the lag before the defence line lands.
 function ataxiaBasher_dwFlashforward(sp)
   if not ataxiaBasher_towerBoon(dwFlashforward) then return wStr("chrono blur", ataxiaBasher_boonWhy(dwFlashforward, "no Flashforward boon")) end
   if ataxia.defences and ataxia.defences.blur then return wStr("chrono blur", "the blur defence is up") end
   local dw = ataxiaTables and ataxiaTables.depthswalker
   local age = tonumber(dw and dw.age) or 0
-  if age > (tonumber(ataxiaBasher.dwAgeCap) or 400) then return wStr("chrono blur", "age %s is over the cap %s", age, tonumber(ataxiaBasher.dwAgeCap) or 400) end
   local nowT = (getEpoch and getEpoch()) or os.time()
   ataxiaTemp = ataxiaTemp or {}
   local go, stamp = pieceDue("chrono blur", ataxiaTemp.dwBlurAt, 8, "eq")
-  -- A second blur would cost 180 age again: an age that ROSE ends the replay; it also fades by itself, about each 5 s (v4.7.809).
+  -- An age that ROSE ends the replay (v4.7.809): should a blur cost age after all, a second one would cost it again.
   if go and nowT - (tonumber(ataxiaTemp.dwBlurAt) or 0) < 8 and age > (tonumber(ataxiaTemp.dwBlurAge) or 0) then go = false end
   if not go then return wStr("chrono blur", "tried %.0f s ago, the hold is 8 s", nowT - (tonumber(ataxiaTemp.dwBlurAt) or 0)) end
   ataxiaTemp.dwBlurAt, ataxiaTemp.dwBlurAge = stamp, age
@@ -2218,20 +2440,31 @@ end
 --     we cast; the escape block's potency is not relied on (see the end of this note). UNCONFIRMED:
 --     whether the potency also scales the Timequake DAMAGE -- nothing captured says, so if boosted rooms
 --     hit softer, `bash dw distortboost off` is the switch.
---   * AGE-CAPPED on the SAME key as chrono blur (`ataxiaBasher.dwAgeCap`, 400). Age is the class's
---     PvP currency and 300 is a large spend; bashing must not price out the chrono kit. Whether
---     the 300 is added to the age counter or drawn from it is NOT confirmed, so the cap is applied
---     to the current reading exactly as `dwFlashforward` does -- consistent, and conservative in
---     the direction that costs us damage rather than the kit.
+--   * AGE-CAPPED (`ataxiaBasher.dwAgeCap`, 400). Age is the class's PvP currency and 300 is a large
+--     spend; bashing must not price out the chrono kit. A boosted cast adds its cost to the age (ANOTHER
+--     PLAYER, kAQnlFAW:349, a boosted TIMELOOP: `You have now aged yourself by 350 years.`), and the age fades by about 75 in 5 s,
+--     so over the cap the room waits some seconds for it: it is not marked.
 --   * ONCE PER ROOM (the sowulu/uruz guard). Distortion is a persistent room effect, so re-casting
---     it in a room that already has ours spends 300 age for nothing.
+--     it in a room that already has ours is refused. Each room of the ripple is kept (dwDistortRooms, v4.7.859): with the last one
+--     alone a step out into a second room and back sent it again, and that refusal held the next room's for 20 s. A new ripple uses the room
+--     numbers again and empties it (mnemosyne/008).
+--   * REPLAYED UNTIL THE GAME ANSWERS (v4.7.859), for DW_DISTORT_TRY s in which the rounds carry it. A pause (a denizen's shield, a web, a step out)
+--     starts the time again, DW_DISTORT_PAUSES times at most. The room was marked when the round was BUILT, and that
+--     is mostly off balance; if the game holds a boosted cast then, the next rebuild left it out and deleted what was held, so the
+--     room counted as distorted and never was. The answers: the cast line (trigger mnemosyne/073), the hit of the boon (highlighting/048)
+--     and the refusal (074). Whether a boosted cast needs balance is not captured (live check 965).
+--   * NOT WHILE AREA HITS ARE HELD (Haemophiliac, ataxiaBasher_areaHeld): it hits every denizen here, and kills that come together stack
+--     the bleed. The room is not marked, so it goes when the rule ends.
 --
 -- Worth knowing and NOT relied upon: distortion stops *enemies* leaving, not us, so it cannot
 -- strand the escape ladder -- and it should incidentally hold a fleeing boss (Lyaeus) in the room.
 -- Neither is asserted anywhere, because neither has been observed.
+local DW_DISTORT_TRY, DW_DISTORT_PAUSES = 4, 3
 function ataxiaBasher_dwTimequake(sp)
 	if not ataxiaBasher_towerBoon(dwTimequake) then return wStr("chrono distortion", ataxiaBasher_boonWhy(dwTimequake, "no Timequake boon")) end
+	if ataxiaTemp and ataxiaTemp.giftGiver then return wStr("chrono distortion", GUEST_HERE) end
 	if ataxiaBasher.shielded then return wStr("chrono distortion", "a denizen shield is up: break it first") end -- break the shield first; the nuke keeps
+	if ataxiaBasher_areaHeld() then return wStr("chrono distortion", "Haemophiliac: no hit on the whole room") end
 	local M = ataxia.mnemosyne
 	local n = (M and M._denizenCount and M._denizenCount()) or 0
 	if n < (tonumber(ataxiaBasher.distortionAt) or 2) then return wStr("chrono distortion", "%s denizen(s) here, the line is %s", n, tonumber(ataxiaBasher.distortionAt) or 2) end
@@ -2248,23 +2481,32 @@ function ataxiaBasher_dwTimequake(sp)
 	-- hold after a refusal covers the case the per-room guard cannot see.
 	if (nowT - (tonumber(ataxiaTemp.dwDistortRefusedAt) or 0)) < 20 then return wStr("chrono distortion", "the game refused %.0f s ago: a 20 s hold", nowT - (tonumber(ataxiaTemp.dwDistortRefusedAt) or 0)) end
 	local room = (gmcp.Room and gmcp.Room.Info and gmcp.Room.Info.num) or "unknown"
-	if ataxiaTemp.dwDistortRoom == room then return wStr("chrono distortion", "this room is already distorted") end
-	-- Stamped OPTIMISTICALLY at send: an unconfirmed cast must not re-fire every prompt at 300
-	-- age a go. The confirmation line re-stamps it and the refusal line hard-stops it, so both
-	-- outcomes converge on "do not cast here again".
-	ataxiaTemp.dwDistortRoom = room
+	if (ataxiaTemp.dwDistortRooms or {})[room] then return wStr("chrono distortion", "this room is already distorted") end
+	local try = ataxiaTemp.dwDistortTry
+	if not try or try.room ~= room then
+		try = { room = room, at = nowT, pauses = 0 }
+		ataxiaTemp.dwDistortTry = try
+	elseif nowT - try.last > 1 and try.pauses < DW_DISTORT_PAUSES then
+		try.at, try.pauses = nowT, try.pauses + 1
+	end
+	try.last = nowT
+	if nowT - try.at >= DW_DISTORT_TRY then return wStr("chrono distortion", "no answer to the tries in this room") end
 	if ataxiaBasher.dwDistortBoost ~= false then return "chrono distortion boost"..sp end
 	return "chrono distortion"..sp
 end
 
 -- Both outcomes of a distortion mean the same thing operationally: THIS LOCATION IS DISTORTED,
--- do not spend 300 age on it again. Called from the confirmation line and the refusal line
--- (triggers mnemosyne/073 and 074). The refusal additionally arms a global hold, because it is
--- the only evidence available when our room key is wrong.
+-- do not spend 300 age on it again. Called from the confirmation line, the hit of the boon and the
+-- refusal line (triggers mnemosyne/073, highlighting/048 and mnemosyne/074). The refusal additionally
+-- arms a global hold, because it is the only evidence available when our room key is wrong -- but not in
+-- a room that is marked already: that is the replay's second copy, sent before the first one's line came.
 function ataxiaBasher_dwDistortMark(refused)
 	ataxiaTemp = ataxiaTemp or {}
-	ataxiaTemp.dwDistortRoom = (gmcp.Room and gmcp.Room.Info and gmcp.Room.Info.num) or "unknown"
-	if refused then
+	local room = (gmcp.Room and gmcp.Room.Info and gmcp.Room.Info.num) or "unknown"
+	ataxiaTemp.dwDistortRooms = ataxiaTemp.dwDistortRooms or {}
+	local known = ataxiaTemp.dwDistortRooms[room]
+	ataxiaTemp.dwDistortRooms[room] = true
+	if refused and not known then
 		ataxiaTemp.dwDistortRefusedAt = (getEpoch and getEpoch()) or os.time()
 	end
 end
@@ -2362,8 +2604,9 @@ end
 -- not. Correct this the moment the resource is confirmed.
 --
 -- DETERIORATE IS PREFERRED WHEN BOTH ARE AVAILABLE: 300 age against 700 for the same stated
--- effect. Age is the class's PvP currency, and the cap below is shared with chrono blur so
--- bashing cannot price out the chrono kit.
+-- effect. Age is the class's PvP currency, and the cap below is shared with the distortion so
+-- bashing cannot price out the chrono kit. (The game's text says that the age costs are those of a
+-- BOOSTED cast, and this one cannot be boosted: whether it costs any age is live check 966.)
 --
 -- AMNESIA IS SORTED LAST, deliberately. `chrono erasure` (DW_BR) CONSUMES weakness or amnesia,
 -- so the two cash-ins compete for the same affliction; preferring any other trigger first means
@@ -2384,12 +2627,14 @@ function ataxiaBasher_dwAeonicPick()
   return nil
 end
 
-function ataxiaBasher_dwAeonicCashIn()
+-- `eqRider`: a piece in front of it in this round spends equilibrium (CHRONO BLUR, a plain distortion).
+function ataxiaBasher_dwAeonicCashIn(eqRider)
   if ataxiaBasher.dwAeonic == false then return wStr("aeonic cash-in", "the dwAeonic setting is off") end
   if ataxiaBasher.shielded then return wStr("aeonic cash-in", "a denizen shield is up: break it first") end -- break the shield first; the affliction keeps
   local dw = ataxiaTables and ataxiaTables.depthswalker
   local age = tonumber(dw and dw.age) or 0
   if age > (tonumber(ataxiaBasher.dwAgeCap) or 400) then return wStr("aeonic cash-in", "age %s is over the cap %s", age, tonumber(ataxiaBasher.dwAgeCap) or 400) end
+  if ataxiaTemp and ataxiaTemp.dwAeonicPending and ataxiaTemp.dwAeonicPending.ran then ataxiaBasher_dwAeonicEnd() end
   local cmd, aff = ataxiaBasher_dwAeonicPick()
   if not cmd then return wStr("aeonic cash-in", "no cash-in affliction on a denizen target") end
   -- IN-FLIGHT REPLAY, NOT A HOLD (corrected v4.7.267 from a live log).
@@ -2407,10 +2652,25 @@ function ataxiaBasher_dwAeonicCashIn()
   -- rebuilds is a command that never survives one.
   local nowT = (getEpoch and getEpoch()) or os.time()
   ataxiaTemp = ataxiaTemp or {}
+  --
+  -- IT RAN when the game's run line names it and no refusal follows (ataxiaBasher_dwAeonicRan; often the only sign: before more than half of our
+  -- queued swings GMCP never showed our balance up since the swing before, OURS, six raw records, Serpent and Blademaster), when our balance or our equilibrium went down after it was up, or when our age rose
+  -- (v4.7.859; which of the two it spends is not captured). An equilibrium that a rider in front of it takes says nothing. Until then the line `Time wreaks ruin upon <t>, deteriorating before your eyes.` was read as its landing, but that is
+  -- the ATROPHY of our gear, on each class (highlighting/029; our SERPENT log of 2026-12-10): a tick took the affliction out of the model
+  -- and the held cash-in out of the queue, and with no atrophy nothing ended the replay.
   local pend = ataxiaTemp.dwAeonicPending
-  if pend and pend.cmd and (nowT - (tonumber(pend.at) or 0)) < 3 then return pend.cmd end
-  ataxiaTemp.dwAeonicPending = nil
-  ataxiaTemp.dwAeonicPending = { cmd = cmd, aff = aff, at = nowT }
+  local bal, eq, late = channelUp("bal"), channelUp("eq"), nil
+  if pend and pend.cmd and pend.target == target and (nowT - (tonumber(pend.at) or 0)) < 3 then
+    if not (pend.bal and bal == false or pend.eq and eq == false or age > pend.age) then
+      pend.bal, pend.eq, pend.age = bal, eq and not eqRider, age
+      return pend.cmd
+    end
+    ataxiaBasher_dwAeonicEnd(not (pend.bal and bal == false or age > pend.age) and nowT)
+    cmd, aff = ataxiaBasher_dwAeonicPick()
+    if not cmd then return wStr("aeonic cash-in", "it ran") end
+    late = nowT + 0.3 -- the run line of the one that just ended can come after its GMCP, and it reads the same
+  end
+  ataxiaTemp.dwAeonicPending = { cmd = cmd, aff = aff, target = target, at = nowT, late = late, bal = bal, eq = eq and not eqRider, age = age }
   -- Announced once per PICK, not per rebuild: the replay above returns before reaching this.
   if ataxiaBasher_dsAlert then
     ataxiaBasher_dsAlert("aeonic cash-in on <cyan>" .. aff .. "<reset>"
@@ -2419,14 +2679,41 @@ function ataxiaBasher_dwAeonicCashIn()
   return cmd
 end
 
--- Fire-line confirmation, the dwConfirm shape: the cast landed, so release the replay instead of
--- re-queueing it for the rest of the 3s window. Captured live 2026-08-12:
---   `Time wreaks ruin upon <target>, deteriorating before your eyes.`
--- It repeats as the effect ticks; the first one is the confirmation and the rest are no-ops.
-function ataxiaBasher_dwAeonicConfirm()
+-- The run line of a queued command (clean-up/001, each one); on the bash alias it names the alias, and the chain behind it counts. The game prints it
+-- for a command that it then refuses, too: `Running queued balance command: LEAP SW`, `You must regain equilibrium first.`, `leap sw was added to your
+-- equilibrium queue.` (OURS, 2026-12-23 12:56:19). A blur in front of the cash-in does that. So the line that it was held again takes the landing back
+-- (ataxia/003 ataxia_roundHeld), and the next build decides.
+function ataxiaBasher_dwAeonicRan(ran)
+  local pend = ataxiaTemp and ataxiaTemp.dwAeonicPending
+  if not pend or ((getEpoch and getEpoch()) or os.time()) < (pend.late or 0) then return end
+  ran = ataxia_roundRan and ataxia_roundRan(ran) or ran
+  if tostring(ran):lower():find(pend.cmd .. "%f[%D]") then pend.ran = true end
+end
+function ataxiaBasher_dwAeonicHeld(text)
+  local pend = ataxiaTemp and ataxiaTemp.dwAeonicPending
+  if pend and tostring(text):lower() == pend.cmd then pend.ran = nil end
+end
+
+-- ANOTHER ORDER TOOK THE EQUILIBRIUM (v4.7.860; ataxiaBasher_eqTaken, SATIATION and DIAGNOSE): its fall is no landing of the cash-in. GMCP tells the
+-- fall some ms before that order's line, and a round built in between has ended the cash-in already: then the affliction is back, with its own end
+-- (dsSetAff would start its clock again), and the next round picks it.
+function ataxiaBasher_dwAeonicNotMine(nowT)
+  local T = ataxiaTemp
+  local was = T.dwAeonicEnded
+  T.dwAeonicEnded = nil
+  if was and nowT - was.at < OWN_FALL then was.affs[was.aff] = was.entry end
+  local pend = T.dwAeonicPending
+  if pend and not pend.ran then pend.eq = nil end
+end
+
+-- The cast ran: release the replay instead of re-queueing it for the rest of the 3s window. Its own line is not captured. `eqAt`: the time, when the only
+-- sign is that our equilibrium fell (ataxiaBasher_dwAeonicNotMine).
+function ataxiaBasher_dwAeonicEnd(eqAt)
   ataxiaTemp = ataxiaTemp or {}
   local pend = ataxiaTemp.dwAeonicPending
   ataxiaTemp.dwAeonicPending = nil
+  local ds = eqAt and pend and ataxiaBasher_dsGet and ataxiaBasher_dsGet(pend.target)
+  ataxiaTemp.dwAeonicEnded = ds and { at = eqAt, affs = ds.affs, aff = pend.aff, entry = ds.affs[pend.aff] } or nil
   -- SPEND THE AFFLICTION IN OUR MODEL. Without this the replay releases, the next rebuild sees
   -- the same affliction still recorded, and cashes in AGAIN -- 300-700 age every round for as
   -- long as it lasts. Amnesia runs 30s, so that is up to five casts on one application.
@@ -2436,9 +2723,32 @@ function ataxiaBasher_dwAeonicConfirm()
   -- cost of being wrong is that we may re-apply an affliction the denizen still has -- cheap,
   -- and self-correcting the moment the rotation's own tracking updates. The cost of the other
   -- error is hundreds of age a round.
-  if pend and pend.aff and type(target) == "number" and ataxiaBasher_dsClearAff then
-    ataxiaBasher_dsClearAff(target, pend.aff)
+  if pend and pend.aff and type(pend.target) == "number" and ataxiaBasher_dsClearAff then
+    ataxiaBasher_dsClearAff(pend.target, pend.aff)
   end
+end
+
+-- A PIECE OF A KEPT HIT (basher/001 ataxiaBasher_refreshHit), as it may go NOW (v4.7.859). The hit and run sends the round of the pull again on each
+-- way in. A round of the cash-in has no swing: `chrono deteriorate 9001` went in up to 12 times in a row for a denizen that had no affliction any
+-- more, and no blow fell. So the plain swing goes in its place, always: next door the model of the denizen is not kept. A distortion is once per
+-- room, and its refusal held the next room's for 20 s. A word of power needs the word balance, a keeper's word only while its defence is down;
+-- NAKAIL was for a shield of that moment. Nil: no such piece; "": nothing goes in its place.
+function ataxiaBasher_dwKept(piece, id)
+	local verb, what = piece:lower():match("^(%a+)%s+(%a+)")
+	if verb == "chrono" and (what == "deteriorate" or what == "degenerate") then
+		id = tonumber(piece:match("%d+")) or tonumber(id)
+		return id and (ataxiaBasher.dwCull and "shadow cull " or "shadow reap ") .. id or "", "the affliction is of another moment"
+	elseif verb == "chrono" and what == "distortion" then return "", "once per room"
+	elseif verb == "chrono" and what == "blur" then
+		if ataxia.defences and ataxia.defences.blur then return "", "the defence is up" end
+	elseif verb == "intone" then
+		local dw = ataxiaTables and ataxiaTables.depthswalker
+		if what == "nakail" then return "", "for a shield of that moment" end
+		if dw and dw.wordBal == false then return "", "the word balance is not up" end
+		for _, k in ipairs(DW_KEEPERS) do
+			if k.word == what and ataxia.defences and ataxia.defences[k.def] then return "", "the defence is up" end
+		end
+	end
 end
 
 function ataxiaBasher_depthswalkerBashing()
@@ -2475,9 +2785,11 @@ function ataxiaBasher_depthswalkerBashing()
 
 	if ataxiaBasher.shielded then
 		-- RAGE IS NEVER SPENT ON SHIELDS (user doctrine, v4.7.143; the same reason Magi
-		-- never fires Disintegrate and Monk never fires Splinterkick). Depthswalker's
-		-- only razer is NAKAIL, a 17-rage battlerage, so the default answer to a
-		-- shielded denizen is: keep swinging and let it lapse. Trigger 336 sets
+		-- never fires Disintegrate and Monk never fires Splinterkick). NAKAIL is a
+		-- 17-rage battlerage, so the default answer to a shielded denizen is: keep
+		-- swinging and let it lapse. (SHADOW STRIKE breaks a denizen's shield for no
+		-- rage, ABADMIN 2382, but it needs the dagger in the hand, and its balance is
+		-- not captured: live check 967.) Trigger 336 sets
 		-- `shielded` with a ~3.1s self-clearing timer and retargets outright when
 		-- `shieldswap` is on with another mob available, so nothing stalls.
 		-- `bash rageraze on` is the explicit opt-in for people who want the rage spent.
@@ -2515,7 +2827,7 @@ function ataxiaBasher_depthswalkerBashing()
 	-- It occupies the PRIMARY slot, so it carries no trailing separator (as  does not).
 	-- v4.7.265 appended one and stripped it with gsub("%s*$") -- which strips WHITESPACE and the
 	-- separator is ";", so the round went out with a trailing empty command.
-	local aeonic = ataxiaBasher_dwAeonicCashIn()
+	local aeonic = ataxiaBasher_dwAeonicCashIn(ff ~= "" and not (tq ~= "" and boost))
 	if aeonic ~= "" then
 		if W then W.pick("aeonic cash-in", "an affliction on the denizen can be cashed in: it replaces the swing; riders: %s", riderList(riders)) end
 		return ff..keeper..br..aeonic
@@ -2563,7 +2875,9 @@ end
 --     `deadeyes <t> bleed bleed` (also balance): chained, the summon went first and the
 --     swing behind it was refused on every gravehands round. Now, exactly like the
 --     Infernal's TYRANNY, the summon takes that round's balance and the swing waits for the
---     next one. The AB block's resource line is wrong, and the player's is the evidence.
+--     next one. WHICH balance (q37): "You have recovered equilibrium." 2.55 s after the summon, in
+--     three logs of another player (kb/CONFLICTS.md), as the AB block says. The swing needs both, so
+--     the refusal in front of the user is the same; only the replay below asks for the right one.
 --   * IT COSTS MANA -- 350 of it, which the Infernal path never had to think about. Mana
 --     is the curing pool as well as the ammunition, so there is a floor.
 --
@@ -2571,6 +2885,7 @@ end
 -- is the more expensive of the two, so a floor sized for that is safe for this).
 function ataxiaBasher_infGravehands(sp)
 	if not ataxiaBasher_towerBoon(infArmyOfDead) then return wStr("gravehands", ataxiaBasher_boonWhy(infArmyOfDead, "no Army of the Dead boon")) end
+	if ataxiaTemp and ataxiaTemp.giftGiver then return wStr("gravehands", GUEST_HERE) end -- before the stamp of the room below
 	-- SHIELDED SELF-GUARD (v4.7.193, Codex). This is not a nicety, it is what keeps the
 	-- once-per-room latch honest. `ataxiaBasher_infernalBashing` calls this eagerly and
 	-- then DISCARDS the result on its shielded branch -- but the stamp below had already
@@ -2627,6 +2942,10 @@ function ataxiaBasher_infGravehands(sp)
 	local isApostate = (gmcp.Char.Status.class == "Apostate")
 	local cmd = isApostate and "summon hands of the grave" or "tyranny"
 
+	-- Asked before the stamp: the room keeps its one cast for a round that may take the time.
+	local long = tooLongForStepOut(TYRANNY_SECS)
+	if long then return wStr("gravehands", "%s", long) end
+
 	-- 350 MANA on the Apostate command (ABADMIN 144). Only that branch is gated: TYRANNY
 	-- is a different ability and its cost is not this one. Mana is the curing pool as well
 	-- as the ammunition, so the floor is what stops a bashing nicety emptying it -- but
@@ -2652,25 +2971,25 @@ function ataxiaBasher_infGravehands(sp)
 	end
 
 	local nowT = (getEpoch and getEpoch()) or os.time()
-	if ataxiaTemp.infTyrannyRoom == room then
-		-- ONE RETRY FOR A SUMMON THAT WAS NEVER CONFIRMED (v4.7.347, Apostate only). The
-		-- stamp above is optimistic -- it is written at SEND time -- so a refused cast
-		-- burns the room for good -- a refusal, a lost line in a burst, a reload between the
-		-- send and the answer. The Apostate cast has a line we can see
-		-- ("You mutter words of death and decay..." -> trigger 782), so here, and only
-		-- here, silence is evidence. The Infernal is deliberately excluded: TYRANNY's own
-		-- confirmation line has never been captured, so "unconfirmed" would be its
-		-- permanent state and this would re-cast every few seconds -- the v4.7.148 bug
-		-- that burned 3% essence a go.
+	local same = ataxiaTemp.infTyrannyRoom == room
+	if same and ataxiaTemp.gravehandsSeen then return wStr("gravehands", "the hands are up in this room") end
+	-- ONE RETRY FOR A SUMMON THAT WAS NEVER CONFIRMED (v4.7.347, Apostate only): the stamp is written when we send, so a refusal or a lost line burnt the
+	-- room for good, and here silence is evidence ("You mutter words of death and decay...", trigger 782). Not the Infernal: his line there comes from our
+	-- logs outside the tower, and if it read otherwise in there, each room would cost him a second 3% essence (the v4.7.148 bug).
+	local wait = GRAVEHANDS_CONFIRM - (nowT - (tonumber(ataxiaTemp.gravehandsAt) or 0))
+	local again = same and isApostate and not ataxiaTemp.gravehandsRetried and wait <= 0
+	-- BUILT OFF BALANCE IT NEVER RAN (q37): the game held it, and the next rebuild's `queue addclearfull` wiped it 0.3 s later, with the room stamped. So it
+	-- stays in the round until what it costs falls (pieceDue): TYRANNY takes balance, the hands of an Apostate equilibrium (3 s BASE each; ABADMIN 2831, 144). The
+	-- line ends it sooner (gravehandsSeen, trigger 782). 6 s: a deepfreeze (3.4 s) or an arc (4.4 s) in front of it is over by then.
+	local go, stamp = pieceDue("gravehands", same and not again and ataxiaTemp.gravehandsAt or -math.huge, math.huge, isApostate and "eq" or "bal", GRAVEHANDS_CONFIRM, true)
+	if not go then
 		if not isApostate then return wStr("gravehands", "tyranny is one-time and was already cast in this room") end
-		if ataxiaTemp.gravehandsSeen or ataxiaTemp.gravehandsRetried then return wStr("gravehands", "the hands are up or were already retried in this room") end
-		if (nowT - (tonumber(ataxiaTemp.gravehandsAt) or 0)) < GRAVEHANDS_CONFIRM then return wStr("gravehands", "waiting %.0f s more for the hands line", GRAVEHANDS_CONFIRM - (nowT - (tonumber(ataxiaTemp.gravehandsAt) or 0))) end
-		ataxiaTemp.gravehandsRetried = true
-	else
-		ataxiaTemp.gravehandsRetried = false
+		if ataxiaTemp.gravehandsRetried then return wStr("gravehands", "the hands were already retried in this room") end
+		return wStr("gravehands", "waiting %.0f s more for the hands line", wait)
 	end
-	ataxiaTemp.infTyrannyRoom = room
-	ataxiaTemp.gravehandsAt, ataxiaTemp.gravehandsSeen = nowT, false
+	if not same then ataxiaTemp.gravehandsRetried, ataxiaTemp.gravehandsSeen = false, false
+	elseif again then ataxiaTemp.gravehandsRetried = true end
+	ataxiaTemp.infTyrannyRoom, ataxiaTemp.gravehandsAt = room, stamp
 	return cmd..sp
 end
 
@@ -2768,7 +3087,13 @@ function ataxiaBasher_infFury(sp)
 	local pct = (ep / maxep) * 100
 	local nowT = (getEpoch and getEpoch()) or os.time()
 	ataxiaTemp = ataxiaTemp or {}
-	if (nowT - (tonumber(ataxiaTemp.infFuryAt) or 0)) < 30 then return wStr("fury", "changed %.0f s ago, the hold is 30 s", nowT - (tonumber(ataxiaTemp.infFuryAt) or 0)) end
+	-- 30 s between two changes; until our equilibrium falls the same one stays in the round (pieceDue): built off balance it was wiped 0.3 s later (q37).
+	local function due()
+		local go, stamp = pieceDue("fury", ataxiaTemp.infFuryAt, 30, "eq")
+		if go then ataxiaTemp.infFuryAt = stamp end
+		return go
+	end
+	local function waits() return wStr("fury", "changed %.0f s ago, the hold is 30 s", nowT - (tonumber(ataxiaTemp.infFuryAt) or 0)) end
 	local onAt = tonumber(ataxiaBasher.infFuryOnAt) or 60
 	local offAt = tonumber(ataxiaBasher.infFuryOffAt) or 25
 	-- Sent and never confirmed (furyConfirmed takes the stamp off), and GMCP has no such defence: it did not run.
@@ -2778,13 +3103,18 @@ function ataxiaBasher_infFury(sp)
 	if not ataxiaTemp.infFuryOn and pct >= onAt then
 		local held = ataxiaBasher_furyHeld()
 		if held then return wStr("fury", "the game refused it (too much fury in a day): asked again in %.0f s or at the full hour", held) end
-		ataxiaTemp.infFuryOn, ataxiaTemp.infFuryAt = true, nowT
+		if not due() then
+			if ataxiaTemp.infFurySentAt then ataxiaTemp.infFuryOn = true end -- ours is under way. Without a send it stays down: GMCP says that it dropped
+			return waits()
+		end
+		ataxiaTemp.infFuryOn = true
 		ataxiaTemp.infFurySentAt = nowT -- ours if the game's raise line follows (ataxiaBasher_furyConfirmed)
 		return "fury on"..sp
 	-- Off: asked again after the hold while GMCP still shows the defence (a round that was replaced took `fury off` with it).
 	-- Whose it is stays until it dropped (deffing/001 lostDef), so the end of the run can still turn ours off.
 	elseif pct < offAt and (ataxiaTemp.infFuryOn or (ataxia.defences and ataxia.defences.fury)) then
-		ataxiaTemp.infFuryOn, ataxiaTemp.infFuryAt = nil, nowT
+		if not due() then return waits() end
+		ataxiaTemp.infFuryOn = nil
 		return "fury off"..sp
 	end
 	return wStr("fury", "essence %.0f%% is between the off line %s and the on line %s", pct, offAt, onAt)
@@ -2870,13 +3200,18 @@ end
 -- `ataxiaBasher.arcAt` tunes it; the old `ataxiaBasher.infArcAt` is still honoured so an
 -- existing hand-tuned value is not silently discarded. Neither is ever WRITTEN, so this is
 -- a pure read-time default change with no migration to get wrong.
+local function arcLine() return tonumber(ataxiaBasher.arcAt or ataxiaBasher.infArcAt) or 3 end
 function ataxiaBasher_knightArc()
 	if not ataxiaBasher_towerBoon(infIndiscriminate) then return wStr("arc", ataxiaBasher_boonWhy(infIndiscriminate, "no Indiscriminate boon")) end
 	if ataxiaBasher.shielded then return wStr("arc", "a denizen shield is up: break it first") end -- break the shield first
-	if ataxiaBasher_areaHeld and ataxiaBasher_areaHeld() then return wStr("arc", "Haemophiliac: each kill makes us bleed, no area attack at 2 or more") end
+	local areaHeld, areaWhy = false, nil
+	if ataxiaBasher_areaHeld then areaHeld, areaWhy = ataxiaBasher_areaHeld() end
+	if areaHeld then return wStr("arc", "%s", areaWhy) end
 	local M = ataxia.mnemosyne
 	local n = (M and M._denizenCount and M._denizenCount()) or 0
-	if n < (tonumber(ataxiaBasher.arcAt or ataxiaBasher.infArcAt) or 3) then return wStr("arc", "%s denizen(s) here, the line is %s", n, tonumber(ataxiaBasher.arcAt or ataxiaBasher.infArcAt) or 3) end
+	if n < arcLine() then return wStr("arc", "%s denizen(s) here, the line is %s", n, arcLine()) end
+	local long = tooLongForStepOut(ARC_SECS) -- in front of the count of tries: a held arc is none
+	if long then return wStr("arc", "%s", long) end
 	-- PROOF OF LIFE (v4.7.245). Arc has no cooldown and no in-flight replay, so nothing here
 	-- ever knew whether it actually fired -- and v4.7.244 handed it to three knights that have
 	-- never run it. A silent refusal (wrong spec, nothing wielded, some prerequisite we do not
@@ -2909,6 +3244,40 @@ function ataxiaBasher_knightArc()
 	end
 	-- No venom: denizens ignore the affliction, and a venom-less arc keeps the line short.
 	return "arc"
+end
+
+-- THE SPEC'S OWN SWING at denizen `id`, with whatever that knight has in his hands. For a kept hit (below); the four knight rounds build the same text.
+local KNIGHT_SWING = { ["Dual Cutting"] = "dsl %d", ["Two Handed"] = "slaughter %d speed", ["Dual Blunt"] = "doublewhirl %d" }
+function ataxiaBasher_knightSwing(id)
+	id = tonumber(id)
+	return id and string.format(KNIGHT_SWING[ataxia.vitals.knight] or "combination %d slice smash", id) or nil
+end
+
+-- A PIECE OF A KEPT HIT THAT STRIKES THE WHOLE ROOM (basher/001 ataxiaBasher_refreshHit), as it may go NOW (q37). The hit and run sends the hit of its first
+-- trip again on each way in.
+--   * TYRANNY and the hands of the grave stand once in a room: "Undead hands already claw at the living in this location." (OURS), and no blow. The
+--     swing goes in their place, for an Apostate too: his summon is the whole round (ataxiaBasher_apostateBashing), with a battlerage at the most beside it.
+--   * ARC holds us in there for 4.4 s, against 1.9 s of a dsl (OURS): not when who we saw in there would bring us under the escape line by then, not when the
+--     trips began for one blow over the bar or for the measured rate of that room, and not for fewer denizens than ARC needs. We stand next door, so
+--     S.hitMayCost cannot answer: it prices the room we are in.
+-- Nil: no such piece, or it goes as it is.
+function ataxiaBasher_areaKept(piece, id)
+	piece = piece:lower()
+	if piece == "summon hands of the grave" then return tonumber(id) and "deadeyes " .. id .. " bleed bleed" or "", "once in a room" end
+	if piece == "tyranny" then return ataxiaBasher_knightSwing(id) or "", "once in a room" end
+	if piece ~= "arc" then return end
+	local S = ataxia.mnemosyne and ataxia.mnemosyne.swarm
+	local hr = S and S._hitRun
+	if type(hr) ~= "table" then return end
+	local left = 0
+	for i in pairs(type(hr.seen) == "table" and hr.seen or {}) do if not (hr.gone and hr.gone[i]) then left = left + 1 end end
+	local why
+	if left < arcLine() then why = string.format("%d in there, the line is %d", left, arcLine())
+	elseif tonumber(hr.big) then why = "one blow in there took " .. hr.big
+	elseif S._roomRateHard and S._roomRateHard(hr.room) then why = select(2, S._roomRateHard(hr.room))
+	elseif tooDear(hr.kinds, ARC_SECS) then why = string.format("%.1f s in there would bring us under the escape line", ARC_SECS)
+	end
+	if why then return ataxiaBasher_knightSwing(id) or "", why end
 end
 
 -- QUASH (Oppression): "Adventurers and denizens", 4.00 seconds of EQUILIBRIUM, deals
@@ -2945,7 +3314,10 @@ function ataxiaBasher_infernalBashing()
 	-- Winter's Heart deepfreeze no longer rides here (2026-12-01): with no cooldown of its own it
 	-- could hold the swing back every round in a crowd, so it is its own rider round
 	-- (ataxiaBasher_deepfreezeRider, sent from the assembler in basher/001).
-	local held = riderHeld("deathaura", "fury")
+	-- Nor in the round of a TYRANNY: it goes once in a room, and behind their equilibrium the game held it. Our balance stayed up, so pieceDue read that as a
+	-- refusal, the next rebuild wiped the held one, and the room went without. They go in the next round.
+	local held = graveHands ~= "" or riderHeld("deathaura", "fury")
+	if graveHands ~= "" then wSkip("deathaura", "tyranny goes first"); wSkip("fury", "tyranny goes first") end
 	local aura = held and "" or (ataxiaBasher_infDeathaura(sp)..ataxiaBasher_infFury(sp))
 
 	-- HYENA MAUL is a PET order -- it costs us no balance and no equilibrium, so the only
@@ -2959,14 +3331,16 @@ function ataxiaBasher_infernalBashing()
 	-- burn the full cooldown for nothing, so we hold it the ~3s until the shield lapses.
 	-- Skipping there is what MAXIMISES landed mauls.
 	local maul = ""
-	if ataxiaBasher.hyenaMaulReady and not ataxiaBasher.shielded then
+	if not ataxiaBasher.shielded and ataxiaBasher_petAsk("hyena") then
 		maul = "hyena maul "..target..sp
 	end
+	-- Dying, the 20 rage are for SOULSHIELD (basher/001): the rage raze took 17 of them, and the balance razes the shield as well.
+	-- Only then: with two denizens here the normal order picks SOULSHIELD at full health too, and the rage raze is worth more.
+	local saves = brage ~= "" and brage == tostring(ataxiaBasher.battlerage.Infernal.special)..sp and ataxiaBasher_dyingNow()
 
 	if spec == "Dual Cutting" then
-		-- RAZESLASH, spelled out (user, v4.7.151): `rsl` is a personal server-side alias,
-		-- not a game command -- the same class of bug as the old `st` vs `settarget`
-		-- retarget failure, which silently did nothing for months.
+		-- RAZESLASH, spelled out (user, v4.7.151). RSL is the game's own short form too ("Syntax: RAZESLASH|RSL",
+		-- kb/raw/abadmin/weaponmastery_razeslash_534.txt); this text called it a personal alias until 2026-12-24.
 		raze = "razeslash "..target
 		bash = "dsl "..target..sp
 	elseif spec == "Two Handed" then
@@ -2991,12 +3365,12 @@ function ataxiaBasher_infernalBashing()
 		-- denizens) while the balance razer does its own job -- see ataxiaBasher_infQuash.
 		-- Not while an escape owns the equilibrium: the raze still strips the shield.
 		local quash = riderHeld("quash") and "" or ataxiaBasher_infQuash(sp)
-		if ataxiaBasher.rageraze and ataxia.vitals.rage >= 17 and not ataxiaBasher_brBlocked() then
+		if ataxiaBasher.rageraze and ataxia.vitals.rage >= 17 and not ataxiaBasher_brBlocked() and not saves then
 			if W then W.pick("raze (rage)", "a denizen shield is up, rageraze is on and rage %s is 17 or more", ataxia.vitals.rage) end
 			command = aura..quash..braze..sp..bash
 		else
 			if W then
-			  W.skip("raze (rage)", "%s", ataxiaBasher.rageraze and ("rage " .. tostring(ataxia.vitals.rage) .. " is under 17, or we are indifferent") or "the rageraze setting is off")
+			  W.skip("raze (rage)", "%s", saves and "the rage is for soulshield: we are dying" or ataxiaBasher.rageraze and ("rage " .. tostring(ataxia.vitals.rage) .. " is under 17, or we are indifferent") or "the rageraze setting is off")
 			  W.pick("raze", "a denizen shield is up: the spec's raze strips it")
 			end
 			command = aura..quash..raze..sp..brage
@@ -3106,8 +3480,9 @@ function ataxiaBasher_jesterBadjoke(sp, shielded)
 	-- is a kill condition, and with a manaleech boon it does not come back.
 	local mp = tonumber(ataxia.vitals and ataxia.vitals.mp) or 0
 	if mp < (tonumber(ataxiaBasher.jesterJokeMana) or 300) then return wStr("badjoke", "mana %s is under %s", mp, tonumber(ataxiaBasher.jesterJokeMana) or 300) end
-	if shielded then return "badjoke"..sp end -- the shield strip: no boon or crowd needed
+	if shielded and not (ataxiaTemp and ataxiaTemp.giftGiver and ataxiaBasher_towerBoon(mnemToughCrowd)) then return "badjoke"..sp end -- the shield strip: no boon or crowd needed
 	if not ataxiaBasher_towerBoon(mnemToughCrowd) then return wStr("badjoke", ataxiaBasher_boonWhy(mnemToughCrowd, "no Tough Crowd boon")) end
+	if ataxiaTemp and ataxiaTemp.giftGiver then return wStr("badjoke", GUEST_HERE) end
 	local M = ataxia.mnemosyne
 	local n = (M and M._denizenCount and M._denizenCount()) or 0
 	if n < (tonumber(ataxiaBasher.jesterJokeAt) or 2) then return wStr("badjoke", "%s denizen(s) here, the line is %s", n, tonumber(ataxiaBasher.jesterJokeAt) or 2) end
@@ -3285,6 +3660,7 @@ end
 -- uncaptured, so nothing reads it yet.
 function ataxiaBasher_bmThunderstorm(sp)
 	if not ataxiaBasher_towerBoon(mnemDivineThunder) then return wStr("thunderstorm", ataxiaBasher_boonWhy(mnemDivineThunder, "no Divine Thunder boon")) end
+	if ataxiaTemp and ataxiaTemp.giftGiver then return wStr("thunderstorm", GUEST_HERE) end
 	if ataxiaBasher.shielded then return wStr("thunderstorm", "a denizen shield is up: break it first") end -- break the shield first
 	local M = ataxia.mnemosyne
 	local n = (M and M._denizenCount and M._denizenCount()) or 0
@@ -3321,6 +3697,7 @@ end
 -- has just blizzarded. (Heat-vibration destruction is a Magi crystalism concern, not ours.)
 function ataxiaBasher_bmBlizzard(sp)
 	if not ataxiaBasher_towerBoon(mnemIcyHeart) then return wStr("blizzard", ataxiaBasher_boonWhy(mnemIcyHeart, "no Midnight Snow's Icy Heart boon")) end
+	if ataxiaTemp and ataxiaTemp.giftGiver then return wStr("blizzard", GUEST_HERE) end
 	if ataxiaBasher.shielded then return wStr("blizzard", "a denizen shield is up: break it first") end -- break the shield first
 	local M = ataxia.mnemosyne
 	local n = (M and M._denizenCount and M._denizenCount()) or 0
@@ -3406,15 +3783,24 @@ local function refuse(name, why, ...)
   return ""
 end
 
+-- MAY A MAGI'S ROOM CAST BE PAID? Never with less mana than it costs (v4.7.860): the game refuses it, and a DEEPFREEZE has no clock that ends the
+-- tries. Else the priest's floor (ataxia_manaMaySpend). An unknown reading (0, blackout) stops nothing.
+local function magiMaySpend(cost)
+  local mp = tonumber(ataxia and ataxia.vitals and ataxia.vitals.mp)
+  if mp and mp > 0 and mp < cost then return false, "mana " .. mp .. ", and it costs " .. cost end
+  return ataxia_manaMaySpend(cost)
+end
+
 function ataxiaBasher_winterDeepfreeze(sp)
   if not ataxiaBasher_towerBoon(mnemWintersHeart) then return refuse("deepfreeze", ataxiaBasher_boonWhy(mnemWintersHeart, "no Winter's Heart boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return refuse("deepfreeze", GUEST_HERE) end
   if ataxiaBasher.shielded then return refuse("deepfreeze", "a denizen shield is up: erode first") end -- break the shield first
   local M = ataxia.mnemosyne
   local n = (M and M._denizenCount and M._denizenCount()) or 0
   if n < (tonumber(ataxiaBasher.deepfreezeAt) or 2) then
     return refuse("deepfreeze", "%s denizen(s) here, the line is %s", n, tonumber(ataxiaBasher.deepfreezeAt) or 2)
   end
-  local may, noMana = ataxia_manaMaySpend(500) -- BASE (kb/raw/abadmin/elementalism_deepfreeze_723.txt), each round of a crowd
+  local may, noMana = magiMaySpend(500) -- BASE (kb/raw/abadmin/elementalism_deepfreeze_723.txt), each round of a crowd
   if not may then return refuse("deepfreeze", "%s", noMana) end
   return "cast deepfreeze"..sp
 end
@@ -3496,6 +3882,7 @@ end
 -- rebuild replace the queued cast.
 function ataxiaBasher_magiHellfumes(sp)
   if not ataxiaBasher_towerBoon(mnemEvocationFire) then return refuse("hellfumes", ataxiaBasher_boonWhy(mnemEvocationFire, "no Evocation of Fire boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return refuse("hellfumes", GUEST_HERE) end
   if ataxiaBasher.shielded then return refuse("hellfumes", "a denizen shield is up: erode first") end -- break the shield first
   local M = ataxia.mnemosyne
   local n = (M and M._denizenCount and M._denizenCount()) or 0
@@ -3512,7 +3899,7 @@ function ataxiaBasher_magiHellfumes(sp)
   if castAt > procAt and nowT - castAt < 10 then
     return refuse("hellfumes", "no-proc hold: the last cast gave no proc, %.0f s left", 10 - (nowT - castAt))
   end
-  local may, noMana = ataxia_manaMaySpend(200) -- BASE (kb/raw/abadmin/elementalism_hellfumes_724.txt)
+  local may, noMana = magiMaySpend(200) -- BASE (kb/raw/abadmin/elementalism_hellfumes_724.txt)
   if not may then return refuse("hellfumes", "%s", noMana) end
   return "cast hellfumes"..sp
 end
@@ -3525,6 +3912,7 @@ end
 -- Mana: never spend past the `manause` floor (the pattern of ataxiaBasher_monkMindCrush).
 function ataxiaBasher_magiMasterOfFour(sp)
   if not ataxiaBasher_towerBoon(mnemMasterOfFour) then return refuse("masteroffour", ataxiaBasher_boonWhy(mnemMasterOfFour, "no Master of Four boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return refuse("masteroffour", GUEST_HERE) end
   if ataxiaBasher.shielded then return refuse("masteroffour", "a denizen shield is up: erode first") end
   local M = ataxia.mnemosyne
   local n = (M and M._denizenCount and M._denizenCount()) or 0
@@ -3549,6 +3937,7 @@ end
 -- hellfumes.
 function ataxiaBasher_magiQuake(sp)
   if not ataxiaBasher_towerBoon(mnemEvocationEarth) then return refuse("quake", ataxiaBasher_boonWhy(mnemEvocationEarth, "no Evocation of Earth boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return refuse("quake", GUEST_HERE) end
   if ataxiaBasher.shielded then return refuse("quake", "a denizen shield is up: erode first") end
   local M = ataxia.mnemosyne
   local n = (M and M._denizenCount and M._denizenCount()) or 0
@@ -3563,7 +3952,7 @@ function ataxiaBasher_magiQuake(sp)
   if castAt > procAt and nowT - castAt < 10 then
     return refuse("quake", "no-proc hold: the last cast gave no proc, %.0f s left", 10 - (nowT - castAt))
   end
-  local may, noMana = ataxia_manaMaySpend(250) -- BASE (kb/raw/abadmin/elementalism_quake_2039.txt)
+  local may, noMana = magiMaySpend(250) -- BASE (kb/raw/abadmin/elementalism_quake_2039.txt)
   if not may then return refuse("quake", "%s", noMana) end
   return "cast quake"..sp
 end
@@ -3582,6 +3971,7 @@ end
 -- recast inside the boon's own 30 s gives no proc, so hold until 30 s after the first pick too.
 function ataxiaBasher_magiFlood(sp)
   if not ataxiaBasher_towerBoon(mnemEvocationWater) then return refuse("flood", ataxiaBasher_boonWhy(mnemEvocationWater, "no Evocation of Water boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return refuse("flood", GUEST_HERE) end
   if ataxiaBasher.shielded then return refuse("flood", "a denizen shield is up: erode first") end
   local M = ataxia.mnemosyne
   local n = (M and M._denizenCount and M._denizenCount()) or 0
@@ -3596,7 +3986,7 @@ function ataxiaBasher_magiFlood(sp)
   if castAt > procAt and nowT - castAt < 10 then
     return refuse("flood", "no-proc hold: the last cast gave no proc, %.0f s left", 10 - (nowT - castAt))
   end
-  local may, noMana = ataxia_manaMaySpend(250) -- BASE (kb/raw/abadmin/elementalism_flood_726.txt); before the first pick is stamped
+  local may, noMana = magiMaySpend(250) -- BASE (kb/raw/abadmin/elementalism_flood_726.txt); before the first pick is stamped
   if not may then return refuse("flood", "%s", noMana) end
   local firstAt = tonumber(t.floodFirstPickAt)
   if not firstAt or nowT - firstAt >= 30 then
@@ -3623,6 +4013,7 @@ end
 -- as flood (gustFirstPickAt: cast for up to 8 s, then refuse until 30 s after the first pick).
 function ataxiaBasher_magiGust(sp)
   if not ataxiaBasher_towerBoon(mnemEvocationAir) then return refuse("gust", ataxiaBasher_boonWhy(mnemEvocationAir, "no Evocation of Air boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return refuse("gust", GUEST_HERE) end
   if ataxiaBasher.shielded then return refuse("gust", "a denizen shield is up: erode first") end
   local M = ataxia.mnemosyne
   local n = (M and M._denizenCount and M._denizenCount()) or 0
@@ -3650,6 +4041,26 @@ function ataxiaBasher_magiGust(sp)
     return refuse("gust", "no cast or proc line seen %.0f s after the first pick: lines not recognised, hold to 30 s", age)
   end
   return "cast gust"..sp
+end
+
+-- HIS ARRIVAL TAKES THE QUEUED ROUND AWAY (update_stuff/003 builds it again without the attacks on the whole room). What such an attack stamped when it was
+-- picked is given back, or its room or its clock counts as used for a cast that never ran: a storm never came back in that room. If the old round runs after
+-- all (no new one goes out while we are stunned), the game's own lines stamp it again: highlighting/033, 072 and 073, magi_offense_tracking/030 and 036.
+-- TYRANNY and CHRONO DISTORTION keep their stamp: they have no replay, so each later round takes them out of the queue as well.
+function ataxiaBasher_guestCame()
+  local t, nowT = ataxiaTemp or {}, (getEpoch and getEpoch()) or os.time()
+  local function giveBack(pending, hold, stamp)
+    local at = tonumber(t[pending])
+    if at and nowT - at < hold then t[pending], t[stamp] = nil, nil end
+  end
+  giveBack("dragonRampagePendingAt", 3, "dragonRampageAt")
+  giveBack("dragonSweepPendingAt", 3, "dragonSweepAt")
+  giveBack("dragonStormPendingAt", STORM_HOLD, "dragonStormRoom") -- its floor of 10 s and the flourish's 15 s are over when he goes, after 20 s
+  giveBack("bardFlourishPendingAt", FLOURISH_HOLD, "bardFlourishFrontUsed")
+  for first, cast in pairs({ floodFirstPickAt = "floodCastAt", gustFirstPickAt = "gustCastAt" }) do
+    local at = tonumber(t[first]) -- an attempt whose cast line did not come yet
+    if at and (tonumber(t[cast]) or 0) <= at then t[first] = nil end
+  end
 end
 
 -- STORMHAMMER AT 3+ DENIZENS IN THE TOWER (user, 2026-11-27: "use stormhammer if 3 or more denizens
@@ -3781,6 +4192,8 @@ local MAGI_LADDER = { "pull hit", "bloodboil", "erode", "masteroffour", "hellfum
 -- ELEMENTAL SURGE comes first at 2+ when it is ready (v4.7.579): more base damage on each denizen than
 -- stormhammer, in 2.81 s against 4.69 s, so the step out goes 1.88 s sooner (.claude/classes/magi.md, "Which AOE").
 -- Returns the command and its kind ("elemental surge", "stormhammer" or "staffcast"), or nil.
+-- OUR TARGET'S SHIELD IS UP (v4.7.860, as ataxiaBasher_magiKiteHit): the staffcast rebounds and makes us dizzy, and the trip had no hit. It goes at another denizen
+-- here; with no other the erode goes ("erode": S.decorate marks the round as a strip; the way in then takes the last swing, or the staffcast, basher/001 noManaFor).
 function ataxiaBasher_magiPullHit()
   local S = ataxia.mnemosyne and ataxia.mnemosyne.swarm
   if not (S and S.pullHitPending and S.pullHitPending()) then return nil end
@@ -3791,7 +4204,25 @@ function ataxiaBasher_magiPullHit()
   for _, id in ipairs(ids) do if id == tid then here = true end end
   local at = here and tid or ids[1] or target
   if at == nil then return nil end
+  if here and ataxiaBasher.shielded then
+    if not ids[2] then return "cast erode at " .. tostring(tid), "erode" end
+    at = ids[2] -- the target stands first in this list
+  end
   return "staff cast horripilation at " .. tostring(at), "staffcast"
+end
+
+-- A KEPT ROOM CAST FOR THOSE WHO STILL LIVE IN THERE (v4.7.860; mnemosyne/009 reaim). `ids`: them, the aim first. The piece to send, or nil when this
+-- piece is not one of them. The same lines as above: stormhammer at 3 or more, the surge at SURGE_AT or more, else the staffcast.
+function ataxiaBasher_magiKeptCast(piece, ids)
+  piece = piece:lower()
+  if piece:find("^cast stormhammer at ") then
+    if #ids >= 3 then return stormAt(ids) end
+  elseif piece == "elemental surge" then
+    if #ids >= 2 then return piece end
+  else
+    return nil
+  end
+  return "staff cast horripilation at " .. tostring(ids[1])
 end
 
 -- WHY THE PULL HIT IS NOT TAKEN (the decision log, 2026-12-04). The 2026-12-03 decision files said
@@ -3888,6 +4319,7 @@ end
 local CALL_REST_S, SURGE_TRY_S, SURGE_GAP_S, SURGE_REST_S = 10, 8, 3, 30
 function ataxiaBasher_magiSurge(sp)
   if not ataxiaBasher_towerBoon(magiKkractle) or magiSurgeRefused() then return "" end -- the reason is recorded by magiBashing
+  if ataxiaTemp and ataxiaTemp.giftGiver then return refuse("elemental surge", GUEST_HERE) end
   if magiCount() < SURGE_AT then return refuse("elemental surge", "one denizen: the staffcast") end
   local now = getEpoch()
   ataxiaTemp = ataxiaTemp or {}
@@ -3914,6 +4346,7 @@ end
 -- round carries the way out, so it is no place for a call or a try. Counts no try and changes nothing.
 function ataxiaBasher_magiSurgeReady(n)
   if not ataxiaBasher_towerBoon(magiKkractle) or (tonumber(n) or 0) < SURGE_AT or magiSurgeRefused() then return false end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return false end -- GUEST_HERE
   local S = ataxiaTemp and ataxiaTemp.surgeTry
   return not (S and (S.away or (S.restUntil and getEpoch() < S.restUntil)))
 end
@@ -3990,9 +4423,11 @@ function ataxiaBasher_magiBashing()
    if pullHit then
       if W then
          if pullKind == "stormhammer" then W.pick("pull hit", "the swarm's pull at %s denizens: stormhammer (4.69 s OURS), the user's 3+ rule", magiCount())
+         elseif pullKind == "erode" then W.pick("pull hit", "the swarm's pull: the shield of the only denizen here is up, erode strips it")
          elseif pullKind == "elemental surge" then W.pick("pull hit", "the swarm's pull at %s denizens: the surge (2.81 s OURS) hits harder than stormhammer", magiCount())
          else W.pick("pull hit", "the swarm's pull: the staffcast (1.56 s OURS): under 3 denizens or low mana") end
       end
+      if pullKind == "erode" then return ataxiaBasher_magiWield(sp)..pullHit..sp..brage end -- the strip first, as below
       return ataxiaBasher_magiWield(sp)..brage..sp..pullHit
    end
    if W then W.skip("pull hit", "%s", ataxiaBasher_magiPullHitWhyNot()) end
@@ -4138,14 +4573,15 @@ local SHIKUDO_INT_ROTATION = {
 }
 
 -- shieldbreak variants swap a hit for shatter. Gaital/Maelstrom combos are built from
--- shikudo.formAttacks rather than copied from known-good code — verify in game.
+-- shikudo.formAttacks rather than copied from known-good code -- verify in game. Their words follow the game's records since 2026-12-24
+-- (ABADMIN 2046 DAWNKICK takes no side, 2499 RUKU needs a limb).
 local SHIKUDO_BASH_COMBOS = {
   Willow    = {normal = "hiru hiraku flashheel left",             shieldbreak = "shatter hiru flashheel left"},
   Rain      = {normal = "ruku torso kuro left frontkick left",    shieldbreak = "shatter hiru frontkick left"},
   Oak       = {normal = "livestrike nervestrike risingkick head", shieldbreak = "shatter livestrike risingkick head"},
   Tykonos   = {normal = "thrust head thrust head risingkick head", shieldbreak = "shatter thrust head risingkick head"},
-  Gaital    = {normal = "ruku torso kuro left dawnkick left",     shieldbreak = "shatter ruku dawnkick left"},
-  Maelstrom = {normal = "ruku torso livestrike risingkick head",  shieldbreak = "shatter ruku risingkick head"},
+  Gaital    = {normal = "ruku torso kuro left dawnkick",          shieldbreak = "shatter ruku torso dawnkick"},
+  Maelstrom = {normal = "ruku torso livestrike risingkick head",  shieldbreak = "shatter ruku torso risingkick head"},
 }
 
 -- The focused target's health as a percentage, or nil when we genuinely cannot read it.
@@ -4227,6 +4663,34 @@ local function ataxiaBasher_monkKaidoReady()
   return (ataxia.vitals.stance and true or false) or ataxia.vitals.form == "Rain"
 end
 
+-- TEKURA OR SHIKUDO (2026-12-24, board q34). The round asked for a Stance row, and else for a Form. A Tekura Monk who has no stance (a death, a CLASS
+-- SWITCH) has neither or the row "None": he was sent the staff and `adopt rain form`, or no round at all. Which row GMCP sends then is not captured.
+-- So: a stance or a form that stands now; else the game's own skill list of this session (misc_scripts/030); else "Stance: None"; else the last form.
+-- With nothing to go by the skill list is asked for, once a minute. Returns "tekura", "shikudo" or nil.
+-- The stance is read from the game's rows too, not only from ataxia.vitals: the login empties that table and asks before the next vitals (review, 2026-12-24).
+local function noneOf(v) return v == nil or v == false or v == "" or tostring(v):lower() == "none" end
+local SKILLS_AGAIN = 60 -- s
+function ataxiaBasher_monkSchool()
+  local v, T = ataxia.vitals or {}, ataxiaTemp or {}
+  local stance, form = v.stance, nil
+  local rows = gmcp and gmcp.Char and gmcp.Char.Vitals and gmcp.Char.Vitals.charstats
+  for _, row in ipairs(type(rows) == "table" and rows or {}) do
+    stance = tostring(row):match("^Stance: (.+)$") or stance
+    form = tostring(row):match("^Form: (.+)$") or form
+  end
+  if not noneOf(stance) then return "tekura" end
+  if not noneOf(form) then return "shikudo" end
+  local has = {}
+  for name in pairs(T.skillsAt and type(ataxia.skills) == "table" and ataxia.skills or {}) do has[tostring(name):lower()] = true end
+  if has.tekura ~= has.shikudo then return has.tekura and "tekura" or "shikudo" end
+  if sendGMCP and getEpoch() - (tonumber(T.skillsAsked) or -math.huge) >= SKILLS_AGAIN then
+    T.skillsAsked = getEpoch()
+    pcall(sendGMCP, "Char.Skills.Get {}")
+  end
+  if stance then return "tekura" end
+  return v.form ~= nil and "shikudo" or nil
+end
+
 function ataxiaBasher_spiritRend(useShieldbreak)
   if not ataxiaBasher_towerBoon(mnemSpiritRend) then return wNil("spirit rend", ataxiaBasher_boonWhy(mnemSpiritRend, "no Spirit Rend boon")) end
   if useShieldbreak then return wNil("spirit rend", "a shielded round: the shield breaks first") end -- shielded round: break it first, as the choke does
@@ -4237,9 +4701,6 @@ function ataxiaBasher_spiritRend(useShieldbreak)
   ataxiaTemp = ataxiaTemp or {}
   if (nowT - (tonumber(ataxiaTemp.spiritRendAt) or 0)) < SPIRIT_REND_CD then
     return wNil("spirit rend", "on its %d s cooldown: %.0f s left", SPIRIT_REND_CD, SPIRIT_REND_CD - (nowT - (tonumber(ataxiaTemp.spiritRendAt) or 0)))
-  end
-  if (nowT - (tonumber(ataxiaTemp.spiritRendPendingAt) or 0)) < SPIRIT_REND_RETRY then
-    return wNil("spirit rend", "a send is pending, no retry for %.0f s", SPIRIT_REND_RETRY - (nowT - (tonumber(ataxiaTemp.spiritRendPendingAt) or 0)))
   end
 
   -- AN UNREADABLE TARGET DOES NOT FIRE, and says so once per run. The rule matches
@@ -4261,7 +4722,11 @@ function ataxiaBasher_spiritRend(useShieldbreak)
     return wNil("spirit rend", "the target is at %s%%, not above the %s%% line", hp, tonumber(ataxiaBasher.spiritRendAt) or 50)
   end
 
-  ataxiaTemp.spiritRendPendingAt = nowT
+  -- It stays in each rebuild until it ran (pieceDue, 2026-12-24): stamped at the first build and left out of the next one 0.3 s later, it was deleted from
+  -- the queue before the game ran it, and then it waited its 6 s. The fault of the numb refresh until v4.7.809.
+  local go, stamp = pieceDue("spirit rend", ataxiaTemp.spiritRendPendingAt, SPIRIT_REND_RETRY, "eq")
+  if not go then return wNil("spirit rend", "a send is pending, no retry for %.0f s", SPIRIT_REND_RETRY - (nowT - (tonumber(stamp) or 0))) end
+  ataxiaTemp.spiritRendPendingAt = stamp
   return "kai enfeeble "..target.."; "
 end
 
@@ -4294,6 +4759,7 @@ local KAI_UNLEASHED_CD = 30 -- the boon burst's cooldown, from the CONFIRMED bur
 local KAI_CHOKE_RETRY = 6   -- unconfirmed choke (eaten/wiped/no proc): retry this often
 function ataxiaBasher_kaiUnleashedChoke(useShieldbreak)
   if not ataxiaBasher_towerBoon(mnemKaiUnleashed) then return wNil("kai choke", ataxiaBasher_boonWhy(mnemKaiUnleashed, "no Kai Unleashed boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return wNil("kai choke", GUEST_HERE) end
   if useShieldbreak then return wNil("kai choke", "a shielded round: shatter lands first") end -- shielded target: let shatter land first
   if not ataxiaBasher_monkKaidoReady() then return wNil("kai choke", "not Tekura and not Shikudo Rain form") end
   if (tonumber(ataxia.vitals.mp) or 9999) < 250 then return wNil("kai choke", "mana %s is under 250 (the choke costs 50)", ataxia.vitals.mp) end -- 50-mana cost; never scrape a dry pool
@@ -4305,10 +4771,9 @@ function ataxiaBasher_kaiUnleashedChoke(useShieldbreak)
   if (nowT - (tonumber(ataxiaTemp.kaiUnleashedAt) or 0)) < KAI_UNLEASHED_CD then
     return wNil("kai choke", "the burst's %d s cooldown: %.0f s left", KAI_UNLEASHED_CD, KAI_UNLEASHED_CD - (nowT - (tonumber(ataxiaTemp.kaiUnleashedAt) or 0)))
   end
-  if (nowT - (tonumber(ataxiaTemp.kaiChokePendingAt) or 0)) < KAI_CHOKE_RETRY then
-    return wNil("kai choke", "a choke is unconfirmed, no retry for %.0f s", KAI_CHOKE_RETRY - (nowT - (tonumber(ataxiaTemp.kaiChokePendingAt) or 0)))
-  end
-  ataxiaTemp.kaiChokePendingAt = nowT
+  local go, stamp = pieceDue("kai choke", ataxiaTemp.kaiChokePendingAt, KAI_CHOKE_RETRY, "eq") -- in each rebuild until it ran, as Spirit Rend above
+  if not go then return wNil("kai choke", "a choke is unconfirmed, no retry for %.0f s", KAI_CHOKE_RETRY - (nowT - (tonumber(stamp) or 0))) end
+  ataxiaTemp.kaiChokePendingAt = stamp
   return "kai choke "..target.."; "
 end
 
@@ -4414,29 +4879,96 @@ end
 local shikudoWarnedForm = nil
 local monkWarnedNoSpec = false
 
-local function shikudoBashCombo(tar, useShieldbreak)
+-- THE STAFF IS NOT IN OUR HAND (2026-12-24, board q34): "You may not carry out a combination utilising Shikudo strikes without the required staff." (trigger
+-- 794). A form outlasts the staff (OURS, 2026-10-27: the bare word had wielded an illusion staff), the start of the basher wields it only when it also adopts,
+-- and nothing else did: each round was refused until the player wielded it. So for STAFF_WIELD s after a refusal each round wields it first, as our rounds
+-- against players always do (WIELD takes no balance). Refused again behind that wield, the id is the wrong item and shikudo.staffRefused forgets it, but only
+-- when the game's item list says that this staff is in our hand: stupidity can eat the wield (ANOTHER PLAYER, 2026-10-11), and a refusal can belong to a
+-- round that went out before the wield. Without that word it takes STAFF_TRIES refusals. Not with an arm out: the game then wants both hands.
+local STAFF_WIELD, STAFF_TRIES = 20, 3
+function ataxiaBasher_monkStaffRefused()
+  if not (ataxiaBasher and ataxiaBasher.enabled) or type(target) ~= "number" then return false end
+  ataxiaTemp = ataxiaTemp or {}
+  local u, armOut = ataxiaTemp.monkNoStaff, ataxia_selfArmOut and ataxia_selfArmOut()
+  if not u and ataxiaEcho then ataxiaEcho("<red>The staff is not in your hand<reset>: LEVI wields it in front of the next combos.") end
+  local tries = u and u.tries or 0
+  if u and u.wielded and not armOut and not (ataxia.afflictions or {}).stupidity and shikudo and shikudo.staffRefused then
+    local id = shikudo.staffRef and tostring(shikudo.staffRef()):match("^staff(%d+)$")
+    local item = id and (ataxiaTemp.shikudoStaves or {})[id]
+    tries = tries + 1
+    if (item and item.wielded) or tries >= STAFF_TRIES then tries = 0 shikudo.staffRefused() end
+  end
+  ataxiaTemp.monkNoStaff = { at = getEpoch(), tries = tries }
+  return true
+end
+local function staffWield()
+  local u = ataxiaTemp and ataxiaTemp.monkNoStaff
+  if not u or (ataxia_selfArmOut and ataxia_selfArmOut()) then return "" end
+  if getEpoch() - u.at >= STAFF_WIELD then ataxiaTemp.monkNoStaff = nil return "" end
+  u.wielded = true
+  return "wield "..(shikudo and shikudo.staffRef and shikudo.staffRef() or ataxia.getWeapon("staff2"))..ataxia.settings.separator
+end
+
+-- The combo of the form and the kata that stand NOW, and whether it ends with a transition; nil: no combo for this form. It changes nothing: the kept hit
+-- of a hit and run asks it more than once for one way in (ataxiaBasher_monkKept).
+local function shikudoComboNow(tar, useShieldbreak)
   local form = ataxia.vitals.form
   local combos, rot = SHIKUDO_BASH_COMBOS[form], SHIKUDO_BASH_ROTATION[form]
-  local intRain = ataxiaBasher_monkIntSpec and ataxiaBasher_monkIntSpec()
-  if intRain then rot = SHIKUDO_INT_ROTATION[form] or (form == "Rain" and {}) or nil end
-  if not combos or not rot then
+  if ataxiaBasher_monkIntSpec and ataxiaBasher_monkIntSpec() then rot = SHIKUDO_INT_ROTATION[form] or (form == "Rain" and {}) or nil end
+  if not combos or not rot then return nil end
+  local cmd = staffWield().."combo "..tar.." "..(useShieldbreak and combos.shieldbreak or combos.normal)
+  if rot.leaveAt and (ataxia.vitals.kata or 0) >= rot.leaveAt then return cmd.." transition "..rot.nextForm:lower(), true end
+  return cmd
+end
+
+-- A PIECE OF A KEPT HIT OF A MONK (basher/001 ataxiaBasher_refreshHit), as it goes NOW (2026-12-24, board q34). The text was made in another form: a Rain
+-- combo with its transition was kept, we stood in Oak, and each way in carried a combo that the game refuses, up to 13 empty trips into a room that we had
+-- left as deadly. So a Shikudo combo is built again. A form or a stance alone is no hit. KAI ENFEEBLE and KAI CHOKE inside the 30 s of their boon do
+-- nothing: an int Monk's whole hit is then MIND CRUSH, and beside a combo they are left out. Returns nil: no such piece. "" and why: nothing goes for it.
+function ataxiaBasher_monkKept(piece, id)
+  id = tonumber(id) or tonumber(piece:match("%d+"))
+  if piece:find("^adopt ") or piece == "scs" or piece == "drs" then return "", "a form or a stance is no hit" end
+  local T = ataxiaTemp or {}
+  local kai = piece:match("^kai (%a+) %d")
+  local at = kai == "enfeeble" and T.spiritRendAt or kai == "choke" and T.kaiUnleashedAt or nil
+  local left = at and (kai == "choke" and KAI_UNLEASHED_CD or SPIRIT_REND_CD) - (getEpoch() - tonumber(at)) or 0
+  if left > 0 then return ataxiaBasher_monkIntSpec() and id and "mind crush "..id or "", string.format("on its cooldown for %.0f s", left) end
+  if ataxiaBasher_monkSchool() ~= "shikudo" then return nil end
+  if piece:find("^wield ") then return "", nil end -- the combo below brings its own when the staff is out of our hand
+  if not (id and piece:find("^combo %d")) then return nil end
+  local combo = shikudoComboNow(id, ataxiaBasher.shielded and id == tonumber(target))
+  if not combo then return "", "no combo for the form '"..tostring(ataxia.vitals.form).."'" end
+  return combo
+end
+
+-- A round of a Monk that only takes a form or a stance: no hit of a hit and run (mnemosyne/009 S.decorate).
+function ataxiaBasher_monkNoHit(hit)
+  hit = ";"..tostring(hit or "")..";"
+  if hit:find("combo %d") or hit:find("mind crush ", 1, true) or hit:find("kai %a+ %d") then return false end
+  return (hit:find("adopt rain form", 1, true) or hit:find("%Wscs%W") or hit:find("%Wdrs%W")) ~= nil
+end
+
+local function shikudoBashCombo(tar, useShieldbreak)
+  local form = ataxia.vitals.form
+  local cmd, transition = shikudoComboNow(tar, useShieldbreak)
+  if not cmd then
+    -- NO FORM: ADOPT ONE, as its own round (2026-12-24). A death or CLASS SWITCH drops the form, and the start of the basher adopts Rain once only: when the
+    -- game refused that ("You must be wielding your trusty staff", trigger 168 then wields it) nothing asked again, and each round was empty.
     if shikudoWarnedForm ~= form then
       shikudoWarnedForm = form
-      ataxiaEcho("Shikudo: don't know how to bash in '"..tostring(form).."' form.")
+      ataxiaEcho("Shikudo: no combo for the form '"..tostring(form).."': adopting Rain form first.")
     end
-    wSkip("shikudo combo", "no combo or rotation for the form '%s'", tostring(form))
-    return ""
+    wSkip("shikudo combo", "no combo or rotation for the form '%s': adopt rain form first", tostring(form))
+    return "adopt rain form"..ataxia.settings.separator
   end
   shikudoWarnedForm = nil
 
-  local cmd = "combo "..tar.." "..(useShieldbreak and combos.shieldbreak or combos.normal)
   -- COMBO takes an inline TRANSITION suffix -- per AB SHIKUDO COMBO:
   --   COMBO <target> <attack1> [limb] [attack2] [limb] [attack3] [limb] [TRANSITION <form>]
   -- Use that rather than a separate `transition to the <form> form` command: the inline form
   -- resolves inside the combo's own flow instead of racing the three attacks that build the
   -- chain it depends on. kata is absent from charstats until a chain starts, hence `or 0`.
-  if rot.leaveAt and (ataxia.vitals.kata or 0) >= rot.leaveAt then
-    cmd = cmd.." transition "..rot.nextForm:lower()
+  if transition then
     -- A successful TRANSITION resets the chain to 0, but charstats keeps reporting the OLD
     -- kata for a tick. Without zeroing it here the very next prompt still reads the pre-
     -- transition kata (e.g. 6), re-appends a transition, and that one resolves against a
@@ -4449,21 +4981,36 @@ local function shikudoBashCombo(tar, useShieldbreak)
   return cmd.."; "
 end
 
+-- THE STANCE OF A TEKURA MONK, as its own round (2026-12-24, board q34). A death or a CLASS SWITCH can leave him with none, and only the start of the basher
+-- sent SCS, once: he fought on without its damage and without the boon Way of The Empty Hand. An int Monk never takes Scorpion, also not for a shielded round. SCS costs 2.00 s of balance (BASE, ABADMIN 864), so not in a
+-- pull or an escape: the combo needs no stance. Another stance than Scorpion is the player's own choice and stays; an int Monk's is always Dragon (DRS).
+-- pieceDue: it rides each round until it ran; refused, the attack goes and the stance is tried again after STANCE_AGAIN s.
+local STANCE_AGAIN = 10
+local function monkStanceRound(int)
+  local stance = ataxia.vitals.stance
+  if (int and stance == "Dragon") or (not int and not noneOf(stance)) then return nil end
+  if riderHeld("stance") then return nil end
+  local go, stamp = pieceDue("stance", ataxiaTemp and ataxiaTemp.monkStanceAt, STANCE_AGAIN, "bal")
+  if not go then return wNil("stance", "%s was tried less than %d s ago", int and "drs" or "scs", STANCE_AGAIN) end
+  ataxiaTemp.monkStanceAt = stamp
+  return (int and "drs" or "scs")..ataxia.settings.separator
+end
+
 -- THE INT MONK'S ROUND (v4.7.459): one equilibrium attack, no balance combo. Rain form (Shikudo)
 -- or Dragon stance (Tekura) is put back first when GMCP shows another (user: "they will always be
 -- in rain form for Shikudo and Dragon (DRS) for tekura"); ADOPT needs no kata.
 -- ADOPT IS ITS OWN ROUND (user, 2026-11-02: "adopt rain form, then when we get balance back mind
 -- crush"). ADOPT spends balance (about 4.1 s), and MIND CRUSH needs balance up, so a crush in the same
 -- round is refused and held (kb/raw/live/probes_2026-11-01.txt). The next round crushes, because the
--- freestand queue waits for balance. DRS still goes in front of the attack: no test has shown what
--- it costs. Returns nil -- the
+-- freestand queue waits for balance. DRS is its own round too since 2026-12-24 (monkStanceRound): 2.00 s of balance (BASE, the
+-- game's record of the Dragon stance), and a crush behind it was refused and held. Returns nil -- the
 -- caller then swings the normal balance combo -- on a SHIELDED round (shatter / rhk break it) and
 -- when no equilibrium attack is affordable (MIND CRUSH under the mana floor), so bashing goes on.
 function ataxiaBasher_monkIntRound(tekura, useShieldbreak)
   if useShieldbreak then return wNil("int round", "a shielded round: the normal combo breaks the shield") end
   local sp = ataxia.settings.separator
-  local fix = ""
-  if tekura and ataxia.vitals.stance ~= "Dragon" then fix = "drs"..sp end
+  local stance = tekura and ataxiaBasher_monkMindCrush(false) and monkStanceRound(true)
+  if stance then return stance end
   -- Same order as the rider chain below: the ability whose window closes first. NO numb refresh:
   -- Senseless Flurry speeds BALANCE, and this round spends equilibrium only.
   local eq = ataxiaBasher_spiritRend(false)
@@ -4471,26 +5018,91 @@ function ataxiaBasher_monkIntRound(tekura, useShieldbreak)
   eq = eq or ataxiaBasher_monkMindCrush(false)
   if not eq then return wNil("int round", "no equilibrium attack was affordable (rend, choke and mind crush all refused)") end
   if not tekura and ataxia.vitals.form ~= "Rain" then return "adopt rain form"..sp end
-  return fix..eq
+  return eq
 end
 
 -- The Monk round's rungs in the order of the if/elseif chain in ataxiaBasher_monkBashing2.
-local MONK_LADDER = { "crushbash", "int round", "tekura combo", "shikudo combo" }
+local MONK_LADDER = { "crushbash", "int round", "stance", "tekura combo", "shikudo combo" }
+
+-- How much mana goes into health now, or nil and why not. The rule is told in the round below, which asks here; so does the order beside the queue.
+local XMUTE_GAP = 1 -- s after one that went beside the queue: its heal is not in our health yet
+function ataxiaBasher_monkTransmute()
+  local sip, v = ataxia.settings.sipping or {}, ataxia.vitals
+  local maxhp = v.maxhp or 0
+  local sharpMind = ataxiaBasher_towerBoon(mnemSharpMind) and ataxiaBasher.inMnemosyne and true or false
+  local at = sharpMind and (sip.sharpmindat or 90) or (sip.transmuteat or 70)
+  -- The health the safeties read: the estimate while recklessness hides it (basher/018, 2026-12-04).
+  local hp = tonumber((ataxiaBasher_safeHp and ataxiaBasher_safeHp("health")) or v.hp) or 0
+  -- NO TRANSMUTE WHILE HEALTH IS HIDDEN (2026-12-04 review). The amount would come from the estimate and
+  -- from a mana reading that is the fake full one (recklessness and Bravado read both full), and no line
+  -- shows the heal, so the estimate never rises with it: each round would transmute again.
+  local hiddenWhy = ataxia_healthHidden and ataxia_healthHidden()
+  if hiddenWhy then return nil, "health is hidden (" .. tostring(hiddenWhy) .. "): mana reads full and no line shows the heal" end
+  if not (sharpMind or v.sipbal == false) then return nil, "sip balance is not down" end
+  if maxhp <= 0 or hp <= 0 then return nil, "no reading of our health" end
+  if hp / maxhp * 100 > at then return nil, "health is above the transmute line" end
+  local age = getEpoch() - (tonumber(ataxiaTemp.monkXmuteAt) or -math.huge)
+  if age >= 0 and age < XMUTE_GAP then return nil, "one went beside the queue a moment ago" end
+  local need = math.ceil(maxhp * ((sip.transmuteto or 99) / 100)) - hp
+  if need <= 1 then return nil, "health is within 1 of the transmuteto line" end
+  -- FONT OF CREATION: the lower share of health and mana is our life (basher/016), so mana goes into health only until the two are equal. At 40% health
+  -- and 40% mana the old rule took that life to 30%, under the escape line.
+  if ataxia_fontMana and ataxia_fontMana() then
+    local maxmp = tonumber(v.maxmp) or 0
+    if maxmp <= 0 then return nil, "Font of Creation: no reading of our highest mana" end
+    need = math.min(need, ((tonumber(v.mp) or 0) / maxmp - hp / maxhp) / (1 / maxmp + 1 / maxhp))
+  end
+  local mp, keep, pct = tonumber(v.mp) or 0, ataxia_manaKeep()
+  local spare = mp - keep
+  -- WHERE NO DENIZEN IS, the way in waits for more mana than that floor before a corrupted priest's room (mnemosyne/032 P.restKeep, v4.7.859): down to 56%, and
+  -- each trip waited for a mana elixir. Under that higher line only what brings our health to the half, which goes first at the elixirs too.
+  local P = ataxia.mnemosyne and ataxia.mnemosyne.priest
+  local rest, half
+  if P and P.restKeep then rest, half = P.restKeep() end
+  if rest and rest > pct then spare = math.max(mp - (tonumber(v.maxmp) or 0) * rest / 100, math.min(spare, maxhp * half / 100 - hp)) end
+  -- floor(): the mana floor is fractional, so the min can be too, and `transmute 1234.5` is not a valid command.
+  local amount = math.floor(math.min(need, spare))
+  if amount <= 100 then
+    return nil, "only " .. amount .. " mana may go into health, 100 or less (the manause floor; under Font of Creation the share of our health; with no denizen here"
+      .. " the mana that the way in to a corrupted priest waits for)"
+  end
+  return amount
+end
+
+-- TRANSMUTE WHILE NO ROUND GOES (2026-12-24, board q31): an escape, the swarm hold, a last stand and danger "wait" hold the round, so the mana stayed
+-- mana. ABADMIN 893: it needs balance (and takes none, .claude/classes/monk.md), no arms and no legs, and is refused when we are entangled or paralysed.
+-- Equilibrium too: the game refused a card draw, which costs balance, for the equilibrium that was down, and queued it (OURS, 2026-12-21 11:42:13).
+-- "non-aggressive": also behind our shield (that it leaves the shield up is not measured yet). Asked by basher/024 on each vitals reading and prompt.
+-- What waits in the game's queue goes first (ataxiaBasher_queueRested): a round with its own transmute, or the step out that takes the balance.
+function ataxiaBasher_monkTransmuteNow()
+  if ataxiaBasher_classLower() ~= "monk" then return false, "no Monk" end
+  local T, a = ataxiaTemp, ataxia.afflictions or {}
+  local rested, busy = ataxiaBasher_queueRested()
+  if not rested then return false, busy end
+  if not ataxiaBasher.inMnemosyne and (ataxiaBasher.paused or T.fleeReturning) then return false, "paused outside the tower" end
+  if a.aeon or a.retardation then return false, "each command counts now: the cure goes first" end
+  local amount, why = ataxiaBasher_monkTransmute()
+  if not amount then return false, why end
+  T.monkXmuteAt = getEpoch()
+  send("transmute " .. amount, false)
+  if ataxia_decision then ataxia_decision("basher", "transmute " .. amount, "beside the queue: no round has carried it") end
+  return true
+end
 
 function ataxiaBasher_monkBashing2()
 	local command, sp = "", ataxia.settings.separator
 	local brage = ataxiaBasher_assembleBattlerage()
   -- Resolve the spec by charstats *key* via the vitals parser, not by the positional
   -- index charstats[4]: a shifted index silently made both flags false (= no attack).
-  -- ataxia.vitals.stance is reset to false every vitals tick, so it is a safe discriminator.
-  local tekura = ataxia.vitals.stance and true or false
-  local shikudo = not tekura and ataxia.vitals.form ~= nil
+  -- With no stance and no form up: ataxiaBasher_monkSchool says what decides.
+  local school = ataxiaBasher_monkSchool()
+  local tekura, shikudo = school == "tekura", school == "shikudo"
   local W = ataxiaWhy and ataxiaWhy.live() and ataxiaWhy or nil
   if W then
     W.useLadder("basher.Monk", MONK_LADDER)
     if not ataxia.settings.crushbash then W.skip("crushbash", "the crushbash setting is off") end
-    if not tekura then W.skip("tekura combo", "no Stance in charstats: not Tekura") end
-    if not shikudo then W.skip("shikudo combo", tekura and "a Tekura stance is set" or "no Form in charstats") end
+    if not tekura then W.skip("tekura combo", "no Stance in charstats, and the skill list does not say Tekura") end
+    if not shikudo then W.skip("shikudo combo", tekura and "a Monk of Tekura" or "no Form in charstats") end
   end
 
   -- Transmute is a GAP-FILLER, not a top-up. Health sipping is server-side (CURING SIPHEALTH,
@@ -4519,35 +5131,12 @@ function ataxiaBasher_monkBashing2()
   -- transfer." It REQUIRES balance but does not consume it (user), so it can only execute when
   -- the round actually fires -- once per swing, never on every 0.3s rebuild (the v4.7.270
   -- shin-augment trap) -- and it costs the combo nothing.
-  local sip = ataxia.settings.sipping or {}
-  local maxhp = ataxia.vitals.maxhp or 0
-  local sharpMind = ataxiaBasher_towerBoon(mnemSharpMind) and ataxiaBasher.inMnemosyne and true or false
-  local xmuteAt = sharpMind and (sip.sharpmindat or 90) or (sip.transmuteat or 70)
-  -- The health the safeties read: the estimate while recklessness hides it (basher/018, 2026-12-04).
-  local xhp = (ataxiaBasher_safeHp and ataxiaBasher_safeHp("health")) or ataxia.vitals.hp
-  -- NO TRANSMUTE WHILE HEALTH IS HIDDEN (2026-12-04 review). The amount would come from the estimate and
-  -- from a mana reading that is the fake full one (recklessness and Bravado read both full), and no line
-  -- shows the heal, so the estimate never rises with it: each round would transmute again.
-  local hiddenWhy = ataxia_healthHidden and ataxia_healthHidden()
-  if hiddenWhy then
-    if W then W.skip("transmute", "health is hidden (%s): mana reads full and no line shows the heal", hiddenWhy) end
-  elseif (sharpMind or ataxia.vitals.sipbal == false) and maxhp > 0
-     and (xhp / maxhp * 100) <= xmuteAt then
-    local xmute = math.ceil(maxhp * ((sip.transmuteto or 99) / 100))
-    local mpl = ataxia.vitals.mp - (ataxia_manaKeep())
-    local hpl = xmute - xhp
-    if hpl > 1 then
-      -- floor(): the mana floor is fractional, so the min can be too, and `transmute 1234.5`
-      -- is not a valid command.
-      local tomute = math.floor(hpl < mpl and hpl or mpl)
-      if tomute > 100 then
-        command = command.."transmute "..tomute..ataxia.settings.separator
-      elseif W then W.skip("transmute", "only %s mana can be spent above the manause floor, 100 or less", tomute) end
-    elseif W then W.skip("transmute", "health is within 1 of the transmuteto line") end
-  elseif W then
-    W.skip("transmute", "%s",
-      (sharpMind or ataxia.vitals.sipbal == false) and "health is above the transmute line" or "sip balance is not down")
-  end
+  --
+  -- NOT THE ONLY ORDER since 2026-12-24: while no round goes out, ataxiaBasher_monkTransmuteNow (below) sends it, by the same rule.
+  local tomute, noMute = ataxiaBasher_monkTransmute()
+  if tomute then
+    command = command.."transmute "..tomute..sp
+  elseif W then W.skip("transmute", "%s", noMute) end
 
   -- Monk NEVER spends rage to break a denizen shield: both specs carry a free shield breaker
   -- (Shikudo `shatter` -- uniquely usable in the flow of ANY form -- and Tekura `rhk`), so the
@@ -4581,6 +5170,10 @@ function ataxiaBasher_monkBashing2()
     if W then W.pick("int round", "an int monk: one equilibrium attack (%s), no balance combo", intRound) end
     monkWarnedNoSpec = false
     command = command..intRound
+  elseif tekura and not (ataxiaBasher_monkIntSpec and ataxiaBasher_monkIntSpec()) and monkStanceRound(false) then
+    monkWarnedNoSpec = false
+    if W then W.pick("stance", "a Tekura Monk with no stance: SCS first, as its own round") end
+    command = command.."scs"..sp
   elseif tekura then
     monkWarnedNoSpec = false
     -- Same eq-rider chain as Shikudo below (Kaido is shared by both specs -- see
@@ -4625,7 +5218,7 @@ function ataxiaBasher_monkBashing2()
     local kata0 = ataxia.vitals.kata
     local combo = shikudoBashCombo(target, useShieldbreak)
     command = command..combo
-    if W and combo ~= "" then
+    if W and combo ~= "" and not combo:find("^adopt ") then -- no form: the skip above says it
       W.pick("shikudo combo", "Shikudo %s form, kata %s, %s, rider: %s", tostring(ataxia.vitals.form),
         tostring(kata0), useShieldbreak and "shatter breaks the shield" or "the form's combo",
         rend and "spirit rend" or choke and "kai choke" or rider and "numb" or "none")
@@ -4958,6 +5551,7 @@ local UPHEAVAL_MIN_HP = 50
 
 function ataxiaBasher_psionUpheaval(sp, eqSpent)
   if not ataxiaBasher_towerBoon(psionEarthquake) then return wStr("upheaval", ataxiaBasher_boonWhy(psionEarthquake, "no Earthquake boon")) end
+  if ataxiaTemp and ataxiaTemp.giftGiver then return wStr("upheaval", GUEST_HERE) end
   if eqSpent then return wStr("upheaval", "the round's equilibrium is already spent") end
   local upHp = ((ataxiaBasher_safeHpp and ataxiaBasher_safeHpp()) or tonumber(ataxia and ataxia.vitals and ataxia.vitals.hpp)) or 100 -- the estimate while health is hidden (basher/018)
   if upHp < UPHEAVAL_MIN_HP then
@@ -5041,8 +5635,8 @@ end
 -- shatter's equilibrium -- and the weaves are what BUILD transcendence, so it slowed the free
 -- shatters too. The weave is the rotation; this is the reward for keeping it going.
 local function psionTranscendSpend(sp)
-  if ataxiaBasher_towerBoon(psionPsiwave) then return "psi radiate" .. sp end
-  return "psi shatter " .. target .. sp
+  if ataxiaBasher_towerBoon(psionPsiwave) and not (ataxiaTemp and ataxiaTemp.giftGiver) then return "psi radiate" .. sp, "psi radiate" end -- GUEST_HERE
+  return "psi shatter " .. target .. sp, "free psi shatter"
 end
 
 -- The Psion round's rungs in order of the main attack; the riders (foresight, the free shatter, wrath,
@@ -5089,8 +5683,9 @@ function ataxiaBasher_psionBashing()
   -- Held on a shielded round: the shield comes first, and transcendence waits for the round that
   -- can use it.
   if (tonumber(ataxiaTemp.transcendence) or 0) >= 100 and not ataxiaBasher.shielded then
-    command = command..psionTranscendSpend(sp)
-    if riders then riders[#riders + 1] = ataxiaBasher_towerBoon(psionPsiwave) and "psi radiate" or "free psi shatter" end
+    local spend, named = psionTranscendSpend(sp)
+    command = command..spend
+    if riders then riders[#riders + 1] = named end
   elseif W then
     W.skip("free shatter", "%s", ataxiaBasher.shielded and "a denizen shield is up: the shield comes first"
       or ("transcendence " .. tostring(tonumber(ataxiaTemp.transcendence) or 0) .. " is under 100"))
@@ -5550,7 +6145,9 @@ function ataxiaBasher_rwSowulu(sp)
 	local M = ataxia.mnemosyne
 	local n = (M and M._denizenCount and M._denizenCount()) or 0
 	if n < (tonumber(ataxiaBasher.sowuluAt) or 2) then return wStr("sowulu", "%s denizen(s) here, the line is %s", n, tonumber(ataxiaBasher.sowuluAt) or 2) end
-	if ataxiaBasher_areaHeld and ataxiaBasher_areaHeld() then return wStr("sowulu", "Haemophiliac: the nails hit the others too, and each kill makes us bleed") end
+	local areaHeld, areaWhy = false, nil
+	if ataxiaBasher_areaHeld then areaHeld, areaWhy = ataxiaBasher_areaHeld() end
+	if areaHeld then return wStr("sowulu", "the nails hit the others too: %s", areaWhy) end
 	return sketchGround("sowulu", sp)
 end
 
@@ -5646,14 +6243,8 @@ function ataxiaBasher_rwBattlerage(sp)
   -- floor above 5, Bulwark (28) was refused for 2.2 s while two Death Knights did 5,145 to our
   -- 5,145 health; 25% less would have left about 1,286. The floor keeps a damage bonus; it is
   -- not worth the character. So while the swarm says DYING FAST, or health is at or under its
-  -- escape line, Bulwark pays only its own cost. Every other ability keeps the floor.
-  local S = ataxia.mnemosyne and ataxia.mnemosyne.swarm
-  local dying = false
-  if S and S._dyingFast and S._dyingFast() then dying = true
-  elseif S and S.escapeLine then
-    local hp, max = tonumber(ataxia.vitals.hp), tonumber(ataxia.vitals.maxhp)
-    if hp and max and hp > 0 and max > 0 and (hp * 100 / max) <= (tonumber(S.escapeLine()) or 35) then dying = true end
-  end
+  -- escape line (basher/001 ataxiaBasher_dyingNow), Bulwark pays only its own cost. Every other ability keeps the floor.
+  local dying = ataxiaBasher_dyingNow()
   ataxiaTemp.rwBrAt = ataxiaTemp.rwBrAt or {}
   for _, ab in ipairs(brPickOrder(RW_BR)) do
     local ready = (nowT - (tonumber(ataxiaTemp.rwBrAt[ab.key]) or 0)) >= ab.cd
@@ -5893,20 +6484,64 @@ local BLADE_GAP, BLADE_TRIES, BLADE_REST, BLADE_AGAIN = 3, 3, 30, 60
 function ataxiaBasher_knightWield()
 	local class = gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class
 	local spec = ataxia and ataxia.vitals and ataxia.vitals.knight
-	if class ~= "Runewarden" and class ~= "Infernal" then return nil end
+	if not ({ Runewarden = 1, Infernal = 1, Paladin = 1, Unnamable = 1 })[class or ""] then return nil end
 	local function w(name) return tostring(ataxia.getWeapon(name)) end
-	if spec == "Dual Cutting" then return "wield left " .. w("weapon1") .. ";wield right " .. w("weapon2") end
-	if spec == "Dual Blunt" then return "wield left " .. w("mstar1") .. ";wield right " .. w("mstar2") end
+	-- The same word for both hands: LEVI knows no two weapons of that word (misc_scripts/022 ataxia.getWeapon). `wield right` is then always refused, and the
+	-- word without a hand took the free one once in two tries (OURS). One command with the word twice filled two EMPTY hands (another player's WIELD SCIMITAR
+	-- SCIMITAR, kb/raw/logs/2026-12-17_tabethys_infernal-vs-priest_loss_cbL3jC.txt:2909-2914).
+	local function both(a, b)
+		if a == b then return "wield " .. a .. " " .. b end
+		return "wield left " .. a .. ";wield right " .. b
+	end
+	if spec == "Dual Cutting" then return both(w("weapon1"), w("weapon2")) end
+	if spec == "Dual Blunt" then return both(w("mstar1"), w("mstar2")) end
 	if spec == "Sword and Shield" then return "wield left " .. w("longsword") .. ";wield right shield" end
 	if spec == "Two Handed" then
 		-- A Runewarden's is always the sword: this is also the wield that puts the RUNEBLADE back (ataxiaBasher_rwBladeOut). The Infernal's is
 		-- the hammer, unless `bash twohand bastard` or a character with no hammer says the sword. Not ataxiaBasher_twoHandWield: the unwields
 		-- go out in the same line, and GMCP still shows the weapon in hand.
+		-- A Paladin or an Unnamable (trigger pve/002 only): the slot that is set, the sword first; no round of theirs reads one.
+		local mine = ataxia.settings and ataxia.settings.weapons or {}
+		if class == "Paladin" or class == "Unnamable" then return "wield " .. w((mine.bastard or not mine.warhammer) and "bastard" or "warhammer") end
 		local sword = class == "Runewarden" or ataxiaBasher.twoHandMode == "bastard"
 			or (ataxiaBasher.twoHandMode ~= "warhammer" and ataxiaBasher_twoHandMissing and ataxiaBasher_twoHandMissing("warhammer"))
 		return "wield " .. w(sword and "bastard" or "warhammer")
 	end
 	return nil
+end
+
+-- A BLADE IS GONE (q37): "You must be wielding two scimitars or battleaxes to use this ability." (OURS, nine times in a row) or "You have no scimitars or
+-- battleaxes in your hands!" (trigger 842). Dual Cutting had no answer: each dsl was refused until the basher was switched off and on. Both hands are
+-- emptied first, so no weapon stands in the wrong hand, but only for two weapons that we carry: with a word or a lost weapon in the command nothing may come back
+-- into a hand that we emptied (two battleaxes, and LEVI's word is `scimitar`). WIELD needs both arms and takes no balance; off balance the game holds it, and the
+-- next round's `queue addclearfull` wipes it (as in ataxiaBasher_rwBladeOut). GRIP resists the next disarm (trigger 377). Only in a bash, once in 5 s; once
+-- in 30 s when LEVI cannot name two.
+function ataxiaBasher_knightDisarmed()
+	if not (ataxiaBasher and ataxiaBasher.enabled) or type(target) ~= "number" then return false end
+	if ataxia_selfArmOut and ataxia_selfArmOut() then return false end
+	if channelUp("eq") == false or channelUp("bal") == false then return false end
+	ataxiaTemp = ataxiaTemp or {}
+	local t = getEpoch()
+	local wield = ataxiaBasher_knightWield()
+	if not wield then return false end
+	-- `word`: a hand of the pair has a name with no ID, also when the other one has its own.
+	local word, gone = wield:match("^wield (%S+) %1$"), nil
+	local a, b = wield:match("^wield left (%S+);wield right (%S+)$")
+	local spec = ataxia.vitals and ataxia.vitals.knight
+	if a and (spec == "Dual Cutting" or spec == "Dual Blunt") and not (a:find("%d$") and b:find("%d$")) then word = a:find("%d$") and b or a end
+	for id in wield:gmatch("%S*%d") do
+		if ataxia.weaponCarried and ataxia.weaponCarried(id) == false then gone = gone or id end
+	end
+	if ataxiaTemp.rewieldAt and t - ataxiaTemp.rewieldAt < ((word or gone) and 30 or 5) then return false end
+	ataxiaTemp.rewieldAt = t
+	send(((word or gone) and "" or "unwield left;unwield right;") .. wield .. ";grip", false)
+	if ataxiaEcho then
+		local fix = "pick up the lost one, then <cyan>levi setup weapons scan<reset> and <cyan>levi setup weapons confirm<reset>. "
+			.. "Two battleaxes: <cyan>levi setup weapons set weapon1 (id)<reset>, and the same for weapon2."
+		ataxiaEcho("<red>A weapon is not in your hands<reset>: " .. (word and "LEVI knows no two weapons of yours by ID: " .. fix
+			or gone and "<cyan>" .. gone .. "<reset> is not in your inventory: " .. fix or "LEVI wields both again."))
+	end
+	return true
 end
 
 function ataxiaBasher_rwUnarmed()
@@ -5959,7 +6594,9 @@ function ataxiaBasher_rwBisect()
 	-- actively hitting, so the real figure when the cutting damage lands is already lower than
 	-- what we read. Firing at the boundary is therefore safe in the direction that matters,
 	-- and the cost of being wrong is one bisect that deals damage instead of executing.
-	if ataxiaBasher_towerBoon(mnemStormcleaver) then
+	-- Under Thunderclap the execute hits the others too: not with Ironbeard as our guest. The hold below names him.
+	local guest = ataxiaTemp and ataxiaTemp.giftGiver and ataxiaBasher_towerBoon(mnemThunderclap)
+	if not guest and ataxiaBasher_towerBoon(mnemStormcleaver) then
 		local hp = bisectTargetHp()
 		if hp and hp <= (tonumber(ataxiaBasher.bisectExecuteAt) or 20) then
 			return "bisect "..target
@@ -5976,7 +6613,9 @@ function ataxiaBasher_rwBisect()
 	-- Same shape as `mnem swarm assess <n>`, which validates n >= 2 for the same reason.
 	-- The execute above is exempt: it is a KILL, not splash damage, so the floor's reasoning
 	-- ("nothing to splash to") simply does not apply to it.
-	if ataxiaBasher_areaHeld and ataxiaBasher_areaHeld() then return wNil("bisect", "Haemophiliac: each kill makes us bleed, no area attack at 2 or more") end
+	local areaHeld, areaWhy = false, nil
+	if ataxiaBasher_areaHeld then areaHeld, areaWhy = ataxiaBasher_areaHeld() end
+	if areaHeld then return wNil("bisect", "%s", areaWhy) end
 	if n < math.max(2, tonumber(ataxiaBasher.bisectAt) or 2) then return wNil("bisect", "%s denizen(s) here, the line is %s", n, math.max(2, tonumber(ataxiaBasher.bisectAt) or 2)) end
 	-- THE STEP OUT WAITS FOR THE SWING'S BALANCE (v4.7.830): 2.9 s after BISECT, 1.5 s after slice and smash (OURS). In a hit and run on the bees of
 	-- 2026-12-23 those 1.4 s were two blows, 5,700 health. So with a step out behind this swing, in a room as hard as that, the short swing goes.
@@ -6025,7 +6664,9 @@ function ataxiaBasher_runewardenBashing()
 	-- Falcon rake: free pet attack on a 30s cooldown (AB Rake 3264: "Works on/against:
 	-- Denizens", "Every 30 seconds"). Mirrors the Infernal hyena maul; cooldown tracked in
 	-- 005_Falcon_Cooldowns.lua and shortened by the Falconer's Tactics boon.
-	local falcon = (ataxiaBasher.falconRakeReady and ("falcon rake "..target..sp)) or ""
+	-- A raze without rage carries no rake (below), so it does not ask (each question counts: ataxiaBasher_petAsk).
+	local rageRaze = ataxiaBasher.shielded and ataxiaBasher.rageraze and ataxia.vitals.rage >= 17 and not ataxiaBasher_brBlocked()
+	local falcon = ((not ataxiaBasher.shielded or rageRaze) and ataxiaBasher_petAsk("falcon") and ("falcon rake "..target..sp)) or ""
 
 	if spec == "Dual Cutting" then
 		raze = "razeslash "..target
@@ -6050,7 +6691,7 @@ function ataxiaBasher_runewardenBashing()
 	if ataxiaBasher.shielded then
 		-- uruz rides the shielded round too: it heals US, so the target's shield is irrelevant
 		-- to it, and a crowded room whose opener is a raze is exactly when we want it down.
-		if ataxiaBasher.rageraze and ataxia.vitals.rage >= 17 and not ataxiaBasher_brBlocked() then
+		if rageRaze then
 			if W then W.pick("raze (rage)", "a denizen shield is up, rageraze is on and rage %s is 17 or more", ataxia.vitals.rage) end
 			command = fury..uruz..braze..sp..bash
 		else
@@ -6199,10 +6840,11 @@ function ataxiaBasher_searingLightwall(sp)
     ataxiaTemp.lightwallBlocked = {}
   end
 
-  local here = M and M._denizenCount and tonumber(M._denizenCount()) or 0
-  if here < LIGHTWALL_CROWD then
+  local here, guest = M and M._denizenCount and tonumber(M._denizenCount()) or 0, ataxiaTemp.giftGiver
+  if here < LIGHTWALL_CROWD or guest then
     -- Queued and not cast: the room is not done. When it was cast after all, its line marks the room (ataxiaBasher_searingLightConfirm).
     if ataxiaTemp.lightwallPendingAt then ataxiaTemp.lightwallRooms[room], ataxiaTemp.lightwallPendingAt = nil, nil end
+    if guest then return wStr("lightwall", "Ironbeard is our guest: the wall burns the whole room, and he strikes back") end
     return wStr("lightwall", "%s denizen%s here: the attack that waits for the cast does more", here, here == 1 and "" or "s")
   end
 
@@ -6324,9 +6966,12 @@ end
 
 -- THE WAY OUT WAITS FOR THE BITE (v4.7.833): 2.8 s of balance, the garrote 1.7 (OURS). The death of 2026-12-23 13:43:28: two swamp pythons and a toad,
 -- 14,100 damage in 4.3 s; the bite went as we came in, the escape was wanted 0.06 s later and stood behind the bite's balance until we died. So the
--- garrote goes in a room whose denizens deal more than ataxiaBasher.biteRate % (10, ASSUMED) of our full health a second by our records (that room: 21%),
+-- garrote goes in a room whose denizens deal more than ataxiaBasher.biteRate % (10) of our full health a second by our records (that room: 21%),
 -- as the first swing and as the hit of a pull. The hit of a pull in an easier room stays the bite: 644 damage for each second in there, the garrote 479
 -- (OURS), so the garrote would need about twice the trips. While an escape waits no round goes at all (basher/001 attackRound).
+-- THE LINE IS MEASURED (2026-12-24, OURS, 805 first bites and 171 first garrotes of 2026-12-23 and -24): up to 10% none of 778 bites ended under 35% health,
+-- over it 5 of 27 did, and none of 27 garrotes. A line of 8 or 6 finds no sixth and gives up 43 or 161 more bites; one that reads our health
+-- too finds the same five. With the second swing of 4.7.849 the garrote is no longer dear there: .claude/classes/serpent.md, "short_swing_line".
 -- A PULL'S HIT ASKS OUR OWN RECORD OF THE BLOWS TOO (v4.7.846): one round of all of them (S._roomRound) in S.roundSec() s. After the first
 -- blow, or for a kind with no record, the rate above is low; the same decision had just priced one round at 9,516 or 10,624 (15 and 17% a second)
 -- and the bite went: 78 to 40%, 66 to 43% and 71 to 50% health behind its 2.8 s (OURS, wade 2026-12-23, 17:11:03, 17:15:28, 17:35:11).
@@ -6342,11 +6987,25 @@ end
 -- THE FIRST SWING IS THE FIRST ONE THAT WENT, not a swing of the first 1.5 s (v4.7.846). OURS, 2026-12-23 16:35:44: the bloodshield went first,
 -- the bite was picked 1.67 s after we came in, and the tumble waited behind it from 57 to 31%. The room's own stamp (S.onRoomInfo), so a way back
 -- in counts as well; under dementia each look gives a new room number, so there only the sweep's own step counts. The swing's line is trigger
--- serpent/026: a round that is only queued can still be replaced.
-function ataxiaBasher_serpentSwung()
+-- serpent/026: a round that is only queued can still be replaced. `text` is that line; nil in blackout, where only the balance line comes (trigger 825).
+function ataxiaBasher_serpentSwung(text)
    ataxiaTemp = ataxiaTemp or {}
    ataxiaTemp.serpentSwungAt = getEpoch()
+   ataxiaTemp.serpentGarroted = text ~= nil and text:sub(1, 16) == "You slip behind "
 end
+-- WHERE THE GARROTE IS QUICK, EVERY SWING IN A HARD ROOM IS SHORT (T129, 2026-12-24). OURS, 2026-12-24 14:58:01, ripple 55: three assassins and a lancer,
+-- 17% of our health a second; the garrote went first, 1.3 s later the bite, and the tumble waited behind it from 100 to 33% health. In that run the garrote
+-- cost 1.1 to 1.2 s and did 24% less damage a second than the bite; there the way out gains more than the longer fight costs. At its usual 1.7 s it does
+-- 58% less, and a hard room would cost us about five times what it gives (an estimate, UNCHECKED): the later swings stay the bite. .claude/classes/serpent.md, "short_swing_later".
+-- What a garrote costs is the game's own line right after it ("Balance used: 1.2s.", trigger 825), the last one we saw.
+local QUICK_GARROTE = 1.3
+function ataxiaBasher_serpentBalance(sec)
+   local T = ataxiaTemp or {}
+   if not T.serpentGarroted then return end
+   T.serpentGarroted = nil
+   if getEpoch() - (tonumber(T.serpentSwungAt) or 0) <= 0.2 then T.serpentGarroteBal = tonumber(sec) end
+end
+local function quickGarrote() return (tonumber(ataxiaTemp and ataxiaTemp.serpentGarroteBal) or math.huge) <= QUICK_GARROTE end
 local function firstSwingHere()
    local T = ataxiaTemp or {}
    local map = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.map
@@ -6359,7 +7018,8 @@ end
 function ataxiaBasher_serpentShortSwing()
    local ok, owns, _, kind = pcall(ataxia_escapeOwnsEq or function() end, true)
    local pull = ok and owns and kind == "pull"
-   if not pull and not firstSwingHere() then return false end
+   local first = not pull and firstSwingHere()
+   if not (pull or first or quickGarrote()) then return false end
    local pct, line = ataxiaBasher_roomRatePct(1), tonumber(ataxiaBasher.biteRate) or 10
    local by = ""
    if pull then
@@ -6367,8 +7027,8 @@ function ataxiaBasher_serpentShortSwing()
       if known > pct then pct, by = known, string.format(" by the blows we know of them (one round ~%d)", round) end
    end
    if pct <= line then return false end
-   return true, string.format("%s where we take about %.0f%% of our health a second%s (line %.0f%%): the garrote is 1.1 s shorter than the bite",
-      pull and "a pull's hit" or "the first swing", pct, by, line)
+   return true, string.format("%s where we take about %.0f%% of our health a second%s (line %.0f%%): the garrote gives our balance back sooner (1.1 to 1.7 s, the bite 2.8 s)",
+      pull and "a pull's hit" or first and "the first swing" or "a later swing, with a quick garrote,", pct, by, line)
 end
 
 -- The Serpent round's rungs in order (the lightwall and battlerage ride beside whichever is picked).
@@ -6458,6 +7118,8 @@ function ataxiaBasher_serpentBashing()
       else
          if W and short then W.skip("bite", "%s", shortWhy) end
          if W then W.pick("garrote", short and "the short swing" or "the default swing: no shield, no hiding backstab, no venom boon") end
+         -- The backstab of Assassin's Blade left the dirk in our hand, and a garrote needs the whip (trigger highlighting/016 is the refusal). Costs no balance.
+         if ataxiaBasher_towerBoon(mnemAssassinsBlade) then command = command.."wield shield whip"..ataxia.settings.separator end
          command = command.."garrote "..target
       end
    end
@@ -6629,5 +7291,65 @@ end
 function ataxiaBasher_bmPhoenixDue()
   local hpp = ((ataxiaBasher_safeHpp and ataxiaBasher_safeHpp("health")) or tonumber(ataxia and ataxia.vitals and ataxia.vitals.hpp)) or 0
   local shin = ataxiaBasher_shinNow and ataxiaBasher_shinNow() or 0
-  return hpp > 0 and hpp <= (tonumber(ataxiaBasher.phoenixAt) or 10) and shin >= 80, hpp, shin
+  return hpp > 0 and hpp <= ataxiaBasher_bmPhoenixLine() and shin >= 80, hpp, shin
+end
+
+-- THE HEALTH LINE: 10%, and 25% in the tower (ataxiaBasher.phoenixTowerAt; the higher of the two counts). OURS, the 16 tower deaths in the raw records of
+-- 2026-12-21 to 12-24: health stood at 10% or less for 0.3 s or more before 8 of them, at 25% or less before 12, and 10 of the 17 times that it was at 25%
+-- ended in a death within 15 s. At 30% it was 26 times, for the same 12 deaths.
+function ataxiaBasher_bmPhoenixLine()
+  local line = tonumber(ataxiaBasher.phoenixAt) or 10
+  if ataxiaBasher.inMnemosyne then line = math.max(line, tonumber(ataxiaBasher.phoenixTowerAt) or 25) end
+  return line
+end
+
+-- SHIN PHOENIX OUTSIDE THE ROUND (2026-12-24). The class round held the only order, and there is no class round while an escape or the swarm hold owns the
+-- queue, while a last stand shields, or while the danger level says wait: from 35% health down that is nearly always, so the full heal never went out in the
+-- tower. It is sent at once, beside the queue: no `cq all` and no addclear, so the step out or the shield that waits there stays. ABADMIN 321 has no balance
+-- cost (free is UNVERIFIED); prone stops it, so a stand goes first. Asked on each vitals reading and each prompt (genrunning/004) while the basher is on,
+-- its pauses too (not the player's pause of the whole system). Full health or no shin ends it; until then again each PHOENIX_GAP s (a stun or a bind
+-- refuses it), and slower after PHOENIX_TRIES.
+-- OFF BALANCE THE GAME QUEUES WHAT IT REFUSES ("stand was added to your balance queue."), and ten entries fill all the queues (HELP QUEUEING): then the step
+-- out that waits there is lost. So a prone body waits for balance and equilibrium (without them no stand helps), and else the gap is the slow one.
+local PHOENIX_GAP, PHOENIX_SLOW, PHOENIX_TRIES = 0.5, 2, 12
+function ataxiaBasher_bmPhoenixNow()
+  local class = tostring(gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class or "")
+  if class:lower() ~= "blademaster" then return false, "no Blademaster" end
+  if not (ataxiaBasher and ataxiaBasher.enabled) then return false, "the basher is off" end
+  if ataxia_paused and ataxia_paused() then return false, "the system is paused" end
+  local due, hpp, shin = ataxiaBasher_bmPhoenixDue()
+  local T = ataxiaTemp
+  if not due then T.bmPhoenixTries, T.bmPhoenixTold = nil, nil; return false, "not due" end
+  local now, a, tries = getEpoch(), ataxia.afflictions or {}, tonumber(T.bmPhoenixTries) or 0
+  local v = gmcp.Char.Vitals or {}
+  local ready = tostring(v.bal or "1") == "1" and tostring(v.eq or "1") == "1"
+  if a.prone and not ready then return false, "prone, and no stand without balance and equilibrium" end
+  local gap = (tries >= PHOENIX_TRIES or a.aeon or not ready) and PHOENIX_SLOW or PHOENIX_GAP
+  local age = now - (tonumber(T.bmPhoenixAt) or -math.huge)
+  if age >= 0 and age < gap then return false, "sent a moment ago" end
+  T.bmPhoenixAt, T.bmPhoenixTries = now, tries + 1
+  if a.prone then send("stand", false) end
+  -- In aeon a second command within a second replaces the first one: the stand alone now, the phoenix with the next turn.
+  if a.prone and a.aeon then return true, "aeon: the stand first" end
+  send("shin phoenix", false)
+  if ataxia_fullHealSent then ataxia_fullHealSent() end
+  if not T.bmPhoenixTold then
+    T.bmPhoenixTold = true
+    ataxiaBasher_bmPhoenixSay(hpp)
+    if ataxia_decision then
+      ataxia_decision("basher", "shin phoenix", string.format("health %d%% is at or under the %d%% line, shin %d", hpp, ataxiaBasher_bmPhoenixLine(), shin))
+    end
+  end
+  return true
+end
+
+-- Said once for each time that the health falls below the line: the round and the order above both ask.
+function ataxiaBasher_bmPhoenixSay(hpp)
+  local now = getEpoch()
+  local age = now - (tonumber(ataxiaTemp.bmPhoenixSaidAt) or -math.huge)
+  if age >= 0 and age < 5 then return end
+  ataxiaTemp.bmPhoenixSaidAt = now
+  if ataxiaBasher_dsAlert then
+    ataxiaBasher_dsAlert("<indian_red>" .. hpp .. "% HP<reset> -- <cyan>SHIN PHOENIX<reset> (full heal + cleanse, spends all shin).")
+  end
 end

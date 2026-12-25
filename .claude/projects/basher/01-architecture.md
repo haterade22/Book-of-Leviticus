@@ -147,7 +147,8 @@ pull only in the tower with the boon held and the explorer off.
      loyal to city/player) and `d` (dead monster/corpse), isn't a plain takeable (`t`), and isn't a
      guard icon. Applies to both the `List` loop and the `Add` path (which also nil-guards attrib).
    - Auto-learn (if enabled): add new denizens to targetList[area], skipping own denizens
-     (`ataxiaBasher_isOwnDenizen`) — pets/allies like falcons/Baalzadeen. Because the `x` filter runs
+     (`ataxiaBasher_isOwnDenizen`) — pets/allies like falcons/Baalzadeen — and what the player took off
+     with `bash room` [R] (`ataxiaBasher_keptOff`; the kill trigger 340 asks the same). Because the `x` filter runs
      first, loyal/protected NPCs never reach the persistent targetList.
 4. Next prompt:
    a. scanRoom() → clears need_roomCheck, checks for danger/players

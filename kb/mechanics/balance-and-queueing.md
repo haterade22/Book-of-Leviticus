@@ -331,8 +331,30 @@ runs in the order its commands were added, so a rider with no cooldown of its ow
 rebuild runs first at each recovery and the swing behind it is refused again (PLAUSIBLE, from the
 order seen at Froedine rows 520-523; no basher log shows it).
 
-**A card draw costs BALANCE, a whole swing.** `ldeck draw blackboar` printed "Balance used: 2.6s."
-(ANOTHER PLAYER, an unnamed Earthlord, artefacts unknown: `raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt`:16-21). One reading.
+**What a card draw costs us (OURS, 12 raw records of 2026-12-21 to 24; the "Balance used" line at the draw).** It depends on the card, and on the class that draws it.
+
+| Card | Runewarden | Serpent |
+|---|---|---|
+| Maran, Xylthus, Morimbuul, Boulder, Alcibiades | nothing (Maran 1 draw, Xylthus 18, Boulder 1, Alcibiades 1) | nothing (Maran 1, Morimbuul 2, Boulder 1) |
+| Matic | 1.1 to 1.5 s of balance (8 draws) | 1.8 s (2 draws) |
+| Icosse | 1.4 to 1.8 s (10) | 2.8 s (8) |
+| Seasone | 1.4 to 1.9 s (4) | 2.4 s (1) |
+
+**What a draw needs (OURS, the raw records of 2026-12-21 to 12-24).** Balance and equilibrium, also for a card that costs nothing. Off equilibrium the game refuses it and keeps it:
+"You must regain equilibrium first." and "ldeck draw matic was added to your equilibrium queue." (2026-12-21 11:42:13.628). **Broken arms** (three cases):
+Xylthus was drawn with the right arm broken (2026-12-23 11:45:35.040) and Alcibiades with both broken (2026-12-21 11:54:44.467); Icosse was refused with both broken, "You cannot do that because both of your arms must be whole and
+unbound." (2026-12-22 09:07:06.814), and nothing was kept. So it depends on the card; Maran, Morimbuul, Seasone and Matic are not seen. A second Morimbuul while the first works: "You are already under the effects of the legend of Morimbuul.", and no charge is gone
+(2026-12-23 14:26:08.559). A second Maran: "This location is already protected by the power of such a legend.", and no charge is gone either (2026-12-23 12:45:28.262). Not known: whether a draw leaves our shield up.
+
+**The queue runs before GMCP tells us that it did (OURS).** `bal=1` comes some ms before the queued command that takes the balance again: 2026-12-22 16:42:45.467 `bal=1`, .470 the queue runs, .566 `eq=0`; the same on
+2026-12-21 10:45:00.804 and 2026-12-23 12:45:28.174. So a direct command of ours at the first `bal=1` is refused, or goes a second time. `ataxiaBasher_queueRested` (basher/024) waits 0.5 s.
+
+**The fall of the equilibrium comes in GMCP BEFORE the line of the command that took it (OURS, the 13 raw records of 2026-12-21 to 12-24; 1,329 answers to DIAGNOSE, 49 SATIATIONs).** In 1,255 of the 1,378 the
+row `eq=0` stands before the line, a median 2 ms and in 95% at most 7 ms (the longest 103 ms); in 1 it came after it. In the other 122 GMCP never said that the equilibrium was up: it came back and the queue spent it in
+the same moment. So whoever reads "the equilibrium fell" does not know yet by what, and "GMCP did not show it up" does not mean that it did not come back (`basher/002` `ataxiaBasher_eqTaken`).
+
+Counted: draws whose card line and cost line stand within 0.06 s of the command; a draw of the last charge prints another line and is mostly left out. `ldeck draw blackboar` cost ANOTHER PLAYER 2.6 s
+(an unnamed Earthlord, artefacts unknown: `raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt`:16-21). LEVI gives each card a round of its own, also the free ones.
 
 **What the code does since v4.7.553.** The basher's own riders (the legend deck card, the Nicator
 card, Death Stare, the belch, the soulstorm) are each the whole round, alone, as one queued command,
@@ -448,6 +470,20 @@ default). The plan's shim covers ADDCLEAR only.
 so at the cap (4) Rain's burst stays over. The alias path reads the whole chain and does not have this fault
 (`test_shikudo_telepathy.lua`).
 
+## An impale's writhe waits for our balance, a web's does not (2026-12-24, OURS)
+
+All raw wade records from 2026-12-21 to 12-24 (Runewarden and Serpent; from the `+aff` row to the server's `[Curing]: WRITHE`; one reader, UNCHECKED):
+
+| What holds us | Cases | The writhe starts, balance up | The writhe starts, balance down | Held for (median, longest) |
+|---|---|---|---|---|
+| impaled | 28 | 0.10 s | 0.61 s, at most 2.01 s: 16 of 17 came right after "You have recovered balance" | 2.86 s, 4.6 s |
+| webbed | 37 | 0.14 s | 0.11 s | 2.16 s, 3.1 s |
+| entangled | 60 | 0.12 s | 0.10 s | 2.14 s, 3.2 s |
+| transfixation | 49 | 0.19 s | 0.15 s | 4.25 s, 6.9 s |
+
+So a swing that is under way when the impale comes makes it longer by the rest of its balance: 2.6 s with the balance up, up to 4.6 s behind the Serpent's bite of
+2.8 s (2026-12-24 14:58:36, the death at ripple 55). A price for that in the hit and run does not pay (T104, `deadly-rooms.md`).
+
 ## Moves that fail without leaving the room
 
 Some lines say a move failed although the exit is real. Code that moves us must re-send the move
@@ -467,6 +503,20 @@ step waits for the balance. Before, it was `stand;<dir>`: only the stand was que
 Since 2026-12-04 trigger 109 also reads the mounted throw, and a WATCHED swarm or kite move takes both lines first
 (`S.onDizzyFall` -> `S.onMoveTripped`, `mnemosyne/009`, the same path as gravehands): the same move again into the free
 queue, not the tumble that a lost move gets (`.claude/projects/mnemosyne/08-magi-kite.md`, "One cast per visit").
+
+**Has a queued step gone? (OURS, 12 raw records of 2026-12-21 to 24, every step sent as `lvmove` that ran and was not put back into a queue).** GMCP comes before the text of the same
+packet, so at the line "[System]: Running queued free command: LVMOVE" the new room is mostly known already. 0.3 s after that line we were still in the old room:
+
+| Step | Dead: it never took us out | Still good, only slow |
+|---|---|---|
+| leap, mountjump, backflip | 46 | 0 |
+| tumble (gone = "You begin to tumble") | 26 | 2 (0.33 s, and one whose arrival 6.2 s later was another move's) |
+| walk | 79 | 31 |
+
+- **A slow walk says so:** "You slowly hobble <dir>." (a broken leg, 0.9 to 1.4 s), "You limp slowly <dir>, your blistered skin weeping fluid." (1.4 to 1.6 s), "You begin moving your frozen body slowly <dir>."
+  (0.9 to 1.1 s), "You struggle to move, the very air rebelling against your passage." (0.9 s). In 5 of the 31 a rune was drawn first, on purpose; one had answered "There is no exit in that direction.".
+- **So a broken leg does not stop a walk**, also where the stand in front of it was refused ("Both of your legs must be free and unhindered to do that."). A leap needs both legs, a tumble takes about 4 s.
+- **Why steps die:** mostly stupidity, which puts one of its acts in place of the command; the act is not always the first answer, because `stand` answers first.
 
 ## What a move costs: walk, leap, mountjump, tumble (OURS)
 
@@ -514,7 +564,7 @@ the leave key `pvpleave` does that.
 
 `APPLY HEALTH TO <part>` (the fracture cure, "You take some elixir from ... and rub it into your ...") uses the sip balance too: 50 of 50
 applies were followed by "You may drink another health or mana elixir.", median 4.43 s; a health sip 4.39 s (n=185), a mana sip 4.40 s
-(n=187). One sip gave a median 19.4% of our maximum health (n=125) and 20.8% of our maximum mana (n=145). OURS, UNCHECKED:
+(n=187). One sip gave a median 19.4% of our maximum health (n=125) and 20.8% of our maximum mana (n=145). In all 12 raw records of 2026-12-21 to 24: 19.9% (n=662, nine of ten 16.6% or more; 10.9 to 12.8% with a lacerated throat, n=4); a potash 8.0% (n=1,437). OURS, UNCHECKED:
 `2026-12-21_094634_Runewarden.log` and `_part2`, raw wade record, not in git; HELP was not asked. An immunity elixir has a clock of its
 own (`clocks.md`, "Immunity sip").
 
@@ -568,3 +618,35 @@ When balance or equilibrium comes back, the game runs EVERY entry that waits in 
 such cases in `kb/raw`. A command that is queued while the equilibrium is ALREADY down does wait for it.
 
 So a spender and a step do not go into the free queue together: send the spender when the equilibrium is up, then queue the step (`mnemosyne/008` `M._shieldDefers`, v4.7.831).
+
+## What DIAGNOSE answers (2026-12-24, OURS)
+
+**CONFIRMED in 12 raw wade records of 2026-12-21 to -24 (1,307 answers, counted twice, the second time blind [checked: r-20261224170109-ba7afe10]):** `You are:` with one row for each
+affliction (1,027), or, with none, the one line `You are in perfect health.` (280); then "Equilibrium used: 0.85s." (0.68 to 0.85 s OURS).
+**PLAUSIBLE: a full GMCP `Char.Afflictions.List` comes with it.** Of 19 such clean answers with a hidden count on our side before them and no new venom after them,
+none left the count standing, though no trigger of ours read that line until this day. The raw record cannot show the list itself: its `=aff` rows are
+our own table at a snapshot (`misc_scripts/026`), and it writes only Add and Remove. One of 689 answers named three afflictions that our table
+did not hold, so there the list had not come first.
+
+**Prone has two wordings (OURS, the same 12 records, counted twice):** `seated on the ground.` (AFFLICTION SHOW) and `sprawled on the ground.` (3 of 2,541 answer rows). Of the
+rows that are in no AFFLICTION SHOW record, the others are `Bleeding for N health.` (382) and `Weakened by the residual power of the Eye of Proteus (N).` (114). Code: `ataxia/022`
+`DIAG_ALSO`.
+
+**A DIAGNOSE sent off balance or equilibrium is queued by the game and answered later.** 702 of our DIAGNOSEs went out like that (631 off balance, 71 off
+equilibrium): the game said "diagnose was added to your ... queue" for 690, and the answers that came within 10 s took a median 4.2 s off balance and
+0.5 s off equilibrium. A second DIAGNOSE meanwhile only costs its 0.85 s again (OURS, the same 12 records, UNCHECKED).
+
+**The game's own balance queue drops `infuse<element>` out of a Blademaster's attack (CONFIRMED, OURS 2026-12-24).** We sent `drawslash 281396 infuselightning
+sternum` off balance; the game answered `drawslash 281396 sternum was added to your balance queue.` and ran `DRAWSLASH 281396 STERNUM`. That
+wade has 1,940 such answers, none with the infusion; 203 of its 930 swings were infused, those that ran at once. Not known: whether an explicit `queue add` keeps the word. The
+way round it: `infuse <element>` alone needs no balance and stays in the blade until the next draw (`.claude/classes/blademaster.md`, "The charge of the
+blade"). In general: read the `was added to your balance queue` line; it is the command that will run, not the one that we sent.
+
+## Two weapons of one word, and what an ARC costs (2026-12-24, OURS)
+
+**WIELD takes the word for a weapon that is in a hand already (OURS, 2026-10-27 and 2026-11-06).** With one scimitar in the left hand, `wield right scimitar`
+was `You are already wielding that.` each time, and nine DSL in a row were refused: `You must be wielding two scimitars or battleaxes to use this ability.`
+`wield scimitar` with no hand took the free one once (`2026-11-06_120238_Aegoth.log`, 12:04:16) and once it did not (`2026-10-27_135412_Tabethys.log`, 13:54:25).
+Two weapons of one word need their IDs: `ataxia.getWeapon` (misc_scripts/022) takes them from the saved slots, the GMCP inventory or the last scan.
+
+**ARC in the tower (OURS, 2026-12-22 and 23, 29 uses): 4.40 s, and 3.50 s with a boon for speed** (BASE 4.75): 2.2 of our ordinary swings.

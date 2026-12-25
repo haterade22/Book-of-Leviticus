@@ -255,7 +255,7 @@ way while Linux and lupa passed); move such a name into `%TEMP%`, as that test d
 
 ### VS Code (Primary IDE)
 
-Open the `LEVI-Achaea/` folder in VS Code. Recommended extensions are in `.vscode/extensions.json` (sumneko Lua + Mudlet Scripts SDK).
+Open the `LEVI-Achaea/` folder in VS Code. Recommended extensions are in `.vscode/extensions.json` (sumneko Lua + Mudlet Scripts SDK). The Lua checker skips `muddler_project/` (`Lua.workspace.ignoreDir`): it is a generated copy of `src_new/`, and with both the checker took 5.7 GB of memory (2026-12-24). Restart it after a change of that setting.
 
 **Build tasks** (`.vscode/tasks.json` — press `Ctrl+Shift+B`):
 - **Build Book_of_Leviticus** (default) — Full convert + Muddler pipeline
@@ -336,11 +336,11 @@ balance type is unstated in both ABs, and if they are balance abilities an appen
 REJECTED after the age was already spent, whereas if they are equilibrium we merely lose one
 `shadow reap` -- the recoverable error. Deteriorate is preferred (300 vs 700 age); **amnesia sorts
 LAST** because `chrono erasure` consumes weakness/amnesia and the two cash-ins would otherwise
-fight over the same affliction. Age-capped on `dwAgeCap` like chrono blur and
+fight over the same affliction. Age-capped on `dwAgeCap` (chrono blur is not, since v4.7.859) and
 PvE-only (`type(target) == "number"`). **The v4.7.265 cut ANNOUNCED without CASTING** (fixed
 v4.7.267): it used a 4s in-flight HOLD, and since `queue addclearfull` wipes the whole server queue
 every round, the command was deleted by the next rebuild while the hold stopped it being re-added --
-so it is a REPLAY (`ataxiaTemp.dwAeonicPending`, re-emitted verbatim until a fire line releases it),
+so it is a REPLAY (`ataxiaTemp.dwAeonicPending`, re-emitted verbatim until it ran: `.claude/classes/depthswalker.md`),
 the shape the owned battlerage rotations already use. Its test was pinning the bug by asserting the
 echo. Disabling it is the config field `ataxiaBasher.dwAeonic = false`; **there is no alias** --
 v4.7.265 documented `bash dwaeonic off`, which was never a real command.

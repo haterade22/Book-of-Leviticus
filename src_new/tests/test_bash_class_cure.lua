@@ -235,6 +235,19 @@ describe("ataxia_loadCureCommand -- which cure, and when it stays idle", functio
     expect(table.concat(mock.sent_commands, ";"):find("fitness", 1, true)).toBeNil()
   end)
 
+  -- OURS, 2026-12-09: a FITNESS took the balance 1.5 s before the shadowy basilisk turned us to stone, and the step out was refused (mnemosyne/033).
+  it("FITNESS waits under the basilisk's gaze while his rule says so", function()
+    local risk = true
+    local function under(affs)
+      reset("Runewarden", with(affs)); ataxia.mnemosyne = { gaze = { holds = function() return risk end } }
+      local cmd, why = ataxia_loadCureCommand()
+      return cmd, tostring(why)
+    end
+    local cmd, why = under({ asthma = true }); expect(cmd).toBeNil(); expect(why:find("the basilisk's gaze", 1, true) ~= nil).toBeTrue()
+    risk = false; expect((under({ asthma = true }))).toBe("fitness")
+    ataxia.mnemosyne = nil
+  end)
+
   it("holds FITNESS and SHRUGGING with equilibrium down, as the user asked", function()
     reset("Serpent")
     ataxia.vitals.eq = false

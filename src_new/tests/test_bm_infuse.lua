@@ -149,6 +149,41 @@ end)
 -- ---------------------------------------------------------------------------
 -- The resistance database's first consumers (v4.7.306). The database lives in basher/001, so the
 -- query is stubbed here exactly as the affix query is: the picker asks by damage TYPE.
+describe("a mastery that we hold goes first (v4.7.857)", function()
+  local M = ataxia.mnemosyne
+  local function hold(...)
+    local held = {}
+    for _, n in ipairs({...}) do held[n] = true end
+    M._heldBoons = function() return held end
+    ataxiaBasher.inMnemosyne = true
+  end
+  local function done() M._heldBoons = nil; ataxiaBasher.inMnemosyne = nil; ataxiaBasher_targetWeakTo, ataxiaBasher_targetResists = nil, nil; reset() end
+
+  it("Cold Mastery means ice, in the spelling of a claim typed by hand too; every mastery has its element", function()
+    reset()
+    for boon, element in pairs({ ["Cold Mastery"] = "ice", ["cold Mastery"] = "ice", ["Fire Mastery"] = "fire", ["Arcane Mastery"] = "void",
+                                 ["Electric Mastery"] = "lightning", ["Physical Mastery"] = "lightning" }) do
+      hold(boon); expect(ataxiaBasher_bmInfuse()).toBe(element)
+    end
+    hold("Cold Mastery", "Fire Mastery"); expect(ataxiaBasher_bmInfuse()).toBe("fire") -- two held: our usual order
+    done()
+  end)
+
+  it("not into a suppressed or resisted type, below a known weakness, not over his own list, and only in the tower", function()
+    reset(); hold("Cold Mastery"); nullify("cold")
+    expect(ataxiaBasher_bmInfuse()).toBe("lightning")
+    reset(); ataxiaBasher_targetResists = function(t) return t == "cold" end
+    expect(ataxiaBasher_bmInfuse()).toBe("lightning")
+    ataxiaBasher_targetResists = nil; ataxiaBasher_targetWeakTo = function(t) return t == "fire" end
+    expect(ataxiaBasher_bmInfuse()).toBe("fire")
+    ataxiaBasher_targetWeakTo = nil; ataxiaBasher.bmInfusePrefs = { "void" }
+    expect(ataxiaBasher_bmInfuse()).toBe("void")
+    ataxiaBasher.bmInfusePrefs = nil; ataxiaBasher.inMnemosyne = false
+    expect(ataxiaBasher_bmInfuse()).toBe("lightning")
+    done()
+  end)
+end)
+
 describe("the denizen resistance database routes the infuse element (v4.7.306)", function()
   local realResists, realWeak = ataxiaBasher_targetResists, ataxiaBasher_targetWeakTo
   local resists, weak = {}, {}

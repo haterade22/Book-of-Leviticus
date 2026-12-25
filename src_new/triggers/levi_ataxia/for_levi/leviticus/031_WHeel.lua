@@ -37,4 +37,5 @@ patterns:
   type: 3
 ]]--
 
-send("spin wheel")
+-- Each spin can cost a token, so a player spins his own (2026-12-24).
+if ataxia_ownOnly() then send("spin wheel") end

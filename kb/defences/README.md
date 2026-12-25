@@ -63,11 +63,11 @@ some boons (Icosse's Favour: 8 at the start of each ripple) give the same defenc
   not attack, battlerage included. The same line ends all of them on a dispel (other players' logs).
 - **A blow it absorbed**: another player's client shows `One of your reflections has been destroyed!
   You have 0 left.` against an adventurer's attack
-  (`kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt`:714). The line for a
-  DENIZEN's blow on our reflection is NOT captured.
-- **gmcp**: another player's system prints `Defense gained: reflections` / `Defense lost: reflections`
-  (same log, :693 and :713, the loss ahead of the text line), which reads as Char.Defences.Add/Remove
-  with the name `reflections`. PLAUSIBLE: our own gmcp for it is not captured.
+  (`kb/raw/logs/2026-11-01_nikita_depthswalker-vs-serpent_win_X8pRorzR.txt`:714). A DENIZEN's blow on our
+  reflection prints the same line (OURS, CONFIRMED: the raw wade records, first 2026-12-22 09:23:24).
+- **gmcp**: Char.Defences.Add and Remove with the name `reflections`, 1 to 5 ms ahead of the text (OURS, CONFIRMED: the
+  raw records; another player's log, :693 and :713, shows the same).
+- **What a drawn Icosse card gives in the tower** (OURS, all 18 draws in the raw records of 2026-12-21 to 12-24): as Serpent 8 of 8 reflections took a blow, 0.1 to 1.7 s after the draw, which costs 2.8 s of balance. As Runewarden 5 of 10 did (1.4 to 1.8 s); our own next attack ended the other 5 after 0.1 to 1.4 s, because a reap, a frenzy or the falcon needs no balance.
 
 How the basher uses it: the Magi reflection stand, `.claude/classes/magi.md` ("The reflection stand").
 

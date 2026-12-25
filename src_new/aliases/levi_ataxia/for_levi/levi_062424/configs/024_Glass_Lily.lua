@@ -21,6 +21,7 @@ packageName: ''
 local arg = matches[2]
 if arg == "on" or arg == "off" then
   ataxia.settings.lilyAuto = (arg == "on")
+  if arg == "on" then ataxiaTemp.lilyHoldUntil, ataxiaTemp.lilyMisses, ataxiaTemp.lilyTriedAt = nil, nil, nil end -- he has some now
   ataxia_saveSettings(false)
   ataxiaEcho("Hourly glass lily drop is now "
     .. (ataxia.settings.lilyAuto and "<green>on" or "<red>off") .. "<reset>.")

@@ -46,7 +46,7 @@ local tar = matches[2]:lower()
 -- The name of the denizen we fight. A target typed by hand is its number as text and no pick of ours named it: the room's
 -- list does (v4.7.805; the raze never started for one).
 local num = tonumber(target)
-local mob = num and (ataxia.denizensHere or {})[tostring(num)] or secondTarget
+local mob = num and (ataxia.denizensHere or {})[num] or secondTarget -- the list's keys are numbers (v4.7.855: the text key found nobody)
 
 -- Hammer and Anvil (Mnemosyne boon): our attacks bypass denizen shields entirely, so a
 -- shielding mob needs NO reaction — no raze path (ataxiaBasher.shielded), no shield-swap.

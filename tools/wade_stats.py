@@ -59,6 +59,26 @@ def load(path):
     return out
 
 
+def class_at(data):
+    """The class that fought a ripple, as a function of the key (wade, ripple); a longer key may follow it. A number of a class is counted with this and
+    not with the class of the wade, because a wade can be paused as one class and go on as another (OURS, 2026-12-19: Bard to ripple 14, Runewarden from
+    15). The class of the wade stands in where the ripple has none: a database from before the column."""
+    wades = {w["id"]: w.get("class") for w in data["wades"]}
+    fought = {(r["wade"], r["ripple"]): r.get("class") for r in data.get("ripples") or []}
+    return lambda key: fought.get(key[:2]) or wades.get(key[0])
+
+
+def classes_in(data):
+    """Every class that a wade or one of its ripples has."""
+    return sorted({r["class"] for t in ("wades", "ripples") for r in data.get(t) or [] if r.get("class")})
+
+
+def wades_of(data, cls):
+    """The wades that this class fought at least a ripple of."""
+    ids = {r["wade"] for r in data.get("ripples") or [] if r.get("class") == cls}
+    return [w for w in data["wades"] if w.get("class") == cls or w["id"] in ids]
+
+
 def closed(w):
     return w["end_reason"] != "open"
 
@@ -135,11 +155,11 @@ def spec_table(data):
         if w["class"] and closed(w):
             groups[w["class"]][w.get("spec")].append(w)
     hits = {(o["wade"], o["ripple"]): o for o in data.get("offence") or []}
-    cls = {w["id"]: w["class"] for w in data["wades"] if closed(w)}      # the same wades as the depths
+    ended, cls = {w["id"] for w in data["wades"] if closed(w)}, class_at(data)      # the same wades as the depths
     pace = collections.defaultdict(lambda: [0, 0.0, 0.0, 0.0, 0, 0])
     for r in data["ripples"]:
-        if r["wade"] in cls and r["sec"] and not r["partial"]:
-            a = pace[(cls[r["wade"]], r.get("spec"))]
+        if r["wade"] in ended and r["sec"] and not r["partial"]:
+            a = pace[(cls((r["wade"], r["ripple"])), r.get("spec"))]
             a[0] += 1
             a[1] += r["sec"]
             if (r["wade"], r["ripple"]) in hits:
@@ -202,11 +222,11 @@ def spikes(risk, window=4, min_faced=25):
 # --------------------------------------------------------------------------- what changes the risk
 def faced_rows(data):
     """One row per ripple faced: (wade, ripple, stratum, event). Event: the wade ended there."""
-    out = []
+    out, cls = [], class_at(data)
     for w in data["wades"]:
         for r in range(w["first_ripple"], w["last_ripple"] + 1):
             if stood(w, r):
-                out.append((w["id"], r, (w["class"], r), int(lost(w, r))))
+                out.append((w["id"], r, (cls((w["id"], r)), r), int(lost(w, r))))
     return out
 
 
@@ -340,11 +360,11 @@ PARRY_BOON = "Legacy of the Scrula"
 
 def parries(data):
     """Can a parry do anything in the tower? Per class, with and without the boon that parries all limbs at once."""
-    cls, held = {w["id"]: w["class"] for w in data["wades"]}, boon_cells(data).get(PARRY_BOON, set())
+    cls, held = class_at(data), boon_cells(data).get(PARRY_BOON, set())
     out = {}
 
     def row(w, r):
-        key = (cls[w], (w, r) in held)
+        key = (cls((w, r)), (w, r) in held)
         return out.setdefault(key, dict({"class": key[0], "held": key[1]}, **dict.fromkeys(("ripples", "hits", "aim", "parry", "broke", "through"), 0)))
     for r in data["ripples"]:
         if r["sec"]:
@@ -514,12 +534,10 @@ def armour_swap(data, new=FULLPLATE, now=None, magic_loss=FORGEWEAVER_MAGIC, shi
     """Class -> model rows, using only that class's recorded hits and equipment assumptions.
     Explicit `now` and `shields` override the class settings for a model experiment, not a capture.
     Unknown classes assume an unchanged shield, labelled UNVERIFIED; they never borrow Magi's hits or cloth."""
-    out = {}
-    for cls in sorted({w["class"] for w in data["wades"] if w.get("class")}):
-        wades = [w for w in data["wades"] if w["class"] == cls]
-        ids = {w["id"] for w in wades}
-        subset = {"wades": wades, "hits": [h for h in data["hits"] if h["wade"] in ids],
-                  "deaths": [d for d in data["deaths"] if d["wade"] in ids]}
+    out, at = {}, class_at(data)
+    for cls in classes_in(data):
+        own = lambda rows: [r for r in rows if at((r["wade"], r["ripple"])) == cls]
+        subset = {"wades": wades_of(data, cls), "hits": own(data["hits"]), "deaths": own(data["deaths"])}
         groups = _armour_swap(subset, new, ARMOUR_NOW.get(cls) if now is None else now, magic_loss,
                               SHIELD_CASES.get(cls, (("unchanged (UNVERIFIED)", {}, {}),)) if shields is None else shields)
         for g in groups:
@@ -657,12 +675,12 @@ def speed(data):
     """Ripples per hour and health per ripple by class, recorded ripples only. The BASE damage (base_dealt) a fight second only from the ripples
     of a client that records our hits (an offence row, v4.7.610 on; `dps_n` of them): before it trigger 350 read no two-word damage
     type ("physical blunt"), so `dout` of an older ripple is short, and a sum over both kinds mixes two measures (review of v4.7.610)."""
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     hits = {(o["wade"], o["ripple"]): o for o in data.get("offence") or []}
     acc = collections.defaultdict(lambda: [0, 0.0, 0, 0, 0.0, 0, 0])
     for r in data["ripples"]:
         if r["sec"] and not r["partial"]:
-            a = acc[cls[r["wade"]]]
+            a = acc[cls((r["wade"], r["ripple"]))]
             a[0] += 1
             a[1] += r["sec"]
             a[2] += r["din"] or 0
@@ -729,7 +747,7 @@ def offence(data):
     attack's damage to a plain attack's (a check of M, the report only), a (the attacks' share of all damage dealt), our dealt share
     per type, eq (the share of attacks that equilibrium ended) and f (fight seconds / ripple seconds)."""
     outs, rip = recorded(data)
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     held = collections.defaultdict(set)
     for boon, cells in boon_cells(data).items():
         if boon in ATTACK_SWITCHES or boon == "Worldreaver":
@@ -745,9 +763,9 @@ def offence(data):
     for k in data["kills"]:
         kills[(k["wade"], k["ripple"])] += k["n"]
     out = collections.defaultdict(list)
-    for c in sorted({cls[k[0]] for k in outs if cls.get(k[0])}):
+    for c in sorted({cls(k) for k in outs if cls(k)}):
         for start in DMG_FROM:
-            keys = [k for k in outs if cls.get(k[0]) == c and k[1] >= start]
+            keys = [k for k in outs if cls(k) == c and k[1] >= start]
             if not keys:
                 continue
             o = [outs[k] for k in keys]
@@ -805,7 +823,7 @@ def crit_check(data):
     chance boon held, and in those with one (c: the points held, by the base text); what each reading predicts for the second side.
     `shown` from CRIT_CHECK_LEAST ripples on each side. Deeper ripples hold more boons, so the sides also differ in depth: a first look."""
     outs, _ = recorded(data)
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     pts, skip = {}, set()
     for b in data["library"]:
         n, cond = crit_chance(b["description"])
@@ -818,10 +836,10 @@ def crit_check(data):
         for cell in cells:
             held[cell].append(name)
     out = []
-    for c in sorted({cls[k[0]] for k in outs if cls.get(k[0])}):
+    for c in sorted({cls(k) for k in outs if cls(k)}):
         side = {0: [0, 0, 0, 0.0], 1: [0, 0, 0, 0.0]}     # ripples, attacks, crit attacks, points x attacks
         for k, o in outs.items():
-            if cls.get(k[0]) != c or any(b in skip for b in held[k]):
+            if cls(k) != c or any(b in skip for b in held[k]):
                 continue
             c_pts = sum(pts.get(b, 0) for b in held[k])
             s = side[int(c_pts > 0)]
@@ -848,18 +866,18 @@ def ability_map(data):
     """{class: {boon: {"picks": [...], "boost": pct or None}}}. A proc boon from the round's own skip reason ("gust: no Evocation of Air
     boon", basher/002); a boon that adds damage to one ability from its text, matched to the pick names of that class, else to a command
     word that only one pick of the class sends."""
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     out = collections.defaultdict(dict)
     for s in data.get("skips") or []:
         m = NO_BOON.match(s["why"] or "")
-        c = cls.get(s["wade"])
+        c = cls((s["wade"], s["ripple"]))
         if m and c and s["sys"] == "basher":
             row = out[c].setdefault(m.group(1), {"picks": [], "boost": None})
             if s["name"] not in row["picks"]:
                 row["picks"].append(s["name"])
     names, words = collections.defaultdict(set), collections.defaultdict(lambda: collections.defaultdict(set))
     for d in data.get("decisions") or []:
-        c = cls.get(d["wade"])
+        c = cls((d["wade"], d["ripple"]))
         if c and d["sys"] == "basher" and d["kind"] == "pick":
             names[c].add(d["what"])
             for word in re.findall(r"[a-z]{4,}", (d.get("sent") or "").lower()):
@@ -886,7 +904,7 @@ def abilities(data):
     waits for equilibrium), not new uses: they count in the share of rounds only. The attacks of `picks` are the true count once our
     hits are recorded."""
     _, rip = recorded(data)
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     rounds = collections.defaultdict(collections.Counter)     # (wade, ripple) -> pick -> rounds
     uses = collections.defaultdict(collections.Counter)       # (wade, ripple) -> pick -> D records
     seen = set()
@@ -901,17 +919,17 @@ def abilities(data):
     hits = collections.defaultdict(lambda: [0, 0, 0])          # (class, pick) -> attacks, damage, crits
     for p in data.get("picks") or []:
         if (p["wade"], p["ripple"]) in outs:
-            h = hits[(cls.get(p["wade"]), p["pick"])]
+            h = hits[(cls((p["wade"], p["ripple"])), p["pick"])]
             h[0], h[1], h[2] = h[0] + p["atk"], h[1] + p["dmg"], h[2] + p["crit"]
     dealt, nout = collections.Counter(), collections.Counter()
     for k, o in outs.items():
-        dealt[cls.get(k[0])] += o["dmg"] + o["passive"]
-        nout[cls.get(k[0])] += 1
+        dealt[cls(k)] += o["dmg"] + o["passive"]
+        nout[cls(k)] += 1
     cells = boon_cells(data)
     amap = ability_map(data)
     out = {}
-    for c in sorted({cls[k[0]] for k in seen if cls.get(k[0])}):
-        keys = [k for k in seen if cls.get(k[0]) == c]
+    for c in sorted({cls(k) for k in seen if cls(k)}):
+        keys = [k for k in seen if cls(k) == c]
         total = sum(sum(rounds[k].values()) for k in keys)
         mins = sum(rip[k]["sec"] for k in keys) / 60
         picks = {}
@@ -1000,7 +1018,7 @@ def procs(data):
     that its text states. A cooldown caps the rate: a 5 s cooldown at 1.5 s attacks caps a 5% chance below 5%. `counted` is False for
     a proc boon whose line has no trigger (its procs are 0 because nothing counts them)."""
     outs, rip = recorded(data)
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     text = {b["boon"]: b["description"] or "" for b in data["library"]}
     cells = boon_cells(data)
     held = collections.defaultdict(set)
@@ -1018,13 +1036,13 @@ def procs(data):
             who = [b for b in names if b in held[k]] or names
             fired[k][who[0]] += n
     out = collections.defaultdict(dict)
-    for c in sorted({cls[k[0]] for k in outs if cls.get(k[0])}):
-        boons = {b for k in outs if cls.get(k[0]) == c for b in held[k]
+    for c in sorted({cls(k) for k in outs if cls(k)}):
+        boons = {b for k in outs if cls(k) == c for b in held[k]
                  if (b not in BOON_LINES or BOON_LINES[b]["kind"] == "proc")
                  and (b in named or b in COUNTED or b in PROC_UNCAPTURED
                       or (PROC_TEXT.search(text.get(b, "").lower()) and not NOT_PROC.search(text.get(b, "").lower())))}
         for b in sorted(boons):
-            keys = [k for k in outs if cls.get(k[0]) == c and b in held[k]]
+            keys = [k for k in outs if cls(k) == c and b in held[k]]
             n, crit = sum(fired[k][b] for k in keys), sum(outs[k]["crit"] for k in keys)
             atk = sum(outs[k]["atk"] - ((outs[k].get("nb") or 0) if b in FOLDER_GATED else 0) for k in keys)
             mins = sum(rip[k]["sec"] for k in keys) / 60
@@ -1042,15 +1060,15 @@ def boon_lines(data):
     Counters are seeded at GO only for held boons. An absent key means unrecorded,
     never zero. These lines need no attack cost line. Partial ripples are excluded.
     """
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     rip = {(r["wade"], r["ripple"]): r for r in data["ripples"] if r["sec"] and not r["partial"]}
     counted = {(o["wade"], o["ripple"]): json.loads(o.get("procs") or "{}") for o in data.get("offence") or []}
     held = boon_cells(data)
     out = collections.defaultdict(dict)
     for boon in LINE_COUNTED:
         cells = [k for k in held.get(boon, ()) if k in rip and boon in counted.get(k, {})]
-        for c in sorted({cls[k[0]] for k in cells if cls.get(k[0])}):
-            keys = [k for k in cells if cls.get(k[0]) == c]
+        for c in sorted({cls(k) for k in cells if cls(k)}):
+            keys = [k for k in cells if cls(k) == c]
             n = sum(counted[k][boon] for k in keys)
             kills = sum(rip[k].get("kills") or 0 for k in keys)
             out[c][boon] = {"kind": BOON_LINES[boon]["kind"], "lines": n, "ripples": len(keys),
@@ -1077,7 +1095,7 @@ def dodges(data):
     floor of the true share. A ripple with no `dodge` (an older client) is left out, not counted as 0. The line that Flow State and
     Serpent's Grace share is counted since SHARED_DODGE_SINCE only: a `dodge` of an older client is Oracle's count, so a 0 there means
     "not counted" (OURS: wade 207, client 4.7.665, 1,213 hits and "0 dodges" with Serpent's Grace held). No known version: left out."""
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     new = {w["id"] for w in data["wades"] if client_version(w.get("version")) >= SHARED_DODGE_SINCE}
     rip = {(r["wade"], r["ripple"]): r for r in data["ripples"]
            if r["sec"] and not r["partial"] and r.get("dodge") is not None}
@@ -1096,9 +1114,9 @@ def dodges(data):
     alone = lambda k, b: b in held[k] and not any(o in held[k] for o in names if o != b)
     for b in names:
         shared = any("/" in key and b in key.split("/") for key in DODGE_COUNTED)
-        mine = [k for k in rip if cls.get(k[0]) and alone(k, b) and (k[0] in new or not shared)]
-        for c in sorted({cls[k[0]] for k in mine}):
-            keys = [k for k in mine if cls[k[0]] == c]
+        mine = [k for k in rip if cls(k) and alone(k, b) and (k[0] in new or not shared)]
+        for c in sorted({cls(k) for k in mine}):
+            keys = [k for k in mine if cls(k) == c]
             n, hit = sum(rip[k]["dodge"] for k in keys), sum(landed[k] for k in keys)
             chance, _, _ = proc_terms(text.get(b))
             out[c][b] = {"ripples": len(keys), "dodges": n, "landed": hit, "against": n + hit, "chance": chance,
@@ -1116,7 +1134,7 @@ def revel_rates(data):
     attribution (020 REVEL_WINDOW), so `none` means an unpaired line and can include a missed cure. Affliction shares count
     distinct ripples with a paired cure, not removes divided by ripples. Immunities' stopped afflictions are not landed.
     """
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     held = boon_cells(data).get(REVEL_BOON, set())
     rip = {(r["wade"], r["ripple"]): r for r in data["ripples"]
            if r["sec"] and not r["partial"] and (r["wade"], r["ripple"]) in held
@@ -1143,8 +1161,8 @@ def revel_rates(data):
         return row
 
     out = {}
-    for c in sorted({cls[k[0]] for k in rip if cls.get(k[0])}):
-        keys = [k for k in rip if cls.get(k[0]) == c]
+    for c in sorted({cls(k) for k in rip if cls(k)}):
+        keys = [k for k in rip if cls(k) == c]
         row = total(keys)
         row["by_wade"] = [dict(total([k for k in keys if k[0] == w]), wade=w) for w in sorted({k[0] for k in keys})]
         out[c] = row
@@ -1157,7 +1175,7 @@ def focus_rates(data):
     counted as 0. The first row is the class: ripples, wades, focus, rate (FOCUS a ripple); `boons` has one row for each boon: the
     ripples that held it and their FOCUS. No count of extra cures: the old field `focusx` counted a line that the game prints with
     every FOCUS while the boon is held (OURS, 100 of 100, 2026-12-21)."""
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     rip = {(r["wade"], r["ripple"]): r for r in data["ripples"]
            if r["sec"] and not r["partial"] and r.get("focus") is not None}
     held = collections.defaultdict(set)
@@ -1165,8 +1183,8 @@ def focus_rates(data):
         for cell in cs:
             held[cell].add(name)
     out = {}
-    for c in sorted({cls[k[0]] for k in rip if cls.get(k[0])}):
-        keys = [k for k in rip if cls.get(k[0]) == c]
+    for c in sorted({cls(k) for k in rip if cls(k)}):
+        keys = [k for k in rip if cls(k) == c]
         n, f = len(keys), sum(rip[k]["focus"] for k in keys)
         row = {"ripples": n, "wades": len({k[0] for k in keys}), "focus": f, "rate": f / n, "boons": {}}
         for b in FOCUS_COUNTED:
@@ -1192,7 +1210,7 @@ def shield_rates(data):
     Left out: a cell with no started ripple row; a whole wade whose started ripples have a gap between its first and last decision ripple
     (wade_db.join_decisions folds the decisions of an unrecorded ripple into the latest recorded one); and the cells in which the
     basher refuses a shield by design (Reckless Rage held, an affix of NO_SHIELD_AFFIXES), since there no shield could be used."""
-    cls = {w["id"]: w["class"] for w in data["wades"]}
+    cls = class_at(data)
     recorded = collections.defaultdict(set)
     for r in data.get("ripples") or []:
         if r.get("started"):     # a row with no start gets no decisions: join_decisions folds them into the ripple before it
@@ -1207,7 +1225,7 @@ def shield_rates(data):
             refused.add((a["wade"], a["ripple"]))
     cells, used = set(), set()
     for d in data.get("decisions") or []:
-        if not cls.get(d["wade"]) or d["wade"] in gappy:
+        if not cls((d["wade"], d["ripple"])) or d["wade"] in gappy:
             continue
         cell = (d["wade"], d["ripple"])
         if cell in refused or d["ripple"] not in recorded[d["wade"]]:
@@ -1216,8 +1234,8 @@ def shield_rates(data):
         if d["kind"] == "pick" and (d["sys"], d["what"]) in SHIELD_PICKS:
             used.add(cell)
     out = {}
-    for c in sorted({cls[k[0]] for k in cells}):
-        keys = [k for k in cells if cls[k[0]] == c]
+    for c in sorted({cls(k) for k in cells}):
+        keys = [k for k in cells if cls(k) == c]
         u = sum(1 for k in keys if k in used)
         out[c] = {"ripples": len(keys), "wades": len({k[0] for k in keys}), "used": u, "rate": u / len(keys)}
     return out
@@ -1483,7 +1501,7 @@ def advisor_usage(data, all_wades=None):
     """
     all_wades = data["wades"] if all_wades is None else all_wades
     every = ripples_left(all_wades)
-    classes = {w["id"]: w.get("class") for w in data["wades"]}
+    at = class_at(data)
     cells = boon_cells(data)
     outs, ripples = recorded(data)
     hits = collections.Counter()
@@ -1523,8 +1541,8 @@ def advisor_usage(data, all_wades=None):
     for k in data.get("kills") or []:
         slain[k["wade"], k["ripple"]] += k["n"]
     out = {}
-    for cls in sorted({c for c in classes.values() if c}):
-        own = lambda k: classes.get(k[0]) == cls
+    for cls in classes_in(data):
+        own = lambda k: at(k) == cls
         paired = [k for k in outs if own(k) and k in hits]
         atk = sum(outs[k]["atk"] for k in paired)
         fight_keys = [k for k in paired if outs[k].get("fight") is not None and outs[k]["fight"] > 0 and outs[k]["atk"] > 0]
@@ -1561,7 +1579,7 @@ def advisor_usage(data, all_wades=None):
         combo = {"screens": len(selected), "offers": dict(offers), "basis": cls if len(own_screens) >= 500 else "all classes",
                  "remaining": {r: sum(ns) / len(ns) for r, ns in left.items()},
                  "remaining_wades": {r: len(ns) for r, ns in left.items()}}
-        damage_data = {"wades": [dict(w, maxhp=w.get("maxhp")) for w in data["wades"] if w.get("class") == cls],
+        damage_data = {"wades": [dict(w, maxhp=w.get("maxhp")) for w in wades_of(data, cls)],
                        "hits": [h for h in data["hits"] if own((h["wade"], h["ripple"]))
                                 and (h["wade"], h["ripple"]) in ripples and h.get("total") is not None and h.get("kind")]}
         out[cls] = {"denial": denial, "dodge": dodge, "glass": {"shields": glass.get("wasted_shields", 0), "wasted": glass.get("wasted", 0)}, "stat_hits": stat_hits, "escape": escape, "combo": combo,

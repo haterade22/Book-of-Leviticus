@@ -56,6 +56,7 @@ local MOVE_TIMEOUT = 5 -- a move that produces no arrival -> retry / unstick
 local STEP_POLL = 0.25 -- s between two looks at a queued step
 local STEP_LOST_AFTER = 1.5 -- s able to move (M._stepAble) with no run line: the step left the queue unrun
 local STEP_LOST_MAX = 2 -- hand-backs per room; then the step keeps MOVE_TIMEOUT (a clear that repeats is no loop)
+local STUN_POLL = 0.25 -- s between two looks while a stun holds the sweep's next step (v4.7.857)
 local STEP_HASTY_WAIT = 0.5 -- s after "Now now, don't be so hasty!" before the tick decides the step again (M._stepQueueLine)
 local function nowE() return (getEpoch and getEpoch()) or 0 end
 -- A glance off balance or equilibrium gave no exits line and burned GLANCE_TIMEOUT (519 of 607 glance timeouts
@@ -725,7 +726,7 @@ local function realExitOut(num, dir)
         and (pass == 2 or not M._stepRefusal(num, d))
         and not (M.edgeIsLava and M.edgeIsLava(num, d))
         and not (M._lavaStep and M._lavaStep(num, d)) -- lava by the grid's cell too (2026-12-14)
-      if ok and M._greaterHeld(num, d) then ok = false; heldSeen = true end
+      if ok and M._greaterHeld(num, d) and not M._greaterOld(num, d) then ok = false; heldSeen = true end
       if ok then
         local to = (type(dest) == "number" and dest ~= 0) and MAP.rooms[dest] or nil
         if to and to.visited then known[#known + 1] = d else fresh[#fresh + 1] = d end
@@ -815,7 +816,7 @@ local function wallBreak(dir, n, what)
   end
   if why == "held" then
     M._exploreEcho("<yellow>" .. what .. " " .. tostring(dir) .. " again<reset>: the only other doors hold greater"
-      .. " elementals or a crowd (glance) -- waiting, not stopping.")
+      .. " elementals, a crowd or a deadly room (glance) -- waiting, not stopping.")
     M._scheduleTick(WALL_HELD_WAIT)
     return
   end
@@ -892,39 +893,83 @@ function M._nextExploreStep()
   -- Second value "greater" or "panic": the caller (the tick) says why; `mnem explore status` also
   -- calls this, so the function itself stays silent.
   if #un > 0 then
-    return MAP.shortDir(un[1]), (M._greaterHeld(cur, un[1]) and "greater" or "panic")
+    return MAP.shortDir(un[1]), (M._lookHeld(cur, un[1]) and "greater" or "panic")
   end
-  return M._backtrackStep(cur, false)
+  step = M._backtrackStep(cur, false)
+  return step, step and (M._lookHeld(cur, step) and "greater" or M._panicHeld(cur, step) and "panic") or nil
 end
 
--- Does this route enter a room that panicked us twice, at any hop we can resolve? Pure.
-local function pathAvoidsPanic(fromNum, steps)
-  local node = fromNum
-  for _, s in ipairs(steps) do
-    local r = MAP.rooms and MAP.rooms[node]
-    local nd = MAP.normDir and MAP.normDir(s)
-    local nxt = r and nd and ((r.edges and r.edges[nd]) or M._exitTarget(node, nd))
-    if not nxt then return true end
-    if M._panicHeldRoom(nxt) then return false end
-    node = nxt
+-- The room behind the door `d` of room `num`: over a walked door, else by the listed exit; nil when we cannot tell.
+local function walkedTo(num, nd)
+  local r = MAP.rooms and MAP.rooms[num]
+  return r and r.edges and r.edges[nd] or nil
+end
+local function behindDoor(num, d)
+  local nd = (MAP.normDir and MAP.normDir(d)) or d
+  return walkedTo(num, nd) or M._exitTarget(num, nd)
+end
+
+-- A room that waits for the others: it panicked us twice or is a room of our death (M._panicHeldRoom), or a look through a walked door holds it (M._lookHeldRoom).
+local function roomWaits(num) return M._panicHeldRoom(num) or M._lookHeldRoom(num) end
+
+-- A step that no route takes: the server refused it (condemnedStep), or it is a door that we never walked and that the sweep gave up on from there
+-- (M.explore.failed: a wall that stands, the ice, two timeouts). MAP.pathKnown offers such a door as a link between two rooms that we know, and nothing ended it:
+-- it was tried again for ever (review of v4.7.860). A walked door with that mark stays open: a timeout can stand on a real exit (condemnedStep, above). So such a
+-- door can still be tried without end (old, ledger T153).
+local function noStep(num, d)
+  if condemnedStep(num, d) then return true end
+  local nd = (MAP.normDir and MAP.normDir(d)) or d
+  return ((M.explore.failed or {})[num] or {})[nd] == true and not walkedTo(num, nd)
+end
+
+-- THE WAY ROUND A ROOM THAT WAITS (v4.7.860): the steps that a route to `goal` leaves out while there is another way. Every door that the sweep gave up on, walked
+-- or not, and each room that waits; `goal` itself may wait. Before, only the SHORTEST way was looked at: led it through such a room, then the ground beyond it
+-- counted as out of reach, and the sweep went through the room although a way round it was open.
+local function roundTo(goal)
+  return function(num, d)
+    local nd = (MAP.normDir and MAP.normDir(d)) or d
+    if condemnedStep(num, d) or ((M.explore.failed or {})[num] or {})[nd] == true then return true end
+    local to = behindDoor(num, nd)
+    return to ~= goal and roomWaits(to)
   end
-  return true
+end
+
+-- The route to `num`, or nil: the way round, else the shortest one. Second value true: it leads through a room that waits (`num` itself does not count).
+--   * Never first by a step that is not planar: that is the way up to the holding room.
+--   * The walked graph first, then the known one, so a gap in the walked graph (an edge dropped in the demented tower) can't strand a placed room.
+--   * REFUSE A PATH THAT WALKS INTO LAVA ANYWHERE (v4.7.256 checked the FIRST step; v4.7.319 checks every step it can resolve). The first-step rule relied on
+--     "every step is re-decided on arrival" -- true, but a target whose only route runs THROUGH lava is re-selected on every arrival too: the livelock of
+--     M._backtrackStep with the lava one hop further away. A hop that cannot be resolved is accepted (unknown is not lava).
+local function routeTo(cur, num)
+  for _, blocked in ipairs({ roundTo(num), noStep }) do
+    local steps = MAP.path(cur, num, blocked)
+      or (MAP.pathKnown and MAP.pathKnown(cur, num, blocked))
+    if steps and #steps > 0 and planarStep(steps[1]) and M._pathIsLavaFree(cur, steps) then
+      local at, through = cur, false
+      for _, s in ipairs(steps) do
+        at = behindDoor(at, s)
+        if at == nil or at == num then break end
+        through = through or roomWaits(at)
+      end
+      return steps, through
+    end
+  end
+  return nil
 end
 
 -- Backtrack: BFS (over walked edges) to the nearest room that still has a usable unexplored
--- exit; take the first step of that path -- but never a non-planar step (that would climb `up`
--- out of the grid to the holding room). `skipHeld`: a room whose only unexplored doors are
--- greater-held does not count as a target, nor does a room that panicked us twice this ripple, nor
--- a route through one (M._panicHeld, 2026-12-04).
+-- exit; take the first step of that path. `skipHeld`: a room whose only unexplored doors are
+-- greater-held does not count as a target, nor does a room that waits itself (roomWaits), nor one
+-- that only such a room leads to. Without it those are taken too, and the last kind last.
 function M._backtrackStep(cur, skipHeld)
   local function hasTarget(num)
-    if skipHeld and M._panicHeldRoom(num) then return false end
+    if skipHeld and roomWaits(num) then return false end
     for _, d in ipairs(usableUnexplored(num)) do
       if not (skipHeld and M._doorHeld(num, d)) then return true end
     end
     return false
   end
-  local best
+  local best, bestCost
   for num, r in pairs(MAP.rooms) do
     -- NEVER TARGET A LAVA ROOM (v4.7.319, deep review, probe-confirmed LIVELOCK). A lava room
     -- with an unwalked exit of its own was a valid backtrack target, refused only at the FIRST
@@ -935,19 +980,11 @@ function M._backtrackStep(cur, skipHeld)
     -- to walk in and pay once. The lava room's own doors are not the sweep's to finish.
     if r.visited and num ~= cur and hasTarget(num)
        and not (M.roomIsLava and M.roomIsLava(num)) then
-      -- Prefer the walked path; fall back to the known-room graph so a walked-graph gap
-      -- (dropped edge in the demented tower) can't strand a placed, unexplored room.
-      local steps = MAP.path(cur, num, condemnedStep)
-        or (MAP.pathKnown and MAP.pathKnown(cur, num, condemnedStep))
-      -- REFUSE A PATH THAT WALKS INTO LAVA ANYWHERE (v4.7.256 checked the FIRST step; v4.7.319
-      -- checks every step it can resolve). The first-step rule relied on "every step is
-      -- re-decided on arrival" -- true, but a target whose only route runs THROUGH lava is
-      -- re-selected on every arrival too, which is the same oscillation as above with the lava
-      -- one hop further away. Walk the path over the walked edges; a hop that cannot be
-      -- resolved is accepted (unknown is not lava), exactly as the old rule accepted it.
-      if steps and #steps > 0 and planarStep(steps[1]) and M._pathIsLavaFree(cur, steps)
-         and not (skipHeld and not pathAvoidsPanic(cur, steps))
-         and (not best or #steps < #best) then best = steps end
+      local steps, through = routeTo(cur, num)
+      if steps and not (skipHeld and through) then
+        local cost = #steps + (through and 100 or 0) -- through a room that waits: after every other target
+        if not best or cost < bestCost then best, bestCost = steps, cost end
+      end
     end
   end
   if best then return best[1] end
@@ -976,15 +1013,12 @@ end
 --     round-robined every visited room INCLUDING the lava one, and a denizen left standing in it made that
 --     room the one the patrol kept returning to: 5,890 unblockable on entry before a single swing. A boss that
 --     spawns in lava is the crossing's work, not the patrol's.
---   * No step the server refused (condemnedStep, v4.7.605).
---   * A first step that is not planar is the way up to the holding room: the boss spawns in the 4x4, never there.
---   * No known lava at any hop of the route (v4.7.319, M._pathIsLavaFree).
+--   * The rest as for the backtrack (routeTo). Second value, the group of M._nextPatrolStep: 3 when the room itself waits, 4 when there is no way round another
+--     one that does; else nil.
 local function patrolRoute(cur, num)
   if M.roomIsLava and M.roomIsLava(num) then return nil end
-  local steps = MAP.path(cur, num, condemnedStep)
-    or (MAP.pathKnown and MAP.pathKnown(cur, num, condemnedStep))
-  if steps and #steps > 0 and planarStep(steps[1]) and M._pathIsLavaFree(cur, steps) then return steps end
-  return nil
+  local steps, through = routeTo(cur, num)
+  return steps, steps and (through and 4 or roomWaits(num) and 3) or nil
 end
 
 -- Patrol step (boss hunt). Once the grid is swept there are no unexplored exits,
@@ -1000,9 +1034,9 @@ end
 --   * each room we stand in leaves the queue, wherever it stands in it;
 --   * a new target is the room with the shortest allowed route (patrolRoute). The rooms beside known lava stay
 --     the first group (2026-12-21: what stood in the lava walks out into one of them), ties go to the lower number;
---   * a room held as in the sweep (M._panicHeldRoom: two panics, or the hit and run refused the way back in), and a
---     room behind one, is the LAST group. It is mostly the room next door, so "the nearest" walked straight back into
---     it (the replay of 2026-12-14 15:43:53). A target that gets the hold on our way to it is chosen again;
+--   * a room held as in the sweep (M._panicHeldRoom: two panics, or the hit and run refused the way back in; and
+--     M._lookHeldRoom) comes after them, and a room that only such a one leads to is the LAST group. It is mostly the room next door, so "the
+--     nearest" walked straight back into it (the replay of 2026-12-14 15:43:53). A target that gets the hold on our way to it is chosen again;
 --   * the target (`queue.head`) is kept until we reach it. Choosing again at each step could swing between two
 --     rooms when a route falls back from the walked graph to the known one;
 --   * a target whose route is gone is dropped, as before, so each choice ends in a room struck off. A room that
@@ -1037,16 +1071,16 @@ function M._nextPatrolStep()
     end
   end
   if queue.head ~= nil and queue.head == queue[1] then
-    local steps = patrolRoute(cur, queue[1])
+    local steps, held = patrolRoute(cur, queue[1])
     if not steps then table.remove(queue, 1)
-    elseif queue.headHeld or pathAvoidsPanic(cur, steps) then queue.stepped = true; return steps[1] end
+    elseif queue.headHeld or not held then queue.stepped = true; return steps[1] end
   end
-  local best, bestAt, bestRank -- rank 1 beside lava, 2 any other, 3 held
+  local best, bestAt, bestRank -- rank 1 beside lava, 2 any other, 3 held, 4 only through a held one
   for i, t in ipairs(queue) do
     local rank = M._besideLava(t) and 1 or 2
     if not best or rank <= bestRank then
-      local steps = patrolRoute(cur, t)
-      if steps and not pathAvoidsPanic(cur, steps) then rank = 3 end
+      local steps, held = patrolRoute(cur, t)
+      rank = held or rank
       if steps and (not best or rank < bestRank
           or (rank == bestRank and (#steps < #best or (#steps == #best and roomKeyLess(t, queue[bestAt]))))) then
         best, bestAt, bestRank = steps, i, rank
@@ -1059,7 +1093,7 @@ function M._nextPatrolStep()
   end
   local t = table.remove(queue, bestAt)
   table.insert(queue, 1, t)
-  queue.head, queue.headHeld, queue.stepped = t, bestRank == 3, true
+  queue.head, queue.headHeld, queue.stepped = t, bestRank >= 3, true
   return best[1]
 end
 
@@ -1206,10 +1240,12 @@ local function lavaFreeBlocked(num, dir)
   return condemnedStep(num, dir) or (failed and failed[nd] == true) or lavaStep(num, dir)
 end
 
--- A walked, planar route that enters no known lava; {} when we stand there; nil when there is none.
+-- A walked, planar route that enters no known lava; {} when we stand there; nil when there is none. Round each room that waits, when there is such a way.
 local function lavaFreePath(from, to)
   if from == to then return {} end
-  local steps = MAP.path(from, to, lavaFreeBlocked)
+  local round = roundTo(to)
+  local steps = MAP.path(from, to, function(num, dir) return lavaFreeBlocked(num, dir) or round(num, dir) end)
+    or MAP.path(from, to, lavaFreeBlocked)
   if not steps then return nil end
   for _, s in ipairs(steps) do
     if not planarStep(s) then return nil end
@@ -1528,6 +1564,7 @@ function M._lavaCrossTick(patrolToo)
         .. lavaCrossName(c) .. ".")
     end
     if M.explore.sweptPause then M._sweptPauseEnd("a lava crossing") end
+    if M._walkPrepared(c.steps[1]) then return "wait" end
     M._exploreMove(c.steps[1])
     if not M.explore.moving then
       -- Not sent (a tumble in flight; a wall says so itself): say it once, and ask again.
@@ -1642,11 +1679,13 @@ local function lavaLookSay(action, text)
   if ataxia_decision then ataxia_decision("explore", action, "lava look: " .. text) end
 end
 
--- One name for a lava room, whichever door we look through: its cell on the grid, else its number, else the door.
+-- One name for a lava room WHEREVER WE STAND: the number behind the door (the walked way, else the door's own), else the door. Nothing that is looked up on the
+-- grid (its cell until v4.7.859; roomBeyond): the first room of a ripple is the rebirth's, which has only a way down, so the grid is laid out from the room that we
+-- stand in (005 MAP.relayout), and after each step the cell had another name. Live 2026-12-23 12:18:27 the line of one walk came at each step of it; with TWO lava
+-- rooms neither ever counted as looked at from the other one's door, and the look walked between the two without end: no patrol, no pause (the fourth reader of
+-- v4.7.860, by a probe). A room with no number and two doors gets a look through each.
 local function lavaRoomId(num, dir)
-  local r, off = MAP.rooms and MAP.rooms[num], MAP.OFFSETS and MAP.OFFSETS[dir]
-  if r and off and r.x ~= nil and r.y ~= nil then return (r.x + off[1]) .. "," .. (r.y + off[2]) end
-  return tostring(roomBeyond(num, dir) or (tostring(num) .. ":" .. tostring(dir)))
+  return tostring(behindDoor(num, dir) or (tostring(num) .. ":" .. tostring(dir)))
 end
 
 -- What a glance said, as one key: the same words and the same count.
@@ -1838,6 +1877,9 @@ function M._lavaLookTick()
       k.said.walk = c.id
       lavaLookSay("walk", "the grid is swept; going to " .. tostring(c.via) .. " to look into " .. lavaCrossName(c) .. ".")
     end
+    -- A room that waits is not entered for a look into the lava: the patrol takes it, last.
+    if M._lookHeld(cur, c.steps[1]) then return false end
+    if M._walkPrepared(c.steps[1]) then return true end
     M._exploreMove(c.steps[1])
     if M.explore.moving then return true end
     k.walks = (tonumber(k.walks) or 0) + 1
@@ -2102,7 +2144,7 @@ function M.onRippleReset(why)
   M.explore.glance = nil
   if M._glanceT then pcall(killTimer, M._glanceT); M._glanceT = nil end
   if M._glanceLineOff then M._glanceLineOff() end
-  if ataxiaTemp then ataxiaTemp.mnemLavaPlan = nil end
+  if ataxiaTemp then ataxiaTemp.mnemLavaPlan, ataxiaTemp.mnemDeadlyAhead, ataxiaTemp.mnemDeadlyIn, ataxiaTemp.mnemSweptFrom = nil, nil, nil, nil end
   M.explore.failed = {}
   M.explore.fromRoom = nil
   M.explore.fromDir = nil
@@ -2147,6 +2189,9 @@ function M.onRippleReset(why)
   -- skipped, in exactly the rooms Graveborn wants covered (v4.7.351, deep review).
   ataxiaTemp.infTyrannyRoom, ataxiaTemp.gravehandsAt = nil, nil
   ataxiaTemp.gravehandsSeen, ataxiaTemp.gravehandsRetried = nil, nil
+  if why ~= "load" then -- Timequake (basher/002) is once per room too; a load is no new ripple
+    ataxiaTemp.dwDistortRooms, ataxiaTemp.dwDistortTry, ataxiaTemp.dwDistortRefusedAt = nil, nil, nil
+  end
 end
 
 -- A MARK MUST CARRY ITS REASON (v4.7.262). Both lava tables stored a bare `true`, so when a
@@ -2589,7 +2634,7 @@ end
 -- empty and onLava falls back to its own chooser (which will pick back), which the user accepted.
 --
 -- Only doors we have NEVER WALKED get a glance: a backtrack step is over a known edge and needs
--- no recon. The exits line arrives through the same one-shot glance token 005 already uses to
+-- no recon (but after a death of ours: M._walkedLook). The exits line arrives through the same one-shot glance token 005 already uses to
 -- keep a neighbour's exits off our own room (v4.7.262), which now also PUBLISHES them here.
 -- Bounded by GLANCE_TIMEOUT: while BLIND is up (the Monk/BM keeper, v4.7.315) the glance may
 -- print nothing useful, and a recon that can stall the sweep is worse than no recon.
@@ -2628,17 +2673,15 @@ function M._glanceWanted(dirShort)
   local cur = MAP and MAP.current
   local nd = MAP.normDir and MAP.normDir(dirShort)
   if not (cur and nd) then return false end
-  if not (MAP.OFFSETS and MAP.OFFSETS[nd]) then return false end -- never glance down
-  if not M._glanceAble() then return false end
   local r0 = MAP.rooms and MAP.rooms[cur]
-  if r0 and r0.edges and r0.edges[nd] then return false end -- walked before: no recon needed
+  local walked = r0 and r0.edges and r0.edges[nd]
+  if not (MAP.OFFSETS and MAP.OFFSETS[nd]) and not (walked and nd == "down") then return false end -- never down into a new ripple
+  if not M._glanceAble() then return false end
+  if walked then return M._walkedLook(cur, nd) end -- walked before: no recon needed, but after a death of ours
   -- A greater-elemental record that has EXPIRED earns a fresh look (v4.7.431): they roam, and
-  -- the next glance decides whether the door still waits.
+  -- the next glance decides whether the door still waits. So does an old look at a door that is held for longer.
   local rec = M._greaterRec(cur, nd)
-  if rec and not M._greaterHeld(cur, nd) then
-    M.explore.greaterEdges[cur][nd] = nil
-    return true
-  end
+  if rec and (M._greaterOld(cur, nd) or not M._greaterHeld(cur, nd)) then return true end -- the look clears the record, or holds the door again, longer
   local g = M.explore.glance
   if g and g.done and g.room == cur and g.dir == nd then return false end -- already looked
   return true
@@ -2678,9 +2721,50 @@ end
 function M._greaterHeld(num, d)
   local nd = (MAP.normDir and MAP.normDir(d)) or d
   local rec = M._greaterRec(num, nd)
-  if not rec then return false end
+  if not rec or (rec.deadly and not M._deadlyDoorOn()) then return false end
   local age = ((getEpoch and getEpoch()) or 0) - (tonumber(rec.at) or 0)
-  return age >= 0 and age < GREATER_SKIP
+  return age >= 0 and age < (rec.wait or GREATER_SKIP)
+end
+
+-- Is the look that holds this door older than GREATER_SKIP? The second hold lasts longer than a look is worth: they roam.
+function M._greaterOld(num, d)
+  local rec = M._greaterRec(num, (MAP.normDir and MAP.normDir(d)) or d)
+  return rec ~= nil and nowE() - (tonumber(rec.at) or 0) >= GREATER_SKIP
+end
+
+-- Holds the door of this look. Each further hold of one door lasts twice as long (45, 90, 180 s): when the walk round several held doors took longer than
+-- 45 s, the first had always run out, so the sweep turned back to look at it and never went into any of them (review of 2026-12-24).
+-- `rec.to`: the room behind a door that we walked before (M._walkedLook). It is held, whichever door leads there.
+local function holdDoor(g, rec)
+  local t = M.explore.greaterEdges
+  t[g.room] = t[g.room] or {}
+  local was = t[g.room][g.dir]
+  rec.to = walkedTo(g.room, g.dir)
+  rec.at, rec.wait = (getEpoch and getEpoch()) or 0, was and 2 * (was.wait or GREATER_SKIP) or GREATER_SKIP
+  t[g.room][g.dir] = rec
+  return rec.wait
+end
+
+-- The room `num`, that we walked into before: the look through one of its doors that holds it (M._walkedLook), or nil. The routes back and the patrol ask.
+local function roomRec(num)
+  if num == nil then return nil end
+  for room, dirs in pairs(M.explore.greaterEdges or {}) do
+    for d, rec in pairs(dirs) do
+      if rec.to == num and M._greaterHeld(room, d) then return rec end
+    end
+  end
+  return nil
+end
+function M._lookHeldRoom(num) return roomRec(num) ~= nil end
+
+-- No door into the room `num` waits any more: we stand in it, or a newer look, through whichever door, found nothing to wait for.
+local function freeRoom(num)
+  if num == nil then return end
+  for room, dirs in pairs(M.explore.greaterEdges or {}) do
+    for d in pairs(dirs) do
+      if behindDoor(room, d) == num then dirs[d] = nil end
+    end
+  end
 end
 
 -- A ROOM THAT PANICKED US TWICE WAITS LIKE A GREATER-HELD DOOR (2026-12-04, ripple 29: six walks
@@ -2703,17 +2787,18 @@ function M._panicHeldRoom(num)
   return num ~= nil and type(t) == "table" and (tonumber(t[num]) or 0) >= PANIC_HOLD
 end
 
--- Does the door `d` out of `num` lead into such a room? The walked edge first, else the listed exit.
-function M._panicHeld(num, d)
-  local nd = (MAP.normDir and MAP.normDir(d)) or d
-  local r = MAP.rooms and MAP.rooms[num]
-  local to = (r and r.edges and r.edges[nd]) or M._exitTarget(num, nd)
-  return M._panicHeldRoom(to)
+-- Does the door `d` out of `num` lead into such a room?
+function M._panicHeld(num, d) return M._panicHeldRoom(behindDoor(num, d)) end
+-- The look that makes the door wait for greaters, a crowd or a deadly room: its own, or one through another door of the same room. Nil: it does not wait.
+local function heldBy(num, d)
+  if M._greaterHeld(num, d) then return M._greaterRec(num, (MAP.normDir and MAP.normDir(d)) or d) end
+  return roomRec(behindDoor(num, d))
 end
+function M._lookHeld(num, d) return heldBy(num, d) ~= nil end
 
--- The two holds together: the door waits for greaters, or it leads into a room that panicked us.
+-- The two holds together: by a look, or it leads into a room that panicked us.
 function M._doorHeld(num, d)
-  return M._greaterHeld(num, d) or M._panicHeld(num, d)
+  return M._lookHeld(num, d) or M._panicHeld(num, d)
 end
 
 -- Count greaters named in glanced prose. Pure; unit-tested.
@@ -2782,6 +2867,223 @@ function M.denizensAhead(dir)
   local age = ((getEpoch and getEpoch()) or 0) - (tonumber(a.at) or 0)
   if age < 0 or age > AHEAD_MAX then return nil end
   return a.n, a.what
+end
+
+-- A DEADLY ROOM BEHIND A DOOR WAITS LIKE A CROWD (2026-12-24). OURS, 12 raw wade records of 2026-12-21 to 24 (kb/mechanics/deadly-rooms.md): at 1,461
+-- entered doors the glance gave the number that then stood there in 1,444, and the sum of their blows within 15 points in 1,358. Below ripple 50 eight entered
+-- doors showed 145% of our health in 10 s or more, and three of them killed us (2026-12-23 12:37, 12:45, 13:43): two, four and three denizens, so the count of
+-- CROWD_DOOR saw none of them. Five of the eight, those three among them, had another room to take first. From ripple 50 on twelve such doors killed nobody
+-- in that room (another class and a full set of boons), so there it only counts.
+-- NOT PROVED: that waiting makes such a room milder. The denizens roam and we come later; the row of M._deadlyArrived is there to find out.
+-- NO WAIT FOR HEALTH, MANA, THE SIP OR THE TREE BEFORE THE LAST ONE: at the doors we looked at they were full and ready (the same page), and the
+-- bloodshield fills by kills, not by time.
+-- The line is the swarm's own, S._knownDeadly: `swarm.leaveRate` % of our full health a second, every blow counted as a hit (14.5 / 13). 0 = off, here too.
+local DEADLY_BELOW, DEADLY_LINE, DEADLY_LOG = 50, 13, 10
+
+function M._deadlyDoorOn() return not (ataxia.settings and ataxia.settings.mnemDeadlyDoor == false) end
+
+-- The line in % of our full health in 10 s, or nil (switched off with the swarm's own setting).
+function M._deadlyLine()
+  local S = M.swarm
+  local rate = tonumber(S and S._cfg and S._cfg().leaveRate) or DEADLY_LINE
+  return rate > 0 and rate * 145 / 13 or nil
+end
+
+-- The names of our record (020), the longest first: "greater fire elemental" before "fire elemental".
+local nameCache = {}
+local function knownNames()
+  local data = ataxiaMobs and ataxiaMobs.data
+  if type(data) ~= "table" then return {} end
+  if nameCache.of ~= data then
+    local list = {}
+    for k in pairs(data) do list[#list + 1] = k end
+    table.sort(list, function(a, b) if #a ~= #b then return #a > #b end return a < b end)
+    nameCache.of, nameCache.list = data, list
+  end
+  return nameCache.list
+end
+local function hasWords(text, words)
+  local i, j = text:find(words, 1, true)
+  while i do
+    if not text:sub(i - 1, i - 1):find("%a") and not text:sub(j + 1, j + 1):find("%a") then return true end
+    i, j = text:find(words, j + 1, true)
+  end
+  return false
+end
+-- "arcadian sentries" -> "arcadian sentry", "royal guards of zanzibaar" -> "royal guard of zanzibaar", and the game also writes "2 giant honey bee". nil:
+-- the record has no such denizen.
+local ONE_OF_MANY = { { "ies$", "y" }, { "men$", "man" }, { "ves$", "f" }, { "es$", "" }, { "s$", "" }, { "ae$", "a" } }
+local function oneOf(many)
+  local data = ataxiaMobs.data
+  local head, rest = many:match("^(.-)( of .+)$")
+  head, rest = head or many, rest or ""
+  for _, p in ipairs(ONE_OF_MANY) do
+    local word = head:gsub(p[1], p[2])
+    if data[word .. rest] then return word .. rest end
+  end
+  return nil
+end
+
+-- Pure. `what`: the sentences of M._denizensInGlance. The names of the denizens in them that our record knows, and how many have none (a sentence often
+-- paints a denizen without its name: "A mysterious entity abides."; 584 of the 1,820 sentences of our records).
+function M._kindsInGlance(what)
+  local kinds, unnamed = {}, 0
+  if type(ataxiaMobs and ataxiaMobs.data) ~= "table" then return kinds, 0 end
+  for _, s in ipairs(what or {}) do
+    local low = s:lower()
+    local num, many = low:match("^there are (%d+) (.-) here")
+    local name
+    if num then
+      name = oneOf(many)
+    else
+      for _, k in ipairs(knownNames()) do
+        if hasWords(low, k) then name = k break end
+      end
+    end
+    for _ = 1, tonumber(num) or 1 do
+      if name then kinds[#kinds + 1] = name else unnamed = unnamed + 1 end
+    end
+  end
+  return kinds, unnamed
+end
+
+-- What these denizens deal in 10 s, in % of our full health, every blow counted as a hit: the measured ones by their own blows (S._knownRate), each other
+-- one as the usual denizen at this ripple. nil when our health or the record is not known.
+function M._roomSum(kinds, unnamed)
+  local S, B = M.swarm, ataxiaMobs
+  local v = gmcp and gmcp.Char and gmcp.Char.Vitals
+  local max = tonumber(v and v.maxhp) or tonumber(ataxia and ataxia.vitals and ataxia.vitals.maxhp) or 0
+  if not (S and S._knownRate and B and B.expect and B.beat and B.level) or max <= 0 then return nil end
+  local others = tonumber(unnamed) or 0
+  for _, k in ipairs(kinds) do
+    if not B.expect(k) then others = others + 1 end
+  end
+  local rip = tonumber(M.run and M.run.ripple) or 0
+  local g = tonumber(B.GROWTH and B.GROWTH.other) or 0
+  local usual = (tonumber(B.USUAL) or 0) * (1 + g * B.level(rip)) / (1 + g * (tonumber(B.REF) or 200)) / (B.beat(rip))
+  -- What this player's armour and resistances let through (021): the types of an unknown denizen are not known, so the middle of both groups.
+  local f = B.factor and ((B.factor("physical")) + (B.factor("other"))) / 2 or 1
+  return S._knownRate(kinds) * 10 + others * usual * f * 1000 / max
+end
+
+-- The glance is read: is that room deadly? Notes the door for the step (M._deadlyStep) and returns the sum when the door has to wait. One note for each
+-- door: the sweep looks at other doors while this one waits, and the first look stays in it (did waiting make the room milder?).
+function M._deadlyAhead(g)
+  local T, line = ataxiaTemp, M._deadlyLine()
+  if type(T.mnemAhead) ~= "table" or g.lava or not line then return nil end -- no new reading: an old note stands, and its row says how old
+  local kinds, unnamed = M._kindsInGlance(T.mnemAhead.what)
+  local sum = M._roomSum(kinds, unnamed)
+  if not sum then return nil end
+  T.mnemDeadlyAhead = T.mnemDeadlyAhead or {}
+  local key, pct, now = tostring(g.room) .. " " .. g.dir, math.floor(sum + 0.5), nowE()
+  local walked = walkedTo(g.room, g.dir) ~= nil or nil
+  local was = T.mnemDeadlyAhead[key]
+  T.mnemDeadlyAhead[key] = nil
+  if sum < line then
+    if was and ataxia_decision then
+      ataxia_decision("explore", "deadly door", string.format("the door %s of room %s showed %d%% of our health in 10 s, and %d%% now, %d s after the first look: under the line of %d%%",
+        MAP.shortDir(g.dir), tostring(g.room), was.first, pct, now - was.firstAt, line))
+    end
+    return nil
+  end
+  local waits = M._deadlyDoorOn() and (tonumber(M.run and M.run.ripple) or 0) < DEADLY_BELOW
+  T.mnemDeadlyAhead[key] = { room = g.room, dir = g.dir, sum = pct, n = T.mnemAhead.n, unnamed = unnamed, waits = waits, at = now, walked = walked,
+                             first = was and was.first or pct, firstAt = was and was.firstAt or now }
+  return waits and pct or nil
+end
+
+-- We go through that door now: the arrival (M._deadlyArrived) writes what the room did. The note stays until we are there (M._stepArrived), for a step can be
+-- lost and sent again. A walked door counts only when it was walked already at the look (`walked`: after a death, M._walkedLook).
+function M._deadlyStep(dir)
+  local T = ataxiaTemp
+  if not T then return end
+  T.mnemDeadlyIn = nil
+  local nd = MAP.normDir and MAP.normDir(dir) or dir
+  local from = MAP.rooms and MAP.rooms[MAP.current]
+  local d = T.mnemDeadlyAhead and T.mnemDeadlyAhead[tostring(MAP.current) .. " " .. tostring(nd)]
+  if not d or (from and from.edges and from.edges[nd] and not d.walked) then return end
+  T.mnemDeadlyIn = d
+  if ataxia_decision then
+    ataxia_decision("explore", "step " .. MAP.shortDir(d.dir), string.format("a deadly room%s, %d%% of our health in 10 s by the glance %d s ago (first look: %d%%, %d s ago): %s",
+      d.walked and " behind a door that we had walked" or "", d.sum, nowE() - d.at, d.first, nowE() - d.firstAt,
+      M._greaterHeld(d.room, d.dir) and "no other room is free" or d.dir == "down" and "there is no other way" or not M._deadlyDoorOn() and "the wait is switched off"
+        or d.waits and "its wait is over" or "no wait from ripple " .. DEADLY_BELOW .. " on"))
+  end
+end
+
+-- We are in: one row in the decision log DEADLY_LOG s later, with the sum of the glance, the sum of the room's own list and the health we lost, wherever we
+-- stood by then (they follow). It decides nothing. The next count of the deadly rooms reads it (did waiting help?).
+function M._deadlyArrived()
+  local T, S = ataxiaTemp, M.swarm
+  local d = T and T.mnemDeadlyIn
+  if type(d) ~= "table" then return end
+  T.mnemDeadlyIn = nil
+  local room, at = MAP and MAP.current, nowE()
+  local from = MAP and MAP.rooms and MAP.rooms[d.room]
+  if not (from and from.edges and from.edges[d.dir] == room) then return end -- dragged, or a step typed by hand: this is another room
+  if not (tempTimer and ataxia_decision) then return end
+  local kinds = M._listFreshHere() and S and S._kindsHere and S._kindsHere() or nil
+  local sum = kinds and M._roomSum(kinds, 0)
+  -- No id is kept: a second deadly door within these seconds writes its own row beside this one.
+  tempTimer(DEADLY_LOG, function()
+    local lost, hits = 0, 0
+    for _, h in ipairs(type(ataxiaTemp.mnemRoomHits) == "table" and ataxiaTemp.mnemRoomHits or {}) do
+      local after = (tonumber(h.t) or 0) - at
+      if after >= -0.05 and after <= DEADLY_LOG then lost, hits = lost + (tonumber(h.amount) or 0), hits + 1 end
+    end
+    local v = gmcp and gmcp.Char and gmcp.Char.Vitals
+    local max = tonumber(v and v.maxhp) or 0
+    -- 023 stamps a death that is confirmed; a slain line alone can be the save of Wrath and Righteousness.
+    local died = tonumber(ataxiaTemp.mnemDiedAt) or -math.huge
+    local how = died >= at and "it killed us" or ataxiaTemp.rfDeathHold and "a slain line is not judged yet"
+      or (MAP and MAP.current) == room and "we still stand in it" or "we left it"
+    ataxia_decision("explore", "deadly room", string.format("room %s: the glance said %d%% of our health in 10 s (%d there, %d without a name), the room's list %s; we lost %s in the first %d s (%d hits), and %s",
+      tostring(room), d.sum, d.n, d.unnamed, sum and string.format("%d%% (%d there)", sum + 0.5, #kinds) or "came late", max > 0 and string.format("%d%%", lost * 100 / max) or tostring(lost),
+      DEADLY_LOG, hits, how))
+  end)
+end
+
+-- AFTER A DEATH OF OURS THE SWEEP LOOKS THROUGH THE DOORS THAT IT WALKED BEFORE, TOO (v4.7.860; below ripple 50; `mnem explore deadlydoor`). Who killed us
+-- stands behind one of them, and not where we left him: 2026-12-23 12:37:52, 25 s after the death, our second step went through a walked door with no look.
+-- Three giant honey bees had come there from the room next to it (244% of our health in 10 s), and 18 s later they had killed us again. OURS, the raw records
+-- of 2026-12-21 to 24: after 7 of 8 deaths the first denizens that we met stood behind a walked door.
+-- The answer counts as at a new door: a deadly room, a crowd or two greaters wait for the other rooms (M._lookHeldRoom), and the card and the bloodshield go
+-- before the step (M._walkPrepared, M._newDoor). A look takes 0.42 s of equilibrium; after the 5 of those deaths below ripple 50 it would have been 50 looks.
+-- THE ONLY DOOR: WE GO, AT ONCE. A wait beside it does not empty the room (kb/mechanics/denizen-chase.md, "Do they leave while we are away?"): of 113
+-- denizens that had not come along with us 69 still stood there 25 to 180 s later, and 31 others had come in.
+-- No look into the room that the sweep left less than AHEAD_MAX s ago (it was clear when the step went out), and none when our last look went through this very
+-- door and is not older than that. A look elsewhere in between: this door is looked through again, for the card and the bloodshield know the last look only.
+-- Off with the rule of the deadly door, also by `swarm.leaveRate` 0 (M._deadlyLine): the command's answer says so.
+function M._looksAgain()
+  local rip = tonumber(M.run and M.run.ripple)
+  return rip ~= nil and rip < DEADLY_BELOW and tonumber(ataxiaTemp and ataxiaTemp.mnemDiedRipple) == rip and M._deadlyDoorOn() and M._deadlyLine() ~= nil
+end
+function M._walkedLook(cur, nd)
+  if not M._looksAgain() then return false end
+  local L = ataxiaTemp.mnemSweptFrom
+  if type(L) == "table" and L.room == walkedTo(cur, nd) and nowE() - L.at < AHEAD_MAX then return false end
+  local g = M.explore.glance
+  return not (g and g.done and g.room == cur and g.dir == nd and nowE() - (tonumber(g.at) or 0) < AHEAD_MAX)
+end
+
+-- The way down from the rebirth's room is a walked door as well, and the only one: nothing to hold, so the answer is said and noted for the log.
+local function lookedDown(ahead)
+  local pct = M._deadlyAhead(M.explore.glance)
+  local n = ahead and tonumber(ahead.n) or 0
+  if n < 1 then return end
+  M._exploreEcho("<cyan>glance d<reset>: <white>" .. n .. "<reset> denizen" .. (n == 1 and "" or "s") .. " below"
+    .. (pct and (", <indian_red>a deadly room<reset> (" .. pct .. "% of your health in 10 s)") or "") .. "; there is no other way.")
+end
+
+-- We stand in a room (M._onExploreRoom), whatever brought us there: what the looks said about it is over. `swept`: the sweep's own step, so the room behind us
+-- was clear a moment ago.
+function M._stepArrived(swept)
+  local cur, from = MAP and MAP.current, M.explore.fromRoom
+  if swept and from ~= nil then ataxiaTemp.mnemSweptFrom = { room = from, at = nowE() } end
+  freeRoom(cur)
+  for key, d in pairs(ataxiaTemp.mnemDeadlyAhead or {}) do
+    if behindDoor(d.room, d.dir) == cur then ataxiaTemp.mnemDeadlyAhead[key] = nil end
+  end
 end
 
 function M._glanceLineOff()
@@ -2871,17 +3173,25 @@ function M._glanceResolve(why)
     local n = M._greatersInText(table.concat(g.rows or {}, " "))
     M.explore.greaterEdges = M.explore.greaterEdges or {}
     local ahead = ataxiaTemp.mnemAhead and ataxiaTemp.mnemAhead.n or 0
-    if n < 2 and ahead >= CROWD_DOOR and not g.lava then
-      M.explore.greaterEdges[g.room] = M.explore.greaterEdges[g.room] or {}
-      M.explore.greaterEdges[g.room][g.dir] = { n = ahead, crowd = true, at = (getEpoch and getEpoch()) or 0 }
+    local deadly = M._deadlyAhead(g)
+    if deadly then
+      local wait = holdDoor(g, { n = math.max(n, ahead), deadly = deadly })
+      M._exploreEcho("<indian_red>glance " .. MAP.shortDir(g.dir) .. ": a deadly room<reset> -- " .. deadly .. "% of your health in 10 s ("
+        .. ahead .. " denizen" .. (ahead == 1 and "" or "s") .. "); it waits while another room is free.")
+      if ataxia_decision then
+        ataxia_decision("explore", "hold", "the door " .. MAP.shortDir(g.dir) .. " of room " .. tostring(g.room) .. " shows " .. deadly .. "% of our health in 10 s ("
+          .. ahead .. " there): it waits while another room is free, and a new look comes after " .. wait .. " s")
+      end
+    elseif n < 2 and ahead >= CROWD_DOOR and not g.lava then
+      holdDoor(g, { n = ahead, crowd = true })
       M._exploreEcho("<yellow>glance " .. MAP.shortDir(g.dir) .. ": a crowd of " .. ahead .. "<reset> -- leaving that room for later.")
     elseif n >= 2 then
-      M.explore.greaterEdges[g.room] = M.explore.greaterEdges[g.room] or {}
-      M.explore.greaterEdges[g.room][g.dir] = { n = n, at = (getEpoch and getEpoch()) or 0 }
+      holdDoor(g, { n = n })
       M._exploreEcho("<yellow>glance " .. MAP.shortDir(g.dir) .. ": " .. n .. " greater elementals<reset>"
         .. " -- leaving that room for later (one greater at a time).")
-    elseif M.explore.greaterEdges[g.room] then
-      M.explore.greaterEdges[g.room][g.dir] = nil
+    else
+      if M.explore.greaterEdges[g.room] then M.explore.greaterEdges[g.room][g.dir] = nil end
+      if ataxiaTemp.mnemAhead then freeRoom(behindDoor(g.room, g.dir)) end
     end
   end
   -- The exits line is the normal end and needs no line of its own; anything else is the glance
@@ -2942,14 +3252,16 @@ end
 -- its first 4 s, pieceDue). In the new room the numbness defence stops a second NUMB, not the hold.
 local PRE_NUMB_WAIT = 3 -- s; NUMB is 3.00 s of equilibrium BASE, 2.55 s OURS (the diadem)
 
--- A DOOR WE HAVE NEVER WALKED (the numb's and the bloodshield's test, the first paragraph above). Not lava we only pass through.
-function M._newDoor(dir)
+-- A DOOR WE HAVE NEVER WALKED (the numb's and the bloodshield's test, the first paragraph above). Not lava we only pass through. `shown` (the bloodshield): also
+-- a walked one, when a look just now showed somebody behind it (after a death: M._walkedLook, and 023's look down).
+function M._newDoor(dir, shown)
   if M.explore.tacticalMove then return false end
   local cur = MAP and MAP.current
   local nd = MAP and MAP.normDir and MAP.normDir(dir)
   if not (cur and nd) then return false end
   local r0 = MAP.rooms and MAP.rooms[cur]
-  if r0 and r0.edges and r0.edges[nd] then return false end -- walked: that room is cleared
+  local ahead = shown and M.denizensAhead(nd) or 0
+  if r0 and r0.edges and r0.edges[nd] and ahead < 1 then return false end -- walked: that room is cleared
   local plan = ataxiaTemp and ataxiaTemp.mnemLavaPlan
   if plan and plan.room == cur and plan.dir == nd then return false end -- lava: pass through
   return true
@@ -2981,6 +3293,63 @@ function M._endQueueWait(why)
   M.explore.queueWaitAt, M.explore.queueWaitSaid = nil, nil
   M._exploreEcho("<indian_red>" .. tostring(why) .. "<reset> while the step waited for equilibrium -- re-deciding (exit kept).")
   return why
+end
+
+-- A STEP SENT INTO A STUN WALKS US AWAY FROM THE BOSS (v4.7.857). Ironbeard rams us out of the room, stuns us and stands beside us again within
+-- a second. The sweep saw an empty room and queued a step; the free queue held it for the stun and ran it at its end, away from him and past his
+-- blow for leaving: 4 times in one fight of 77 s, about 15 s of swings and 1,821 health (OURS, 2026-12-24 19:39). So: no new step while the stun
+-- stands (M._exploreTick), and a step that waits is taken back when a denizen comes in (M._takeBackStep).
+-- Does the stun stand? Only with its clock (ataxiaBasher_stunStart, basher/001), and no longer than its own failsafe: that timer can be lost, and
+-- the sweep must not stand still for a flag that nobody ends (its end line can be hidden, in a blackout or by a dropped link).
+function M._stunStands()
+  if not (ataxia and ataxia.afflictions and ataxia.afflictions.stun) then return false, "not stunned" end
+  local at = tonumber(ataxiaTemp and ataxiaTemp.stunAt)
+  if not at then return false, "a stun with no clock" end
+  local age = nowE() - at
+  if age < 0 or age > (tonumber(ataxiaBasher_STUN_FAILSAFE) or 5) then return false, "an old stun flag" end
+  return true
+end
+
+-- Take back the sweep's own step that still waits on the server. The game reads the alias when the entry runs, so `lvmove` becomes a bare
+-- `stand` (009 does the same to a queued way back in) and nobody else's entry is touched; a queue clear would take what waits there too.
+-- Only our own entry: not once the game said that it ran, not when anybody set `lvmove` after us (an escape, LEAVE, a chase, the lava exit,
+-- a leap over a wall), not while the swarm or an escape owns the move, not in lava. Returns true, or false and why not.
+function M._takeBackStep()
+  local T = ataxiaTemp
+  local q = T and T.mnemStepQ
+  if type(q) ~= "table" then return false, "no step of ours waits" end
+  if not q.alias or (T.chainAlias or {}).lvmove ~= q.alias then
+    T.mnemStepQ = nil
+    return false, "another move took the alias"
+  end
+  local owner = M._swarmOwnsMove()
+  if owner then return false, owner end
+  if M.roomLava() then return false, "standing in lava" end
+  if not (ataxia_setChainAlias and ataxia_setChainAlias("lvmove", { "stand" })) then return false, "the alias was not set" end
+  return true -- the alias is no longer the step's: a second call finds nothing
+end
+
+-- Every tick, before anything is decided: a step that must not run any more. In flight, only when a denizen came in (our own and the mount do not
+-- count). Not in flight, it is a copy from the room that we were thrown out of, and it would run here. Returns true when it took one back.
+function M._stunTakeBack()
+  local e, T = M.explore, ataxiaTemp
+  if e.tacticalMove or not (T and T.mnemStepQ) or not M._stunStands() then return false end
+  if e.moving and not (MAP and MAP.current == e.fromRoom and M._denizenCount() > 0) then return false end
+  local dir = tostring(T.mnemStepQ.dir)
+  if not M._takeBackStep() then return false end
+  local why = "the step " .. dir .. " of the room before may still wait for the end of a stun"
+  if e.moving then
+    why = "a denizen came in while the step " .. dir .. " waited for the end of a stun"
+    if M._explMoveT then pcall(killTimer, M._explMoveT); M._explMoveT = nil end
+    T.mnemStep = nil
+    disarmReckoning()
+    MAP._lastMoveDir = nil -- a step that never runs names no door of the map (as M.onWrongDir)
+    e.moving = false
+    e.queueWaitAt, e.queueWaitSaid = nil, nil
+    M._exploreEcho("<goldenrod>" .. why .. "<reset> -- taken back, deciding again.")
+  end
+  if ataxia_decision then ataxia_decision("explore", "take back", why) end
+  return true
 end
 
 function M._exploreMove(dir, isRetry)
@@ -3054,6 +3423,7 @@ function M._exploreMove(dir, isRetry)
     end
   end
   if not isRetry then
+    M._deadlyStep(dir)
     M.explore.tries = 0
     M.explore.iceSlips = 0
     M.explore.dizzyFalls = 0
@@ -3125,7 +3495,7 @@ function M._exploreMove(dir, isRetry)
   local byAlias = false
   -- THE BLOODSHIELD BEFORE A NEW DOOR (v4.7.815): it blocks the first attack in there. Sent by itself, now; the step's queue entry waits the
   -- 0.71 s for the equilibrium. It stays up until an attack takes it, so a sweep through empty rooms pays once.
-  if not isRetry and ataxiaBasher_bloodshieldQuiet and M._newDoor(dir) then
+  if not isRetry and ataxiaBasher_bloodshieldQuiet and M._newDoor(dir, true) then
     pcall(ataxiaBasher_bloodshieldQuiet, "before the step " .. tostring(dir), "explore")
   end
   if numbFirst then
@@ -3147,6 +3517,9 @@ function M._exploreMove(dir, isRetry)
     -- kb/raw/live/mnemosyne-frost-elemental-laststand_2026-11-11.txt rows 124-125).
     byAlias = M._queueMove({ "stand", step }) and true or false
   end
+  -- Our entry in the queue, known by the alias that we just set (M._takeBackStep).
+  ataxiaTemp.mnemStepQ = byAlias and not M.explore.tacticalMove
+    and { dir = dir, alias = ataxiaTemp.chainAlias and ataxiaTemp.chainAlias.lvmove } or nil
   -- What we sent, for the refusal to recover (as M.onWallBlocked and the swarm do).
   if jumpVerb and ataxiaBasher_jumpSent then ataxiaBasher_jumpSent(jumpShort, jumpVerb) end
   -- Arm the dead reckoning for exactly this one step (v4.7.251). Under dementia several room
@@ -3293,6 +3666,9 @@ end
 -- TWO REFUSALS (v4.7.846): "Now now, don't be so hasty!" (the step ran and was refused: too many moves within a second) and "[System]: Your queue is
 -- full." (it was never added). Both waited out MOVE_TIMEOUT: 14 times and 59 s in the Serpent wade of 2026-12-23 (OURS), each with the way free.
 function M._stepQueueLine(text)
+  if type(text) == "string" and ataxiaTemp and text:find("^%[System%]: Running queued [%w! ]+ command: LVMOVE") then
+    ataxiaTemp.mnemStepQ = nil -- it ran: nothing of ours waits (M._takeBackStep)
+  end
   if type(text) == "string" and ataxiaTemp and ataxiaTemp.mnemSetupPre and not ataxiaTemp.mnemSetupRan
      and text:find("^%[System%]: Running queued [%w! ]+ command: LVMOVE") then
     ataxiaTemp.mnemSetupRan = true -- the setup's entry ran (M._exploreMove): a retry does not send it again
@@ -3416,7 +3792,7 @@ function M._tacticalArm(dir, timeout)
     if not M.explore.moving then return end
     M.explore.moving = false
     M.explore.tacticalMove = false
-    if M.swarm and M.swarm.onMoveFailed then pcall(M.swarm.onMoveFailed) end
+    if M.swarm and M.swarm.onMoveFailed then pcall(M.swarm.onMoveFailed, true) end -- true: the timer, not a line that says so
     M._scheduleTick()
   end
   M._explMoveT = tempTimer(timeout or MOVE_TIMEOUT, M._explMoveOnTimeout)
@@ -3442,6 +3818,7 @@ end
 -- CLAMBER_GRACE: once per sent move (each arm resets `clambered`), and only for a move of ours in
 -- flight. The timeout itself is unchanged -- if the grace runs out, it does what it always did.
 function M.onClamber()
+  if M.swarm and M.swarm.onSlowWalk then M.swarm.onSlowWalk(4) end -- a step of the swarm: not dead, only slow (009 S._checkMoveWatch)
   if not (M.explore.moving and M._explMoveT and M._explMoveOnTimeout) then return end
   if M.explore.clambered then return end
   M.explore.clambered = true
@@ -3577,6 +3954,9 @@ end
 function M.onWallBlocked()
   if not (M.explore.on and M.explore.moving and M.explore.fromDir) then return end
   if M.swarm and M.swarm.moveLocked and M.swarm.moveLocked() then return end -- v4.7.243
+  local w = M.swarm and M.swarm._moveWatch
+  if M.swarm and M.swarm.onHurtWalkWalled and M.swarm.onHurtWalkWalled() then return end -- a leap is refused on a hurt leg: the tumble went
+  if w then w.stepAt = nil end -- the leap below is the answer to it, not the same step again (009 S._checkMoveWatch)
   -- MOUNTJUMP while mounted (v4.7.345): the leap is refused from the saddle, and a refused
   -- wall-crossing here spends an ice-slip and then condemns a REAL exit. basher/013 owns which.
   local verb = (ataxiaBasher_mountVerb and ataxiaBasher_mountVerb("leap")) or "leap"
@@ -4161,7 +4541,7 @@ end
 -- entry that waits at once, and the step would be refused (kb/raw/logs/ours/2026-12-17_195720_Veera.log:6734-6738). True: not yet, a tick is scheduled.
 local SHIELD_DEFER_MAX = 1
 function M._shieldDefers(dir)
-  if not (ataxiaBasher_bloodshieldQuiet and M._newDoor(dir)) then return false end
+  if not (ataxiaBasher_bloodshieldQuiet and M._newDoor(dir, true)) then return false end
   local ok, may = pcall(ataxiaBasher_bloodshieldQuiet, "before the step", "explore", true)
   return ok and may == true and M._glanceDefers(dir, "bloodshield", SHIELD_DEFER_MAX)
 end
@@ -4216,6 +4596,87 @@ function M._glanceDeferOnVitals()
   M._scheduleTick(0.05)
 end
 
+-- What goes before a step of the sweep and of the patrol, each a tick of its own. True: this tick is used.
+function M._lookFirst(dir)
+  -- LOOK FIRST (v4.7.318). A door we have never walked (after a death: any door, M._walkedLook) gets one glance; the tick re-runs when
+  -- the exits line lands or GLANCE_TIMEOUT expires, and by then _glanceWanted is false for
+  -- this door, so the second pass moves. A pending glance holds the step.
+  local g = M.explore.glance
+  if g and not g.done and g.room ~= MAP.current then
+    -- A GLANCE FOR A ROOM WE HAVE LEFT IS DROPPED, NOT WAITED FOR (v4.7.319, deep review,
+    -- reproduced). v4.7.318 stopped the resolve re-ticking after a room change so it could
+    -- not kill the arrival settle -- correct -- but the settle tick then hit THIS gate, saw a
+    -- pending glance, and returned with nothing scheduled; the timeout resolved without a
+    -- re-tick; only the 30s watchdog was left. The glance is about the old room's neighbour
+    -- and its plan is keyed to the old room, so nothing is lost by discarding it here.
+    if M._glanceT then pcall(killTimer, M._glanceT); M._glanceT = nil end
+    M.explore.glance = nil
+    g = nil
+  end
+  if g and not g.done then
+    -- A WEDGED GLANCE MUST NOT HOLD THE SWEEP FOREVER (deep review, v4.7.318). The timeout
+    -- timer is the normal release; if it was lost (killed, never armed, a mock without timers)
+    -- this gate would return on every tick -- including the watchdog's -- with nothing left to
+    -- clear it. Three times GLANCE_TIMEOUT is far beyond any real glance. (This gate only
+    -- runs when a tick runs, so in a quiet room the real bound is the 30s watchdog.)
+    local age = ((getEpoch and getEpoch()) or 0) - (tonumber(g.at) or 0)
+    if age > GLANCE_TIMEOUT * 3 then
+      M._glanceResolve("stale glance forced")
+    else
+      return true
+    end
+  end
+  if M._glanceWanted(dir) then
+    -- THE GLANCE WAITS FOR BALANCE AND EQUILIBRIUM (2026-12-14, see GLANCE_DEFER_MAX). Sent off them it
+    -- brought no exits line and the sweep waited out GLANCE_TIMEOUT; the step waits for both anyway. Every
+    -- glance still goes (lava, greater elementals): only later, at most GLANCE_DEFER_MAX s.
+    -- The wait is one unbroken run of ticks for this room and door: a tick that did not come here within
+    -- 1 s (a fight, a hold, a swarm turn) starts it again (review of b9116afe), and every step, arrival and
+    -- ripple clears it. Session state: ataxiaTemp.mnemGlanceDefer.
+    if M._glanceDefers(dir) then return true end
+    local nd = MAP.normDir(dir)
+    if walkedTo(MAP.current, nd) and ataxiaTemp.mnemLookAgainSaid ~= ataxiaTemp.mnemDiedAt then
+      ataxiaTemp.mnemLookAgainSaid = ataxiaTemp.mnemDiedAt
+      M._exploreEcho("<cyan>you died in this ripple<reset>: the sweep now looks through the doors that it walked before, too.")
+      if ataxia_decision then ataxia_decision("explore", "look", "we died in this ripple: from now on also through the doors that we walked before") end
+    end
+    M._glanceStart(dir, nd == "down" and lookedDown or nil)
+    return true
+  end
+  return false
+end
+
+-- A crowd behind this door (the glance): Seasone and Matic are drawn HERE, not under their attacks (basher/010, 3 s at most for each).
+function M._cardFirst(dir)
+  if not ataxiaBasher_ldeckBeforeDoor then return false end
+  local ok, wait = pcall(ataxiaBasher_ldeckBeforeDoor, M.denizensAhead(dir))
+  if not (ok and wait) then return false end
+  M._scheduleTick(0.3)
+  return true
+end
+
+-- This step goes into a room that waits, for no other is free: the line that says so.
+function M._sayHeldStep(dir)
+  local rec = heldBy(MAP.current, dir)
+  if rec and rec.deadly then
+    M._exploreEcho("<indian_red>a deadly room<reset> (" .. rec.deadly .. "% of your health in 10 s), and no other room is free -- going " .. tostring(dir) .. ".")
+  elseif rec then
+    M._exploreEcho("<yellow>only doors with greater elementals or a crowd behind them are left<reset> -- going " .. tostring(dir)
+      .. ".")
+  else
+    M._exploreEcho("<yellow>only rooms that panicked us twice, or rooms of our death, are left<reset> -- going " .. tostring(dir) .. ".")
+  end
+end
+
+-- After a death of ours (M._looksAgain) a step over walked ground goes as a step of the sweep does: the look, the bloodshield, the card, and the line at a room
+-- that waits. For the patrol and the walks to a lava door. True: this tick is used.
+function M._walkPrepared(dir)
+  if not M._looksAgain() then return false end
+  if M._lookFirst(dir) or M._shieldDefers(dir) or M._cardFirst(dir) then return true end
+  if M._lookHeld(MAP.current, dir) then M._sayHeldStep(dir) end
+  return false
+end
+
 function M._exploreTick()
   if not M.explore.on then return end
   if not inMnem() then return M._exploreStop("left Mnemosyne") end
@@ -4224,6 +4685,7 @@ function M._exploreTick()
   if M.explore.moving and M.explore.queueWaitAt and M._roomHasDenizens and M._roomHasDenizens() then
     M._endQueueWait("a denizen is here")
   end
+  M._stunTakeBack() -- v4.7.857
   if M.explore.moving then return end -- awaiting arrival
   -- A tick ran in a decidable state, so the post-arrival settle window is over: the
   -- room's denizens have had the full TICK_DELAY of quiet to load (each load re-armed
@@ -4376,6 +4838,18 @@ function M._exploreTick()
   local dh = ataxiaTemp and ataxiaTemp.rfDeathHold
   if dh and nowE() - (tonumber(dh.at) or 0) <= 3 then M._scheduleTick(0.5) return end
 
+  -- NO STEP, GLANCE OR PATROL WHILE THE STUN STANDS (v4.7.857, M._stunStands): it cannot run before the end anyway, and who comes in until then
+  -- decides. Below the swarm, so its moves and the escapes do not ask. In lava the way out is not held.
+  if M._stunStands() and not M.roomLava() then
+    if not ataxiaTemp.mnemStunSaid then
+      ataxiaTemp.mnemStunSaid = true
+      if ataxia_decision then ataxia_decision("explore", "hold", "stunned: no step before the end of the stun") end
+    end
+    M._scheduleTick(STUN_POLL)
+    return
+  end
+  if ataxiaTemp then ataxiaTemp.mnemStunSaid = nil end
+
   if M._wayDownWaits() then return end
   local dir, why = M._nextExploreStep()
   -- THE LAVA CROSSING (2026-12-14): no lava-free step reaches new ground. Is an unswept room behind ONE known
@@ -4439,44 +4913,7 @@ function M._exploreTick()
     M.explore.hunting = false
     M.explore.patrolLoops = 0
     M.explore.patrolQueue = nil
-    -- LOOK FIRST (v4.7.318). A door we have never walked gets one glance; the tick re-runs when
-    -- the exits line lands or GLANCE_TIMEOUT expires, and by then _glanceWanted is false for
-    -- this door, so the second pass moves. A pending glance holds the step.
-    local g = M.explore.glance
-    if g and not g.done and g.room ~= MAP.current then
-      -- A GLANCE FOR A ROOM WE HAVE LEFT IS DROPPED, NOT WAITED FOR (v4.7.319, deep review,
-      -- reproduced). v4.7.318 stopped the resolve re-ticking after a room change so it could
-      -- not kill the arrival settle -- correct -- but the settle tick then hit THIS gate, saw a
-      -- pending glance, and returned with nothing scheduled; the timeout resolved without a
-      -- re-tick; only the 30s watchdog was left. The glance is about the old room's neighbour
-      -- and its plan is keyed to the old room, so nothing is lost by discarding it here.
-      if M._glanceT then pcall(killTimer, M._glanceT); M._glanceT = nil end
-      M.explore.glance = nil
-      g = nil
-    end
-    if g and not g.done then
-      -- A WEDGED GLANCE MUST NOT HOLD THE SWEEP FOREVER (deep review, v4.7.318). The timeout
-      -- timer is the normal release; if it was lost (killed, never armed, a mock without timers)
-      -- this gate would return on every tick -- including the watchdog's -- with nothing left to
-      -- clear it. Three times GLANCE_TIMEOUT is far beyond any real glance. (This gate only
-      -- runs when a tick runs, so in a quiet room the real bound is the 30s watchdog.)
-      local age = ((getEpoch and getEpoch()) or 0) - (tonumber(g.at) or 0)
-      if age > GLANCE_TIMEOUT * 3 then
-        M._glanceResolve("stale glance forced")
-      else
-        return
-      end
-    end
-    if M._glanceWanted(dir) then
-      -- THE GLANCE WAITS FOR BALANCE AND EQUILIBRIUM (2026-12-14, see GLANCE_DEFER_MAX). Sent off them it
-      -- brought no exits line and the sweep waited out GLANCE_TIMEOUT; the step waits for both anyway. Every
-      -- glance still goes (lava, greater elementals): only later, at most GLANCE_DEFER_MAX s.
-      -- The wait is one unbroken run of ticks for this room and door: a tick that did not come here within
-      -- 1 s (a fight, a hold, a swarm turn) starts it again (review of b9116afe), and every step, arrival and
-      -- ripple clears it. Session state: ataxiaTemp.mnemGlanceDefer.
-      if M._glanceDefers(dir) then return end
-      return M._glanceStart(dir)
-    end
+    if M._lookFirst(dir) then return end
     -- A DOOR THE GLANCE SHOWED AS LAVA GOES THROUGH THE CROSSING'S GATE (2026-12-14). v4.7.318 walked in at
     -- once, at any health ("LAVA -- entering and passing through"): 09:09:48 in the raw file, at 65%.
     do
@@ -4487,19 +4924,8 @@ function M._exploreTick()
         return
       end
     end
-    if M._shieldDefers(dir) then return end -- above the lines below: they are said once
-    if why == "greater" then
-      M._exploreEcho("<yellow>only doors with greater elementals or a crowd behind them are left<reset> -- going " .. tostring(dir)
-        .. ".")
-    elseif why == "panic" then
-      M._exploreEcho("<yellow>only doors into a room that panicked us twice are left<reset> -- going "
-        .. tostring(dir) .. ".")
-    end
-    -- A crowd behind this door (the glance): Matic is drawn HERE, not under their attacks (basher/010, 3 s at most).
-    if ataxiaBasher_ldeckBeforeDoor then
-      local okC, wait = pcall(ataxiaBasher_ldeckBeforeDoor, M.denizensAhead(dir))
-      if okC and wait then M._scheduleTick(0.3) return end
-    end
+    if M._shieldDefers(dir) or M._cardFirst(dir) then return end -- above the lines below: they are said once
+    if why then M._sayHeldStep(dir) end
     return M._exploreMove(dir)
   end
 
@@ -4529,6 +4955,7 @@ function M._exploreTick()
   local pdir, looking = M._lavaPatrolStep()
   if looking then return end
   if pdir then
+    if M._walkPrepared(pdir) then return end
     M._exploreMove(pdir)
   else
     -- Before giving up: if we've blacklisted any exits this ripple, give them ONE second
@@ -4994,12 +5421,12 @@ function M._greaterLine()
     for d, rec in pairs(dirs) do
       if M._greaterHeld(num, d) then
         out[#out + 1] = tostring(num) .. " " .. tostring(MAP.shortDir and MAP.shortDir(d) or d)
-          .. " (" .. tostring(rec.n) .. ", " .. math.floor(GREATER_SKIP - (t - (tonumber(rec.at) or 0))) .. "s)"
+          .. " (" .. tostring(rec.n) .. (rec.deadly and ", deadly " .. rec.deadly .. "%" or "") .. ", " .. math.floor((rec.wait or GREATER_SKIP) - (t - (tonumber(rec.at) or 0))) .. "s)"
       end
     end
   end
   table.sort(out)
-  return "greater or crowded doors waiting: " .. (#out > 0 and table.concat(out, ", ") or "none")
+  return "greater, crowded or deadly doors waiting: " .. (#out > 0 and table.concat(out, ", ") or "none")
 end
 
 -- The ripple is complete when the boon-offer screen appears. PAUSE the sweep (stop navigating so
@@ -5159,6 +5586,8 @@ function M._onExploreRoom()
       and not (M.swarm and M.swarm.state ~= nil and M.swarm.state ~= "idle")
     if ataxiaTemp then ataxiaTemp.mnemFastSettle, ataxiaTemp.mnemHereNum = ordinary or nil, gmcp and gmcp.Room and gmcp.Room.Info and gmcp.Room.Info.num end
     if ordinary then ataxiaTemp.mnemArrival = { info = gmcp and gmcp.Room and gmcp.Room.Info, at = nowE() } end
+    if ordinary then M._deadlyArrived() end -- not on a look after a step that failed
+    if ataxiaTemp then M._stepArrived(ordinary) end
     -- An arrival after a move ends a wall count; a look (not moving) does not (v4.7.605).
     if M.explore.moving then
       local w = wallState()
@@ -5276,7 +5705,7 @@ M._explLoadH = registerAnonymousEventHandler("sysLoadEvent", function()
   M._explMoveT = nil -- the same for the move timer (v4.7.666 review): forget the old id, never kill it
   M._glanceLineOff()
   ataxiaTemp = ataxiaTemp or {}
-  ataxiaTemp.mnemStep, ataxiaTemp.mnemGlanceDefer, ataxiaTemp.mnemStepLost = nil, nil, nil
+  ataxiaTemp.mnemStep, ataxiaTemp.mnemGlanceDefer, ataxiaTemp.mnemStepLost, ataxiaTemp.mnemStepQ = nil, nil, nil, nil
   ataxiaTemp.bossChases, ataxiaTemp.bossPanicAt = nil, nil
   ataxiaTemp.mnemLavaPlan = nil
   ataxiaTemp.mnemLavaLook = nil

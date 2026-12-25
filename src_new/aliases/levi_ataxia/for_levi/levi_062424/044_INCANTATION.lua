@@ -13,4 +13,7 @@ command: ''
 packageName: ''
 ]]--
 
-expandAlias("kconfig bashing attackcommand stand/wield shield/incantation &tar")
+if ataxia_isMaintainer() then return expandAlias("kconfig bashing attackcommand stand/wield shield/incantation &tar") end -- see `gu`
+if not (gmcp.Char.Status.class or ""):find("Dragon") then return end
+if ataxiaBasher.dragonIncant then ataxiaEcho("The basher uses the incantation already.") return end
+expandAlias("bash incant")

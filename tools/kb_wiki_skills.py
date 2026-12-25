@@ -126,6 +126,11 @@ for _key, _text in {
 }.items():
     _note = f"Changed 2026-10-23: {_text} ({CHANGES_2026_10_23})"
     NOTES[_key] = f"{NOTES[_key]}. {_note}" if _key in NOTES else _note
+# The wiki's Petrify is older than the game's record (abadmin 2135): the record asks for FIVE afflictions and names the Sentinel's specialisation.
+_PETRIFY = ("PETRIFY: the game's record (kb/raw/abadmin/metamorphosis_petrify_2135.txt) asks for FIVE of the seven afflictions, not four, and the stone "
+            "is temporary; EXTIRPATE (Skirmishing) is what kills")
+NOTES[("Sentinel", "Metamorphosis")] += f". {_PETRIFY}"
+NOTES[("Druid", "Metamorphosis")] += f". {_PETRIFY}. Basilisk, Glare, Petrify, Jaguar and Dismember are the Sentinel's (meta_sentinel), not the Druid's"
 NOTES[("Blademaster", "Striking")] += (". Reported by the user on 2026-11-04: STRIKE FEET is removed, and STRIKE KNEES "
                                        "does its job (kb/changes/2026-11-04_strike-feet-removed.md)")
 FIELDS = ("skill", "description", "lessons", "syntax", "required", "target", "cooldown", "detail")

@@ -59,6 +59,8 @@ ataxia_queueChain = function(qtype, name, cmds)
   return r1, r2
 end
 dofile("src_new/scripts/levi_ataxia/levi/ataxia/mnemosyne/008_Explorer.lua")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua") -- the Dragon and Depthswalker rounds
+ataxiaEcho = ataxiaEcho or function() end
 
 local M = ataxia.mnemosyne
 
@@ -1147,6 +1149,17 @@ describe("boon-granted affliction immunity", function()
     expect(saw("Restoration")).toBeFalse()
   end)
 
+  it("a grant with a condition names the condition (Mind Palace, 2026-12-24)", function()
+    capture(function()
+      M._echoImmunities({
+        { name = "Mind Palace", description = "While protected by a curseward, you are immune to mental afflictions." },
+        { name = "Hyperfixate", description = "You are immune to the confusion affliction." },
+      })
+    end)
+    expect(saw("blocks <cyan>mental<reset>, only while <white>protected by a curseward<reset>")).toBeTrue()
+    expect(saw("blocks <cyan>confusion<reset>.")).toBeTrue()
+  end)
+
   -- A BOON CAN BE BOTH A GRANT AND A COST (v4.7.238). Live:
   --   "Inflammable: You are immune to burning, but suffer permanent shivering."
   -- Two assumptions broke at once: the grant pattern required "the <x> affliction" (this says
@@ -1452,10 +1465,14 @@ describe("onObjective", function()
   it("says that the ripple has no boss only after the objective was read (update_stuff/003, Ironbeard)", function()
     reset(true)
     ataxiaTemp.mnemWavesRipple = nil
+    ataxiaTemp.giftGiver = 315982 -- our guest (the room's list can come before the objective of a new ripple)
     M.onObjective("defeat 3 waves of enemies (0/3)")
     expect(ataxiaTemp.mnemWavesRipple).toBeTrue()
+    M.onObjective("defeat Seasone the Industrious")
+    expect(ataxiaTemp.giftGiver).toBe(315982)
     M.onObjective("defeat Ironbeard, the Magnanimous")
     expect(ataxiaTemp.mnemWavesRipple).toBeFalse()
+    expect(ataxiaTemp.giftGiver).toBeNil() -- his own ripple: no guest
     ataxiaTemp.mnemWavesRipple = nil
   end)
 end)
@@ -7491,7 +7508,7 @@ describe("Timequake distortion", function()
     ataxiaTables = ataxiaTables or {}
     ataxiaTables.depthswalker = { age = age or 0 }
     ataxiaTemp = ataxiaTemp or {}
-    ataxiaTemp.dwDistortRoom, ataxiaTemp.dwDistortRefusedAt = nil, nil
+    ataxiaTemp.dwDistortRooms, ataxiaTemp.dwDistortRefusedAt, ataxiaTemp.dwDistortTry = nil, nil, nil
     gmcp = gmcp or {}
     gmcp.Room = { Info = { num = 500 } }
     M._denizenCount = function() return n end
@@ -7503,6 +7520,7 @@ describe("Timequake distortion", function()
   it("distorts at 2+ denizens, once per room", function()
     setup(2)
     expect(ataxiaBasher_dwTimequake(";")).toBe("chrono distortion boost;")
+    ataxiaBasher_dwDistortMark(false) -- the game's cast line (v4.7.859: the room is marked by the answer, not by the build)
     expect(ataxiaBasher_dwTimequake(";")).toBe("") -- same room
     gmcp.Room.Info.num = 501
     expect(ataxiaBasher_dwTimequake(";")).toBe("chrono distortion boost;")
@@ -7517,7 +7535,7 @@ describe("Timequake distortion", function()
   end)
 
   -- 300 age is a large spend and age is the class's PvP currency; bashing must not price out the
-  -- chrono kit, so it shares chrono blur's cap rather than inventing a second one.
+  -- chrono kit.
   it("respects the age cap", function()
     setup(3, 500)
     expect(ataxiaBasher_dwTimequake(";")).toBe("")
@@ -7633,9 +7651,9 @@ describe("cashing a denizen affliction into an aeonic nuke", function()
     local cleared = {}
     ataxiaBasher_dsClearAff = function(_, a) cleared[a] = true; affs[a] = nil end
     expect(ataxiaBasher_dwAeonicCashIn()).toBe("chrono deteriorate 4242")
-    ataxiaBasher_dwAeonicConfirm()
-    expect(cleared.aeon).toBeTrue()
+    ataxiaBasher_dwAeonicRan("CHRONO DETERIORATE 4242") -- the game's run line; the next build spends it
     expect(ataxiaBasher_dwAeonicCashIn()).toBe("") -- nothing left to cash in
+    expect(cleared.aeon).toBeTrue()
   end)
 
   -- Last statement of the suite: put the real model back. A stub that outlives its suite rewrites
@@ -10561,7 +10579,9 @@ describe("glance recon before a never-walked door", function()
     greaterSetup({ south = 0 })
     glanceSouth({ "There are 2 greater fire elementals here." })
     M.explore.greaterEdges[1].south.at = M.explore.greaterEdges[1].south.at - 100
+    expect(M._greaterHeld(1, "south")).toBeFalse()
     expect(M._glanceWanted("s")).toBeTrue()
+    glanceSouth({ "A greater fire elemental burns here." })
     expect(M._greaterRec(1, "south")).toBeNil()
   end)
 
@@ -12230,9 +12250,14 @@ describe("run and ripple boundaries", function()
   -- one, so a reused room read as already summoned-in and was skipped.
   it("a new ripple forgets which room had its gravehands", function()
     ataxiaTemp.infTyrannyRoom, ataxiaTemp.gravehandsAt = 1234, 999
+    ataxiaTemp.dwDistortRooms, ataxiaTemp.dwDistortTry, ataxiaTemp.dwDistortRefusedAt = { [1234] = true }, { room = 1234 }, 999
     ataxiaTemp.gravehandsSeen, ataxiaTemp.gravehandsRetried = true, true
     M.onRippleReset()
     expect(ataxiaTemp.infTyrannyRoom).toBeNil()
+    expect(ataxiaTemp.dwDistortRooms or ataxiaTemp.dwDistortTry or ataxiaTemp.dwDistortRefusedAt).toBeNil()
+    ataxiaTemp.dwDistortRooms = { [1234] = true }
+    M.onRippleReset("load")                          -- a reimport is no new ripple: the room keeps its distortion
+    expect(ataxiaTemp.dwDistortRooms ~= nil).toBeTrue(); ataxiaTemp.dwDistortRooms = nil
     expect(ataxiaTemp.gravehandsAt).toBeNil()
     expect(ataxiaTemp.gravehandsSeen).toBeNil()
     expect(ataxiaTemp.gravehandsRetried).toBeNil()
@@ -12592,7 +12617,7 @@ describe("Airborne and refused escape legs (2026-12-10)", function()
 
   it("a tumble stand refused at 8.5 seconds sends nothing", function()
     scenario(function(_, s, wire, decisions, feed, start, advance)
-      ataxia.afflictions.brokenleftleg = true
+      ataxia.afflictions.brokenleftleg, ataxia.afflictions.prone = true, true -- standing it walks (S._hurtWalks, v4.7.860)
       start()
       expect(s._moveWatch.verb).toBe("tumble")
       advance(8.5)

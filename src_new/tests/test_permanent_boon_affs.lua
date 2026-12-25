@@ -12,6 +12,7 @@
 -- back at the end, because all test files share one Lua state.
 
 local mock = require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 local SAVED = {}
 local function setGlobal(name, value)

@@ -122,7 +122,7 @@ local function world(gone)
   ataxiaTemp = { me = "Leviticus" }
   mnemCavalry, held, info = true, {}, {}
   ataxiaBasher_groundRuneFree = nil -- the ground runes have a test of their own
-  mnemRobustRestoration, mnemMindPalace = false, false
+  mnemRobustRestoration = false
   ataxia.settings = { separator = ";", user = { mount = "370833" } }
   ataxia.mountid = "urn/Leviticus"
   ataxia.afflictions, ataxia.defences, ataxia.denizensHere = {}, {}, {}

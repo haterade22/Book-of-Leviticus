@@ -104,7 +104,13 @@ function ataxia_Vitals_Update()
 	if ataxiaTemp.class ~= gmcp.Char.Status.class then
 		systemDefup("none")
 		if traitPlans and traitPlans.onClass then traitPlans.onClass() end -- each class has its own (060)
+		-- The hyena stays where she was, and what the armour channelled is not known (basher/005 ataxiaBasher_infernalStart).
+		ataxiaTemp.hyenaAway, ataxiaTemp.hellforge = true, nil
 		ataxiaTemp.class = gmcp.Char.Status.class
+		-- The Shikudo form and its kata are the old class's (2026-12-24): with no Form row now they stood for ever, and a Monk who came back from a CLASS
+		-- SWITCH sent combos of a form that he was not in. The skill list is the old class's too.
+		if stance == "" and ataxia.vitals.form ~= nil then ataxia.vitals.form, ataxia.vitals.kata = "None", nil end
+		ataxiaTemp.skillsAt = nil
 		if ataxia_classDefupNotice then ataxia_classDefupNotice(ataxiaTemp.class) end
 		if ataxia_isClass("depthswalker") then
 			ataxia_depthswalkerReset()

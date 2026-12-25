@@ -79,8 +79,8 @@ end
 local function sr() sent = {}; body(A)() end
 local function aff(...) for _, a in ipairs({ ... }) do TAFFS[a] = true end end
 -- Our CONTEMPLATE line through the REAL trigger 645.
-local function contemplate(who, cur, max)
-  local text = who .. "'s mana stands at " .. cur .. "/" .. max .. "."
+local function contemplate(who, cur, max, tail)
+  local text = who .. "'s mana stands at " .. cur .. "/" .. max .. (tail or ".")
   local m = TL.captures(TL.patterns(T .. "645_Contemplate.lua"), text)
   assert(m, "645 does not take: " .. text)
   line, matches = text, m
@@ -647,6 +647,12 @@ describe("dw group: trigger 645", function()
     contemplate("Ada", 40, 80)
     expect(ataxiaTemp.manaReading.who).toBe("ada")
     expect(ataxiaTemp.manaReading.pct).toBe(50)
+  end)
+
+  it("reads the row with a percentage behind the amount, as ASSESS prints it since Changes 217", function()
+    reset()
+    contemplate("Ada", 1200, 4800, " [25%].")
+    expect(ataxiaTemp.manaReading.pct).toBe(25)
   end)
 
   it("keeps the reading unfloored; the solo pm stays floored", function()

@@ -170,8 +170,8 @@ A tree (`:329-380`) drops the branches that hold paralysis (`proveAffAbsentV3`; 
 ### `onTargetApplySalveV3()` (`008:141-150`)
 Generic apply (trigger 396). Slickness proof and salve clock, unless 391-395 charged this application under 0.1 s ago.
 
-### `ataxia_randomCureV3(kind, who, cure)` and `ataxia_knownCureV3(kind, who, aff)` (`ataxia/001_Miscellaneous_Aff_Tracking_Methods.lua:384`, `:401`)
-A cure that prints a second line naming what it took. `randomCure` runs `cure()` and keeps the branches from before and after. `knownCure` puts "before" back, applies what the action itself proved (anorexia for an eat, asthma for a smoke, impatience for a focus), takes out `aff`, and drops the pending guess. It returns false, doing nothing, unless the random cure was `who`'s, of this `kind`, under `ataxia_KNOWN_CURE_WINDOW` (0.5 s) ago, and nothing else changed the branches. See [03-trigger-integration.md](03-trigger-integration.md).
+### `ataxia_randomCureV3(kind, who, cure)` and `ataxia_knownCureV3(kind, who, aff)` (`ataxia/001_Miscellaneous_Aff_Tracking_Methods.lua:455`, `:475`)
+A cure that prints a second line naming what it took. `randomCure` runs `cure()` and keeps the branches from before and after. `knownCure` puts "before" back, applies what the action itself proved (anorexia for an eat, asthma for a smoke, impatience for a focus), takes out `aff`, and drops the pending guess. It returns false, doing nothing, unless the random cure was `who`'s, of this `kind`, under `ataxia_KNOWN_CURE_WINDOW` (0.5 s) ago, and nothing else changed the branches. The record for a late party call is narrowed to `aff` in either case. A tree, a class cure or a reset in between ends the link: the line can then name their work. See [03-trigger-integration.md](03-trigger-integration.md).
 
 ## Utility Functions
 

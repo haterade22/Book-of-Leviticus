@@ -227,7 +227,8 @@ function basher_engaged()
 	if not autoHarvesting and not autoExtracting then
 		search_targets()
 	end
-	send("config mapshow off")
+	-- CONFIG MAPSHOW is the player's own setting, and nothing here ever put it back (2026-12-24).
+	if ataxia_isMaintainer() then send("config mapshow off") end
   
   if ataxiaBasher.gemCloaking and gmcp.Room.Info.area == "Moghedu" then
     send("say Tulahuar")
@@ -254,11 +255,12 @@ function basher_engaged()
 		bardNeedRapierWield = false
 		
 		--tempo + compose set here at bash start (compose via ataxiaBasher_bardCompose; config bashCompose)
-  elseif gmcp.Char.Status.class == "Blue Dragon" or gmcp.Char.Status.class == "Golden Dragon" or gmcp.Char.Status.class == "Silver Dragon" or gmcp.Char.Status.class == "Green Dragon" or gmcp.Char.Status.class == "Red Dragon" then
-    changeHands("unwield left;unwield right;wield left fang;wield right shield")
+  elseif tostring(gmcp.Char.Status.class):find("Dragon", 1, true) then -- all six colours: the list had no Black Dragon
+    changeHands("unwield left;unwield right;" .. ataxia_dragonHands())
   elseif gmcp.Char.Status.class == "Runewarden" or gmcp.Char.Status.class == "Infernal" then
     local wield = ataxiaBasher_knightWield and ataxiaBasher_knightWield()
     if wield then changeHands("unwield left;unwield right;" .. wield) end
+    if gmcp.Char.Status.class == "Infernal" and ataxiaBasher_infernalStart then ataxiaBasher_infernalStart() end
   elseif gmcp.Char.Status.class == "Serpent" then
     -- The saved whip (`levi setup weapons`), as in each round. With no slot both words go out and the one that does not fit is refused at no
     -- cost; the whip comes last, because the rounds wield that word.
@@ -275,8 +277,6 @@ function basher_engaged()
     if staff then hands[#hands + 1] = "wield left " .. staff end
     if shield then hands[#hands + 1] = "wield right " .. shield end
     if #hands > 0 then changeHands(table.concat(hands, ";")) end
-  elseif gmcp.Char.Status.class == "Infernal" then
-    send("queue add hyena recall;queue add order hyena follow me")
   elseif gmcp.Char.Status.class == "Psion" then
     changeHands("unwield left;unwield right;wield right shield")
   elseif gmcp.Char.Status.class == "Blademaster" then
@@ -286,23 +286,20 @@ function basher_engaged()
   elseif gmcp.Char.Status.class == "Apostate" then
     changeHands("unwield left;unwield right;wield right shield")
   elseif gmcp.Char.Status.class == "Monk" then
+    -- The staff that every other place wields (`skstaff`, else the one in the inventory): the bare word took an illusion staff, and the form was refused.
+    local function monkStaff() return shikudo and shikudo.staffRef and shikudo.staffRef() or ataxia.getWeapon("staff2") end
+    local tekura = ataxiaBasher_monkSchool ~= nil and ataxiaBasher_monkSchool() == "tekura" -- also with no stance (basher/002)
     -- An int monk (v4.7.458, ataxiaBasher_monkIntSpec) always bashes in Rain form (Shikudo) or
     -- Dragon stance (Tekura), as crushbash does.
     if ataxia.settings.crushbash or (ataxiaBasher_monkIntSpec and ataxiaBasher_monkIntSpec()) then
-      if gmcp.Char.Vitals.charstats[4]:find("Stance") == 1 then
+      if tekura then
         if ataxia.vitals.stance ~= "Dragon" then
           send("drs")
         end
-      elseif gmcp.Char.Vitals.charstats[4]:find("Form") == 1 then
-        if ataxia.vitals.form ~= "Rain" then
-          send("adopt rain form")
-        end
-      else
-        if ataxia.vitals.form ~= "Rain" then
-          send("wield "..ataxia.getWeapon("staff2")..";adopt rain form")
-        end
+      elseif ataxia.vitals.form ~= "Rain" then
+        send("wield "..monkStaff()..";adopt rain form")
       end
-    elseif gmcp.Char.Vitals.charstats[4]:find("Stance") == 1 then
+    elseif tekura then
       if ataxia.vitals.stance ~= "Scorpion" then
         send("scs")
       end
@@ -311,7 +308,7 @@ function basher_engaged()
       -- bash start re-wielded and re-adopted Rain, resetting the kata chain. Only adopt when
       -- actually outside the Willow/Rain/Oak rotation.
       if ataxia.vitals.form ~= "Rain" and ataxia.vitals.form ~= "Oak" and ataxia.vitals.form ~= "Willow" then
-        send("wield "..ataxia.getWeapon("staff2")..";adopt rain form")
+        send("wield "..monkStaff()..";adopt rain form")
       end
     end
 	elseif ataxia_isClass("Apostate") then
@@ -331,7 +328,7 @@ function basher_engaged()
   -- class-conditional -- recorded rather than half-fixed.
   if string.find(ataxiaTemp.class, "fire") and ataxia_getPrio("burning") ~= 26 then
     ataxia_sendPrioSwap(
-      "curing priority burning 26;curing priority burning4 26;curing priority burning5 26", false)
+      "curing priority burning 26;curing priority burning4 26;curing priority burning5 26", false, true) -- sent once: it waits for the set's list
     send("manifest torch", false)
   end  
 end

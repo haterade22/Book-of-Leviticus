@@ -3,6 +3,7 @@
     python -B tools/death_replay.py 2026-12-14_145525               # writes scenarios/2026-12-14_145525.lua
     python -B tools/death_replay.py 2026-12-14_145525 --stdout      # print it instead
     python -B tools/death_replay.py <id> --from 14:53:50 --to 14:55:26 --force
+    python -B tools/death_replay.py 2026-12-24_145843 --raw --from 14:57:58   # from the raw wade record: no TODO in the timeline
 
 The three inputs (the same files tools/wade_report.py and tools/wade_death.py use):
   - the analysis   <repo>/../.wades/deaths/<id>.md          (wade_db.OUT; WHAT HAPPENED, WHERE IT WAS LOST, THE CHANGE)
@@ -22,16 +23,20 @@ replay test fails on a draft until its properties are written (src_new/tests/rep
 """
 import argparse
 import datetime
+import glob
+import json
 import math
 import os
 import re
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import decision_import as di  # noqa: E402
 import wade_db  # noqa: E402
 import wade_death  # noqa: E402
+import wade_raw  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
 SCEN = os.path.join(ROOT, "src_new", "tests", "replay", "scenarios")
@@ -600,6 +605,365 @@ def build(death_id, raw_path, dec_paths, analysis_path, lo=None, hi=None):
     return out
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# --raw: the draft from the RAW WADE RECORD (misc_scripts/026, tools/wade_raw.py), since 2026-12-21. It holds what the death text
+# does not: the room's list with its ids, Room.Info with the exits, every vitals packet with the mana, the afflictions. So no TODO is
+# left in the timeline. The boons, the affixes, the lives and the boss come from the wade log (<profile>/wades/*.jsonl).
+RAW_LINE = [re.compile(p) for p in (   # the lines that the harness has a trigger for (H.TRIGGERS), and no other line
+    r"^A tentacle shoots up from the ground, wraps itself around you, and drags you back to earth\.$",
+    r"^Balance used: [\d.]+s\.$", r"^You begin to tumble agilely to the \w+\.$", r"^You cease your tumbling\.$",
+    r"^You tumble out of the room\.$", r"^Your inelegant departure sends your pursuers", r"^The ring of shining metal carries you up",
+    r"^You land easily, back on the ground again\.", r"^You slip and fall on the ice", r"^You must regain (?:balance|equilibrium) first\.$",
+    r"^You are recovering equilibrium and cannot move yet\.$", r"^\[System\]: Running queued \w+ command: LVMOVE",
+    r"^\[System\]: Added LVMOVE to your ", r"^You are too stunned to be able to do anything\.$", r"^You are no longer stunned\.$",
+    r"^[a-z]+(?: \d+)? was added to your balance queue\.$", r"^The elixir heals and soothes you\.$",
+    r"^Your mind feels stronger and more alert\.$", r"^You feel your health and mana replenished\.$",
+    r"^The roaring inferno engulfs you", r"^A twisted nightmare forms", r"^Pale vapour spills", r"^Blinding light flashes across your vision, the sacred flames",
+    r"^A terrible flash and an instant of soul searing agony", r"^The pain of your burned skin meeting salve", r"^Flames lick around you",
+    r"^The fires consuming you diminish", r"^The raging fire about your skin goes out")]
+# Our own commands that a reader wants, by how they START: a command with words of a player in it (a tell) is none of them.
+RAW_OURS = re.compile(r"^(?:setalias lv\w+ |queue \w+ |cq \w+$|tumble \w+$|leap \w+$|fly$|land$|touch shield$|activate bloodshield$|(?:[nsewud]|ne|nw|se|sw)$)")
+
+
+# A queued entry or an alias of ours can hold words for a player (`setalias lvmove stand/say ...`): such a command is left out as a whole.
+# What stays is masked word by word: a word that is not in RAW_WORDS (a verb of ours, a direction, a queue) and not a number comes out as "?",
+# so no name can pass, whatever verb stood before it (review of ccfe08efa: "wt", "follow", "squad" and a say with an apostrophe had passed).
+RAW_WORDS = frozenset("""setalias lvmove lvbash queue add addclear addclearfull prepend insert clear free freestand bal eq eqbal cq all stand tumble leap
+    mountjump backflip fly land touch shield activate bloodshield clearqueue conjure lightwall glance bite garrote flay thrash backstab purge secrete camus
+    combination slice smash bisect frenzy claw devour rake falcon wield left right longsword scythe whip clot restore diagnose home ride
+    n e s w ne nw se sw north east south west northeast northwest southeast southwest up down in out""".split())
+
+
+def mask(cmd):
+    return re.sub(r"[^\W\d_]+\d*", lambda m: m.group(0) if m.group(0).lower() in RAW_WORDS else "?", cmd)
+
+
+RAW_TALK = re.compile(r"\b(?:say|says|tell|reply|whisper|yell|shout|pt|gt|ct|ht|ot|clan|emote|msg|message|write)\b", re.I)
+
+
+def raw_rows(path):
+    """[(seconds of the day, kind, text)] of one raw record."""
+    out = []
+    for _, raw in wade_raw.lines_of(path):
+        m = wade_raw.ROW.match(raw)
+        if m:
+            out.append((int(m.group(1)) * 3600 + int(m.group(2)) * 60 + int(m.group(3)) + int(m.group(4)) / 1000, m.group(5), m.group(6)))
+    return out
+
+
+def known_denizens():
+    """The names of the measured denizens (kb/mechanics/denizen-blows.json), lower case and without the article."""
+    with open(os.path.join(ROOT, "kb", "mechanics", "denizen-blows.json"), encoding="utf-8") as fh:
+        return frozenset(json.load(fh)["denizens"])
+
+
+def raw_record(folder, day, death_t):
+    """The raw record (one part) of `day` that holds the time `death_t`, or None."""
+    for path in sorted(glob.glob(os.path.join(folder, day + "_*.log*"))):
+        rows = raw_rows(path)
+        if rows and rows[0][0] <= death_t <= rows[-1][0]:
+            return rows
+    return None
+
+
+def wade_facts(profile, day, t):
+    """What the wade log said last before `t`: the boons held, the ripple, its affixes, the lives and the boss."""
+    out = {"boons": []}
+    for path in sorted(glob.glob(os.path.join(profile, "wades", day + "_*.jsonl"))):
+        with open(path, encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                at = time.localtime(r.get("t", 0))
+                if at.tm_hour * 3600 + at.tm_min * 60 + at.tm_sec > t:
+                    continue
+                if r.get("e") == "held":
+                    out["boons"] = [b[0] for b in r.get("b", [])]
+                elif r.get("e") == "claim" and r.get("ok") is not False and isinstance(r.get("b") or r.get("name"), str):
+                    out["boons"].append(r.get("b") or r.get("name"))
+                elif r.get("e") == "status":
+                    out.update(ripple=r.get("n"), affixes=r.get("affixes") or [], lives=r.get("lives"), boss=r.get("boss"))
+    return out
+
+
+def lua_list(items):
+    return "{ %s }" % ", ".join(items) if items else "{}"
+
+
+def lua_key(k):
+    return k if re.match(r"^[A-Za-z_]\w*$", k) and k not in ("end", "in", "and", "or", "not", "for") else "[%s]" % lua_str(k)
+
+
+def build_raw(death_id, rows, facts_, drows, lo, hi, cls, killer, version, own=()):
+    """The scenario as a list of lines, from the raw rows."""
+    boss, known = facts_.get("boss"), known_denizens()
+
+    def mob(name):
+        """The name of a denizen; "a denizen" for a word with a capital that no measured denizen has: it can be a player's name."""
+        m = re.match(r"^(?:a|an|the|some) ([A-Za-z' -]+)$", name)
+        return name if name == boss or m and (name == name.lower() or m.group(1).lower() in known) else "a denizen"
+
+    def fighter(i):
+        a = i.get("attrib") or ""
+        return "m" in a and "x" not in a and "d" not in a
+    v, affs, defs, here, room, walked, tgt = {}, set(), set(), {}, None, [], None
+    events, listed, sky = [], None, set()
+
+    def exits_of(js):
+        return [long_dir(d) for d in js.get("exits") or {} if long_dir(d)]
+    for n, (t, k, x) in enumerate(rows):
+        if t > hi:
+            break
+        live = t >= lo
+        if k == "V":
+            new = {}
+            for part in x.split():
+                a, _, b = part.partition("=")
+                if a in ("hp", "mp", "maxhp", "maxmp", "bal", "eq") and re.match(r"^\d+$", b):
+                    new[a] = int(b)
+            v.update(new)
+            if live:
+                events.append((t, 1, "vit = { %s }" % ", ".join("%s = %d" % (a, new[a]) for a in ("hp", "maxhp", "mp", "maxmp", "bal", "eq") if a in new)))
+        elif k in ("=aff", "=def"):
+            (affs if k == "=aff" else defs).clear()
+            (affs if k == "=aff" else defs).update(x.split())
+        elif k in ("+aff", "-aff", "+def", "-def"):
+            cur = affs if k.endswith("aff") else defs
+            (cur.add if k[0] == "+" else cur.discard)(x.strip())
+            if live:
+                events.append((t, 1, "%s = { %s = %s }" % (k[1:], lua_key(x.strip()), "true" if k[0] == "+" else "false")))
+        elif k == "I":
+            op, _, js = x.partition(" ")
+            try:
+                js = json.loads(js)
+            except ValueError:
+                continue
+            if op == "list":
+                here = {str(i["id"]): mob(i["name"]) for i in js if fighter(i)}
+                if live:
+                    events.append((t, 1, 'items = { op = "List", list = %s }' % lua_list(
+                        ['{ %s, %s }' % (i, lua_str(nm)) for i, nm in sorted(here.items())])))
+            elif op in ("add", "remove") and (fighter(js) or str(js.get("id")) in here):
+                if op == "add":
+                    here[str(js["id"])] = mob(js["name"])
+                else:
+                    here.pop(str(js["id"]), None)
+                if live:
+                    events.append((t, 1, 'items = { op = "%s", %s, %s }' % (op.capitalize(), js["id"], lua_str(mob(js["name"])))))
+        elif k == "R":
+            try:
+                js = json.loads(x)
+            except ValueError:
+                continue
+            num, d = js["num"], None
+            if room and num != room["num"]:
+                d = next((long_dir(a) for a, b in (room.get("exits") or {}).items() if b == num), None)
+            look = room is not None and num == room["num"]
+            room = js
+            det = js.get("details") or []
+            det = det if isinstance(det, list) else list(det) + list(det.values())
+            ind, hall = "indoors" in det, js.get("environment") == "Nothing"   # the tower's own hall: no roof, and no sky (034 S._noteSky)
+            if live:
+                events.append((t, 1, "room = %d%s, exits = %s%s" % (num, ", dir = %s" % lua_str(d) if d else "",
+                                                                   lua_list([lua_str(e) for e in exits_of(js)]),
+                                                                   ", indoors = true" if ind else ', env = "Nothing"' if hall else "")))
+            else:
+                if not (ind or hall or "underwater" in det or str(js.get("name")).startswith("Flying above")):
+                    sky.add(num)
+                if not look:
+                    walked.append((num, d, exits_of(js), t, ind, hall))
+        elif k == "T":
+            try:
+                js = json.loads(x)
+            except ValueError:
+                continue
+            if js.get("id") and str(js["id"]).isdigit():
+                tgt = str(js["id"])
+                hp = str(js.get("hpperc") or "").rstrip("%")
+                if live and hp.isdigit():
+                    nm = here.get(tgt)
+                    events.append((t, 1, "target = { id = %s, hp = %s%s }" % (tgt, hp, ", name = %s" % lua_str(nm) if nm else "")))
+        elif k == "P":
+            if live:
+                events.append((t, 1, "prompt = true"))
+        elif k == "|":
+            if x == "GO!" and not live:
+                walked, sky = walked[-1:], set()         # a new ripple: its map starts in this room
+            if not live:
+                continue
+            mh = HEALTH_LOST.match(x)
+            if mh:
+                events.append((t, 1, "hit = { %d, %s }" % (int(mh.group(1)), lua_str(mh.group(2)))))
+            elif any(p.search(x) for p in RAW_LINE):
+                events.append((t, 1, "line = %s" % lua_str(x.split(", retrieving")[0])))
+        elif k == ">" and live and x.strip() == "curing predict recklessness":
+            events.append((t, 1, 'predict = "recklessness"'))
+        elif k == ">" and live and RAW_OURS.search(x) and not RAW_TALK.search(x):
+            events.append((t, 5, "-- ours: %s" % mask(x[:120])))
+    state = None
+    # What only our own log has: the target (a pick is made ON the prompt, before its round), the explorer's steps, the live decisions.
+    prompts = [t for t, _, e in events if e == "prompt = true"]
+    last = None
+    first_tgt = None
+    for t, rec, f in drows:
+        g = f.get("tgt")
+        if g and g.isdigit() and g != last:
+            if t < lo:
+                first_tgt = g
+            else:
+                before = [p for p in prompts if t - 0.012 <= p <= t]
+                events.append((before[-1] if before else t, 0, "target = { id = %s }" % g))
+            last = g
+        if lo <= t <= hi and rec["sys"] in ("swarm", "danger", "curing") and (rec["pick"] or rec["hold"]):
+            events.append((t, 6, "-- live row: %s %s: %s" % (rec["sys"], rec["pick"] or "hold", ((rec["pickWhy"] or rec["hold"]) or "")[:170])))
+    for t, d in facts_.get("walks", []):
+        if lo - 1 <= t <= hi:
+            events.append((t, 4, "walk = %s" % lua_str(d)))
+    order = sorted(range(len(events)), key=lambda i: (events[i][0], 0 if events[i][1] == 0 else 1, i))
+    w = []
+    w.append("-- Death replay %s (ripple %s; %s, %s), from the raw wade record: tools/death_replay.py %s --raw." % (death_id, facts_.get("ripple"), cls, version, death_id))
+    w.append("-- Not in git: the record, <profile>/wades/deaths/%s.txt, the decision log. How a scenario works: ../README.md." % death_id)
+    w.append("return {")
+    w.append("  id = %s," % lua_str(death_id))
+    w.append("  draft = true,")
+    w.append("  death = %s, -- slain by %s, %s, %s" % (lua_str(fmt(hi)), killer, cls, version))
+    w.append("  start = %s," % lua_str(fmt(lo)))
+    w.append("  stop = %s," % lua_str(fmt(hi)))
+    w.append("  init = {")
+    start_room = walked[-1] if walked else (0, None, [], lo, False, False)
+    w.append("    class = %s, ripple = %s, maxhp = %s, maxmp = %s, room = %s," % (lua_str(cls), facts_.get("ripple"), v0(rows, lo, "maxhp"), v0(rows, lo, "maxmp"), start_room[0]))
+    if start_room[4]:
+        w.append("    indoors = true,")
+    if start_room[5]:
+        w.append('    env = "Nothing",')
+    if sky:
+        w.append("    sky = %s," % lua_list([str(num) for num in sorted(sky)]))
+    w.append("    run = { lives = %s%s }," % (facts_.get("lives") or "nil", ", boss = %s" % lua_str(boss) if boss else ""))
+    w.append("    affixes = %s," % lua_list([lua_str(a) for a in facts_.get("affixes", [])]))
+    w.append("    boons = %s," % lua_list([lua_str(b) for b in facts_["boons"]]))
+    w.append("    basher = { ownDenizens = %s }," % lua_list([lua_str(o) for o in own]))
+    w.append("    explore = true, walk = \"log\",")
+    w.append("    swarm = { enabled = true, threshold = 3 },")
+    w.append("  },")
+    w.append("  walked = {")
+    for num, d, ex, t, *_ in short_walk(walked):
+        w.append("    { %d, %s, %s }, -- %s" % (num, lua_str(d) if d else "nil", lua_list([lua_str(e) for e in ex]), fmt(t)))
+    w.append("  },")
+    w.append("  timeline = {")
+    # The state at the start: health, mana, afflictions, defences, who is here, the target.
+    s = state_at(rows, lo, mob, fighter)
+    first = ["vit = { %s }" % ", ".join("%s = %d" % (a, s["v"][a]) for a in ("hp", "mp", "bal", "eq") if a in s["v"])]
+    first.append('items = { op = "List", list = %s }' % lua_list(["{ %s, %s }" % (i, lua_str(nm)) for i, nm in sorted(s["here"].items())]))
+    if s["aff"]:
+        first.append("aff = { %s }" % ", ".join("%s = true" % lua_key(a) for a in sorted(s["aff"])))
+    if s["def"]:
+        first.append("def = { %s }" % ", ".join("%s = true" % lua_key(a) for a in sorted(s["def"])))
+    if first_tgt:
+        first.append("target = { id = %s%s }" % (first_tgt, ", hp = %s" % s["thp"] if s["thp"] and s["tgt"] == first_tgt else ""))
+    w.append("    { at = %s, %s }, -- the state at the start" % (lua_str(fmt(lo)), ", ".join(first)))
+    for i in order:
+        t, _, e = events[i]
+        w.append("    %s %s" % (e.replace("-- ", "-- " + fmt(t) + " ", 1), "") if e.startswith("--") else "    { at = %s, %s }," % (lua_str(fmt(t)), e))
+    w.append("  },")
+    w.append("  properties = {")
+    w.append("  },")
+    w.append("}")
+    return [x.rstrip() for x in w]
+
+
+def short_walk(walked):
+    """The walk without its repeats: a step back and forth over a door that was walked both ways before teaches the map nothing."""
+    out, seen = [], {}
+    for w in walked:
+        if out:
+            edge = (out[-1][0], w[0])
+            if len(out) > 1 and out[-2][0] == w[0] and seen.get(edge) and seen.get((w[0], out[-1][0]), 0) > 1:
+                seen[(w[0], out[-1][0])] -= 1
+                out.pop()
+                continue
+            seen[edge] = seen.get(edge, 0) + 1
+        out.append(w)
+    return out
+
+
+def v0(rows, lo, key):
+    out = None
+    for t, k, x in rows:
+        if t > lo and out is not None:
+            break
+        if k == "V":
+            m = re.search(r"\b%s=(\d+)" % key, x)
+            out = int(m.group(1)) if m else out
+    return out
+
+
+def state_at(rows, lo, mob, fighter):
+    """Vitals, afflictions, defences, the room's list and the target just before `lo`."""
+    s = {"v": {}, "aff": set(), "def": set(), "here": {}, "tgt": None, "thp": None}
+    for t, k, x in rows:
+        if t >= lo:
+            break
+        if k == "V":
+            for a, b in re.findall(r"\b(hp|mp|bal|eq)=(\d+)", x):
+                s["v"][a] = int(b)
+        elif k in ("=aff", "=def"):
+            s[k[1:]] = set(x.split())
+        elif k in ("+aff", "+def"):
+            s[k[1:]].add(x.strip())
+        elif k in ("-aff", "-def"):
+            s[k[1:]].discard(x.strip())
+        elif k == "I":
+            op, _, js = x.partition(" ")
+            try:
+                js = json.loads(js)
+            except ValueError:
+                continue
+            if op == "list":
+                s["here"] = {str(i["id"]): mob(i["name"]) for i in js if fighter(i)}
+            elif op == "add" and fighter(js):
+                s["here"][str(js["id"])] = mob(js["name"])
+            elif op == "remove":
+                s["here"].pop(str(js.get("id")), None)
+        elif k == "T":
+            m, h = re.search(r'"id":"(\d+)"', x), re.search(r'"hpperc":"(\d+)', x)
+            if m:
+                s["tgt"], s["thp"] = m.group(1), h.group(1) if h else None
+    return s
+
+
+def draft_raw(a, raw, decs, profile, day, lo, hi):
+    """The inputs of build_raw for one death. Raises NoDraft."""
+    header, rows, _ = read_raw(raw)
+    died = [t for t, x in rows if x.startswith("You have been slain by")]
+    if not died:
+        raise NoDraft("no death line in " + raw)
+    death_t = died[-1]
+    m = re.match(r"ripple (\d+), slain by (.+?), (\w+), (v[\d.]+)$", header or "")
+    if not m:
+        raise NoDraft("no header in " + raw)
+    rec = raw_record(a.records or wade_raw.client_folder(profile), day, death_t)
+    if not rec:
+        raise NoDraft("no raw wade record holds %s %s (they start on 2026-12-21)" % (day, fmt(death_t)))
+    lo = death_t - WINDOW if lo is None else lo
+    if rec[0][0] > lo:
+        raise NoDraft("the part of the raw record that holds the death starts at %s, after the start of the window (%s): give --from" % (fmt(rec[0][0]), fmt(lo)))
+    facts_ = wade_facts(profile, day, lo)
+    facts_["ripple"] = int(m.group(1))
+    facts_["walks"] = []
+    for path in decs:
+        head = di.parse(path)
+        if not (head["header"] or {}).get("started", "").startswith(day):
+            continue
+        for e in head["echoes"]:
+            w = WALK_ECHO.match(e["text"])
+            if w:
+                facts_["walks"].append((e["t"], w.group(1)))
+    drows = read_decisions(decs, lo - 120, death_t + 1, day)
+    return build_raw(a.death, rec, facts_, drows, lo, death_t if hi is None else hi, m.group(3), m.group(2), m.group(4), a.own)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("death", help="the death's name: <profile>/wades/deaths/<name>.txt")
@@ -611,6 +975,9 @@ def main(argv=None):
     ap.add_argument("--out", help="the file to write (default: src_new/tests/replay/scenarios/<name>.lua)")
     ap.add_argument("--stdout", action="store_true", help="print the draft, write nothing")
     ap.add_argument("--force", action="store_true", help="overwrite a scenario that exists")
+    ap.add_argument("--raw", action="store_true", help="from the raw wade record (since 2026-12-21): denizens, exits, mana and boons are filled in")
+    ap.add_argument("--records", help="the folder of the raw records (default: the client's own)")
+    ap.add_argument("--own", nargs="*", default=["falcon", "phantom grizzly bear"], help="the names of our own creatures (ataxiaBasher.ownDenizens)")
     a = ap.parse_args(argv)
     profile = a.profile or wade_db.find_profile()
     raw = wade_death.all_logs(profile).get(a.death) if profile else None
@@ -628,7 +995,10 @@ def main(argv=None):
         return 2
     analysis = os.path.join(a.wades, "deaths", a.death + ".md")
     try:
-        lines = build(a.death, raw, decs, analysis if os.path.exists(analysis) else None, lo, hi)
+        if a.raw:
+            lines = draft_raw(a, raw, decs, profile, day, lo, hi)
+        else:
+            lines = build(a.death, raw, decs, analysis if os.path.exists(analysis) else None, lo, hi)
     except NoDraft as exc:
         print("no draft: %s" % exc, file=sys.stderr)
         return 2

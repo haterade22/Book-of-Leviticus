@@ -623,6 +623,10 @@ describe("ESCAPE (S.playerOut, mnem out)", function()
     expect(S.playerOut()).toBe(false)
     expect(ataxiaTemp.escapeMode).toBeNil()
     expect(row("hold", "no cleared room next to this one -- nowhere SAFE to run to") ~= nil).toBe(true)
+    local ind, can = S._indoors, S._canHover -- outdoors, and the flight is refused: its reason stands in the same row
+    S._indoors, S._canHover = function() return false end, function() return false, "giant honey bee can fly and follows: the air is no way out" end
+    S.playerOut(); S._indoors, S._canHover = ind, can
+    expect(row("hold", "nowhere SAFE to run to (no flight: giant honey bee can fly and follows: the air is no way out)") ~= nil).toBe(true)
   end)
 
   it("a room with no denizen: heal here, no move", function()

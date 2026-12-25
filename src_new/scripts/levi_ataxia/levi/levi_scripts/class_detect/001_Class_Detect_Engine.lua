@@ -294,6 +294,23 @@ local function namesUs()
   return type(line) ~= "string" or line:lower():find("%f[%a]you[rs]*%f[%A]") ~= nil
 end
 
+-- The row holds our own name as a whole word: "Amranu whispers something to a Vodun doll of Sprucebruce." is all that a Shaman's victim reads.
+local function namesOurName()
+  local me = ataxia_myName and ataxia_myName()
+  return type(line) == "string" and type(me) == "string" and me ~= "" and line:lower():find("%f[%w]" .. me:lower() .. "%f[%W]") ~= nil
+end
+
+-- A name that has to do with us: the target, a listed enemy, or somebody who hit us and is still in the fight. `blows` holds those whose
+-- blow proved no class (classDetect.blowOnly): the class rows of a Psion never say "you", his blows do.
+local function ourFoe(name)
+  local low = name:lower()
+  local blow = (classDetect.state.blows or {})[low]
+  if blow and getEpoch() - blow < classDetect.config.combatTimeoutSeconds then return true end
+  if classDetect.state.hits[low] or (type(target) == "string" and target:lower() == low) then return true end
+  for _, foe in pairs(ataxiaTemp and ataxiaTemp.enemies or {}) do if type(foe) == "string" and foe:lower() == low then return true end end
+  return false
+end
+
 function classDetect.noteHit(attackerName, className)
   if not namesUs() then return end
   local st = classDetect.state
@@ -458,6 +475,12 @@ end
 function classDetect.setFor(className)
   local setName = classDetect.curingsetMap[className] or "normal"
   if not classDetect.validCuringsets[setName] or classDetect.inParty() then setName = "normal" end
+  -- The allowed sets are the maintainer's. A player who has not made this one got a refused switch ("You have no such set."), a
+  -- defence list written once more and the words "Switched curingset to", in each fight (2026-12-25). nil: no list was read yet.
+  if setName ~= "normal" and ataxia_curingsetHas and ataxia_curingsetHas(setName) == false then
+    holdWhy("no curing set `" .. setName .. "` on the server: normal stays (`curingset new " .. setName .. "` makes one)")
+    setName = "normal"
+  end
   return setName
 end
 
@@ -594,6 +617,15 @@ function classDetect.setAttackerClass(attackerName, className)
     return
   end
 
+  -- A stranger who hunts beside us (2026-12-24). Many class lines name no victim ("A translucent lash coalesces in Zed's hands", a bolt into
+  -- their own mob), and one of them ended our hunt: "ATTACKED by Zed while bashing", the queue cleared, the walk home. While the basher
+  -- is on such a line is a class to store, unless it holds our name, or the one it names is our target, a listed enemy, or has hit us in
+  -- this fight (a line with "you" of his, or a blow in the last 30 s).
+  if not namesUs() and not namesOurName() and ataxiaBasher and ataxiaBasher.enabled and not ourFoe(attackerName) then
+    storeClass(attackerName, className, "line")
+    return
+  end
+
   -- A new attacker, or a new class for the same name, has none of the old one's spec. Cleared BEFORE noteHit: the note
   -- (ataxiaDanger.hit, then the PvP advice, 054) reads facing(), which reads the spec. A spec trigger sets the new one AFTER
   -- this call, so until then the class alone stands. The same attacker in the same class keeps his spec.
@@ -674,6 +706,8 @@ end
 
 -- A line that names an attacker and proves no class: the knight we track, else "somebody is on us" (misc_scripts/036).
 function classDetect.blowOnly(name)
+  classDetect.state.blows = classDetect.state.blows or {}
+  classDetect.state.blows[name:lower()] = getEpoch() -- ourFoe
   if classDetect.refreshKnight(name) then return end
   if ataxiaDanger and ataxiaDanger.hit then ataxiaDanger.hit(name) end
 end
@@ -935,6 +969,7 @@ function classDetect.setup()
     end
     local plan = classDetect.planCuringsets(cs, wanted)
     for _, name in ipairs(plan.create) do send("curingset new " .. name, false) end
+    if #plan.create > 0 then ataxia_curingsetRefresh(nil, true) end -- setFor takes a set that is not in the list for missing
     classDetect.echo("Created <white>" .. #plan.create .. "<plum>, already present <white>"
       .. #plan.present .. "<plum>, no room for <white>" .. #plan.skipped .. "<plum>.")
     if #plan.skipped > 0 then

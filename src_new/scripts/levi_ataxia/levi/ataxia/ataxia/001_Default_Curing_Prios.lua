@@ -51,6 +51,11 @@ function ataxia_sendDefaultPrios()
     local function go()
       -- A switch since the first batch: the rest would land in that set. The table stays unsent.
       if (ataxiaPrioGen or 0) ~= gen then return end
+      -- The player asked for the package's values, so a swap that is up now goes back to them too (2026-12-24). Only the rows
+      -- that go out: after a switch in the middle the others keep the player's.
+      for aff, value in cmd:gmatch("(%a+%d*) (%d+)") do
+        if ataxia_prioOwnWritten then ataxia_prioOwnWritten(nil, aff, tonumber(value)) end
+      end
       sendPrio(cmd)
       -- Record what the server now holds only once the LAST command is out, so a disconnect
       -- halfway leaves the table marked unsent and the next login sends it again.

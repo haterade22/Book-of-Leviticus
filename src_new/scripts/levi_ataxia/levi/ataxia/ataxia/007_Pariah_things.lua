@@ -54,6 +54,9 @@ function pariah.reset()
   pariah.state.latencyTimer   = nil
   pariah.state.ensorcellTimer = nil
   pariah.state.expose         = false
+  -- Each login of each class came here, and SWARMS is a command of the Pariah: every other class got a refusal (2026-12-24).
+  local class = gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class
+  if class ~= "Pariah" then return false, "not a Pariah: no SWARMS" end
   ataxia_Echo("Reset pariah variables.")
   send("swarms", false)
 end

@@ -91,6 +91,14 @@ function ataxiaCheckForMissing()
 		ataxiaEcho("<green>bash rageraze on/off <NavajoWhite>to change.")
 	end
 
+	-- MORIMBUUL STOPS NO TRANSFIXATION (2026-12-24, OURS: transfixed 0.24 s after a draw). Taken off the saved list once; put back by hand it stays.
+	if type(ataxiaBasher.mnemLdeckBindings) == "table" and not ataxiaBasher.mnemLdeckBindingsRev then
+		for i = #ataxiaBasher.mnemLdeckBindings, 1, -1 do
+			if ataxiaBasher.mnemLdeckBindings[i] == "transfixation" then table.remove(ataxiaBasher.mnemLdeckBindings, i) end
+		end
+		ataxiaBasher.mnemLdeckBindingsRev = 1
+	end
+
 	-- Auto-feed from the horn of plenty when a starvation state is seen. Starvation
 	-- knocks you UNCONSCIOUS, which disables every other safety in the system, so this
 	-- defaults ON; `horn off` to disable.
@@ -109,7 +117,7 @@ function ataxiaCheckForMissing()
 	if ataxiaBasher.dwBoinad == nil then ataxiaBasher.dwBoinad = false end
 	if ataxiaBasher.dwCull == nil then ataxiaBasher.dwCull = false end
 	if ataxiaBasher.dwKeepers == nil then ataxiaBasher.dwKeepers = true end
-	-- Age ceiling for chrono re-ups paid in age (Flashforward's chrono blur). 400 is the
+	-- Age ceiling for the boosted Timequake distortion and the cash-in (basher/002). 400 is the
 	-- yellow/orange boundary in getAgeColour -- bashing must not price out the PvP kit.
 	if ataxiaBasher.dwAgeCap == nil then ataxiaBasher.dwAgeCap = 400 end
 
@@ -194,17 +202,38 @@ function ataxiaCheckForMissing()
 	--
 	-- If a real denizen ever does match one of these, exempt it with `bash notmine add <name>`
 	-- rather than loosening the keyword.
-	for _, mount in ipairs({
+	--
+	-- LEVITICUS'S ONLY (2026-12-24). Every player got these six at each login, so a wild war elephant was no target for them, and
+	-- `bash mine remove` came undone. Another player's mounts are found by their item ids (basher/013). The names leave such a save
+	-- once; a name that the player adds later stays. Nothing here runs before the game has said who we are.
+	local MOUNTS = {
 		"black dardanic stallion",
 		"lean grizzly bear",
 		"phantom grizzly bear", -- v4.7.445, user: "This is a mount and not to be killed"
 		"war elephant",
 		"massive dire wolf",
 		"withered crypt worm",
-	}) do
-		if ataxiaBasher.ownDenizens and not table.contains(ataxiaBasher.ownDenizens, mount) then
-			table.insert(ataxiaBasher.ownDenizens, mount)
-			ataxiaEcho("Mount <white>" .. mount .. "<NavajoWhite> added to your own denizens -- never targeted.")
+	}
+	local who = gmcp and gmcp.Char and (gmcp.Char.Name and gmcp.Char.Name.name or gmcp.Char.Status and gmcp.Char.Status.name)
+	if who and ataxiaBasher.ownDenizens and ataxia_isMaintainer() then
+		for _, mount in ipairs(MOUNTS) do
+			if not table.contains(ataxiaBasher.ownDenizens, mount) then
+				table.insert(ataxiaBasher.ownDenizens, mount)
+				ataxiaBasher.mountNamesOut = nil -- another character of this save gets them taken out again
+				ataxiaEcho("Mount <white>" .. mount .. "<NavajoWhite> added to your own denizens -- never targeted.")
+			end
+		end
+	elseif who and ataxiaBasher.ownDenizens and not ataxiaBasher.mountNamesOut then
+		ataxiaBasher.mountNamesOut = true
+		local out = {}
+		for _, mount in ipairs(MOUNTS) do
+			for i = #ataxiaBasher.ownDenizens, 1, -1 do
+				if ataxiaBasher.ownDenizens[i] == mount then table.remove(ataxiaBasher.ownDenizens, i); out[#out + 1] = mount end
+			end
+		end
+		if #out > 0 then
+			ataxiaEcho("Taken off your own denizens: <white>" .. table.concat(out, ", ") .. "<NavajoWhite>. They are the author's mounts. If one of "
+				.. "them is yours too, <green>bash mine add <name><NavajoWhite> puts it back.")
 		end
 	end
 

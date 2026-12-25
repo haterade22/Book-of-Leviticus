@@ -26,8 +26,10 @@ This is distinct from the basher's Mnemosyne handling: the basher treats Mnemosy
 | `mnemosyne/022_Wade_Stones.lua` | `ataxiaStones` (2026-12-14): WADE SKIP by itself (`mnem stones`): Lessers for Death's Demise on ripple 1, Classes, Legend on ripple 11; the stock from `ii stone` (trigger `mnemosyne/142`), the cast line (trigger `highlighting/059`), the run's uses on the run history ([12-wade-stones.md](12-wade-stones.md); the analysis: [kb/mechanics/wade-stones.md](../../../kb/mechanics/wade-stones.md)) |
 | `mnemosyne/024_Boon_Use.lua` | `ataxiaBoonUse` (2026-12-15): the registry of the boons' own commands (RESTORE for Robust Restoration, and since v4.7.787 for broken limbs that no salve mends), the census of what each boon needs, the "no automatic use yet" line, `mnem use` ("The automatic use of a boon", below) |
 | `mnemosyne/029_Cure_Watch.lua` | How much of each salve and elixir is left during the wade, and the alarm before one is gone (v4.7.787; [../supplies/README.md](../supplies/README.md), "The cure watch") |
-| `mnemosyne/030_Wait_Sip.lua` | The sip in a wait for health or mana with no denizen here (v4.7.796; [07-explorer.md](07-explorer.md), "The sip in the wait"), and the sip that cures with Physical Stimulant (`M._stimSip`, v4.7.822) |
+| `mnemosyne/030_Wait_Sip.lua` | The sip in a wait for health or mana with no denizen here (v4.7.796; [07-explorer.md](07-explorer.md), "The sip in the wait"), the sip that cures with Physical Stimulant (`M._stimSip`, v4.7.822), and the sip for health that a recklessness hides from the server's curing (`M._hiddenSip`, v4.7.853; [the safety doc](../basher/05-safety-systems.md), "Told or not") |
+| `mnemosyne/033_Basilisk_Gaze.lua` | `M.gaze`: a shadowy basilisk with four afflictions of the mind on us counts as a lock that forms (v4.7.853; `kb/mechanics/denizen-instant-kills.md`) |
 | `mnemosyne/031_Room_Window.lua` | The Room window (v4.7.824, `mnem room on`/`off`): the rounds that we can take before the escape line, each denizen with its health, its known blow (`~`: from an earlier ripple) and what CONSIDER said of it, what each glance saw next door, and what is ready. `P.lines(width)` is its whole text |
+| `mnemosyne/034_Sky_Rest.lua` | Against a boss who comes along at every way out: a walk to a room with an open sky and a rest in the air, and who it was that dragged us down (v4.7.854; [07-explorer.md](07-explorer.md), "A boss who follows") |
 | `mnemosyne/023_After_Death.lua` | After a tower death (2026-12-14): curing on again after the rebirth, the CURING IS OFF warning, the first attack in the death room waits once; then a pause of 120 s in the rebirth's room and a glance down, and the sweep starts again, the rooms of the death last (`mnem explore afterdeath`, on by default since v4.7.801) ([07-explorer.md](07-explorer.md), "After a tower death") |
 | `mnemosyne/024_Tender_Salve.lua` | A salve that hurts (2026-12-15): under a permanent tenderskin burning stays until its ticks cost one salve (a salve that takes one stack spends them), never below the escape line ([../curing/README.md](../curing/README.md), "Burning under a permanent tenderskin") |
 | `mnemosyne/008_Explorer.lua` | Auto-sweep the 4×4 (drives the basher in manual mode); pauses at the boon screen with the basher left on, auto-resumes on `GO!` |
@@ -111,9 +113,8 @@ A boon that would stop us walking ("You can no longer move normally": Boulder) i
 RECOMMEND, as the sweep and every escape walk. A boon whose use waits only for a setting of the player's counts as used once it is set (`024`
 `SETTING`: Vitalising Tincture and `ataxia.mnemosyne.tinctureCmd`).
 
-**Stage 2 (2026-12-15).** Mind Palace is the registry's second rule: CURSEWARD in a wait or a clear room while the curseward is down
-(our own first attack takes it down, 54 of 54 on 2026-12-24, so the cast before each step costs more than it gives: ledger T112),
-never in a fight; one gap of `WAIT_GAP` s holds every equilibrium spender in a wait (`024` `U._eqGap`). Homebound rides home at the panic
+**Stage 2 (2026-12-15).** Mind Palace was the registry's second rule until 2026-12-24: our own first attack ends the curseward, so LEVI does not cast it
+any more (`kb/mechanics/mnemosyne-boons.md`, "Mind Palace"). One gap of `WAIT_GAP` s holds every equilibrium spender in a wait (`024` `U._eqGap`). Homebound rides home at the panic
 floor through the Seclusion path of `009` (`S._seclusionReady`, `S.homeReturn`: the hermit first unless spent; the same state, holds and
 timeout; not in the raido's room; not speechless, petrified or with a lacerated or slashed throat, `S.SPEECH_BLOCKS`). Both are ON by
 default (the maintainer, 2026-12-15; the numbers: `kb/mechanics/mnemosyne-boons.md`, "Homebound and Seclusion: worth and cost");
@@ -152,19 +153,28 @@ decision waits for the rest of that trigger) `A.decide` takes 014 `M.recommendOf
 sort, Star of Winter, the health anchors: no order of its own) and sends one `boon claim <X>` through the BOON CLAIM alias, as a
 claim by hand, with one line `AUTOPICK: claims X -- <the advisor's top three reasons> (score N)` or `(band N <kind>)`.
 
-**It waits**, one line `autopick waits: <reason>` and one decision row (system `autopick`) per reason, when: the cape's timer is
-armed on the screen (021 owns it and claims); a hit on us came less than `FIGHT_QUIET` (5) s ago AND a denizen is in the room (v4.7.793: `M._denizenCount() == 0` in the holding room or after the last kill ends the wait; basher/003
-`bashStats.lastIncomingAt`, not our own bleeding) -- these two are looked at again every `RECHECK` (5) s while the screen is open; no
+**It waits**, one line `autopick waits: <reason>` and one decision row (system `autopick`) per reason, when: a hit on us came less than `FIGHT_QUIET` (5) s ago AND a denizen is in the room (v4.7.793: `M._denizenCount() == 0` in the holding room or after the last kill ends the wait; basher/003
+`bashStats.lastIncomingAt`, not our own bleeding) -- looked at again every `RECHECK` (5) s while the screen is open; no
 clean RECOMMEND (every option `r.blocked`: a conflict, inert, band 0; or redundant); a permanent harm in the RECOMMEND (014
 `M.harmOf`, the rule of every automatic claim of 2026-12-09); the advisor is not sure (no description of the RECOMMEND, or a tie with
 the next option: the same band and inner points, or the same score and anchor in today's sort, where the alphabet decides); the
 RECOMMEND is not an option of the open screen; a claim was already sent for it (by hand, by the cape, or ours).
 
+**The cape's pick is the backstop (v4.7.857).** Until then the cape's timer owned the screen, and autopick waited until 60 s before the stack's reset: seven screens of 192 s,
+22 of the 74 minutes of the Blademaster wade of 2026-12-24 (OURS). That wait gives a player time to read; with autopick on nobody reads, and a claim at once leaves about 235 s of the stack, not 59 s. So a clean RECOMMEND
+is claimed at once, and the claim ends the cape's timer (021 `C.onClaimSent`). On each screen that autopick leaves (no ranking, all blocked, a harm, not sure, not on the screen, a refused
+claim) the timer runs on and the cape claims as before. A second pick arms it again, and autopick's tick comes first. With autopick off nothing changed.
+
+**What an early claim cuts short.** The game counts down from the claim: 11 to 13 s to GO! (OURS, 8 screens), so the wave starts about 17 s after the screen, as it always did without a cape stack.
+Autopick does not look at health, mana or afflictions, and never did: at its 106 claims in our decision logs to 2026-12-24 health was 87% or more and mana 84% or more (OURS; afflictions are not in those rows). The
+wade stones go between the claim and GO!, Forgeweaver's armour changes at GO!. One screen keeps the wait for the cape: a red `STILL THE WADE` banner (food, 014 `M.foodBanner`; a cure that is
+out, 029) with a cape stack up. `WADE STILL` is for a boon screen or a shrine (not tried after a claim), so the player keeps those minutes (027 `redAlarm`). Without a stack autopick claims beside the banner, as before.
+
 **Where a screen's ~5 s goes (log of 2026-12-21, OURS: screen up 10:26:18.7, `boon contemplate` 10:26:22.96, `boon claim` 10:26:23.58).** Not `FIGHT_QUIET` (the last hit was 6.9 s before the advice). It is the advisor's own `M.BOON_FILL_IDLE` = 4 s (004, `_offerAdvice`) plus one contemplate answer. A shorter idle with autopick on would save about 2.5 s a screen, but the idle guards the single capture slot; not changed.
 
 **A reroll first (v4.7.832; the maintainer, 2026-12-23: "Sometimes I see one I like and select that and then boon reroll to get another set ... IF we dont have good boons try
 a boon reroll. We tend to keep them a lot").** The advisor writes `ranked.reroll` and `ranked.rerollWhy` (014 `M.rerollAdvice`; it judges by the bands in both orders). When it is true, `A.reroll` sends
-`boon reroll` instead of a claim or a wait, also on the second pick of a boss screen. Not in a fight, and not while the cape's stack is about to end. The new set opens a new screen with the
+`boon reroll` instead of a claim or a wait, also on the second pick of a boss screen. Not in a fight, and not while the cape's stack is about to end. A claim by hand or by the cape while the reroll waits for its set ends autopick's part (v4.7.857). The new set opens a new screen with the
 same pick number (`ataxiaTemp.mnemLastPick` tells the advisor that one pick is left, until GO!). No new set in 4 s, or `You have no boon rerolls remaining.` (170): the set that stands is
 claimed from. The rule and its numbers: `kb/mechanics/mnemosyne-boons.md`, "Boon rerolls".
 
@@ -175,8 +185,7 @@ makes it `other`. A second pick (`Claim another boon.`, 130) is the game's own r
 screen (other names, or the same names after a claim) gets its own claim; a re-print of the open screen is the same one. GO!, a
 pause, a run's start or end, and leaving the tower close the screen. Session state only: `ataxiaTemp.autoPick`.
 
-**Not covered.** Nothing sends WADE after the claim: the wade goes on when the player wades (the explorer resumes at GO!). The
-cape's pick waits up to (reset - 60 s) from the last kill, so with a cape stack the screen is claimed later. Tests:
+**Not covered.** Nothing sends WADE after the claim: the wade goes on when the player wades (the explorer resumes at GO!). Tests:
 `src_new/tests/test_auto_pick_2026_12_17.lua` (the live screen of ripple 10 from `kb/raw/live/boon_claim_refused_2026-12-03.txt`).
 Live checks 480-482.
 
@@ -224,6 +233,10 @@ unknown", or the text of the boon's own record category. Only a GAIN (`+N% ...`)
 the category fix of the review of v4.7.644 (the reference keeps the 10 points of an empty or AOE category inside the band):
 `docs/plans/boon-bands.md`, "Parity". A new score part whose text a band depends on needs a row in `bandTag` and a test
 in `src_new/tests/test_boon_bands.lua`; the tests there also run the real scorer on real boon texts, one per band.
+
+**A claim by hand of a boon that is a danger asks once (v4.7.859, `M.claimHeld`, `mnemosyne/004`, asked by the alias BOON CLAIM).** For `r.eqLock`,
+`r.noMove` (Boulder) and `r.manaIsLife` (Font of Creation) the first claim is not sent; the same claim within `M.CLAIM_AGAIN` (10 s) goes. Any other
+block holds nothing. Tests: `test_claim_held_2026_12_24.lua`.
 
 **Permanent confusion is blocked (`r.eqLock`, 2026-12-14; deaths 2026-12-10 15:49 and 17:36, Meathead).** `M.scoreBoon` reads the
 boon's own text (`M._permanentAffsFrom`), so any boon with that cost is blocked, not only Meathead. It is red, `DO NOT TAKE`, last in both

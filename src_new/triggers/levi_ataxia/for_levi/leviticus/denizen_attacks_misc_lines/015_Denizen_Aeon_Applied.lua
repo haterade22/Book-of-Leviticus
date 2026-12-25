@@ -53,6 +53,7 @@ if type(target) == "number" and ataxiaBasher and ataxiaBasher.enabled and ataxia
   ataxiaBasher_dsSetAff(target, "aeon")
   if ataxiaBasher_dwConfirm and line:find("Bending your formidable will", 1, true) then
     ataxiaBasher_dwConfirm("curse")
+    if ataxiaBasher_brFired then ataxiaBasher_brFired() end -- basher/001: the global cooldown starts, a used free charge stays used
   end
   if ataxiaBasher_dsAlert then
     ataxiaBasher_dsAlert("AEON on " .. tostring(target) .. " -- mob attacks slower", "yellow")

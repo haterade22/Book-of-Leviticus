@@ -12,6 +12,7 @@ import os
 import re
 import sys
 import tempfile
+import time
 import unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -272,6 +273,116 @@ class Extraction(Fixture):
     def test_no_raw_text_is_no_draft(self):
         os.remove(self.raw)
         self.assertEqual(self.run_main()[0], 2)
+
+
+RECORD = """# LEVI wade record | version 4.7.829 | started 2026-12-14 10:13:00 | part 1
+10:13:00.000 V bal=1 eq=1 hp=10000 maxhp=10000 mp=8000 maxmp=8000
+10:13:00.000 R {"environment":"Nothing","exits":{"e":501},"name":"The hall","num":500}
+10:13:00.500 R {"environment":"Urban","exits":{"w":500},"name":"The first ripple","num":499}
+10:13:00.600 | GO!
+10:13:01.000 R {"environment":"Nothing","exits":{"e":503},"name":"The hall","num":500}
+10:13:02.000 R {"details":["indoors"],"environment":"Urban","exits":{"e":504},"name":"A cellar","num":503}
+10:13:03.000 R {"environment":"Urban","exits":{"w":503,"e":501},"name":"Ash","num":504}
+10:14:00.199 I list []
+10:14:00.200 R {"exits":{"w":500,"s":502},"name":"Crater","num":501}
+10:14:00.200 +aff asthma
+10:14:10.297 I list [{"attrib":"m","id":"900001","name":"a lesser fire elemental"},{"attrib":"md","id":"900002","name":"the corpse of an imp"}]
+10:14:10.300 R {"exits":{"n":501},"name":"Rapids","num":502}
+10:14:10.310 > queue addclear free garrote 900001
+10:14:10.320 > tell Zelphar where are you
+10:14:10.330 > setalias lvmove stand/say meet me Zelphar
+10:14:10.331 > queue addclear free wt Zelphar meet at the gate
+10:14:10.332 > queue addclear free follow Zelphar
+10:14:10.333 > setalias lvmove stand/'meet me Zelphar
+10:14:10.334 > queue addclear free squad Zelphar run
+10:14:10.335 > queue addclear free tells Zelphar hello
+10:14:10.336 I add {"attrib":"m","id":"900009","name":"the loyal hound of Zelphar"}
+10:14:10.337 I add {"attrib":"m","id":"900010","name":"Zelphar"}
+10:14:10.338 I add {"attrib":"m","id":"900011","name":"an elite Quisalis assassin"}
+10:14:10.340 > curing predict recklessness
+10:14:11.000 V hp=3700 mp=4000
+10:14:11.001 | Health lost: 2803 (fire).
+10:14:11.001 | Zelphar tells you, "where are you?"
+10:14:11.002 | Balance used: 2.8s.
+10:14:11.002 | A tentacle shoots up from the ground, wraps itself around you, and drags you back to earth.
+10:14:11.003 P
+10:14:20.000 V hp=0
+"""
+WADE = """{"e":"held","t":%d,"b":[["Roll Hide",1],["Savant",1]]}
+{"e":"claim","t":%d,"b":"Bloodscent","ok":false}
+{"e":"claim","t":%d,"b":"Resourceful","ok":true}
+{"e":"status","t":%d,"n":39,"affixes":["Heretical"],"lives":2,"boss":"Ironbeard, the Magnanimous"}
+"""
+
+
+class RawRecord(Fixture):
+    """--raw: the draft from the raw wade record."""
+    def setUp(self):
+        super().setUp()
+        self.records = os.path.join(self.tmp.name, "records")
+        write(self.records, "2026-12-14_101300_Serpent.log", RECORD)
+        at = int(time.mktime((2026, 12, 14, 10, 13, 5, 0, 0, -1)))
+        write(self.profile, os.path.join("wades", "2026-12-14_101300_Serpent.jsonl"), WADE % (at, at, at, at))
+
+    def raw_draft(self):
+        code, err = self.run_main("--raw", "--records", self.records)
+        self.assertEqual(code, 0, err)
+        return self.draft()
+
+    def test_rooms_lists_mana_and_the_wade_facts_are_filled_in(self):
+        text = self.raw_draft()
+        self.assertNotIn("TODO", text)
+        self.assertIn('{ 900001, "a lesser fire elemental" }', text)
+        self.assertIn("room = 502", text)
+        self.assertIn("mp = 4000", text)
+        self.assertIn('boons = { "Roll Hide", "Savant", "Resourceful" }', text)  # not the claim that the game did not confirm
+        self.assertIn('affixes = { "Heretical" }', text)
+        self.assertIn("lives = 2", text)
+        self.assertIn('predict = "recklessness"', text)
+        self.assertIn('line = "Balance used: 2.8s."', text)
+        self.assertIn('line = "A tentacle shoots up', text)
+
+    def test_the_rooms_with_an_open_sky_are_those_of_this_ripple_with_no_roof(self):
+        text = self.raw_draft()
+        self.assertIn("sky = { 504 }", text)                      # not the cellar, not the hall, not a room of the ripple before the GO!
+        self.assertNotIn('env = "Nothing"', text)                 # the window starts in Ash, 504
+
+    def test_the_hall_says_its_environment(self):
+        code, err = self.run_main("--raw", "--records", self.records, "--from", "10:13:01.500")
+        self.assertEqual(code, 0, err)
+        text = self.draft()
+        self.assertIn('    env = "Nothing",\n', text)             # the room at the start of the window
+        self.assertNotIn("sky =", text)
+
+    def test_no_word_to_or_from_a_player_reaches_the_draft(self):
+        text = self.raw_draft()
+        self.assertIn("ours: queue addclear free garrote 900001", text)
+        self.assertIn("ours: queue addclear free ? ?", text)
+        for word in ("Zelphar", "meet", "where are you", "tells", "gate", "hello", "squad"):
+            self.assertNotIn(word, text)
+
+    def test_a_name_with_a_capital_is_a_denizen_only_when_it_was_measured(self):
+        text = self.raw_draft()
+        self.assertIn('900011, "an elite Quisalis assassin"', text)
+        self.assertIn('900009, "a denizen"', text)
+        self.assertIn('900010, "a denizen"', text)
+
+    def test_a_window_that_starts_before_the_record_is_no_draft(self):
+        code, err = self.run_main("--raw", "--records", self.records, "--from", "10:12:00")
+        self.assertEqual(code, 2)
+        self.assertIn("give --from", err)
+
+    def test_the_list_stands_before_its_room(self):
+        text = self.raw_draft()
+        self.assertLess(text.index('{ 900001, "a lesser fire elemental" }'), text.index("room = 502"))
+
+    def test_a_death_with_no_record_is_no_draft(self):
+        self.assertEqual(self.run_main("--raw", "--records", os.path.join(self.tmp.name, "empty"))[0], 2)
+
+    def test_a_walk_back_and_forth_is_kept_short(self):
+        there, back = (501, "east", {}), (500, "west", {})
+        walked = [(500, None, {})] + [there, back] * 6
+        self.assertLess(len(dr.short_walk(walked)), 8)
 
 
 if __name__ == "__main__":

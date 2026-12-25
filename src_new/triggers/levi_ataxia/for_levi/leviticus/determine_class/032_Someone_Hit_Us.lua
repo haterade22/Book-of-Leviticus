@@ -50,13 +50,18 @@ patterns:
   type: 1
 - pattern: '^The blade of (\w+) is a blur as \w+ moves forward, slicing into you\.'
   type: 1
+- pattern: '^(\w+)''s prosodion to honour the Gods calls Their might down upon you\.$'
+  type: 1
+- pattern: '^(\w+) misses you with \w+ dirk by a hair\.$'
+  type: 1
 ]]--
 
 -- Lines that name an attacker and prove no class (two group fights, 2026-12-02). They count for "who is on
 -- us" (misc_scripts/036_Group_Danger); the class stays with the triggers next to this one.
--- The fourth line is an attack that EPITOMISE avoided: the attacker is still on us. The last four are a knight's blade on
+-- The fourth line is an attack that EPITOMISE avoided: the attacker is still on us. Lines 6 to 9 are a knight's blade on
 -- no named limb (kb/raw/logs/ours/2026-12-16_085948_Arcturus.log; the blur: 2026-12-18_133723_Proficy.log). On a limb the same
 -- blows are in 011_Knight_DWC: the jab and the blur from the start, the slash and the swing only since 2026-12-21.
+-- The last two are a Bard's prosodion (the only row at us of Eoka, 2026-11-03) and a Serpent's dirk that misses (2026-12-24).
 -- When he is the knight we already track, the blow also keeps his curing set (class_detect/001 classDetect.blowOnly).
 if classDetect and classDetect.blowOnly then
   classDetect.blowOnly(matches[2])

@@ -54,6 +54,6 @@ selectString(matches[2], 1)
 fg("red")
 deselect()
 
-if ataxia_needReject() then
+if ataxia_needReject(person) then
 	send("queue addclear free reject "..ataxiaTemp.reject..ataxia.settings.separator.."enemy "..person,false)
 end

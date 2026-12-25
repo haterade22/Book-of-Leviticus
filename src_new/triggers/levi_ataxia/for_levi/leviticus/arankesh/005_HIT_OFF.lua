@@ -36,4 +36,5 @@ patterns:
   type: 3
 ]]--
 
-expandAlias("goto 39952")
+-- Nobody else is walked back without having asked (2026-12-24).
+if ataxia_ownOnly() then expandAlias("goto 39952") end

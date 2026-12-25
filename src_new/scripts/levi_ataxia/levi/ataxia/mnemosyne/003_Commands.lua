@@ -113,8 +113,9 @@ function M.help()
     { "mnem explore [on|off|status]", "Auto-sweep the 4x4, clear rooms, stop at the boon screen" },
     { "mnem explore why", "Why is the sweep not moving? Per-exit refusal reasons" },
     { "mnem explore glance [on|off]", "Look before stepping into a never-walked room (lava pass-through)" },
+    { "mnem explore deadlydoor [on|off]", "A room whose denizens deal 145% of your health in 10 s, seen by that look, waits for the other rooms; after a death of yours the look goes through walked doors too (below ripple 50)" },
     { "mnem explore afterdeath [on|off|<seconds>]", "After a tower death: pause (120 s) so that the denizens can go back, then start the sweep again when healed and cured, the rooms of the death last; the death-room hold covers those rooms (ON by default)" },
-    { "mnem swarm [on|off|assess <n>|deep <r> <n>|icewall|leap|fly|kite|panic|escape|panicat|escapeat|recoverat]", "Multi-mob tactics + low-HP escape (fly/retreat instead of shield-in-place)" },
+    { "mnem swarm [on|off|assess <n>|deep <r> <n>|icewall [on|off|maklak]|leap|fly|sky|kite|panic|escape|panicat|escapeat|recoverat]", "Multi-mob tactics + low-HP escape (fly/retreat instead of shield-in-place)" },
     { "mnem swarm magikite [on|off]", "Magi in danger: cast (stormhammer at 3+, staffcast at 1-2), step out, come back" },
     { "mnem swarm chases [reset]", "Which denizen kinds follow us when we step out (seen in this install, with the built-in start); reset clears what was seen" },
     { "mnem swarm hitrun [on|off|from <wade>|hit <health>|rate <pct>]", "Hard hitters (wade 30+, one attack of 4000+; or any wade, the room's denizens took 30% of our health in 6 s): hit, step out, one heal, back in" },
@@ -134,9 +135,9 @@ function M.help()
     { "mnem boondb [filter|export|import|pull]", "All-time BOON catalogue (own file; filter matches name, effect or category; pull = the run tracker's shared list)" },
     { "mnem advise", "Score the last boon offer against what you hold (defence first) and recommend one" },
     { "mnem capepick [on|off|at <s>|reset <s>|forget]", "Death cape: claim the RECOMMEND <s> s (60) before the stack's reset (180 s told, or measured); bare = status" },
-    { "mnem autopick [on|off]", "Claim the advisor's RECOMMEND on each boon screen by itself, and sanctify the first shrine; waits (one line) on a block, a harm, a tie, no description, the cape's pick or a fight (OFF by default); bare = status" },
+    { "mnem autopick [on|off]", "Claim the advisor's RECOMMEND on each boon screen by itself, and sanctify the first shrine; waits (one line) on a block, a harm, a tie, no description or a fight (OFF by default); bare = status" },
     { "mnem stones [on|off|check]", "Wade stones: WADE SKIP by itself (Lessers on the screen of ripple 1, Classes on the next ones, Legend on ripple 11, Defence on the others up to ripple 19); bare = stock, uses and the next one" },
-    { "mnem use [on|off]", "The boons that you hold: which ones the package uses by itself, and which ones it cannot; off stops the commands of mnemosyne/024 (RESTORE, CURSEWARD)" },
+    { "mnem use [on|off]", "The boons that you hold: which ones the package uses by itself, and which ones it cannot; off stops the commands of mnemosyne/024 (RESTORE)" },
     { "mnem use homebound on|sketch|off", "Homebound: lay the raido on the descent, RIDE HOME at the panic floor (on by default)" },
     { "mnem use seclusion on|sketch|off", "Seclusion: activate the hermit on the descent, fling it at the panic floor (on by default)" },
     { "mnem use tincture <command>|off", "Vitalising Tincture: the command that imbibes it at the escape line (imbibe nutritional)" },
@@ -405,6 +406,20 @@ function M.command(rest)
       if ataxia_saveSettings then ataxia_saveSettings(false) end
       M.echo("Explore glance recon: " .. (ataxia.settings.reporting.glance and "ON" or "OFF")
         .. " (look before stepping into a never-walked room; plans the lava pass-through door).")
+    elseif sub == "deadlydoor" then
+      ataxia.settings = ataxia.settings or {}
+      -- Only `false` is off: a save with no setting is on (2026-12-24). `status` and a bare word change nothing.
+      if subarg ~= "" then
+        if subarg:lower() ~= "on" and subarg:lower() ~= "off" then return M.echo("Usage: mnem explore deadlydoor [on|off]") end
+        ataxia.settings.mnemDeadlyDoor = subarg:lower() == "on"
+        if ataxia_saveSettings then ataxia_saveSettings(false) end
+      end
+      local line, able, why = M._deadlyLine(), M._glanceAble()
+      M.echo("A deadly room behind a door: " .. (not M._deadlyDoorOn() and "<grey>OFF<reset> -- the sweep takes it like any other room."
+        or not line and "<grey>OFF<reset> -- your setting `swarm.leaveRate` is 0."
+        or not able and "<grey>ON, but not now<reset> -- it needs the look through the door, and " .. why .. "."
+        or "<green>ON<reset> -- when the look shows denizens that deal " .. math.floor(line) .. "% of your health in 10 s, it waits while another room is free; after a death of yours the sweep looks through the doors that it walked before, too (below ripple 50).")
+        .. " (<a_darkmagenta>mnem explore deadlydoor on|off<reset>)")
     else M.exploreToggle() end
   elseif cmd == "swarm" then
     local S = M.swarm
@@ -466,7 +481,13 @@ function M.command(rest)
         else
           M.echo("Usage: mnem swarm greater [on|off|list|add <name>|remove <name>]")
         end
-      elseif sub == "icewall" or sub == "leap" or sub == "fly" or sub == "kite" or sub == "panic" or sub == "escape" then
+      elseif sub == "icewall" then
+        sc.icewall = (rest2 or ""):lower() == "maklak" and "maklak" or M._toggleState(rest2, sc.icewall) -- "maklak": S._crowdWall
+        ataxia_saveSettings(false)
+        M.echo("icewall " .. (sc.icewall == "maklak" and "<green>MAKLAK<reset>: a new wall only with Maklak's Promise, or before two greater elementals"
+          or sc.icewall and "<green>ON<reset>: in each crowded room indoors. `mnem swarm icewall maklak`: only where it holds them"
+          or "<grey>off") .. ".")
+      elseif sub == "leap" or sub == "fly" or sub == "sky" or sub == "kite" or sub == "panic" or sub == "escape" then
         sc[sub] = M._toggleState(rest2, sc[sub])
         ataxia_saveSettings(false)
         M.echo(sub .. " " .. (sc[sub] and "<green>ON" or "<grey>off") .. ".")
@@ -660,7 +681,7 @@ function M.command(rest)
     elseif sub == "import" or sub == "load" then
       local added, enriched = M._boonDbLoad()
       M.echo("Boon database loaded -- <green>" .. added .. "<reset> new, <cyan>" .. enriched
-        .. "<reset> filled in. (A merge: an import can only ever add.)")
+        .. "<reset> filled in or renewed. (A merge: it blanks nothing; a text gives way only to one from a better source.)")
     else
       M.reportBoonDb(arg)
     end

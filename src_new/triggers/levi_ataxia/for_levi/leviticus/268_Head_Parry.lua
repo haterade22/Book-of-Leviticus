@@ -32,7 +32,7 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^In a single motion, you draw Blazing Flames from its scabbard and loose a vicious rising slash at (\w+)'s head\.$
+- pattern: ^In a single motion, you draw .+ from its scabbard and loose a vicious rising slash at (\w+)'s head\.$
   type: 1
 - pattern: '1'
   type: 5

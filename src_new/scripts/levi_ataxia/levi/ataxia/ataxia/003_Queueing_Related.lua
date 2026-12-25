@@ -1356,6 +1356,7 @@ function ataxia_roundHeld(text, qtype)
   if type(text) ~= "string" then return false, "no held command text" end
   -- No `qtype`: the "was added" line of a hold (001, 007). Trigger 114 gives one for "[System]: Added", which is our own queue command.
   if not qtype and ataxiaRoundMark and ataxiaRoundMark.held then ataxiaRoundMark.held(text) end
+  if not qtype and ataxiaBasher_dwAeonicHeld then ataxiaBasher_dwAeonicHeld(text) end -- the Depthswalker's cash-in (basher/002)
   local state = attackQueueState()
   queueNames(state)
   local full = matches and matches[1] or ""
@@ -1545,8 +1546,9 @@ end
 -- server never took (a dropped link) must not be trusted. The game echoes each set
 -- (`Alias "lvmove" will now execute: ...`); trigger 800 gags it.
 --
--- The names. At most 12 characters (HELP ALIASES), and none of the round shim's `lv<type>` names.
-ataxia_CHAIN_ALIASES = { lvmove = true }
+-- The names. At most 12 characters (HELP ALIASES), and none of the round shim's `lv<type>` names. "move": the chain takes us
+-- out of the room (the prone shield hold below ends for it). `lvsong` is the Bard's compose (basher/002, 2026-12-24).
+ataxia_CHAIN_ALIASES = { lvmove = "move", lvsong = "song" }
 
 -- Split a chain into its commands: a table as given, or a string on `;` and the player's separator.
 local function chainPieces(cmds)
@@ -1729,7 +1731,7 @@ local PRONE_HOLD_MOVERS = { leap = true, mountjump = true, tumble = true, jump =
 
 local function proneHoldIsMove(payload)
   local low = payload:lower()
-  if ataxia_CHAIN_ALIASES and ataxia_CHAIN_ALIASES[low:match("^%s*(%S+)%s*$") or ""] then return true end
+  if ataxia_CHAIN_ALIASES and ataxia_CHAIN_ALIASES[low:match("^%s*(%S+)%s*$") or ""] == "move" then return true end
   local sep = ataxia and ataxia.settings and ataxia.settings.separator
   if type(sep) == "string" and sep ~= "" and sep ~= ";" then low = low:gsub((sep:gsub("%p", "%%%0")), ";") end
   for piece in low:gmatch("[^;]+") do

@@ -38,6 +38,7 @@ python tools/wade_report.py faults on|off|report   # the fault detectors (below)
 python tools/wade_report.py faults exclude 2026-12-14_130945_flag <reason...>   # a test FLAG leaves the weekly counts and the hand-off; `include <id>` takes it back
 python tools/wade_faults.py scan --days 3   # the detectors on the real data, printed, nothing written
 python tools/live_proof.py check               # every Open row of docs/live-checks.md is classified in docs/live-checks-proof.json (below)
+python tools/live_proof.py parked --log <record>   # the parked rows that this wade or fight can answer (`docs/live-checks.md`, "Parked rows")
 python tools/live_proof.py scan --dry --out <folder>   # which rows the logs prove: a copy of state.json, nothing posted
 python tools/wade_strategy.py run --dry --out <folder> # the decision of the week on the real database: nothing posted
 python tools/wade_report.py strategy acted|declined|reopen <key> [note...]   # the maintainer's word on the weekly advice
@@ -326,8 +327,9 @@ player" below):
     resistance or a weakness is multiplied by the share / (1/3), at least 0.25 and at most 2.0 (`resistShare` and its neighbours). Three types of
     a third each make all damage, so the scale stays that of `resistAllPerPct` (3). A type that ranks in our top 4 by share in the same row (`ataxiaWades.dmgRank`) and is 10% of our damage or more counts 3 times on top (`resistTopN`, `resistTopLeast`, `resistTop`; the maintainer, 2026-12-07: a reduction to our top types "reduces the most damage we take ... a lot throughout a wade"). Battle-Scarred (10% physical, physical 40%) went from 12 points to 36. There is one row for each start ripple (1, 11, 21, 31); the screen
     takes the deepest one at or below its ripple that has 30 ripples of 3 wades, because a boon taken now pays from now on. **A class with 30 ripples but fewer wades
-    uses its own row all the same (2026-12-24)**, and the line says so: `physical: 46% of damage taken (58 ripples from ripple 11, 2 wades)`. Until then every type weighed the same for it. A class
-    with no row stays flat. The share is what came
+    uses its own row all the same (2026-12-24)**, and the line says so: `physical: 46% of damage taken (58 ripples from ripple 11, 2 wades)`. Until then every type weighed the same for it. **A class
+    with no row, or with a row of fewer than 30 ripples, reads the pool of all classes** (v4.7.857), from 30 ripples of 3 wades on, and the line ends with
+    `all classes`: `physical: 48% of damage taken (824 ripples, all classes)`. The share is what came
     through our resistances: a resistance that we held makes its type look smaller, and 014 also cuts a type that we resist 30% or more
     (`resistSaturated`), so such a type counts low twice;
   - `wade ends: 24% MORE per "..." boon held (310 wades)` (its kind; the base is the wades of the analysis), or `wade ends: 20% fewer while
@@ -566,6 +568,300 @@ got the same from the raw files without seeing our number (`tools/repeats.py`, c
 - **Volcanic inferno** took 185,393 health at ripples 59 and 60 (105 ticks, about 1,859 every 5 s in every room): only fewer seconds help.
 - **The waits of ripple 58** are the rule for Haemophiliac (mana back to 95%).
 
+## Seconds beside an enemy without an attack (wades of 2026-12-22 afternoon to 2026-12-24)
+
+Question: while a hostile denizen is in our room, which seconds does no attack of ours cover, and what took them? An attack covers the balance or the
+equilibrium that it costs, from its own line on. Nine raw records, two classes (Runewarden and Serpent), 37,028 s of wade, all OURS, counted once (UNCHECKED). The scripts and
+their rows: `%LOCALAPPDATA%/LEVI/analysis/2026-12-24-idle/`.
+
+11,434 s beside an enemy: 9,173 s covered, 2,261 s not.
+
+| What the uncovered seconds were | Seconds | Health lost in them | What it is |
+|---|---|---|---|
+| Free, the first attack is not out yet | 511 | 826,660 | Most of it is the way to the game and back: 0.05 to 0.3 s in each room. The health is their opening blows, which land as we come in |
+| Free, between two attacks | 373 | 205,005 | 2,300 pieces under 0.15 s make 91 s; the long ones are stuns and a move that was refused and sent again (T114, T116) |
+| Balance of a step (`lvmove`) | 211 | 238,760 | The way in and out of hit and run |
+| SKETCH | 108 | 76,698 | Runes in a room with an enemy |
+| Balance of the tumble out | 107 | 202,727 | T102 (v4.7.849) swings again before it |
+| Held by a transfixion | 96 | 112,800 | T104: no price on it pays |
+| TOUCH BRAZIER | 82 | 49,592 | |
+| The bloodshield | 80 | 96,678 | It blocks the next attack |
+| Equilibrium of a step | 71 | 139,414 | |
+| STAND | 68 | 89,515 | |
+| DIAGNOSE | 60 | 57,811 | The recovery's share is T113 |
+| FLAY | 52 | 15,521 | It strips their shield |
+| Impaled | 40 | 88,930 | T104 |
+
+Stuns are about 56 s of the two "free" rows. Every other cause is under 40 s.
+
+**What to build from it:** no cause is both large and without an owner. The one new thing is small: the first attack lands a median 0.18 s after we
+come in, 227 s over 1,250 rooms, because the sweep steps in, reads the room and then attacks. The way back in of hit and run carries its attack in the
+same queue entry since v4.7.849. The sweep could do that for a room that a glance has shown to hold one or two known denizens (T119, at most 2% of the time beside an enemy). **Not built (2026-12-24):** the attack would leave with the step, so before LEVI has seen the room; since v4.7.848 the first swing waits for exactly that look, because it carries the way out of a crowd. 0.18 s a room does not pay for a blind swing. Open it again only with a glance that proves to be right each time.
+
+## Small gaps of the swarm code, measured (2026-12-24)
+
+Five gaps that reviews had left open. All numbers: OURS, the raw records and decision logs of 2026-12-21 to -24, counted once (UNCHECKED) unless the
+row says more. The scripts: `%LOCALAPPDATA%/LEVI/analysis/2026-12-24-gaps/`.
+
+| Gap | What it cost | Result |
+|---|---|---|
+| One point of the target's health counts as progress, so hit and run goes on (`S._pullProgress`) | 326 times "progress" by the target's health: 1 point 6 times, 2 points 15 times. 2 of 140 chains had 3 cycles or more with 3 points a cycle or less (13 s and 17 s) | Nothing to build |
+| The slain line has no id, so our target was taken for the dead one (`S.onSlain`) | Another denizen was the dead one in 226 of 2,766 kills [checked: rederive]. 1 of 38 rooms that an escape left alive ranked as cleared while that denizen lived; it stood beside us, so no harm. 10 of 50 times the number left there went down for one that lived. No wound and no second came from it in these four days: the reason to build is the way out, which trusts these marks | Built: the id of the corpse (`ataxia_corpseId`) |
+| A step refused by "don't be so hasty" waits | 18 refusals, each in the sweep, none beside a denizen. Since v4.7.846 the step goes again after 0.56 s (4.9 s before) | Nothing to build |
+| The two rows of a boon pair must not move alone (`holdUnderPlaced`): no test | No pair of today's boons has a boon that this rule moves | Two tests. Without the guard of the push, the boon with the cost stood first, without its immunity |
+| `swarm.leaveRate` (13% a second; 0 = off) has no command | No case in the logs where another value was wanted | Nothing to build: `lua ataxia.settings.reporting.swarm.leaveRate = 15` sets it |
+
+## Grievous wounds: measured, nothing to build (2026-12-24)
+
+Question (board row q23): our tracking does not count grievous wounds. How often do they stand on us, and what do they cost? **Never, in all the logs that we have.** The game's three lines ("Blood
+flows freely from a grievous wound.", "The flow of blood stops as your wounds close.", "suffering from ... grievous wounds.") stand 0 times in the 12 raw records of 2026-12-21 to -24
+(1,119,086 lines), 0 times in 71 fight logs and 0 times in the 88 logs of `kb/raw/logs/` (OURS and other players', one count). So there is no cost to our healing to measure, and no rule to build.
+The cure order knows the affliction: priority 3 (`ataxia/001_Default_Curing_Prios.lua`, `grievouswounds`), and `CURING PRIORITY LIST` of 2026-12-21 11:58:02 shows it at 3 on the server too.
+
+What would open the question again: the boon Ultimate Wounding (each blow gives a wound instead of damage; held in no wade of season 3, and once in season 2 as Pain
+Procrastinator, claimed at ripple 8 of a wade that was lost at ripple 10 and has no log), or a player with the skill Undeath: SOULBLEED REAVE gives up to three wounds
+a strike, and SOULBLEED CONSUME kills at 15 (BASE, `kb/raw/abadmin/undeath_reave_3124.txt`, `undeath_consume_3133.txt`).
+
+## Our own ways under the mana line: measured, nothing to build (2026-12-24)
+
+Question (board row q22): the server stops CLOT and FOCUS at its mana line, but not a CLOT that the player types, nor what LEVI sends. Under half mana a corrupted priest kills at once
+(`mnemosyne/032_Priest_Mana.lua`). Which of our own ways go under the raised line (56%, with Savant 65%), and which did? Twelve raw records of 2026-12-21 to -24, every drop of 0.3% of our
+maximum or more, OURS, one count (UNCHECKED). The scripts: `%LOCALAPPDATA%/LEVI/analysis/2026-12-24-own-mana/`.
+
+| Drops that ended under 65% mana | The 4 ripples with a priest's affix (65, 71, 73 as Runewarden; 60 as Serpent) | Ripple 45 and up, no priest |
+|---|---|---|
+| FOCUS of the server | 10 drops, 103% of our maximum | 28 drops, 705% |
+| CLOT of the server | none | 590 drops, 11,308% |
+| CLOT that the player typed (and the server's in the 3 s after it) | **none** | 22 drops, 323% |
+| Everything else: their mana burns, CURSEWARD, SATIATION | 5 drops, 3% | 110 drops, 417% |
+
+- **With a priest about, only the server's FOCUS went under it,** and since v4.7.849 the raised line stops that. LEVI sends no CLOT and no FOCUS itself (`git grep` in `src_new`: none), and its costly
+  attacks ask the floor since v4.7.849 (`ataxia_manaMaySpend`, basher/002). CURSEWARD costs about 1%.
+- **The typed CLOT is a habit at the line:** 17 times `clot 1000`, 12 of them at 45.0% to 45.3% (where the server had just stopped) and 5 within 2.2 s after another one. One command clots at most 50 times,
+  2,400 mana, 20% of a Runewarden's maximum. With a priest about the server now stops at 56% or 65%, so the same key there ends at 36% to 45%, under his kill line. It has not happened: those
+  four ripples bled little. If a wade shows one, the place for a warning is `032_Priest_Mana.lua`.
+
+## A blow that bounces off a shield, visit after visit: measured, nothing to build (2026-12-24, board q40)
+
+13 raw wade records of 2026-12-21 to -24, 15.2 h (OURS, counted once; the script: `%LOCALAPPDATA%/LEVI/analysis/2026-12-24-bounce/runs.py`). A blow bounced in 35 of 923 ways in
+of a hit and run. Visits of one room in a row with a bounce: 82 times one, 7 times two, 2 times three, once four. **A shield that we remember through the step out would seldom be the one
+that we meet:** in most of these rows the denizen attacked while we still stood there, its shield fell (the fade line), and it had a new one when we came back. With the shield still up we
+left 6 times and came back: 3 bounced again, 2 visits had no blow, and once the shield fell first. Two of the three are the tumbaga malagma of 20:09:26 to 20:09:42 (four
+visits). A raze carried in by the memory would have saved two visits there, about 10 s, and it costs a visit of its own whenever the shield has fallen. So nothing is remembered.
+
+## Ready and not used when our health fell under half: a card drawn too late (2026-12-24)
+
+Question (board row q26): in the 5 s before our health fell under 50%, which tool was ready and stayed in the bag? Twelve raw records of 2026-12-21 to -24, OURS, one count (UNCHECKED); the scripts:
+`%LOCALAPPDATA%/LEVI/analysis/2026-12-24-ready/`. 94 falls, 19 of them with a death within 15 s. From 2026-12-23 on: 49 falls, 13 with a death; in the 5 s we lost a median 65% of our maximum health,
+and the biggest single blow was a median 19%.
+
+| Tool | What the records say | Built |
+|---|---|---|
+| Health sip, potash | Idle for whole 5 s windows in both wades of 2026-12-22: the server's line stood at "Sip health at: 30%" until 16:59:04 (`curing siphealth 80`). After that practically never idle | the rest is v4.7.853 (hidden health) |
+| Bloodshield | Up in 9 of the 49 falls, it blocked a blow in 14; in 17 no rule asked for it (as a rule three denizens). It needs balance and equilibrium (0 of 663 raises went with the balance down), so it takes the time of a swing: in a crowd 0.71 s costs about what one blocked blow saves | nothing |
+| Icosse (a reflection) | 18 draws, each 1.4 to 2.8 s of balance; the reflection was gone after 0.1 to 1.7 s, one blow. While off balance we lost 11.6% of our health on average | nothing: about even |
+| Maran | 2 draws, no balance. It stands behind the 20% line, a rule of the maintainer | nothing |
+| **Seasone** (health elixirs 10% stronger for 5 minutes) | **Used at the wrong moment.** The only rule was 35% health: 10 orders in 6 emergencies, 5 drawn, 1.4 to 2.4 s of balance each, in which we lost 1 to 69% of our health; 2 of the 5 and 3 orders that never ran were in the last seconds of a death (2026-12-22 10:28:46, 2026-12-23 12:37:23 to :26 and 14:12:00). Each order is a `queue addclearfull`: at 12:23:51 it took the place of an attack. All that wade its 3 charges lay full | **yes, below** |
+
+**The rule since v4.7.856** (`basher/010`, `DOOR_CARDS`): next door to a crowd (the glance shows as many denizens as Matic's number, 3) Seasone is drawn before Matic, with nobody here to hit us, and
+the step waits for its answer, 3 s at most. The bloodshield goes up first, when the cloak is full: the draw takes the balance that the raise needs
+(`docs/reviews/rca-card-before-door-2026-12-24.md`). Not while it is up (the defence `seasonelegend`, 305 s), not twice in 300 s, not with `aconfig seasone` off. The same records replayed with that rule (three
+charges, one back each hour): 34 draws in 12 records, 311 of 1,150 health sips under it, about 9 sips a draw, each about 2% of our maximum better. At 4 of the 10 emergency orders the card would
+have been up already, the three of the death of 12:37 among them; at 2 of them (one emergency) the doors would have spent the last charge, and at 4 one or two charges were left (a second count). The draw at 35% stays behind it, because it is
+the maintainer's own rule; whether it should go is his decision (T135; `mnem cards seasone 5` nearly ends it). A door's draw that gets no answer holds the door rule for 300 s, not the draw at 35%.
+
+## A way out that our own queue clear deletes: measured, nothing to build (2026-12-24)
+
+Question: does a `cq all`, a `clearqueue` or an attack's `queue addclearfull` of ours delete a step, a leap, a tumble or a fly that still waits in the
+free queue, with nothing in its place? The 13 raw records of 2026-12-21 to 24 (OURS; Runewarden, Serpent, Blademaster), counted from the game's own lines
+(`Added LVMOVE to your free queue`, `Running queued free command: LVMOVE`, `All queued commands cleared`, `Queued free commands cleared`):
+
+| Queued moves (`lvmove`) | Count |
+|---|---|
+| added | 7,742 |
+| ran | 7,537 |
+| replaced at once by a newer one | 145 |
+| deleted with no new one | 60 (0.8%) |
+
+Of the 60, the lowest health at the moment was 10,226, and the two lowest stand in one chase of a boss at which nobody wanted to flee
+(2026-12-22 17:34:08 and 17:34:09). No death and no emergency has one. The largest single group (5) is a Serpent's attack round after a step at full
+health. So no sender gets a new guard for this. Script and rows: `%LOCALAPPDATA%/LEVI/analysis/2026-12-24-queueclear`.
+
+## A direction that the game refuses: measured, nothing to build (2026-12-24)
+
+Question (board row q20, T130): `gmcp Room.WrongDir` also comes for the random step of stupidity. How often does our map then forget a real exit (`mnemosyne/008`, `M.onWrongDir`)? **Never.** Twelve raw
+records of 2026-12-21 to -24 beside the decision logs, OURS, one count (UNCHECKED); the scripts: `%LOCALAPPDATA%/LEVI/analysis/2026-12-24-wrongdir/`.
+
+- "There is no exit in that direction." came 81 times; 22 of them reached our handler (its echo names the direction). In all 22 the room really had no such exit, so nothing true was taken from
+  the map: 2 of the sweep's own steps, and 20 tactical moves, which never condemn an exit.
+- **3 of the 20 are stupidity** (2026-12-22 09:10:26 and 09:28:16, 2026-12-23 14:10:11): another direction than the one we sent. Each used up one try of the way back in; too few for a rule.
+- **17 are a pull whose step in did not go,** so its step back ran in the old room. That is 17 of 236 pulls: 6 times a slow step ("You limp slowly", "You slowly hobble": the step takes about a
+  second and the rest of the entry runs before it), 5 times our own bloodshield had the equilibrium (all in the wade with v4.7.820, none since), 4 times "The hands of the grave" threw us off balance,
+  2 times the refusal came with the arrival line of another room. We then stood beside the enemy without a step back. The health lost in the 5 s after it: 12% in the mean for the bloodshield
+  (lowest 73%), 9% for the slow step (lowest 86%), against 5% for the other pulls. No case became dangerous.
+- The other 59 did not concern the sweep: a second copy of a step that had already gone, and keys of the player.
+
+## The tumble that sheds, without Acrobat: measured, not built (2026-12-24, board q47)
+
+The question of the death census: in a room that deals a quarter of our health in 4 s, is a plain step better than the tumble of Roll Hide (`S._shedCmd`)? The case: Magi, ripple 27,
+2026-12-04 12:59:50, 32% health, dead inside the tumble. The rule tried on paper: without Acrobat, known blows x 4 s at or over our health in percent, then the step.
+OURS, the decision logs of December and the raw records of 2026-12-21 to 24; one reader, UNCHECKED.
+
+| Count | Result |
+|---|---|
+| Tumbles that shed, in December | 494; 216 of them slow (3.9 s), all below ripple 50 where the ripple is known (133) |
+| Slow ones for which the known blows can be summed | 207 (189 with the count of denizens from a row, 18 with a guess) |
+| The rule fires | 8: one death in the tumble (12:59:50), six that landed (at 11, 23, 44, 72, 74 and 100% health), one whose end is not known |
+| Deaths in or right after a slow shed tumble | 4; the rule fires in one of them |
+| Steps and leaps under the same condition, below ripple 50, without Roll Hide | 6: three were followed and all three died within 13 s, three were not followed and lived |
+
+- **Not built.** The step would have been tried 8 times for one death, and where somebody came along after such a step we died 3 times of 3. After a shed tumble nobody came along.
+- **What the same count carried** is the other slow tumble, the one on a hurt leg that sheds nobody: `07-explorer.md`, "On one hurt leg the way out is a walk".
+- **How to repeat it:** `%LOCALAPPDATA%/LEVI/analysis/2026-12-24-slowout/` (`est.py` the 207, `cmp.py` the steps, `legs.py` and `ladder.py` the hurt leg).
+
+## Near deaths below ripple 50: how low we fell and lived (2026-12-25, board q51)
+
+The death census counts the deaths. This counts the falls to 25% health or less that we lived through, and asks what would have stopped them earlier. OURS: the decision logs of
+2026-11-29 to 12-20 and the raw records of 12-21 to 24. Today's code is BY READING unless it says REPLAYED (the real scripts on the state of that prompt).
+
+| Health fell to | Raw records: falls / with a death within 30 s | Decision logs from 12-03: fights / deaths |
+|---|---|---|
+| 50% | 24 / 9 | 181 / 48 |
+| 35% | 12 / 8 | 91 / 40 |
+| 25% | 8 / 8 (7 deaths) | 61 / 34 |
+| 15% | not counted | 36 / 25 |
+
+Read whole: 34 tower fights with a fall to 25% or less, 22 lived and 12 died. What saved the 22: a way out of ours 15, a heal in the room 2, the kill 2, a shield 1, the player's own
+hand 1, not shown 1. The ripple of 12 of the 34 is not known.
+
+| Common cause | Lived / died | Today |
+|---|---|---|
+| The Magi's reflection stand is asked before a ready Roll Hide tumble | 2 / 1 | OPEN, REPLAYED: ledger T154, a question to the maintainer; `../basher/05-safety-systems.md`, "The stand and a ready shed tumble" |
+| Two latches: "we already left one room", "the swarm follows every retreat" | 3 / 2 | board q45 |
+| The explorer is off, so no way out on foot goes | 2 / 1 | ledger T150, a question to the maintainer. The shed and the Magi kite go without the explorer |
+| The way out is slow: a tumble of about 4 s without Acrobat | 4 / 0 | the section above: a plain step was no better |
+| The way back into a room that just hurt us | 2 / 0 | priced since; one fight each |
+| A tumble or a hover that ended beside a living denizen | 4 / 0 | solved (v4.7.676, 690, 846) |
+| Prey of an EARLIER ripple refused every way out | 1 / 4, perhaps 2 more | solved (v4.7.597) |
+| One fight each: a reflection that did not stop the blows, aeon before the shed, a refusal that started the clock, the lightwall in the first round | 4 / 0 | the last two solved; no rule for the others |
+| One hard hitter against the stand and the spent retreat | 0 / 2 | one leaves a prompt earlier now (REPLAYED) |
+
+- **Not covered:** what hit us (the decision logs hold our decisions, not the game's lines), and the live game.
+- **How to repeat it:** `%LOCALAPPDATA%/LEVI/analysis/2026-12-24-near-deaths/` (`nd1.py` to `nd7.py` the falls, `st1.py` to `st3.py` the stands, `test_nd_replay.lua` the replays, `ref/` the
+  independent reader).
+
+## What holds an ordered way out (2026-12-24)
+
+Question (board row q8): in 5 of 15 replayed deaths something held us before the step out went (`kb/mechanics/deadly-rooms.md`, "The deaths of season 3"). What
+holds a way out, for how long, and what would a rule save? Twelve raw records of 2026-12-21 to -24, Runewarden and Serpent: 1,120 ways out that were ordered beside a
+living denizen and went, from the order to the exit. An order that waits for the swing in front of it counts from the arrival. OURS, one reader (UNCHECKED) unless marked. "Bars" = health lost
+in those seconds, in units of our maximum. The scripts: `%LOCALAPPDATA%/LEVI/analysis/2026-12-24-held/`.
+
+| What held it | All 1,120: seconds, bars | The 59 in which our health fell to 50% or less: seconds, bars |
+|---|---|---|
+| The balance of the entry itself: its swing, its step, its wall | 1,108 s, 63.6 | 50 s, 5.9 |
+| The balance of an attack sent before it | 868 s, 51.1 | 35 s, 6.3 |
+| Nothing visible: the way to the game and back, a lost order, a denizen that blocks the door | 167 s, 11.0 | 21 s, 2.9 |
+| The balance of an earlier way out | 102 s, 6.4 | 16 s, 1.8 |
+| Impaled, transfixed, roped or webbed | 116 s, 9.0 | 41 s, 4.8 |
+| A cure, a card or an item | 62 s, 4.8 | 4 s, 0.7 |
+| Stunned | 53 s, 0.7 | 8 s, 0.3 |
+| Frozen (a step still goes, about 1 s slower: 5 cases) | 25 s, 5.6 | 3 s, 1.2 |
+| Paralysis, aeon, a broken leg | 16 s, 2.5 | 5 s, 0.4 |
+
+- **Our own swing is the hold.** It takes more than all bindings together, also in the bad exits. A shorter swing in front of the step is the lever: board row q13 (the
+  Serpent's bite of 2.8 s against the garrote).
+- **The bindings have no rule left to build.** In 29 of 44 such exits the binding came while the order already waited for our balance, so an earlier step helps and a faster cure does not: the
+  game writhes for us from the first moment. A price on the denizens that bind was measured before and saves next to nothing (T104, `kb/mechanics/denizen-behaviours.md`).
+- **The five deaths:** impaled twice (12-24 14:58, 12-22 16:42), paralysed (12-19 16:46), a burning room (12-19 17:38), our own icewall with both legs broken (12-19 12:49, a Bard). The last two are ours: under Blazing our own rule kept the hover down until 2026-12-24 (`07-explorer.md`, "The hover under Blazing").
+- **A denizen that blocks the door** ("<name> stops you from moving that way.") cost 24 exits a median of 1.2 s after our balance. The jump goes at once since v4.7.836.
+
+**The icewall in front of the jump: open, not changed.** Exits from a room with exactly three denizens [checked: rederive]:
+
+| Way out | Exits | Until we are out, median | Health lost until then, mean | Health lost in the 10 s after, mean |
+|---|---|---|---|---|
+| Icewall, then the jump | 26 | 4.9 s | 34% | 20% |
+| Walk | 62 | 2.4 s | 19% | 25% |
+| Tumble (with Roll Hide) | 56 | 1.4 s | 14% | 10% |
+
+The wall costs 2.5 s and 15 points of health before we are out. Whether it gives them back is not proved: where we stayed next door for 4 s or more, 27% of them came along behind a wall and
+41% after a walk (17 and 23 exits), and the health before and after adds up to 54% and 55%. The rooms were not the same, and Maklak's Promise was held in none of the 26. Counted again by denizen in `kb/mechanics/walls-and-jumps.md` (the session of branch `wallpays`): the build decision is there.
+
+## Which damage type kills us, and the cheapest answer (2026-12-24)
+
+OURS: the 12 raw wade records of 2026-12-21 to 24 (Runewarden in full plate, Serpent in scale mail; 173 ripples, 16 deaths). One reader, UNCHECKED
+by a second. A "health bar" is our maximum health at the moment of the hit. The game's own rows "Health lost: N (type)" are counted.
+
+**What we take**
+
+| Class | Ripples | Counted | Health bars a ripple | Physical | The largest types |
+|---|---|---|---|---|---|
+| Runewarden | 1-25 | 35 | 3.2 | 70% | cutting 40%, blunt 31%, unblockable 8%, fire 7% |
+| Runewarden | 26-50 | 30 | 3.6 | 49% | cutting 36%, blunt 13%, psychic 9%, fire 9%, unblockable 9% |
+| Runewarden | 51+ | 24 | 4.8 | 34% | cutting 24%, fire 18%, psychic 12%, unblockable 10%, blunt 10% |
+| Serpent | 1-25 | 50 | 2.9 | 69% | cutting 38%, blunt 31%, unblockable 6%, fire 5% |
+| Serpent | 26-50 | 25 | 3.3 | 38% | cutting 20%, blunt 18%, unblockable 15%, fire 11%, cold 9% |
+| Serpent | 51+ | 9 | 9.5 | 24% | asphyxiation 19%, cutting 15%, poison 15%, unblockable 14%, fire 13% |
+
+**What killed us: no one type.** In the last 10 s before the 16 deaths physical damage was more than half in five (ripples 29, 30, 47, 55, 55). Of the seven
+deaths below ripple 51 it was three, and two were cold and fire (Chief Inspector Wavel). The largest group in the nine deaths from ripple 51 on: physical, electricity
+and fire twice each; magical, psychic and poison once each.
+
+**What each answer would have given.** At the rate of those last 10 s:
+
+| Answer | Later by |
+|---|---|
+| 15% physical resistance (Physical Mastery, Earthen Will) | 0.0 to 1.3 s; at the seven deaths below ripple 51: 0.9, 0.8, 1.3, 1.0, 0.5, 0.0, 0.2 s |
+| 12% resistance to all damage (Third Skin) | 1.4 s at each of them |
+
+**What is used up already**
+- Armour: both suits are Empowered with the runes Gebo and Gebu ([armour.md](../../../kb/mechanics/armour.md)). Full plate for the Serpent needs the boon Forgeweaver.
+- The Shield of Absorption (11% cutting and blunt) is in our hand in both classes: `You begin to wield a Shield of Absorption in your right hand.` stands in the records
+  of both (Serpent 2026-12-23 12:55:29, beside the whip).
+- The five resistances that we keep up (fire, cold, electricity, magic, poison) were up 96 to 100% of the time in a fight, and 3 s before 15 of the 16 deaths.
+- The advisor (014) weighs a resistance by the share of its type in the damage that we take: 15% physical at a share of 50% scores 0.62 times 12% to all damage,
+  and by the damage it is 0.625 times (read in the code, not run).
+
+**Recommendation: change no setting for a damage type.** Where both are offered, a resistance to all damage of 11% or more beats 15% physical at every depth
+(15% x 70% = 10.5% in ripples 1 to 25; 5.7 to 7.4% in 26 to 50), and the advisor does that already. No resistance gives more than about a second and a half, so
+the lives below ripple 51 are in leaving sooner and killing faster ([rca-deaths-below-50](../../../docs/reviews/rca-deaths-below-50-2026-12-23.md)).
+
+**OPEN:** what the trait Nimble costs. `TRAIT INFO` says "less resistance to damage" without a number, and the 12 records do not name our traits, so they cannot show it.
+
+## What only the round sends when our health is low (2026-12-24)
+
+OURS: the 12 raw wade records of 2026-12-21 to 24 (Runewarden, Serpent; 173 ripples, 16 deaths). One reader, UNCHECKED by a second. The fix is v4.7.858,
+[basher/05-safety-systems.md](../basher/05-safety-systems.md), "The rescues that go while no round goes".
+
+**No round goes when we need one.** Our health fell to 35% or less in a fight 59 times; in 49 of them no round went out before it was over. In 12 of the 16 deaths there were 1.3 to 6.6 s from
+35% to the end, and a round went out in 2 of those 12. So a heal or a card that only the round sends is silent in most emergencies.
+
+**Webs and ropes** (webbed, entangled, constricted, snared, roped). 101 spells. While bound we lost 1,585% of our maximum health (all spells added up). The Morimbuul card stops new ones for 300 s
+([cards.md](../../../kb/items/cards.md)). When to draw it, replayed on those spells with 4 charges, one back an hour:
+
+| Draw when a binding ends | Draws | Times with no charge | Spells under the card | Health lost in those spells |
+|---|---|---|---|---|
+| always | 14 | 19 | 68 (164 s) | 1,001% |
+| at 90% health or less | 13 | 6 | 63 | 1,002% |
+| at 75% or less | 6 | 0 | | 499% |
+| at 60% or less | 3 | 0 | | 324% |
+| from ripple 26 on | 8 | | | 873% |
+
+Built: always, the simplest rule with the same cover as 90%. The last column is what we lost while bound, NOT what the card saves: a denizen that does not web us still hits.
+Under the card we fought 630 s with no web and no rope, where about 2 were to be expected: that proves nothing yet (live check 955). A transfixation came 0.24 s after a draw, so the card does not stop
+that one, and it is off the default list.
+
+**Maran** (the barrier takes 25% of the damage, up to 5,000). At 20% health: 10 draws, 4 times empty, median 5% of our health for a draw, and before the deaths the draw came 0.1 to 1.7 s before the end.
+At 35%: 14 draws, 15 times empty. It stays at 20%.
+
+**Bulwark** (Runewarden battlerage) works off balance (118 of 171 uses), but it was ready in 2 of the 39 falls to 35% as a Runewarden (25 times no rage, 6 times on its cooldown, 6 times up already), and at no death. Not built.
+
+**The other way round: an order that holds the way out.** With Healing Metabolism LEVI sends `satiation` below 75% health (4.00 s of equilibrium BASE, median 2.4 s OURS). It asked for the equilibrium only.
+Off balance the game refused it 70 times and kept it in the balance queue; 29 of the 49 that ran came from there. In 6 cases a step or tumble that was ordered already then waited 2.2 to 3.6 s. At no death
+was that the cause: before the one of 2026-12-22 16:42:51 the tumble did not run with the equilibrium up either. Since v4.7.858 it waits until both balances
+have been up for 0.5 s, for the escape, and for a rescue that is due. In the Blademaster wade of 2026-12-24 (19:19) the old rule sent it 6 times, each time off balance, and the defence came up 0 times. Replayed, the new rule sends it 3 times;
+in the other 3 the health was back at 75% within 0.2 s (OURS, one reader, UNCHECKED).
+
 ## The denizens that kill us
 
 The maintainer, 2026-12-07: *"Make a local system that captures and stores the denizens we die to and why so that we can analysis how to play
@@ -663,6 +959,9 @@ The list of rows and fields is in the header of `020`. The points that are not v
   an older client, from the attacks that the basher sent (`SPEC_VERBS`: `slaughter`, `dsl`, `razeslash`, `doublewhirl`, `combination`); or null. `combination` is also what the basher
   sends when it does not know the spec, so it counts only in a ripple with kills. `python tools/wade_db.py migrate` adds the columns to an old database; a rebuild fills them.
   `s.knight` ends with the wade, so the next one cannot show a change that never was. The five Runewarden wades of 2026-12-07 to 12-09 are Two Handed (derived). The report splits a class "By weapon spec" when two are known.
+- **The class of a ripple** (2026-12-24): `ripples.class`, the class that fought it, from the last `who` of that ripple. A wade can be paused as a Bard and go on as a
+  Runewarden (OURS, 2026-12-19: ripples 1 to 14 and 15 to 19), and `wades.class` is only the last one. `wade_stats.class_at` gives it to each count of a class. Still by the class
+  of the wade: two tables of `wade_report.py`, and all of `class_metrics.py`, `denizen_deaths.py`, `mob_db.py`, `supply_use.py`, `wade_faults.py` and `wade_death.py`.
 - **The boon bands trial** (v4.7.644): a `band` row for each screen that the advisor judged (arm, the band RECOMMEND, today's RECOMMEND, `how`
   trial or setting). Like an offer, the first screen's row waits for the wade's first number. The wade's arm is its first row's
   (`wades.band_arm`, `band_how`); `band_screens` keeps one row a screen (the last, when a screen is judged twice); the pick is
@@ -879,7 +1178,7 @@ carry those blocks. Advisor 014 uses the current class's block, independently of
 `ARMOUR_NOW` is per class. Serpent scale mail is captured (28% cutting, 25% blunt, WP ARMOUR of 2026-12-10, armour.md): its
 block is one measured row, about 19% less damage over 30 ripples and 16% from ripple 21. Magi cloth is `None`, NOT CAPTURED:
 each of its columns is an assumed resistance, not a reading. `NOW_RANGE` gives the range while a capture is missing. Magi keeps its Shield of Absorption; Serpent has no shield
-on either side in this model (INFERRED, not an equipment capture). Other classes have an unknown armour and an unchanged shield
+on either side in this model; it does hold one (OURS, 2026-12-23, armour.md), which changes neither side against the other. Other classes have an unknown armour and an unchanged shield
 assumption, labelled UNVERIFIED. No class borrows Magi's damage mix. The layers and magic-loss model remain assumptions in armour.md.
 
 Magi, historical snapshot: 15 wades with recorded hits, 112 ripples on 2026-12-07. Change of the damage that we take:
@@ -1185,7 +1484,7 @@ logs and data if they want to". **Nothing is sent by the package.** The command 
 shows three links: the file, its folder, and a new issue in the public repository, where the player drags the file in.
 
 - **What goes is a list** (`KINDS`, `WHO`): a new field of the wade log stays out until it is named there. Out: the character's name, gold, room names, the
-  game's lines, the free text of our reasons, the names of the death files. A source that our denizen table does not know and that is not a name of two to six words in small letters becomes `?`
+  game's lines, the free text of our reasons, the names of the death files. A source that our denizen table does not know goes only as a name of two to six words in small letters that the records themselves hold as a denizen, a kill or a boss (`D.denizens`, 2026-12-24: small letters alone also fit another player's full name with a title; the rule costs 3 of 8,360 entries of our own 21 files). A denizen's name with a capital vouches for nothing unless our table knows it or it is the boss ("an effigy of <player>"; 0 of 18,668 names lost). Every other one becomes `?`
   (one word, a possessive, a capital, or `~` and the start of a game line: 020 `onHit`); so does a claim that names no boon we know; the character's own name becomes `me`.
 - **The question (v4.7.841).** 020 `onEnd` gives the last ripple to `D.onWadeEnd`. From ripple 5 on, 15 s later and not inside the next wade, LEVI asks: Yes, No, Show me the file.
   Three times at most; a no is final until `levi share on`; after a yes each such wade ends with one link that writes the file (not by itself: the write holds Mudlet for 1 to 3 s, and a fight can have begun). The maintainer is never asked. Saved in `ataxia.settings.share`.

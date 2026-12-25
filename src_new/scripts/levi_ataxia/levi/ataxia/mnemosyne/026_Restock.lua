@@ -761,8 +761,8 @@ local function safe(r, fn)
   end
 end
 
--- The next step of a chain that a line started, after that line. A trigger that is made while a line is handled may see the same
--- line (UNVERIFIED in Mudlet), and one "You pay ..." must never count twice.
+-- The next step of a chain that a line started, after that line. A trigger that is made while a line is handled sees the same
+-- line too (seen in Mudlet, 2026-12-24), and one "You pay ..." must never count twice.
 local function later(r, fn) tempTimer(0, safe(r, function() if run() == r then return fn() end end)) end
 
 local function record(r, job, row, n, gp)

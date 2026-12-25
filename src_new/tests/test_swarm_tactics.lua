@@ -128,6 +128,7 @@ if not ok then error("Failed to load swarm tactics file: " .. tostring(err)) end
 local S = ataxia.mnemosyne.swarm
 local swarmRoomH = ataxiaTemp.mnemSwarmRoomH -- the id the load left on ataxiaTemp (the fixture clears the table; 009 SD2)
 local M = ataxia.mnemosyne
+local wallNoteH = ataxiaTemp.mnemWallNoteH -- the same for the "targets updated" handler of the wall note
 
 -- Grid fixture: room 100 (funnel, cleared) north of us -> we walked north INTO
 -- room 200 (the swarm room). fromDir = "n", so back = south, forward = north.
@@ -393,16 +394,28 @@ describe("swarm stage 2 — icewall (indoors)", function()
     fixture(3)
     gmcp.Room.Info.details = { "indoors" }
     S.onTick(); S.decorate("attack", ";")
+    local was = ataxiaBasher.inMnemosyne
+    ataxiaBasher.inMnemosyne = true
+    S.onIcewall("south") -- "... and summon an icewall to the south."
+    ataxiaBasher.inMnemosyne = was
     MAP.current = 100; mobs = 0; S.onTick() -- funnel behind the wall
     clock = clock + 5 -- past FOLLOW_WINDOW, inside WALL_WINDOW
     expect(S.onTick()).toBeTrue()
     expect(S.state).toBe("funnel")
   end)
 
+  -- "You raise your hands dramatically and summon an icewall to the <dir>." (trigger 281), read in the tower.
+  local function wallRose(dir)
+    local was = ataxiaBasher.inMnemosyne
+    ataxiaBasher.inMnemosyne = true
+    S.onIcewall(dir)
+    ataxiaBasher.inMnemosyne = was
+  end
   it("re-enters by LEAPING our own wall -- the icewall stays up", function()
     fixture(3)
     gmcp.Room.Info.details = { "indoors" }
     S.onTick(); S.decorate("attack", ";")
+    wallRose("south") -- the game's line
     MAP.current = 100; mobs = 0; S.onTick()
     clock = clock + 20 -- past WALL_WINDOW
     S.onTick()
@@ -416,6 +429,7 @@ describe("swarm stage 2 — icewall (indoors)", function()
     gmcp.Room.Info.details = { "indoors" }
     S.onTick()
     expect(withAlias(S.decorate("attack", ";"))).toBe("attack;lvmove <stand/point bracers417868 south/leap s>")
+    wallRose("south")                      -- the game's line
     MAP.current = 100; mobs = 0; S.onTick()  -- funnel
     clock = clock + 20; S.onTick()           -- reenter (leap back in)
     MAP.current = 200; mobs = 3
@@ -427,6 +441,7 @@ describe("swarm stage 2 — icewall (indoors)", function()
     fixture(3)
     gmcp.Room.Info.details = { "indoors" }
     S.onTick(); S.decorate("attack", ";")
+    wallRose("south")                      -- the game's line
     MAP.current = 100; mobs = 0; S.onTick()
     clock = clock + 20; S.onTick()           -- reenter
     MAP.current = 200; mobs = 0              -- back in, everything is dead
@@ -3940,10 +3955,11 @@ describe("v4.7.448 -- one leg out: tactical moves tumble", function()
     expect(S.moveVerb("s")).toBe("leap")
   end)
 
-  it("the low-HP escape on one leg tumbles with a tumble-length timeout", function()
+  -- v4.7.860: on the ground only. Standing, one hurt leg walks out (S._hurtWalks, test_hurt_leg_walks_2026_12_24.lua).
+  it("the low-HP escape on one leg, on the ground, tumbles with a tumble-length timeout", function()
     fixture(4)
     gmcp.Room.Info.details = { "indoors" }
-    ataxia.afflictions = { damagedleftleg = true }
+    ataxia.afflictions = { damagedleftleg = true, prone = true }
     local timeouts, realArm = {}, M._tacticalArm
     M._tacticalArm = function(dir, to) table.insert(armed, dir); timeouts[#timeouts + 1] = to end
     lowHp(3000)
@@ -4131,6 +4147,19 @@ describe("Wrath and Righteousness: def up and fight on (v4.7.372, changed v4.7.5
     teardown()
     if not ok then error(err, 0) end
   end
+
+  -- The review of v4.7.853: the full health of a save was taken for a recklessness, for the reading before it was still kept (basher/018).
+  it("the slain line and the fire line take the reading before them away", function()
+    local real, why = ataxia_hiddenHpReset, {}
+    ataxia_hiddenHpReset = function(w) why[#why + 1] = w end
+    run(function()
+      setup(2)
+      expect(S.deathHold("basher", function() end)).toBeTrue(); expect(S.deathHold("tower", function() end)).toBeTrue()
+      expect(table.concat(why, "|")).toBe("slain")
+      S.onRighteousFire("the fire line"); expect(why[2]).toBe("Righteous Fire")
+    end)
+    ataxia_hiddenHpReset = real
+  end)
 
   -- v4.7.512, user 2026-11-23: "we need to continue to attack if more than one denizen in there."
   -- Until then the save defed up and LEFT the room (v4.7.372).
@@ -6728,7 +6757,12 @@ describe("v4.7.486 -- Prey: a ground retreat cannot shake a tracker", function()
       expect(S.state).toBe("pulling")
       expect(S.mode).toBe("wall")
       expect(aliasSent("stand/point " .. S._bracers("frost") .. " south/leap s")).toBeTrue()
-      -- a lost move is re-sent as the leap over the wall we raised, not a second wall
+      -- a move that the queue never ran raised no wall: the re-send orders it again
+      sent = {}
+      S._tacticalGo("s")
+      expect(aliasSent("stand/point " .. S._bracers("frost") .. " south/leap s")).toBeTrue()
+      -- the wall rose, and the leap was lost: the leap over the wall we raised, not a second wall
+      S.onIcewall("south")
       sent = {}
       S._tacticalGo("s")
       expect(aliasSent("stand/leap s")).toBeTrue()
@@ -7026,14 +7060,17 @@ describe("v4.7.514 -- a lethal hit or a refused weapon lifts the spent retreat",
     end)
   end)
 
-  it("a hit at exactly our health counts; a swarm that follows and Prey still refuse", function()
+  it("a hit at exactly our health counts, where the swarm followed before too (2026-12-11 09:51:16); Prey still refuses", function()
     run(function()
       oryxRoom()
       biggest = 4207
       hurt(24, 4207)
       expect(S._retreatBlock("s")).toBeNil()
       S.pursuedAt = clock
+      expect(S._retreatBlock("s")).toBeNil()
+      biggest = 4206                                         -- one point smaller: it follows, so we stay
       expect(S._retreatBlock("s")).toBe("the swarm follows every retreat -- fighting here")
+      biggest = 4207
       S.pursuedAt = nil
       local realAffix = M.runHasAffix
       M.runHasAffix = function(n) return n == "Prey" end
@@ -7241,6 +7278,65 @@ describe("v4.7.514 -- a lethal hit or a refused weapon lifts the spent retreat",
       S._leftSlain(5); expect(S._stayedIn(200)).toBeNil()
       ataxiaTemp.mnemLeftRooms.rooms[200].ids = nil          -- nobody known: 30 s
       expect(S._stayedIn(200)).toBe("those"); clock = clock + 31; expect(S._stayedIn(200)).toBeNil()
+    end)
+  end)
+
+  -- 2026-12-22 09:28:15, ripple 55: at 30% health the tumble was refused for "1 that did not follow", the assassin 441999, who had come after us
+  -- to another room 18 s before and had gone from it again. Only the way out of a room that kills us (`flight`) reads where he was seen since;
+  -- each other door is refused as before (4.7.854), and the way out is never refused more often than it was.
+  it("who came after us to another room does not close the last way out, and still closes a door of our choice", function()
+    deadly(function()
+      twoRooms(false)
+      local proven, bound, summoner = S._roomListProven, ataxiaTemp.escapeBound, ataxiaTemp.mnemSummoner
+      local known = true
+      S._roomListProven = function() return known end
+      local ok, err = pcall(function()
+        local function stand(room, ids)
+          M.map.current, ataxia.denizensHere = room, {}
+          for _, id in ipairs(ids) do ataxia.denizensHere[id] = "an elite Quisalis assassin" end
+          S._leftHereNow()
+        end
+        local function door(choice, flight, why)
+          if S._stayedIn(200) ~= choice or S._stayedIn(200, true) ~= flight then
+            error(why .. ": " .. tostring(S._stayedIn(200)) .. " and " .. tostring(S._stayedIn(200, true)), 0)
+          end
+        end
+        ataxiaTemp.mnemSummoner = nil
+        ataxiaTemp.escapeBound = { ripple = (M.run and tonumber(M.run.ripple)) or 0, rooms = { [200] = { armed = true, leftLanded = true, leftId = 441999, leftCount = 2 } } }
+        stand(200, { 441999, 406096 }); S._noteRetreat(200)
+        stand(100, {});         door("2", "2", "both stayed")
+        stand(100, { 441999 }); door("1", "1", "one stands here with us")
+        ataxia.denizensHere = {}; door("2", "1", "he has gone again, before the prompt")
+        S._leftHereNow();       door("2", "1", "and after it")
+        stand(90, { 406096 });  door("1", nil, "the other came to a third room")
+        stand(300, {});         door("2", nil, "both were seen elsewhere")
+        expect(S._leftAlive(200)).toBeTrue()                     -- the rank of the door stays as it was
+        ataxiaTemp.mnemSummoner = { key = "a manifested nightmare" } -- the record leaves a summoner out: he can stand in there
+        door("2", "2", "a summoner is known"); ataxiaTemp.mnemSummoner = nil
+        S.onSpawnFormed("test"); door("2", nil, "a nightmare formed somewhere else")
+        ataxiaTemp.mnemLeftRooms.rooms[200].spawned = true; door("2", "2", "a nightmare formed in there")
+        stand(200, { 441999 }); door(nil, nil, "back in: who is in there now is the record")
+        stand(300, {});         door("1", "1", "he stood in there last")
+        S._leftSlain(441999);   door(nil, nil, "he is dead")
+        stand(100, { 5 }); M.map.current = 200; S._noteRetreat(200)  -- he came back in, and we leave before a prompt has read the list
+        stand(90, {});          door("1", "1", "seen elsewhere before, and left in there since")
+        -- A list that is not this room's, and the made-up room keys of dementia, say nothing about where he stands.
+        -- After the cure of dementia the list is proven again, and the key of the room is made up until the next room.
+        stand(200, { 8 }); S._noteRetreat(200); stand("dr:0,1", { 8 }); stand(100, {})
+        door("1", "1", "cured in a room with a made-up key")
+        for _, where in ipairs({ 100, "dr:2,1", "dr:0,1" }) do
+          stand(200, { 8 }); S._noteRetreat(200)
+          known = where == "dr:0,1"; stand(where, { 8 }); S._noteRetreat(where); known = true
+          stand(90, {});        door("1", "1", "left under a list that is not proven, " .. where)
+          local r = ataxiaTemp.mnemLeftRooms.rooms
+          r[200], r[where] = r[where], nil
+          door("1", "1", "and the room of that list, " .. where)
+        end
+        ataxiaTemp.mnemLeftRooms.rooms[200].ids = nil
+        door("those", "those", "nobody known")
+      end)
+      S._roomListProven, ataxiaTemp.escapeBound, ataxiaTemp.mnemSummoner = proven, bound, summoner
+      if not ok then error(err, 0) end
     end)
   end)
 
@@ -7481,10 +7577,11 @@ describe("v4.7.515 -- an escape move is one queue entry, found lost in a second,
 
   -- The 2026-12-07 death (ripple 26): `tumble nw` queued on a broken right leg at 22.675, the leg
   -- healed at 23.101 off balance, and the tumble still went at 23.985: 4 s more in the room.
-  it("replays the 2026-12-07 death: a leg tumble whose leg mended goes out as a leap", function()
+  -- The times are those of the death of 2026-12-07 (ripple 26). There we STOOD: since v4.7.860 that case walks (the next test).
+  it("a tumble from the ground whose leg mended goes out as a leap", function()
     fixture(3)
     vitals("0", "1")                                   -- 22.675: off balance, right leg broken
-    ataxia.afflictions.brokenrightleg = true
+    ataxia.afflictions.brokenrightleg, ataxia.afflictions.prone = true, true
     local rows = wire(function() S._tacticalGo("nw", "DYING FAST (68%) -- retreating to recover") end)
     expect(rows[2]).toBe("setalias lvmove stand/tumble nw")
     clock = clock + 0.25
@@ -7513,6 +7610,20 @@ describe("v4.7.515 -- an escape move is one queue entry, found lost in a second,
     end)
     S.icyRooms = realIcy
     if not ok then error(err, 0) end
+    gmcp.Char = nil
+  end)
+
+  it("replays the 2026-12-07 death: standing on one leg the escape walks, and the mend 0.43 s later leaves the walk in the queue", function()
+    fixture(3)
+    vitals("0", "1")
+    S.state, S.backShort = "pulling", "nw"
+    ataxia.afflictions.brokenrightleg = true
+    local rows = wire(function() S._tacticalGo("nw", "DYING FAST (68%) -- retreating to recover") end)
+    expect(rows[2]).toBe("setalias lvmove stand/nw")
+    clock = clock + 0.43; ataxia.afflictions.brokenrightleg = nil
+    expect(moves(wire(function() expect((S._checkMoveWatch())).toBe("waiting") end))).toBe(0)
+    expect(S._moveWatch.verb).toBe("walk")
+    S.reset("test end")
     gmcp.Char = nil
   end)
 
@@ -7879,6 +7990,249 @@ describe("2026-12-01 -- the lock retreat: leave at PRE-LOCK, heal, go back in", 
     end)
   end)
 
+  -- OURS, 2026-12-09 13:56:37, ripple 31: turned to stone at 87% health with five afflictions of the mind (mnemosyne/033, kb/mechanics/denizen-instant-kills.md).
+  it("the shadowy basilisk and four afflictions of the mind: out before the gaze, and only then", function()
+    dofile("src_new/scripts/levi_ataxia/levi/ataxia/mnemosyne/033_Basilisk_Gaze.lua")
+    local G, own, was = M.gaze, ataxiaBasher_isOwnDenizen, { ataxiaBasher.inMnemosyne, ataxia.denizensHere }
+    local okG, errG = pcall(run, function()
+      local function at33(affs, name)
+        archers(affs, true)
+        ataxiaBasher.inMnemosyne, ataxia.denizensHere = true, { [577320] = name or "a shadowy basilisk" }
+        sent = {}
+        local said = capture(function() S.onVitals() end)
+        return count("leap s"), said
+      end
+      local FOUR = function() return { hallucinations = true, agoraphobia = 1, shadowmadness = true, masochism = true, nausea = true, parasite = true, impatience = 0 } end
+      local out, said = at33(FOUR()); expect(out).toBe(1)                         -- 2.13 s before that kill; the one retreat was spent, as after a pull
+      expect(said:find("THE BASILISK'S GAZE (4 afflictions of the mind: agoraphobia hallucinations masochism shadowmadness)", 1, true) ~= nil).toBeTrue()
+      expect(S._lockReturn.from).toBe(200)
+      local three = FOUR(); three.masochism = nil; expect((at33(three))).toBe(0)  -- three stood at five attacks that did not kill
+      expect((at33(FOUR(), "a lava wyrm"))).toBe(0)
+      ataxiaBasher_isOwnDenizen = function(n) return n == "a shadowy basilisk" end; expect((at33(FOUR()))).toBe(0); ataxiaBasher_isOwnDenizen = own
+      archers(FOUR(), true); ataxia.denizensHere = { [577320] = "a shadowy basilisk" }; ataxiaBasher.inMnemosyne = false; expect(G.risk()).toBeFalse()
+      ataxiaBasher.inMnemosyne = true; ataxia.afflictions = PRE(); for k, v in pairs(FOUR()) do ataxia.afflictions[k] = v end
+      local stage, label, gaze = S._leaveStage(); expect(stage).toBe(1); expect(label).toBe("PRE-LOCK 2/3 (ast sli)"); expect(gaze).toBeFalse() -- a real lock keeps its own name
+    end)
+    ataxiaBasher_isOwnDenizen, ataxiaBasher.inMnemosyne, ataxia.denizensHere, M.gaze = own, was[1], was[2], nil
+    if not okG then error(errG, 0) end
+  end)
+
+  -- The review of the first cut of the gaze rule (2026-12-24): where the retreat cannot go, everything is as it was before that rule.
+  local FOUR = function() return { hallucinations = true, agoraphobia = true, masochism = true, shyness = true } end
+  local function gazed(fn)
+    dofile("src_new/scripts/levi_ataxia/levi/ataxia/mnemosyne/033_Basilisk_Gaze.lua")
+    local was, roll, acro, snap, prof = { ataxiaBasher.inMnemosyne, ataxia.denizensHere, ataxiaTemp.mnemGazeNo }, mnemRollHide, S._acrobatHeld, S.entrySnap, ataxia_bashProfileActive
+    local okG, errG = pcall(run, function()
+      archers(FOUR(), true)
+      ataxiaBasher.inMnemosyne, ataxia.denizensHere, ataxiaTemp.mnemGazeNo, S._lockRetreats = true, { [577320] = "a shadowy basilisk" }, nil, {}
+      ataxiaTemp.mnemGazeRoom, ataxiaTemp.mnemWalkedOut = nil, nil
+      sent = {}
+      fn(M.gaze)
+    end)
+    ataxiaBasher.inMnemosyne, ataxia.denizensHere, ataxiaTemp.mnemGazeNo, mnemRollHide, S._acrobatHeld, S.entrySnap, ataxia_bashProfileActive = was[1], was[2], was[3], roll, acro, snap, prof
+    S._lockRetreats, S.swarmRoom, S._hitRun, M.gaze = {}, nil, nil, nil
+    ataxiaTemp.mnemGazeRoom, ataxiaTemp.mnemWalkedOut = nil, nil
+    if not okG then error(errG, 0) end
+  end
+
+  it("the gaze is no lock: the hit and run is not refused for it, and its two retreats leave the lock's two", function()
+    gazed(function()
+      expect((S._lockStage())).toBe(0); expect((S._leaveStage())).toBe(1)
+      expect(tostring((S._hitRunRefusal(91))):find("GAZE", 1, true)).toBeNil()
+      S._lockRetreats["gaze 200"] = 2
+      local said = capture(function() S.onVitals() end)
+      expect(count("leap s")).toBe(0)
+      expect(said:find("NOT leaving: 2 lock retreats out of this room", 1, true) ~= nil).toBeTrue()
+      expect(ataxiaTemp.mnemGazeNo.room).toBe(200)
+      for k in pairs(PRE()) do ataxia.afflictions[k] = true end -- a real lock forms on top of it
+      S.onVitals()
+      expect(count("leap s")).toBe(1); expect(S._lockReturn.gaze).toBeNil()
+    end)
+  end)
+
+  it("a landed gaze retreat is counted under its own name", function()
+    gazed(function()
+      S.onVitals(); expect(count("leap s")).toBe(1); expect(S._lockReturn.gaze).toBeTrue()
+      M.map.current = 100; S._noteLockTrip()
+      expect(S._lockRetreats["gaze 200"]).toBe(1); expect(S._lockRetreats[200]).toBeNil()
+      M.map.current = 200
+    end)
+  end)
+
+  it("with Roll Hide the way out from the gaze is a step, not a tumble that stays 4 s; Acrobat tumbles", function()
+    gazed(function()
+      mnemRollHide, S._acrobatHeld = true, function() return false end
+      expect(S._gazeStepFirst()).toBeTrue(); expect(S._rollTumbles()).toBeFalse()
+      expect(S._gazeStepFirst({ "shadowy basilisk" })).toBeFalse()      -- another room's kinds: that is not he and we
+      expect(tostring(select(2, S._outTumbles())):find("GAZE", 1, true)).toBeNil()
+      S._acrobatHeld = function() return true end; expect(S._gazeStepFirst()).toBeFalse()
+      S._acrobatHeld = function() return false end; ataxia.afflictions.shyness = nil; expect(S._gazeStepFirst()).toBeFalse()
+    end)
+  end)
+
+  it("he waits in the room that we left: the parked afflictions of the mind are cured before the way back in", function()
+    gazed(function(G)
+      ataxia_bashProfileActive = function() return true end
+      local want = "agoraphobia hallucinations masochism shyness"
+      local function held() return table.concat(S._blockingAffs(), " ") end
+      local him, state, ground = ataxia.denizensHere, S.state, S.recoverGround
+      expect(held()).toBe("")                                           -- parked, and he is not behind us
+      S._noteRetreat(200)                                               -- every way out on foot notes his room, whatever rule took us
+      expect(G.behind()).toBeFalse()                                    -- still beside him
+      ataxia.denizensHere, M.map.current = {}, 100
+      expect(G.behind()).toBeTrue(); expect(held()).toBe(want)
+      ataxia.afflictions = { shyness = true, masochism = true, tenderskin = true, nausea = 0 }; expect(held()).toBe("masochism shyness") -- parked, not of the mind
+      ataxia.afflictions = { shyness = true }; expect(held()).toBe(""); expect(S._afflicted()).toBeFalse() -- with one alone we go
+      ataxia.afflictions = FOUR()
+      ataxia.denizensHere = him; expect(G.behind()).toBeFalse()         -- he came along
+      ataxia.denizensHere = {}; S._noteRetreat(100); expect(G.behind()).toBeTrue() -- a second way out, of a room without him
+      M.map.current = 200; expect(G.behind()).toBeFalse()               -- back in his room, on the ground
+      S.state, S.recoverGround = "recovering", nil; expect(G.behind()).toBeTrue()  -- in the air over it: the list is the sky's, empty
+      S.recoverGround = true; expect(G.behind()).toBeFalse(); S.state, S.recoverGround, M.map.current = state, ground, 100
+      local note = ataxiaTemp.mnemGazeRoom
+      note.at = clock - 121; expect(G.behind()).toBeFalse(); note.at = clock
+      note.ripple = -1; expect(G.behind()).toBeFalse(); note.ripple = (M.run and tonumber(M.run.ripple)) or 0; expect(G.behind()).toBeTrue()
+      S._leftSlain(577320); expect(G.behind()).toBeFalse()              -- dead
+      M.map.current, ataxia.denizensHere = 200, him; G.mark(200); expect(note ~= ataxiaTemp.mnemGazeRoom).toBeTrue()
+      ataxia.denizensHere = {}; G.mark(200); expect(ataxiaTemp.mnemGazeRoom).toBeNil() -- left again, and he was gone
+    end)
+  end)
+
+  it("outdoors the hover over his room lands when the mind is clear, and a lock on top does not hide him", function()
+    gazed(function(G)
+      ataxia_bashProfileActive = function() return true end
+      local ind, can = S._indoors, S._canHover
+      S._indoors, S._canHover = function() return false end, function() return true end
+      S._escapeStartedAt = nil
+      expect(S._beginEscape("the gaze")).toBeTrue()
+      S._indoors, S._canHover = ind, can
+      expect(S.state).toBe("recovering"); expect(ataxiaTemp.mnemGazeRoom.room).toBe(200)
+      ataxia.denizensHere = {}; expect(S._afflicted()).toBeTrue()
+      M.map.current = 90; expect(S._afflicted()).toBeFalse(); M.map.current = 200  -- a hover over another room
+      ataxia.afflictions = {}; expect(S._afflicted()).toBeFalse()
+    end)
+    gazed(function(G)
+      ataxia_bashProfileActive = function() return true end
+      for k in pairs(PRE()) do ataxia.afflictions[k] = true end
+      S.onVitals(); expect(count("leap s")).toBe(1); expect(S._lockReturn.gaze).toBeNil() -- the lock's own retreat and count
+      ataxia.afflictions, ataxia.denizensHere, M.map.current = FOUR(), {}, 100
+      expect(#S._blockingAffs()).toBe(4)                                -- and the way back waits for the mind too
+      M.map.current = 200
+    end)
+  end)
+
+  it("with Roll Hide the shed is a step from his gaze, once: who came along with it is tumbled from", function()
+    gazed(function()
+      mnemRollHide, S._acrobatHeld = true, function() return false end
+      expect(S._shedCmd("s")).toBe("s"); expect((S._outTumbles())).toBeFalse()
+      expect(tostring(select(2, S._outTumbles())):find("the basilisk's gaze", 1, true) ~= nil).toBeTrue()
+      S._retreat = nil; S._noteRetreat(200)
+      expect(S._retreat.bossStep).toBeTrue()                            -- an escape's step: the tumble stays ours next door
+      local proven = S._roomListProven; S._roomListProven = function() return true end
+      ataxia.denizensHere[77] = "a lava wyrm"; S._leftHereNow(); expect(S._retreat.with["77"] ~= nil).toBeTrue() -- it walked in while the step waits
+      S._retreat.landedAt = clock; ataxia.denizensHere[77] = nil; S._leftHereNow(); expect(S._retreat.with["77"] ~= nil).toBeTrue()
+      S._retreat.landedAt, S._retreat.from = nil, 90; S._leftHereNow(); expect(S._retreat.with["77"] ~= nil).toBeTrue() -- another room's step
+      S._retreat.from, S._roomListProven = 200, proven
+      local was = M.map.current
+      M.map.current = 100; S._noteLanding()
+      expect(ataxiaTemp.mnemWalkedOut.room).toBe(100)
+      expect(S._gazeStepFirst()).toBeFalse(); expect(S._shedCmd("w")).toBe("tumble w") -- he stands here with us
+      ataxiaTemp.mnemWalkedOut.room = 90; expect(S._gazeStepFirst()).toBeTrue()        -- another room's step
+      ataxiaTemp.mnemWalkedOut.room, ataxiaTemp.mnemWalkedOut.ripple = 100, -1; expect(S._gazeStepFirst()).toBeTrue()
+      M.map.current, S._retreat = was, nil
+    end)
+  end)
+
+  it("he came along and no step goes from here: FITNESS does not wait for one; on a pull it does", function()
+    gazed(function(G)
+      local state = S.state
+      for st, holds in pairs({ funnel = false, recovering = false, pulling = true }) do
+        ataxiaTemp.mnemGazeNo, S.state = nil, st
+        expect(S._maybeLockRetreat(100)).toBeFalse(); expect(G.holds()).toBe(holds)
+      end
+      S.state = state
+    end)
+  end)
+
+  it("a hit and run goes back in to him with one affliction of the mind, not with two, however long they stand", function()
+    gazed(function(G)
+      local names = { "ataxiaBasher_biggestHitHere", "ataxia_permanentAff" }
+      local old = {}; for _, n in ipairs(names) do old[n] = _G[n] end
+      ataxiaBasher_biggestHitHere = nil
+      G.mark(200)
+      M.map.current, S.swarmRoom, ataxia.denizensHere = 100, 200, {}
+      local function ready(affs, since)
+        ataxia.afflictions = affs; S._hitRun = { kinds = { "shadowy basilisk" }, landedAt = clock - (since or 5) }
+        return tostring(select(2, S._hitRunReady()))
+      end
+      local WORDS = "2 afflictions of the mind, and the basilisk is in there"
+      expect(ready({ hallucinations = true, shyness = true }):find(WORDS, 1, true) ~= nil).toBeTrue()
+      expect(ready({ hallucinations = true }):find("of the mind", 1, true)).toBeNil()
+      expect(ready({ hallucinations = true, shyness = true }, 13):find(WORDS, 1, true) ~= nil).toBeTrue() -- the caller ends the cycle at 12 s
+      expect(S.HIT_RUN_WAIT_MAX).toBe(12); S.state = "funnel"; S._beginReenter()
+      expect(S._hitRun).toBeNil(); expect(S.state).toBe("recovering")   -- it heals first, and the ordinary way back decides
+      S.recoverGround, S.recoverTarget, S.recoverStarted = nil, nil, nil
+      ataxia_permanentAff = function(a) return a == "shyness" and "a boon" or nil end
+      expect(ready({ hallucinations = true, shyness = true }):find("of the mind", 1, true)).toBeNil(); expect(G.count()).toBe(2)
+      for _, n in ipairs(names) do _G[n] = old[n] end
+      M.map.current = 200
+    end)
+  end)
+
+  it("FITNESS waits for the step from the gaze only while that step can go", function()
+    gazed(function(G)
+      expect(G.holds()).toBeTrue()
+      ataxiaTemp.mnemGazeNo = { room = 200, at = clock - 1 }; expect(G.holds()).toBeFalse()   -- refused here a second ago
+      ataxiaTemp.mnemGazeNo.at = clock - 4; expect(G.holds()).toBeTrue()
+      ataxiaTemp.mnemGazeNo = { room = 100, at = clock }; expect(G.holds()).toBeTrue()
+      for k in pairs(PRE()) do ataxia.afflictions[k] = true end; expect(G.holds()).toBeFalse() -- two pieces of a lock
+      ataxia.afflictions = FOUR(); local on = ataxiaBasher.manual; ataxiaBasher.manual = false; expect(G.holds()).toBeFalse(); ataxiaBasher.manual = on
+      ataxia.denizensHere = {}; expect(G.holds()).toBeFalse()
+    end)
+  end)
+
+  it("who can fly AND follows comes up after us: no flight when that is everybody here", function()
+    run(function()
+      archers({}, false)
+      local was, here, key = ataxiaBasher.denizenResist, ataxia.denizensHere, ataxiaBasher_mobKey
+      ataxiaBasher_mobKey = function(n) return (n:lower():gsub("^an? ", "")) end
+      local bee, archer = { flyer = true, tracks = true }, { flyer = true }
+      ataxiaBasher.denizenResist = { ["giant honey bee"] = bee, ["arcadian archer"] = archer }
+      local function up(...)
+        ataxia.denizensHere = {}
+        for i, n in ipairs({ ... }) do ataxia.denizensHere[i] = n end
+        local can, why = S._canFly(true)
+        return can and "fly" or why
+      end
+      local NO = "giant honey bee can fly and follows: the air is no way out"
+      expect(up("a giant honey bee", "a giant honey bee")).toBe(NO)
+      expect(up("a giant honey bee", "a lava wyrm")).toBe("fly")        -- one of them stays below
+      expect(up("an Arcadian archer")).toBe("fly")                      -- it flies and never follows: 0 of 4 came up
+      expect(up()).toBe("fly")
+      local runHas = M.runHasAffix
+      M.runHasAffix = function(n) return n == "Prey" end
+      expect(up("an Arcadian archer")).toBe("arcadian archer can fly and follows: the air is no way out") -- under Prey everybody follows
+      expect(up("a lava wyrm")).toBe("fly"); M.runHasAffix = runHas
+      local name = gmcp.Room.Info.name; gmcp.Room.Info.name = "Flying above a field"
+      expect(up("a giant honey bee")).toBe("fly")                       -- up there the hover judges its company
+      gmcp.Room.Info.name = name; bee.flyer = nil; expect(up("a giant honey bee")).toBe("fly")
+      ataxiaBasher.denizenResist, ataxia.denizensHere, ataxiaBasher_mobKey = was, here, key
+    end)
+  end)
+
+  it("the line of a flyer that came up teaches us its kind", function()
+    run(function()
+      archers({}, false)
+      local real, got = ataxiaBasher_sawFlyer, {}
+      ataxiaBasher_sawFlyer = function(n) got[#got + 1] = n end
+      local on = ataxiaBasher.inMnemosyne; ataxiaBasher.inMnemosyne = true
+      S.onFlightTruth("A giant honey bee flies up to your level from below.")
+      S.onFlightTruth("A dream horror swoops down from the skies to land beside you.")
+      ataxiaBasher_sawFlyer, ataxiaBasher.inMnemosyne = real, on
+      expect(table.concat(got, "|")).toBe("A giant honey bee")
+    end)
+  end)
+
   it("both legs broken: the lock retreat tumbles (v4.7.513)", function()
     run(function()
       local a = PRE(); a.brokenleftleg, a.brokenrightleg = true, true
@@ -8109,6 +8463,263 @@ describe("bleeding with a denizen here is an escape (2026-12-21)", function()
     ataxia.vitals = { hpp = 90, hp = 24000, maxhp = 27000, bleed = 4097 }
     S.onVitals()
     expect(#armed).toBe(0)
+  end)
+end)
+
+-- T123 (2026-12-24): the note of our wall is written when we order it, and 7 of 34 orders raised none (OURS, the raw records of 2026-12-21 to 12-24).
+-- The real item handler (update_stuff/003) counts the walls, the real S.onRoomInfo and "targets updated" handler judge the note.
+describe("the room's item list outranks our note of a wall", function()
+  local WALL = { id = "141693", name = "a large wall of ice" }
+  local ENV = setmetatable({}, { __index = _G })
+  local chunk = assert(loadfile("src_new/scripts/levi_ataxia/levi/ataxia/update_stuff/003_ataxia_RoomContents_Update.lua"))
+  setfenv(chunk, ENV)()
+  ENV.ataxiaTemp = nil -- the load pinned the table of that moment; the functions must read the test's own
+  ENV.ataxiaBasher_invalidateStormhammer, ENV.tempTimer = function() end, function() end
+  ENV.item_Pickup = {}
+  ENV.table = setmetatable({ contains = function(t, x) for _, v in pairs(t) do if v == x then return true end end return false end }, { __index = table })
+
+  local function items(kind, body)
+    gmcp.Char = gmcp.Char or {}
+    gmcp.Char.Items = gmcp.Char.Items or { List = { location = "inv", items = {} } }
+    gmcp.Char.Items[kind] = body
+    ENV.ataxia_RoomContents_Update("gmcp.Char.Items." .. kind)
+  end
+  local function targetsUpdated()
+    local list = require("mock_mudlet").named_handlers["targets updated"]
+    if list and list[wallNoteH] then list[wallNoteH]() end
+  end
+  local function list(...) items("List", { location = "room", items = { ... } }) end
+  local function info(num, name)
+    gmcp.Room.Info.num, gmcp.Room.Info.name = num, name or "a room"
+    MAP.current = num
+    S.onRoomInfo()
+  end
+  -- The game's order on a move: the List, 2 ms later the Room.Info. "targets updated" can come between the two.
+  local function move(num, ...)
+    clock = clock + 5
+    list(...)
+    targetsUpdated()
+    clock = clock + 0.002
+    info(num)
+  end
+  -- Our order of a wall south of 200, with the note that S._escapeCmds writes at the order; then we are in 100.
+  local function ordered(waits)
+    fixture(3)
+    _G.ataxia_roomListClaim = ENV.ataxia_roomListClaim
+    S.wallNotedAt = {}
+    move(200)
+    gmcp.Room.Info.details = { "indoors" }
+    S.onTick(); S.decorate("attack", ";")
+    expect(S.wallRaised[200]).toBe("south")
+    if not waits then S.onIcewall("south") end -- it rose
+    S.reset("test"); mobs = 0; sent = {}
+  end
+  local function melts()
+    local n = 0
+    for _, c in ipairs(sent) do if c:find("at icewall", 1, true) then n = n + 1 end end
+    return n
+  end
+  local function case(name, f)
+    it(name, function()
+      local claim, char = rawget(_G, "ataxia_roomListClaim"), gmcp.Char
+      local ok, err = pcall(f)
+      _G.ataxia_roomListClaim, gmcp.Char = claim, char
+      gmcp.Room.Info.num, gmcp.Room.Info.name = nil, nil
+      if not ok then error(err, 0) end
+    end)
+  end
+
+  case("a wall that is gone when we come back: the room's list has none, so the note goes and nothing is melted", function()
+    ordered()
+    move(100); move(200)
+    expect(S.wallRaised[200]).toBeNil()
+    S.onTick()
+    expect(melts()).toBe(0)
+  end)
+
+  case("our own cq all deletes the order before the queue ran it: the note goes with it, but not one that the game's line wrote", function()
+    ordered(true)
+    expect(S.wallRaised[200]).toBeNil()
+    expect(S.wallNotedAt[200]).toBeNil()
+    fixture(3)
+    move(200)
+    gmcp.Room.Info.details = { "indoors" }
+    S.onTick(); S.decorate("attack", ";")
+    clock = clock + 0.2
+    S.onIcewall("south") -- the line that names the queue was lost
+    S.reset("test")
+    expect(S.wallRaised[200]).toBe("south")
+    clock = clock + 5 -- the next pull is the leap over that wall: deleted, it takes no wall with it
+    fixture(3)
+    S.wallRaised, S.wallNotedAt = { [200] = "south" }, { [200] = clock - 5 }
+    move(200, WALL)
+    gmcp.Room.Info.details = { "indoors" }
+    S.onTick(); S.decorate("attack", ";")
+    expect(ataxiaTemp.chainAlias.lvmove.text:find("leap s", 1, true) ~= nil).toBeTrue()
+    expect(S._moveWatch.ranAt).toBeNil()
+    S.reset("test")
+    expect(S.wallRaised[200]).toBe("south")
+  end)
+
+  case("the wall stands: the list shows it, the note stays and the melt goes out", function()
+    ordered()
+    move(100); move(200, WALL)
+    expect(S.wallRaised[200]).toBe("south")
+    S.onTick()
+    expect(melts()).toBe(1)
+  end)
+
+  case("a list of this visit does not judge this visit's order: the wall may still wait in the queue", function()
+    ordered()
+    clock = clock + 1
+    list(); info(200) -- a quicklook
+    expect(S.wallRaised[200]).toBe("south")
+  end)
+
+  case("the wall goes while we stand there: its note goes, on both sides, with the melt that waits", function()
+    ordered()
+    S.wallRaised[100], S.wallNotedAt[100] = "north", clock
+    move(200, WALL)
+    MAP.rooms[200].exits.south = 100
+    S.onTick()
+    expect(melts()).toBe(1)
+    expect(ataxiaTemp.swarmHold).toBeTrue()
+    clock = clock + 1
+    items("Remove", { location = "room", item = WALL }); targetsUpdated()
+    expect(S.wallRaised[200]).toBeNil()
+    expect(S.wallRaised[100]).toBeNil()
+    expect(ataxiaTemp.swarmHold).toBeNil()
+    S.onTick()
+    expect(melts()).toBe(1)
+  end)
+
+  case("of two walls one goes: the note stays; a wall that comes counts", function()
+    ordered()
+    move(100); move(200, WALL)
+    items("Add", { location = "room", item = { id = "141694", name = WALL.name } }); targetsUpdated()
+    clock = clock + 1
+    items("Remove", { location = "room", item = WALL }); targetsUpdated()
+    expect(S.wallRaised[200]).toBe("south")
+  end)
+
+  case("a wall that went before our order says nothing about the order", function()
+    ordered()
+    move(100); move(200, WALL)
+    items("Remove", { location = "room", item = WALL })
+    clock = clock + 1
+    S.wallRaised[200] = nil
+    S.onIcewall("south")
+    targetsUpdated()
+    expect(S.wallRaised[200]).toBe("south")
+  end)
+
+  -- OURS, 2026-12-24 14:52:03.804: "list {}", then the Room.Info "Flying above ..." with the ground's number.
+  case("the sky above the room has its number and lists no wall: the note stays, also after a landing with no list", function()
+    ordered()
+    move(100); move(200, WALL)
+    clock = clock + 3
+    list(); targetsUpdated()                      -- before the Room.Info nobody knows yet that it is the sky's
+    expect(S.wallRaised[200]).toBe("south")
+    clock = clock + 0.002
+    info(200, "Flying above a room")
+    expect(S.wallRaised[200]).toBe("south")
+    clock = clock + 3
+    info(200)
+    expect(S.wallRaised[200]).toBe("south")
+    clock = clock + 1
+    list(); clock = clock + 0.002; info(200)      -- a list of the ground, without it
+    expect(S.wallRaised[200]).toBeNil()
+  end)
+
+  case("under dementia the room's key is our reckoning: the list does not judge", function()
+    ordered()
+    move(100)
+    MAP.drActive = function() return true end
+    local ok, err = pcall(function() move(200); expect(S.wallRaised[200]).toBe("south") end)
+    MAP.drActive = nil
+    if not ok then error(err, 0) end
+  end)
+
+  -- The review of 2026-12-24: seven guards that no test held.
+  case("the order in a hit and run's entry is written next door: the list at the arrival does not judge it", function()
+    ordered()
+    move(100)
+    S.state, S.swarmRoom, S._hitRun = "pulling", 200, { room = 200, inHit = true, inHitAt = clock }
+    S.wallRaised[200], S.wallNotedAt[200] = "south", clock
+    move(200)
+    expect(S.wallRaised[200]).toBe("south")
+    S._hitRun.inHitAt = clock + 1             -- a note older than this entry is judged
+    clock = clock + 2
+    list(); clock = clock + 0.002; info(200)
+    expect(S.wallRaised[200]).toBeNil()
+    S._hitRun = nil; S.reset("test")
+  end)
+
+  case("another room's list does not judge: no list of this room, no answer", function()
+    ordered()
+    move(100)                                 -- a list of 100 with no wall
+    clock = clock + 5
+    info(200)                                 -- and no list of 200
+    expect(S.wallRaised[200]).toBe("south")
+  end)
+
+  case("the map a step behind the game: the room of the note is not the room of the list", function()
+    ordered()
+    clock = clock + 5
+    list(); clock = clock + 0.002
+    gmcp.Room.Info.num = 100                  -- the game is in 100, MAP.current still says 200
+    S.onRoomInfo()
+    expect(S.wallRaised[200]).toBe("south")
+    MAP.current = 100
+    targetsUpdated()
+    move(200)
+    expect(S.wallRaised[200]).toBeNil()
+  end)
+
+  case("the room's own icewall line counts as the note's time", function()
+    ordered()
+    move(100); move(200, WALL)
+    S.wallNotedAt[200] = nil
+    clock = clock + 1
+    S.wallSeenAt = { [200] = clock }          -- "An icewall is here, blocking passage to the south." (highlighting/001)
+    list(); clock = clock + 0.002; info(200)
+    expect(S.wallRaised[200]).toBe("south")
+  end)
+
+  case("the hold goes only with a melt that waited here, and never in a live tactic", function()
+    ordered()
+    move(100); ataxiaTemp.swarmHold = true
+    move(200)
+    expect(S.wallRaised[200]).toBeNil()
+    expect(ataxiaTemp.swarmHold).toBeTrue()   -- no melt waited: the hold is another's
+    ordered()
+    move(200, WALL)
+    S._meltRoom, S._meltTries, S.state, ataxiaTemp.swarmHold = 200, 1, "pulling", true
+    clock = clock + 1
+    items("Remove", { location = "room", item = WALL }); targetsUpdated()
+    expect(S.wallRaised[200]).toBeNil()
+    expect(ataxiaTemp.swarmHold).toBeTrue()
+    S.state = "idle"
+  end)
+
+  case("a wall that leaves another list than the room's says nothing, and a new list starts the loss over", function()
+    ordered()
+    move(200, WALL)
+    clock = clock + 1
+    items("Remove", { location = "inv", item = WALL }); targetsUpdated()
+    expect(S.wallRaised[200]).toBe("south")
+    items("Remove", { location = "room", item = WALL })
+    list(); clock = clock + 0.002; info(200)  -- the loss was before this list: only a note of an earlier visit goes by it
+    expect(S.wallRaised[200]).toBe("south")
+  end)
+
+  case("a new ripple starts the notes' times over", function()
+    ordered()
+    expect(S.wallNotedAt[200] ~= nil).toBeTrue()
+    M.run.ripple = 2
+    S.onRipple()
+    expect(next(S.wallNotedAt)).toBeNil()
+    expect(next(S.wallRaised)).toBeNil()
   end)
 end)
 

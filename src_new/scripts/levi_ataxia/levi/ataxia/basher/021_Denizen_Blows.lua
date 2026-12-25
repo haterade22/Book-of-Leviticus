@@ -36,12 +36,13 @@ packageName: ''
 --   sure     true when the numbers are scaled to THIS player (below)
 -- It sends nothing and decides nothing. Who reads it: S._roomDeadly (mnemosyne/009), ataxiaBasher_roomRatePct (the runes and the Serpent's short
 -- swings) and the Bard's dance (basher/002), P.threat (basher/023). NOT S._roomRound, S._standsIn or S._tumbleInWhy: they price the blows
--- that we took this ripple (mnemosyne/018 K.knownBlow).
+-- that we took this ripple (mnemosyne/018 K.knownBlow). One exception: S._standsIn asks `big` of the ripple's boss, for his rare blow (2026-12-24).
 --
 -- THE ONGOING EFFECTS. The maintainer, 2026-12-15: "You need to also account for the wade ongoing effects because they
 -- denizens may just be afflicting us due to those". Under Meldscorned every denizen gives depression. So `affs` and `types`
 -- are the denizen's own part, measured with the effects taken out, and what the effects that are on NOW add to it stands
--- beside it (ataxiaTemp.mnemAffixes, 017). Deluge is the one that changes a blow itself: cold x1.4.
+-- beside it (ataxiaTemp.mnemAffixes, 017). Three change a blow itself: Deluge (our own measurement),
+-- Feeble Spirit (physical x1.4) and Prey on the Weak (x1.25, all but unblockable), both the game's number (tools/mob_db.py, STATED).
 --
 -- WHOSE NUMBERS. The table is damage to the maintainer's characters, after armour, resistances and boons, at levels +200.
 -- The type and `x` are true for everybody; the number is not. So B.learn compares each hit that we take with the table,
@@ -97,6 +98,8 @@ end
 -- The ongoing effects of this ripple, sorted: { { name, row of B.effects }, ... }
 local function active()
   local out = {}
+  -- The set outlives the way out. Three silent SURVEYs under a stun are no way out: there we count on (misc_scripts/005).
+  if not (ataxiaBasher and ataxiaBasher.inMnemosyne) and not (ataxiaTemp and ataxiaTemp.mnemLeaveGuess) then return out end
   for name in pairs((ataxiaTemp and ataxiaTemp.mnemAffixes) or {}) do
     if B.effects and B.effects[name] then out[#out + 1] = { name, B.effects[name] } end
   end

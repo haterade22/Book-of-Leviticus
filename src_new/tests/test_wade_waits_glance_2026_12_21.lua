@@ -102,6 +102,78 @@ local ok, err = pcall(function()
       expect(names()).toBe(IRON)
       ataxiaBasher.inMnemosyne = true
     end)
+    -- OURS, 2026-12-23 16:13:44: 0.5 s after his gift our lightwall burned him too, and he struck us for 18 s (basher/001 ataxiaBasher_areaHeld).
+    it("his id is noted while he stands here as a guest, and not in the ripple where he is the boss", function()
+      local function remove(id)
+        gmcp.Char.Items.Remove = { location = "room", item = { id = id, name = IRON, attrib = "m", icon = "humanoid" } }
+        ataxia_RoomContents_Update("gmcp.Char.Items.Remove")
+      end
+      start(nil); ataxiaTemp.giftGiver = nil
+      roomList("a rat"); expect(ataxiaTemp.giftGiver).toBeNil()
+      add(IRON); expect(ataxiaTemp.giftGiver).toBe(900)
+      remove("201"); expect(ataxiaTemp.giftGiver).toBe(900) -- somebody else goes
+      remove("900"); expect(ataxiaTemp.giftGiver).toBeNil() -- "fades to nothingness", 20 s after he came
+      roomList(IRON, "a rat"); expect(ataxiaTemp.giftGiver).toBe(201)
+      roomList("a rat"); expect(ataxiaTemp.giftGiver).toBeNil() -- the next room
+      start(IRON)
+      roomList(IRON); expect(ataxiaTemp.giftGiver).toBeNil()
+      add(IRON); expect(ataxiaTemp.giftGiver).toBeNil()
+    end)
+  end)
+
+  -- OURS, 2026-12-21: a round was queued at 10:07:23.397, he came at .496, our next round went out at 10:07:24.359, and the game ran the OLD one at .365.
+  describe("Ironbeard walks in while a round waits in the queue", function()
+    local was, calls, gave, gaveWas
+    local function visit(boss)
+      ataxiaBasher.inMnemosyne, ataxiaBasher.targetList, M.run.boss = true, {}, boss
+      ataxiaTemp.mnemWavesRipple = boss == nil or nil
+      ataxia.denizensHere, ataxiaTemp.giftGiver = {}, nil
+      roomList("a rat")
+      was, calls, gave, gaveWas = ataxiaBasher_requeueNow, {}, nil, ataxiaBasher_guestCame
+      ataxiaBasher_guestCame = function() gave = tostring(ataxiaTemp.giftGiver) .. ", " .. #calls .. " rounds" end
+      ataxiaBasher_requeueNow = function(why) calls[#calls + 1] = tostring(ataxiaTemp.giftGiver) .. ": " .. tostring(why) end
+    end
+    local function over() ataxiaBasher_requeueNow, ataxiaBasher_guestCame, ataxiaTemp.giftGiver, M.run.boss = was, gaveWas, nil, nil end
+    it("the round is built again at once, with him known already; a second Add of him is no new visit", function()
+      visit(nil)
+      add("a rat"); local before = #calls
+      add(IRON); add(IRON)
+      local n, first = #calls, calls[1]
+      over()
+      expect(before).toBe(0)
+      expect(n).toBe(1)
+      expect(first).toBe("900: Ironbeard came as a guest")
+      expect(gave).toBe("900, 0 rounds") -- what the queued round stamped is given back first, with him in the room
+    end)
+    it("not in the ripple where he is the boss", function()
+      visit(IRON)
+      add(IRON)
+      local n = #calls
+      over()
+      expect(n).toBe(0)
+    end)
+    it("an item of his name is not he, nor is what we carry; he counts beside it; his body is no guest", function()
+      visit(nil)
+      gmcp.Char.Items.Add = { location = "room", item = { id = "512785", name = "Ironbeard's armband", attrib = "Wt", icon = "clothing" } }
+      ataxia_RoomContents_Update("gmcp.Char.Items.Add")
+      local armband = ataxiaTemp.giftGiver
+      gmcp.Char.Items.Add = { location = "inv", item = { id = "700001", name = IRON, attrib = "m", icon = "humanoid" } }
+      ataxia_RoomContents_Update("gmcp.Char.Items.Add")
+      local carried = ataxiaTemp.giftGiver
+      gmcp.Char.Items.List = { location = "room", items = { { id = "315982", name = IRON, attrib = "m", icon = "humanoid" },
+        { id = "512785", name = "Ironbeard's armband", attrib = "Wt", icon = "clothing" } } }
+      ataxia_RoomContents_Update("gmcp.Char.Items.List")
+      local both = ataxiaTemp.giftGiver
+      gmcp.Char.Items.List = { location = "room", items = { { id = "315982", name = IRON, attrib = "md", icon = "humanoid" } } }
+      ataxia_RoomContents_Update("gmcp.Char.Items.List")
+      local dead, n = ataxiaTemp.giftGiver, #calls
+      over()
+      expect(armband).toBeNil()
+      expect(carried).toBeNil()
+      expect(both).toBe(315982)
+      expect(dead).toBeNil()
+      expect(n).toBe(0)
+    end)
   end)
 
   describe("a hold looks at each vitals event", function()

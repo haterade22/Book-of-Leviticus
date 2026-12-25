@@ -44,3 +44,6 @@ patterns:
 if ataxiaBasher_belchLanded then
   ataxiaBasher_belchLanded(line and line:find("rotten breath", 1, true) ~= nil)
 end
+-- With the boon it hit the room: the Magi kite's one cast of the visit, so it steps out (mnemosyne/018 K.onCast).
+local kite = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.magiKite
+if kite and kite.onCast and line and line:find("rotten breath", 1, true) then pcall(kite.onCast, "belch") end

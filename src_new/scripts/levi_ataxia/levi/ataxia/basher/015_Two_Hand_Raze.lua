@@ -321,8 +321,22 @@ local function oneHanded(name)
   return name:find("longsword", 1, true) or name:find("shortsword", 1, true) or name:find("broadsword", 1, true)
 end
 
+-- `ataxiaTemp.pairInv[id]` is the word of each weapon that a knight wields in pairs (misc_scripts/022 ataxia.getWeapon).
+local PAIR_WORDS = { "scimitar", "morningstar", "flail", "battleaxe" }
+local function notePair(item)
+  ataxiaTemp.pairInv = ataxiaTemp.pairInv or {}
+  local name = tostring(item.name):lower()
+  for _, word in ipairs(PAIR_WORDS) do
+    if name:find(word, 1, true) then ataxiaTemp.pairInv[tostring(item.id)] = word end
+  end
+end
+
 local function noteId(item)
   if type(item) ~= "table" then return end
+  notePair(item)
+  -- `l` is the left hand and `L` the right one (GMCP documentation of Iron Realms; not checked in our own records, live check 991).
+  ataxiaTemp.handOf = ataxiaTemp.handOf or {}
+  ataxiaTemp.handOf[tostring(item.id)] = isWielded(item) and (item.attrib:find("l", 1, true) and "left" or "right") or nil
   local k = weaponKind(item.name)
   ataxiaTemp.twoHandInv = ataxiaTemp.twoHandInv or {}
   ataxiaTemp.twoHandInv[tostring(item.id)] = k and (isWielded(item) or not oneHanded(item.name)) and k or false
@@ -367,7 +381,8 @@ function ataxiaBasher_wieldItemsEvent(event)
     local l = items.List
     if type(l) ~= "table" or l.location ~= "inv" then return end
     ataxiaTemp.wieldedItems = {}
-    ataxiaTemp.twoHandIds, ataxiaTemp.twoHandInv, ataxiaTemp.twoHandListed = {}, {}, true
+    ataxiaTemp.twoHandIds, ataxiaTemp.twoHandInv, ataxiaTemp.twoHandListed, ataxiaTemp.pairInv = {}, {}, true, {}
+    ataxiaTemp.handOf, ataxiaTemp.pairListed = {}, ataxiaTemp.me or true -- whose list it is: another character can log in to the same profile
     for _, it in ipairs(l.items or {}) do
       if isWielded(it) then ataxiaTemp.wieldedItems[tostring(it.id)] = it.name end
       noteId(it)
@@ -387,6 +402,8 @@ function ataxiaBasher_wieldItemsEvent(event)
     noteId(m.item)
   else
     if ataxiaTemp.twoHandInv then ataxiaTemp.twoHandInv[id] = nil end
+    if ataxiaTemp.pairInv then ataxiaTemp.pairInv[id] = nil end
+    if ataxiaTemp.handOf then ataxiaTemp.handOf[id] = nil end
     for k, known in pairs(ataxiaTemp.twoHandIds or {}) do if known == id then ataxiaTemp.twoHandIds[k] = nil end end
   end
   if key ~= "Remove" and isWielded(m.item) then

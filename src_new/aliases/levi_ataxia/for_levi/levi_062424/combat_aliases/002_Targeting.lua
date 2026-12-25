@@ -52,7 +52,8 @@ if partyrelay and not (ataxiaTemp and ataxiaTemp.autoRetarget) and ataxia_partyC
 target = matches[2]:lower():title()
 
 
-if gmcp.Char.Status.race == "Undead" and not (ataxiaTemp and ataxiaTemp.autoRetarget) then
+-- Leviticus's city practice; another Undead called each target to a whole city (2026-12-24).
+if gmcp.Char.Status.race == "Undead" and ataxia_isMaintainer() and not (ataxiaTemp and ataxiaTemp.autoRetarget) then
 send("ct target: "..target)
 end
 

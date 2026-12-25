@@ -21,6 +21,7 @@ assert(pcall(dofile, "src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Default
   "Failed to load default curing prios")
 assert(pcall(dofile, "src_new/scripts/levi_ataxia/levi/ataxia/ataxia/002_Prio_Management.lua"),
   "Failed to load prio management")
+ataxiaPrioSets.baseline.normal = {} -- the login read `normal`; no row in it differs from the package (2026-12-24)
 assert(pcall(dofile, "src_new/scripts/levi_ataxia/levi/ataxia/ataxia/008_Bash_Curing_Profile.lua"),
   "Failed to load bash curing profile")
 
@@ -314,7 +315,8 @@ describe("bash curing profile -- switching", function()
     classDetect = { state = { currentCuringset = "knights" } }
     ataxia_bashProfileOn()
     ataxia_bashProfileOff()
-    expect(lastSent()).toBe("curingset switch knights")
+    expect(mock.was_sent("curingset switch knights")).toBeTrue()
+    expect(lastSent()).toBe("curing priority list") -- no list of that set was read yet: its swaps wait for it
   end)
 
   it("never records the bash set as its own restore target", function()

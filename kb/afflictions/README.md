@@ -161,6 +161,8 @@ that shuts *their* extra cure.
   set priority 3) before it (priority 6); v4.7.506 raises it with `curing prioaff recklessness`
   (`ataxia_prioRecklessness`, `004_Aff_gains_losses.lua`:72). What our code does about it:
   `.claude/projects/mnemosyne/07-explorer.md`, "One retreat, then we fight".
+  **Exactly the maximum (OURS, 12 raw records of 2026-12-21 to 24):** a false reading is exactly the maximum, also when our real health stands above it
+  (2026-12-22 09:59:59.972: 47,543 of 28,170 read 28,170, and 44,684 when it ended 0.16 s later). No reading above the maximum came while we were reckless, so such a reading is real.
   **The second log (OURS, 2026-12-04, CONFIRMED):** the Mnemosyne affix Bravado ("You are
   perpetually reckless ...") kept the prompt at `[15159] [100]` for 307 s. No `Health lost:` line
   printed in that time, and we died three times
@@ -170,6 +172,11 @@ that shuts *their* extra cure.
   nightmare case above: no flag, only "already predicted") counts as hidden health too while the
   reading is full; the same section has the rule and its 10 s bound. Under Bravado,
   `ataxia_prioRecklessness` sends nothing, because the affliction cannot be cured.
+  **Told or not told: the server's curing knows only what the game told (OURS, nine wades 2026-12-21 to 24, 179 stretches of hidden health).** With a
+  recklessness that came in GMCP, and under Bravado, it sips at every sip balance, also at a true 100%. One that is only predicted, or that nobody
+  named, hides our health from the server too: 72 idle sip balances, 0 sips. The death of 2026-12-24 14:58:43 had an idle sip for its last 2.3 s. Of 144
+  predictions 95 were right. **A jump of health or mana by 20 points or more to exactly full, with no sip or potash between, is a recklessness that nobody
+  named:** 44 jumps, 36 of them recklessness, 8 a death or a revival.
 - **Burning on us costs little when it is not cured (OURS, CONFIRMED).** It ticks "Flames lick around you - you are on
   fire!" every 10 s and the next row is "Health lost: N (fire).": 28 to 80 at one to four stacks in the two raw wade
   records of 2026-12-15 (11 ticks with a row, 3 without), 83 to 133 in the fire elemental fight of 2026-12-03

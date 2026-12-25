@@ -5,6 +5,7 @@
 -- Real files: the helper in 016, trigger 332 (battlerage), trigger 805 (block call).
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 local TL = dofile("src_new/tests/trigger_lib.lua")
 
 local before = {}

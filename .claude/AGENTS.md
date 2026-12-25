@@ -187,6 +187,16 @@ of v4.7.543), and the maintainer found most defects in a log or a death. Two rul
   you add an ability to a rotation: name its resource, then grep the same function for anything
   else spending it. Helper-by-helper correctness proves nothing. Fix by passing a flag
   (`wordUsed`, `shinSpent`) -- no current-state read can substitute.
+- **A window that the next prompt shuts misses what a `;` chain sends (2026-12-24).** The run line opened "Affs Post Queue -
+  Gated" and 318 shut it at the next prompt; the strikes behind the first command came after that prompt, and no recorder saw
+  them: 66 afflictions lost beside 371 recorded, in 25 Monk, knight and Alchemist fights (OURS). UPSET, IMPALE and the petrify line had each been moved out of the folder
+  one by one. A window needs a time from its opening line (`ataxia_ourWindow`, misc_scripts/001), and a longer window needs a
+  second look at each line in it that an ally's blow prints too (the parry line: `ataxia_ownLine(ataxiaTemp.prevLine)`).
+- **A time limit taken from a median is wrong on both sides of it (2026-12-24).** "A party call names a hit from before his cure when
+  the cure is under 0.25 s old" came from the median delay of a call. The review asked for the order itself, and the logs had it: the
+  calls whose hit line we read as well. At 0.20-0.25 s the hit stood in front of the cure in 5 of 11. A share that falls with the time
+  scored 16.9 where the best limit scored 25.0 (squared error, each fight left out once). Look for the cases in which the truth is in
+  the log before you set a limit, and judge a rule that takes beliefs away by them, not by a score that rewards fewer beliefs.
 - **In one alias, a failed move leaves the rest of the alias running in the wrong room (2026-12-01).**
   The hit and run's way back in is one entry, `stand/<in>/<hit>/stand/<out>`: if `<in>` fails (a wall, a
   slip), `<out>` still runs, from the room we never left, through a door that may lead anywhere. So the
@@ -516,6 +526,8 @@ fall through to the grounded route.
 needs three — the line that says the thing can *never* happen. Scope that third input to the
 right lifetime: `grounded` is per-ripple (`S.onRipple` clears it, `009:2895`) because the
 denizen that dragged us lives on this ripple, and the next ripple is a different room set.
+(v4.7.854: a ripple was still too wide. The denizen that dragged us was dead 10 s later, and the latch took the
+only rest of a fight 88 s after it. Lay a "never again" on whom it is about, and end it with him: `S._dragClear`.)
 
 ### Prefer the game's own fire text to an affliction-name lookup
 `Your <limb> breaks with a loud crack.` had no handler anywhere — ~25 of them in 90 seconds
@@ -624,6 +636,16 @@ Normalise where a known distortion would fragment the results ("Earth Lord"/"Ear
 one class and would halve every per-class count). Do NOT normalise against a vocabulary you
 cannot verify -- that corrupts data more quietly than leaving it raw. OMIT missing values
 rather than sending `"unknown"`, which becomes its own cohort in the queries.
+
+### A direct order beside the queue waits until the queue has run (v4.7.858)
+
+A rescue that goes with a plain `send`, beside the queue, is not free to act at the first `bal=1`. GMCP says it some ms before the game runs what waits in its queue, and that command takes the balance again (OURS, 2026-12-22 16:42:45: `bal=1` at .467, the queue at .470, `eq=0` at .566). The order is then refused and kept, or goes a second time.
+
+- Ask `ataxiaBasher_queueRested()` (basher/024): both balances up and the body free for 0.5 s. The end of a web counts as the return of the balance: the free queue runs in that moment too.
+- While rounds go, let the round carry the order. The direct copy is for the holds.
+- A wait that only a game line can end needs a timer: in a quiet hold the next line is the next blow.
+- Refused, eaten by stupidity and landed are three facts. "No answer" to a direct order leaves no interval behind: a second web refused one Morimbuul draw in the first cut, and the card was shut for 300 s with its charge still there. The fix of that one site left the same fault in the round's own draw, which a `cq all` deletes: grep every place that ends the record.
+- Record: `docs/reviews/rca-rescues-now-2026-12-24.md`.
 
 ### Anything queued that is NOT an attack must hold the dispatcher (v4.7.232 / v4.7.235)
 
@@ -940,6 +962,22 @@ The bloodshield was coded as one charge for five kills, because the "grows hot" 
 A refusal also has a line of its own, and it was in `kb/raw` all the time with no trigger (`You have not shed enough blood to activate your cloak's power.`): grep `kb/raw` for the
 ability's nouns before you write "not captured". The first version of this change wrote it in three documents.
 
+## A new hold on an attack does not reach what is already queued or kept (2026-12-24)
+
+A rule "do not do X while Y" that is asked when a round is built says nothing about the round that was built before Y began. The game runs that one: OURS, 2026-12-21, a round
+was queued at 10:07:23.397, Ironbeard walked in at .496, our next round went out at 10:07:24.359, and the old one ran at .365. The first cut of "no attack on the whole room while he is our guest"
+had a test that put him in the room first and then built a round, so it was green. For each new hold, look at four places:
+
+- the server's queue: build the round again when Y begins (`ataxiaBasher_requeueNow`), after the state is set, and give back what the deleted round had stamped as done
+  when it was picked (`ataxiaBasher_guestCame`: a storm that never ran counted as this room's storm);
+- a hit that is kept for later (`ataxiaBasher_refreshHit`, `ataxiaTemp.mnemLastHit`), which can run in another room than the one whose state you read;
+- a rider that is replayed until its line comes (BELCH, DEEPFREEZE, Death Stare): the question stands before the replay;
+- a chain that holds the dispatcher (`ataxiaTemp.swarmHold`): it cannot be built again, so say what it can still do.
+
+And search by the EFFECT, in a list that is complete, not by the callers of an older rule. We send 29 attacks that hit the whole room. The first cut asked in the 7 places that the older rule (Haemophiliac) and
+the incident named; two reviews named 5 more, a grep by hand 9 more, and the last 8 came only from the texts of the boon census (`boon-use.json`). The test reads that census now, so the next one fails there
+(`test_guest_hold_2026_12_24.lua`).
+
 ## `queue addclearfull` decides between a HOLD and a REPLAY (v4.7.267)
 
 Every assembled round sends `queue addclearfull ...`, which **wipes the entire server-side queue**.
@@ -958,6 +996,12 @@ wrath that the RESTORE round had deleted. So a round without class pieces calls 
 `ataxiaBasher_diagnoseNoteSent` does), and after each build `ataxiaBasher_piecesNoteBuilt` treats every piece that did not ride it as left out.
 The first repair told the pieces caller by caller, and the second reader found four callers without the call: one rule at the one place that
 knows the round, not a call in each branch.
+**And not for the equilibrium that an order beside the round took (v4.7.859).** SATIATION or a DIAGNOSE can run first, and the equilibrium that falls was read as
+"the piece ran": a Monk's kai was left out for 6 s, a Psion's ENACT WRATH for 2 minutes. The game's line of such an order says who took it: call `ataxiaBasher_eqTaken` there.
+**Count what must have happened, do not bound it with a clock.** The first build said "the piece was seen waiting less than 0.9 s before the line". The review broke it three
+ways: GMCP tells the fall BEFORE the line, a DIAGNOSE of our own holds the rounds for up to 4 s, and the cheapest piece can cost less than 0.9 s. A piece that ran spent the
+equilibrium, so it came back once more than the piece had to wait for. One number is left, 0.3 s, for a return that GMCP did not show (122 of 1,378), and one case the count
+does not see (the comment at `pieceDue`). And the tests of the first build had the order of the messages wrong, which one look into a raw record shows.
 
 Byte-stability is part of the contract: a command that differs between rebuilds is a new queue entry,
 not a replay. And **an INSTANT ability in a re-queued round executes on every re-queue** -- there is no
@@ -1295,8 +1339,12 @@ wait on balance executes on EVERY rebuild** rather than once per swing. That is 
 command firing on every prompt, whose real consumption nobody had measured.
 
 So when the game offers a way to fold a rider INTO the balance-gated attack (announcement #174:
-`drawslash <t> infuselightning sternum`), that is a correctness fix, not tidiness: the rider can now
-only happen when the attack happens, by construction.
+`drawslash <t> infuselightning sternum`), the rider can only happen when the attack happens.
+
+**But read what the queue keeps (v4.7.857).** That word was lost for 583 versions: the game answered "drawslash 1 sternum was added to your balance queue."
+to our "drawslash 1 infuselightning sternum", 1,940 times in one wade, and never with the infusion. The answer line stood in every log; no
+test and no reader compared it with what we had sent. A new syntax is proved by its EFFECT in the game (the infusion's own line before the draw), off
+balance as well as on it. The other cure for a rider that runs on every rebuild is a memory of its state, read from the game's lines.
 
 Two things to check before taking such an offer:
 * **The failure modes are rarely symmetric.** A malformed separate command costs the rider; a
@@ -1400,6 +1448,9 @@ the shapes that keep recurring:
 * **The test never crosses the seam the bug lives in.** Five tests called `_offerAfterRipple`
   directly, so reverting the caller to post immediately -- the exact bug -- passed all of them.
   Closed by driving the real offer screen through the real capture.
+  Again on 2026-12-24, three times in one change (`docs/reviews/rca-monk-ready-2026-12-24.md`): the login test filled `ataxia.vitals`, which the login empties
+  140 lines above; the wade log's test called `closePrompt`, but trigger 318 calls `onPrompt`. **Start a test at the trigger, the event or the first line of the
+  function that the game calls. When you move a reader from the game's rows to our copy of them, ask when that copy is empty.**
 * **The assertion checks EXISTENCE, so it cannot see the wrong thing having created it.** Reverting
   the funnel to the shared tick passed, because the birth-armed timer was still pending and the test
   only asked whether *a* timer existed. Compare against the id you expect to be replaced.
@@ -1584,6 +1635,12 @@ Two rules generalise:
   was attributed to a balance of no length -- a display bug that was quietly corrupting DPS.
 
 ### Mudlet Trigger Patterns
+
+**A trigger that is made on a line reads that line too (2026-12-24, seen in the live client).** A temp trigger A matched a line and made a temp trigger
+`^`: the new one fired on the same line (`ataxiaTemp.gameLine` was equal for both). So a reader that asks its next question inside the line that ended the last
+answer shows that end line to the next question. `levi talismans` lost its answers that way for ten days ("no TALISMAN INFO for: ..."), and the tests passed,
+because their helper ran only the triggers that stood before the line. Ask the next question from a timer (the KB capture, the gear audit), or let an answer
+begin only with its own first line. In a test, feed a line to the triggers that are made on it as well (`gameLine` in `src_new/tests/test_talismans.lua`).
 
 **A trigger never sees our own cecho text (second review, 2026-12-08).** `blademaster/005` had a temp trigger on
 `"You observe .+ \\[(\\d+)\\]"` to read the bleed for the BROKENSTAR finisher. The `[N]` on that row is the
@@ -2060,6 +2117,21 @@ question in `misc_scripts/038_Own_Items.lua`, never a constant. (2) Read a new g
 list, no artefact. (3) A text that tells a player what to type is checked by a machine (`tools/tutorial_pages.py --check`). That proves that the
 command exists, not that it does what the sentence says: a reader who did not write it checks each sentence. (4) A test profile is a
 stranger, and a file that needs the maintainer's items says so.
+**The second walk, 2026-12-24, found as many again.** The first one looked for item ids. What it missed had no digits: the NAMES of his defence profiles in the login, his
+city in four combat decisions (a Monk of another city never dispatched a Mhaldorian), his clans, his tutor, his `config` lines, and triggers that answer the
+game by themselves. **Rules:** (5) run the whole login, install and first hunt for each class with an empty profile and read EVERY command that goes
+out; a grep finds only the form you thought of. (6) What a player can lack (a pet, a skill, an item) is asked for a bounded number of times,
+then said once. (7) Break back each change by itself: 38 of 119 code changes had no test while the test file was green. (8) "Something else answers that line"
+is a claim about a trigger that RUNS: read `isActive` of each parent too. The first fix took CONFIG PAGELENGTH away and trusted triggers 752 and 756, which stand under a
+switched-off parent (750): each `locate` of another player would have waited for ever (`docs/reviews/rca-new-player-2026-12-24.md`).
+**The review found six more kinds that no walk shows**, because a walk follows what the player does and reads what goes out: a row that ANOTHER player causes (a tell "Locate X"
+cleared the queue), the author's words on a party channel, a gag that eats somebody's city channel, a list in the save that each login fills again, a pattern with one
+named weapon (nothing happens, and nothing says so), a pull at an ally. **Rules:** (9) for each trigger ask who can cause the row, and for each text whose words they are.
+(10) A gate names each excused file with its count, and is tried on bad lines of every spelling before it is trusted.
+**Play the ROW through the whole package, not the function (the third round).** A snap of the fingers was reported HIGH from a probe that called the trigger's function: "the next round goes at the player". In the package another reader of the
+same row turns the basher off first. A stranger's class line was reported LOW, "a wrong class in a table", and the package walked us home from the hunt. **Rule:** (11) a severity is what the whole package does with the game's row, so measure it there before you pass it on.
+(13) A sentence such as "an attacker's next line says you" is a claim about every class: count it for each class in `kb/raw/logs` before the code leans on it (a Psion's class rows never do).
+(12) A gate that looks for spellings is passed by the next spelling, also after its repair (twice here). Count every occurrence and keep a list with the number for each file.
 
 ### A bound counts the goal, not the step before it (v4.7.820)
 
@@ -2916,3 +2988,66 @@ Two deaths at 88% and 84% health looked like one enormous blow, and every escape
 What fed it was our own curing: the server's CLOT and FOCUS spend mana down to 45%, and a boon made each FOCUS cost 10%. A setting that is right for one enemy (45%) is the kill condition of another.
 **A floor for a resource binds everybody who spends it.** The first cut held the server's curing at 56% mana, and a Monk's TRANSMUTE (down to 30%), a stormhammer (1,200) and a kept hit with an old `transmute 3480` still took it, in a second review. The wait for mana stood in one of three gates that lead back in: a recovery that ended on health alone landed beside him.
 List the spenders (the server, our attacks for each class, what a kept command holds) and the gates (the way back in, the end of a recovery, a class's own kite, the next room) before you call such a rule done.
+
+### A refusal needs an answer to "and then?" (2026-12-24, v4.7.854)
+
+"He follows every retreat, so we fight here" was right, and it was the end of the thought: against a boss who outlasts us, fighting here is the death. Three rules each said a true "no" (a retreat does not shake him, this room is indoors, one drag forbids flying), and together they left nothing, with an open sky one step away.
+When a rule closes a way out, name what is left in the state that it was made for, and look for it one room further than the place we stand in. The first cut of the answer was wrong in the same way: it asked for a boss ALONE with us, and in the second death a bear stood beside him. Play each death again, not only the one that gave the idea.
+
+### Our own clear deletes what waits for balance: put it in the entry that follows (2026-12-24, v4.7.854)
+
+`land` was sent, and the escape's `cq all` right behind it deleted it, because after a FLY the landing waits 2 s for the balance. 20 leaps were then refused in the air. Nothing failed loudly: the refusal had a line, and no trigger read it. A command that a later one needs belongs in the SAME queue entry in front of it (`stand/land/leap se`), not in a send of its own before a clear;
+and a refusal that repeats 20 times is a line without a handler.
+
+### A kept round needs a blow in it: ask what the round is for, not only whether each piece is still valid (2026-12-24, v4.7.859)
+
+The hit and run sends the round of its pull again on each way in. Four releases taught it to leave out single pieces that belong to another moment: a battlerage on its cooldown, a breath that is spent, mana that is gone, a killing blow. A
+Depthswalker's cash-in round passed all of them, because `chrono deteriorate <id>` looks like an attack, and it went in 12 times with nothing to cash in and no blow. A Psion's WEAVE SECONDSKIN and a Bard's dance passed them too, and the
+Monk's form had an exception of its own. The question that covers all: is there still a blow at a denizen in this round? When you keep a command for later, write down what it is FOR, and test that.
+**The first cut of that answer was wrong the other way, and the review found it:** "the text names no target, so it is no blow" also threw out a Magi's `elemental surge` and an Alchemist's `educe salt`, which hit everybody in the room, and
+an int Monk's `kai choke`. So the answer is a list of what is KNOWN to hurt nobody (`ataxiaBasher_noBlow`, basher/001), and an unknown round stays a hit. Its tests had typed the rounds by hand; the test that counts takes ten rounds from the
+real builders. A rule that judges the output of 25 builders is tested on what the builders make.
+The same check found a second one of the kind "a line that fits is not a line that is ours": the landing line of the cash-in was the atrophy of our gear, seen while the class was played. Look for the line on ANOTHER class before you bind it
+to an ability (`docs/reviews/rca-ready-depthswalker-2026-12-24.md`).
+
+### A filter behind a shortest-path search throws the target away: give the search the filter (2026-12-24, v4.7.860)
+
+The sweep asked the map for the shortest way to each room with new ground, and refused a way that led through a room that had panicked us twice. So the ground beyond it counted as out of reach. When nothing else was left, the second pass walked
+through that very room, and the line said that no other room was free, although a longer way round it was open. `MAP.path` had taken a `blocked` test all the time (v4.7.605). A test on the one answer that a search gives says only that THIS answer is bad.
+When a rule says "not through X", hand it to the search. The patrol had the same fault. No test had found it, because no map in the tests had a ring: draw the case with two ways.
+**And a search with a new filter finds NEW ways: ask what is wrong with those.** The first cut found a way round over a door that the sweep had already given up on (`explore.failed`: a wall, the ice). The old search had never come to that door, so nothing told
+it that the door does not work, and the sweep walked against it without end (39 steps in the review's probe). The marks of every refusal go into the filter, and the last search stays exactly the old one (`docs/reviews/rca-walked-door-2026-12-24.md`).
+
+### A test world must start where the real one starts (2026-12-24, v4.7.860)
+
+The look into the lava named each lava room by its cell on the map. All its tests passed, for their ripple began in a room of the grid. A real ripple begins in the holding room above it, which has only a way down, so the map counts its cells from the
+room that we stand in, and each step gave the same room another name. Nothing that was kept by that name was found again: the line of one walk came at every step (live 2026-12-23), and with two lava rooms the sweep would have walked between them without
+end. Two rules: a name that outlives a step is a number or a door, never a coordinate; and a test world copies the first room of the real one, not only its middle.
+
+### "Walked" means "cleared" only until we die (2026-12-24, v4.7.860)
+
+"A backtrack is over a known edge and needs no look" was right for 500 versions, because the sweep leaves only rooms that it has cleared. A death breaks that: we left enemies alive, they move, and on 2026-12-23 three of them stood behind the one door that we
+had walked before; 18 s later we were dead again. The rule that asks for a deadly room had shipped the same day, and it asked only at new doors. For each flag that stands for a fact about the world (walked, cleared, safe, known), name the event that ends the fact, and let that event end the flag.
+
+### Who takes the prompt takes its duties: list what the ordinary path asked, and answer each (2026-12-24, v4.7.860)
+
+While the Magi kite runs, `S.onVitals` returns after `K.step`, the danger level answers `attack` and `ataxia_escapeOwnsEq` answers "nobody". That was right for the moves, and it silently switched off everything else that those three guarded: the
+panic floor, the lone boss, the riders that wait for an escape, the hold on a lock cure, the pull's note. Each came back as its own fault, months apart, and a comment ("it never runs while dying fast") hid the worst. When a module says "I own
+this now", write down every question that the path behind it would have asked, and give each an answer in the module: asked here too, or not needed because. The same for a RESET that it calls: what did that throw away that somebody still believes?
+(`docs/reviews/rca-ready-magi-2026-12-24.md`)
+
+### A merge without a conflict is not a merge without a fault: ask what each side's new record means for the other (2026-12-25, v4.7.861)
+
+One branch opened doors that an older rule kept shut; main had meanwhile put the fact "some of them stayed behind that door" into a second record that only its own module read. Git joined the two without a word, and at a third of our health the
+way out led from two denizens into five. A rule that LIFTS a refusal lifts everything that the refusal hid. List what it hid, and grep every record of the same fact (here `mnemLeftRooms`, `mnemWalkedOut`, `magiKiteRests`). A review of the
+branch does not count for the merged state: compare the merged state with the last release over generated states. (`docs/reviews/rca-deaths-below-50-2026-12-23.md`, last part)
+
+### A new value in a scale is a refusal where others compare with one number (2026-12-25, v4.7.860)
+
+A rank 2 between "good door" and "no door" made ESCAPE refuse, because its caller asked `rank == 1`. Before you add a value to a scale, grep every comparison with it. A chooser and the caller that may refuse its choice ask ONE shared function,
+or the choice is made and nothing goes out. (`docs/reviews/rca-ready-magi-2026-12-24.md`, last part)
+
+### An answer of the game that we read can come in pages (2026-12-25, v4.7.861)
+
+`CONFIG PAGELENGTH` is the player's own. A reader that ends at the first strange row ends at "[Type MORE", and between two pages the game prints a prompt and whatever happens in the fight. Any reader of a list needs both, and a test with a page
+length of 10 (`ataxia_readPages` in misc_scripts/038, or `readLine` in ataxia/002).

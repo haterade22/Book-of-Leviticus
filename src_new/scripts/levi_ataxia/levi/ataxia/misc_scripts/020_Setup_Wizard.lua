@@ -204,11 +204,20 @@ end
 -- ═══════════════════════════════════════════════════════════════════════
 -- SEPARATOR
 -- ═══════════════════════════════════════════════════════════════════════
+-- Also said by `aconfig separator` (2026-12-24: the page called ;; "the Achaea default" and showed it as the example).
+leviSetup.SEPARATOR_WARNING = "<yellow>Keep the ;<NavajoWhite> unless you know why not: many rounds are written with it, and the game splits on what "
+  .. "CONFIG COMMANDSEPARATOR says, which this setting does not change. Back: <green>levi setup separator default<NavajoWhite>"
+-- "default" is the ; for a player whose Mudlet cuts a typed line at each ; (then `separator ;` comes here empty).
+function leviSetup.separatorWord(word)
+  return tostring(word):lower() == "default" and ";" or word
+end
 function leviSetup.setupSeparator(rest)
   if rest and rest ~= "" then
+    rest = leviSetup.separatorWord(rest)
     ataxia.settings.separator = rest
     save()
     ataxiaEcho("Separator set to: " .. W .. rest)
+    if rest ~= ";" then ataxiaEcho(leviSetup.SEPARATOR_WARNING) end
     return
   end
 
@@ -216,9 +225,9 @@ function leviSetup.setupSeparator(rest)
   row("Current separator", ataxia.settings.separator or ";")
 
   cecho("\n\n  " .. V .. "The separator joins multiple commands in one line.")
-  cecho("\n  " .. V .. "Achaea default is " .. W .. ";;" .. V .. " but most use " .. W .. ";")
+  cecho("\n  " .. V .. "Keep the " .. W .. ";" .. V .. " that atinstall set in the game: the combat code is written with it.")
   cecho("\n\n  " .. HL .. "levi setup separator <sep>")
-  hint("  e.g.: levi setup separator ;;")
+  hint("  the ; again: levi setup separator default")
   cecho("\n")
 end
 
@@ -705,7 +714,7 @@ function leviSetup.setupBasher(rest)
 
   row("Gold pack", ataxiaBasher.goldPack or "not set", "container for gold")
   row("Flee at", fleeLine())
-  row("Shield at", (ataxiaBasher.shieldThresholdPct or 40) .. "%", "of your maximum health")
+  row("Shield at", (ataxiaBasher.shieldThresholdPct or 40) .. "%", "not while a denizen of the target list is here: its blow breaks the shield")
   row("Shield swap", boolStr(ataxiaBasher.shieldswap), "retarget on shielded mob")
   row("Shield timer", (ataxiaBasher.shieldTimerDefault or 3.1) .. "s", "default wait")
   row("Battlerage raze", boolStr(ataxiaBasher.rageraze), "use razing battlerage")
@@ -840,7 +849,7 @@ function leviSetup.setupCombat(rest)
   row("Auto-gallop", boolStr(ataxia.settings.autogallop))
   row("Screen width", tostring(ataxia.settings.screenwidth), "0 = no line splitting (sent at login)")
   row("See balances", boolStr(ataxia.settings.seebalances), "game prints each cost (off by default; sent at login when on)")
-  row("Round delivery", ataxia_roundMode and ataxia_roundMode() or "raw", "alias = one server alias (Monk opt-in; Bard by default)")
+  row("Round delivery", ataxia_roundMode and ataxia_roundMode() or "raw", "alias = one server alias, the default of most classes")
   row("Serpent attack first", boolStr(ataxia.settings.serpentattackfirst), "the attack is a round's first command (off by default)")
 
   cecho("\n\n  " .. V .. "Toggle:")
@@ -1024,8 +1033,8 @@ function leviSetup.setupInstall(rest)
 
   cecho("\n  " .. HL .. "Step 1: " .. W .. "Core Combat System")
   cecho("\n  " .. V .. "  Command: " .. G .. "atinstall")
-  cecho("\n  " .. D .. "  Configures server-side curing (priorities, sipping, batching),")
-  cecho("\n  " .. D .. "  prompt format, screen width, and loads the default settings.")
+  cecho("\n  " .. D .. "  Configures server-side curing (sipping, clotting, batching), the prompt")
+  cecho("\n  " .. D .. "  format and the screen width, and loads the default settings.")
   cecho("\n  " .. D .. "  You will be asked to confirm by typing atinstall again within 5s.")
 
   cecho("\n\n  " .. HL .. "Step 2: " .. W .. "Basher (Hunting System)")
@@ -1154,7 +1163,8 @@ function leviSetup.guideAtaxia()
 
   cecho("\n\n  " .. W .. "15. Round Delivery")
   cecho("\n  " .. D .. "    Mudlet splits ; so a queued chain queues only its first command. Alias sends")
-  cecho("\n  " .. D .. "    one server alias instead. Monk: off by default; Bard: on by default (2026-12-16).")
+  cecho("\n  " .. D .. "    one server alias instead. It is the default of most classes; the row Round delivery of")
+  cecho("\n  " .. D .. "    levi setup combat says what yours does.")
   cecho("\n  " .. V .. "    Command:  " .. G .. "aconfig rounds <alias|raw>")
 
   cecho("\n\n  " .. W .. "16. Serpent Attack First")

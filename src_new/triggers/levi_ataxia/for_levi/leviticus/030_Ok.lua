@@ -35,4 +35,6 @@ patterns:
   type: 1
 ]]--
 
-send("ok")
+-- An answer to ANY line that holds these words, whoever writes it and whatever it confirms. For Leviticus only (2026-12-24); an
+-- ally's lesson is still answered for every player (trigger 729).
+if ataxia_ownOnly() then send("ok") end

@@ -418,7 +418,7 @@ attack_skill: Charnel (epitaph advance); swarm devour; trace fissure
 battlerage: "ataxiaBasher_assembleBattlerage(); its raze is ataxiaBasher.battlerage.Pariah.raze"
 ```
 
-**The shield logograph** (`TRACE SHIELD ME`, 1.50 s of balance, one arm; `kb/raw/abadmin/memorium_shield_2862.txt`): less damage taken, more with intelligence, and "additional benefit vs the relevant damage types when fighting denizens" (BASE, Changes 39, 2021-02-02). "No longer strippable" (classleads, 2025). No code of ours sends it: `src_new` has only its name in a table.
+**The shield logograph** (`TRACE SHIELD ME`, 1.50 s of balance, one arm; `kb/raw/abadmin/memorium_shield_2862.txt`): less damage taken, more with intelligence, and "additional benefit vs the relevant damage types when fighting denizens" (BASE, Changes 39, 2021-02-02). "No longer strippable" (classleads, 2025). No code of ours has to send it (T111): the two saved lists `defup pariah` and `defup Pariah` hold `shieldlogograph` (OURS, the laptop's profile, 2026-12-24), and the lists of what is kept up do not. Nothing takes it off, so once is enough until a death (PLAUSIBLE: no log shows how long it stays).
 
 ## Against a Pariah (our defence)
 - **Built 2026-12-18:** the set `pariahDefence` and the voyria window (see "Phase 4", "Our defence", at the end of
@@ -465,7 +465,7 @@ ENSORCELL per target, the ETERNITY sends that count toward the sand cap), as the
 which holds afflictions from the third-person lines (the "Third Person" trigger folder, 38 triggers, for example
 `420_Paralysis.lua`:45 with `tarAffed` at :63), from the party calls (`426_Party_Afflictions.lua`:86,
 `428_Double_Party_Affs.lua`:48, through `paAff`) and from the lines on the victim that name no attacker. A groupmate's
-venom with no affliction line and no party call is not seen; the "3rd Person Shikudo" folder is inactive.
+venom with no affliction line and no party call is not seen.
 
 **The truelock** (`pariah.groupLock`, `pariah/002:154`) is our label (`tools/sim/victim.lua` `V.labels`): asthma, the
 class blocker, slickness, anorexia, impatience (or sandfever), paralysis. The class blocker comes from

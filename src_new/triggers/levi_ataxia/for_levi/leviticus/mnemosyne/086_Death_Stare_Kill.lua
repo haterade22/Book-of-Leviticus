@@ -54,3 +54,6 @@ resetFormat()
 if ataxiaBasher_deathStareConfirm then
   ataxiaBasher_deathStareConfirm()
 end
+-- The Magi kite's one cast of the visit: it steps out on this line too (mnemosyne/018 K.onCast).
+local kite = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.magiKite
+if kite and kite.onCast then pcall(kite.onCast, "death stare") end

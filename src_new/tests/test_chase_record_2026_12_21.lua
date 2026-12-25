@@ -146,7 +146,7 @@ describe("S.chases: seed (OURS, one wade) plus the saved record", function()
     ataxiaBasher_considerOther("A glass golem", "It will track foes who flee.")
     local c, why = S.chases("a glass golem")
     expect(c).toBe(true)
-    expect(why:find("CONSIDER says it tracks", 1, true) ~= nil).toBeTrue()
+    expect(why:find("known to track who flees", 1, true) ~= nil).toBeTrue()
     ataxiaBasher.chaseRecordV = 1
     ataxiaBasher.chaseRecord = { ["glass golem"] = { left = 2, followed = 1 } }   -- no verdict of ours yet
     expect(S.chases("a glass golem")).toBe(true)

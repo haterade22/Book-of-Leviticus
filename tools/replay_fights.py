@@ -4,8 +4,9 @@
     python -B tools/replay_fights.py                          # every log of kb/raw/logs/ours: the Lua errors
     python -B tools/replay_fights.py <log> ...                # these logs
     python -B tools/replay_fights.py --against <other tree>   # also: which commands does this tree send that the other one does not?
+    python -B tools/replay_fights.py --jobs 2                 # two processes, about 100 MB each (default: up to 16)
 
-Not a CI step (about 75 s): run it before a release that changes a trigger, a tracker or an offense, and read the answer.
+Not a CI step (all logs: about a minute with --jobs 2): run it before a release that changes a trigger, a tracker or an offense, and read the answer.
 
 Why. tools/check_bodies.py runs each body once on a made line. A fight has the game's own lines in the game's own order, with timers,
 prompts and afflictions between them, so a value that is missing only then is found only here (2026-12-22: the venom lists of a dstab
@@ -64,6 +65,9 @@ class Item:
             self.delta = int(found.group(1)) if found else 0
         by_name[node.get("name")].append(self)
         self.children = items(node.get("children") or [], paths, by_name)
+        self.on_at_load, self.parent, self.index = self.on, None, 0
+        for child in self.children:
+            child.parent = self
 
 
 def items(nodes, paths, by_name):
@@ -83,8 +87,61 @@ def tree():
     return items(nodes, paths, by_name), by_name
 
 
+class Tree:
+    """The trigger tree of one process, and which of its items a line can touch. A log repeats its lines (22,103 different ones in the
+    200,290 of our 71 fights), so the patterns run once for each different text."""
+
+    def __init__(self, top=None):
+        self.top, self.by_name = (top, {}) if top else tree()
+        self.every, self.always, self.prompts, self.seen = [], [], [], {}
+        self.static = collections.defaultdict(list)  # the first letter that a pattern needs ("" = any) -> [(item, kind, pattern)]
+        self.number(self.top)
+
+    def number(self, nodes):
+        for item in nodes:
+            item.index = len(self.every)
+            self.every.append(item)
+            kinds = {kind for kind, _ in item.patterns}
+            if "lua" in kinds:
+                self.always.append(item)
+            if "prompt" in kinds:
+                self.prompts.append(item)
+            for kind, pattern in item.patterns:
+                if kind in ("regex", "substring", "startOfLine", "exactMatch"):
+                    self.static[self.letter(kind, pattern)].append((item, kind, pattern))
+            self.number(item.children)
+
+    @staticmethod
+    def letter(kind, pattern):
+        if kind in ("startOfLine", "exactMatch"):
+            return pattern[:1]
+        if kind == "regex":
+            first = re.match(r"\^([A-Za-z])(?![?*{|])", pattern.pattern)
+            if first and "|" not in re.sub(r"\([^()]*\)", "", re.sub(r"\([^()]*\)", "", pattern.pattern)) and not pattern.flags & re.IGNORECASE:
+                return first.group(1)
+        return ""
+
+    def fresh(self):
+        for item in self.every:
+            item.on, item.open, item.waiting = item.on_at_load, 0, []
+        return self
+
+    def hit(self, text):
+        """The items with a pattern that takes this text."""
+        got = self.seen.get(text)
+        if got is None:
+            got = self.seen[text] = {item for letter in {"", text[:1]} for item, kind, pattern in self.static.get(letter, ()) if (
+                pattern.search(text) if kind == "regex" else pattern in text if kind == "substring"
+                else text.startswith(pattern) if kind == "startOfLine" else text == pattern)}
+        return got
+
+
+TREE = None
+
+
 class Fight:
     def __init__(self, log):
+        global TREE
         warnings.simplefilter("ignore")
         os.chdir(ROOT)
         with open(log, encoding="utf-8", errors="replace") as handle:
@@ -94,7 +151,8 @@ class Fight:
         with open(os.path.join(HERE, "replay_fights.lua"), encoding="utf-8") as handle:
             self.lua.execute(handle.read())
         self.g = self.lua.globals()
-        self.top, self.by_name = tree()
+        TREE = self.tree = (TREE or Tree()).fresh()
+        self.awake = set()  # the items that wait for a later line: a chain or a fire length that is open, an AND trigger under way
         self.lines, self.prompt, self.fired, self.errors = 0, False, 0, {}
         self.truth = self.lua.eval("function(c) local f = loadstring(c); if f then local ok, v = pcall(f); return ok and v and true or false end end")
         self.g.enableTrigger = lambda name=None, *_: self.switch(name, True)
@@ -114,13 +172,14 @@ class Fight:
         self.take("the first target", "")
 
     def switch(self, name, on):
-        for item in self.by_name.get(name, []):
+        for item in self.tree.by_name.get(name, []):
             item.on = on
         return True
 
     def stay_open(self, name=None, lines=0, *_):
-        for item in self.by_name.get(name, []):
+        for item in self.tree.by_name.get(name, []):
             item.open = int(lines or 0)
+            self.awake.add(item)
 
     def temporary(self, kind, pattern, code, left, key=None):
         self.last = max(self.last, key or self.last + 1)
@@ -207,12 +266,26 @@ class Fight:
         item.waiting = still[-6:]
         return hit
 
-    def walk(self, nodes, text):
+    def look(self, text):
+        """One line through the tree: only the items that it can touch, with the folders and chains above them, in the order of the tree."""
+        under, known = collections.defaultdict(list), set()
+        for item in (*self.tree.hit(text), *self.tree.always, *(self.tree.prompts if self.prompt else ()), *self.awake):
+            while item is not None and item not in known:
+                known.add(item)
+                under[item.parent].append(item)
+                item = item.parent
+        for nodes in under.values():
+            nodes.sort(key=lambda item: item.index)
+        self.awake = set()
+        self.walk(under[None], text, under)
+        self.awake.update(item for item in known if item.open > 0 or item.waiting)
+
+    def walk(self, nodes, text, under):
         for item in nodes:
             if not item.on:
                 continue
             if not item.patterns:
-                self.walk(item.children, text)
+                self.walk(under[item], text, under)
                 continue
             if item.multi:
                 hit = self.several(item, text)
@@ -226,7 +299,7 @@ class Fight:
                         break  # one run for each line, whichever pattern matched first
             if item.children and (hit or item.open > 0):
                 item.open = max(item.open, item.stay) if hit else item.open - 1
-                self.walk(item.children, text)
+                self.walk(under[item], text, under)
             elif not item.children:  # no chain: the fire length runs the body itself again, with nothing captured
                 if not hit and item.open > 0:
                     self.fire(item, ([], {}), text)
@@ -253,7 +326,7 @@ class Fight:
                     self.g.replay_prompt(self.lines)
                     self.take("the vitals", text)
                 self.g.line = text
-                self.walk(self.top, text)
+                self.look(text)
                 self.temporaries(text)
             elif kind[1:] in ("aff", "def") and kind[0] in "+-":
                 self.g.replay_list("Afflictions" if kind[1:] == "aff" else "Defences", kind[0] == "+", text.strip())
@@ -268,9 +341,10 @@ def play(log):
     return log, fight.fired, [sent[i + 1] for i in range(len(sent))], [[p, e, n, t] for (p, e), (n, t) in fight.errors.items()]
 
 
-def play_all(logs):
-    with concurrent.futures.ProcessPoolExecutor(min(len(logs), os.cpu_count() or 2, 16)) as pool:
-        return sorted(pool.map(play, logs))
+def play_all(logs, jobs=16, work=play):
+    """`work` for each log, the largest first, so that no process ends with a long one alone."""
+    with concurrent.futures.ProcessPoolExecutor(max(1, min(len(logs), os.cpu_count() or 2, jobs))) as pool:
+        return sorted(pool.map(work, sorted(logs, key=lambda log: -os.path.getsize(log))))
 
 
 def difference(mine, other):
@@ -298,11 +372,16 @@ def main(argv):
         at = argv.index("--against")
         against = argv[at + 1]
         del argv[at:at + 2]
+    jobs = 16
+    if "--jobs" in argv:
+        at = argv.index("--jobs")
+        jobs = int(argv[at + 1])
+        del argv[at:at + 2]
     logs = [os.path.abspath(a) for a in argv if not a.startswith("--")] or sorted(glob.glob(os.path.join(ROOT, "kb", "raw", "logs", "ours", "*.log")))
     if not logs:
         print("replay_fights: NOT RUN -- no log")
         return 2
-    results = play_all(logs)
+    results = play_all(logs, jobs)
     if as_json:
         print(json.dumps(results))
         return 0

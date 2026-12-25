@@ -37,5 +37,6 @@ patterns:
   type: 3
 ]]--
 
-send("agree 259761",false)
+-- The numbers are those of one run of Leviticus (2026-12-24): nothing goes out for another player.
+if ataxia_ownOnly() then send("agree 259761",false) end
 ataxia_Echo("Go outside one of the entrances to Creville.")

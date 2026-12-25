@@ -64,7 +64,7 @@ packageName: ''
     heal up next door, walk back in, cast first. test_magi_kite_fire_elementals_2026_12_04.lua.
     THE FLY OUT (v4.7.531), chosen at each cast line when K.flyWhyNot() is nil: outdoors
     (S._indoors), flight allowed (S._canFly: no Deluge, no ripple latch S.grounded, not bound), the
-    air worth being in (S._canHover: not ablaze), and no fly refused earlier in this kite:
+    air worth being in (S._canHover: no single burning room), and no fly refused earlier in this kite:
       up    `cq all`, then one queue entry `stand/fly` (S._queueMove), held like a step. Airborne
             only on the game's evidence: gmcp "Flying above" (S._gmcpFlying) or the ring's line
             (022 -> S.onFlightUp, stamped after this fly). Re-sent once able for K.FLY_RESEND (an
@@ -106,6 +106,8 @@ packageName: ''
         going back being unsafe (then the ground recovery heals here, S._recoverHere), the fight
         room clear, the cast line not seen K.MISS_MAX times, the tower left, the swarm off.
         A stop that is a failure leaves the room to the ladder for K.COOL seconds.
+      * dying fast at or under the escape line it leaves with no cast (mustLeave, v4.7.860), and it steps into no room where
+        some of the pack were left alive (K.outDir); a boss alone who comes along is the ladder's and the reflection stand's.
     ============================================================================
 ]]--
 
@@ -244,14 +246,114 @@ end
 -- room), never lava, never our own standing icewall, planar only. The room we came in by first
 -- (S._backDir, the walked edge), then the rest in sorted order, so a room picks the same door each
 -- time. An unexplored room is refused: the kite goes there every cycle, and it can hold anything.
+-- NOT WHERE THE REST OF THEM STAND (v4.7.860). After a pull that two of five followed, the kite's start reset the swarm, the swarm room lost its
+-- rank 2, and the door back to the other three read as cleared: from two denizens into three. S._clearedDoor asks S._stayedLately for the
+-- same reason. With the explorer off nobody else moves us, so such a door is then the last choice. With it on the ladder has the room, and the door is
+-- the last choice only when (from two into one; refused, the kite stood and cast from 34% to 7% health, the review of v4.7.860):
+--   * a room that a pull or an escape left: the ladder has spent its one retreat; FEWER stand there than here (a nightmare that formed in there has
+--     no id and counts for one; a summoner known this ripple: no count); and nobody in there gave a blow of the last K.HIT_MEMORY s that kills us now.
+--   * a room that the kite left (keptRests): two or more are here (one alone is for the stand of reflections). At or under the escape line, or dying
+--     fast, while the ladder has its retreat, the kite takes the door whatever stands there: refused, S._beginEscape leapt through that same door 0.5 s
+--     later and spent the retreat. Else no MORE there than here (above the line the ladder sends nothing, and two here are better than four there), and
+--     no kind among them, unlike those here, whose known blow kills us (K.knownBlow). The room's own record of blows does not decide that: those who
+--     followed us gave their share of it.
+-- While the swarm is in its funnel the room of the pull has rank 2 and is refused before this is asked: "what is in this one we kill" is the ladder's rule.
 -- ---------------------------------------------------------------------------
-function K.outDir()
+local function leaveLine()
+  local sw = S()
+  return (sw.escapeLine and sw.escapeLine()) or tonumber(sw._cfg().escapeAt) or 35
+end
+local function ripple() return (M.run and tonumber(M.run.ripple)) or 0 end
+-- Who is here: id -> its kind (ataxiaBasher_mobKey), true when the kind is not known.
+local function idsHere()
+  local ids, D = {}, (ataxia and ataxia.denizensHere) or {}
+  for _, id in ipairs(ataxiaBasher_magiRoomIds and ataxiaBasher_magiRoomIds() or {}) do
+    local name = D[tostring(id)] or D[tonumber(id) or 0]
+    ids[tostring(id)] = type(name) == "string" and ataxiaBasher_mobKey and ataxiaBasher_mobKey(name) or true
+  end
+  return ids
+end
+-- WHO STAYED IN THE ROOMS THAT THE KITE LEFT: room -> { ids, at }, this ripple's, for K.REST_MEMORY s. Not on the kite: it ended with him, and 10 s later
+-- the next kite read the same door as a cleared room (the review of v4.7.860). A kill takes its id off (009 S._leftSlain).
+K.REST_MEMORY = 120 -- as long as S._stayedLately
+local function keptRests()
+  local T = ataxiaTemp.magiKiteRests
+  if type(T) ~= "table" or T.ripple ~= ripple() then T = { ripple = ripple(), rooms = {} }; ataxiaTemp.magiKiteRests = T end
+  return T.rooms
+end
+-- How many of them stand behind that door, for the ladder and the panic (009 S._deadlyRest): "3", or nil. Who stands with us now is not in there.
+function K.restIn(room)
+  local kept, n = room ~= nil and keptRests()[room], 0
+  if not kept or now() - kept.at > K.REST_MEMORY then return nil end
+  local here = idsHere()
+  for id in pairs(kept.ids) do if not here[id] then n = n + 1 end end
+  return n > 0 and tostring(n) or nil
+end
+-- `left` ({ room, ids }) is who stood with us before the step: they are in no older room any more. (Who is here now, restBehind leaves out itself.)
+local function noteRest(left)
+  local rooms = keptRests()
+  for _, rec in pairs(rooms) do
+    for id in pairs(rec.ids) do if left.ids[id] then rec.ids[id] = nil end end
+  end
+  rooms[left.room] = { ids = left.ids, at = now() }
+end
+-- We stand in such a room again, with a kite or without (009 S._leftHereNow, on every prompt): the note ends, for its own list says who is there now, and
+-- whoever leaves it next writes a new one. Kept, a room whose three had walked away stayed a refused way out for the rest of the 120 s.
+function K.standingHere()
+  local here, sw = cur(), S()
+  if here ~= nil and keptRests()[here] and sw._roomListProven and sw._roomListProven() then keptRests()[here] = nil end
+end
+-- A room that the kite left: is that door the last choice? `n` of `ids` stand in there.
+local function ownRoomMay(sw, ids, n, hp)
+  local here, count = idsHere(), denizens()
+  if count < 2 then return false end
+  local hovers = sw._indoors and not sw._indoors() and sw._canHover and sw._canHover(true)
+  local low = hpNow(hp) <= leaveLine() or (sw._dyingFast and sw._dyingFast())
+  if low and not hovers and sw._retreatBlock and sw._retreatBlock() == nil then return true end -- the ladder's next word would be this door
+  if n > count then return false end
+  local hpv, beside = ataxiaBasher_safeHp and ataxiaBasher_safeHp(), {}
+  for _, kind in pairs(here) do beside[kind] = true end
+  for id, kind in pairs(ids) do
+    local blow = not here[id] and not beside[kind] and K.knownBlow(kind)
+    if blow and hpv and hpv > 0 and blow >= hpv then return false end
+  end
+  return true
+end
+-- Do some of them stand behind that door? And may it be the last choice all the same?
+local function restBehind(short, hp)
+  local sw = S()
+  local dest = sw._exitDest and sw._exitDest(short)
+  if dest == nil then return false end
+  local kept = keptRests()[dest]
+  local n, own = 0, kept and now() - kept.at <= K.REST_MEMORY and kept.ids or nil
+  if own then
+    local here = idsHere()
+    for id in pairs(own) do if not here[id] then n = n + 1 end end
+    if n == 0 then own = nil end
+  end
+  if not own then
+    local stayed = sw._stayedLately and sw._stayedLately(dest)
+    if not stayed then return false end
+    n = tonumber(stayed) or math.huge -- "those": nobody counted them
+  end
+  if not ladderLive() then return true, true end
+  local T = ataxiaTemp.mnemLeftRooms
+  local rec = type(T) == "table" and T.rooms and T.rooms[dest]
+  if rec and rec.spawned then n = n + 1 end
+  if type(ataxiaTemp.mnemSummoner) == "table" then n = math.huge end
+  if own then return true, ownRoomMay(sw, own, n, hp) end
+  if not sw._retreatBlock or sw._retreatBlock() == nil or n >= denizens() then return true, false end
+  local big = ataxiaBasher_biggestHitIn and ataxiaBasher_biggestHitIn(dest, K.HIT_MEMORY)
+  local hpv = ataxiaBasher_safeHp and ataxiaBasher_safeHp()
+  return true, not (big and hpv and big >= hpv)
+end
+function K.outDir(hp) -- `hp`: the reading of the prompt that asks, where there is one
   local sw, MAP = S(), M.map
   local here = cur()
   if not (sw and MAP and here) then return nil, "no map" end
   local room = MAP.rooms and MAP.rooms[here]
   if not (room and room.exits) then return nil, "this room's exits are not known" end
-  local walled = sw.wallRaised and sw.wallRaised[here]
+  local walled = sw._wallStands and sw._wallStands(here) -- a wall that is only ordered shuts no door (009)
   walled = (type(walled) == "string" and MAP.normDir and MAP.normDir(walled)) or nil
   local function ok(short)
     local long = short and MAP.normDir and MAP.normDir(short)
@@ -261,15 +363,20 @@ function K.outDir()
     return sw._exitRank and sw._exitRank(short) == 1
   end
   local back = sw._backDir and select(1, sw._backDir())
-  if back and ok(back) then return back end
-  local dirs = {}
-  for d in pairs(room.exits) do dirs[#dirs + 1] = d end
-  table.sort(dirs)
-  for _, d in ipairs(dirs) do
-    local short = MAP.shortDir and MAP.shortDir(d) or d
-    if ok(short) then return short end
+  local dirs, last, stayed = { back }, nil, nil
+  local sorted = {}
+  for d in pairs(room.exits) do sorted[#sorted + 1] = d end
+  table.sort(sorted)
+  for _, d in ipairs(sorted) do dirs[#dirs + 1] = MAP.shortDir and MAP.shortDir(d) or d end
+  for _, short in ipairs(dirs) do
+    if ok(short) then
+      local rest, may = restBehind(short, hp)
+      if not rest then return short end
+      if may then last = last or short else stayed = true end
+    end
   end
-  return nil, "no cleared room next door"
+  if last then return last end
+  return nil, stayed and "some were left alive in the only cleared room next door" or "no cleared room next door"
 end
 
 -- Is going back into the fight room safe? Not dying fast (the damage watchdog, or raw health at the
@@ -300,8 +407,6 @@ end
 -- Run state on ataxiaTemp: a reload keeps it; a new run (M.onRunStart, 004) or a Mudlet restart learns
 -- again from the first blows.
 -- ---------------------------------------------------------------------------
-local function ripple() return (M.run and tonumber(M.run.ripple)) or 0 end
-
 -- How many hostile denizens of the kind `key` (ataxiaBasher_mobKey) are in this room.
 local function kindHere(key)
   local own, n = ataxiaBasher_isOwnDenizen, 0
@@ -393,7 +498,7 @@ end
 
 -- IS THIS A ONE-CAST ROOM? A cast's equilibrium (2.6 to 3.0 s OURS for the quake and the surge, this
 -- death's log) is about one attack from each denizen here, so a second cast costs a second round of
--- them. When two rounds of the known blows reach our health (minus the numbness debt), the visit is one
+-- them. (Not so for the stormhammer: 4.69 s OURS is 1.9 rounds at ripple 10, 2.3 at 35 and 3.1 at 50 by the beat of basher/020.) When two rounds of the known blows reach our health (minus the numbness debt), the visit is one
 -- cast. True and the sentence, or false and why not. Nothing known of the denizens here: false, and
 -- the old start at the escape line stands.
 function K.roomHot()
@@ -506,8 +611,8 @@ end
 
 -- Can the "out" be a FLY (v4.7.531)? nil when it can, else why not. The swarm's own gates, so the
 -- kite and the hover never disagree about the sky: indoors (S._indoors), Deluge, the ripple latch
--- S.grounded (a dragger or a flyer lives here), bound (S._canFly), an ablaze room whose air burns
--- (S._canHover), and a fly already refused in this kite (k.noFly: a refusal costs a whole
+-- S.grounded (a dragger or a flyer lives here), bound (S._canFly), a single burning room (S._canHover: under
+-- Blazing both fly, 2026-12-24), and a fly already refused in this kite (k.noFly: a refusal costs a whole
 -- S.FLY_CONFIRM_MAX on the ground, so it is not paid twice in one kite).
 function K.flyWhyNot(k, quiet)
   local sw = S()
@@ -660,7 +765,11 @@ function K.wanted(hp, cause, opts)
   -- A way out: the sky (v4.7.531), else a cleared room next door.
   local nofly = K.flyWhyNot()
   if nofly then
-    local dir, dwhy = K.outDir()
+    -- A boss alone who has come along before comes along again (S._loneFollower; the ladder refuses him in the same words, S._retreatBlock): the
+    -- step out costs the cast and the reflection (basher/017) that is made for one denizen.
+    local follows = sw._loneFollower and sw._loneFollower()
+    if follows then return false, follows .. noFlyNote(nofly), say end
+    local dir, dwhy = K.outDir(hp)
     if not dir then return false, (dwhy or "no exit") .. noFlyNote(nofly), say end
   end
   return true, nil, nil, hot
@@ -693,11 +802,69 @@ local function castThisVisit()
   return false
 end
 
+-- NO MORE CAST IN HERE (v4.7.860). While the kite is in its cast phase S.onVitals asks neither the panic nor the ladder, so the kite asks: dying fast
+-- (the rate alarm, or health at the panic floor `panicHp`) at or under the escape line. At 10% health a stormhammer of 4.69 s (OURS) still went, into a
+-- room that K.healthPermits would not let us enter. The rate alarm alone, above the escape line, is no reason: a one-cast room at 90% trips it on
+-- arrival, and the kite would leave each time with no cast (death 2026-12-07_100338). NOT S._panicHpHit: its percentage is the escape line's own
+-- default, and the kite would never cast under it. The floor means the same at every maximum (the maintainer, 2026-08-03: "critical health, like 3000"):
+-- with a maximum under 8,570 it is above the 35% line, and such a Magi always leaves first. Next door K.healthPermits then stops the kite while we are
+-- under the floor: the recovery heals us to returnAt, and the next cast is the ordinary round's.
+local function mustLeave(hp)
+  local sw = S()
+  hp = hpNow(hp)
+  if hp <= leaveLine() and sw._dyingFast and sw._dyingFast() then return "dying fast at " .. hp .. "%" end
+  return nil
+end
+-- NOT IN, AND NOT DOWN, WITHIN ONE BLOW OF THAT (v4.7.860). One blow before the cast line, and mustLeave takes us out again with no cast. It acts at the
+-- floor AND the line, so the lower of the two counts: at 5,000 of 5,000 health one blow of 2,100 is no reason to wait. True: we wait, said once.
+local function nearTheFloor(k, where)
+  local hpv = ataxiaBasher_safeHp and ataxiaBasher_safeHp()
+  local big = ataxiaBasher_biggestHitHere and ataxiaBasher_biggestHitHere(K.HIT_MEMORY, true)
+  if not (big and hpv and hpv > 0) then return false end
+  local v = gmcp and gmcp.Char and gmcp.Char.Vitals
+  local max = tonumber(v and v.maxhp) or tonumber(ataxia.vitals and ataxia.vitals.maxhp)
+  local floor = tonumber(S()._cfg().panicHp) or 0
+  if max and max > 0 then floor = math.min(floor, math.floor(max * leaveLine() / 100)) end
+  if hpv > floor + big then return false end
+  if k.waitSaid ~= "floor" then
+    k.waitSaid = "floor"
+    local why = "we have " .. hpv .. ", and one blow of " .. big .. " in there would put us under " .. floor
+    echo("<grey>" .. where .. "<reset> -- " .. why .. ".")
+    decide("hold", where .. ": " .. why)
+  end
+  return true
+end
+
+-- OUR HEALTH IS NOT KNOWN (0 in a blackout; the review of v4.7.860). S.onVitals leaves such a prompt alone, but the kite's own clock (K.TICK) went on:
+-- each rule above skips a reading of 0, and it stepped back in blind. True: we wait where nobody is, said once, for K.AWAY_MAX s of it at most.
+local function blind(k, where)
+  local hpv = ataxiaBasher_safeHp and ataxiaBasher_safeHp()
+  if not ataxiaBasher_safeHp or (hpv and hpv > 0) then k.blindAt = nil return false end
+  k.blindAt = k.blindAt or now()
+  if now() - k.blindAt > K.AWAY_MAX then return false end
+  if k.waitSaid ~= "blind" then
+    k.waitSaid = "blind"
+    echo("<grey>" .. where .. "<reset> -- our health is not known.")
+    decide("hold", where .. ": our health is not known")
+  end
+  return true
+end
+
 -- `hot` (2026-12-04): the one-cast room's sentence (K.wanted); the kite casts first and leaves.
 function K.start(hp, cause, hot)
   if st() then return false, "already kiting" end
   local sw = S()
-  if sw.state ~= "idle" then sw.reset("magi kite") end -- the ladder resets the same way before it leaves
+  if sw.state ~= "idle" then
+    -- A SLOW WALK UNDER WAY IS NOT IN THE QUEUE ANY MORE ("You slowly hobble south.", 0.8 to 1.4 s): it lands, whatever the reset takes back. Read
+    -- before the reset, which ends the watch.
+    local w = sw._moveWatch
+    local walking = w and not w.lost and w.room == cur() and w.slowAt and now() - w.slowAt < (w.slowFor or sw.MOVE_SLOW)
+    sw.reset("magi kite") -- the ladder resets the same way before it leaves
+    -- That reset took a pull's queued step out, so its note goes too (v4.7.860): "a retreat is queued and has not landed" held each round for
+    -- S.TUMBLE_ARM (8) s, and the kite waited for the cast that this held. Nobody moved and nobody hit, under the escape line.
+    -- Not the note of a walk under way: without it the ladder next door saw no retreat spent, and at 34% it ordered the way back into the pack.
+    if sw._forgetUnlandedRetreat and not walking then sw._forgetUnlandedRetreat() end
+  end
   local s = sw._cfg()
   local t = now()
   local escLine = (sw.escapeLine and sw.escapeLine()) or tonumber(s.escapeAt) or 35
@@ -729,10 +896,19 @@ function K.start(hp, cause, hot)
   local lethal, lwhy = false, nil
   if sw._lethalHit then lethal, lwhy = sw._lethalHit() end
   local cast, cwhy = false, nil
-  if hot and not cause then cast, cwhy = castThisVisit() end
-  if cause or (lethal and not ladderLive()) or cast then
+  if not cause then cast, cwhy = castThisVisit() end
+  -- A START ON THE HEALTH LINE (v4.7.860) counts a cast only while its equilibrium still runs: that is this visit's cast, and the step out
+  -- goes with the balance it waits for. The kite waited 4.69 s for it, cast again, and waited 4.69 s more (the shape of the death of
+  -- 2026-12-04 13:15:00). With equilibrium up the cast goes first, as asked ("Cast, step out, return").
+  if cast and not hot then
+    local v = gmcp and gmcp.Char and gmcp.Char.Vitals
+    if v and tostring(v.eq) == "0" then cwhy = cwhy .. " and its equilibrium still runs" else cast = false end
+  end
+  local must = not cause and mustLeave(hp)
+  if cause or (lethal and not ladderLive()) or must or cast then
     K.leaveNow(st(), cause and ("leaving first: " .. tostring(cause))
       or (lethal and not ladderLive()) and ("LETHAL: " .. tostring(lwhy) .. " -- no cast, leaving first")
+      or must and (must .. " -- no cast, leaving first")
       or ("one cast per visit, and " .. tostring(cwhy) .. " -- leaving after it"))
   end
   return st() ~= nil
@@ -799,6 +975,7 @@ function K.stop(why, opts)
   if ataxiaTemp.magiKiteT then pcall(killTimer, ataxiaTemp.magiKiteT); ataxiaTemp.magiKiteT = nil end
   ataxiaTemp.magiKite = nil
   ataxiaTemp.magiKiteHold = nil
+  if cur() ~= nil then keptRests()[cur()] = nil end -- we stand in it: its own list says who is here
   if k.phase == "out" or k.phase == "back" then
     -- A queued step is still ours: take it back, so it cannot fire into the next decision.
     if sw and sw._stopMoveWatch then sw._stopMoveWatch("kite stopped") end
@@ -932,6 +1109,7 @@ local function go(dir, phase, why)
       .. " did not start once we could move: " .. tostring(c))
   end, verb, phase ~= "back")
   k.phase, k.phaseAt, k.dir, k.from = phase, now(), dir, from
+  if phase == "out" then k.inThere = { room = from, ids = idsHere() } end -- a kill takes its id off (009 S._leftSlain)
   echo(why .. " -> <cyan>" .. tostring(cmd) .. "<reset>.")
 end
 
@@ -1023,10 +1201,13 @@ end
 -- the Master of Four's damage line 032): the kite's one cast is any AoE, and a proc in the cast phase
 -- used to leave us standing for a second cast. Flood and gust come on their run line: a flood or gust
 -- the game refuses after it ran costs the visit's one cast (review 2026-12-04).
+-- Death Stare and the belch too (v4.7.860, triggers mnemosyne/086 and 778): each is a rider round of basher/001 on equilibrium (2.55 s and 3.40 s OURS)
+-- that hits the room, and after it the stormhammer went before the step out: 8.09 s in a room that is rated deadly for two casts.
 function K.onCast(kind)
   ataxiaTemp.magiKiteCastAt, ataxiaTemp.magiKiteCastRoom = now(), cur()
   local k = st()
   if not k or k.phase ~= "cast" or cur() ~= k.fight then return false end
+  if kind == "death stare" and denizens() == 0 then return false end -- it killed the last one here: the clear room ends the kite
   noteHot(k) -- the room's verdict as we leave it: next door its denizens are out of sight
   k.misses, k.eqSpentAt = 0, nil
   k.cycles = k.cycles + 1
@@ -1186,6 +1367,8 @@ function K.step(hp)
       local leftOk = K.leaveNow(k, "LETHAL: " .. tostring(lwhy) .. " -- no cast, leaving now")
       return leftOk and true or false
     end
+    local must = mustLeave(hp)
+    if must then return K.leaveNow(k, must .. " -- no cast, leaving now") and true or false end
     if settled and watchLapse(k) then return false end
     return true
   end
@@ -1208,6 +1391,10 @@ function K.step(hp)
       K.stop("lost on the way back (in another room)", { cool = true })
       return false
     end
+    -- Who walks in, or goes, while the step waits for its equilibrium: they are who stood with us as we left. Not from a list that has just come: on a
+    -- move the next room's list comes 2 to 118 ms before its Room.Info, under the number of the room that we leave (update_stuff/003, OURS).
+    if k.phase == "out" and k.inThere and here == k.inThere.room and sw._roomListProven and sw._roomListProven()
+       and t - (tonumber(ataxiaTemp.denizensRoomAt) or t) > 0.25 then k.inThere.ids = idsHere() end
     local lost, lwhy = moveLost(k)
     if lost then
       K.stop("the step " .. (k.phase == "out" and "out" or "back in") .. " never happened: " .. tostring(lwhy),
@@ -1224,19 +1411,37 @@ function K.step(hp)
     end
     ataxiaTemp.magiKiteHold = t -- refreshed while we wait here
     if (t - (tonumber(k.arrivedAt) or t)) < K.SETTLE then return true end
+    if k.inThere and k.notedAt ~= k.arrivedAt then -- once for each landing: a second note would strike them off their own room
+      noteRest(k.inThere)
+      k.notedAt = k.arrivedAt
+    end
     if denizens() > 0 then
-      k.follows = k.follows + 1
-      if k.follows >= K.FOLLOW_MAX then
+      -- Followed has only who stood in the room that we left (v4.7.860). One who stood in here before us is no follower: counted as one, he ended the kite
+      -- for 45 s and stamped a pursuit that stops each retreat. With the explorer off this count is the only end of a way back and forth: it stays.
+      local came = not k.inThere or not ladderLive() or next(idsHere()) == nil
+      for id in pairs(idsHere()) do came = came or k.inThere.ids[id] ~= nil end
+      if came then k.follows = k.follows + 1 end
+      if came and k.follows >= K.FOLLOW_MAX then
         sw.pursuedAt = t -- the swarm's own word for it: no ground retreat or pull while it is fresh (009 S._roomDeadly: but out of a deadly room)
         K.stop("the denizens followed " .. k.follows .. " steps in a row: fighting here",
           { cool = true, coolFor = tonumber(sw.PURSUIT_MEMORY) or 45 })
         return false
       end
+      -- One who comes after the settle time each time is never counted above, and two rooms with somebody in each have no end and no place to heal: one
+      -- landing beside denizens more than the followers get ends it too, without the word that they follow us.
+      k.crowded = (k.crowded or 0) + 1
+      if k.crowded > K.FOLLOW_MAX then
+        K.stop("somebody in each of the last " .. k.crowded .. " rooms: fighting here", { cool = true })
+        return false
+      end
       k.fight, k.phase, k.phaseAt = here, "cast", t
       ataxiaTemp.magiKiteHold = nil
-      echo("<indian_red>they followed<reset> (" .. k.follows .. "/" .. K.FOLLOW_MAX .. ") -- hitting them here.")
+      echo(came and "<indian_red>they followed<reset> (" .. k.follows .. "/" .. K.FOLLOW_MAX .. ") -- hitting them here."
+        or "<indian_red>one stood in here before us<reset> -- hitting him here.")
       return true
     end
+    k.crowded = 0
+    if blind(k, "waiting here") then return true end
     local ok, why = K.healthPermits()
     if not ok then
       if ladderLive() then
@@ -1250,6 +1455,7 @@ function K.step(hp)
         echo("<grey>waiting here<reset> -- going back in is not safe: " .. tostring(why) .. ".")
         decide("hold", "not going back in: " .. tostring(why) .. " (the explorer is off: no recovery, waiting here)")
       end
+      boilOnce(k, "in the next room") -- each wait here heals (v4.7.860): only the heal-up below asked, and a big blow in there kept us from it
       return true
     end
     -- ONE BLOW IN THERE MUST NOT LEAVE THE NEXT ONE LETHAL (2026-11-30). Going back in costs the hit's
@@ -1266,11 +1472,19 @@ function K.step(hp)
           decide("hold", "not going back in yet: one hit took " .. tostring(big) .. ", we have " .. tostring(hpv)
             .. " (two of them would kill)")
         end
+        boilOnce(k, "in the next room")
         return true
       end
     end
+    if nearTheFloor(k, "waiting here") then
+      boilOnce(k, "in the next room")
+      return true
+    end
     -- The bleed clots before we go back in (bleedWaits): wait here, in a room without a denizen.
-    if bleedWaits(k, "waiting next door") or manaWaits(k, "waiting next door") then return true end
+    if bleedWaits(k, "waiting next door") or manaWaits(k, "waiting next door") then
+      boilOnce(k, "in the next room")
+      return true
+    end
     -- HEAL UP BEFORE A ONE-CAST ROOM (2026-12-04; the maintainer: "run to safe room. Heal up. Use skill
     -- again as hit and run"). In the death we stepped back in at 79% the moment equilibrium was up, and
     -- two clouds took 5922 of our 5872 before the cast went. Wait here, in a room without a denizen,
@@ -1297,13 +1511,13 @@ function K.step(hp)
         end
         return true
       end
-      k.readyAt = k.readyAt or t
       healedWhy = hwhy
     end
+    k.readyAt = k.readyAt or t -- for each room since v4.7.860: a wait above used the time of K.AWAY_MAX, and one prompt of paralysis ended the kite
     -- "Come back when eq is up" (user): the step is queued only once balance and equilibrium are
     -- back and nothing binds us (S._moveAble, what the free queue waits for), so it never sits in
     -- the queue while something else could take the round. Bounded by K.AWAY_MAX, counted from when
-    -- nothing else held us here (k.readyAt: healed up), so a heal's equilibrium does not end the kite.
+    -- nothing else held us here (k.readyAt), so a heal's equilibrium does not end the kite.
     local able, awhy = true, nil
     if sw._moveAble then able, awhy = sw._moveAble() end
     if not able then
@@ -1357,7 +1571,7 @@ function K.step(hp)
       local why = nofly or ("no airborne evidence " .. budget .. "s after the fly was queued")
       if not (M.roomLava and M.roomLava()) then send("cq all") end
       k.noFly = true
-      local dir = K.outDir()
+      local dir = K.outDir(hp)
       if dir then
         decide("step " .. tostring(dir), "the fly never took: stepping out instead", { skip = { { "fly", why } } })
         go(dir, "out", "the fly never took (" .. why .. ") -- stepping out instead")
@@ -1391,7 +1605,7 @@ function K.step(hp)
       -- on the floor of the fight room: that is the cast phase. The cause lives on this ripple
       -- (the hover's rule, S._hoverCompromised): no flying for the rest of it.
       if k.gUpSeen and gmcpSaysGround() then
-        sw.grounded = true
+        sw._skyUnsafe()
         k.phase, k.arrivedAt, k.phaseAt = "cast", t, t
         ataxiaTemp.magiKiteHold = nil
         echo("<indian_red>knocked out of the sky<reset> -- in the fight on foot; no flying this ripple.")
@@ -1400,7 +1614,7 @@ function K.step(hp)
       -- Company in the sky: while up, Char.Items lists the SKY (v4.7.125), so a denizen here is a
       -- flyer, and the air is no safer than the ground. Land and step out from now on.
       if gUp and denizens() > 0 then
-        sw.grounded = true
+        sw._skyUnsafe()
         return landNow(k, "<indian_red>company in the air<reset> -- no flying this ripple")
       end
     end
@@ -1466,6 +1680,14 @@ function K.step(hp)
         k.waitSaid = "land"
         echo("<grey>staying up<reset> -- landing is not safe: " .. tostring(swhy) .. " (no hover runs with the explorer off).")
         decide("hold", "not landing: " .. tostring(swhy) .. " (the explorer is off: no hover, staying up)")
+      end
+      return true
+    end
+    if blind(k, "staying up") then return true end
+    if nearTheFloor(k, "staying up") then
+      if upFor > K.AIR_MAX and ladderLive() then
+        K.stop("still within one blow of the panic floor after " .. K.AIR_MAX .. "s up", { hover = true })
+        return false
       end
       return true
     end

@@ -7082,14 +7082,6 @@
       "grade": "DOSSIER"
      },
      {
-      "title": "Petrify (Basilisk Form)",
-      "rank": "alternative",
-      "type": "execute",
-      "summary": "Gaze attack to petrify target",
-      "source": ".claude/classes/druid.md (### Alternative Kill: Petrify (Basilisk Form))",
-      "grade": "DOSSIER"
-     },
-     {
       "title": "Grove Entangle Lock",
       "rank": "alternative",
       "type": "affliction",
@@ -8627,6 +8619,8 @@
     {"path": "kb/raw/logs/2026-12-17_sprucebruce_infernal-vs-shaman_loss_LiMU2Pzb.txt", "side": "logger"},
     {"path": "kb/raw/logs/2026-12-17_tabethys_infernal-vs-priest_loss_cbL3jC.txt", "side": "logger"},
     {"path": "kb/raw/logs/2026-12-17_tabethys_magi-vs-infernal_loss_3MTvnMAb.txt", "side": "opponent"},
+    {"path": "kb/raw/logs/ours/2026-10-27_135412_Tabethys.log", "side": "cited by the dossier"},
+    {"path": "kb/raw/logs/ours/2026-11-06_120238_Aegoth.log", "side": "cited by the dossier"},
     {"path": "kb/raw/logs/ours/2026-11-08_150356_Proficy.log", "side": "cited by the dossier"},
     {"path": "kb/raw/logs/ours/2026-12-02_105932_Aegoth.log", "side": "cited by the dossier"}
    ],
@@ -9323,6 +9317,8 @@
     {"path": "kb/raw/logs/2026-12-17_sprucebruce_infernal-vs-shaman_loss_LiMU2Pzb.txt", "side": "logger"},
     {"path": "kb/raw/logs/2026-12-17_tabethys_infernal-vs-priest_loss_cbL3jC.txt", "side": "logger"},
     {"path": "kb/raw/logs/2026-12-17_tabethys_magi-vs-infernal_loss_3MTvnMAb.txt", "side": "opponent"},
+    {"path": "kb/raw/logs/ours/2026-10-27_135412_Tabethys.log", "side": "cited by the dossier"},
+    {"path": "kb/raw/logs/ours/2026-11-06_120238_Aegoth.log", "side": "cited by the dossier"},
     {"path": "kb/raw/logs/ours/2026-11-08_150356_Proficy.log", "side": "cited by the dossier"},
     {"path": "kb/raw/logs/ours/2026-12-02_105932_Aegoth.log", "side": "cited by the dossier"}
    ],
@@ -10023,6 +10019,8 @@
     {"path": "kb/raw/logs/2026-12-17_sprucebruce_infernal-vs-shaman_loss_LiMU2Pzb.txt", "side": "logger"},
     {"path": "kb/raw/logs/2026-12-17_tabethys_infernal-vs-priest_loss_cbL3jC.txt", "side": "logger"},
     {"path": "kb/raw/logs/2026-12-17_tabethys_magi-vs-infernal_loss_3MTvnMAb.txt", "side": "opponent"},
+    {"path": "kb/raw/logs/ours/2026-10-27_135412_Tabethys.log", "side": "cited by the dossier"},
+    {"path": "kb/raw/logs/ours/2026-11-06_120238_Aegoth.log", "side": "cited by the dossier"},
     {"path": "kb/raw/logs/ours/2026-11-08_150356_Proficy.log", "side": "cited by the dossier"},
     {"path": "kb/raw/logs/ours/2026-12-02_105932_Aegoth.log", "side": "cited by the dossier"}
    ],
@@ -10736,6 +10734,8 @@
     {"path": "kb/raw/logs/2026-12-17_sprucebruce_infernal-vs-shaman_loss_LiMU2Pzb.txt", "side": "logger"},
     {"path": "kb/raw/logs/2026-12-17_tabethys_infernal-vs-priest_loss_cbL3jC.txt", "side": "logger"},
     {"path": "kb/raw/logs/2026-12-17_tabethys_magi-vs-infernal_loss_3MTvnMAb.txt", "side": "opponent"},
+    {"path": "kb/raw/logs/ours/2026-10-27_135412_Tabethys.log", "side": "cited by the dossier"},
+    {"path": "kb/raw/logs/ours/2026-11-06_120238_Aegoth.log", "side": "cited by the dossier"},
     {"path": "kb/raw/logs/ours/2026-11-08_150356_Proficy.log", "side": "cited by the dossier"},
     {"path": "kb/raw/logs/ours/2026-12-02_105932_Aegoth.log", "side": "cited by the dossier"}
    ],
@@ -11403,6 +11403,8 @@
     {"path": "kb/raw/logs/2026-12-17_sprucebruce_infernal-vs-shaman_loss_LiMU2Pzb.txt", "side": "logger"},
     {"path": "kb/raw/logs/2026-12-17_tabethys_infernal-vs-priest_loss_cbL3jC.txt", "side": "logger"},
     {"path": "kb/raw/logs/2026-12-17_tabethys_magi-vs-infernal_loss_3MTvnMAb.txt", "side": "opponent"},
+    {"path": "kb/raw/logs/ours/2026-10-27_135412_Tabethys.log", "side": "cited by the dossier"},
+    {"path": "kb/raw/logs/ours/2026-11-06_120238_Aegoth.log", "side": "cited by the dossier"},
     {"path": "kb/raw/logs/ours/2026-11-08_150356_Proficy.log", "side": "cited by the dossier"},
     {"path": "kb/raw/logs/ours/2026-12-02_105932_Aegoth.log", "side": "cited by the dossier"}
    ],
@@ -25348,11 +25350,11 @@
       "grade": "DOSSIER"
      },
      {
-      "title": "Petrify (Basilisk Form)",
+      "title": "Petrify, then EXTIRPATE (Basilisk Form)",
       "rank": "alternative",
       "type": "execute",
-      "summary": "Gaze attack to petrify target",
-      "source": ".claude/classes/sentinel.md (### Alternative Kill: Petrify (Basilisk Form))",
+      "summary": "PETRIFY makes a living statue for a time; EXTIRPATE shatters the statue, and that is the kill",
+      "source": ".claude/classes/sentinel.md (### Alternative Kill: Petrify, then EXTIRPATE (Basilisk Form))",
       "grade": "DOSSIER"
      },
      {

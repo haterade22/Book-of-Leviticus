@@ -20,7 +20,7 @@ keeps the answer in `ataxiaBasher.denizenResist[<kind>]`. The Room window shows 
 | "It will track foes who flee." | 40 | `tracks` | chases | the pull and the hit and run: [denizen-chase.md](denizen-chase.md) |
 | "It will enrage at low health." | 28 | `enrages` | enrages | no: see the last section |
 | "It will reset to you." | 26 | not kept: its meaning is not known | - | no |
-| "It can fly." (17 of 113 kinds; under the affix Airborne it is said of every denizen, so LEVI does not keep it then, v4.7.830) | 25 | `flyer` | flies | not yet (a flight does not shake it off, INFERRED) |
+| "It can fly." (35 of the 211 kinds that we asked outside Airborne, OURS, 12 raw records; under the affix Airborne it is said of every denizen, so LEVI does not keep it then, v4.7.830) | 25 | `flyer` | flies | yes, with `tracks` (v4.7.853): no flight when everybody here flies and follows (`denizen-chase.md`). Alone it means nothing: archers stay below |
 | "It cannot be dealt a critical strike." | 6 | `nocrit` | no crits | not yet |
 | "It is hardened against critical strikes." | 6 | `hardcrit` | hard to crit | not yet |
 | "It will block those who attempt to flee." | 6 | `blocks` | blocks the door | listed in `mnem swarm chases`; its refusal of our step out queues the jump at once (v4.7.836, `denizen-chase.md`) |

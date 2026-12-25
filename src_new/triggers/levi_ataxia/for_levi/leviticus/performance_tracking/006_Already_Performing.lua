@@ -50,5 +50,5 @@ patterns:
 -- Type 2 (begin-of-line substring), not 3: the line ends "..., wordsmith." with a vocative
 -- that may vary by title, and an exact whole-line match would silently never fire.
 bardperformance = true
-if bardComposePending ~= nil then bardComposePending = false end
+if ataxiaBasher_bardComposeDone then ataxiaBasher_bardComposeDone() end -- it plays: nothing is owed, and the swing goes on
 if enableTimer then enableTimer("Bard Performance") end -- re-arm the 15-min backstop from NOW

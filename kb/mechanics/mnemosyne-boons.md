@@ -525,6 +525,15 @@ gaining the prismatic defence for 5 seconds."
 - The advisor (014 `LITTLE_USE`, 2026-12-24): as a first or second step toward Mirror Calm it has only the points of that step, and band 0.5. The pick that COMPLETES the combo keeps all.
 - "You may weave another barrier of prismatic light about your person." is the end of the barrier's cooldown, 2.0 to 3.0 s after the loss (87 readings). Trigger `highlighting/085` marks it.
 
+## Mind Palace: our first attack ends the curseward
+
+The boon: "While protected by a curseward, you are immune to mental afflictions." **OURS**, the Serpent wade of 2026-12-24 (raw record `2026-12-24_144354_Serpent.log`, 54 cursewards).
+
+- **Our own first attack ends it, 54 of 54:** "The ward against curses surrounding you fractures as you disrupt it." (CAPTURED), a median 0.17 s after we came into the next room; once by a bite at a denizen that was gone already.
+- CURSEWARD costs 4.50 s of equilibrium BASE, 3.4 s OURS, and 250 mana. Cast before the sweep's next step it held that step: 130 to 205 s of a wade of 2,644 s [checked: r-20261224161855-b1dfcd2e].
+- "Warded from intrusion, your mind repels the mental malady." (CAPTURED) came 16 times under 4 of the 54, 12 of them in one visit in which two vampires held us and we could not swing.
+- So LEVI does not cast it by itself any more (it did from v4.7.696 on), and the advisor (014 `LITTLE_USE`) gives the boon no points. By hand it helps only in a fight in which you do not attack.
+
 ## Five boons of 2026-12-22: Pure Harmony, Arbiter of Justice, Soulbleed, Font of Creation, Sin Eater
 
 Source of the texts: `kb/raw/live/2026-12-22_divine_boons.txt`, pasted by the maintainer. BASE. Which shrine offers each one is not in the paste, and none of their fire lines is captured.

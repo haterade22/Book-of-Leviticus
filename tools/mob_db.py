@@ -656,6 +656,18 @@ GROUPS = {"physical": ("physical cutting", "physical blunt"),
           "other": ("fire", "cold", "electricity", "magical", "psychic", "poison", "asphyxiation")}
 
 
+# WHAT THE GAME SAYS AN EFFECT DOES TO A BLOW (BASE), for the effects that our own wades cannot prove yet: `proven` wants 10 ripples or more of 3 wades.
+# A number that they prove for a type takes its place (`with_stated`), and the page says which of the two a number is.
+#   Feeble Spirit      "you take 40% more physical damage" (WADE STATUS, 2026-12-21). OURS, 308 hits of single attacks of ripple 40 and deeper, each line
+#                      against itself without the effect: x1.33 (95% 1.26 to 1.41, 26 lines of attack, 2 wades), so 1.4 is inside.
+#   Prey on the Weak   "reduces your resistance to damage by 25%" (classleads 179). ASSUMED to be a quarter more damage of every type that a resistance
+#                      lowers; we never met it, and its critical hits (up to x2, how often is not known) are not in the number.
+STATED = {
+    "Feeble Spirit": dict.fromkeys(GROUPS["physical"], 1.4),
+    "Prey on the Weak": dict.fromkeys(GROUPS["physical"] + GROUPS["other"], 1.25),
+}
+
+
 def group_of(kind):
     return next((g for g, k in GROUPS.items() if kind in k), "none")
 
@@ -750,6 +762,20 @@ def proven(factors):
         if v["change"] and kind != "all":
             out[name][kind] = v["ratio"]
     return dict(out)
+
+
+def refuted(factors):
+    """{(effect, type)}: a stated number that lies outside what we measured, from as much as a proven one needs. It would divide our own blows too (`ref_of`)."""
+    return {(name, kind) for name, kinds in STATED.items() for kind, ratio in kinds.items()
+            for v in [factors.get((name, kind))] if v and v["with"] >= 10 and v["wades"] >= 3 and not v["lo"] <= ratio <= v["hi"]}
+
+
+def with_stated(change, factors=None):
+    """The proven changes, and the stated ones of the types that have no proven number, unless our measurement (`factors`, blow_factors) speaks against it."""
+    out, no = {}, refuted(factors or {})
+    for name in set(change) | set(STATED):
+        out[name] = {**{k: r for k, r in STATED.get(name, {}).items() if (name, k) not in no}, **change.get(name, {})}
+    return out
 
 
 def ref_of(amount, kind, level, effects_on, b, factors):
@@ -969,7 +995,11 @@ def aggregate(db, src, now):
     b = growth(f)
     learned, price = learn(db), permanents(src)
     factor = blow_factors(src, levels, b, fx)
-    change = proven(factor)
+    measured = proven(factor)
+    change = with_stated(measured, factor)
+    for name, kind in sorted(refuted(factor)):
+        v = factor[(name, kind)]
+        print("  %s, %s: the game's number x%s is outside our x%.2f to x%.2f (%d ripples): not used" % (name, kind, STATED[name][kind], v["lo"], v["hi"], v["with"]))
     wade_of = dict(db.execute("select key, wade from sources"))
     rows = collections.defaultdict(list)
     for s, t, name, sig, text, dmg, affs, ripple, level, speed, ef, marks, alive, who, last in db.execute(
@@ -1068,7 +1098,7 @@ def aggregate(db, src, now):
     usual = [r["blow"]["ref"] for r in records.values() if r["enough"]]
     eff = effects(db, src, fx, factor)
     meta = {"made": now, "fit": f, "growth": b, "usual": round(statistics.median(usual)) if usual else None, "deaths": deaths, "damage": all_damage,
-            "shown": {g: shown(f, g) for g in GROUPS}, "learned": learned, "factors": change, "rhythm": beat, "speed_odd": speed_odd(src), "fx_known": len(fx), "deaths_fx": sum(1 for v in killed_under.values() for _, e in v if e)}
+            "shown": {g: shown(f, g) for g in GROUPS}, "learned": learned, "factors": change, "measured": measured, "rhythm": beat, "speed_odd": speed_odd(src), "fx_known": len(fx), "deaths_fx": sum(1 for v in killed_under.values() for _, e in v if e)}
     db.commit()
     db.execute("begin")                                     # the old tables go and the new ones come in one step: a fault leaves the last numbers
     for statement in MADE_NEW.split(";"):
@@ -1363,10 +1393,12 @@ NOT_PUBLIC = re.compile(r"leviticus|mudlet|profile|\\|[a-z]:/|\d{4}-\d\d-\d\d|@"
 SHORT = {"physical cutting": "cutting", "physical blunt": "blunt"}
 
 
-def effect_rows(eff, factors):
-    """The effects that the client can add to a denizen: the afflictions that came with their line and how often it fires, and the blow of their own."""
+def effect_rows(eff, factors, measured=None):
+    """The effects that the client can add to a denizen: the afflictions that came with their line and how often it fires, and the blow of their own.
+    `measured`: the factors that our wades prove; the others are the game's own (STATED), also for an effect that we never met."""
     out = {}
-    for name, e in eff.items():
+    nothing = {"fired": None, "hits": 0, "gives": [], "tick": None}
+    for name, e in {**{n: nothing for n in factors}, **eff}.items():
         row = {}
         if e["fired"] and e["fired"] >= ENOUGH:
             row["rate"], row["hits"] = round(e["fired"] / e["hits"], 2), e["hits"]
@@ -1376,6 +1408,9 @@ def effect_rows(eff, factors):
             row.update(blow=t["median"], type=t["type"], n=t["n"], every=t["every"])
         if factors.get(name):
             row["factor"] = factors[name]
+            stated = sorted(k for k in factors[name] if measured is not None and k not in measured.get(name, {}))
+            if stated:
+                row["stated"] = stated
         if row:
             out[name] = row
     return out
@@ -1411,7 +1446,7 @@ def export_rows(records, meta):
     return {"about": "Damage at `Denizen levels increased by: %d`, to the maintainer's characters, after armour, resistances and boons: for another player the types and "
                      "`x` (the blow against the usual blow of a denizen) stay true, the numbers do not. rough = from the totals of ripples; its attack line is not "
                      "recorded, and a part can be another denizen's." % REF,
-            "ref": REF, "usual": meta["usual"], "effects": effect_rows(meta["effects"], meta["factors"]), "growth": meta["shown"],
+            "ref": REF, "usual": meta["usual"], "effects": effect_rows(meta["effects"], meta["factors"], meta["measured"]), "growth": meta["shown"],
             "growth_seen": {g: {k: (meta["fit"][g][k] or {}).get("b") for k in ("hits", "attacks")} for g in GROUPS},
             "rhythm": {str(s): v for s, (v, _) in meta["rhythm"].items()}, "denizens": dict(sorted(rows.items()))}
 
@@ -1428,6 +1463,10 @@ def merged(new, old):
     stays, and so does the beat of a denizen (`every`) when the better row has none. A correction with FEWER blows than the committed row needs `--replace`."""
     def size(d):
         return sum(r["n"] for r in d["denizens"].values() if not r.get("rough"))
+    def own(r):
+        """An effect's row: the one with more factors that our wades prove, then more blows, then the one that has the game's number at all."""
+        f = r.get("factor") or {}
+        return len(f) - len(r.get("stated") or ()), r.get("n") or 0, r.get("hits") or 0, len(f)
     base = new if size(new) >= size(old) else old
     out = dict(base)
     rows = {}
@@ -1448,7 +1487,7 @@ def merged(new, old):
     out["denizens"] = dict(sorted(rows.items()))
     out["rhythm"] = {k: base["rhythm"].get(k) or new["rhythm"].get(k) or old["rhythm"].get(k)
                      for k in sorted(set(new["rhythm"]) | set(old["rhythm"]), key=int)}
-    out["effects"] = {k: max((d["effects"][k] for d in (new, old) if k in d["effects"]), key=lambda r: (r.get("n") or 0, r.get("hits") or 0))
+    out["effects"] = {k: max((d["effects"][k] for d in (new, old) if k in d["effects"]), key=own)
                       for k in sorted(set(new["effects"]) | set(old["effects"]))}
     return out
 
@@ -1524,7 +1563,7 @@ def kb_page(data):
           "| effect | fires with | gives | a blow of its own | a denizen's blow |", "|---|---|---|---|---|"]
     for name, e in data["effects"].items():
         L.append("| %s | %s | %s | %s | %s |" % (name, "%d%% of %d hits" % (round(100 * e["rate"]), e["hits"]) if e.get("rate") else "-", ", ".join(e.get("gives") or []),
-                                         "%d %s%s (n %d)" % (e["blow"], e["type"], ", every %s s" % e["every"] if e.get("every") else "", e["n"]) if e.get("blow") else "", ", ".join("%s x%s" % x for x in (e.get("factor") or {}).items())))
+                                         "%d %s%s (n %d)" % (e["blow"], e["type"], ", every %s s" % e["every"] if e.get("every") else "", e["n"]) if e.get("blow") else "", ", ".join("%s x%s%s" % (k, v, " (the game's number)" if k in e.get("stated", ()) else "") for k, v in (e.get("factor") or {}).items())))
     L.append("")
     fam = collections.defaultdict(list)
     for name, r in data["denizens"].items():
@@ -1565,6 +1604,13 @@ def check():
             bad.append("%s is not what denizen-blows.json gives: run python tools/mob_db.py render" % os.path.basename(path))
     if len(lua(data).encode("utf-8")) > LUA_MAX:
         bad.append("the Lua table has more than %d bytes" % LUA_MAX)
+    for name, r in data["effects"].items():
+        for kind in r.get("stated") or ():
+            if r["factor"].get(kind) != STATED.get(name, {}).get(kind):
+                bad.append("%s, %s: the file has x%s as the game's number, STATED has x%s: run python tools/mob_db.py export" % (
+                    name, kind, r["factor"].get(kind), STATED.get(name, {}).get(kind)))
+    for name in sorted(set(STATED) - set(data["effects"])):
+        bad.append("%s is in STATED and not in the file: run python tools/mob_db.py export" % name)
     for name, r in data["denizens"].items():
         for text in [name] + [x["line"] for x in r.get("attacks") or []]:
             if NOT_PUBLIC.search(text):

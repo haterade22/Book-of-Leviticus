@@ -4,6 +4,7 @@
 -- The Homebound raido sketch lives in the explorer (mnemosyne/008) and is validated live.
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 target = 7
 ataxia = {
@@ -26,7 +27,7 @@ function ataxiaBasher_assembleBattlerage() return "" end
 function ataxiaBasher_rageAfford(rage, cost)
   return (tonumber(rage) or 0) >= (cost + (tonumber(ataxiaBasher.rageFloor) or 0))
 end
--- 001_Bashing_Functions is not loaded here: stub the two rotation helpers 002 calls.
+-- Our own two rotation helpers in place of 001's: this file is about 002's order.
 function ataxiaBasher_brSent() end
 function ataxiaBasher_cullAfford(rage, cost) return (tonumber(rage) or 0) >= (tonumber(cost) or 36) end
 local denizenAffs = {}
@@ -287,6 +288,25 @@ describe("falcon rake -- rides every spec, and Falconer's Tactics shortens it", 
     expect(has(ataxiaBasher_runewardenBashing(), "falcon rake")).toBeFalse()
   end)
 
+  it("a raze without rage carries no rake and asks for none; with rage it carries it", function()
+    local real, asked = ataxiaBasher_petAsk, 0
+    ataxiaBasher_petAsk = function(pet) asked = asked + 1; return real(pet) end
+    reset(); ataxiaBasher.shielded = true
+    expect(has(ataxiaBasher_runewardenBashing(), "falcon rake")).toBeFalse()
+    expect(asked).toBe(0)
+    ataxiaBasher.rageraze, ataxia.vitals.rage = true, 20
+    expect(has(ataxiaBasher_runewardenBashing(), "falcon rake 7")).toBeTrue()
+    expect(asked).toBe(1)
+    ataxiaBasher_petAsk = real
+    reset(); ataxia.vitals.rage = 0
+  end)
+
+  it("stays out while the falcon does not answer (ataxiaBasher_petAsk)", function()
+    reset(); ataxiaTemp.petAsk = { falcon = { out = getEpoch() + 100 } }
+    expect(has(ataxiaBasher_runewardenBashing(), "falcon rake")).toBeFalse()
+    ataxiaTemp.petAsk = nil
+  end)
+
   it("scales the missed-line safety timer 30s -> ~10s under the boon", function()
     local okc = pcall(dofile, "src_new/scripts/levi_ataxia/levi/ataxia/basher/005_Falcon_Cooldowns.lua")
     expect(okc).toBeTrue()
@@ -414,6 +434,27 @@ describe("Thunderclap -- bisect becomes the crowd swing (v4.7.181)", function()
     ataxiaBasher_areaHeld = sHeld
   end)
 
+  it("waits while Ironbeard is our guest or under Haemophiliac, and each says which (the real ataxiaBasher_areaHeld)", function()
+    reset(); mnemThunderclap, infIndiscriminate, mnemHammerAndNail, denizens = true, true, true, 3
+    local sWhy, sGuest, sHaem, sIn, said = ataxiaWhy, ataxiaTemp.giftGiver, mnemHaemophiliac, ataxiaBasher.inMnemosyne, {}
+    ataxiaWhy = { skip = function(name, why, ...) said[name] = string.format(why, ...) end }
+    local function reasons()
+      said = {}
+      local swing, arc, nails = ataxiaBasher_rwBisect(";"), ataxiaBasher_knightArc(), ataxiaBasher_rwSowulu(";")
+      return swing == nil and arc == "" and nails == "" and (said.bisect .. "|" .. said.arc .. "|" .. said.sowulu) or "one of them went"
+    end
+    local okR, errR = pcall(function()
+      ataxiaTemp.giftGiver = 315982
+      local _, n = reasons():gsub("Ironbeard is our guest", "")
+      expect(n).toBe(3)
+      ataxiaTemp.giftGiver, mnemHaemophiliac, ataxiaBasher.inMnemosyne = nil, true, true
+      _, n = reasons():gsub("Haemophiliac: each kill makes us bleed", "")
+      expect(n).toBe(3)
+    end)
+    ataxiaWhy, ataxiaTemp.giftGiver, mnemHaemophiliac, ataxiaBasher.inMnemosyne = sWhy, sGuest, sHaem, sIn
+    if not okR then error(errR, 0) end
+  end)
+
   it("CLAMPS the threshold at 2 -- one denizen has nothing to splash to", function()
     reset(); mnemThunderclap = true; denizens = 1
     ataxiaBasher.bisectAt = 1          -- a setting that can never be right
@@ -468,6 +509,21 @@ end)
 -- PvE since the ability shipped.
 describe("Stormcleaver -- bisect EXECUTES a nearly-dead denizen", function()
   local function hp(pct) gmcp.IRE.Target.Info = { hpperc = tostring(pct) .. "%" } end
+
+  -- With Thunderclap the third strike of that BISECT hits everybody in the room (2026-12-24).
+  it("with Thunderclap no execute while Ironbeard is our guest; without Thunderclap it kills beside him; Haemophiliac keeps it", function()
+    local sGuest, sHaem, sIn = ataxiaTemp.giftGiver, mnemHaemophiliac, ataxiaBasher.inMnemosyne
+    local function go(clap, guest, haem)
+      reset(); mnemStormcleaver, mnemThunderclap, denizens = true, clap, 2; hp(12)
+      ataxiaTemp.giftGiver, mnemHaemophiliac, ataxiaBasher.inMnemosyne = guest, haem, true
+      return ataxiaBasher_rwBisect(";")
+    end
+    local both, alone, bleeds = go(true, 315982), go(false, 315982), go(true, nil, true)
+    ataxiaTemp.giftGiver, mnemHaemophiliac, ataxiaBasher.inMnemosyne = sGuest, sHaem, sIn
+    expect(both).toBe(nil)
+    expect(alone).toBe("bisect 7")
+    expect(bleeds).toBe("bisect 7")
+  end)
 
   it("does nothing without the boon", function()
     reset(); denizens = 1; hp(5)
@@ -875,14 +931,15 @@ describe("the hugalaz rune -- bisect needs it on the blade (the maintainer's wad
   it("the claim of a bisect boon starts no sketch: the first bisect goes, and only the game's refusal asks for the rune", function()
     with(function()
       local Mn, realM, realSend = ataxia.mnemosyne, matches, send
-      local text, onClaim = Mn.claimText, Mn.onBoonClaim
+      local text, onClaim, held = Mn.claimText, Mn.onBoonClaim, Mn.claimHeld
+      Mn.claimHeld = function() return false end
       Mn.claimText = function(n) return n end
       Mn.onBoonClaim = function(n, arm) arm(n) end          -- the game confirmed it
       send = function() end
       matches = { "boon claim Stormcleaver", "Stormcleaver" }
       mnemThunderclap, mnemStormcleaver = false, false
       local ok, err = pcall(dofile, "src_new/aliases/levi_ataxia/for_levi/levi_062424/mnemosyne/002_Boon_Claim.lua")
-      matches, send, Mn.claimText, Mn.onBoonClaim = realM, realSend, text, onClaim
+      matches, send, Mn.claimText, Mn.onBoonClaim, Mn.claimHeld = realM, realSend, text, onClaim, held
       expect(err).toBeNil()
       expect(ok).toBeTrue()
       expect(mnemStormcleaver).toBeTrue()

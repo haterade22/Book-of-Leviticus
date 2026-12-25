@@ -35,19 +35,13 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^Your grand performance shall last another (?<amount>.+) minutes\.$
+- pattern: ^Your grand performance shall last another .+\.$
   type: 1
 ]]--
 
--- The performance is genuinely running, so release the compose hold early rather than making
--- the basher serve out the rest of its timer (v4.7.232).
+-- The performance is running: nothing is owed and nothing holds the attack. This line is also the ANSWER to the per-ripple
+-- PERFORMANCE SHOW (explorer M._bardPerformanceCheck); ataxiaBasher_bardComposeDone clears that probe too.
+-- The answer has seconds as well: "Your grand performance shall last another 6 minutes and 30 seconds." (OURS, 2026-12-19 16:45:21.375). Until
+-- 2026-12-24 the pattern wanted " minutes." at the end, so 76 of 105 ripple starts composed again over a song that played (OURS, UNCHECKED).
 if ataxiaBasher_bardComposeDone then ataxiaBasher_bardComposeDone() end
-
-
--- This line is also the ANSWER to the per-ripple PERFORMANCE probe (explorer
--- M._bardPerformanceCheck): seeing it at all proves a performance is up, so clear the probe
--- stamp. If nothing clears it, the probe's timer recomposes.
 bardperformance = true
-if ataxiaTemp then ataxiaTemp.bardPerfProbe = nil end
-
-bardperformancetimeleft = tonumber(matches.amount)

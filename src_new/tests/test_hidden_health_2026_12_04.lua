@@ -42,6 +42,7 @@ local clock = 90000
 getEpoch = function() return clock end
 local echoes, sent = {}, {}
 function ataxiaEcho(m) echoes[#echoes + 1] = tostring(m) end
+function ataxia_saveSettings() end -- the `rage` alias saves
 cecho = function() end
 function get_Battlerage() end
 -- A field of `table`, which the _G restore at the end does not see: kept and put back by hand.
@@ -234,9 +235,64 @@ describe("hidden health: when is our health hidden", function()
     reading(9000) -- a reckless prompt reads full; this one does not, so it is real
     expect(ataxia_healthHidden()).toBeNil()
   end)
+
+  -- OURS, 2026-12-22 16:20:56.159: 56,779 of 33,448, recklessness, "Using an estimate: 3245/33448 (9%)", and LEVI left the room in a panic.
+  it("a reading ABOVE the maximum is real, with the flag and with a prediction: the false one is exactly the maximum", function()
+    fresh()
+    ataxia.afflictions.recklessness = true
+    reading(MAX + 1)
+    expect(ataxia_healthHidden()).toBeNil()
+    reading(MAX)
+    expect(ataxia_healthHidden()).toBe("recklessness")
+    ataxia.afflictions.recklessness = nil
+    ataxiaTemp.recklessPredictedAt = clock
+    expect(ataxia_healthHidden()).toBe("recklessness")
+    reading(MAX * 1.4)
+    expect(ataxia_healthHidden()).toBeNil()
+    expect(ataxiaTemp.recklessPredictedAt).toBeNil()        -- and the prediction is over
+  end)
 end)
 
 describe("hidden health: the estimate", function()
+  it("health above the maximum, then the false full one: it starts at the maximum, not at the last reading below it", function()
+    fresh()
+    reading(3245)
+    ataxia_hiddenHpTick()
+    clock = clock + 5
+    reading(MAX * 1.7)                                      -- a heal over the top
+    ataxia_hiddenHpTick()
+    clock = clock + 1
+    reading(MAX)                                            -- the reckless reading comes before its flag
+    ataxia_hiddenHpTick()
+    ataxia.afflictions.recklessness = true
+    expect(ataxia_hiddenHp()).toBe(MAX)
+    ataxia.afflictions.recklessness = nil
+    reading(MAX * 1.6)                                      -- it ends above the maximum
+    ataxia_hiddenHpTick()
+    expect(ataxiaTemp.hiddenHp).toBeNil()
+    clock = clock + 1
+    ataxia.afflictions.recklessness = true                  -- the flag first, then the false reading
+    reading(MAX)
+    expect(ataxia_hiddenHp()).toBe(MAX)
+  end)
+
+  it("a reading from before a death, and one over 60 s old, start no estimate", function()
+    local function jump(wait, reset)
+      fresh()
+      reading(3245)
+      ataxia_hiddenHpTick()
+      if reset then ataxia_hiddenHpReset("we died") end
+      clock = clock + wait
+      reading(MAX)
+      ataxia_hiddenHpTick()
+      ataxia.afflictions.recklessness = true
+      return (ataxia_hiddenHp())
+    end
+    expect(jump(5)).toBe(3245)
+    expect(jump(5, true)).toBe(MAX)
+    expect(jump(61)).toBe(MAX)
+  end)
+
   it("under Bravado with no recent reading it starts at the maximum, said once", function()
     fresh()
     bravado()

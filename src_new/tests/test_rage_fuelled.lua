@@ -27,7 +27,8 @@ gmcp = {
 function ataxiaEcho() end
 function bashConsoleEcho() end
 
-local _epoch = getEpoch
+local _epoch, _save = getEpoch, ataxia_saveSettings
+ataxia_saveSettings = function() end -- addControlMob and removeControlMob save
 local clock = 500000
 getEpoch = function() return clock end
 
@@ -418,6 +419,6 @@ end)
 
 -- Restore shared state for whoever runs after us (files share one Lua state).
 mnemRageFuelled = false
-getEpoch = _epoch
+getEpoch, ataxia_saveSettings = _epoch, _save
 target = nil
 ataxiaTemp = {}

@@ -181,6 +181,7 @@ local function world(n, hp)
   S.retreatSpentAt, S._retreat = nil, nil
   S.state = "idle"
   S.swarmRoom = nil
+  S.wallRaised, S.wallNotedAt, S.wallOrder = {}, {}, nil -- a wall that an earlier test noted is not in this world (2026-12-24)
   S.recoverGround, S.recoverTarget, S.recoverStarted = nil, nil, nil
   if S._stopMoveWatch then S._stopMoveWatch("fixture") end
   if S._clearHold then S._clearHold() end
@@ -653,7 +654,8 @@ describe("(e) one owner at the panic", function()
 
   it("panic HP, the retreat spent, no Roll Hide: the shield; the panic then does not replace it", function()
     world(5, 30)
-    S.retreatSpentAt = clock - 20 -- we left one room already: no way out
+    S.retreatSpentAt = clock - 20 -- we left one room already...
+    S.wallRaised[200] = "south" -- ...and an icewall shuts the only door, so the Magi kite has no way out either. Until 2026-12-24 an earlier test left it here
     round()
     expect(sentHas("touch shield")).toBeTrue()
     expect(ataxiaTemp.lastStandAt ~= nil).toBeTrue()
@@ -681,6 +683,7 @@ describe("(e) one owner at the panic", function()
   it("the stand's own resend is not held by the predicate (its kind is the stand)", function()
     world(5, 30)
     S.retreatSpentAt = clock - 20
+    S.wallRaised[200] = "south" -- no way out for the kite
     round()
     expect(sentHas("touch shield")).toBeTrue()
     clock = clock + 4 -- past the resend window, the shield not up

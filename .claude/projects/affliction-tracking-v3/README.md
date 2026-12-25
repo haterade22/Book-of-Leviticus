@@ -218,9 +218,80 @@ adds all three. An affliction that is in none of those tables is dropped from a 
 it to its cure table, or the default priorities, to have it read. The other formats are not
 filtered.
 
+**A call comes after the hit it names (since 2026-12-24).** He can have cured it in that time, and the call then gave it again, for
+certain. `ataxia_lateCallV3` (`ataxia/001_Miscellaneous_Aff_Tracking_Methods.lua`) weighs a call with the cures of the last
+`ataxia_CALL_LATE` (0.48 s). Where the hit stood is measured on the calls whose own hit line a trigger read too
+(`tools/tracker_truth.py --calls`, OURS, 158 calls):
+
+| His cure before the call | 0-0.05 s | 0.05-0.10 | 0.10-0.20 | 0.20-0.25 | 0.25-0.40 | 0.40-1.20 |
+|---|---|---|---|---|---|---|
+| The hit stood in front of the cure | 17 of 17 | 19 of 22 | 7 of 11 | 5 of 11 | 6 of 20 | 3 of 77 |
+
+- So the share of "in front" falls in a straight line from 1 to 0 at 0.48 s, and the branches after the call are both pictures: the
+  hit in front, where the cure takes its one affliction again, and the hit behind. A paralysis called 0.10 s after his bloodroot
+  stands at 21%, 0.24 s after it at 50%. Squared error on 108 calls: 56.0 for "always a new hit" (v4.7.854), 14.9 for the line;
+  with each fight left out of the choice once 16.9, and 25.0 for the best fixed limit.
+- Every eat, smoke, tree and focus of that time counts, and what it proves absent rules a place out. A line that names what the eat took
+  ("Lucidity returns to the eyes of X.") leaves only that for it. Calls less than 0.03 s apart are one hit and share one place. The four
+  cure functions keep the branches (`ataxia_noteCureV3`), `applyAffV3` notes what landed since, `resetStatesV3` forgets them.
+- Salves, class cures (FITNESS) and passives are not in it. OURS, of 1,981 calls 19 came under 0.48 s after a salve that could take the
+  word or proves it absent, none after a FITNESS or a passive; one of the 249 weighed calls was among them.
+- One hit called by two allies counts as two hits, so its share rises. The same word again after 0.03 to 0.48 s is about as often the
+  same hit as a new one (OURS, two counts by hand script: 14 and 11 of 44, 12 and 9 of 37; the rest have no hit line to tell by).
+- The call gives as before when something else changed the branches in between, when `tarAffed` does more than add (a counted horror, a
+  sensitivity on a deaf target, frozen, burning), and over `CALL_WORK` (64 branches, x2 for each called hit; never over 40 in our logs).
+
+Tests: `test_target_picture_2026_12_24.lua`.
+
 **A called strip takes the defence off.** `T: deafness stripped.` (our 462) and `T: stripped deafness.`
 (our 636), also inside a longer colon call, erase deafness (or blindness) with `erAff` and add nothing
 for those two words. Until then the call set the deafness.
+
+## How often the picture is wrong
+`tools/tracker_truth.py` runs our fight logs (`kb/raw/logs/ours`) through every real trigger and compares each line that proves
+something with the belief just before it. FALSE: he smoked, applied, treed, focused, ate or used FITNESS while we believed in the
+affliction that blocks it (30% or more). MISSED: he spent an eat or a focus while we believed in nothing that it takes (under 30%
+for all of them together); an eat can be a habit, so that is an upper limit. "Alone" = nobody else hit him in the 20 s before.
+OURS, 71 logs, 2026-12-24; "before" is v4.7.854. The logs hold no chat: a `+tar` row on a prompt is taken for a party call.
+
+| | All proofs | Before | Now | Alone, before | Alone, now |
+|---|---|---|---|---|---|
+| **FALSE** | 3,020 (alone 1,163) | 115 | 105 | 48 | 48 |
+| a guess: one cure that could have taken one of several | | 62 | 61 | 42 | 42 |
+| a call of the group | | 42 | 33 | 3 | 3 |
+| a hit line, a timer or our offense | | 11 | 11 | 3 | 3 |
+| **MISSED** | 1,654 (alone 773) | 203 | 166 | 79 | 53 |
+| a target taken under 10 s ago | | 125 | 111 | 42 | 38 |
+| no visible cause | | 78 | 55 | 37 | 15 |
+| **FALSE, `--own`** | 3,020 | 109 | 99 | 46 | 46 |
+| **MISSED, `--own`** | 1,654 | 218 | 171 | 92 | 56 |
+
+**Since then (2026-12-24, the same 71 logs, OURS):** an ally's Shikudo strikes on our target count for every class
+(`kb/combat/shikudo.md`, "What our triggers record"): MISSED 166 -> 160, `--own` 171 -> 164; FALSE as it was (105 and 99).
+
+**What the table cannot show.** (1) Where a trigger of today misses a hit, the replay takes the `+tar` row that LEVI of that day wrote,
+so a lost trigger can score the same. `--own` leaves those rows out: the gain in MISSED is larger there (47, not 37), in FALSE it is
+the same (10). (2) FALSE is counted for each affliction, MISSED only when we believed in none of what the cure takes. A change that takes beliefs away can lower FALSE and hide
+its cost, so the rule for late calls was judged by the order of hit and cure (`--calls`) and not by this table.
+
+By affliction, FALSE now: asthma 51 of 396 smokes, impatience 15 of 191 focuses, slickness 15 of 360 applies, paralysis 12 of 207
+trees, anorexia 9 of 1,853 eats, weariness 3 of 13 FITNESS.
+
+What was fixed:
+- **Our strikes behind a `;` chain** land after the prompt that shut their recorders (`ataxia_ourWindow`, `misc_scripts/001`), and
+  an ally's EXPLOIT and TORTURE never counted outside our own window: MISSED 101 -> 72 on 25 Monk, knight and Alchemist fights.
+- **A late party call** ("A call comes after the hit it names", above): FALSE after a call 42 -> 33.
+- **Serpent suggestions** are read from the game's line (`serpent.hypnosis.onFired`): MISSED 4 -> 2 on 5 fights.
+- Lines that name somebody else: an ally's blow that our target parries is no parry of ours, and a quake that throws another person
+  down is no prone target.
+
+What was measured and not built:
+- **A new target.** Our group hit him before we took him, and those lines were for a person who was not our target. All lines that
+  named him in the 6 s before the switch, run through the triggers again, bring back 14 of the 112 MISSED on the 14 fights with the
+  most of them. The rest leave no line that names the affliction. In 4 logs of other players with chat, 15 affliction words were
+  called on the new target in the 60 lines before 83 switches. DIAGNOSE is the answer when it matters.
+- **A guess is no fault.** 51 false asthmas are mostly one kelp over several kelp afflictions: 0.3 to 0.7 is what we can know.
+- **DSTAB's venoms** are recorded right: 183 of 183 strikes that a line of the game could check.
 
 ## Cure Tables
 

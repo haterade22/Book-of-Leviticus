@@ -36,5 +36,7 @@ patterns:
 
 selectCurrentLine() fg("a_yellow") bg("black")
 replace(matches[2] .. " [STUNNED+PRONE]")
-tarAffed("prone", "stun")
-if ataxia_partyCallAllowed(matches[2]) then send("pt " .. matches[2] .. ": Stunned Proned") end
+-- The row names the one who fell (2026-12-24): only the target's fall is the target's, and the party gets no call to kill one of ours.
+-- isTargeted completes a shortened target (`t gro`), so it is not asked about one who is with us.
+if (type(target) == "string" and target:lower() == matches[2]:lower()) or (not ataxia_isFriend(matches[2]) and isTargeted(matches[2])) then tarAffed("prone", "stun") end
+if ataxia_partyCallAllowed(matches[2]) and not ataxia_isFriend(matches[2]) then send("pt " .. matches[2] .. ": Stunned Proned") end

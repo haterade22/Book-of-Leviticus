@@ -122,7 +122,7 @@ local BY_HAND = {
     local name, n, r = l:match("^(%S.-)%s%s+(%d+)%s%s+(%l+)%s*$")
     return name and { l, name, n, r } or nil
   end,
-  [ [[Remaining lives:\s*(\d+)]] ] = function(l) local n = l:match("Remaining lives:%s*(%d+)"); return n and { l, n } end,
+  [ [[^Remaining lives:\s*(\d+)]] ] = function(l) local n = l:match("^Remaining lives:%s*(%d+)"); return n and { l, n } end,
   -- v4.7.664: the pattern is the regex `aide? you` (the game now writes "may aid you"); Lua's `e?` matches the same lines.
   [ [[flickers of power that may aide? you]] ] = function(l) return l:find("flickers of power that may aide? you") and { l } or nil end,
   [ [[A fulgent eddy falls still]] ] = function(l) return l:find("A fulgent eddy falls still", 1, true) and { l } or nil end,
@@ -902,6 +902,7 @@ describe("boon advisor: an immunity counts as often as its affliction comes", fu
     cecho = function(t) out[#out + 1] = tostring(t) end
     local text = { Hyperfixate = "You are immune to the confusion affliction.", Plasmatic = "You are immune to the haemophilia affliction.",
       Alacritous = "You are immune to the aeon affliction.", Lithe = "You are immune to the paralysis affliction.",
+      ["Test Mind"] = "You are immune to mental afflictions.",
       ["Mind Palace"] = "While protected by a curseward, you are immune to mental afflictions.",
       Plaguewalker = "Your mhun heritage renders you immune to the effects of nausea." }
     M.boonInfo = function(name) return text[name] and { description = text[name] } end
@@ -926,7 +927,8 @@ describe("boon advisor: an immunity counts as often as its affliction comes", fu
     expect(by.Alacritous).toBe(5)
     expect(by.Plasmatic).toBe(20)
     expect(by.Lithe).toBe(30)          -- 20 x 1.5, and no more
-    expect(by["Mind Palace"]).toBe(20)  -- "mental" is no affliction that the analysis can count
+    expect(by["Test Mind"]).toBe(20)  -- "mental" is no affliction that the analysis can count
+    expect(by["Mind Palace"]).toBeNil() -- our first attack ends its curseward (014 LITTLE_USE)
     expect(by.Plaguewalker).toBe(20)
     -- One short line a fact (the maintainer, 2026-12-04): the name, the share of ripples (never the rate), the ripples.
     expect(has(out, "\n      <cadet_blue>confusion: 5% of ripples (40)<reset>")).toBeTrue()

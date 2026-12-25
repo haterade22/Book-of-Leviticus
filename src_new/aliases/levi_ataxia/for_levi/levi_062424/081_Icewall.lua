@@ -12,39 +12,13 @@ command: ''
 packageName: ''
 ]]--
 
-if matches[2] == "o" then
-send("queue add free point bracers417868 out")
+-- `iwn`, `iwse`, ...: an icewall in that direction with the Bracers of Frost, ours by misc_scripts/038 ataxia_bracers (2026-12-24: the
+-- ids of Leviticus stood here, 12 times).
+local long = { n = "north", ne = "northeast", e = "east", se = "southeast", s = "south", sw = "southwest", w = "west", nw = "northwest",
+  u = "up", d = "down", i = "in", o = "out" }
+local bracers = ataxia_bracers("frost")
+if not bracers then
+  ataxiaEcho("No icewall: your artefact list holds no Bracers of Frost. Read it again with <green>aconfig artefact scan<NavajoWhite>.")
+  return
 end
-if matches[2] == "u" then
-send("queue add free point bracers417868 up")
-end
-if matches[2] == "d" then
-send("queue add free point bracers417868 down")
-end
-if matches[2] == "i" then
-send("queue add free point bracers417868 in")
-end
-if matches[2] == "n" then
-send("queue add free point bracers417868 north")
-end
-if matches[2] == "ne" then
-send("queue add free point bracers417868 northeast")
-end
-if matches[2] == "nw" then
-send("queue add free point bracers417868 northwest")
-end
-if matches[2] == "s" then
-send("queue add free point bracers417868 south")
-end
-if matches[2] == "se" then
-send("queue add free point bracers417868 southeast")
-end
-if matches[2] == "sw" then
-send("queue add free point bracers417868 southwest")
-end
-if matches[2] == "e" then
-send("queue add free point bracers417868 east")
-end
-if matches[2] == "w" then
-send("queue add free point bracers417868 west")
-end
+send("queue add free point " .. bracers .. " " .. long[matches[2]])

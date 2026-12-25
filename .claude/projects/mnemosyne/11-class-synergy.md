@@ -21,12 +21,15 @@ a row whose mechanic our code does not use (verified: no) moves no score until t
 **Forgeweaver** has no row here: it is scored by the armour of the class (`M.forgeweaverSynergy`, from `classArmourType`):
 cloth strong, leather some, full plate bad. The numbers behind it: `10-wade-log.md`, "Forgeweaver and full plate".
 
+**Way of The Empty Hand** and **Way of The Long Staff** have no row either: 25% on the whole combo of a Monk, but only in a Tekura
+stance or in a Shikudo form, so the school decides (`M.waySynergy`): the own one strong, the other one bad, not known some.
+
 **How the rows were found** (2026-12-07): a census of every boon in `010_Boon_Seed.lua` against the class documents
 (`.claude/classes/`, `kb/classes/`) and the basher, by two agents; each row names the line that shows the mechanic. Most
 verified rows cite basher code that already changes the round for that boon (`mnem<Boon>` flags in `basher/002`).
 Boons that are worth the same to every class (resistances, immunities, flat damage, stats, battlerage) have no row.
 
-## The rows (161, 119 verified)
+## The rows (166, 125 verified)
 
 ### airlord
 
@@ -78,11 +81,11 @@ Boons that are worth the same to every class (resistances, immunities, flat dama
 | Boon | Level | Why | Evidence | Verified |
 |---|---|---|---|---|
 | Bladed Reflexes | strong | 20% less damage while shin augment is up; basher keeps the augment with the boon | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1245 "elseif not bmBladedReflexes then W.skip('shin augment', 'no Bladed Reflexes boon')" | yes |
+| Blossom of Pain | strong | Each basher slash carries a sternum strike: 8% of our base damage, +300% with the boon | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua "(slashVerb == "multislash" and "" or " sternum")"; kb/raw/announcements/old_classleads_2025.txt:1246 "STERNUM can now be used against denizens either standalone or INLINE with a sword attack"; OURS, wade of 2026-12-24, ripples 1 to 9: 383 strikes "you aim a precise strike at", each its own blunt damage row after the slash, 8.4% of our base damage (no crits), so up to +25% with the boon. UNVERIFIED: that a denizen takes the full +300% (no raw hit of ours with the boon held). A multislash round has no strike | yes |
 | Divine Thunder Cataclysm | strong | Shin thunderstorm becomes a room electric hit; basher casts it in crowds | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:2710 "if not mnemDivineThunder then return wStr('thunderstorm'" | yes |
 | Lion's Wisdom | strong | Doubles shin, which pays for augment, storms and infuses in the bash round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1256 "local shin = ataxiaBasher_shinNow()"; kb/classes/blademaster.md:204 "accumulating Shin energy with every strike" | yes |
 | Midnight Snow's Icy Heart | strong | Shin blizzard becomes a room cold hit; basher casts it in crowds | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:2745 "if not mnemIcyHeart then return wStr('blizzard'" | yes |
 | White Heaven's Shattered Star | strong | Multislash strikes 3 extra times; basher swaps drawslash for multislash | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1151 "local slashVerb = bmShatteredStar and 'multislash' or 'drawslash'" | yes |
-| Blossom of Pain | some | Sternum strike is a Blademaster Striking skill; basher slashes at sternum instead | kb/classes/blademaster.md:98 "STRIKE <target> STERNUM"; src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1371 "slash = slashVerb..' '..target..' sternum'" (a slash, not a strike) | NO (UNVERIFIED) |
 | Inner Spiritfire Detonation | some | Shin annihilation becomes a room fire hit; the basher has no annihilation branch | kb/classes/blademaster.md:189 "SHIN ANNIHILATION \| 40 Shin energy and 10 mana"; no match for annihilation in basher/002 | NO (UNVERIFIED) |
 | Legend of Man and Blade | some | Demon stance merges Arash, Mir, Thyr and Sanya; basher sets no stance | kb/classes/blademaster.md:43 "ARASH / UNSTANCE"; no stance command in basher/002 blademasterBashing | NO (UNVERIFIED) |
 | Shin Enhanced | some | Resists while in the shin trance, which a Blademaster keeps to build shin | src_new/scripts/levi_ataxia/levi/ataxia/deffing/004_Defence_Sorting_-_Cleaner.lua:102 "shintrance = 'shintrance'"; kb/classes/blademaster.md:204 "Entering the Shin trance" | yes |
@@ -95,7 +98,7 @@ Boons that are worth the same to every class (resistances, immunities, flat dama
 | Herald of Infirmity | strong | 25% more damage on degenerate and deteriorate, the aeonic cash-in | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1904 "(dwHeraldInfirmity and ' <pale_green>(+25% Herald)<reset>' or '')" | yes |
 | Sow | strong | Reap and cull are the bash swing; boon adds a strike to each | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1951 "local primary = (ataxiaBasher.dwCull and 'shadow cull ' or 'shadow reap ')..target" | yes |
 | Timequake | strong | Chrono distortion becomes a room magic hit; basher casts it once per room | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1720 "if not dwTimequake then return wStr('chrono distortion'" | yes |
-| Alacrity of the Genesis | some | Faster balance and eq while blur is up, and the DW basher keeps blur up | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1678 "if not dwFlashforward then return wStr('chrono blur'" (blur kept only with Flashforward) | yes |
+| Alacrity of the Genesis | some | Faster balance and eq while blur is up; the basher keeps blur up only with Flashforward | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1678 "if not dwFlashforward then return wStr('chrono blur'" (blur kept only with Flashforward) | yes |
 | Chiliad | some | Aeonics age the caster; 1000 years gives 20% damage, but basher caps age at 400 | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1682 "if age > (tonumber(ataxiaBasher.dwAgeCap) or 400) then return"; kb/classes/depthswalker.md:21 "CHRONO BLUR [BOOST] \| 180 age" | NO (UNVERIFIED) |
 | Legion | some | Tooros is a Terminus word; boon lets it hit denizens, basher does not intone it | kb/classes/depthswalker.md:199 "INTONE TOOROS \| 10.00 seconds of word balance"; only PvP use at src_new/scripts/levi_ataxia/levi/levi_scripts/depthswalker/015_CC_Depthswalker.lua:1147 | NO (UNVERIFIED) |
 | Morudai | some | Going to the fulcrum gives a full heal and cure; flag latched, nothing uses it | kb/classes/depthswalker.md:175 "INTONE MORUDAI / FULCRUM STATUS / GO FULCRUM"; src_new/scripts/levi_ataxia/levi/ataxia/mnemosyne/004_Parsers.lua:1529 "['Morudai'] = 'mnemMorudai'" (no consumer in src_new/scripts) | NO (UNVERIFIED) |
@@ -180,6 +183,10 @@ Boons that are worth the same to every class (resistances, immunities, flat dama
 | Pure Mana | strong | Staffcast is the Magi bash swing; boon turns 5% mana into bonus damage per cast | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3516 "command = brage..sp..'staff cast horripilation at '..target" | yes |
 | Winter's Heart | strong | Deepfreeze becomes a room cold hit; basher casts it as the round in crowds | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3491 "command = brage..sp..'cast deepfreeze'" | yes |
 | Boon of the Lord Dragon | some | Firelash is a Magi spell; boon doubles it on denizens, basher does not cast it | kb/classes/magi.md:42 "CAST FIRELASH AT <target>"; no firelash in basher/002 magiBashing (3389-3584) | NO (UNVERIFIED) |
+| Evocation of Air | some | Gust becomes a room cutting hit every 30 s; basher casts it as the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua ataxiaBasher_magiGust | yes |
+| Evocation of Earth | some | Quake becomes a room blunt hit with a 3 s stun every 30 s; basher casts it as the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua ataxiaBasher_magiQuake | yes |
+| Evocation of Fire | some | Hellfumes becomes a room fire hit every 30 s; basher casts it as the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua ataxiaBasher_magiHellfumes | yes |
+| Evocation of Water | some | Flood becomes a room cold hit every 30 s; basher casts it as the round | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua ataxiaBasher_magiFlood | yes |
 | Fulcrum's Legacy | some | Staffcast and the room spells all cost equilibrium; 20% faster eq is more casts | kb/classes/magi.md:217 "STAFFCAST: 150 mana ... 4.00 seconds of equilibrium" | yes |
 | Blood Pact | bad | Magi pays mana on every cast; the boon turns all of it into health loss | kb/classes/magi.md:217 "STAFFCAST: 150 mana"; src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3491 "cast deepfreeze" (500 mana, kb/classes/magi.md:26) | yes |
 | Wild Magic | bad | Staffcast is the Magi bash swing; boon makes its spell random | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3516 "staff cast horripilation at '..target" | yes |
@@ -188,6 +195,7 @@ Boons that are worth the same to every class (resistances, immunities, flat dama
 
 | Boon | Level | Why | Evidence | Verified |
 |---|---|---|---|---|
+| Kai Unleashed | strong | Kai choke hits every denizen here each 30 s; basher sends it at 2 or more | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua ataxiaBasher_kaiUnleashedChoke; 8472 magical in one burst (OURS, 2026-07-27, the comment above ataxiaBasher_kaiUnleashedBurst) | yes |
 | Senseless Flurry | strong | Balance 30% faster under numbness; basher keeps numb up with the boon | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3761 "if not mnemSenselessFlurry then return wNil('numb', 'no Senseless Flurry boon')" | yes |
 | Sharp Mind | strong | Crits refill mana and transmute turns mana into health; basher tops up with it | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3945 "local sharpMind = mnemSharpMind and ataxiaBasher.inMnemosyne and true or false" | yes |
 | Spirit Rend | strong | Kai enfeeble halves a denizen health every 30 s; basher sends it with the boon | src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3652 "if not mnemSpiritRend then return wNil('spirit rend', 'no Spirit Rend boon')" | yes |

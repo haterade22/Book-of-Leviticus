@@ -40,7 +40,8 @@ patterns:
   type: 1
 ]]--
 
-if targetIshere or table.contains(ataxia.playersHere) then
+-- The second line names who falls; it can be somebody else (an ally's line in our window, misc_scripts/001).
+if (targetIshere or table.contains(ataxia.playersHere)) and (not matches[3] or isTargeted(matches[3])) then
   tarAffed("prone")
   selectString(line,1)
   fg("purple")

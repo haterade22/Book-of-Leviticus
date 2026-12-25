@@ -32,7 +32,7 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^With a smooth lunge to the left, you draw Blazing Flames from its scabbard and deliver a powerful slash across
+- pattern: ^With a smooth lunge to the left, you draw .+ from its scabbard and deliver a powerful slash across
     (\w+)'s legs\.$
   type: 1
 - pattern: '1'

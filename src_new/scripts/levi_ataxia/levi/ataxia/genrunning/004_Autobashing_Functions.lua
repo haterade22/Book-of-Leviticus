@@ -141,6 +141,10 @@ local HARD_AFFS = { "impaled", "transfixation", "webbed", "entangled", "sleep", 
 
 -- The hold that the gates below would name, or nil: for the cooldown gate on the bash alias path only
 -- (2026-12-07 review, CM5). Not the throttle, whose check counts rounds.
+local function composeHolds() -- basher/001; an emergency ends the hold
+  if ataxiaBasher_bardComposeHolds then return ataxiaBasher_bardComposeHolds() end
+  return ataxiaTemp.bardComposeHold
+end
 local function bashHoldNow()
   if ataxiaTemp.bashFlee then return "a flee is under way" end
   if ataxiaBasher.paused then return "the basher is paused" end
@@ -150,7 +154,7 @@ local function bashHoldNow()
   if ataxiaBasher_skipRoom then return "this room is skipped" end
   if ataxiaTemp.swarmHold then return "swarm hold: a pull chain is queued" end
   if ataxiaTemp.escapeMode then return "escape mode" end
-  if ataxiaTemp.bardComposeHold then return "bard compose hold" end
+  if composeHolds() then return "bard compose hold" end
   if ataxiaTemp.phialHold then return "phial hold" end
   if ataxiaTemp.dissectHold then return "dissect hold" end
   if not found_target then return "no target here" end
@@ -195,6 +199,9 @@ function ataxiaBasher_tryAttack()
     return false
   end
 
+  -- A Bard's song in the queue is asked here, above the binds: under one no round goes, and the song would run first at the cure (basher/001).
+  local composing = composeHolds()
+
   -- Hard gate: movement-blocking afflictions only.
   -- Leg damage and prone are handled server-side by "queue addclearfull freestand stand".
   -- Only block on afflictions that prevent ANY action (impale, web, sleep, stun, entangle).
@@ -228,7 +235,7 @@ function ataxiaBasher_tryAttack()
   -- The other holds were missing here (v4.7.243). `attack()` returns immediately for them, but
   -- reaching it still runs the pre-attack work and burns the 0.3s re-queue cooldown for nothing
   -- -- and that cooldown is exactly what makes the next real dispatch late.
-  if ataxiaTemp.escapeMode or ataxiaTemp.bardComposeHold or ataxiaTemp.phialHold or ataxiaTemp.dissectHold then
+  if ataxiaTemp.escapeMode or composing or ataxiaTemp.phialHold or ataxiaTemp.dissectHold then
     gateHold("%s", (ataxiaTemp.escapeMode and "escape mode: leaving the room outranks the attack")
       or (ataxiaTemp.bardComposeHold and "bard compose hold: a compose is in flight")
       or (ataxiaTemp.phialHold and "phial hold: the tree and the shield are queued")
@@ -349,6 +356,8 @@ function ataxiaBasher_gmcpDispatch()
   if not ataxiaBasher.enabled then return end
   -- Before the pause/flee gates: the line triggers must be on whenever the basher is (v4.7.425).
   if ataxiaBasher_syncLineTriggers then ataxiaBasher_syncLineTriggers() end
+  -- The rescues that need no round (basher/024): before every hold and pause, for each of them would hold one when it is due.
+  if ataxiaBasher_rescuesNow then ataxiaBasher_rescuesNow() end
   if ataxiaTemp.bashFlee or ataxiaBasher.paused or ataxiaTemp.fleeReturning then return end
   ataxiaBasher_tryAttack()
 end
@@ -363,6 +372,8 @@ ataxiaBasher_gmcpDispatchHandler = registerAnonymousEventHandler("gmcp.Char.Vita
 -- ============================================================================
 function ataxiaBasher_patterns()
   if not ataxiaBasher.enabled then return end
+  -- Again on the prompt: this event's handler above can run before the one that writes our new health down.
+  if ataxiaBasher_rescuesNow then ataxiaBasher_rescuesNow() end
   if ataxiaTemp.bashFlee then return end
   if ataxiaBasher.paused then return end
   if ataxiaTemp.fleeReturning then return end
@@ -444,6 +455,10 @@ end
 function ataxiaBasher_manual()
 	if mmp and mmp.pause then mmp.pause("off") end
 	if not ataxiaBasher.enabled then
+		if type(ataxiaBasher.targetList) ~= "table" then -- F1 has the same question (areabash): without the lists the hunt stopped with a Lua error
+			ataxiaEcho("The basher has no settings yet. Type <green>abinstall<NavajoWhite> once, then press <green>F3<NavajoWhite> again.")
+			return
+		end
 		ataxiaEcho("Bashing module engaged. Manual movement required.")
 		ataxiaBasher.enabled = true
 		ataxiaBasher.paused = false

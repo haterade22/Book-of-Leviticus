@@ -524,6 +524,85 @@ describe("a strayed pet is recalled after the fight", function()
     expect(ataxiaBasher.hyenaMaulReady).toBeTrue()
   end)
 end)
+
+-- q37, 2026-12-24: only a login that found an Infernal called the hyena and sent the channels of the armour.
+describe("the start of an Infernal's hunt", function()
+  dofile(SCR .. "basher/005_Falcon_Cooldowns.lua")
+  local BOTH = "hellforge channel relentless;hellforge channel conqueror"
+  local UP = { relentless = "Your relentless drive for the dominion of the one true Lord consumes you.",
+    conqueror = "The weak shall serve beneath the whip and all shall bend the knee." }
+  local ENDS, PITILESS = "Your relentless drive regresses to less extreme levels.", "The pitiless fury of Evil descends upon you."
+  local oldGmcp, oldMaintainer, oldArm = gmcp, ataxia_isMaintainer, ataxia_selfArmOut
+  local function start(class, his)
+    gmcp = oldGmcp; reset(); ataxiaBasher.enabled = true
+    ataxia.vitals.bal, ataxia.vitals.eq = nil, nil
+    gmcp = { Char = { Status = { class = class or "Infernal" } } }
+    ataxia_isMaintainer, ataxia_selfArmOut = function() return his ~= false end, function() return false end
+  end
+  local function n(what) local c = 0; for _, x in ipairs(sent) do if x == what then c = c + 1 end end return c end
+  local function out() return table.concat(sent, "|") end
+  local CHANNEL = trigger(LEV .. "843_Hellforge_Channels.lua")
+  local function up(which) expect(CHANNEL:fire(UP[which])).toBeTrue() end
+
+  it("both channels at once in a quiet room, again after 10 s without an answer, three times at the most", function()
+    start(); expect(ataxiaBasher_infernalStart()).toBeTrue(); expect(n(BOTH)).toBe(1)
+    advance(9); expect(n(BOTH)).toBe(1); advance(2); expect(n(BOTH)).toBe(2)
+    for _ = 1, 20 do advance(10) end; expect(n(BOTH)).toBe(3)
+    ataxiaBasher_infernalStart(); expect(n(BOTH)).toBe(4) -- the next hunt asks again
+    start(); ataxiaBasher_infernalStart(); advance(11); ataxiaBasher_infernalStart(); expect(n(BOTH)).toBe(3) -- also one that begins inside the wait
+    for _ = 1, 20 do advance(10) end; expect(n(BOTH)).toBe(5)
+    start(); dens = 1; ataxiaBasher_infernalStart(); ataxiaBasher_infernalStart(); dens = 0; advance(2); expect(n(BOTH)).toBe(1) -- one wait, not two
+  end)
+  it("the game's line ends it, and only what is missing goes again", function()
+    start(); ataxiaBasher_infernalStart(); up("relentless"); advance(10)
+    expect(n(BOTH)).toBe(1); expect(n("hellforge channel conqueror")).toBe(1)
+    up("conqueror"); for _ = 1, 5 do advance(10) end; expect(#sent).toBe(2)
+    local ok, why = ataxiaBasher_infernalStart(); expect(ok).toBeFalse(); expect(why).toBe("both are up"); expect(#sent).toBe(2)
+  end)
+  it("a third channel of his took the place of one: both go again at the next hunt, not in this fight", function()
+    for _, l in ipairs({ ENDS, PITILESS }) do
+      start(); ataxiaBasher_infernalStart(); up("relentless"); up("conqueror"); sent = {}; clock = clock + 6
+      expect(CHANNEL:fire(l)).toBeTrue(); for _ = 1, 5 do advance(10) end; expect(#sent).toBe(0)
+      expect(ataxiaBasher_infernalStart()).toBeTrue(); expect(out()).toBe(BOTH)
+    end
+  end)
+  it("our own CONQUEROR pushes out an older RELENTLESS: it goes again in this hunt", function()
+    start(); ataxiaBasher_infernalStart(); expect(CHANNEL:fire(ENDS)).toBeTrue(); up("conqueror"); sent = {}
+    advance(11); expect(out()).toBe("hellforge channel relentless")
+  end)
+  it("not with a denizen here, in a tactic, with a step on its way, off balance or with an arm out", function()
+    local E = ataxia.mnemosyne.explore
+    for _, hold in ipairs({ { function() dens = 1 end, function() dens = 0 end }, { function() SW.state = "funnel" end, function() SW.state = "idle" end },
+      { function() E.moving = true end, function() E.moving = nil end }, { function() ataxia.vitals.bal = false end, function() ataxia.vitals.bal = true end },
+      { function() ataxia_selfArmOut = function() return true end end, function() ataxia_selfArmOut = function() return false end end } }) do
+      start(); hold[1](); ataxiaBasher_infernalStart(); advance(2); advance(2); expect(#sent).toBe(0)
+      hold[2](); advance(2); expect(n(BOTH)).toBe(1)
+    end
+    ataxia.vitals.bal, ataxia.vitals.eq = nil, nil
+    start(); dens = 1; ataxiaBasher_infernalStart(); for _ = 1, 151 do advance(2) end; dens = 0; advance(2); expect(#sent).toBe(0) -- the wait has an end
+  end)
+  it("nobody else sends any: another player, another class, no hunt", function()
+    start("Infernal", false); ataxiaBasher_infernalStart(); expect(#sent).toBe(0)
+    start("Runewarden"); ataxiaBasher_infernalStart(); expect(#sent).toBe(0)
+    start(); ataxiaBasher.enabled = nil; ataxiaBasher_infernalStart(); expect(#sent).toBe(0)
+    start(); dens = 1; ataxiaBasher_infernalStart(); ataxiaBasher.enabled = nil; dens = 0; advance(2); expect(#sent).toBe(0)
+  end)
+  it("the hyena is called once after a class switch, in a quiet room; the whistle and the next start call no second one", function()
+    start("Infernal", false); ataxiaTemp.hyenaAway = true; dens = 2; ataxiaBasher_infernalStart(); expect(#sent).toBe(0)
+    dens = 0; advance(2); expect(n("hyena recall")).toBe(1); dofile(LEV .. "runie_dom/021_Pet_Recall_Redeploy.lua")
+    clock = clock + 60; ataxiaBasher_infernalStart(); expect(n("hyena recall")).toBe(1)
+    start("Infernal", false); ataxiaTemp.hyenaAway = true; ataxiaBasher_infernalStart(); clock = clock + 400; advance(1)
+    local before2 = n("hyena recall"); ataxiaBasher_infernalStart(); expect(n("hyena recall")).toBe(before2) -- no answer: not at each start again
+    start("Infernal", false); ataxiaTemp.hyenaAway = true; dofile(LEV .. "runie_dom/021_Pet_Recall_Redeploy.lua") -- the end of Dragonform calls her itself
+    ataxiaBasher_infernalStart(); expect(n("hyena recall")).toBe(0)
+  end)
+  it("the hyena is still away when the hunt ended before a quiet room: the next one calls her", function()
+    start("Infernal", false); ataxiaTemp.hyenaAway = true; dens = 1; ataxiaBasher_infernalStart()
+    ataxiaBasher.enabled = nil; advance(2); expect(#sent).toBe(0)
+    ataxiaBasher.enabled = true; dens = 0; clock = clock + 5; ataxiaBasher_infernalStart(); expect(n("hyena recall")).toBe(1)
+  end)
+  gmcp, ataxia_isMaintainer, ataxia_selfArmOut = oldGmcp, oldMaintainer, oldArm
+end)
 end)
 
 for k in pairs(_G) do if before[k] == nil then _G[k] = nil end end

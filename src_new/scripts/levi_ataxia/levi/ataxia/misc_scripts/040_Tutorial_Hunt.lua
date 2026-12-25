@@ -56,11 +56,14 @@ ataxiaTutorial.addChapter({
       },
       warn = {
         "It learns every denizen that the game lets you attack, but not guards: also shopkeepers and the ones that a quest "
-          .. "needs. Do the first hunt in an area without them, or stop the learning first: {levi setup basher autolearn off}. "
-          .. "What you kill yourself goes on the list even then.",
+          .. "needs. Do the first hunt in an area without them, or stop the learning first: {levi setup basher autolearn off}, "
+          .. "and put the ones that you want on the list with {bash add}. What you kill yourself goes on the list even then.",
+        "One that you do not want is on the list already? {bash room}, then [R] behind its name: it stays off in this area.",
       },
       steps = {
         { "defup hunt", "your defences for hunting (Start here, page 4)" },
+        { "bash threshold <hp>", "the health at which it leaves the room. It starts at 1000 health: that is "
+          .. "little when one denizen hits for 900 (see the lesson on when it leaves)" },
         { "F3", "on. The answer says that the manual hunt started" },
         { "bash room", "after a few rooms: the list that it learned" },
         { "F3", "off" },
@@ -80,8 +83,8 @@ ataxiaTutorial.addChapter({
           .. "the wild one with the same word.",
       },
       cmds = {
-        { "bash room", "the list of this area. [E] moves a denizen up, [R] removes it" },
-        { "bash add", "the denizens here that are not on the list: click to add" },
+        { "bash room", "the list of this area. [E] moves a denizen up, [R] takes it off, and it stays off here" },
+        { "bash add", "the denizens here that are not on the list: click to add, also one that you took off" },
         { "bash ignore", "click a denizen: a room with it is skipped completely" },
         { "bash unignore", "take it off that list again" },
         { "bash mine add <word>", "a word in the names of your own creatures" },
@@ -122,7 +125,8 @@ ataxiaTutorial.addChapter({
       text = {
         "The FLEE line is the important one. Under it, or when your health falls very fast, the basher goes back to the "
           .. "room it came from, waits there until you are at 100%, and returns. If you are not healed after 20 seconds, it "
-          .. "ends the hunt: something followed you, or your curing is off.",
+          .. "ends the hunt: something followed you, or your curing is off. Without the mapper it leaves by an exit, and you "
+          .. "walk back yourself.",
         "The line starts at 1000 health, or 25% when it cannot read your maximum. 1000 is little when one denizen hits for "
           .. "900. Look at what the denizens here do to you for a while, and set the line to two of the hardest hits at least.",
         "The SHIELD line (40%) is for denizens that do not break a shield. Put those on the SAFE list. When every listed "
@@ -163,7 +167,7 @@ ataxiaTutorial.addChapter({
           .. "count: the names that you put on the list with {bsi <name>}, and citizens of your own city. It knows the city of "
           .. "a person only from its name book, and {qwp} fills that with everybody who is online.",
         "When a player ATTACKS you, the hunt ends at once and the mapper walks you home to your own city. Without a city "
-          .. "it stops, stays and says so: you decide.",
+          .. "or without the mapper it stops, stays and says so: you decide.",
         "A hunt does not talk to your party. If you lead a group of hunters and want your targets called, turn that on.",
       },
       cmds = {

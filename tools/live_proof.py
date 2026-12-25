@@ -48,6 +48,8 @@ because a false PROVEN is the harm to avoid. A row that is not in the Open table
 
     python -B tools/live_proof.py scan --dry --out <folder>   # reads the real logs and a COPY of state.json, posts nothing, writes only into <folder>
     python -B tools/live_proof.py check                        # every Open row is under "rows" or "manual" of the JSON
+    python -B tools/live_proof.py parked [--log FILE]          # the rows that wait for a fight with one class or for a wade, by class; with a fight log or a
+                                                               # wade record: the ones that this play can answer
     python -B tools/live_proof.py missing [--base REV] [--head REV]   # only a NEW open row without a proof entry fails (quick CI, pre-push);
                                                                # an inherited one is reported with its owner. Default: the working tree
                                                                # against merge-base(origin/main, HEAD). Reads the commits with `git show`.
@@ -61,11 +63,13 @@ import os
 import re
 import sys
 import time
+import zlib
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import decision_import as di
 import wade_faults
 import wade_raw
+from player_import import CLASSES
 from wade_death import plain, state_load, state_set, write_file
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -75,6 +79,12 @@ PAGE = "live_proof.md"
 KEY = "live_proof"
 OPEN_CAP = 130                  # the work-in-progress cap of docs/achaea-register.md ("while more than 130 live-check rows are open"); tools/test_live_proof.py compares the two
 OVER_CAP_NOTE = "OVER THE CAP: no new feature or system starts (docs/achaea-register.md); exempt: death fixes, data-loss fixes, the maintainer's asks"
+# Parked (PM Achaea, 2026-12-24): a row that only a fight with one class, or a wade, can show is not work in progress, so the cap does not count it. It keeps its
+# number, its text and its place in the Open table; its class is the `when` of the list `needs`. A row that a command, a look or any fight can settle counts.
+PARKED = re.compile(r"(?i)^a (?:wade|(?:wade as|fight as|fight against) (?:a )?(\w+))$")
+CLASS_WORDS = frozenset(c.lower() for c in CLASSES) | {"dragon"}
+PLAYED = re.compile(r"^# LEVI (fight|wade) (?:log|record)\b.*?\| our class ([^|]+?)\s*(?:\| attacked by ([A-Za-z][A-Za-z ]*?)\s*)?(?:\||$)")
+PLAYED_FOR = 2 * 86400          # the page names the parked rows of a play for this long
 RAW_FILES = 12                 # the newest closed parts; a proof stays in state.json, so an older one is never needed again
 FIGHT_FILES = 30
 TAKE_FOR = 5                    # seconds in which `take` collects
@@ -197,7 +207,112 @@ def load_spec(path=SPEC, text=None):
     for m in manual:
         if not m.get("why"):
             raise ValueError("manual row %s has no reason" % m.get("id"))
-    return {"rows": rows, "manual": manual}
+    return {"rows": rows, "manual": manual, "needs": raw.get("needs")}      # not judged here: a help list must not stop `scan`, `check` or `missing`
+
+
+def checked_needs(spec):
+    """The list `needs` of the JSON (what an open row waits for, also a row that has a pattern), or ValueError with what is wrong in it."""
+    needs, told = spec.get("needs") or [], set()
+    if not isinstance(needs, list):
+        raise ValueError("needs: not a list")
+    for n in needs:
+        if not isinstance(n, dict) or type(n.get("id")) is not int or not all(isinstance(n.get(k), str) and n[k] for k in ("when", "need")):
+            raise ValueError("needs: an entry has no number `id`, or no text in `when` or `need`: %r" % (n,))
+        if n["id"] in told:
+            raise ValueError("needs: row %d is there twice" % n["id"])
+        told.add(n["id"])
+    return needs
+
+
+def parks(when):
+    """Does this situation park its row? A class must be one of the game's: a misspelled one would take the row out of the cap, and no play would bring it back."""
+    m = PARKED.match(when)
+    return bool(m) and (m.group(1) is None or m.group(1).lower() in CLASS_WORDS)
+
+
+def parked_rows(spec, opened):
+    """{id: the situation it waits for} of the open rows that are parked. A bad list `needs` raises ValueError."""
+    return {n["id"]: n["when"] for n in checked_needs(spec) if n["id"] in opened and parks(n["when"])}
+
+
+def class_word(name):
+    """The last word of a situation for a class of the game: a dragon of any colour is `dragon`."""
+    return "dragon" if "dragon" in name.lower() else name.lower()
+
+
+def first_line(path):
+    """The first line of a log, as the client wrote it or as the store keeps it (gzip: tools/wade_raw.py takes a closed record before this tool reads it)."""
+    for _, line in wade_raw.lines_of(path):
+        return line
+    return ""
+
+
+def situation_lines(rows):
+    """{id: situation} as one line for each situation, the largest first."""
+    groups = {}
+    for i in sorted(rows):
+        groups.setdefault(rows[i], []).append(i)
+    return ["%4d  %s: %s" % (len(groups[k]), k, ", ".join(map(str, groups[k]))) for k in sorted(groups, key=lambda k: (-len(groups[k]), k))]
+
+
+def parked_lines(spec, opened):
+    parked = parked_rows(spec, opened)
+    return situation_lines(parked) + ["%d rows of the Open table: %d count as open (cap %d), %d are parked. What each one needs: needs --when \"<situation>\"" % (
+        len(opened), len(opened) - len(parked), OPEN_CAP, len(parked))]
+
+
+def came_back(spec, opened, path):
+    """The parked rows that this fight log or wade record can answer: {id: situation}. Its first line names our class, and the opponent's when the class detector started
+    the log (`attacked by Magi`, misc_scripts/026_Fight_Log.lua; 38 of our 71 stored fights): then only the rows against that class come back, else each `against` row."""
+    m = PLAYED.match(first_line(path))
+    if not m:
+        return {}
+    kind, ours, foe = m.group(1), class_word(m.group(2)), class_word(m.group(3)) if m.group(3) else None
+    out = {}
+    for i, when in parked_rows(spec, opened).items():
+        w = when.lower().split()
+        if w[1] == kind and (len(w) == 2 or (foe in (None, w[-1]) if w[2] == "against" else w[-1] == ours)):
+            out[i] = when
+    return out
+
+
+def came_back_lines(paths):
+    """For tools/fightlog_import.py: the parked rows that these plays can answer, as lines. Never raises for a bad list."""
+    try:
+        spec = load_spec()
+        with open(CHECKS, encoding="utf-8") as f:
+            opened = open_rows(f.read())
+        rows = {}
+        for p in paths:
+            rows.update(came_back(spec, opened, p))
+    except (OSError, ValueError, EOFError, zlib.error) as e:
+        return ["The parked live checks could not be read: %s" % e]
+    if not rows:
+        return []
+    return ["Parked live checks that this play can answer (docs/live-checks.md; what each needs: tools/live_proof.py needs --when \"<situation>\"):"] + situation_lines(rows)
+
+
+def needs_lines(spec, opened, when=None):
+    """The open rows by the situation that would show them, the largest group first. `when`: only the groups whose name holds this text, with their rows."""
+    groups = {}
+    for n in checked_needs(spec):
+        if n["id"] in opened:
+            groups.setdefault(n["when"], []).append(n)
+    if when:
+        groups = {k: v for k, v in groups.items() if when.lower() in k.lower()}
+        if not groups:
+            return ["no situation holds %r; without --when the command lists them all" % when]
+    out = []
+    for k in sorted(groups, key=lambda k: (-len(groups[k]), k)):
+        rows = sorted(groups[k], key=lambda n: n["id"])
+        if when:
+            out += ["%s (%d)" % (k, len(rows))] + ["  %d: %s" % (n["id"], n["need"]) for n in rows]
+        else:
+            out.append("%4d  %s: %s" % (len(rows), k, ", ".join(str(n["id"]) for n in rows)))
+    told = {n["id"] for v in groups.values() for n in v}
+    if not when:
+        out.append("%d open rows, %d of them here; no situation yet: %s" % (len(opened), len(told), ", ".join(map(str, sorted(set(opened) - told))) or "none"))
+    return out
 
 
 def open_rows(text):
@@ -258,20 +373,24 @@ def merge_base(cwd=None):
 
 
 def count_line(base, head, cwd=None):
-    """The finish line, one line: rows open, rows the branch added since the merge base, rows it closed. Above OPEN_CAP the OVER THE CAP
+    """The finish line, one line: rows open, rows parked, rows the branch added since the merge base, rows it closed. Above OPEN_CAP the OVER THE CAP
     note follows. A count that cannot be read says UNKNOWN, never 0. A warning only: it never sets the exit status."""
     head_text = git_text(head, "docs/live-checks.md", cwd)
     if head_text is None:
         return "live checks: UNKNOWN open (cap %d): docs/live-checks.md not readable at %s" % (OPEN_CAP, head or "the working tree")
     now = set(open_rows(head_text))
+    try:
+        parked = len(parked_rows(load_spec(text=git_text(head, "docs/live-checks-proof.json", cwd) or "{}"), now))
+    except ValueError:
+        parked = 0                                    # a list that does not load parks nothing: every row counts
     base_text = git_text(base, "docs/live-checks.md", cwd) if base else None
     if base_text is None:
         added, closed = "UNKNOWN", "UNKNOWN"          # no merge base: nothing to compare with
     else:
         before = set(open_rows(base_text))
         added, closed = len(now - before), len(before - now)
-    line = "live checks: %s open (cap %d), %s added since the merge base, %s closed" % (len(now), OPEN_CAP, added, closed)
-    if len(now) > OPEN_CAP:
+    line = "live checks: %s open (cap %d), %d parked for a class or a wade, %s added since the merge base, %s closed" % (len(now) - parked, OPEN_CAP, parked, added, closed)
+    if len(now) - parked > OPEN_CAP:
         line += ". " + OVER_CAP_NOTE
     return line
 
@@ -980,10 +1099,28 @@ def run(profile, out, now, poster=None, state_dir=None, dry=False, tag_time=None
                                             "missing": v["missing"]}
                     result["partial" if v["status"] == "PARTIAL" else "blocked"].append(rid)
         mine["sig"] = sig
+    back = {}                                                   # by the client's name: the same record is read as `.log` and, once it is stored, as `.log.gz`
+    for p in [p for p, k in files if k == "record" and now - os.path.getmtime(p) < PLAYED_FOR]:
+        name = os.path.basename(p)
+        try:
+            back[name[:-3] if name.endswith(".gz") else name] = situation_lines(came_back(spec, opened or {}, p))
+        except (OSError, EOFError, zlib.error) as e:            # one record that cannot be read hides no other
+            log(out, "%s: the parked rows that it can answer are not known: %s" % (name, plain(str(e), 200)))
+        except ValueError as e:                                 # a bad help list stops no scan
+            log(out, "the parked rows could not be read: %s" % plain(str(e), 200))
+            break
+    told = mine.get("back") or []
+    for name in sorted(n for n in back if back[n] and n not in told):
+        log(out, "parked rows that %s can answer: %s" % (name, "; ".join(" ".join(x.split()[1:]) for x in back[name])))
+    mine["back"] = sorted(n for n in back)
     result["watched"] = len([r for r in spec["rows"] if open_ids is None or r["id"] in open_ids])
     md = os.path.join(out, PAGE)
     if result["scanned"] or not os.path.exists(md):
-        write_file(md, render(spec["rows"], rows_state, fresh, now, open_ids, RULES_NOTE, spec["manual"]))
+        text = render(spec["rows"], rows_state, fresh, now, open_ids, RULES_NOTE, spec["manual"])
+        if any(back.values()):
+            text += "\n## Parked rows that a play of the last two days can answer\n\n" + "".join(
+                "`%s`\n\n%s\n\n" % (n, "\n".join("- " + " ".join(x.split()[1:]) for x in back[n])) for n in sorted(back) if back[n])
+        write_file(md, text)
     for rid in result["partial"]:
         st = rows_state[str(rid)]
         log(out, "row %d PARTIAL (%s): %d matched, missing %s" % (rid, os.path.basename(st["file"] or "-"), st["matched"], "; ".join(st["missing"])[:200]))
@@ -1059,7 +1196,9 @@ def after_import(profile, out, now):
 def main(argv=None):
     import wade_db
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("command", choices=["scan", "check", "missing"])
+    ap.add_argument("command", choices=["scan", "check", "missing", "needs", "parked"])
+    ap.add_argument("--log", help="parked: a fight log or a wade record; only the rows that this play can answer")
+    ap.add_argument("--when", help="needs: only the situations whose name holds this text, with what to do for each row")
     ap.add_argument("--base", help="missing: the commit to compare with (default: merge-base origin/main HEAD)")
     ap.add_argument("--head", help="missing: the commit to judge (default: the working tree)")
     ap.add_argument("--dry", action="store_true", help="post nothing; write only into --out, from a COPY of state.json")
@@ -1078,9 +1217,28 @@ def main(argv=None):
         with open(CHECKS, encoding="utf-8") as f:
             opened = open_rows(f.read())
         missing, wrong = unclassified(spec, opened)
-        print("%d open rows: %d with proof patterns, %d manual; not classified: %s; release differs: %s" % (
-            len(opened), sum(r["id"] in opened for r in spec["rows"]), sum(m["id"] in opened for m in spec["manual"]), missing or "none", wrong or "none"))
+        try:                                                    # the help list never decides this command's exit status
+            waits = {n["id"] for n in checked_needs(spec)}
+            told = "%d of them parked; no situation in the list `needs`: %s" % (len(parked_rows(spec, opened)), sorted(set(opened) - waits) or "none")
+            odd = sorted({n["when"] for n in checked_needs(spec) if n["id"] in opened and PARKED.match(n["when"]) and not parks(n["when"])})
+            told += "; no class of the game, so not parked: %s" % ", ".join(odd) if odd else ""
+        except ValueError as e:
+            told = "the parked ones cannot be told (%s)" % e
+        print("%d open rows, %s" % (len(opened), told))
+        print("%d with proof patterns, %d manual; not classified: %s; release differs: %s" % (
+            sum(r["id"] in opened for r in spec["rows"]), sum(m["id"] in opened for m in spec["manual"]), missing or "none", wrong or "none"))
         return 1 if missing or wrong else 0
+    if a.command == "needs":
+        with open(CHECKS, encoding="utf-8") as f:
+            print("\n".join(needs_lines(load_spec(), open_rows(f.read()), a.when)))
+        return 0
+    if a.command == "parked":
+        with open(CHECKS, encoding="utf-8") as f:
+            opened = open_rows(f.read())
+        spec = load_spec()
+        lines = situation_lines(came_back(spec, opened, a.log)) or ["no parked row waits for this play"] if a.log else parked_lines(spec, opened)
+        print("\n".join(lines))
+        return 0
     if not a.dry:
         ap.error("scan needs --dry: the real run is made by `wade_report.py auto`, under its lock")
     if not a.out:

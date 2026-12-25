@@ -23,8 +23,9 @@
     line's START with the damage line up to two rows later (strike lines run to 147 columns);
     effect-line triggers (`3rd_person_shikudo/`, `calls/`) record what landed (nervestrike's own
     line, `3rd_person_shikudo/008`, since v4.7.415, so light nervestrikes count); 587 clears the
-    `ignoreThirdPerson` dedupe flag at every strike. All but `calls/` only run while our own queued
-    command's output is on screen (`queue_Scan` opens the groups, the prompt closes them).
+    `ignoreThirdPerson` dedupe flag at every strike, and the prompt does too. The strike triggers only run while our own queued
+    command's output is on screen (`queue_Scan` opens "Affs Post Queue - Gated", a prompt closes it from 1.2 s after the run line,
+    `ataxia_WINDOW_HOLD`, v4.7.858). The effect-line triggers are always on, for every class: an ally's staff on our target counts.
   - **The strike ledger** (v4.7.419, `shikudo/010` + trigger 789, `test_shikudo_ledger.lua`) gives an
     effect line that names no target (ruku to the arm) to the strike in flight: 587 opens an entry per
     strike line, 789 hands it every line that can end a strike, 318 expires it before closing the gated

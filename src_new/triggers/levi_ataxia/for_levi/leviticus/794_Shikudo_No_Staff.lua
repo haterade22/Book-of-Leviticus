@@ -42,4 +42,6 @@ patterns:
 -- bare `wield staff` had picked the user's illusion staff (a Shar'ilian lightspire) on about half
 -- the rounds. 006 drops the inventory id it sent and the [SK] line says FAILED (v4.7.456).
 selectCurrentLine() fg("red") resetFormat()
+-- While we hunt, the round never wielded it: basher/002 does from now on, and asks 006 to forget the id only when a round that wielded it was refused.
+if ataxiaBasher_monkStaffRefused and ataxiaBasher_monkStaffRefused() then return end
 if shikudo and shikudo.staffRefused then shikudo.staffRefused() end

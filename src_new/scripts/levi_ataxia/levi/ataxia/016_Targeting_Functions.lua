@@ -359,14 +359,19 @@ if tempAlias then
   end)
 end
 
-function ataxia_needReject()
+-- With `person` the question is about that one only: the lust triggers send their order at the one who lusts us now, and another name that
+-- still waited for its answer made it yes for an ally (2026-12-24). Without: is there anybody to reject.
+function ataxia_needReject(person)
 	if not ataxia.settings.lustlist then return false end
 	if not ataxia.lustedto then return false end
 	
 	local need = false
 	ataxia.reject = nil
 	for i=1, #ataxia.lustedto do
-		if not table.contains(ataxia.settings.lustlist, ataxia.lustedto[i]) then
+		-- An ally's Lust lets them summon us: no REJECT and no ENEMY at them, except for Leviticus, who keeps his list (2026-12-24).
+		if (person == nil or ataxia.lustedto[i] == person)
+			and not table.contains(ataxia.settings.lustlist, ataxia.lustedto[i])
+			and (ataxia_isMaintainer() or not ataxia_isFriend(ataxia.lustedto[i])) then
 			ataxiaTemp.reject = ataxia.lustedto[i]
 			need = true
 			break

@@ -163,6 +163,36 @@ describe("CONSIDER with exact numbers", function()
     expect(#sent).toBe(1)
     expect(row().resist.psychic).toBe("significant")
   end)
+  it("asks who was asked before \"It can fly.\" was read (revision 4) once more, and learns a flyer from its flight", function()
+    reset()
+    ataxiaBasher.denizenResist["stout footsoldier"] = { resist = {}, weak = {}, seenAt = 1, rev = 4 }
+    expect(ataxiaBasher_considerRecon()).toBeTrue(); expect(ataxiaBasher_considerRecon()).toBeFalse()
+    local rows, own = ataxiaBasher.denizenResist, ataxiaBasher_isOwnDenizen
+    expect(ataxiaBasher_sawFlyer("A giant honey bee")).toBeTrue()
+    expect(rows["giant honey bee"].flyer).toBeTrue(); expect(rows["giant honey bee"].tracks).toBeTrue()
+    expect(rows["giant honey bee"].rev).toBeNil()                       -- still to be asked
+    expect(ataxiaBasher_sawFlyer("Somebody")).toBeFalse(); expect(rows["somebody"]).toBeNil() -- a player
+    rows["ironbeard, the magnanimous"] = { rev = 5 }
+    expect(ataxiaBasher_sawFlyer("Ironbeard, the Magnanimous")).toBeTrue(); expect(rows["ironbeard, the magnanimous"].rev).toBe(5)
+    ataxiaBasher_isOwnDenizen = function() return true end
+    expect(ataxiaBasher_sawFlyer("A noble falcon")).toBeFalse(); ataxiaBasher_isOwnDenizen = own
+    local a, inM = ataxia.mnemosyne, ataxiaBasher.inMnemosyne
+    local affix = "Airborne"
+    ataxia.mnemosyne, ataxiaBasher.inMnemosyne = { runHasAffix = function(n) return n == affix end }, true
+    expect(ataxiaBasher_sawFlyer("A lava wyrm")).toBeFalse()            -- everybody flies there
+    -- There, and under Prey, where everybody tracks us, the question stays open: the old kinds are not asked, a new one is, and once more later.
+    reset()
+    ataxiaBasher.denizenResist["stout footsoldier"] = { resist = {}, weak = {}, seenAt = 1, rev = 4 }
+    expect(ataxiaBasher_considerRecon()).toBeFalse(); expect(row().rev).toBe(4)
+    affix = "Prey"; expect(ataxiaBasher_considerRecon()).toBeFalse()
+    ataxiaBasher.denizenResist["stout footsoldier"] = nil
+    expect(ataxiaBasher_considerRecon()).toBeTrue(); expect(ataxiaBasher_considerRecon()).toBeFalse(); expect(row().rev).toBeNil()
+    expect(ataxiaBasher_sawFlyer("A barrow bat")).toBeTrue()
+    rows = ataxiaBasher.denizenResist
+    expect(rows["barrow bat"].flyer).toBeTrue(); expect(rows["barrow bat"].tracks).toBeNil()
+    affix = "none"; expect(ataxiaBasher_considerRecon()).toBeTrue(); expect(row().rev).toBe(5)
+    ataxia.mnemosyne, ataxiaBasher.inMnemosyne = a, inM
+  end)
 end)
 
 describe("the trigger reads the whole block", function()

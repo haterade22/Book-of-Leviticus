@@ -1,15 +1,13 @@
 --[[mudlet
 type: trigger
-name: Jinzuku (addiction)
+name: Diagnose Clean
 hierarchy:
 - Levi_Ataxia
 - For Levi
 - leviticus
 - Ataxia
-- Combat/Aff Tracking
-- Add Afflictions
-- Third Person
-- 3rd Person Shikudo
+- Curing Stuff
+- Unknown Checks
 attributes:
   isActive: 'yes'
   isFolder: 'no'
@@ -33,14 +31,11 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^The end of the staff drives viciously into the kidneys of (\w+).$
-  type: 1
+- pattern: 'You are in perfect health.'
+  type: 3
 ]]--
 
-if isTargeted(matches[2]) then
-  if not ignoreThirdPerson then
-    tarAffed("addiction")
-  else
-    ignoreThirdPerson = nil
-  end
-end
+-- A DIAGNOSE that finds nothing answers with this one line (280 of 1,307 answers in our records of 2026-12-21 to -24) and no "You are:",
+-- so nothing of ours knew the moment of that answer, and the end of a recovery waits for it (mnemosyne/009 S.onDiagnoseAnswer). The same
+-- end as any answer, with no rows (022).
+if ataxia_diagnoseAnswer then ataxia_diagnoseAnswer({}) end

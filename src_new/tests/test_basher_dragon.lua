@@ -6,6 +6,7 @@
 -- Golden Dragon to it while other colours keep the generic assembler.
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 -- Globals the dragon bashing path reads at call time.
 target = "manticore"
@@ -424,6 +425,18 @@ describe("ataxiaBasher_dragonBashing -- Spark Extant incantation (v4.7.440)", fu
     expect(has(cmd, "tailsweep")).toBeFalse()
     expect(has(cmd, "blast")).toBeFalse()
     expect(ataxiaTemp.dragonSweepAt).toBe(nil) -- the AoE pick was never asked: no stamp
+  end)
+
+  it("with Ironbeard as our guest no round is an incantation; without the boon `bash incant` stays (2026-12-24)", function()
+    fresh(3); ataxiaTemp.giftGiver = 315982
+    local cmd = ataxiaBasher_dragonBashing()
+    expect(has(cmd, "blast " .. target)).toBeTrue()
+    expect(has(cmd, "incantation")).toBeFalse()
+    expect(has(cmd, "tailsweep")).toBeFalse()
+    reset(); ataxiaBasher.dragonIncant = true; dragonSparkExtant = true; ataxiaTemp.giftGiver = 315982
+    expect(has(ataxiaBasher_dragonBashing(), "gut " .. target)).toBeTrue()
+    dragonSparkExtant = false -- one denizen each: he is not hit
+    expect(has(ataxiaBasher_dragonBashing(), "incantation " .. target)).toBeTrue()
   end)
 
   it("solo it is the normal round (blast)", function()

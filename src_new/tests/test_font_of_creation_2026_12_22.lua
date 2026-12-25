@@ -199,8 +199,9 @@ describe("who reads our life, and who reads our health", function()
     local real = ataxiaBasher_shinNow; ataxiaBasher_shinNow = function() return 100 end
     expect((ataxiaBasher_bmPhoenixDue())).toBe(false); expect(select(2, ataxiaBasher_bmPhoenixDue())).toBe(100)
     ataxiaBasher_shinNow = real
-    -- The other heals: the Monk's transmute, the Shaman's regeneration, the Psion's wrath, Hot Springs, Splendour, RESTORE, the uruz rune (wait and fight), the advisor.
-    for file, n in pairs({ ["basher/002_Class_Bashing"] = 5, ["basher/001_Bashing_Functions"] = 1, ["can(x)/003_Lock_breakers"] = 1,
+    -- The other heals: the Monk's transmute, the Shaman's regeneration, the Psion's wrath, Hot Springs, Splendour, RESTORE, the uruz rune (wait and fight), the advisor;
+    -- and what takes the blows on our health: Bulwark and Soulshield (ataxiaBasher_dyingNow), which bring no mana back.
+    for file, n in pairs({ ["basher/002_Class_Bashing"] = 5, ["basher/001_Bashing_Functions"] = 2, ["can(x)/003_Lock_breakers"] = 1,
       ["mnemosyne/024_Boon_Use"] = 3, ["mnemosyne/014_Boon_Advisor"] = 1 }) do
       local f = assert(io.open(SCR .. file .. ".lua", "rb")); local s = f:read("*a"); f:close()
       local _, a = s:gsub('ataxiaBasher_safeHpp?%("health"%)', ""); local _, b = s:gsub('ataxiaBasher_safeHpp, "health"', "")

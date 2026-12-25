@@ -31,6 +31,14 @@ def item(name, code, *patterns, multi=False, delta=0, on=True, stay=0):
     return out
 
 
+def chest(name, *children, on=True):
+    out = item(name, "", on=on)
+    out.children = list(children)
+    for child in children:
+        child.parent = out
+    return out
+
+
 class Replay(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -40,14 +48,15 @@ class Replay(unittest.TestCase):
                 handle.write(LOG)
             fight = rf.Fight(path)
         timer = "tempTimer(1, function() send('timer at ' .. (getEpoch() - 1000000)) end)"
-        fight.top = [item("one", "send('one ' .. matches[2])", ("regex", r"^(f\w+)t$")), item("late", timer, ("exactMatch", "first")),
+        fight.tree = rf.Tree([item("one", "send('one ' .. matches[2])", ("regex", r"^(f\w+)t$")), item("late", timer, ("exactMatch", "first")),
                      item("both", "send('both ' .. multimatches[2][1])", ("substring", "first"), ("substring", "second"), multi=True, delta=1),
                      item("off", "send('off')", ("substring", "first"), on=False), item("prompt", "send('prompt')", ("prompt", "")),
                      item("bad", "return no_such_table.x", ("startOfLine", "sec")), item("nil", "send('look ' .. tostring(nil))", ("prompt", "")),
                      item("or", "send('or')", ("substring", "first"), ("regex", "^first$")),
                      item("empty", "send('several ' .. #matches)", ("substring", "first"), ("substring", "second"), multi=True, delta=1),
                      item("again", "send('again ' .. #matches)", ("exactMatch", "first"), stay=1),
-                     item("temp", "tempRegexTrigger('^(sec)ond$', function() send('temp ' .. matches[2]) end, 1)", ("exactMatch", "first"))]
+                     item("temp", "tempRegexTrigger('^(sec)ond$', function() send('temp ' .. matches[2]) end, 1)", ("exactMatch", "first")),
+                     chest("open", item("inside", "send('inside')", ("substring", "first"))), chest("shut", item("never", "send('never')", ("substring", "first")), on=False)])
         fight.g.replay_sent = fight.lua.table()
         fight.errors.clear()
         fight.play()
@@ -55,6 +64,7 @@ class Replay(unittest.TestCase):
 
     def test_each_kind_of_pattern_and_a_trigger_that_is_off(self):
         self.assertEqual((self.sent.count("one firs"), self.sent.count("off"), self.sent.count("prompt")), (2, 0, 1))
+        self.assertEqual((self.sent.count("inside"), self.sent.count("never")), (2, 0), "a folder that is off keeps its triggers off")
 
     def test_the_rules_of_mudlet_for_a_run(self):
         self.assertEqual(self.sent.count("or"), 2, "one run for a line that two patterns match")

@@ -319,7 +319,7 @@ describe("supplies, the comparison", function()
     expect(by.health.rift).toBe(3200)
     expect(by.mending.have).toBe(2047)
     expect(by.mending.rift).toBe(0)                -- no mending in the rift
-    expect(by.mending.short).toBe(2 * 1666 - 2047)
+    expect(by.mending.short).toBe(2 * ataxiaSupplies.NEED.mending - 2047)
     expect(by.aurum.have).toBe(6520)
     expect(by.aurum.max).toBe(10000)
     expect(list[1].item).toBe("mending")            -- the tightest first
@@ -738,27 +738,47 @@ describe("supplies, review fixes", function()
     expect(has(echoes, "not saved")).toBe(true)
   end)
 
-  it("LOW 6: vials below need are MISSING whatever the rift holds; minerals below, absent and at the line", function()
+  -- Until 2026-12-24 the rift did not count for a fluid. 16 empty vials refilled themselves from it in our wade records (025, the header).
+  it("a fluid is the vials and the rift, and the rift alone is nothing without a vial for it", function()
+    reset()
+    local R, need = parsed(), ataxiaSupplies.NEED.mending
+    local function mending(sips, vials, rift, whole)
+      R.elix.mending = vials and { sips = sips, vials = vials } or nil
+      R.rift.mending = rift and { count = rift } or nil
+      return byName((ataxiaSupplies_evaluate(R.elix, R.rift, nil, nil, whole)), "mending")
+    end
+    expect(mending(100, 11, need).below).toBe(false)
+    expect(mending(100, 11, need - 100).below).toBe(false)               -- have == need lasts
+    expect(mending(100, 11, need - 101).below).toBe(true)
+    expect(mending(100, 11, need).short).toBe(need - 100)                -- to two long wades
+    expect(mending(nil, nil, 4000).below).toBe(true)                     -- no vial of it: the wade cannot drink the rift
+    expect(mending(100, 11, nil, { elix = true, rift = false }).below).toBe(true)   -- a rift that was not read counts for nothing
+    -- The tightest first (gowade names it): by the vials and the rift, not by the vials alone.
+    R.elix = { mending = { sips = 1, vials = 11 }, health = { sips = 5000, vials = 45 } }
+    R.rift = { mending = { count = 9000 } }
+    local at = {}
+    for i, r in ipairs((ataxiaSupplies_evaluate(R.elix, R.rift))) do at[r.item] = i end
+    expect(at.health < at.mending).toBe(true)
+  end)
+
+  it("minerals below, absent and at the line", function()
     reset()
     local R = parsed()
-    R.elix.health = { sips = 100, vials = 45 }
-    R.rift.health = { count = 8000 }
     R.rift.aurum = { count = 10 }
     R.rift.ferrum = nil
     R.rift.potash = { count = ataxiaSupplies.NEED.potash }
     local list, below = ataxiaSupplies_evaluate(R.elix, R.rift)
-    expect(byName(list, "health").below).toBe(true)
-    expect(below).toContain("health")
     expect(byName(list, "aurum").below).toBe(true)
+    expect(below).toContain("aurum")
     expect(byName(list, "ferrum").have).toBe(0)       -- a whole IR without it: we have none
     expect(byName(list, "ferrum").below).toBe(true)
     expect(byName(list, "potash").below).toBe(false)  -- have == need lasts
   end)
 
-  -- OURS, the raw record of 2026-12-21 (Runewarden, 2.2244 h): the cures that we sent an hour. The table is the highest of any record, and stood below it.
+  -- OURS: the most that a raw record of 2026-12-21 to 24 sent an hour (tools/supply_use.py). The table is the highest of any record, and stood below it.
   it("the need of a long wade covers the hungriest hour that we recorded", function()
     reset()
-    for cure, anHour in pairs({ mana = 84, caloric = 151, epidermal = 20, argentum = 27 }) do
+    for cure, anHour in pairs({ mana = 146, caloric = 151, epidermal = 88, argentum = 52, plumbum = 161, antimony = 59, potash = 291, restoration = 15 }) do
       expect(ataxiaSupplies.NEED[cure] / ataxiaSupplies.LONG_HOURS >= anHour).toBe(true)
     end
   end)
@@ -873,8 +893,9 @@ describe("supplies, the plan for 100 ripples", function()
     local n = 0
     for _ in pairs(ataxiaSupplies.DEEP) do n = n + 1 end
     expect(n).toBe(11)
-    for item in pairs(ataxiaSupplies.DEEP) do
+    for item, plan in pairs(ataxiaSupplies.DEEP) do
       expect(ataxiaSupplies_isFluid(item)).toBe(true)
+      expect(plan >= ataxiaSupplies.NEED[item]).toBe(true)                -- 100 ripples never ask less than one long wade
       expect(ataxiaSupplies.NEED[item] ~= nil).toBe(true)                 -- else DIRECTORY <item> opens no window
     end
   end)
@@ -970,7 +991,7 @@ describe("the cure watch in the tower", function()
     tower(withRow(ELIXSUM, "a salve of mending", "a salve of mending             300             2"))
     ataxiaCureWatch.ask("a new ripple"); advance(1)
     expect(#boxes).toBe(0)
-    expect(has(echoes, "about 55 min")).toBe(true) -- 1666 sips in 5.14 h: 324 an hour
+    expect(has(echoes, "about 55 min")).toBe(true) -- 1862 sips in 5.74 h: 324 an hour
     local n = #echoes
     advance(100)
     answer.elixsum = withRow(ELIXSUM, "a salve of mending", "a salve of mending             200             1")

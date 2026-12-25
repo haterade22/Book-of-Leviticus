@@ -144,7 +144,7 @@ Source: [https://wiki.achaea.com/Groves](https://wiki.achaea.com/Groves) (raw: `
 
 ## Metamorphosis (92 abilities)
 
-*Changed 2026-10-23: WREATHE adds burning stacks and WYVERN FRENZY can be wreathed; INCINERATE kills below 40%, rising with burning stacks to 60%; FLAME must be re-summoned within 30 s of a morph, or it clears with backlash (kb/changes/2026-10-23_classleads.md).*
+*Changed 2026-10-23: WREATHE adds burning stacks and WYVERN FRENZY can be wreathed; INCINERATE kills below 40%, rising with burning stacks to 60%; FLAME must be re-summoned within 30 s of a morph, or it clears with backlash (kb/changes/2026-10-23_classleads.md). PETRIFY: the game's record (kb/raw/abadmin/metamorphosis_petrify_2135.txt) asks for FIVE of the seven afflictions, not four, and the stone is temporary; EXTIRPATE (Skirmishing) is what kills. Basilisk, Glare, Petrify, Jaguar and Dismember are the Sentinel's (meta_sentinel), not the Druid's.*
 
 Metamorphosis is the ability to bond with the spirits of various animals, ranging from the mundane to the fantastic. To begin the process, MORPH &lt;animal>. Once a metamporh has successfully metamorphosed, they will find it is a strain on them to stay bonded causing a greater endurance drain. UNMORPH (or HUMAN) will bring them out of the form.
 

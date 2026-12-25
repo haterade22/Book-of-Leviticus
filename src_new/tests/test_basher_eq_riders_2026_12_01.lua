@@ -19,7 +19,7 @@ local NAMES = {
   "target", "secondTarget", "ataxia", "ataxiaBasher", "ataxiaTemp", "ataxiaTables", "gmcp", "getEpoch",
   "mnemDeathStare", "mnemDeadBreath", "mnemDeathtempest", "ataxia_escapeOwnsEq", "ataxiaBasher_mnemLdeck",
   "ataxia_loadCureRound", "ataxiaBasher_bashingFuncs", "tAttack", "get_Battlerage", "ataxiaEcho", "haveDef",
-  "battleRage_Timers", "ataxia_paused",
+  "battleRage_Timers", "ataxia_paused", "ataxiaBasher_holdsMaran",
 }
 local saved = {
   target = target, secondTarget = secondTarget, ataxia = ataxia, ataxiaBasher = ataxiaBasher,
@@ -28,11 +28,12 @@ local saved = {
   ataxia_escapeOwnsEq = ataxia_escapeOwnsEq, ataxiaBasher_mnemLdeck = ataxiaBasher_mnemLdeck,
   ataxia_loadCureRound = ataxia_loadCureRound, ataxiaBasher_bashingFuncs = ataxiaBasher_bashingFuncs,
   tAttack = tAttack, get_Battlerage = get_Battlerage, ataxiaEcho = ataxiaEcho, haveDef = haveDef,
-  battleRage_Timers = battleRage_Timers, ataxia_paused = ataxia_paused,
+  battleRage_Timers = battleRage_Timers, ataxia_paused = ataxia_paused, ataxiaBasher_holdsMaran = ataxiaBasher_holdsMaran,
 }
 
 local clock = 900000
 getEpoch = function() return clock end
+ataxiaBasher_holdsMaran = nil -- basher/010 is not loaded here; an earlier test file can have left it
 function ataxiaEcho() end
 function get_Battlerage() end
 function tAttack() return "bash 77001" end
@@ -110,6 +111,17 @@ describe("the Maran barrier outside the tower", function()
     expect(round()).toBe(SWING)
     clock = clock + 2
     expect(round()).toBe("cq all | ldeck draw maran")
+  end)
+  it("a deck that does not hold her: the round goes on, with its attack", function()
+    reset()
+    ataxiaBasher.inMnemosyne = false
+    ataxia.vitals.hpp = 20
+    local saved = ataxiaBasher_holdsMaran
+    ataxiaBasher_holdsMaran = function() return false end
+    local ran, why = pcall(function() expect(round()).toBe(SWING) end)
+    ataxiaBasher_holdsMaran = saved
+    if not ran then error(why, 0) end
+    expect(ataxiaTemp.maranAt).toBeNil()
   end)
 end)
 

@@ -24,16 +24,16 @@ packageName: ''
         max = 2500 (HELP 7.14) x the rift vault (rift_expand: x2, x4; Prospero's Greater Vault is x4).
       - an elixir or a salve: the sips in our VIALS (ELIXSUM). A vial holds 200 sips (HELP 18.10.13), so max = vials x 200.
         An empty vial refills itself from the rift while the rift has that fluid ("You quickly refill a stygian vial with a caloric
-        salve from your rift", OURS, three times on 2026-12-21); with none in the rift, a wade lives on its vials.
+        salve from your rift"; OURS, 16 times in the wade records of 2026-12-21 to 23: mending 7, caloric 5, health 3, immunity 1). So what a
+        wade can drink is the vials AND the rift; with no vial for it, nothing.
         The rift's reserve is shown beside it: max 2000 sips of health and mana, 1000 of the others (HELP 7.14),
         x the faucet (fluid_expansion: x2, x3, x4; the Phaestean Faucet is x4).
       The live rift of 2026-12-16 agrees: bisemutum 10000, mana 8000, epidermal 4000, none above.
 
     need   = one long wade: tools/supply_use.py (the highest use per hour of any raw wade record x the longest of the
-             last 10 wades). It is OUR use: below it the maintainer's `gowade` stops before it leaves (`gowade force`
+             last 10 wades, without its long pauses). It is OUR use: below it the maintainer's `gowade` stops before it leaves (`gowade force`
              wades anyway); any other player gets the table as advice (019, S.supplies).
-             One exception: potash is the most that a replay of our records at the 90% line gives (misc_scripts/004), not a measured use.
-             So do not paste its number of `supply_use.py --lua` before a record with that line (v4.7.818) exists.
+             Potash was the most that a replay at the 90% line gave (340 an hour); seven records with that line (v4.7.818 and later) use 291 at most.
     target = 2 x need, but never more than the rift holds. "short" is what is missing to it.
     prices = the cheapest row of the last `DIRECTORY <item>`, typed by the player or asked by `levi restock ... cures` (026).
              A tun's price is per refill of 200 sips (HELP 6.8.5). DIRECTORY <fluid> lists the tuns of that fluid only (OURS, live
@@ -55,20 +55,19 @@ SUP.VAULT  = { 2, 4 }                                  -- rift_expand by level: 
 SUP.FAUCET = { 2, 3, 4 }                               -- fluid_expansion by level: tap x2, spigot x3, faucet x4
 SUP.WAIT   = 6                                         -- seconds for each answer; IR is sent after ELIXSUM
 SUP.FILL   = 200                                       -- sips in one refill from a tun (HELP 6.8.5, 7.15)
-SUP.LONG_HOURS = 5.14
--- tools/supply_use.py --lua, 2026-12-16: the raw records of 2026-12-15 (Runewarden 1.12 h and 1.33 h, Bard 2.45 h),
--- one long wade = 5.14 h (wade 209, Runewarden, ripples 1-51); argentum, caloric, epidermal and mana from the record of 2026-12-21
--- (Runewarden, 2.22 h, ripples 17-53), which used up to twice as much an hour; potash from the replay of the 90% line (misc_scripts/004), 336 an hour. Units: sips for a fluid, items for a herb or a mineral.
+SUP.LONG_HOURS = 5.74                                   -- wade 213 (Runewarden, ripples 1-76), its four pauses of more than an hour not counted
+-- tools/supply_use.py --lua, 2026-12-24: for each cure the highest use an hour of any record, nine of 2026-12-21 to 24 (Runewarden 6, Serpent 3) and
+-- three of 2026-12-15 (Runewarden 2, Bard 1). Units: sips for a fluid, items for a herb or a mineral.
 SUP.NEED = {
-  antimony = 97, argentum = 141, arsenic = 175, aurum = 537, calamine = 221, caloric = 779, cuprum = 111, epidermal = 104,
-  ferrum = 903, frost = 19, health = 1205, immunity = 90, levitation = 13, magnesium = 245, malachite = 35, mana = 432,
-  mending = 1666, plumbum = 478, potash = 1750, quartz = 11, quicksilver = 111, realgar = 24, restoration = 51, speed = 21,
-  stannum = 152, venom = 21,
+  antimony = 341, argentum = 303, arsenic = 196, aurum = 600, calamine = 247, calcite = 4, caloric = 871, cinnabar = 6, cuprum = 125, epidermal = 509,
+  ferrum = 1009, frost = 22, health = 1347, immunity = 109, levitation = 15, magnesium = 274, malachite = 40, mana = 839,
+  mending = 1862, plumbum = 925, potash = 1673, quartz = 17, quicksilver = 125, realgar = 27, restoration = 87, speed = 32,
+  stannum = 170, venom = 24,
 }
--- One wade of 100 ripples, in sips: an ESTIMATE from one wade to ripple 53. Its numbers and why: .claude/projects/supplies/README.md, "The
+-- One wade of 100 ripples, in sips: an ESTIMATE from the use by depth, never under one long wade. Its numbers and why: .claude/projects/supplies/README.md, "The
 -- use by depth, and a wade of 100 ripples". `levi restock ... cures` fills the emptiest of these first.
 SUP.DEEP = {
-  mending = 3500, caloric = 2500, health = 2500, mana = 2000, epidermal = 300, immunity = 200, restoration = 150, speed = 100,
+  mending = 3500, caloric = 2500, health = 2500, mana = 2000, epidermal = 600, immunity = 200, restoration = 150, speed = 100,
   frost = 100, venom = 100, levitation = 100,
 }
 SUP.DIR_WAIT  = 5                                      -- seconds for the rows of a DIRECTORY
@@ -238,10 +237,12 @@ function ataxiaSupplies_evaluate(elix, rift, need, prices, whole)
       -- The vials: a wade drinks from them; an empty one refills itself from the rift while the rift has that fluid.
       local e = elix[item] or (whole.elix and { sips = 0, vials = 0 }) or nil
       r.fluid, r.rift = true, riftCount(item)
+      if e then r.all = e.sips + (e.vials > 0 and r.rift or 0) end -- what the wade can drink; a rift that was not read counts for nothing
       if e then r.have, r.max = e.sips, e.vials * SUP.VIAL_SIPS end
       if r.have then r.gap = math.max(0, r.max - r.have) + math.max(0, r.riftMax - (r.rift or r.riftMax)) end
     else
       r.have, r.max = riftCount(item), r.riftMax
+      r.all = r.have
       r.target = math.min(r.target, r.max) -- a rift with no vault holds 2500: no buying past it
       if r.have then r.gap = math.max(0, r.max - r.have) end
     end
@@ -249,8 +250,8 @@ function ataxiaSupplies_evaluate(elix, rift, need, prices, whole)
       notRead[#notRead + 1] = item
       r.below, r.short, r.gap = false, nil, 0
     else
-      r.short = math.max(0, r.target - r.have)
-      r.below = r.have < n
+      r.short = math.max(0, r.target - r.all)
+      r.below = r.all < n
     end
     if r.below then below[#below + 1] = item end
     local p = prices[item]
@@ -263,7 +264,7 @@ function ataxiaSupplies_evaluate(elix, rift, need, prices, whole)
     end
     rows[#rows + 1] = r
   end
-  local function share(r) return r.have and r.have / math.max(1, r.need) or -1 end
+  local function share(r) return r.all and r.all / math.max(1, r.need) or -1 end
   table.sort(rows, function(a, b)
     local fa, fb = share(a), share(b)
     if fa ~= fb then return fa < fb end

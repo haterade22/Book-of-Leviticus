@@ -137,15 +137,37 @@ function ataxia_sendCuringPriority(cmd, silent, bashSwap)
   end
 end
 
+-- A write that leaves the queue unsent brings no line, so the newest one that we expect for it goes too. `set`: the set that it
+-- was meant for. When the server holds that set's own value and nothing else is due, no swap is up there.
+local function noLineComes(part, set)
+  local aff, value = part:lower():match("^%s*curing%s+priority%s+(%a+%d*)%s+(%d+)%s*$")
+  if not (aff and ataxiaPrioSets) then return end
+  for _, tokens in pairs(ataxiaPrioSets.restoring) do
+    if tokens[aff] == tonumber(value) then tokens[aff] = nil return end
+  end
+  local list = ataxiaPrioSets.echoes[aff]
+  for i = #(list or {}), 1, -1 do
+    if list[i].value == tonumber(value) and not list[i].from and not list[i].cancelled then
+      table.remove(list, i)
+      if #list == 0 then
+        ataxiaPrioSets.echoes[aff] = nil
+        local names = set and ataxiaPrioSets.live[set]
+        if names and names[aff] and ataxia_getPrio(aff) == ataxia_defaultPrioAff(aff) then names[aff] = nil end
+      end
+      return
+    end
+  end
+end
+
 -- Removes the stored writes still in the queue. At a switch they belong to the set we leave, and
 -- with the bash set active they would land in it. Defence and health/mana writes stay.
-local function dropQueuedStoredWrites()
+local function dropQueuedStoredWrites(set)
   local throttle = ataxia.prioThrottle
   local kept = {}
   for _, entry in ipairs(throttle.commands) do
     local parts = {}
     for part in entry.cmd:gmatch("[^;]+") do
-      if not writesStoredAffPrio(part) then parts[#parts + 1] = part end
+      if writesStoredAffPrio(part) then noLineComes(part, set) else parts[#parts + 1] = part end
     end
     if #parts > 0 then
       kept[#kept + 1] = { cmd = table.concat(parts, ";"), silent = entry.silent }
@@ -248,8 +270,15 @@ local function holdLateLines(sets)
   sets.quietUntil = math.max(sets.quietUntil or 0, getEpoch() + LIST_TIMEOUT)
 end
 
-function ataxia_prioSetsReset()
+function ataxia_prioSetsReset(event)
   local old = ataxiaPrioSets
+  if old and event == "sysConnectionEvent" then
+    -- A new link: no line of the old one comes any more. A name that was leaving a set stays (its restore can be lost).
+    for aff, list in pairs(old.echoes) do
+      for i = #list, 1, -1 do if not list[i].from then table.remove(list, i) end end
+      if #list == 0 then old.echoes[aff] = nil end
+    end
+  end
   if old then
     if old.lineTrigger then pcall(killTrigger, old.lineTrigger) end
     if old.timer then pcall(killTimer, old.timer) end
@@ -261,13 +290,23 @@ function ataxia_prioSetsReset()
     echoes = old and old.echoes or {},      -- aff -> list of { value =, from =, seq =, cancelled = }, lines still to come (addEcho)
     seeded = old and old.seeded or {},      -- set name -> { aff = value }, own values from the file, until that set's first read
     batchSeq = old and old.batchSeq or 0,   -- number of the last restore batch sent at a switch
+    answered = old and old.answered or 0,   -- number of the newest batch with an answer
+    echoSeq = old and old.echoSeq or 0,     -- number of the last expected line (addEcho)
     fileSig = old and old.fileSig or nil,   -- what the file holds
     offline = old and old.offline or nil,   -- the link is down, from sysDisconnectionEvent until levilogin
     unknown = old and old.unknown or nil,   -- from levilogin until we know which set the server is on
     quietUntil = old and old.quietUntil or nil, -- until then a line of unknown origin is not adopted
+    typed = old and old.typed or nil,       -- the set of a switch that we did not send, while the state names another (follow)
+    sentAt = old and old.sentAt or {},      -- aff -> when we last wrote it: its line can still be on its way (landedIn)
+    refusedAt = old and old.refusedAt or nil, -- when the game last refused a write (787)
+    sentValues = old and old.sentValues or {}, -- aff -> { [value] = true }, what we wrote in this session
     pending = {},   -- reads we asked for and have not seen, oldest first: { set =, at =, stale =, upTo = }
     retries = {},   -- set name -> how many times this visit asked again for a read that never came
   }
+  -- The packages before 2026-12-24 read `normal` too and used that list for nothing, so they took no care of a swap that was
+  -- up in it. After an update in the middle of a session it is read again.
+  if old and not old.normalOwn then ataxiaPrioSets.baseline.normal = nil end
+  ataxiaPrioSets.normalOwn = true
   -- This empties the reads we were waiting for, so their window would end with them.
   if old and #old.pending > 0 then holdLateLines(ataxiaPrioSets) end
   if not old then loadLiveFile(ataxiaPrioSets) end
@@ -289,18 +328,32 @@ local SERVER_PER_SECOND = 5 -- Announce #5450. prioThrottle.MAX_PER_SECOND stays
 local READ_RETRIES = 3      -- how many times one visit asks again for a read that never came
 local READ_RETRY_DELAY = 1.1 -- past the throttle's one-second window
 
-local function activeSet()
+local function stateSet()
   local cur = classDetect and classDetect.state and classDetect.state.currentCuringset
   if type(cur) == "string" and cur ~= "" then return cur:lower() end
   return "normal"
 end
 
--- The set whose own values answer a restore. nil means the table in 001 answers: on normal, and
--- on the bash set, where ataxia_sendCuringPriority drops the write anyway.
-local function classSetActive()
+-- The set that the server is on, as far as we know: the game's word for a switch that we did not send, else classDetect's.
+local function activeSet()
+  return ataxiaPrioSets.typed or stateSet()
+end
+
+local function isBashSet(set)
+  local bash = ataxia.settings and ataxia.settings.bashcuring
+  return bash and type(bash.setname) == "string" and bash.setname:lower() == set or false
+end
+
+-- The set whose own values answer a restore, and into which our swaps may go. nil on the bash set: it is the profile's
+-- (008), and ataxia_sendCuringPriority drops the write there anyway.
+-- `normal` IS A SET LIKE THE OTHERS (2026-12-24). The table in 001 answered for it, so one cure of anything wrote
+-- impatience and slickness over the player's own values, and a cure of paralysis or asthma theirs, with no swap up and no
+-- `apply` typed; the sync (010) had just said that they were LEFT as they are. Now its own values are the ones that the game
+-- listed in this session, and before that list no swap goes out and nothing is put back.
+local function ownSet()
   if ataxia_bashProfileActive and ataxia_bashProfileActive() then return nil end
   local set = activeSet()
-  if set == "normal" then return nil end
+  if ataxiaPrioSets.typed and isBashSet(set) then return nil end
   return set
 end
 
@@ -316,11 +369,14 @@ end
 -- `seeded` holds only names left up at a restart. It answers until the first read of that set, and
 -- it is never a baseline, so it opens no swap and does not stop that read.
 local function restoreValue(set, aff)
-  if set == "normal" then return lookup(ataxia_defaultCuringPrios(), aff) end
   local values = ataxiaPrioSets.baseline[set]
-  if values then return lookup(values, aff) end
+  -- A name that the game's list of `normal` does not hold, or one whose own value we never saw (a swap was up): the table.
+  if values then return lookup(values, aff) or (set == "normal" and lookup(ataxia_defaultCuringPrios(), aff)) or nil end
   local seeded = ataxiaPrioSets.seeded[set]
-  return seeded and seeded[aff] or nil
+  if seeded and seeded[aff] then return seeded[aff] end
+  -- A swap that an older package put up on `normal`, which it did with no list read: better the table than the swap for good.
+  local up = set == "normal" and ataxiaPrioSets.live.normal
+  return up and up[aff] and lookup(ataxia_defaultCuringPrios(), aff) or nil
 end
 
 -- What should this name be RESTORED to in the active set? nil means we do not know, and the caller
@@ -331,8 +387,13 @@ function ataxia_defaultPrioAff(aff)
 	if type(aff) ~= "string" then return nil end
 	-- Until levilogin has heard from the game the server may be on any set.
 	if ataxiaPrioSets.unknown then return nil end
+	-- A typed switch to the bash set while the profile is off: that set is the profile's, no value of ours belongs there.
+	if ataxiaPrioSets.typed and isBashSet(ataxiaPrioSets.typed) then return nil end
 	-- Lowercased because ataxia_stackAff is case-insensitive and ataxia.curingprio is lowercase-keyed.
-	return restoreValue(classSetActive() or "normal", aff:lower())
+	local set = ownSet()
+	-- On the bash set the table answers, as before; the write is dropped there.
+	if not set then return lookup(ataxia_defaultCuringPrios(), aff:lower()) end
+	return restoreValue(set, aff:lower())
 end
 
 -- THE FILE
@@ -390,16 +451,21 @@ end
 --              live[from], because the restore did not land, and stays as a plain entry.
 --   cancelled  a single restore overtaken by a newer swap. Its line is old news and must take
 --              neither a leaving name nor a newer restore's token.
---   plain      a swap's own line, or a line we no longer wait for.
--- A line is matched to a cancelled entry first, then a leaving one, then the oldest plain one. An
--- entry that never gets its line (a refused write, or one dropped from the queue) costs at most one
--- extra restore or one non-adoption of an equal value, so the oldest such entries can go.
+--   plain      a swap's own line, or a line we no longer wait for. `landed`: the line of a restore that was carried out in
+--              another set than its own (landedIn), so it ends no swap's mark.
+-- A line takes the oldest entry of its number: the answers come in the order of the commands (2026-12-25; it was the leaving
+-- one first, and then the line of a restore sent before a typed switch stood for the one sent after it). An entry that never
+-- gets its line (a refused write) goes at the next list (beginRead). Until then it costs at most one extra restore or one
+-- non-adoption of an equal value, so the oldest such entries can go.
 local ECHOES_PER_NAME = 8
 
 local function addEcho(aff, entry)
   local echoes = ataxiaPrioSets.echoes
   echoes[aff] = echoes[aff] or {}
   local list = echoes[aff]
+  ataxiaPrioSets.echoSeq = (ataxiaPrioSets.echoSeq or 0) + 1
+  entry.n = ataxiaPrioSets.echoSeq
+  entry.at = entry.at or getEpoch()
   table.insert(list, entry)
   local i = 1
   while #list > ECHOES_PER_NAME and i <= #list do
@@ -407,35 +473,83 @@ local function addEcho(aff, entry)
   end
 end
 
+-- A write that is 10 s old, or that was out when the game refused one (787), has perhaps no line to come.
+local function doubtful(echo)
+  if echo.from or not echo.at then return false end
+  return getEpoch() - echo.at >= 10 or echo.at <= (ataxiaPrioSets.refusedAt or 0)
+end
+
+-- Each value that we wrote for a name in this session. A value that is none of them is not ours (ataxia_prioListEnd).
+local function noteSent(aff, value)
+  local sent = ataxiaPrioSets.sentValues
+  sent[aff] = sent[aff] or {}
+  sent[aff][tonumber(value)] = true
+end
+
 local function takeEcho(aff, num)
   local sets = ataxiaPrioSets
   local list = sets.echoes[aff]
   if not list then return false end
-  local hit, rank = nil, 0
+  local hit
   for i, echo in ipairs(list) do
     if echo.value == num then
-      local r = echo.cancelled and 3 or echo.from and 2 or 1
-      if r > rank then hit, rank = i, r end
+      if not doubtful(echo) then hit = i break end
+      hit = hit or i
     end
   end
   if not hit then return false end
-  if list[hit].from then persistLive() end
-  table.remove(list, hit)
+  if list[hit].from then
+    persistLive()
+    sets.answered = math.max(sets.answered or 0, list[hit].seq)
+  end
+  local gone = table.remove(list, hit)
   if #list == 0 then sets.echoes[aff] = nil end
-  return true
+  return not (gone.from or gone.cancelled or gone.landed) and "swap" or "old"
+end
+
+-- Has no restore of the batches up to `upTo` an answer yet? Then a switch that left behind them has none either
+-- (deffing/001 ataxia_switchLineSeen).
+function ataxia_prioBatchDue(upTo)
+  local sets = ataxiaPrioSets
+  for _, list in pairs(sets.echoes) do
+    for _, echo in ipairs(list) do
+      if echo.from and echo.seq <= (upTo or 0) and echo.seq > (sets.answered or 0) then return true end
+    end
+  end
+  return false
+end
+
+-- Trigger 787: the game refused a write, so there may be no other answer to a batch.
+function ataxia_prioWriteRefused()
+  ataxiaPrioSets.answered = ataxiaPrioSets.batchSeq
+  ataxiaPrioSets.refusedAt = getEpoch()
+end
+
+-- A swap of this name is on its way, and no restore behind it: the mirror does not show it yet.
+local function swapDue(aff, own)
+  local sets = ataxiaPrioSets
+  local tokens = sets.restoring[activeSet()]
+  if not ataxia_prioLive(aff) or (tokens and tokens[aff]) then return false end
+  for _, echo in ipairs(sets.echoes[aff] or {}) do
+    if not (echo.from or echo.cancelled or echo.landed) and echo.value ~= own then return true end
+  end
+  return false
 end
 
 -- `value` is what this swap writes. Its own line can still be on its way when we switch.
 local function markLive(aff, value)
   local sets, set = ataxiaPrioSets, activeSet()
   aff = aff:lower()
+  local before = sets.sentAt[aff]
+  sets.sentAt[aff] = getEpoch()
+  noteSent(aff, value)
   sets.live[set] = sets.live[set] or {}
   sets.live[set][aff] = true
   -- A new swap cancels any restore of that name still on its way, so that line must not clear the
   -- mark of this swap.
   local token = sets.restoring[set] and sets.restoring[set][aff]
   if token then
-    addEcho(aff, { value = token, cancelled = true })
+    addEcho(aff, { value = token, cancelled = true, at = before })
     sets.restoring[set][aff] = nil
   end
   addEcho(aff, { value = tonumber(value) })
@@ -450,11 +564,22 @@ local function clearLive(aff)
   persistLive()
 end
 
--- ApplySwaps sends again on the next gain, so a swap held here only waits for the read.
+local readAgain -- below, with the reads
+local READ_REST = 30 -- s: after READ_RETRIES lost reads a wanted swap may ask again
+
+-- ApplySwaps sends again on the next gain, so a swap held here only waits for the read. It asks for that read when none is
+-- on its way: a package that came in the middle of a session has no list of the set yet.
 local function swapAllowed()
-  if ataxiaPrioSets.unknown then return false end
-  local set = classSetActive()
-  return not set or ataxiaPrioSets.baseline[set] ~= nil
+  local sets = ataxiaPrioSets
+  if sets.unknown then return false end
+  local set = ownSet()
+  if not set then return not (sets.typed and isBashSet(sets.typed)) end
+  if sets.baseline[set] then return true end
+  if #sets.pending == 0 and not sets.read then
+    if (sets.retries[set] or 0) >= READ_RETRIES and getEpoch() - (sets.askedAt or 0) > READ_REST then sets.retries[set] = nil end
+    readAgain(set)
+  end
+  return false
 end
 
 function ataxia_setAffPrio(aff, num)
@@ -472,8 +597,22 @@ end
 -- A swap that cannot use ataxia_setAffPrio: two names in one send, or a second write to a name in
 -- the same pass. It skips the one-second hold and still counts as live, so a switch puts it back.
 -- The [+]/[-] links do not come here. Those are the user's own tuning, and a switch keeps them.
-function ataxia_sendPrioSwap(cmd, silent)
-  if not swapAllowed() then return nil end
+-- `keep` (2026-12-25): the caller sends once and never again (a Fire Lord's parked burning). With no list of the set yet the
+-- swap waits for that list, HELD_SECS at most, and "held" is the second answer. A restore of the name or a switch ends the wait.
+-- Not for a caller that takes nil for "not up" and never puts the swap back.
+local HELD_SECS = 10
+function ataxia_sendPrioSwap(cmd, silent, keep)
+  if not swapAllowed() then
+    local sets = ataxiaPrioSets
+    if not keep or sets.unknown or not ownSet() then return nil end
+    sets.held = sets.held or { names = {} }
+    sets.held.at = getEpoch()
+    for part in cmd:gmatch("[^;]+") do
+      local aff, value = part:lower():match("^%s*curing%s+priority%s+(%a+%d*)%s+(%d+)%s*$")
+      if aff and writesStoredAffPrio(part) then sets.held.names[aff] = value end
+    end
+    return nil, "held"
+  end
   local result = ataxia_sendCuringPriority(cmd, silent)
   if not result then return nil end
   for part in cmd:gmatch("[^;]+") do
@@ -486,6 +625,7 @@ end
 function ataxia_restorePrio(aff)
 	ataxia.curingprio = ataxia.curingprio or {}
 	prioWaitrestore = prioWaitrestore or {}
+	if ataxiaPrioSets.held and type(aff) == "string" then ataxiaPrioSets.held.names[aff:lower()] = nil end
 	-- No link, so the send would be lost and the swap would stay up with nothing tracking it.
 	if ataxiaPrioSets.offline then return end
 
@@ -493,7 +633,10 @@ function ataxia_restorePrio(aff)
 	-- instead of building "curing priority brokenhead nil".
 	local def = ataxia_defaultPrioAff(aff)
 	if not def then return end
-	if ataxia_getPrio(aff) == def then return end
+	if ataxia_getPrio(aff) == def and not swapDue(aff:lower(), def) then return end
+	-- After a switch the mirror is empty until the list comes. Then nothing but a swap of ours needs a restore (2026-12-25:
+	-- each cure in that gap wrote its row, and with a wrong belief about the set the row was another set's).
+	if ataxia_getPrio(aff) == 0 and not ataxia_prioLive(aff) then return end
 	if not prioWaitrestore[aff] then
 		prioWaitrestore[aff] = tempTimer(1, [[ prioWaitrestore["]]..aff..[["] = nil ]])
 		-- The name stays live until trigger 719 confirms this value (ataxia_prioTuned). A write can be
@@ -502,6 +645,8 @@ function ataxia_restorePrio(aff)
 			local sets, set = ataxiaPrioSets, activeSet()
 			sets.restoring[set] = sets.restoring[set] or {}
 			sets.restoring[set][aff:lower()] = def
+			sets.sentAt[aff:lower()] = getEpoch()
+			noteSent(aff:lower(), def)
 		end
 	end
 end
@@ -540,18 +685,25 @@ end
 local function restoreCommand(set)
   local sets = ataxiaPrioSets
   local names = sets.live[set]
-  sets.live[set] = nil
   -- A single restore on its way prints in the set we move to. One dropped from the queue prints
   -- nothing, and the switch below puts its name back.
-  for aff, value in pairs(sets.restoring[set] or {}) do addEcho(aff, { value = value }) end
+  for aff, value in pairs(sets.restoring[set] or {}) do addEcho(aff, { value = value, at = sets.sentAt[aff] }) end
   sets.restoring[set] = nil
   if not names then return nil end
   local prios = {}
-  for aff in pairs(names) do prios[aff] = restoreValue(set, aff) end
+  -- One with no known value keeps its mark, or the next list would make the swap the set's own value.
+  for aff in pairs(names) do
+    prios[aff] = restoreValue(set, aff)
+    if prios[aff] then names[aff] = nil end
+  end
+  if next(names) == nil then sets.live[set] = nil end
   if next(prios) == nil then return nil end
   sets.batchSeq = sets.batchSeq + 1
   local seq = sets.batchSeq
-  for aff, value in pairs(prios) do addEcho(aff, { value = value, from = set, seq = seq }) end
+  for aff, value in pairs(prios) do
+    addEcho(aff, { value = value, from = set, seq = seq })
+    noteSent(aff, value)
+  end
   tempTimer(LIST_TIMEOUT, function() settleLeaving(seq) end)
   return table.concat(ataxia_prioMassCommands(prios), ";")
 end
@@ -576,19 +728,21 @@ end
 -- with what the server holds when the read is complete; a read that never comes calls nothing.
 local function expectRead(set, now, cb)
   local sets = ataxiaPrioSets
-  table.insert(sets.pending, { set = set, at = now, stale = swappedNames(set), upTo = sets.batchSeq, cb = cb })
+  table.insert(sets.pending, { set = set, at = now, stale = swappedNames(set), upTo = sets.batchSeq, cb = cb,
+    echoes = #ataxia.prioThrottle.commands == 0 and sets.echoSeq or nil, -- each write before the read has left (beginRead)
+    switches = ataxiaTemp and ataxiaTemp.switchCount or 0 }) -- the reply comes after the answers to these switches of ours
   if sets.timer then pcall(killTimer, sets.timer) end
   sets.timer = tempTimer(LIST_TIMEOUT, giveUpReads)
 end
 
--- A class set with no baseline blocks its swaps, so a read that gave way or was lost asks again.
+-- A set with no baseline blocks its swaps, so a read that gave way or was lost asks again.
 -- A direct send: through the throttle queue the reply could outlive the read's clock.
-local function readAgain(set, force)
+readAgain = function(set, force)
   local sets = ataxiaPrioSets
-  if classSetActive() ~= set or (sets.baseline[set] and not force) then return end
+  if sets.unknown or sets.offline then return end -- the list would be another set's, and it would print
+  if ownSet() ~= set or (sets.baseline[set] and not force) then return end
   local tries = (sets.retries[set] or 0) + 1
   if tries > READ_RETRIES then return end
-  sets.retries[set] = tries
 
   local throttle = ataxia.prioThrottle
   local now = getEpoch()
@@ -597,10 +751,19 @@ local function readAgain(set, force)
     throttle.windowStart = now
   end
   if throttle.sentThisSecond + 1 > SERVER_PER_SECOND then
-    tempTimer(READ_RETRY_DELAY, function() readAgain(set, force) end)
+    -- Nothing was asked, so it is no try; and each swap that waits comes here, so one timer.
+    local later = sets.askLater
+    if later and later.set == set then later.force = later.force or force; return end
+    later = { set = set, force = force }
+    sets.askLater = later
+    tempTimer(READ_RETRY_DELAY, function()
+      if ataxiaPrioSets.askLater == later then ataxiaPrioSets.askLater = nil end
+      readAgain(set, later.force)
+    end)
     return
   end
   throttle.sentThisSecond = throttle.sentThisSecond + 1
+  sets.retries[set], sets.askedAt = tries, now
   expectRead(set, now)
   send("curing priority list", false)
 end
@@ -614,6 +777,52 @@ giveUpReads = function()
   readAgain(activeSet())
 end
 
+-- THE ANSWERS COME IN THE ORDER OF THE COMMANDS. So a write of ours with no answer yet, when the line of a switch that we did
+-- not send comes, was carried out after that switch: it stands in the new set, whatever we believed when we sent it. There
+-- its name is a swap of ours, so its value is never taken for that set's own. `old` is the set that we believed in. nil: a
+-- switch of ours is still on its way behind the other one, and only the restores that left with it are such writes.
+local function landedIn(set, old)
+  local sets, now = ataxiaPrioSets, getEpoch()
+  local function up(name, aff)
+    sets.live[name] = sets.live[name] or {}
+    sets.live[name][aff] = true
+  end
+  -- As long as a switch mark (deffing/001). A mark too many ends at the next list; a value taken wrongly stays.
+  local function due(aff) return now - (sets.sentAt[aff] or 0) < 10 end
+  for aff, value in pairs(old and sets.restoring[old] or {}) do
+    if due(aff) then
+      sets.restoring[old][aff] = nil -- not a restore of `old`: the swap there is still up
+      addEcho(aff, { value = value, landed = true })
+    end
+  end
+  for aff, list in pairs(sets.echoes) do
+    for _, echo in ipairs(list) do
+      if old and not echo.from and due(aff) then
+        up(set, aff)
+      elseif not old and echo.from then
+        up(echo.from, aff)
+        up(set, aff)
+        echo.from, echo.seq, echo.landed = nil, nil, true
+      end
+    end
+  end
+  persistLive()
+end
+
+-- The server is on `name`, and no switch of ours brought it there.
+local function follow(name)
+  local sets = ataxiaPrioSets
+  dropQueuedStoredWrites(activeSet())
+  landedIn(name, activeSet())
+  -- Stops a `reset prios` still on its timers: the rest of the table would land in this set (ataxia_sendDefaultPrios).
+  ataxiaPrioGen = (ataxiaPrioGen or 0) + 1
+  sets.typed = name ~= stateSet() and name or nil
+  sets.held = nil
+  ataxia.curingprio = {}
+  prioWaitfor, prioWaitrestore = {}, {}
+  sets.retries[name] = nil
+end
+
 -- classDetect's three switch sites call this, with the set we are leaving. A bash-set switch
 -- has nothing of ours to put back and must not touch its stored writes, so it goes out alone.
 function ataxia_switchCuringsetSend(name, from)
@@ -622,11 +831,12 @@ function ataxia_switchCuringsetSend(name, from)
   -- Stops a default-table send still on its timers (ataxia_sendDefaultPrios).
   ataxiaPrioGen = (ataxiaPrioGen or 0) + 1
   -- The server's set is known after this send. The set we leave is not, so nothing goes back to it.
-  local wasUnknown = sets.unknown
-  sets.unknown = nil
+  local wasUnknown, typed = sets.unknown, sets.typed
+  sets.unknown, sets.typed, sets.held = nil, nil, nil
   if ataxia_bashProfileActive and ataxia_bashProfileActive() then
     -- 2026-12-15: the swaps a tower rule left on the bash set go back first, while it is still the active set (008).
-    local back = ataxia_bashSetRestoreCmd and ataxia_bashSetRestoreCmd()
+    -- Not when it is `away`: the player typed another set, and they would go into that one (2026-12-25).
+    local back = not ataxia.settings.bashcuring.away and ataxia_bashSetRestoreCmd and ataxia_bashSetRestoreCmd() or nil
     if ataxia_expectSwitch then ataxia_expectSwitch(name) end
     send((back and (back .. ";") or "") .. "curingset switch " .. name, false)
     -- This is where the server now is, so the way back must lead here: bash off would otherwise
@@ -649,7 +859,7 @@ function ataxia_switchCuringsetSend(name, from)
 
   local parts = {}
   local cost = 0
-  local restore = not wasUnknown and restoreCommand(from or "normal") or nil
+  local restore = not wasUnknown and restoreCommand(typed or from or "normal") or nil
   if restore then
     parts[#parts + 1] = restore
     cost = commandCount(restore)
@@ -742,6 +952,21 @@ local function readLine()
   if not read then return end
   local text = ((matches and matches[2]) or line or ""):gsub("%s+$", "")
   if text == TRAILER or text:match(HEADER) or text:match("^%d+:%s+%S") then return end
+  -- THE PLAYER'S OWN CONFIG PAGELENGTH (2026-12-25, review of v4.7.861): the list can stop at a "[Type MORE" row. We ask for the next page. Until it
+  -- starts, a prompt and lines of a fight stand in between: they are no part of the list, and they do not end it. The chain of 717 stays open for it.
+  if read.moreAt then
+    setTriggerStayOpen("Curing Priority List", 99)
+    if text:match("^%[File continued via MORE") then read.moreAt = nil; deleteLine() end
+    return
+  elseif text:match("^%[Type MORE if you wish") and (read.pages or 0) < 6 then
+    read.pages, read.moreAt = (read.pages or 0) + 1, getEpoch()
+    local sets = ataxiaPrioSets -- each page gets the full wait, and a page that never comes ends the read
+    if sets.timer then pcall(killTimer, sets.timer) end
+    sets.timer = tempTimer(LIST_TIMEOUT, giveUpReads)
+    setTriggerStayOpen("Curing Priority List", 99)
+    deleteLine(); send("more", false)
+    return
+  end
   if text:match("^%d+:$") then
     read.comma = false
     deleteLine()
@@ -753,8 +978,24 @@ local function readLine()
   end
 end
 
+local function beginRead(set, want, stale)
+  local sets = ataxiaPrioSets
+  if ataxia_switchesOver then ataxia_switchesOver(want.switches) end
+  settleLeaving(want.upTo)
+  -- The writes before this read have had their answers, or get none (refused, lost).
+  for aff, list in pairs(want.echoes and sets.echoes or {}) do
+    for i = #list, 1, -1 do
+      if not list[i].from and list[i].n and list[i].n <= want.echoes then table.remove(list, i) end
+    end
+    if #list == 0 then sets.echoes[aff] = nil end
+  end
+  sets.read = { set = set, rows = {}, num = 0, comma = false, stale = stale, cb = want.cb }
+  sets.lineTrigger = tempRegexTrigger("^(.*)$", readLine)
+  deleteLine()
+end
+
 -- Trigger 716. True when this is the reply to our own read, so the line is hidden and owned here.
--- A set we did not ask about is a list the user typed: it prints and changes no baseline.
+-- With no read of ours on its way it is a list the user typed: it prints and changes no baseline.
 function ataxia_prioListHeader(setName)
   local sets = ataxiaPrioSets
   if sets.read then dropReadTrigger() end
@@ -765,14 +1006,46 @@ function ataxia_prioListHeader(setName)
     if want.set == setName and (now - want.at) < LIST_TIMEOUT then
       -- Older reads came back out of turn or not at all.
       for _ = 1, i do table.remove(sets.pending, 1) end
-      settleLeaving(want.upTo)
-      sets.read = { set = setName, rows = {}, num = 0, comma = false, stale = want.stale, cb = want.cb }
-      sets.lineTrigger = tempRegexTrigger("^(.*)$", readLine)
-      deleteLine()
+      beginRead(setName, want, want.stale)
+      return true
+    end
+  end
+  -- ANOTHER SET THAN WE ASKED FOR (2026-12-25): our switch was refused ("You have no such set."), or the server was moved
+  -- before this package listened. The game lists only the set that it is on, so its word stands, and the list is that set's.
+  -- Without this every swap that was wanted asked again, and each answer printed. Not for the curing sync's reads (`cb`). While
+  -- the switch before our read has no answer, the list is one that the player typed before it; and a later switch of ours decides.
+  if sets.unknown or sets.offline or (ataxia_bashProfileActive and ataxia_bashProfileActive()) then return false end
+  for i, want in ipairs(sets.pending) do
+    if not want.cb and (now - want.at) < LIST_TIMEOUT then
+      if ataxia_switchesDue and ataxia_switchesDue(0, want.switches) then return false end
+      for _ = 1, i do table.remove(sets.pending, 1) end
+      if setName ~= activeSet() and not (ataxia_switchesDue and ataxia_switchesDue(want.switches)) then
+        local held = sets.held -- still wanted, and this list opens the way for it
+        follow(setName)
+        sets.held = held
+      end
+      beginRead(setName, want, swappedNames(setName))
       return true
     end
   end
   return false
+end
+
+-- Your own value of a name can be lost: a swap of ours that landed in a set that was never read. Said once for each name,
+-- and the number that you type then counts (ataxia_prioTuned).
+local function sayUnknownOwn(set, mirror)
+  local sets, names = ataxiaPrioSets, {}
+  sets.told = sets.told or {}
+  for aff in pairs(sets.live[set] or {}) do
+    if mirror[aff] and restoreValue(set, aff) == nil and not sets.told[set .. ":" .. aff] then
+      sets.told[set .. ":" .. aff] = true
+      names[#names + 1] = aff .. " " .. mirror[aff]
+    end
+  end
+  if #names == 0 or not ataxiaEcho then return end
+  table.sort(names)
+  ataxiaEcho("Curing set " .. set .. ": a priority swap of ours landed there during a switch, and your own value is not known: "
+    .. table.concat(names, ", ") .. ". Type CURING PRIORITY <affliction> <number> once to set it.")
 end
 
 -- Trigger 717.
@@ -790,22 +1063,50 @@ function ataxia_prioListEnd()
   local read = sets.read
   if not read then return false end
   deleteLine()
+  -- The last row came, and the start of its page did not (a blackout): rows are missing, so this list is none. The read's clock asks again.
+  if read.moreAt then ataxia_prioListStop() return true end
   -- The mirror takes what the server holds, so a stale swap still reads as up and a restore fires.
+  -- The list is a picture of the moment of the question: a line "You have set ..." between two of its pages is newer (ataxia_prioTuned).
   local mirror = {}
+  for aff, value in pairs(read.own or {}) do read.rows[aff] = value end
   for aff, value in pairs(read.rows) do mirror[aff] = value end
+  for aff, value in pairs(read.heard or {}) do mirror[aff] = value end
   -- The baseline keeps the set's own value for a swap left up from before a reload, a connection,
   -- a restart or a refused restore.
   -- Names swapped since the ask count too: when a read was lost, a list the user typed answers it.
-  local own = sets.baseline[read.set] or sets.seeded[read.set]
-  if own then
-    for aff in pairs(read.stale) do read.rows[aff] = own[aff] end
-    for aff in pairs(swappedNames(read.set)) do read.rows[aff] = own[aff] end
+  -- On `normal` a name with no known own value gets none here: the table answers for it (restoreValue), not the swap.
+  local own = sets.baseline[read.set] or sets.seeded[read.set] or {}
+  -- A name marked by a mistake (a refused write that seemed to be on its way) shows a value that we never wrote: its own.
+  local function ownOf(aff)
+    local sent, listed = sets.sentValues[aff], mirror[aff]
+    return own[aff] or (sent and listed and not sent[listed] and listed) or nil
   end
+  for aff in pairs(read.stale) do read.rows[aff] = ownOf(aff) end
+  for aff in pairs(swappedNames(read.set)) do read.rows[aff] = ownOf(aff) end
   sets.baseline[read.set] = read.rows
   sets.seeded[read.set] = nil
+  -- The game lists a name at its own value, and no line of it is due: no swap of ours is up. A mark left behind (a swap that was
+  -- refused or lost, one of an older package) would undo the next number that the player types. Not in the first 3 s, unless the
+  -- game refused a write since: a list that the player typed can stand for ours, and then the swap's line is still to come.
+  for aff in pairs(sets.live[read.set] or {}) do
+    if mirror[aff] and mirror[aff] == restoreValue(read.set, aff) and not sets.echoes[aff]
+       and (getEpoch() - (sets.sentAt[aff] or 0) >= LIST_TIMEOUT or sets.sentAt[aff] <= (sets.refusedAt or 0)) then
+      sets.live[read.set][aff] = nil
+      persistLive()
+    end
+  end
   -- A later switch may have gone out already: the mirror holds the active set only.
   if read.set == activeSet() then ataxia.curingprio = mirror end
   ataxia_prioListStop()
+  if not read.cb then sayUnknownOwn(read.set, mirror) end
+  local held = sets.held
+  if held and read.set == ownSet() then
+    sets.held = nil
+    local parts = {}
+    for aff, value in pairs(held.names) do parts[#parts + 1] = "curing priority " .. aff .. " " .. value end
+    table.sort(parts)
+    if #parts > 0 and getEpoch() - held.at < HELD_SECS then ataxia_sendPrioSwap(table.concat(parts, ";"), false) end
+  end
   if read.cb then
     local copy = {}
     for aff, value in pairs(mirror) do copy[aff] = value end
@@ -824,6 +1125,24 @@ function ataxia_prioReadFor(set, cb)
   return true
 end
 
+-- Reads the list of the set we are on again (010 at the end of a run).
+function ataxia_prioReadNow()
+  local set = activeSet()
+  ataxiaPrioSets.retries[set] = nil
+  readAgain(set, true)
+end
+
+-- A package that comes while we are connected has no login after it, and no list yet: the first swaps of a fight would only ask for it (review of v4.7.861).
+function ataxia_prioImportRead()
+  local sets, c = ataxiaPrioSets, gmcp and gmcp.Char
+  if not (c and c.Vitals) or sets.offline or sets.unknown or sets.read or #sets.pending > 0 then return false end
+  if ataxia_bashProfileActive and ataxia_bashProfileActive() then return false end
+  local set = ownSet()
+  if not set or sets.baseline[set] then return false end
+  ataxia_prioReadNow()
+  return true
+end
+
 -- Trigger 719. A line can be an echo: a swap's or a restore's, from this set or the one we left, at
 -- any lag, so it is taken by its name and number before anything else. Or it confirms a restore of
 -- this visit, which is the only thing that ends a name's live mark. Otherwise a value set during a
@@ -833,7 +1152,18 @@ function ataxia_prioTuned(aff, num)
   local sets = ataxiaPrioSets
   -- The game names a stack `burning(5)` on this line too (kb/raw/live/2026-12-15_curing-priority-stacked-name.txt); 719 folds it already.
   aff = aff:gsub("%((%d+)%)", "%1")
-  if takeEcho(aff, num) then return end
+  local echo, read = takeEcho(aff, num), sets.read
+  if read then read.heard = read.heard or {}; read.heard[aff] = num end
+  if echo then
+    -- A swap to the set's own value (impatience 4 against an Infernal) leaves nothing to put back, and no restore would ever
+    -- end its mark: a number typed later would not count as the player's own. Not while another line of the name is due.
+    local names = sets.live[activeSet()]
+    if echo == "swap" and names and names[aff] and not sets.echoes[aff] and not sets.unknown
+       and ownSet() and restoreValue(ownSet(), aff) == num then
+      clearLive(aff)
+    end
+    return
+  end
   local tokens = sets.restoring[activeSet()]
   if tokens and tokens[aff] == num then
     tokens[aff] = nil
@@ -841,11 +1171,18 @@ function ataxia_prioTuned(aff, num)
     return
   end
   if sets.unknown then return end
-  local set = classSetActive()
-  if not set or not sets.baseline[set] then return end
-  if #sets.pending > 0 or sets.read then return end
+  local set = ownSet()
+  if not set or not (sets.baseline[set] or read) then return end
+  if read and read.set == set and not (sets.live[set] and sets.live[set][aff]) then read.own = read.own or {}; read.own[aff] = num end
+  if #sets.pending > 0 or read then return end
   if sets.quietUntil and getEpoch() < sets.quietUntil then return end
-  if sets.live[set] and sets.live[set][aff] then return end
+  if sets.live[set] and sets.live[set][aff] then
+    -- A swap is up, and no line of ours is due: somebody else wrote this. The row's own value (`reset prios`, or typed) ends
+    -- the swap; its mark would hide each number that is typed later. A name with no known own value has one now.
+    local own = restoreValue(set, aff)
+    if sets.echoes[aff] or (own and own ~= num) then return end
+    clearLive(aff)
+  end
   sets.baseline[set][aff] = num
 end
 
@@ -854,12 +1191,45 @@ end
 -- A new Lua state starts with currentCuringset "normal", whatever the server is on. Six classes
 -- switch to normal in levilogin and the rest do not, so until the game answers nothing may write.
 function ataxia_prioLoginStart()
-  ataxiaPrioSets.offline = nil
+  ataxiaPrioSets.offline, ataxiaPrioSets.typed = nil, nil
   ataxiaPrioSets.unknown = true
 end
 
 function ataxia_prioSetKnown()
-  ataxiaPrioSets.unknown = nil
+  ataxiaPrioSets.unknown, ataxiaPrioSets.typed = nil, nil
+end
+
+-- A SWITCH THAT WE DID NOT SEND (2026-12-24): `curingset switch infernal` typed by hand. classDetect's state does not follow
+-- it (its own rules decide when a fight changes the set), but a swap, a restore and a typed priority land in the set that the
+-- server is on: values of `normal` went into the infernal set, and one typed there counted as the player's own on `normal`.
+-- Trigger 815 brings the game's line; `ours` = one of our switchers sent it. The set is read like after any switch.
+function ataxia_prioSwitchSeen(name, ours)
+  local sets = ataxiaPrioSets
+  name = tostring(name or ""):lower()
+  if ours then sets.typed = nil; return false end
+  if name == "" or sets.offline then return false end
+  local due = ataxia_switchesDue and ataxia_switchesDue()
+  if not due and ataxia_curingSyncForeign then ataxia_curingSyncForeign(name) end
+  if sets.unknown then return false end -- also the curing sync (010) on its visits
+  if ataxia_bashProfileActive and ataxia_bashProfileActive() then
+    -- Typed during a hunt: the bash set is not the server's now, so the profile's swaps stay with it (008), and no value of
+    -- that set goes into this one.
+    local bash = ataxia.settings.bashcuring
+    if not due and not bash.away and not isBashSet(name) then bash.away = name end
+    return false
+  end
+  if due then landedIn(name) return false end -- ours comes after it and decides
+  if name == activeSet() then return false end
+  follow(name)
+  tempTimer(READ_RETRY_DELAY, function() readAgain(name, true) end)
+  return true
+end
+
+-- The sync wrote this row (010) or `reset prios` writes it (001; no `set`: the one we are on): it is the set's own value from
+-- now on, also under a swap.
+function ataxia_prioOwnWritten(set, aff, value)
+  local own = ataxiaPrioSets.baseline[set or ownSet() or ""]
+  if own then own[aff] = value end
 end
 
 -- Called last in levilogin, so a reply cannot predate the login's own switch. It sends no switch.
@@ -889,34 +1259,30 @@ function ataxia_prioLoginRead(tries)
       end
       return
     end
-    sets.unknown = nil
+    sets.unknown, sets.typed = nil, nil
     classDetect.state.currentCuringset = cur
     -- The saved cache is the list of the set that was active at the last save.
     if cur ~= state then ataxia.curingprio = {} end
-    if cur ~= "normal" then
-      sets.retries[cur] = nil
-      readAgain(cur, true)
-    end
+    sets.retries[cur] = nil
+    readAgain(cur, true)
   end, true)
 end
 
 -- The profile has let go of the server and named the set it went to, so that set is known now. 008
--- calls this after its send, once the profile reads as off. It sends no switch, and a read only
--- when that set is a class set, or its swaps would stay off for the visit.
+-- calls this after its send, once the profile reads as off. It sends no switch, only the read: without
+-- it that set's swaps would stay off for the visit. It reads each time (2026-12-25): the lines of the hunt went into the mirror
+-- (719), and after a typed switch the mirror was that set's.
 function ataxia_prioBashReleased(name)
   local sets = ataxiaPrioSets
   -- With no link the send was lost and the server did not move.
-  if not sets.unknown or sets.offline then return end
+  if sets.offline then return end
   if not (classDetect and classDetect.state) then return end
   local set = name:lower()
-  local state = classDetect.state.currentCuringset
-  sets.unknown = nil
+  sets.unknown, sets.typed = nil, nil
   classDetect.state.currentCuringset = set
-  if set ~= state then ataxia.curingprio = {} end
-  if set ~= "normal" then
-    sets.retries[set] = nil
-    readAgain(set, true)
-  end
+  ataxia.curingprio = {}
+  sets.retries[set] = nil
+  readAgain(set, true)
 end
 
 function ataxia_showPrios(num)

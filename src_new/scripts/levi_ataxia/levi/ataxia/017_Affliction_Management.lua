@@ -548,6 +548,7 @@ end
 
 -- The give hooks of tarAffed and its siblings (below). Global names so that a test can see them; nothing else calls them.
 ataxia_giveBegin, ataxia_giveEnd = giveBegin, giveEnd
+ataxia_ownLine = ownLine   -- limb_hits_unorganised/002
 
 -- The count of horror on the target, from our own Unnamable lines. `true` is a horror that a party call gave
 -- (paAff): one stack. `false` is none. Both reached the arithmetic below as they were, and it threw.

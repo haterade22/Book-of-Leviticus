@@ -63,6 +63,8 @@ function affed(what) return ataxia.afflictions[what] end
 
 assert(pcall(dofile, SCR .. "misc_scripts/034_Decision_Log.lua"))
 assert(pcall(dofile, SCR .. "ataxia/003_Queueing_Related.lua"))
+selfLimbDamage = { config = {} }
+assert(pcall(dofile, SCR .. "self_limb_tracking/003_Parrying.lua")) -- ataxia_autoParryOn: no parry without it
 local W = ataxiaWhy
 local okCan = pcall(dofile, SCR .. "can(x)/001_Various__can_do__stuff.lua")
 assert(okCan, "can(x)/001")

@@ -182,6 +182,29 @@ describe("raised in the quiet moments (v4.7.815)", function()
       expect(M._shieldDefers("n")).toBeFalse()
     end
   end)
+  -- The review of 2026-12-24: at 14:49:32 (OURS) a Matic went at the door, its 1.8 s of balance refused the raise in M._exploreMove, and the
+  -- first blows of the room hit us. The real card layer (basher/010) with the real shield and the real gate.
+  it("before a card that is drawn at the door: the raise, then the draw; not prone or bound", function()
+    dofile(SCR .. "basher/010_Mnemosyne_Legend_Deck.lua")
+    ldm = { deck = {}, state = {}, getCharges = function() return 3 end }
+    local function door(full, aff)
+      world(full); ataxiaTemp.ldeckListed = { Seasone = true, Matic = true }; ataxiaTemp.mnemLdeckAt = {}
+      if aff then ataxia.afflictions[aff] = true end
+      return ataxiaBasher_ldeckBeforeDoor(4), table.concat(sent, "|")
+    end
+    local waits, out = door(true)
+    expect(waits).toBeTrue(); expect(out).toBe(BS .. "|queue add freestand ldeck draw seasone elixir")
+    gmcp.Char.Vitals.bal = "0"; raised(); sent = {}
+    ataxiaBasher_mnemLdeckConfirm("Seasone")
+    expect(ataxiaBasher_ldeckBeforeDoor(4)).toBeTrue()
+    expect(table.concat(sent, "|")).toBe("queue add freestand ldeck draw matic") -- it is up: no second raise
+    waits, out = door(false)
+    expect(waits).toBeTrue(); expect(out).toBe("queue add freestand ldeck draw seasone elixir")
+    for _, aff in ipairs({ "prone", "webbed" }) do
+      waits, out = door(true, aff)
+      expect(waits).toBeFalse(); expect(out).toBe("")
+    end
+  end)
   it("not again on a retry, not while one is up, not through a door we walked, not for a tactical move", function()
     world(true); M._exploreMove("n"); clock = clock + 5; sent = {}
     M._exploreMove("n", true); expect(raises()).toBe(0)

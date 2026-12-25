@@ -1,0 +1,49 @@
+TALISMAN INFO <keyword>, asked of the live game on 2026-12-24 at 19:10 (4.7.854). The prompt lines are left out.
+Two of the four (aeyr, thoth) have no "Description:" line: their last line is "Set:".
+
+## TALISMAN INFO aeyr
+Name: a spool of living mana
+Keyword: aeyr
+Brief: Possession of this spool of living mana shall cause your critical hits to restore 2% of your mana.
+Pieces:
+(1) the core for a spool of living mana (manaspoolcore), level 1
+(1) the thread for a spool of living mana (manaspoolthread), level 1
+(1) the winding for a spool of living mana (manaspoolwinding), level 1
+(1) the essence for a spool of living mana (manaspoolessence), level 1
+Set: fallenelders
+
+## TALISMAN INFO brainjar
+Name: a jar of withered brains
+Keyword: brainjar
+Brief: OPENing this jar will drive you to madness, subjecting you to the effects of insanity for two minutes.
+Pieces:
+(1) the pot for a jar of withered brains (brainjarpot), level 1
+(1) the contents of a jar of withered brains (brainjarbrains), level 1
+(1) the preserves for a jar of withered brains (brainjarpreserves), level 1
+(1) the label for a jar of withered brains (brainjarlabel), level 1
+Set: planes
+Description: OPENing this jar will drive you to madness, subjecting you to the effects of insanity for two minutes.
+
+## TALISMAN INFO golemgateway
+Name: an iron gateway
+Keyword: golemgateway
+Brief: Open this gateway within a house you own and a golem will come forth as one of your servants.
+Pieces:
+(1) the emblem for an iron gateway (gatewayemblem), level 1
+(1) a set of iron gates (gatewaygates), level 1
+(1) the frame for an iron gateway (gatewayframe), level 1
+(1) the bars for an iron gateway (gatewaybars), level 1
+Set: planes
+Description: Open this gateway within a house you own and a golem will come forth as one of your servants.
+
+## TALISMAN INFO thoth
+Name: a desiccated willow branch
+Keyword: thoth
+Brief: When you slay an adventurer while holding this branch, their soul shall be struck entirely silent until they are 
+resurrected. Carries a five minute cooldown.
+Pieces:
+(1) the bark for a desiccated willow branch (willowbranchbark), level 1
+(1) the wood for a desiccated willow branch (willowbranchwood), level 1
+(1) the leaves for a desiccated willow branch (willowbranchleaves), level 1
+(1) the silence for a desiccated willow branch (willowbranchsilence), level 1
+Set: fallenelders

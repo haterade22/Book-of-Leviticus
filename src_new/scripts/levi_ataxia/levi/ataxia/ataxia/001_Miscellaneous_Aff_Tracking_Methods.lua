@@ -326,17 +326,18 @@ function paAff(affGave)
 	if type(affGave) ~= "string" then return end
 	local word = affGave:lower()
 	local aff = venom_to_affliction[word] or word
-	if not haveAff(aff) then
-		cecho(" <green>+"..aff.."+")
-	end
 	-- One that only time cures needs its clock (017): no cure line will take it off.
 	-- A call is no hit line of ours: no block line after it takes it back (017, "the next-line link").
 	ataxiaTemp = ataxiaTemp or {}
 	ataxiaTemp.giveNoLink = true
 	local ok, err = pcall(function()
-		if ataxia_TARGET_AFF_SECONDS and ataxia_TARGET_AFF_SECONDS[aff] and ataxia_tarAffTimed then
+		local timed = ataxia_TARGET_AFF_SECONDS and ataxia_TARGET_AFF_SECONDS[aff] and ataxia_tarAffTimed
+		local had = haveAff(aff)
+		local late = not timed and ataxia_lateCallV3(aff)
+		if not had and (not late or haveAff(aff)) then cecho(" <green>+"..aff.."+") end   -- not for one that his cure took already
+		if timed then
 			ataxia_tarAffTimed(aff)
-		else
+		elseif not late then
 			tarAffed(aff)
 		end
 	end)
@@ -406,6 +407,10 @@ end
 -- erAff (tAffs, the "target cured aff" event, the display), or leaves that to a trigger that
 -- already does it on the same line (other_things_fading/002 for lovers). Either order works,
 -- because aff is left out of the comparison.
+--
+-- Two notes for the late party call (below): the record of that eat, smoke or focus is narrowed to aff also when something
+-- else changed the branches in between, and a tree, a class cure or a reset in between ends the link (lastRandomCure = nil),
+-- because the line can then name their work.
 ataxia_KNOWN_CURE_WINDOW = 0.5
 
 local function knownCureCopy(states)
@@ -454,8 +459,11 @@ function ataxia_randomCureV3(kind, who, cure)
 		return cure()
 	end
 	local before = knownCureCopy(afflictionStatesV3)
+	local was = ataxiaTemp.tarCuresV3
 	cure()
+	local cures = ataxiaTemp.tarCuresV3
 	ataxiaTemp.lastRandomCure = {
+		noted = cures ~= was and cures and cures[#cures] or nil,   -- what this cure noted for a late party call (below)
 		kind = kind,
 		who = type(who) == "string" and who:lower() or nil,
 		at = getEpoch(),
@@ -471,6 +479,8 @@ function ataxia_knownCureV3(kind, who, aff)
 	if r.kind ~= kind or type(who) ~= "string" or r.who ~= who:lower() then return false end
 	if getEpoch() - r.at > ataxia_KNOWN_CURE_WINDOW then return false end
 	if type(afflictionStatesV3) ~= "table" then return false end
+	-- It took aff and nothing else: a call just after it is weighed with that.
+	if r.noted then r.noted.list, r.noted.weigh = { aff }, nil end
 	if knownCureKey(afflictionStatesV3, aff) ~= knownCureKey(r.after, aff) then return false end
 
 	local proved, negconf = knownCureKind(kind)
@@ -496,5 +506,191 @@ function ataxia_knownCureV3(kind, who, aff)
 	rebuildCacheV3()
 	syncToOldSystemV3()
 	updateAffDisplayV3()
+	return true
+end
+
+-- A PARTY CALL COMES AFTER THE HIT IT NAMES (2026-12-24). OURS, 2026-12-02_104923_Harkon.log:4085-4099: an ally's paralysis lands
+-- on Haeron at .025, Haeron eats bloodroot at .111, the call comes at .207, and Haeron touches the tree at .300, which paralysis
+-- forbids. The call gave the paralysis again, for certain, though the eat had taken it.
+-- Was the hit in front of the cure or behind it? OURS, 158 calls in 25 fights whose hit line a trigger read too: with the cure
+-- under 0.05 s before the call in front 17 of 17, 0.05-0.10 s 19 of 22, 0.10-0.20 s 7 of 11, 0.20-0.25 s 5 of 11, 0.25-0.40 s
+-- 6 of 20, 0.40-1.20 s 3 of 77 (tools/tracker_truth.py --calls). So its share falls in a straight line to 0 at ataxia_CALL_LATE.
+-- The branches after a late call are both pictures, each with its share: the hit in front of the cure, which then takes its one
+-- affliction again, and the hit behind it. With several cures in that time the hit can stand in front of each of them.
+ataxia_CALL_LATE = 0.48
+local CALL_ONE_HIT = 0.03   -- calls this close together name one hit (two venoms on one prompt): they stand at one place
+-- Branches x 2 for each called hit: over this the call is given as before. OURS, 249 late calls in 71 fights: never over 40, never
+-- over 1 ms. With 12 afflictions on him, three trees and three hits one call took 0.6 s.
+local CALL_WORK = 64
+-- tarAffed or applyAffV3 does more for these than add them to each branch.
+local CALL_OWN_WAY = { burning = true, frozen = true, transfixation = true, sleep = true }
+
+-- The cure functions of V3 (007, 008) call this right before they branch: what the cure can take (`weigh`: with which weights,
+-- nil = evenly), and `proved`, the affliction that the action itself showed absent. applyAffV3 (007) adds to `since` what landed after it.
+function ataxia_noteCureV3(list, proved, weigh)
+	ataxiaTemp = ataxiaTemp or {}
+	local old, now, cures = ataxiaTemp.tarCuresV3, getEpoch(), { who = target, calls = {} }
+	if old and old.who == target and #old.calls == 0 then
+		for _, r in ipairs(old) do
+			if now - r.at < ataxia_CALL_LATE then cures[#cures + 1] = r end
+		end
+	end
+	cures[#cures + 1] = { at = now, list = list, proved = proved, weigh = weigh, before = knownCureCopy(afflictionStatesV3), since = {} }
+	ataxiaTemp.tarCuresV3 = cures
+end
+
+-- The cure takes one of what each branch holds, and then what landed since it is there.
+local function cureOnce(states, r)
+	local out = {}
+	for _, s in ipairs(states) do
+		local held = {}
+		for _, aff in ipairs(r.list) do
+			if s.affs[aff] then held[#held + 1] = aff end
+		end
+		if #held == 0 then out[#out + 1] = s end
+		local weights = r.weigh and #held > 1 and r.weigh(held)
+		for i, aff in ipairs(held) do
+			local b = knownCureCopy({ s })[1]
+			b.affs[aff] = nil
+			b.prob = s.prob * (weights and weights[i] or 1 / #held)
+			out[#out + 1] = b
+		end
+	end
+	for _, s in ipairs(out) do
+		for aff in pairs(r.since) do s.affs[aff] = true end
+	end
+	return out
+end
+
+-- The action rules out the branches that hold what it proved absent. All of them hold it: he had it off in a way that we did not
+-- see. Only a branch in which a called hit brought it ("\1k" = hit k has landed) goes all the same: that hit cannot have stood there.
+local function ruledOut(states, proved, calls)
+	local out = {}
+	for _, s in ipairs(states) do
+		if not (proved and s.affs[proved]) then out[#out + 1] = s end
+	end
+	if #out > 0 then return out end
+	for _, s in ipairs(states) do
+		local brought = false
+		for k, hit in ipairs(calls) do brought = brought or (s.affs["\1" .. k] and table.contains(hit.affs, proved)) end
+		if not brought then s.affs[proved], out[#out + 1] = nil, s end
+	end
+	return out
+end
+
+-- These branches as V3's own, their sum 1 again. False = nothing is left of them.
+local function settle(states)
+	local sum = 0
+	for _, s in ipairs(states) do sum = sum + s.prob end
+	if sum <= 0 then return false end
+	for _, s in ipairs(states) do s.prob = s.prob / sum end
+	afflictionStatesV3 = states
+	deduplicateStatesV3()
+	pruneStatesV3()
+	return true
+end
+
+-- How likely did the called hit stand in front of this cure? (no cure = behind them all)
+local function shareBefore(hit, cure)
+	return cure and math.max(0, 1 - (hit.at - cure.at) / ataxia_CALL_LATE) or 1
+end
+
+-- The branches now, with each called hit at every place where it can have landed. A branch in which hit k has landed carries a
+-- mark, so all places are gone through once, and equal branches are one (every combination of places on its own: 1.4 s for one call).
+local function withCalls(cures)
+	local states = knownCureCopy(cures[cures.first].before)
+	for i = cures.first, #cures + 1 do
+		for k, hit in ipairs(cures.calls) do
+			local was = i > cures.first and shareBefore(hit, cures[i - 1]) or 0
+			local chance = was < 1 and (shareBefore(hit, cures[i]) - was) / (1 - was) or 0
+			if chance > 0 then
+				for n = 1, #states do
+					local s = states[n]
+					if not s.affs["\1" .. k] then
+						local b = chance < 1 and knownCureCopy({ s })[1] or s
+						b.affs["\1" .. k] = true
+						for _, aff in ipairs(hit.affs) do b.affs[aff] = true end
+						if b ~= s then
+							b.prob, s.prob = s.prob * chance, s.prob * (1 - chance)
+							states[#states + 1] = b
+						end
+					end
+				end
+			end
+		end
+		if cures[i] then
+			afflictionStatesV3 = cureOnce(ruledOut(states, cures[i].proved, cures.calls), cures[i])
+			deduplicateStatesV3()
+			states = afflictionStatesV3
+		end
+	end
+	for _, s in ipairs(states) do
+		for k = 1, #cures.calls do s.affs["\1" .. k] = nil end
+	end
+	return states
+end
+
+-- The same branches with the same chances? (By number and not as text: a chance on the edge of a rounding is no change.)
+local function sameBranches(a, b)
+	local sums = {}
+	for _, s in ipairs(a) do local h = hashAffsV3(s.affs); sums[h] = (sums[h] or 0) + s.prob end
+	for _, s in ipairs(b) do local h = hashAffsV3(s.affs); sums[h] = (sums[h] or 0) - s.prob end
+	for _, rest in pairs(sums) do
+		if math.abs(rest) > 1e-6 then return false end
+	end
+	return true
+end
+
+-- How far back do the records explain the branches that V3 has now? Something else changed them after a cure: only what is newer counts.
+local function firstCure(cures, real)
+	local first = #cures + 1
+	for i = #cures, 1, -1 do
+		local states, after = cureOnce(knownCureCopy(cures[i].before), cures[i]), cures[i + 1]
+		if after then states = ruledOut(states, after.proved, {}) end
+		if not settle(states) or not sameBranches(afflictionStatesV3, after and after.before or real) then break end
+		first = i
+	end
+	return first
+end
+
+--- True = the called affliction is in the branches, weighed with his last cures. False = no such cure, or something else changed
+--- the branches since it: the caller gives it as before.
+function ataxia_lateCallV3(aff)
+	local cures = ataxiaTemp and ataxiaTemp.tarCuresV3
+	if not cures or cures.who ~= target or CALL_OWN_WAY[aff] or table.contains(simpleTrackAffsV3, aff) then return false end
+	-- A counted horror keeps its number, and sensitivity takes a deafness off first (tarAffed, 017).
+	if (aff == "horror" and tonumber(tAffs.horror)) or (aff == "sensitivity" and tAffs.deafness) then return false end
+	local now, real, calls = getEpoch(), afflictionStatesV3, cures.calls
+	local hit, new = calls[#calls], false
+	if not (hit and now - hit.at < CALL_ONE_HIT) then hit, new = { at = now, affs = {} }, true end
+	if #cures[#cures].before * 2 ^ (#calls + (new and 1 or 0)) > CALL_WORK then return false end
+	if #calls == 0 then
+		cures.first = firstCure(cures, real)
+	elseif cures.first <= #cures and not (settle(withCalls(cures)) and sameBranches(afflictionStatesV3, real)) then
+		cures.first = #cures + 1   -- for good: until his next cure each call is given as before
+	end
+	afflictionStatesV3 = real
+	local can = false
+	for i = cures.first, #cures do
+		can = can or (now - cures[i].at < ataxia_CALL_LATE and table.contains(cures[i].list, aff))
+	end
+	if not can then return false end
+	if new then calls[#calls + 1] = hit end
+	hit.affs[#hit.affs + 1] = aff
+	if not settle(withCalls(cures)) then
+		afflictionStatesV3 = real   -- his action speaks against every place in front of it, and none is left behind it
+		hit.affs[#hit.affs] = nil
+		if new then calls[#calls] = nil end
+		return false
+	end
+	rebuildCacheV3()
+	syncToOldSystemV3()
+	updateAffDisplayV3()
+	affLastConfirmedV3[aff] = getEpoch()   -- its clock (pruneStaleAffsV3), also when the chance is small
+	if getAffProbabilityV3(aff) >= 0.3 then
+		affTimers[aff] = getEpoch()
+		raiseEvent("tar afflicted", { aff })
+		checkTargetLocks()
+	end
 	return true
 end

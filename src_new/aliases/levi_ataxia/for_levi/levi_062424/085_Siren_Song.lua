@@ -12,4 +12,5 @@ command: ''
 packageName: ''
 ]]--
 
+if not ataxia_ownOnly("a bottle") then return end
 send("queue add free open bottle527390")

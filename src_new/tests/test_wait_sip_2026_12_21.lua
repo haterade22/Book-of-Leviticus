@@ -476,7 +476,7 @@ describe("the early way back in behind our wall (009 S._funnelEarly)", function(
   -- A pull of three behind our wall, `sec` s after we landed.
   local function wall(sec, hp)
     world(); vit(hp or 95)
-    S.state, S.mode, S.funnelAt = "funnel", "wall", clock - sec
+    S.state, S.mode, S.funnelAt, S.wallRaised[300] = "funnel", "wall", clock - sec, true
     S.entrySnap[300] = { n = 3, kinds = { "iron malagma", "pit demon", "pit demon" } }
   end
   local real, went = S._beginReenter, 0
@@ -647,6 +647,126 @@ describe("Physical Stimulant: a health sip cures (v4.7.822)", function()
     expect(TL.anyMatches(pats, CURED)).toBeTrue(); expect(TL.anyMatches(pats, "The elixir heals and soothes you.")).toBeFalse()
   end)
   M._heldBoons = heldBefore
+end)
+
+-- T105, v4.7.853. OURS, nine wades 2026-12-21 to 24: 72 idle sip balances under a recklessness that the game had not told, 0 sips of the server; the
+-- death of 2026-12-24 14:58:43 had the sip free for its last 2.3 s.
+describe("health that recklessness hides from the server (mnemosyne/030 M._hiddenSip, basher/018, 004)", function()
+  local real = { ataxiaBasher_towerBoon, bashStats, M.priest, M._heldBoons, M._fractureStacks, ataxiaBasher.enabled, ataxia_prioAff, ataxia_permanentAff }
+  ataxiaBasher_towerBoon, ataxia_prioAff, ataxia_permanentAff = function() return false end, nil, nil
+  dofile(SCR .. "004_Aff_gains_losses.lua")
+  local function full() vit(100, 100) end
+  -- A fight: real health `hp` and mana `mp`, then the prompt reads full, and a hidden affliction comes (trigger 715).
+  local function hidden(hp, mp)
+    world(); ataxia.denizensHere = { [5] = "a lava wyrm" }; M.priest, M._heldBoons, M._fractureStacks, bashStats = nil, nil, nil, nil
+    ataxiaBasher.enabled = true
+    vit(hp, mp); ataxia_hiddenHpTick(); clock = clock + 0.5
+    full(); ataxia_hiddenHpTick(); sent = {}; timers = {}
+    gotUnknownAff(); run(0.1)
+  end
+  it("the 10 s after a cure of Physical Stimulant do not stop it", function()
+    ataxiaTemp.mnemStimAt = nil; hidden(90); expect(sips()).toBe("")
+    ataxiaTemp.mnemStimAt = clock - 1; ataxiaTemp.hiddenHp.hp = 5000; event(); run(0.1); expect(sips()).toBe("sip health"); ataxiaTemp.mnemStimAt = nil
+  end)
+  it("a predicted one: we sip by the estimate, again at the next balance, and never two", function()
+    hidden(60); expect(sips()).toBe("sip health")
+    expect(row("sip health").why).toBe("a recklessness that the server does not know hides our health: the estimate is 60%")
+    event(); run(1); expect(sips()).toBe("sip health")
+    game(USED, "The elixir heals and soothes you."); event(); run(1); expect(sips()).toBe("sip health")  -- 72%
+    clock = clock + 2.5; game(GAINED, "You may drink another health or mana elixir."); run(0.1); expect(sips()).toBe("sip health,sip health")
+    game(USED, "The elixir heals and soothes you."); clock = clock + 4.4; ataxiaTemp.recklessPredictedAt = clock
+    game(GAINED, "You may drink another health or mana elixir."); run(0.1); expect(sips()).toBe("sip health,sip health") -- 84%: over the line
+  end)
+  it("one that the game told, Bravado, and health that we see: the server's own", function()
+    hidden(60); world(); vit(60); ataxia_hiddenHpTick(); full(); ataxia.afflictions.recklessness = true
+    expect((M._hiddenSip())).toBeFalse(); event(); run(0.2); expect(sips()).toBe("")
+    world(); full(); ataxiaBasher_bravado = function() return true end; expect(ataxia_recklessTold()).toBeTrue(); expect((M._hiddenSip())).toBeFalse()
+    ataxiaBasher_bravado = nil; world(); vit(60); expect((M._hiddenSip())).toBeFalse(); expect(ataxia_recklessTold()).toBeFalse()
+    ataxia.afflictions.recklessness = 0; expect(ataxia_recklessTold()).toBeFalse()
+  end)
+  it("over the server's line nothing goes until the fight has taken the estimate under it", function()
+    hidden(90); expect(sips()).toBe("")
+    bashStats = { lastDamageAt = clock }
+    for _ = 1, 3 do run(1); event(); run(0.1) end
+    expect(sips()).toBe("sip health"); expect(row("sip health").why).toContain("the estimate is 7")
+  end)
+  it("in a tumble and in an escape it goes, as the server's own does", function()
+    hidden(60); sent, ataxiaTemp.mnemWaitSip = {}, nil
+    ataxiaTemp.tumbleDir = "n"; S._pendingFree = true; M.explore.moving = true
+    expect(M._hiddenSip()).toBeTrue()
+  end)
+  it("not while something stops the drink, and the row says what", function()
+    for _, c in ipairs({ { "stun", function() ataxia.afflictions.stun = true end }, { "anorexia", function() ataxia.afflictions.anorexia = true end },
+      { "aeon", function() ataxia.afflictions.aeon = true end }, { "curing is paused", function() ataxia.settings.paused = true end },
+      { "sipping is off", function() ataxiaTemp.sipping = { on = false, src = "typed" } end },
+      { "Stone Stomach", function() M._heldBoons = function() return { ["Stone Stomach"] = true } end end },
+      { "the fractures need the elixir balance", function() M._fractureStacks = function() return 2, "skull" end end } }) do
+      hidden(60); sent, rows, ataxiaTemp.mnemWaitSip = {}, {}, nil; c[2]()
+      expect((M._hiddenSip())).toBeFalse(); expect(sips()).toBe(""); expect(row("hold").why).toContain(c[1])
+      local n = #rows; M._hiddenSip(); expect(#rows).toBe(n)
+    end
+    hidden(45); sent, ataxiaTemp.mnemWaitSip = {}, nil; M._fractureStacks = function() return 2, "skull" end
+    expect(M._hiddenSip()).toBeTrue()                                                                     -- under half: health before the fractures
+    hidden(60); sent, ataxiaTemp.mnemWaitSip = {}, nil; ataxiaTemp.sipUsedAt = clock; ataxia.vitals.sipbal = false; expect((M._hiddenSip())).toBeFalse()
+    hidden(60); sent, ataxiaTemp.mnemWaitSip = {}, nil; ataxiaCureWatch = { out = function(f) return f == "health" end }; expect((M._hiddenSip())).toBeFalse()
+    hidden(60); sent, ataxiaTemp.mnemWaitSip = {}, nil; ataxiaBasher.inMnemosyne = false; expect((M._hiddenSip())).toBeFalse(); ataxiaBasher.inMnemosyne = true
+  end)
+  it("mana by its last real reading, once a stretch: after health, but first where a corrupted priest can come and it is under 60%", function()
+    hidden(90, 70); expect(sips()).toBe("sip mana"); expect(row("sip mana").why).toContain("the estimate is 90%, mana was 70%")
+    hidden(90, 90); ataxiaTemp.mpBelowMax = { at = clock - 61, mp = 7000, max = 10000 }; expect((M._hiddenSip())).toBeFalse()  -- a reading of a minute ago
+    ataxiaTemp.mpBelowMax.at = clock - 59; expect((M._hiddenSip())).toBeTrue()
+    ataxiaTemp.mnemWaitSip = nil; expect((M._hiddenSip())).toBeFalse()
+    hidden(60, 70); expect(sips()).toBe("sip health")
+    local function priest(hp, mp)
+      hidden(hp, mp); sent, ataxiaTemp.mnemWaitSip, ataxiaTemp.hiddenManaSip = {}, nil, nil
+      M.priest = { holds = function() return true end }; M._hiddenSip(); return sips()
+    end
+    expect(priest(60, 55)).toBe("sip mana"); expect(priest(45, 55)).toBe("sip health"); expect(priest(60, 62)).toBe("sip health")
+  end)
+  it("an idle sip balance proves nothing then: the estimate is not lifted to the line; with a told one it is, unless something stops the sip", function()
+    local function floor(set) hidden(60); full(); ataxia.vitals.sipbal, ataxiaTemp.sipBalAt = true, clock - 5; set(); return (ataxia_hiddenHpProvenPct()) end
+    expect(floor(function() end)).toBeNil(); expect(ataxia_hiddenHpp()).toBe(60)
+    expect(floor(function() ataxia.afflictions.recklessness = true end)).toBe(80)
+    for _, k in ipairs({ "stun", "aeon", "anorexia" }) do
+      expect(floor(function() ataxia.afflictions.recklessness = true; ataxia.afflictions[k] = true end)).toBeNil()
+    end
+  end)
+  local function jump(hp, mp, o)
+    o = o or {}
+    world(); ataxia.denizensHere = { [5] = "a lava wyrm" }; ataxiaBasher.enabled = true
+    if o.out then ataxiaBasher.inMnemosyne = false end
+    vit(hp, mp); ataxia_hiddenHpTick(); clock = clock + (o.age or 0.4)
+    vit(o.hp or 100, o.mp or 100); ataxia_hiddenHpTick()
+    if o.text then o.text() end
+    run(0.2); ataxiaBasher.inMnemosyne = true
+    return table.concat(sent, "|"):find("curing predict recklessness", 1, true) ~= nil
+  end
+  it("a jump to exactly full health and mana with no heal: nobody named it, we do, and the sip follows", function()
+    expect(jump(55, 80)).toBeTrue(); expect(ataxia_healthHidden()).toBe("recklessness"); expect(ataxia_hiddenHpp()).toBe(55); run(0.1); expect(sips()).toBe("sip health")
+    expect(jump(95, 75)).toBeTrue()                                                                       -- the mana alone
+    expect(jump(82, 85)).toBeFalse(); expect(jump(55, 80, { hp = 99 })).toBeFalse(); expect(jump(55, 80, { hp = 140 })).toBeFalse(); expect(jump(55, 80, { mp = 99 })).toBeFalse()
+    expect(jump(55, 80, { age = 6 })).toBeFalse(); expect(jump(55, 80, { out = true })).toBeFalse()
+    expect(jump(55, 80, { text = function() game(USED, "The elixir heals and soothes you.") end })).toBeFalse()
+    expect(jump(55, 80, { text = function() game("balances/004_Potash_Moss_Used.lua", "You feel your health and mana replenished.") end })).toBeFalse()
+    expect(jump(55, 80, { text = function() ataxia_hiddenHpReset("we died"); vit(100, 100); ataxia_hiddenHpTick() end })).toBeFalse()
+    expect(ataxiaTemp.mpTrusted.mp).toBe(ataxiaTemp.mpTrusted.max); expect(ataxiaTemp.mpBelowMax).toBeNil()  -- nor is our mana from before the death known now
+    expect(jump(55, 80, { text = function() ataxia_fullHealSent() end })).toBeFalse()                       -- a Blademaster's SHIN PHOENIX
+    expect(jump(55, 80, { text = function() ataxia_fullHealSent(); ataxiaTemp.fullHealAt = clock - 6 end })).toBeTrue()
+    local realShin, shin = ataxiaBasher_shinNow, 80
+    ataxiaBasher_shinNow = function() return shin end
+    local refused = jump(55, 80, { text = function() ataxia_fullHealSent() end })                                 -- the shin is still there: the game refused it
+    shin = 0
+    local worked = jump(55, 80, { text = function() ataxia_fullHealSent() end })
+    ataxiaBasher_shinNow = realShin
+    expect(refused).toBeTrue(); expect(worked).toBeFalse()
+    expect(jump(55, 80, { text = function() vit(60, 100) end })).toBeFalse()                               -- not full any more 0.05 s later
+    expect(jump(55, 80, { text = function() ataxia.afflictions.recklessness = true end })).toBeFalse()     -- the game told it in the same packet
+  end)
+  it("the death of 2026-12-24 14:58:43: 2.3 s with a free sip, and now it goes", function()
+    hidden(47, 80); expect(sips()).toBe("sip health"); expect(ataxiaTemp.mnemWaitSip.at - ataxiaTemp.recklessPredictedAt < 0.1).toBeTrue()
+  end)
+  ataxiaBasher_towerBoon, bashStats, M.priest, M._heldBoons, M._fractureStacks = real[1], real[2], real[3], real[4], real[5]
+  ataxiaBasher.enabled, ataxia_prioAff, ataxia_permanentAff = real[6], real[7], real[8]
 end)
 
 end)

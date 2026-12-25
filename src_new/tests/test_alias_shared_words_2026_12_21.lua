@@ -18,10 +18,13 @@ local function alias(file)
 end
 
 dofile("src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/002_System_Class_Functions.lua")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/038_Own_Items.lua")
 
-local function press(a, b, cls)
+local function press(a, b, cls, name)
   did = {}
-  gmcp = { Char = { Status = { class = cls } } }
+  gmcp = { Char = { Status = { class = cls, name = name } } }
+  ataxiaBasher = { jabBash = true }
+  ataxiaEcho, ataxia_saveSettings = function() end, function() end
   ataxiaTemp = { class = cls }
   target = "Someone"
   send = function(c) did[#did + 1] = c end
@@ -57,7 +60,8 @@ describe("one word, two aliases: one press acts once", function()
 
   it("gu: the dragon's gut, else the egg", function()
     local d, e = "043_GUT.lua", "egghunt/001_GET_EGG.lua"
-    expect(press(d, e, "Blue Dragon")).toBe("kconfig bashing attackcommand stand/wield shield/gut &tar")
+    expect(press(d, e, "Blue Dragon", "Leviticus")).toBe("kconfig bashing attackcommand stand/wield shield/gut &tar")
+    expect(press(d, e, "Blue Dragon", "Somebody")).toBe(""); expect(ataxiaBasher.jabBash).toBeFalse() -- the basher's own setting
     expect(press(d, e, "Bard")).toBe("queue addclear free get tumtum")
   end)
 

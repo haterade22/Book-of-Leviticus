@@ -11,8 +11,10 @@ Test: tools/test_publish_public.py.
 """
 import argparse
 import os
+import re
 import subprocess
 import sys
+import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = "haterade22/Book-of-Leviticus"
@@ -39,20 +41,19 @@ def snapshot(source, url, title):
     return run(["git", "commit-tree", tree, "-m", title] + (["-p", parent] if parent else []), env), parent
 
 
-def notes(version):
-    """The bullets of the version in CHANGELOG.md, without the "How:" part."""
-    out, on = [], False
+def notes(version, last):
+    """The bullets of the version in CHANGELOG.md, without the "How:" part, and the title of each version between it and `last`, the newest public release."""
     with open(os.path.join(ROOT, "CHANGELOG.md"), encoding="utf-8") as f:
-        for line in f:
-            if line.startswith("## "):
-                if on:
-                    break
-                on = "- v%s:" % version in line
-            elif on and line.startswith("**How:"):
-                break
-            elif on:
-                out.append(line)
-    return "".join(out).strip() or "See CHANGELOG.md."
+        entries = re.split(r"(?m)^## [\d-]+ - (?=v[\d.]+:)", f.read())[1:]
+    names = [e.split(":", 1)[0] for e in entries]
+    if "v" + version not in names:
+        return "See CHANGELOG.md."
+    at = names.index("v" + version)
+    out = re.split(r"(?m)^(?:\*\*How:|## )", entries[at].partition("\n")[2])[0].strip() or "See CHANGELOG.md."
+    between = entries[at + 1:names.index(last)] if last in names else []
+    if between:
+        out += "\n\n**Also new since %s** (the details are in CHANGELOG.md):\n" % last + "\n".join("- " + e.partition("\n")[0].strip() for e in between)
+    return out
 
 
 def main():
@@ -76,7 +77,8 @@ def main():
     if state != "public" or actions != "false":
         sys.exit("STOPPED: %s is %s, workflows enabled: %s." % (REPO, state, actions))
     files = len(run(["git", "ls-tree", "-r", "--name-only", "HEAD"]).splitlines())
-    print("v%s: %d files -> %s" % (version, files, REPO))
+    last = run(["gh", "release", "list", "-R", REPO, "--limit", "1", "--json", "tagName", "--jq", ".[].tagName"])
+    print("v%s: %d files -> %s (the newest release there: %s)" % (version, files, REPO, last or "none"))
     if not go:
         print("Nothing sent. --go sends it.")
         return
@@ -85,7 +87,11 @@ def main():
     run(["git", "push", "-q", "--no-verify", url, "%s:refs/heads/main" % commit])  # our hook judges pushes to origin
     print("main is %s (parent: %s)" % (commit[:10], (parent or "none, or these files were out already")[:40]))
     if run(["gh", "release", "view", "v" + version, "-R", REPO], ok=True).returncode:
-        run(["gh", "release", "create", "v" + version, PACKAGE, "-R", REPO, "--target", commit, "-t", "v" + version, "-n", notes(version)])
+        with tempfile.TemporaryDirectory() as folder:  # in a file: Windows cuts a command at 32,767 characters
+            text = os.path.join(folder, "notes.md")
+            with open(text, "w", encoding="utf-8") as f:
+                f.write(notes(version, last))
+            run(["gh", "release", "create", "v" + version, PACKAGE, "-R", REPO, "--target", commit, "-t", "v" + version, "-F", text])
         print("release v%s made" % version)
     elif parent:  # the same version from a later commit
         run(["gh", "release", "upload", "v" + version, PACKAGE, "-R", REPO, "--clobber"])

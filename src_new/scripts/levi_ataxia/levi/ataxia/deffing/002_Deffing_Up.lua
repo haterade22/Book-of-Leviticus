@@ -50,8 +50,11 @@ function systemDefup(profile)
 		if ataxia.settings.defences.defup[profile] then
 			ataxia.settings.defences.current = profile
 			cur = ataxia.settings.defences.current
-			-- The profile of each class, for the notice after a class change (ataxia_classDefupNotice, below).
-			local cls = gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class
+			-- The profile of each class, for the notice after a class change (ataxia_classDefupNotice, below). ataxiaTemp.defupClass: a game
+			-- line named the class before GMCP did (trigger 021); GMCP's old class would keep the new class's profile (2026-12-24).
+			local cls = ataxiaTemp and ataxiaTemp.defupClass or gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class
+			-- Whose profile it is: one save serves every character of the Mudlet profile (login/001 ataxia_loginProfile).
+			ataxia.settings.defences.currentOf = ataxia_myName and ataxia_myName() or nil
 			if cls then
 				ataxia.settings.defences.lastByClass = ataxia.settings.defences.lastByClass or {}
 				ataxia.settings.defences.lastByClass[cls] = profile

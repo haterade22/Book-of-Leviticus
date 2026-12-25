@@ -578,3 +578,25 @@ affliction. Not boon-gated -- Herald of Infirmity only adds 25%.
 **It REPLACES the swing** (unstated balance type in both ABs: appending risks a rejected swing after
 the age is spent), and it is a **REPLAY, not a hold** -- `queue addclearfull` deletes a held command
 on the next rebuild, which is why the first cut announced without ever casting.
+
+## Insidious: the attacks that hit go first (T107, 2026-12-24)
+
+The boon (a shrine's, Season 3; the run tracker's text, SINGLE): *"Your battlerage attacks deal 500% increased base damage."* While we hold it, `ataxiaBasher_rageHitsFirst()`
+(basher/001) puts the two abilities that only hit before the special, in the shared rotation, the crowd rotation (`ataxiaBasher_hitsFirstOrder`) and the Bard's: **the big hit, the small one,
+the special.** A denizen of `controlMobs` keeps the control first.
+
+- **The special waits while the big hit is off its cooldown.** It costs less (14 to 32 rage against 36), so while the rage climbs it was always payable first and took the rage of the big hit
+  (`docs/reviews/rca-insidious-order-2026-12-24.md`). No wait with a rage floor above 64, where the big hit can never be paid, or at a level that has none.
+- **The big hit before the small one**, so a free charge pays for the dearest ability.
+- **The culling blade keeps its place.** OURS, the first hit of a REAP without a critical: 4,928 (154, Runewarden) and 4,617 (144, Serpent) for the same 36 rage, and it strikes a second
+  denizen. OPEN: does the boon raise it? The item's text calls it "a special battlerage attack".
+- The Bard's charm and trill are the last resort, after both hits, and not from the doubled back position.
+- The Infernal's Soulshield is one of the specials that wait: it absorbs for 12 s, and then 9% of that comes back each second for 10 s (ABADMIN 2281).
+  Not when he is dying (`ataxiaBasher_dyingNow`: DYING FAST, or health at or under the escape line; v4.7.860): then it goes first, with one denizen too, and pays
+  only its own 20 rage, under the rage floor, as the Runewarden's Bulwark does. In an escape no battlerage goes, so no Soulshield (live check 987).
+
+**Why, OURS** (7 Runewarden records of 2026-12-21 to 23, hits without a critical, medians): Onslaught 5,215 (45 hits), Collide 1,606 (25 hits), a normal hit 3,410 (4,780 hits).
+Six times that is about 9 and 3 normal hits. INFERRED: "base damage" multiplies the whole hit. Not seen in a wade of ours.
+
+**What did not change:** the rotations with a tested order of their own. The Blademaster, Magi, Monk, Psion, Depthswalker and Runewarden spend most of their rage on damage already. The Golden
+Dragon does not: it banks for Deaden and Psidaze, an order that the maintainer set, so with Insidious it stays until he says otherwise.

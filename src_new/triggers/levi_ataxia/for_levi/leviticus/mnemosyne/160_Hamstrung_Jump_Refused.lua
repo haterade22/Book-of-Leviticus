@@ -36,7 +36,7 @@ patterns:
 
 -- HAMSTRUNG (2026-12-21; two lives on 2026-12-19). The game refuses a jump with the first line: 52 of 52 backflips of a
 -- Bard (OURS); for a leap or a mountjump 2 cases of another player, who queued both. The swarm answers a refused jump of
--- ours with ONE tumble (mnemosyne/009 S.onHamstrungRefusal), and goes back to the fast jump when the hamstring ends (the
+-- ours with ONE walk out or tumble (mnemosyne/009 S.onHamstrungRefusal, S._hurtWalks), and goes back to the fast jump when the hamstring ends (the
 -- second line; the GMCP removal comes first). It does nothing when no jump of ours is out: another command can print it.
 -- Not in trigger 345: the rest of that body is about two broken legs, and a hamstring breaks no leg.
 local S = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.swarm

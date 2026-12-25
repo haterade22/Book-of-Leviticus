@@ -53,14 +53,15 @@ that applies wins:
 
 1. `raid mindnet` is off: no call.
 2. `raid on`, or the area is `Annwyn`: call everyone.
-3. The area is exactly `Mhaldor` and the player is a city enemy: call, in a party or not.
+3. The area is our own city (`ataxia_inHomeCity`, misc_scripts/038; until 2026-12-24 it was exactly `Mhaldor` for everybody) and the player
+   is a city enemy: call, in a party or not.
 4. We are not in a party (`ataxia_inParty`, ataxia/016, since v4.7.700): no call. A list not read yet counts as in a party,
    because silence is the worse fault.
 5. The player is us or is on `ataxiaTemp.allies`: no call.
 6. Call if the player's city (`ataxiaNDB_getCitizenship`) differs from ours. `Unknown` and `Rogues` differ.
 
 The clan line (`clt6`), the alert and the box echo do not use this function. They stay with their old cases:
-raid on (alert), a city enemy in `Mhaldor` (all three), Annwyn (alert and box), a personal enemy (alert, and
+raid on (alert), a city enemy in our own city (the alert and the box; the clan line for Leviticus only), Annwyn (alert and box), a personal enemy (alert, and
 the box while bashing).
 
 **Known limit:** no code holds a party member list, so a rogue or foreign party member who is not an ally

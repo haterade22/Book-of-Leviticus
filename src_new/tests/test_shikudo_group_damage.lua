@@ -389,12 +389,15 @@ describe("the group damage route (shikudo/013)", function()
     expect(round()).toBe("queue addclear free wield staff489282;dispatch Sadey")
   end)
 
-  -- The city comes from the NDB, through the real ataxia_ndb/003 getter (shikudo.targetIsMhaldorian,
+  -- The city comes from the NDB, through the real ataxia_ndb/003 getter (shikudo.targetIsOwnCitizen,
   -- 006). This route read a global tCity that nothing ever assigned, so a Mhaldorian was dispatched.
   it("INCAPACITATE for a Mhaldorian the NDB knows; anyone else is dispatched", function()
     setup("Rain", { prone = true, crushedthroat = true }, { head = 100 })
     dofile(ROOT .. "scripts/levi_ataxia/levi/ataxia/ataxia_ndb/003_ataxiaNDB_API.lua")
     ataxiaNDB = { players = { Sadey = { city = "Mhaldor" } } }
+    dofile(ROOT .. "scripts/levi_ataxia/levi/ataxia/misc_scripts/038_Own_Items.lua") -- our own city is asked there (2026-12-24)
+    gmcp.Char.Status = gmcp.Char.Status or {}
+    gmcp.Char.Status.city = "Mhaldor (3)"
     shikudoDmg.dispatch()
     expect(round()).toBe("queue addclear free wield staff489282;incapacitate Sadey")
 

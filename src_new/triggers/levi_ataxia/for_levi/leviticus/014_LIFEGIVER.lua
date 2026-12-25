@@ -35,4 +35,5 @@ patterns:
   type: 0
 ]]--
 
-send("get lifegiver")
+-- Leviticus's own ring. Another player would pick up what lies there (2026-12-24).
+if ataxia_ownOnly() then send("get lifegiver") end

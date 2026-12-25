@@ -45,8 +45,6 @@ ALLOWLIST = {
     'levi_ataxia/for_levi/leviticus/185_Dart.lua': 2,
     'levi_ataxia/for_levi/leviticus/223_Strip_Shield_Reb.lua': 3,
     'levi_ataxia/for_levi/leviticus/224_Hammer_raze.lua': 1,
-    'levi_ataxia/for_levi/leviticus/269_LegSlash_Left.lua': 1,
-    'levi_ataxia/for_levi/leviticus/270_LegSlash_Right.lua': 1,
     'levi_ataxia/for_levi/leviticus/286_Deathblow_(Asthma).lua': 1,
     'levi_ataxia/for_levi/leviticus/2h_oppression/001_Warhammer_-_Devestate.lua': 1,
     'levi_ataxia/for_levi/leviticus/319_Back_to_life.lua': 1,

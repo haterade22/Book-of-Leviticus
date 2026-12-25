@@ -36,7 +36,9 @@ patterns:
   type: 1
 ]]--
 
-send("clan mmc tell Started prospect for - General "..gmcp.Room.Info.name.." in "..gmcp.Room.Info.area)
+if ataxia_ownOnly() then -- a clan of Leviticus (2026-12-24)
+  send("clan mmc tell Started prospect for - General "..gmcp.Room.Info.name.." in "..gmcp.Room.Info.area)
+end
 
 -- The reminder an hour later, nine lines as in 003_Prospect_Specific. It was a string with a missing ")" in each of
 -- seven calls, so it never compiled and no reminder ever came (found 2026-12-03).

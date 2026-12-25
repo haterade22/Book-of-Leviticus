@@ -34,8 +34,9 @@ packageName: ''
 --     start the hour; it is retried after LILY_RETRY. The same lesson as the Psion foresight: a
 --     long cooldown is stamped by the confirmation, never by the attempt.
 --   * CHECKED on every prompt (gmcp.Char.Vitals), so it happens whether or not we are bashing.
---   * SENT DIRECTLY, never queued: the basher's `queue addclearfull` would delete it, and dropping
---     is not an attack that needs to wait for anything.
+--   * SENT DIRECTLY, never queued by us: the basher's `queue addclearfull` would delete it.
+--   * ONLY WITH BALANCE AND EQUILIBRIUM (T125, 2026-12-24): the game puts a drop sent without them into the
+--     balance queue itself, and our next attack order deletes it there. The first prompt with both drops.
 --   * AS MANY AS WE CARRY: `ataxia.settings.lilyCount`, default 3 -- the three the old engage line
 --     sent and the three in the user's log. `drop lily` with none left is refused and harmless.
 --   * The engage path now asks the same question ("due?") instead of dropping unconditionally.
@@ -69,6 +70,7 @@ local LILY_RETRY = 300    -- an attempt with no drop line: try again after this 
 local LILY_ANSWER = 5   -- seconds after our send in which a refusal line is the answer to it
 local LILY_MISSES = 3     -- after this many attempts in a row with no drop line, try once an hour only
 local LILY_NONE_RETRY = 900  -- the game said we hold no lily: try again after this long
+local LILY_NEVER_RETRY = 86400 -- the same, for a player who never dropped one
 local STATUE = 68155      -- "A shattered statue" (mnemosyne/019 G.ROOM_STATUE): the wade is channelled there
 
 local function now() return (getEpoch and getEpoch()) or os.time() end
@@ -142,6 +144,9 @@ function ataxia_lilyDrop(reason, force)
     return false
   end
   ataxiaTemp.lilyParaNoted = nil
+  -- No echo and no stamp: a wait of a round, and the next prompt asks again. Not for `lily now`: he asked for it now.
+  local v = gmcp and gmcp.Char and gmcp.Char.Vitals
+  if not force and v and (v.bal == "0" or v.eq == "0") then return false end
   ataxiaTemp.lilyTriedAt = now()
   -- Counted up here and cleared by the drop line. A player who owns no lilies got three refusals every
   -- five minutes, for ever (v4.7.568).
@@ -176,6 +181,15 @@ function ataxia_lilyNone()
   local sentAt = tonumber(ataxiaTemp.lilyOpen)
   if not sentAt or now() - sentAt > LILY_ANSWER then return end
   ataxiaTemp.lilyOpen = nil
+  -- A player who never dropped one does not own any (2026-12-24): the drop is on for everybody, so he got three refusals at the
+  -- first login and more every hour. Today is enough; `lily on` and `lily now` end the wait.
+  local never = not ataxiaTemp.lilyDroppedAt and not (ataxia.settings and ataxia.settings.lilyDroppedAt)
+  if never and not ataxia_isMaintainer() then
+    ataxiaTemp.lilyHoldUntil = now() + LILY_NEVER_RETRY
+    ataxiaEcho("Glass lily: you hold none, so I stop for today. A lily gives a short critical boost when you drop it. "
+      .. "When you have some: <green>lily on<reset>. Never: <green>lily off<reset>.")
+    return
+  end
   ataxiaTemp.lilyHoldUntil = now() + LILY_NONE_RETRY
   if ataxiaEcho then
     ataxiaEcho("Glass lily: you hold none. I try again in " .. math.floor(LILY_NONE_RETRY / 60) .. " minutes.")

@@ -36,6 +36,7 @@ patterns:
   type: 2
 ]]--
 
+if ataxia_terminusRead then ataxia_terminusRead() end
 if updating_terminus_abilities then
 	deleteLine()
 	ataxia_Echo("Updated Terminus abilities.")

@@ -40,3 +40,6 @@ patterns:
 if ataxiaBasher_bashQueueFull then ataxiaBasher_bashQueueFull() end
 send("queue clear free")
 send("queue clear freestand")
+-- A step out of the swarm that waited in that queue goes again, behind the two clears (mnemosyne/009, v4.7.854).
+local S = ataxia and ataxia.mnemosyne and ataxia.mnemosyne.swarm
+if S and S.onQueueCleared then S.onQueueCleared() end

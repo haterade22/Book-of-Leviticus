@@ -36,8 +36,11 @@ patterns:
   type: 1
 ]]--
 
-send("clt8 Started prospect for - " ..matches[2].. " - at "..gmcp.Room.Info.name.." in "..gmcp.Room.Info.area)
-send("clan mmc tell Started prospectv2 for " .. matches[1] .. " at " .. gmcp.Room.Info.name .. " in " .. gmcp.Room.Info.area)
+-- Two clans of Leviticus. For another player clt8 is whatever clan stands eighth on his list (2026-12-24).
+if ataxia_ownOnly() then
+  send("clt8 Started prospect for - " ..matches[2].. " - at "..gmcp.Room.Info.name.." in "..gmcp.Room.Info.area)
+  send("clan mmc tell Started prospectv2 for " .. matches[1] .. " at " .. gmcp.Room.Info.name .. " in " .. gmcp.Room.Info.area)
+end
 
 tempTimer(3600, [[ataxiaEcho("PROSPECT AVAILABLE");ataxiaEcho("PROSPECT AVAILABLE");ataxiaEcho("PROSPECT AVAILABLE");ataxiaEcho("PROSPECT AVAILABLE");ataxiaEcho("PROSPECT AVAILABLE");ataxiaEcho("PROSPECT AVAILABLE");ataxiaEcho("PROSPECT AVAILABLE");ataxiaEcho("PROSPECT AVAILABLE");ataxiaEcho("PROSPECT AVAILABLE")]])
 

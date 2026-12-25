@@ -470,7 +470,9 @@ return {
     { at = "15:37:34.015", prompt = true },
     { at = "15:37:34.097", prompt = true },
     { at = "15:37:34.579", den = {  } },
-    { at = "15:37:35.846", vit = { hp = 12866, bal = 0, eq = 1 } },
+    -- The balance of the FLY (2.0 s at 34.015) is back here: our bar "BALANCE: 1.927" prints at 35.846 in the text. The tool had put the bal = 0 of an
+    -- older decision row (corrected 2026-12-24).
+    { at = "15:37:35.846", vit = { hp = 12866, bal = 1, eq = 1 } },
     { at = "15:37:35.846", prompt = true },
     { at = "15:37:35.947", prompt = true },
     -- ours 15:37:36.525: swarm diagnose: healed by our own tracking (98%): one DIAGNOSE confirms before we land
@@ -550,18 +552,18 @@ return {
   },
   properties = {
     -- ANCHOR (passes on every branch): the replay lands where the live code landed -- the hover recovery in 70035 ends
-    -- healed at 15:37:38.526.
+    -- healed at 15:37:38.526. Since v4.7.851 it ends sooner (the prompt wakes the tick), so the window opens at 37.800.
     { name = "anchor: the hover recovery lands healed in 70035 at 15:37:38.526", anchor = true, at = "15:37:38.560",
       check = function(rec, ctx)
         local H = ctx.H
-        local rows = H.rows(rec, "15:37:38.500", "15:37:38.560", "swarm", "fully recovered")
+        local rows = H.rows(rec, "15:37:37.800", "15:37:38.560", "swarm", "fully recovered")
         if #rows == 0 then return false, "no landing", H.describe(H.rows(rec, "15:37:36.000", "15:37:38.560", "swarm"), "why") end
         return ctx.MAP.current == 70035 and ctx.S.state == "idle", "room " .. tostring(ctx.MAP.current) .. ", state "
           .. tostring(ctx.S.state) .. ": " .. rows[1].why
       end },
     -- ANCHOR: the hover held escape mode until the landing (armed by the DISENGAGE at 33.857 live, 33.202 here). Without it,
     -- "escape mode is off after the landing" would pass on a replay that never armed it (review of 2064de23).
-    { name = "anchor: escape mode is on in the recovery hover just before the landing", anchor = true, at = "15:37:38.500",
+    { name = "anchor: escape mode is on in the recovery hover just before the landing", anchor = true, at = "15:37:37.800",
       check = function(rec, ctx)
         local on = ataxiaTemp and ataxiaTemp.escapeMode
         local ok = on == true and ctx.S.state == "recovering" and ctx.MAP.current == 70035

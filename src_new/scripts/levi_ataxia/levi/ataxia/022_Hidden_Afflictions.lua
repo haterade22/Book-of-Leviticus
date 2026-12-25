@@ -256,9 +256,15 @@ for text, v in pairs(DIAG_TEXTS) do
   end
 end
 
+-- Wordings of the answer that AFFLICTION SHOW does not have, by hand. Of 2,541 answer rows (OURS, 12 raw wade records of 2026-12-21 to -24) the table above
+-- did not know three: this one (3 times), the bleeding and the Eye of Proteus, which are no afflictions of ours.
+local DIAG_ALSO = {
+  ["sprawled on the ground."] = "prone",
+}
+
 -- The game's text (lower case) a row of the answer is, and its affliction name(s); nil for a row that is none.
 function ataxia_diagnoseText(row)
-  local v = DIAG_TEXTS[row]
+  local v = DIAG_TEXTS[row] or DIAG_ALSO[row]
   if v then return row, v end
   for _, t in ipairs(DIAG_TEMPLATES) do
     if row:find(t.pat) then return t.text, t.v end
@@ -390,6 +396,9 @@ function ataxia_diagnoseAnswer(lines)
   local n = truth and 0 or #hidden
   a.unknown = (n > 0) and n or nil
   if ataxiaBasher_diagnoseAnswered then ataxiaBasher_diagnoseAnswered() end
+  if ataxiaBasher_eqTaken then ataxiaBasher_eqTaken() end -- no piece of the class's round took it (basher/002 pieceDue)
+  local swarm = ataxia.mnemosyne and ataxia.mnemosyne.swarm
+  if swarm and swarm.onDiagnoseAnswer then pcall(swarm.onDiagnoseAnswer) end -- the end of a recovery waits for it (009)
   if ataxia_decision then
     ataxia_decision("diagnose", "answer", string.format("the game named %d afflictions, %d not in our table%s: hidden count %d -> %d",
       named, #hidden, (#hidden > 0) and (" (" .. table.concat(hidden, ", ") .. ")") or "", before, n))

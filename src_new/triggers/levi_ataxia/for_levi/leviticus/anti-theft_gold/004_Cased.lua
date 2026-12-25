@@ -39,5 +39,6 @@ patterns:
 
 local sp = ataxia.settings.separator or ";"
 ataxia_boxEcho("Sneaky serpent roaming about", "black:tomato")
-send("queue addclear free search"..sp.."ql")
+-- Somebody else's pockets (pattern 2) cost another player the free queue and a SEARCH (2026-12-24): the box is enough.
+if ataxia_isMaintainer() or matches[1]:find("circles you,", 1, true) then send("queue addclear free search"..sp.."ql") end
 ataxiaBasher_alert("Normal")

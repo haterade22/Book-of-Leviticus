@@ -539,7 +539,8 @@ function MAP.onRoom(num, name, exits, moveDir)
   -- real exit dest for neighbours it already knows (visited rooms) and reports
   -- 0 otherwise, so on first arrival the FORWARD exit (from -> here) is still 0
   -- while the REVERSE exit (here -> from) already carries from's real num. Try:
-  -- explicit moveDir, then forward, then reverse, then the captured send.
+  -- explicit moveDir, then forward, then reverse, then the captured send. (OURS, 13 raw records of 2026-12-21 to 24: no exit was 0 in
+  -- 7,062 moves; each room named its unvisited neighbours by number too.)
   local dir = MAP.normDir(moveDir)
   -- A CAPTURED DIRECTION THE ROOM WE LEFT HAS NO EXIT FOR IS NOT HOW WE CAME (2026-12-14, the phantom edge
   -- above `MAP._captureSend`: the funnel room had exits northeast and west, and the arrival was written as

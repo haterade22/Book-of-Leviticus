@@ -98,6 +98,7 @@
     "pariah"
   ],
   "Lua.workspace.library": [],
+  "Lua.workspace.ignoreDir": [".vscode", "muddler_project"],
   "Lua.workspace.checkThirdParty": false,
   "Lua.telemetry.enable": false,
   "files.associations": {

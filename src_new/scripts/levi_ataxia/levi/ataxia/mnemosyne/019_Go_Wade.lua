@@ -509,7 +509,7 @@ function S.supplies(r)
       end
     else
       local low = res.rows[1]
-      say("supplies last one long wade (" .. #res.rows .. " cures; the tightest: " .. low.item .. " " .. low.have
+      say("supplies last one long wade (" .. #res.rows .. " cures; the tightest: " .. low.item .. " " .. low.all
         .. " of " .. low.need .. "). levi supplies shows the table.")
     end
     stage("food")

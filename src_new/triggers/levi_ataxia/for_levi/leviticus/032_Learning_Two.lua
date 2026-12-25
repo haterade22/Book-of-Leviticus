@@ -36,4 +36,5 @@ patterns:
 ]]--
 
 --tempTimer(4,[[send("learn 55 pestilence from drasmer")]])
-send("queue add eq learn 70 vodun from drasmer")
+-- 70 lessons at the tutor of the Dread Legates: the lessons of another player are his own (2026-12-24).
+if ataxia_ownOnly() then send("queue add eq learn 70 vodun from drasmer") end

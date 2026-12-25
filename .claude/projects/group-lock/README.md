@@ -37,7 +37,7 @@ round gives the truelock piece the target still lacks. One engine serves every c
 
 **Does not reach V3**: an ally's venom other than curare (the second venom of the scourge strike in the same log, rows 25-28,
 printed no affliction), an ally's evileye, curse or jinx (our patterns are first person: `462_NEW_DEADEYES.lua`), unless the ally
-calls it. `3rd_person_shikudo/` (8 triggers) is switched off (`src_new/triggers/_groups.yaml`, "3rd Person Shikudo", isActive false).
+calls it. An ally's Shikudo strikes DO reach it, whatever our class: `3rd_person_shikudo/` and `calls/` (switched off until 2026-12-24).
 No source records who is hitting our target: class detection counts only lines that name us (`class_detect/001`, `namesUs`).
 
 **Built here**: the caller of every party call is recorded (`ataxiaGroupLock.observe`). Third-person attack lines attributed

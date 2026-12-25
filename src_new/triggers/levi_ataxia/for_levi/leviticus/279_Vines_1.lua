@@ -35,4 +35,5 @@ patterns:
   type: 1
 ]]--
 
-send("queue addclear free point bracers151113 at vines")
+local bracers = ataxia_bracers("flame")
+if bracers then send("queue addclear free point " .. bracers .. " at vines") end

@@ -15,10 +15,13 @@ attack the replay instead of reading paths between states (role "death replay en
 ## What runs, and what is mocked
 
 Real: `ataxia/003` (the queue alias), `basher/001`, `002`, `003`, `008`, `020` and `021` (the denizens' blows, since v4.7.848: the sum of a deadly room), `genrunning/004` (the round and its dispatcher),
-`misc_scripts/002`, `mnemosyne/005` (the map), `008` (the explorer), `009` (the swarm), `018` (the Magi kite), and the
+`basher/016` and `018` (the health that the safeties read, the estimate while recklessness hides it), `genrunning/002` (its helpers), `misc_scripts/002` and `005`, `update_stuff/003` (the
+room's list), `mnemosyne/030` (our own sip in a wait), `032` (the corrupted priest: mana as life, v4.7.849), `033` (the shadowy basilisk's gaze) and `034` (a boss who follows: the rest in the air, v4.7.854), `mnemosyne/005` (the map), `008` (the explorer), `009` (the swarm), `018` (the Magi kite), and the
 bodies of the triggers in `harness.lua` `H.TRIGGERS` (`Health lost:`, the tumble, the ice slip, the flight lines, the
 move answers). Event handlers run in load order, as in Mudlet: the basher's `gmcp.Char.Vitals` dispatch before the
 swarm's `S.onVitals`.
+
+The two functions of the sip order (`Algedonic.sipMana`, `sipWanted`) are cut out of `algedonic_defense_1.0/001` and run as they are (`H.sipDoor`); the rest of the curing is not loaded, so a sip or a FOCUS comes only from the log.
 
 Mocked: the game (our sends are recorded, never executed: what the game did comes from the timeline), the decision log
 writer (a recorder with the same entry points), the saved settings (`M._cfg`: the scenario's `swarm` table, the rest are
@@ -43,10 +46,17 @@ return {
 Events: `room` (+ `dir`, `exits`, `indoors`: the arrival, gmcp `Room.Info` then the exits line), `vit = { hp, bal, eq }` (gmcp
 vitals: the swarm and basher handlers run), `prompt = true` (the prompt line: the basher's round), `hit = { n, type }` (the
 `Health lost:` trigger), `line = "..."` (any line through `H.TRIGGERS`), `den = { [id] = name }` (`Char.Items`, then
-"targets updated"), `target = { id, hp, name }`, `aff`, `explore`, `basher`, `walk` (below), `tick` and `pin` (below).
+"targets updated"), `items = { op = "List", list = { { id, name }, ... } }` (or `op = "Add"` / `"Remove"`, id, name: the room's list as the game sends it, through the real handler; on a move it
+stands BEFORE its `room`), `mp` and `maxmp` in `vit`, `def`, `predict = "recklessness"` (our tracker's word that our health is hidden), `target = { id, hp, name }`, `aff`, `explore`, `basher`, `walk` (below), `tick` and `pin` (below).
+
+`init.boons = { names }` sets the global of each boon as the shipped code names it, `init.affixes` the ripple's affixes, `init.run = { lives, boss }` what WADE STATUS said.
 
 `indoors = true` (on `init` and on a `room`) says that the room is under a roof, so no FLY goes there. `tools/death_replay.py` writes it from the room's own text; it was missing until
 v4.7.848, and a replay had flown out of an indoor room.
+
+`env = "Nothing"` (on `init` and on a `room`) is the environment of the tower's own hall: it has no roof and no sky, and without it the replay walked to the hall for its rest in the air.
+`init.sky = { rooms }` names the rooms of this ripple with an open sky that we saw before the window (the real `034` `S._noteSky` reads them). `tools/death_replay.py --raw` writes both.
+`init.flight = true` says that we own an artefact that flies.
 
 GMCP COMES BEFORE THE TEXT. A prompt's vitals and the room's `Room.Info` are placed at the time of the first game line of
 their packet, before its `Health lost:` lines: the live code decided on them first (2026-12-14_145525 at 14:54:06.397).
@@ -65,6 +75,8 @@ nothing about faithfulness.
 
 - **The explorer's route** (`init.walk = "log"`): which door the sweep takes reads the whole ripple's map and glances. The
   route is the live one (the `walk` events, from "room clear -> moving <dir>"); the rest of the tick is real. A stub, listed.
+  A `walk` also proves a tick at that time: when the replay's explorer has not stepped yet, its tick runs then, and
+  a step that waits is armed as the live one was. Without this the replay does not know how it came in and refuses every way back ("no validated way back"): that reason is the first sign of it.
 - **A tick's phase** (`tick = true`): the explorer's tick is a timer chain whose phase the log does not carry. Where a live
   row only a tick makes (a recovery's "land and resume") is the moment under test, the scenario puts the tick there. A pin.
 - **`pin = function(ctx) ... end, why = "..."`**: a state the log proves but the replay cannot reach. Every pin and stub is
@@ -72,9 +84,19 @@ nothing about faithfulness.
 - **Our own creatures** (`init.basher.ownDenizens`): a saved setting the log does not carry. Without it the replay counts the player's
   falcon or bear as company and ends no recovery (2026-12-15_115859 diverged 4 s after its anchor, "company here, but our retreat is
   still leaving", until the live save's list was put in). Read it from the live save (Mudlet MCP, read-only) and say so in the scenario.
+- **The balance in a draft without `--raw` is wrong in 13 of 100 values** (OURS, 2,775 values of the 12 deaths since 2026-12-21 against the raw record; UNCHECKED by a second
+  reader): it comes from the last decision row. The death text's own balance lines alone are worse (18.6%), the newer of the two is better (9.4%). So a new death always gets
+  `--raw`. The ten scenarios of 2026-12-10 to 12-15 that have a death text were run once with the newer value (141 values changed): 63 of 65 statements held, and in the two others the corrected value was
+  the wrong one (the game had not started our queued tumble). Look at the balance bars of the text before you trust one value.
 - Not modelled: sip and balance timers of curing (a hit and run's "sip clock" can differ by a second), the DIAGNOSE answer
   (`Char.Afflictions.List`), class boons that only change the attack's text (`mnemToxicologist` etc.), lines with no
   trigger in `H.TRIGGERS` (kept in `rec.unmatched`).
+
+## A death from the raw wade record (`--raw`, since 2026-12-21)
+
+`tools/death_replay.py <id> --raw --from HH:MM:SS` fills in what the death text does not have: denizens with their ids, exits, mana, afflictions, defences, and the boons, affixes and lives from the wade log. No TODO is left in the
+timeline; you still write the anchor and the properties. The comments `-- <time> ours:` and `-- <time> live row:` are there to compare with: delete them when the scenario is finished.
+Start the window one or two visits before the fatal one: the budgets, "we left them alive there" and "he follows us" are made there. The proof is that the replay's rows then match the live ones to a few ms.
 
 ## A whole wade from a raw record (not built)
 

@@ -19,6 +19,12 @@ packageName: ''
     then "build the autopick and keep it off by default". Until then the package never claimed a boon by itself,
     but for the death cape's pick (021), which claims only to keep the cape's stack.
 
+    THE CAPE'S PICK IS THE BACKSTOP (v4.7.857). It owned the screen while its timer ran, so a screen with a stack waited until 60 s
+    before the reset: 22 minutes of a wade of 74 (OURS, 2026-12-24). That wait gives a player time to read; with autopick on nobody
+    reads, and an early claim leaves more of the stack. So a clean RECOMMEND is claimed at once, and that claim ends the cape's
+    timer (021 C.onClaimSent). On a screen that autopick leaves, the timer still runs and the cape claims as before.
+    One screen keeps the wait: a red alarm (no food, a cure that is out) asks for WADE STILL, which works only until the claim.
+
     OFF BY DEFAULT. `ataxia.settings.mnemAutoPick` is true only when the player types `mnem autopick on`; nil (every
     save that exists, every new install) and false are off. No migration turns it on.
 
@@ -30,9 +36,8 @@ packageName: ''
     ranking of our own.
 
     IT WAITS, with one line "autopick waits: <reason>" and one decision row (system "autopick") for each reason, when:
-      * the death cape's pick owns the screen (021: its timer is armed): the cape claims;
       * a fight is on: a hit on us less than FIGHT_QUIET s ago (basher/003 bashStats.lastIncomingAt, our own bleeding
-        is not a hit). These two pass by themselves: the screen is looked at again every RECHECK s while it is open;
+        is not a hit). This one passes by itself: the screen is looked at again every RECHECK s while it is open;
       * no clean RECOMMEND: every option blocked (a conflict, inert, band 0) or redundant;
       * a permanent harm in the RECOMMEND (014 M.harmOf: the rule of every automatic claim, 2026-12-09);
       * the advisor is not confident: the RECOMMEND has no description (its score is partly a guess; Restoration
@@ -63,7 +68,7 @@ local A = ataxiaAutoPick
 
 A.FIGHT_QUIET = 5   -- s since the last hit on us before a claim (a denizen hits more often than this)
 A.REROLL_WAIT = 4   -- s for the new set after BOON REROLL (OURS: under 0.5 s)
-A.RECHECK = 5       -- s between looks at a screen that waits on the cape or a fight
+A.RECHECK = 5       -- s between looks at a screen that waits on a fight
 
 local function now() return (getEpoch and getEpoch()) or os.time() end
 local function MN() return ataxia and ataxia.mnemosyne end
@@ -176,8 +181,8 @@ end
 -- The decision
 -- ---------------------------------------------------------------------------
 
--- The death cape's pick owns the open screen: its timer is armed (021 C.plan). It claims by itself.
-local function capeOwns()
+-- The death cape's pick waits on the open screen: its timer is armed (021 C.plan).
+local function capeWaits()
   local C = ataxiaCape
   local cs = C and C.st and C.st()
   return cs and cs.timer ~= nil and cs.screen and cs.screen.open and true or false
@@ -244,9 +249,17 @@ local function because(best, bands)
   return text
 end
 
+-- The boon screen shows a red alarm: 014 M.foodBanner (food), 029 (a cure with nothing left). Each says "Type WADE STILL".
+-- A pass-out counts for the rest of the climb, as in the banner: rare (OURS: none in the 13 raw wade records of 2026-12-21 to 24).
+local function redAlarm()
+  local M, W = MN(), ataxiaCureWatch
+  if M and M.foodBannerFacts and M.foodBannerFacts() then return "food" end
+  for _, f in ipairs(W and W.facts and W.facts() or {}) do if f.n == 0 then return "no " .. tostring(f.fluid) end end
+end
+
 -- The death cape's stack ends soon: its claim must not wait for a new set.
 local function capeHurries()
-  if not capeOwns() then return false end
+  if not capeWaits() then return false end
   local C = ataxiaCape
   local left = C.secondsLeft and C.secondsLeft()
   return left ~= nil and left < (C.margin and C.margin() or 60)
@@ -308,7 +321,8 @@ function A.decide(why)
   if sc.state == "refused" then return wait("the game refused our claim of " .. tostring(sc.auto) .. " on this screen") end
   if sc.state ~= "open" then return false, "screen " .. tostring(sc.state) end
   if A.reroll(sc) then return "rerolled" end
-  if capeOwns() then return wait("the death cape's pick claims this screen (mnem capepick)", true) end
+  local alarm = capeWaits() and redAlarm()
+  if alarm then return wait("the red alarm (" .. alarm .. "): time for WADE STILL, and the death cape's pick claims later", true) end
   local hit = fightOn()
   if hit then return wait(string.format("a fight is on (a hit on us %.1f s ago)", hit), true, "a fight is on") end
   local M = MN()
@@ -397,7 +411,8 @@ function A.onClaimSent(text)
   local sc = A.st().screen
   if not (sc and sc.open) then return end
   if sc.state == "sending" then sc.state = "sent"; return end
-  if sc.state == "open" then
+  -- Also while a reroll waits: its timer would send a second claim before the answer to this one (v4.7.857).
+  if sc.state == "open" or sc.state == "rerolling" then
     A._killTimer()
     sc.state, sc.other = "other", tostring(text)
     -- The row only while autopick is on (review LOW): off, a claim by hand is no decision of ours.

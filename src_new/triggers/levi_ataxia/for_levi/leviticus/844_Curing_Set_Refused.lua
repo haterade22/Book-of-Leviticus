@@ -1,15 +1,12 @@
 --[[mudlet
 type: trigger
-name: Needle
+name: Curing Set Refused
 hierarchy:
 - Levi_Ataxia
 - For Levi
 - leviticus
 - Ataxia
-- Combat/Aff Tracking
-- Add Afflictions
-- Third Person
-- 3rd Person Shikudo
+- Misc Triggers
 attributes:
   isActive: 'yes'
   isFolder: 'no'
@@ -33,14 +30,11 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^The end of the staff smashes into the exposed throat of (\w+), crushing cartilage.$
-  type: 1
+- pattern: You have no such set.
+  type: 3
 ]]--
 
-if isTargeted(matches[2]) then
-  if not ignoreThirdPerson then
-    tarAffed("crushedthroat")
-  else
-    ignoreThirdPerson = nil
-  end
-end
+-- "You have no such set." -- the game's answer to `curingset switch <a set that does not exist>`
+-- (kb/raw/live/2026-12-16_curing-and-diagnose-answers.txt). The server stays on the set it was on, and the list that we asked for
+-- in the same send names it (ataxia/002 ataxia_prioListHeader). With no switch of ours on its way it does nothing.
+if ataxia_switchRefused then ataxia_switchRefused() end

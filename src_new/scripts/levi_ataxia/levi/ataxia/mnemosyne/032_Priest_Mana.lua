@@ -50,7 +50,7 @@ local HEALTH_ON, HEALTH_OFF = 50, 40 -- health this low goes first, unless his b
 local PER_POINT = 10         -- one point of mana above KILL = ten points of "life"
 local STALL, LONGEST = 8, 30 -- s: a wait whose mana does not rise lets go; and the longest one
 local RISE, NO_RISE = 2, 12  -- mana that made no step up of RISE points in NO_RISE s (two sips of a mana elixir) cannot be healed now
-local ROW_GAP = 10           -- s after our order in which a row of CURING STATUS can be older than it
+local ROW_GAP = 10           -- s after our order in which a row of CURING STATUS can be older than it, and in which the answer to our ask comes
 local HIDE_KEEP = 10         -- s that the last mana we saw stands for one that recklessness or a blackout hides
 local NAMES = { "corrupted priest" }
 local AFFIXES = { "Heretical", "Iconoclast", "Iconoclastic" }
@@ -178,11 +178,13 @@ function P.statusRow(pct, asked)
   if not pct or not sip then return false end
   if asked and T.typedSeq and T.typedSeq > asked then return false end -- he typed a number after that ask
   -- The answer to P.sync's own ask: the line that stood there before ours, also when it is 56 as well. Only that answer: after a lost link the next one shows
-  -- ours. And not a 56 or 65 while our order back was still owed: that is an old one of ours.
+  -- ours. And not a 56 or 65 while our order back was still owed: that is an old one of ours. Nor one that comes later than ROW_GAP after the ask: the answer may
+  -- be lost, and then this is the next block, which shows ours (v4.7.853).
   local first = T.before
   if first and asked == first.seq then
     T.before = nil
-    if not (first.owed and ours(pct)) then sip.manaSeen = pct; save() end
+    local late = now() - (first.at or 0) > ROW_GAP
+    if not ((first.owed or late) and ours(pct)) then sip.manaSeen = pct; save() end
     -- The wade ended before the answer, and the game's own number went back: now his is known.
     if not ataxia.priestFloor and P.normal() ~= NORMAL then order(P.normal(), false, ataxia.priestOwed) end
     return false
@@ -228,7 +230,7 @@ function P.sync()
   if ataxia.retardation or not raised and was == nil or raised and was == line then return false end
   -- His own line is not known: ask first. The game answers in order, so the row is the one from before our order.
   if raised and was == nil and not known and ataxia_askCuringStatus and ataxia_askCuringStatus() then
-    mem().before = { seq = ataxiaTemp.statusSeq, owed = ataxia.priestOwed ~= nil }
+    mem().before = { seq = ataxiaTemp.statusSeq, owed = ataxia.priestOwed ~= nil, at = now() }
   end
   order(line, raised, was)
   if ataxia_decision then
@@ -358,6 +360,14 @@ function P.waits(peek)
     ataxia_decision("swarm", "no longer wait for mana", string.format("%d%% of %d%% after %.0f s: it does not rise", math.floor(mp), BAR, t - w.since))
   end
   return false
+end
+
+-- THE MANA THAT A MONK'S TRANSMUTE LEAVES WHERE NO DENIZEN IS (basher/002 ataxiaBasher_monkTransmute, v4.7.859), in percent, and the health under which that
+-- does not hold: one down to P.floor made the wait above begin. One FOCUS more than BAR, for the server spends between our looks. nil: no priest can come, or
+-- a denizen is here: in a fight P.floor alone counts.
+function P.restKeep()
+  if not P.holds() or M._roomHasDenizens and M._roomHasDenizens() then return nil end
+  return BAR + FOCUS, HEALTH_ON
 end
 
 -- His own line ("Blinding light flashes across your vision ..."): trigger mnemosyne/176.

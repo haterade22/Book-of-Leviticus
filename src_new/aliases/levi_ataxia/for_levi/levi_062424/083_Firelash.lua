@@ -12,18 +12,11 @@ command: ''
 packageName: ''
 ]]--
 
-if matches[2] == "i" then
-send("queue addclear free point bracers151113 at icewall")
+-- `fli`, `flg`, `flv`, `flt`: a firelash with the Bracers of Flame, ours by misc_scripts/038 ataxia_bracers (2026-12-24).
+local at = { i = "icewall", g = "ground", v = "vines", t = "totem" }
+local bracers = ataxia_bracers("flame")
+if not bracers then
+  ataxiaEcho("No firelash: your artefact list holds no Bracers of Flame. Read it again with <green>aconfig artefact scan<NavajoWhite>.")
+  return
 end
-if matches[2] == "g" then
-send("queue addclear free point bracers151113 at ground")
-end
-
-if matches[2] == "v" then
-send("queue addclear free point bracers151113 at vines")
-end
-
-if matches[2] == "t" then
-
-send("queue addclear free point bracers151113 at totem")
-end
+send("queue addclear free point " .. bracers .. " at " .. at[matches[2]])

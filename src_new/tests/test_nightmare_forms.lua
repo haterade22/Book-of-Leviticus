@@ -166,8 +166,16 @@ describe("S.onSpawnFormed: where the nightmare is", function()
     ataxiaTemp.escapeBound = { ripple = 40, rooms = { [SWARM_ROOM] = { armed = true, leftLanded = true, leftId = 247952, leftCount = 1 } } }
     S.onSlain(247952)                                           -- 04.470: the kill clears the mark
     expect(S._leftAlive(SWARM_ROOM)).toBeFalse()
+    ataxiaTemp.mnemLeftRooms = { ripple = 40, rooms = { [SWARM_ROOM] = { at = 0, ids = {} } } }
     fire(L_FORM)
     expect(S._leftAlive(SWARM_ROOM)).toBeTrue()
+    expect(ataxiaTemp.mnemLeftRooms.rooms[SWARM_ROOM].spawned).toBeTrue() -- S._stayedIn: then nobody of that room is taken for gone
+    -- A room that a pull or a hit and run left has no mark of an escape: the nightmare is noted in there all the same.
+    ataxiaTemp.escapeBound = nil
+    ataxiaTemp.mnemLeftRooms = { ripple = 40, rooms = { [SWARM_ROOM] = { at = 0, ids = {} } } }
+    S.onSpawnFormed("formed")
+    expect(ataxiaTemp.mnemLeftRooms.rooms[SWARM_ROOM].spawned).toBeTrue()
+    ataxiaTemp.escapeBound = { ripple = 40, rooms = { [SWARM_ROOM] = { armed = true, leftLanded = true, leftId = "spawn", leftCount = 1 } } }
     S.onSlain(505517)                                           -- the nightmare's own id does not clear it
     expect(S._leftAlive(SWARM_ROOM)).toBeTrue()
   end)
@@ -213,6 +221,23 @@ describe("S.onSpawnFormed: placed by the victim", function()
     expect(has(ataxiaTemp.mnemSpawnFormed.why, "victim: 600001 was in our room's list")).toBeTrue()
     expect(S._hitRun).toBeNil()
     expect(lastDecision().action).toBe("fight here")
+  end)
+
+  -- 2026-12-24: the corpse's id. Two of 70035 followed us; one dies while our target is the other. The Remove, a prompt, the line, the form line.
+  it("one of two followers killed here, a prompt between its Remove and the line: the spawn is here", function()
+    nextDoor()
+    S._hitRun.seen = { [600001] = true, [600002] = true }
+    ataxiaTemp.denizensRoom = WAIT_ROOM
+    ataxia.denizensHere = { [600001] = RAZER, [600002] = RAZER }
+    S._noteRoomIds()
+    ataxia.denizensHere = { [600002] = RAZER }
+    S._noteRoomIds()
+    S.onSlain(600001, RAZER, nil, true)
+    clock = clock + 0.003
+    fire(L_FORM)
+    expect(ataxiaTemp.mnemSpawnFormed.room).toBe(WAIT_ROOM)
+    expect(has(ataxiaTemp.mnemSpawnFormed.why, "victim: 600001 was in our room's list")).toBeTrue()
+    expect(S._hitRun).toBeNil()
   end)
 
   it("a kill more than 1 s before the form line does not place it: the guess, said", function()
@@ -299,6 +324,14 @@ describe("S.onSpawnFormed: the Gemini review", function()
     expect(ataxiaTemp.mnemSpawnFormed.room).toBe(SWARM_ROOM)
     expect(has(ataxiaTemp.mnemSpawnFormed.why, "guess:")).toBeTrue()
     expect(S._hitRun.count).toBe(3)                               -- no victim known: one more
+  end)
+
+  it("a body slain once more is no kill (OURS, 2026-12-22 16:23:49.154, 0.09 s after its own line)", function()
+    nextDoor()
+    target = 247952
+    fire(L_SLAIN_AWAY, TRIG_AWAY)
+    fire("You have slain the corpse of a disfigured ghost.", TRIG_AWAY)
+    expect(ataxiaTemp.mnemLastSlain.key).toBe("muscular angelic razer")
   end)
 
   it("an away kill never says 'here', even for an id in our list", function()

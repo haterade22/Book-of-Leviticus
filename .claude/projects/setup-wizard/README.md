@@ -14,7 +14,7 @@ In-game configuration wizard accessed via `levi setup`.
 |---------|---------|
 | `levi setup` | Main menu |
 | `levi setup class` | Shows the class that GMCP reports; read only since v4.7.806 |
-| `levi setup separator` | Command separator |
+| `levi setup separator` | Command separator, `;` for everybody: `atinstall` sends `config commandseparator ;` and the rounds are built with it. Another one is taken with a warning (`leviSetup.SEPARATOR_WARNING`, 2026-12-24): commands with a fixed `;` in the code then fail. An old save with another one hears it once a session, at the login. `levi setup separator default` is the way back: a Mudlet that cuts typed lines at `;` never passes `separator ;` on |
 | `levi setup weapons` | Weapon IDs. Slots `staff` and `shield` are also what a Magi holds (`ataxia_magiHands`); `none` leaves that hand alone. The scan does not list shields. `set`, `swap` and `confirm` write through `ataxia.setWeapons` (saved at once), and only the slots of `ataxia.weaponSlots` exist: an ID in any other slot was read by nothing (v4.7.806) |
 | `levi setup basher` | Basher settings (flee, gold pack, shield swap). `flee <hp>` and `bash threshold <hp>` set the percentage that the basher reads (`ataxiaBasher_setFleeHp`, v4.7.568: before, the number did nothing after the first load) |
 | `levi setup sipping` | Health/mana sip and moss lines. `siphealth`, `sipmana`, `mosshealth`, `mossmana` and `manathreshold` (v4.7.849: no CLOT and no FOCUS under this mana%) are sent to the game (`curing <key> <n>`) and kept in `ataxia.settings.sipping.chosen`, which `setNormalSip` and the install read through `ataxia_sipLine` (v4.7.804: before, nothing was sent). While we are retarded the number waits. `manause`, `transmuteat`, `transmuteto` and `sharpmindat` are ours (the Monk's transmute) |
@@ -33,6 +33,10 @@ In-game configuration wizard accessed via `levi setup`.
 **The guides are checked.** Until v4.7.568 `levi setup guide` told new players to type commands that no alias takes
 (`bash on`, `bash danger <mob>`, `defadd`, `an <name>`). `tools/tutorial_pages.py --check` now tries each command that this
 file prints in its command colours against the active aliases, so a new row must name a real one.
+
+**What a new player reads first (2026-12-24).** The first start names the order: `atinstall` twice, `abinstall`, `atut`, `levi setup`. F3 before
+`abinstall` says so and starts nothing (`ataxiaBasher_manual`; it was a Lua error). The install writes no curing priorities: the package's order goes out
+only with `levi curing sync apply normal`, and the page and the lesson `start.curing` say it. "Shield at N%" says when it does not act.
 
 **`atinstall` asks each time.** The alias keeps the question open for 5 seconds and then forgets it. Before v4.7.568 the
 first "yes" stayed for the session, and a second `atinstall` erased the settings with no question.

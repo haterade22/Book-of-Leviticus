@@ -18,15 +18,16 @@ local _saved = {
   tempRegexTrigger = tempRegexTrigger, tempTimer = tempTimer,
   killTrigger = killTrigger, killTimer = killTimer, matches = matches, gmcp = gmcp,
   mnemObligateCarnivore = mnemObligateCarnivore, mnemHealingMetabolism = mnemHealingMetabolism,
-  mnemFamine = mnemFamine, affed = affed,
+  mnemFamine = mnemFamine, affed = affed, ataxia_escapeOwnsEq = ataxia_escapeOwnsEq,
   ataxiaTemp = ataxiaTemp, ataxiaSettings = ataxia and ataxia.settings,
-  ataxiaDefences = ataxia and ataxia.defences,
+  ataxiaDefences = ataxia and ataxia.defences, ataxiaBasher = ataxiaBasher, ataxiaAfflictions = ataxia and ataxia.afflictions,
 }
 
 ataxia = ataxia or {}
 ataxia.settings = ataxia.settings or {}
 ataxia.settings.separator = ";"
 ataxiaTemp = {}
+ataxiaBasher = { inMnemosyne = true } -- the Famine top-up is for the tower only
 
 local sent, NOW, armed, armedPattern, timers, timerId = {}, 1000, nil, nil, {}, 0
 local affs, echoes = {}, {}
@@ -44,18 +45,22 @@ affed = function(a) return affs[a] == true end
 -- A clean handler table BEFORE the load, so exactly ONE handler per event is registered
 -- (test_carnivore.lua already loaded this file once into the mock's previous table).
 mock.reset()
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/024_Rescues_Now.lua") -- ataxiaBasher_queueRested
+_saved.rescuesNow = ataxiaBasher_rescuesNow
 dofile("src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/022_Horn_Of_Plenty.lua")
 
 -- Health defaults to FULL (10000/10000), so the HP gate is closed unless a test lowers it.
-local function vitals(eq, mp, maxmp, hp)
-  gmcp.Char.Vitals = { eq = eq or "1", mp = tostring(mp or 5000), maxmp = tostring(maxmp or 5000),
+local function vitals(eq, mp, maxmp, hp, bal)
+  gmcp.Char.Vitals = { eq = eq or "1", bal = bal or "1", mp = tostring(mp or 5000), maxmp = tostring(maxmp or 5000),
     hp = tostring(hp or 10000), maxhp = "10000" }
 end
 
 local function reset()
   sent, NOW, armed, armedPattern, timers, timerId = {}, 1000, nil, nil, {}, 0
   affs, echoes = {}, {}
-  ataxiaTemp = {}
+  ataxiaTemp = { queueFreeAt = 990 } -- both balances have been up for 10 s
+  ataxia.afflictions, ataxiaBasher.enabled = {}, nil
+  ataxia_escapeOwnsEq = nil
   ataxia.settings.satiationManaFloor, ataxia.settings.satiationHpAt = nil, nil
   ataxia.defences = {}
   mnemObligateCarnivore, mnemHealingMetabolism, mnemFamine = false, false, false
@@ -133,6 +138,44 @@ describe("Healing Metabolism -- SATIATION alone, below the HP threshold", functi
 end)
 
 describe("Healing Metabolism -- the gates", function()
+  it("waits for the balance: off balance the game keeps it for later", function()
+    reset(); mnemHealingMetabolism = true; vitals("1", 5000, 5000, 5000, "0")
+    expect(ataxia_satiationTick()).toBeFalse()
+    expect(#sent).toBe(0)
+    expect(ataxiaTemp.satiationPendingAt).toBeNil()
+    vitals("1", 5000, 5000, 5000, "1")
+    expect(ataxia_satiationTick()).toBeFalse() -- what waits in the game's queue runs in this moment and takes the balance
+    NOW = NOW + 0.4; expect(ataxia_satiationTick()).toBeFalse()
+    NOW = NOW + 0.1; expect(ataxia_satiationTick()).toBeTrue()
+  end)
+
+  it("a silent game: the timer at the end of the rest sends it, also with the basher off", function()
+    reset(); mnemHealingMetabolism = true; vitals("0", 5000, 5000, 5000); ataxia_satiationTick()
+    vitals("1", 5000, 5000, 5000); ataxia_satiationTick()
+    NOW = NOW + 0.55; fireTimers(0.55); expect(sentCount("satiation")).toBe(1)
+  end)
+
+  it("a rescue that is due goes first, for it needs the balances too", function()
+    reset(); mnemHealingMetabolism = true; ataxiaBasher.enabled = true; vitals("1", 5000, 5000, 5000)
+    local due = true
+    ataxiaBasher_rescuesNow = function() return due end
+    expect(ataxia_satiationTick()).toBeFalse(); expect(#sent).toBe(0)
+    due = false; expect(ataxia_satiationTick()).toBeTrue()
+    due, ataxiaBasher.enabled = true, false; NOW = NOW + 60; expect(ataxia_satiationTick()).toBeTrue() -- the basher is off: no rescue goes at all
+    ataxiaBasher_rescuesNow = _saved.rescuesNow
+  end)
+
+  it("leaves the equilibrium to an escape, and goes when the escape is over", function()
+    reset(); mnemHealingMetabolism = true; vitals("1", 5000, 5000, 5000)
+    local owns = true
+    ataxia_escapeOwnsEq = function(activeOnly) return owns and not activeOnly, "a retreat is queued", "retreat" end
+    expect(ataxia_satiationTick()).toBeFalse()
+    expect(#sent).toBe(0)
+    owns = false
+    expect(ataxia_satiationTick()).toBeTrue()
+    expect(sent[1]).toBe("satiation")
+  end)
+
   it("does nothing without the boon", function()
     reset(); vitals("1", 5000, 5000, 5000)
     expect(ataxia_satiationTick()).toBeFalse()
@@ -477,8 +520,8 @@ send, getEpoch, ataxiaEcho = _saved.send, _saved.getEpoch, _saved.ataxiaEcho
 tempRegexTrigger, tempTimer = _saved.tempRegexTrigger, _saved.tempTimer
 killTrigger, killTimer, matches, gmcp = _saved.killTrigger, _saved.killTimer, _saved.matches, _saved.gmcp
 mnemObligateCarnivore, mnemHealingMetabolism = _saved.mnemObligateCarnivore, _saved.mnemHealingMetabolism
-mnemFamine, affed = _saved.mnemFamine, _saved.affed
-ataxiaTemp = _saved.ataxiaTemp or {}
+mnemFamine, affed, ataxia_escapeOwnsEq = _saved.mnemFamine, _saved.affed, _saved.ataxia_escapeOwnsEq
+ataxiaTemp, ataxiaBasher = _saved.ataxiaTemp or {}, _saved.ataxiaBasher
 if _saved.ataxiaSettings then ataxia.settings = _saved.ataxiaSettings end
-ataxia.defences = _saved.ataxiaDefences
+ataxia.defences, ataxia.afflictions = _saved.ataxiaDefences, _saved.ataxiaAfflictions
 mock.reset()

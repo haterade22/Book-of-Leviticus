@@ -1,7 +1,7 @@
 {
  "about": "Damage at `Denizen levels increased by: 200`, to the maintainer's characters, after armour, resistances and boons: for another player the types and `x` (the blow against the usual blow of a denizen) stay true, the numbers do not. rough = from the totals of ripples; its attack line is not recorded, and a part can be another denizen's.",
  "ref": 200,
- "usual": 1220,
+ "usual": 1206,
  "effects": {
   "Agoraphobic": {
    "rate": 0.18,
@@ -53,6 +53,16 @@
     "cold": 1.47
    }
   },
+  "Feeble Spirit": {
+   "factor": {
+    "physical cutting": 1.4,
+    "physical blunt": 1.4
+   },
+   "stated": [
+    "physical blunt",
+    "physical cutting"
+   ]
+  },
   "Iceblood": {
    "rate": 0.99,
    "hits": 380,
@@ -63,12 +73,12 @@
   },
   "Khentimen's Enmity": {
    "rate": 1.0,
-   "hits": 628,
+   "hits": 732,
    "gives": [
     "sandfever",
     "mycalium",
-    "flushings",
     "rebbies",
+    "flushings",
     "pyramides"
    ]
   },
@@ -80,13 +90,13 @@
   },
   "Meldscorned": {
    "rate": 0.89,
-   "hits": 1163,
+   "hits": 1186,
    "gives": [
     "retribution",
     "depression",
     "shadowmadness",
-    "parasite",
-    "hypochondria"
+    "hypochondria",
+    "parasite"
    ]
   },
   "Mindworm": {
@@ -103,30 +113,54 @@
     "lovers"
    ]
   },
+  "Prey on the Weak": {
+   "factor": {
+    "physical cutting": 1.25,
+    "physical blunt": 1.25,
+    "fire": 1.25,
+    "cold": 1.25,
+    "electricity": 1.25,
+    "magical": 1.25,
+    "psychic": 1.25,
+    "poison": 1.25,
+    "asphyxiation": 1.25
+   },
+   "stated": [
+    "asphyxiation",
+    "cold",
+    "electricity",
+    "fire",
+    "magical",
+    "physical blunt",
+    "physical cutting",
+    "poison",
+    "psychic"
+   ]
+  },
   "Suffering of Abbadon": {
-   "blow": 1127,
+   "blow": 1207,
    "type": "physical cutting",
-   "n": 147,
+   "n": 162,
    "every": null
   },
   "Venomous": {
    "rate": 1.0,
-   "hits": 1012,
+   "hits": 1239,
    "gives": [
-    "prone",
     "haemophilia",
     "asthma",
     "paralysis",
+    "prone",
     "clumsiness",
     "dizziness",
-    "sensitivity",
-    "disloyalty"
+    "scytherus",
+    "weariness"
    ]
   },
   "Volcanic": {
-   "blow": 1956,
+   "blow": 1859,
    "type": "fire",
-   "n": 72,
+   "n": 173,
    "every": 5.0
   }
  },
@@ -164,13 +198,13 @@
   "accursed skeleton": {
    "family": "undead",
    "n": 91,
-   "x": 0.71,
-   "blow": 872,
-   "biggest": 1422,
+   "x": 0.7,
+   "blow": 843,
+   "biggest": 1016,
    "types": {
     "physical cutting": {
-     "typical": 872,
-     "biggest": 1422,
+     "typical": 843,
+     "biggest": 1016,
      "share": 100,
      "n": 91
     }
@@ -187,7 +221,7 @@
     {
      "line": "joints clattering as he lunges forward, <d> pierces your stomach with two rust-eaten rapiers.",
      "n": 56,
-     "blow": 893,
+     "blow": 882,
      "types": [
       "physical cutting"
      ],
@@ -197,7 +231,7 @@
     {
      "line": "<d> slashes brutally with his weapon, sending pain and horror along it toward you.",
      "n": 44,
-     "blow": 852,
+     "blow": 824,
      "types": [
       "physical cutting"
      ],
@@ -222,7 +256,7 @@
   "acolyte of life": {
    "family": "life and priests",
    "n": 67,
-   "x": 0.7,
+   "x": 0.71,
    "blow": 859,
    "biggest": 2246,
    "types": {
@@ -296,8 +330,8 @@
   "agitated jaguar": {
    "family": "beast",
    "n": 36,
-   "x": 2.41,
-   "blow": 2938,
+   "x": 1.98,
+   "blow": 2382,
    "biggest": 5973,
    "types": {
     "unblockable": {
@@ -307,14 +341,14 @@
      "n": 12
     },
     "physical cutting": {
-     "typical": 1350,
-     "biggest": 2119,
+     "typical": 1085,
+     "biggest": 1514,
      "share": 44,
      "n": 35
     },
     "physical blunt": {
-     "typical": 1747,
-     "biggest": 2050,
+     "typical": 1340,
+     "biggest": 1740,
      "share": 9,
      "n": 6
     }
@@ -347,7 +381,7 @@
     {
      "line": "leaping to and fro, <d> pounces onto you, slashing and flaying your skin to bloody ribbons.",
      "n": 12,
-     "blow": 2812,
+     "blow": 2346,
      "types": [
       "physical blunt",
       "physical cutting"
@@ -362,7 +396,7 @@
     {
      "line": "lunging forward, <d> clamps his jaws closed on your arm, ripping it apart in a flurry of motion.",
      "n": 14,
-     "blow": 2217,
+     "blow": 2024,
      "types": [
       "physical blunt",
       "physical cutting"
@@ -469,7 +503,7 @@
   "arcadian archer": {
    "family": "fae",
    "n": 117,
-   "x": 0.92,
+   "x": 0.93,
    "blow": 1119,
    "biggest": 2104,
    "types": {
@@ -519,7 +553,7 @@
   "arcadian royal guard": {
    "family": "fae",
    "n": 49,
-   "x": 0.47,
+   "x": 0.48,
    "blow": 576,
    "biggest": 1080,
    "types": {
@@ -598,7 +632,7 @@
   "arcadian sentry": {
    "family": "fae",
    "n": 88,
-   "x": 0.74,
+   "x": 0.75,
    "blow": 907,
    "biggest": 1486,
    "types": {
@@ -698,7 +732,7 @@
   "armoured stormshaper": {
    "family": "other",
    "n": 43,
-   "x": 1.86,
+   "x": 1.89,
    "blow": 2274,
    "biggest": 6454,
    "types": {
@@ -877,7 +911,7 @@
   "avid junior detective": {
    "family": "humanoid",
    "n": 39,
-   "x": 1.33,
+   "x": 1.35,
    "blow": 1624,
    "biggest": 3024,
    "types": {
@@ -946,7 +980,7 @@
   "axe-wielding revenant": {
    "family": "undead",
    "n": 8,
-   "x": 1.56,
+   "x": 1.58,
    "blow": 1909,
    "biggest": 2083,
    "types": {
@@ -990,7 +1024,7 @@
   "barrow bat": {
    "family": "beast",
    "n": 42,
-   "x": 0.97,
+   "x": 0.98,
    "blow": 1186,
    "biggest": 1620,
    "types": {
@@ -1081,7 +1115,7 @@
   "blade-ravaged ghoul": {
    "family": "other",
    "n": 17,
-   "x": 1.5,
+   "x": 1.51,
    "blow": 1824,
    "biggest": 3406,
    "types": {
@@ -1168,7 +1202,7 @@
   "blood-spattered jester": {
    "family": "humanoid",
    "n": 42,
-   "x": 0.89,
+   "x": 0.9,
    "blow": 1090,
    "biggest": 1527,
    "types": {
@@ -1236,12 +1270,12 @@
   "buckawn royal guard": {
    "family": "soldier",
    "n": 181,
-   "x": 0.85,
-   "blow": 1040,
+   "x": 0.74,
+   "blow": 895,
    "biggest": 4444,
    "types": {
     "physical cutting": {
-     "typical": 1014,
+     "typical": 871,
      "biggest": 2796,
      "share": 76,
      "n": 161
@@ -1253,7 +1287,7 @@
      "n": 16
     },
     "physical blunt": {
-     "typical": 1259,
+     "typical": 1147,
      "biggest": 1791,
      "share": 9,
      "n": 17
@@ -1272,7 +1306,7 @@
     {
      "line": "<d> lowers his massive pike, and jabs the heavy weapon into your body with a quick strike, causing a deep gash in your side.",
      "n": 230,
-     "blow": 984,
+     "blow": 847,
      "types": [
       "physical cutting"
      ],
@@ -1282,7 +1316,7 @@
     {
      "line": "<d> takes a few steps backwards and lowers his pike, then screams darkly and runs at you skewering you. you shudder with the massive weapon embedded within your body, and try to writhe as quickly as you can off the weapon. the little buckawn pulls with all his might and you slump to the floor, gushing blood.",
      "n": 31,
-     "blow": 2134,
+     "blow": 1750,
      "types": [
       "physical cutting",
       "unblockable"
@@ -1295,7 +1329,7 @@
     {
      "line": "<d> picks up his pike and slams the butt of it into your gut, pushing you down, slamming you into the floor, and stunning you.",
      "n": 30,
-     "blow": 1584,
+     "blow": 1507,
      "types": [
       "physical blunt",
       "unblockable"
@@ -1312,12 +1346,12 @@
   "buckawn swordsman": {
    "family": "humanoid",
    "n": 265,
-   "x": 0.71,
-   "blow": 871,
+   "x": 0.65,
+   "blow": 782,
    "biggest": 1503,
    "types": {
     "physical cutting": {
-     "typical": 871,
+     "typical": 782,
      "biggest": 1503,
      "share": 100,
      "n": 265
@@ -1333,7 +1367,7 @@
     {
      "line": "<d>, with his sword at the ready, carefully takes aim and slices into you with a quick strike.",
      "n": 412,
-     "blow": 871,
+     "blow": 782,
      "types": [
       "physical cutting"
      ],
@@ -1346,7 +1380,7 @@
   "bulbous banovaettr": {
    "family": "beast",
    "n": 15,
-   "x": 1.74,
+   "x": 1.76,
    "blow": 2119,
    "biggest": 3564,
    "types": {
@@ -1392,7 +1426,7 @@
   "burly ioje guard": {
    "family": "soldier",
    "n": 19,
-   "x": 1.28,
+   "x": 1.3,
    "blow": 1564,
    "biggest": 2728,
    "types": {
@@ -1457,7 +1491,7 @@
   "burly troll guard": {
    "family": "soldier",
    "n": 37,
-   "x": 0.59,
+   "x": 0.6,
    "blow": 722,
    "biggest": 996,
    "types": {
@@ -1517,7 +1551,7 @@
   "burning mutant": {
    "family": "construct and plant",
    "n": 34,
-   "x": 1.04,
+   "x": 1.06,
    "blow": 1273,
    "biggest": 1699,
    "types": {
@@ -1595,7 +1629,7 @@
   "cannibalistic lunatic": {
    "family": "humanoid",
    "n": 22,
-   "x": 0.5,
+   "x": 0.51,
    "blow": 612,
    "biggest": 1268,
    "types": {
@@ -1649,7 +1683,7 @@
   "cat wearing a hat": {
    "family": "other",
    "n": 42,
-   "x": 0.9,
+   "x": 0.91,
    "blow": 1101,
    "biggest": 1583,
    "types": {
@@ -1715,7 +1749,7 @@
   "celepharn, high priest of life": {
    "family": "life and priests",
    "n": 11,
-   "x": 1.39,
+   "x": 1.4,
    "blow": 1692,
    "biggest": 2036,
    "types": {
@@ -1798,7 +1832,7 @@
   "centaur sage": {
    "family": "humanoid",
    "n": 38,
-   "x": 0.91,
+   "x": 0.92,
    "blow": 1113,
    "biggest": 2629,
    "types": {
@@ -1888,7 +1922,7 @@
   "chaos orb": {
    "family": "daemon",
    "n": 29,
-   "x": 1.05,
+   "x": 1.07,
    "blow": 1287,
    "biggest": 2131,
    "types": {
@@ -1971,7 +2005,7 @@
   "chief inspector wavel el-mellon cloussoi the third": {
    "family": "humanoid",
    "n": 18,
-   "x": 2.37,
+   "x": 2.39,
    "blow": 2886,
    "biggest": 4205,
    "types": {
@@ -2043,7 +2077,7 @@
   "chimeric specimen": {
    "family": "construct and plant",
    "n": 29,
-   "x": 1.11,
+   "x": 1.12,
    "blow": 1356,
    "biggest": 1801,
    "types": {
@@ -2119,18 +2153,18 @@
   "conniving imp guard": {
    "family": "daemon",
    "n": 113,
-   "x": 1.01,
-   "blow": 1236,
+   "x": 0.99,
+   "blow": 1199,
    "biggest": 2376,
    "types": {
     "physical cutting": {
-     "typical": 1231,
+     "typical": 1191,
      "biggest": 2021,
      "share": 72,
      "n": 87
     },
     "physical blunt": {
-     "typical": 1644,
+     "typical": 1429,
      "biggest": 2376,
      "share": 28,
      "n": 26
@@ -2150,7 +2184,7 @@
     {
      "line": "crouching down into a fighting stance, <d> slashes viciously at your legs.",
      "n": 75,
-     "blow": 1191,
+     "blow": 1119,
      "types": [
       "physical cutting"
      ],
@@ -2163,7 +2197,7 @@
     {
      "line": "<d> brandishes his blade and quickly slashes it into your side.",
      "n": 65,
-     "blow": 1248,
+     "blow": 1234,
      "types": [
       "physical cutting"
      ],
@@ -2173,7 +2207,7 @@
     {
      "line": "<d> reverses his grip, driving the pommel of his sword into your temple.",
      "n": 46,
-     "blow": 1644,
+     "blow": 1429,
      "types": [
       "physical blunt"
      ],
@@ -2187,20 +2221,20 @@
   },
   "corrupted priest": {
    "family": "life and priests",
-   "n": 154,
-   "x": 1.18,
-   "blow": 1437,
-   "biggest": 1769,
+   "n": 211,
+   "x": 1.25,
+   "blow": 1510,
+   "biggest": 1931,
    "types": {
     "fire": {
-     "typical": 1437,
-     "biggest": 1769,
+     "typical": 1510,
+     "biggest": 1931,
      "share": 100,
-     "n": 154
+     "n": 211
     }
    },
    "every": 2.0,
-   "every_n": 100,
+   "every_n": 140,
    "room": null,
    "room_type": null,
    "biggest_type": "fire",
@@ -2211,8 +2245,8 @@
    "attacks": [
     {
      "line": "<d> utters a prayer and smites you with a blackened mace.",
-     "n": 158,
-     "blow": 1437,
+     "n": 227,
+     "blow": 1510,
      "types": [
       "fire"
      ],
@@ -2246,7 +2280,7 @@
   "cowled researcher": {
    "family": "soldier",
    "n": 13,
-   "x": 0.99,
+   "x": 1.0,
    "blow": 1210,
    "biggest": 1732,
    "types": {
@@ -2329,7 +2363,7 @@
   "crimson-skinned daemon": {
    "family": "daemon",
    "n": 9,
-   "x": 1.29,
+   "x": 1.3,
    "blow": 1572,
    "biggest": 1935,
    "types": {
@@ -2410,7 +2444,7 @@
   "dark hulking ettin guard": {
    "family": "soldier",
    "n": 17,
-   "x": 0.71,
+   "x": 0.72,
    "blow": 865,
    "biggest": 1103,
    "types": {
@@ -2475,7 +2509,7 @@
   "dark, lithe puma": {
    "family": "beast",
    "n": 21,
-   "x": 1.04,
+   "x": 1.05,
    "blow": 1272,
    "biggest": 1626,
    "types": {
@@ -2529,7 +2563,7 @@
   "decaying zombie": {
    "family": "undead",
    "n": 22,
-   "x": 1.5,
+   "x": 1.52,
    "blow": 1832,
    "biggest": 2229,
    "types": {
@@ -2605,7 +2639,7 @@
   "delosian guard": {
    "family": "soldier",
    "n": 166,
-   "x": 0.59,
+   "x": 0.6,
    "blow": 720,
    "biggest": 940,
    "types": {
@@ -2664,7 +2698,7 @@
   "deranged assassin": {
    "family": "humanoid",
    "n": 15,
-   "x": 1.23,
+   "x": 1.25,
    "blow": 1502,
    "biggest": 3305,
    "types": {
@@ -2815,7 +2849,7 @@
   "disfigured ghost": {
    "family": "undead",
    "n": 29,
-   "x": 1.1,
+   "x": 1.11,
    "blow": 1340,
    "biggest": 2425,
    "types": {
@@ -2908,7 +2942,7 @@
   "dr. kortoxian": {
    "family": "other",
    "n": 18,
-   "x": 1.31,
+   "x": 1.32,
    "blow": 1596,
    "biggest": 3667,
    "types": {
@@ -2981,7 +3015,7 @@
   "dream horror": {
    "family": "nightmare",
    "n": 145,
-   "x": 0.79,
+   "x": 0.8,
    "blow": 969,
    "biggest": 1874,
    "types": {
@@ -3099,7 +3133,7 @@
   "drunk bar patron": {
    "family": "fae",
    "n": 75,
-   "x": 0.81,
+   "x": 0.82,
    "blow": 987,
    "biggest": 1807,
    "types": {
@@ -3186,7 +3220,7 @@
   "dryad handmaiden": {
    "family": "humanoid",
    "n": 204,
-   "x": 0.9,
+   "x": 0.91,
    "blow": 1093,
    "biggest": 1618,
    "types": {
@@ -3261,7 +3295,7 @@
   "duke semiro": {
    "family": "humanoid",
    "n": 44,
-   "x": 0.81,
+   "x": 0.82,
    "blow": 986,
    "biggest": 3600,
    "types": {
@@ -3349,7 +3383,7 @@
   "dutiful maid": {
    "family": "humanoid",
    "n": 13,
-   "x": 1.01,
+   "x": 1.02,
    "blow": 1229,
    "biggest": 4161,
    "types": {
@@ -3402,7 +3436,7 @@
   "dwarf initiate": {
    "family": "humanoid",
    "n": 25,
-   "x": 1.18,
+   "x": 1.19,
    "blow": 1438,
    "biggest": 1828,
    "types": {
@@ -3464,7 +3498,7 @@
   "dwarven priest": {
    "family": "life and priests",
    "n": 9,
-   "x": 0.87,
+   "x": 0.88,
    "blow": 1064,
    "biggest": 1314,
    "types": {
@@ -3550,7 +3584,7 @@
   "earth wyrm": {
    "family": "wyrm",
    "n": 22,
-   "x": 1.28,
+   "x": 1.3,
    "blow": 1564,
    "biggest": 2361,
    "types": {
@@ -3648,7 +3682,7 @@
   "elder centaur": {
    "family": "humanoid",
    "n": 12,
-   "x": 0.57,
+   "x": 0.58,
    "blow": 696,
    "biggest": 3422,
    "types": {
@@ -3715,7 +3749,7 @@
   "elderly constable": {
    "family": "soldier",
    "n": 78,
-   "x": 1.4,
+   "x": 1.42,
    "blow": 1707,
    "biggest": 3163,
    "types": {
@@ -3794,32 +3828,32 @@
   },
   "elite quisalis assassin": {
    "family": "humanoid",
-   "n": 273,
-   "x": 1.38,
-   "blow": 1688,
+   "n": 398,
+   "x": 1.77,
+   "blow": 2139,
    "biggest": 6774,
    "types": {
     "poison": {
-     "typical": 1582,
+     "typical": 2185,
      "biggest": 4349,
      "share": 44,
-     "n": 124
+     "n": 179
     },
     "asphyxiation": {
-     "typical": 3883,
+     "typical": 4115,
      "biggest": 6774,
-     "share": 41,
-     "n": 57
+     "share": 42,
+     "n": 88
     },
     "physical cutting": {
-     "typical": 1192,
+     "typical": 1292,
      "biggest": 2496,
-     "share": 15,
-     "n": 92
+     "share": 14,
+     "n": 131
     }
    },
    "every": 2.1,
-   "every_n": 127,
+   "every_n": 194,
    "room": null,
    "room_type": null,
    "biggest_type": "asphyxiation",
@@ -3834,22 +3868,9 @@
    ],
    "attacks": [
     {
-     "line": "<d> slips behind you and garrotes you with his whip.",
-     "n": 61,
-     "blow": 3883,
-     "types": [
-      "asphyxiation"
-     ],
-     "room": null,
-     "gives": [
-      "asthma",
-      "weariness"
-     ]
-    },
-    {
      "line": "<d> sinks his fangs into you, injecting you with a potent dose of toxins.",
-     "n": 135,
-     "blow": 1582,
+     "n": 194,
+     "blow": 2185,
      "types": [
       "poison"
      ],
@@ -3861,9 +3882,22 @@
      ]
     },
     {
+     "line": "<d> slips behind you and garrotes you with his whip.",
+     "n": 93,
+     "blow": 4115,
+     "types": [
+      "asphyxiation"
+     ],
+     "room": null,
+     "gives": [
+      "asthma",
+      "weariness"
+     ]
+    },
+    {
      "line": "<d> ducks behind you, and you feel the cold touch of steel before he slits your throat open in a crimson spray.",
-     "n": 115,
-     "blow": 1192,
+     "n": 161,
+     "blow": 1292,
      "types": [
       "physical cutting"
      ],
@@ -3879,7 +3913,7 @@
   "enormous two-headed ettin": {
    "family": "humanoid",
    "n": 15,
-   "x": 0.86,
+   "x": 0.87,
    "blow": 1051,
    "biggest": 2064,
    "types": {
@@ -3955,7 +3989,7 @@
   "errant firestorm elemental": {
    "family": "elemental",
    "n": 52,
-   "x": 1.23,
+   "x": 1.24,
    "blow": 1495,
    "biggest": 3468,
    "types": {
@@ -4061,26 +4095,26 @@
   },
   "errant frost elemental": {
    "family": "elemental",
-   "n": 25,
-   "x": 1.72,
+   "n": 59,
+   "x": 1.74,
    "blow": 2104,
-   "biggest": 2648,
+   "biggest": 2761,
    "types": {
     "cold": {
-     "typical": 1289,
+     "typical": 1231,
      "biggest": 2648,
-     "share": 87,
-     "n": 25
+     "share": 86,
+     "n": 59
     },
     "physical blunt": {
-     "typical": 1017,
-     "biggest": 1207,
-     "share": 13,
-     "n": 8
+     "typical": 1214,
+     "biggest": 1607,
+     "share": 14,
+     "n": 18
     }
    },
-   "every": null,
-   "every_n": 10,
+   "every": 2.0,
+   "every_n": 22,
    "room": null,
    "room_type": null,
    "biggest_type": "cold",
@@ -4090,8 +4124,8 @@
    "attacks": [
     {
      "line": "<d> exhales a freezing vapour that scorches your skin with biting cold.",
-     "n": 11,
-     "blow": 2174,
+     "n": 20,
+     "blow": 2226,
      "types": [
       "cold"
      ],
@@ -4100,8 +4134,8 @@
     },
     {
      "line": "with a swirl of condensed mist, <d> whips a freezing tendril across your side.",
-     "n": 9,
-     "blow": 2071,
+     "n": 22,
+     "blow": 2334,
      "types": [
       "cold",
       "physical blunt"
@@ -4111,8 +4145,8 @@
     },
     {
      "line": "glacial vapour bursts from <d>, enveloping you in a freezing mist and paralyzing chill.",
-     "n": 5,
-     "blow": 1076,
+     "n": 18,
+     "blow": 1107,
      "types": [
       "cold"
      ],
@@ -4121,12 +4155,13 @@
       "paralysis"
      ]
     }
-   ]
+   ],
+   "fast": false
   },
   "errant magma elemental": {
    "family": "elemental",
    "n": 34,
-   "x": 1.5,
+   "x": 1.52,
    "blow": 1834,
    "biggest": 2670,
    "types": {
@@ -4218,18 +4253,18 @@
   "expulsor angel": {
    "family": "angel",
    "n": 42,
-   "x": 1.53,
-   "blow": 1872,
-   "biggest": 4915,
+   "x": 1.39,
+   "blow": 1675,
+   "biggest": 4008,
    "types": {
     "physical blunt": {
-     "typical": 1956,
-     "biggest": 4915,
+     "typical": 1804,
+     "biggest": 4008,
      "share": 52,
      "n": 20
     },
     "physical cutting": {
-     "typical": 1834,
+     "typical": 1498,
      "biggest": 3418,
      "share": 48,
      "n": 22
@@ -4247,7 +4282,7 @@
     {
      "line": "a single beat of her wings carries <d> briefly aloft before she dives towards you in a silent blur, driving her javelin deep into the juncture of your neck and shoulder.",
      "n": 14,
-     "blow": 2221,
+     "blow": 1967,
      "types": [
       "physical cutting"
      ],
@@ -4257,7 +4292,7 @@
     {
      "line": "with a snap, <d>'s wings solidify into a stone-like substance. she effortlessly sweeps them forward, slamming them unrelentingly into your vulnerable form.",
      "n": 6,
-     "blow": 3565,
+     "blow": 3017,
      "types": [
       "physical blunt"
      ],
@@ -4267,7 +4302,7 @@
     {
      "line": "<d> slams her buckler into your sternum with brutal force.",
      "n": 10,
-     "blow": 1788,
+     "blow": 1417,
      "types": [
       "physical blunt"
      ],
@@ -4277,7 +4312,7 @@
     {
      "line": "gliding effortlessly through your defences, <d> smashes her buckler into your extremities with dreadful force.",
      "n": 8,
-     "blow": 1783,
+     "blow": 1274,
      "types": [
       "physical blunt"
      ],
@@ -4302,7 +4337,7 @@
   "fairy knight of sidhe": {
    "family": "fae",
    "n": 31,
-   "x": 1.16,
+   "x": 1.17,
    "blow": 1413,
    "biggest": 1968,
    "types": {
@@ -4422,7 +4457,7 @@
   "fairy minstrel of sidhe": {
    "family": "fae",
    "n": 14,
-   "x": 0.53,
+   "x": 0.54,
    "blow": 651,
    "biggest": 1157,
    "types": {
@@ -4522,12 +4557,12 @@
   "feral vampire": {
    "family": "undead",
    "n": 19,
-   "x": 2.36,
+   "x": 2.38,
    "blow": 2874,
    "biggest": 4552,
    "types": {
     "physical cutting": {
-     "typical": 1430,
+     "typical": 1410,
      "biggest": 1715,
      "share": 50,
      "n": 18
@@ -4574,7 +4609,7 @@
     {
      "line": "fading into shadow, <d> disappears from sight.",
      "n": 3,
-     "blow": 2696,
+     "blow": 1926,
      "types": [
       "physical cutting"
      ],
@@ -4599,7 +4634,7 @@
   "ferocious manticore": {
    "family": "beast",
    "n": 97,
-   "x": 0.65,
+   "x": 0.66,
    "blow": 799,
    "biggest": 2249,
    "types": {
@@ -4667,7 +4702,7 @@
   "fire wyrm": {
    "family": "wyrm",
    "n": 48,
-   "x": 1.06,
+   "x": 1.07,
    "blow": 1295,
    "biggest": 2780,
    "types": {
@@ -4745,7 +4780,7 @@
   "flame-charred skeleton": {
    "family": "undead",
    "n": 13,
-   "x": 1.85,
+   "x": 1.87,
    "blow": 2261,
    "biggest": 3270,
    "types": {
@@ -4804,7 +4839,7 @@
   "flame-scarred imp": {
    "family": "daemon",
    "n": 263,
-   "x": 1.11,
+   "x": 1.12,
    "blow": 1351,
    "biggest": 1553,
    "types": {
@@ -4864,7 +4899,7 @@
   "fomori of unsidhe": {
    "family": "fae",
    "n": 62,
-   "x": 0.95,
+   "x": 0.96,
    "blow": 1157,
    "biggest": 2055,
    "types": {
@@ -4948,7 +4983,7 @@
   "fungal toad": {
    "family": "beast",
    "n": 24,
-   "x": 1.57,
+   "x": 1.59,
    "blow": 1920,
    "biggest": 3571,
    "types": {
@@ -5039,7 +5074,7 @@
   "ghostly deckhand": {
    "family": "undead",
    "n": 16,
-   "x": 0.62,
+   "x": 0.63,
    "blow": 758,
    "biggest": 1393,
    "types": {
@@ -5120,7 +5155,7 @@
   "giacinto, the golden": {
    "family": "logosmas",
    "n": 39,
-   "x": 1.02,
+   "x": 1.03,
    "blow": 1242,
    "biggest": 1865,
    "types": {
@@ -5279,21 +5314,66 @@
   },
   "giant crow": {
    "family": "beast",
-   "n": 46,
-   "rough": true,
+   "n": 18,
+   "x": 1.91,
+   "blow": 2306,
+   "biggest": 2606,
    "types": {
     "physical cutting": {
-     "typical": 1500,
+     "typical": 2306,
+     "biggest": 2606,
      "share": 100,
-     "n": 46
+     "n": 18
     }
    },
-   "blow": 1500
+   "every": 2.0,
+   "every_n": 13,
+   "room": null,
+   "room_type": null,
+   "biggest_type": "physical cutting",
+   "affs": [
+    "slashedthroat"
+   ],
+   "attacks": [
+    {
+     "line": "shrieking with avian rage, <d> sinks his sharp talons into your flesh, wounds opening all over your body.",
+     "n": 10,
+     "blow": 2376,
+     "types": [
+      "physical cutting"
+     ],
+     "room": null,
+     "gives": []
+    },
+    {
+     "line": "<d> caws loudly and takes flight, his beak a blur as it tears across your exposed throat.",
+     "n": 11,
+     "blow": 2295,
+     "types": [
+      "physical cutting"
+     ],
+     "room": null,
+     "gives": [
+      "slashedthroat"
+     ]
+    },
+    {
+     "line": "<d> pecks furiously at your eyes. everything goes dark and blood flows freely from their empty sockets.",
+     "n": 3,
+     "blow": 2105,
+     "types": [
+      "physical cutting"
+     ],
+     "room": null,
+     "gives": []
+    }
+   ],
+   "fast": false
   },
   "giant honey bee": {
    "family": "beast",
    "n": 91,
-   "x": 1.85,
+   "x": 1.87,
    "blow": 2260,
    "biggest": 4815,
    "types": {
@@ -5379,7 +5459,7 @@
   "giant spider": {
    "family": "beast",
    "n": 31,
-   "x": 1.04,
+   "x": 1.05,
    "blow": 1270,
    "biggest": 1821,
    "types": {
@@ -5521,7 +5601,7 @@
   "greater air elemental": {
    "family": "elemental",
    "n": 8,
-   "x": 3.22,
+   "x": 3.26,
    "blow": 3932,
    "biggest": 4693,
    "types": {
@@ -5594,7 +5674,7 @@
   "greater earth elemental": {
    "family": "elemental",
    "n": 22,
-   "x": 2.24,
+   "x": 2.27,
    "blow": 2733,
    "biggest": 3745,
    "types": {
@@ -5650,7 +5730,7 @@
   "greater fire elemental": {
    "family": "elemental",
    "n": 14,
-   "x": 1.27,
+   "x": 1.28,
    "blow": 1545,
    "biggest": 2679,
    "types": {
@@ -5699,7 +5779,7 @@
   "greater water elemental": {
    "family": "elemental",
    "n": 15,
-   "x": 1.38,
+   "x": 1.4,
    "blow": 1683,
    "biggest": 2399,
    "types": {
@@ -5763,26 +5843,74 @@
   },
   "grim, ebony vulture": {
    "family": "beast",
-   "n": 82,
-   "rough": true,
+   "n": 32,
+   "x": 1.26,
+   "blow": 1518,
+   "biggest": 1991,
    "types": {
     "asphyxiation": {
-     "typical": 1509,
-     "share": 65,
-     "n": 42
+     "typical": 1781,
+     "biggest": 1991,
+     "share": 71,
+     "n": 17
     },
     "physical cutting": {
-     "typical": 712,
-     "share": 35,
-     "n": 40
+     "typical": 1176,
+     "biggest": 1296,
+     "share": 29,
+     "n": 15
     }
    },
-   "blow": 1120
+   "every": 2.1,
+   "every_n": 21,
+   "room": null,
+   "room_type": null,
+   "biggest_type": "asphyxiation",
+   "affs": [
+    "brokenleftarm",
+    "brokenrightarm",
+    "prone"
+   ],
+   "attacks": [
+    {
+     "line": "greasy wings flapping with menace, <d> blows a thick cloud of dust into your eyes and mouth.",
+     "n": 17,
+     "blow": 1781,
+     "types": [
+      "asphyxiation"
+     ],
+     "room": null,
+     "gives": []
+    },
+    {
+     "line": "<d> brandishes his hooked bill, pecking at you angrily with a series of powerful jabs.",
+     "n": 18,
+     "blow": 1176,
+     "types": [
+      "physical cutting"
+     ],
+     "room": null,
+     "gives": []
+    },
+    {
+     "line": "shrieking with hatred, <d> turns his powerful wings upon you, battering flesh and bone with each blow he lands.",
+     "n": 4,
+     "blow": null,
+     "types": [],
+     "room": null,
+     "gives": [
+      "brokenleftarm",
+      "brokenrightarm",
+      "prone"
+     ]
+    }
+   ],
+   "fast": false
   },
   "hahaha lancer": {
    "family": "logosmas",
    "n": 59,
-   "x": 0.76,
+   "x": 0.77,
    "blow": 932,
    "biggest": 1086,
    "types": {
@@ -5851,26 +5979,26 @@
   },
   "halfling semi-soldier": {
    "family": "logosmas",
-   "n": 29,
-   "x": 0.6,
-   "blow": 727,
-   "biggest": 2340,
+   "n": 80,
+   "x": 0.89,
+   "blow": 1070,
+   "biggest": 5057,
    "types": {
     "physical cutting": {
-     "typical": 699,
-     "biggest": 860,
-     "share": 56,
-     "n": 23
+     "typical": 1019,
+     "biggest": 1252,
+     "share": 54,
+     "n": 63
     },
     "unblockable": {
-     "typical": 2177,
-     "biggest": 2340,
-     "share": 44,
-     "n": 6
+     "typical": 3378,
+     "biggest": 5057,
+     "share": 46,
+     "n": 17
     }
    },
    "every": 2.0,
-   "every_n": 15,
+   "every_n": 48,
    "room": null,
    "room_type": null,
    "biggest_type": "unblockable",
@@ -5881,8 +6009,8 @@
    "attacks": [
     {
      "line": "marching forward, <d> drives his shortblade into your stomach, impaling you.",
-     "n": 6,
-     "blow": 2177,
+     "n": 18,
+     "blow": 3378,
      "types": [
       "unblockable"
      ],
@@ -5890,9 +6018,19 @@
      "gives": []
     },
     {
+     "line": "with a skilled pirouette, <d> flenses your skin with his gleaming blade.",
+     "n": 37,
+     "blow": 1002,
+     "types": [
+      "physical cutting"
+     ],
+     "room": null,
+     "gives": []
+    },
+    {
      "line": "<d> draws his shortsword, pivots, and slashes into your leg.",
-     "n": 13,
-     "blow": 730,
+     "n": 37,
+     "blow": 1020,
      "types": [
       "physical cutting"
      ],
@@ -5901,18 +6039,9 @@
       "brokenrightleg",
       "brokenleftleg"
      ]
-    },
-    {
-     "line": "with a skilled pirouette, <d> flenses your skin with his gleaming blade.",
-     "n": 11,
-     "blow": 666,
-     "types": [
-      "physical cutting"
-     ],
-     "room": null,
-     "gives": []
     }
-   ]
+   ],
+   "fast": false
   },
   "haruspex of life": {
    "family": "life and priests",
@@ -5994,7 +6123,7 @@
   "haskrovska vine": {
    "family": "construct and plant",
    "n": 62,
-   "x": 1.02,
+   "x": 1.04,
    "blow": 1250,
    "biggest": 2840,
    "types": {
@@ -6145,7 +6274,7 @@
   "hildabroom, the wicked witch": {
    "family": "humanoid",
    "n": 23,
-   "x": 1.31,
+   "x": 1.33,
    "blow": 1599,
    "biggest": 3962,
    "types": {
@@ -6257,32 +6386,32 @@
   },
   "hohoho halfling": {
    "family": "logosmas",
-   "n": 33,
-   "x": 0.98,
-   "blow": 1192,
-   "biggest": 1678,
+   "n": 96,
+   "x": 0.93,
+   "blow": 1127,
+   "biggest": 2134,
    "types": {
-    "cold": {
-     "typical": 1218,
-     "biggest": 1492,
-     "share": 37,
-     "n": 12
-    },
     "psychic": {
-     "typical": 1549,
-     "biggest": 1678,
-     "share": 33,
-     "n": 9
+     "typical": 1671,
+     "biggest": 2134,
+     "share": 40,
+     "n": 26
+    },
+    "cold": {
+     "typical": 1098,
+     "biggest": 1631,
+     "share": 39,
+     "n": 39
     },
     "physical cutting": {
-     "typical": 892,
+     "typical": 992,
      "biggest": 1240,
-     "share": 30,
-     "n": 12
+     "share": 21,
+     "n": 31
     }
    },
    "every": 2.0,
-   "every_n": 16,
+   "every_n": 55,
    "room": null,
    "room_type": null,
    "biggest_type": "psychic",
@@ -6291,19 +6420,9 @@
    ],
    "attacks": [
     {
-     "line": "scooping up a handful of snow, <d> pelts you in the face with a freezing snowball.",
-     "n": 12,
-     "blow": 1218,
-     "types": [
-      "cold"
-     ],
-     "room": null,
-     "gives": []
-    },
-    {
      "line": "<d> voices rises to an ear-bleeding pitch as he sings an all-too-cheery logosmas tune.",
-     "n": 9,
-     "blow": 1549,
+     "n": 26,
+     "blow": 1671,
      "types": [
       "psychic"
      ],
@@ -6311,9 +6430,19 @@
      "gives": []
     },
     {
+     "line": "scooping up a handful of snow, <d> pelts you in the face with a freezing snowball.",
+     "n": 44,
+     "blow": 1098,
+     "types": [
+      "cold"
+     ],
+     "room": null,
+     "gives": []
+    },
+    {
      "line": "glass splinters into your skin as a logosmas bauble shatters against your face, thrown by <d>.",
-     "n": 13,
-     "blow": 892,
+     "n": 34,
+     "blow": 992,
      "types": [
       "physical cutting"
      ],
@@ -6415,7 +6544,7 @@
   "horkval worker": {
    "family": "humanoid",
    "n": 10,
-   "x": 0.32,
+   "x": 0.33,
    "blow": 396,
    "biggest": 481,
    "types": {
@@ -6529,7 +6658,7 @@
   "house tsez air mage": {
    "family": "humanoid",
    "n": 23,
-   "x": 1.03,
+   "x": 1.04,
    "blow": 1255,
    "biggest": 2222,
    "types": {
@@ -6700,7 +6829,7 @@
   "hriddan warrior": {
    "family": "soldier",
    "n": 15,
-   "x": 0.77,
+   "x": 0.78,
    "blow": 937,
    "biggest": 1379,
    "types": {
@@ -6756,7 +6885,7 @@
   "huge, ferocious manticore": {
    "family": "beast",
    "n": 32,
-   "x": 0.8,
+   "x": 0.81,
    "blow": 972,
    "biggest": 2507,
    "types": {
@@ -6860,7 +6989,7 @@
   "ideryc demon": {
    "family": "daemon",
    "n": 21,
-   "x": 1.44,
+   "x": 1.45,
    "blow": 1753,
    "biggest": 2173,
    "types": {
@@ -6940,7 +7069,7 @@
   "imp lord": {
    "family": "daemon",
    "n": 44,
-   "x": 0.46,
+   "x": 0.47,
    "blow": 564,
    "biggest": 669,
    "types": {
@@ -6984,7 +7113,7 @@
   "imposing cockatrice": {
    "family": "beast",
    "n": 13,
-   "x": 1.98,
+   "x": 2.01,
    "blow": 2420,
    "biggest": 3153,
    "types": {
@@ -7028,7 +7157,7 @@
   "infernal hellspawn": {
    "family": "daemon",
    "n": 16,
-   "x": 0.87,
+   "x": 0.88,
    "blow": 1063,
    "biggest": 2033,
    "types": {
@@ -7111,7 +7240,7 @@
   "inquisitor angel": {
    "family": "angel",
    "n": 32,
-   "x": 1.23,
+   "x": 1.25,
    "blow": 1506,
    "biggest": 3268,
    "types": {
@@ -7128,7 +7257,7 @@
      "n": 7
     },
     "physical cutting": {
-     "typical": 1144,
+     "typical": 974,
      "biggest": 1783,
      "share": 18,
      "n": 10
@@ -7168,7 +7297,7 @@
     {
      "line": "<d> tilts her head slightly to the side and immediately a multitude of bleeding wounds open up on your body.",
      "n": 17,
-     "blow": 1144,
+     "blow": 974,
      "types": [
       "physical cutting"
      ],
@@ -7181,7 +7310,7 @@
   "invar malagma": {
    "family": "construct and plant",
    "n": 38,
-   "x": 0.75,
+   "x": 0.76,
    "blow": 918,
    "biggest": 1330,
    "types": {
@@ -7247,7 +7376,7 @@
   "iron malagma": {
    "family": "construct and plant",
    "n": 104,
-   "x": 0.63,
+   "x": 0.64,
    "blow": 768,
    "biggest": 1273,
    "types": {
@@ -7312,26 +7441,26 @@
   },
   "ironbeard, the magnanimous": {
    "family": "logosmas",
-   "n": 75,
-   "x": 0.9,
-   "blow": 1101,
-   "biggest": 2553,
+   "n": 94,
+   "x": 0.99,
+   "blow": 1188,
+   "biggest": 2828,
    "types": {
     "physical blunt": {
-     "typical": 1070,
-     "biggest": 1859,
-     "share": 63,
-     "n": 54
+     "typical": 1134,
+     "biggest": 1998,
+     "share": 61,
+     "n": 66
     },
     "physical cutting": {
-     "typical": 1665,
-     "biggest": 2553,
-     "share": 37,
-     "n": 21
+     "typical": 1740,
+     "biggest": 2828,
+     "share": 39,
+     "n": 28
     }
    },
    "every": 2.0,
-   "every_n": 66,
+   "every_n": 78,
    "room": null,
    "room_type": null,
    "biggest_type": "physical cutting",
@@ -7346,8 +7475,8 @@
    "attacks": [
     {
      "line": "<d> lifts his battleaxe with surprising swiftness and raises it above his head. with a downward swing, <d> smashes the blade into your shoulder, nearly taking off your arm.",
-     "n": 20,
-     "blow": 1740,
+     "n": 25,
+     "blow": 2066,
      "types": [
       "physical cutting"
      ],
@@ -7359,8 +7488,8 @@
     },
     {
      "line": "<d> reaches back and grabs an iron-link giftbag from his satchel, swinging it around to crash into your head with a resounding clang.",
-     "n": 28,
-     "blow": 1098,
+     "n": 32,
+     "blow": 1167,
      "types": [
       "physical blunt"
      ],
@@ -7369,8 +7498,8 @@
     },
     {
      "line": "producing a pewter flagon from his satchel, <d> roars at you in anger and strikes you square across the jaw.",
-     "n": 18,
-     "blow": 852,
+     "n": 23,
+     "blow": 992,
      "types": [
       "physical blunt"
      ],
@@ -7381,8 +7510,8 @@
     },
     {
      "line": "sturdy as a logosmas tree, <d> clotheslines you as you leave, slamming you painfully into the ground.",
-     "n": 10,
-     "blow": 1137,
+     "n": 13,
+     "blow": 1181,
      "types": [
       "physical blunt"
      ],
@@ -7393,8 +7522,8 @@
     },
     {
      "line": "with a great cry, <d> rushes forward and rams into you with his expansive stomach.",
-     "n": 5,
-     "blow": 1131,
+     "n": 7,
+     "blow": 1142,
      "types": [
       "physical blunt"
      ],
@@ -7403,8 +7532,8 @@
     },
     {
      "line": "<d> hefts his axe and slams it into your leg, driving the steel deep into your flesh.",
-     "n": 4,
-     "blow": 925,
+     "n": 6,
+     "blow": 1231,
      "types": [
       "physical cutting"
      ],
@@ -7430,7 +7559,7 @@
   "jackalope": {
    "family": "beast",
    "n": 52,
-   "x": 1.15,
+   "x": 1.17,
    "blow": 1406,
    "biggest": 2704,
    "types": {
@@ -7511,7 +7640,7 @@
   "knight of the siroccian order": {
    "family": "soldier",
    "n": 42,
-   "x": 0.68,
+   "x": 0.69,
    "blow": 827,
    "biggest": 1951,
    "types": {
@@ -7613,29 +7742,35 @@
   },
   "large phocine flyer": {
    "family": "beast",
-   "n": 47,
-   "x": 0.86,
-   "blow": 1053,
-   "biggest": 1956,
+   "n": 80,
+   "x": 1.16,
+   "blow": 1396,
+   "biggest": 3659,
    "types": {
     "physical blunt": {
-     "typical": 1004,
+     "typical": 1220,
      "biggest": 1630,
-     "share": 75,
-     "n": 38
+     "share": 59,
+     "n": 62
     },
     "psychic": {
-     "typical": 1815,
-     "biggest": 1956,
-     "share": 25,
-     "n": 9
+     "typical": 1764,
+     "biggest": 1979,
+     "share": 24,
+     "n": 15
+    },
+    "unblockable": {
+     "typical": 2163,
+     "biggest": 2163,
+     "share": 17,
+     "n": 10
     }
    },
-   "every": 2.1,
-   "every_n": 27,
+   "every": 2.0,
+   "every_n": 35,
    "room": null,
    "room_type": null,
-   "biggest_type": "psychic",
+   "biggest_type": "physical blunt",
    "affs": [
     "brokenleftarm",
     "brokenrightarm",
@@ -7644,10 +7779,11 @@
    "attacks": [
     {
      "line": "gliding in a swift spiral, <d> slams into you, knocking you painfully to the ground.",
-     "n": 21,
-     "blow": 970,
+     "n": 37,
+     "blow": 1336,
      "types": [
-      "physical blunt"
+      "physical blunt",
+      "unblockable"
      ],
      "room": null,
      "gives": [
@@ -7656,8 +7792,8 @@
     },
     {
      "line": "with fluid grace, <d> scythes through the air, striking your arm with a brutal blow from his tail.",
-     "n": 23,
-     "blow": 1030,
+     "n": 36,
+     "blow": 1205,
      "types": [
       "physical blunt"
      ],
@@ -7669,8 +7805,8 @@
     },
     {
      "line": "an ear-splitting bark erupts from <d>, sending needles of agony piercing through your skull.",
-     "n": 9,
-     "blow": 1815,
+     "n": 15,
+     "blow": 1764,
      "types": [
       "psychic"
      ],
@@ -7683,7 +7819,7 @@
   "lava wyrm": {
    "family": "wyrm",
    "n": 46,
-   "x": 1.09,
+   "x": 1.1,
    "blow": 1331,
    "biggest": 2121,
    "types": {
@@ -7813,7 +7949,7 @@
   "lesser air elemental": {
    "family": "elemental",
    "n": 60,
-   "x": 1.29,
+   "x": 1.31,
    "blow": 1574,
    "biggest": 2013,
    "types": {
@@ -7890,7 +8026,7 @@
   "lesser black treemite": {
    "family": "beast",
    "n": 9,
-   "x": 0.9,
+   "x": 0.91,
    "blow": 1096,
    "biggest": 1378,
    "types": {
@@ -7901,8 +8037,8 @@
      "n": 7
     },
     "physical cutting": {
-     "typical": 777,
-     "biggest": 846,
+     "typical": 555,
+     "biggest": 604,
      "share": 16,
      "n": 2
     }
@@ -7937,7 +8073,7 @@
     {
      "line": "<d> rears back, then drives its long, pointed horn into your body.",
      "n": 3,
-     "blow": 777,
+     "blow": 555,
      "types": [
       "physical cutting"
      ],
@@ -7963,19 +8099,19 @@
   "lesser brown treemite": {
    "family": "beast",
    "n": 9,
-   "x": 1.03,
-   "blow": 1257,
+   "x": 0.96,
+   "blow": 1154,
    "biggest": 1385,
    "types": {
     "physical blunt": {
-     "typical": 1302,
+     "typical": 1283,
      "biggest": 1385,
      "share": 72,
      "n": 6
     },
     "physical cutting": {
-     "typical": 1011,
-     "biggest": 1073,
+     "typical": 851,
+     "biggest": 1011,
      "share": 28,
      "n": 3
     }
@@ -7993,7 +8129,7 @@
     {
      "line": "leaping at your torso, <d> drives itself into your abdomen, knocking the wind from your lungs.",
      "n": 12,
-     "blow": 1302,
+     "blow": 1283,
      "types": [
       "physical blunt"
      ],
@@ -8003,7 +8139,7 @@
     {
      "line": "leaping fowards to land at your feet, <d> slashes at you with its armoured forelegs before jumping away.",
      "n": 4,
-     "blow": 1011,
+     "blow": 851,
      "types": [
       "physical cutting"
      ],
@@ -8027,7 +8163,7 @@
   "lesser earth elemental": {
    "family": "elemental",
    "n": 135,
-   "x": 0.88,
+   "x": 0.89,
    "blow": 1068,
    "biggest": 1350,
    "types": {
@@ -8091,7 +8227,7 @@
   "lesser fire elemental": {
    "family": "elemental",
    "n": 231,
-   "x": 1.26,
+   "x": 1.28,
    "blow": 1540,
    "biggest": 5201,
    "types": {
@@ -8167,9 +8303,9 @@
   "lesser red treemite": {
    "family": "beast",
    "n": 8,
-   "x": 0.94,
+   "x": 0.95,
    "blow": 1151,
-   "biggest": 2084,
+   "biggest": 1848,
    "types": {
     "fire": {
      "typical": 1096,
@@ -8178,8 +8314,8 @@
      "n": 6
     },
     "physical cutting": {
-     "typical": 1966,
-     "biggest": 2084,
+     "typical": 1668,
+     "biggest": 1848,
      "share": 32,
      "n": 2
     }
@@ -8216,7 +8352,7 @@
   "lesser water elemental": {
    "family": "elemental",
    "n": 95,
-   "x": 1.13,
+   "x": 1.14,
    "blow": 1374,
    "biggest": 2786,
    "types": {
@@ -8292,7 +8428,7 @@
   "leukaurum malagma": {
    "family": "construct and plant",
    "n": 20,
-   "x": 2.08,
+   "x": 2.1,
    "blow": 2534,
    "biggest": 3309,
    "types": {
@@ -8347,7 +8483,7 @@
   "lich of nemuritoaure": {
    "family": "undead",
    "n": 23,
-   "x": 1.34,
+   "x": 1.35,
    "blow": 1629,
    "biggest": 2644,
    "types": {
@@ -8429,8 +8565,8 @@
   "lithe angelic razer": {
    "family": "angel",
    "n": 50,
-   "x": 1.05,
-   "blow": 1278,
+   "x": 0.95,
+   "blow": 1146,
    "biggest": 2472,
    "types": {
     "psychic": {
@@ -8440,8 +8576,8 @@
      "n": 22
     },
     "physical cutting": {
-     "typical": 1186,
-     "biggest": 1636,
+     "typical": 911,
+     "biggest": 1475,
      "share": 40,
      "n": 28
     }
@@ -8471,7 +8607,7 @@
     {
      "line": "advancing upon you swiftly, <d> swings her left-hand longsword in a powerful overarm arc, inflicting a withering strike that crushes your bones.",
      "n": 16,
-     "blow": 1227,
+     "blow": 926,
      "types": [
       "physical cutting"
      ],
@@ -8483,7 +8619,7 @@
     {
      "line": "<d> abruptly blurs into motion, leaping through the air and slicing into you with her longswords. an instant later, her full weight crashes into you as she plants one foot on your chest and kicks off, before floating to the ground a few paces away.",
      "n": 20,
-     "blow": 924,
+     "blow": 898,
      "types": [
       "physical cutting"
      ],
@@ -8532,7 +8668,7 @@
   "lyaeus, the travelling bard": {
    "family": "fae",
    "n": 25,
-   "x": 1.28,
+   "x": 1.29,
    "blow": 1559,
    "biggest": 2010,
    "types": {
@@ -8618,7 +8754,7 @@
   "manifested nightmare": {
    "family": "nightmare",
    "n": 393,
-   "x": 1.21,
+   "x": 1.23,
    "blow": 1482,
    "biggest": 3756,
    "types": {
@@ -8710,7 +8846,7 @@
   "massive gohlbrorn": {
    "family": "beast",
    "n": 16,
-   "x": 2.78,
+   "x": 2.81,
    "blow": 3387,
    "biggest": 3989,
    "types": {
@@ -8813,7 +8949,7 @@
   "massive polar bear": {
    "family": "beast",
    "n": 32,
-   "x": 0.72,
+   "x": 0.73,
    "blow": 883,
    "biggest": 1511,
    "types": {
@@ -8873,7 +9009,7 @@
   "massive swamp python": {
    "family": "beast",
    "n": 10,
-   "x": 1.46,
+   "x": 1.48,
    "blow": 1783,
    "biggest": 3867,
    "types": {
@@ -8937,7 +9073,7 @@
   "massive wendigo": {
    "family": "humanoid",
    "n": 118,
-   "x": 0.46,
+   "x": 0.47,
    "blow": 561,
    "biggest": 797,
    "types": {
@@ -8992,7 +9128,7 @@
   "master assassin": {
    "family": "humanoid",
    "n": 21,
-   "x": 0.83,
+   "x": 0.84,
    "blow": 1018,
    "biggest": 2048,
    "types": {
@@ -9083,16 +9219,57 @@
   },
   "mature mountain wildcat": {
    "family": "beast",
-   "n": 71,
-   "rough": true,
+   "n": 35,
+   "x": 0.82,
+   "blow": 983,
+   "biggest": 2189,
    "types": {
     "physical cutting": {
-     "typical": 559,
+     "typical": 983,
+     "biggest": 2189,
      "share": 100,
-     "n": 71
+     "n": 35
     }
    },
-   "blow": 559
+   "every": 2.1,
+   "every_n": 12,
+   "room": null,
+   "room_type": null,
+   "biggest_type": "physical cutting",
+   "affs": [],
+   "attacks": [
+    {
+     "line": "with a frenzied hiss, <d> viciously shreds your flesh with razor-sharp claws.",
+     "n": 18,
+     "blow": 900,
+     "types": [
+      "physical cutting"
+     ],
+     "room": null,
+     "gives": []
+    },
+    {
+     "line": "bristling with rage, <d> savagely assaults you, sharp teeth and jagged claws tearing the flesh from your bones.",
+     "n": 8,
+     "blow": 1823,
+     "types": [
+      "physical cutting"
+     ],
+     "room": null,
+     "gives": []
+    },
+    {
+     "line": "ululating wildly, <d> sinks his jagged fangs into your skin.",
+     "n": 15,
+     "blow": 974,
+     "types": [
+      "physical cutting"
+     ],
+     "room": null,
+     "gives": []
+    }
+   ],
+   "fast": false
   },
   "merman guard": {
    "family": "soldier",
@@ -9154,7 +9331,7 @@
   "mindless thrall": {
    "family": "undead",
    "n": 89,
-   "x": 0.41,
+   "x": 0.42,
    "blow": 503,
    "biggest": 1210,
    "types": {
@@ -9205,7 +9382,7 @@
   "monstrosity of flesh": {
    "family": "undead",
    "n": 18,
-   "x": 0.99,
+   "x": 1.0,
    "blow": 1212,
    "biggest": 1736,
    "types": {
@@ -9293,7 +9470,7 @@
   "monstrous lycopod": {
    "family": "beast",
    "n": 9,
-   "x": 0.77,
+   "x": 0.78,
    "blow": 938,
    "biggest": 1447,
    "types": {
@@ -9408,8 +9585,8 @@
   "muscular angelic razer": {
    "family": "angel",
    "n": 74,
-   "x": 1.05,
-   "blow": 1275,
+   "x": 1.01,
+   "blow": 1217,
    "biggest": 2551,
    "types": {
     "psychic": {
@@ -9419,8 +9596,8 @@
      "n": 33
     },
     "physical cutting": {
-     "typical": 1207,
-     "biggest": 1872,
+     "typical": 919,
+     "biggest": 1629,
      "share": 43,
      "n": 41
     }
@@ -9450,7 +9627,7 @@
     {
      "line": "<d>'s wings flare powerfully, sending him colliding into you with his shoulder. the impact tosses you to the ground like a rag doll, and you can do naught but watch as his hands move in a blur, liberating from its sheath a bastard sword, and guiding it through the air to slice painfully into your exposed form.",
      "n": 28,
-     "blow": 1215,
+     "blow": 919,
      "types": [
       "physical cutting"
      ],
@@ -9462,7 +9639,7 @@
     {
      "line": "closing with you briskly, <d> punches out with his sheathed sword, winding you with a hefty blow to the stomach. stepping back unhurriedly, he pulls the sword from its scabbard and slashes at you twice in quick succession.",
      "n": 28,
-     "blow": 1175,
+     "blow": 936,
      "types": [
       "physical cutting"
      ],
@@ -9501,7 +9678,7 @@
   "muscular ormyrr": {
    "family": "humanoid",
    "n": 20,
-   "x": 0.8,
+   "x": 0.81,
    "blow": 978,
    "biggest": 1139,
    "types": {
@@ -9583,7 +9760,7 @@
   "mutated horkvali inmate": {
    "family": "humanoid",
    "n": 35,
-   "x": 1.37,
+   "x": 1.39,
    "blow": 1674,
    "biggest": 2860,
    "types": {
@@ -9646,7 +9823,7 @@
   "nascent vampire": {
    "family": "undead",
    "n": 86,
-   "x": 1.69,
+   "x": 1.71,
    "blow": 2061,
    "biggest": 3748,
    "types": {
@@ -9743,7 +9920,7 @@
   "ogre brute": {
    "family": "humanoid",
    "n": 8,
-   "x": 1.0,
+   "x": 1.01,
    "blow": 1220,
    "biggest": 1439,
    "types": {
@@ -9810,7 +9987,7 @@
   "ogre mage": {
    "family": "humanoid",
    "n": 33,
-   "x": 1.09,
+   "x": 1.1,
    "blow": 1324,
    "biggest": 1901,
    "types": {
@@ -9880,7 +10057,7 @@
   "one-eyed, convulsing priest": {
    "family": "life and priests",
    "n": 31,
-   "x": 0.97,
+   "x": 0.99,
    "blow": 1189,
    "biggest": 1561,
    "types": {
@@ -9959,7 +10136,7 @@
   "ormyrr priest": {
    "family": "life and priests",
    "n": 33,
-   "x": 1.64,
+   "x": 1.66,
    "blow": 1997,
    "biggest": 2680,
    "types": {
@@ -10038,7 +10215,7 @@
   "ormyrr scout": {
    "family": "soldier",
    "n": 44,
-   "x": 0.65,
+   "x": 0.66,
    "blow": 792,
    "biggest": 1880,
    "types": {
@@ -10097,7 +10274,7 @@
   "pestilent horror": {
    "family": "nightmare",
    "n": 16,
-   "x": 1.03,
+   "x": 1.04,
    "blow": 1258,
    "biggest": 2714,
    "types": {
@@ -10240,7 +10417,7 @@
   "priestess of life": {
    "family": "life and priests",
    "n": 32,
-   "x": 0.64,
+   "x": 0.65,
    "blow": 786,
    "biggest": 1603,
    "types": {
@@ -10287,7 +10464,7 @@
   "quisalis assassin": {
    "family": "humanoid",
    "n": 81,
-   "x": 0.81,
+   "x": 0.82,
    "blow": 988,
    "biggest": 1613,
    "types": {
@@ -10377,7 +10554,7 @@
   "qurnok guard": {
    "family": "soldier",
    "n": 12,
-   "x": 0.42,
+   "x": 0.43,
    "blow": 514,
    "biggest": 732,
    "types": {
@@ -10508,7 +10685,7 @@
   "ramean, the arcadian gatekeeper": {
    "family": "fae",
    "n": 38,
-   "x": 0.83,
+   "x": 0.84,
    "blow": 1014,
    "biggest": 2169,
    "types": {
@@ -10629,7 +10806,7 @@
   "ravening bainligor": {
    "family": "beast",
    "n": 26,
-   "x": 1.98,
+   "x": 2.0,
    "blow": 2413,
    "biggest": 4039,
    "types": {
@@ -10716,7 +10893,7 @@
   "ravenous troll inmate": {
    "family": "humanoid",
    "n": 27,
-   "x": 0.98,
+   "x": 0.99,
    "blow": 1199,
    "biggest": 3087,
    "types": {
@@ -10776,7 +10953,7 @@
   "razor-winged demon": {
    "family": "daemon",
    "n": 16,
-   "x": 1.32,
+   "x": 1.33,
    "blow": 1607,
    "biggest": 2543,
    "types": {
@@ -10843,7 +11020,7 @@
   "regal bloodhound": {
    "family": "beast",
    "n": 63,
-   "x": 1.42,
+   "x": 1.43,
    "blow": 1727,
    "biggest": 3248,
    "types": {
@@ -10943,7 +11120,7 @@
   "roaming bubonis": {
    "family": "other",
    "n": 27,
-   "x": 0.95,
+   "x": 0.97,
    "blow": 1164,
    "biggest": 2229,
    "types": {
@@ -11003,7 +11180,7 @@
   "robed dwarf": {
    "family": "humanoid",
    "n": 143,
-   "x": 1.07,
+   "x": 1.08,
    "blow": 1308,
    "biggest": 6187,
    "types": {
@@ -11230,12 +11407,12 @@
   "savage hellcat": {
    "family": "daemon",
    "n": 122,
-   "x": 1.09,
-   "blow": 1333,
+   "x": 1.05,
+   "blow": 1272,
    "biggest": 1932,
    "types": {
     "physical cutting": {
-     "typical": 1333,
+     "typical": 1272,
      "biggest": 1932,
      "share": 100,
      "n": 122
@@ -11256,7 +11433,7 @@
     {
      "line": "with a quick swipe of his paw, <d> opens a gash on your leg.",
      "n": 56,
-     "blow": 1351,
+     "blow": 1294,
      "types": [
       "physical cutting"
      ],
@@ -11282,7 +11459,7 @@
     {
      "line": "<d> snarls angrily and leaps at you, sinking his saliva-coated fangs into your skin.",
      "n": 49,
-     "blow": 1289,
+     "blow": 1062,
      "types": [
       "physical cutting"
      ],
@@ -11295,7 +11472,7 @@
   "savage morsuleus": {
    "family": "beast",
    "n": 23,
-   "x": 0.73,
+   "x": 0.74,
    "blow": 895,
    "biggest": 2982,
    "types": {
@@ -11362,8 +11539,8 @@
   "scarred bull elephant": {
    "family": "beast",
    "n": 11,
-   "x": 1.68,
-   "blow": 2046,
+   "x": 1.55,
+   "blow": 1867,
    "biggest": 4963,
    "types": {
     "unblockable": {
@@ -11373,8 +11550,8 @@
      "n": 5
     },
     "physical blunt": {
-     "typical": 1854,
-     "biggest": 2046,
+     "typical": 1571,
+     "biggest": 1867,
      "share": 33,
      "n": 6
     }
@@ -11403,7 +11580,7 @@
     {
      "line": "<d> stampedes forward, trampling over you with his immense bulk.",
      "n": 3,
-     "blow": 1867,
+     "blow": 1461,
      "types": [
       "physical blunt"
      ],
@@ -11413,7 +11590,7 @@
     {
      "line": "trumpeting loudly, <d> sweeps your legs out with his tusks, tossing you aside in a brutal motion.",
      "n": 3,
-     "blow": 1840,
+     "blow": 1681,
      "types": [
       "physical blunt"
      ],
@@ -11426,7 +11603,7 @@
   "school of bloodthirsty piranha": {
    "family": "beast",
    "n": 36,
-   "x": 0.74,
+   "x": 0.75,
    "blow": 903,
    "biggest": 1282,
    "types": {
@@ -11494,7 +11671,7 @@
   "scimitar-wielding vertani soldier": {
    "family": "soldier",
    "n": 11,
-   "x": 0.8,
+   "x": 0.81,
    "blow": 976,
    "biggest": 1107,
    "types": {
@@ -11527,7 +11704,7 @@
   "seasone the industrious": {
    "family": "logosmas",
    "n": 21,
-   "x": 0.72,
+   "x": 0.73,
    "blow": 884,
    "biggest": 2057,
    "types": {
@@ -11594,7 +11771,7 @@
   "shade of magic": {
    "family": "undead",
    "n": 16,
-   "x": 1.15,
+   "x": 1.17,
    "blow": 1409,
    "biggest": 4311,
    "types": {
@@ -11674,7 +11851,7 @@
   "shade of might": {
    "family": "undead",
    "n": 9,
-   "x": 0.75,
+   "x": 0.76,
    "blow": 914,
    "biggest": 1146,
    "types": {
@@ -11798,7 +11975,7 @@
   "shadowed wraithlord": {
    "family": "undead",
    "n": 23,
-   "x": 1.48,
+   "x": 1.5,
    "blow": 1809,
    "biggest": 2396,
    "types": {
@@ -11862,7 +12039,7 @@
   "shadowy basilisk": {
    "family": "beast",
    "n": 32,
-   "x": 0.98,
+   "x": 0.99,
    "blow": 1196,
    "biggest": 2697,
    "types": {
@@ -11925,13 +12102,13 @@
   "shaggy water buffalo": {
    "family": "beast",
    "n": 26,
-   "x": 1.45,
-   "blow": 1772,
-   "biggest": 2577,
+   "x": 1.2,
+   "blow": 1444,
+   "biggest": 1841,
    "types": {
     "physical blunt": {
-     "typical": 1772,
-     "biggest": 2577,
+     "typical": 1444,
+     "biggest": 1841,
      "share": 100,
      "n": 26
     }
@@ -11954,7 +12131,7 @@
     {
      "line": "charging forward, <d> rams his horns into your gut.",
      "n": 11,
-     "blow": 1732,
+     "blow": 1444,
      "types": [
       "physical blunt"
      ],
@@ -11966,7 +12143,7 @@
     {
      "line": "<d> slams his bulk into you, knocking you violently to the ground before he tramples over you.",
      "n": 12,
-     "blow": 1846,
+     "blow": 1421,
      "types": [
       "physical blunt"
      ],
@@ -11981,7 +12158,7 @@
     {
      "line": "with an irritated grunt, <d> kicks you soundly in the torso.",
      "n": 9,
-     "blow": 1752,
+     "blow": 1460,
      "types": [
       "physical blunt"
      ],
@@ -12010,7 +12187,7 @@
   "sinister glubber": {
    "family": "beast",
    "n": 28,
-   "x": 0.61,
+   "x": 0.62,
    "blow": 750,
    "biggest": 830,
    "types": {
@@ -12228,7 +12405,7 @@
   "small zombie": {
    "family": "undead",
    "n": 26,
-   "x": 0.55,
+   "x": 0.56,
    "blow": 676,
    "biggest": 1815,
    "types": {
@@ -12275,7 +12452,7 @@
   "sneering psychopathic inmate": {
    "family": "humanoid",
    "n": 36,
-   "x": 0.94,
+   "x": 0.95,
    "blow": 1142,
    "biggest": 1695,
    "types": {
@@ -12406,7 +12583,7 @@
   "soldier of osterrych": {
    "family": "undead",
    "n": 80,
-   "x": 1.35,
+   "x": 1.37,
    "blow": 1651,
    "biggest": 2969,
    "types": {
@@ -12469,7 +12646,7 @@
   "speared daemon": {
    "family": "daemon",
    "n": 10,
-   "x": 0.84,
+   "x": 0.85,
    "blow": 1024,
    "biggest": 2609,
    "types": {
@@ -12524,7 +12701,7 @@
   "spectral daemon": {
    "family": "daemon",
    "n": 10,
-   "x": 2.44,
+   "x": 2.47,
    "blow": 2974,
    "biggest": 4087,
    "types": {
@@ -12588,7 +12765,7 @@
   "spectral shipmate": {
    "family": "undead",
    "n": 11,
-   "x": 0.53,
+   "x": 0.54,
    "blow": 650,
    "biggest": 964,
    "types": {
@@ -12647,7 +12824,7 @@
   "steel malagma": {
    "family": "construct and plant",
    "n": 56,
-   "x": 0.73,
+   "x": 0.74,
    "blow": 891,
    "biggest": 1310,
    "types": {
@@ -12715,7 +12892,7 @@
   "steel-encased death knight": {
    "family": "undead",
    "n": 12,
-   "x": 0.92,
+   "x": 0.93,
    "blow": 1120,
    "biggest": 3065,
    "types": {
@@ -12814,7 +12991,7 @@
   "stout footsoldier": {
    "family": "soldier",
    "n": 92,
-   "x": 0.58,
+   "x": 0.59,
    "blow": 708,
    "biggest": 2890,
    "types": {
@@ -12891,7 +13068,7 @@
   "sturdy troll woman": {
    "family": "humanoid",
    "n": 49,
-   "x": 0.47,
+   "x": 0.48,
    "blow": 579,
    "biggest": 926,
    "types": {
@@ -12951,7 +13128,7 @@
   "swamp nymph": {
    "family": "fae",
    "n": 9,
-   "x": 0.84,
+   "x": 0.85,
    "blow": 1023,
    "biggest": 1124,
    "types": {
@@ -12991,7 +13168,7 @@
   "swarm of shards": {
    "family": "construct and plant",
    "n": 15,
-   "x": 1.26,
+   "x": 1.28,
    "blow": 1543,
    "biggest": 4289,
    "types": {
@@ -13083,7 +13260,7 @@
   "tash'la interceptor": {
    "family": "humanoid",
    "n": 55,
-   "x": 1.21,
+   "x": 1.22,
    "blow": 1472,
    "biggest": 2435,
    "types": {
@@ -13178,7 +13355,7 @@
   "tash'la warrior": {
    "family": "soldier",
    "n": 27,
-   "x": 1.75,
+   "x": 1.77,
    "blow": 2131,
    "biggest": 2854,
    "types": {
@@ -13245,8 +13422,8 @@
   "terias, the observer": {
    "family": "angel",
    "n": 14,
-   "x": 1.92,
-   "blow": 2345,
+   "x": 1.81,
+   "blow": 2187,
    "biggest": 3337,
    "types": {
     "fire": {
@@ -13262,8 +13439,8 @@
      "n": 6
     },
     "physical cutting": {
-     "typical": 2820,
-     "biggest": 3023,
+     "typical": 2014,
+     "biggest": 2159,
      "share": 14,
      "n": 2
     }
@@ -13307,7 +13484,7 @@
   "theran villager": {
    "family": "humanoid",
    "n": 14,
-   "x": 1.63,
+   "x": 1.65,
    "blow": 1984,
    "biggest": 4517,
    "types": {
@@ -13358,7 +13535,7 @@
   "towering black-skinned daemon": {
    "family": "daemon",
    "n": 16,
-   "x": 1.37,
+   "x": 1.38,
    "blow": 1668,
    "biggest": 3001,
    "types": {
@@ -13428,7 +13605,7 @@
   "trained dwarven sentry": {
    "family": "humanoid",
    "n": 55,
-   "x": 0.8,
+   "x": 0.81,
    "blow": 974,
    "biggest": 3290,
    "types": {
@@ -13545,7 +13722,7 @@
   "tsol'dasi warrior": {
    "family": "soldier",
    "n": 10,
-   "x": 0.77,
+   "x": 0.78,
    "blow": 936,
    "biggest": 1099,
    "types": {
@@ -13616,7 +13793,7 @@
   "tsol'teth scientist": {
    "family": "humanoid",
    "n": 10,
-   "x": 0.97,
+   "x": 0.98,
    "blow": 1184,
    "biggest": 2079,
    "types": {
@@ -13672,7 +13849,7 @@
   "tumbaga malagma": {
    "family": "construct and plant",
    "n": 14,
-   "x": 1.94,
+   "x": 1.96,
    "blow": 2368,
    "biggest": 3459,
    "types": {
@@ -13748,7 +13925,7 @@
   "unbound firestorm elemental": {
    "family": "elemental",
    "n": 135,
-   "x": 1.2,
+   "x": 1.22,
    "blow": 1468,
    "biggest": 1706,
    "types": {
@@ -13855,7 +14032,7 @@
   "unbound magma elemental": {
    "family": "elemental",
    "n": 11,
-   "x": 2.02,
+   "x": 2.05,
    "blow": 2467,
    "biggest": 2819,
    "types": {
@@ -13921,7 +14098,7 @@
   "undead colonel": {
    "family": "undead",
    "n": 76,
-   "x": 1.04,
+   "x": 1.05,
    "blow": 1269,
    "biggest": 4339,
    "types": {
@@ -14015,19 +14192,19 @@
   "undead knight": {
    "family": "undead",
    "n": 111,
-   "x": 0.84,
-   "blow": 1024,
-   "biggest": 1795,
+   "x": 0.83,
+   "blow": 1002,
+   "biggest": 1335,
    "types": {
     "physical blunt": {
-     "typical": 1119,
-     "biggest": 1795,
+     "typical": 1117,
+     "biggest": 1335,
      "share": 57,
      "n": 57
     },
     "physical cutting": {
-     "typical": 900,
-     "biggest": 1502,
+     "typical": 897,
+     "biggest": 1073,
      "share": 43,
      "n": 54
     }
@@ -14067,7 +14244,7 @@
     {
      "line": "aiming his swing towards your upper body, <d> shatters your arm with a skilled shot.",
      "n": 26,
-     "blow": 1126,
+     "blow": 1114,
      "types": [
       "physical blunt"
      ],
@@ -14079,7 +14256,7 @@
     {
      "line": "<d> swings his sword into your arm with terrifying force, cleaving flesh and bone in a single blow.",
      "n": 21,
-     "blow": 923,
+     "blow": 910,
      "types": [
       "physical cutting"
      ],
@@ -14092,7 +14269,7 @@
   "undead spearman of cor kanth": {
    "family": "undead",
    "n": 24,
-   "x": 1.45,
+   "x": 1.47,
    "blow": 1771,
    "biggest": 4050,
    "types": {
@@ -14182,7 +14359,7 @@
   "unholy praying mantis": {
    "family": "beast",
    "n": 11,
-   "x": 2.09,
+   "x": 2.11,
    "blow": 2546,
    "biggest": 4244,
    "types": {
@@ -14253,7 +14430,7 @@
   "unsidhe banshee": {
    "family": "fae",
    "n": 77,
-   "x": 1.02,
+   "x": 1.03,
    "blow": 1248,
    "biggest": 1794,
    "types": {
@@ -14333,7 +14510,7 @@
   "unsidhe wretch": {
    "family": "fae",
    "n": 60,
-   "x": 1.48,
+   "x": 1.5,
    "blow": 1811,
    "biggest": 3106,
    "types": {
@@ -14419,7 +14596,7 @@
   "ursu man": {
    "family": "humanoid",
    "n": 41,
-   "x": 1.76,
+   "x": 1.78,
    "blow": 2142,
    "biggest": 2975,
    "types": {
@@ -14483,7 +14660,7 @@
   "vampire guard of cor triphyn": {
    "family": "undead",
    "n": 39,
-   "x": 1.71,
+   "x": 1.73,
    "blow": 2091,
    "biggest": 3636,
    "types": {
@@ -14550,36 +14727,37 @@
   },
   "vampire noblewoman": {
    "family": "undead",
-   "n": 26,
-   "x": 1.14,
-   "blow": 1394,
-   "biggest": 2100,
+   "n": 46,
+   "x": 1.45,
+   "blow": 1746,
+   "biggest": 2371,
    "types": {
     "psychic": {
-     "typical": 1784,
-     "biggest": 2100,
-     "share": 56,
-     "n": 11
+     "typical": 1873,
+     "biggest": 2201,
+     "share": 57,
+     "n": 22
     },
     "magical": {
-     "typical": 1122,
-     "biggest": 1462,
-     "share": 32,
-     "n": 10
+     "typical": 1346,
+     "biggest": 2116,
+     "share": 29,
+     "n": 15
     },
     "unblockable": {
-     "typical": 1086,
-     "biggest": 1352,
-     "share": 12,
-     "n": 5
+     "typical": 1352,
+     "biggest": 2371,
+     "share": 13,
+     "n": 9
     }
    },
    "every": 2.0,
-   "every_n": 14,
+   "every_n": 31,
    "room": null,
    "room_type": null,
-   "biggest_type": "psychic",
+   "biggest_type": "unblockable",
    "affs": [
+    "asthma",
     "brokenleftarm",
     "brokenrightleg",
     "confusion",
@@ -14588,9 +14766,23 @@
    ],
    "attacks": [
     {
+     "line": "black shadows spin around <d>'s gaunt form in a malevolent whirlwind that abruptly lashes out to engulf you.",
+     "n": 17,
+     "blow": 1976,
+     "types": [
+      "psychic"
+     ],
+     "room": null,
+     "gives": [
+      "confusion",
+      "stupidity",
+      "asthma"
+     ]
+    },
+    {
      "line": "<d> raises her hands and utters a hellishly terrifying chant in an ancient tongue.",
-     "n": 10,
-     "blow": 1122,
+     "n": 15,
+     "blow": 1346,
      "types": [
       "magical"
      ],
@@ -14612,22 +14804,9 @@
      ]
     },
     {
-     "line": "black shadows spin around <d>'s gaunt form in a malevolent whirlwind that abruptly lashes out to engulf you.",
-     "n": 5,
-     "blow": 1922,
-     "types": [
-      "psychic"
-     ],
-     "room": null,
-     "gives": [
-      "confusion",
-      "stupidity"
-     ]
-    },
-    {
      "line": "<d> transfixes you with a steely glare, and you feel your life force draining rapidly into that dread gaze.",
-     "n": 5,
-     "blow": 1086,
+     "n": 9,
+     "blow": 1352,
      "types": [
       "unblockable"
      ],
@@ -14640,7 +14819,7 @@
   "vampiric apparition": {
    "family": "other",
    "n": 24,
-   "x": 1.37,
+   "x": 1.38,
    "blow": 1670,
    "biggest": 2181,
    "types": {
@@ -14730,7 +14909,7 @@
   "vertani guard": {
    "family": "soldier",
    "n": 36,
-   "x": 0.81,
+   "x": 0.82,
    "blow": 988,
    "biggest": 1428,
    "types": {
@@ -14794,7 +14973,7 @@
   "veteran death knight commander": {
    "family": "undead",
    "n": 26,
-   "x": 0.98,
+   "x": 1.0,
    "blow": 1200,
    "biggest": 4262,
    "types": {
@@ -14886,7 +15065,7 @@
   "vile aberration": {
    "family": "construct and plant",
    "n": 14,
-   "x": 1.49,
+   "x": 1.5,
    "blow": 1813,
    "biggest": 2648,
    "types": {
@@ -14956,7 +15135,7 @@
   "whisper spider outrider": {
    "family": "beast",
    "n": 10,
-   "x": 0.84,
+   "x": 0.85,
    "blow": 1028,
    "biggest": 3280,
    "types": {
@@ -15006,7 +15185,7 @@
   "wild centaur": {
    "family": "humanoid",
    "n": 25,
-   "x": 0.93,
+   "x": 0.94,
    "blow": 1134,
    "biggest": 3331,
    "types": {
@@ -15132,8 +15311,8 @@
   "wizened imp mage": {
    "family": "daemon",
    "n": 125,
-   "x": 1.46,
-   "blow": 1784,
+   "x": 1.47,
+   "blow": 1776,
    "biggest": 2544,
    "types": {
     "electricity": {
@@ -15149,7 +15328,7 @@
      "n": 31
     },
     "physical blunt": {
-     "typical": 1671,
+     "typical": 1250,
      "biggest": 2544,
      "share": 17,
      "n": 29
@@ -15190,7 +15369,7 @@
     {
      "line": "holding his trusty book in both hands above him, <d> smashes it across the top of your skull with an intense ferocity.",
      "n": 37,
-     "blow": 1671,
+     "blow": 1250,
      "types": [
       "physical blunt"
      ],
@@ -15205,7 +15384,7 @@
   "woolly mammoth": {
    "family": "beast",
    "n": 49,
-   "x": 0.72,
+   "x": 0.73,
    "blow": 883,
    "biggest": 1341,
    "types": {
@@ -15273,7 +15452,7 @@
   "wyrm lord": {
    "family": "wyrm",
    "n": 28,
-   "x": 0.9,
+   "x": 0.91,
    "blow": 1098,
    "biggest": 3186,
    "types": {
@@ -15359,7 +15538,7 @@
   "wyrm whelp": {
    "family": "wyrm",
    "n": 17,
-   "x": 0.83,
+   "x": 0.84,
    "blow": 1012,
    "biggest": 1451,
    "types": {
@@ -15519,7 +15698,7 @@
   "zealous slave": {
    "family": "humanoid",
    "n": 9,
-   "x": 1.06,
+   "x": 1.07,
    "blow": 1296,
    "biggest": 1747,
    "types": {

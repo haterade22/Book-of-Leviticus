@@ -8,6 +8,7 @@
 
 local TL = dofile("src_new/tests/trigger_lib.lua")
 local TRIGGER = "src_new/triggers/levi_ataxia/for_levi/leviticus/telepathy/001_Mindnet.lua"
+local OWN = "src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/038_Own_Items.lua"
 local RAID = "src_new/scripts/levi_ataxia/levi/ataxia/013_Raid_Mode_Things_(WIP).lua"
 local NDB = "src_new/scripts/levi_ataxia/levi/ataxia/ataxia_ndb/003_ataxiaNDB_API.lua"
 local WILDS = "the Northern Wilderness"
@@ -30,7 +31,7 @@ local function world(opts)
     table = setmetatable({ contains = contains, index_of = function() return nil end }, { __index = table }),
     gmcp = {
       Room = { Info = { area = opts.area or WILDS } },
-      Char = { Status = { name = "Leviticus" } },
+      Char = { Status = { name = "Leviticus", city = "Mhaldor (3)" } },
     },
     ataxia = {
       channels = channels,
@@ -52,7 +53,7 @@ local function world(opts)
     cecho = function() end,
     send = function(c) rec.sent[#rec.sent + 1] = c end,
   }, { __index = _G })
-  for _, path in ipairs({ NDB, RAID }) do
+  for _, path in ipairs({ NDB, RAID, OWN }) do
     local fn = assert(loadfile(path))
     setfenv(fn, env)
     fn()

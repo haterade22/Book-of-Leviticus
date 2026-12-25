@@ -176,7 +176,7 @@ file "damaged" at every save, so the `.bak` was never brought up to date. Only t
 where `\026` is four characters. Mudlet 5.1.1 (`mudlet-lua/lua/Other.lua`) writes `%q`. The `"rb"` bytes are kept only for the copies (`.bak`, `.damaged`). The profile backup asks the same
 check after each save (`readBack`): an EMPTY file loads with no error and set its key to `{}` before. The loader (`findFile`) takes the `.bak` when the primary fails that check and echoes
 the file and the reason; the save (`rotateBackup`) copies a file to `.bak` only when it passes, and keeps a
-file that fails as `<name>.damaged` (one copy, overwritten by the next one). `slcconfig` has a `.bak` since
+file that fails as `<name>.damaged`; a later one that differs goes to `<name>.damaged.2`, and the first copy is never overwritten (2026-12-24). `slcconfig` has a `.bak` since
 then. Not covered: a load that raises in our own merge code (it still gives defaults).
 The check costs one parse of each file per save (about 50 ms for 2.3 MB under Lua 5.1, measured outside
 Mudlet). Test: `src_new/tests/test_settings_damaged_file.lua`. The OneDrive conflict copies are a different

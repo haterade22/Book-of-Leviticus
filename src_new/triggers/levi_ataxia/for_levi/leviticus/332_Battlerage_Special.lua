@@ -64,7 +64,10 @@ patterns:
 -- next rebuild does not queue a battlerage the game will refuse.
 if ataxiaBasher_brFired then ataxiaBasher_brFired() end
 
-ataxiaBasher.shielded = false
+-- Three of the lines are casts on ourselves: the denizen's shield still stands (q37). Cleared here, the next round struck into it.
+if not (line:find("miasma of black flames", 1, true) or line:find("runes on your armour", 1, true) or line:find("reborn from your doom", 1, true)) then
+  ataxiaBasher.shielded = false
+end
 ataxiaTemp.ignoreCrits = false
 bashStats.attacks = bashStats.attacks + 1
 

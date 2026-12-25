@@ -36,6 +36,9 @@ patterns:
   type: 1
 ]]--
 
-if gmcp.Char.Status.class == "Magi" then
-  send("queue addclearfull freestand cast transfix " .. matches[3])
+-- As 010: only the miss of a Magi who is with us, and never at one of us (2026-12-24). The line of an enemy Magi who tried our ally sent
+-- our own transfix at that ally, and the clear took every queue. "you" fits the pattern too: a party member who duels us.
+if gmcp.Char.Status.class == "Magi" and ataxia_isFriend and ataxia_isFriend(matches[2]) and not ataxia_isFriend(matches[3])
+  and matches[3]:lower() ~= "you" then
+  send("queue addclear freestand cast transfix " .. matches[3])
 end

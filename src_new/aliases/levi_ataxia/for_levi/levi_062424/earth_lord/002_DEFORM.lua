@@ -14,6 +14,8 @@ packageName: ''
 ]]--
 
 send("clearqueue all;forsake earth;wear scalemail;wield shield")
-expandAlias("mconfig gallop true")
-expandAlias("mi")
+if ataxia_isMaintainer() then -- the mapper's settings are the player's own; `mi` is MIND IMPATIENCE at the target
+  expandAlias("mconfig gallop true")
+  expandAlias("mi")
+end
 ataxia.settings.paused = false

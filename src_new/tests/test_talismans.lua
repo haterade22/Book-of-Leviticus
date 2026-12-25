@@ -3,8 +3,9 @@
 -- The maintainer: "tells me what talisman pieces I am missing from completing the whole talisman", and "capture and
 -- record what talisman I want to complete". The game text is verbatim from kb/raw/live/talisman_help_pieces_2026-12-14.txt
 -- (HELP and TALISMAN PIECES) and kb/raw/live/talisman_list_info_2026-12-14.txt (TALISMAN LIST, INFO blackdragon, INFO
--- khalas, the invalid set line). The INFO of the four incomplete talismans of that list was NOT captured: those answers
--- below are SYNTHETIC, in the shape of the captured khalas answer, and so are their rows of PIECES.
+-- khalas, the invalid set line). The INFO of the four incomplete talismans of that list is in
+-- kb/raw/live/talisman_info_2026-12-24.txt (`realInfo` below). Most tests use shorter SYNTHETIC answers in the same shape (`four`), and so are their rows
+-- of PIECES.
 
 local mock = require("mock_mudlet")
 local before = {}
@@ -48,11 +49,11 @@ end
 -- The world
 -- ---------------------------------------------------------------------------------------------
 
-local sent, out, timers, triggers, ids, game
+local sent, out, timers, triggers, ids, game, played
 
 local function world()
   mock.reset()
-  sent, out, timers, triggers, ids = {}, {}, {}, {}, 0
+  sent, out, timers, triggers, ids, played = {}, {}, {}, {}, 0, 0
   game = { list = LIST, pieces = PIECES, info = {}, ended = false }
   ataxia = { vitals = { hpp = 100 }, denizensHere = {}, mnemosyne = { explore = { on = false } } }
   ataxiaBasher = { enabled = false }
@@ -62,7 +63,11 @@ local function world()
   send = function(s) sent[#sent + 1] = s end
   tempTimer = function(t, f) timers[#timers + 1] = { t = t, f = f } return #timers end
   killTimer = function(id) if timers[id] then timers[id].dead = true end end
-  tempRegexTrigger = function(_, f) ids = ids + 1; triggers[ids] = f return ids end
+  tempRegexTrigger = function(p, f)
+    if p ~= "^" then error("the reader must see every line, not only " .. tostring(p)) end
+    ids = ids + 1; triggers[ids] = f
+    return ids
+  end
   killTrigger = function(id) triggers[id] = nil end
   dofile(SCRIPT)
 end
@@ -78,21 +83,25 @@ local function liveTriggers()
   return n
 end
 
--- One game line through the live temp trigger, as Mudlet does it.
+-- One game line through the live temp triggers, as Mudlet does it: a trigger that is made while a line is processed
+-- reads that same line too (seen in the live client on 2026-12-24; kb/raw/live/talisman_info_2026-12-24.txt is what it cost).
 local function gameLine(l)
-  local fs = {}
-  for _, f in pairs(triggers) do fs[#fs + 1] = f end
-  for _, f in ipairs(fs) do line = l; f() end
+  local id = 0
+  while id < ids do
+    id = id + 1
+    if triggers[id] then line = l; triggers[id]() end
+  end
 end
 
--- Fire the timers that wait for the end of an answer.
+-- Fire the timers that wait for the end of an answer (not those of the question that comes next).
 local function idleOut()
-  for _, x in ipairs(timers) do
+  for i = 1, #timers do
+    local x = timers[i]
     if not x.dead and x.t ~= 40 then x.dead = true; x.f() end
   end
 end
 
--- INFO text in the shape of the captured khalas answer (SYNTHETIC for the talismans that were not captured).
+-- INFO text in the shape of the captured khalas answer (SYNTHETIC).
 local function info(name, kw, set, pieces)
   local t = { "Name: " .. name, "Keyword: " .. kw, "Brief: x", "Pieces:" }
   for _, p in ipairs(pieces) do t[#t + 1] = string.format("(%d) %s (%s), level %d", p[3] or 1, p[1], p[1], p[2]) end
@@ -103,10 +112,9 @@ end
 
 -- The game: answers each command that was sent, until nothing new comes. A line with no end is `nil` in game.<cmd>.
 local function play()
-  local i = 0
-  while i < #sent do
-    i = i + 1
-    local c = sent[i]
+  while played < #sent do
+    played = played + 1
+    local c = sent[played]
     local lines
     if c == "talisman list" then lines = game.list
     elseif c == "talisman pieces" then lines = game.pieces
@@ -114,6 +122,12 @@ local function play()
     end
     for _, l in ipairs(lines or {}) do gameLine(l) end
   end
+end
+
+-- play(), and the silence after an answer with no end line, until nothing more is asked.
+local function playAll()
+  local n
+  repeat n = #sent; play(); idleOut() until #sent == n
 end
 
 local function screen() return table.concat(out, "\n") end
@@ -142,6 +156,16 @@ local function four()
   row(1, "a bark", 1, "bark"); row(1, "a silence", 1, "silence")
   p[#p + 1] = 'An unseen presence whispers in your ear, "There is no more, friend."'
   game.pieces = p
+end
+
+-- The four real answers of 2026-12-24.
+local function realInfo()
+  local kw
+  for l in io.lines("kb/raw/live/talisman_info_2026-12-24.txt") do
+    l = l:gsub("\r$", "")
+    local k = l:match("^## TALISMAN INFO (%S+)$")
+    if k then kw = k; game.info[kw] = {} elseif kw and l ~= "" then table.insert(game.info[kw], l) end
+  end
 end
 
 -- ---------------------------------------------------------------------------------------------
@@ -246,17 +270,16 @@ describe("talismans: TALISMAN LIST", function()
 end)
 
 describe("talismans: TALISMAN INFO", function()
-  local function parsed(lines)
-    local q = { kind = "info", pieces = {} }
+  local function parsed(lines, kw)
+    local q = { kind = "info", kw = kw, pieces = {} }
     for _, l in ipairs(lines) do ataxiaTalis.parse(q, l) end
     return q
   end
 
   it("the Black Dragon talisman: eight pieces, the sac at level 3, and where it is completed", function()
     world()
-    local q = parsed(INFO_BD)
+    local q = parsed(INFO_BD, "blackdragon")
     expect(q.name).toBe("a Black Dragon Talisman")
-    expect(q.keyword).toBe("blackdragon")
     expect(#q.pieces).toBe(8)
     expect(q.pieces[1].key).toBe("blackdragonclaw")
     expect(q.pieces[1].level).toBe(7)
@@ -271,7 +294,7 @@ describe("talismans: TALISMAN INFO", function()
 
   it("khalas: four pieces at level 1, and a Brief that wraps does not matter", function()
     world()
-    local q = parsed(INFO_KH)
+    local q = parsed(INFO_KH, "khalas")
     expect(#q.pieces).toBe(4)
     expect(q.pieces[1].key).toBe("crumpledmapparchment")
     expect(q.pieces[4].key).toBe("crumpledmaproutes")
@@ -283,7 +306,7 @@ describe("talismans: TALISMAN INFO", function()
 
   it("the invalid set line says nothing", function()
     world()
-    local q = parsed({ INVALID })
+    local q = parsed({ INVALID }, "khalas")
     expect(q.done).toBeNil()
     expect(#q.pieces).toBe(0)
   end)
@@ -459,6 +482,148 @@ describe("levi talismans: the report", function()
     expect(more).toBe(4)
   end)
 
+  -- Live check 105, 2026-12-24: the first run learned `brainjar` alone and said "no TALISMAN INFO for: aeyr,
+  -- golemgateway, thoth, aeyr, thoth, golemgateway", while the game had answered all four.
+  it("learns all four real answers in one run: with a Description line and without one", function()
+    world(); four(); realInfo()
+    alias("")
+    playAll()
+    for _, k in ipairs({ "aeyr", "brainjar", "golemgateway", "thoth" }) do
+      expect(ataxia.talismans.info[k] and #ataxia.talismans.info[k].pieces).toBe(4)
+    end
+    expect(ataxia.talismans.info.thoth.pieces[4].key).toBe("willowbranchsilence")
+    expect(said("no TALISMAN INFO for")).toBeFalse()
+    expect(said("4 incomplete")).toBeTrue()
+    expect(count("talisman info ")).toBe(4)
+    expect(liveTriggers()).toBe(0)
+    expect(liveTimers()).toBe(0)
+  end)
+
+  it("each talisman that the game does not answer is named once, by name", function()
+    world(); four()
+    game.info = {}
+    ataxia.talismans = { wanted = { aeyr = { name = "a spool of living mana" } } } -- wanted AND incomplete
+    alias("")
+    playAll()
+    expect(said("no TALISMAN INFO for: aeyr, brainjar, golemgateway, thoth<reset>")).toBeTrue()
+  end)
+
+  -- The review of 2026-12-24: the answer names its talisman, and the reader did not look.
+  it("an answer that comes late, or that the player asked for, is never saved under another talisman", function()
+    local function names()
+      local t = {}
+      for k, v in pairs(ataxia.talismans.info) do t[#t + 1] = k .. "=" .. v.name .. "/" .. #v.pieces end
+      table.sort(t)
+      return table.concat(t, "; ")
+    end
+    local function feed(kw) for _, l in ipairs(game.info[kw] or INFO_BD) do gameLine(l) end end -- the Black Dragon's has a "Can be completed at:"
+    local real
+    local function asking(until_)
+      world(); four(); realInfo()
+      real = game.info
+      game.info = {}
+      alias("")
+      play()
+      for _ = 1, 9 do if sent[#sent] ~= "talisman info " .. until_ then idleOut() end end
+      expect(sent[#sent]).toBe("talisman info " .. until_)
+      game.info = real
+    end
+    -- brainjar's answer comes when golemgateway has been asked, and so on: each answer one question late.
+    asking("golemgateway")
+    feed("brainjar"); feed("golemgateway"); feed("thoth"); idleOut()
+    expect(names()).toBe("golemgateway=an iron gateway/4; thoth=a desiccated willow branch/4")
+    -- aeyr's answer has no Description line, brainjar's follows at once: brainjar has its own four pieces, not eight.
+    asking("brainjar")
+    feed("aeyr"); feed("brainjar"); feed("golemgateway"); feed("thoth"); idleOut()
+    expect(names()).toBe("brainjar=a jar of withered brains/4; golemgateway=an iron gateway/4; thoth=a desiccated willow branch/4")
+    -- TALISMAN INFO BLACKDRAGON typed by hand in the silence after aeyr's answer: aeyr is kept, and the dragon is nobody's.
+    asking("aeyr")
+    feed("aeyr"); feed("blackdragon")
+    local idle
+    for _, x in ipairs(timers) do if not x.dead and x.t ~= 40 then idle = x.t end end
+    expect(idle).toBe(6) -- brainjar's own answer has not begun: it has the whole first wait
+    feed("brainjar"); feed("golemgateway"); feed("thoth"); idleOut()
+    expect(names()).toBe("aeyr=a spool of living mana/4; brainjar=a jar of withered brains/4; golemgateway=an iron gateway/4; thoth=a desiccated willow branch/4")
+    expect(ataxia.talismans.info.aeyr.at).toBeNil()
+    expect(liveTriggers()).toBe(0)
+  end)
+
+  it("an answer that is cut before its Set line, or has no pieces, is not saved; the keyword may be in capitals", function()
+    for _, cut in ipairs({ { "(1) a (a), level 1", "(1) b (b), level 1" }, { "Set: planes" } }) do
+      world(); four()
+      game.info.brainjar = { "Name: a jar of withered brains", "Keyword: brainjar", "Pieces:", cut[1], cut[2] }
+      alias("")
+      playAll()
+      expect(ataxia.talismans.info.brainjar).toBeNil()
+      expect(said("no TALISMAN INFO for: brainjar<reset>")).toBeTrue()
+    end
+    world(); four()
+    game.info.brainjar[2] = "Keyword: BrainJar"
+    alias("")
+    playAll()
+    expect(#ataxia.talismans.info.brainjar.pieces).toBe(4)
+  end)
+
+  it("TALISMAN PIECES typed by hand while ours is open: the last listing counts, not the sum of both", function()
+    world(); four()
+    local twice = {}
+    for i = 1, #game.pieces - 1 do twice[i] = game.pieces[i] end
+    for _, l in ipairs(game.pieces) do twice[#twice + 1] = l end
+    game.pieces = twice
+    game.info.golemgateway = info("an iron gateway", "golemgateway", "planes", { { "gateB", 3 } }) -- one gateB of level 2 is not enough, two were
+    alias("golemgateway")
+    playAll()
+    expect(said("COMBINE")).toBeFalse()
+    expect(said("MISSING<reset> gateB L3")).toBeTrue()
+  end)
+
+  it("a refresh keeps each saved answer until a new one is whole: a fight, silence, the hard limit", function()
+    local function saved() local n = 0 for _ in pairs(ataxia.talismans.info) do n = n + 1 end return n end
+    local function refreshed(at_)
+      world(); four(); realInfo()
+      alias(""); playAll()
+      expect(saved()).toBe(4)
+      game.info = { aeyr = info("a spool of new mana", "aeyr", "fallenelders", { { "essence", 1 } }) }
+      out = {}
+      alias("refresh")
+      for _ = 1, 9 do
+        play()
+        if sent[#sent] ~= "talisman info " .. at_ then idleOut() end
+      end
+      expect(sent[#sent]).toBe("talisman info " .. at_)
+    end
+    refreshed("brainjar")
+    playAll()
+    expect(saved()).toBe(4)
+    expect(ataxia.talismans.info.aeyr.name).toBe("a spool of new mana")
+    expect(said("no new TALISMAN INFO for: brainjar, golemgateway, thoth; you see the saved one.")).toBeTrue()
+    expect(said("4 incomplete")).toBeTrue()
+    refreshed("brainjar")
+    ataxia.vitals = { hpp = 50 }
+    idleOut()
+    expect(said("Stopped before TALISMAN INFO GOLEMGATEWAY")).toBeTrue()
+    expect(saved()).toBe(4)
+    refreshed("brainjar")
+    for i = 1, #timers do local x = timers[i] if not x.dead and x.t == 40 then x.dead = true x.f() end end
+    expect(said("took more than 40 seconds")).toBeTrue()
+    expect(saved()).toBe(4)
+  end)
+
+  it("an error in the report is said, not swallowed", function()
+    -- Off the timer: thoth's answer, the last one, has no end line.
+    world(); four(); realInfo()
+    ataxiaTalis.order = function() error("boom") end
+    alias("")
+    playAll()
+    expect(said("The report broke")).toBeTrue()
+    world(); four()
+    ataxiaTalis.order = function() error("boom") end
+    alias("")
+    play()
+    expect(said("The report broke")).toBeTrue()
+    expect(liveTriggers()).toBe(0)
+  end)
+
   it("a talisman or a set as the argument shows only that, in full", function()
     world(); four()
     alias("thoth")
@@ -621,6 +786,27 @@ describe("levi talismans: the engine", function()
     expect(liveTimers()).toBe(0)
   end)
 
+  -- A short list would make a wanted talisman look complete, and that takes it off the player's list.
+  it("a LIST that stops at the MORE after its sets table is no list, and a refresh that fails keeps the saved INFO", function()
+    world(); four()
+    alias(""); play()
+    expect(ataxia.talismans.info.thoth ~= nil).toBeTrue()
+    local cut
+    for i, l in ipairs(LIST) do
+      if l:find("^Name%s+Pieces%s+Keyword") then cut = i break end
+    end
+    expect(cut ~= nil).toBeTrue()
+    game.list = {}
+    for i = 1, cut - 1 do game.list[i] = LIST[i] end
+    game.list[cut] = "[Type MORE if you wish to continue reading. (90% shown)]"
+    out = {}
+    alias("refresh")
+    play()
+    idleOut()
+    expect(said("TALISMAN LIST did not end")).toBeTrue()
+    expect(ataxia.talismans.info.thoth ~= nil).toBeTrue()
+  end)
+
   it("the hard limit stops a query that never stops talking", function()
     world()
     alias("")
@@ -693,7 +879,7 @@ describe("levi talismans: the wanted list", function()
     expect(sent[n + 1]).toBe("talisman info zzzz")
     gameLine(INVALID)
     idleOut()
-    expect(said("`zzzz` is not a talisman")).toBeTrue()
+    expect(said("The game gave no TALISMAN INFO for `zzzz`")).toBeTrue()
     expect(ataxia.talismans.wanted.zzzz).toBeNil()
     expect(liveTriggers()).toBe(0)
     expect(liveTimers()).toBe(0)

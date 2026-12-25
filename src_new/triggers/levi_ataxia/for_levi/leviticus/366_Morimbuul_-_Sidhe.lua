@@ -34,6 +34,7 @@ patterns:
   type: 3
 ]]--
 
+if ataxiaBasher_mnemLdeckFaded then ataxiaBasher_mnemLdeckFaded("Morimbuul") end -- basher/010: it may be drawn again
 if gmcp.Room.Info.environment == "Urban" and gmcp.Room.Info.area == "Annwyn" then
 send("cq all;ldeck draw morimbuul")
 end

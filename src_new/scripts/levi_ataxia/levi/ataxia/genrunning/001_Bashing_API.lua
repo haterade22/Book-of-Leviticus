@@ -169,6 +169,7 @@ function ataxiaBasher_onDeath(verified)
   -- (v4.7.351, deep review). ABOVE the early return: that is true whether or not we were bashing.
   if ataxia_prioDeferredClear then ataxia_prioDeferredClear() end -- the waiting prioaffs belong to the fight we died in
   if ataxiaBasher_mountForget then ataxiaBasher_mountForget("died") end
+  if ataxiaTemp then ataxiaTemp.hellforge = nil end -- an Infernal's channels: not known to outlive us, so the next hunt sends them (basher/005)
   -- A last stand ends with us (2026-12-04): its fields held every DIAGNOSE sender after the death until
   -- the age bound. Above the early return too: the bash key runs stands with the autobasher off.
   if ataxiaBasher_lastStandForget then ataxiaBasher_lastStandForget("we died") end
@@ -238,7 +239,7 @@ function ataxiaBasher_onDeath(verified)
     -- Review L7: the walk's timer below was what un-paused the mapper; with no walk it has to happen here, after the same 2 s.
     tempTimer(2, function() if mmp and mmp.pause then mmp.pause("off") end end)
   end
-  if safeRoom then
+  if safeRoom and not (ataxia_noMapper and ataxia_noMapper()) then
     tempTimer(2, function()
       if mmp and mmp.pause then mmp.pause("off") end
       ataxiaEcho("Moving to safe room (v" .. safeRoom .. ") to heal up.")
@@ -285,9 +286,11 @@ end
 function ataxiaBasher_onAttacked(_, attackerName, attackerClass)
   if not ataxiaBasher or not ataxiaBasher.enabled then return end
 
-  local home = ataxia_homeCity()
+  local home, noMapper = ataxia_homeCity(), ataxia_noMapper and ataxia_noMapper()
+  if noMapper then home = nil end -- without the mapper `goto <city>` went to the game, and the text said that we flee
   ataxiaEcho("<red>ATTACKED by <white>" .. (attackerName or "unknown") .. " <red>(" .. (attackerClass or "?") .. ") while bashing! "
-    .. (home and ("Fleeing to " .. home .. ".") or "The basher is off. You have no city to flee to: walk away or fight."))
+    .. (home and ("Fleeing to " .. home .. ".") or noMapper and "The basher is off. Without the mapper it cannot walk you home: walk away or fight."
+    or "The basher is off. You have no city to flee to: walk away or fight."))
 
   -- Stop everything
   send("cq all")

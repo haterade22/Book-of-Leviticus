@@ -57,6 +57,7 @@ if ataxia_attackQueueRan then
   ataxia_attackQueueRan(matches[2], matches[1]:match("Running queued ([%w! ]+) command:"))
 end
 if ataxiaBasher_bashRan then ataxiaBasher_bashRan(matches[2]) end
+if ataxiaBasher_dwAeonicRan then ataxiaBasher_dwAeonicRan(matches[2]) end -- the Depthswalker's cash-in (basher/002)
 -- The one-shots of our round (ataxia/015): FLAMEFIST, the doll, OVERWHELM, BRAIN, the rune priority and ENGAGE count when they ran.
 if ataxiaRoundMark then ataxiaRoundMark.ran(matches[2]) end
 queue_Scan(matches[2]:lower())

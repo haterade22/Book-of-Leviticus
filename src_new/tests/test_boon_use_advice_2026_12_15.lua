@@ -242,12 +242,12 @@ describe("the real census", function()
     expect((M.affOnlyFor("confusion", "bard"))).toBe(true)  -- every other affliction matters to every class
   end)
 
-  it("Mind Palace with the curseward up says nothing, also with `mnem use off` (Gemini's review)", function()
-    ataxia.settings.boonUse = false
-    expect(score("Mind Palace").noUse).toBe("its automatic use is off (mnem use on)")
+  it("Mind Palace: by hand only (2026-12-24); with the curseward up it says nothing", function()
+    expect(census["Mind Palace"]).toBe("G")
+    expect(score("Mind Palace").noUse).toBe("no automatic use yet: CURSEWARD by hand, but our first attack ends it")
     ataxia.defences = { curseward = true }
     expect(score("Mind Palace").noUse).toBeNil()
-    ataxia.defences, ataxia.settings.boonUse = {}, nil
+    ataxia.defences = {}
   end)
 
   it("Robust Restoration is used: no line, and its points stay; switched off, it says so", function()

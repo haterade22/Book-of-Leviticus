@@ -13,7 +13,7 @@ local function raw(l) assert(RAWTEXT:find(l, 1, true), "not in " .. RAW .. ": " 
 
 local saved = {}
 for _, k in ipairs({ "target", "getEpoch", "ataxiaBasher_assembleBattlerage", "mnemLycClaws", "mnemLycFury", "mnemLycFangs",
-  "ataxiaTemp", "ataxiaAttackDps", "ataxiaBasher_bmPhoenixDue", "ataxiaBasher_shinNow", "ataxiaBasher_safeHpp", "ataxiaBasher_dsAlert",
+  "ataxiaTemp", "ataxiaAttackDps", "ataxiaBasher_bmPhoenixDue", "ataxiaBasher_bmPhoenixLine", "ataxiaBasher_bmPhoenixSay", "ataxiaBasher_shinNow", "ataxiaBasher_safeHpp", "ataxiaBasher_dsAlert",
   "ataxiaBasher_psionForesight", "ataxiaBasher_psionBattlerage", "ataxiaBasher_goldenDragonBattlerage", "ataxiaBasher_dwKeeper",
   "ataxiaBasher_dwBattlerage", "ataxiaBasher_rwBattlerage" }) do saved[k] = _G[k] end
 local savedMnem = ataxia and ataxia.mnemosyne
@@ -27,11 +27,13 @@ gmcp = gmcp or {}
 local LEVI = "src_new/scripts/levi_ataxia/levi/ataxia/"
 dofile(LEVI .. "misc_scripts/005_Tower_Boons.lua")
 dofile(LEVI .. "basher/001_Bashing_Functions.lua")
--- The phoenix gate lives in basher/002 (beside the Blademaster round); only that function is loaded from it.
+-- The phoenix gate lives in basher/002 (beside the Blademaster round); only its three functions are loaded from it.
 do
   local fh = assert(io.open(LEVI .. "basher/002_Class_Bashing.lua", "r")); local src = fh:read("*a"); fh:close()
-  local fn = assert(src:match("\n(function ataxiaBasher_bmPhoenixDue%(%).-\nend)\n"), "no ataxiaBasher_bmPhoenixDue in basher/002")
-  assert((loadstring or load)(fn))()
+  for _, name in ipairs({ "Due", "Line", "Say" }) do
+    local fn = assert(src:match("\n(function ataxiaBasher_bmPhoenix" .. name .. "%(.-\nend)\n"), "no ataxiaBasher_bmPhoenix" .. name .. " in basher/002")
+    assert((loadstring or load)(fn))()
+  end
 end
 
 local clock = 5000
@@ -116,6 +118,15 @@ describe("The Hunter's Avatar in every bash", function()
     expect(ataxiaBasher_lycanRound(";")).toBeNil()              -- the class's round: BISECT kills
     local sB = ataxiaBasher_rwBladeOut
     local asked = 0
+    -- Ironbeard as our guest: with Thunderclap that BISECT hits him too and the class has none, so the Avatar's own round goes; without it, BISECT kills.
+    local sThunder = mnemThunderclap
+    ataxiaTemp.giftGiver, mnemThunderclap = 315982, true
+    local withClap = ataxiaBasher_lycanRound(";")
+    mnemThunderclap = nil
+    local without = ataxiaBasher_lycanRound(";")
+    ataxiaTemp.giftGiver, mnemThunderclap = nil, sThunder
+    expect(withClap).toBe("RAGE;claw wolf")
+    expect(without).toBeNil()
     ataxiaBasher_rwBladeOut = function() asked = asked + 1; return true end -- no runeblade in the hand: the Avatar's own round
     expect(ataxiaBasher_lycanRound(";")).toBe("RAGE;frenzy")
     gmcp.IRE.Target.Info.hpperc, asked = "90%", 0
@@ -125,6 +136,11 @@ describe("The Hunter's Avatar in every bash", function()
     ataxiaBasher_rwBladeOut = sB
     gmcp.Char.Status.class = "Infernal"
     expect(ataxiaBasher_lycanRound(";")).toBe("BRAGE;hyena maul wolf;frenzy")
+    ataxiaTemp.petAsk = { hyena = { out = getEpoch() + 100 }, falcon = { out = getEpoch() + 100 } } -- no answer: the order stays out
+    expect(ataxiaBasher_lycanRound(";")).toBe("BRAGE;frenzy")
+    gmcp.Char.Status.class, ataxiaBasher.falconRakeReady, gmcp.IRE.Target.Info.hpperc = "Runewarden", true, "80%"
+    expect(ataxiaBasher_lycanRound(";"):find("falcon rake", 1, true)).toBeNil()
+    ataxiaTemp.petAsk = nil
     gmcp.Char, gmcp.IRE, mnemStormcleaver, ataxiaBasher.falconRakeReady, ataxiaBasher.hyenaMaulReady, ataxiaBasher_rwBattlerage = sChar, sIre, sCl, sF, sH, sRw
     ataxiaBasher.inMnemosyne = sIn
   end)
@@ -147,6 +163,26 @@ describe("The Hunter's Avatar in every bash", function()
     expect(ataxiaBasher_lycanRound(";")).toBe("BRAGE;frenzy")
     expect(ataxiaBasher_cullAfford(100, 36)).toBeTrue()
     mnemHaemophiliac, ataxiaBasher.inMnemosyne, ataxiaBasher_brFree = sH, sIn, sFree
+  end)
+
+  -- 2026-12-23 16:13:44: an attack on the whole room hit him 0.5 s after his gift, and he struck us for 18 s.
+  it("Ironbeard as our guest: no FRENZY and no Culling Blade, with one denizen too; both when he has gone", function()
+    reset(); M.onLupusAvatar()
+    local sFree, sGuest = ataxiaBasher_brFree, ataxiaTemp.giftGiver
+    ataxiaBasher_brFree = function() return false end
+    local okG, errG = pcall(function()
+      denizens, ataxiaTemp.giftGiver = 1, 315982
+      expect(ataxiaBasher_lycanRound(";")).toBe("BRAGE;claw wolf")
+      expect(ataxiaBasher_cullAfford(100, 36)).toBeFalse()
+      local held, why = ataxiaBasher_areaHeld()
+      expect(held).toBeTrue()
+      expect(why:find("Ironbeard is our guest", 1, true) ~= nil).toBeTrue()
+      ataxiaTemp.giftGiver = nil
+      expect(ataxiaBasher_lycanRound(";")).toBe("BRAGE;frenzy")
+      expect(ataxiaBasher_cullAfford(100, 36)).toBeTrue()
+    end)
+    ataxiaBasher_brFree, ataxiaTemp.giftGiver = sFree, sGuest
+    if not okG then error(errG, 0) end
   end)
 
   -- v4.7.783: in 10 of 33 cases (OURS, 2026-12-21) a FRENZY that was built and replaced before it ran cost 30 s more.
@@ -273,7 +309,20 @@ describe("The Hunter's Avatar in every bash", function()
 
   -- T16 (2026-12-21, "we should still be using everything in our kit"): the free riders of the other class rounds. Each is free of
   -- balance and equilibrium and needs no arm (ABADMIN: shindo_phoenix_321, psionics_foresight_2726, terminus_trusad_2431).
-  it("a Blademaster at 10% health with 80 shin sends SHIN PHOENIX first, with no arms too; at 11% or 79 shin it does not", function()
+  it("a Monk's TRANSMUTE goes first, by the rule of the class round; no other class's round has it", function()
+    reset(); M.onLupusAvatar(); ataxiaTemp.lycFrenzyAt = clock
+    local s, mana = { gmcp.Char, ataxiaBasher_monkTransmute }, 5900
+    gmcp.Char = { Status = { class = "Monk" } }
+    ataxiaBasher_monkTransmute = function() return mana end
+    expect(ataxiaBasher_lycanRound(";")).toBe("transmute 5900;BRAGE;claw wolf")
+    expect(ataxiaBasher_armsFreeRound("Monk", ";")).toBe("transmute 5900;BRAGE;")
+    mana = nil; expect(ataxiaBasher_lycanRound(";")).toBe("BRAGE;claw wolf")
+    mana, gmcp.Char.Status.class = 5900, "Infernal"
+    expect(ataxiaBasher_lycanRound(";"):find("transmute", 1, true)).toBeNil()
+    gmcp.Char, ataxiaBasher_monkTransmute = s[1], s[2]
+  end)
+
+  it("a Blademaster at the phoenix line with 80 shin sends SHIN PHOENIX first, with no arms too; above it or at 79 shin it does not", function()
     reset(); M.onLupusAvatar(); ataxiaTemp.lycFrenzyAt = clock
     local s = { gmcp.Char, ataxiaBasher_shinNow, ataxiaBasher_safeHpp, ataxia.vitals.hpp, ataxiaBasher.phoenixAt }
     gmcp.Char = { Status = { class = "Blademaster" } }
@@ -287,7 +336,7 @@ describe("The Hunter's Avatar in every bash", function()
     expect(ataxiaBasher_lycanRound(";")).toBe("shin phoenix;BRAGE;claw wolf")
     expect(alerts).toBe(1)                                        -- the player is told, as in the class round
     expect(ataxiaBasher_armsFreeRound("Blademaster", ";")).toBe("shin phoenix;BRAGE;")
-    ataxia.vitals.hpp = 11
+    ataxia.vitals.hpp = ataxiaBasher_bmPhoenixLine() + 1
     expect(ataxiaBasher_lycanRound(";")).toBe("BRAGE;claw wolf")
     ataxia.vitals.hpp, shin = 10, 79
     expect(ataxiaBasher_lycanRound(";")).toBe("BRAGE;claw wolf")

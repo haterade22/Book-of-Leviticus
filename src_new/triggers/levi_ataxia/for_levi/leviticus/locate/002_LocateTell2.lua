@@ -38,6 +38,8 @@ patterns:
   type: 1
 ]]--
 
+-- Leviticus's service only (2026-12-24): anybody's "Locate X" wiped another player's queue, cost them a FARSEE and answered by tell.
+if not ataxia_ownOnly() then return end
 locateon = true
 locateperson = matches[2]
 send("cq all;farsee " ..matches[3])

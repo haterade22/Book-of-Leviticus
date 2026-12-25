@@ -281,7 +281,7 @@ end
 -- Every switched-on trigger written for an effect line, on that line: what the real game would run.
 local function effect(w, words, text)
   local keys = firing(words, text)
-  for _, k in ipairs(keys) do fire(w, k, text, { text, T }) end
+  for _, k in ipairs(keys) do fire(w, k, text, TL.captures(pats(k), text)) end -- as the REAL pattern gives them
   w.env.line = text
   local tails = w.tails
   w.tails = {}
@@ -679,7 +679,7 @@ describe("587 and 318 call the ledger only behind a guard", function()
     expect(w.L.current()).toBeNil()            -- ...through the flush...
     expect(w.L.unresolved).toBe(1)
     expect(count(w.disabled, "Affs Post Queue - Gated")).toBe(1) -- ...to the window's close
-    expect(count(w.disabled, "3rd Person Shikudo")).toBe(1)
+    expect(count(w.disabled, "3rd Person Shikudo")).toBe(0)      -- an ally's lines come after our prompt
     -- no ledger loaded: 318 still runs to its end
     w = world()
     w.env.shikudoLedger = nil
@@ -749,6 +749,143 @@ describe("one hit, one record: the two duplicate recorders (v4.7.419)", function
     effect(w, "The breath of", LIVE_FX)
     expect(count(w.affs, "asthma")).toBe(1)
     expect(w.L.current().outcome).toBe("damage")
+  end)
+end)
+
+-- An ally's staff on our target. The lines name the target and not the striker, so no trigger cares whose they are. Until this
+-- change the group was open only behind a Monk's own run line, up to the next prompt: these six, 60 ms to 1 s later, were lost.
+-- Rows of kb/raw/logs/ours/2026-11-09_164603_Grounde.log (we a Monk, Pharaus the ally); the kuro of Bellasha.
+describe("an ally's staff on our target is recorded, whatever our class", function()
+  local ALLY = {
+    { ":66", "Pharaus whips an ebon war staff bound in blood-red leather at the side of Grounde's neck.",
+      "Horror overcomes the face of", "Horror overcomes the face of Grounde as his body locks in paralysis.", "paralysis" },
+    { ":68", "Bleeding off the momentum of his previous strike, Pharaus comes around with a vicious thrust of an ebon war staff bound in blood-red leather at the solar plexus of Grounde.",
+      "The breath of", "The breath of Grounde leaves him in an explosive gasp as the end of the staff smashes home.", "asthma" },
+    { ":192", "Dropping back into a low crouch, Pharaus whips an ebon war staff bound in blood-red leather in a swift strike at the right thigh of Grounde.",
+      "The staff cracks across the", "The staff cracks across the right thigh of Grounde.", "weariness" },
+    { ":374", "Pharaus spins a full rotation, bringing an ebon war staff bound in blood-red leather around in a blur to crash into the torso of Grounde.",
+      "staggers as the staff cracks across", "Grounde staggers as the staff cracks across his ribs, sweat breaking out upon his forehead.", "slickness" },
+  }
+
+  local hit = effect
+  -- One trigger on one row, with the captures of its real pattern.
+  local function on(w, file, text) return fire(w, file, text, assert(TL.captures(pats(file), text), file .. " does not read: " .. text)) end
+
+  it("the group is open: no switch on it, and nothing opens or shuts it", function()
+    -- Each file and every folder above it is on; the last four read hiraku, hiru, jinzuku and the needle for everybody.
+    for _, f in ipairs({ "3rd_person_shikudo/001_Livestrike_(asthma)", "3rd_person_shikudo/004_Ruku_torso_(slickness)",
+      "3rd_person_shikudo/007_Kuro_(weariness_lethargy)", "3rd_person_shikudo/008_Nervestrike_(paralysis)",
+      "3rd_person_shikudo/009_Ruku_arm_(clumsiness_healthleech)", "3rd_person_shikudo/010_Frontkick_(prone)", "calls/009_Jinzuku_Addiction",
+      "calls/010_Hiraku_Anorexia_Stuttering", "calls/011_Hiru_Dizziness_Blackout", "calls/013_Needle_1" }) do
+      expect(f .. tostring((TL.isLive(DIR .. f .. ".lua")))).toBe(f .. "true")
+    end
+    expect(code(F318):find("3rd Person Shikudo", 1, true)).toBeNil()
+    local scan = read("src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/001_Queue_Scanning.lua"):gsub("%-%-[^\n]*", "")
+    expect(scan:find("3rd Person Shikudo", 1, true)).toBeNil()
+  end)
+
+  it("each of his four strikes counts once, for a Monk and for a Runewarden", function()
+    for _, class in ipairs({ "monk", "runewarden" }) do
+      local w = world({ target = "Grounde", class = class })
+      for i, r in ipairs(ALLY) do
+        feed(w, r[2])                                   -- 587 is for our own strikes: no entry opens
+        expect(w.L.current()).toBeNil()
+        expect(#hit(w, r[3], r[4]) > 0).toBeTrue()
+        expect(#w.affs).toBe(i)
+        expect(w.affs[i]).toBe(r[5])
+      end
+    end
+  end)
+
+  -- Our own line has no name (ARM_R). OURS, 2026-12-22_175548_Minkai.log:642 and :819 (Naytorlin), 7 such rows in 71 logs.
+  it("his ruku to the arm names the victim: clumsiness, then healthleech, once each", function()
+    local ln = "The staff connects to the left arm of Naytorlin with a resounding crack, the limb flopping uselessly."
+    local F = "3rd_person_shikudo/009_Ruku_arm_(clumsiness_healthleech).lua"
+    local keys = firing("(left|right) arm of (\\w+) with a resounding crack", ln)
+    expect(#keys).toBe(1)
+    expect(keys[1]).toBe(F)
+    expect(TL.anyMatches(pats(F), ARM_R)).toBeFalse()
+    local w = world({ target = "Naytorlin", class = "runewarden" })
+    feed(w, "Pharaus spins a full rotation, bringing an ebon war staff bound in blood-red leather around in a blur to crash into the left arm of Naytorlin.")
+    feed(w, ln)                                         -- 789 reads our own arm line only
+    expect(#w.affs).toBe(0)
+    on(w, F, ln)
+    on(w, F, ln)
+    expect(table.concat(w.affs, " ")).toBe("clumsiness healthleech")
+    on(w, F, (ln:gsub("Naytorlin", "Minkai")))
+    expect(#w.affs).toBe(2)
+  end)
+
+  -- 2026-12-22_175548_Minkai.log:640 and Arcturus at 17:55:53.511 (thrown off his steed). "Tallis moves in front of the blow." behind
+  -- such a line is a knight's DEFEND: he takes damage and no affliction (AB 3102).
+  it("his front kick throws the target down; off a steed proves nothing", function()
+    local F = "3rd_person_shikudo/010_Frontkick_(prone).lua"
+    local ln = "The foot of Pharaus smashes into the vulnerable cluster of nerves beneath the arm of Naytorlin, sending him spinning to the ground."
+    local keys = firing("vulnerable cluster of nerves", ln)
+    expect(#keys).toBe(1)
+    expect(keys[1]).toBe(F)
+    expect(TL.anyMatches(pats(F), "The foot of Pharaus smashes into the vulnerable cluster of nerves beneath the arm of Arcturus, sending him tumbling from the back of his steed.")).toBeFalse()
+    local w = world({ target = "Naytorlin", class = "runewarden" })
+    on(w, F, (ln:gsub("Naytorlin", "Minkai")))
+    expect(#w.affs).toBe(0)
+    on(w, F, ln)
+    expect(table.concat(w.affs, " ")).toBe("prone")
+  end)
+
+  it("his strike on another player is not our target's", function()
+    local w = world({ target = "Tabethys", class = "runewarden" })
+    for _, r in ipairs(ALLY) do
+      hit(w, r[3], r[4])
+    end
+    expect(#w.affs).toBe(0)
+  end)
+
+  -- The review of 2026-12-24: 15 strikes set the flag and no trigger took it, so the ally's next line in the same block was lost.
+  it("only a strike whose effect line asks for the flag sets it: his kuro behind our hiraku or kick counts, with no prompt between", function()
+    local sets = {}
+    for _, t in ipairs(allTriggers()) do if body(t.key):gsub("%-%-[^\n]*", ""):find("ignoreThirdPerson = true", 1, true) then sets[#sets + 1] = t.key:match("^%d+") or t.key end end
+    table.sort(sets)
+    expect(table.concat(sets, " ")).toBe("563 568 569 572 573 576 578 584")
+    for file, limb in pairs({ ["574_Hiraku_(ano_stutt).lua"] = "head", ["571_Frontkick_(prone).lua"] = "left arm", ["585_Dart_1.lua"] = "torso" }) do
+      local w = world()
+      damage(w, file, limb)
+      hit(w, "The staff cracks across the", KURO_FX)
+      expect(file .. count(w.affs, "weariness")).toBe(file .. 1)
+    end
+  end)
+
+  it("a flag that our strike leaves up is taken down by the prompt, before his lines", function()
+    local w = world({ target = "Grounde" })
+    w.env.ignoreThirdPerson = true                      -- as 572 leaves it when our own effect line does not come
+    prompt(w)
+    hit(w, ALLY[1][3], ALLY[1][4])
+    expect(count(w.affs, "paralysis")).toBe(1)
+  end)
+
+  it("his kuro after ours is the second one: weariness, then lethargy; ours alone is one", function()
+    local w = world()
+    feed(w, KURO)
+    damage(w, "573_2Kuro_(weariness_lethargy).lua", "left leg")
+    hit(w, "The staff cracks across the", KURO_FX)
+    expect(#w.affs).toBe(1)
+    expect(w.affs[1]).toBe("weariness")
+    prompt(w)
+    hit(w, "The staff cracks across the", KURO_FX)
+    expect(#w.affs).toBe(2)
+    expect(w.affs[2]).toBe("lethargy")
+  end)
+
+  it("hiraku, hiru, jinzuku and the needle are recorded once a line (calls/ reads them for everybody)", function()
+    for _, r in ipairs({
+      { "The staff smashes into the face of", "The staff smashes into the face of Claes with a sickening crunch.", 2 },      -- attacker:957
+      { "The staff connects to the side of", "The staff connects to the side of Claes's head with a resounding crack.", 1 }, -- attacker:953
+      { "drives viciously into the kidneys of", "The end of the staff drives viciously into the kidneys of Claes.", 1 },     -- attacker:2669
+      { "^The end of the staff smashes into the exposed", "The end of the staff smashes into the exposed throat of Claes, crushing cartilage.", 1 },      -- attacker:2662
+    }) do
+      local w = world({ class = "runewarden" })
+      hit(w, r[1], r[2])
+      expect(#w.affs).toBe(r[3])
+    end
   end)
 end)
 

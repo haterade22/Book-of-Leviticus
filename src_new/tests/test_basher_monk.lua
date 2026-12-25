@@ -5,6 +5,7 @@
 -- leaves Rain/Oak as soon as a transition is legal. Loads the real basher/002_Class_Bashing.lua.
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 -- Globals the Monk bashing path reads at call time.
 target = "manticore"
@@ -44,6 +45,92 @@ local function reset()
   ataxia.settings.sipping = { transmuteat = 50, transmuteto = 70, manause = 30 }
   ataxiaBasher.shielded, ataxiaBasher.rageraze = false, false
 end
+
+-- A Shikudo Monk with no form (2026-12-24, before a wade as Monk). A death or CLASS SWITCH drops it, and the start of the basher adopted Rain once, with a staff
+-- that can be the illusion staff; when the game refused, every later round was empty.
+describe("a Shikudo Monk with no form adopts one", function()
+  local function file(p) local f = assert(io.open(p, "r")); local s = f:read("*a"); f:close(); return (s:gsub("\r\n", "\n")) end
+
+  it("the round is ADOPT RAIN FORM alone; with the form back it is the combo", function()
+    reset(); ataxia.vitals.form = "None"
+    for _ = 1, 2 do                                                -- each round, not once only
+      local cmd = ataxiaBasher_monkBashing2()
+      expect(has(cmd, "adopt rain form;")).toBeTrue()
+      expect(has(cmd, "combo")).toBeFalse()
+    end
+    ataxiaBasher.shielded = true
+    expect(has(ataxiaBasher_monkBashing2(), "adopt rain form;")).toBeTrue()
+    ataxiaBasher.shielded = false
+    ataxia.vitals.form = "Rain"
+    local cmd = ataxiaBasher_monkBashing2()
+    expect(has(cmd, "combo " .. target)).toBeTrue()
+    expect(has(cmd, "adopt")).toBeFalse()
+    reset()
+  end)
+
+  it("the decision log names no combo for it", function()
+    reset()
+    local was, picks = ataxiaWhy, {}
+    ataxiaWhy = setmetatable({ live = function() return true end, pick = function(rung, why, form) picks[#picks + 1] = rung .. " " .. tostring(form) end },
+      { __index = function() return function() end end })
+    ataxia.vitals.form = "None"
+    local okP, errP = pcall(ataxiaBasher_monkBashing2)
+    ataxia.vitals.form = "Rain"
+    local okR, errR = pcall(ataxiaBasher_monkBashing2)
+    ataxiaWhy = was
+    reset()
+    if not (okP and okR) then error(errP or errR, 0) end
+    expect(table.concat(picks, ",")).toBe("shikudo combo Rain")
+  end)
+
+  it("the game's own line outranks a form that GMCP no longer sends; not outside the basher", function()
+    reset(); ataxia.vitals.form = "Oak"
+    local src = file("src_new/triggers/levi_ataxia/for_levi/leviticus/168_Shikudo_No_Form.lua")
+    local pattern, body = src:match("%- pattern: (.-)\n"), src:match("%]%]%-%-(.*)$")
+    local LINE = "You are not in a Shikudo form - you cannot perform a combination."
+    expect(file("kb/raw/logs/ours/2026-11-09_164603_Grounde.log"):find("| " .. LINE, 1, true) ~= nil).toBeTrue()
+    expect(LINE:match((pattern:gsub("%-", "%%-"):gsub("\\%.", "%%.")))).toBe(LINE)
+    local was = ataxiaBasher.enabled
+    ataxiaBasher.enabled = false
+    assert((loadstring or load)(body))()
+    expect(ataxia.vitals.form).toBe("Oak")
+    ataxiaBasher.enabled = true
+    assert((loadstring or load)(body))()
+    ataxiaBasher.enabled = was
+    expect(has(ataxiaBasher_monkBashing2(), "adopt rain form;")).toBeTrue()
+    reset()
+  end)
+
+  it("the start of the basher wields the Monk's own staff, and stands a missing charstats row", function()
+    local src = file("src_new/scripts/levi_ataxia/levi/ataxia/genrunning/003_Engaged_Disengage.lua")
+    local part = assert(src:match('elseif gmcp%.Char%.Status%.class == "Monk" then\n(.-)\n%s*elseif ataxia_isClass%("Apostate"%)'))
+    local start = assert((loadstring or load)(part))
+    reset()
+    local s0 = { send, gmcp.Char, shikudo, ataxia.getWeapon, ataxiaBasher_monkIntSpec }
+    local out = {}
+    send = function(c) out[#out + 1] = c end
+    ataxiaBasher_monkIntSpec = function() return false end
+    ataxia.getWeapon = function() return "staff" end
+    shikudo = { staffRef = function() return "staff489282" end }
+    local function from(charstats, form, stance)
+      out = {}
+      gmcp.Char = { Status = { class = "Monk" }, Vitals = { charstats = charstats } }
+      ataxia.vitals.form, ataxia.vitals.stance = form, stance or false
+      start()
+      return table.concat(out, "|")
+    end
+    expect(from({ "Bleed: 0", "Rage: 0", "Kai: 0", "Form: None" }, "None")).toBe("wield staff489282;adopt rain form")
+    expect(from({ "Bleed: 0", "Rage: 0", "Kai: 0" }, nil)).toBe("wield staff489282;adopt rain form")
+    expect(from({ "Bleed: 0", "Rage: 0", "Kai: 0", "Form: Oak" }, "Oak")).toBe("")
+    expect(from({ "Bleed: 0", "Rage: 0", "Kai: 0", "Stance: Horse" }, nil, "Horse")).toBe("scs")
+    ataxiaBasher_monkIntSpec = function() return true end
+    expect(from({ "Bleed: 0", "Rage: 0", "Kai: 0" }, nil)).toBe("wield staff489282;adopt rain form")
+    shikudo = nil
+    expect(from({ "Bleed: 0" }, nil)).toBe("wield staff;adopt rain form")
+    send, gmcp.Char, shikudo, ataxia.getWeapon, ataxiaBasher_monkIntSpec = s0[1], s0[2], s0[3], s0[4], s0[5]
+    reset()
+  end)
+end)
 
 describe("ataxiaBasher_monkBashing2 — never spends rage on denizen shields", function()
   it("breaks a shield with the free shatter, not the spk battlerage raze", function()
@@ -720,10 +807,12 @@ describe("ataxiaBasher_monkBashing2 -- MIND CRUSH for an int monk", function()
     expect(has(cmd, "mind crush")).toBeFalse()
   end)
 
+  -- DRS costs 2.00 s of balance (BASE, ABADMIN 870), and MIND CRUSH behind it was refused and held: its own round since 2026-12-24, as ADOPT.
   it("Tekura: drs outside Dragon stance, then mind crush; no unarmed combo", function()
     intReset(); ataxia.vitals.form = nil; ataxia.vitals.stance = "Horse"
     local cmd = ataxiaBasher_monkBashing2()
-    expect(has(cmd, "drs;mind crush " .. target)).toBeTrue()
+    expect(has(cmd, "drs;")).toBeTrue()
+    expect(has(cmd, "mind crush")).toBeFalse()
     expect(has(cmd, "combo")).toBeFalse()
     ataxia.vitals.stance = "Dragon"
     cmd = ataxiaBasher_monkBashing2()

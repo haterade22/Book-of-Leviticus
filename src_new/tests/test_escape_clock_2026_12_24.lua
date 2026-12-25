@@ -291,6 +291,7 @@ describe("1. a refusal starts no clock", function()
     pct(20)
     rows = {}
 
+    cfg.swarm.leaveLow = 0 -- two here at 20%: S._lowCrowd would leave on the first prompt
     for _ = 1, 9 do clock = clock + 0.1; S.onVitals() end
     ataxia_lockStage = lock
     expect(rowsOf("hold", "but the last panic was")).toBe(1)
@@ -299,6 +300,7 @@ describe("1. a refusal starts no clock", function()
   end)
   it("the tick's refusal too: at 30% the swarm follows us; 0.3 s later that memory (45 s) has ended: out on that prompt", function()
     fight(TWO)
+    cfg.swarm.leaveLow = 0 -- else S._lowCrowd lets us out before that memory ends
     S.pursuedAt = clock - 44.8
     pct(30)
     sent, rows = {}, {}

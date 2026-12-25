@@ -39,7 +39,7 @@ describe("Season 3 boon news in the seed (classleads 179)", function()
   it("Death's Demise: +33% for each echo, 3 echoes", function()
     local s = M.BOON_SEED["Death's Demise"]
     expect(s.maxEchoes).toBe(3)
-    expect(s.description:find("133%%") ~= nil).toBeTrue()
+    expect(M.topNumber(M.BOON_TOP_TIER["Death's Demise"], s.description)).toBe(133) -- "increased by 33%", the sentence of Changes 467
     expect(s.echo:find("166%%") ~= nil).toBeTrue()
   end)
   it("Gravedigger: a 100% cape; Star of Winter: +3 lives, still a top pick by its name", function()

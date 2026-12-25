@@ -95,6 +95,112 @@ local function effectsBlock(lines)
   return posted
 end
 
+-- T108. The sentences are the game's, from our archives of Season 2 and 3 (runs 19, 39 and 77 on) and kb/raw/live/2026-12-21_haemophiliac_death.txt.
+local HAEMO_1 = "Defeating a denizen causes you to bleed significantly and your mana and willpower costs are increased by 20%."
+local HAEMO_3 = "Defeating a denizen causes you to bleed significantly (unless you are bleeding for more than 25% of your maximum health already) and clotting no longer consumes willpower."
+
+describe("the affix library keeps the newest sentence", function()
+  local function withLibrary(fn)
+    reset()
+    local h = M.history
+    local lib, seasons, before, set = h.library, h.librarySeason, h.libraryBefore, h.seasonSet
+    h.library, h.librarySeason, h.libraryBefore, h.seasonSet = {}, {}, {}, 2
+    local ok, err = pcall(fn, h)
+    h.library, h.librarySeason, h.libraryBefore, h.seasonSet = lib, seasons, before, set
+    assert(ok, err)
+  end
+
+  it("a new sentence replaces the old one, with its season, and the old one stays beside it", function()
+    withLibrary(function(h)
+      M._recordAffixes({ { name = "Haemophiliac", description = HAEMO_1 } })
+      expect(h.library.Haemophiliac).toBe(HAEMO_1)
+      expect(h.librarySeason.Haemophiliac).toBe(2)
+      expect(echoes("new sentence")).toBe(0)
+      h.seasonSet = 3
+      M._recordAffixes({ { name = "Haemophiliac", description = HAEMO_3 } })
+      expect(h.library.Haemophiliac).toBe(HAEMO_3)
+      expect(h.librarySeason.Haemophiliac).toBe(3)
+      expect(h.libraryBefore.Haemophiliac.text).toBe(HAEMO_1)
+      expect(h.libraryBefore.Haemophiliac.season).toBe(2)
+      expect(echoes("new sentence")).toBe(1)
+      M._recordAffixes({ { name = "Haemophiliac", description = HAEMO_3 } })
+      expect(h.libraryBefore.Haemophiliac.text).toBe(HAEMO_1)
+      expect(echoes("new sentence")).toBe(1)
+      mock.echoed_lines = {}
+      M.reportLibrary()
+      expect(echoes("clotting no longer consumes willpower. (Season 3)")).toBe(1)
+      expect(echoes("before (Season 2): " .. HAEMO_1)).toBe(1)
+    end)
+  end)
+
+  it("a sentence cut by the capture replaces nothing, and the whole one replaces a cut one in silence", function()
+    withLibrary(function(h)
+      M._recordAffixes({ { name = "Haemophiliac", description = HAEMO_3:sub(1, 60) } })
+      M._recordAffixes({ { name = "Haemophiliac", description = HAEMO_3 } })
+      M._recordAffixes({ { name = "Haemophiliac", description = HAEMO_3:sub(1, 60) } })
+      expect(h.library.Haemophiliac).toBe(HAEMO_3)
+      expect(h.libraryBefore.Haemophiliac).toBeNil()
+      expect(echoes("new sentence")).toBe(0)
+    end)
+  end)
+
+  it("a row with no sentence never empties a known one, and a library from before this version has no season", function()
+    withLibrary(function(h)
+      h.library.Haemophiliac, h.librarySeason, h.libraryBefore = HAEMO_1, nil, nil
+      M._recordAffixes({ { name = "Haemophiliac", description = "" }, { name = "Suppression" } })
+      expect(h.library.Haemophiliac).toBe(HAEMO_1)
+      expect(h.library.Suppression).toBe("")
+      M._recordAffixes({ { name = "Haemophiliac", description = HAEMO_3 } })
+      expect(h.library.Haemophiliac).toBe(HAEMO_3)
+      expect(h.libraryBefore.Haemophiliac.season).toBeNil()
+    end)
+  end)
+end)
+
+describe("how many affixes a ripple has", function()
+  it("one from 5, two from 10, three from 15; four, five and six from 100, 200 and 300", function()
+    local got = {}
+    for _, r in ipairs({ 4, 5, 9, 10, 14, 15, 99, 100, 199, 200, 299, 300 }) do got[#got + 1] = M.affixCountAt(r) end
+    expect(table.concat(got, " ")).toBe("0 1 1 2 2 3 3 4 4 5 5 6")
+    expect(M.affixCountAt(nil)).toBe(0)
+  end)
+
+  it("says once in a ripple that WADE STATUS shows another count", function()
+    reset()
+    local map, ripple = M.map, M.run.ripple
+    M.map, M.run.ripple = { _ripple = 21 }, 21
+    effectsBlock(ROWS)
+    local whole = echoes("should have")
+    effectsBlock({ ROWS[1], ROWS[2] })
+    effectsBlock({ ROWS[1], ROWS[2] })
+    local short = echoes("ripple 21 should have 3")
+    M.map._ripple = 101
+    effectsBlock(ROWS)
+    local deep = echoes("ripple 101 should have 4")
+    M.map._ripple = 21
+    effectsBlock({ ROWS[1], ROWS[2] })
+    M.affixReset()                                    -- another climb at the same ripple: said again
+    effectsBlock({ ROWS[1], ROWS[2] })
+    local again = echoes("ripple 21 should have 3")
+    M.affixReset()
+    M.onAffixesSeen({})                               -- no rows were read: that is no count
+    local none = echoes("shows 0 ongoing")
+    M.map, M.run.ripple = map, ripple
+    expect(whole).toBe(0)
+    expect(short).toBe(1)
+    expect(deep).toBe(1)
+    expect(again).toBe(3)
+    expect(none).toBe(0)
+  end)
+
+  it("knows both spellings of Exsanguinate, and claims no response of ours", function()
+    for _, name in ipairs({ "Exsanguinate", "Exsanguinated" }) do
+      expect(M.AFFIX_REGISTRY[name].since).toBe(150)
+      expect(M.AFFIX_REGISTRY[name].does).toBeNil()
+    end
+  end)
+end)
+
 describe("the run's affixes are read with telemetry OFF", function()
   it("the WADE STATUS rows land in the run set, and nothing is posted", function()
     reset()

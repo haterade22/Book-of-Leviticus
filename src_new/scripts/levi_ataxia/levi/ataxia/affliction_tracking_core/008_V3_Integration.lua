@@ -351,6 +351,8 @@ function onTargetTreeV3()
     -- tAffs.paralysis once V3 drops under 30%, and a 22% paralysis used to take a share of the cure.
     proveAffAbsentV3("paralysis")
     local treeCurable = treeCurableAffsV3
+    if ataxia_noteCureV3 then ataxia_noteCureV3(treeCurable, "paralysis") end   -- for a late party call (ataxia/001)
+    if ataxiaTemp then ataxiaTemp.lastRandomCure = nil end   -- a line that names a cure can now mean this one (ataxia/001)
 
     local newStates = {}
 
@@ -409,6 +411,7 @@ function onTargetFocusV3()
     -- are ruled out, and it is not one of the things the focus cured.
     collapseAffAbsentV3("impatience")
     local focusCurable = focusCurableAffsV3
+    if ataxia_noteCureV3 then ataxia_noteCureV3(focusCurable, "impatience") end
 
     local newStates = {}
 

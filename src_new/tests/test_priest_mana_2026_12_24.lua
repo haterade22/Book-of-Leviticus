@@ -211,6 +211,9 @@ describe("the player's own mana line", function()
   it("not known when a priest can come: we ask before we raise, and the answer is his line", function()
     fresh("Heretical"); ataxia.denizensHere = {}; onVitals(); expect(joined()).toBe("curing status|curing manathreshold 56")
     row(65); onVitals(); expect(joined()).toBe("curing manathreshold 65"); expect(leave()).toBe("curing manathreshold 65")
+    -- The answer was lost and this is the next block, 20 s later: it shows ours. A number that is not ours is his, also then.
+    fresh("Heretical"); ataxia.denizensHere = {}; onVitals(); joined(); clock = clock + 20; row(56); expect(P.known()).toBeNil(); expect(leave()).toBe("curing manathreshold 45")
+    fresh("Heretical"); ataxia.denizensHere = {}; onVitals(); joined(); clock = clock + 20; row(30); expect(P.known()).toBe(30); expect(leave()).toBe("curing manathreshold 30")
     fresh("Heretical"); ataxia.denizensHere = { [2] = "a lava wyrm" }; onVitals(); expect(joined()).toBe("curing manathreshold 56") -- a fight: no ask
     row(56); said = {}; expect(leave()).toBe("curing manathreshold 45"); expect(saidHas("yours was not known")).toBeTrue()
     fresh("Heretical"); ataxia.denizensHere = { [2] = "a lava wyrm" }; onVitals(); held = { Savant = true }; onVitals(); joined()
@@ -505,6 +508,33 @@ describe("our own attacks leave the mana that his blow asks for", function()
     held = {}; expect(monk(8500, 15000)).toBeNil(); expect(monk(7000, 15000)).toBeNil()
     reset("Impasse"); wyrms(); expect(monk(12000, 15000)).toBe(math.floor(12000 - 0.30 * MAX))
   end) end)
+  -- Board q41: next door it went down to the floor of 56% too, the way in waits for 60%, and each trip waited for a mana elixir.
+  it("next door a Monk's transmute never starts the wait for mana; under half health the health goes first", function() lend("Monk", function()
+    local HALF = 30765 * 0.5
+    local function nextDoor(mp, hp, boons)
+      reset("Heretical"); M.map.current = 100; held = boons or {}
+      local spent = monk(mp, hp)
+      mana(mp - (spent or 0), hp + (spent or 0))
+      return spent, (P.waits())
+    end
+    local spent, waits = nextDoor(12000, 18000); expect(spent).toBe(math.floor(12000 - 0.62 * MAX)); expect(waits).toBeFalse()
+    spent, waits = nextDoor(9500, 18000); expect(spent).toBeNil(); expect(waits).toBeFalse()              -- 62.4%: nothing to give
+    spent, waits = nextDoor(8900, 18000); expect(spent).toBeNil(); expect(waits).toBeTrue()               -- 58.5%: it waits already, and gives nothing away
+    spent = nextDoor(12000, 12000); expect(spent).toBe(math.floor(HALF - 12000))                          -- 3,382 to the half, 2,568 over 62%
+    spent = nextDoor(12000, 14000); expect(spent).toBe(math.floor(12000 - 0.62 * MAX))                    -- the half needs less than what is over 62%
+    spent = nextDoor(12000, 8000); expect(spent).toBe(math.floor(12000 - 0.56 * MAX))                     -- and never under the floor
+    spent = nextDoor(12000, 18000, { Savant = true }); expect(spent).toBe(math.floor(12000 - 0.65 * MAX)) -- the floor is the higher line
+  end) end)
+  it("with a denizen here, or where no priest can come, that line does not count; a pet of ours is no denizen", function() lend("Monk", function()
+    reset("Heretical"); wyrms(); expect(monk(12000, 18000)).toBe(math.floor(12000 - 0.56 * MAX))
+    reset("Impasse"); expect(monk(12000, 18000)).toBe(math.floor(12000 - 0.30 * MAX))
+    reset("Heretical"); local own = ataxiaBasher_isOwnDenizen
+    ataxiaBasher_isOwnDenizen = function(name) return name == "a pet" end
+    ataxia.denizensHere = { [9] = "a pet" }; local spent = monk(12000, 18000)
+    ataxiaBasher_isOwnDenizen = own
+    expect(spent).toBe(math.floor(12000 - 0.62 * MAX))
+    reset("Heretical"); ataxia.settings.sipping.manause = 70; expect(monk(12000, 18000)).toBe(math.floor(12000 - 0.70 * MAX)) -- the player's own higher line
+  end) end)
   it("the hit that a hit and run keeps does not carry an older transmute", function() lend("Monk", function()
     reset("Impasse"); wyrms(); mana(12000)
     local hit, why = ataxiaBasher_refreshHit("transmute 3480;combo 7 sdk ucp ucp", clock, 7)
@@ -582,8 +612,14 @@ describe("the rest of our own spenders ask the same floor", function()
     end
     expect((kept("incantation 7", true, FLOOR + 249))).toBe("gut 7"); expect((kept("incantation 7", true, FLOOR + 250))).toBe("incantation 7")
     expect((kept("dragonspark;rend 7", true, FLOOR))).toBe("dragonspark;rend 7")
+    -- A kept storm: 4.7.849 took its summon away, and each way in sent a storm with no breath.
+    for _, text in ipairs({ "breathstorm", "summon acid;breathstorm" }) do
+      expect((kept(text, nil, FLOOR + 700))).toBe("summon acid;breathstorm"); expect((kept(text, true, FLOOR + 400))).toBe("breathstorm")
+      expect((kept(text, nil, FLOOR + 699))).toBe("gut 7"); expect((kept(text, true, FLOOR + 399))).toBe("gut 7")
+    end
     dragonMightSycaerunax = true; expect((kept("blast 7", true, FLOOR))).toBe("blast 7"); dragonMightSycaerunax = nil
     reset("Impasse"); wyrms(); expect((kept("blast 7;summon acid", true, 100))).toBe("blast 7;summon acid")
+    expect((kept("summon acid;breathstorm", nil, 100))).toBe("summon acid;breathstorm")
   end) end)
   it("a Dragon's incantation (250), chosen or with Spark Extant: rend or gut under the floor, not the jab", function() lend("Black Dragon", function()
     getDragonBreath, ataxiaBasher.dragonBlast = function() return "acid" end, true
@@ -618,9 +654,11 @@ describe("the rest of our own spenders ask the same floor", function()
     reset("Impasse"); wyrms(); expect(monk(1000, "Willow")).toContain("mind crush 7")
     ataxia.settings.crushbash = nil
   end) end)
-  it("the hands of the grave (350) in a kept hit", function() lend("Apostate", function()
-    reset("Heretical"); wyrms(); mana(FLOOR + 349); expect((ataxiaBasher_refreshHit("summon hands of the grave;decay 7", clock, 7))).toBe("decay 7")
-    mana(FLOOR + 350); expect((ataxiaBasher_refreshHit("summon hands of the grave;decay 7", clock, 7))).toBe("summon hands of the grave;decay 7")
+  it("the hands of the grave (350) are in no kept hit, at any mana: they stand once in a room (q37), and his swing goes", function() lend("Apostate", function()
+    reset("Heretical"); wyrms()
+    for _, mp in ipairs({ FLOOR + 349, FLOOR + 350, 9000 }) do
+      mana(mp); expect((ataxiaBasher_refreshHit("decay 7;summon hands of the grave", clock, 7))).toBe("decay 7;deadeyes 7 bleed bleed")
+    end
   end) end)
   it("a breathstorm with the breath down pays for the summon before it", function() lend("Black Dragon", function()
     getDragonBreath, dragonKrenindalan = function() return "acid" end, true

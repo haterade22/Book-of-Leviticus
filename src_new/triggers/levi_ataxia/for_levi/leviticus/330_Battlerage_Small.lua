@@ -108,6 +108,8 @@ if gmcp.Char.Status.class == "Runewarden" and ataxiaBasher_rwConfirm
    and line:find("You charge at", 1, true) then
 	ataxiaBasher_rwConfirm("collide")
 end
+-- So does the Depthswalker (DW_BR): the held `shadow drain` went out again after it had fired (v4.7.859).
+if ataxiaBasher_dwConfirm and line:find("You command the shadow of", 1, true) then ataxiaBasher_dwConfirm("drain") end
 
 if type(target) == "number" and ataxiaBasher.enabled then
   bashConsoleEcho("battlerage", "Used Small battlerage")

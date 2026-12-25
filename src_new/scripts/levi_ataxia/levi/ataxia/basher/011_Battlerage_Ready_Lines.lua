@@ -78,6 +78,7 @@ local BR_READY_MAP = {
   curse     = { "dwBrAt", "curse" },
   boinad    = { "dwBrAt", "boinad" },
   lash      = { "dwBrAt", "lash" },
+  drain     = { "dwBrAt", "drain" },
 }
 
 -- The shared trigger-driven timers used by the classes that do NOT own a rotation
@@ -95,7 +96,12 @@ local BR_READY_MAP = {
 --   trill     -- `... and not battleRage_Timers.special`
 -- `charm` and `cyclone` carry their own epoch stamps, so neither belongs here -- both are
 -- handled separately below.
+--
+-- MONK (2026-12-24): his commands are the short words `tnk` and `sbp`, so the command never matched the name in the line ("You can use Spinningbackfist
+-- again.", OURS, 2026-11-23) and each slot waited out our own timer. Scramble matches by its command.
 local BR_SHARED = {
+  spinningbackfist = "small",
+  tornadokick  = "large",
   cullingblade = "culling", -- handled specially below
   moulinet     = "small",
   howlslash    = "large",
@@ -154,6 +160,7 @@ function ataxiaBasher_brReady(verb)
 
   -- Charm too (2026-12-21). It owns no slot, so none is freed and none is returned.
   if key == "charm" then ataxiaTemp.bardCharmAt, ataxiaTemp.bardCharmWaits = nil, nil end
+  if key == "ripplestrike" then ataxiaTemp.monkRipplestrikeReadyAt = nil return "ripplestrike" end -- the Monk's (basher/001 monkBattlerage)
 
   -- A shared slot. KILL the pending timer as well as clearing the handle -- otherwise it
   -- fires later and sets the slot nil again, which would un-gate a NEWER arm early and earn

@@ -405,6 +405,17 @@ describe("the alias path", function()
     same(round(), { "setalias lvmove stand/s", "queue add free lvmove" })
   end)
 
+  -- The Bard's song (2026-12-24) is a chain alias too, and it takes us nowhere: it must not wipe the stand and the shield that wait.
+  it("lvsong is not a move: the prone shield hold drops the song and goes on", function()
+    fresh("alias")
+    ataxia.afflictions.prone = true
+    ataxia_proneShieldHoldStart("test")
+    same(lines(rawCalls(function() send("queue addclearfull free lvsong") end)), {})
+    expect(ataxiaTemp.proneShieldHold ~= nil).toBeTrue()
+    same(lines(rawCalls(function() send("queue addclear freestand lvmove") end)), { "queue addclear freestand lvmove" }) -- a step out still ends it
+    expect(ataxiaTemp.proneShieldHold).toBeNil()
+  end)
+
   it("lvbash_not_a_move: the prone shield hold drops our queue line and goes on", function()
     fresh("alias")
     expect(ataxia_CHAIN_ALIASES.lvbash).toBeNil()

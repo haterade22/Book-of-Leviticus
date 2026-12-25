@@ -133,6 +133,9 @@ end
 local function fitnessWaits()
 	if not (ataxiaBasher and ataxiaBasher.enabled) or LOCK_BREAKERS[ataxiaTemp.class] ~= "fitness" then return nil end
 	local stood = asthmaClock()
+	-- The shadowy basilisk and many mind afflictions (mnemosyne/033): the balance is for the step out. OURS, 2026-12-09: a FITNESS held it, and he killed us 1.5 s later.
+	local gaze = ataxia.mnemosyne and ataxia.mnemosyne.gaze
+	if gaze and gaze.holds and gaze.holds() then return "the basilisk's gaze: the balance is for the step out" end
 	if not stood or stood >= FITNESS_STOOD then return nil end
 	if affed("anorexia") or ataxia_needLockBreak() or (ataxia_selfArmsOut and ataxia_selfArmsOut()) or splendourWhy() then return nil end
 	return string.format("the asthma is %.1f s old: the aurum takes it first, FITNESS after %d s", stood, FITNESS_STOOD)
@@ -195,6 +198,22 @@ end
 -- does more (Depthswalker, Magi, Shaman) simply take this path less often -- the conservative
 -- failure.
 --------------------------------------------------------------------------------
+-- THE MAGI KITE (2026-12-04; for the lock pair too since v4.7.860): in its cast phase the round is the one cast, and a raw `cast bloodboil` would take that
+-- equilibrium first; while its move is queued (K.movePending: out, back, up, down) the move waits for the same equilibrium. Not in the waits next door and
+-- in the air: there the heal-up needs us cured. And not under peace: it keeps our attacks back, and bloodboil still goes. A web or paralysis stops both
+-- (ataxiaBasher_boilBlockedBy), and six seconds of refused casts turn the class cure off for 20 s.
+local function kiteHoldsCure()
+	local K = ataxia.mnemosyne and ataxia.mnemosyne.magiKite
+	if not (K and K.active and K.active()) then return nil end
+	local okC, castNow = pcall(K.castReady)
+	local peace = ataxia.afflictions and ataxia.afflictions.peace and not (ataxiaBasher_boilBlockedBy and ataxiaBasher_boilBlockedBy())
+	if okC and castNow and not peace then return "the Magi kite's one cast goes first in the fight room" end
+	if not K.movePending then return nil end
+	local okM, moving = pcall(K.movePending)
+	return okM and moving and "the Magi kite's move waits for the equilibrium" or nil
+end
+
+--------------------------------------------------------------------------------
 -- AN ESCAPE OWNS THE EQUILIBRIUM (2026-11-30, the Dyissan death). Every class cure here spends
 -- equilibrium or balance the escape's move waits for (bloodboil: "Equilibrium used: 3.12s", OURS),
 -- and at 10:08:27.7 one went out (the prompt heartbeat below) 2.5 s before the death, with the last
@@ -217,6 +236,8 @@ function ataxia_activeCureHeldForEscape()
 	if ataxia_needLockBreak() then return false end
 	local ok, owns, why = pcall(ataxia_escapeOwnsEq)
 	if ok and owns then return true, tostring(why) end
+	local kite = kiteHoldsCure()
+	if kite then return true, kite end
 	return false
 end
 
@@ -768,26 +789,12 @@ function ataxia_loadCureHeartbeat()
 		end
 	end
 
-	-- THE MAGI KITE (review 2026-12-04): in its cast phase the round is the one cast, and this raw
-	-- `cast bloodboil` would take that equilibrium first; while its move is queued (K.movePending: out,
-	-- back, up, down) the move waits for the same equilibrium. Not in the waits next door and in the air
-	-- (fix review 2026-12-04): there the heal-up needs us cured. One row per prompt that wanted a cure.
-	local K = ataxia.mnemosyne and ataxia.mnemosyne.magiKite
-	if K and K.active and K.active() then
-		local okK, castNow = pcall(K.castReady)
-		castNow = okK and castNow
-		local okM, moving = false, false
-		if K.movePending then okM, moving = pcall(K.movePending) end
-		moving = okM and moving
-		if castNow or moving then
-			local want = ataxia_loadCureCommand()
-			if want and ataxia_decision then
-				ataxia_decision("cure", "hold", want .. " waits: " .. (castNow
-					and "the Magi kite's one cast goes first in the fight room"
-					or "the Magi kite's move waits for the equilibrium"))
-			end
-			return
-		end
+	-- The Magi kite's one cast and its queued move (kiteHoldsCure above). One row per prompt that wanted a cure.
+	local kite = kiteHoldsCure()
+	if kite then
+		local want = ataxia_loadCureCommand()
+		if want and ataxia_decision then ataxia_decision("cure", "hold", want .. " waits: " .. kite) end
+		return
 	end
 
 	local cmd = ataxia_loadCureReady()

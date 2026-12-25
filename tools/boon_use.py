@@ -60,13 +60,25 @@ def seed_names(text):
     return names
 
 
-def problems(rows, names, root=ROOT):
+def described(text):
+    """The boons that the seed file gives a text, in its table or in the combo rewards."""
+    out = set()
+    for table in ("M.BOON_SEED", "M.BOON_COMBO_RECIPES"):
+        body = re.search(re.escape(table) + r" = \{\n(.*?)\n\}", text, re.S).group(1)
+        rows = re.split(r'^  \["([^"]+)"\] = \{', body, flags=re.M)
+        out |= {name for name, row in zip(rows[1::2], rows[2::2]) if re.search(r"""\bdescription = ["']""", row)}
+    return out
+
+
+def problems(rows, names, root=ROOT, texts=()):
     out, seen, files = [], set(), {}
     for i, r in enumerate(rows):
         name, where = r.get("boon"), "row %d (%s)" % (i + 1, r.get("boon"))
         if not name or name in seen:
             out.append("%s: no name, or a second row for this boon" % where)
         seen.add(name)
+        if "text" in r and name in texts:
+            out.append("%s: 010_Boon_Seed.lua has this boon's text: take `text` out (a second copy goes stale)" % where)
         kind, verdict = r.get("kind"), r.get("verdict")
         if kind not in KINDS or verdict not in VERDICTS:
             out.append("%s: kind must be one of %s and verdict one of %s" % (where, KINDS, VERDICTS))
@@ -164,7 +176,14 @@ def build(data, lua):
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     data = json.loads(read(DATA))
-    bad = problems(data["rows"], seed_names(read(SEED)))
+    seed = read(SEED)
+    names = seed_names(seed)
+    bad = problems(data["rows"], names, texts=described(seed))
+    # The reader and the file fit each other: with another layout of the seed it found few names, and the gate said OK for the rest. (UNKNOWN: a boon can be
+    # known by name only, as a part of a combo.)
+    strange = sorted({r["boon"] for r in data["rows"] if r.get("boon") and r.get("verdict") != "UNKNOWN"} - names)
+    if strange:
+        bad.append("%d boons have a row and are not read in 010_Boon_Seed.lua (%s): a wrong name, or this tool no longer reads the seed" % (len(strange), ", ".join(strange[:3])))
     if bad:
         print("boon_use: FAIL\n  " + "\n  ".join(bad))
         return 1

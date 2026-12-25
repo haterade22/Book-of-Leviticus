@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """Tests of tools/boon_use.py: the gate that every boon of the seed has a row, the row checks, and the two copies."""
+import contextlib
+import io
+import json
 import os
 import sys
 import tempfile
@@ -51,6 +54,41 @@ class Gate(unittest.TestCase):
             out = bu.problems([r], set())
             self.assertTrue(any(said in p for p in out), (r, out))
         self.assertTrue(any("second row" in p for p in bu.problems([gap(), gap()], set())))
+
+    def test_a_second_copy_of_a_text_fails(self):
+        seed = SEED.replace('  ["Baron\'s Bro"] = { description = "x" },\n', '  ["Bare"] = {\n    rarity = "rare",\n  },\n  ["Long"] = {\n    rarity = "rare",\n    description = \'y\',\n  },\n')
+        seed = seed.replace('unlocksFrom = { "A", "B" },', 'unlocksFrom = { "A", "B" },\n    description = "z",')
+        self.assertEqual(bu.described(seed), {"Adroit", "Long", "Roth"})
+        self.assertIn("a second copy goes stale", bu.problems([gap(text="x")], set(), texts={"Adroit"})[0])
+        self.assertEqual(bu.problems([gap(text="x")], set(), texts={"Long"}), [])
+
+    def test_the_gate_itself_fails_for_a_second_copy_and_for_a_seed_that_it_cannot_read(self):
+        keep = bu.DATA, bu.SEED
+        def said(data=None, seed=None):
+            with tempfile.TemporaryDirectory() as d:
+                for name, text in (("DATA", data), ("SEED", seed)):
+                    if text is not None:
+                        path = os.path.join(d, name)
+                        with open(path, "w", encoding="utf-8") as f:
+                            f.write(text)
+                        setattr(bu, name, path)
+                out = io.StringIO()
+                try:
+                    with contextlib.redirect_stdout(out):
+                        code = bu.main(["--check"])
+                finally:
+                    bu.DATA, bu.SEED = keep
+                return code, out.getvalue()
+        data = json.loads(bu.read(bu.DATA))
+        row = next(r for r in data["rows"] if r["boon"] == "Insidious")
+        row["text"] = "x"
+        code, out = said(data=json.dumps(data))
+        self.assertEqual(code, 1)
+        self.assertIn("a second copy goes stale", out)
+        code, out = said(seed=bu.read(bu.SEED).replace('\n  ["', '\n    ["'))
+        self.assertEqual(code, 1)
+        self.assertIn("no longer reads the seed", out)
+        self.assertEqual(said()[0], 0)
 
     def test_a_use_whose_words_are_gone_fails(self):
         with tempfile.TemporaryDirectory() as root:

@@ -145,8 +145,7 @@ end
 -- A combo the kata line did not close (refused, all parried) gets its [SK] line here (shikudo/012).
 if shikudoEcho and shikudoEcho.prompt then shikudoEcho.prompt() end
 if shikudoLedger and shikudoLedger.flush then shikudoLedger.flush() end
-disableTrigger("Affs Post Queue - Gated")
-disableTrigger("3rd Person Shikudo")
+if not (ataxia_ourWindow and ataxia_ourWindow()) then disableTrigger("Affs Post Queue - Gated") end   -- misc_scripts/001
 
 if isActive("Alertness (Achaea+Imperian)", "trigger") then
   disableTrigger("Alertness (Achaea+Imperian)")

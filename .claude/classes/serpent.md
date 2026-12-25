@@ -1045,8 +1045,10 @@ the_chain_that_rides: |   # v4.7.563, the user's `zz` and `vv`
   What ours does: in lock and darkshade mode each DSTAB and FLAY round carries the next step of HYPNOTISE,
   SUGGEST hypochondria, SEAL 3, SNAP (getEqAction). An impulse that is ready goes first, and the step waits.
   HYPNOTISE goes in front of the attack, the other three after it (withStep), in `xx` and the hypnosis mode too.
-  While SHRUGGING is ready and a lock on us is near, no step goes. 3 s after our SNAP the tracker records
-  hypochondria (trackTicks), and the next chain starts. No answer from the game for four steps (or 12 s after
+  While SHRUGGING is ready and a lock on us is near, no step goes. After our SNAP the game names each suggestion as
+  it fires, and the tracker records it from that line (serpent.hypnosis.onFired, since 2026-12-24; timers guessed it
+  before). In our 5 chains of three the last one given fired first (always the same three words, so it is no proven rule:
+  kb/mechanics/foundations.md, "Timed effects"): the hypochondria that hypnolock gives first came last, about 10 s after the SNAP. No answer from the game for four steps (or 12 s after
   HYPNOTISE): the chain starts again. Eight HYPNOTISEs with no answer, or a target who is too perceptive: a pause
   of 12 s. If the game holds the attack behind HYPNOTISE, HYPNOTISE goes after the attack from then on
   (onAttackHeld). If the game holds a step for our balance ("seal X 3 was added to your balance queue."), the
@@ -1232,7 +1234,7 @@ seal:
 
 snap:
   skill: Hypnosis
-  effect: "Triggers the sealed trance; the suggestions fire about 3, 6.5 and 10 s later (18 SNAPs, the_chain_that_rides above). On us: trigger 721 says so"
+  effect: "Triggers the sealed trance; the suggestions fire about 3, 6.5 and 10 s later (18 SNAPs, the_chain_that_rides above). The order: the_chain_that_rides. On us: trigger 721 says so"
   syntax: "SNAP <target>"
   notes: "Our fratricide mode snaps without a seal (:443-451)"
 
@@ -1598,7 +1600,7 @@ attack_skill: Subterfuge
 sequence:
   - "If shielded: flay <target> shield"   # strip shield first
   - "Assembled battlerage (ataxiaBasher_assembleBattlerage)"
-  - "If not shielded: garrote <target>"
+  - "If not shielded: garrote <target>"   # with Assassin's Blade: wield shield whip;garrote <target> (T129: the backstab left the dirk in our hand)
   - "...or, with Serpent's Maw or Toxicologist (Mnemosyne boons, v4.7.381): purge;secrete camus;bite <target> (purge added v4.7.383)"
 notes: "There is no BATTLERAGE BITE and no 'envenom' battlerage ability."
 assassins_blade: |
@@ -1650,10 +1652,50 @@ venom_boons: |
   Toxicologist alone. The poison share with Maw is UNVERIFIED until that group has recorded damage.
 short_swing: |
   v4.7.833, `ataxiaBasher_serpentShortSwing` (basher/002). With a venom boon the round is the bite; the GARROTE goes instead
-  in a room over `ataxiaBasher.biteRate` (10% of our full health a second by `ataxiaMobs.expect`, ASSUMED) as the first swing
-  and as the hit of a pull. Since v4.7.846 the first swing is the first one that WENT in this room (trigger serpent/026 stamps it), not a swing
-  of the first 1.5 s, and a pull's hit takes the larger of that rate and one round of the room by the blows we know (`S._roomRound`, in `S.roundSec()` s: 1.5 s from ripple 50 since v4.7.847, so the garrote is picked more often there). Why: the death of 2026-12-23 13:43:28 at ripple 19 (docs/reviews/rca-bee-deaths-2026-12-23.md).
+  in a room over `ataxiaBasher.biteRate` (10% of our full health a second: the larger of what hit us in the last 5 s and `ataxiaMobs.expect` of who
+  stands there; measured below), as the first swing and as the hit of a pull; as EVERY swing there while a garrote costs us 1.3 s or less (T129, 2026-12-24;
+  `short_swing_later` below). The first swing is the first one that WENT in this room (trigger serpent/026 stamps it, v4.7.846), not a swing of the first 1.5 s.
+  A pull's hit takes the larger of that rate and one round of the room by the blows we know (`S._roomRound`, in `S.roundSec()` s: 1.5 s from ripple 50 since v4.7.847, so the garrote is picked more often there). Why: the death of 2026-12-23 13:43:28 at ripple 19 (docs/reviews/rca-bee-deaths-2026-12-23.md).
   In an easier room a pull's hit stays the bite: more damage for each second in the room (see measured_wade).
+short_swing_line: |
+  THE 10% IS MEASURED (T115, 2026-12-24; OURS, UNCHECKED: 805 first bites and 171 first garrotes in the raw records of 2026-12-23 and -24, the rate by
+  `ataxiaMobs.expect` of who stood there). Balance: the bite 2.8 s; the garrote 1.7 s to ripple 15, 1.1 to 1.2 s from ripple 36 on in the run of 2026-12-23 14:20 (why: OPEN, `short_swing_later`).
+    rate a second   bites   ended under 35% health   garrotes   ended under 35%
+    up to 10%         778   0 (lowest 40%)                144   0 (lowest 67%)
+    over 10%           27   5 (two of them deaths)         27   0 (lowest 49%)
+  Other lines on the same bites: 8% switches 70 and 6% 188 of them, and neither finds a sixth; "health - 2 x rate x 2.8 s under 35%" switches 26 and
+  finds the same 5. So the line does not read our health.
+  WITH THE SECOND SWING (4.7.849: up to 3 more at 80% health and over), trips to the kill of a denizen of 30,000 health, losses drawn from these swings,
+  damage of ripple 51 to 60 (bite 4,355 + 2,900 relapse, garrote 2,935; base, no crits), 4,000 runs each:
+    rate a second   hit       trips   time     fell under 35%   died
+    5 to 10%        bite        2.6   27.9 s        0.8%          0%
+    5 to 10%        garrote     3.6   34.5 s        0.0%          0%
+    over 10%        bite        4.2   51.6 s         64%        8.2%
+    over 10%        garrote     5.7   55.4 s        8.8%          0%
+  Over the line the garrote costs 7% more time and takes the deaths away; under it the bite saves a fifth of the time. With one hit a trip (before
+  4.7.849) the garrote cost 1.7 times the time over the line. The model's wait outside is simple (100% again after a tumble from 70% and over, else 3% a second).
+short_swing_later: |
+  THE LATER SWINGS (T129, 2026-12-24; OURS, raw Serpent records of 2026-12-23 and -24). In a room over the line the first swing was the garrote and the second the
+  bite again, and the way out waited behind it. 14:58:01, ripple 55, three elite Quisalis assassins and a HaHaHa lancer: 100 to 33% health.
+  Bites after the first swing of a visit, by the rate of the records alone, and how many took us under 50% health within 3.1 s:
+    up to 10% a second: 5 of 1,103       over 10%: 4 of 16       (second reader; the first one counted 4 of 884 and 4 of 20) [checked: r-20261224182825-6233dbeb]
+  What the garrote is worth against the bite, plain hits, the relapse of Toxicologist counted (0.7 ticks a bite; second reader):
+    ripple      bite                      garrote                   the garrote does
+    1 to 30     1,141 a second (2.8 s)    479 a second (1.7 s)      58% less
+    31 to 60    2,541 a second (2.8 s)    1,941 a second (1.2 s)    24% less
+  So for the later bites in rooms over the line (records or the last 5 s; the bites are counted twice, 46 and 52, 16 and 19; what a garrote gives and costs is one reader's
+  estimate, UNCHECKED):
+    ripple      bites   exits behind them   a garrote gives                  and costs, in the fights without an exit
+    1 to 30     46      18                  19 s, 1.3 bars of health         108 s longer, 6.4 bars
+    31 to 60    16      7                   11 s, 1.5 bars                   8 s longer, 0.4 bars
+  Therefore the PRICE OF THE GARROTE decides, not the ripple: a later swing is short only while the last garrote cost 1.3 s or less (its own "Balance used:" line,
+  `ataxiaBasher_serpentBalance`). It was 1.7 s in the run of 2026-12-23 12:54 and 1.1 to 1.2 s from ripple 36 on in the run of
+  14:20, with the bite at 2.8 s in both; what made it quicker is OPEN (no general balance boon: the bite would be quicker too).
+  Small: 16 bites in one run. Not built: the garrote for every swing from ripple 31 on (gives 4.6 bars, costs 7.4), or a lower line.
+  OPEN, a question for the maintainer: the lightwall of Searing Light in such a room. "Lightwall first" is their rule, so the code still casts it there. The swing and the way
+  out wait for its 3.4 s of equilibrium. Two readers: 12 and 8 of 297 casts were in such a room; 8 and 5 of them had a way out waiting behind them, and in each wait we lost
+  about 30% of our health (9% in the other rooms, 41 of 285 casts). None of the 297 fell under 50% health: a small gain. [checked: r-20261224182905-e9e0dc60]
+  The rate holds the blows of the last 5 s, so a step out of a hard room can make a swing next door short too (19 of 2,502 swings at most, one reader, UNCHECKED): the safe side.
 measured_wade: |
   OURS, wade of 2026-12-23 to ripple 8 (raw record, base damage without critical hits): bite 1,803 per 2.8 s = 644/s, garrote 815 per
   1.7 s = 479/s. We stood idle in a fight for 1.5% of the time. Ending a denizen at 10% health or less with a garrote would save

@@ -143,10 +143,55 @@ function ataxia_senseKeepEnabled(def)
   return s[def] ~= false
 end
 
+-- A CHARACTER WITHOUT THE SKILL (2026-12-24). DEAF needs 2,499 skillpoints of Kaido and BLIND 9,999 (kb/raw/abadmin/kaido_deaf_875.txt,
+-- kaido_blind_880.txt), so a young Monk had a refused DEAF and a refused BLIND every 10 s without an end. The game answers a try that it
+-- accepts (triggers 762, 763, 772 to 775) and lists the defence; after SENSE_TRIES of ours with neither, ever, in this class and
+-- session, the next try waits SENSE_UNLEARNED s. One answer ends this, so a keeper that works is never slowed down. A try while we are
+-- held does not count: the game refuses both to an entangled or paralysed player who has learned them (the same records).
+local SENSE_TRIES, SENSE_UNLEARNED = 3, 600
+local SENSE_HELD = { "paralysis", "entangled", "webbed", "transfixation", "impaled", "daeggerimpale", "bound", "constricted", "snared",
+  "sleeping", "asleep", "deepsleep", "unconsciousness", "stun", "aeon" }
+
+-- { [def] = tries } of the class that we are: another class has other skills.
+local function senseTries()
+  ataxiaTemp = ataxiaTemp or {}
+  local class = gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class or ""
+  local t = ataxiaTemp.senseTries
+  if type(t) ~= "table" or t.class ~= class then t = { class = class, said = {} }; ataxiaTemp.senseTries = t end
+  return t
+end
+
+local function senseHeld()
+  for _, a in ipairs(SENSE_HELD) do
+    local v = ataxia.afflictions and ataxia.afflictions[a]
+    if v and v ~= 0 then return true end
+  end
+  return false
+end
+
+function ataxia_senseUnlearned(k, since)
+  local t = senseTries()
+  if k.def == "mindseye" or (tonumber(t[k.def]) or 0) < SENSE_TRIES or since < 0 or since >= SENSE_UNLEARNED then return false end
+  -- Said when the last try has had its time to be answered, once.
+  if since >= (tonumber(k.hold) or ataxia_SENSE_HOLD) and not t.said[k.def] then
+    t.said[k.def] = true
+    if ataxiaEcho then
+      ataxiaEcho("The game does not answer " .. k.cmd:upper() .. ". You may not have learned it: I try again every "
+        .. math.floor(SENSE_UNLEARNED / 60) .. " minutes.")
+    end
+  end
+  return true
+end
+
+-- The game answered: the count stays below the limit from here on.
+local function senseAnswered(def)
+  senseTries()[def] = -math.huge
+end
+
 function ataxia_senseKeepNeeded(k)
   if not k or not k.def then return false end
   if not ataxia_senseKeepEnabled(k.def) then return false end
-  if ataxia.defences and ataxia.defences[k.def] then return false end -- already up, per GMCP
+  if ataxia.defences and ataxia.defences[k.def] then senseAnswered(k.def) return false end -- already up, per GMCP
   -- The PvE keep-list (deffing/008): DEAF and BLIND stay down only while the bash set is in force (ataxia_pveListOn).
   if ataxia_pveSkipsDefence then
     local skip, why = ataxia_pveSkipsDefence(k.def)
@@ -157,6 +202,7 @@ function ataxia_senseKeepNeeded(k)
   end
   local at = tonumber(ataxiaTemp and ataxiaTemp[k.stamp])
   if not at then return true end -- missing stamp reads READY
+  if ataxia_senseUnlearned(k, senseNow() - at) then return false end
   local since = senseNow() - at
   -- `since >= 0` guards a future-dated stamp (the v4.7.245 tumble-settle rule): a stamp
   -- ahead of the clock must not disable the keeper permanently.
@@ -168,6 +214,7 @@ end
 -- an attempt is in flight; neither proves it landed.
 function ataxia_senseAttemptSeen(def)
   ataxiaTemp = ataxiaTemp or {}
+  senseAnswered(def)
   for _, k in ipairs(ataxia_SENSE_KEEPERS) do
     if k.def == def then ataxiaTemp[k.stamp] = senseNow() return end
   end
@@ -183,6 +230,7 @@ end
 -- word that the ACTION finished, GMCP remains the only authority on the STATE (v4.7.280).
 function ataxia_senseLanded(def)
   ataxiaTemp = ataxiaTemp or {}
+  senseAnswered(def)
   for _, k in ipairs(ataxia_SENSE_KEEPERS) do
     if k.def == def then
       local back = ataxia_SENSE_HOLD - ataxia_SENSE_LANDED_GRACE
@@ -209,6 +257,7 @@ end
 -- `ataxia_SENSE_HOLD`: noisy at worst, never permanently wrong.
 function ataxia_senseRefused(def)
   ataxiaTemp = ataxiaTemp or {}
+  senseAnswered(def)
   for _, k in ipairs(ataxia_SENSE_KEEPERS) do
     if k.def == def then
       ataxiaTemp[k.stamp] = senseNow()
@@ -264,6 +313,7 @@ function ataxia_senseKeepTick()
     if (classOk or k.anyClass) and (not k.when or k.when()) and ataxia_senseKeepNeeded(k) then
       ataxiaTemp[k.stamp] = senseNow() -- stamp BEFORE the send; see the header
       send(k.cmd, false) -- quiet: a keeper firing every few seconds should not echo (CLAUDE.md)
+      if not senseHeld() then local t = senseTries(); t[k.def] = (tonumber(t[k.def]) or 0) + 1 end
     end
   end
   ataxia_blindCureTick()

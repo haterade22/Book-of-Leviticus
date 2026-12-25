@@ -108,8 +108,8 @@ CONFIGURATION:
 -------------------------------------------------------------------------------
 
     infernalGroupLock.config = {
-        weapon1 = "scimitar405403",  -- Right hand weapon ID (v1)
-        weapon2 = "scimitar405398",  -- Left hand weapon ID (v2 = curare)
+        weapon1 = "scimitar",  -- Right hand weapon (v1): the slot weapon1 of `levi setup weapons`
+        weapon2 = "scimitar",  -- Left hand weapon (v2 = curare): the slot weapon2
     }
 
 ===============================================================================

@@ -42,12 +42,54 @@ eventHandlers:
 -- OURS, that day 10:07: he walked in, "just gave you a stocking!", we attacked, and he fought back for 14 s. So in a
 -- wade he is no denizen: not a target, not learned, not counted. ONE EXCEPTION: a ripple whose Objective is "defeat
 -- Ironbeard, the Magnanimous" (OURS, 10:12, ripple 25). There he blocks the way and hits us, and the ripple ends only with him.
+-- `ataxiaTemp.giftGiver`: his id while he stands in our room as a guest, for the attacks that hit the whole room (basher/001 ataxiaBasher_areaHeld).
+-- When he walks in, the round that waits in the queue was built without him, and the game runs it: OURS, 2026-12-21, queued 10:07:23.397, he came .496,
+-- our next round went out at 10:07:24.359 and the old one ran 6 ms later. So we build it again at once (the Add below).
 function ataxiaBasher_isGiftGiver(name)
 	if type(name) ~= "string" or not name:lower():find("^ironbeard") then return false end
 	if not (ataxiaBasher and ataxiaBasher.inMnemosyne == true) then return false end
 	local boss = ataxia.mnemosyne and ataxia.mnemosyne.run and ataxia.mnemosyne.run.boss
 	if type(boss) == "string" and boss ~= "" then return not boss:lower():find("ironbeard", 1, true) end
 	return ataxiaTemp ~= nil and ataxiaTemp.mnemWavesRipple == true -- no objective read yet (a restart in his ripple): he may be the boss
+end
+
+-- WHO DIED (2026-12-24). "You have slain <name>, retrieving the corpse." has no id, and our `target` stood in for it: in 226 of 2,766 kills
+-- (OURS, the wades of 2026-12-21 to -24) another denizen was the dead one, so a room that an escape left alive could rank as cleared while its
+-- denizen lived. The game names the dead one just before that line (0 to 7 ms as a rule, at most 224): a room Remove of "the corpse of <name>", icon
+-- "deadbody", with the denizen's own id. Two can die in one moment, so a short list; each line takes the first of its name. nil = none was named.
+local CORPSE_LEAD = 1 -- s
+local function corpseGone(item)
+	if type(item) ~= "table" or item.icon ~= "deadbody" or type(item.name) ~= "string" or not tonumber(item.id) then return end
+	local t, keep = getEpoch and getEpoch() or 0, {}
+	for _, c in ipairs(type(ataxiaTemp.corpses) == "table" and ataxiaTemp.corpses or {}) do
+		if t >= c.at and t - c.at <= CORPSE_LEAD then keep[#keep + 1] = c end
+	end
+	keep[#keep + 1] = { id = tonumber(item.id), name = item.name:lower(), at = t }
+	ataxiaTemp.corpses = keep
+end
+
+function ataxia_corpseId(name)
+	local list = ataxiaTemp and ataxiaTemp.corpses
+	if type(name) ~= "string" or type(list) ~= "table" then return nil end
+	local want, t = "the corpse of " .. name:lower(), getEpoch and getEpoch() or 0
+	for i, c in ipairs(list) do
+		if c.name == want and t >= c.at and t - c.at <= CORPSE_LEAD then table.remove(list, i); return c.id end
+	end
+	return nil
+end
+
+-- "a large wall of ice": the item that stands in a room for each icewall in it. OURS, the 12 raw wade records of 2026-12-21 to 12-24: it was in the
+-- room's List at 185 of 185 "An icewall is here" lines, and a wall that left the List (29 times) came back only with a new wall (4 times).
+-- The SKY above a room has the room's number and lists no wall (37 of 37 takeoffs).
+function ataxia_isIcewall(name)
+	return type(name) == "string" and name:find("wall of ice", 1, true) ~= nil
+end
+
+-- Ironbeard himself, alive, as our guest: his id, else nil. ("Ironbeard's armband" is an item, and its name begins like his.)
+local function guestId(item)
+	local flags = type(item) == "table" and item.attrib
+	if type(flags) ~= "string" or not flags:find("m", 1, true) or flags:find("d", 1, true) then return nil end
+	return ataxiaBasher_isGiftGiver(item.name) and tonumber(item.id) or nil
 end
 
 function ataxia_RoomContents_Update(event)
@@ -73,7 +115,7 @@ function ataxia_RoomContents_Update(event)
 		-- The profaned-soul set (v4.7.338) belongs to the room we just left: ids never repeat, so
 		-- this is housekeeping, not correctness.
 		if ataxiaBasher_profanedForget then ataxiaBasher_profanedForget() end
-		ataxia.denizensHere = {}
+		ataxia.denizensHere, ataxiaTemp.giftGiver = {}, nil
 		-- THE LIST'S ROOM (2026-12-14, Gemini review of the count rule). The swarm reads the stamp (009 S._roomListFresh).
 		-- THE LIST COMES FIRST (2026-12-21): on a move the game sends the new room's List BEFORE its Room.Info (OURS, the
 		-- wade 2026-12-21_094634: 822 of 823 room changes in part 1, 541 of 542 in part 2, 2 to 3 ms before it, at most
@@ -86,8 +128,11 @@ function ataxia_RoomContents_Update(event)
 		ataxiaTemp.denizensRoomClaimed = nil
 		atempDenizens = {}
 		ataxiaTemp.goldInRoom = false
+		-- The icewalls in this List, and when it came (mnemosyne/009 S._wallNoteCheck). S.onRoomInfo sets nil (not known) in the sky.
+		ataxiaTemp.icewallsHere, ataxiaTemp.icewallsAt, ataxiaTemp.icewallGoneAt = 0, ataxiaTemp.denizensRoomAt, nil
 		local ignoreCount = 0
 		for i,v in pairs(gmcp.Char.Items.List.items) do
+			if ataxia_isIcewall(v.name) then ataxiaTemp.icewallsHere = ataxiaTemp.icewallsHere + 1 end
       if v.name:find("lightwall") then
         ataxia.lightwall = true 
       elseif v.name:find("monolith") then
@@ -104,7 +149,7 @@ function ataxia_RoomContents_Update(event)
 			elseif ataxiaBasher_isMount and ataxiaBasher_isMount(v.id) then
 				-- skipped: not a target, not auto-learned, not counted as a denizen in the room
 			elseif ataxiaBasher_isGiftGiver(v.name) then
-				-- skipped the same way
+				ataxiaTemp.giftGiver = guestId(v) or ataxiaTemp.giftGiver -- skipped the same way
 			elseif v.attrib and not v.attrib:find("x") and not v.attrib:find("d")
 			   and v.attrib ~= "t" and v.icon ~= "guard" then
 				ataxia.denizensHere[tonumber(v.id)] = v.name
@@ -148,7 +193,8 @@ function ataxia_RoomContents_Update(event)
 			end
 			for _, name in pairs(ataxia.denizensHere) do
 				if not table.contains(ataxiaBasher.targetList[area], name)
-				   and not ataxiaBasher_isOwnDenizen(name) then
+				   and not ataxiaBasher_isOwnDenizen(name)
+				   and not (ataxiaBasher_keptOff and ataxiaBasher_keptOff(name)) then -- [R] in `bash room` (basher/001)
 					table.insert(ataxiaBasher.targetList[area], name)
 				end
 			end
@@ -156,7 +202,8 @@ function ataxia_RoomContents_Update(event)
 
 	--Remove (either by leaving, or dying)
 	elseif event == "gmcp.Char.Items.Remove" then
-  
+		if gmcp.Char.Items.Remove.location == "room" then corpseGone(gmcp.Char.Items.Remove.item) end
+		if ataxiaTemp.giftGiver and ataxiaTemp.giftGiver == tonumber(gmcp.Char.Items.Remove.item.id) then ataxiaTemp.giftGiver = nil end
 		for i,v in pairs(ataxia.denizensHere) do
       
 			if tonumber(i) == tonumber(gmcp.Char.Items.Remove.item.id) then
@@ -179,6 +226,9 @@ function ataxia_RoomContents_Update(event)
       ataxiaTemp.monolith = false
     elseif gmcp.Char.Items.Remove.location == "room" and gmcp.Char.Items.Remove.item.name == "a lightwall" then
       ataxia.lightwall = false
+    elseif gmcp.Char.Items.Remove.location == "room" and ataxia_isIcewall(gmcp.Char.Items.Remove.item.name) and ataxiaTemp.icewallsHere then
+      ataxiaTemp.icewallsHere = math.max(0, ataxiaTemp.icewallsHere - 1)
+      ataxiaTemp.icewallGoneAt = getEpoch and getEpoch() or nil
 		end		
 		
 	--Add the denizen. Only for an Add: an inventory List reaches this chain too, and it used to run
@@ -188,6 +238,12 @@ function ataxia_RoomContents_Update(event)
 		-- Same flag-set membership as the List loop above: require attrib (nil-guard the List loop
 		-- had but this Add path lacked), exclude x (loyal/protected) and d (dead -- the Add path
 		-- never checked d before, so a corpse Added to the room became an attackable "denizen").
+		local guest = gmcp.Char.Items.Add.location == "room" and guestId(gmcp.Char.Items.Add.item)
+		if guest and ataxiaTemp.giftGiver ~= guest then
+			ataxiaTemp.giftGiver = guest
+			if ataxiaBasher_guestCame then ataxiaBasher_guestCame() end -- before the new round: it reads the stamps
+			if ataxiaBasher_requeueNow then ataxiaBasher_requeueNow("Ironbeard came as a guest") end
+		end
 		if gmcp.Char.Items.Add.location == "room" and gmcp.Char.Items.Add.item.attrib
 		   and not gmcp.Char.Items.Add.item.attrib:find("x") and not gmcp.Char.Items.Add.item.attrib:find("d")
 		   and gmcp.Char.Items.Add.item.attrib ~= "t" and gmcp.Char.Items.Add.item.icon ~= "guard"
@@ -195,8 +251,10 @@ function ataxia_RoomContents_Update(event)
 		   -- the Add did not, and the count rule read it as a third denizen). Same test as the List (v4.7.335).
 		   and not (ataxiaBasher_isMount and ataxiaBasher_isMount(gmcp.Char.Items.Add.item.id))
 		   and not ataxiaBasher_isGiftGiver(gmcp.Char.Items.Add.item.name) then
-			ataxia.denizensHere[gmcp.Char.Items.Add.item.id] = gmcp.Char.Items.Add.item.name
-			atempDenizens[gmcp.Char.Items.Add.item.id] = gmcp.Char.Items.Add.item.name
+			-- A number, as the List writes it (2026-12-24): under the game's text id, `denizensHere[target]` missed everybody who walked in.
+			local newId = tonumber(gmcp.Char.Items.Add.item.id) or gmcp.Char.Items.Add.item.id
+			ataxia.denizensHere[newId] = gmcp.Char.Items.Add.item.name
+			atempDenizens[newId] = gmcp.Char.Items.Add.item.name
 		end
 		-- Room only (v4.7.708): a coin that lands in our inventory (the Prosperian attractor's) is no gold on the ground,
 		-- and a round's GET for it was refused ("I see no "gold" to take.").
@@ -210,6 +268,8 @@ function ataxia_RoomContents_Update(event)
 			ataxia.lightwall = true
     elseif gmcp.Char.Items.Add.location == "room" and gmcp.Char.Items.Add.item.name == "a monolith sigil" then
       ataxiaTemp.monolith = true
+    elseif gmcp.Char.Items.Add.location == "room" and ataxia_isIcewall(gmcp.Char.Items.Add.item.name) and ataxiaTemp.icewallsHere then
+      ataxiaTemp.icewallsHere = ataxiaTemp.icewallsHere + 1
 		end
     
 	end

@@ -647,7 +647,6 @@ groups:
             isColorTriggerBg: 'no'
           children:
           - name: 3rd Person Shikudo
-            isActive: false
             attributes:
               isTempTrigger: 'no'
               isMultiline: 'no'

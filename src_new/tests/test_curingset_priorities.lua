@@ -34,6 +34,7 @@ local ENGAGED = LEVI .. "ataxia/genrunning/003_Engaged_Disengage.lua"
 local TRIG = "src_new/triggers/levi_ataxia/for_levi/leviticus/"
 local T716, T717, T718, T719 = TRIG .. "716_Curing_Priority_List.lua", TRIG .. "717_Get_Line_of_Affs.lua",
   TRIG .. "718_Save_Priorities.lua", TRIG .. "719_Affliction_Set.lua"
+local T815 = TRIG .. "815_Curing_Set_Switched.lua"
 local TUMBLE = TRIG .. "misc_alerts/004_We're_tumbling.lua"
 local CAPTURE_FILE = "kb/raw/live/curing-priority-list_normal_2026-10-10.txt"
 
@@ -50,6 +51,7 @@ local CAPTURES = {
   [T717] = "^((%d+):%s+(.+))$",
   [T718] = "^(.+)$",
   [T719] = "^(You have set the '(.+)' affliction to the (%d+) priority.)$",
+  [T815] = "^(You will now cure using the (%S+) set%.)$",
 }
 
 -- ---------------------------------------------------------------------------
@@ -96,6 +98,8 @@ local function deliver(text)
       fire(T718, text)
     end
     fire(T719, text)
+    fire(T815, text)
+    if text:find("^You have exceeded the spam threshold") then ataxia_prioWriteRefused() end -- trigger 787's one call into 002
   end
   local function temporary()
     local i = 1
@@ -191,6 +195,18 @@ local function serverRun(cmd)
   end
 end
 
+-- The real marks of our own switches (deffing/001), without the rest of that file: no defence list is sent here.
+local function realMarks()
+  local def = setmetatable({}, { __index = _G, __newindex = function(t, k, v)
+    if k == "ataxiaTemp" then _G.ataxiaTemp = v else rawset(t, k, v) end
+  end })
+  setfenv(assert(loadfile(DEF_API)), def)()
+  rawset(def, "ataxia_reapplyDefencePriorities", function() end)
+  for _, name in ipairs({ "ataxia_expectSwitch", "ataxia_switchLineSeen", "ataxia_switchesDue", "ataxia_switchesOver" }) do
+    _G[name] = def[name]
+  end
+end
+
 -- `bench.sets` is the server's tables. The current set is `normal`, as at login.
 local function fresh(sets)
   mock.reset()
@@ -262,6 +278,7 @@ local function fresh(sets)
   affed = function(a) return ataxia.afflictions[a] end
   target = "Someone"
   prioWaitfor, prioWaitrestore = nil, nil
+  realMarks()
   classDetect, Algedonic, ataxiaPrioSets, ataxiaPrioSetsHandler, ataxiaPrioLinkHandler = nil, {}, nil, nil, nil
   ataxia_curingsetRefresh = nil
 
@@ -320,10 +337,35 @@ local function SIMPLE(values)
   return t
 end
 
+-- `normal` is a set like the others (2026-12-24): its own values are the ones that the game listed in this session. The login
+-- reads them; a test that begins on `normal` with no login does it here.
+local function normalRead()
+  ataxia_prioReadFor("normal")
+  send("curing priority list")
+  pump()
+  advance(1.1)
+  game.sends, game.commands, game.listsAsked = {}, {}, 0
+end
+
 -- ---------------------------------------------------------------------------
 -- The user's example
 -- ---------------------------------------------------------------------------
 describe("a class set keeps its own values", function()
+  it("a player who has no such class set: no switch goes out, normal stays (2026-12-25); an unread list still tries", function()
+    fresh(SIMPLE())
+    local keep, has = ataxia_curingsetHas, { normal = true, serpent = true }
+    ataxia_curingsetHas = function(name) return has[name] == true end
+    switchTo("Infernal")
+    expect(#game.sends).toBe(0)
+    expect(classDetect.state.currentCuringset).toBe("normal")
+    switchTo("Serpent")
+    expect(game.current).toBe("serpent")
+    ataxia_curingsetHas = function() return nil end
+    switchTo("Infernal")
+    expect(game.current).toBe("infernal")
+    ataxia_curingsetHas = keep
+  end)
+
   it("Infernal: a swap and a restore put back the set's low impatience, never the global 4", function()
     fresh(SIMPLE({ infernal = { impatience = 20, paralysis = 3 } }))
     switchTo("Infernal")
@@ -505,8 +547,9 @@ describe("a switch puts the old set's swaps back first", function()
     expect(ataxia_defaultPrioAff("impatience")).toBeNil()
   end)
 
-  it("leaving normal restores the global default, in the same send", function()
-    fresh(SIMPLE())
+  it("leaving normal puts its own value back, in the same send", function()
+    fresh(SIMPLE({ normal = { impatience = 4 } }))
+    normalRead()
     ataxia_setAffPrio("impatience", 1)
     pump()
     game.sends, game.commands = {}, {}
@@ -606,20 +649,26 @@ end)
 -- normal, unknown, bash, reload
 -- ---------------------------------------------------------------------------
 describe("the sets with no list of their own", function()
-  it("normal still restores the global default", function()
+  it("normal restores its own value, and the table's for a name that its list does not hold", function()
     fresh(SIMPLE({ normal = { impatience = 9 } }))
+    normalRead()
     ataxia_setAffPrio("impatience", 1)
+    ataxia_setAffPrio("paralysis", 1)
     pump()
+    expect(game.sets.normal.impatience .. " " .. game.sets.normal.paralysis).toBe("1 1")
     advance(1.1)
     ataxia_restorePrio("impatience")
+    ataxia_restorePrio("paralysis")
     pump()
-    expect(game.sets.normal.impatience).toBe(4)
-    expect(ataxia_defaultPrioAff("impatience")).toBe(4)
+    expect(game.sets.normal.impatience .. " " .. game.sets.normal.paralysis).toBe("9 3")
+    expect(ataxia_defaultPrioAff("impatience")).toBe(9)
   end)
 
-  it("no class set active at all answers as before", function()
+  it("no class set active at all answers for normal", function()
     fresh(SIMPLE())
     classDetect = nil
+    expect(ataxia_defaultPrioAff("impatience")).toBeNil() -- nothing was read yet
+    normalRead()
     expect(ataxia_defaultPrioAff("impatience")).toBe(4)
     expect(ataxia_defaultPrioAff("burning3")).toBe(ataxia_defaultCuringPrios().burning)
     expect(ataxia_defaultPrioAff("nosuchaff")).toBeNil()
@@ -1359,13 +1408,25 @@ describe("a direct swap goes back at the switch", function()
     expect(ataxiaPrioSets.live.serpent).toBeNil()
   end)
 
-  it("a class set with no baseline: the tumble does not park", function()
+  it("a class set with no baseline yet: the tumble parks when the list is there, and goes back (2026-12-25: it was lost)", function()
     fresh(SIMPLE({ serpent = { paralysis = 3, slickness = 4 } }))
     switchTo("Serpent")
     realTumble()
+    expect(game.sets.serpent.paralysis).toBe(3) -- nothing before the list
+    pump()
+    expect(game.sets.serpent.paralysis).toBe(25)
+    expect(ataxiaPrioSets.live.serpent.paralysis).toBeTrue()
+    advance(3.6)
     pump()
     expect(game.sets.serpent.paralysis).toBe(3)
-    expect(ataxiaPrioSets.live.serpent).toBeNil()
+    expect(game.sets.serpent.slickness).toBe(4)
+    fresh(SIMPLE({ serpent = { paralysis = 3, slickness = 4 } })) -- the restore comes before the list: the swap never goes
+    switchTo("Serpent")
+    realTumble()
+    ataxia_restorePrio("paralysis")
+    pump()
+    expect(game.sets.serpent.paralysis).toBe(3)
+    expect(game.sets.serpent.slickness).toBe(25)
   end)
 
   it("a defence write in the same send stays unmarked", function()
@@ -1527,12 +1588,17 @@ describe("a value set during a visit is the set's own", function()
     expect(ataxiaPrioSets.baseline.infernal.impatience).toBe(10)
   end)
 
-  it("on normal the table answers, so nothing is stored", function()
+  it("on normal too: a typed value counts from the first list on", function()
     fresh(SIMPLE())
     send("curing priority impatience 12")
     pump()
     expect(ataxiaPrioSets.baseline.normal).toBeNil()
-    expect(ataxia_defaultPrioAff("impatience")).toBe(4)
+    expect(ataxia_defaultPrioAff("impatience")).toBeNil()
+    normalRead()
+    expect(ataxia_defaultPrioAff("impatience")).toBe(12)
+    send("curing priority impatience 7")
+    pump()
+    expect(ataxia_defaultPrioAff("impatience")).toBe(7)
   end)
 end)
 
@@ -1631,6 +1697,7 @@ describe("the login's own switch to normal", function()
     pump()
     expect(game.current).toBe("normal")
     expect(classDetect.state.currentCuringset).toBe("normal")
+    normalRead()
     ataxia_setAffPrio("paralysis", 1)
     pump()
     advance(1.1)
@@ -1925,8 +1992,9 @@ describe("a login does not know which set the server is on", function()
     login("Serpent")
     expect(game.current).toBe("normal")
     expect(ataxiaPrioSets.unknown).toBeNil()
-    expect(ataxia_defaultPrioAff("impatience")).toBe(4)
+    expect(ataxia_defaultPrioAff("impatience")).toBeNil() -- `normal` is not read yet
     answer()
+    expect(ataxia_defaultPrioAff("impatience")).toBe(4)
     expect(classDetect.state.currentCuringset).toBe("normal")
     expect(game.csAsked).toBe(1)
     expect(switchesSent()).toBe(1)
@@ -1944,14 +2012,15 @@ describe("a login does not know which set the server is on", function()
       < src:find("enableV3()", 1, true)).toBeTrue()
   end)
 
-  it("normal: the answer changes nothing and no read is asked for", function()
-    fresh(SIMPLE())
+  it("normal: the answer changes nothing, and the set is read like every other, hidden", function()
+    fresh(SIMPLE({ normal = { impatience = 9 } }))
     login("Runewarden")
     answer()
     expect(classDetect.state.currentCuringset).toBe("normal")
     expect(ataxiaPrioSets.unknown).toBeNil()
-    expect(game.listsAsked).toBe(0)
-    expect(ataxia_defaultPrioAff("impatience")).toBe(4)
+    expect(game.listsAsked).toBe(1)
+    expect(printedAnyList()).toBeFalse()
+    expect(ataxia_defaultPrioAff("impatience")).toBe(9)
   end)
 
   it("the saved cache of another set goes when the answer moves the state", function()
@@ -2292,8 +2361,15 @@ describe("a restore counts when the game confirms it", function()
     expect(ataxiaPrioSets.restoring.serpent.impatience).toBe(20)
   end)
 
-  it("a line with no token does not end a live name", function()
+  it("a line that no write of ours explains: the row's own value ends a live name, another number does not", function()
     up()
+    deliver(LINE:format("impatience", 7))
+    expect(ataxiaPrioSets.live.serpent.impatience).toBeTrue()
+    expect(ataxia_defaultPrioAff("impatience")).toBe(20)
+    deliver(LINE:format("impatience", 20)) -- the player typed it, or `reset prios` wrote it (2026-12-25)
+    expect(ataxiaPrioSets.live.serpent.impatience).toBeNil()
+    up()
+    ataxia_setAffPrio("impatience", 1) -- its line is due: the own value that comes first is older than the swap
     deliver(LINE:format("impatience", 20))
     expect(ataxiaPrioSets.live.serpent.impatience).toBeTrue()
   end)
@@ -2576,7 +2652,9 @@ describe("a confirmation from the set we left is never adopted", function()
     expect(next(ataxiaPrioSets.echoes)).toBeNil()
   end)
 
-  it("a name leaving is matched before a stale entry of the same value", function()
+  -- Until 2026-12-25 the leaving name went first. The answers come in the order of the commands, so the oldest entry has the
+  -- line; one that stays without a line costs an extra restore, and the next list removes it.
+  it("a stale entry of the same value takes the line of a name leaving: one extra restore, and no loss", function()
     fresh(SIMPLE({ serpent = { impatience = 20 } }))
     switchTo("Serpent")
     pump()
@@ -2586,9 +2664,14 @@ describe("a confirmation from the set we left is never adopted", function()
     advance(1.1)
     switchTo("Infernal")
     pump()
-    expect(ataxiaPrioSets.live.serpent).toBeNil()
-    expect(#ataxiaPrioSets.echoes.impatience).toBe(1)
-    expect(ataxiaPrioSets.echoes.impatience[1].from).toBeNil()
+    expect(ataxiaPrioSets.live.serpent.impatience).toBeTrue()
+    advance(3.5)
+    switchTo("Serpent")
+    pump()
+    expect(game.sets.serpent.impatience).toBe(20)
+    expect(ataxiaPrioSets.baseline.serpent.impatience).toBe(20)
+    expect(ataxiaPrioSets.live.serpent and ataxiaPrioSets.live.serpent.impatience).toBeNil()
+    expect(ataxiaPrioSets.echoes.impatience).toBeNil()
   end)
 
   it("a different number for the name is still the user's own", function()
@@ -2613,14 +2696,21 @@ describe("the bash profile", function()
     expect(game.current).toBe("bash")
     expect(ataxia.settings.bashcuring.restoreTo).toBe("serpent")
     classDetect.state.attackers = { saibel = true }
+    local was = line
+    line = "Froedine strikes you." -- any row that names us: in a hunt a class line that does not is no attack (2026-12-24)
     classDetect.setAttackerClass("Froedine", "Monk")
+    line = was
     expect(game.current).toBe("normal")
     expect(ataxia.settings.bashcuring.restoreTo).toBe("normal")
     ataxia_bashProfileOff()
     expect(game.current).toBe("normal")
     expect(classDetect.state.currentCuringset).toBe("normal")
+    pump()
+    advance(1.1)
+    pump() -- the release reads the set
     ataxia_setAffPrio("impatience", 1)
     pump()
+    expect(game.sets.normal.impatience).toBe(1)
     advance(1.1)
     ataxia_restorePrio("impatience")
     pump()
@@ -3169,20 +3259,14 @@ describe("an older restore's line does not eat newer state", function()
     expect(game.sets.serpent.impatience).toBe(17)
   end)
 
-  it("a line is matched to a cancelled entry, then a leaving one, then the oldest plain one", function()
+  it("a line takes the oldest entry of its number, whatever kind it is", function()
     fresh(SIMPLE({ serpent = { impatience = 17 } }))
-    local e = { { value = 17, mark = "old" }, { value = 17, mark = "new" },
-      { value = 17, from = "serpent", seq = 1 }, { value = 17, cancelled = true } }
+    local e = { { value = 4 }, { value = 17, cancelled = true }, { value = 17 }, { value = 17, from = "serpent", seq = 1 } }
     ataxiaPrioSets.echoes.impatience = e
     ataxia_prioTuned("impatience", 17)
-    expect(#e).toBe(3)
-    for _, x in ipairs(e) do expect(x.cancelled).toBeNil() end
+    expect(#e).toBe(3); for _, x in ipairs(e) do expect(x.cancelled).toBeNil() end
     ataxia_prioTuned("impatience", 17)
-    expect(#e).toBe(2)
-    for _, x in ipairs(e) do expect(x.from).toBeNil() end
-    ataxia_prioTuned("impatience", 17)
-    expect(#e).toBe(1)
-    expect(e[1].mark).toBe("new")
+    expect(#e).toBe(2); expect(e[1].value).toBe(4); expect(e[2].from).toBe("serpent")
   end)
 
   it("no line of a cancelled restore: only one extra restore follows", function()
@@ -3293,6 +3377,7 @@ describe("a login while the bash profile holds the set", function()
     ataxia_bashProfileOff()
     expect(game.current).toBe("normal")
     expect(classDetect.state.currentCuringset).toBe("normal")
+    pump() -- no list of `normal` was read at this login, so the way back asks for it
     ataxia_setAffPrio("impatience", 1)
     pump()
     expect(game.sets.normal.impatience).toBe(1)
@@ -3320,7 +3405,9 @@ describe("a login while the bash profile holds the set", function()
     expect(game.current).toBe("normal")
     expect(ataxiaPrioSets.unknown).toBeNil()
     expect(switchesSent()).toBe(1)
-    expect(game.listsAsked).toBe(0)
+    expect(game.listsAsked).toBe(1)
+    pump()
+    expect(printedAnyList()).toBeFalse()
     expect(ataxia_defaultPrioAff("impatience")).toBe(4)
     ataxia_setAffPrio("impatience", 1)
     pump()
@@ -3357,7 +3444,7 @@ describe("a login while the bash profile holds the set", function()
     expect(ataxiaPrioSets.unknown).toBeTrue()
   end)
 
-  it("a set already known is left alone", function()
+  it("a set already known is read again: the lines of the hunt went into the mirror", function()
     fresh(SIMPLE({ serpent = { impatience = 17 }, bash = {} }))
     ataxia.settings.bashcuring = { enabled = true, installed = true, active = false, setname = "bash" }
     dofile(BASH_FILE)
@@ -3365,9 +3452,14 @@ describe("a login while the bash profile holds the set", function()
     pump()
     local asked = game.listsAsked
     ataxia_bashProfileOn()
+    ataxia.curingprio.impatience = 3 -- a line of the bash set (trigger 719)
     ataxia_bashProfileOff()
-    expect(game.listsAsked).toBe(asked)
+    pump()
+    advance(1.2)
+    pump()
+    expect(game.listsAsked).toBe(asked + 1)
     expect(classDetect.state.currentCuringset).toBe("serpent")
+    expect(ataxia_getPrio("impatience")).toBe(17)
   end)
 
   it("the server on the bash set with the profile off: swaps stay off and one line says so", function()
@@ -3607,6 +3699,7 @@ describe("the Sylvan park of the damaged limbs ends with the Sylvan", function()
     ataxia_heartseedFake = nil
     table.contains = function(t, v) for _, x in pairs(t) do if x == v then return true end end return false end
     dofile(HEART)
+    normalRead()
     sylvan(true)
     Algedonic.AntiSylvan()
     ataxia.afflictions.damagedleftleg = true

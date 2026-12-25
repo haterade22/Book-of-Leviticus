@@ -318,6 +318,9 @@ end
 -- Which curingset are we on right now, as far as anything in this package knows?
 -- classDetect owns the only other switcher, so its tracked value is the best source.
 local function currentSet()
+  -- The game's word first: a switch that we did not send, or a class set that it refused (002).
+  local typed = ataxiaPrioSets and ataxiaPrioSets.typed
+  if typed and typed ~= tostring(ataxia_bashCuringSettings().setname or "bash"):lower() then return typed end
   local cd = classDetect and classDetect.state and classDetect.state.currentCuringset
   if type(cd) == "string" and cd ~= "" then return cd end
   local s = ataxia_bashCuringSettings()

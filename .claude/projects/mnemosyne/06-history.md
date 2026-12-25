@@ -16,7 +16,8 @@ M.history = { run = 0, claims = {}, offers = {}, affixes = {}, library = {}, boo
 | `offers` | array | Every boon seen offered, one record per boon per offer. **Only the open climb since v4.7.599**: the closed ones are in the archive (see "Persistence") |
 | `claims` | array | Every boon the player claimed, one record per claim (the open climb only) |
 | `affixes` | array | Ongoing effects seen active, de-duped per run (the open climb only) |
-| `library` | map | All-time affix catalogue: `[affixName] = description` |
+| `library` | map | All-time affix catalogue: `[affixName] = description`, the newest sentence that the game showed |
+| `librarySeason`, `libraryBefore` | maps | `[affixName] = season` of that sentence; `[affixName] = { text, season }` of the one it replaced |
 | `boonLibrary` | map | The boon catalogue: `[boonName] = record` (see "The catalogue record", below). Also written to its own file |
 | `runSeasons` | map | `[run] = season` for the runs still in this file (v4.7.599). A run without an entry is `M.seasonBefore()` (2) |
 | `seasonSet` | number or nil | The season set by `mnem season <n>`; nil = from the date (v4.7.599) |
@@ -32,7 +33,7 @@ M.history = { run = 0, claims = {}, offers = {}, affixes = {}, library = {}, boo
 | `rarity` | ✓ | ✓ | — |
 | `echoes` | — | ✓ | — |
 
-`library` is the one non-list structure: keyed by affix name, valued by the description captured the **first time that name is ever seen** (`if not library[name] then library[name] = desc or "" end` — key-presence only, so the value can be `""` and is never updated afterwards). It is **never scoped to a run** — it only grows.
+`library` is the one non-list structure: keyed by affix name, valued by the **newest** description (`learnAffix`, 007). An empty text never replaces a known one. A changed text is echoed once, moves the old one to `libraryBefore` and stamps `librarySeason`. Until 2026-12-24 the first text stayed for good, so `mnem library` showed what an affix did in an older season (OURS, 5,332 archived rows of 49 affixes: Haemophiliac has had three sentences, Apathetic, Ricketts and Venomous two each; no old one ever came back). It is **never scoped to a run** — it only grows.
 
 ## Persistence
 
@@ -167,7 +168,7 @@ v4.7.511 it reads the block in the tower with telemetry off as well, and passes 
 registry (`017_Affix_Registry.lua`, `ataxiaTemp.mnemAffixes`); combat code reads that set, not this
 history.
 
-`_recordAffixes(list)` handles the "Ongoing effects:" block. Each named affix is recorded **at most once per run** (it scans `M.history.affixes` for a matching `run` + `name` before inserting), and independently seeds the all-time library the first time a name is ever seen:
+`_recordAffixes(list)` handles the "Ongoing effects:" block. Each named affix is recorded **at most once per run** (it scans `M.history.affixes` for a matching `run` + `name` before inserting), and gives each sentence to the all-time library:
 
 ```
 _recordAffixes(list):
@@ -176,12 +177,11 @@ _recordAffixes(list):
     if not already recorded this run (run + name match):
       append { run, name, description }
       if not _quiet(): echo  Affix <name>
-    if not library[a.name]:                          -- all-time, never run-scoped
-      library[a.name] = a.description or ""
+    learnAffix(a.name, a.description or "")           -- all-time, never run-scoped; the newest text wins
   save
 ```
 
-The per-run de-dupe keeps a re-read of the status block from spamming duplicate affix rows and echoes, while the library grows the first time each distinct affix appears — even if the same affix was already logged for a previous run.
+The per-run de-dupe keeps a re-read of the status block from spamming duplicate affix rows and echoes, while the library keeps the newest sentence of each affix, whatever the run.
 
 ## Reports
 
@@ -191,7 +191,7 @@ Three read-only `mnem` subcommands print the store. They are dispatched by `M.co
 |---------|----------|-------|
 | `mnem boons` | `M.reportBoons()` | This run's claimed boons — each with rarity, echo count (`xN`), the ripple it was claimed at, and its borrowed description |
 | `mnem affixes` | `M.reportAffixRegistry()` (017) | This RIPPLE's affixes, each with what our code does. `M.reportAffixes()` (every affix that the run has seen) runs only when 017 is missing |
-| `mnem library` | `M.reportLibrary()` | The all-time affix catalogue — every `library` name sorted alphabetically, with its description and a total count |
+| `mnem library` | `M.reportLibrary()` | The all-time affix catalogue — every `library` name sorted alphabetically, with its description, the season it was read in, the sentence before it, and a total count |
 
 `reportBoons` and `reportAffixes` both filter the flat lists to the current `M.history.run`; `reportLibrary` ignores runs entirely and sorts `library`'s keys. Each prints a `(none recorded yet)` / `(empty)` placeholder when there's nothing to show.
 

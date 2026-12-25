@@ -59,12 +59,15 @@ answer and our balance up ends this room's list and gives that card up for the s
 (`ataxiaTemp.preCombatGiveUp[<key>]`, one `[bash] AREA CARD` line); the card waits behind an owed class
 cure, and its 4 s start only when it goes. A confirmed Maran, from any source, stamps
 `ataxiaTemp.maranAt` in `ataxiaBasher_mnemLdeckConfirm`, so the emergency Maran outside the tower
-(`basher/001`) waits its 65 s after it.
+(`basher/001`) waits its 65 s after it. For a player who is not Leviticus that Maran needs a deck that holds her
+(`ataxiaBasher_holdsMaran`, 2026-12-24): `LDECK LIST` or a line of the card showed her this session. Before a list the round
+goes on and the list is asked for, three times at most and 60 s apart; then one line says that nothing is known. Another character of the
+same Mudlet profile starts from nothing (`ataxiaBasher_deckForget`).
 
 | Card | Condition | Effect | Interval |
 |---|---|---|---|
-| **Morimbuul** | while bound | Shrug off denizen ropes/bindings, 5 min | 300s |
-| **Maran** | hp <= `maranAt` (20%) | 5000hp barrier on the room, 60s | 65s |
+| **Maran** | hp <= `maranAt` (20%), also when no round goes (v4.7.858) | 5000hp barrier on the room, 60s | 65s |
+| **Morimbuul** | while bound, and in the 10 s after a web or rope (v4.7.858), also when no round goes | Shrug off denizen ropes/bindings, 5 min | 300s |
 | **Seasone** | hp <= `seasoneAt` (35%), and `aconfig seasone` not off | elixir variant: +10% health elixir, 5 min | 300s |
 | **Matic** | >= `maticAt` (3) denizens, mob above `conserveAt`, no `maticlegend` up; also before a door with that many behind it | Next attack is a guaranteed high-end crit | 45s + once/room |
 | **Covenant** | payoff affordable AND off cooldown, mob above `conserveAt` | Plants RECKLESSNESS | 45s |
@@ -231,6 +234,8 @@ stamps the affliction, so an *unacknowledged* draw still planted a phantom stun 
 buy at 25 rage: precisely the hole that release had been written to close. Three outcomes,
 three functions, and only one of them may touch denizen state — confirm (`:347`) stamps,
 lapse (`:365`) and rejected (`:380`) do not.
+**Two exceptions since v4.7.858:** a pick that never went out holds no interval, and Maran and Morimbuul rest for 10 s in place of their interval,
+because a second draw while the card is up costs no charge (OURS, 2026-12-23) and a `cq all` of the swarm often deletes the queued draw.
 
 **Command shape (v4.7.172):** the Seasone variant is a **bare argument** --
 `ldeck draw seasone elixir`. The card's help text reads *"DRAW FOR ELIXIR or FOR POISON"*,

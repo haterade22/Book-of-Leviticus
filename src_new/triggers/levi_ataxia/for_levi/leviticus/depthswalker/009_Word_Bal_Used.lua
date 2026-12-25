@@ -48,6 +48,7 @@ patterns:
 if matches[2] ~= "Thir" then
 	ataxiaTables.depthswalker.wordBal = false
 end
+if matches[2]:lower() == "thi" and ataxiaBasher_dwThiSpoken then ataxiaBasher_dwThiSpoken() end -- the full heal, once in 8 hours (basher/024)
 
 -- NAKAIL is the Depthswalker shield-break, and it has NO fire-line of its own anywhere
 -- in the game text we've captured -- this intone echo is the one line guaranteed to

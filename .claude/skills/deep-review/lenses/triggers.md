@@ -15,7 +15,8 @@ code says that the row is not captured and what happens when it never matches.
    never matched, and each room cast its summon twice.) `src_new/tests/test_trigger_wrap.lua` wraps known lines.
 3. **Whom does the row name?** Us, our target, a bystander, our pet, a target of somebody else. The handler checks it (`isTargeted`) before
    it writes. `gotAff` writes OUR afflictions, `tarAffed` the target's. (v4.7.470: a bystander's focus started the target's clock.
-   v4.7.479: 18 refusals "not here" counted as "the target left".)
+   v4.7.479: 18 refusals "not here" counted as "the target left".) And who can CAUSE the row? With a tell, a party line or somebody who flies
+   over, another player decides what we send. (`rca-new-player-2026-12-24.md`: anybody's "Locate X" cleared our queue and was answered.)
 4. **Who else reads this row?** Search its words in `src_new/triggers` and `src_new/aliases`. Two active items with the same row both run.
    Does one of them delete the row, or count the same event? (v4.7.456: each call of the party leader ran twice.)
 5. **Does the item run at all?** `isActive` in its header and in each `_groups.yaml` above it (a script: `reviewer.md`); no class or setting that is never true.

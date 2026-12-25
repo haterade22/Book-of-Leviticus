@@ -39,6 +39,61 @@ function ataxia_isMaintainer()
   return ((c and c.Name and c.Name.name) or (c and c.Status and c.Status.name)) == "Leviticus"
 end
 
+--- A command or an answer that is Leviticus's alone: an item of his, his clan, his tutor. True for him. Another player gets
+-- false, and for a TYPED command one line that says what it needs (`what`) and what to type instead (`instead`). An automatic
+-- one gives no `what`: nothing is sent and nothing is said (2026-12-24).
+function ataxia_ownOnly(what, instead)
+  if ataxia_isMaintainer() then return true end
+  if what then
+    ataxiaEcho("Nothing sent: this command uses " .. what .. " of the package's author." .. (instead and (" " .. instead) or ""))
+  end
+  return false
+end
+
+--- Our own name, for a text that another player reads (an illusion, a hallucination): the game's, else "Someone".
+function ataxia_myName()
+  local c = gmcp and gmcp.Char
+  return (c and c.Name and c.Name.name) or (c and c.Status and c.Status.name) or "Someone"
+end
+
+--- The pages of a long answer to a question of ours (2026-12-24). CONFIG PAGELENGTH is the player's own, so the answer can stop at
+-- "[Type MORE if you wish to continue reading. (29% shown)]", and nothing else answers that row: triggers 752 and 756 run under
+-- `who groups` only (their parent 750 is off). Call this before the question, and ataxia_pagesRead(name) at the last row of the
+-- answer. After `secs` with no new page it stops by itself and runs `late`, so a wait for the last row always has an end.
+function ataxia_readPages(name, secs, late)
+  ataxia_pagesRead(name)
+  local all = ataxiaTemp.pages or {}
+  ataxiaTemp.pages = all
+  local j = {}
+  local function wait()
+    if j.timer then killTimer(j.timer) end
+    j.timer = tempTimer(secs, function()
+      if all[name] ~= j then return end
+      j.timer = nil
+      ataxia_pagesRead(name)
+      if late then late() end
+    end)
+  end
+  all[name] = j
+  j.trig = tempRegexTrigger([[^\[Type MORE if you wish]], function() send("more", false); wait() end)
+  wait()
+end
+
+function ataxia_pagesRead(name)
+  ataxiaTemp = ataxiaTemp or {}
+  local j = ataxiaTemp.pages and ataxiaTemp.pages[name]
+  if not j then return end
+  if j.trig then killTrigger(j.trig) end
+  if j.timer then killTimer(j.timer) end
+  ataxiaTemp.pages[name] = nil
+end
+
+--- What a Dragon holds on a hunt, beside the shield. Leviticus: his artefact dirk, by the word "fang". Nobody else owns one, and
+-- a Dragon's attacks need no weapon.
+function ataxia_dragonHands()
+  return ataxia_isMaintainer() and "wield left fang;wield right shield" or "wield right shield"
+end
+
 --- The two items a Magi holds: staff (left hand), shield (right hand).
 -- Set with `levi setup weapons set staff <id>` and `... set shield <id>`. The word "none" in a slot
 -- means "leave that hand alone", and gives nil here.
@@ -73,6 +128,7 @@ end
 function ataxia_mapperStub()
   if type(mmp) ~= "table" then mmp = {} end
   if mmp.startup then return false end
+  mmp.standIn = true
   mmp.speedWalkCounter = tonumber(mmp.speedWalkCounter) or 0
   mmp.pause = mmp.pause or function() end
   -- The room window asks the mapper to shorten a name at each room change (update_windows/008).
@@ -86,6 +142,11 @@ function ataxia_mapperStub()
   mmp.pdb_lastupdate = mmp.pdb_lastupdate or {}
   mmp.echo = mmp.echo or function(text) ataxiaEcho(tostring(text)) end
   return true
+end
+
+--- True when nothing can walk for us: `goto` is an alias of the mapper package, and without it the word goes to the game.
+function ataxia_noMapper()
+  return type(mmp) == "table" and mmp.standIn == true and not mmp.startup
 end
 
 --- The words that make a pair of wings lift us out of the room, or nil when we know of no wings. The
@@ -154,11 +215,11 @@ end
 
 --- `aconfig goldgrab`, or (with none set) gold into the pack. 002_Check_For_Any_Missing_Variables writes
 -- "get gold;put gold in pack" into every profile, so for that text the container of `levi setup basher
--- goldpack` decides: else a player who set it had the rounds use it and nothing else.
+-- goldpack` decides: else a player who set it had the rounds use it and nothing else. That text can hold an older separator.
 function ataxia_goldCommand(sp)
   sp = sp or (ataxia and ataxia.settings and ataxia.settings.separator) or ";"
   local cmd = ataxia and ataxia.settings and ataxia.settings.goldcommand
-  if cmd and (cmd ~= "get gold" .. sp .. "put gold in pack" or ataxia_isMaintainer()) then return cmd end
+  if cmd and (not cmd:find("^get gold%p+put gold in pack$") or ataxia_isMaintainer()) then return cmd end
   return "get gold" .. sp .. "put gold in " .. ataxia_goldPack()
 end
 
@@ -205,4 +266,23 @@ function ataxia_homeCity()
   c = type(c) == "string" and c:gsub("%s*%b()%s*$", ""):gsub("^%s+", "") or ""
   if c == "" or c:lower() == "none" then return ataxia_isMaintainer() and LEVITICUS.city or nil end
   return c
+end
+
+--- True when the player database lists this player as a citizen of OUR city. Four places asked for "Mhaldor" instead (2026-12-24): a
+-- Shikudo Monk of another city never dispatched a Mhaldorian, and the skywatch pull took his own citizens out of the air.
+function ataxia_ownCitizen(name)
+  local home = ataxia_homeCity()
+  if not home or type(name) ~= "string" or name == "" then return false end
+  if type(ataxiaNDB) ~= "table" or type(ataxiaNDB.players) ~= "table" or not ataxiaNDB_getCitizenship then return false end
+  return tostring(ataxiaNDB_getCitizenship(name)):lower() == home:lower()
+end
+
+--- True while we stand in our own city. `area` is the game's area name: the city's name, or that name after a title ("the City of Ashtan").
+-- Not a place that only starts with it (a harbour).
+function ataxia_inHomeCity(area)
+  local home = ataxia_homeCity()
+  area = area or (gmcp and gmcp.Room and gmcp.Room.Info and gmcp.Room.Info.area)
+  if not home or type(area) ~= "string" then return false end
+  home, area = home:lower(), area:lower()
+  return area == home or area:sub(-#home - 1) == " " .. home
 end

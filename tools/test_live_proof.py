@@ -5,6 +5,9 @@ Run: python -B tools/test_live_proof.py
 The line shapes are the real ones of `<profile>/decisions/2026-12-14_115251_Serpent.log` (the header, `# reloaded, version X`, `E (MNEM): ...`)
 and of the death texts (`# ripple 40, slain by ..., Serpent, v4.7.675`, then `HH:MM:SS.mmm text`). The mailbox is mocked; the git tag time is a function.
 """
+import contextlib
+import gzip
+import io
 import json
 import re
 import os
@@ -13,6 +16,7 @@ import sys
 import tempfile
 import time
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 os.environ["LEVI_WADE_SHARED"] = os.path.join(tempfile.gettempdir(), "no-shared-records-lv")     # wade_raw.shared_folder: never the real one
@@ -311,6 +315,63 @@ class OnceOnly(Fixture):
         calls.clear()
         self.run_once(now=T0 + 6000, poster=lambda t: (calls.append(t) or True, "ok"))
         self.assertEqual(len(calls), 2, "the first row is not posted again")
+
+    def test_a_stored_wade_record_brings_its_rows_back_and_its_second_name_is_no_second_play(self):
+        """tools/wade_report.py packs a closed record into <out>/raw/<name>.log.gz before the proof runs, so this is the form that the tool meets."""
+        with open(self.spec, encoding="utf-8") as f:
+            spec = json.load(f)
+        spec["manual"] += [{"id": 301, "why": "x"}, {"id": 302, "why": "x"}]
+        spec["needs"] = [{"id": 301, "when": "a wade as Monk", "need": "x"}, {"id": 302, "when": "a wade as Magi", "need": "x"}]
+        with open(self.spec, "w", encoding="utf-8") as f:
+            json.dump(spec, f)
+        self.write_checks([101, 301, 302])
+        text = "# LEVI wade record | version 4.7.670 | started 2026-12-14 10:00:00 | epoch %d | our class Monk | part 1 | wade started\n10:00:01.000 | x\n# stopped: left | 1 rows\n" % T0
+        name = "2026-12-14_100000_Monk.log"
+        os.makedirs(os.path.join(self.out, "raw"))
+        stored, broken = os.path.join(self.out, "raw", name + ".gz"), os.path.join(self.out, "raw", "2026-12-14_110000_Monk.log.gz")
+        plain_one = os.path.join(self.out, "raw", name)
+        for path, data in ((plain_one, text.encode()), (broken, gzip.compress(text.encode() * 50)[:30])):
+            with open(path, "wb") as f:
+                f.write(data)
+            os.utime(path, (T0, T0))
+        self.run_once(now=T0 + 5000)                                                        # the client's own file first ...
+        os.remove(plain_one)
+        with open(stored, "wb") as f:
+            f.write(gzip.compress(text.encode()))
+        os.utime(stored, (T0, T0))
+        self.run_once(now=T0 + 6000, force=True)                                            # ... then only the stored one
+        self.assertIn("`%s`\n\n- a wade as Monk: 301\n" % name, self.page())
+        self.assertNotIn("a wade as Magi: 302", self.page())
+        with open(os.path.join(self.out, "auto.log"), encoding="utf-8") as f:
+            said = f.read()
+        self.assertEqual(said.count("can answer: a wade as Monk: 301"), 1)
+        self.assertIn("2026-12-14_110000_Monk.log.gz: the parked rows that it can answer are not known", said)
+
+    def test_a_new_fight_puts_its_parked_rows_on_the_page_and_into_the_log_once(self):
+        with open(self.spec, encoding="utf-8") as f:
+            spec = json.load(f)
+        spec["manual"] += [{"id": 301, "why": "x"}, {"id": 302, "why": "x"}]
+        spec["needs"] = [{"id": 301, "when": "a fight as Monk", "need": "x"}, {"id": 302, "when": "a fight as Magi", "need": "x"}]
+        with open(self.spec, "w", encoding="utf-8") as f:
+            json.dump(spec, f)
+        self.write_checks([101, 301, 302])
+        os.makedirs(os.path.join(self.profile, "fightlogs"))
+        path = os.path.join(self.profile, "fightlogs", "2026-12-14_100000_Xanthe.log")
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("# LEVI fight log | version 4.7.670 | started 2026-12-14 10:00:00 | opponent Xanthe | our class Monk | our attack\n")
+        os.utime(path, (T0, T0))
+        self.run_once(now=T0 + 5000)
+        self.assertIn("`2026-12-14_100000_Xanthe.log`\n\n- a fight as Monk: 301\n", self.page())
+        self.run_once(now=T0 + 6000, force=True)
+        self.assertIn("a fight as Monk: 301", self.page())
+        with open(os.path.join(self.out, "auto.log"), encoding="utf-8") as f:
+            self.assertEqual(f.read().count("parked rows that 2026-12-14_100000_Xanthe.log can answer: a fight as Monk: 301"), 1)
+        self.run_once(now=T0 + lp.PLAYED_FOR + 1, force=True)
+        self.assertNotIn("Parked rows that a play", self.page())
+        spec["needs"].append({"id": 301})                                             # a bad help list stops no scan
+        with open(self.spec, "w", encoding="utf-8") as f:
+            json.dump(spec, f)
+        self.assertTrue(self.run_once(now=T0 + 7000)["scanned"])
 
     def test_retry_gives_a_refused_row_its_tries_back(self):
         self.log("2026-12-14_100000_Serpent.log", "4.7.670", [(10, "E", BOON), (20, "E", RECOMMEND)])
@@ -729,7 +790,20 @@ class Missing(unittest.TestCase):
         base = self.commit()
         self.write([2, 3, 4, 5], [], [2, 3, 4, 5])
         head = self.commit()
-        self.assertEqual(lp.count_line(base, head, self.dir), "live checks: 4 open (cap %d), 2 added since the merge base, 1 closed" % lp.OPEN_CAP)
+        self.assertEqual(lp.count_line(base, head, self.dir), "live checks: 4 open (cap %d), 0 parked for a class or a wade, 2 added since the merge base, 1 closed" % lp.OPEN_CAP)
+
+    def test_a_parked_row_leaves_the_cap_but_not_the_line(self):
+        n = lp.OPEN_CAP + 2
+        spec = {"rows": [], "manual": [{"id": i, "why": "x"} for i in range(1, n + 1)], "needs": [{"id": 1, "when": "a wade", "need": "x"}, {"id": 2, "when": "a fight as Monk", "need": "x"}]}
+        self.write(range(1, n + 1), [], [], spec_text=json.dumps(spec))
+        head = self.commit()
+        line = lp.count_line(head, head, self.dir)
+        self.assertTrue(line.startswith("live checks: %d open (cap %d), 2 parked" % (lp.OPEN_CAP, lp.OPEN_CAP)), line)
+        self.assertNotIn("OVER THE CAP", line)
+        spec["needs"].append({"id": 1, "when": "a wade", "need": "twice"})          # a list that does not load parks nothing
+        self.write(range(1, n + 1), [], [], spec_text=json.dumps(spec))
+        head = self.commit()
+        self.assertTrue(lp.count_line(head, head, self.dir).startswith("live checks: %d open (cap %d), 0 parked" % (n, lp.OPEN_CAP)))
 
     def test_above_the_cap_the_line_says_over_the_cap_and_below_it_does_not(self):
         self.write(range(1, lp.OPEN_CAP + 1), [], [])
@@ -768,6 +842,135 @@ class Missing(unittest.TestCase):
         m = re.search(r"while more than (\d+) live-check rows are open", text)
         self.assertIsNotNone(m, "docs/achaea-register.md no longer states the cap in the words the test reads")
         self.assertEqual(int(m.group(1)), lp.OPEN_CAP)
+
+
+class Needs(unittest.TestCase):
+    """What would show an open row (2026-12-24): grouped by the situation, open rows only."""
+    SPEC = {"rows": [], "needs": [{"id": 2, "when": "a hunt", "need": "II VIAL"}, {"id": 9, "when": "any wade", "need": "a Famine ripple"},
+                                  {"id": 5, "when": "any wade", "need": "hold Star of Winter"}, {"id": 7, "when": "any wade", "need": "closed since"}]}
+    BAD = ([1], None, [{"id": "1", "when": "a", "need": "b"}], [{"when": "a", "need": "b"}], [{"id": 1, "need": "x"}], [{"id": 1, "when": 5, "need": "x"}],
+           [{"id": 1, "when": "a", "need": ""}], [{"id": 1, "when": "a", "need": "b"}] * 2, {"id": 1})
+
+    def test_the_groups_hold_only_open_rows_and_the_largest_comes_first(self):
+        out = lp.needs_lines(self.SPEC, {2: None, 5: None, 9: None, 11: None})
+        self.assertEqual(out[0].strip(), "2  any wade: 5, 9")
+        self.assertEqual(out[1].strip(), "1  a hunt: 2")
+        self.assertEqual(out[2], "4 open rows, 3 of them here; no situation yet: 11")
+        self.assertTrue(lp.needs_lines(self.SPEC, {2: None})[-1].endswith("no situation yet: none"))
+
+    def test_when_prints_what_to_do_and_an_unknown_one_says_so(self):
+        self.assertEqual(lp.needs_lines(self.SPEC, {2: None, 5: None}, "HUNT"), ["a hunt (1)", "  2: II VIAL"])
+        self.assertIn("no situation holds", lp.needs_lines(self.SPEC, {2: None}, "sailing")[0])
+
+    def test_a_bad_list_stops_the_command_and_nothing_else(self):
+        rows = [{"id": 3, "release": "4.7.600", "all": ["x"]}]
+        for bad in self.BAD:
+            spec = lp.load_spec(text=json.dumps({"rows": rows, "manual": [], "needs": bad}))      # what scan, check and missing load
+            self.assertEqual([r["id"] for r in spec["rows"]], [3])
+            if bad is None:
+                self.assertEqual(lp.checked_needs(spec), [])
+                continue
+            with self.assertRaises(ValueError, msg=repr(bad)):
+                lp.needs_lines(spec, {1: None})
+
+    def test_a_row_with_a_pattern_has_its_situation_too_and_is_parked_by_it(self):
+        spec = lp.load_spec(text=json.dumps({"rows": [{"id": 3, "release": "4.7.600", "all": ["x"]}], "manual": [], "needs": [{"id": 3, "when": "a wade", "need": "b"}]}))
+        self.assertEqual(lp.parked_rows(spec, {3: None}), {3: "a wade"})
+
+    def test_check_names_the_rows_without_a_situation_and_a_bad_list_does_not_fail_it(self):
+        def check(needs):
+            with tempfile.TemporaryDirectory() as d:
+                spec, md, out = os.path.join(d, "spec.json"), os.path.join(d, "live-checks.md"), io.StringIO()
+                with open(spec, "w", encoding="utf-8") as f:
+                    json.dump({"rows": [{"id": 1, "release": "4.7.600", "all": ["x"]}], "manual": [{"id": 2, "why": "y"}, {"id": 3, "why": "y"}], "needs": needs}, f)
+                with open(md, "w", encoding="utf-8") as f:
+                    f.write("## Open\n\n| # | Check | Where | Release | Filed by |\n|---|---|---|---|---|\n" + "".join("| %d | c | w | v4.7.600 | x |\n" % i for i in (1, 2, 3)))
+                with mock.patch.object(lp.load_spec, "__defaults__", (spec, None)), mock.patch.object(lp, "CHECKS", md), contextlib.redirect_stdout(out):
+                    return lp.main(["check"]), out.getvalue()
+        code, text = check([{"id": 1, "when": "a wade", "need": "n"}, {"id": 2, "when": "by hand, alone", "need": "n"}])
+        self.assertEqual(code, 0, text)
+        self.assertIn("3 open rows, 1 of them parked; no situation in the list `needs`: [3]", text)
+        self.assertNotIn("no class of the game", text)
+        code, text = check([{"id": 1, "when": "a fight as Serpant", "need": "n"}, {"id": 2, "when": "a wade", "need": "n"}])
+        self.assertEqual(code, 0, text)
+        self.assertIn("3 open rows, 1 of them parked; no situation in the list `needs`: [3]; no class of the game, so not parked: a fight as Serpant", text)
+        code, text = check([{"id": 1}])
+        self.assertEqual(code, 0, text)
+        self.assertIn("the parked ones cannot be told", text)
+
+    # --- parked rows (PM Achaea, 2026-12-24)
+    PARK = {"rows": [], "needs": [dict(n, need="x") for n in (
+        {"id": 1, "when": "a wade"}, {"id": 2, "when": "a wade as Monk"}, {"id": 3, "when": "a fight as Monk"}, {"id": 4, "when": "a fight against Monk"},
+        {"id": 5, "when": "a fight as a dragon"}, {"id": 6, "when": "any fight"}, {"id": 7, "when": "by hand, alone"}, {"id": 8, "when": "a look at the screen"},
+        {"id": 9, "when": "a hunt outside the tower"}, {"id": 10, "when": "a fight as Monk"}, {"id": 11, "when": "a fight as Serpent"})]}
+
+    def test_only_a_class_or_a_wade_parks_a_row(self):
+        opened = dict.fromkeys(range(1, 11))                                         # 11 is not open, 10 is
+        self.assertEqual(sorted(lp.parked_rows(self.PARK, opened)), [1, 2, 3, 4, 5, 10])
+        lines = lp.parked_lines(self.PARK, opened)
+        self.assertEqual(lines[0].strip(), "2  a fight as Monk: 3, 10")
+        self.assertTrue(lines[-1].startswith("10 rows of the Open table: 4 count as open (cap %d), 6 are parked" % lp.OPEN_CAP), lines[-1])
+
+    def test_a_play_brings_its_own_rows_back(self):
+        opened = dict.fromkeys(range(1, 12))
+        heads = {"# LEVI wade record | version 4.7.854 | started 2026-12-24 19:19:46 | epoch 1798161586.155 | our class Monk | part 1 | wade started | rounds alias": [1, 2],
+                 "# LEVI wade record | version 4.7.854 | started 2026-12-24 19:19:46 | epoch 1798161586.155 | our class Blademaster | part 1 | wade started": [1],
+                 "# LEVI fight log | version 4.7.822 | started 2026-12-22 17:55:48 | opponent Xanthe | our class Monk | our attack": [3, 4, 10],
+                 "# LEVI fight log | version 4.7.822 | started 2026-12-22 17:55:48 | opponent Xanthe | our class Black Dragon | our attack": [4, 5],
+                 "# LEVI fight log | version 4.7.822 | started 2026-12-22 17:55:48 | opponent Xanthe | our class Serpent | attacked by Monk | serpent attackfirst off | rounds raw": [4, 11],
+                 "# LEVI fight log | version 4.7.822 | started 2026-12-22 17:55:48 | opponent Xanthe | our class Serpent | attacked by Depthswalker | rounds raw": [11],
+                 "# LEVI fight log | version 4.7.450 | started 2026-10-27 11:27:17 | opponent Xanthe | our class Monk | attacked by Magi": [3, 10],
+                 "# LEVI fight log | version 4.7.822 | started 2026-12-22 17:55:48 | opponent Xanthe | our class Serpent | attacked by ? | rounds raw": [4, 11],
+                 "17:55:48.741 | a line of some other file": []}
+        with tempfile.TemporaryDirectory() as d:
+            for head, want in heads.items():
+                p = os.path.join(d, "x.log")
+                with open(p, "w", encoding="utf-8") as f:
+                    f.write(head + "\n17:55:48.741 > stand\n")
+                self.assertEqual(sorted(lp.came_back(self.PARK, opened, p)), want, head)
+                with gzip.open(p + ".gz", "wt", encoding="utf-8") as f:                     # as the store keeps it (tools/wade_raw.py)
+                    f.write(head + "\n17:55:48.741 > stand\n")
+                self.assertEqual(sorted(lp.came_back(self.PARK, opened, p + ".gz")), want, head)
+
+    def test_a_class_that_the_game_does_not_have_parks_nothing(self):
+        for when in ("a fight as Serpant", "a wade as any", "a fight against Mage", "a fight as Red Dragon", "a wade as"):
+            self.assertFalse(lp.parks(when), when)
+        for when in ("a wade", "A wade as Monk", "a fight as Unnamable", "a fight against dragon", "a fight as a dragon"):
+            self.assertTrue(lp.parks(when), when)
+        odd = {n["when"] for n in lp.checked_needs(lp.load_spec()) if n["when"].lower().startswith(("a wade", "a fight")) and not lp.parks(n["when"])}
+        self.assertEqual(odd, set())                                                        # the real list
+
+    def test_the_importer_gets_lines_and_never_an_error(self):
+        with tempfile.TemporaryDirectory() as d:
+            p, bad = os.path.join(d, "x.log"), os.path.join(d, "spec.json")
+            with open(p, "w", encoding="utf-8") as f:
+                f.write("# LEVI wade record | our class Nobody\n")
+            good, md = os.path.join(d, "good.json"), os.path.join(d, "live-checks.md")
+            with open(good, "w", encoding="utf-8") as f:
+                json.dump({"rows": [], "manual": [{"id": 1, "why": "y"}], "needs": [{"id": 1, "when": "a wade", "need": "n"}]}, f)
+            with open(md, "w", encoding="utf-8") as f:
+                f.write("## Open\n\n| # | Check | Where | Release | Filed by |\n|---|---|---|---|---|\n| 1 | c | w | v4.7.600 | x |\n")
+            with mock.patch.object(lp.load_spec, "__defaults__", (good, None)), mock.patch.object(lp, "CHECKS", md):
+                self.assertEqual(lp.came_back_lines([p])[1:], ["   1  a wade: 1"])
+            self.assertEqual(lp.came_back_lines([]), [])
+            with open(p + ".gz", "wb") as f:                                                 # a stored record that was cut off
+                f.write(gzip.compress(b"# LEVI wade record | our class Nobody\n" * 50)[:30])
+            self.assertIn("could not be read", lp.came_back_lines([p + ".gz"])[0])
+            with open(bad, "w", encoding="utf-8") as f:
+                f.write('{"rows": [], "manual": [], "needs": [{"id": 1}]}')
+            with mock.patch.object(lp.load_spec, "__defaults__", (bad, None)):
+                self.assertIn("could not be read", lp.came_back_lines([p])[0])
+
+    def test_the_real_list_is_sound_and_the_command_prints_it(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(lp.main(["needs"]), 0)
+        self.assertRegex(out.getvalue(), r"\d+ open rows, \d+ of them here")
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(lp.main(["needs", "--when", "no such situation"]), 0)
+            self.assertEqual(lp.main(["parked"]), 0)
+        self.assertRegex(out.getvalue(), r"\d+ rows of the Open table: \d+ count as open")
+        self.assertIn("no situation holds 'no such situation'", out.getvalue())
 
 
 if __name__ == "__main__":

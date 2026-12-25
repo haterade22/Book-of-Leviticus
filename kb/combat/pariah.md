@@ -207,7 +207,7 @@ from three kinds of lines: the third-person affliction lines of the "Third Perso
 example `420_Paralysis.lua`:45, "The body of X locks in paralysis as ...", with `tarAffed` at :63), which match any
 attacker; the party calls (`426_Party_Afflictions.lua`:86 and `428_Double_Party_Affs.lua`:48, through `paAff`,
 `ataxia/ataxia/001_Miscellaneous_Aff_Tracking_Methods.lua`:295); and the lines on the victim that name no attacker
-(`logographs/010_Voyria.lua`). The "3rd Person Shikudo" folder is inactive (`src_new/triggers/_groups.yaml`:637-638). A
+(`logographs/010_Voyria.lua`). A
 groupmate's venom with no affliction line and no party call is not seen.
 
 **Coming (classleads, NOT in the game yet; captured 2026-12-17 in `raw/classleads/reports/`):**

@@ -21,6 +21,7 @@ packageName: ''
 --   totcheck          : Start checking all rooms in current area
 --   totcheck stop     : Abort the checker
 --   totcheck status   : Show progress mid-run
+--   totcheck runes <slot 1> ... <slot 6> : the runes that a totem of ours should show (saved)
 --
 -- FLOW:
 --   1. Generate room path from mapper (current area)
@@ -117,9 +118,41 @@ end
 -- START / STOP / STATUS
 -- =============================================================================
 
+-- The runes of slots 1 to 6: the player's own list, else (Leviticus only) the one that this file came with. It was everybody's until
+-- 2026-12-24, and the check sketched his runes on the totems of another city.
+function totemChecker.pattern()
+  local own = ataxia.settings and ataxia.settings.totemRunes
+  if type(own) == "table" and #own == 6 then return own end
+  return ataxia_isMaintainer() and totemChecker.config.runePattern or nil
+end
+
+function totemChecker.setRunes(text)
+  local runes, known = {}, {}
+  for _, name in pairs(totemChecker.runeDescToName) do known[name] = true end
+  for word in tostring(text or ""):lower():gmatch("%a+") do
+    if not known[word] then
+      totemChecker.echo("<red>" .. word .. " is no rune that I know. Nothing changed.")
+      return false
+    end
+    runes[#runes + 1] = word
+  end
+  if #runes ~= 6 then
+    totemChecker.echo("<red>A totem has six slots: totcheck runes <slot 1> <slot 2> ... <slot 6>. Nothing changed.")
+    return false
+  end
+  ataxia.settings.totemRunes = runes
+  if ataxia_saveSettings then ataxia_saveSettings(false) end
+  totemChecker.echo("The runes of a totem: " .. table.concat(runes, ", ") .. ".")
+  return true
+end
+
 function totemChecker.start()
   if totemChecker.state.active then
     totemChecker.echo("<red>Already running! Use 'totcheck stop' to abort.")
+    return
+  end
+  if not totemChecker.pattern() then
+    totemChecker.echo("Not started: I do not know your runes. Say them once: <yellow>totcheck runes <slot 1> <slot 2> ... <slot 6>")
     return
   end
 
@@ -150,10 +183,11 @@ function totemChecker.start()
     totemChecker.echo("Using mapper rooms for <yellow>" .. areaName .. "<white>.")
   end
 
-  -- Add extra rooms the mapper doesn't know about
+  -- Add extra rooms the mapper doesn't know about. They are rooms of one city: another player's walk takes them only in their own area.
   local include = totemChecker.config.includeRooms or {}
+  local here = not ataxia_isMaintainer() and getRoomArea(mmp.currentroom)
   for _, v in ipairs(include) do
-    if not exclude[v] then
+    if not exclude[v] and (not here or getRoomArea(v) == here) then
       table.insert(path, v)
     end
   end
@@ -526,7 +560,7 @@ end
 function totemChecker.sendFix(emptySlots, needsEmpower, roomID, roomName)
   totemChecker.state.phase = "fixing"
   totemChecker.state.fixStartedAt = getEpoch()
-  local pattern = totemChecker.config.runePattern
+  local pattern = totemChecker.pattern() or {}
   local actionParts = {}
 
   -- Sketch empty slots

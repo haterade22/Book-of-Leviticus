@@ -78,6 +78,14 @@ describe("elemental surge refused", function()
     body(SUMMONED)()
     expect(ataxiaBasher_magiBashing()).toBe(WIELD .. "elemental surge")
   end)
+  it("with Ironbeard as our guest the round is no surge, and no try is counted; it goes when he has gone (2026-12-24)", function()
+    world(2)
+    ataxiaTemp.giftGiver = 315982
+    expect(ataxiaBasher_magiBashing()).toBe(WIELD .. "staff cast horripilation at 101")
+    expect(ataxiaTemp.surgeTry).toBeNil()
+    ataxiaTemp.giftGiver = nil
+    expect(ataxiaBasher_magiBashing()).toBe(WIELD .. "elemental surge")
+  end)
   -- The ashbeast stayed behind (user 2026-12-03): the refusal costs nothing, so only we can end the loop.
   local AWAY_F = FILE:gsub("028_Elemental_Surge_Refused", "039_Ashbeast_Not_Here")
   local EXISTS_F = FILE:gsub("028_Elemental_Surge_Refused", "040_Ashbeast_Already_Called")

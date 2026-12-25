@@ -29,7 +29,7 @@ LocateSystem.isEnemyScan = true
 LocateSystem.whobNames   = {}
 LocateSystem.whobResults = {}
 LocateSystem.whobActive  = false
-send("pt Locating Targets...")
+if LocateSystem.mayRelay() then send("pt Locating Targets...") end
 
 for _, name in ipairs(ataxiaTemp.enemies) do
   table.insert(LocateSystem.queue, name)

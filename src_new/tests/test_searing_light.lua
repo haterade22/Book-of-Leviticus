@@ -125,6 +125,21 @@ describe("Searing Light -- CONJURE LIGHTWALL first, against two denizens or more
       expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall")).toBe(not cast)
     end
   end)
+  -- OURS, 2026-12-23 16:13:44: he gave a stocking, the wall burned him 0.5 s later, and he struck us for 18 s.
+  it("not while Ironbeard is our guest: a queued cast is taken back, and the wall goes when he has gone", function()
+    reset()
+    ataxiaTemp.giftGiver = 315982
+    expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall")).toBeFalse()
+    expect(has(ataxiaBasher_serpentBashing(), "garrote 7")).toBeTrue()
+    ataxiaTemp.giftGiver = nil
+    expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall n;")).toBeTrue()
+    clock = clock + 0.3
+    ataxiaTemp.giftGiver = 315982 -- he walks in while the cast is queued
+    expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall")).toBeFalse()
+    ataxiaTemp.giftGiver = nil
+    clock = clock + 6 -- past the replay's 4 s: only a cast that was taken back goes again (he stays 20 s)
+    expect(has(ataxiaBasher_serpentBashing(), "conjure lightwall n;")).toBeTrue()
+  end)
   it("a room that is done stays done when one denizen is left and a second comes", function()
     reset()
     ataxiaBasher_serpentBashing()
@@ -606,6 +621,13 @@ describe("the venom boons: the garrote when in a hard room, first or as a pull's
       expect(round({ ago = 0.1, pct = 7 })).toBe(BITE)
       expect(round({ ago = 0.1, pct = 7, line = 5 })).toBe(GAR)
       expect(round({ pct = 21 })).toBe(BITE)
+    end)
+    it("the dirk of a backstab is in our hand (Assassin's Blade): the garrote brings the whip, the bite needs none", function()
+      mnemAssassinsBlade = true
+      local hard, easy = round({ ago = 0.1, pct = 21 }), round({ ago = 0.1, pct = 4 })
+      local plain = round({ boon = false, pct = 4 })
+      mnemAssassinsBlade = nil
+      expect(hard).toBe("BRAGE;wield shield whip;garrote 7"); expect(easy).toBe(BITE); expect(plain).toBe("BRAGE;wield shield whip;garrote 7")
     end)
     it("no venom boon: the garrote, as before", function() expect(round({ boon = false, pct = 21 })).toBe(GAR) end)
     it("the real room rate: two swamp pythons and a toad are 21% of 11,305 health a second", function()

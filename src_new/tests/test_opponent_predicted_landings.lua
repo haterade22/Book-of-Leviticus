@@ -1,7 +1,7 @@
 --- test_opponent_predicted_landings.lua -- a landing that only a timer GUESSES must not train the live opponent model
---- (review M3, 2026-12-17). Three sites raise "tar afflicted" from a timer, not from a game line: the serpent hypnosis ticks
---- (serpent/002 trackTicks), the two-handed fracture relapses (ataxia/005) and the apostate nightmare (apostate/015). Each
---- site runs its REAL file; the model is the REAL ataxia/014 with its REAL event handler. Control in each case: the same
+--- (review M3, 2026-12-17). Two sites raise "tar afflicted" from a timer, not from a game line: the two-handed fracture
+--- relapses (ataxia/005) and the apostate nightmare (apostate/015). The third, the serpent hypnosis ticks, reads the game's line
+--- since 2026-12-24 (test_target_picture_2026_12_24.lua). Each site runs its REAL file; the model is the REAL ataxia/014 with its REAL event handler. Control in each case: the same
 --- affliction raised straight from the event (a game-line landing) IS taken. Break-back: put `tarAffed(...)` back at a site
 --- and its case fails. Every global is restored at the end.
 require("mock_mudlet")
@@ -86,19 +86,6 @@ describe("opponent model: a timer's guessed landing is no observation", function
     called = {}
     twohanded_skullRelapse(); twohanded_wristRelapse(); twohanded_torsoRelapse(); twohanded_legsRelapse()
     expect(table.concat(called, ",")).toBe("nausea,lethargy,sensitivity,clumsiness")
-    expect(gives()).toBe(g0)
-  end)
-
-  it("serpent hypnosis ticks (serpent/002 trackTicks) raise through the guess", function()
-    dofile(LEVI .. "levi_scripts/serpent/002_Serpent_Offense.lua")
-    serpent.hypnosis.suggestions = { "hypochondria", "paralysis", "asthma" }
-    timers = {}
-    serpent.hypnosis.trackTicks()
-    expect(#timers).toBe(3)
-    local g0 = gives()
-    called = {}
-    runTimers()
-    expect(#called).toBe(3)
     expect(gives()).toBe(g0)
   end)
 

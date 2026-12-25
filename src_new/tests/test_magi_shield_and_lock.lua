@@ -41,6 +41,7 @@ ataxia = { afflictions = {}, settings = { roundDelivery = { magi = "raw" } }, vi
 ataxiaTemp, tAffs, affTimers = {}, {}, {}
 ataxiaBasher = { enabled = false }
 target, partyrelay, targetHealth, php, ataxiaWhy, vibes_inRoom = NAME, true, nil, nil, nil, {}
+targetIshere = true -- in our room, where a stormhammer needs them (magi.offense.targetHere)
 gmcp = { Char = { Status = { class = "Magi" }, Vitals = { bal = "1", eq = "1", charstats = {} } } }
 getEpoch = function() return now end
 send = function(c) sent[#sent + 1] = c end

@@ -244,6 +244,44 @@ describe("the maintainer's order stays (2026-12-24)", function()
     expect(off).toBe("Negotiator > Ward > Snowflake")
     expect(rows[2].pairInner).toBe(rows[3].pairInner)
   end)
+  -- No pair of the seed has a placed boon or The Human Spirit in it today (15 pairs), so each of them gets a text that makes one.
+  local function pairOf(first, offers, bands)
+    data()
+    local lib = M.boonInfo
+    M.boonInfo = function(n)
+      local i = lib(n)
+      if n ~= first then return i end
+      local c = {}
+      for k, v in pairs(i) do c[k] = v end
+      c.description = i.description .. " You are immune to the sensitivity affliction."
+      return c
+    end
+    local okRun, got, rows = pcall(order, offers, "Serpent", 5, bands)
+    M.boonInfo = lib
+    if not okRun then error(got, 0) end
+    return got, rows
+  end
+  local function together(rows)
+    for i = 1, 2 do
+      expect(rows[i].pairOrder).toBe(i)
+      expect(rows[i].holdWhy).toBeNil()
+    end
+    expect(rows[1].pairInner or rows[1].score).toBe(rows[2].pairInner or rows[2].score)
+  end
+  it("a placed boon that is one of a pair is not lifted alone", function()
+    for _, bands in ipairs(BOTH) do
+      local got, rows = pairOf("Roll Hide", { "Legacy of Estach", "Roll Hide", "Snowflake" }, bands)
+      expect(got).toBe("Roll Hide > Snowflake > Legacy of Estach")
+      together(rows)
+    end
+  end)
+  it("The Human Spirit in a pair is not pushed down alone", function()
+    for _, bands in ipairs(BOTH) do
+      local got, rows = pairOf("The Human Spirit", { "Battle-Scarred", "The Human Spirit", "Snowflake" }, bands)
+      expect(got).toBe("The Human Spirit > Snowflake > Battle-Scarred")            -- Snowflake alone on top would cost us the sensitivity
+      together(rows)
+    end
+  end)
   it("Homebound for a Runewarden stands one point under Legacy of the Scrula, while the ride is on", function()
     data()
     local r, scrula = score("Homebound", "Runewarden"), score("Legacy of the Scrula", "Runewarden")
@@ -469,6 +507,14 @@ describe("boons that our own attack ends (2026-12-24)", function()
     -- The game writes another text: then we do not know, and it is a plain boon again.
     expect((score("Icosse's Favour", nil, nil, nil, "Your armour is 8% stronger.")).littleUse).toBeNil()
   end)
+  it("Mind Palace is worth nothing: our first attack ends the curseward", function()
+    data()
+    local r, band = score("Mind Palace")
+    expect(r.score).toBe(0)
+    expect(band).toBe(0.5)
+    expect(part(r, "little use: our first attack ends the curseward (54 of 54)") < 0).toBe(true)
+    for _, bands in ipairs(BOTH) do expect((order({ "Mind Palace", "Hyperfixate" }, "Serpent", 12, bands))).toBe("Hyperfixate > Mind Palace") end
+  end)
   it("Crystal Blue Protection: only the combo's points as a step to Mirror Calm, all of them when it completes it", function()
     data()
     local r, band = score("Crystal Blue Protection")
@@ -503,6 +549,59 @@ describe("Fae-Lapse in the legendary band (2026-12-24)", function()
     expect(inner).toBe(27)                                                    -- until then -13: the +40 left out and the -40 counted
   end)
 end)
+
+-- A Monk's boons (board q34): 25% more on his whole combo scored like nothing at all, and the Way of the other school as well.
+describe("the two Ways and Kai Unleashed for a Monk", function()
+  local EMPTY, LONG = "Way of The Empty Hand", "Way of The Long Staff"
+  it("the Way of his own school is worth the boons of a class's core, the other one less than nothing", function()
+    data()
+    local was = ataxiaBasher_monkSchool
+    ataxiaBasher_monkSchool = function() return "tekura" end
+    local own, other = part(score(EMPTY, "Monk"), "whole combo"), part(score(LONG, "Monk"), "you are Tekura")
+    expect(own).toBe(W.classSynergy.strong); expect(other).toBe(W.classSynergy.bad)
+    expect(score(EMPTY, "Monk").score > score(LONG, "Monk").score).toBeTrue()
+    ataxiaBasher_monkSchool = function() return "shikudo" end
+    expect(part(score(EMPTY, "Monk"), "you are Shikudo")).toBe(W.classSynergy.bad)
+    expect(part(score(LONG, "Monk"), "whole combo")).toBe(W.classSynergy.strong)
+    ataxiaBasher_monkSchool = function() return nil end
+    expect(part(score(LONG, "Monk"), "for a Monk of Shikudo only")).toBe(W.classSynergy.some)
+    ataxiaBasher_monkSchool = was
+  end)
+  it("another class that is asked about, and a class that is no Monk", function()
+    data(); at("Serpent")
+    local was = ataxiaBasher_monkSchool
+    ataxiaBasher_monkSchool = function() return "shikudo" end   -- left over from the class before
+    expect(M.classSynergyFor(EMPTY, "monk")[1]).toBe("some")
+    ataxiaBasher_monkSchool = was
+    expect(M.classSynergyFor(EMPTY, "Serpent")).toBeNil()
+    expect(part(score(EMPTY, "Serpent"), "combo")).toBeNil()
+  end)
+  it("Kai Unleashed: the basher sends the choke by itself", function()
+    data()
+    expect(part(score("Kai Unleashed", "Monk"), "Kai choke hits every denizen")).toBe(W.classSynergy.strong)
+  end)
+end)
+
+-- v4.7.860: the seed had no category for the Magi's own boons, so a heal counted 10 and not the 30 of a Defence. The categories are the game's, as
+-- our recorded library has them.
+describe("a Magi's own boons have the game's category (v4.7.860)", function()
+  it("Hot Springs stands over an Evocation, whatever third boon is offered, in both orders", function()
+    data(); ins.boon_usage.Magi = ins.boon_usage.Serpent
+    expect(M.BOON_SEED["Hot Springs"].category).toBe("Defence")
+    for _, n in ipairs({ "Aspect of Kkractle", "Boon of the Lord Dragon", "Gift of the Child Sorceress", "Master of Four", "Pure Mana", "Wild Magic", "Winter's Heart" }) do
+      expect(M.BOON_SEED[n].category).toBe("Offence")
+    end
+    for _, third in ipairs({ "Acrobat", "Battle-Scarred", "Earthen Will", "Physical Mastery" }) do
+      for _, evo in ipairs({ "Evocation of Fire", "Evocation of Water" }) do
+        for _, bands in ipairs(BOTH) do
+          local got = order({ evo, third, "Hot Springs" }, "Magi", 12, bands)
+          expect(got:find("Hot Springs", 1, true) < got:find(evo, 1, true)).toBeTrue()
+        end
+      end
+    end
+  end)
+end)
+
 end)
 for k in pairs(_G) do if before[k] == nil then _G[k] = nil end end
 for k, v in pairs(before) do _G[k] = v end

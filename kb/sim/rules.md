@@ -424,8 +424,8 @@ The package's default priority for a stack (`burning4`) or an affliction afflict
 | `kb/mechanics/clocks.json` | `58f9acaa4653b923` |
 | `kb/afflictions/afflictions.json` | `e22a7bc306aec149` |
 | `.claude/databases/venoms.yaml` | `da9f100670a46530` |
-| `src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Default_Curing_Prios.lua` | `2dc1469b6740bbc6` |
-| `src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Miscellaneous_Aff_Tracking_Methods.lua` | `2bac9c9f9a15da46` |
-| `src_new/scripts/levi_ataxia/levi/ataxia/affliction_tracking_core/008_V3_Integration.lua` | `b673a7231daaccca` |
-| `src_new/scripts/levi_ataxia/levi/ataxia/can(x)/003_Lock_breakers.lua` | `0f20b36b4550286d` |
+| `src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Default_Curing_Prios.lua` | `cc55fafef71fe85c` |
+| `src_new/scripts/levi_ataxia/levi/ataxia/ataxia/001_Miscellaneous_Aff_Tracking_Methods.lua` | `e52bd64d10cc22e5` |
+| `src_new/scripts/levi_ataxia/levi/ataxia/affliction_tracking_core/008_V3_Integration.lua` | `d7ec835e22b0aa89` |
+| `src_new/scripts/levi_ataxia/levi/ataxia/can(x)/003_Lock_breakers.lua` | `22dc9ab22906d3a1` |
 | `tools/sim/gates_whole.json` | `faacb19e4aee1fd6` |

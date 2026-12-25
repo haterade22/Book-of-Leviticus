@@ -11,17 +11,17 @@ for _, f in ipairs(H.LOAD) do
 end
 local ELEM = { [63197] = "an unbound magma elemental", [63198] = "a bubbling magma slime", [63199] = "a bubbling magma slime" }
 
--- `burns`: the inferno's line at 13:25:07.7 (every 5 s: 12.771 in the log). `open`: the retreat is not spent.
+-- `burns`: the inferno's line at 13:25:07.7 (every 5 s: 12.771 in the log), or its time. `open`: the retreat is not spent.
 local function run(o)
   local out = {}
   local scn = {
-    load = LOAD, start = "13:25:00.000", stop = "13:25:13.000",
+    load = LOAD, start = "13:24:59.500", stop = "13:25:13.000",
     init = { class = "Serpent", ripple = 38, maxhp = 17179, room = 65504, explore = o.explore ~= false, affixes = o.affixes,
              basher = { enabled = true, manual = true }, swarm = { enabled = true, threshold = 3, kite = true } },
     walked = { { 65400, nil, { "north" } }, { 65504, "north", { "south", "north" } }, { 65505, "north", { "south", "east" } } },
     timeline = {
       { at = "13:25:01.000", den = ELEM },
-      { at = "13:25:07.771", why = "The roaring inferno engulfs you (trigger 049)", pin = function(ctx)
+      { at = type(o.burns) == "string" and o.burns or "13:25:07.771", why = "The roaring inferno engulfs you (trigger 049)", pin = function(ctx)
         ctx.M._quiet = ctx.M._quiet or function() return true end -- 002 (the reporter), not loaded here
         if o.burns then ctx.M.onAblazeBurn() end
       end },
@@ -68,6 +68,26 @@ describe("A fly-kite does not start in a burning room (death 2026-12-10 13:25)",
     expect(o.ok).toBeFalse() -- the retreat is spent: the disengage says so, and the fight goes on
     expect(o.hold).toBeNil()
     expect(#H.rows(rec, nil, nil, "swarm", "staying airborne to recover")).toBe(0)
+  end)
+
+  -- 2026-12-24: under Blazing the recovery hover goes (test_hover_affix_fire_2026_12_24.lua); the kite still does not start.
+  it("Blazing, every room burns: still no fly-kite, with the same words", function()
+    local o, rec = run({ burns = true, affixes = { "Blazing", "Venomous" } })
+    expect(o.kite).toBeNil()
+    expect(o.kiteState).toBe("funnel")
+    expect(#H.rows(rec, nil, nil, "swarm", "FLY-KITE")).toBe(0)
+    expect(#H.rows(rec, nil, nil, "swarm", "holding this room (no fly-kite: the room is ablaze (the air burns))")).toBe(1)
+    expect(o.ok).toBeTrue() -- the hover needs no retreat, so the disengage at 27% goes up
+    expect(o.state).toBe("recovering")
+    expect(flySends(rec)).toBe(1)
+  end)
+
+  it("Blazing, and no burn line for 12.7 s (in the air only the smoke's line comes): the ground burns all the same, no fly-kite", function()
+    local o, rec = run({ burns = "13:24:59.600", affixes = { "Blazing", "Venomous" } })
+    expect(o.kite).toBeNil()
+    expect(#H.rows(rec, nil, nil, "swarm", "holding this room (no fly-kite: the room is ablaze (the air burns))")).toBe(1)
+    local p = run({ burns = "13:24:59.600" }) -- one burning room: 12 s without the line, so we are out of it, and the kite starts
+    expect(p.kite).toBeTrue()
   end)
 
   it("with a way out the low health takes the ground path", function()

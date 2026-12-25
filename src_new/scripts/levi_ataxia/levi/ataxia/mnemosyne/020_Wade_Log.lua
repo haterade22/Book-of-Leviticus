@@ -1080,8 +1080,25 @@ entry("onRan", function(s, ran)
   end
 end)
 
+-- AN ATTACK WHOSE COST LINE DOES NOT STAND AT ITS END (2026-12-24, board q34): it closes at the prompt.
+--   Tekura      kick, "Balance used: 1.6s.", uppercut, uppercut, prompt (OURS, kb/raw/live/kaido-numbness-cycles_2026-11-23.txt:102-120): both punches of
+--               each combo were filed as passive damage. A Shikudo combo ends with its kick, so its cost line comes last.
+--   MIND CRUSH  "Equilibrium used", then its line (OURS, kb/raw/live/probes_2026-11-01.txt:79-80): no attack was counted. Only when the round that runs is
+--               a crush: NUMB and DIAGNOSE take equilibrium too.
+--   HELLFUMES   (Magi) its cast line, "Equilibrium used", then its damage (OURS, kb/raw/live/hellfumes_evocation_2026-11-27.txt:12-16).
+local CRUSH_PICKS = { ["int round"] = true, crushbash = true }
+local function costBeforeHit(s, which)
+  -- No "no damage yet" test: a battlerage hit of the same block must not close the attack before the cast's damage.
+  if which == "Equilibrium" and s.pick == "hellfumes" and gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class == "Magi" then
+    return true
+  end
+  if not (gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class == "Monk") then return false end
+  if which == "Balance" then return (ataxia and ataxia.vitals and ataxia.vitals.stance) and true or false end
+  return CRUSH_PICKS[s.pick] == true and not (s.blk and s.blk.sum > 0)
+end
+
 -- "Equilibrium used: 1.56s." / "Balance used: 2.8s." (trigger Recovery Used): the block so far is one attack, if it did damage.
-entry("onUsed", function(s, which)
+local function closeAttack(s, which)
   local b = s.blk
   s.blk, s.lastAtk = nil, nil
   local r = rip(s)
@@ -1110,10 +1127,18 @@ entry("onUsed", function(s, which)
   local p = o.pk[name]
   if not p then p = { 0, 0, 0 }; o.pk[name] = p; o.npk = o.npk + 1 end
   p[1], p[2], p[3] = p[1] + 1, p[2] + b.sum, p[3] + (b.tier and 1 or 0)
+end
+entry("onUsed", function(s, which)
+  s.late = nil
+  if costBeforeHit(s, which) then s.late = which return end
+  closeAttack(s, which)
 end)
 
 -- The prompt (trigger 318): damage with no cost line before it was passive.
 entry("closePrompt", function(s)
+  local late = s.late
+  s.late = nil
+  if late then closeAttack(s, late) end -- its block is empty then
   local b = s.blk
   s.blk, s.lastAtk = nil, nil
   if not b or b.sum <= 0 then return end
@@ -1219,7 +1244,7 @@ end)
 entry("onPrompt", function(s)
   if not inTower() then return nil, "outside tower" end
   s.killPools = poolSnapshot()
-  if s.blk or s.lastAtk then return R.closePrompt() end
+  if s.blk or s.lastAtk or s.late then return R.closePrompt() end -- s.late: a cost line with no damage must not wait for the next strike
   return true
 end)
 

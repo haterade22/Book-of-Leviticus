@@ -35,5 +35,5 @@ patterns:
   type: 3
 ]]--
 
-expandAlias("defup apoo")
+ataxia_loginProfile("apoo", true, "Apostate") -- the player's own profile when there is none of that name (login/001)
 send("summon baalzadeen;summon daegger;wield shield")

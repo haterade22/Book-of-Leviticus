@@ -77,7 +77,8 @@ if type(text) == "string" and (text:find("^Your ") or text:find("^The bones ")) 
     the STAND and the move itself goes through; parking and re-sending it then moved us twice.
     v4.7.448 (a death): that holds for a WALK, not a LEAP. With one broken leg and prone, the line
     printed twice -- the stand AND the leap -- and no move happened. The swarm therefore TUMBLES
-    on one leg (S.moveVerb, user), so its moves do not reach this refusal.
+    on one leg when we lie on the ground (S.moveVerb, user), and since v4.7.860 it WALKS out when
+    we stand (S._hurtWalks): the line then comes from that entry's STAND, and the walk goes.
     Everything below therefore runs only when our afflictions say BOTH legs are out, which is
     when the move itself is refused.
 ]]--

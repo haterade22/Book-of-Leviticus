@@ -6,7 +6,9 @@ Run: python -B tools/test_wade_analysis.py
 import os as _os
 _os.environ["LEVI_NEWS_OFF"] = "1"      # tools/news_watch.py: these tests run wade_report.main("auto"), which must never call the game's API
 _os.environ["LEVI_TOOLS_UPDATED"] = "1"  # wade_report.self_update: nor may they fetch and fast-forward the checkout that they run in
+import collections
 import contextlib
+import datetime
 import io
 import copy
 import json
@@ -229,6 +231,44 @@ class Journal(unittest.TestCase):
     def test_a_death_that_is_written_after_the_end_belongs_to_it(self):
         w = self.one([status(1, 6), rip(99, 6, done=False), {"t": 100, "e": "end", "n": 6}, {"t": 101, "e": "death", "n": 6, "killer": "a cat"}])
         self.assertEqual((w["reason"], len(w["deaths"]), db.last_end(w)), ("died", 1, "lost"))
+
+    def test_a_death_that_wrath_and_righteousness_took_back_is_none(self):
+        # OURS, 2026-12-19 12:49:49.360 slain, .844 the game's fire line; ten seconds later a real death. The client's own row counted both.
+        fire = "(MNEM): [explore] [swarm] RIGHTEOUS FIRE -- saved from death (%s); defences up, 5 denizen(s) here -- fighting on."
+        rows = [status(1, 6), {"t": 50.36, "e": "death", "n": 6, "killer": "a dutiful maid"}, {"t": 60.2, "e": "death", "n": 6, "killer": "a roaming bubonis"},
+                rip(150, 6, deaths=2), {"t": 190, "e": "end", "n": 7}]
+
+        def build(*echoes):
+            kept, gone = db.without_saves(rows, [{"t": t, "text": fire % how} for t, how in echoes])
+            wades = db.journal_wades(kept)
+            db.unsaved(wades, gone)
+            return [d["killer"] for d in wades[0]["deaths"]], wades[0]["ripples"][6]["deaths"]
+        self.assertEqual(build((50.84, "the fire line")), (["a roaming bubonis"], 1))
+        self.assertEqual(build(), (["a dutiful maid", "a roaming bubonis"], 2))
+        rows[3] = rip(150, 6, deaths=2)
+        self.assertEqual(build((50.84, "health 54% -> 100% in one prompt")), (["a dutiful maid", "a roaming bubonis"], 2), "a jump of the health is a reading, not the game's line")
+        rows[3] = rip(150, 6, deaths=2)
+        self.assertEqual(build((50.1, "the fire line"), (57.0, "the fire line")), (["a dutiful maid", "a roaming bubonis"], 2), "a line before the death, or long after it, saves nobody")
+
+    def test_the_store_leaves_a_save_out(self):
+        head = "# LEVI decision log | version 4.7.775 | started 2026-12-19 12:40:00 | class Bard\n"
+        t0 = datetime.datetime(2026, 12, 19, 12, 40).timestamp()
+        with tempfile.TemporaryDirectory() as d:
+            for name in ("journal", "decisions"):
+                os.makedirs(os.path.join(d, name))
+            with open(os.path.join(d, "decisions", "2026-12-19_124000_Bard.log"), "w", encoding="utf-8") as f:
+                f.write(head + "12:49:49.844 E (MNEM): [explore] [swarm] RIGHTEOUS FIRE -- saved from death (the fire line); defences up.\n")
+            rows = [status(t0 + 1, 6), {"t": t0 + 589.36, "e": "death", "n": 6, "killer": "a dutiful maid"}, rip(t0 + 700, 6, deaths=1)]
+            with open(os.path.join(d, "journal", "2026-12-19_124000.jsonl"), "w", encoding="utf-8") as f:
+                f.write("".join(json.dumps(r) + "\n" for r in rows))
+            with contextlib.redirect_stdout(io.StringIO()):
+                path = db.build(None, d, offline=True)[0]
+            con = sqlite3.connect(path)
+            try:
+                self.assertEqual((con.execute("select count(*) from deaths").fetchone(), con.execute("select deaths from wades").fetchone(), con.execute("select deaths from ripples").fetchone()),
+                                 ((0,), (0,), (0,)))
+            finally:
+                con.close()
 
     def test_a_life_lost_and_the_ripple_beaten_is_not_the_end(self):
         w = self.one([status(1, 6), {"t": 100, "e": "death", "n": 6, "killer": "a cat"}, rip(150, 6), {"t": 190, "e": "end", "n": 7}])
@@ -1971,6 +2011,105 @@ class KnightSpec(unittest.TestCase):
             self.assertEqual([r[1] for r in con.execute("pragma table_info(ripples)")], ["wade", "ripple", "spec"])
 
 
+BARD = dict(WHO, **{"class": "Bard"})
+
+
+def bard_then_runewarden(first=BARD, then=knight("Sword and Shield")):
+    """The shape of 2026-12-19 and 12-20 (OURS): paused at a boon screen, whose status already names the next ripple (3 here, 15 there), and resumed the next
+    day as another class. Each class fights two ripples."""
+    fought = dict(out=dict(OUT_A, procs={"Legacy": 1, "Tireless": 4}), dodge=1, focus=2, limb={"parry": {"left arm": 1}},
+                  revel={"lines": 1, "cured": 1, "none": 0, "affs": {"asthma": 1}})
+    names = ["Oracle", "Legacy", "Tireless", "Revel in Slaughter"]
+    t, late = TA, TA + 50000
+    return ([{"t": t, "e": "open", "ver": "4.7.857", "who": first}, {"t": t, "e": "start", "who": first}, {"t": t + 0.2, "e": "offer", "at": 0, "b": names}]
+            + [{"t": t + 0.3 + i / 10, "e": "claim", "at": 0, "b": b, "ok": True} for i, b in enumerate(names)]
+            + [status(t + 1, 1, go=False, who=first), status(t + 2, 1, who=first), rip(t + 100, 1, **fought), status(t + 101, 2, who=first), rip(t + 201, 2, **fought),
+               status(t + 203, 3, go=False, who=first), {"t": t + 290, "e": "pause", "n": 3}, {"t": t + 297, "e": "left", "n": 3},
+               {"t": late, "e": "open", "ver": "4.7.857", "who": then}, {"t": late, "e": "start", "paused": True, "who": then},
+               status(late + 5, 3, go=False, who=then), status(late + 10, 3, who=then), rip(late + 110, 3, **fought), status(late + 111, 4, who=then),
+               {"t": late + 211, "e": "death", "n": 4, "killer": "a rat", "who": then}, rip(late + 211, 4, done=False, **fought),
+               {"t": late + 212, "e": "end", "n": 4, "who": then}])
+
+
+class ClassChange(unittest.TestCase):
+    """A wade that begins as a Bard and goes on as another class: each ripple belongs to the class that fought it."""
+    def build(self, rows, query="select ripple, class, spec from ripples order by ripple"):
+        with tempfile.TemporaryDirectory() as d:
+            path = make_db(d, rows)
+            with contextlib.closing(sqlite3.connect(path)) as con:
+                return con.execute(query).fetchall(), con.execute("select class, spec, spec_src from wades").fetchall(), stats.load(path)
+
+    def test_a_ripple_keeps_the_class_that_fought_it(self):
+        ripples, wades, _ = self.build(bard_then_runewarden())
+        # ripple 3 has a Bard's status row, from the boon screen, but a Runewarden fought it
+        self.assertEqual(ripples, [(1, "Bard", None), (2, "Bard", None), (3, "Runewarden", "Sword and Shield"), (4, "Runewarden", "Sword and Shield")])
+        self.assertEqual(wades, [("Runewarden", "Sword and Shield", "log")], "one wade; its own class stays the last one")
+
+    def test_a_knight_that_goes_on_as_a_bard_keeps_the_spec_of_its_ripples(self):
+        ripples, wades, _ = self.build(bard_then_runewarden(knight("Two Handed"), BARD))
+        self.assertEqual(ripples, [(1, "Runewarden", "Two Handed"), (2, "Runewarden", "Two Handed"), (3, "Bard", None), (4, "Bard", None)])
+        self.assertEqual(wades, [("Bard", None, None)], "a Bard has no spec")
+
+    def test_a_ripple_that_the_log_did_not_see_has_the_class_before_it(self):
+        rows = [r for r in bard_then_runewarden() if not (r["e"] in ("status", "rip") and r["n"] == 2)]
+        self.assertEqual([c for _, c, _ in self.build(rows)[0]], ["Bard", "Bard", "Runewarden", "Runewarden"])
+        w = db.history_wades(hist([(7, 1, "Hymn"), (7, 2, "Anvil")], []), {"hymn": EXPORT["hymn"]})[0]
+        self.assertEqual(set(db.classes_of(w).values()), {"Bard"}, "an old wade has one class for all its ripples")
+
+    def test_every_number_of_a_class_is_counted_by_the_ripple(self):
+        data = self.build(bard_then_runewarden())[2]
+        mark = lambda n, sys, kind, what, why="", sent=None: {"wade": 1, "ripple": n, "t": TA + n, "sys": sys, "kind": kind, "what": what, "why": why, "n": 1, "sec": 0.0, "sent": sent}
+        data["decisions"] = [mark(n, "basher", "pick", what) for n, what in ((1, "flick"), (2, "flick"), (3, "slash"), (4, "slash"))] + [mark(4, "basher", "pick", "shield")]
+        data["skips"] = [{"wade": 1, "ripple": 2, "sys": "basher", "name": "flourish", "why": "no Deadly Flourish boon", "n": 1}]
+        data["picks"] = [{"wade": 1, "ripple": n, "pick": "horripilation", "atk": 3, "dmg": 9000, "crit": 0} for n in (1, 2, 3, 4)]
+        got = {
+            "faced": collections.Counter(s[0] for _, _, s, _ in stats.faced_rows(data)),
+            "parries": {r["class"]: r["parry"] for r in stats.parries(data)},
+            "speed": {c: r["ripples"] for c, r in stats.speed(data).items()},
+            "offence": {c: r[0]["n"] for c, r in stats.offence(data).items()},
+            "crit_check": {r["class"]: r["without"] + r["with"] for r in stats.crit_check(data)},
+            "abilities": {c: r["ripples"] for c, r in stats.abilities(data).items()},
+            "procs": {c: r["Legacy"]["procs"] for c, r in stats.procs(data).items()},
+            "boon_lines": {c: r["Tireless"]["ripples"] for c, r in stats.boon_lines(data).items()},
+            "dodges": {c: r["Oracle"]["dodges"] for c, r in stats.dodges(data).items()},
+            "revel": {c: r["ripples"] for c, r in stats.revel_rates(data).items()},
+            "focus": {c: r["ripples"] for c, r in stats.focus_rates(data).items()},
+            "shields": {c: r["ripples"] for c, r in stats.shield_rates(data).items()},
+            "armour": {c: r[0]["n"] for c, r in stats.armour_swap(data).items()},
+            "advisor": {c: r["denial"]["n"] for c, r in stats.advisor_usage(data).items()},
+            "advisor damage": {c: r["damage"][0]["n"] for c, r in stats.advisor_usage(data).items() if r["damage"]},
+        }
+        for name, by in got.items():
+            with self.subTest(name):
+                self.assertEqual(dict(by), {"Bard": 2, "Runewarden": 2})
+        self.assertEqual(stats.abilities(data)["Bard"]["picks"]["flick"]["uses"], 2)
+        self.assertNotIn("slash", stats.abilities(data)["Bard"]["picks"])
+        self.assertEqual(stats.ability_map(data), {"Bard": {"Deadly Flourish": {"picks": ["flourish"], "boost": None}}})
+        # health bars, not health: the wade is among the wades of both classes, so its own maximum divides the damage
+        self.assertEqual({c: round(r["damage"][0]["bars"], 3) for c, r in stats.advisor_usage(data).items()}, {"Bard": 1.111, "Runewarden": 1.111})
+
+    def test_the_specs_of_a_class_count_its_own_ripples(self):
+        rows = bard_then_runewarden(knight("Dual Cutting", "Infernal")) + [dict(r, t=r["t"] + 200000) for r in bard_then_runewarden(knight("Two Handed", "Infernal"), knight("Two Handed"))]
+        specs = stats.spec_table(self.build(rows)[2])
+        self.assertEqual({(s["class"], s["spec"]): s["ripples"] for s in specs}, {("Runewarden", "Sword and Shield"): 2, ("Runewarden", "Two Handed"): 2})
+
+    def test_a_database_from_before_the_column_opens_and_migrates(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = make_db(d, bard_then_runewarden())
+            with contextlib.closing(sqlite3.connect(path)) as con, con:
+                keep = [r[1] for r in con.execute("pragma table_info(ripples)") if r[1] != "class"]
+                con.execute("create table old as select %s from ripples" % ", ".join(keep))
+                con.execute("drop table ripples")
+                con.execute("alter table old rename to ripples")
+            self.assertEqual({c: r["ripples"] for c, r in stats.analyse(path)["speed"].items()}, {"Runewarden": 4}, "no column: the class of the wade")
+            for _ in range(2):
+                with contextlib.redirect_stdout(io.StringIO()):
+                    db.migrate(d)
+                with contextlib.closing(sqlite3.connect(path)) as con:
+                    self.assertEqual(con.execute("select ripple, class from ripples order by ripple").fetchall(), [(1, None), (2, None), (3, None), (4, None)])
+            self.assertEqual({c: r["ripples"] for c, r in stats.analyse(path)["speed"].items()}, {"Runewarden": 4})
+
+
 def clock_of(t):
     return time.strftime("%H:%M:%S", time.localtime(t))
 
@@ -2433,7 +2572,8 @@ class OurHits(unittest.TestCase):
         self.assertEqual(exported["bite/Poison"]["n"], 2, "a switch needs no ten-ripple wait")
         self.assertEqual(exported["bite/Poison"]["share"]["Poison"], .937)
         # A class cannot inherit the Serpent's switches merely by holding the same name.
-        a["data"]["wades"][0]["class"] = "Magi"
+        for row in a["data"]["wades"] + a["data"]["ripples"]:
+            row["class"] = "Magi"
         self.assertEqual(set(stats.offence(a["data"])["Magi"][0]["mix"]), {"base"})
 
     def test_attack_mix_excludes_partial_and_uncounted_ripples(self):
@@ -2459,7 +2599,7 @@ class OurHits(unittest.TestCase):
 
     def test_warmarch_uses_the_proved_bard_refrain_switch(self):
         # basher/002 changes FLICK NOMOS to FLICK PAEAN with Warmarch and names its psychic damage.
-        data = dict(self.data, wades=[dict(w, **{"class": "Bard"}) for w in self.data["wades"]],
+        data = dict(self.data, **{t: [dict(r, **{"class": "Bard"}) for r in self.data[t]] for t in ("wades", "ripples")},
                     boons=[{"wade": 2, "ripple": 1, "boon": "Warmarch"}])
         mix = stats.offence(data)["Bard"][0]["mix"]
         self.assertEqual(set(mix), {"base", "flick paean/Psychic"})
@@ -2478,8 +2618,8 @@ class OurHits(unittest.TestCase):
         # Modelled on D 5173 above (a Psion round, which our Magi logs do not have): the pick name, then a pick named otherwise.
         for what, sent in (("shatter", "queue addclearfull freestand psi shatter #"), ("big hit", "queue addclearfull freestand psi shatter #")):
             data = {"wades": [{"id": 1, "class": "Psion"}], "skips": [], "library": lib,
-                    "decisions": [{"wade": 1, "sys": "basher", "kind": "pick", "what": what, "sent": sent},
-                                  {"wade": 1, "sys": "basher", "kind": "pick", "what": "other", "sent": "queue addclearfull freestand psi weave #"}]}
+                    "decisions": [{"wade": 1, "ripple": 1, "sys": "basher", "kind": "pick", "what": what, "sent": sent},
+                                  {"wade": 1, "ripple": 1, "sys": "basher", "kind": "pick", "what": "other", "sent": "queue addclearfull freestand psi weave #"}]}
             self.assertEqual(stats.ability_map(data), {"Psion": {"Mindbreak": {"picks": [what], "boost": 500}}}, what)
 
     def test_uses_a_ripple_a_minute_and_damage_share_of_each_pick_and_boon(self):
@@ -3204,12 +3344,14 @@ class StatPoolClaims(unittest.TestCase):
         self.assertEqual(c["Indomitable"]["pools"], {"maxhp": {"per_point": 670, "claims": 1}})
 
     def test_all_positive_stat_boons_in_the_seed_have_points_without_invented_health(self):
-        expected = {"Elder Wisdom", "Fury of Ages", "Good Jera", "Heroic Strength", "Indomitable",
+        # Fleshy Growth (v4.7.852) gives its point only while the bulk is up, as Fury of Ages does; a claim without it changes no maximum: no sample.
+        expected = {"Elder Wisdom", "Fleshy Growth", "Fury of Ages", "Good Jera", "Heroic Strength", "Indomitable",
                     "Meathead", "Offspring's Error", "Poindexter", "Providence", "Rose of Pain", "Serpentine",
                     "Snowflake", "Strength of Lessers", "Sprightly", "Elusive Foolery", "Wisdom of Aeloratha"}
         catalogue = stats.stat_boons()
         self.assertEqual(set(catalogue), expected)
         self.assertEqual(catalogue["Good Jera"]["stats"], {"strength": 1, "constitution": 1})
+        self.assertEqual(catalogue["Fleshy Growth"]["stats"], {"constitution": 1})
         self.assertEqual(catalogue["Wisdom of Aeloratha"]["stats"], {"constitution": 2, "intelligence": 2})
 
 

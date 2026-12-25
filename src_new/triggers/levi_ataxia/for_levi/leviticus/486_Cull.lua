@@ -33,7 +33,7 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^You lay into (\w+) with a vicious blow from Agith'maal's ire\.$
+- pattern: ^You lay into (\w+) with an? \w+ blow from .+\.$
   type: 1
 ]]--
 

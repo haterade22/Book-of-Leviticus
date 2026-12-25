@@ -15,9 +15,9 @@ packageName: ''
 
 if target_calling then
 	target_calling = false
-	send("pt Target calling disabled.")
+	if partyrelay ~= false then send("pt Target calling disabled.") end
 else
 	target_calling = true
-	send("pt Target calling has been enabled.")
+	if partyrelay ~= false then send("pt Target calling has been enabled.") end
 end
 ataxiaEcho("Calling our targets to the party: " .. (target_calling and "<green>ON<NavajoWhite>, until you type it again or restart Mudlet." or "<red>OFF"))

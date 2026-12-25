@@ -133,6 +133,17 @@ local ok, err = pcall(function()
         expect(table.concat(names, ",")).toBe(table.concat(want[d], ","))
       end
     end)
+
+    -- 2026-12-21_094634_Runewarden.log, rows 74566, 82069 and 91536 (OURS): the game's other word for prone.
+    it("a prone that we missed is no clean answer: `sprawled on the ground.` too", function()
+      ataxia.afflictions = {}
+      local n, hidden = ataxia_diagnoseAnswer({ "sprawled on the ground." })
+      expect(n).toBe(1); expect(hidden[1]).toBe("prone")
+      ataxia.afflictions = { prone = true }
+      expect((ataxia_diagnoseAnswer({ "sprawled on the ground." }))).toBe(0)
+      ataxia.afflictions = {}
+      expect((ataxia_diagnoseAnswer({ "bleeding for 10 health.", "weakened by the residual power of the Eye of Proteus (6)." }))).toBe(0)
+    end)
   end)
 
   describe("1. a gmcp Remove of a hidden affliction lowers the count (004 lostAff -> 022)", function()

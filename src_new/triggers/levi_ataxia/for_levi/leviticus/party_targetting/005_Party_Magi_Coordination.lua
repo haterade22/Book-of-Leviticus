@@ -55,6 +55,16 @@ local tgt = matches[3]
 -- `addclearfull` emptied every queue: at 11:04:28 it deleted the bloodboil that was to cure us.
 if ataxia_isFriend and ataxia_isFriend(tgt) then return end
 
+-- 2026-12-24. "Name: transfixed" is also how a mate says that WE are: never at ourselves. And for every player but Leviticus a call opens no
+-- fight: only at the target or a listed enemy, and not in a hunt. One line of a hunting party made a Magi attack a stranger.
+if tgt:lower() == tostring(gmcp.Char.Name.name):lower() then return end
+if not ataxia_isMaintainer() then
+  if ataxiaBasher and ataxiaBasher.enabled then return end
+  local low, known = tgt:lower(), type(target) == "string" and target:lower() == tgt:lower()
+  for _, foe in pairs(ataxiaTemp and ataxiaTemp.enemies or {}) do known = known or type(foe) == "string" and foe:lower() == low end
+  if not known then return end
+end
+
 if matches[1]:lower():find("unblind") then
   send("queue addclear freestand cast transfix " .. tgt)
 else

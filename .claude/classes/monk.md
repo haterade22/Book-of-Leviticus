@@ -167,7 +167,7 @@ summary: "For group fights (the user, 2026-10-27: 'a pure damage route for group
   for damage. If we cannot mind crush then kai choke. No combos in srd as, once again it is for damage.'
   One `queue addclear free` round: combatQueue() + [assess, Health Inspector only, before the attack since wave B3] + the attack"
 order:
-  - "DISPATCH when 006's checkDispatchReady (INCAPACITATE on a Mhaldorian), any form, no assess"
+  - "DISPATCH when 006's checkDispatchReady (INCAPACITATE on a citizen of our own city), any form, no assess"
   - "`combo <t> crescent` ALONE, only if already in Maelstrom, with her prone and known at half health or less
     (a kill the user said yes to). The route never moves to Maelstrom"
   - "Not in Rain: `wield <staff id>;adopt rain form`, alone. It needs no kata and spends about 4.1 s of balance,
@@ -474,7 +474,7 @@ kill_condition_check: |   # 006's shikudo.checkDispatchReady (006:99-105): the g
   shikudo.has("prone")
   AND (lb[target].hits["head"] >= 100 OR shikudo.has("damagedhead"))   -- shikudo.headDamaged()
   AND (shikudo.has("crushedthroat") OR shikudo.has("damagedwindpipe"))
-  -> DISPATCH (INCAPACITATE on a Mhaldorian)
+  -> DISPATCH (INCAPACITATE on a citizen of our own city)
   -- v4.7.420: no leg term. It demanded a leg at 100%, which blocks a legal Dispatch once she
   -- restores her legs; the logged kill went out with the kicked leg at 8.4% (attacker :2654, :2664).
   -- shikudo.has reads haveAff (V3), else tAffs.
@@ -741,16 +741,19 @@ finisher_options:
 
 ## Bashing (PvE)
 ```yaml
-# Entry point: ataxiaBasher_monkBashing2 (basher/002_Class_Bashing.lua). Spec resolved from
-# charstats: Tekura if vitals.stance present, else Shikudo if vitals.form present.
+# Entry point: ataxiaBasher_monkBashing2 (basher/002_Class_Bashing.lua). Tekura or Shikudo: ataxiaBasher_monkSchool (2026-12-24): a stance or a form that
+# stands now; else the game's skill list of this session; else the row "Stance: None" (Tekura); else the last form (Shikudo).
 tekura_attack: "unwield all; combo <tar> sdk ucp ucp"   # rhk instead of sdk when shieldbreak needed
 shikudo_attack: "per-form COMBOs via shikudoBashCombo, riding Willow(leaveAt 9) -> Rain(5) -> Oak(5)"
+# NO FORM (2026-12-24): after a death or CLASS SWITCH a Shikudo Monk has no form and each combo is refused ("You are not in a Shikudo form - you cannot
+# perform a combination.", trigger 168_Shikudo_No_Form). The round is then ADOPT RAIN FORM alone, again each round until a form is up (`shikudoBashCombo`);
+# the start of the basher wields `shikudo.staffRef()`, not the bare word "staff", which took an illusion staff. What GMCP's Form row says then: OPEN (953).
 shikudo_notes: "inline TRANSITION suffix on the combo; shatter variant for shieldbreak. leaveAt is read BEFORE the combo, so Willow leaves at a chain of 12 after it (policy, kb/CONFLICTS.md #8). When it queues a transition it zeroes ataxia.vitals.kata at once: charstats still shows the old kata for a tick, and without the zero the next prompt would append a second transition that the new chain of 3 refuses. A refused transition costs only the form change; the game keeps the chain (v4.7.68's 'fail loop' story was retracted in v4.7.69). These PvE literals (SHIKUDO_BASH_ROTATION) are separate from the PvP skata caps on purpose"
 transmute_gapfiller: "transmute to top up HP ONLY when sip balance is down and HP <= transmuteat (default 70)"
 transmute_sharp_mind: "with the Sharp Mind boon, in the tower: a plain top-up at HP <= sharpmindat (default 90), sip balance ignored; floor + transmuteto unchanged (v4.7.320)"
 crushbash: "if ataxia.settings.crushbash set, sends 'mind crush <target>' instead"
 int_monk_round: "v4.7.457-459 (ataxiaBasher_monkIntRound): an int monk sends ONE eq attack a round and NO balance combo -- Spirit Rend > Kai Unleashed choke (KAI CHOKE only with that boon) > 'mind crush <tar>' (150 mana, 3.40s eq). No numb refresh (Senseless Flurry speeds balance). Int spec = `bash mindcrush auto|on|off` (ataxiaBasher.monkMindCrush; auto = intelligence > strength from STAT AND the QUICK-WITTED trait -- user: quick-witted is the eq build, NIMBLE the balance build; either unread = off). No eq gate: the freestand queue waits for equilibrium"
-int_monk_form: "an int monk always bashes in RAIN (Shikudo) or DRAGON stance (Tekura): bash start sends 'adopt rain form' / 'drs' (genrunning/003), and when GMCP shows another the round puts it back: 'drs' in front of the attack, 'adopt rain form' as a round of its own, because ADOPT spends balance and MIND CRUSH needs balance up (the user, 2026-11-02). A shielded round or mana under the manause floor swings the balance combo (shatter / rhk); SHIKUDO_INT_ROTATION keeps it from leaving Rain (outside Rain it moves toward it at kata 5)"
+int_monk_form: "an int monk always bashes in RAIN (Shikudo) or DRAGON stance (Tekura): bash start sends 'adopt rain form' / 'drs' (genrunning/003), and when GMCP shows another the round puts it back, as a round of its own: ADOPT and DRS spend balance and MIND CRUSH needs balance up (the user, 2026-11-02; DRS too since 2026-12-24: 2.00 s, BASE). A shielded round or mana under the manause floor swings the balance combo (shatter / rhk); SHIKUDO_INT_ROTATION keeps it from leaving Rain (outside Rain it moves toward it at kata 5)"
 shield: "Monk never spends rage on Splinterkick (spk) to raze - both specs break denizen shields free (shatter / rhk)"
 
 # Battlerage (ataxiaBasher_monkBattlerage). Kit: SBP 14 (small dmg), MIND SCRAMBLE 22 (Clumsy),
@@ -761,6 +764,30 @@ battlerage_priority:
   3: "MIND SCRAMBLE -> Clumsy (mob misses ~33%) with surplus rage (>=22)"
   note: "MIND BLAST deliberately not prioritised (its bonus wants Weakness/Sensitivity, not in Monk kit)"
 ```
+
+### Ready for a wade (2026-12-24, board q34)
+Checked by four readers against the code, the game's records and our logs; each finding was read again by a second one. What LEVI does for a Monk now, beyond the table above:
+- **The kept hit of a hit and run belongs to the form of now** (`ataxiaBasher_monkKept`, asked by `ataxiaBasher_refreshHit`). The hit was kept as text. A Rain combo that ends with
+  `transition oak` leaves us in Oak, where the game refuses the Rain combo: up to 13 trips into a deadly room without one blow. A round that only takes a form or a stance is no hit at all.
+- **The staff.** The form outlasts the staff. "You may not carry out a combination utilising Shikudo strikes without the required staff." (trigger 794) puts `wield <staff>;` in front of
+  each combo for 20 s. Refused again behind that wield, the id is the wrong item, and `shikudo.staffRefused` forgets it: at once when the game's item list says that this staff is in our
+  hand, else after three refusals (stupidity can eat the wield). Not with an arm out, and not under stupidity.
+- **The stance of a Tekura Monk.** With none (a death, a CLASS SWITCH) the round is `scs` alone until it ran (`monkStanceRound`; 2.00 s of balance, BASE), not in a pull or an escape. A stance
+  that you take in a fight stays; the start of the basher still sends `scs` (`drs` with intelligence) when you stand in another one (`genrunning/003` `basher_engaged`). An int Monk only ever takes Dragon.
+- **Spirit Rend and the Kai Unleashed choke** ride each rebuild of the round until they ran (`pieceDue`). Stamped at the first build, they were deleted from the queue 0.3 s later.
+- **The boon advisor** counts Way of The Empty Hand for Tekura and Way of The Long Staff for Shikudo as strong (25% on the whole combo), the other one as bad (`M.waySynergy`).
+- **The wade log** counts both punches of a Tekura combo and a MIND CRUSH as attacks: their cost line does not stand at the end (`costBeforeHit`, `mnemosyne/020`).
+
+**Before the wade, by hand:** `defup tek` or `defup shi` (one Monk, two profiles: `gowade` keeps the last one). `aconfig pvedefs add mindnet` and `aconfig pvedefs add kaitrance` if you want
+them in the tower: both cost mana all the time. `bash mindcrush auto|on|off` picks the int round.
+
+**Known, not built (each LOW, or it needs a line of the game):**
+- With both arms broken a strength Monk repeats the combo that the game refuses. Whether MIND CRUSH goes then is UNVERIFIED (the record's `Requires arms: 0` is a default value).
+- A wrong staff in the weapon slot `staff2`, and a real one whose name holds neither "oak" nor "willow": the wrong one can come back after each refusal, and every second combo is refused
+  (a probe with the real code; that the game reports the staff that a wield puts away is ASSUMED). `skstaff <item>` ends it.
+- The Culling Blade branch can take the rage that TNK wanted. In aeon the keepers of deafness and blindness still send.
+- **KAI HEAL** (21 kai, 3.00 s of equilibrium, BASE; it healed 64% of maximum health once, ANOTHER PLAYER, Elmer, 2026-11-01) and **KAI BURST** (fills the kai to a little under half, once in 90 s, 3.00 s, BASE) could be a second
+  heal in the tower. Whether a Monk has kai there is not known: live check 945.
 
 ## Fighting Against This Class
 ```yaml
@@ -953,7 +980,7 @@ files:
 # Dispatch behaviour specifics (006, live)
 dispatch_specifics:
   round: "shikudo.buildRound() (006:1329) returns cmd, kind, transition and NEVER sends: kind 'dispatch'
-    ('wield <staff>;dispatch <t>', no ASSESS), 'incapacitate' (the same, on a Mhaldorian), 'shatter'
+    ('wield <staff>;dispatch <t>', no ASSESS), 'incapacitate' (the same, on a citizen of our own city), 'shatter'
     ('wield <staff>;combo <t> shatter <kick>;assess <t>') or 'combo' ('wield <staff>;combo <t> <strikes>
     [transition <form>];assess <t>'); nil with no target. It chooses the strikes first and judges the
     inline transition on their count. It never calls combatQueue(): shikudo.dispatch() (006:1361) calls
@@ -975,9 +1002,9 @@ dispatch_specifics:
     needs a fresh manual ASSESS or the server's IRE.Target hpperc (013)"
   target_guard: "v4.7.456: shikudo.guardTarget (006) refuses a target that died in the last 6 s (401, 795)
     unless the room shows it again, and a combo at a target not in ataxia.playersHere; 006, 007, 011, 013"
-  mhaldorian_safety: "On a Mhaldorian target (the NDB city, shikudo.targetIsMhaldorian, 006:153), sends INCAPACITATE
+  citizen_safety: "On a citizen of our own city (gmcp city against the NDB city, shikudo.targetIsOwnCitizen, 006), sends INCAPACITATE
     instead of DISPATCH (friendly-fire safety, 006:1585-1588; srd too, 013:151). It read a global tCity that nothing
-    ever set until 2026-11-08, so a Mhaldorian was always DISPATCHED. A target the NDB has not gathered is dispatched"
+    ever set until 2026-11-08, so a citizen was always DISPATCHED; until 2026-12-24 it named Mhaldor for a player of any city. A target the NDB has not gathered is dispatched"
   shield: "If target shielded (tAffs.shield), SHATTER inside the combo (006:1593-1594)"
   kai_surge: "006 never sends KAI SURGE. Only TK6 sends a surge automatically; 007's kai ability is KAI CHOKE, its kill (v4.7.420)"
 
@@ -1975,6 +2002,23 @@ BOONS row or an `(ECHO)` row. **Tower-gated as well as boon-gated**: outside the
 refilling anything. (The registry clears its flags at the run start since v4.7.351, and on the way out of the tower
 since 2026-12-16: mnemosyne/004 `M.clearTowerFlags`.) `ataxia.settings.sipping.sharpmindat` tunes the threshold.
 
+**Also while no round goes (v4.7.858).** An escape, the swarm hold, a last stand and danger "wait" hold the round, so its transmute never went when our health was low. `ataxiaBasher_monkTransmuteNow`
+(basher/002, asked by basher/024 before every hold) sends the same order by the same rule, once a second, when balance and equilibrium have been up and our body free for 0.5 s (`ataxiaBasher_queueRested`): the game
+runs what waits in its queue in the moment the balance returns, a round with its own transmute or a step out. Not tried live yet (live check 956). The Hunter's Avatar round (basher/001 `lycRiders`) replaces the class round and
+carries it too since then.
+
+**Next door to a corrupted priest it leaves 62% mana (v4.7.859).** His blow kills under half mana, so the way in waits for 60% (`mnemosyne/032` `P.waits`), while a transmute next door went down to
+the floor of 56%: each trip then waited for a mana elixir. Where no denizen is and a priest can come, `P.restKeep` gives the line: the bar of the wait and one FOCUS (2%) more. Under it only what
+brings our health to 50%, for that goes first at the elixirs too. With Savant the floor (65%) is the higher one and stays. **The same under Haemophiliac: counted, not built (2026-12-24).** That wait asks for 90%
+health and 95% mana (`mnemosyne/008`), and a transmute at 70% health and full mana goes down to about 41% (one reader, UNCHECKED). No Monk wade of ours has a record that names the affixes, so the count is of
+the other classes (OURS, the decision logs of four Runewarden and Serpent wades, one script): the affix stood in 25 of 874 recorded ripples; of 117 rests under it ONE had health at 70% or less, where a transmute
+goes; 112 waited for mana all the same, 8.1 s in the middle, because clotting had spent it (mostly 45 to 60% at the start). With Sharp Mind the line is 90% health: not counted. Look again after a Monk's wade with this affix.
+
+**Font of Creation (v4.7.858).** There the lower share of health and mana is our life, so mana goes into health only until the two are equal. The old rule took that life from 40% to 30%.
+
+**No limit of 1,000.** The wiki's syntax is `TRANSMUTE <0-1000>`, the game's AB says `<amount>`. One of 1,065 gave 1,065 health for 1,065 mana with the balance kept (ANOTHER PLAYER, 2026-10-11), and one of ours about 2,170
+(OURS, 2026-11-23 11:15:10).
+
 ## `sr` routing (v4.7.382, v4.7.456, 2026-12-08)
 `sr` as a Monk calls `shikudoLock.dispatch()` (007_CC_Shikudo_Lock) by name; with an ally known it gives the group
 truelock engine's piece first (wave B3, "Group truelock on the engine (`sr`)"). The group damage
@@ -1982,8 +2026,8 @@ route (013, v4.7.456) is the separate alias `srd` (user: "sr should be lock, srd
 damage"). `shikudolock()` (007) only wraps it.
 A Tekura `Stance` charstat sends `sr` and `srd` to the Tekura group round (below); until 2026-12-08 they echoed
 and did nothing. The test is `zz`'s (alias 152, and the basher, `002_Class_Bashing`): the vitals tick resets
-`ataxia.vitals.stance` (`update_stuff/004_ataxia_Vitals_Update`), while `ataxia.vitals.form` is saved and never
-cleared, so a Tekura monk who was once Shikudo still has a form. No stance and no form: both send nothing and
+`ataxia.vitals.stance` (`update_stuff/004_ataxia_Vitals_Update`), while `ataxia.vitals.form` is saved and cleared
+only by a class change (to "None", since 2026-12-24), so a Tekura monk who was once Shikudo still has a form. No stance and no form: both send nothing and
 say why: "take a Tekura stance (or a Shikudo form)" once the charstats were read this session (`ataxiaTemp.kaiAt`;
 the saved `stance = false` says nothing before that), else "read yet". Else the Shikudo routes need the `Form` charstat.
 

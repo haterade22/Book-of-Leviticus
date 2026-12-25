@@ -32,7 +32,7 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^Whispering a prayer to the \w+ \w+, you draw Blazing Flames and unleash a slash towards \w+'s (left leg|right
+- pattern: ^Whispering a prayer to the \w+ \w+, you draw .+ and unleash a slash towards \w+'s (left leg|right
     leg|left arm|right arm|head|torso)\.$
   type: 1
 - pattern: '1'

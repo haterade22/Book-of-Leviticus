@@ -54,7 +54,69 @@ function ataxia_loginTarget()
   if target == nil or target == "" then target = "Nobody" end
 end
 
+-- The defence profile of a class at the login (2026-12-24). The names in levilogin are those of Leviticus's profiles. Everybody else
+-- got "That profile does not exist." and "That is not a valid defup profile!" at each login, and none of their defences. Now, without a
+-- profile of that name: the one last raised as this class (ataxia_classProfile), else the one that was on at the logout, unless it is
+-- known as another class's (a class change in another client: raising it would also store it for this class) or as another character's
+-- (`currentOf`: one save serves every character of the Mudlet profile). Leviticus gets his names only, as before.
+-- `only` = the branches that never sent the switch line. `cls` = the class when GMCP can still name the old one (trigger 021).
+-- Returns the profile, or nil: ataxia_loginProfileHint then says what to type.
+local loginAsked = false
+function ataxia_loginProfile(name, only, cls)
+  loginAsked = true
+  local d = ataxia.settings and ataxia.settings.defences or {}
+  local lists = d.defup or {}
+  local function raise(profile)
+    ataxiaTemp.defupClass = cls -- for the store in systemDefup
+    expandAlias("defup " .. profile)
+    ataxiaTemp.defupClass = nil
+  end
+  if lists[name] then
+    if not only then expandAlias("defswitch " .. name) end
+    raise(name)
+    ataxiaTemp.loginProfile = name
+    return name
+  end
+  if ataxia_isMaintainer() then -- his names only; one line, or a renamed profile leaves him without defences and nothing says so
+    ataxiaEcho("No defence profile " .. tostring(name) .. ": nothing raises your defences.")
+    return nil
+  end
+  local class = cls or (gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class)
+  local mine = class and ataxia_classProfile and ataxia_classProfile(class) or nil
+  if not mine and lists[d.current or ""] and (d.currentOf == nil or d.currentOf == ataxia_myName()) then
+    mine = d.current
+    for other, p in pairs(d.lastByClass or {}) do if p == mine and other ~= class then mine = nil break end end
+  end
+  if mine then raise(mine) end
+  ataxiaTemp.loginProfile = mine
+  return mine
+end
+
+-- The end of the login. A class with no branch above (a Magi, a Priest) raises its profile here; not for Leviticus, who raises those by
+-- hand. Then one line for a player whose defences nothing raises: no profile at all, or none known for this class.
+function ataxia_loginProfileHint()
+  local d = ataxia.settings and ataxia.settings.defences
+  if not (d and type(d.defup) == "table") then return false end
+  if not loginAsked and not ataxia_isMaintainer() then ataxiaTemp.loginProfile = ataxia_loginProfile("", true) end
+  if next(d.defup) ~= nil then
+    if ataxiaTemp.loginProfile or ataxia_isMaintainer() then return false end
+    local class = gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class
+    ataxiaEcho("I know no defence profile for " .. tostring(class) .. " yet. Raise one with <green>defup <profile><NavajoWhite>: I remember it for this class.")
+    return true
+  end
+  ataxiaEcho("You have no defence profile, so nothing raises or keeps your defences. Make one: <green>aconfig profile create hunt<NavajoWhite>, "
+    .. "<green>defswitch hunt<NavajoWhite>, then click your defences in <green>defs valid<NavajoWhite>.")
+  return true
+end
+
 function levilogin()
+loginAsked, ataxiaTemp.loginProfile = false, nil
+ataxiaTemp.senseTries = nil -- another character has other skills (deffing/007)
+local who = ataxia_myName()
+if who ~= "Someone" then -- the game has named the character
+	if ataxiaTemp.loginName and ataxiaTemp.loginName ~= who and ataxiaBasher_deckForget then ataxiaBasher_deckForget() end
+	ataxiaTemp.loginName = who
+end
 -- First, so nothing below can stop it: the link is back, and which set the server is on is not known.
 if ataxia_prioLoginStart then ataxia_prioLoginStart() end
 if ataxia_prioDeferredClear then ataxia_prioDeferredClear() end
@@ -69,6 +131,7 @@ ataxiaToggle("on")
 ataxia.defences = {}
 ataxia.afflictions = {}
 ataxia.vitals = {}
+ataxiaTemp.hellforge = nil -- the channels of an Infernal's armour (basher/005): ataxiaTemp outlives a login, and nothing says that they do
 -- The knight weapon-spec wield branches below run synchronously, BEFORE the first gmcp.Char.Vitals
 -- event repopulates ataxia.vitals.knight via ataxia_Vitals_Update. Seed it now from the live
 -- charstats (order-independent scan, replacing the old positional charstats[3]/[4] reads) so those
@@ -210,12 +273,10 @@ if gmcp.Char.Status.class == "Depthswalker" then
 end
 
 if gmcp.Char.Status.class == "Monk" then
-if gmcp.Char.Vitals.charstats[4]:find("Stance") == 1 then
-expandAlias("defswitch tek")
-expandAlias("defup tek")
+if (ataxiaBasher_monkSchool and ataxiaBasher_monkSchool()) == "tekura" then -- not the fourth row: with fewer rows it stopped the whole login here
+ataxia_loginProfile("tek")
 else
-expandAlias("defswitch shi")
-expandAlias("defup shi")
+ataxia_loginProfile("shi")
 -- v4.7.456: the staff's item id, not the bare keyword "staff", which can wield an illusion staff
 -- (shikudo.staffRef, shikudo/006). With no id known yet it is still "staff".
 send("wield "..((shikudo and shikudo.staffRef) and shikudo.staffRef() or ataxia.getWeapon("staff2")))
@@ -224,15 +285,13 @@ end
 end
 
 if gmcp.Char.Status.class == "Psion" then
-expandAlias("defswitch psion")
-expandAlias("defup psion")
+ataxia_loginProfile("psion")
 send("wield shield")
 ataxia_loginCuringsetNormal()
 end
 
 if gmcp.Char.Status.class == "Bard" then
-expandAlias("defswitch bard")
-expandAlias("defup bard")
+ataxia_loginProfile("bard")
 send("wield left rapier;wield right lyre")
 send("compose paean sonata scherzo maqam prelude")
 ataxia_loginCuringsetNormal()
@@ -240,22 +299,19 @@ end
 
 
 if gmcp.Char.Status.class == "Apostate" then
-expandAlias("defswitch apoo")
-expandAlias("defup apoo")
+ataxia_loginProfile("apoo")
 send("wield right shield;summon baalzadeen;summon daegger")
 ataxia_loginCuringsetNormal()
 end
 
 if gmcp.Char.Status.class == "Blademaster" then
-expandAlias("defswitch bm")
-expandAlias("defup bm")
+ataxia_loginProfile("bm")
 send("unwield left;unwield right;sheathe blade")
 ataxia_loginCuringsetNormal()
 end
 
 if gmcp.Char.Status.class == "Serpent" then
-expandAlias("defswitch serp")
-expandAlias("defup serp")
+ataxia_loginProfile("serp")
 send("wield right dirk;wield left shield")
 ataxia_loginCuringsetNormal()
 end
@@ -263,30 +319,26 @@ end
 if gmcp.Char.Status.class == "Runewarden" then
   if ataxia.vitals.knight == "Dual Blunt" then 
     send("wield left "..ataxia.getWeapon("mstar1").."; wield right "..ataxia.getWeapon("mstar2"))
-    expandAlias("defswitch rdwb")
-    expandAlias("defup rdwb")
+    ataxia_loginProfile("rdwb")
   end
 
   if ataxia.vitals.knight == "Sword and Shield" then 
     send("wield left longsword;wield right shield")
     send("queue add free empower priority set isaz sleizak inguz")
-    expandAlias("defswitch rdwc")
-    expandAlias("defup rdwc")
+    ataxia_loginProfile("rdwc")
     end
 
   if ataxia.vitals.knight == "Dual Cutting" then 
     send("wield left "..ataxia.getWeapon("weapon1")..";wield right "..ataxia.getWeapon("weapon2"))
     send("empower priority set isaz sleizak kena")
-    expandAlias("defswitch rdwc")
-    expandAlias("defup rdwc")
+    ataxia_loginProfile("rdwc")
   end
 
 
   if ataxia.vitals.knight == "Two Handed" then 
     send("wield bastard")
     send("empower priority set isaz sleizak tiwaz")
-    expandAlias("defswitch rdwc")
-    expandAlias("defup rdwc")
+    ataxia_loginProfile("rdwc")
     end
 send("falcon recall")
 end
@@ -294,55 +346,53 @@ end
 if ataxia_isClass("infernal") then
 	if ataxia.vitals.knight == "Sword and Shield" then 
   send("wield left longsword;wield right shield")
-  expandAlias("defswitch isnb")
-  expandAlias("defup isnb")
-  send("mastery on;hyena recall;order hyena follow me")
+  ataxia_loginProfile("isnb")
+  send("hyena recall;order hyena follow me")
   end
   if ataxia.vitals.knight == "Dual Blunt" then 
     send("wield left "..ataxia.getWeapon("mstar1").."; wield right "..ataxia.getWeapon("mstar2"))
-    expandAlias("defswitch idwb")
-    expandAlias("defup idwb")
+    ataxia_loginProfile("idwb")
   end
 if ataxia.vitals.knight == "Dual Cutting" then 
     send("unwield left;unwield right;wield left "..ataxia.getWeapon("weapon1").."; wield right "..ataxia.getWeapon("weapon2"))
-    expandAlias("defswitch idwc")
-    expandAlias("defup idwc")
+    ataxia_loginProfile("idwc")
+    send("mastery on") -- WEAPONMASTERY of Dual Cutting alone (ABADMIN 553); it stood in the branch of Sword and Shield (2026-12-24)
 end
 if ataxia.vitals.knight == "Two Handed" then 
   send("wield bastard")
-  expandAlias("defswitch i2h")
-  expandAlias("defup i2h")
+  ataxia_loginProfile("i2h")
   send("hyena recall;order hyena follow me")
   end
-  tempTimer(20, [[send("wear armour;hellforge channel relentless;hellforge channel conqueror")]])
+  -- Which channels the armour holds is the player's own choice, and each costs balance (3 s BASE, kb/classes/infernal.md).
+  tempTimer(20, ataxia_isMaintainer() and [[send("wear armour;hellforge channel relentless;hellforge channel conqueror")]] or [[send("wear armour")]])
   send("queue add freestand hyena recall")
 end
 
 if  gmcp.Char.Status.class == "earth Elemental Lord" then
-expandAlias("defup earthlord")
+ataxia_loginProfile("earthlord", true)
 tempTimer(20,[[send("terran tremorsense")]])
 end
 if ataxia_isClass("Silver Dragon") then
-	expandAlias("defup dragon")
+	ataxia_loginProfile("dragon", true)
 end
 if ataxia_isClass("Blue Dragon") then
-	expandAlias("defup dragon")
+	ataxia_loginProfile("dragon", true)
 end
 if ataxia_isClass("Golden Dragon") then
-	expandAlias("defup dragon")
+	ataxia_loginProfile("dragon", true)
 end
 if ataxia_isClass("Red Dragon") then
-	expandAlias("defup dragon")
+	ataxia_loginProfile("dragon", true)
 end
 if ataxia_isClass("Green Dragon") then
-	expandAlias("defup dragon")
+	ataxia_loginProfile("dragon", true)
 end
 if ataxia_isClass("Black Dragon") then
-	expandAlias("defup dragon")
+	ataxia_loginProfile("dragon", true)
 end
 
 if ataxia_isClass("Earth Lord") then
-	expandAlias("defup earth")
+	ataxia_loginProfile("earth", true)
 end
 
 
@@ -370,6 +420,12 @@ end
 
 tempTimer(7, [[ sendAll("allies", "enemies") ]])
 
+ataxia_loginProfileHint()
+-- A save from before 2026-12-24 can hold the ;; that the setup page called the default: said at the login, else only a new choice hears it.
+if (ataxia.settings.separator or ";") ~= ";" and leviSetup and leviSetup.SEPARATOR_WARNING and not ataxiaTemp.separatorSaid then
+	ataxiaTemp.separatorSaid = true
+	ataxiaEcho("Your separator is " .. ataxia.settings.separator .. ". " .. leviSetup.SEPARATOR_WARNING)
+end
 raiseEvent("logged in")
 
 -- Last, after the branches above have sent their switch to normal.

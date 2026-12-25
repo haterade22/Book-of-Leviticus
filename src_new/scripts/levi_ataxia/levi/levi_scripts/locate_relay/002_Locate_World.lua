@@ -51,7 +51,13 @@ function lw.beginWhob()
     lw.whobNames[name:lower()] = name
   end
   lw.whobActive = true
-  send("config pagelength 250")
+  -- The page length is the player's own (2026-12-24): we answer each page (ataxia_readPages, 038). Without the "Total:" row the names that
+  -- we have read count, and FARSEE asks for the others.
+  ataxia_readPages("who b world", 10, function()
+    cecho("<cyan>[Locate] <yellow>WHO B did not come to its end: I go on with the part that I read.\n")
+    lw.whobFinish()
+  end)
+  if ataxia_isMaintainer() then send("config pagelength 250") end
   tempTimer(0.2, function()
     send("who b")
   end)
@@ -91,7 +97,8 @@ end
 function lw.whobFinish()
   if not lw.whobActive then return end
   lw.whobActive = false
-  send("config pagelength 30")
+  ataxia_pagesRead("who b world")
+  if ataxia_isMaintainer() then send("config pagelength 30") end
 
   local newQueue = {}
   for _, name in ipairs(lw.queue) do
@@ -253,6 +260,7 @@ function lw.finish()
   end
   cecho("<green>================================\n")
 
+  if not LocateSystem.mayRelay() then return end
   local ptParts = {}
   table.insert(ptParts, "pt World Locate -")
   for _, city in ipairs(cityOrder) do
@@ -285,6 +293,7 @@ function lw.outputLocation(label, data)
     local names = rooms[room]
     cecho("<white>  " .. room .. ": (" .. #names .. ") " .. table.concat(names, ", ") .. "\n")
   end
+  if not LocateSystem.mayRelay() then return end
   local ptParts = {}
   table.insert(ptParts, "pt [" .. label .. "] (" .. #data.names .. ") - " .. LocateSystem.formatNameList(data.names))
   for _, room in ipairs(order) do

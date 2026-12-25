@@ -11,10 +11,10 @@ code:
 last_verified: 2026-12-24
 ---
 
-# Boon texts that our shipped list does not have
+# Boon texts that our shipped list did not have: where each one comes from
 
 The shipped list is `M.BOON_SEED` (`010_Boon_Seed.lua`). Of the boon names that our code, the news and the tower's lists know, **59 real boons had no text there
-on 2026-12-24 (v4.7.848)**. 57 have a text below, 2 were not found. The texts are the game's words. A text of Season 2 can have other numbers now:
+on 2026-12-24 (v4.7.848)**. 57 have a text below and are in the list since ledger task T107, 2 were not found. The texts are the game's words. A text of Season 2 can have other numbers now:
 `BOON CONTEMPLATE` in a wade, on a boon that is on offer, is the only proof. The game answers for no other boon.
 
 | Where the text comes from | Boons | Confidence |
@@ -25,7 +25,8 @@ on 2026-12-24 (v4.7.848)**. 57 have a text below, 2 were not found. The texts ar
 | Only the public catalogue (a player's site), all seen last in Season 2 | 35 | **SINGLE** |
 | Not found | 2 | -- |
 
-No text of the last three groups may carry a number in our code without its mark: a fact that code acts on needs a source of the game or of ours (`kb/README.md`).
+In the shipped list a text of the last two groups has the mark `single = true` (39 rows): `mnem boondb` says it beside the text, and nothing of the row goes to the run tracker, until the
+game or the tracker's list of this season gave a text (`M.boonTextSingle`). The nine boons that came with Season 3 have `since = 3`, so they are announced as NEW.
 
 ## Read by us in the tower
 

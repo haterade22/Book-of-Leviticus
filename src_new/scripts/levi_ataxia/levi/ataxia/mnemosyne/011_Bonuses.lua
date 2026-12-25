@@ -192,14 +192,14 @@ end
 -- nil for the first (all four resistances vanished from the panel) and captured only Fire from
 -- the second (three of four silently dropped). Non-type words in the fragment ("and", "damage")
 -- simply are not in the table, so no separator handling is needed.
--- Only "and" and a trailing "damage" may sit between the types; ANY other word means the capture
+-- Only "and", a leading "bonus" and a trailing "damage" may sit between the types; ANY other word means the capture
 -- ran past the list and this is not a type list at all. That check is load-bearing: the pattern
 -- `([%a,%s]-)%s*resistance` will happily span most of a sentence, and against Rose of Pain
 -- ("...recovers 15% faster, but you suffer from permanent hallucinations, and your fire
 -- resistance is reduced by 20%") it captured "faster, but you suffer ... and your fire" and
 -- reported Fire +15 -- a number from an unrelated clause, with the sign inverted. Rejecting on an
 -- unknown word makes the parser fall through to the branch that reads the sentence correctly.
-local LIST_FILLER = { ["and"] = true, ["damage"] = true }
+local LIST_FILLER = { ["and"] = true, ["damage"] = true, ["bonus"] = true } -- "10% bonus poison resistance" (Sapwise, Season 3)
 
 local function typesIn(fragment)
   local found = {}
@@ -333,6 +333,7 @@ function M._dmgBoostFrom(desc)
   if type(desc) ~= "string" then return nil end
   local t, n = desc:match("[Yy]our (%a+) damage dealt is increased by%s+(%d+)%%")
   if not t then t, n = desc:match("[Yy]our (%a+) damage is increased by%s+(%d+)%%") end
+  if not t then n, t = desc:match("[Yy]ou deal (%d+)%% bonus (%a+) damage") end -- "you deal 25% bonus fire damage" (Eternal Spark)
   if t and n and RESIST_TYPES[t:lower()] then
     return { [RESIST_TYPES[t:lower()]] = tonumber(n) }
   end
@@ -376,7 +377,7 @@ function M._dmgGenericFrom(desc)
   -- maximum mana you have" matches "gain 4% bonus damage" below, and the panel showed +4% where
   -- the truth was +28%. `M._dmgScaledFrom` owns these sentences; this parser stands down.
   local low = desc:lower()
-  if low:find("damage for every", 1, true) or low:find("damage for each point", 1, true) then
+  if low:find("damage for every", 1, true) or low:find("damage for each ", 1, true) then
     return nil
   end
   local n =
@@ -384,8 +385,12 @@ function M._dmgGenericFrom(desc)
     or desc:match("[Yy]ou deal%s+(%d+)%%%s+damage")
     or desc:match("^[Dd]eal%s+(%d+)%%%s+[%a]+%s+damage")
     or desc:match("[Gg]ain%s+(%d+)%%%s+bonus damage")
+    or desc:match("[Gg]ain%s+(%d+)%%%s+more damage") -- Silvestri's Grace, as the game says it since Season 3
+    or desc:match("[Gg]ain%s+(%d+)%%%s+increased damage") -- Matter Over Mind
     or desc:match("[Yy]our damage dealt is increased by%s+(%d+)%%")
   if not n then return nil end
+  -- "you deal 75% less damage" (Half Shell) is a loss: until 2026-12-24 the panel and the advisor read it as +75%.
+  if low:find("deal%s+" .. n .. "%%%s+less%s+damage") or low:find("deal%s+" .. n .. "%%%s+reduced%s+damage") then n = -tonumber(n) end
   -- The condition, if the sentence carries one. Captured rather than merely detected: "conditional
   -- +20%" is nearly useless and "+20% while chrono blur is up" is actionable, and the clause is
   -- sitting right there in the text we already have.
@@ -413,6 +418,9 @@ end
 --    you have, ..."                                                                    Trainwreck
 --   Brute Force / Mental Prowess / Deadly Finesse: 4% per point of one stat (user; their own
 --   text is not in the seed, so `M.BOON_STAT_DAMAGE` (014) names the stat and 4 is the user's).
+--
+--   "Gain 50% damage for each missing life."                                          Redemption (Season 3, the run tracker's text)
+--   "You deal 25% more damage for each permanent affliction you are suffering from."  Corruption
 --
 -- "For every 1000" counts WHOLE thousands (user, 2026-10-16): 7714 max mana is 7 x 4 = 28%.
 -- The value needs a live number, so a boon whose number we do not have is LISTED and NOT SUMMED:
@@ -448,6 +456,10 @@ function M._dmgScaledFrom(name, desc)
       end
       if #units > 0 then return { per = tonumber(per), units = units, step = 1 } end
     end
+    per = desc:match("(%d+)%%[%a%s]-damage%s+for each missing life")
+    if per then return { per = tonumber(per), units = { "missing life" }, step = 1 } end
+    per = desc:match("(%d+)%%[%a%s]-damage%s+for each permanent affliction")
+    if per then return { per = tonumber(per), units = { "permanent affliction" }, step = 1 } end
   end
   local stat = M.BOON_STAT_DAMAGE and M.BOON_STAT_DAMAGE[name]
   if stat then
@@ -457,8 +469,18 @@ function M._dmgScaledFrom(name, desc)
 end
 
 -- Our current value of a unit, or nil when we do not know it. Stats come from the STAT box
--- (`M.onStatLine`), max mana and health from gmcp, read live on every call.
+-- (`M.onStatLine`), max mana and health from gmcp, the lives from WADE STATUS (`M.onLivesLeft`), read live on every call.
+local FIRST_LIVES = 3 -- "A Trial begins with three lives." (HELP 14.12); a boon can give more than that, and then none is missing
 function M._unitValue(unit)
+  if unit == "missing life" then
+    local lives = tonumber(M.run and M.run.lives)
+    return lives and math.max(0, FIRST_LIVES - lives) or nil
+  end
+  if unit == "permanent affliction" then
+    local n = 0
+    for _ in pairs(M.runPermanentAffs and M.runPermanentAffs() or {}) do n = n + 1 end
+    return n
+  end
   if STAT_UNITS[unit] then
     local s = ataxiaTemp and ataxiaTemp.charStats
     return s and tonumber(s[unit]) or nil
@@ -650,9 +672,9 @@ function M.bonusTotals()
     -- the truth was +30%.
     if desc then
       -- Legacy of Giacinto names no type: "your body to iron that resists an additional 5% damage" (010).
-      local all = desc:match("(%d+)%%%s+resistance to all damage")
-        or desc:match("(%d+)%%%s+resistance to all")
-        or desc:match("resists an additional (%d+)%% damage")
+      -- "10% bonus resistance to all damage" (Chiliad).
+      local words = desc:gsub("bonus resistance", "resistance")
+      local all = words:match("(%d+)%%%s+resistance to all") or words:match("resists an additional (%d+)%% damage")
       if all then allList[#allList + 1] = tonumber(all) end
     end
 
@@ -859,8 +881,10 @@ function M.bonusSections()
   for _, r in ipairs(O.unknown or {}) do
     local unit = r.step > 1 and ("per " .. r.step .. " max " .. table.concat(r.missing, "/"))
       or ("per point of " .. table.concat(r.missing, "/"))
+    local ask = "STAT"
+    if r.missing[1] == "missing life" then unit, ask = "per missing life", "WADE STATUS" end
     off[#off + 1] = row({ "  ", label }, { "?", tone("open") },
-      { "  " .. r.per .. "% " .. unit .. "  " .. r.name .. "  -- value unknown, type STAT", label })
+      { "  " .. r.per .. "% " .. unit .. "  " .. r.name .. "  -- value unknown, type " .. ask, label })
   end
   -- Conditional bonuses are shown but NOT summed. A headline that is right only while some
   -- defence happens to be up is worse than no headline, and the clause is what makes it usable.

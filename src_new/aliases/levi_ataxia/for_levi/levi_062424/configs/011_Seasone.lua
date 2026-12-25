@@ -21,7 +21,7 @@ packageName: ''
 
 if ataxiaBasher.seasone == false then
 	ataxiaBasher.seasone = true
-	ataxiaEcho("Will use LDECK Seasone for 10 percent health elixir boost (Mnemosyne card layer, at the health of mnem cards seasone).")
+	ataxiaEcho("Will use LDECK Seasone for 10 percent health elixir boost (Mnemosyne: next door to a crowded room, and at the health of mnem cards seasone).")
 else
 	ataxiaBasher.seasone = false
 	ataxiaEcho("Will NOT use LDECK Seasone for 10 percent health elixir boost (Mnemosyne card layer).")

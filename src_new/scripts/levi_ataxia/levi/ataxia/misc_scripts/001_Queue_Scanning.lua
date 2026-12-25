@@ -13,6 +13,16 @@ attributes:
 packageName: ''
 ]]--
 
+-- OUR WINDOW. The run line opens "Affs Post Queue - Gated" (the recorders of our strikes) and a prompt shuts it (318). Mudlet
+-- splits a `;` chain, so only its first command is queued: the strikes behind it land after that prompt, and until 2026-12-24
+-- no recorder saw them. OURS, 25 Monk, knight and Alchemist fights: 371 afflictions recorded before the prompt, 66 of our own
+-- lost after it, 63 of them within 0.11 s of the run line and the last 1.03 s after it. So a prompt shuts only a window this old.
+ataxia_WINDOW_HOLD = 1.2
+function ataxia_ourWindow()
+	local at = ataxiaTemp and ataxiaTemp.windowOpenedAt
+	return at ~= nil and getEpoch() - at < ataxia_WINDOW_HOLD
+end
+
 function queue_Scan(stuff)
 	instillAff = instillAff or "none"
   ataxiaTemp.hitCount = 0
@@ -24,13 +34,10 @@ function queue_Scan(stuff)
 	local smallStuff = stuff:lower()
 	deleteFull()
   enableTrigger("Affs Post Queue - Gated")
+	ataxiaTemp.windowOpenedAt = getEpoch()
 	
-	if ataxia_isClass("monk") then
-    enableTrigger("3rd Person Shikudo")
-    -- No combo hook here: v4.7.419 removed the call of an old script's shikudo_findCombo, which threw on
-    -- every queued monk combo and skipped the rest of queue_Scan. Strike tracking lives in triggers 563-587 and the
-    -- shikudo/010 strike ledger now.
-	end
+	-- No Monk hook here: strike tracking lives in triggers 563-587 and the shikudo/010 strike ledger, and the effect lines
+	-- ("3rd Person Shikudo") are read at all times, for each class: an ally's staff hits our target too.
 	
 	-- The queued Extispicy dissect ran: release the basher (class_things/005).
 	if ataxiaTemp.dissectHold and smallStuff:find("^dissect ") and ataxia_extispicyRan then

@@ -19,13 +19,13 @@ The database of talismans and legend deck cards: what each one does, what it cos
 | 1 | a sycophantic shoulder cape | talisman | Up to +50% max health for free, refreshed by every kill. | none stated | Wear it always while hunting; trigger 343 counts each kill and the cape window and vital bar show the stack and the seconds to the reset. | built |
 | 2 | Lord Nicator, The Chosen One | legend_card | +30% experience for 30 min per charge (5 charges, 1 per hour) is the direct goal of bashing - IF a solo hunter counts as a group led by us, which is not verified. | bal 1.6 s (OURS), 5 charges / 1 h | Toggle 'nic' (ataxiaBasher.nicator): while the nicatorlegend defence is down, its own rider round; replayed 4 s, then not tried for 30 s. The refusal line sets the defence flag so the basher stops trying. | built |
 | 3 | the culling blade | talisman | A big unblockable hit on two denizens for 36 rage. On a class whose rage threshold pays a bonus, `bash floor culling` makes it respect the floor. | bal 0 s (OURS), rage 36 rage (BASE), cd 24 s (BASE) | First of the battlerages: toggled on (`cbuse`), off its 24 s cooldown, rage >= 36 (or a free battlerage): REAP the target. Classes that own a rotation (Bard, Blademaster, Magi, Psion, Depthswalker, Runewarden) place it in their own order. | built |
-| 4 | Maran | legend_card | 25% of the room's damage until 5000 is absorbed (up to 20000 incoming) for 60 s, for one swing. The cheapest emergency we have; 2 charges, 1 per hour. | bal 2.6 s (ANOTHER PLAYER), 2 charges / 1 h | Out of the tower: health under ataxia.maranThreshold (25%), not 0, not under Bravado, 65 s since the last; it sends 'cq all;ldeck draw maran' and gives up that round. Also the mob-name rules ldeckRules (3 elite mhun keepers, or 3-4 mhun knights) draw it once per room on a new target. | built |
+| 4 | Maran | legend_card | 25% of the room's damage until 5000 is absorbed (up to 20000 incoming) for 60 s, for one swing. The cheapest emergency we have; 2 charges, 1 per hour. | bal 0 s (OURS), 2 charges / 1 h | Out of the tower: health under ataxia.maranThreshold (25%), not 0, not under Bravado, 65 s since the last; it sends 'cq all;ldeck draw maran' and gives up that round. Also the mob-name rules ldeckRules (3 elite mhun keepers, or 3-4 mhun knights) draw it once per room on a new target. | built |
 | 5 | a cloak of the Blood Maiden | talisman | One blocked attack for 0.71 s of equilibrium, again and again while we kill. | eq 0.78 s (OURS), 1 charges | With the cloak full (a kill within each 3 minutes) and switched on (`bmc`), not prone, not under Bravado, no shield up: raise it as its own round when 4+ target denizens are in the room, a listed boss is here, the next blow is big (hit-and-run room, or a Magi reflection stand the denizens outpace), or our health is under 60% against one or two. At most one each 3 s against one or two, each 10 s against more. | built |
 | 6 | a faceless coin | talisman | Heads +10% XP or tails +2% crit for an hour costs 2.0 s of balance and a walk to a tavern; it stacks with other bonuses. | bal 2.0 s (OURS), cd 24 h (BASE) | Before a long hunt outside the tower, flip it by hand in a tavern when it is off cooldown; our triggers read a hand flip and remind 10 minutes before the hour ends. | built |
 | 7 | Matic Ridley | legend_card | A guaranteed high-end crit is the largest single hit we can buy; 3 charges, 1 per hour; it costs the swing it then multiplies. | bal 1.2 s (OURS), 3 charges / 1 h | Built by name: ldeckRules (3 elite mhun keepers, or 4 mhun knights). With 'bash cards matic on': the tower rule outside the tower (3+ denizens of the area's target list, mob above 25%, once per room, 45 s). | built |
 | 8 | the Black Boar | legend_card | Level 3 health regeneration for 3-5 min to us (and followers) for one swing: refills between pulls without sips. Another player drew it with no group visible and got the defence. | bal 2.6 s (ANOTHER PLAYER), 2 charges / 2 h | Proposed: when the Blackboarlegend defence is down and health <= 60%, outside a fight round (no target, or between rooms); 300 s gap. | proposed |
 | 9 | a black diamond | talisman | 100 renown and much more XP per crack, for a fight we start at full strength in a cleared room. Ten cracks only, so spend them where the basher can finish the kill. | bal unknown, cd unknown, 10 uses | While the basher hunts an area (F1, not manual) outside the Mnemosyne, in a room with no denizen and no player, with health and mana high: CRACK DIAMOND once, then hold the walk; the first new denizen whose name holds 'elemental' (the talisman summons an elemental) is the basher's target until it dies, and none in 10 s ends the try with no target. Ten cracks in all. ON at install only for the maintainer's character ('bash cards diamond on' for anyone else). | built |
-| 10 | Morimbuul | legend_card | A binding stops every swing; one card frees 5 min of a webbing area. | bal 0 s (OURS), 3 charges / 1 h | Toggle 'aconfig morim': on 'You begin to struggle free of your entanglement.' while the basher runs, 'cq all;queue addclear free ldeck draw morimbuul'. In Annwyn (Urban) it is drawn again when it fades. | built |
+| 10 | Morimbuul | legend_card | A binding stops every swing; one card frees 5 min of a webbing area. | bal 0 s (OURS), 3 charges / 1 h | Toggle 'aconfig morim': on 'You begin to struggle free of your entanglement.' while the basher runs, 'cq all;queue addclear free ldeck draw morimbuul'. In Annwyn (Urban) it is drawn again when it fades. Not in the tower while the card layer is on. | built |
 
 ## What we own
 
@@ -1433,7 +1433,7 @@ The database of talismans and legend deck cards: what each one does, what it cos
 - Target: ELIXIR: self; POISON: everyone in the room including self; READ; source: src_new/scripts/levi_ataxia/levi/ataxia/legend_deck/002_Legend_Deck_DB.lua::["Seasone"] = {
 - Duration: 300 s (BASE); READ; source: src_new/scripts/levi_ataxia/levi/ataxia/legend_deck/002_Legend_Deck_DB.lua::["Seasone"] = {; ELIXIR variant: 5 minutes.
 - Cost:
-  - balance: 2.6 s (ANOTHER PLAYER: an unnamed Earthlord (log 2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99)); MEASURED; source: kb/raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt:1-4; 'Balance used: 2.6s.' after this card's draw; our balance (Nimble trait) not measured. The draw costs balance, not equilibrium (the prompt drops x).
+  - balance: 2.4 s (OURS); MEASURED; source: kb/mechanics/balance-and-queueing.md::What a card draw costs us; Serpent: 2.4 s, one draw. Runewarden: 1.4 to 1.9 s in 4 draws. Another player (an unnamed Earthlord): 2.6 s.
   - charges_max: 3 (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:208
   - regen_hours: 1 h per charge (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:208
 - Limits:
@@ -2661,6 +2661,7 @@ The database of talismans and legend deck cards: what each one does, what it cos
   - regen_hours: 1 h per charge (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:352
 - Limits:
   - Denizen ropes or bindings only (not player webs).; READ; source: src_new/scripts/levi_ataxia/levi/ataxia/legend_deck/002_Legend_Deck_DB.lua::["Morimbuul"] = {
+  - It does not stop TRANSFIXATION (one case, 0.24 s after a draw). In 630 s of fight under it no web or rope held us; about 2 were to be expected.; MEASURED; source: .claude/projects/mnemosyne/10-wade-log.md::What only the round sends when our health is low
   - No 'morimbuullegend' in the game's DEF ALL list: no defence shows it.; INFERRED; source: kb/raw/live/def_all-defences_2026-10-10.txt:1-303
 - Game lines:
   - success:
@@ -2669,18 +2670,19 @@ The database of talismans and legend deck cards: what each one does, what it cos
   - refusal:
     - `^A card depicting (.+) currently lacks the power to invoke its stored potential\.$` (CODE PATTERN); source: src_new/triggers/levi_ataxia/for_levi/leviticus/legenddeck_cards/008_LDeck_No_Charges.lua::currently lacks the power to invoke its stored potential
     - `^All of the potential for a card depicting (.+) has been expended for the moment\.$` (CODE PATTERN); source: src_new/triggers/levi_ataxia/for_levi/leviticus/legenddeck_cards/002_LDeck_Card_Out.lua::has been expended for the moment
-  - cooldown: UNCAPTURED
+  - cooldown:
+    - `^You are already under the effects of the legend of (.+)\.$` (CODE PATTERN); source: src_new/triggers/levi_ataxia/for_levi/leviticus/legenddeck_cards/011_LDeck_Already_Up.lua::already under the effects of the legend of
   - expire:
     - `The effects of the legend of Morimbuul fade away.` (CODE PATTERN); source: src_new/triggers/levi_ataxia/for_levi/leviticus/366_Morimbuul_-_Sidhe.lua::The effects of the legend of Morimbuul fade away.
 - Uses:
-  - **bash**: auto, built. When: Toggle 'aconfig morim': on 'You begin to struggle free of your entanglement.' while the basher runs, 'cq all;queue addclear free ldeck draw morimbuul'. In Annwyn (Urban) it is drawn again when it fades. Why: A binding stops every swing; one card frees 5 min of a webbing area.
+  - **bash**: auto, built. When: Toggle 'aconfig morim': on 'You begin to struggle free of your entanglement.' while the basher runs, 'cq all;queue addclear free ldeck draw morimbuul'. In Annwyn (Urban) it is drawn again when it fades. Not in the tower while the card layer is on. Why: A binding stops every swing; one card frees 5 min of a webbing area.
     - bashing rank: 10
     - hook: `src_new/triggers/levi_ataxia/for_levi/leviticus/350_Morimbuul.lua` `send("cq all;queue addclear free ldeck draw morimbuul")` - trigger on the struggle line
     - setting ataxiaBasher.morimbuul = toggle (aconfig morim)
     - setting Annwyn redraw = area Annwyn and environment Urban: trigger 366, no basher-on check
-  - **wade**: auto, built. When: While we carry webbed, entangled, transfixation, constricted, snared or roped (mnemLdeckBindings), charges > 0, 300 s gap; sent on the free queue when the attack gate is shut.
-    - hook: `src_new/scripts/levi_ataxia/levi/ataxia/basher/010_Mnemosyne_Legend_Deck.lua` `key = "Morimbuul"`
-    - setting mnemLdeckBindings = webbed, entangled, transfixation, constricted, snared, roped
+  - **wade**: auto, built. When: While we carry webbed, entangled, constricted, snared or roped (mnemLdeckBindings), charges > 0, 300 s gap: on the free queue when the attack gate is shut. Since v4.7.858 also in the 10 s after such a binding: with the round, or sent directly when no round goes.
+    - hook: `src_new/scripts/levi_ataxia/levi/ataxia/basher/010_Mnemosyne_Legend_Deck.lua` `key = "Morimbuul"` - MNEM_CARDS row; rules in ataxiaBasher_mnemLdeckPick and ataxiaBasher_mnemLdeckRescue
+    - setting mnemLdeckBindings = webbed, entangled, constricted, snared, roped
     - setting gap = 300: s; the effect lasts 5 min
   - **pvp**: never, none. When: Denizen bindings only.
 - Code:
@@ -2775,7 +2777,7 @@ The database of talismans and legend deck cards: what each one does, what it cos
 - Command: ldeck draw boulder <card>; CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:298
 - Target: one card of its suit: Horald, Icosse, Aran'kesh, Vulkuz; READ; source: src_new/scripts/levi_ataxia/levi/ataxia/legend_deck/002_Legend_Deck_DB.lua::["Boulder"] = {
 - Cost:
-  - balance: 2.6 s (ANOTHER PLAYER: an unnamed Earthlord (log 2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99)); INFERRED; source: kb/raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt:16-21; Measured only on Black Boar (:21) and Seasone (:4); assumed the same for this card. Our own draw cost is not captured.
+  - balance: 0 s (OURS); MEASURED; source: kb/mechanics/balance-and-queueing.md::What a card draw costs us; No balance line at the draw: 2 draws (2026-12-22 Runewarden, 2026-12-23 Serpent).
   - charges_max: 1 (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:301
   - regen_hours: 12 h per charge (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:301
 - Limits:
@@ -2848,7 +2850,7 @@ The database of talismans and legend deck cards: what each one does, what it cos
 - Command: ldeck draw icosse; CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:293
 - Target: self; READ; source: src_new/scripts/levi_ataxia/levi/ataxia/legend_deck/002_Legend_Deck_DB.lua::["Icosse"] = {
 - Cost:
-  - balance: 2.6 s (ANOTHER PLAYER: an unnamed Earthlord (log 2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99)); INFERRED; source: kb/raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt:16-21; Measured only on Black Boar (:21) and Seasone (:4); assumed the same for this card. Our own draw cost is not captured.
+  - balance: 2.8 s (OURS); MEASURED; source: kb/mechanics/balance-and-queueing.md::What a card draw costs us; Serpent: 2.8 s in 8 of 8 draws. Runewarden: 1.4 to 1.8 s in 10 draws. The value here is the Serpent one.
   - charges_max: 3 (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:295
   - regen_hours: 1 h per charge (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:295
 - Game lines:
@@ -3688,7 +3690,7 @@ The database of talismans and legend deck cards: what each one does, what it cos
 - Target: the room (everyone present); READ; source: src_new/scripts/levi_ataxia/levi/ataxia/legend_deck/002_Legend_Deck_DB.lua::["Maran"] = {
 - Duration: 60 s (BASE); READ; source: src_new/scripts/levi_ataxia/levi/ataxia/legend_deck/002_Legend_Deck_DB.lua::["Maran"] = {; Or until its 5000 health is used.
 - Cost:
-  - balance: 2.6 s (ANOTHER PLAYER: an unnamed Earthlord (log 2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99)); INFERRED; source: kb/raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt:16-21; Measured only on Black Boar (:21) and Seasone (:4); assumed the same for this card. Our own draw cost is not captured.
+  - balance: 0 s (OURS); MEASURED; source: kb/mechanics/balance-and-queueing.md::What a card draw costs us; No balance or equilibrium line, and our balance stayed up: 2 draws (2026-12-23 12:45:28 Runewarden, 14:14:22 Serpent).
   - charges_max: 2 (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:247
   - regen_hours: 1 h per charge (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:247
 - Limits:
@@ -3701,7 +3703,8 @@ The database of talismans and legend deck cards: what each one does, what it cos
   - refusal:
     - `^A card depicting (.+) currently lacks the power to invoke its stored potential\.$` (CODE PATTERN); source: src_new/triggers/levi_ataxia/for_levi/leviticus/legenddeck_cards/008_LDeck_No_Charges.lua::currently lacks the power to invoke its stored potential
     - `^All of the potential for a card depicting (.+) has been expended for the moment\.$` (CODE PATTERN); source: src_new/triggers/levi_ataxia/for_levi/leviticus/legenddeck_cards/002_LDeck_Card_Out.lua::has been expended for the moment
-  - cooldown: UNCAPTURED
+  - cooldown:
+    - `This location is already protected by the power of such a legend.` (CODE PATTERN); source: src_new/triggers/levi_ataxia/for_levi/leviticus/legenddeck_cards/011_LDeck_Already_Up.lua::This location is already protected by the power of such a legend.
   - expire: UNCAPTURED
 - Uses:
   - **bash**: auto, built. When: Out of the tower: health under ataxia.maranThreshold (25%), not 0, not under Bravado, 65 s since the last; it sends 'cq all;ldeck draw maran' and gives up that round. Also the mob-name rules ldeckRules (3 elite mhun keepers, or 3-4 mhun knights) draw it once per room on a new target. Why: 25% of the room's damage until 5000 is absorbed (up to 20000 incoming) for 60 s, for one swing. The cheapest emergency we have; 2 charges, 1 per hour.
@@ -3712,7 +3715,7 @@ The database of talismans and legend deck cards: what each one does, what it cos
     - setting bravado = skip: Bravado: no benefit from prismatic barriers
     - setting charge check = none: no count test: an empty card costs one round in 65 s
     - setting ldeckRules = an elite mhun keeper x3 -> maran+matic; a mhun knight x3 -> maran; x4 -> maran+matic
-  - **wade**: auto, built. When: In the tower: health <= mnemLdeck.maranAt (20%), not under Bravado, ldm charges > 0, 65 s since the last draw; its own rider round. Why: The tower is where we take the most damage; the barrier covers a room swarm.
+  - **wade**: auto, built. When: In the tower: health <= mnemLdeck.maranAt (20%), not under Bravado, ldm charges > 0, 65 s since the last draw. Since v4.7.858 sent directly before every hold of the round, with a denizen here and no way out under way. Why: The tower is where we take the most damage; the barrier covers a room swarm.
     - hook: `src_new/scripts/levi_ataxia/levi/ataxia/basher/010_Mnemosyne_Legend_Deck.lua` `key = "Maran"` - MNEM_CARDS row; rule in ataxiaBasher_mnemLdeckPick
     - setting mnemLdeck.maranAt = 20: health %
     - setting gap = 65: s
@@ -3738,7 +3741,7 @@ The database of talismans and legend deck cards: what each one does, what it cos
 - Command: ldeck draw alcibiades <card>; CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:32
 - Target: one card of its suit: Yudhishthira, Matic, Ashaxei, Sycaerunax; READ; source: src_new/scripts/levi_ataxia/levi/ataxia/legend_deck/002_Legend_Deck_DB.lua::["Alcibiades"] = {
 - Cost:
-  - balance: 2.6 s (ANOTHER PLAYER: an unnamed Earthlord (log 2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99)); INFERRED; source: kb/raw/logs/2026-11-01_unknown_earthlord-vs-blademaster_loss_OwkA-G99.txt:16-21; Measured only on Black Boar (:21) and Seasone (:4); assumed the same for this card. Our own draw cost is not captured.
+  - balance: 0 s (OURS); MEASURED; source: kb/mechanics/balance-and-queueing.md::What a card draw costs us; No balance line at the draw: 1 draw (2026-12-21, Runewarden).
   - charges_max: 1 (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:35
   - regen_hours: 24 h per charge (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:35
 - Limits:
@@ -3812,7 +3815,7 @@ The database of talismans and legend deck cards: what each one does, what it cos
 - Target: self (the next attack); READ; source: src_new/scripts/levi_ataxia/levi/ataxia/legend_deck/002_Legend_Deck_DB.lua::["Matic"] = {
 - Duration: until our next attack, 60 s at most (OURS); CONFIRMED (live); source: kb/raw/live/2026-12-21_splendour-cards-mantle.txt:212-232; Drawn 11:54:41.6 and not used: gone at 11:55:41.1.
 - Cost:
-  - balance: 1.2 s (OURS); CONFIRMED (live); source: kb/raw/live/2026-12-21_splendour-cards-mantle.txt:192; Twice 1.2 s (11:42:14, 11:50:27), once 2.5 s (11:54:41, the last charge; cause UNVERIFIED).
+  - balance: 1.2 s (OURS); CONFIRMED (live); source: kb/raw/live/2026-12-21_splendour-cards-mantle.txt:192; Twice 1.2 s (11:42:14, 11:50:27), once 2.5 s (11:54:41, the last charge; cause UNVERIFIED). In the raw records of 2026-12-21 to 24: Runewarden 1.1 to 1.5 s, Serpent 1.8 s (kb/mechanics/balance-and-queueing.md, "What a card draw costs us").
   - charges_max: 3 (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:16
   - regen_hours: 1 h per charge (BASE); CONFIRMED (HELP); source: kb/raw/legenddeck/2026-12-07_legenddeck_help.txt:16
 - Limits:

@@ -32,10 +32,12 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^(\w+)'s mana stands at (\d+)\/(\d+).$
+- pattern: ^(\w+)'s mana stands at (\d+)\/(\d+)
   type: 1
 ]]--
 
+-- No end in the pattern: since Changes 217 (2024-08-14) ASSESS and CONTEMPLATE "show the percentage as well as the raw amount". ASSESS prints "N/N [N%]."
+-- (177 rows in our logs); CONTEMPLATE's own row was never captured, so that it looks the same is INFERRED (live check 919).
 local cm, mm = tonumber(matches[3]), tonumber(matches[4])
  pm = math.floor((cm/mm)*100)
 ataxiaTemp.contemplate = nil

@@ -51,6 +51,7 @@ for _, f in ipairs({
   if not ok then error("Failed to load " .. f .. ": " .. tostring(err)) end
 end
 
+ataxiaPrioSets.baseline.normal = {} -- the login read `normal`; no row in it differs from the package (2026-12-24)
 local now = 1000
 local tc = "Serpent"
 local function reset(affs)

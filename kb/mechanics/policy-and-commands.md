@@ -119,10 +119,10 @@ HELP names these (scroll): PROMPT (4.11.1), PAGELENGTH (4.11.2), TIMEOUT (19.1),
 | Option | HELP says | Ours |
 |---|---|---|
 | `CONFIG PROMPT` | STATS = HM, ALL = HMEWR, OFF, CUSTOM with `*h *m *e *w *b *c *r *d *t *T *s *x ...`; flags e/x/b/d/k/c | `config prompt all`: `A/003_Install_System.lua:17` (install only) |
-| `CONFIG PAGELENGTH <n>` | lines between MORE prompts | set 200 and back to 60 around a command: `A/class_things/002_Depthswalker.lua:37`; 250/30 around locate: `L/locate_relay/001_Locate_System.lua:51`, `:91`, `002_Locate_World.lua:54`, `:94` |
+| `CONFIG PAGELENGTH <n>` | lines between MORE prompts | CONFIG and a bare CONFIG PAGELENGTH print the value (4.11.2; `kb/raw/live/config_2026-11-01.txt:10`). For Leviticus only: 200 and back to 60 around `ab terminus` (`A/class_things/002_Depthswalker.lua`), 250/30 around a locate (`L/locate_relay/001_Locate_System.lua`, `002_Locate_World.lua`). For every other player no send since 2026-12-24: `ataxia_readPages` (`A/misc_scripts/038_Own_Items.lua`) answers each page with `more` |
 | `CONFIG USEQUEUEING`, `SHOWQUEUEALERTS` | server queue on/off; queue messages | `A/003_Install_System.lua:23`, `:36` |
 | `CONFIG RAGEMSG` | bare = all three off; GAIN, ABCOOLDOWNS, GLOBALCOOLDOWNS can be on separately | `config ragemsg off` `A/003_Install_System.lua:33` (HELP shows the bare form, not `off`; UNVERIFIED that `off` is accepted) |
-| `CONFIG MAPSHOW` | what the in-game map shows | `config mapshow off`: `A/genrunning/003_Engaged_Disengage.lua:216` |
+| `CONFIG MAPSHOW` | what the in-game map shows | `config mapshow off` at the start of a hunt, for Leviticus only since 2026-12-24 (`A/genrunning/003_Engaged_Disengage.lua`). An older version switched it off for everybody: `CONFIG MAPSHOW ON` puts it back |
 | `CONFIG MXP ON`, `CONFIG TIMEOUT`, `CONFIG COLOUR`, `ANSI` | MXP; idle disconnect; colours 1-15 | none sent by us (grep) |
 | SCREENWIDTH, WRAPWIDTH, ADVANCEDCURING, SEEBALANCES, COMMANDSEPARATOR | not in HELP | `config screenwidth 0` `A/003_Install_System.lua:18` and every login `A/login/001_Login_Function.lua:318`; `wrapwidth 0` `:24`; `advancedcuring on` `:22`; `commandseparator ;` `:35`; `seebalances yes` `A/login/001_Login_Function.lua:324` |
 

@@ -62,8 +62,8 @@ end
 -- Char.Skills.Groups: array of { name, rank } for every skillset. Cache { name = rank } so future
 -- gating can check the character actually has an ability at the needed rank instead of assuming
 -- class implies it (an under-trained/reincarnated char otherwise fails commands and wastes balance).
--- Requested once at login via `Char.Skills.Get {}` (see levilogin). Data-layer only -- nothing
--- consumes it yet, so it cannot regress dispatch.
+-- Requested once at login via `Char.Skills.Get {}` (see levilogin). Read by basher/002 ataxiaBasher_monkSchool, which asks for it again
+-- when it needs it. `ataxia` is saved, so the list can be another session's: ataxiaTemp.skillsAt says that this session received it.
 function ataxiaGmcpConsumers_onSkillGroups()
   local groups = gmcp and gmcp.Char and gmcp.Char.Skills and gmcp.Char.Skills.Groups
   if type(groups) ~= "table" then return end
@@ -71,6 +71,8 @@ function ataxiaGmcpConsumers_onSkillGroups()
   for _, g in ipairs(groups) do
     if type(g) == "table" and g.name then ataxia.skills[g.name] = g.rank end
   end
+  ataxiaTemp = ataxiaTemp or {}
+  ataxiaTemp.skillsAt = getEpoch and getEpoch() or os.time()
 end
 
 -- Comm.Channel.List: [{ name, caption, command }] for every channel THIS character actually has

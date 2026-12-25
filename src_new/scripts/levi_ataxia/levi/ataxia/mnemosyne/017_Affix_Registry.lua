@@ -27,7 +27,7 @@ packageName: ''
 
     This file holds:
       * `ataxiaTemp.mnemAffixes` -- this RIPPLE's affixes, { [name] = description }, written from
-        the "Ongoing effects:" block with telemetry on or off. Each ripple has its own one to three, so
+        the "Ongoing effects:" block with telemetry on or off. Each ripple has its own (how many: M.affixCountAt), so
         `M.affixesOver` (004) clears them when the ripple number changes, and at run start and run end
         (until v4.7.597 only the run cleared them: an old Prey refused every retreat of the wade).
       * `M.AFFIX_REGISTRY` -- one row per affix: what our code does about it (`does`), and the
@@ -57,7 +57,7 @@ M.AFFIX_BRIEF = {
   ["Airborne"] = { "denizens can fly", "we stay on the ground" },
   ["Alchemical"] = { "hits temper your humours" },
   ["Apathetic"] = { "no rage attacks, crit damage -33%" },     -- Season 3 (OURS, 2026-12-21); it was "damage dealt by 20%"
-  ["Blazing"] = { "fire burns you every 5 s" },
+  ["Blazing"] = { "fire burns you every 5 s", "we may still fly up to heal" },
   ["Bravado"] = { "reckless, shields are useless", "hit and run from 2 denizens" },     -- ripples 65+ (Season 3)
   ["Claustrophobic"] = { "hits can give a concussion" },
   ["Crushing"] = { "hits cause fractures, 4 s apart" },     -- an internal cooldown of 4 s (Season 3, classleads 179 #23, BASE)
@@ -155,13 +155,17 @@ M.AFFIX_REGISTRY = {
   -- the WADE STATUS sentence and its proc lines (docs/live-checks.md), then write the row.
   -- Volcanic: "All rooms are on fire and falling prone will deal damage to you." (OURS, 2026-12-22, ripples 54 and 63): the line and the 5 s of Blazing,
   -- about 6% of our live maximum health a tick (72 ticks). What a fall costs is not measured, so nothing here acts on it.
+  ["Blazing"] = { does = "the fire does not stop the low-health hover, but no fly-kite starts over it (009 S._canHover, S._overFire); its fire tick counts when we judge the way back into a room we fled, and a tumble that we take back (009 S._infernoTick)" },
   ["Volcanic"] = { since = 50, does = "its fire tick counts when we judge the way back into a room we fled, and a tumble that we take back (009 S._infernoTick); a fall is not priced" },
   ["Feeble Spirit"] = { since = 50, wholeRipple = { aff = "diminished", says = "permanently diminished" },
-    does = "diminished stays all ripple, so it is not counted for cures and no recovery waits for it (017 wholeRipple)" },
+    does = "its 40% is in the damage that we expect of a room (basher/020, 021); diminished stays all ripple, so it is not counted for cures and no recovery waits for it (017 wholeRipple)" },
   ["Suppression"] = { since = 80, effect = "unknown (classleads 179; capture the game's line)" },
+  -- The game writes the name in two ways (kb/raw/announcements/old_changes_2026.txt:743 and :937, BASE), and we have not met it: a row for each.
+  ["Exsanguinate"] = { since = 150, effect = "makes us bleed up to a part of our maximum health; clot costs no willpower (Changes 408; capture the game's line)" },
+  ["Exsanguinated"] = { since = 150, effect = "makes us bleed up to a part of our maximum health; clot costs no willpower (Changes 408; capture the game's line)" },
   -- Not "Prey" (trackers): before Season 3 (kb/raw/announcements/old_changes_2026.txt:845): crits AND a permanent sensitivity, ripples 100+. Season 3: 80+, crits for
-  -- up to double damage, our damage resistance -25%, no permanent sensitivity (classleads 179 #25-26). No response in our code.
-  ["Prey on the Weak"] = { since = 80, effect = "mobs crit for up to double damage; our resistance to damage -25% (classleads 179; the game's line is not captured)" },
+  -- up to double damage, our damage resistance -25%, no permanent sensitivity (classleads 179 #25-26). Its critical hits are in no number of ours: how often they come is not known.
+  ["Prey on the Weak"] = { since = 80, does = "a quarter more damage of every resisted type is in the damage that we expect of a room (basher/020, 021); its critical hits are not", effect = "mobs crit for up to double damage; our resistance to damage -25% (classleads 179; the game's line is not captured)" },
   -- Permanent afflictions from the affix sentence: not counted for the class cure, the blackout
   -- tree or the recovery wait (004 M.runPermanentAffs, v4.7.511).
   ["Tenderised Flesh"] = { does = "permanent tenderskin and sensitivity not counted for cures (004 runPermanentAffs); every salve costs about 5.6% of our health, so burning is left on until its ticks cost more than one salve, and never cured below the escape line (024_Tender_Salve)" },
@@ -215,16 +219,33 @@ end
 -- STATUS re-reads them. `runOver` also forgets which affixes were announced (one line for each in a run).
 function M.affixReset(runOver)
   ataxiaTemp = ataxiaTemp or {}
-  ataxiaTemp.mnemAffixes = {}
+  ataxiaTemp.mnemAffixes, ataxiaTemp.mnemAffixCountSaid = {}, nil
   if runOver or not ataxiaTemp.mnemAffixSaid then ataxiaTemp.mnemAffixSaid = {} end
   ataxiaTemp.mnemAffixGen = (tonumber(ataxiaTemp.mnemAffixGen) or 0) + 1
   if M.explore then M.explore._spawnWait = nil end
+end
+
+-- How many affixes a ripple has: 1 from ripple 5, 2 from 10, 3 from 15 (HELP 14.12; OURS: all 753 ripples with a written list, to ripple 76), 4 from 100,
+-- 5 from 200, 6 from 300 (BASE, Changes 398, 409 and 434: we have not been there).
+function M.affixCountAt(ripple)
+  local r, n = tonumber(ripple) or 0, 0
+  for _, from in ipairs({ 5, 10, 15, 100, 200, 300 }) do if r >= from then n = n + 1 end end
+  return n
 end
 
 -- list: { { name, description }, ... } from the "Ongoing effects:" block.
 function M.onAffixesSeen(list)
   if type(list) ~= "table" then return end
   local set = runSet()
+  -- Another count than the ripple has: a row was missed (its handling is off), or the rule is wrong. Said once in a ripple.
+  local ripple = tonumber((M.map and M.map._ripple) or (M.run and M.run.ripple))
+  if ripple and #list > 0 and #list ~= M.affixCountAt(ripple) and ataxiaTemp.mnemAffixCountSaid ~= ripple then
+    ataxiaTemp.mnemAffixCountSaid = ripple
+    if not (M._quiet and M._quiet()) and M.echo then
+      M.echo("<yellow>WADE STATUS shows " .. #list .. " ongoing effect(s), and ripple " .. ripple .. " should have " .. M.affixCountAt(ripple)
+        .. ": one was missed, or the game changed the rule.")
+    end
+  end
   for _, a in ipairs(list) do
     local name = type(a) == "table" and a.name
     if type(name) == "string" and name ~= "" and set[name] == nil then
@@ -280,6 +301,20 @@ function M.spawnAffixOf(name)
     if row and row.spawnName and low:find(row.spawnName, 1, true) then return n end
   end
   return nil
+end
+
+-- Can the kill of this denizen call an enemy that no line of ours counts (S._hitRunSlain, 009)? The affix, or nil. About 4 normal kills in 10 do, the kill of a
+-- spawn never did (0 of 102; kb/mechanics/mnemosyne-affixes.md). The nightmare is not one of them: S.onSpawnFormed counts it.
+-- Suffering of Abbadon calls no denizen (no spawnName). Affixes not read yet, after a restart of Mudlet in a ripple that has some: it may be one of them.
+function M.killCallsUncounted(name)
+  if not inTower() or M.spawnAffixOf(name) then return nil end
+  local first
+  if next(runSet()) == nil and M.affixCountAt((M.run and tonumber(M.run.ripple)) or 0) > 0 then return "an affix not read yet" end
+  for n in pairs(runSet()) do
+    local row = M.AFFIX_REGISTRY[n]
+    if row and row.spawnsOnKill and row.spawnName and row.spawnName ~= "manifested nightmare" and (not first or n < first) then first = n end
+  end
+  return first
 end
 
 -- The spawn in this room that the basher attacks before a normal denizen: id, name, affix; or nil. The lowest id

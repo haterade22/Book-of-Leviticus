@@ -29,6 +29,7 @@ for _, f in ipairs({
   "src_new/scripts/levi_ataxia/levi/ataxia/017_Affliction_Management.lua",
   "src_new/scripts/levi_ataxia/levi/ataxia/affliction_tracking_core/007_Branching_State_Tracker.lua",
   "src_new/scripts/levi_ataxia/levi/ataxia/affliction_tracking_core/008_V3_Integration.lua",
+  "src_new/scripts/levi_ataxia/levi/ataxia/ataxia/003_Queueing_Related.lua", -- ataxia_idleNeeded: the stand in front
   "src_new/scripts/levi_ataxia/levi/levi_scripts/serpent/002_Serpent_Offense.lua",
 }) do
   local ok, err = pcall(dofile, f)
@@ -43,7 +44,7 @@ for key, part in pairs({ start = "You prepare yourself to hypnotise", trance = "
   given = "concealing it deep within", already = "something quite similar", sealed = "your suggestions indelibly printed",
   snapped = "You snap your fingers in front of", held = "was added to your equilibrium queue",
   stepheld = "was added to your balance queue", lost = "You feel your control over", noticed = "noticed your attempt at hypnosis",
-  perceptive = "too perceptive for your", tooalert = "too alert to the subtleties" }) do
+  perceptive = "too perceptive for your", tooalert = "too alert to the subtleties", fired = "suggestion triggers in the mind of" }) do
   for _, t in pairs(mock.active_triggers) do
     if t.pattern:find(part, 1, true) then TRIG[key] = t end
   end
@@ -70,6 +71,13 @@ local function game(key, who)
   local text = (LINE[key]:gsub("Agathon", who or "Agathon"))
   matches = assert(TL.captures({ { pat = t.pattern, type = 1 } }, text), "no captures of " .. text)
   assert((loadstring or load)(t.callback))()
+end
+
+-- The suggestion that fires, by name (2026-12-17_195720_Veera.log:2358).
+local function fires(word, who)
+  local text = "You detect the subtle changes in expression as your " .. word .. " suggestion triggers in the mind of " .. (who or "Agathon") .. "."
+  matches = assert(TL.captures({ { pat = serpent.SUGGEST_FIRED_PATTERN, type = 1 } }, text), "no captures of " .. text)
+  assert((loadstring or load)(assert(TRIG.fired, "002 registered no trigger for the line that fires").callback))()
 end
 
 local clock, sends, echoes = 100, {}, {}
@@ -301,12 +309,14 @@ end)
 describe("the suggestions on the tracker", function()
   -- Until A11 (2026-12-18) the new chain started at 3 s, and the game refused it: "too alert" 3.4, 5.4 and 9.2 s after our
   -- SNAP, accepted at 14.5 s (kb/raw/logs/ours/2026-12-17_161653_Antoninus.log:397, 438, 552, 705). The rest: HYPNO_REST.
-  it("hypochondria is on the target 3 s after our SNAP; the new chain waits for his mind's rest (10 s)", function()
+  it("hypochondria is on the target when the game says it fires; the new chain waits for his mind's rest (10 s)", function()
     world(); chainToSnap()
     expect(haveAff("hypochondria")).toBeFalse()
     expect(serpent.hypnosis.phase).toBe("cooldown")
     expect(has(round(), "hypnotise")).toBeFalse()
     elapse(3)
+    expect(haveAff("hypochondria")).toBeFalse()
+    fires("hypochondria")
     expect(haveAff("hypochondria")).toBeTrue()
     expect(serpent.hypnosis.phase).toBe("idle")
     expect(has(round(), "hypnotise")).toBeFalse()             -- 3 s: refused in the spar
@@ -385,43 +395,39 @@ describe("the suggestions on the tracker", function()
     if not okRun then error(errRun, 0) end
   end)
 
-  it("three suggestions: 3, 6.5 and 10 s, and disrupt is not recorded", function()
+  it("three suggestions, as they fired in our five chains (the last one given first): disrupt is not recorded, and the chain waits for the third", function()
     world()
     serpOffenseMode = "hypnolock"; serpent.hypnosis.mode = "lock"
     serpent.hypnosis.targetSuggestions = { "hypochondria", "disrupt", "anorexia" }
     round(); game("start"); game("trance")
     for _ = 1, 3 do round(); game("given") end
     round(); game("sealed"); round(); game("snapped")
-    elapse(3)
-    expect(haveAff("hypochondria")).toBeTrue()
-    elapse(6.5)
+    elapse(3); fires("anorexia")
+    expect(haveAff("anorexia")).toBeTrue(); expect(haveAff("hypochondria")).toBeFalse()
+    elapse(6.5); fires("disrupt")
     expect(haveAff("disrupt") or haveAff("disrupted")).toBeFalse()
-    expect(haveAff("anorexia")).toBeFalse()
+    expect(haveAff("hypochondria")).toBeFalse()
     expect(serpent.hypnosis.phase).toBe("cooldown")
-    elapse(10)
-    expect(haveAff("anorexia")).toBeTrue()
+    elapse(10); fires("hypochondria")
+    expect(haveAff("hypochondria")).toBeTrue()
     expect(serpent.hypnosis.phase).toBe("idle")
   end)
 
-  it("not one tenth of a second before", function()
+  it("no line, no affliction, however long after the SNAP", function()
     world()
     serpOffenseMode = "hypnolock"; serpent.hypnosis.mode = "lock"
     serpent.hypnosis.targetSuggestions = { "hypochondria", "clumsiness", "anorexia" }
     round(); game("start"); game("trance")
     for _ = 1, 3 do round(); game("given") end
     round(); game("sealed"); round(); game("snapped")
-    for _, x in ipairs({ { 2.9, 3, "hypochondria" }, { 6.4, 6.5, "clumsiness" }, { 9.9, 10, "anorexia" } }) do
-      elapse(x[1])
-      expect(haveAff(x[3])).toBeFalse()
-      elapse(x[2])
-      expect(haveAff(x[3])).toBeTrue()
-    end
+    for _, s in ipairs({ 3, 6.5, 10, 20 }) do elapse(s) end
+    for _, a in ipairs({ "hypochondria", "clumsiness", "anorexia" }) do expect(haveAff(a)).toBeFalse() end
   end)
 
-  it("a new target makes the timers void", function()
+  it("a suggestion in the mind of the last target is not the new one's, and a new chain keeps its phase", function()
     world(); chainToSnap()
     target = "Claes"
-    elapse(3)
+    elapse(3); fires("hypochondria")
     expect(haveAff("hypochondria")).toBeFalse()
     world(); chainToSnap()
     serpent.hypnosis.reset()                    -- what a target change does
@@ -546,7 +552,7 @@ describe("a chain that gets no answer", function()
       world(); round(); game("start"); game("trance"); round(); game("given"); round(); game("sealed"); round(); game("snapped")
       if how == "off" then srhypno("off") else game("stepheld") end
       expect(serpent.config.hypnosisRider).toBeFalse()
-      elapse(3.2)
+      elapse(3.2); fires("hypochondria")
       expect(haveAff("hypochondria")).toBeTrue()
     end
   end)

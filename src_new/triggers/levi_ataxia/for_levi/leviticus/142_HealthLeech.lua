@@ -31,9 +31,9 @@ mSoundFile: ''
 colorTriggerFgColor: '#000000'
 colorTriggerBgColor: '#000000'
 patterns:
-- pattern: ^You whip Matsuhama's morningstar toward the \w+ \w+ of \w+.$
+- pattern: ^You whip .*morning ?star.* toward the \w+ \w+ of \w+.$
   type: 1
-- pattern: ^You whip Matsuhama's morningstar toward the \w+ of \w+.$
+- pattern: ^You whip .*morning ?star.* toward the \w+ of \w+.$
   type: 1
 - pattern: ^(\w+) lets out a groan as \w+ life is siphoned by the might of Evil\.$
   type: 1

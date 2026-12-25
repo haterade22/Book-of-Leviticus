@@ -40,9 +40,9 @@ SnB (Sword and Board):
   new_2026_10_23: |
     RETALIATE (Weaponmastery, AB id 3288, AB captured 2026-10-28). Syntax DEFEND <target>.
     You take much of the damage from blows aimed at the adventurer you defend, and you hit back
-    at anyone who attacks them, "so long as you are able". A group ability: it does nothing in a
-    1v1. Not wired. Its start/stop lines and whether DEF shows it (the cleaner already knows a
-    `retaliation` defence key, deffing/004:103) are not captured.
+    at anyone who attacks them, "so long as you are able". A group ability: nothing in a 1v1. Not wired. Its start/stop lines and
+    whether DEF shows it (the cleaner already knows a `retaliation` defence key, deffing/004:103) are not captured. LIKELY the line of a blow taken for another (OURS, 82 rows in 7 logs):
+    "Tallis moves in front of the blow." DEFEND takes damage only (AB 3102): an affliction line of that blow still counts for its victim.
 ```
 
 > **Implementation note**: Only **Dual Blunt (DWB)** has an implemented dispatch offense
@@ -1098,7 +1098,7 @@ of 4.19.1, read again 2026-12-22.) Gemini also asked to cut the pattern before "
 whole-line pattern (the game sends whole lines since `CONFIG SCREENWIDTH 0`, v4.7.441).
 
 **Trigger 602 is always on** (2026-12-08, deep review). It sat in "Affs Post Queue - Gated", which is off until
-"[System]: Running queued ... command" (`misc_scripts/001_Queue_Scanning.lua` turns it on) and off at the next prompt.
+"[System]: Running queued ... command" (`misc_scripts/001_Queue_Scanning.lua` turns it on) and off at the first prompt 1.2 s after the run line (`ataxia_WINDOW_HOLD`, v4.7.858).
 `sr` sends `queue addclearfull free <combatQueue>...;battlefury upset`: Mudlet splits the `;` chain, so only the first
 command is queued and UPSET goes raw; its line can come after a prompt, with that folder off. The line ("you expertly
 tangle") is ours alone, so 602 now sits in "Classes Other" (Add Afflictions), beside the impale (552), whose every

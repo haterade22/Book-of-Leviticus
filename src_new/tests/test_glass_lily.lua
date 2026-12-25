@@ -131,6 +131,29 @@ describe("the glass lily: DROP LILY every hour", function()
     ataxia.afflictions = realAffs
   end)
 
+  -- T125: OURS, 2026-12-23 13:52:28: "You must regain balance first.", and the drop waits in the balance queue, where our next attack order deletes it.
+  it("off balance or equilibrium: no drop and nothing stamped; the first prompt with both drops", function()
+    reset()
+    local g = gmcp
+    gmcp = { Char = { Vitals = { bal = "0", eq = "1" } } }
+    local ok, err = pcall(function()
+      ataxia_lilyTick()
+      gmcp.Char.Vitals = { bal = "1", eq = "0" }
+      ataxia_lilyTick()
+      expect(#sent).toBe(0)
+      expect(ataxiaTemp.lilyTriedAt).toBeNil()
+      expect(ataxiaTemp.lilyMisses).toBeNil()
+      ataxia_lilyDrop("manual", true)       -- `lily now` is his word: it goes out
+      expect(#sent).toBe(1)
+      ataxiaTemp.lilyTriedAt = nil
+      gmcp.Char.Vitals = { bal = "1", eq = "1" }
+      ataxia_lilyTick()
+      expect(#sent).toBe(2)
+    end)
+    gmcp = g
+    if not ok then error(err, 0) end
+  end)
+
   it("the game's refusal takes the attempt back: no miss, retry in 5 minutes, the hour unstarted", function()
     reset()
     local R = "src_new/triggers/levi_ataxia/for_levi/leviticus/813_Glass_Lily_Refused.lua"
@@ -211,6 +234,7 @@ describe("the glass lily: DROP LILY every hour", function()
     local R = "src_new/triggers/levi_ataxia/for_levi/leviticus/838_Glass_Lily_None.lua"
     dofile(R)                                -- a hand-typed drop: no send of ours
     expect(ataxiaTemp.lilyHoldUntil).toBeNil()
+    ataxiaTemp.lilyDroppedAt = NOW - 4000    -- he dropped one before; who never did stops for the day (test_new_player_2026_12_24)
     ataxia_lilyTick()
     for _ = 1, 3 do dofile(R) end
     NOW = NOW + 899; ataxia_lilyTick(); expect(#sent).toBe(1)

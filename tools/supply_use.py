@@ -11,16 +11,19 @@ server-side-curing.md, "Where SSC eats from"). This tool counts those rows. The 
 WHAT ONE ROW COSTS (our reading of the rows, checked on the records of 2026-12-15):
   - a herb or a mineral: RIFTEAT takes one from the rift. OUTR / OUTRIFT takes one out, and the EAT, APPLY or PUT (a pipe) that
     follows uses it. An EAT with no OUTR before it eats one that was out already. So the use is RIFTEAT + max(OUTR, EAT + APPLY).
-  - an elixir or a salve: SIP / APPLY takes one sip from a vial. No record has a FILL row: SSC does not refill a vial from the
-    rift, so a wade lives on the sips in its vials (ELIXSUM). Addiction doubles a sip (HELP: AFFLICTION SHOW addiction); not counted.
+  - an elixir or a salve: SIP / APPLY takes one sip from a vial. An empty vial refills itself from the rift (the game's
+    line, 16 times in our records of 2026-12-21 to 23), so a wade lives on its vials and the rift. Addiction doubles a sip (HELP: AFFLICTION SHOW addiction); not counted.
   The rows are the cures SSC SENT. A cure that the game refused is counted too, so the numbers are a little high: safe for a target.
 
 ONE LONG WADE. The raw records are new (since v4.7.686, 2026-12-15) and cover only part of the last wades, so the use per hour comes
-from them, and the length of a long wade from wades.db: the longest of the last N wades, by its first ripple's start to its last
-ripple's end. A wade with a pause of more than GAP between two ripples is left out (wade 201 ran 19 h with a day's pause).
+from them, and the length of a long wade from wades.db: the longest of the last N wades, from its first ripple's start to its last
+ripple's end, without each pause of more than GAP between two ripples. (Until 2026-12-24 a wade with such a pause was left out, and with it
+the longest that we have: number 213, ripples 1 to 76, played on three days.)
 The need of one long wade = the highest use per hour of any record x those hours. The rate is the highest, not the mean, because the
 check does not know which class the next wade is in. mnemosyne/025_Supplies.lua stops `gowade` below 1 x the need, and calls
 2 x the need the target.
+--lua keeps the rate that ships where it is higher than what the records of this computer show: the records behind it can be on another
+computer or gone. A rate goes down by hand only, with its reason beside it.
 
 Reads only. Writes nothing.
 """
@@ -36,6 +39,8 @@ import wade_db   # noqa: E402
 import wade_raw  # noqa: E402
 
 GAP = 3600
+SHIPPED = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src_new", "scripts", "levi_ataxia", "levi", "ataxia",
+                       "mnemosyne", "025_Supplies.lua")
 CURING = re.compile(r"^\[Curing\]: (RIFTEAT|EAT|OUTR|OUTRIFT|SIP|APPLY|PUT) (\S+)")
 FOOT = re.compile(r"^# stopped: .*\| ([\d.]+) s")
 # The fluids in a vial (HELP 7.14: "2000 sips of health and mana, 1000 sips of most curatives").
@@ -90,7 +95,7 @@ def records(out, profile=None):
 
 
 def long_wade(out, last):
-    """(hours, wade id, ripples, the wades left out and why) from wades.db."""
+    """(hours, wade id, ripples, what was left out and why) from wades.db. A pause of more than GAP is no time of the wade."""
     db = os.path.join(out, "wades.db")
     if not os.path.exists(db):
         return None, None, None, ["no wades.db in %s" % out]
@@ -101,14 +106,22 @@ def long_wade(out, last):
         if not rows:
             skipped.append("%d: no ripples" % wid)
             continue
-        gap = max([b[1] - (a[1] + (a[2] or 0)) for a, b in zip(rows, rows[1:])] or [0])
-        if gap > GAP:
-            skipped.append("%d (%s): a pause of %.1f h between ripples" % (wid, cls, gap / 3600))
-            continue
-        h = (rows[-1][1] + (rows[-1][2] or 0) - rows[0][1]) / 3600
+        pauses = [p for p in (b[1] - (a[1] + (a[2] or 0)) for a, b in zip(rows, rows[1:])) if p > GAP]
+        if pauses:
+            skipped.append("%d (%s): %d pause(s) between ripples, %.1f h, not counted" % (wid, cls, len(pauses), sum(pauses) / 3600))
+        h = (rows[-1][1] + (rows[-1][2] or 0) - rows[0][1] - sum(pauses)) / 3600
         if h > best[0]:
             best = (h, wid, "%s, ripples %d-%d" % (cls, rows[0][0], rows[-1][0]))
     return best[0], best[1], best[2], skipped
+
+
+def shipped(path=SHIPPED):
+    """{item: the use an hour that SUP.NEED and SUP.LONG_HOURS ship}."""
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    hours = float(re.search(r"^SUP\.LONG_HOURS = ([\d.]+)", text, re.M).group(1))
+    body = re.search(r"^SUP\.NEED = \{(.*?)^\}", text, re.M | re.S).group(1)
+    return {i: int(n) / hours for i, n in re.findall(r"(\w+) = (\d+)", body)}
 
 
 def main(argv=None):
@@ -154,10 +167,20 @@ def main(argv=None):
         one = int(math.ceil(rate * (hours or 0)))
         need[i] = one
         print("%-12s" % i + "".join("%10d" % u.get(i, 0) for _, _, u in per) + "%10.1f%10d%10d" % (rate, one, 2 * one))
+    if a.lua and not hours:
+        print("no table: without the length of a long wade each need would be 0")
+        return 1
     if a.lua:
-        print("SUP.NEED = {   -- tools/supply_use.py: one long wade (%.2f h) at the highest rate per hour" % (hours or 0))
+        hours = round(hours, 2)                                    # what the table says: else a second run over its own output moves the numbers
+        need = {i: int(math.ceil(rate_of(i) * hours)) for i in items}
+        old = {i: int(math.ceil(r * hours - 1e-6)) for i, r in shipped().items()}
+        kept = sorted(i for i in old if old[i] > need.get(i, 0))
+        need.update((i, old[i]) for i in kept)
+        print("SUP.LONG_HOURS = %.2f" % hours)
+        print("SUP.NEED = {   -- tools/supply_use.py: one long wade at the highest rate per hour")
         print("  " + ", ".join("%s = %d" % (i, need[i]) for i in sorted(need)) + ",")
         print("}")
+        print("-- the shipped rate is higher than these records and stays: " + (", ".join(kept) or "none"))
     return 0
 
 

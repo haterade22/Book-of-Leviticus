@@ -156,6 +156,28 @@ restored it, so a later test reading a trigger file got a table with no `read` (
 sends locally. A fixture that rewinds a mock clock must also clear every stamp taken on that clock,
 or an earlier test's stamp sits in this test's future and reads as fresh.
 
+### Which rules no test guards
+**Board q24, T133, 2026-12-24 (all counts: OURS, one run on 4.7.854, not read by a second pair of eyes).** Every `if` and `elseif` of `mnemosyne/009`, `033`, `034` and `basher/018` was set to "never true",
+one at a time and in memory, and the 71 test files that load them ran until one failed. A condition that no file missed is a rule that anybody can delete by accident.
+
+- **Before:** 480 of 2,278 conditions unguarded (on 4.7.853, without `034`). **After** `test_unguarded_rules_2026_12_24.lua` (172 tests, `009`) and `test_unguarded_clot_2026_12_24.lua` (20 tests, `018`):
+  272 of 2,390. By file: `009` 236 of 2,115, `018` 22 of 187, `033` 1 of 14, `034` 13 of 74.
+- **What the 272 are,** sorted by their words, not one by one: 121 answer to missing data or a part that is not loaded; 56 stop a timer, a handler or ask for the next tick; 13 only write a row or an echo; 82 were read.
+  Of those 82 most choose words, or stand before a line that decides the same.
+- **What the method does not see:** one part of a condition with `and` or `or` (the review found three such tests, now corrected), a wrong number, a missing rule.
+- **Rules that do nothing, because another line does the same** (4.7.854; by reading, and no test missed them). Do not write a test for them; take them out when you change that place:
+
+  | Line of `009` | What does the same |
+  |---|---|
+  | 7356, 8848: `floor <= 0` | the end `raw <= floor`: `raw` is above 0 there |
+  | 7690, 8285: LAND before `S.reset` | `S.reset` lands too, and since 4.7.854 after its `cq all`; the LAND before it is deleted when we are off balance |
+  | 1170: a retreat older than 15 s | `S._noteLanding`, called just before |
+  | 8115, 8116: the ride is used up | `homeReturn`, asked just before, names no ride that is used up |
+  | 10868: `real == at` | without it the same value is written again, and one false row goes to the log |
+  | `basher/018` 856: the player typed a newer number | `newer`, one line below |
+
+- **To do it again:** `%LOCALAPPDATA%/LEVI/analysis/2026-12-24-guards/README.md` (about 20 minutes with two processes). The numbers of the conditions change with every edit: read them by their text.
+
 ### Performance Considerations
 - **Sub-second response times critical**
 - Optimize trigger patterns (use specific strings over wildcards)
@@ -163,6 +185,29 @@ or an earlier test's stamp sits in this test's future and reads as fresh.
 - Minimize table creation in hot paths (balance/prompt triggers)
 - Use stopwatches for precise timing
 - Avoid expensive operations in prompt triggers
+
+**What a prompt costs (T131, 2026-12-24; OURS, the live figures [checked: r-20261224182825-d10974a0]). LEVI is not what we wait for.** Do not write code for speed without a new measurement.
+- **Live, everything together** (triggers, handlers, drawing, the record itself), from the time stamps of the raw wade records of 2026-12-23 and -24: 67,554 packets (rows less than 10 ms apart), from the first
+  row to the last a median of 3.0 ms, 8.0 ms at the 90th and 18 ms at the 99th percentile (those have 28 rows; the median packet has 6). After a GMCP vitals row the
+  next line of the game follows in 1.0 ms (median; 4 ms at the 99th percentile). The way to the game and back takes 62 ms (median of 19,784 readings).
+- **The fighting code alone** (the replay harness, three crowded deaths of 2026-12-24, 231 vitals packets, 22 of our scripts): 53.7 ms in all, 0.04 to 0.30 ms for each packet.
+  The ten slowest, with all that they call:
+
+  | Function | ms | Calls |
+  |---|---|---|
+  | `S.onVitals` (mnemosyne/009) | 26.1 | 231 |
+  | `ataxiaBasher_tryAttack` (genrunning/004) | 14.3 | 670 |
+  | `ataxiaBasher_attack` (basher/001) | 13.6 | 53 |
+  | `S._maybeHitRun` (mnemosyne/009) | 11.2 | 188 |
+  | `ataxiaBasher_gmcpDispatch` (genrunning/004) | 10.5 | 231 |
+  | `ataxia_effHp` (basher/016) | 9.6 | 911 |
+  | `ataxia_manaIsLife` (basher/016) | 9.4 | 1,483 |
+  | `ataxiaBasher_dangerLevel` (basher/001) | 8.0 | 53 |
+  | `S._hitRunWhy` (mnemosyne/009) | 7.7 | 153 |
+  | `M._exploreTick` (mnemosyne/008) | 6.9 | 49 |
+
+- **Nothing was built:** a tenth of it is 0.03 ms a packet. The first one to take would be `S._cfg` (4,056 calls, 5.6 ms alone).
+- Not covered: the scripts outside the harness (windows, curing, tracking) one by one; the live figure holds them all.
 
 ---
 

@@ -5,6 +5,7 @@
 -- Plus the base syntax fix: AB 681 gives "Syntax: BADJOKE" with no target.
 
 require("mock_mudlet")
+dofile("src_new/scripts/levi_ataxia/levi/ataxia/basher/001_Bashing_Functions.lua") -- 002 calls it; before our own stubs
 
 target = 7
 ataxia = {

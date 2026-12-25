@@ -52,7 +52,6 @@ local person = multimatches[1][3]
 if isTargeted(person) then
   targetIshere = true
   erAff("shield")
-  ignoreThirdPerson = true
 
     moveCursor(0, getLineNumber()-1)
     moveCursorEnd()

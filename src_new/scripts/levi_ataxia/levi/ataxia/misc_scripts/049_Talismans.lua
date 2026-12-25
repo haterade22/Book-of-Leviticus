@@ -93,7 +93,8 @@ end
 -- answer (a head, a rule, a row, an INFO field), false for any other line of the game.
 function P.parse(q, l)
   if q.kind == "pieces" then
-    if l:find("^Num%s+Name%s+Level") then q.header = true; return true end
+    -- One head for each listing, also over several pages: a second one is a second listing (the player typed it), and only the last one counts.
+    if l:find("^Num%s+Name%s+Level") then q.header, q.held, q.rows = true, {}, 0; return true end
     if l:find("^%-%-%-%-") then return q.header == true end
     if l:find("^%s+[%w']+pieces%s*$") then return q.header == true end
     local r = q.header and P.pieceRow(l)
@@ -139,9 +140,17 @@ function P.parse(q, l)
     return false
   elseif q.kind == "info" then
     local v = l:match("^Name:%s*(.+)$")
-    if v then q.name = v; return true end
+    if v then
+      if q.set then q.done = true else q.name = v end -- after our own "Set:" it is the answer to another question: ours has ended
+      return true
+    end
+    -- The answer starts with its name. Mudlet also shows the line that ended the last answer to the trigger of this query.
+    if not q.name then return false end
     v = l:match("^Keyword:%s*(%S+)")
-    if v then q.keyword = v; return true end
+    if v then
+      if key(v) ~= key(q.kw) then q.name = nil end -- a late answer, or one that the player asked for: not ours, ours may still come
+      return true
+    end
     if l:find("^Pieces:") then q.inPieces = true; return true end
     local n, name, kw, lv = l:match("^%((%d+)%)%s+(.-)%s+%(([^%s%)]+)%),%s*level%s+(%d+)%s*$")
     if n and q.inPieces then
@@ -149,7 +158,7 @@ function P.parse(q, l)
       return true
     end
     v = l:match("^Set:%s*(.+)$")
-    if v then q.set = v; q.inPieces = false; return true end
+    if v then q.set = v; return true end
     v = l:match("^Can be completed at:%s*(.+)$")
     if v then q.at = v; return true end
     if l:find("^Description:") then q.done = true; return true end
@@ -284,7 +293,7 @@ local next_
 
 local function fail(j, why)
   drop(j)
-  say("<indian_red>FAILED<reset> " .. why .. " Nothing was changed. Try `levi talismans` again.")
+  say("<indian_red>FAILED<reset> " .. why .. " Your talismans are as they were. Try `levi talismans` again.")
 end
 
 -- Every send of this tracker goes through here, so a fight that starts in the middle stops it.
@@ -297,6 +306,15 @@ local function sendChecked(j, cmd)
   end
   send(cmd, false)
   return true
+end
+
+-- An error inside a trigger or a timer reaches nobody: say it.
+local function guarded(fn, ...)
+  local ok, e = pcall(fn, ...)
+  if ok then return end
+  local j = job()
+  if j then return fail(j, "A line of the game broke the reader (" .. tostring(e) .. ").") end
+  say("<indian_red>FAILED<reset> The report broke (" .. tostring(e) .. ").")
 end
 
 local function endQuery(j, byIdle)
@@ -315,11 +333,12 @@ local function endQuery(j, byIdle)
     q.partial = byIdle and q.more and not q.ended
     j.pieces = q
   else
-    if q.done and q.name and #q.pieces > 0 then
+    -- "Set:" comes after the pieces in all 36 captured answers. Some have no "Description:" line behind it (aeyr, thoth): silence ends those.
+    if q.set and #q.pieces > 0 then
       D().info[key(q.kw)] = { name = q.name, set = q.set, at = q.at, pieces = q.pieces, when = now() }
     else
-      j.noInfo = j.noInfo or {}
-      j.noInfo[#j.noInfo + 1] = q.kw
+      j.silent = j.silent or {}
+      j.silent[#j.silent + 1] = key(q.kw)
     end
   end
   next_(j)
@@ -329,7 +348,7 @@ local function arm(j, q, seconds)
   if j.idle then pcall(killTimer, j.idle) end
   j.idle = tempTimer(seconds, function()
     j.idle = nil
-    if job() == j and j.cur == q then endQuery(j, true) end
+    if job() == j and j.cur == q then guarded(endQuery, j, true) end
   end)
 end
 
@@ -352,8 +371,12 @@ function P.feed(l)
     return endQuery(j)
   end
   if P.parse(q, l) then
-    q.lines = q.lines + 1
     q.more = false
+    if q.kind == "info" and not q.name then -- the answer to another question: ours has not begun
+      q.lines = 0
+      return arm(j, q, IDLE * 2)
+    end
+    q.lines = q.lines + 1
     arm(j, q, IDLE)
     if q.kind == "info" and q.done then return endQuery(j) end
     if q.kind == "list" and q.sawIncomplete then return endQuery(j) end
@@ -374,13 +397,7 @@ next_ = function(j)
   end
   j.cur = q
   -- The trigger sees each line of the game while one query runs; P.feed ignores what is not part of the answer.
-  j.trigger = tempRegexTrigger("^", function()
-    local ok, e = pcall(P.feed, line)
-    if not ok then
-      local jj = job()
-      if jj then fail(jj, "A line of the game broke the reader (" .. tostring(e) .. ").") end
-    end
-  end)
+  j.trigger = tempRegexTrigger("^", function() guarded(P.feed, line) end)
   arm(j, q, IDLE * 2)
   j.hard = tempTimer(HARD, function()
     j.hard = nil
@@ -477,7 +494,7 @@ function P.build(snap)
     entries[#entries + 1] = e
   end
   for kw, r in pairs(list.incomplete) do add(kw, r.name) end
-  for kw in pairs(d.wanted) do if not list.complete[kw] then add(kw) end end
+  for kw in pairs(d.wanted) do if not list.complete[kw] and not list.incomplete[kw] then add(kw) end end
   return entries, byKey
 end
 
@@ -591,9 +608,14 @@ function P.report(snap, arg)
     end
     if #order == 0 and not filter then row_("<grey>No other incomplete talisman.<reset>") end
   end
-  if snap.noInfo and #snap.noInfo > 0 then
+  if snap.noInfo then
+    table.sort(snap.noInfo)
     row_("<goldenrod>WAIT<reset> <grey>no TALISMAN INFO for: " .. table.concat(snap.noInfo, ", ") .. "<reset>")
   end
+  -- A `refresh` that got no answer for these: their rows above come from the saved one.
+  local old = {}
+  for _, kw in ipairs(snap.silent or {}) do if byKey[kw] then old[#old + 1] = kw end end
+  if #old > 0 then row_("<goldenrod>WAIT<reset> <grey>no new TALISMAN INFO for: " .. table.concat(old, ", ") .. "; you see the saved one.<reset>") end
   row_("<grey>Commands are listed only. Type them yourself; this never combines, splits, trades or completes.<reset>")
 end
 
@@ -601,12 +623,13 @@ end
 -- Commands
 -- ---------------------------------------------------------------------------------------------
 
--- The queries that a report needs: LIST and PIECES, then INFO for each incomplete talisman we do not know.
-local function afterBasics(j)
+-- The queries that a report needs: LIST and PIECES, then INFO for each incomplete talisman we do not know (`all`: for each one; an answer then
+-- replaces the saved one, and what gets no answer keeps it).
+local function afterBasics(j, all)
   local d = D()
   local need, seen = {}, {}
   local function ask(kw)
-    if not seen[kw] and not d.info[kw] then seen[kw] = true; need[#need + 1] = kw end
+    if not seen[kw] and (all or not d.info[kw]) then seen[kw] = true; need[#need + 1] = kw end
   end
   local kws = {}
   for kw in pairs(j.list.incomplete) do kws[#kws + 1] = kw end
@@ -627,16 +650,15 @@ local function runReport(arg, refresh)
       -- LIST and PIECES have answered: ask INFO for what we do not know, then report.
       if not (j.list and j.pieces) then return fail(j, "The game's lists did not come.") end
       j.queue = {}
-      afterBasics(j)
+      afterBasics(j, refresh)
       if #j.queue > 0 then
         ataxiaTemp.talisJob = j
         return next_(j)
       end
     end
-    P.report({ list = j.list, pieces = j.pieces, noInfo = j.noInfo }, arg)
+    P.report({ list = j.list, pieces = j.pieces, silent = j.silent }, arg)
   end
-  -- `refresh` forgets the saved INFO only when the run starts: a refused run keeps it.
-  if start(queue, finish) and refresh then D().info = {} end
+  start(queue, finish)
 end
 
 local function wantNow(kw, name)
@@ -663,7 +685,7 @@ local function want(arg)
     local info = D().info[kw]
     if info then
       wantNow(kw, info.name)
-    else say("<indian_red>REFUSED<reset> `" .. kw .. "` is not a talisman. The keywords are in `talisman list`.") end
+    else say("<indian_red>REFUSED<reset> The game gave no TALISMAN INFO for `" .. kw .. "`. The keywords are in `talisman list`.") end
   end)
 end
 

@@ -504,17 +504,19 @@ describe("out of the tower", function()
   end)
 end)
 
-describe("`mnem swarm leap` and `fly`", function()
+describe("`mnem swarm leap`, `fly` and `sky`", function()
   it("turn what the player cannot do off and on, and save it", function()
     character("Somebody", "Ashtan (4)")
-    local cfg = { leap = true, fly = true }
+    local cfg = { leap = true, fly = true, sky = true }
     ataxia.mnemosyne = { swarm = { _cfg = function() return cfg end }, echo = ataxiaEcho, _cfg = function() return {} end }
     dofile(R .. "mnemosyne/003_Commands.lua")
     ataxia.mnemosyne.command("swarm leap off")
     ataxia.mnemosyne.command("swarm fly off")
+    ataxia.mnemosyne.command("swarm sky off")
     expect(cfg.leap).toBeFalse()
     expect(cfg.fly).toBeFalse()
-    expect(saves).toBe(2)
+    expect(cfg.sky).toBeFalse()
+    expect(saves).toBe(3)
     ataxia.mnemosyne.command("swarm leap on")
     expect(cfg.leap).toBeTrue()
   end)

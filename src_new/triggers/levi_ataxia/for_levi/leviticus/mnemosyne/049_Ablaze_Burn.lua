@@ -46,13 +46,10 @@ patterns:
     hurting US -- it self-expires when we leave, with no "the fire goes out" line
     needed (we have never captured one).
 
-    Read by the swarm low-HP escape ladder: its outdoor branch flies up and HOVERS
-    until fully healed, which is a good plan in a normal room and a bad one over a
-    fire, since the burn follows and eats the regeneration. There is a documented
-    precedent -- the Blazing affix smokes hovering flyers for ~511 asphyxiation every
-    5s and the hover was judged to out-heal THAT. This is a different, larger number
-    against the same mechanism, so the ladder now prefers the grounded retreat while
-    the ground burns.
+    Read by the swarm low-HP escape ladder (009 S._canHover): over ONE burning room it
+    takes a door, not the hover. The affix Blazing prints this same line in every room;
+    there the hover goes (2026-12-24), for next door burns too and the smoke in the air
+    is less than the fire on the ground. Volcanic prints it as well: there as before.
 ]]--
 
 if ataxia and ataxia.mnemosyne and ataxia.mnemosyne.onAblazeBurn then

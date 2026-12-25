@@ -347,6 +347,8 @@ if type(send) == "function" then
     -- The bash alias (ataxia/003, stage A): a line that empties the queue deletes a queued `lvbash`, so
     -- the next rebuild queues it again. With its flag off there is no state and this returns at once.
     if ataxiaBasher_bashSendSeen then ataxiaBasher_bashSendSeen(out) end
+    -- A Bard's song that waits in `free` (basher/002): gone with a line that empties that queue, or no longer alone in it.
+    if ataxiaBasher_bardSongSeen then ataxiaBasher_bardSongSeen(out) end
     -- A line that wipes the whole queue also wipes a queued standing shield (2026-12-04): the stamp that
     -- holds the DIAGNOSE senders for it (basher/001 ataxiaBasher_queueOwnedWhy) goes with it.
     local T = ataxiaTemp

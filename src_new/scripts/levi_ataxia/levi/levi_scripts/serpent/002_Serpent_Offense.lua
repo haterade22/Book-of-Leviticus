@@ -616,13 +616,24 @@ function serpent.hypnosis.onSuggested(suggestion)
     end
 end
 
--- THE SNAP'S AFFLICTIONS ON THE TRACKER. No line from our seat says that a suggestion has fired, and until v4.7.563
--- nothing recorded them, so our own anorexia or hypochondria was never in the lock we read. Seen from the victim's seat
--- after 18 SNAPs of four Serpents (2026-11-01 logs, all sealed with 3): the first at 2.9-3.1 s, the second at 5.9-7.1 s,
--- the third at 9.0-11.0 s. The timer asks for the target and the chain again: a new target or a new chain makes it void.
+-- THE SNAP'S AFFLICTIONS ON THE TRACKER. The game names each suggestion as it fires (serpent.SUGGEST_FIRED_PATTERN): OURS,
+-- 26 lines for the 26 suggestions of our 16 SNAPs of 2026-12-17 and -18. In the 5 chains of three the last one given fired
+-- first (always the same three words: no proven rule, and nothing here needs one). Until 2026-12-24 timers guessed them in the order they were given: right for a chain of one (11 of 11); of the 10
+-- hypochondrias and generosities of the chains of three, 8 were never recorded and 2 stood under each other's name.
+-- TICKS: when they fire after the SNAP (OURS 2.9-3.2, 6.0-7.0 and 9.0-11.0 s); only the wait for the next chain reads it.
 local TICKS = { 3.0, 6.5, 10.0 }
--- Not recorded: disrupt (the target's CONCENTRATE ends it and no trigger of ours reads that), and words that are no affliction.
-local NO_TICK = { disrupt = true, fratricide = true, action = true, unknown = true }
+-- Not recorded: disrupt (the target's CONCENTRATE ends it and no trigger of ours reads that), fratricide (onSnapped records it;
+-- no log of ours holds a line of it firing), and a word that is no affliction.
+local NO_AFF = { disrupt = true, fratricide = true, action = true, unknown = true }
+local SUGGEST_KEY = { pacifism = "pacified" }   -- the suggestion's word -> the tracker's
+
+--- "... as your hypochondria suggestion triggers in the mind of Veera." It is no attack line: no block line after it takes it back.
+function serpent.hypnosis.onFired(suggestion, who)
+    if type(suggestion) ~= "string" or not serpent.hypnosis.isTarget(who) then return end
+    local word = suggestion:lower()
+    if NO_AFF[word] then return end
+    ataxia_tarAffedNoLink(SUGGEST_KEY[word] or word)
+end
 
 -- THE REST AFTER A SNAP (A11, 2026-12-18). The game refuses a new trance for some seconds: "The mind of X is too alert to the
 -- subtleties of hypnosis ... as of this time." OURS: refused 3.4, 5.4 and 9.2 s after our SNAP, accepted at 14.5 s
@@ -632,25 +643,12 @@ local NO_TICK = { disrupt = true, fratricide = true, action = true, unknown = tr
 -- HYPNO_REST 10 s from the SNAP line. A refusal still comes if it is longer; then HYPNO_RETRY s to the next try (onTooAlert).
 local HYPNO_REST, HYPNO_RETRY = 10.0, 2.0
 
-function serpent.hypnosis.trackTicks()
-    local h = serpent.hypnosis
-    h.chainId = (h.chainId or 0) + 1
-    local id, who = h.chainId, target
-    for i, sug in ipairs(h.suggestions) do
-        if TICKS[i] and not NO_TICK[sug] then
-            tempTimer(TICKS[i], function()
-                if serpent.hypnosis.chainId == id and target == who then (ataxiaOpponent and ataxiaOpponent.tarAffedGuess or tarAffed)(sug) end
-            end)
-        end
-    end
-end
-
 function serpent.hypnosis.onSnapped()
     serpent.hypnosis.phase = "cooldown"
     serpent.hypnosis.tries = 0
     serpent.hypnosis.restUntil = getEpoch() + HYPNO_REST   -- his mind's rest (HYPNO_REST); reset() keeps it for the same target
     serpent.hypnosis.restWho = target
-    serpent.hypnosis.trackTicks()
+    serpent.hypnosis.chainId = (serpent.hypnosis.chainId or 0) + 1
     tAffs.snapped = true
     tAffs.hypnotised = false
     -- The snap spends the seal. In lock mode canSnap() IS `sealed`, and only reset() used to clear
@@ -5188,6 +5186,8 @@ serpent.triggers = {}
 -- The SUGGEST success line, today's form and the form of classlead #406 (the suggestion named before "suggestion"). The
 -- trigger file triggers/.../serpent/002_Suggest_Given.lua carries the same pattern (test_serpent_kill_routes checks both).
 serpent.SUGGEST_GIVEN_PATTERN = "^You issue the (\\w+ )?suggestion, concealing it deep within (\\w+)'s mind\\.$"
+-- After the SNAP: the suggestion that fires, by name (serpent.hypnosis.onFired; 2026-12-17_195720_Veera.log:2358).
+serpent.SUGGEST_FIRED_PATTERN = "^You detect the subtle changes in expression as your (\\w+) suggestion triggers in the mind of (\\w+)\\."
 
 if tempRegexTrigger then
     serpent.triggers.hypnosisStart = tempRegexTrigger(
@@ -5253,6 +5253,11 @@ if tempRegexTrigger then
                 serpent.hypnosis.onSuggested(suggestion)
             end
         ]]
+    )
+
+    serpent.triggers.suggestFired = tempRegexTrigger(
+        serpent.SUGGEST_FIRED_PATTERN,
+        [[ if serpent and serpent.hypnosis and serpent.hypnosis.onFired then serpent.hypnosis.onFired(matches[2], matches[3]) end ]]
     )
 
     serpent.triggers.suggestAlready = tempRegexTrigger(

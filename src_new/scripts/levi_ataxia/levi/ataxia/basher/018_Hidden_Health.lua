@@ -35,15 +35,19 @@ packageName: ''
 --          every second of combat (we dealt damage in the last COMBAT_GAP s): the denizen damage per
 --          combat second we measured while our health was visible, else DEN_RATE_PCT (OURS). The
 --          game prints nothing for a denizen's hit while we are reckless, so this is the only way
---          the estimate can fall in a fight.
+--          the estimate can fall in a fight. About half of it
+--          comes back by itself (regeneration, life steal, boons), and that is left out on purpose: with
+--          30% off, the estimate crossed 50% only 2.1 s before death 2 of 2026-12-04, not 4.1 s (a replay
+--          without the sips, which the log does not show).
 --   plus   only a heal the game states or our logs measured, never more:
---          a health sip ("The elixir heals and soothes you."): SIP_PCT (OURS, INFERRED, the low end);
+--          a health sip ("The elixir heals and soothes you."): SIP_PCT (OURS, the low end);
 --          potash ("You feel your health and mana replenished."): POTASH_PCT (OURS);
 --          both x FAMINE_HEAL while the Famine affix holds in the tower;
 --          the Hot Springs heal ("Warmth floods your veins ..."): 25% (BASE, the boon's text).
 --   floor  sip balance up SIP_IDLE s and no sip: the server saw health at or above its sip line
 --          (sipFloor below, INFERRED), so the estimate is at least that line. The line is the game's
---          (CURING STATUS, or the last `curing siphealth N` sent); none known, no floor.
+--          (CURING STATUS, or the last `curing siphealth N` sent); none known, no floor. Never while the
+--          game did not TELL us of the recklessness: then the server reads the false full health too.
 -- Hidden means: Bravado; or recklessness, confirmed or PREDICTED (gotUnknownAff, 004), at a full reading.
 -- Never above the maximum, never below 1 (0 keeps its meaning, "unknown", for every reader).
 --
@@ -57,8 +61,8 @@ local INFERNO_PCT = 6.5   -- OURS: 1351 and 1360 at about 21,000 max (2026-12-03
                           -- reading replaces this default.
 local POTASH_PCT = 7.9    -- OURS: 997 at 12,561 max and 1212/1213 at 15,159 (prompt differences with no
                           -- other line between, 2026-12-03 death logs). The smallest ratio.
-local SIP_PCT = 12        -- OURS, INFERRED: sips of 1,600-3,700 at about 13,150 max (kb/mechanics/
-                          -- mnemosyne-affixes.md, the tash'la pair). The low end. The user gags them.
+local SIP_PCT = 12        -- OURS, low on purpose: 662 sips in 12 raw records of 2026-12-21 to 24 healed 19.9% in the median, but 11 to 13% with a lacerated throat,
+                          -- and in a burst under Bravado each point too many hides the danger (.claude/projects/basher/05-safety-systems.md).
 local HOTSPRINGS_PCT = 25 -- BASE: "Casting bloodboil heals you for 25% of your maximum health"
 local DEN_RATE_PCT = 4.5  -- OURS, per combat second: ripple 44 of 2026-12-04, (169,944 in - 72,305
                           -- inferno) / 142.03 s of combat = 687/s at 15,195 max (wade log, "rip" row).
@@ -141,6 +145,9 @@ end
 -- maximum, because a reckless prompt reads full; a reading below the maximum is real, and the
 -- affliction flag is stale. Both kinds say "recklessness", so an episode that a prediction started
 -- goes on when the flag arrives.
+-- EXACTLY the maximum (v4.7.854). Our health can stand above it, and such a reading is real: at 2026-12-22 09:59:59.972 (OURS) 47,543 of 28,170 read
+-- 28,170 while we were reckless and 44,684 after it, and in 12 raw records no reading above the maximum came with recklessness on us. Taken for hidden,
+-- 56,779 of 33,448 was an estimate of 3245 (9%) at 2026-12-22 16:20:56.159, and LEVI left the room in a panic.
 function ataxia_healthHidden()
   if ataxiaBasher_bravado and ataxiaBasher_bravado() then return "Bravado" end
   local a = ataxia and ataxia.afflictions
@@ -149,11 +156,47 @@ function ataxia_healthHidden()
   if (a and a.recklessness) or predicted then
     local hp, max = rawHp(), maxHp()
     if hp and max and hp > 0 then
-      if hp >= max then return "recklessness" end
-      T.recklessPredictedAt = nil -- a reading below the maximum is real: the prediction is over
+      if hp == max then return "recklessness" end
+      T.recklessPredictedAt = nil -- any other reading is real: the prediction is over
     end
   end
   return nil
+end
+
+-- TOLD OR NOT (v4.7.853). OURS, nine wades 2026-12-21 to 24, 179 stretches of hidden health: with a recklessness that the game told (GMCP), and under
+-- Bravado, the server's curing sips at every balance, even at a true 100%. One that is only predicted, or that nobody named, it cannot see: it reads the
+-- false full health and sipped 0 times on 72 idle balances. The death of 2026-12-24 14:58:43 had an idle sip for its last 2.3 s. So then we sip
+-- (mnemosyne/030 M._hiddenSip), and an idle balance proves nothing (floorLine).
+function ataxia_recklessTold()
+  if ataxiaBasher_bravado and ataxiaBasher_bravado() then return true end
+  local a = ataxia and ataxia.afflictions
+  return a ~= nil and a.recklessness ~= nil and a.recklessness ~= false and a.recklessness ~= 0
+end
+
+-- A JUMP TO EXACTLY FULL HEALTH AND MANA IS A RECKLESSNESS THAT NOBODY NAMED (v4.7.853). OURS, the same nine wades: one of the two rose by 20 points or
+-- more from one reading to the next, both full, with no sip and no potash between: 44 times, 36 of them recklessness, and the other 8 at a death or a
+-- revival, where ataxia_hiddenHpReset takes the old reading away (a held save too: 009 S.deathHold, S.onRighteousFire). Three of the 36 had no prediction, one for 9.3 s in a fight. The text of the
+-- packet comes after its vitals, so we look again JUMP_LOOK s later. Only in the tower.
+local JUMP, JUMP_AGE, JUMP_LOOK = 20, 5, 0.05
+-- A full heal of the class goes out with this round (Blademaster SHIN PHOENIX): no jump counts for FULL_HEAL s. Not while the shin is still there (80, what a
+-- phoenix needs and spends): then the game refused it, and full health is no heal of ours (v4.7.855: it is tried again each 0.5 s, and each try stamps).
+local FULL_HEAL = 5
+function ataxia_fullHealSent() temp().fullHealAt = now() end
+local function jumped(T, t, hp, max)
+  local v, prev, mprev = gv(), T.hpTrusted, T.mpTrusted
+  local mp, mmax = tonumber(v.mp), tonumber(v.maxmp)
+  if not (prev and mprev and max and mp and mmax) or hp < max or mp < mmax or mmax <= 0 or T.jumpT then return end
+  if not (ataxiaBasher and ataxiaBasher.inMnemosyne) or t - mprev.at > JUMP_AGE then return end -- never newer than the health
+  local from = math.min(prev.hp * 100 / (prev.max or max), mprev.mp * 100 / mprev.max)
+  if from > 100 - JUMP then return end
+  T.jumpT = tempTimer(JUMP_LOOK, function()
+    T.jumpT = nil
+    local healed = math.max(tonumber(T.sipUsedAt) or 0, tonumber(T.potashUsedAt) or 0)
+    local refused = ataxiaBasher_shinNow and ataxiaBasher_shinNow() >= 80
+    if not refused and now() - (tonumber(T.fullHealAt) or -math.huge) < FULL_HEAL then return end
+    if healed >= prev.at or rawHp() ~= maxHp() or ataxia_healthHidden() or ataxia_recklessTold() then return end
+    if ataxia_predictReckless then ataxia_predictReckless(string.format("health and mana jumped from %d%% to full with no heal", from)) end
+  end)
 end
 
 -- The denizen damage per combat second, and its source.
@@ -219,9 +262,9 @@ local function startEpisode(why, t, max)
   local tr = T.hpTrusted
   -- A full reading just before a recklessness episode is the reckless prompt itself: the vitals
   -- handler stored it before the flag or the prediction came (the nightmare death: 15696 read, about
-  -- 2743 real). The last reading below the maximum is then the start, when it is recent enough.
+  -- 2743 real). The last reading that was not exactly full is then the start, when it is recent enough.
   if why == "recklessness" and tr and tonumber(tr.hp) and tonumber(tr.max) and tr.hp >= tr.max then
-    local b = T.hpBelowMax
+    local b = T.hpNotFull
     if b and tonumber(b.hp) and (t - b.at) <= TRUST_AGE then tr = b end
   end
   local hp, src
@@ -299,11 +342,14 @@ local function floorLine(t)
     return nil, "sipping is off (" .. tostring(T.sipping.src) .. ")"
   end
   local v = ataxia and ataxia.vitals
+  if not ataxia_recklessTold() then return nil, "the game did not tell of the recklessness: the server reads full health too, and sips nothing" end
   if not (v and v.sipbal == true) then return nil, "sip balance is not up" end
   local at = tonumber(T.sipBalAt)
   if not at or (t - at) < SIP_IDLE then return nil, "sip balance up less than " .. SIP_IDLE .. " s" end
-  local a = ataxia.afflictions
-  if a and a.anorexia then return nil, "anorexia stops every sip" end
+  for _, k in ipairs({ "anorexia", "stun", "stunned", "aeon", "retardation", "sleeping", "unconsciousness" }) do
+    local a = ataxia.afflictions and ataxia.afflictions[k]
+    if a and a ~= 0 then return nil, k .. " stops every sip" end
+  end
   -- Curing off ("Curing disabled.", trigger 317): the server sips nothing, so an idle balance proves nothing.
   if ataxia.settings and ataxia.settings.paused then return nil, "curing is paused" end
   return tonumber(T.sipLine.pct)
@@ -337,8 +383,14 @@ function ataxia_hiddenHpTick()
     -- A full reading while a predicted recklessness stands is never stored: ataxia_healthHidden says
     -- "recklessness" for it, so this branch does not run then.
     if hp and hp > 0 then
+      jumped(T, t, hp, max)
       T.hpTrusted = { at = t, hp = hp, max = max }
-      if max and hp < max then T.hpBelowMax = T.hpTrusted end -- the start after a jump to full (startEpisode)
+      if max and hp ~= max then T.hpNotFull = T.hpTrusted end -- the start after a jump to full (startEpisode)
+      local mp, mmax = tonumber(gv().mp), tonumber(gv().maxmp)
+      if mp and mmax and mmax > 0 then
+        T.mpTrusted = { at = t, mp = mp, max = mmax }
+        if mp < mmax then T.mpBelowMax = T.mpTrusted end
+      end
     end
     -- The measured denizen rate: combat seconds while our health is visible.
     local last = T.hiddenRateAt
@@ -536,8 +588,9 @@ function ataxia_hiddenHpHotSprings() return raise(HOTSPRINGS_PCT, "hot springs")
 function ataxia_hiddenHpReset(why)
   local T = temp()
   T.hiddenHp, T.infernoGuess = nil, nil
-  T.hpTrusted, T.hpBelowMax = nil, nil -- the reading before the death is not our health after it
+  T.hpTrusted, T.hpNotFull, T.mpTrusted, T.mpBelowMax = nil, nil, nil, nil -- the reading before the death is not our health after it
   T.recklessPredictedAt = nil         -- nor is a prediction made before it
+  if T.jumpT then pcall(killTimer, T.jumpT); T.jumpT = nil end
 end
 
 -- ---------------------------------------------------------------------------------------------

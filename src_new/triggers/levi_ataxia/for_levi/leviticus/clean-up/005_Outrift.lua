@@ -47,6 +47,11 @@ else
 end
 
 if tonumber(matches[4]) <= 1 and not riftMsgList[matches[3]] then
-	send("msg "..gmcp.Char.Name.name.." We likely ran out of "..matches[3]..". Should probably buy some more.")
+	-- Leviticus reads it as a MSG; a new player's small rift made one for each herb, in a fight too (2026-12-24).
+	if ataxia_isMaintainer() then
+		send("msg "..gmcp.Char.Name.name.." We likely ran out of "..matches[3]..". Should probably buy some more.")
+	else
+		ataxiaEcho("Your rift holds " .. matches[4] .. " " .. matches[3] .. " now: buy or harvest more.")
+	end
 	riftMsgList[matches[3]] = true
 end

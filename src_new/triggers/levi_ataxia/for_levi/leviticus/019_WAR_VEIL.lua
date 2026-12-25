@@ -35,4 +35,5 @@ patterns:
   type: 0
 ]]--
 
-send("get veil;wear veil")
+-- Leviticus's own veil (2026-12-24).
+if ataxia_ownOnly() then send("get veil;wear veil") end

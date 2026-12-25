@@ -30,7 +30,8 @@ packageName: ''
        the death-room hold of part 3 covers every room of the death, with any number of denizens, for the rest of the ripple.
 
     All state is session state (ataxiaTemp). Nothing here acts outside the tower. Part 4 sends one GLANCE DOWN at the end of the
-    pause (three more at most while denizens stand below), and starts the explorer (`mnem explore on`) when it was on at the death.
+    pause (three more at most while denizens stand below), a DIAGNOSE when a hidden affliction alone holds it (one per 10 s), and starts the
+    explorer (`mnem explore on`) when it was on at the death.
 ]]--
 
 local REBORN_AFTER, REBORN_STEP, REBORN_TRIES = 2, 1, 15 -- s after the death, then each second while we still have no health
@@ -289,6 +290,8 @@ function ataxia_deathConfirmed()
   local t = temp()
   local d = t.deathSignal
   d.confirmed, d.held = true, nil
+  t.mnemDiedAt = d.at -- stays when we leave the tower (008 M._deadlyArrived)
+  t.mnemDiedRipple = d.ripple -- the sweep looks through the doors that it walked before, too (008 M._walkedLook)
   if d.room and not (t.deathRoom and t.deathRoom.at == d.at) then
     local old = t.deathRoom
     t.deathRoom = { at = d.at, room = d.room, ripple = d.ripple }
@@ -442,15 +445,26 @@ local function restartLater()
 end
 
 -- Healed enough to sweep: the swarm's own end of a recovery (009 S._recoverHealed: recoverAt, 95%, cured, no bleed hold), or,
--- without the swarm, 95% and no affliction.
+-- without the swarm, 95% and no affliction. False comes with what holds us.
+-- A HIDDEN AFFLICTION ALONE: WE ASK (2026-12-24). After a death the explorer and the basher are off, so nobody sent the DIAGNOSE that ends such a hold.
+-- OURS, 2026-12-23 13:43:28.190: "You are confused as to the effects of the venom." 2 ms after the rebirth, then 300 s at full health and `the sweep does
+-- not start again`; it went on by hand at 13:52:08, 6 min 38 s after the end of the pause. The one such rebirth of 7 in the raw records.
+local NOT_HEALED = "health under the recovery's line, bleeding or mana"
 local function healed()
   local S = ataxia.mnemosyne and ataxia.mnemosyne.swarm
   if S and S._recoverHealed then
     local ok, yes = pcall(S._recoverHealed)
-    return ok and yes == true
+    if ok and yes == true then return true end
+    local bar = tonumber(S.recoverTarget) or S._cfg and tonumber(S._cfg().recoverAt) or 95 -- the health line of S._recoverHealed
+    -- Not while we bleed: the bleeding holds us too, so no answer lets us go (009 S._mayReturn asks the same).
+    if S._askHidden and not (S._bleedWords and S._bleedWords() ~= "") then pcall(S._askHidden, "the sweep after the death", bar, true) end
+    local affs = S._blockingAffs and S._blockingAffs() or {}
+    return false, affs[1] and "not cured: " .. table.concat(affs, ", ") or NOT_HEALED
   end
   local hp, max = health(), tonumber(ataxia.vitals and ataxia.vitals.maxhp) or 0
-  return max > 0 and hp * 100 / max >= 95 and next(ataxia.afflictions or {}) == nil
+  local aff = next(ataxia.afflictions or {})
+  if aff ~= nil then return false, "not cured: " .. tostring(aff) end
+  return max > 0 and hp * 100 / max >= 95, NOT_HEALED
 end
 
 -- A fight goes on here (review of 0103825a4): `M.exploreOn()` mid-fight forces the basher's settings and resets the tactics. Denizens
@@ -604,8 +618,11 @@ local function lookBelow(w)
     w.offFrom = nil
     l = { at = at }
     w.look, w.nextLook, w.below = l, nil, nil
-    -- 008 M._glanceResolve calls this with the count, or nil when the glance gave nothing.
-    M._glanceStart("down", function(ahead) l.done, l.n = true, ahead and tonumber(ahead.n) or nil end)
+    -- 008 M._glanceResolve calls this with the count, or nil when the glance gave nothing. A deadly room is noted for the step down and its row (M._deadlyStep).
+    M._glanceStart("down", function(ahead)
+      l.done, l.n = true, ahead and tonumber(ahead.n) or nil
+      l.deadly = M._deadlyAhead and M._deadlyAhead(M.explore.glance)
+    end)
   end
   if not l.done and at - l.at < LOOK_ANSWER then return "the glance at the room below" end
   if not l.n and not w.blank then -- no answer: once more, then we go
@@ -613,7 +630,7 @@ local function lookBelow(w)
     return "a second glance at the room below"
   end
   if not l.n or l.n < 1 then return nil end
-  w.below = l.n .. " denizen" .. (l.n == 1 and "" or "s")
+  w.below = l.n .. " denizen" .. (l.n == 1 and "" or "s") .. (l.deadly and " (" .. l.deadly .. "% of your health in 10 s)" or "")
   if w.looks >= w.more then return nil end
   w.looks, w.look, w.nextLook = w.looks + 1, nil, at + LOOK_WAIT
   record("explore", "wait", "after the death: " .. w.below .. " in the room below; look " .. w.looks .. " of " .. w.more)
@@ -658,8 +675,10 @@ function restartCheck()
     else
       local fight = fighting()
       local mp = manaPct()
+      local fit, held
+      if not fight then fit, held = healed() end
       if fight then wait = "a fight: " .. fight
-      elseif not healed() then wait = "health under the recovery's line, or not cured"
+      elseif not fit then wait = held
       elseif not mp then wait = "mana is not known yet" -- an unknown mana is not a full one
       elseif mp < MANA_BAR then wait = string.format("mana %d%% under %d%%", mp, MANA_BAR)
       elseif pauseLeft(w) > 0 then wait = "the denizens go back"
@@ -696,7 +715,7 @@ ataxiaTemp = ataxiaTemp or {}
 if ataxiaTemp.afterDeathLeftH then pcall(killAnonymousEventHandler, ataxiaTemp.afterDeathLeftH) end
 ataxiaTemp.afterDeathLeftH = registerAnonymousEventHandler("mnemosyne left", function()
   local t = temp()
-  t.deathRoom, t.deathSignal = nil, nil
+  t.deathRoom, t.deathSignal, t.mnemDiedRipple = nil, nil, nil -- the next climb has the same ripple numbers
   t.afterDeathHit, t.afterDeathAttackAt = nil, nil -- the fight gate's stamps are of this climb only
   t.mnemPanicFrom = nil -- 009's panic record: no room of this climb stays (review of 0103825a4)
   if t.afterDeathSweep then t.afterDeathSweep = nil; record("explore", "no restart", "after the death: we left the tower") end

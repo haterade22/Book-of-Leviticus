@@ -255,14 +255,14 @@ function shikudo.checkDispatchReady()
 end
 
 -- The friendly-fire check buildRound makes before a kill: true when the NDB lists the target as a
--- citizen of Mhaldor. This read the global tCity, which nothing has ever assigned (git log
--- -S"tCity =" finds only reads), so a Mhaldorian was always DISPATCHED. ataxiaNDB_getCitizenship
+-- citizen of our own city (ataxia_ownCitizen). This read the global tCity, which nothing has ever assigned (git log
+-- -S"tCity =" finds only reads), so a Mhaldorian was always DISPATCHED; then it named Mhaldor,
+-- so a player of another city never got the kill on a Mhaldorian (2026-12-24). ataxiaNDB_getCitizenship
 -- (ataxia_ndb/003) answers "Unknown" for a name the NDB has not gathered, and that target is
 -- dispatched, as before. With no NDB loaded the answer is false: the kill must not throw.
-function shikudo.targetIsMhaldorian()
+function shikudo.targetIsOwnCitizen()
   if type(target) ~= "string" or target == "" then return false end
-  if type(ataxiaNDB) ~= "table" or type(ataxiaNDB.players) ~= "table" then return false end
-  return ataxiaNDB_getCitizenship ~= nil and ataxiaNDB_getCitizenship(target) == "Mhaldor"
+  return ataxia_ownCitizen ~= nil and ataxia_ownCitizen(target)
 end
 
 function shikudo.checkReadyForProne()
@@ -1742,7 +1742,7 @@ end
 -- shikudo.buildRound() -> cmd, kind, transition (v4.7.420)
 --   cmd         the round, WITHOUT the queue verb and without combatQueue()'s prefix:
 --                 "wield <staff>;dispatch <t>"                                  kind "dispatch"
---                 "wield <staff>;incapacitate <t>"   (a Mhaldorian)             kind "incapacitate"
+--                 "wield <staff>;incapacitate <t>"   (our own citizen)          kind "incapacitate"
 --                 "wield <staff>;assess <t>;combo <t> shatter <kick>"           kind "shatter"
 --                 "wield <staff>;assess <t>;combo <t> <strikes>[ transition <form>]"   kind "combo"
 --                 (the ASSESS only with Health Inspector, before the spender: shikudo.withAssess)
@@ -1763,8 +1763,8 @@ function shikudo.buildRound()
 
   -- KILL CHECK: All conditions met?
   if shikudo.checkDispatchReady() then
-    -- SAFETY: Use INCAPACITATE for Mhaldorians (avoid friendly fire)
-    if shikudo.targetIsMhaldorian() then
+    -- SAFETY: Use INCAPACITATE for our own citizens (avoid friendly fire)
+    if shikudo.targetIsOwnCitizen() then
       return wield .. "incapacitate " .. target, "incapacitate"
     end
     return wield .. "dispatch " .. target, "dispatch"
@@ -1795,7 +1795,7 @@ function shikudo.whyRound(disp, round, kind, transition)
     local waits = shikudo.whyKillWaits()
     if kind == "dispatch" or kind == "incapacitate" then
       shikudo.whyPick(disp, kind, "the kill: prone, a damaged head and a crushed windpipe (%s)%s",
-        shikudo.whyLimbs(), kind == "incapacitate" and "; a Mhaldorian (NDB): INCAPACITATE, not DISPATCH" or "")
+        shikudo.whyLimbs(), kind == "incapacitate" and "; of our own city (NDB): INCAPACITATE, not DISPATCH" or "")
       return
     end
     shikudo.whySkip("dispatch", "%s", tostring(waits))
@@ -1880,7 +1880,7 @@ function shikudo.dispatch()
   if monkGroupLock and monkGroupLock.expect then monkGroupLock.expect(nil) end
 
   if kind == "incapacitate" then
-    cecho("\n<yellow>*** INCAPACITATE (Mhaldorian) ***")
+    cecho("\n<yellow>*** INCAPACITATE (our own citizen) ***")
   elseif kind == "dispatch" then
     cecho("\n<red>*** DISPATCH KILL ***")
   elseif transition then

@@ -4,11 +4,12 @@ confidence: mixed (tagged per claim)
 sources:
   - kb/raw/live/talisman_help_pieces_2026-12-14.txt
   - kb/raw/live/talisman_list_info_2026-12-14.txt
+  - kb/raw/live/talisman_info_2026-12-24.txt
   - kb/raw/talismans/fallenelders_talisman_info_2026-12-01.txt
 code:
   - src_new/scripts/levi_ataxia/levi/ataxia/misc_scripts/049_Talismans.lua
   - src_new/triggers/levi_ataxia/for_levi/leviticus/807_Stocking_Talisman_Award.lua
-last_verified: 2026-12-14
+last_verified: 2026-12-24
 ---
 
 # Talismans: pieces, levels, sets and the commands
@@ -44,9 +45,9 @@ table, not at that line. **LIST rows are fixed width**: a name column of 46, the
 
 | Command | Shape |
 |---|---|
-| `TALISMAN PIECES` | `Num Name Level Set Keyword`; a group line `<talisman>pieces`; each row `B 3   a Black Dragon's claw   1   Dragon   blackdragonclaw` (`B` = bound). One keyword can have rows at several levels. **The capture is cut at 36%: the end of this answer is UNCAPTURED** (the tracker also ends it by a 3 s silence and says so) |
+| `TALISMAN PIECES` | `Num Name Level Set Keyword`; a group line `<talisman>pieces`; each row `B 3   a Black Dragon's claw   1   Dragon   blackdragonclaw` (`B` = bound). One keyword can have rows at several levels. The answer ends with a rule and nothing after it (2026-12-24, `raw/live/2026-12-24_ab-answers_venomlist.txt`); the tracker ends it by a 3 s silence |
 | `TALISMAN LIST` | four tables: (1) completed talismans in the inventory, (2) completed talismans, both `Name Set Keyword` (the set is cut to 9 letters: `Historica`, `underworl`); (3) sets `Name Status x/y Keyword`; (4) incomplete talismans `Name Pieces x/4 Keyword` |
-| `TALISMAN INFO <keyword>` | `Name:`, `Keyword:`, `Brief:` (may wrap), `Pieces:` then `(N) <name> (<keyword>), level L` per piece, `Set:`, `Can be completed at:` (not always), `Description:` |
+| `TALISMAN INFO <keyword>` | `Name:`, `Keyword:`, `Brief:` (may wrap), `Pieces:` then `(N) <name> (<keyword>), level L` per piece, `Set:`, `Can be completed at:` (not always), `Description:` (not always: `aeyr` and `thoth` end with `Set:`, 2026-12-24) |
 
 - **Table 2 can hold a talisman that table 4 holds as well** (UNVERIFIED reading): `a jar of withered brains` and `an iron
   gateway` are in both, the second as `1/4`. We read it as "owned once, pieces held toward another"; the tracker
@@ -55,7 +56,7 @@ table, not at that line. **LIST rows are fixed width**: a name column of 46, the
   only known from its keyword (`levi talismans want <keyword>` asks INFO itself).
 - Captured INFO: `blackdragon` (7 pieces at level 7, the acid sac at level 3; completed in Ashaxei's Mirror) and
   `khalas` (four level-1 pieces: parchment, ink, compass rose, routes). The four incomplete talismans of our list
-  (brainjar, golemgateway, aeyr, thoth) were **not captured**: their requirements are read by the tracker at run time.
+  (brainjar, golemgateway, aeyr, thoth) are in `raw/live/talisman_info_2026-12-24.txt`: four level-1 pieces each.
 
 ## For our code
 

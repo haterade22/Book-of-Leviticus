@@ -12,7 +12,8 @@ PM and is not written from here.
   game line.
 - Each death fix names, BEFORE its tag, the case it prevents and the line that proves it (its live-check row).
 - Work in progress: while more than 130 live-check rows are open, no NEW feature or system starts. Death fixes,
-  data-loss fixes and the maintainer's explicit asks are exempt; each exemption is written in its case row.
+  data-loss fixes and the maintainer's explicit asks are exempt; each exemption is written in its case row. Since 2026-12-24 (PM Achaea) a row that
+  only a fight with one class, or a wade, can show is PARKED and does not count: it stays in the Open table, and `tools/live_proof.py parked` lists it by class.
 - A case is closed only with evidence at its destination (a tag, a Done row, a closed issue with its commit).
 - A number that backs a decision in a report to the maintainer carries `[checked: <run>]` from one blind re-derivation, or says UNCHECKED and
   backs nothing (a SOFT control; the procedure is `docs/ai-includes/agent-brief.md`, "Numbers that back a decision"). The repeat-fault

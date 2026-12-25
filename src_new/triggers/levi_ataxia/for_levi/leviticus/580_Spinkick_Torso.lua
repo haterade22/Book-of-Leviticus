@@ -51,7 +51,6 @@ local maybemiss = multimatches[3][1]
 if isTargeted(person) then
   targetIshere = true
   erAff("shield")
-  ignoreThirdPerson = true
 
     lastLimbAttack = "shikSpinkickTorso"
 if  (ataxiaTemp.shikCombo or {}).attackone == "kuro" and (ataxiaTemp.shikCombo or {}).attacktwo == "kuro" then

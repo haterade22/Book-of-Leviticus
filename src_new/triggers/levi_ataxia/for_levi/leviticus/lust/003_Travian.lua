@@ -52,6 +52,6 @@ end
 
 ataxia_boxEcho("Got lusted by "..person, "red")
 
-if ataxia_needReject() then
+if ataxia_needReject(person) then
 	send("queue addclear free reject "..person..ataxia.settings.separator.."enemy "..person,false)
 end

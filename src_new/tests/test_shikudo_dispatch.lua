@@ -433,6 +433,8 @@ describe("the round: buildRound builds it, dispatch sends it (#4, #10)", functio
     setup("Gaital", { prone = true, crushedthroat = true }, { head = 100 })
     dofile(ROOT .. "scripts/levi_ataxia/levi/ataxia/ataxia_ndb/003_ataxiaNDB_API.lua")
     ataxiaNDB = { players = { Agathon = { city = "Mhaldor" } } }
+    dofile(ROOT .. "scripts/levi_ataxia/levi/ataxia/misc_scripts/038_Own_Items.lua") -- our own city is asked there (2026-12-24)
+    gmcp.Char = { Status = { city = "Mhaldor (3)" } }
     local cmd, kind = shikudo.buildRound()
     expect(kind).toBe("incapacitate")
     expect(cmd).toBe("wield staff;incapacitate Agathon")

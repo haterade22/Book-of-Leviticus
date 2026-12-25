@@ -210,10 +210,10 @@
  {
   "boon": "Blossom of Pain",
   "class": "blademaster",
-  "level": "some",
-  "why": "Sternum strike is a Blademaster Striking skill; basher slashes at sternum instead",
-  "evidence": "kb/classes/blademaster.md:98 \"STRIKE <target> STERNUM\"; src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1371 \"slash = slashVerb..' '..target..' sternum'\" (a slash, not a strike)",
-  "verified": false
+  "level": "strong",
+  "why": "Each basher slash carries a sternum strike: 8% of our base damage, +300% with the boon",
+  "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua \"(slashVerb == \"multislash\" and \"\" or \" sternum\")\"; kb/raw/announcements/old_classleads_2025.txt:1246 \"STERNUM can now be used against denizens either standalone or INLINE with a sword attack\"; OURS, wade of 2026-12-24, ripples 1 to 9: 383 strikes \"you aim a precise strike at\", each its own blunt damage row after the slash, 8.4% of our base damage (no crits), so up to +25% with the boon. UNVERIFIED: that a denizen takes the full +300% (no raw hit of ours with the boon held). A multislash round has no strike",
+  "verified": true
  },
  {
   "boon": "Divine Thunder Cataclysm",
@@ -275,7 +275,7 @@
   "boon": "Alacrity of the Genesis",
   "class": "depthswalker",
   "level": "some",
-  "why": "Faster balance and eq while blur is up, and the DW basher keeps blur up",
+  "why": "Faster balance and eq while blur is up; the basher keeps blur up only with Flashforward",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:1678 \"if not dwFlashforward then return wStr('chrono blur'\" (blur kept only with Flashforward)",
   "verified": true
  },
@@ -672,6 +672,38 @@
   "verified": false
  },
  {
+  "boon": "Evocation of Air",
+  "class": "magi",
+  "level": "some",
+  "why": "Gust becomes a room cutting hit every 30 s; basher casts it as the round",
+  "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua ataxiaBasher_magiGust",
+  "verified": true
+ },
+ {
+  "boon": "Evocation of Earth",
+  "class": "magi",
+  "level": "some",
+  "why": "Quake becomes a room blunt hit with a 3 s stun every 30 s; basher casts it as the round",
+  "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua ataxiaBasher_magiQuake",
+  "verified": true
+ },
+ {
+  "boon": "Evocation of Fire",
+  "class": "magi",
+  "level": "some",
+  "why": "Hellfumes becomes a room fire hit every 30 s; basher casts it as the round",
+  "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua ataxiaBasher_magiHellfumes",
+  "verified": true
+ },
+ {
+  "boon": "Evocation of Water",
+  "class": "magi",
+  "level": "some",
+  "why": "Flood becomes a room cold hit every 30 s; basher casts it as the round",
+  "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua ataxiaBasher_magiFlood",
+  "verified": true
+ },
+ {
   "boon": "Fulcrum's Legacy",
   "class": "magi",
   "level": "some",
@@ -734,6 +766,14 @@
   "why": "Transmute turns mana into health; if mana costs become health it may be useless",
   "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua:3945 \"local sharpMind = mnemSharpMind\" (transmute block); whether transmute counts as a mana cost is not captured",
   "verified": false
+ },
+ {
+  "boon": "Kai Unleashed",
+  "class": "monk",
+  "level": "strong",
+  "why": "Kai choke hits every denizen here each 30 s; basher sends it at 2 or more",
+  "evidence": "src_new/scripts/levi_ataxia/levi/ataxia/basher/002_Class_Bashing.lua ataxiaBasher_kaiUnleashedChoke; 8472 magical in one burst (OURS, 2026-07-27, the comment above ataxiaBasher_kaiUnleashedBurst)",
+  "verified": true
  },
  {
   "boon": "Senseless Flurry",

@@ -269,7 +269,9 @@ describe("found by running every body once (tools/check_bodies.py)", function()
   end)
   it("a stranger the database does not hold: no error, no pull; a known enemy city is pulled", function()
     fire("280_Skywatch_Pull.lua", "Runewarden", { "x", "Nobodyknown" })(); expect(#sent).toBe(0)
-    fire("280_Skywatch_Pull.lua", "Runewarden", { "x", "Known" })(); expect(#sent).toBe(1)
+    local known = fire("280_Skywatch_Pull.lua", "Runewarden", { "x", "Known" })
+    gmcp.Char.Status.name = "Leviticus" -- his rule; for another player: test_new_player_2026_12_24
+    known(); expect(#sent).toBe(1)
   end)
   it("a doll with no count yet", function()
     fire("ataxia/006_Adding_Fashions.lua", "Shaman", { "x" }); deleteLine = function() end
@@ -359,7 +361,7 @@ describe("found by the second review and by the replay of our own fights", funct
     for _, t in ipairs({ "77", 77 }) do
       for _, old in ipairs({ false, "a bat" }) do
         local f = at(TRIG .. "336_Mob_Shielded.lua", { "x", "a rat" }); target, secondTarget = t, old or nil
-        ataxia.denizensHere = { ["77"] = "a rat" }; ataxiaBasher.enabled = true
+        ataxia.denizensHere = { [77] = "a rat" }; ataxiaBasher.enabled = true -- a number, as update_stuff/003 writes it
         ataxiaBasher_towerBoon, ataxiaBasher_validTargets, bashConsoleEcho = function() return false end, function() return 1 end, function() end
         f(); expect(ataxiaBasher.shielded).toBe(true)
         ataxiaBasher.shielded = false; matches = { "x", "a bat" }; f(); expect(ataxiaBasher.shielded).toBe(false)
@@ -475,7 +477,7 @@ describe("`atinstall` leaves the parry on and the settings whole", function()
     ataxiaNDB_Install = function() end
     _ataxia_backup = {}
     for _, f in ipairs({ "001_Save_Load_Settings", "misc_scripts/004_Retardation_Management", "003_Install_System",
-      "ataxia/003_Queueing_Related", "self_limb_tracking/003_Parrying" }) do dofile(SCR .. f .. ".lua") end
+      "ataxia/003_Queueing_Related", "self_limb_tracking/002_Track_The_Damage", "self_limb_tracking/003_Parrying" }) do dofile(SCR .. f .. ".lua") end
     ataxia_precacheShow, ataxiaCheckForMissing = function() end, nil
     ataxia.parrying = nil
     ataxia_installSystem()
@@ -548,6 +550,15 @@ describe("the start and the end of a hunt", function()
   it("with none saved both words go out, the rounds' word last", function()
     setup("Serpent"); basher_engaged()
     expect(hands():find("wield left lash;wield left whip;wield right shield", 1, true) ~= nil).toBeTrue()
+  end)
+  it("a Fire Lord's burning is parked once, so the swap waits for the set's list", function()
+    local keep, get, got = ataxia_sendPrioSwap, ataxia_getPrio, nil
+    ataxia_sendPrioSwap = function(cmd, _, wait) got = { cmd, wait } end
+    ataxia_getPrio = function() return 0 end
+    setup("fire Elemental Lord"); basher_engaged() -- GMCP's own spelling (ataxia_ndb/003)
+    ataxia_sendPrioSwap, ataxia_getPrio = keep, get
+    expect(got[1]).toBe("curing priority burning 26;curing priority burning4 26;curing priority burning5 26")
+    expect(got[2]).toBeTrue()
   end)
   it("an end with no recorded start is no error", function()
     setup("Serpent"); getCurExp, getCurGold, saveAfterHunt = nil, nil, function() end

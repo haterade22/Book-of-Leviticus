@@ -38,7 +38,7 @@ SINGLE until a WADE STATUS sentence is filed):
 | Affix | Season 3 | Season 2 (what the rows below describe) | In our code |
 |---|---|---|---|
 | Volcanic | NEW, from ripple 50. Captured (OURS, 2026-12-22, ripples 54 and 63): `All rooms are on fire and falling prone will deal damage to you.` The fire prints Blazing's line and burns every 5 s for about 6% of our live maximum health (72 ticks, a Runewarden). What a fall costs is not measured | -- | since v4.7.846 its tick counts as Blazing's does (`mnemosyne/009` `S._infernoTick`: the way back into a room we fled, a tumble that we take back); `tools/mob_db.py` keeps its ticks apart from Blazing's and from the denizens; nothing acts on a fall |
-| Feeble Spirit | NEW, from ripple 50. Captured (OURS, 2026-12-21, ripple 51): `You are permanently diminished and you take 40% more physical damage.` | -- | diminished holds no recovery and no cure (below, "Permanent afflictions") |
+| Feeble Spirit | NEW, from ripple 50. Captured (OURS, 2026-12-21, ripple 51): `You are permanently diminished and you take 40% more physical damage.` | -- | diminished holds no recovery and no cure (below, "Permanent afflictions"); its blows count in the room's damage (below, "What two affixes do to the estimate") |
 | Apathetic | `You are plagued with indifference and your apathy reduces your critical hit damage by 33%.` (OURS, 2026-12-21, ripple 50) | "reduces damage dealt by 20%" | the same, for indifference |
 | Suppression | NEW, from ripple 80. Sentence and effect NOT FOUND (searched 2026-12-24: `kb/changes/2026-12-24_old-news-for-the-tower.md`, "Affixes without a sentence") | -- | the same, floor 80 |
 | Splinterbark | REMOVED | tree tattoo tainted | trigger 017 and `onSplinterbarkSeen` stay, idle; the registry row says removed |
@@ -46,7 +46,7 @@ SINGLE until a WADE STATUS sentence is filed):
 | Bravado | ripples 65+ | earlier | registry `since = 65` |
 | Crushing | 4 s internal cooldown before it delivers fractures again | none | brief only |
 | Ricketts | breaks 1 limb at a time | 2 | brief; trigger 344 stays (successive procs can still break both arms) |
-| Prey on the Weak | ripples 80+; mobs crit for up to double damage; our resistance to damage -25%; no permanent sensitivity. Its Season 3 sentence is NOT FOUND, and we never met it | crits and a permanent sensitivity, ripples 100+ (`raw/announcements/old_changes_2026.txt:845`): "Denizens are now able to critically strike you and you suffer permanent sensitivity." (SINGLE, `raw/guides/mnemosyne-boons-catalogue_2026-12-24.txt`) | a registry row, no response. It is NOT `Prey` (trackers) |
+| Prey on the Weak | ripples 80+; mobs crit for up to double damage; our resistance to damage -25%; no permanent sensitivity. Its Season 3 sentence is NOT FOUND, and we never met it | crits and a permanent sensitivity, ripples 100+ (`raw/announcements/old_changes_2026.txt:845`): "Denizens are now able to critically strike you and you suffer permanent sensitivity." (SINGLE, `raw/guides/mnemosyne-boons-catalogue_2026-12-24.txt`) | its -25% counts in the room's damage (below, "What two affixes do to the estimate"). It is NOT `Prey` (trackers) |
 | Sorcerous | from ripple 90 | 100 | the table in `.claude/projects/mnemosyne/03-parsing-triggers.md` |
 | every affix-summoned denizen | its health pool is reduced (no number) | -- | the registry names the spawns ("A kill can call a spawn", below); their health is not coded |
 
@@ -89,7 +89,10 @@ due to those". So before an affliction is called a denizen's, look for the line 
 - **Confidence:** CONFIRMED for this one pair of denizens (one log).
 - **Boons that cancel it (the maintainer, 2026-12-03: "Prey is canceled out by specific boons like roll hide,
   maklak's promise, etc."):** Roll Hide (only when we TUMBLE out; OPEN for a boss: changes 394, 2026-07-02, say "Boons that lose trackers and similar no longer work on bosses." and name no boon; live check 908), Terror of the Skies (any move, not the boss) and
-  Maklak's Promise (only behind our own icewall, not the boss). Not yet seen in a log of ours.
+  Maklak's Promise (only behind our own icewall, not the boss). Seen with the boon and WITHOUT Prey only (OURS, raw record of the wade 2026-12-23_125429, ripples 22 and
+  23, UNCHECKED): four leaps over our icewall (14:02:46, 14:02:53, 14:04:12, 14:04:19), one denizen left behind each time (a shadowed wraithlord, a tash'la warrior), and none
+  came in the 3.4 to 4.6 s until we went back in. That does not prove the boon: the same two kinds did not follow three other exits of ours without it. When stupidity ate
+  the wall's order (14:10:11.744), the denizen in there came 0.28 s after our leap: the boon alone holds nobody.
 - **Code (v4.7.486):** `S._preyTracks()` (009:574) matches the affix name WHOLE, for this ripple only (until v4.7.597: for the run),
   and returns false with Roll Hide or Terror of the Skies. `S._retreatBlock` then refuses
   every ground retreat, unless Maklak's Promise can wall the door (`S._escapeWall`, v4.7.581). The recovery hover is not a ground retreat and still flies.
@@ -286,6 +289,22 @@ In both deaths a FOCUS of 1,690 took us from over half to under it. One sip of m
 - In the 35 ripple starts of that record these three were the only affixes that gave an affliction with GO!.
 - **Not the same:** hypochondria, shadowmadness and depression (Meldscorned) come from hits and a cure takes them; they stay high in the curing.
 
+### What two affixes do to the estimate of a room's damage: Feeble Spirit and Prey on the Weak (2026-12-24)
+
+The estimate (`ataxiaMobs.expect`, `basher/021`; `S._knownRate` compares it with 14.5% of our health a second, "a deadly room") multiplies a denizen's blow by the factor of each affix that is on.
+
+| Affix | Factor | On | Source |
+|---|---|---|---|
+| Feeble Spirit | 1.4 | physical cutting and blunt | the game's sentence. OURS: x1.33 (95% 1.26 to 1.41; 308 hits of ripple 40 and deeper, 26 lines of attack each against itself without the affix, 2 wades) |
+| Prey on the Weak | 1.25 | every type that a resistance lowers, not unblockable | ASSUMED from "resistance -25%"; we never met it. Its critical hits (up to double) are not in the number |
+
+- **It did not make more rooms deadly** (REFUTED, OURS: 12 raw records of 2026-12-21 to 24, 4,732 visits to a room with denizens): 95 visits were over the line before, 85 after. One came in and 11 went
+  out: blows that we measured under Feeble Spirit had made the same denizens look too strong in every ripple without it.
+- A number that our own wades prove takes the place of the game's, and a measurement that speaks against the game's number takes it out (`tools/mob_db.py`, `STATED`, `refuted`).
+
+**How many affixes a ripple has** (`M.affixCountAt`, `mnemosyne/017`): 1 from ripple 5, 2 from 10, 3 from 15 (OURS: right in 753 of 753 ripples with a written list, to ripple 76); 4 from 100, 5 from 200 and
+6 from 300 (BASE, Changes 398, 409 and 434). With another count WADE STATUS says so once in a ripple.
+
 ### Tenderised Flesh: every salve hurts (three deaths of 2026-12-15, ripple 52)
 
 - **The line and its cost** (OURS, CONFIRMED, `raw/live/2026-12-15_tenderised_flesh_salve_death.txt`): each salve that SSC
@@ -358,7 +377,10 @@ In both deaths a FOCUS of 1,690 took us from over half to under it. One sip of m
 - In the air over a burning room the hit is smoke, not the inferno: "You are engulfed in smoke from the inferno below.",
   725 (asphyxiation) at a maximum of 17,179 (4.2%), 5.0 s after the last inferno tick on the ground (1,064 fire, 6.2%).
   OURS, one reading (`kb/raw/live/2026-12-10_airborne_leap_death.txt:472`). An older reading is about 511 each 5 s
-  (2026-07, trigger `mnemosyne/049`). Our fly-kite does not start in a burning room (`009 S.onTick`).
+  (2026-07, trigger `mnemosyne/049`). A third: 489 at a maximum of 12,057 (4.1%), 17:37:04.125 and 5.02 s later, against 694 fire (5.8%) on the ground
+  (OURS, 2026-12-19, a Bard, ripple 5, `<profile>/wades/deaths/2026-12-19_173754.txt`). In those 7.1 s in the air his health went from 4,099 to 10,480: hamstrung he could
+  still fly, and nothing but the smoke hit him.
+- What our code does with it (the hover goes, the fly-kite does not start): `.claude/projects/mnemosyne/07-explorer.md`, "The hover under Blazing".
 
 ### The tash'la pair, for scale
 - Warrior: about 2,400-2,800 per hit (physical blunt); the elbow drop breaks a limb.
@@ -445,7 +467,13 @@ Dreambound, Famine, Haemophiliac; not yet filed in `kb/raw/`). OURS.
 - **A kill in another room has no corpse in its slain line** (CONFIRMED, the same record): `You have slain a muscular
   angelic razer.` (15:44:04.470, the razer in 70035, we in 69942); a kill in our room reads `You have slain an haruspex
   of Life, retrieving the corpse.` (`2026-12-10_133835.txt` 13:35:44.645). Trigger 340 (Slain) reads only the second;
-  `mnemosyne/144` (Slain Away) reads the first. INFERRED from two records: the short form always means another room.
+  `mnemosyne/144` (Slain Away) reads the first. The short form does not always mean another room (that guess of 2026-12-14 is REFUTED): it comes also
+  while we fly over the room and he dies on the ground (CONFIRMED, one record, OURS: 2026-12-22 09:57:56.256 `Flying above In Eastern Ithmia.`, the same
+  room number as the ground, 09:57:57.737 `You have slain an elite Quisalis assassin.`). In 30 of 32 short lines (OURS, 13 raw records, 2026-12-21 to -24)
+  our target was of the dead one's kind. A swing can go on into the body: `You have slain the corpse of a disfigured ghost.`, 0.09 s after the ghost's own line.
+- **The slain line has no id; GMCP gives it** (CONFIRMED, OURS, 2026-12-21 to -24): a kill in our room sends a room `Char.Items.Remove` of
+  `{"attrib":"mdt","icon":"deadbody","id":"374491","name":"the corpse of a royal guard of Zanzibaar"}`, the living denizen's own id, 0 to 7 ms before
+  the line as a rule (2,766 of 2,767 kills; the longest 224 ms, and once 17 ms after it). In 226 of them the dead one was not our target. An id is used again: 455507 was two denizens in 20 minutes.
 - A walk-in after a form line can be the new nightmare following us: `2026-12-10_133835.txt` has the form line at
   13:35:44.646 and `Pale vapour spills ...` at 13:35:55.449 in the funnel room we had leapt to (one record, INFERRED that it
   was the same nightmare).

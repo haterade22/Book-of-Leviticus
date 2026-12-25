@@ -478,6 +478,55 @@ class Factor(unittest.TestCase):
         self.assertAlmostEqual(M.ref_of(1300, "cold", 200, ["Deluge", "Prey"], {}, {"Deluge": {"cold": 1.3}}), 1000)
         self.assertAlmostEqual(M.ref_of(1300, "cold", 200, ["Prey"], {}, {"Deluge": {"cold": 1.3}}), 1300)
 
+    def test_the_games_number_stands_until_our_wades_prove_one(self):
+        """T109: Feeble Spirit (+40% physical) and Prey on the Weak (resistances -25%) were in no blow, because `proven` wants 10 ripples of 3 wades."""
+        f = M.with_stated({})
+        self.assertEqual(f["Feeble Spirit"], {"physical cutting": 1.4, "physical blunt": 1.4})
+        self.assertEqual((f["Prey on the Weak"]["cold"], f["Prey on the Weak"]["physical blunt"]), (1.25, 1.25))
+        self.assertNotIn("unblockable", f["Prey on the Weak"], "no resistance lowers it")
+        self.assertNotIn("Prey", f, "another affix: the denizens follow")
+        f = M.with_stated({"Feeble Spirit": {"physical blunt": 1.33}, "Deluge": {"cold": 1.47}})
+        self.assertEqual(f["Feeble Spirit"], {"physical cutting": 1.4, "physical blunt": 1.33})
+        self.assertEqual(f["Deluge"], {"cold": 1.47})
+        self.assertEqual(M.STATED["Feeble Spirit"]["physical blunt"], 1.4, "the source stays as it is")
+
+    def test_a_stated_number_that_our_wades_refute_is_not_used(self):
+        def row(lo, hi, n=100, wades=10):
+            return {("Feeble Spirit", "physical blunt"): {"ratio": 1.0, "lo": lo, "hi": hi, "with": n, "wades": wades, "change": False}}
+        self.assertEqual(M.with_stated({}, row(0.95, 1.05))["Feeble Spirit"], {"physical cutting": 1.4})
+        for kept in (row(0.95, 1.45), row(0.95, 1.05, n=9), row(0.95, 1.05, wades=2), {}):
+            self.assertEqual(M.with_stated({}, kept)["Feeble Spirit"]["physical blunt"], 1.4, "not enough to speak against it")
+
+    def test_an_effect_that_we_never_met_is_exported_and_says_whose_number_it_is(self):
+        measured = {"Feeble Spirit": {"physical blunt": 1.33}, "Deluge": {"cold": 1.47}}
+        met = {"Deluge": {"fired": None, "hits": 40, "gives": [], "tick": None}}
+        rows = M.effect_rows(met, M.with_stated(measured), measured)
+        self.assertEqual(rows["Deluge"], {"factor": {"cold": 1.47}})
+        self.assertEqual(rows["Feeble Spirit"], {"factor": {"physical cutting": 1.4, "physical blunt": 1.33}, "stated": ["physical cutting"]})
+        self.assertEqual(rows["Prey on the Weak"]["stated"], sorted(M.GROUPS["physical"] + M.GROUPS["other"]))
+
+    def test_the_merge_takes_a_proven_factor_before_the_games_number(self):
+        def table(**row):
+            return {"usual": 100, "rhythm": {}, "effects": {"Feeble Spirit": row}, "denizens": {}}
+        stated, own = dict(factor={"physical blunt": 1.4}, stated=["physical blunt"]), dict(factor={"physical blunt": 1.33})
+        self.assertEqual(M.merged(table(**stated), table(**own))["effects"]["Feeble Spirit"], own)
+        self.assertEqual(M.merged(table(**own), table(**stated))["effects"]["Feeble Spirit"], own)
+        more = dict(stated, hits=900)
+        self.assertEqual(M.merged(table(**more), table(**own))["effects"]["Feeble Spirit"], own, "more hits do not make the game's number ours")
+        self.assertEqual(M.merged(table(hits=900), table(**more))["effects"]["Feeble Spirit"], more, "a file from before the stated numbers does not take them out")
+
+    def test_the_committed_file_has_the_stated_numbers_of_this_tool(self):
+        self.assertEqual(M.check(), [])
+        keep = M.STATED
+        try:
+            M.STATED = {"Feeble Spirit": dict(keep["Feeble Spirit"], **{"physical blunt": 1.2}), "New One": {"cold": 2}, "Prey on the Weak": keep["Prey on the Weak"]}
+            out = M.check()
+        finally:
+            M.STATED = keep
+        self.assertEqual(len(out), 2, out)
+        self.assertIn("Feeble Spirit, physical blunt", out[0])
+        self.assertIn("New One", out[1])
+
 
 class Level(unittest.TestCase):
     def test_the_rows_that_are_filed(self):
@@ -624,7 +673,9 @@ class Store(unittest.TestCase):
         records, meta = M.build(self.db, self.profile, self.out, now=EPOCH + 100)
         keeper = records["elite mhun keeper"]
         self.assertEqual({k: v["n"] for k, v in keeper["hits"].items()}, {"physical cutting": 30})
-        self.assertEqual({k: v["share"] for k, v in M.export_rows(records, meta)["denizens"]["elite mhun keeper"]["types"].items()}, {"physical cutting": 100})
+        rows = M.export_rows(records, meta)
+        self.assertEqual({k: v["share"] for k, v in rows["denizens"]["elite mhun keeper"]["types"].items()}, {"physical cutting": 100})
+        self.assertEqual(rows["effects"]["Feeble Spirit"]["stated"], sorted(M.GROUPS["physical"]), "the export says whose number a factor is")
 
     def test_the_export_keeps_the_better_measured_row_of_the_two_computers(self):
         """2026-12-22: a plain export from the laptop made 15 measured denizens of the desktop rough, and dropped 4."""

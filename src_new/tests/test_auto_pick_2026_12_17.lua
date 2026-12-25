@@ -399,36 +399,6 @@ describe("it waits, with one line", function()
     end)
   end)
 
-  it("the death cape's pick owns the screen: autopick waits and the cape claims", function()
-    keepGlobals(function()
-      reset({ mnemAutoPick = true })
-      gmcp.Char.Vitals = { hp = "10000", maxhp = "10000" }
-      raiseEvent("gmcp.Char.Vitals")
-      for i = 1, 20 do
-        clock = clock + 2
-        gmcp.Char.Vitals = { hp = tostring(10000 + i * 100), maxhp = tostring(10000 + i * 100) }
-        raiseEvent("gmcp.Char.Vitals")
-        local row = L.wrap(KILL_LINE, 120)[1]
-        fireRow(CAPE_TRIG, row)
-      end
-      feed(RAW_SCREEN)
-      expect(ataxiaTemp.cape.timer ~= nil).toBeTrue()
-      advise()
-      expect(#claimsSent()).toBe(0)
-      expect(count("autopick waits: the death cape's pick claims this screen")).toBe(1)
-      -- The cape claims: autopick leaves the screen to it and never adds a claim.
-      local cs = ataxiaTemp.cape
-      local t = mock.active_timers[cs.timer]
-      mock.active_timers[cs.timer] = nil
-      clock = clock + 200
-      t.callback()
-      expect(#claimsSent()).toBe(1)
-      expect(ataxiaTemp.autoPick.screen.state).toBe("other")
-      fireDelay(A.RECHECK)
-      expect(#claimsSent()).toBe(1)
-    end)
-  end)
-
   it("a claim by hand before the advice: autopick leaves the screen", function()
     keepGlobals(function()
       reset({ mnemAutoPick = true })
@@ -472,6 +442,195 @@ describe("it waits, with one line", function()
       fireDelay(0)
       expect(#claimsSent()).toBe(0)
     end)
+  end)
+end)
+
+-- v4.7.857: until then the cape's timer owned the screen, and each screen with a stack waited about 3 minutes.
+describe("a cape stack (the real 021): a clean RECOMMEND goes at once, the cape's pick is the backstop", function()
+  local plain = it
+  local function it(name, fn) plain(name, function() keepGlobals(fn) end) end
+  -- 20 kills through the real trigger 343, then `quiet` s with none.
+  local function stack(quiet)
+    gmcp.Char.Vitals = { hp = "10000", maxhp = "10000" }
+    raiseEvent("gmcp.Char.Vitals")
+    for i = 1, 20 do
+      clock = clock + 2
+      gmcp.Char.Vitals = { hp = tostring(10000 + i * 100), maxhp = tostring(10000 + i * 100) }
+      raiseEvent("gmcp.Char.Vitals")
+      fireRow(CAPE_TRIG, L.wrap(KILL_LINE, 120)[1])
+    end
+    clock = clock + (quiet or 0)
+  end
+  local function capeTimer() local id = ataxiaTemp.cape.timer; return id and mock.active_timers[id], id end
+  local function fireCape(after)
+    local t, id = capeTimer()
+    mock.active_timers[id] = nil
+    clock = clock + (after or t.delay)
+    t.callback()
+  end
+  local function sentOf(text)
+    local n = 0
+    for _, c in ipairs(mock.sent_commands) do if c == text then n = n + 1 end end
+    return n
+  end
+  local WEAK = { "Hidden Gem", "Deliquesce", "Singed Flesh", "Restoration" }
+  local function weak(left)
+    feed(seedRows(WEAK))
+    fireRow(TRIG .. "mnemosyne/094_Boon_Rerolls_Left.lua",
+      string.format("BOON REROLL to discard these options and see new ones (%d remaining).", left))
+  end
+
+  it("one claim, of the RECOMMEND, on autopick's tick; the cape's timer is dead", function()
+    reset({ mnemAutoPick = true }); stack(); feed(RAW_SCREEN)
+    local t, id = capeTimer()
+    expect(t.delay > 100).toBeTrue()                      -- the cape's own claim is minutes away
+    advise()
+    expect(#claimsSent()).toBe(1)
+    expect(claimsSent()[1]:lower()).toBe(("boon claim " .. M._lastAdvice.recommend):lower())
+    expect(count("AUTOPICK: claims")).toBe(1); expect(count("autopick waits")).toBe(0)
+    expect(ataxiaTemp.cape.timer).toBeNil(); expect(mock.active_timers[id]).toBeNil()
+    clock = clock + 200; ataxiaCape.plan("the timer"); fireDelay(A.RECHECK) -- before the answer
+    expect(#claimsSent()).toBe(1)
+    game(YES)
+    clock = clock + 200; ataxiaCape.plan("the timer"); fireDelay(A.RECHECK) -- and after it
+    expect(#claimsSent()).toBe(1); expect(ataxiaTemp.autoPick.claims).toBe(1)
+  end)
+
+  it("a kill line that comes after our claim arms no cape timer", function()
+    reset({ mnemAutoPick = true }); stack(); feed(RAW_SCREEN); advise()
+    fireRow(CAPE_TRIG, L.wrap(KILL_LINE, 120)[1])
+    expect(ataxiaTemp.cape.timer).toBeNil(); expect(#claimsSent()).toBe(1)
+  end)
+
+  it("the second pick of a boss screen: the cape arms again, autopick claims first, and the timer dies", function()
+    reset({ mnemAutoPick = true }); stack(); feed(RAW_SCREEN); advise(); game(YES)
+    fireRow(ANOTHER_TRIG, ANOTHER)
+    expect(capeTimer() ~= nil).toBeTrue()
+    fireDelay(0)
+    expect(#claimsSent()).toBe(2); expect(claimsSent()[2] ~= claimsSent()[1]).toBeTrue()
+    expect(ataxiaTemp.cape.timer).toBeNil()
+    game(YES)
+    expect(ataxiaTemp.autoPick.claims).toBe(2); expect(ataxiaTemp.cape.screen.open).toBe(false)
+  end)
+
+  -- Each screen that autopick leaves: one line, the cape's timer stays, and the cape claims at its own time.
+  local TIE = { "--------------------------------------------------------------------------------",
+                "Twin Alpha:                   Gain 25% resistance to asphyxiation damage.",
+                "Twin Beta:                    Gain 25% resistance to asphyxiation damage.",
+                "--------------------------------------------------------------------------------" }
+  it("a tie: autopick waits and the cape claims", function()
+    reset({ mnemAutoPick = true }); stack(); feed(TIE); advise()
+    expect(#claimsSent()).toBe(0); expect(count("autopick waits: the advisor is not sure -- a tie")).toBe(1)
+    expect(capeTimer() ~= nil).toBeTrue()
+    fireCape()
+    expect(#claimsSent()).toBe(1); expect(count("CAPE PICK: claims Twin")).toBe(1)
+    expect(ataxiaTemp.autoPick.screen.state).toBe("other")
+    fireDelay(A.RECHECK); A.decide("again")
+    expect(#claimsSent()).toBe(1)
+  end)
+
+  it("a harm, no ranking, an option that is not on the screen: the cape's timer stays", function()
+    for _, spoil in ipairs({ function(sc) sc.ranked[1].flags = { "pointless beside the cape" } end,
+                             function(sc) sc.ranked = nil end,
+                             function(sc) sc.names = { "Some Other Boon" } end }) do
+      reset(); stack(); feed(RAW_SCREEN); advise()
+      ataxia.settings.mnemAutoPick = true
+      local _, id = capeTimer()
+      spoil(ataxiaTemp.autoPick.screen)
+      expect(A.decide("test")).toBe(false)
+      expect(#claimsSent()).toBe(0)
+      expect(ataxiaTemp.cape.timer).toBe(id); expect(mock.active_timers[id] ~= nil).toBeTrue()
+    end
+  end)
+
+  it("every option blocked: autopick waits, and the cape decides at its own time", function()
+    reset({ mnemAutoPick = true }); stack(); feed(seedRows({ "Meathead", "Boulder" })); advise()
+    expect(#claimsSent()).toBe(0); expect(count("autopick waits: no clean RECOMMEND")).toBe(1)
+    expect(capeTimer() ~= nil).toBeTrue()
+    fireCape()
+    expect(#claimsSent()).toBe(0); expect(count("CAPE PICK: no claim")).toBe(1) -- its own refusal, as before
+  end)
+
+  it("a fight: autopick looks again and claims when it is over; the cape's timer waits meanwhile", function()
+    reset({ mnemAutoPick = true }); stack(); feed(RAW_SCREEN)
+    bashStats.lastIncomingAt = clock - 1; advise()
+    expect(#claimsSent()).toBe(0); expect(capeTimer() ~= nil).toBeTrue()
+    clock = clock + A.FIGHT_QUIET + 1; fireDelay(A.RECHECK)
+    expect(#claimsSent()).toBe(1); expect(ataxiaTemp.cape.timer).toBeNil()
+  end)
+
+  it("the game refuses our claim: autopick sends nothing more, and the cape arms again for the open screen", function()
+    reset({ mnemAutoPick = true }); stack(); feed(RAW_SCREEN); advise(); game(NO)
+    expect(ataxiaTemp.autoPick.screen.state).toBe("refused")
+    expect(capeTimer() ~= nil).toBeTrue()
+    A.decide("again"); fireDelay(A.RECHECK)
+    expect(#claimsSent()).toBe(1)
+    fireCape()
+    expect(#claimsSent()).toBe(2); expect(count("CAPE PICK: claims")).toBe(1)
+    A.decide("again")
+    expect(#claimsSent()).toBe(2)
+  end)
+
+  it("a weak set with time on the cape goes back, and the new set is claimed at once", function()
+    reset({ mnemAutoPick = true }); stack(); weak(1); advise()
+    expect(sentOf("boon reroll")).toBe(1); expect(#claimsSent()).toBe(0)
+    feed(seedRows({ "Verdant Scales", "Hidden Gem", "Restoration" })); advise()
+    expect(claimsSent()[1]).toBe("boon claim Verdant Scales"); expect(#claimsSent()).toBe(1)
+    expect(ataxiaTemp.cape.timer).toBeNil()
+  end)
+
+  it("the stack ends soon: no reroll, the claim goes at once", function()
+    reset({ mnemAutoPick = true }); stack(ataxiaCape.TOLD_RESET - 30); weak(1); advise()
+    expect(sentOf("boon reroll")).toBe(0); expect(#claimsSent()).toBe(1)
+    expect(count("AUTOPICK: claims")).toBe(1); expect(ataxiaTemp.cape.timer).toBeNil()
+  end)
+
+  it("the cape claims while a reroll waits for its set: no second claim when the wait ends", function()
+    reset({ mnemAutoPick = true }); stack(); weak(1); advise()
+    expect(ataxiaTemp.autoPick.screen.state).toBe("rerolling")
+    fireCape()
+    expect(#claimsSent()).toBe(1)
+    fireDelay(A.REROLL_WAIT); fireDelay(0)
+    expect(#claimsSent()).toBe(1); expect(ataxiaTemp.autoPick.screen.state).toBe("other")
+  end)
+
+  -- Break-back: without the line in A.decide the claim goes in the moment in which the alarm asks for WADE STILL.
+  it("a red alarm with a stack: the player keeps the time for WADE STILL, and the cape claims later; without a stack it claims at once", function()
+    local realWatch = ataxiaCureWatch
+    for _, alarm in ipairs({ function() ataxiaTemp.foodTrouble = { hornEmpty = 1 } end,
+                             function() ataxiaCureWatch = { facts = function() return { { fluid = "mending", n = 0 } } end, banner = function() end } end }) do
+      reset({ mnemAutoPick = true }); alarm(); stack(); feed(RAW_SCREEN); advise()
+      expect(#claimsSent()).toBe(0); expect(count("autopick waits: the red alarm")).toBe(1)
+      fireDelay(A.RECHECK); expect(#claimsSent()).toBe(0); expect(count("autopick waits: the red alarm")).toBe(1)
+      fireCape()
+      expect(#claimsSent()).toBe(1); expect(count("CAPE PICK: claims")).toBe(1)
+      reset({ mnemAutoPick = true }); alarm(); feed(RAW_SCREEN); advise()
+      expect(#claimsSent()).toBe(1)
+      ataxiaTemp.foodTrouble, ataxiaCureWatch = nil, realWatch
+    end
+    reset({ mnemAutoPick = true }) -- a cure that is only low is no red alarm
+    ataxiaCureWatch = { facts = function() return { { fluid = "health", n = 50 } } end, banner = function() end }
+    stack(); feed(RAW_SCREEN); advise()
+    ataxiaCureWatch = realWatch
+    expect(#claimsSent()).toBe(1)
+  end)
+
+  it("autopick off: the cape's timer alone, and its claim at its own time", function()
+    reset(); stack(); feed(RAW_SCREEN)
+    local t, id = capeTimer(); local delay = t.delay
+    advise()
+    expect(#claimsSent()).toBe(0); expect(printed():lower():find("autopick", 1, true)).toBeNil()
+    expect(ataxiaTemp.cape.timer).toBe(id); expect(t.delay).toBe(delay)
+    expect(delay).toBe(ataxiaCape.TOLD_RESET - ataxiaCape.MARGIN)
+    fireCape()
+    expect(#claimsSent()).toBe(1); expect(count("CAPE PICK: claims")).toBe(1)
+  end)
+
+  it("Death's Demise held: the cape arms nothing, and autopick claims as on any screen", function()
+    reset({ mnemAutoPick = true }); mnemDeathsDemise = true; stack(); feed(RAW_SCREEN)
+    expect(ataxiaTemp.cape.timer).toBeNil()
+    advise()
+    expect(#claimsSent()).toBe(1); expect(count("AUTOPICK: claims")).toBe(1)
   end)
 end)
 

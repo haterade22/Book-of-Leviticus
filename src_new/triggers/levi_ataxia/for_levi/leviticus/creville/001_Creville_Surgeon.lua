@@ -37,5 +37,7 @@ patterns:
   type: 0
 ]]--
 
+-- The numbers are those of one run of Leviticus (2026-12-24): nothing goes out for another player.
+if not ataxia_ownOnly() then return end
 sendAll("give 31046 to 105817", "give 148591 to 105817", "give 25973 to 105817", "give 175580 to 105817",
   "give 185179 to 105817",false)

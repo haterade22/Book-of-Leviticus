@@ -18,4 +18,4 @@ if cmd == "enemies" or cmd == "world" or cmd == "data" or cmd == "summary" then
   return
 end
 LocateSystem.start(matches[2])
-send("pt Locating " .. string.upper(matches[2]) .. ".....")
+if LocateSystem.mayRelay() then send("pt Locating " .. string.upper(matches[2]) .. ".....") end

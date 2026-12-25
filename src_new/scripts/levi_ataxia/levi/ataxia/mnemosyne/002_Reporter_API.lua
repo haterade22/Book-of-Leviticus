@@ -381,6 +381,14 @@ function M._enrichOffer(list)
     local base = M._baseBoonName and M._baseBoonName(rec.name)
     for _, name in ipairs({ rec.name, base ~= rec.name and base or nil }) do
     local known = M.boonInfo and M.boonInfo(name)
+    -- Not a field that only a seed row of the season before with one source gave (010 `single`): the tracker would take our guess for a sighting. Asked
+    -- of each field: the screen gives the text first, and the rarity beside it is still the seed's.
+    local guess = type(known) == "table" and M.boonSeedGuess and M.boonSeedGuess(name)
+    if guess then
+      local read = {}
+      for f, v in pairs(known) do if guess[f] == nil or (type(v) ~= "table" and v ~= guess[f]) then read[f] = v end end
+      known = read
+    end
     if type(known) == "table" then
       for _, f in ipairs(BOON_FIELDS) do
         if (name == rec.name or f ~= "description") and (rec[f] == nil or rec[f] == "") and type(known[f]) == "string" and known[f] ~= "" then

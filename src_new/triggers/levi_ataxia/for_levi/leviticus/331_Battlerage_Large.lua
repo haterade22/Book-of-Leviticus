@@ -114,6 +114,8 @@ if gmcp.Char.Status.class == "Runewarden" and ataxiaBasher_rwConfirm
    and line:find("You unleash a ferocious onslaught", 1, true) then
 	ataxiaBasher_rwConfirm("onslaught")
 end
+-- So does the Depthswalker (DW_BR): the held `shadow lash` went out again after it had fired (v4.7.859).
+if ataxiaBasher_dwConfirm and line:find("You summon whips of shadow", 1, true) then ataxiaBasher_dwConfirm("lash") end
 
 if type(target) == "number" and ataxiaBasher.enabled then
 	bashConsoleEcho("battlerage", "Used hard-hitting battlerage")

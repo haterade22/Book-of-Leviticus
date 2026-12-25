@@ -47,7 +47,7 @@ gmcp = { Room = { Info = { area = "", num = 7200, details = { "indoors" } } },
          Char = { Status = { class = "Runewarden", level = "100 " }, Vitals = { bal = "1", eq = "1", hp = 1, maxhp = 1 }, Defences = {} },
          IRE = { Target = { Info = { hpperc = "90%", id = "501" } } } }
 ataxia = { settings = { separator = ";" }, vitals = {}, afflictions = {}, defences = {}, denizensHere = {} }
-ataxiaBasher, ataxiaTemp, ataxiaTables = {}, {}, {}
+ataxiaBasher, ataxiaTemp, ataxiaTables = { battlerage = {} }, {}, {} -- battlerage: get_Battlerage fills it in the game
 ataxiaBoonUse = nil
 
 local MAP = { current = 200, rooms = {}, OFFSETS = {}, OPPOSITE = {} }
@@ -78,6 +78,15 @@ tAttackUse = function() return "bash 501" end
 local M, U = ataxia.mnemosyne, ataxiaBoonUse
 local S = M.swarm
 local rate = 0
+-- A second rule that spends the equilibrium in a wait, for the tests of what two rules share (Mind Palace was it until 2026-12-24).
+testWard = false
+U.RULES["Test Ward"] = {
+  boon = "Test Ward", flag = "testWard", command = "raise ward", eq = 4.50, mana = 250, reserve = 45, perLimb = 0, blocks = {},
+  due = function(_, kind)
+    if kind == "round" then return false, "not in a fight", true end
+    return true, "the ward is down"
+  end,
+}
 ataxiaBasher_incomingRate = function() return rate, 5 end
 
 local function body(file)
@@ -118,7 +127,7 @@ local function world(hp)
   ataxiaTemp = {}
   mnemRobustRestoration, curable, rate, held, info = true, 0, 0, {}, {}
   ataxiaBasher_groundRuneFree = nil -- the ground runes have a test of their own
-  mnemMindPalace, mnemHomebound, mnemSeclusion, ataxiaTemp.raidoRipple, ataxiaTemp.hermitRipple = false, false, false, nil, nil
+  testWard, mnemHomebound, mnemSeclusion, ataxiaTemp.raidoRipple, ataxiaTemp.hermitRipple = false, false, false, nil, nil
   ataxia_healthHidden, bashStats = nil, nil -- a test that set them and failed must not leak into the next
   ataxia.settings = { separator = ";" }
   ataxia.afflictions, ataxia.defences, ataxia.denizensHere = {}, {}, {}
@@ -345,32 +354,41 @@ describe("Robust Restoration in a wait: the equilibrium idles", function()
   end)
 end)
 
-describe("Mind Palace: CURSEWARD where the equilibrium idles (stage 2)", function()
-  it("down: one CURSEWARD in a wait; up: nothing; never in a fight", function()
-    world(95); mnemRobustRestoration, mnemMindPalace = false, true
-    expect(U.wait("x")).toBe(true)
-    expect(sent[1]).toBe("queue add eq curseward")
-    world(95); mnemRobustRestoration, mnemMindPalace = false, true; ataxia.defences.curseward = true
+describe("Mind Palace: LEVI never casts CURSEWARD, our first attack ends it (2026-12-24)", function()
+  it("held, with the curseward down: nothing goes, in a wait, before a step, in a clear room or in a fight", function()
+    world(95); mnemRobustRestoration = false
+    held["Mind Palace"], mnemMindPalace = true, true -- as the claim of the boon left it
+    expect(U.beforeStep()).toBe(false) -- the sweep's next step does not wait for it
     expect(U.wait("x")).toBe(false)
-    expect(#rows).toBe(0) -- the curseward is up: no row
-    world(50); mnemRobustRestoration, mnemMindPalace = false, true; rate = 100
+    M.explore.on = false
+    expect(U.roomClear()).toBe(false)
     expect(U.round()).toBeNil()
+    expect(#sent).toBe(0)
+    expect(#rows).toBe(0)
+    mnemMindPalace = nil
+    for _, rule in pairs(U.RULES) do expect(rule.command == "curseward").toBe(false) end
   end)
+end)
 
-  it("two rules, one wait: the walk holds while either one's use is in flight (Gemini's review)", function()
-    world(60); mnemMindPalace = true -- RESTORE is due too
+describe("two rules that spend the equilibrium in a wait", function()
+  it("one wait: the walk holds while either one's use is in flight (Gemini's review)", function()
+    world(60); testWard = true -- RESTORE is due too
     expect(U.beforeStep()).toBe(true)
     expect(#sent).toBe(1)
     expect(U.beforeStep()).toBe(true) -- whichever rule pairs() asks first, the use in flight holds the walk
     expect(#sent).toBe(1)
   end)
 
-  it("its cost line lands it; the mana floor holds it", function()
-    world(95); mnemRobustRestoration, mnemMindPalace = false, true
-    U.wait("x"); ran("[System]: Running queued eq command: CURSEWARD"); costLine()
-    expect(row("landed|Mind Palace") ~= nil).toBe(true)
-    world(95); mnemRobustRestoration, mnemMindPalace = false, true; ataxia.vitals.maxmp, ataxia.vitals.mp = 10000, 4700
+  it("the cost line lands it; the mana floor holds it; never in a fight", function()
+    world(95); mnemRobustRestoration, testWard = false, true
+    expect(U.wait("x")).toBe(true)
+    expect(sent[1]).toBe("queue add eq raise ward")
+    ran("[System]: Running queued eq command: RAISE WARD"); costLine()
+    expect(row("landed|Test Ward") ~= nil).toBe(true)
+    world(95); mnemRobustRestoration, testWard = false, true; ataxia.vitals.maxmp, ataxia.vitals.mp = 10000, 4700
     expect(U.wait("x")).toBe(false) -- 4700 < 250 + 4500
+    world(50); mnemRobustRestoration, testWard = false, true; rate = 100
+    expect(U.round()).toBeNil()
   end)
 end)
 
@@ -514,23 +532,21 @@ describe("a return that did not land gives the room back (re-review of v4.7.696)
 end)
 
 describe("one gap for the equilibrium in a wait (tier 1 review of v4.7.696)", function()
-  it("CURSEWARD does not follow a landed RESTORE on the next tick", function()
+  it("another rule does not follow a landed RESTORE on the next tick", function()
     world(60)
-    mnemMindPalace = true
-    ataxia.defences.curseward = nil
-    U.RULES["Robust Restoration"] = U.RULES["Robust Restoration"]
+    testWard = true
     ataxiaTemp.boonUse = { ["Robust Restoration"] = { refused = 0, lapsed = 0, landed = 1, landedAt = clock - 2 } }
-    local ok, why = U.ready("Mind Palace", "wait")
-    mnemMindPalace = false
+    local ok, why = U.ready("Test Ward", "wait")
+    testWard = false
     expect(ok).toBe(false)
     expect(tostring(why):find("Robust Restoration landed", 1, true) ~= nil).toBe(true)
   end)
   it("nor while the other's answer is not in", function()
     world(60)
-    mnemMindPalace = true
+    testWard = true
     ataxiaTemp.boonUse = { ["Robust Restoration"] = { refused = 0, lapsed = 0, landed = 0, sentAt = clock - 1, lastAt = clock - 1 } }
-    local ok, why = U.ready("Mind Palace", "wait")
-    mnemMindPalace = false
+    local ok, why = U.ready("Test Ward", "wait")
+    testWard = false
     expect(ok).toBe(false)
     expect(tostring(why):find("its answer is not in", 1, true) ~= nil).toBe(true)
   end)
@@ -1026,7 +1042,7 @@ describe("broken limbs that no salve mends (v4.7.787)", function()
 
   it("the stamp of a fight's round that never ran holds the walk 6 s, not for good", function()
     limbs("brokenleftleg"); rate = 0; clock = clock + 9
-    ataxiaTemp.boonUse = { ["Mind Palace"] = { refused = 0, lapsed = 0, landed = 0, sentAt = clock - 60 } }
+    ataxiaTemp.boonUse = { ["Test Ward"] = { refused = 0, lapsed = 0, landed = 0, sentAt = clock - 60 } }
     expect(U.beforeStep()).toBe(true)
     pass(1); ran(); pass(0.1); U.onLine("restore")
     ataxia.afflictions = { brokenleftleg = true } -- the same leg again: the room is still the same clear

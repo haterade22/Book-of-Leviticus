@@ -12,4 +12,4 @@ command: ''
 packageName: ''
 ]]--
 
-send("queue addclear free conjure illusion A nearly invisible magical shield forms around Leviticus.")
+send("queue addclear free conjure illusion A nearly invisible magical shield forms around " .. ataxia_myName() .. ".")

@@ -68,6 +68,9 @@ onRoom(num, name, exits, moveDir):
 
 ### Notable behaviours
 
+- **Both rooms name each other (OURS, 13 raw records of 2026-12-21 to 24).** In 7,048 of 7,048 moves between two rooms of the grid the room we left named the new one
+  by number before we entered it, the new one named the old one, and the two doors were opposite. No exit had the destination 0. So the room numbers tell
+  the door, also after a drag with a step of ours still in the queue (`onRoom`, "TWO MOVES IN FLIGHT"); the captured direction alone decides under dementia only.
 - **String-dest coercion (step 1).** gmcp reports exit destinations as **strings** (`exits = { north = "67701" }`). They are run through `tonumber` so they compare against numeric room `num`s. Without this, `"67701" == 67700` is always false and neither the exits-dest fallback (step 2b) nor propagation (step 5) ever matches anything.
 - **Direction resolution is a three-tier fallback (step 2).** Prefer the explicit `moveDir`; else find the exit in the previous room whose dest equals this room's num; else fall back to the last movement direction captured from `sysDataSendRequest`. Only a resolved direction with an entry in `OFFSETS` yields movement-based coordinates.
 - **Coordinates are sticky (step 3).** If a room already has an `x` (assigned by propagation before we walked in), `onRoom` keeps it rather than recomputing — so a stub's position doesn't jump when it's finally visited.
@@ -124,6 +127,10 @@ ignorance, or a half-mapped ripple refuses its own real exits. Consumed by `rela
 (a placement that would burst the box is refused, so the fake link never enters the coordinates)
 and by the explorer's `usableUnexplored` (never spend a move + `MOVE_TIMEOUT` + retry on an exit
 the geometry already rules out).
+
+**A cell is good for one moment (v4.7.860).** `relayout` counts from the first room of the ripple. That is the rebirth's room, which has only a way down, so nothing is placed
+from it and the layout falls back to the room that we stand in: after each step every room has other coordinates. Compare cells within one call; never keep one as a name
+(008 `lavaRoomId` did). Under dead reckoning (below) the cells do stay, for there the key is the cell.
 
 ### 2. Dead reckoning — the room id is also a lie (`MAP.drActive`, `MAP.drArrive`)
 

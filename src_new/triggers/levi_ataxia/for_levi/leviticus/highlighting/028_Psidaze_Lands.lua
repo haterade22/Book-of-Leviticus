@@ -47,6 +47,7 @@ fg("gold")
 deselect()
 resetFormat()
 
+if ataxiaBasher_brFired then ataxiaBasher_brFired() end -- basher/001: the global cooldown starts, a used free charge stays used
 if ataxiaBasher_gdragonConfirm then
 	ataxiaBasher_gdragonConfirm("psidaze")
 end

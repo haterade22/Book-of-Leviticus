@@ -35,4 +35,5 @@ patterns:
   type: 0
 ]]--
 
-send("get luckbinder;wear luckbinder")
+-- Leviticus's own (2026-12-24).
+if ataxia_ownOnly() then send("get luckbinder;wear luckbinder") end

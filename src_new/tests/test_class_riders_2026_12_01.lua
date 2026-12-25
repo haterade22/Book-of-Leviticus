@@ -208,7 +208,7 @@ describe("FIX 2: the Timequake distortion is boosted", function()
     ataxiaBasher.dwDistortBoost = false
     escapeOwns = "pull"
     expect(ataxiaBasher_depthswalkerBashing()).toBe("shadow reap 42")
-    expect(ataxiaTemp.dwDistortRoom).toBeNil()  -- not even asked: no once-per-room stamp spent
+    expect(ataxiaTemp.dwDistortTry).toBeNil()  -- not even asked: no once-per-room stamp spent
     escapeOwns = nil
     expect(ataxiaBasher_depthswalkerBashing()).toBe("chrono distortion;shadow reap 42")
   end)
@@ -268,9 +268,14 @@ describe("FIX 3: a class rider stands down while an escape owns the equilibrium"
     mnemPavonian = false
   end)
 
-  it("Bard: the shield punctuate in front of the flick", function()
-    local function s() reset("Bard"); ataxiaBasher.shielded = true; ataxia.bardStuff = {} end
-    heldCase(s, ataxiaBasher_bardBashing, "wield right rapier;wield left shield;blade punctuate 42 paean;")
+  -- No rider any more (2026-12-24): the punctuate costs balance and IS the swing, so an escape that waits for equilibrium does not take it out.
+  it("Bard: a denizen shield is one attack, with an escape or without", function()
+    for _, owner in ipairs({ false, "pull" }) do
+      reset("Bard"); ataxiaBasher.shielded = true; ataxia.bardStuff = {}
+      escapeOwns = owner or nil
+      expect(ataxiaBasher_bardBashing()).toBe("wield right rapier;wield left shield;blade punctuate 42 nomos")
+    end
+    escapeOwns = nil
   end)
 
   it("Jester: the joke on an unshielded round", function()

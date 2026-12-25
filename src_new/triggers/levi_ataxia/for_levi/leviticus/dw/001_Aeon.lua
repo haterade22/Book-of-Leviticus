@@ -43,4 +43,7 @@ dwaeon = false
   deselect()
   resetFormat()
   
-if ataxia_partyCallAllowed(target) then send("pt " ..target.. ": AEONED, hit that fucker with asthma!") end
+-- The words are Leviticus's; the party of another player reads what happened (2026-12-24).
+if ataxia_partyCallAllowed(target) then
+  send("pt " .. target .. (ataxia_isMaintainer() and ": AEONED, hit that fucker with asthma!" or ": aeon, asthma next"))
+end

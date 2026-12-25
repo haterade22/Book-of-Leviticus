@@ -292,6 +292,9 @@ jobs:
       - name: Test the denizen database
         run: python3 -B tools/test_mob_db.py
 
+      - name: Test the boss table tool
+        run: python3 -B tools/test_boss_table.py
+
       - name: Test the boon facts tool
         run: python3 -B tools/test_boon_facts.py
 
@@ -381,6 +384,9 @@ jobs:
       - name: Test the session claims
         run: python3 -B tools/test_claim.py
 
+      - name: Test the status page of all sessions
+        run: python3 -B tools/test_tracker.py
+
       - name: Test the task ledger
         run: python3 -B tools/test_task_ledger.py
 
@@ -467,11 +473,26 @@ jobs:
       - name: Test the gate of the bodies
         run: python3 -B tools/test_check_bodies.py
 
+      - name: Each Lua test file passes alone, part 1
+        run: python3 -B tools/lua_tests_alone.py --part 1/3
+
+      - name: Each Lua test file passes alone, part 2
+        run: python3 -B tools/lua_tests_alone.py --part 2/3
+
+      - name: Each Lua test file passes alone, part 3
+        run: python3 -B tools/lua_tests_alone.py --part 3/3
+
+      - name: Test the gate of the lone test files
+        run: python3 -B tools/test_lua_tests_alone.py
+
       - name: Check that an import into a running session loses and doubles nothing
         run: python3 -B tools/check_import.py
 
       - name: Test the import gate
         run: python3 -B tools/test_check_import.py
+
+      - name: Test the measurement of our picture of the target
+        run: python3 -B tools/test_tracker_truth.py
 
       - name: Test the replay of recorded fights
         run: python3 -B tools/test_replay_fights.py

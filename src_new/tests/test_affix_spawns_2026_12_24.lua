@@ -100,6 +100,17 @@ local ok, err = pcall(function()
       end
     end)
 
+    it("who walks in stands in denizensHere under a number, as the list writes it, and goes out again", function()
+      ripple(nil, { { 101, RAZER } })
+      comes(450544, STORM)
+      expect(ataxia.denizensHere[450544]).toBe(STORM)
+      expect(ataxia.denizensHere["450544"]).toBeNil()
+      gmcp.Char.Items.Remove = { location = "room", item = { id = "450544", name = STORM, attrib = "m" } }
+      ataxia_RoomContents_Update("gmcp.Char.Items.Remove")
+      expect(ataxia.denizensHere[450544]).toBeNil()
+      expect(ataxia.denizensHere[101]).toBe(RAZER)
+    end)
+
     it("without its affix, and a normal Quisalis assassin under Deathmarked: no spawn", function()
       ripple(nil, { { 101, RAZER } }); comes(102, STORM); expect(target).toBe(101)
       ripple("Heretical", { { 101, RAZER } }); comes(102, STORM); expect(target).toBe(101)
@@ -204,6 +215,28 @@ local ok, err = pcall(function()
       expect(M.AFFIX_REGISTRY.Volcanic.does ~= nil).toBeTrue()
     end)
 
+    -- T142: S._hitRunSlain (009) takes a dead one off the room's count only when nobody uncounted can have come for him.
+    it("a kill calls somebody uncounted under each such affix but the nightmare's, and never the kill of a spawn", function()
+      for affix in pairs(ROW) do
+        ripple(affix, {})
+        local got = M.killCallsUncounted("a cowled researcher")
+        if got ~= (affix ~= "Dreambound" and affix or nil) then error(affix .. ": " .. tostring(got), 0) end
+      end
+      ripple(nil, {}); expect(M.killCallsUncounted("a cowled researcher")).toBeNil()
+      M.AFFIX_REGISTRY["Impasse"] = { short = "a known affix that calls nobody" }
+      local got = M.killCallsUncounted("a cowled researcher")
+      M.AFFIX_REGISTRY["Impasse"] = M.AFFIX_REGISTRY["Suffering of Abbadon"]                -- a thornwall or gravehands, no denizen
+      local got2 = M.killCallsUncounted("a cowled researcher")
+      M.AFFIX_REGISTRY["Impasse"] = nil
+      expect(got).toBeNil(); expect(got2).toBeNil()
+      M.affixReset(true)                                                                     -- nothing read: after a restart of Mudlet
+      local was = M.run
+      M.run = { ripple = 60 }; got = M.killCallsUncounted("a cowled researcher")
+      M.run = { ripple = 2 }; got2 = M.killCallsUncounted("a cowled researcher")
+      M.run = was
+      expect(got).toBe("an affix not read yet"); expect(got2).toBeNil()
+      ripple("Heretical", {}); expect(M.killCallsUncounted("a corrupted priest")).toBeNil()
+    end)
     it("the armoured Stormshaper and the elite assassin break shields, for every player", function()
       expect(ataxiaBasher_breaksShields(STORM)).toBeTrue()
       expect(ataxiaBasher_breaksShields("an elite Quisalis assassin")).toBeTrue()

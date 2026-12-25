@@ -202,6 +202,28 @@ function ataxia_curingsetHas(name)
   return (ataxia.curingsets.set[name:lower()] or 0) > 0
 end
 
+-- Trigger 815 names a set, so the game has it: made by hand after the list was read (2026-12-25; classDetect.setFor asks).
+function ataxia_curingsetSeen(name)
+  name = tostring(name or ""):lower()
+  if name == "" or ataxia_curingsetHas(name) ~= false then return end
+  ataxia.curingsets.set[name] = 1
+  table.insert(ataxia.curingsets.list, name)
+end
+
+-- A `curingset new` went out (deffing/001 ataxia_defenceSent), typed or ours: the list we hold is old. The game decides whether
+-- the set exists now (it allows 22), so we ask, once and hidden, when the last such command is some seconds old. Without a list
+-- there is nothing to correct.
+local MADE_WAIT = 3
+function ataxia_curingsetMade()
+  if not ataxia_curingsetKnown() then return end
+  ataxiaTemp = ataxiaTemp or {}
+  if ataxiaTemp._csMadeT then pcall(killTimer, ataxiaTemp._csMadeT) end
+  ataxiaTemp._csMadeT = tempTimer(MADE_WAIT, function()
+    ataxiaTemp._csMadeT = nil
+    ataxia_curingsetRefresh(function() end, true) -- a function joins a list that is on its way; nil would cut it off
+  end)
+end
+
 function ataxia_curingsetFull()
   if not ataxia_curingsetKnown() then return nil end
   local u, a = ataxia.curingsets.used, ataxia.curingsets.allowed

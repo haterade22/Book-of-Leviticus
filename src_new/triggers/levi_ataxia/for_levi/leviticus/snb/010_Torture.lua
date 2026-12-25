@@ -8,10 +8,7 @@ hierarchy:
 - Ataxia
 - Combat/Aff Tracking
 - Add Afflictions
-- Affs Post Queue - Gated
-- Classes K-S
-- Knight
-- SnB
+- Classes Other
 attributes:
   isActive: 'yes'
   isFolder: 'no'
@@ -39,11 +36,10 @@ patterns:
   type: 1
 ]]--
 
-if isTargeted(matches[2]) and not ataxiaTemp.ignoreShield then
-	moveCursor(0, getLineNumber())
+-- TORTURE: an ally's line is the same as ours, so it counts whoever struck (see 009). Only our own strike is called to the party.
+local ours = ataxia_ourWindow() and ataxia_isClass("Infernal")
+if isTargeted(matches[2]) then
 	tarAffed("haemophilia")
-   if partyrelay and ataxia_partyCallAllowed(target) then ataxia_partyAffs(target, "haemophilia")
-  end
-	moveCursorEnd()
+	if partyrelay and ours and ataxia_partyCallAllowed(target) then ataxia_partyAffs(target, "haemophilia") end
 end
-ataxiaTemp.ignoreShield = nil
+if ours then ataxiaTemp.ignoreShield = nil end

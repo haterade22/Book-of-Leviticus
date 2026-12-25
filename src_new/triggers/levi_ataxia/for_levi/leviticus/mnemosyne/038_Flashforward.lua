@@ -35,7 +35,7 @@ patterns:
 -- A row in the BOONS list (name / echoes / rarity) confirms Flashforward is active:
 -- "You deal 20% bonus damage while you possess the chrono blur defence." The
 -- Depthswalker basher keeps CHRONO BLUR up while this is set -- an equilibrium rider
--- paid in AGE (age-capped by ataxiaBasher.dwAgeCap), not the word balance, so it never
+-- with no age cap (unboosted it costs no age), not the word balance, so it never
 -- competes with nakail or the Terminus buffs (ataxiaBasher_dwFlashforward, basher/002).
 -- Cleared on Mnemosyne run start/end. Type BOONS to re-sync if needed.
 if ataxiaBasher_boonRowHere and not ataxiaBasher_boonRowHere("Flashforward") then return end -- only in the tower (basher/001)

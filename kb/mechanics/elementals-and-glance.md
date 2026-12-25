@@ -148,3 +148,11 @@ Ripple 36, 280 levels up, Deluge, Tundral and Blazing. OURS: a Runewarden with 1
 - The long description of ONE greater elemental (needed to see two greaters of DIFFERENT kinds in
   a glance) has never been captured.
 - The package does not use SQUINT. It could see greaters two rooms out; not wired.
+
+## A denizen's shield does not run out (2026-12-24)
+
+- "The magical shield surrounding <name> fades away." comes when the denizen attacks: 191 of 192 such lines came with an attack of that same denizen (OURS, 13 raw wade records of
+  2026-12-21 to 24, outside git, two readers). We know no time after which the shield goes by itself.
+- Shields were still up 5.5 to 13.7 s after they formed, while we were next door (same records). So a wait next door does not help: what takes the shield is his own attack
+  while we are in the room, or something of ours that breaks it (a raze, a battlerage of `kb/classes/battlerage.md`).
+- **Confidence:** CORROBORATED (OURS, two readers of the same records). The one line of the 192 without an attack is not explained.

@@ -5,6 +5,7 @@
 import contextlib
 import importlib.util
 import io
+import json
 import os
 import sys
 import tempfile
@@ -15,6 +16,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("fightlog_import", os.path.join(HERE, "fightlog_import.py"))
 fightlog_import = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(fightlog_import)
+sys.path.insert(0, HERE)
+import live_proof  # noqa: E402  (the module that main() imports)
 commands = fightlog_import.commands
 
 
@@ -38,6 +41,33 @@ class NotFiled(unittest.TestCase):
                 with open(logs[0], "a", encoding="utf-8", newline="\n") as f:
                     f.write("17:55:50.000 > touch tree\n")
                 self.assertEqual(len(fightlog_import.not_filed(logs)), 2, "a log that grew since is not filed")
+
+
+class ParkedChecks(unittest.TestCase):
+    """A new fight says which parked live checks it can answer; one that is filed already says nothing."""
+    def test_a_new_fight_names_the_parked_rows_of_its_class_once(self):
+        with tempfile.TemporaryDirectory() as d:
+            log, dest = os.path.join(d, "2026-12-19_1_A.log"), os.path.join(d, "ours")
+            with open(log, "w", encoding="utf-8", newline="\n") as f:
+                f.write("# LEVI fight log | version 4.7.822 | started 2026-12-22 17:55:48 | opponent B | our class Monk | our attack\n17:55:48.741 > stand\n")
+
+            spec, md = os.path.join(d, "spec.json"), os.path.join(d, "live-checks.md")       # its own list: the rows of the real one get closed
+            with open(spec, "w", encoding="utf-8") as f:
+                json.dump({"rows": [], "manual": [{"id": 1, "why": "y"}, {"id": 2, "why": "y"}],
+                           "needs": [{"id": 1, "when": "a fight as Monk", "need": "n"}, {"id": 2, "when": "a fight as Magi", "need": "n"}]}, f)
+            with open(md, "w", encoding="utf-8") as f:
+                f.write("## Open\n\n| # | Check | Where | Release | Filed by |\n|---|---|---|---|---|\n| 1 | c | w | v4.7.600 | x |\n| 2 | c | w | v4.7.600 | x |\n")
+
+            def run(*args):
+                out = io.StringIO()
+                with mock.patch.object(fightlog_import, "DEST", dest), mock.patch.object(sys, "argv", ["x", log, *args]), \
+                        mock.patch.object(live_proof.load_spec, "__defaults__", (spec, None)), mock.patch.object(live_proof, "CHECKS", md), \
+                        mock.patch.object(fightlog_import.os.path, "relpath", return_value="ours"), contextlib.redirect_stdout(out):
+                    fightlog_import.main()
+                return out.getvalue()
+            self.assertRegex(run("--dry-run"), r"Parked live checks that this play can answer[^\n]*\n +1  a fight as Monk: 1\n")
+            self.assertNotIn("a fight as Magi", run())
+            self.assertNotIn("Parked live checks", run())
 
 
 class Commands(unittest.TestCase):

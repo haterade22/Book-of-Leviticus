@@ -96,6 +96,49 @@ pick's effect on later screens and on how deep the wade goes, rerolls, multi-tak
 downsides the advisor does not parse (Catastrophic Mixture, Pain Procrastinator, Stone Stomach). Class is inferred
 for 189 of 201 wades. The player sees each band, so a live test is not blind and he can copy it on off wades.
 
+## Measured again on 2026-12-24 with the advisor of v4.7.851: no weight changes
+
+The question of the board (q10): which boons did we hold in the wades that went deep, and does the advisor's order agree? OURS: 216 recorded wades
+(210 of season 2, 6 of season 3; 56 reached ripple 40), 6,763 boon screens, 212 wade ends. The advisor ran through lupa on each screen with the
+class, the ripple and the boons held before it, without the insights file and without our health (neither is on record), so its place comes
+from the texts and the rules only. Its static top is the top that the client recorded on 481 of 650 screens (74%) in band order, 431 (66%) in score order.
+"Expected" ends come from the share of wades that ended at that ripple and two on each side. Scripts: the shared store, `analysis/2026-12-24-boon-value`.
+
+**Following the advisor.** 4,966 screens with one pick that is not Restoration; the wade ends in the next ten ripples, against the expected number (one end counts
+for each screen before it, so the 95% interval is a bootstrap over wades):
+
+| Order | Followed | Not followed | Ends against expected, followed / not | Ratio [95%] |
+|---|---|---|---|---|
+| score | 2,967 | 1,999 | 0.99 / 1.05 | 0.94 [0.87, 1.04] |
+| bands | 2,899 | 2,067 | 0.97 / 1.07 | 0.91 [0.83, 1.02] |
+
+Both intervals hold 1.00: the direction is right, and it is no proof.
+
+**The boons one by one.** 307 boons were held and offered; 175 of them have 10 or more expected ends. In four groups by the advisor's mean place on the screen (1.00 = always
+first), the ends against the expected number are 0.99 (mean place 0.94), 0.98 (0.79), 1.05 (0.57) and 1.06 (0.29). The rank correlation is -0.17; 95% of random
+orders give -0.15 to 0.15. So the order agrees with the outcomes, weakly.
+
+**No single boon can be judged.** The spread of the 175 results is what chance alone gives (standard deviation of z 1.04, 1.00 = only chance); 10 lie beyond 2 (chance: 8), none beyond
+3. The two ends of the list, as leads and not as a reason for a weight:
+
+| Boon | Wades (to ripple 40) | Ends / expected | z | Advisor's place |
+|---|---|---|---|---|
+| Training Arc | 22 (12) | 20 / 32.0 | -2.1 | 1.00 |
+| Brute Force | 19 (13) | 19 / 30.1 | -2.0 | 0.96 |
+| Mana Powered | 21 (13) | 21 / 32.4 | -2.0 | 0.88 |
+| Crystal Blue Protection | 21 (10) | 20 / 30.7 | -1.9 | 0.18 |
+| Acrobat | 69 (36) | 67 / 84.1 | -1.9 | 0.77 |
+| Pragmatic | 30 (7) | 30 / 18.4 | +2.7 | 0.94 |
+| Singed Flesh | 24 (7) | 24 / 14.1 | +2.6 | 0.50 |
+| Statuesque | 50 (12) | 48 / 33.7 | +2.5 | 0.70 |
+| One Step Ahead | 67 (22) | 67 / 50.0 | +2.4 | 0.45 |
+| Careless Whisperer | 65 (21) | 64 / 49.1 | +2.1 | 0.66 |
+
+**What this means for the next question.** A boon needs about 100 expected ends before a true effect of 20% shows at 2 standard errors, and only three have them (Death's
+Demise 124, Resilience of Lessers 115, Strength of Lessers 113). Season 3 has six wades, too few to say anything of its new boons. What a boon does is better measured inside a ripple (`kb/minmax/`: damage; the wade log:
+health lost) than by where the wade ended. Limits: a boon taken deep is held by a wade that already went deep (the expected number answers that only by ripple, not by class or
+by the other boons), and the class of most season 2 wades is inferred.
+
 ## The live trial (a guardrail, not proof)
 
 **v4.7.672 (2026-12-14): the off arm keeps the health anchor.** Today's sort now puts Death's Demise and Gravedigger (with their

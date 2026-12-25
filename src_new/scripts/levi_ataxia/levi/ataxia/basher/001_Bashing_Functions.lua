@@ -181,6 +181,49 @@ local function whyDecide(sys, action, reason, ...)
   ataxia_decision(sys, action, reason)
 end
 
+-- DOES A COMPOSE KEEP THE ROUND BACK (2026-12-24, the readiness check of a Bard's wade)? This hold stands above the danger level, so for its 3 s
+-- the last stand's shield, the wand of reflection and the cards did not go: driven at 20% and 8% health, with no way out, the round sent nothing. (Never
+-- seen live: the lowest health of 83 such holds with denizens here was 74%, OURS, UNCHECKED.) So the hold ends when the danger level would act
+-- (ataxiaBasher_bardDanger) or when an escape owns the equilibrium (ataxia_escapeOwnsEq, mnemosyne/009), and the song leaves the queue in the same
+-- moment (ataxiaBasher_bardSongDrop, basher/002). It stays owed. Neither waits for a round: under a bind none goes, and the song ran at the cure.
+ataxiaBasher_BARD_HOLD_LOW = 50
+
+-- Why no song now, or nil: a rule of ataxiaBasher_dangerLevel would act. That function itself starts a stand or a disengage, so it is no question to ask
+-- here; these are its lines. The flee's and the shield's are settings. A last stand can start above 50% (Echo of Nemuritoaure, a saved `escapeAt`, a
+-- high `panicHp`), but only with a denizen here and no way out: the raw panic floor alone is no danger, or a Bard with less health than that never sings.
+function ataxiaBasher_bardDanger()
+  ataxiaBasher_initThresholds()
+  local hpp = tonumber(ataxiaBasher_safeHpp())
+  if hpp and hpp > 0 then
+    local M = ataxia.mnemosyne
+    local low = hpp <= math.max(ataxiaBasher_BARD_HOLD_LOW, tonumber(ataxiaBasher.fleeThresholdPct) or 0)
+      or hpp <= (tonumber(ataxiaBasher.shieldThresholdPct) or 0) and ataxiaBasher_canShield() and not ataxia.defences.shield
+      or M and M._denizenCount and M._denizenCount() > 0
+        and (ataxiaBasher_lastStandLive() or ataxiaBasher_lastStandWanted(hpp))
+    if low then return "our health is " .. math.floor(hpp) .. "%" end
+  end
+  if ataxiaBasher_isDamageRateExtreme() then return "extreme incoming damage" end
+  return nil
+end
+
+function ataxiaBasher_bardComposeHolds()
+  local T = ataxiaTemp
+  if not (T and (T.bardComposeHold or T.bardSongQueuedAt)) then return false end
+  local why = ataxiaBasher_bardDanger()
+  if not why and ataxia_escapeOwnsEq then
+    local ok, owns, ownWhy = pcall(ataxia_escapeOwnsEq)
+    why = ok and owns and tostring(ownWhy)
+  end
+  if not why then return T.bardComposeHold and true or false end
+  local held = T.bardComposeHold
+  local dropped = ataxiaBasher_bardSongDrop and ataxiaBasher_bardSongDrop()
+  T.bardComposeHold = nil
+  if ataxiaBasher_bardComposeFree then ataxiaBasher_bardComposeFree() end
+  -- No frame is open when tryAttack asks (genrunning/004), so not whySkip.
+  if held or dropped then whyDecide("basher.BardSong", held and "hold ended" or "song dropped", "%s", why) end
+  return false
+end
+
 local function attackRound()
   -- Swarm-tactics hold (mnemosyne/009): a pull chain ("<attack>;<backdir>") is queued
   -- server-side and ANY attack's `queue addclearfull` would wipe it before balance. The
@@ -193,8 +236,8 @@ local function attackRound()
   -- out from under the compose, which then fails with "How are you going to perform a song
   -- without your instrument wielded?". Gated in the same place as swarmHold because several
   -- triggers call this function directly. Self-clearing (timer + the performance-duration
-  -- line), so it can only ever cost a few seconds of swinging.
-  if ataxiaTemp.bardComposeHold then return whyHold("bard compose hold: a compose is in flight") end
+  -- line), so it can only ever cost a few seconds of swinging. An emergency ends it.
+  if ataxiaBasher_bardComposeHolds() then return whyHold("bard compose hold: a compose is in flight") end
 
   -- Full phial lock (v4.7.235): tree and shield are queued and every attack sends
   -- `queue addclearfull`, which would clear them exactly as it cleared the escape in the
@@ -562,6 +605,8 @@ function ataxiaBasher_queueShield(flush)
       ataxiaBasher_diagnoseNoteSent("cq all", "the shield's flush")
     end
   end
+  -- A Bard's song that still waits in `free` would take its 2.12 s of equilibrium before the shield (basher/002).
+  if ataxiaBasher_bardSongDrop then ataxiaBasher_bardSongDrop() end
   -- The bash alias (ataxia/003): a queued `lvbash` waits in `free`, which this line does not clear, and its
   -- attack would drop the shield. Its no-op body goes first. With the flag off this returns at once.
   if ataxiaBasher_bashIdle then ataxiaBasher_bashIdle("a shield is queued") end
@@ -1153,6 +1198,11 @@ function ataxiaBasher_dangerLevel()
       end
       attackWhy = whyText("a no-flee area, %s, and no way out (%s): fighting on",
         spiking and "extreme incoming damage" or ("health " .. tostring(hpp) .. "%"), noWay)
+    end
+    -- THE SWARM'S LADDER BEFORE OUR SWING (mnemosyne/009 S.ladderFirst): where its low-health rule has just opened the way out.
+    if SW and SW.ladderFirst then
+      local okF, first = pcall(SW.ladderFirst)
+      if okF and first then return "wait", "the swarm's escape ladder goes first" end
     end
     -- THE LAST STAND (v4.7.486): no way out and one or two rounds from death -- shield and heal.
     local stand = ataxiaBasher_lastStand(hpp) -- v4.7.490: "shield", "wait" or nil
@@ -2932,6 +2982,60 @@ function ataxiaBasher_isOwnDenizen(name)
   return false
 end
 
+-- WHAT THE PLAYER TOOK OFF STAYS OFF (2026-12-24). `bash room`, [R] took a denizen off the list of this area, and the
+-- learning wrote it back when the next one stood there: a new player could not get rid of a shopkeeper. Now [R] notes the
+-- name for that area (ataxiaBasher.keptOff, saved), and the two writers of the list that act by themselves ask here: the
+-- learning (update_stuff/003) and a kill (trigger 340). `bash add` takes the note away. A save without the table is as before.
+-- Not under the key "" (the Mnemosyne): a ripple ends only when every denizen is dead.
+function ataxiaBasher_keptOff(name)
+  local all = type(ataxiaBasher.keptOff) == "table" and ataxiaBasher.keptOff or {}
+  local area = ataxiaBasher_areaKey()
+  if area == "" or type(name) ~= "string" or type(all[area]) ~= "table" then return false end
+  return all[area][name:lower()] == true
+end
+
+--- Note it (`off` true) or take the note away. Returns true when it stays off from now on.
+function ataxiaBasher_setKeptOff(name, off)
+  local area = ataxiaBasher_areaKey()
+  if area == "" or type(name) ~= "string" then return false end
+  if type(ataxiaBasher.keptOff) ~= "table" then ataxiaBasher.keptOff = {} end
+  local all = ataxiaBasher.keptOff
+  if type(all[area]) ~= "table" then all[area] = {} end
+  all[area][name:lower()] = off and true or nil
+  if next(all[area]) == nil then all[area] = nil end
+  return off and true or false
+end
+
+--- [R] ends the fight with it too (review, 2026-12-24). The target in hand stays the target as long as it stands in the room
+-- (search_targets, genrunning/002), on the list or not: the hunt went on at the shopkeeper that the player had just taken off,
+-- and again on the way back through the room. Its name comes from the room, else from the note of the last choice.
+-- The list of the area attacks (stormhammerTargets) is built anew, also when another one is the target: it named the denizen until
+-- the room changed. And the `cq all` asks first who owns the queue, like the DIAGNOSE: in a flee our shield waits there.
+function ataxiaBasher_letGo(name)
+  if ataxiaBasher_invalidateStormhammer then ataxiaBasher_invalidateStormhammer() end
+  local low = tostring(name):lower()
+  local function isIt(id, noted)
+    id = tonumber(id)
+    if not id then return false end
+    for i, mob in pairs(ataxia.denizensHere or {}) do
+      if tonumber(i) == id then return tostring(mob):lower() == low end
+    end
+    return type(noted) == "string" and noted:lower() == low
+  end
+  if isIt(ataxiaTemp.retarget, ataxiaTemp.retargetsecond) then -- the shield swap would bring it back
+    if ataxiaTemp.mobshieldtimer then killTimer(ataxiaTemp.mobshieldtimer); ataxiaTemp.mobshieldtimer = nil end
+    ataxiaTemp.retarget, ataxiaTemp.retargetsecond = nil, nil
+  end
+  if not isIt(target, secondTarget) then return false end
+  target, found_target = nil, false
+  ataxiaTemp.targetLetGo = true -- ataxiaBasher_assembleAttack: no class round without a target
+  if ataxiaBasher.enabled and not ataxiaTemp.bashFlee and not ataxiaBasher_queueOwnedWhy() then
+    send("cq all") -- the round that waits for our balance
+    ataxiaBasher_diagnoseNoteSent("cq all", "[R] in bash room")
+  end
+  return true
+end
+
 -- Remove any already-learned target-list entries (across every area) that match an
 -- own-denizen keyword. Returns the count removed. The non-numeric "keyword" key on
 -- each area list is skipped by the numeric loop.
@@ -3086,7 +3190,8 @@ function ataxiaBasher_executeFlee()
   if mmp.paused then mmp.pause("off") end
 
   local safeConfig = ataxiaBasher_getAreaSafeRoom()
-  if safeConfig and safeConfig.room then
+  -- `goto` is an alias of the mapper package. Without it the word went to the game and we stayed in the fight.
+  if safeConfig and safeConfig.room and not (ataxia_noMapper and ataxia_noMapper()) then
     ataxiaEcho("FLEE: HP critical! Retreating to area safe room (v" .. safeConfig.room .. ").")
     whyDecide("danger", "flee: safe room", "the area has a safe room, v%s", tostring(safeConfig.room))
     expandAlias("goto " .. safeConfig.room)
@@ -3144,7 +3249,15 @@ function ataxiaBasher_checkFleeRecovery()
     end
 
     -- Navigate back to the room we fled from
-    if ataxiaTemp.fleeOriginRoom
+    if ataxiaTemp.fleeOriginRoom and ataxia_noMapper and ataxia_noMapper()
+       and ataxiaTemp.fleeOriginRoom ~= tonumber(gmcp.Room.Info.num) then
+      -- Without the mapper `goto` went to the game, and the basher waited 15 s for an arrival.
+      ataxiaTemp.fleeOriginRoom = nil
+      ataxiaTemp.fleeReturning = nil
+      ataxiaEcho("HP recovered to 100%. The basher goes on here. Without the mapper it cannot walk back: walk yourself.")
+      whyDecide("danger", "resume after flee", "health back to 100%%; no mapper, so no walk back")
+      search_targets()
+    elseif ataxiaTemp.fleeOriginRoom
        and ataxiaTemp.fleeOriginRoom ~= tonumber(gmcp.Room.Info.num) then
       ataxiaEcho("HP recovered to 100%. Returning to room v" .. ataxiaTemp.fleeOriginRoom .. ".")
       whyDecide("danger", "return after flee", "health back to 100%%: back to the room we fled, v%s", tostring(ataxiaTemp.fleeOriginRoom))
@@ -3565,8 +3678,8 @@ end
 
 -- A CLASS RIDER WAITS FOR A PULL'S STEP OUT (2026-12-01). The riders inside a class's round
 -- (basher/002: deathaura, fury, quash, Kai Choke, Spirit Rend, NUMB, the Blademaster storm and
--- augment, chrono blur, the joke, the lightwall, the Psion keepers, the runes, the wrack and the
--- shield punctuate) go in front of the swing, and each costs its equilibrium (or balance) before the
+-- augment, chrono blur, the joke, the lightwall, the Psion keepers, the runes and the wrack)
+-- go in front of the swing, and each costs its equilibrium (or balance) before the
 -- swing, and so before the step out that rides it (swarm.decorate, mnemosyne/009). While an escape
 -- owns the equilibrium (the same question ataxiaBasher_riderGate asks, `ataxia_escapeOwnsEq(true)`;
 -- v4.7.543: nothing spends eq while an escape waits) every such rider stands down and the swing goes
@@ -3744,10 +3857,15 @@ local LYC_FRENZY_ASK, LYC_FRENZY_GAP = 6, 3
 -- sum hits us every 5.5 s, through a shield too. An area attack brings all of them near death together, so the kills come
 -- in one row. With two or more denizens here the Culling Blade (ataxiaBasher_cullAfford), FRENZY, the sowulu nails, BELCH and the knights' ARC wait;
 -- one denizen gets them as before. NOT covered: the area spells of the Magi and other classes, and the boons that hit by themselves.
+-- AND NONE WHILE IRONBEARD IS OUR GUEST (2026-12-24, `ataxiaTemp.giftGiver`, update_stuff/003). OURS, 2026-12-23 16:13:44: 0.5 s after his gift our
+-- lightwall burned the whole room, him too, and he struck us for 18 s: 5,897 health and nine times on the ground. He goes by himself 20 s after he came.
+-- Returns true and why; the Serpent's lightwall asks for the guest itself (basher/002).
 function ataxiaBasher_areaHeld()
+  if ataxiaTemp and ataxiaTemp.giftGiver then return true, "Ironbeard is our guest: an attack on the whole room makes him strike us" end
   if not (mnemHaemophiliac == true and ataxiaBasher and ataxiaBasher.inMnemosyne == true) then return false end
   local M = ataxia and ataxia.mnemosyne
-  return ((M and M._denizenCount and tonumber(M._denizenCount())) or 0) >= 2
+  if ((M and M._denizenCount and tonumber(M._denizenCount())) or 0) < 2 then return false end
+  return true, "Haemophiliac: each kill makes us bleed, no area attack at 2 or more"
 end
 function ataxiaBasher_frenzyUsed()
   ataxiaTemp = ataxiaTemp or {}
@@ -3772,6 +3890,44 @@ local LYC_OWN_BR = { Runewarden = "ataxiaBasher_rwBattlerage", Psion = "ataxiaBa
   ["Golden Dragon"] = "ataxiaBasher_goldenDragonBattlerage" } -- the aeon/amnesia control rotation; assembleBattlerage has none (T16)
 local LYC_FURY = { Runewarden = true, Infernal = true, Paladin = true, Unnamable = true }
 
+-- A PET THAT IS NOT THERE (2026-12-24). A Runewarden without a falcon, or an Infernal without a hyena, sent the order in every round of
+-- every hunt: only the game's answer (triggers 367, 369, 370) starts the cooldown, and none came. So: asked for PET_DEAF s without a
+-- break (no gap over PET_BREAK s) in PET_ASKS rounds or more, and never answered, the order stays out for PET_OUT s, and we say so once
+-- until the pet answers. An answer comes within the first round, so a living pet never gets here; the whistle of a recall ends it at
+-- once (ataxiaBasher_petWhistled, basher/005). Ask only for a round that carries the order: each call counts as one.
+local PET_DEAF, PET_ASKS, PET_BREAK, PET_OUT = 30, 12, 5, 300
+function ataxiaBasher_petAsk(pet)
+	ataxiaTemp = ataxiaTemp or {}
+	ataxiaTemp.petAsk = type(ataxiaTemp.petAsk) == "table" and ataxiaTemp.petAsk or {}
+	local ready = pet == "hyena" and ataxiaBasher.hyenaMaulReady or pet == "falcon" and ataxiaBasher.falconRakeReady
+	local told = type(ataxiaTemp.petDeafSaid) == "table" and ataxiaTemp.petDeafSaid or {}
+	ataxiaTemp.petDeafSaid = told
+	if not ready then ataxiaTemp.petAsk[pet], told[pet] = nil, nil; return false, "on its cooldown" end -- she answered
+	if ataxiaTemp.petStray then ataxiaTemp.petAsk[pet] = nil; return true end -- "too far away": she lives, and her recall is owed (below)
+	local now = getEpoch()
+	local a = ataxiaTemp.petAsk[pet]
+	if a and a.out then
+		if now >= a.out - PET_OUT and now < a.out then
+			local why = "no answer from the " .. pet .. " for " .. PET_DEAF .. " s: asked again in " .. math.ceil(a.out - now) .. " s"
+			if ataxiaWhy then ataxiaWhy.skip(pet == "hyena" and "hyena maul" or "falcon rake", why) end
+			return false, why
+		end
+		a = nil
+	end
+	if not a or now - a.last > PET_BREAK or now < a.last then a = { first = now, n = 0 } end
+	a.last, a.n = now, a.n + 1
+	if now - a.first >= PET_DEAF and a.n >= PET_ASKS then
+		a = { out = now + PET_OUT }
+		if not told[pet] then
+			told[pet] = true
+			ataxiaEcho("Your " .. pet .. " did not answer for " .. PET_DEAF .. " s, so I leave the order out of the rounds and ask again every "
+				.. math.floor(PET_OUT / 60) .. " minutes.")
+		end
+	end
+	ataxiaTemp.petAsk[pet] = a
+	return not a.out
+end
+
 -- What goes in front of the Avatar's attack. Only once it is sure that the Avatar's round goes: a pick spends its cooldown.
 local function lycRiders(class, sp, noArms)
   -- No arms (ataxiaBasher_armsFreeRound): the battlerage, the pet order and the arm-free riders below only; the fury, the runes and the claw need the arms.
@@ -3780,21 +3936,28 @@ local function lycRiders(class, sp, noArms)
   -- needs balance and takes none, once every 30 s (OURS that day: 100 FALCON RAKEs, median 2,215 damage). Only the class
   -- round sent it, so it was missing from each round of the Avatar.
   local pet = ""
-  if class == "Runewarden" and ataxiaBasher.falconRakeReady then pet = "falcon rake " .. target .. sp
-  elseif class == "Infernal" and ataxiaBasher.hyenaMaulReady then pet = "hyena maul " .. target .. sp end
+  if class == "Runewarden" and ataxiaBasher_petAsk("falcon") then pet = "falcon rake " .. target .. sp
+  elseif class == "Infernal" and ataxiaBasher_petAsk("hyena") then pet = "hyena maul " .. target .. sp end
   -- THE OTHER FREE RIDERS OF THE CLASS ROUNDS (T16, 2026-12-21; the table is in .claude/projects/basher/README.md). Each is free of
   -- balance and equilibrium and needs no arm (ABADMIN, kb/raw/abadmin/: Requires arms 0), so each goes even with no arms:
-  --   Blademaster SHIN PHOENIX (shindo_phoenix_321: no cooldown line, shin only): the 10% health reset, the class round's own gate.
+  --   Blademaster SHIN PHOENIX (shindo_phoenix_321: no cooldown line, shin only): the reset at low health, the class round's own gate.
+  --   Monk TRANSMUTE (kaido_transmute_893: needs balance, takes none): the class round's own rule. In a fight the next round always waits in the
+  --   queue, so the order beside it (basher/002 ataxiaBasher_monkTransmuteNow) never has its turn.
   --   Psion PSI FORESIGHT (psionics_foresight_2726: "Pre checks: equilibrium", no cost; the class round sends it the same way).
   --   Depthswalker's Terminus keepers (terminus_trusad_2431, _mainaas_2447: word balance only). They share that word balance with
   --   the class's battlerage, so the battlerage is asked with `wordUsed` once a keeper goes, as in the class round.
-  local phoenix, fore, keeper = "", "", ""
+  local heal, fore, keeper = "", "", ""
   if class == "Blademaster" and ataxiaBasher_bmPhoenixDue then
     local due, hpp = ataxiaBasher_bmPhoenixDue()
     if due then
-      phoenix = "shin phoenix" .. sp
-      if ataxiaBasher_dsAlert then ataxiaBasher_dsAlert("<indian_red>" .. hpp .. "% HP<reset> -- <cyan>SHIN PHOENIX<reset> (full heal + cleanse, spends all shin).") end
+      heal = "shin phoenix" .. sp
+      if ataxia_fullHealSent then ataxia_fullHealSent() end
+      ataxiaBasher_bmPhoenixSay(hpp)
     end
+  end
+  if class == "Monk" and ataxiaBasher_monkTransmute then
+    local mana = ataxiaBasher_monkTransmute()
+    if mana then heal = "transmute " .. mana .. sp end
   end
   if class == "Psion" and ataxiaBasher_psionForesight then fore = ataxiaBasher_psionForesight(sp) or "" end
   if class == "Depthswalker" and ataxiaBasher_dwKeeper then keeper = ataxiaBasher_dwKeeper(sp) or "" end
@@ -3808,7 +3971,10 @@ local function lycRiders(class, sp, noArms)
     runes = (ataxiaBasher_rwUruz and ataxiaBasher_rwUruz(sp) or "") .. (ataxiaBasher_rwDagaz and ataxiaBasher_rwDagaz(sp) or "")
       .. (ataxiaBasher_rwSowulu and ataxiaBasher_rwSowulu(sp) or "")
   end
-  return phoenix .. fore .. fury .. runes .. keeper .. brage .. pet
+  -- THE BARD'S SHIELD (2026-12-24): a song needs the lyre in the hand of the shield, and only his class round wielded the shield again.
+  -- Under the claws that round comes with a denizen's shield only, so he stood in the wade with a lyre and no Shield of Absorption.
+  local hands = class == "Bard" and not noArms and ("wield right rapier" .. sp .. "wield left shield" .. sp) or ""
+  return hands .. heal .. fore .. fury .. runes .. keeper .. brage .. pet
 end
 
 -- The round of a class while both arms are out and an attack went less than 2 s ago: the free battlerage and the pet order
@@ -3847,8 +4013,19 @@ function ataxiaBasher_lycanRound(sp)
     whyPick("devour", "the Hunter's Avatar: DEVOUR finishes at %d%% or less (target %s%%) and heals us 10%%", LYC_SLAY, tostring(mobhp))
     return lycRiders(class, sp) .. "devour " .. target
   end
+  -- HAWKSTEP UNDER THE CLAWS (2026-12-24): one balance, then 25% less damage for as long as we hold it. Only the class round asked for a dance, so with
+  -- the claws none came: 827 rounds of the Avatar in the wade of 2026-12-19 (OURS), up to ripple 53, and five deaths with no Hawkstep.
+  -- Hawkstep only: what Harrying and Wavedance do for a CLAW is not known (UNVERIFIED). The rounds then wait for it (ataxiaBasher_bardDanceWaiting).
+  if class == "Bard" and ataxiaBasher_bardDance then
+    local dance = ataxiaBasher_bardDance(sp, "hawkstep")
+    if dance ~= "" then
+      whyPick("dance", "the Hunter's Avatar: Songstep's dance replaces the claw; %s", tostring(ataxiaTemp.bardDanceWhy or dance))
+      return lycRiders(class, sp) .. dance:sub(1, #dance - #sp)
+    end
+  end
   if class == "Runewarden" and mobhp and mobhp > 0 and mobhp <= (tonumber(ataxiaBasher.bisectExecuteAt) or 20)
     and ataxiaBasher_towerBoon(mnemStormcleaver)
+    and not (ataxiaTemp.giftGiver and ataxiaBasher_towerBoon(mnemThunderclap)) -- the class has no BISECT then (ataxiaBasher_rwBisect)
     and not (ataxiaBasher_rwBladeOut and ataxiaBasher_rwBladeOut())
     and not (ataxiaTemp.rwHugalaz and ataxiaTemp.rwHugalaz.off and ataxiaBasher_rwHugalazHolds()) then -- no rune and no more tries: the class has no BISECT either
     whyPick("class", "the Hunter's Avatar: the target is at %s%%, BISECT kills it (Stormcleaver)", mobhp)
@@ -3871,6 +4048,15 @@ function ataxiaBasher_lycanRound(sp)
   return nil
 end
 
+-- THE WAND'S WAIT AND THE MAGI KITE (v4.7.860). The kite steps out on a cast line, and the wait for 70% health holds every cast: so it leaves now, while
+-- the reflections stand. True: the step is queued, and the wait has done its work (kept, it held the cast of the next visit too). With no way out the
+-- kite ends and the wait stays: an attack of ours destroys all reflections (HELP 19.10.3).
+local function wandKiteOut()
+  local K = ataxia.mnemosyne and ataxia.mnemosyne.magiKite
+  if not (K and K.castReady and K.castReady()) then return false end
+  local ok, left = pcall(K.leaveNow, nil, "the wand is pointed: out while its reflections stand")
+  return ok and left and true or false
+end
 function ataxiaBasher_assembleAttack()
   -- Both emergency branches below now keep their transient state here rather than on the
   -- serialized `ataxia` table, and both run before the first pre-existing unguarded read
@@ -3903,19 +4089,25 @@ function ataxiaBasher_assembleAttack()
         ataxiaEcho("HP recovered to " .. ataxia.wandReflectionRecovery .. "%, resuming attacks.")
       else
         -- Keep waiting, don't attack
+        if wandKiteOut() then ataxiaTemp.wandReflectActive = nil end -- a kite that starts during the wait
         return whyHold("wand of reflection: attacks held until %s%% health (now %s%%)",
           tostring(ataxia.wandReflectionRecovery), tostring(hpNow))
       end
     elseif hpNow < ataxia.wandReflectionThreshold
        and hpNow ~= 0
        and wandReady then
-      send("cq all;point " .. wandId .. " at me")
-      ataxiaBasher_diagnoseNoteSent("cq all", "the wand of reflection")
+      -- Off balance or equilibrium the kite's step goes first: its own `cq all` behind the point would delete a point that the game holds.
+      -- (Whether POINT needs a balance is not captured.)
+      local vit = gmcp and gmcp.Char and gmcp.Char.Vitals or {}
+      local left = (tostring(vit.bal) == "0" or tostring(vit.eq) == "0") and wandKiteOut()
+      send((left and "" or "cq all;") .. "point " .. wandId .. " at me")
+      if not left then ataxiaBasher_diagnoseNoteSent("cq all", "the wand of reflection") end
       ataxiaTemp.wandReflectActive = true
       ataxiaTemp.wandReflectAt = (getEpoch and getEpoch()) or 0 -- 1 hour cooldown (wand is hourly)
       ataxiaEcho("EMERGENCY: HP below 10%! Using wand of reflection, pausing until 70% HP.")
       whyPick("wand of reflection", "health %s%% under %s%%, the wand is off its hour", tostring(hpNow),
         tostring(ataxia.wandReflectionThreshold))
+      if left or wandKiteOut() then ataxiaTemp.wandReflectActive = nil end
       return  -- Skip attack this cycle
     end
   end
@@ -3941,10 +4133,12 @@ function ataxiaBasher_assembleAttack()
   -- NO CHARGE COUNT HERE. The old count table said 3 at every login and nothing wrote to it, so this never
   -- asked one. The count of the deck manager (ldm) does not grow back by the hour, so an old 0 would keep the
   -- emergency barrier off. An empty card costs one round in 65 s.
+  -- A deck that does not hold her (2026-12-24, basher/010 ataxiaBasher_holdsMaran): the round goes on.
   if not mnemCards
      and hpNow < ataxia.maranThreshold
      and hpNow ~= 0
-     and maranReady then
+     and maranReady
+     and (not ataxiaBasher_holdsMaran or ataxiaBasher_holdsMaran()) then
     send("cq all;ldeck draw maran")
     ataxiaBasher_diagnoseNoteSent("cq all", "the Maran barrier")
     ataxiaTemp.maranAt = (getEpoch and getEpoch()) or 0 -- 65s cooldown (barrier lasts 60s)
@@ -4031,6 +4225,18 @@ function ataxiaBasher_assembleAttack()
   if bleedWhy then
     if deathRoomRescue(ataxia.settings.separator) then return end
     return whyHold("%s", bleedWhy)
+  end
+  -- THE TARGET WAS LET GO (v4.7.860): [R] in `bash room` leaves `target` nil. The prompt's own dispatch stops there; the Bash key and the end of a
+  -- stun come straight here, and the class round then joined a string with nil: a Lua error, and nothing was sent. HERE for the same reason as the
+  -- two above: the first cut stood in ataxiaBasher_attack and held the rescues too (33 old tests).
+  if target == nil and ataxiaTemp.targetLetGo then
+    if deathRoomRescue(ataxia.settings.separator) then return end
+    local t = (getEpoch and getEpoch()) or 0
+    if t - (tonumber(ataxiaTemp.noTargetSaidAt) or -10) >= 5 then
+      ataxiaTemp.noTargetSaidAt = t
+      ataxiaEcho("<grey>no attack: we have no target.")
+    end
+    return whyHold("no target")
   end
 
   -- THE DIAGNOSE WAIT HOLDS ONLY AN ORDINARY ATTACK (2026-12-04). It stood in ataxiaBasher_attack above
@@ -4261,7 +4467,9 @@ function ataxiaBasher_assembleAttack()
       -- cast per mob (+10% from our necromancy, evileye and weaponmastery), tracked by target id and
       -- confirmed by the game's line. The belch does not hold it back (v4.7.343, user: "belch doesnt
       -- matter ... They are two seperate attacks"): it takes the round after the belch's.
-      if ataxiaBasher_deathtempestStorm then
+      -- Not before the Magi kite's one cast (v4.7.860): it neither kills nor heals, and the step out waits for that cast.
+      local K = ataxia.mnemosyne and ataxia.mnemosyne.magiKite
+      if ataxiaBasher_deathtempestStorm and not (K and K.castReady and K.castReady()) then
         local okS, resS = pcall(ataxiaBasher_deathtempestStorm, sp)
         if okS and type(resS) == "string" and resS ~= "" then
           if ataxiaBasher_riderRound("soulstorm", resS, "eq 'greatly reduced' against a denizen, size not captured",
@@ -4499,7 +4707,8 @@ end
 -- How it prints a weakness is not seen: a negative number is stored as one.
 ataxiaBasher = ataxiaBasher or {}
 ataxiaBasher.denizenResist = ataxiaBasher.denizenResist or {}
-local CONSIDER_REV = 4     -- raise it when the game changes what CONSIDER prints
+local CONSIDER_REV = 5     -- raise it when the game changes what CONSIDER prints, or when we read a new line of it (5: "It can fly.", read since v4.7.824,
+                           -- 2026-12-22: who was asked from 2026-12-18 to then was never asked again, and 9 of our 35 fliers were known)
 local RESIST_MIN = 10      -- %: ASSUMED. Below it a resistance does not change our attack; the old rows had no number at all
 local SAMPLES_MAX = 40
 local BLOCK_LINES = 30     -- 8 behaviours seen, the health line, the table's 3 lines of frame and one line for each type
@@ -4512,6 +4721,14 @@ function ataxiaBasher_resistKey(name)
   return k
 end
 
+-- In a ripple where the affix makes EVERY denizen fly (Airborne) or track us (Prey) the answer about that says nothing of the kind.
+local function rippleHas(affix)
+  local M = ataxia and ataxia.mnemosyne
+  return ataxiaBasher.inMnemosyne and M ~= nil and M.runHasAffix ~= nil and M.runHasAffix(affix) and true or false
+end
+local function airborne() return rippleHas("Airborne") end
+local function prey() return rippleHas("Prey") end
+
 local function resistRow(name)
   local key = ataxiaBasher_resistKey(name)
   if not key then return nil end
@@ -4523,7 +4740,7 @@ local function resistRow(name)
   end
   row.resist, row.weak = row.resist or {}, row.weak or {}
   row.seenAt = (getEpoch and getEpoch()) or os.time()
-  row.rev = CONSIDER_REV
+  if not airborne() and not prey() then row.rev = CONSIDER_REV end -- there the question stays open: it is asked once more in another ripple
   return row, key
 end
 
@@ -4648,11 +4865,24 @@ end
 local CONSIDER_BEHAVIOURS = { ["^%a+ will track foes who flee%.$"] = "tracks", ["^%a+ will block those who attempt to flee%.$"] = "blocks",
   ["^%a+ can fly%.$"] = "flyer", ["^%a+ will enrage at low health%.$"] = "enrages", ["^%a+ cannot be dealt a critical strike%.$"] = "nocrit",
   ["^%a+ is hardened against critical strikes%.$"] = "hardcrit", ["^%a+ will heal its wounds in the heat of battle%.$"] = "heals" }
+-- "A giant honey bee flies up to your level from below." (mnemosyne/009 S.onFlightTruth): it can fly, and it follows (under Prey that says nothing). A denizen has an article, or we asked it before
+-- (a named one); a player has neither. The question stays open (`rev`): what else the kind can do is not known from this.
+function ataxiaBasher_sawFlyer(name)
+  if type(name) ~= "string" or airborne() then return false end
+  if not (name:find("^An? ") or name:find("^The ") or ataxiaBasher_resistKnown(name)) then return false end
+  if ataxiaBasher_isOwnDenizen and ataxiaBasher_isOwnDenizen(name) then return false end
+  local key = ataxiaBasher_resistKey(name)
+  local rev = key and ataxiaBasher.denizenResist and ataxiaBasher.denizenResist[key] and ataxiaBasher.denizenResist[key].rev
+  local row = resistRow(name)
+  if not row then return false end
+  row.rev, row.flyer, row.tracks = rev, true, row.tracks or not prey() or nil
+  return true
+end
+
 local function behaviour(name, text)
   for pattern, field in pairs(CONSIDER_BEHAVIOURS) do
     if text:find(pattern) then
-      local M = ataxia and ataxia.mnemosyne
-      if field == "flyer" and ataxiaBasher.inMnemosyne and M and M.runHasAffix and M.runHasAffix("Airborne") then return true end
+      if (field == "flyer" and airborne()) or (field == "tracks" and prey()) then return true end
       local row = resistRow(name)
       if row then row[field] = true end
       return true
@@ -4753,7 +4983,7 @@ function ataxiaBasher_considerRecon()
   if type(target) ~= "number" then return false end
   local key = ataxiaBasher_resistKey(secondTarget)
   if not key then return false end
-  if ataxiaBasher_resistKnown(secondTarget) and ataxiaBasher.denizenResist[key].rev == CONSIDER_REV then return false end
+  if ataxiaBasher_resistKnown(secondTarget) and (ataxiaBasher.denizenResist[key].rev == CONSIDER_REV or airborne() or prey()) then return false end
   resistRow(secondTarget) -- the attempt is the record: once per name for each form of the output
   send("consider "..target, false)
   return true
@@ -4822,7 +5052,7 @@ end
 -- The same gate for the four rotations that hold a pick. A pick still held (under 3 s, no fire line) did not fire, so
 -- its cooldown was not used: give the stamp back. Only for the abilities whose fire line we read (rwConfirm, dwConfirm,
 -- gdragonConfirm): any other one may have fired unseen, and its cooldown stays counted.
-local BR_FIRE_READ = { bulwark = true, etch = true, onslaught = true, collide = true, curse = true, deaden = true,
+local BR_FIRE_READ = { bulwark = true, etch = true, onslaught = true, collide = true, curse = true, drain = true, lash = true, deaden = true,
   psidaze = true, overwhelm = true }
 local function brGiveBack(pendKey, atKey, refused)
   local pend = ataxiaTemp[pendKey]
@@ -4948,13 +5178,14 @@ function ataxiaBasher_brSpendCharge()
 end
 
 -- Trigger 329: the battlerage just queued was refused by the global cooldown. If it is the
--- one that spent a free charge (within BR_REFUND_WINDOW), the charge is still banked.
+-- one that spent a free charge (within BR_REFUND_WINDOW), the charge is still banked. Not when a
+-- battlerage fired since the spend: that one used the charge, and the refused one is a second copy (v4.7.859).
 ataxiaBasher_BR_REFUND_WINDOW = 2
 function ataxiaBasher_brRefused()
   ataxiaTemp = ataxiaTemp or {}
   local spent = tonumber(ataxiaTemp.brFreeSpentAt)
   local nowT = getEpoch and getEpoch() or 0
-  if spent and nowT - spent <= ataxiaBasher_BR_REFUND_WINDOW then
+  if spent and nowT - spent <= ataxiaBasher_BR_REFUND_WINDOW and (tonumber(ataxiaTemp.brFiredAt) or 0) <= spent then
     ataxiaTemp.brFreeCharge = true
   end
   ataxiaTemp.brFreeSpentAt = nil
@@ -4973,7 +5204,7 @@ end
 function ataxiaBasher_brFired()
   ataxiaTemp = ataxiaTemp or {}
   ataxiaTemp.brGlobalReadyAt = (getEpoch and getEpoch() or 0) + 1
-  ataxiaTemp.brFreePick = nil
+  ataxiaTemp.brFreePick, ataxiaTemp.brFiredAt = nil, getEpoch and getEpoch() or 0
 end
 
 function ataxiaBasher_brSent()
@@ -5031,25 +5262,28 @@ end
 -- rage and no balance. A refused FRENZY is worse: it was the attack of that round, so we went in and out, or tumbled out, with no hit at all.
 -- Each piece is asked as the class round asks it, by the clocks that the GAME'S lines set: the fire line starts them, the ready line ends them.
 -- `sentAt`: when that round was built. An ability whose fire line we read and that has no landing since then did not fire: it stays.
--- An ability with no fire line that we read (all of the Magi but squeeze, all of the Psion, Headstrike, the Depthswalker's but curse, psiblast, the
+-- An ability with no fire line that we read (all of the Magi but squeeze, all of the Psion, Headstrike, the Depthswalker's but curse, drain and lash, psiblast, the
 -- Bard's charm and cyclone) gets its clock from the stamps in the third value: ataxiaBasher_hitRan sets them when the hit really went in.
 -- THE AVATAR'S PIECE IS CHOSEN AGAIN, by the rule of ataxiaBasher_lycanRound: DEVOUR at LYC_SLAY % or less, else a FRENZY that is ready, else CLAW. One trip
 -- has one hit, so a CLAW kept from before went in again below 15%, and in place of a ready FRENZY. Not under Haemophiliac: the count of the room
 -- decides there, and we stand next door. A FRENZY that the game refuses starts its 30 s (trigger mnemosyne/166). A spent FRENZY with neither of
 -- the others leaves the kept round without an attack: nil, and the way in is the old one.
 -- `id`: the denizen of the trip. The basher can have another target by the time a lost entry is sent again; the trip's own is then of unknown health.
+-- `guest`: Ironbeard is a guest in the room that the hit goes into (mnemosyne/009 S._hitRunHit). Next door our own flag for him is down, so the trip says
+-- it. What hits the whole room makes him strike us: a rider of that kind stays out, and a swing of that kind is no hit (the way in is the old one, and
+-- the round in there knows him).
 -- Side-effect-free. Returns the hit, what was left out or changed (or nil) and the stamps, or nil and why.
-local function lycPiece(piece, id)
+local function lycPiece(piece, id, guest)
   id = tonumber(piece:match("%d+")) or tonumber(id) or tonumber(target)
   local hp, fangs = id == tonumber(target) and ataxiaBasher_infoHp() or nil, ataxiaBasher_towerBoon(mnemLycFangs)
   if piece:find("^devour ") and not (fangs and hp) then return piece end -- a class's own DEVOUR, or a health that we do not know
   if fangs and hp and hp <= LYC_SLAY then return "devour " .. tostring(id or "") end
-  local ready = getEpoch() - (tonumber(ataxiaTemp.lycFrenzyAt) or -math.huge) >= LYC_FRENZY_CD
+  local ready = not guest and getEpoch() - (tonumber(ataxiaTemp.lycFrenzyAt) or -math.huge) >= LYC_FRENZY_CD
   if piece == "frenzy" and ready then return piece end
   if ready and ataxiaBasher_towerBoon(mnemLycFury) and mnemHaemophiliac ~= true then return "frenzy" end
   if ataxiaBasher_towerBoon(mnemLycClaws) then return "claw " .. tostring(id or "") end
   if piece:find("^claw ") then return piece end
-  if piece == "frenzy" then return nil, "the kept hit is FRENZY, and it is on its 30 s" end
+  if piece == "frenzy" then return nil, guest and "the kept hit is FRENZY, and Ironbeard is a guest in there" or "the kept hit is FRENZY, and it is on its 30 s" end
   return nil, "the kept hit is DEVOUR, and the target is at " .. hp .. "%"
 end
 -- Why a piece stays out (or nil), and the stamp to set when it went in (or nil).
@@ -5112,8 +5346,16 @@ end
 -- THE MANA OF A KEPT HIT IS ASKED WHEN IT GOES (v4.7.849): the round was made at another mana, and the way in to a corrupted priest starts at 60%.
 -- BASE costs. Returns why the piece may not go, and what goes in its place.
 -- Not a Monk's mind crush: 150 (1% of ours) is his whole hit, and a way in with nothing costs more. A Dragon's pieces: basher/002 ataxiaBasher_dragonKept.
-local HIT_MANA = { { "^cast stormhammer ", 1200 }, { "^simultaneity", 1000 }, { "^cast deepfreeze$", 500 }, { "^summon hands of the grave$", 350 } }
+local HIT_MANA = { { "^cast stormhammer ", 1200 }, { "^simultaneity", 1000 }, { "^cast deepfreeze$", 500 } }
 local function noManaFor(piece, id)
+  -- A Magi's strip with no shield up any more (v4.7.860). S._hitRunAim takes the last swing for a strip; with none in 120 s the erode went in each time.
+  if piece:find("^cast erode at %d+$") and tonumber(id) and not ataxiaBasher.shielded then
+    return "no shield up now", "staff cast horripilation at " .. id
+  end
+  -- A Magi's surge comes from the ashbeast: known to be away, or the surge resting after refusals (002 ataxiaBasher_magiSurgeReady), the staffcast goes.
+  if piece == "elemental surge" and tonumber(id) and ataxiaBasher_magiSurgeReady and not ataxiaBasher_magiSurgeReady(2) then
+    return "no surge now", "staff cast horripilation at " .. id
+  end
   if piece == "belch" then
     if ataxiaBasher_belchAffordable and not ataxiaBasher_belchAffordable() then return "no mana for it" end
     return nil
@@ -5122,28 +5364,76 @@ local function noManaFor(piece, id)
     if piece:find(c[1]) then
       local may, why = true, nil
       if ataxia_manaMaySpend then may, why = ataxia_manaMaySpend(c[2]) end
+      local mp = tonumber(ataxia.vitals and ataxia.vitals.mp)
+      if mp and mp > 0 and mp < c[2] then may, why = false, "mana " .. mp .. ", and it costs " .. c[2] end -- the game refuses it (v4.7.860)
       if may then return nil end
       return why, c[2] == 1200 and tonumber(id) and "staff cast horripilation at " .. id or nil
     end
   end
 end
 
-function ataxiaBasher_refreshHit(hit, sentAt, id)
+-- "swing" or "rider" for a piece that hits every denizen in the room, else nil. FRENZY: lycPiece.
+local ROOM_SWING = { arc = true, belch = true, ["cast deepfreeze"] = true, tyranny = true, ["summon hands of the grave"] = true, tailsweep = true, trample = true,
+  simultaneity = true, ["cast hellfumes"] = true, ["cast quake"] = true, ["cast flood"] = true, ["cast gust"] = true, ["elemental surge"] = true,
+  breathstorm = true, ["educe salt"] = true }
+local ROOM_RIDER = { "^reap ", "^shin thunderstorm$", "^shin blizzard$", "^conjure lightwall", "^sketch sowulu", "^kai choke ",
+  "^chrono distortion", "^enact upheaval$", "^psi radiate$" }
+local HAND_VERBS = { purge = true, secrete = true, unwield = true, wield = true }
+-- Is there more in this text than a weapon in the hand? With that alone we would go in, strike nobody and step out. Each command counts, not each piece:
+-- a Shikudo combo brings its own wield (basher/002 shikudoComboNow).
+local function strikes(text, sep)
+  local at = 1
+  while at <= #text do
+    local from, to = text:find(sep, at, true)
+    local verb = text:sub(at, (from or #text + 1) - 1):match("^%s*(%a+)")
+    if verb and not HAND_VERBS[verb:lower()] then return true end
+    at = (to or #text) + 1
+  end
+  return false
+end
+local function hitsTheRoom(low)
+  if ROOM_SWING[low] or (low:find("^bisect ") and ataxiaBasher_towerBoon(mnemThunderclap))
+    or (low:find("^incantation ") and ataxiaBasher_towerBoon(dragonSparkExtant))
+    or (low:find("^blade flourish ") and ataxiaBasher_towerBoon(mnemDeadlyFlourish)) then return "swing" end
+  if low == "badjoke" and ataxiaBasher_towerBoon(mnemToughCrowd) then return "rider" end -- without the boon it is only a shield strip
+  for _, p in ipairs(ROOM_RIDER) do if low:find(p) then return "rider" end end
+end
+
+function ataxiaBasher_refreshHit(hit, sentAt, id, guest)
   if type(hit) ~= "string" then return nil, "no hit was recorded" end
   local status = gmcp and gmcp.Char and gmcp.Char.Status or {}
   local class = tostring(status.class or ""):title():gsub(" Lady", ""):gsub(" Lord", "")
   local sep = ataxia.settings.separator or ";"
   local out, left, stamps, at = {}, {}, {}, 1
   sentAt = tonumber(sentAt) or 0
+  -- Blademaster: one charge for each draw, asked when the hit goes (002 ataxiaBasher_bmInfuseDue): the blade may be charged or empty by now.
+  local blade = class == "Blademaster" and ataxiaBasher_bmInfuseDue ~= nil
+  -- basher/002; areaKept: a knight's arc and tyranny, an Apostate's hands
+  local kept = class:find("Dragon", 1, true) and ataxiaBasher_dragonKept or class == "Depthswalker" and ataxiaBasher_dwKept or ataxiaBasher_areaKept
   while at <= #hit do
     local from, to = hit:find(sep, at, true)
     local piece = hit:sub(at, (from or #hit + 1) - 1):match("^%s*(.-)%s*$")
     at = (to or #hit) + 1
+    if blade and piece:find("^infuse %a+$") then
+      if select(3, ataxiaBasher_bmInfuseDue()) then left[#left + 1] = piece .. " (the shin is held for phoenix)" end
+      piece = ""
+    elseif blade and (piece:find("^drawslash %d") or piece:find("^multislash %d")) and ataxiaBasher_bmInfuseDue(piece:find("^multi") ~= nil) then
+      out[#out + 1], stamps[#stamps + 1] = "infuse " .. ataxiaBasher_bmInfuse(), { "bmInfuseSentAt", 0 }
+    end
+    local now, no
+    if kept and piece ~= "" then now, no = kept(piece, id) end
+    -- What goes, not what was kept: the swing in place of a tyranny is no hit on the guest.
+    local wide = guest and hitsTheRoom((kept == ataxiaBasher_areaKept and now or piece):lower())
+    if wide == "swing" then return nil, "the kept hit is " .. piece .. ", and Ironbeard is a guest in there" end
+    if wide then left[#left + 1], piece, now = piece .. " (Ironbeard is a guest in there)", "", nil end
     if piece ~= "" then
       if piece:find("^transmute %d") then -- its amount belongs to the health and the mana of the moment when it was made (v4.7.849)
         left[#left + 1] = piece .. " (made for another moment)"
-      elseif class:find("Dragon", 1, true) and ataxiaBasher_dragonKept and ataxiaBasher_dragonKept(piece, id) then
-        local now, no = ataxiaBasher_dragonKept(piece, id)
+      elseif now then
+        if no then left[#left + 1] = piece .. " (" .. no .. ")" end
+        if now ~= "" then out[#out + 1] = now end
+      elseif class == "Monk" and ataxiaBasher_monkKept and ataxiaBasher_monkKept(piece, id) then
+        local now, no = ataxiaBasher_monkKept(piece, id)
         if no then left[#left + 1] = piece .. " (" .. no .. ")" end
         if now ~= "" then out[#out + 1] = now end
       elseif noManaFor(piece:lower(), id) then
@@ -5151,8 +5441,12 @@ function ataxiaBasher_refreshHit(hit, sentAt, id)
         left[#left + 1] = piece .. " (" .. no .. ")"
         out[#out + 1] = instead
       elseif piece == "frenzy" or piece:find("^claw %d") or piece:find("^devour %d") then
-        local now, no = lycPiece(piece, id)
+        local now, no = lycPiece(piece, id, guest)
         if not now then return nil, no end
+        if now ~= piece then left[#left + 1] = piece .. " (now " .. now .. ")" end
+        out[#out + 1] = now
+      elseif piece:find("^blade flourish %d") and ataxiaBasher_bardKept then
+        local now = ataxiaBasher_bardKept(piece)
         if now ~= piece then left[#left + 1] = piece .. " (now " .. now .. ")" end
         out[#out + 1] = now
       else
@@ -5161,8 +5455,9 @@ function ataxiaBasher_refreshHit(hit, sentAt, id)
       end
     end
   end
-  if #out == 0 then return nil, "nothing of the kept hit is ready: " .. table.concat(left, ", ") end
-  return table.concat(out, sep), #left > 0 and table.concat(left, ", ") or nil, stamps
+  local now = table.concat(out, sep)
+  if not strikes(now, sep) then return nil, "nothing of the kept hit is ready: " .. table.concat(left, ", ") end
+  return now, #left > 0 and table.concat(left, ", ") or nil, stamps
 end
 
 -- THE SWING OF A ROUND, ALONE (v4.7.849): the attack and what it needs in the hand or on the fang (`purge;secrete camus;bite 9001`). For a way in with no
@@ -5173,7 +5468,6 @@ end
 local RIDER_VERBS = { angel = true, badjoke = true, chrono = true, conjure = true, deathaura = true, enact = true, fury = true, kai = true, numb = true,
   psi = true, quash = true, shin = true, sketch = true, summon = true, transmute = true, wrack = true }
 local PET_ORDERS = { falcon = true, hyena = true, order = true }
-local HAND_VERBS = { purge = true, secrete = true, unwield = true, wield = true }
 local ONE_DENIZEN = { bisect = true, devour = true, flay = true, raze = true, razeslash = true }
 local ROOM_ATTACKS = { arc = true, frenzy = true }
 -- BISECT is the ordinary swing under Thunderclap (ataxiaBasher_rwBisect), else the execute of Stormcleaver.
@@ -5182,8 +5476,11 @@ function ataxiaBasher_forOneDenizen(verb)
   return ONE_DENIZEN[verb] == true and not (verb == "bisect" and ataxiaBasher_towerBoon(mnemThunderclap))
 end
 function ataxiaBasher_roomAttack(piece) return ROOM_ATTACKS[tostring(piece or ""):lower()] == true end
+-- Hits every denizen here too, but only with its boon and a crowd: a pull may keep it at another denizen, and it is never the last swing.
+local ROOM_BOONS = { ["educe salt"] = true, ["elemental surge"] = true }
+function ataxiaBasher_roomWide(piece) return ROOM_BOONS[tostring(piece or ""):lower()] == true or ataxiaBasher_roomAttack(piece) end
 local function isBattlerage(low, verb, class)
-  if verb == "reap" then return true end
+  if verb == "reap" or class == "Bard" and verb == (ataxiaBasher.bardCycloneCmd or "cyclone"):lower():match("^%a+") then return true end
   local own = ataxiaBasher_brRows and ataxiaBasher_brRows[class]
   if own then
     for _, ab in ipairs(own.rows) do if low == ab.cmd or low:sub(1, #ab.cmd + 1) == ab.cmd .. " " then return true end end
@@ -5195,8 +5492,7 @@ local function isBattlerage(low, verb, class)
   end
   return false
 end
-function ataxiaBasher_swingOf(hit, id)
-  if type(hit) ~= "string" or not tonumber(id) then return nil, "no round" end
+local function roundPieces(hit)
   local class = tostring(gmcp and gmcp.Char and gmcp.Char.Status and gmcp.Char.Status.class or ""):title():gsub(" Lady", ""):gsub(" Lord", "")
   local sep, pieces, at = ataxia.settings.separator or ";", {}, 1
   while at <= #hit do
@@ -5205,6 +5501,29 @@ function ataxiaBasher_swingOf(hit, id)
     at = (to or #hit) + 1
     if piece ~= "" then pieces[#pieces + 1] = piece end
   end
+  return pieces, class, sep
+end
+-- A ROUND WITH NO BLOW (v4.7.859): these take the place of the swing and hurt nobody, or once only: TAILSWEEP and TRAMPLE with the proc of their boon
+-- (30 s, 40 s; the next round of a plain fight takes it again), the summoned hands once in a room. A list, and never "the text names no target": ELEMENTAL SURGE and EDUCE SALT name none and hit
+-- everybody, KAI CHOKE is the whole hit of an int Monk (the review of v4.7.859). With a piece that nobody knows the answer is no. Not here: BREATHSTORM
+-- (what a second one in the same room does is not known), a Depthswalker's cash-in (002 ataxiaBasher_dwKept makes it a swing).
+local NO_BLOW = { ["invoke regeneration"] = true, ["summon hands of the grave"] = true, swiftcurse = true, tailsweep = true, trample = true, tyranny = true,
+  ["weave secondskin"] = true }
+function ataxiaBasher_noBlow(hit)
+  if type(hit) ~= "string" then return false end
+  local pieces, class = roundPieces(hit)
+  local none = false
+  for _, piece in ipairs(pieces) do
+    local low = piece:lower()
+    local verb = low:match("^%a+") or ""
+    if NO_BLOW[low] or low:find("^dance %a+$") then none = true
+    elseif not (verb == "stand" or HAND_VERBS[verb] or RIDER_VERBS[verb] or PET_ORDERS[verb] or isBattlerage(low, verb, class)) then return false end
+  end
+  return none
+end
+function ataxiaBasher_swingOf(hit, id)
+  if type(hit) ~= "string" or not tonumber(id) then return nil, "no round" end
+  local pieces, class, sep = roundPieces(hit)
   local i, verb = #pieces, nil
   while i > 0 do
     local low = pieces[i]:lower()
@@ -5216,6 +5535,7 @@ function ataxiaBasher_swingOf(hit, id)
   local swing = pieces[i]
   if ataxiaBasher_forOneDenizen(verb) then return nil, verb .. " is for one denizen" end
   if not ataxiaBasher_roomAttack(swing) and not (" " .. swing .. " "):find("%f[%w]" .. tonumber(id) .. "%f[%W]") then return nil, "the swing names no target" end
+  if ataxiaBasher_bardKept then swing = ataxiaBasher_bardKept(swing) end -- a flourish does harm once in 15 s only
   local out = { swing }
   while i > 1 and HAND_VERBS[pieces[i - 1]:lower():match("^%a+") or ""] do
     i = i - 1
@@ -5273,6 +5593,35 @@ function ataxiaBasher_berserkersEdgeRevert()
   ataxiaBasher.rageFloorSavedForBerserkersEdge = nil
 end
 
+-- INSIDIOUS (a shrine's boon of Season 3; the run tracker's text, SINGLE): "Your battlerage attacks deal 500% increased base damage." With it the attacks
+-- that only hit go before the special (amnesia, charm, fear, clumsiness; the Infernal's Soulshield, which gives 90% of what it absorbs back within 10 s).
+-- OURS (7 Runewarden records of 2026-12-21 to 23, hits without a critical): Onslaught 5,215 and Collide 1,606 against 3,410 of a normal hit, so six times
+-- that is 9 and 3 normal hits. The culling blade keeps its place: 4,928 (154 hits), for the same 36 rage, and it strikes a second denizen.
+-- A denizen of `controlMobs` keeps the control first. The rotations that own a tested order of their own are as they were: the Blademaster, Magi, Monk,
+-- Psion, Depthswalker and Runewarden spend most of their rage on damage already, and the Golden Dragon banks for Deaden and Psidaze by the maintainer's order.
+function ataxiaBasher_rageHitsFirst()
+  if mnemInsidious ~= true or not ataxiaBasher_towerBoon(mnemInsidious) then return false end
+  return not (ataxiaBasher_controlFirst and ataxiaBasher_controlFirst())
+end
+
+-- Is the big hit off its cooldown and payable at all? (Not with a rage floor above 64: then nothing waits for it.)
+local function bigHitComes(cost)
+  return not battleRage_Timers.large and ataxiaBasher_rageAfford(100, cost)
+end
+
+-- The order while Insidious is held, for the two shared rotations: the big hit, the small one, the special. The big one first: a free charge goes to the
+-- dearest ability. The special waits while the big hit is off its cooldown: it costs less, so while the rage climbs it always came first, and the big hit
+-- hardly ever (the Shaman's never). `can(slot, cost)` is the rotation's own test; without `big` this level or class has no big hit.
+local function ataxiaBasher_hitsFirstOrder(brData, specialCmd, can, sp, small, big, special)
+  if big and can("large", big) then return brData.large..sp end
+  if brData.small and can("small", small) then return brData.small..sp end
+  if big and bigHitComes(big) then
+    whySkip("battlerage", "Insidious: the rage is kept for the big hit (%d rage), it does six times its damage", big)
+    return ""
+  end
+  return specialCmd and can("special", special) and specialCmd..sp or ""
+end
+
 -- Generic battlerage handler for the standard pattern:
 -- With 2+ targets: try special -> small -> large (small/large wait while special is ready but
 --   unaffordable: that is banking rage for the special).
@@ -5293,7 +5642,10 @@ local function ataxiaBasher_standardBattlerage(class, specialRage, level, sp)
   end
   local bigOk = (tonumber(level) or 0) > 35
 
-  if ataxiaBasher_validTargets() >= 2 then
+  local twoPlus = ataxiaBasher_validTargets() >= 2
+  if ataxiaBasher_rageHitsFirst() then
+    return ataxiaBasher_hitsFirstOrder(brData, brData.special, can, sp, 14, bigOk and brData.large and 36, specialRage)
+  elseif twoPlus then
     if can("special", specialRage) then return brData.special..sp end
     if not battleRage_Timers.special and brData.special then return "" end
     if can("small", 14) then return brData.small..sp end
@@ -5318,7 +5670,9 @@ local function ataxiaBasher_crowdControlBattlerage(class, specialCmd, level, sp,
   end
   local bigOk = (tonumber(level) or 0) > 35
 
-  if #stormhammerTargets >= 3 then
+  if ataxiaBasher_rageHitsFirst() then
+    return ataxiaBasher_hitsFirstOrder(brData, specialCmd, can, sp, smallRage, bigOk and brData.large and bigRage, 29)
+  elseif #stormhammerTargets >= 3 then
     if can("special", 29) then return specialCmd..sp end
     if not battleRage_Timers.special then return "" end
     if brData.small and can("small", 14) then return brData.small..sp end
@@ -5359,7 +5713,9 @@ end
 -- one that goes stale.
 -- Not `ataxiaBasher_bardBackBonus`: that is the SIZE of the bonus (002), a number and so always true.
 -- Both had that name from v4.7.562 to v4.7.590, and the bard used neither charm nor trill.
+-- Not under the Lupus claws: the Avatar's rounds make no bladedance, so `bardtempo` keeps the side of the last blade swing.
 function ataxiaBasher_bardDoubledBack()
+  if ataxiaBasher_towerBoon(mnemLycClaws) and not ataxiaBasher.shielded then return false end
   return ataxiaBasher_shadowTempo() and bardtempo == "back"
 end
 
@@ -5388,11 +5744,17 @@ function ataxiaBasher_bardBattlerage(sp)
   -- Yield to plain damage while the bonus is live; everything else about the rotation is
   -- unchanged, and without the boon this is inert.
   local backBonus = ataxiaBasher_bardDoubledBack()
-  if not backBonus and twoPlus and ataxiaBasher_rageAfford(rage, 32) and ataxiaBasher_bardCharmReady() then
-    return "play charm at "..(stormhammerTargets[2] or target)..sp
-  elseif not backBonus and twoPlus and ataxiaBasher_rageAfford(rage, 28) and not battleRage_Timers.special then
-    return "play trill at "..target..sp
+  local hitsFirst = ataxiaBasher_rageHitsFirst() -- Insidious: the two hits below go first, and the crowd abilities come last
+  local function crowd()
+    if backBonus or not twoPlus then return end
+    if ataxiaBasher_rageAfford(rage, 32) and ataxiaBasher_bardCharmReady() then
+      return "play charm at "..(stormhammerTargets[2] or target)..sp
+    elseif ataxiaBasher_rageAfford(rage, 28) and not battleRage_Timers.special then
+      return "play trill at "..target..sp
+    end
   end
+  local first = not hitsFirst and crowd()
+  if first then return first end
 
   -- CYCLONE on a mob carrying STUN or CLUMSY (user, 2026-08-04). Same shape as Runewarden's
   -- Etch and Blademaster's Headstrike: an ability that CASHES IN an affliction already on the
@@ -5430,7 +5792,7 @@ function ataxiaBasher_bardBattlerage(sp)
   elseif ataxiaBasher_rageAfford(rage, 14) and not battleRage_Timers.small then
     return "moulinet "..target..sp
   end
-  return ""
+  return hitsFirst and not bigHitComes(36) and crowd() or ""
 end
 
 -- Blademaster owns its own battlerage (like Bard), so it is EXCLUDED from the global
@@ -5803,16 +6165,20 @@ end
 local BOIL_RESEND = 2 -- seconds: longer than a gmcp round trip, shorter than our 3.4 s equilibrium
 local BOIL_BLOCKS = { "paralysis", "entangled", "webbed", "transfixation", "impaled", "bound", "stun",
   "aeon", "unconsciousness", "asleep", "sleeping" }
+-- The state of ours in which the game refuses a bloodboil, or nil. can(x)/003 asks it too.
+function ataxiaBasher_boilBlockedBy()
+  local affs = (ataxia and ataxia.afflictions) or {}
+  for _, a in ipairs(BOIL_BLOCKS) do if affs[a] then return a end end
+  return nil
+end
 function ataxiaBasher_magiHotSpringsCast(site)
   local ok, why = ataxiaBasher_magiHotSpringsHeal()
   if not ok then return false, why end
   local gv = gmcp and gmcp.Char and gmcp.Char.Vitals
   if type(gv) ~= "table" or tostring(gv.eq) ~= "1" then return false, "off equilibrium" end
   if tostring(gv.bal) ~= "1" then return false, "off balance" end
-  local affs = (ataxia and ataxia.afflictions) or {}
-  for _, a in ipairs(BOIL_BLOCKS) do
-    if affs[a] then return false, a .. ": no cast" end
-  end
+  local held = ataxiaBasher_boilBlockedBy()
+  if held then return false, held .. ": no cast" end
   -- NOTHING SPENDS THE EQUILIBRIUM WHILE AN ESCAPE WAITS (2026-11-30, the Dyissan death: a 3.12 s
   -- bloodboil took it 2.5 s before the death, with the shield and the tumble both waiting for it).
   -- Every Hot Springs site comes through here, so the one predicate (mnemosyne/009) gates all five.
@@ -5847,6 +6213,27 @@ function ataxiaBasher_magiBloodboilPending(since)
   return type(gv) == "table" and tostring(gv.eq) == "1"
 end
 
+-- ARE WE DYING? Health falls so fast that the swarm says DYING FAST, or it is at or under the escape line (mnemosyne/009). For what saves our life and is paid
+-- in rage: the Runewarden's Bulwark (basher/002) and the Infernal's Soulshield (below) then go in front of the hits and under the rage floor. The health is our
+-- estimate (ataxiaBasher_safeHp): recklessness shows a full bar.
+function ataxiaBasher_dyingNow()
+	local S = ataxia.mnemosyne and ataxia.mnemosyne.swarm
+	if not S then return false end
+	if S._dyingFast and S._dyingFast() then return true end
+	local hp, max = tonumber(ataxiaBasher_safeHp("health")), tonumber(ataxia.vitals.maxhp)
+	return S.escapeLine ~= nil and hp ~= nil and max ~= nil and hp > 0 and max > 0 and hp * 100 / max <= (tonumber(S.escapeLine()) or 35)
+end
+
+-- SOULSHIELD WHEN HE IS DYING (q37): it "absorbs any damage you take for the next 12 seconds" and gives 9% of it back each second for 10 s (20 rage, 37 s; ABADMIN
+-- 2281). It was the last choice against one denizen, and with a rage floor or a Culling Blade to save for it did not go at all. Nil: not now.
+local function soulshieldNow()
+	local brData = ataxiaBasher.battlerage and ataxiaBasher.battlerage.Infernal
+	local cost = ataxiaBasher_specialRageThresholds.Infernal
+	if not (brData and brData.special) or battleRage_Timers.special or not ataxiaBasher_brGlobalReady() or ataxiaBasher_brBlocked() then return nil end
+	if not (ataxiaBasher_brFree() or (tonumber(ataxia.vitals.rage) or 0) >= cost) or not ataxiaBasher_dyingNow() then return nil end
+	return brData.special
+end
+
 function ataxiaBasher_assembleBattlerage()
 	local command = ""
 	local class = gmcp.Char.Status.class:title():gsub(" Lady", ""):gsub(" Lord", "")
@@ -5859,7 +6246,9 @@ function ataxiaBasher_assembleBattlerage()
 	-- Mob health-based rage conservation: skip rage abilities if mob is nearly dead
 	-- Set ataxiaBasher.rageConserveThreshold (e.g., 15) to enable.
 	-- Culling Blade (reap) is exempt since it's a finisher.
-	if ataxiaBasher.rageConserveThreshold then
+	-- Nor is the Soulshield of an Infernal who is dying.
+	local saves = class == "Infernal" and soulshieldNow()
+	if ataxiaBasher.rageConserveThreshold and not saves then
 		-- Extra parens truncate gsub's second return (the substitution COUNT): without
 		-- them tonumber(str, count) reads count as a BASE -> "base out of range" error
 		-- on every prompt, killing the whole attack dispatch (live Psion failure).
@@ -5886,7 +6275,9 @@ function ataxiaBasher_assembleBattlerage()
 	-- behind battleRage_Timers.special, which triggers 330-332 NEVER set for Psion --
 	-- the rotation was Regrowth-only; ataxiaBasher_psionBattlerage in 002 replaces it
 	-- with timer-free send-side cooldown stamps.)
-	if ataxiaBasher.cullingBlade and not ataxiaTemp.bladeCooldown
+	if saves then
+		command = saves..sp
+	elseif ataxiaBasher.cullingBlade and not ataxiaTemp.bladeCooldown
 		and gmcp.Room.Info.area ~= "the Fathomless Expanse of the World Tree"
 		and gmcp.Char.Status.class ~= "Bard" and gmcp.Char.Status.class ~= "Blademaster"
 		and gmcp.Char.Status.class ~= "Magi" and gmcp.Char.Status.class ~= "Psion"

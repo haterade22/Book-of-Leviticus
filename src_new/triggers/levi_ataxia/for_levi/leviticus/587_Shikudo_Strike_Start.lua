@@ -84,11 +84,12 @@ patterns:
 ]]--
 -- v4.7.414: every Shikudo strike line starts a new hit, so it clears the dedupe flag.
 --
--- The strike triggers (563-585) set ignoreThirdPerson when they record from the damage line, and
--- the effect-line triggers (the 3rd Person Shikudo group) skip once and clear it, so one
--- hit is not recorded twice. That matters for kuro, which escalates (weariness, then lethargy).
--- But strikes with no effect-line partner -- nervestrike, frontkick, risingkick, spinkick, ruku
--- to the arm, dart, thrust -- left the flag set, and the next effect line whose own strike trigger had NOT fired was skipped:
+-- A strike trigger sets ignoreThirdPerson when it records from the damage line AND a trigger that asks for the flag reads its effect line
+-- (the 3rd Person Shikudo group: nervestrike, ruku to the torso, kuro, livestrike; the ledger: ruku to the arm). That one skips once and
+-- clears it, so one hit is not recorded twice. That matters for kuro, which escalates (weariness, then lethargy).
+-- No other strike sets it (2026-12-24): nobody took the flag of a kick, a dart, a thrust, a hiraku, a hiru, a jinzuku, a needle or a Dual
+-- Blunt whirl, so the next line of an ALLY was skipped for it. The group is open at all times and for every class, and the prompt clears the flag (318).
+-- Until v4.7.414 it stayed set after a strike with no partner, and the next effect line whose own strike trigger had NOT fired was skipped:
 -- a blow the target's shield absorbed (no damage line is printed; log 2026-10-11, a Shield of
 -- Absorption) or a line no strike trigger knows (hiru and livestrike as a later strike in the
 -- combo). The affliction landed and was never recorded. Clearing the flag at every strike line

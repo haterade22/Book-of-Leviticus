@@ -664,9 +664,7 @@ local function show(state, sig, move, note)
       if gap < F.BOX_GAP then s.earlyAt = t end
       s.boxAt = t
       if ataxia_boxEcho then ataxia_boxEcho("LEAVE: " .. how .. " - " .. sig.what .. cost, "white:red") end
-      if F.cfg("sound") and playSoundFile and getMudletHomeDir then
-        pcall(playSoundFile, getMudletHomeDir() .. "/Alerts/Lowhealth.mp3")
-      end
+      if F.cfg("sound") and ataxia_alarmSound then pcall(ataxia_alarmSound, "LowHealth") end -- misc_scripts/010
     else
       say("<indian_red>LEAVE<NavajoWhite> -- <white>" .. how .. "<NavajoWhite> - " .. sig.what .. cost .. ours .. ".")
     end
@@ -780,8 +778,10 @@ function F.status()
   local T = ataxiagui and ataxiagui.style
   local function word(v) return T and T.bool and T.bool(v) or (v and "ON" or "OFF") end
   leviEcho("def", "STATUS -- " .. (off and s.state == "CALM" and ("no advice: " .. off) or s.state))
-  cecho("\n  <grey>advice " .. word(F.cfg("on")) .. "  <grey>sound " .. word(F.cfg("sound")) .. "  <grey>party call "
-    .. word(F.cfg("call")))
+  local noFile = F.cfg("sound") and ataxia_alarmFile and not ataxia_alarmFile("LowHealth") -- LEVI ships none (misc_scripts/010)
+  cecho("\n  <grey>advice " .. word(F.cfg("on")) .. "  <grey>sound " .. word(F.cfg("sound")) .. (noFile and " <grey>(no file)" or "")
+    .. "  <grey>party call " .. word(F.cfg("call")))
+  if noFile then cecho("\n  <grey>for a sound, put your own file Alerts/LowHealth.mp3 into the profile's folder") end
   local _, sig = F.his()
   if sig then cecho("\n  <grey>his kill  <white>" .. sig.what .. " <grey>(" .. sig.why .. ")") end
   for _, o in ipairs(ataxiaLeave and ataxiaLeave.options and ataxiaLeave.options() or {}) do
